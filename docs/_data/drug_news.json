@@ -20,7 +20,7 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide 相關新聞",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/generic-cancer/",
@@ -30,7 +30,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/acitretin/": [
@@ -298,17 +298,17 @@
     {
       "url": "/news/dipyridamole/",
       "title": "Dipyridamole 相關新聞",
-      "count": 16
+      "count": 17
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "心臟病 (heart_disease) 相關新聞",
+      "count": 9
     },
     {
       "url": "/news/stroke/",
       "title": "中風 (stroke) 相關新聞",
       "count": 9
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
     }
   ],
   "/drugs/disopyramide/": [
@@ -349,12 +349,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/dronedarone/": [
@@ -385,7 +385,7 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine 相關新聞",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/generic-cancer/",
@@ -395,7 +395,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/gefitinib/": [
@@ -490,12 +490,12 @@
     {
       "url": "/news/inositol/",
       "title": "Inositol 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/interferon-beta-1b/": [
@@ -550,7 +550,7 @@
     {
       "url": "/news/isosorbide_dinitrate/",
       "title": "Isosorbide dinitrate 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/cardiovascular/",
@@ -560,7 +560,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/心血管疾病/",
@@ -596,23 +596,6 @@
     {
       "url": "/news/mannitol/",
       "title": "Mannitol 相關新聞",
-      "count": 45
-    },
-    {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 (generic_cancer) 相關新聞",
-      "count": 37
-    },
-    {
-      "url": "/news/heart-disease/",
-      "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
-    }
-  ],
-  "/drugs/metoprolol/": [
-    {
-      "url": "/news/metoprolol/",
-      "title": "Metoprolol 相關新聞",
       "count": 46
     },
     {
@@ -623,7 +606,24 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
+    }
+  ],
+  "/drugs/metoprolol/": [
+    {
+      "url": "/news/metoprolol/",
+      "title": "Metoprolol 相關新聞",
+      "count": 47
+    },
+    {
+      "url": "/news/generic-cancer/",
+      "title": "癌症 (generic_cancer) 相關新聞",
+      "count": 37
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "心臟病 (heart_disease) 相關新聞",
+      "count": 9
     },
     {
       "url": "/news/高血壓/",
@@ -635,12 +635,12 @@
     {
       "url": "/news/milrinone/",
       "title": "Milrinone 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/naproxen/": [
@@ -739,7 +739,7 @@
     {
       "url": "/news/ouabain/",
       "title": "Ouabain 相關新聞",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/myocardial-infarction/",
@@ -749,7 +749,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/心臟衰竭/",
@@ -771,7 +771,7 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline 相關新聞",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/generic-cancer/",
@@ -781,7 +781,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/paclitaxel/": [
@@ -842,12 +842,12 @@
     {
       "url": "/news/pipemidic_acid/",
       "title": "Pipemidic acid 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/pralatrexate/": [
@@ -1033,12 +1033,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Treprostinil 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 (heart_disease) 相關新聞",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/vinorelbine/": [

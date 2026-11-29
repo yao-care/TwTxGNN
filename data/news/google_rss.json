@@ -1,7 +1,7 @@
 {
   "source": "google_rss",
-  "fetched_at": "2026-11-28T19:21:03.608367+00:00",
-  "count": 58,
+  "fetched_at": "2026-11-29T00:57:10.734947+00:00",
+  "count": 57,
   "news": [
     {
       "id": "4067b12d4e14",
@@ -24,18 +24,6 @@
         {
           "name": "Yahoo新聞",
           "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPY3hfaEhKVU0zdFRQRzVXLWNXWkxfdmVNTW9pYTkxR2JQV0lKd2sxSThUUjBhNzRKN0hNRmtNMU9nOHNacU1lSk9aZWxRa0V0eFFWMVNfOFBPM2Y5RVNJTFEwUlBwbENJS2c2MzRkQnVmZ05UODlsV3VOMjhLWmEwLS05U3c3aklobWg5VkU4ekc5bkJYYWxNNXpVaDNkMEZPVnM1M0hvMF9KWmdIS08yUk5LY0NhVUFtY00tbzlXNlpRUzJseHg3ckVJMm16dUxrQWVrd0IzQ1ZJU1MwZ1ZOTDJvRzctdzVfMlRuajhoQy1QM1ZWb2FGSmR2dHdBY1kxOFRnLTZ5UHc4TEYxNkRuQy1yQV83MXM3Nm83bFZINlJqS20ydmNITktGMWN3ejIyTXpmUmpZM2ZHTVFHYWx0MVNpWEdnbElhTW5uUFg4T3JXVHplazRGTUUwTkJBSW4wTGNhT1dGYUdXdlFZbnM1VV9rZTIwTTA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "64819bd1fbdc",
-      "title": "HIV治療迎典範轉移 長效針劑與抗體療法邁向半年給藥一次 - 商傳媒",
-      "published": "2026-11-24T03:42:42+00:00",
-      "summary": "HIV治療迎典範轉移 長效針劑與抗體療法邁向半年給藥一次&nbsp;&nbsp;商傳媒「92-96-95」台灣HIV防治數據超越國際！但仍有進步空間 「原因」曝&nbsp;&nbsp;三立新聞12.1世界愛滋病日 雞尾酒療法推行30年 愛滋病已可防可控 冀以接納代替標籤&nbsp;&nbsp;明報健康網林文健：冀將愛滋病病毒測試推廣至社區日常&nbsp;&nbsp;新城廣播衞生署本周末將在觀塘舉辦有關預防和治療愛滋病的戶外藝術展覽歡迎市民參與- 政務號&nbsp;&nbsp;大公文匯網",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNUTFoS3pqakgzdFdlWkV4VExmYVh0SG1FUkJOVkEydVhsNUpyVllTSF93anJkRWNwdXgxTlo2ei02UXRzY0lTSExTclFrRVdfQjZSc1ViaDFkQWhaeHcySkxySFF5TzhHRUlXVlRjN2ZsTmd4b1RaOTdtTHd6anpNLXNHekFzbFg2RXozQVlEZlpoRUxYQVBCMU5KX2FYYk9RQWNFTFQ4WDJVX0gwQ2NFakpHRVhKby1HXzdaaV9Zd0xLSnotNFpsYU1XMGlaaElLZVAxdUl3MWxZWWJyT2VRV0I0WU5mNDBqemxUVHNhT016UWNFYXEzOFZmbmVRRHdkOXZYYXdlZFBEWVVIMmQxRzlpUV94TXBmcnJmS1hQdkd3S21tWnlFbTl0VlhxcWs4eEV6NDBtRTE?oc=5"
         }
       ]
     },
@@ -88,26 +76,26 @@
       ]
     },
     {
+      "id": "1159d8864a57",
+      "title": "美華盛頓州3人染H5N1禽流感1死 世衛： 未證實人傳人 - 巴士的報",
+      "published": "2026-11-24T12:47:00+00:00",
+      "summary": "美華盛頓州3人染H5N1禽流感1死 世衛： 未證實人傳人&nbsp;&nbsp;巴士的報美國牛傳人H5N1禽流感死亡案例全球首見&nbsp;&nbsp;蕃新聞美國近期有三人染H5N1高致病性禽流感 其中一人死亡&nbsp;&nbsp;TVB禽流感｜美華盛頓州3名乳牛場工人確診 一人死亡&nbsp;&nbsp;香港01美國禽流感再現死亡病例 H5N1跨越乳牛群感染人類、人傳人風險仍低&nbsp;&nbsp;客新聞 HakkaNews",
+      "sources": [
+        {
+          "name": "巴士的報",
+          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNdElfUER1SjNjU2FtLVpHNXVMa0lJZFgxclMyWWFNa0o5TWJRbkM1eHZLZmpkc0g1cTIwem5hSV84TzVoaWNEM2JjanpRTE9nRTNjOVpZeEQwemtMRGxIRndlbGhrbE96dHBpVkdkZG1sU0dzakVGQjRyMnp3eUI5R3k2TlAzWUZMaWZxYm1UbE9Uc2ZoalY1Zm1kcV9KUlV1UHNtdE5SN1NKeHljc0NBTHVNY0FSdWdUaVJLRVdBRjM0Um5KRVRVUmNOWHNZRU9PbDIwaXZTX0hqLUlPeDB3UURIOEJ2QnZVcGJKVGxvTi1sdTJTRmo0ZHN2RXBWVjllV2luZFIwajFCZTMzSVlhcVFySlEyVzBkNFBtNnpBeTBwYnZvUkNDNF84OG5xREJGQVI4NzJ1RU5tVmJPTGs2anY4MWlqSzJzWTJ1ZjhLMGpPMnI4QnhIZVR1bS1GMms?oc=5"
+        }
+      ]
+    },
+    {
       "id": "eb68360f3e59",
       "title": "類大腦送上外太空催熟，揭阿茲海默症病變機制差異 | 科技新報 - LINE TODAY",
-      "published": "2026-11-27T13:32:11+00:00",
+      "published": "2026-11-27T13:46:47+00:00",
       "summary": "類大腦送上外太空催熟，揭阿茲海默症病變機制差異 | 科技新報&nbsp;&nbsp;LINE TODAY腦波變「孤單」害你忘東忘西？科學家揪出阿茲海默症與深度睡眠的隱藏殺手&nbsp;&nbsp;經濟日報類大腦送上外太空催熟，揭阿茲海默症病變機制差異&nbsp;&nbsp;TechNews 科技新報阿茲海默症早期大腦就有變化 研究：下視丘出現分子層面改變&nbsp;&nbsp;自由健康網",
       "sources": [
         {
           "name": "LINE TODAY",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RRkozVDMxR0ZQU2xQc1I1dmpCX0NtMjdweHprRjBwQXd3c1RVLXd0VWFQMlJ5X082S3NMd0NZbXlheUVRbV9aNThQN2RzcTl4T2RNMkR3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ae48e11d460b",
-      "title": "美華盛頓州爆3起禽流感人類確診 1名酪農場員工病逝 - 民視新聞網",
-      "published": "2026-11-24T12:36:22+00:00",
-      "summary": "美華盛頓州爆3起禽流感人類確診 1名酪農場員工病逝&nbsp;&nbsp;民視新聞網美國牛傳人H5N1禽流感死亡案例全球首見&nbsp;&nbsp;蕃新聞美國近期有三人染H5N1高致病性禽流感 其中一人死亡&nbsp;&nbsp;TVB禽流感｜美華盛頓州3名乳牛場工人確診 一人死亡&nbsp;&nbsp;香港01美國禽流感再現死亡病例 H5N1跨越乳牛群感染人類、人傳人風險仍低&nbsp;&nbsp;客新聞 HakkaNews",
-      "sources": [
-        {
-          "name": "民視新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TSW9wcFpreHFrOTJFQWJHU0hCNkYzRlZobldHR1k4aHBJaGlZWi1BNjBXWlFNXzBBc0tySkF3TmVSZTBtYTRLQjdld2lQR1JkMTJneVJzNndkSmdMVXVwcQ?oc=5"
         }
       ]
     },
@@ -244,26 +232,26 @@
       ]
     },
     {
-      "id": "51d23fa92d32",
-      "title": "遺傳性高膽固醇 飲控4周降18% - 世界新聞網",
-      "published": "2026-11-28T06:00:00+00:00",
-      "summary": "遺傳性高膽固醇 飲控4周降18%&nbsp;&nbsp;世界新聞網",
+      "id": "7afeae1b5e5d",
+      "title": "全球公衛警訊！聯合國示警愛滋疫情恐反彈 美乳癌新藥獲准 - 民視健康長照網",
+      "published": "2026-11-24T21:42:14+00:00",
+      "summary": "全球公衛警訊！聯合國示警愛滋疫情恐反彈 美乳癌新藥獲准&nbsp;&nbsp;民視健康長照網",
       "sources": [
         {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fRXE2NjVGSFVkMW9KVFF5cTR2TnktT2Nzbi1wSm40RTY1X2hWdDVjQjlZSDluQTdTU05Vc0RzVWVnQ3k3YlpJajlWVnktSl9nT3pYXzA3Sy1qMDdhTF9FT0V30gFnQVVfeXFMTjJXRUVEV2J6bTg3LTZJclBLeWtDbWJYbmxBZU5YeWp0eWVCYVBDRXhZbk5lM1ZEWFB5OHFyOXFjeWRUaTVEczBGTTlGNTZtTm0xNFVGNzduVHpXTkNuRUljb2JTMXVmVQ?oc=5"
+          "name": "民視健康長照網",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5COVlVNzhZV3BlZVVwUU5zLUV2b3Q3Wld3aFBLUklXTUFpLUpCNFk4b01WVVlIWEFJUHVQbHg5TU5ONTNZY0VkSlpyaVFSLVZZTVRQb1ItZVFUSHIxMzF3RnMyZ2c?oc=5"
         }
       ]
     },
     {
-      "id": "8495c57fbb6e",
-      "title": "乾咳呼吸急促以為流感竟是心肌梗塞- 醫療保健- 新聞 - 華人今日網",
-      "published": "2026-11-26T00:54:32+00:00",
-      "summary": "乾咳呼吸急促以為流感竟是心肌梗塞- 醫療保健- 新聞&nbsp;&nbsp;華人今日網",
+      "id": "fb57fff6a240",
+      "title": "🎙️感冒可能傷及心臟 病毒感染不能大意 - 世界新聞網",
+      "published": "2026-11-24T14:35:00+00:00",
+      "summary": "🎙️感冒可能傷及心臟 病毒感染不能大意&nbsp;&nbsp;世界新聞網",
       "sources": [
         {
-          "name": "華人今日網",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHblNBdWFEd2d5UDJENlpnMTRycHJja05faVpfYTRRR0lOMXA5LVJIREU3VHhDeWZNcE1sMFFsY3VtWHlfYkhBY1BJMW1UeTBXTElyTU51bUpoS3pkTU41NW1zcW1NQQ?oc=5"
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVNVZ0RGpXU3BjelNzZk1QYXlkZU9JZkVwM216a3MxRmxKT3RTTTRxU0wyTnlsVi1rVFZBdTlqek5ZVU9tQ1d4Z0ZzVDk1eThYRHpYdFV5eS1mSDUtSDlhSnZ30gFnQVVfeXFMT1N5aHQ0MThUcjBaVFhOMGhHa2RoanlVWW5DazZCNFpUajNkNmoybS1ZenJtRC1MeHhxUEw3U3p2RXVmQVlUcm5JSmp6RzRGWV9SMzFhak9jWGhfYWxWc1I3bEdqcklRdw?oc=5"
         }
       ]
     },
@@ -280,18 +268,6 @@
       ]
     },
     {
-      "id": "6d94c77981cb",
-      "title": "【健康養成記】喉嚨卡卡總有痰？四種可能原因讓侯卡痰 - 新唐人電視台",
-      "published": "2026-11-23T14:37:00+00:00",
-      "summary": "【健康養成記】喉嚨卡卡總有痰？四種可能原因讓侯卡痰&nbsp;&nbsp;新唐人電視台",
-      "sources": [
-        {
-          "name": "新唐人電視台",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pVmxpWV8xNnJsY3Nic0FzNFZrdloyYzlfbzFUX2N2eGxYMGRaUnVoem5kUTRzWlRQRF8wYjVTWWVQcjBJU2JUc2w2YW4zNEhQYkQwdW5CeVRadTZLSTQ4dNIBZkFVX3lxTE1udlpHLWxPOG1odTd1a3ZVWml4SVB4cU9zOWdRQkYzWDZFcTN3WWktbUxsUnhrWXpFTlZFWmtpVnpiNTNOM1dHYXFSNEQtN2hkdUlpZlJ2YmV5MTRndWdTeVpvWUhqdw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "4a30ce918376",
       "title": "子曰論健康》流感不是吃成藥就會好！ 醫教3原則防重症 - 自由健康網",
       "published": "2026-11-23T04:00:00+00:00",
@@ -304,38 +280,26 @@
       ]
     },
     {
-      "id": "fd031131f258",
-      "title": "科學家發現數位習慣與大腦之間的關聯 - Root-Nation.com",
-      "published": "2026-11-22T11:38:57+00:00",
-      "summary": "科學家發現數位習慣與大腦之間的關聯&nbsp;&nbsp;Root-Nation.com",
+      "id": "51d23fa92d32",
+      "title": "遺傳性高膽固醇 飲控4周降18% - 世界新聞網",
+      "published": "2026-11-28T06:00:00+00:00",
+      "summary": "遺傳性高膽固醇 飲控4周降18%&nbsp;&nbsp;世界新聞網",
       "sources": [
         {
-          "name": "Root-Nation.com",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeUw5VEJLOWZ3aHhxRklVUGZBZ0J4dk51dlp5YlZXNjJkbXp3b09INGJNVlZxQXd5eWMxV0lRMFByLWY2QTZaTmJlV3NGNnUxU1JTWTR5bDd0S0loX2FLN2hKQ2VPdU1TRm5NN3VlSE96SG9fZUEtZENNZjktX3VkTkdJSWRabVNlbVRIdHlyekVPNTJmRDdyNVdmSl9rUQ?oc=5"
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fRXE2NjVGSFVkMW9KVFF5cTR2TnktT2Nzbi1wSm40RTY1X2hWdDVjQjlZSDluQTdTU05Vc0RzVWVnQ3k3YlpJajlWVnktSl9nT3pYXzA3Sy1qMDdhTF9FT0V30gFnQVVfeXFMTjJXRUVEV2J6bTg3LTZJclBLeWtDbWJYbmxBZU5YeWp0eWVCYVBDRXhZbk5lM1ZEWFB5OHFyOXFjeWRUaTVEczBGTTlGNTZtTm0xNFVGNzduVHpXTkNuRUljb2JTMXVmVQ?oc=5"
         }
       ]
     },
     {
-      "id": "1b7df1d2f532",
-      "title": "心律調節器植入後還會心悸、喘？醫師提醒注意心臟功能變化- 書房 - 工商時報",
-      "published": "2026-11-21T23:44:00+00:00",
-      "summary": "心律調節器植入後還會心悸、喘？醫師提醒注意心臟功能變化- 書房&nbsp;&nbsp;工商時報",
+      "id": "9219a3968a52",
+      "title": "巴西研究：釋放沃爾巴克氏菌蚊子 登革熱及屈公病感染減少近7成 - 太報 TaiSounds",
+      "published": "2026-11-22T02:36:57+00:00",
+      "summary": "巴西研究：釋放沃爾巴克氏菌蚊子 登革熱及屈公病感染減少近7成&nbsp;&nbsp;太報 TaiSounds最新研究：帶有特殊細菌的蚊子能防治登革熱- 國際&nbsp;&nbsp;工商時報登革熱有解？野放「帶菌斑蚊」4年 染疫風險大減近7成&nbsp;&nbsp;自由時報巴西研究：釋放沃爾巴克氏菌蚊子 登革熱及屈公病感染減少近7成 | 太報&nbsp;&nbsp;LINE TODAY以蚊治蚊｜巴西「特殊帶菌蚊」化身抗疫奇兵 登革熱感染率大跌近7成&nbsp;&nbsp;singtao.ca",
       "sources": [
         {
-          "name": "工商時報",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41WjVJWkRsOVRSNWlYZl9oWjdmQkJhSXBqMjVqb00tRjh4Z0pYLVFiSnZ3MjdEc2ZTMWlxTGl4YzA2T1ZSdVpkVHBtRDRsVkkyLWhibHQ3V1pIeFlYUmQ4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c57965e929e6",
-      "title": "巴西研究：釋放沃爾巴克氏菌蚊子 登革熱及屈公病感染減少近7成 - Yahoo新聞",
-      "published": "2026-11-22T03:14:24+00:00",
-      "summary": "巴西研究：釋放沃爾巴克氏菌蚊子 登革熱及屈公病感染減少近7成&nbsp;&nbsp;Yahoo新聞最新研究：帶有特殊細菌的蚊子能防治登革熱- 國際&nbsp;&nbsp;工商時報登革熱有解？野放「帶菌斑蚊」4年 染疫風險大減近7成&nbsp;&nbsp;自由時報巴西研究：釋放沃爾巴克氏菌蚊子 登革熱及屈公病感染減少近7成 | 太報&nbsp;&nbsp;LINE TODAY以蚊治蚊｜巴西「特殊帶菌蚊」化身抗疫奇兵 登革熱感染率大跌近7成&nbsp;&nbsp;singtao.ca",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOT3BZbHRxLTlCbkpBN1ViUEhGcjdjQUtlZFo4YXY0dXdpdHMwU0hza2ZXM05LOWs3Sl8wSW9ENXR2ZHFicFZPSXFmU2dfRGg1eHdVX3FiR016VUNHMlRZNExHaC1QTEwxMnVINE5DOVNQaFY2c0VuR2huNG5lX25mdFc1QXV5UXMwQmpiS3JBQnJGTkpmbWJJVjBFZ0FJQXRmNkE2aTNzcWxDMXp5YkJnRFVtTU9Ib0VRMEI2Qm1KMFZlSzhSZ29vMG1seHNDZVhiazVqSnFsb1hXb0JRdElYdEM2NEVmNEppVXAxQVVCOEU0V0Z3a0FqNk1FX2FpakdKbDNGc1RqaGhCN2J4NnVmdTNBYzBiZ1pyQmEzOUZNV0ZVa1RIOWZObmhZYy00d1BrXzViZkFzT1hzN3gzLVA0Z196VDVhWE9zME5VVUkzTmZFWkVENEVWdGtfSW5GWDJTbU51RUhTa2dzWmpqdzQwaUY5Q2RXaC04ZUdwVGUtT3FDaGNPMkhyLWdybzZocV9qMVF3MzlONHBkbk0?oc=5"
+          "name": "太報 TaiSounds",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rVVJkcE5Cai1ZMEktd096T0hYTTQxOXFiWFRFOGFSSTJpN1FiSXhEZGJHUmVmVjF3VFlHT3lDWS10dUVzdUNOc1pTWEtyOG51ZXdSSGNkVVc2TzZ6?oc=5"
         }
       ]
     },
@@ -352,14 +316,14 @@
       ]
     },
     {
-      "id": "868b28aee17c",
-      "title": "HPV不只引發子宮頸癌 男性也有口咽癌、肛門癌及陰莖癌風險 - 民報",
-      "published": "2026-11-21T23:30:00+00:00",
-      "summary": "HPV不只引發子宮頸癌 男性也有口咽癌、肛門癌及陰莖癌風險&nbsp;&nbsp;民報",
+      "id": "1cd991db3ac0",
+      "title": "HPV感染機率高達9成！沒症狀也會傳染 身體出現5大警訊快檢查 - Yahoo新聞",
+      "published": "2026-11-24T06:18:31+00:00",
+      "summary": "HPV感染機率高達9成！沒症狀也會傳染 身體出現5大警訊快檢查&nbsp;&nbsp;Yahoo新聞",
       "sources": [
         {
-          "name": "民報",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUYkZqV0YwendlNS1USnlNUW12SVZSdnQxOER0S3hVaDFKdHpqLVdiQTFkb29qQUx3QTRmcGFRME9PMVVYdE5velBfZTA4dzFxQmszVlI2bzJRYlFfU3M2dA?oc=5"
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxONUUzdzhuU3ZvTGRkdWxUdkpkeFVDWUZFM3laR3pyaER6SDYxNUtXa0x5b1p4bllsaVZudUh2RlNLNHNhQ3lkY1d1Tk5OZ0pzTWVKVmlBRi13THd1UFZldkFJNl9CcGFEYlFHaVJsYnBmblFyMmlXZThnMXFhM1YwX2ItX2E2TVhkSFdkWW9ON1B1TFpfbGgzMDdxS1hRNnRpeGJEc2szVzlDRHhwQ1BtaVREcUw4STk1bVRsQ0gzejNRbEVsdDlVbTJpblRBT2Ewb0ktSzh3Y1YwSW5uRXFiME9oTnZQRkJ2NTBPMXVrMnMzX29TNjNKV2lvOV9Ea2EyRjVxOGpGSEQ5QWh3ZE1zUWJsNkdHYk1FQTctTHA4U0xDYWZkZmNpWUpjUUFobkkwbUd1NGplUjJyQVR4eE5PU0hxMTB3MXVBRE9ickRTQnFFV1FsZmtOVTRZcHdmQnlQY052RzIzR21VcjItNWlONjJ6aWh1REF1UE80MTFTZjFYbGFsNGtn?oc=5"
         }
       ]
     },
@@ -388,6 +352,30 @@
       ]
     },
     {
+      "id": "5d11673c7edb",
+      "title": "研究：80%的20歲人群已現心臟病早期跡象 - 大紀元",
+      "published": "2026-11-28T20:00:00+00:00",
+      "summary": "研究：80%的20歲人群已現心臟病早期跡象&nbsp;&nbsp;大紀元",
+      "sources": [
+        {
+          "name": "大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PVmZvRE12VFhEOVFhTWVhYWxyTDNuS1V5Z2NDc1YxM24zS2trTk03V2ZxRlVRSTJJN1QwTGhOVEZ5S3ZkVDJic2Nxd3Q1MWt5QVRXd1FZSUdZUEkydkVvTUd30gFnQVVfeXFMT1hST2phd29Xd0t2Y25ubjNicFVMbjRSVF9rSnRybUFXZTI1TnRuUDdyNnNENUZCNmZsajVtNG03cF9PLUZRMnpJTDBtYlNJbERJd1RkSWczTEZHR0ZaT05uSFpRUUNDZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3869489ae295",
+      "title": "莊哲男腸胃中心迎劉穎恆醫師高品質腸鏡 降低大腸癌風險 - 世界新聞網",
+      "published": "2026-11-28T05:59:00+00:00",
+      "summary": "莊哲男腸胃中心迎劉穎恆醫師高品質腸鏡 降低大腸癌風險&nbsp;&nbsp;世界新聞網",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrX2c4OU5ZMW5vODRwZHZCZU1adXNmNlNjN21TTlR6QTREODlGOC1Gd2VrZGZDam1RNEtwMWRhSWdWRmFsYkkxSkdoSlkzZDZ0VGRiTmNkcUdwNXdTU2pRQ1h30gFnQVVfeXFMUGpRdUxGQmNnTFVYMzhWZWtiRlRKZGdvT2t1UTU1VE1ERXF4X3IxVGZtWkxMVndfNHdyYmhGemJYRVpmRi1kcFZQWXQ0X0MzT0RHUm5NM0pPX0R4MkstSzBUT2hMZkJlUQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "28d1f8d9fec4",
       "title": "癌後腦霧露曙光？初步研究：草醋酸助患者找回記憶力- 醫藥新知- 新聞 - 華人今日網",
       "published": "2026-11-28T15:02:46+00:00",
@@ -396,18 +384,6 @@
         {
           "name": "華人今日網",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hWjRGcHktUU1pRi1HeVZiQ0N1X1lYVFhXZk5IWDdQNHhRNDJsV0ctcUdGWWFjZWxjVVRxOU9HWlFxYmpJZHlqOFNDYkpVbHdPLWV3UkxMaXdNOXNNOFNGUFN6STlPZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a41708b271eb",
-      "title": "胰臟癌細胞會「偷」膽固醇向周圍細胞吸取養分- 醫藥新知- 新聞 - 華人今日網",
-      "published": "2026-11-27T08:56:25+00:00",
-      "summary": "胰臟癌細胞會「偷」膽固醇向周圍細胞吸取養分- 醫藥新知- 新聞&nbsp;&nbsp;華人今日網",
-      "sources": [
-        {
-          "name": "華人今日網",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43QUFpQ3dUSG53X0pLWHMyaTFTMDBLc0xBTzZrQ1REVXRQN0FVcno5eXQ5LU5JVHg3bXVOY1pKcTBNd0xrbWk2N2Q3VDRoTHlPcUU4QlFfZzBFT3FQQWhVenJ0WWxwUQ?oc=5"
         }
       ]
     },
@@ -424,6 +400,18 @@
       ]
     },
     {
+      "id": "0ff5cf395c57",
+      "title": "甲型流感的形狀 / 區聞海 - 20261129 - 作家專欄 - 明報新聞網",
+      "published": "2026-11-28T20:30:00+00:00",
+      "summary": "甲型流感的形狀 / 區聞海 - 20261129 - 作家專欄&nbsp;&nbsp;明報新聞網",
+      "sources": [
+        {
+          "name": "明報新聞網",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTEYyVnFHZUZWazVhVThoaGZfNWNOcWh0X0V5d3BTRHo5LTZtZHFlV0hjTUszUUJBc3p3UUJjUnF3NU5sNkVkTFBFakFPZXdFTE5RLTMxbDhLblVCTHZNaHpiZTdJSXdaaXRzaUxaQVJUVjByTjJjRV9YVTBtUEp4ME82TmdIY2xrTlAtejFtTk5IRGZoS0hzRFZGcVE5M2Z4LWkzYVR3NWduZ05pSkhuaHQzNXZRUE80VkpGcXZsVFI2Z2FOVHdGckc0dXd2cXExZHhHbnFtWkk2cHV2Zkh5WC1Wa0JqWkZEU21MUUdNME14dVBlazVWZ3ZBNA?oc=5"
+        }
+      ]
+    },
+    {
       "id": "f4268f628e1d",
       "title": "肯亞引進新型HIV預防針劑 男性接種意願低於女性 - 商傳媒",
       "published": "2026-11-27T02:25:16+00:00",
@@ -436,26 +424,14 @@
       ]
     },
     {
-      "id": "6aaa3c52abbb",
-      "title": "哈佛研究顯示：每天吃「這種水果」的人比較快樂！憂鬱症風險降20% - Women's Health",
-      "published": "2026-11-27T01:05:32+00:00",
-      "summary": "哈佛研究顯示：每天吃「這種水果」的人比較快樂！憂鬱症風險降20%&nbsp;&nbsp;Women's Health",
+      "id": "732d862fe0ef",
+      "title": "95%肺結節非肺癌 機械人導航抽組織 精準分析結節 免不必要治療 - 明報健康網",
+      "published": "2026-11-27T04:42:17+00:00",
+      "summary": "95%肺結節非肺癌 機械人導航抽組織 精準分析結節 免不必要治療&nbsp;&nbsp;明報健康網",
       "sources": [
         {
-          "name": "Women's Health",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNElNUGxNcHdCSTNwb0xBTDhPLW9JakFBMXNacTVoSHhiY3dWSlNhTndIVEI5Wm5xdWNkYWxlSk9ZSW1vUklXMGZXcVJVbDRTVVRadldrN1pNSkpacGxvbjR2NUZTdTJYSmgtdlhjMWpXcmdyY3RfSGpGcE1SLXNVN19Nc1ZDOFh2OWtLcVdxQVFGTnVJ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "32a06d95df98",
-      "title": "補充維生素D抗癌？醫建議日常補充「這樣吃」才正確 - Yahoo新聞",
-      "published": "2026-11-27T00:01:46+00:00",
-      "summary": "補充維生素D抗癌？醫建議日常補充「這樣吃」才正確&nbsp;&nbsp;Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQWlRnYm1ZOGJQY0U4RWw3U3o0ZFJKendUdTE2aWtRcFlicTFqeERjSDBWWmhUbjIzbk94Y09EQ0U1LXFmRi1QUDJ6TGNyWmNDMl8xYTlremMyYkFPd21QckhsQm1jaldhZDY2bnA5VWdfOHFfZWNyRXp0SXdDT2FJNkZUbXJLSEFOUHdONlczRFNMWjZiejgxV0wxb0hNZXQ0ay1LMHZUVk00ME1NSDZwM0lka1dVT0dBXzFwb19ZU052UkVtcXpKVHoxNVZERU1UNkpsREw3WlZuRFVFMmoxYmZQRDlZSTM3U3hoVDdJVk9hX0w4MjNMdzBKYlZqd1p1NTNQNmFaUDJVT1BPNzVObkkyX3M4TTRVUzZUMVo5bUU0eURMVnZFNVFMdVVTdE8zRVlDNGw4Z1h4Mkoza0g0eFR1YUF5MmJq?oc=5"
+          "name": "明報健康網",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQV0cxSUFCdlIxUzZ1STQ5MWM2SDZyLUo3SW5wNDNtR1VOcWZadHFFMXlCTXp0R2wtWDZiWXRrUEJUWGFvUFpuSVJtQ1JuX2pWTV81ZC05SGxWZ2o0cURWblhoOHhiMWRndkw1RVR1Tjk0S05EZjJHaDd2bHVNRGkwTmtJVzJEYnk4OUJQS1FGTGx3VGRMNlE3QlZaMkdkQUVzbUFTRVBpckRKUktkdU9rMmgyREpKNm1Ob0QwT1U4M3F1QjVOSzV6OTNuNXhHaXN0b3JXTTNUUnJyQ2tGbXJsRGxGOE8wNXNFOV9ZQlN5ajgyWFJVVldpaUlWUi0zNVFxTnR4SVBmTE5pX1lLWDVaSTQ0TTQxazEzTjdRU181bVJXeG5xZUxsY2Y5SGVLMGhhNUFYc2s2NURSSU40MmpWdE9Heno?oc=5"
         }
       ]
     },
@@ -472,14 +448,14 @@
       ]
     },
     {
-      "id": "732d862fe0ef",
-      "title": "95%肺結節非肺癌 機械人導航抽組織 精準分析結節 免不必要治療 - 明報健康網",
-      "published": "2026-11-27T04:42:17+00:00",
-      "summary": "95%肺結節非肺癌 機械人導航抽組織 精準分析結節 免不必要治療&nbsp;&nbsp;明報健康網",
+      "id": "6aaa3c52abbb",
+      "title": "哈佛研究顯示：每天吃「這種水果」的人比較快樂！憂鬱症風險降20% - Women's Health",
+      "published": "2026-11-27T01:05:32+00:00",
+      "summary": "哈佛研究顯示：每天吃「這種水果」的人比較快樂！憂鬱症風險降20%&nbsp;&nbsp;Women's Health",
       "sources": [
         {
-          "name": "明報健康網",
-          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQV0cxSUFCdlIxUzZ1STQ5MWM2SDZyLUo3SW5wNDNtR1VOcWZadHFFMXlCTXp0R2wtWDZiWXRrUEJUWGFvUFpuSVJtQ1JuX2pWTV81ZC05SGxWZ2o0cURWblhoOHhiMWRndkw1RVR1Tjk0S05EZjJHaDd2bHVNRGkwTmtJVzJEYnk4OUJQS1FGTGx3VGRMNlE3QlZaMkdkQUVzbUFTRVBpckRKUktkdU9rMmgyREpKNm1Ob0QwT1U4M3F1QjVOSzV6OTNuNXhHaXN0b3JXTTNUUnJyQ2tGbXJsRGxGOE8wNXNFOV9ZQlN5ajgyWFJVVldpaUlWUi0zNVFxTnR4SVBmTE5pX1lLWDVaSTQ0TTQxazEzTjdRU181bVJXeG5xZUxsY2Y5SGVLMGhhNUFYc2s2NURSSU40MmpWdE9Heno?oc=5"
+          "name": "Women's Health",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNElNUGxNcHdCSTNwb0xBTDhPLW9JakFBMXNacTVoSHhiY3dWSlNhTndIVEI5Wm5xdWNkYWxlSk9ZSW1vUklXMGZXcVJVbDRTVVRadldrN1pNSkpacGxvbjR2NUZTdTJYSmgtdlhjMWpXcmdyY3RfSGpGcE1SLXNVN19Nc1ZDOFh2OWtLcVdxQVFGTnVJ?oc=5"
         }
       ]
     },
@@ -508,18 +484,6 @@
       ]
     },
     {
-      "id": "812c3e8b7fa7",
-      "title": "WHO正式認證蓋亞那 阻斷愛滋與梅毒母嬰傳播成公衛里程碑 - 商傳媒",
-      "published": "2026-11-22T23:58:39+00:00",
-      "summary": "WHO正式認證蓋亞那 阻斷愛滋與梅毒母嬰傳播成公衛里程碑&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNaGdBQjNTb0VsTURGV1Fxemh0Vk9YWWx5Z29ZQTVVM1pqQ2oyZkVET051VkpENnc0OEFLOTE4ZHVoSG5nRXp6RHpETVZKbmY2c2R3d2NtOFBldlYxS0I3Vk9MbU1PdWJ6d0UyTnR2THJLSng5UnpyMVBNQVBmeG1yb3NMaE56MFh1ZFhkSDM4QUpWYld3V2RjYmgwTXh0c2lkdFhjZnBiYzRTYXNrbXltMFBwWnZoNS1vZEl3Y05JTVRJYUkzLW93bEp3SVBJSTdTTmt1Mm1rWlNoZWoyeTNkZHhpeVhrUGlNbGpWRzczU19HTGFJNHBPNU9oYUZzaFZSWGVXWkpsLXRRYjNDaEVMdlJHcTBCZE1ibWY0TDd2el9ndk1qWFU0UjB3cU1ZTDJoX3hJbnMxeUo?oc=5"
-        }
-      ]
-    },
-    {
       "id": "1233a035fbb6",
       "title": "孩子從小愛閱讀好處多！研究揭記憶力、 學業表現較佳抑鬱徵狀也較少 - 巴士的報",
       "published": "2026-11-24T22:40:03+00:00",
@@ -528,6 +492,18 @@
         {
           "name": "巴士的報",
           "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNY3ZfeVVZaWhLQ2UzTVM2b2NTNTFMVlJDSkY1ZG1Vc1dMSDktUkQ3eEFOb2dvSllSNmhVeTJVblU2NFdqSjNBVnhoTjlOZldPNzg4c2pvYm5oMWVwZFlubG40c19hZE14bE9FODhQZ0tucEM0Vy0wYXdsamRFMVlDNFU5dVRiWDRGYlotQmd2X196bFQ2Y3Q3VFRSeW81ZlF0cVZBRDVzV21jbjUxNW9maTBEZGNOS1hXeFpUY1lQSHlkdnJlX2ZYa1hFb3E3MWEycFgwUWRTOXNITklqS2pZLWliMWxqMlluc0lEUWdJY0tEME9fd0tuTURiZkVnWk4xWnZ2bExCUjlfclFIZ3lRMG1icm12dHBiM21adkZWRkNzN2dRbGVGbnFtMTgyeDlhdmZxSzcxT0VYMGF1Zzl6dmRFQkJlNy10cXV3VWVxWlpsbU9QaVBUdVNKN2JmeVVldHpkc01kNWNWTlVJV3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "812c3e8b7fa7",
+      "title": "WHO正式認證蓋亞那 阻斷愛滋與梅毒母嬰傳播成公衛里程碑 - 商傳媒",
+      "published": "2026-11-22T23:58:39+00:00",
+      "summary": "WHO正式認證蓋亞那 阻斷愛滋與梅毒母嬰傳播成公衛里程碑&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNaGdBQjNTb0VsTURGV1Fxemh0Vk9YWWx5Z29ZQTVVM1pqQ2oyZkVET051VkpENnc0OEFLOTE4ZHVoSG5nRXp6RHpETVZKbmY2c2R3d2NtOFBldlYxS0I3Vk9MbU1PdWJ6d0UyTnR2THJLSng5UnpyMVBNQVBmeG1yb3NMaE56MFh1ZFhkSDM4QUpWYld3V2RjYmgwTXh0c2lkdFhjZnBiYzRTYXNrbXltMFBwWnZoNS1vZEl3Y05JTVRJYUkzLW93bEp3SVBJSTdTTmt1Mm1rWlNoZWoyeTNkZHhpeVhrUGlNbGpWRzczU19HTGFJNHBPNU9oYUZzaFZSWGVXWkpsLXRRYjNDaEVMdlJHcTBCZE1ibWY0TDd2el9ndk1qWFU0UjB3cU1ZTDJoX3hJbnMxeUo?oc=5"
         }
       ]
     },
@@ -600,6 +576,18 @@
         {
           "name": "BBC",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OaGwxUEFKSkVSd1BtOVNqM2hIbVN3WmVRU0xldloxM2FUOGVqNWs0TkpPVG1BM2ZZMW9JNDdURUNNUm10WnBOd0l3clBydThvMm1kanZVQzFiQV9lOTBqSkZva3c1aHfSAWxBVV95cUxObFI1Wjh4SHNXVUFQcWI3a2VDempVSHFiYWpkMDFlenBTUWttRURLdnhJeEwwb2ZGU25GQjZPRzllNnRvOTlibUF4LXFCemtzMUpEM0RZSDhMN1dBVDJVdWNCcC11VHloMDBBTVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "32a06d95df98",
+      "title": "補充維生素D抗癌？醫建議日常補充「這樣吃」才正確 - Yahoo新聞",
+      "published": "2026-11-27T00:01:46+00:00",
+      "summary": "補充維生素D抗癌？醫建議日常補充「這樣吃」才正確&nbsp;&nbsp;Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQWlRnYm1ZOGJQY0U4RWw3U3o0ZFJKendUdTE2aWtRcFlicTFqeERjSDBWWmhUbjIzbk94Y09EQ0U1LXFmRi1QUDJ6TGNyWmNDMl8xYTlremMyYkFPd21QckhsQm1jaldhZDY2bnA5VWdfOHFfZWNyRXp0SXdDT2FJNkZUbXJLSEFOUHdONlczRFNMWjZiejgxV0wxb0hNZXQ0ay1LMHZUVk00ME1NSDZwM0lka1dVT0dBXzFwb19ZU052UkVtcXpKVHoxNVZERU1UNkpsREw3WlZuRFVFMmoxYmZQRDlZSTM3U3hoVDdJVk9hX0w4MjNMdzBKYlZqd1p1NTNQNmFaUDJVT1BPNzVObkkyX3M4TTRVUzZUMVo5bUU0eURMVnZFNVFMdVVTdE8zRVlDNGw4Z1h4Mkoza0g0eFR1YUF5MmJq?oc=5"
         }
       ]
     },
@@ -688,13 +676,13 @@
       ]
     },
     {
-      "id": "03cc87d1cb51",
-      "title": "健身｜女性重訓防肌少症外也有這個好處 11萬人研究：每周重訓兩小時 降心梗風險近四成半 - am730",
+      "id": "02cb75a63f01",
+      "title": "健身｜女性重訓防肌少症外也有這個好處 11萬人研究：每周重訓兩小時 降心梗風險近四成半 - AM730",
       "published": "2026-11-26T07:30:00+00:00",
-      "summary": "健身｜女性重訓防肌少症外也有這個好處 11萬人研究：每周重訓兩小時 降心梗風險近四成半&nbsp;&nbsp;am730",
+      "summary": "健身｜女性重訓防肌少症外也有這個好處 11萬人研究：每周重訓兩小時 降心梗風險近四成半&nbsp;&nbsp;AM730",
       "sources": [
         {
-          "name": "am730",
+          "name": "AM730",
           "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOMzFTdzdCVGRTc2ZKVE41R2JFazJ0bE56NF9UOEZkbDZPX09IbW9raDUyRzM5cy1IbUdzV1RORDRMYTRPejF1NkdDc3MzeXpHSEFNM1FNcW1EY3diZV9QdzBuUVFlOTZZaWZzNmJ5SnhLb0MxTTlDTEJpaEYxMjY1MnZzME9SWEhqdElMNHFrcnhiNmo5UDJKRG9fWkJpYnFqQzRTcFR5d0JyOFMyd01ILUtwc3JTMUxiZDAyclRaVno4azBZTmM5NXR5bkxWYTNxT0U2MVhRSDFpbEJNUlkwejdDNU5ZejIydzhxNmY2Y1hSR3hNZURGTEs0cXIyV3RzYzBUSVFWWTJMcmNMVEthMmhlWjh0eHBHMlJLZVZnTHJYaTBPbWpaaFBROXBpQV9Rc1FVd1RRMVpIY2NGVUxnS0J0d0JXNGtIcEgxTm8zV1VGZXdhLUNYY2lxTU9LY2dpdmhZcThsbjl3RGEyYjI3M1ZJaWNoank3MmlNNUI4Q0Y4czFqaXJxTndZdkg3dUticXF3a2M2T1d2U29LWm9xdDU1Y28xbWsxemliNXBnc0JfaFBzb1U3ZFU3ZmkyVU5HZXRhR2xkRE90ZExxNEM1d1ZaaWw5SkV6ODk1QkQ5NlNaZ2luU2huNTJFcjJSMnV5UlYxT0NuYjJCMWt0b1gtMUdLRkhta210NVFKTWZ5LVVWdDZlWUlRZHJXR3lESGZUMlB4T0pn?oc=5"
         }
       ]
