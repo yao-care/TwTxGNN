@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Gefitinib 的相關健康新聞報導。原適應症：具 EGFR-TK 突變之局部侵犯性或轉移性非小細胞肺癌（NSCLC）第一線治療；先前接受化學治療後...。預測適應症 9 個。"
 permalink: /news/gefitinib/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Gefitinib 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="Gefitinib 有什麼相關新聞？">
-<strong>Gefitinib</strong> 目前有 <strong>63 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Gefitinib</strong> 目前有 <strong>65 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ last_modified_at: 2026-11-28
 <p><a href="{{ '/drugs/gefitinib/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（63 則）
+## 相關新聞（65 則）
+
+### [工作流汗和休閒運動差在哪？ 420萬人研究揭失智風險關聯大不同](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rRmR3M0VrLU1tNXdnYmt5N2FKQk9FUzJNVzZpSVpyUXJrVmM5RzhUQXZ3YW1yeXZkLV82UUxjSFJnbE9RVGhwZ0NvcTczakRRRnZwV2FKeERYWXozenkyc0NsTVQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">失智</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rRmR3M0VrLU1tNXdnYmt5N2FKQk9FUzJNVzZpSVpyUXJrVmM5RzhUQXZ3YW1yeXZkLV82UUxjSFJnbE9RVGhwZ0NvcTczakRRRnZwV2FKeERYWXozenkyc0NsTVQ?oc=5)
+
+---
+
+### [健康網》網傳常生氣易罹癌 專家破迷思 8種癌症風險因子一次看](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNamEydEQ2X2k0aXBybEFtRkVGTnhUVjJwVWlmWFhiaTdJNE1xbWdmaXNwOVRLc1dGZEd0T3RjeGZzbDFBa2pwU3hoQVBURk1JNVRWXzhzUDVmNGpNVlVoNDZER1k?oc=5)
+
+2026-11-29 <span class="news-indication-tag">癌症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNamEydEQ2X2k0aXBybEFtRkVGTnhUVjJwVWlmWFhiaTdJNE1xbWdmaXNwOVRLc1dGZEd0T3RjeGZzbDFBa2pwU3hoQVBURk1JNVRWXzhzUDVmNGpNVlVoNDZER1k?oc=5)
+
+---
 
 ### [阿茲海默症有望降級慢性病？各大藥廠押注預防性試驗，有望改寫大腦退化命運- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE95R0w2QmV1b1Q1RUkxQ1J3OWZzdHZCN1FkNmpDZ1dRcGM2bW5VMkRxOEwxMUF6NVlWTzNFRWgtRE9pV19SbEVneDdMY3VnemR0aVN4RFVCVGw?oc=5)
 

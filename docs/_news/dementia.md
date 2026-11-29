@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "失智症 (dementia) 相關新聞"
+title: "失智 (dementia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "失智症 (dementia) 的相關健康新聞報導。26 則新聞、1 個相關藥物。"
+description: "失智 (dementia) 的相關健康新聞報導。27 則新聞、1 個相關藥物。"
 permalink: /news/dementia/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
-# 失智症 (dementia) 相關新聞
+# 失智 (dementia) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="失智症 (dementia) 有什麼相關新聞？">
-<strong>失智症 (dementia)</strong> 目前有 <strong>26 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="失智 (dementia) 有什麼相關新聞？">
+<strong>失智 (dementia)</strong> 目前有 <strong>27 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「失智症」相關的最新健康新聞，並列出 TwTxGNN 資料庫中預測適應症包含此疾病的藥物。
+本頁整合「失智」相關的最新健康新聞，並列出 TwTxGNN 資料庫中預測適應症包含此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-11-28
 </ul>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（27 則）
+
+### [工作流汗和休閒運動差在哪？ 420萬人研究揭失智風險關聯大不同](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rRmR3M0VrLU1tNXdnYmt5N2FKQk9FUzJNVzZpSVpyUXJrVmM5RzhUQXZ3YW1yeXZkLV82UUxjSFJnbE9RVGhwZ0NvcTczakRRRnZwV2FKeERYWXozenkyc0NsTVQ?oc=5)
+
+2026-11-29
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rRmR3M0VrLU1tNXdnYmt5N2FKQk9FUzJNVzZpSVpyUXJrVmM5RzhUQXZ3YW1yeXZkLV82UUxjSFJnbE9RVGhwZ0NvcTczakRRRnZwV2FKeERYWXozenkyc0NsTVQ?oc=5)
+
+---
 
 ### [阿茲海默症有望降級慢性病？各大藥廠押注預防性試驗，有望改寫大腦退化命運- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE95R0w2QmV1b1Q1RUkxQ1J3OWZzdHZCN1FkNmpDZ1dRcGM2bW5VMkRxOEwxMUF6NVlWTzNFRWgtRE9pV19SbEVneDdMY3VnemR0aVN4RFVCVGw?oc=5)
 

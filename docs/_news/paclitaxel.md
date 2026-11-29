@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Paclitaxel 的相關健康新聞報導。原適應症：晚期卵巢癌、腋下淋巴轉移之乳癌，作為接續含杜薩魯比辛（DOXORUBICIN）在內之輔助化學療法、已...。預測適應症 2 個。"
 permalink: /news/paclitaxel/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Paclitaxel 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="Paclitaxel 有什麼相關新聞？">
-<strong>Paclitaxel</strong> 目前有 <strong>65 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Paclitaxel</strong> 目前有 <strong>67 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,29 @@ last_modified_at: 2026-11-28
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（65 則）
+## 相關新聞（67 則）
+
+### [健康網》網傳常生氣易罹癌 專家破迷思 8種癌症風險因子一次看](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNamEydEQ2X2k0aXBybEFtRkVGTnhUVjJwVWlmWFhiaTdJNE1xbWdmaXNwOVRLc1dGZEd0T3RjeGZzbDFBa2pwU3hoQVBURk1JNVRWXzhzUDVmNGpNVlVoNDZER1k?oc=5)
+
+2026-11-29 <span class="news-indication-tag">癌症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNamEydEQ2X2k0aXBybEFtRkVGTnhUVjJwVWlmWFhiaTdJNE1xbWdmaXNwOVRLc1dGZEd0T3RjeGZzbDFBa2pwU3hoQVBURk1JNVRWXzhzUDVmNGpNVlVoNDZER1k?oc=5)
+
+---
 
 ### [新加坡子宮頸癌死亡率大降65% 發生率仍高於世衛標準兩倍](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIMVUtNlkyc3BpYi1neFduRUNRTVMtb1AwR0hyT1pYaE1ScWZQRDFQbVJhNmU0M3laZlZkelRaMW5maC0ybTlfVk5OZE1fTVhIWk14TDJQWFVjTzU2R3lVODZyTllVeTVmeV9lOVlHYw?oc=5)
 
 2026-11-28 <span class="news-indication-tag">子宮頸癌</span>
 
 來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIMVUtNlkyc3BpYi1neFduRUNRTVMtb1AwR0hyT1pYaE1ScWZQRDFQbVJhNmU0M3laZlZkelRaMW5maC0ybTlfVk5OZE1fTVhIWk14TDJQWFVjTzU2R3lVODZyTllVeTVmeV9lOVlHYw?oc=5)
+
+---
+
+### [新加坡子宮頸癌死亡率大降65% 發生率仍高於世衛標準兩倍](https://news.google.com/rss/articles/CBMixAJBVV95cUxPX2NmdGhFQlI0SmxPbzZTNU9SS1dFeHY0bTNmRXhsaU1meXl1WWRVY0pBYnRLMWxCU3lsMDQ0LUVDVW81VWtqT1VQalZzdDdGXzJPOWl3N1ZJWkloamVzRXVTeFphM3c2U1dRTlVSVHl0RjJSRDVlODdPcnNWdDh4NUdhdGFqUE5JZGhIR2tsZjFMYTlpajVvd3RkNTQ4RzMxTklPbEJmU0xfVnRiN1JFR2hDU21oMXNGSS1vMmNhc290SjJuc2M5M2lNSmE4R0pMRUQzWWgwelVMYWYwVDdjOHhlLVpsZmJPRUpqMTZ1aFVfTmQ3SWpxdl9zUnNlaXVhUjB6YVI3Zjl4NHJBZ2xERVRyWnJ1VldRNndEVEVycEdpdFNpY2RrR0JMaUlDRWRqbW0yVlN3cjFRelQtXzRrQUloaEY?oc=5)
+
+2026-11-28 <span class="news-indication-tag">子宮頸癌</span>
+
+來源: [https://www.yesmedia.com.tw/](https://news.google.com/rss/articles/CBMixAJBVV95cUxPX2NmdGhFQlI0SmxPbzZTNU9SS1dFeHY0bTNmRXhsaU1meXl1WWRVY0pBYnRLMWxCU3lsMDQ0LUVDVW81VWtqT1VQalZzdDdGXzJPOWl3N1ZJWkloamVzRXVTeFphM3c2U1dRTlVSVHl0RjJSRDVlODdPcnNWdDh4NUdhdGFqUE5JZGhIR2tsZjFMYTlpajVvd3RkNTQ4RzMxTklPbEJmU0xfVnRiN1JFR2hDU21oMXNGSS1vMmNhc290SjJuc2M5M2lNSmE4R0pMRUQzWWgwelVMYWYwVDdjOHhlLVpsZmJPRUpqMTZ1aFVfTmQ3SWpxdl9zUnNlaXVhUjB6YVI3Zjl4NHJBZ2xERVRyWnJ1VldRNndEVEVycEdpdFNpY2RrR0JMaUlDRWRqbW0yVlN3cjFRelQtXzRrQUloaEY?oc=5)
 
 ---
 

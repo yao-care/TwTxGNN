@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "感冒 (common cold) 相關新聞"
+title: "傷風 (common cold) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "感冒 (common cold) 的相關健康新聞報導。28 則新聞、1 個相關藥物。"
+description: "傷風 (common cold) 的相關健康新聞報導。28 則新聞、1 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
-# 感冒 (common cold) 相關新聞
+# 傷風 (common cold) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="感冒 (common cold) 有什麼相關新聞？">
-<strong>感冒 (common cold)</strong> 目前有 <strong>28 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="傷風 (common cold) 有什麼相關新聞？">
+<strong>傷風 (common cold)</strong> 目前有 <strong>28 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「感冒」相關的最新健康新聞，並列出 TwTxGNN 資料庫中預測適應症包含此疾病的藥物。
+本頁整合「傷風」相關的最新健康新聞，並列出 TwTxGNN 資料庫中預測適應症包含此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
