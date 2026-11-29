@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Oteracil 的相關健康新聞報導。原適應症：胃癌用藥。預測適應症 9 個。"
 permalink: /news/oteracil/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Oteracil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="Oteracil 有什麼相關新聞？">
-<strong>Oteracil</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Oteracil</strong> 目前有 <strong>51 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-11-28
 <p><a href="{{ '/drugs/oteracil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（50 則）
+## 相關新聞（51 則）
+
+### [健康網》網傳常生氣易罹癌 專家破迷思 8種癌症風險因子一次看](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNamEydEQ2X2k0aXBybEFtRkVGTnhUVjJwVWlmWFhiaTdJNE1xbWdmaXNwOVRLc1dGZEd0T3RjeGZzbDFBa2pwU3hoQVBURk1JNVRWXzhzUDVmNGpNVlVoNDZER1k?oc=5)
+
+2026-11-29 <span class="news-indication-tag">癌症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNamEydEQ2X2k0aXBybEFtRkVGTnhUVjJwVWlmWFhiaTdJNE1xbWdmaXNwOVRLc1dGZEd0T3RjeGZzbDFBa2pwU3hoQVBURk1JNVRWXzhzUDVmNGpNVlVoNDZER1k?oc=5)
+
+---
 
 ### [莊哲男腸胃中心迎劉穎恆醫師高品質腸鏡 降低大腸癌風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrX2c4OU5ZMW5vODRwZHZCZU1adXNmNlNjN21TTlR6QTREODlGOC1Gd2VrZGZDam1RNEtwMWRhSWdWRmFsYkkxSkdoSlkzZDZ0VGRiTmNkcUdwNXdTU2pRQ1h30gFnQVVfeXFMUGpRdUxGQmNnTFVYMzhWZWtiRlRKZGdvT2t1UTU1VE1ERXF4X3IxVGZtWkxMVndfNHdyYmhGemJYRVpmRi1kcFZQWXQ0X0MzT0RHUm5NM0pPX0R4MkstSzBUT2hMZkJlUQ?oc=5)
 
