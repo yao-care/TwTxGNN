@@ -3,7 +3,7 @@ layout: default
 title: "失智 (dementia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "失智 (dementia) 的相關健康新聞報導。27 則新聞、1 個相關藥物。"
+description: "失智 (dementia) 的相關健康新聞報導。28 則新聞、1 個相關藥物。"
 permalink: /news/dementia/
 last_modified_at: 2026-11-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="失智 (dementia) 有什麼相關新聞？">
-<strong>失智 (dementia)</strong> 目前有 <strong>27 則</strong>相關新聞報導，1 個相關藥物。
+<strong>失智 (dementia)</strong> 目前有 <strong>28 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-11-29
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（28 則）
 
 ### [工作流汗和休閒運動差在哪？ 420萬人研究揭失智風險關聯大不同](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rRmR3M0VrLU1tNXdnYmt5N2FKQk9FUzJNVzZpSVpyUXJrVmM5RzhUQXZ3YW1yeXZkLV82UUxjSFJnbE9RVGhwZ0NvcTczakRRRnZwV2FKeERYWXozenkyc0NsTVQ?oc=5)
 
@@ -61,6 +61,14 @@ last_modified_at: 2026-11-29
 2026-11-27
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0talVRUUlmTUJUMjhqYXBGT1N4UW5idTZuR0JSZFg3Y2V5WGItcXA5NUNPZWdJcVF1TzN0V0NNY3VBRVlOOEFXTnE1ajE4eVVXMnVRNFh6TUc?oc=5)
+
+---
+
+### [類大腦送上外太空催熟，揭阿茲海默症病變機制差異 - TechNews 科技新報](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkRfZGMtbDZLT1dhN2RBMmtjMzNxSE0xYlRKbklXRFZpdlFvS2drUTVOeGsxUW5NMlNoZXFXc0NTQ3VWSHgxUTZYQkdoZGJSSTFRcUh6R19UNm1wWnRxdGQ1WU1jU2pFT2gxZzFaS2NTYTJtclljbEdLZ3pHUmxweVBUR2lRRXZkcUJMTmd1aw?oc=5)
+
+2026-11-27
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkRfZGMtbDZLT1dhN2RBMmtjMzNxSE0xYlRKbklXRFZpdlFvS2drUTVOeGsxUW5NMlNoZXFXc0NTQ3VWSHgxUTZYQkdoZGJSSTFRcUh6R19UNm1wWnRxdGQ1WU1jU2pFT2gxZzFaS2NTYTJtclljbEdLZ3pHUmxweVBUR2lRRXZkcUJMTmd1aw?oc=5)
 
 ---
 

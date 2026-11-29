@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="Gefitinib 有什麼相關新聞？">
-<strong>Gefitinib</strong> 目前有 <strong>65 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Gefitinib</strong> 目前有 <strong>66 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-11-29
 <p><a href="{{ '/drugs/gefitinib/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（65 則）
+## 相關新聞（66 則）
 
 ### [工作流汗和休閒運動差在哪？ 420萬人研究揭失智風險關聯大不同](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rRmR3M0VrLU1tNXdnYmt5N2FKQk9FUzJNVzZpSVpyUXJrVmM5RzhUQXZ3YW1yeXZkLV82UUxjSFJnbE9RVGhwZ0NvcTczakRRRnZwV2FKeERYWXozenkyc0NsTVQ?oc=5)
 
@@ -89,6 +89,14 @@ last_modified_at: 2026-11-29
 2026-11-27 <span class="news-indication-tag">阿茲海默症</span>
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0talVRUUlmTUJUMjhqYXBGT1N4UW5idTZuR0JSZFg3Y2V5WGItcXA5NUNPZWdJcVF1TzN0V0NNY3VBRVlOOEFXTnE1ajE4eVVXMnVRNFh6TUc?oc=5)
+
+---
+
+### [類大腦送上外太空催熟，揭阿茲海默症病變機制差異 - TechNews 科技新報](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkRfZGMtbDZLT1dhN2RBMmtjMzNxSE0xYlRKbklXRFZpdlFvS2drUTVOeGsxUW5NMlNoZXFXc0NTQ3VWSHgxUTZYQkdoZGJSSTFRcUh6R19UNm1wWnRxdGQ1WU1jU2pFT2gxZzFaS2NTYTJtclljbEdLZ3pHUmxweVBUR2lRRXZkcUJMTmd1aw?oc=5)
+
+2026-11-27 <span class="news-indication-tag">阿茲海默症</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkRfZGMtbDZLT1dhN2RBMmtjMzNxSE0xYlRKbklXRFZpdlFvS2drUTVOeGsxUW5NMlNoZXFXc0NTQ3VWSHgxUTZYQkdoZGJSSTFRcUh6R19UNm1wWnRxdGQ1WU1jU2pFT2gxZzFaS2NTYTJtclljbEdLZ3pHUmxweVBUR2lRRXZkcUJMTmd1aw?oc=5)
 
 ---
 
