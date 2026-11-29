@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T17:19:43.443056+00:00",
+  "generated": "2026-11-29T23:31:21.101109+00:00",
   "count": 178,
   "news": [
     {
@@ -420,62 +420,13 @@
       ]
     },
     {
-      "id": "07eb2c7d5846",
-      "title": "阿茲海默症有望降級慢性病？各大藥廠押注預防性試驗，有望改寫大腦退化命運- 股市爆料同學會",
-      "published": "2026-11-28T03:49:01+00:00",
+      "id": "321653edccf1",
+      "title": "類大腦送上外太空催熟，揭阿茲海默症病變機制差異- 股市爆料同學會",
+      "published": "2026-11-27T05:41:09+00:00",
       "sources": [
         {
           "name": "CMoney",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95R0w2QmV1b1Q1RUkxQ1J3OWZzdHZCN1FkNmpDZ1dRcGM2bW5VMkRxOEwxMUF6NVlWTzNFRWgtRE9pV19SbEVneDdMY3VnemR0aVN4RFVCVGw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "失智症",
-          "related_drugs": [
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "阿茲海默症",
-          "keyword": "阿茲海默症",
-          "related_drugs": [
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "失智",
-          "keyword": "失智",
-          "related_drugs": [
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cd8cc5f9971d",
-      "title": "類大腦送上外太空催熟，揭阿茲海默症病變機制差異 - TechNews 科技新報",
-      "published": "2026-11-27T05:27:18+00:00",
-      "sources": [
-        {
-          "name": "TechNews 科技新報",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkRfZGMtbDZLT1dhN2RBMmtjMzNxSE0xYlRKbklXRFZpdlFvS2drUTVOeGsxUW5NMlNoZXFXc0NTQ3VWSHgxUTZYQkdoZGJSSTFRcUh6R19UNm1wWnRxdGQ1WU1jU2pFT2gxZzFaS2NTYTJtclljbEdLZ3pHUmxweVBUR2lRRXZkcUJMTmd1aw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0talVRUUlmTUJUMjhqYXBGT1N4UW5idTZuR0JSZFg3Y2V5WGItcXA5NUNPZWdJcVF1TzN0V0NNY3VBRVlOOEFXTnE1ajE4eVVXMnVRNFh6TUc?oc=5"
         }
       ],
       "keywords": [
@@ -1174,6 +1125,61 @@
       ]
     },
     {
+      "id": "7afeae1b5e5d",
+      "title": "全球公衛警訊！聯合國示警愛滋疫情恐反彈 美乳癌新藥獲准",
+      "published": "2026-11-24T21:42:14+00:00",
+      "sources": [
+        {
+          "name": "民視健康長照網",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5COVlVNzhZV3BlZVVwUU5zLUV2b3Q3Wld3aFBLUklXTUFpLUpCNFk4b01WVVlIWEFJUHVQbHg5TU5ONTNZY0VkSlpyaVFSLVZZTVRQb1ItZVFUSHIxMzF3RnMyZ2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌",
+          "related_drugs": [
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "paclitaxel",
+              "name": "Paclitaxel",
+              "url": "/drugs/paclitaxel/"
+            },
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "fb57fff6a240",
       "title": "🎙️感冒可能傷及心臟 病毒感染不能大意",
       "published": "2026-11-24T14:35:00+00:00",
@@ -1410,13 +1416,13 @@
       ]
     },
     {
-      "id": "e2cdd7d7c38e",
+      "id": "09f26c7e9133",
       "title": "以為養生卻養癌？38歲女常吃1類水果確診乳癌 醫生揭患癌風險暴增67%",
-      "published": "2026-11-23T03:26:15+00:00",
+      "published": "2026-11-23T03:00:00+00:00",
       "sources": [
         {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQalBrdVJlLTVMd3lZQTVJNDZCcHlZRXdEZ2Njei1XOXZVZXhrSW55U1ZlYV9YMFFwbzVOZkdzM0dLcjdoWVNfMUMxMXZzcUhzMndwRDlHaWFUdGdhS3dOTnF3ZzlwSFFieWxCSVl1WnNRazJNV2k1Vk13U2lzbS1Jcmlwanh5ZHVIa3VRTy1tWEhWSkprMng2S0ZhbklpdnQtUHFDVkhMTXNKUmNMUjVBbi01MjcxeG8xNlplLVcwNk51S1BRZWFMV3plNlRfSTRiWlhiYjdlblo1Y2J6UTc5MVNwQUVpNzYtT1NGcjdEYXFkdnpWUnBpb01kZDZrZ0pKWk5PVzhXRUN3T0NlT0NqclFDSl82elJtWEhua2l5dkl1dENxMC1NQ3hBclFJaGNfSTJXX0NxWVVnR2luN2RJX2xabDhrOWFTei1lVjNaeWlSdHNxY3ZscDdDRjNrZkJrdjIwUGt1UnFqN0YwZGtXS1F6VURsc09mMFp5VURxVjI0MUN3bm1WQ0JmaHQ2Mm1nSTkwQ3RqWjlKb0RrZk02YmVtVmRYYjN4bGg2ZWJJb1cybUVWc29FdNIBkgFBVV95cUxOQzNTc2Q4cXdVN3hrUzRFb3AzZ3RoeVNHNkpxTlloQlRXWF9PMXhjaTkyWW4yanNaX0FjRTBzbHRfYm1qT081WnlCZ2FTMTJXdl8tSVhXQnN6VjYtT2s2VlhZQmE2WG9YQ0M4SFFGMHp5Y1JodTgwR0FaOFYzNDBnSzJSR2d1aWlpcTVnLWlGQ1ZVUQ?oc=5"
+          "name": "星島頭條",
+          "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPTDdYS1R4dnphM3lFQTZLMkV5QU81bnQzQlk0UzBWb3phdHRZemk0SlFUTVdKMUpYN2FEUlpnWVpaMkVkRjVJZWhWXzJBOEFNd0NoYmU5OUdLRVJaeGRiZlBLdl9GeHN1X3FyUUcxcm5iOFJXSFZRTnZXVXVadGdRZm45YUtlNnNGMmxxYlVJLXBFUlhua0s0X2NPdDNKNlQwMG9JZWc5eWNUNzZ1WUY2TzFMelBoa0I0V1F3SXJSN3RMY1BMTGVWQ25TLVU4LXFwOFVTM1VBUU5ocThWYU52SDExTlEyVUdrRW5KN1h3SXdSTXhlcWRwVVd3TVNlQ014XzZHZDdKS0EweEtfdENEa2k3NVN1ak1fWU1yZnN6b1otbWJJeFlYREVCcDY3Rng1bXRVanFmUkpWWnpab0hjc1hRc3FaRVlJemtWejJmMVYtbkFGR192V3BSME0wcnBCQVJYQ0dXcGhBOFYwVFVoekM1Vk5XV2xzVnFqT1BScnRwSGdyaUF0UlloRFFQYXlBRWNWRTBGQWR6RUVxaWhabVRoRFpYREU?oc=5"
         }
       ],
       "keywords": [
@@ -1484,6 +1490,135 @@
               "slug": "salicylamide",
               "name": "Salicylamide",
               "url": "/drugs/salicylamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07eb2c7d5846",
+      "title": "阿茲海默症有望降級慢性病？各大藥廠押注預防性試驗，有望改寫大腦退化命運- 股市爆料同學會",
+      "published": "2026-11-28T03:49:01+00:00",
+      "sources": [
+        {
+          "name": "CMoney",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95R0w2QmV1b1Q1RUkxQ1J3OWZzdHZCN1FkNmpDZ1dRcGM2bW5VMkRxOEwxMUF6NVlWTzNFRWgtRE9pV19SbEVneDdMY3VnemR0aVN4RFVCVGw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dementia",
+          "keyword": "失智症",
+          "related_drugs": [
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "阿茲海默症",
+          "keyword": "阿茲海默症",
+          "related_drugs": [
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "失智",
+          "keyword": "失智",
+          "related_drugs": [
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd8cc5f9971d",
+      "title": "類大腦送上外太空催熟，揭阿茲海默症病變機制差異 - TechNews 科技新報",
+      "published": "2026-11-27T05:27:18+00:00",
+      "sources": [
+        {
+          "name": "TechNews 科技新報",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkRfZGMtbDZLT1dhN2RBMmtjMzNxSE0xYlRKbklXRFZpdlFvS2drUTVOeGsxUW5NMlNoZXFXc0NTQ3VWSHgxUTZYQkdoZGJSSTFRcUh6R19UNm1wWnRxdGQ1WU1jU2pFT2gxZzFaS2NTYTJtclljbEdLZ3pHUmxweVBUR2lRRXZkcUJMTmd1aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dementia",
+          "keyword": "阿茲海默症",
+          "related_drugs": [
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2cdd7d7c38e",
+      "title": "以為養生卻養癌？38歲女常吃1類水果確診乳癌 醫生揭患癌風險暴增67%",
+      "published": "2026-11-23T03:26:15+00:00",
+      "sources": [
+        {
+          "name": "singtao.ca",
+          "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQalBrdVJlLTVMd3lZQTVJNDZCcHlZRXdEZ2Njei1XOXZVZXhrSW55U1ZlYV9YMFFwbzVOZkdzM0dLcjdoWVNfMUMxMXZzcUhzMndwRDlHaWFUdGdhS3dOTnF3ZzlwSFFieWxCSVl1WnNRazJNV2k1Vk13U2lzbS1Jcmlwanh5ZHVIa3VRTy1tWEhWSkprMng2S0ZhbklpdnQtUHFDVkhMTXNKUmNMUjVBbi01MjcxeG8xNlplLVcwNk51S1BRZWFMV3plNlRfSTRiWlhiYjdlblo1Y2J6UTc5MVNwQUVpNzYtT1NGcjdEYXFkdnpWUnBpb01kZDZrZ0pKWk5PVzhXRUN3T0NlT0NqclFDSl82elJtWEhua2l5dkl1dENxMC1NQ3hBclFJaGNfSTJXX0NxWVVnR2luN2RJX2xabDhrOWFTei1lVjNaeWlSdHNxY3ZscDdDRjNrZkJrdjIwUGt1UnFqN0YwZGtXS1F6VURsc09mMFp5VURxVjI0MUN3bm1WQ0JmaHQ2Mm1nSTkwQ3RqWjlKb0RrZk02YmVtVmRYYjN4bGg2ZWJJb1cybUVWc29FdNIBkgFBVV95cUxOQzNTc2Q4cXdVN3hrUzRFb3AzZ3RoeVNHNkpxTlloQlRXWF9PMXhjaTkyWW4yanNaX0FjRTBzbHRfYm1qT081WnlCZ2FTMTJXdl8tSVhXQnN6VjYtT2s2VlhZQmE2WG9YQ0M4SFFGMHp5Y1JodTgwR0FaOFYzNDBnSzJSR2d1aWlpcTVnLWlGQ1ZVUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌",
+          "related_drugs": [
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "paclitaxel",
+              "name": "Paclitaxel",
+              "url": "/drugs/paclitaxel/"
+            },
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
             }
           ]
         }
@@ -1795,61 +1930,6 @@
       ]
     },
     {
-      "id": "7afeae1b5e5d",
-      "title": "全球公衛警訊！聯合國示警愛滋疫情恐反彈 美乳癌新藥獲准",
-      "published": "2026-11-24T21:42:14+00:00",
-      "sources": [
-        {
-          "name": "民視健康長照網",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5COVlVNzhZV3BlZVVwUU5zLUV2b3Q3Wld3aFBLUklXTUFpLUpCNFk4b01WVVlIWEFJUHVQbHg5TU5ONTNZY0VkSlpyaVFSLVZZTVRQb1ItZVFUSHIxMzF3RnMyZ2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌",
-          "related_drugs": [
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            },
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "hydroxyurea",
-              "name": "Hydroxyurea",
-              "url": "/drugs/hydroxyurea/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9bf7b5568773",
       "title": "你中了幾項? 研究：中年出現6症狀恐是失智警訊",
       "published": "2026-11-22T21:47:41+00:00",
@@ -2147,61 +2227,6 @@
       ]
     },
     {
-      "id": "09f26c7e9133",
-      "title": "以為養生卻養癌？38歲女常吃1類水果確診乳癌 醫生揭患癌風險暴增67%",
-      "published": "2026-11-23T03:00:00+00:00",
-      "sources": [
-        {
-          "name": "星島頭條",
-          "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPTDdYS1R4dnphM3lFQTZLMkV5QU81bnQzQlk0UzBWb3phdHRZemk0SlFUTVdKMUpYN2FEUlpnWVpaMkVkRjVJZWhWXzJBOEFNd0NoYmU5OUdLRVJaeGRiZlBLdl9GeHN1X3FyUUcxcm5iOFJXSFZRTnZXVXVadGdRZm45YUtlNnNGMmxxYlVJLXBFUlhua0s0X2NPdDNKNlQwMG9JZWc5eWNUNzZ1WUY2TzFMelBoa0I0V1F3SXJSN3RMY1BMTGVWQ25TLVU4LXFwOFVTM1VBUU5ocThWYU52SDExTlEyVUdrRW5KN1h3SXdSTXhlcWRwVVd3TVNlQ014XzZHZDdKS0EweEtfdENEa2k3NVN1ak1fWU1yZnN6b1otbWJJeFlYREVCcDY3Rng1bXRVanFmUkpWWnpab0hjc1hRc3FaRVlJemtWejJmMVYtbkFGR192V3BSME0wcnBCQVJYQ0dXcGhBOFYwVFVoekM1Vk5XV2xzVnFqT1BScnRwSGdyaUF0UlloRFFQYXlBRWNWRTBGQWR6RUVxaWhabVRoRFpYREU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌",
-          "related_drugs": [
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            },
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "hydroxyurea",
-              "name": "Hydroxyurea",
-              "url": "/drugs/hydroxyurea/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "21a5788e3430",
       "title": "280 萬人基因分析揭阿茲海默症新線索，48 個風險區域首度現身 - TechNews 科技新報",
       "published": "2026-11-21T16:06:34+00:00",
@@ -2246,31 +2271,6 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "321653edccf1",
-      "title": "類大腦送上外太空催熟，揭阿茲海默症病變機制差異- 股市爆料同學會",
-      "published": "2026-11-27T05:41:09+00:00",
-      "sources": [
-        {
-          "name": "CMoney",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0talVRUUlmTUJUMjhqYXBGT1N4UW5idTZuR0JSZFg3Y2V5WGItcXA5NUNPZWdJcVF1TzN0V0NNY3VBRVlOOEFXTnE1ajE4eVVXMnVRNFh6TUc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "阿茲海默症",
-          "related_drugs": [
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
             }
           ]
         }
