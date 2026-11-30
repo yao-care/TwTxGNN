@@ -3,7 +3,7 @@ layout: default
 title: "中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。10 則新聞、2 個相關藥物。"
+description: "中風 (stroke) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
 permalink: /news/stroke/
 last_modified_at: 2026-11-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>10 則</strong>相關新聞報導，2 個相關藥物。
+<strong>中風 (stroke)</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-11-30
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [中風8大危險因子 別等發病才後悔](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQWhDaFI5a3RDSzRDd19mSHI3cm91ZXNzd1ltelVfUDBOREVGRmlaYWtJcVJITjhlSHBZWllMSVRkY0hhaURHX3dZRlNNM09VUzRQRk43RW9sMS1xR2k0TG1rQ2dKQm5TOVVIQ3drNDgxaUoxaHRCLU1RSWhoc3pmNmd5OTdIYXltVDM5bjA5QVhsTlEyTEpacFVRSkJFa2NLcEpHZW1vTGFUZTM5Z3pTQjlxZ194YzFkT1NnMkc4bXZBWUlIMThMbzdMbzF6dHVxOTlYWmNPd2hxRG85V3NwMlV4SFhRZGo2QVQtZXZfaDRGTlBZTWN5UEVFUHlaUQ?oc=5)
+
+2026-11-29
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQWhDaFI5a3RDSzRDd19mSHI3cm91ZXNzd1ltelVfUDBOREVGRmlaYWtJcVJITjhlSHBZWllMSVRkY0hhaURHX3dZRlNNM09VUzRQRk43RW9sMS1xR2k0TG1rQ2dKQm5TOVVIQ3drNDgxaUoxaHRCLU1RSWhoc3pmNmd5OTdIYXltVDM5bjA5QVhsTlEyTEpacFVRSkJFa2NLcEpHZW1vTGFUZTM5Z3pTQjlxZ194YzFkT1NnMkc4bXZBWUlIMThMbzdMbzF6dHVxOTlYWmNPd2hxRG85V3NwMlV4SFhRZGo2QVQtZXZfaDRGTlBZTWN5UEVFUHlaUQ?oc=5)
+
+---
 
 ### [中風8大危險因子 別等發病才後悔](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zZ3dKMmRLWjlsNXVJNHdqb0EzaWdqLTk2dkI1d3NjMUlmZ0UzSURYb1I2M1ZRSmVhVGNGOWJ1VkNsbUlFVURhOUNtOEdGbzVh0gFWQVVfeXFMTWZQb1JGX3liU2pzOWhFVUpHOGlJcGVua002RlA1LUk4dWxBOV91UkN5QjJVRjJhOV91VW9CbnVSSnhMNVRTbXN2dERJRFhEWEN4di1TYnc?oc=5)
 
