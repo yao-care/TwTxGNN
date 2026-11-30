@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dipyridamole 的相關健康新聞報導。原適應症：對於慢性狹心症之治療可能有效。預測適應症 6 個。"
 permalink: /news/dipyridamole/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Dipyridamole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="Dipyridamole 有什麼相關新聞？">
-<strong>Dipyridamole</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Dipyridamole</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-11-29
 <p><a href="{{ '/drugs/dipyridamole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
+
+### [中風8大危險因子 別等發病才後悔](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zZ3dKMmRLWjlsNXVJNHdqb0EzaWdqLTk2dkI1d3NjMUlmZ0UzSURYb1I2M1ZRSmVhVGNGOWJ1VkNsbUlFVURhOUNtOEdGbzVh0gFWQVVfeXFMTWZQb1JGX3liU2pzOWhFVUpHOGlJcGVua002RlA1LUk4dWxBOV91UkN5QjJVRjJhOV91VW9CbnVSSnhMNVRTbXN2dERJRFhEWEN4di1TYnc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zZ3dKMmRLWjlsNXVJNHdqb0EzaWdqLTk2dkI1d3NjMUlmZ0UzSURYb1I2M1ZRSmVhVGNGOWJ1VkNsbUlFVURhOUNtOEdGbzVh0gFWQVVfeXFMTWZQb1JGX3liU2pzOWhFVUpHOGlJcGVua002RlA1LUk4dWxBOV91UkN5QjJVRjJhOV91VW9CbnVSSnhMNVRTbXN2dERJRFhEWEN4di1TYnc?oc=5)
+
+---
 
 ### [研究：80%的20歲人群已現心臟病早期跡象](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PVmZvRE12VFhEOVFhTWVhYWxyTDNuS1V5Z2NDc1YxM24zS2trTk03V2ZxRlVRSTJJN1QwTGhOVEZ5S3ZkVDJic2Nxd3Q1MWt5QVRXd1FZSUdZUEkydkVvTUd30gFnQVVfeXFMT1hST2phd29Xd0t2Y25ubjNicFVMbjRSVF9rSnRybUFXZTI1TnRuUDdyNnNENUZCNmZsajVtNG03cF9PLUZRMnpJTDBtYlNJbERJd1RkSWczTEZHR0ZaT05uSFpRUUNDZw?oc=5)
 
