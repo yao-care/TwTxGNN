@@ -31250,7 +31250,8 @@
      "set_id": "f0ba651e-3d8a-11df-8fbe-119855d89593",
      "translation": "Pentosan polysulfate sodium用於間質性膀胱炎的作用機轉尚不明確。",
      "translation_lang": "zh",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-01: no approved ChEMBL molecule named 'pentosan polysulfate')"
     }
    ],
    "checked": "2026-11-19",
