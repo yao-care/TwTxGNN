@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**頭皮單純性毛髮稀少症 (hypotrichosis si
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。已知 Naphazoline 是 α-腎上腺素受體促效劑（資料顯示作用於 α1A、α2A、α2C 受體），透過收縮血管來減輕鼻腔與眼睛黏膜的充血與腫脹。
+ChEMBL（EMBL-EBI）收錄的 Naphazoline 作用機轉（非官方翻譯）：「α 腎上腺素受體促效劑」。英文原文："Adrenergic receptor alpha agonist"（[ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706)，CC BY-SA 3.0；查閱日期 2026-12-01）。已知 Naphazoline 是 α-腎上腺素受體促效劑（資料顯示作用於 α1A、α2A、α2C 受體），透過收縮血管來減輕鼻腔與眼睛黏膜的充血與腫脹。
 
 頭皮毛髮稀少症屬於遺傳性毛囊發育異常，與血管收縮所緩解的黏膜充血在病理上沒有明確關聯。此外，常用的促進毛髮生長藥物（如 minoxidil）作用偏向血管擴張，與 Naphazoline 的血管收縮作用方向相反。
 
@@ -127,11 +127,12 @@ TxGNN 模型預測它可能對**頭皮單純性毛髮稀少症 (hypotrichosis si
 
 ## 查核紀錄
 
-以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。
+以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-10-03 | 「噴速點鼻液」許可證列 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
 
 <!-- review:end log -->
 

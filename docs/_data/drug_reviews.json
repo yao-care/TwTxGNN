@@ -33605,6 +33605,344 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "butenafine-moa-fda-2026-12-01",
+   "drug": "butenafine",
+   "file": "butenafine.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料（DrugBank 未收錄 MOA）。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Butenafine 作用機轉（非官方翻譯）：「角鯊烯單加氧酶抑制劑」。英文原文：\"Squalene monooxygenase inhibitor\"（[ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397",
+     "accessed": "2026-12-01",
+     "excerpt": "Squalene monooxygenase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200397",
+     "note": "ChEMBL records this mechanism under the salt form (butenafine hydrochloride) of the same active substance",
+     "translation": "角鯊烯單加氧酶抑制劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "cefmetazole-moa-fda-2026-12-01",
+   "drug": "cefmetazole",
+   "file": "cefmetazole.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Cefmetazole 作用機轉（非官方翻譯）：「細菌青黴素結合蛋白抑制劑」。英文原文：\"Bacterial penicillin-binding protein inhibitor\"（[ChEMBL CHEMBL1201118 (cefmetazole sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201118)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201118 (cefmetazole sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201118",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201118",
+     "note": "ChEMBL records this mechanism under the salt form (cefmetazole sodium) of the same active substance",
+     "translation": "細菌青黴素結合蛋白抑制劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "cefoperazone-moa-fda-2026-12-01",
+   "drug": "cefoperazone",
+   "file": "cefoperazone.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Cefoperazone 作用機轉（非官方翻譯）：「細菌青黴素結合蛋白抑制劑」。英文原文：\"Bacterial penicillin-binding protein inhibitor\"（[ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200482",
+     "note": "ChEMBL records this mechanism under the salt form (cefoperazone sodium) of the same active substance",
+     "translation": "細菌青黴素結合蛋白抑制劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "choline_salicylate-moa-fda-2026-12-01",
+   "drug": "choline_salicylate",
+   "file": "choline_salicylate.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Choline Salicylate 作用機轉（非官方翻譯）：「診斷用藥劑」。英文原文：\"Diagnostic agent\"（[ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2095207 (choline c-11): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207",
+     "accessed": "2026-12-01",
+     "excerpt": "Diagnostic agent",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2095207",
+     "note": "ChEMBL records this mechanism under the salt form (choline c-11) of the same active substance",
+     "translation": "診斷用藥劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "cyclizine-moa-fda-2026-12-01",
+   "drug": "cyclizine",
+   "file": "cyclizine.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Cyclizine 作用機轉（非官方翻譯）：「組織胺 H1 受體拮抗劑」。英文原文：\"Histamine H1 receptor antagonist\"（[ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200497 (cyclizine lactate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200497",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200497",
+     "note": "ChEMBL records this mechanism under the salt form (cyclizine lactate) of the same active substance",
+     "translation": "組織胺 H1 受體拮抗劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "indacaterol-moa-fda-2026-12-01",
+   "drug": "indacaterol",
+   "file": "indacaterol.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料（DrugBank 未提供）。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Indacaterol 作用機轉（非官方翻譯）：「Beta-2 腎上腺素受體致效劑」。英文原文：\"Beta-2 adrenergic receptor agonist\"（[ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842",
+     "accessed": "2026-12-01",
+     "excerpt": "Beta-2 adrenergic receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1789842",
+     "note": "ChEMBL records this mechanism under the salt form (indacaterol maleate) of the same active substance",
+     "translation": "Beta-2 腎上腺素受體致效劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "levamisole-moa-fda-2026-12-01",
+   "drug": "levamisole",
+   "file": "levamisole.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Levamisole 作用機轉（非官方翻譯）：「菸鹼型乙醯膽鹼受體 α 次單元促效劑」。英文原文：\"Nicotinic acetylcholine receptor alpha subunit agonist\"（[ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770",
+     "accessed": "2026-12-01",
+     "excerpt": "Nicotinic acetylcholine receptor alpha subunit agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1770",
+     "note": "ChEMBL records this mechanism under the salt form (levamisole hydrochloride) of the same active substance",
+     "translation": "菸鹼型乙醯膽鹼受體 α 次單元促效劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "lorcaserin-moa-fda-2026-12-01",
+   "drug": "lorcaserin",
+   "file": "lorcaserin.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料（資料庫中未收錄完整 MOA）。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Lorcaserin 作用機轉（非官方翻譯）：「血清素 2c（5-HT2c）受體促效劑」。英文原文：\"Serotonin 2c (5-HT2c) receptor agonist\"（[ChEMBL CHEMBL2095211 (lorcaserin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095211)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2095211 (lorcaserin hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095211",
+     "accessed": "2026-12-01",
+     "excerpt": "Serotonin 2c (5-HT2c) receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2095211",
+     "note": "ChEMBL records this mechanism under the salt form (lorcaserin hydrochloride) of the same active substance",
+     "translation": "血清素 2c（5-HT2c）受體促效劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "naphazoline-moa-fda-2026-12-01",
+   "drug": "naphazoline",
+   "file": "naphazoline.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Naphazoline 作用機轉（非官方翻譯）：「α 腎上腺素受體促效劑」。英文原文：\"Adrenergic receptor alpha agonist\"（[ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706",
+     "accessed": "2026-12-01",
+     "excerpt": "Adrenergic receptor alpha agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1706",
+     "note": "ChEMBL records this mechanism under the salt form (naphazoline hydrochloride) of the same active substance",
+     "translation": "α 腎上腺素受體促效劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "procaine-moa-fda-2026-12-01",
+   "drug": "procaine",
+   "file": "procaine.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Procaine 作用機轉（非官方翻譯）：「鈉離子通道 α 次單元阻斷劑」。英文原文：\"Sodium channel alpha subunit blocker\"（[ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200841",
+     "note": "ChEMBL records this mechanism under the salt form (procaine hydrochloride) of the same active substance",
+     "translation": "鈉離子通道 α 次單元阻斷劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "propantheline-moa-fda-2026-12-01",
+   "drug": "propantheline",
+   "file": "propantheline.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料（DrugBank MOA 欄位為空缺）。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Propantheline 作用機轉（非官方翻譯）：「蕈毒鹼型乙醯膽鹼受體 M3 拮抗劑；蕈毒鹼型乙醯膽鹼受體 M1 拮抗劑；蕈毒鹼型乙醯膽鹼受體 M2 拮抗劑」。英文原文：\"Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist; Muscarinic acetylcholine receptor M2 antagonist\"（[ChEMBL CHEMBL1240 (propantheline bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1240)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1240 (propantheline bromide): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1240",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist; Muscarinic acetylcholine receptor M2 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1240",
+     "note": "ChEMBL records this mechanism under the salt form (propantheline bromide) of the same active substance",
+     "translation": "蕈毒鹼型乙醯膽鹼受體 M3 拮抗劑；蕈毒鹼型乙醯膽鹼受體 M1 拮抗劑；蕈毒鹼型乙醯膽鹼受體 M2 拮抗劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "trifluoperazine-moa-fda-2026-12-01",
+   "drug": "trifluoperazine",
+   "file": "trifluoperazine.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Trifluoperazine 作用機轉（非官方翻譯）：「血清素 2a（5-HT2a）受體拮抗劑；血清素 2c（5-HT2c）受體拮抗劑；類 D2 多巴胺受體拮抗劑」。英文原文：\"Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist\"（[ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040",
+     "accessed": "2026-12-01",
+     "excerpt": "Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1257040",
+     "note": "ChEMBL records this mechanism under the salt form (trifluoperazine hydrochloride) of the same active substance",
+     "translation": "血清素 2a（5-HT2a）受體拮抗劑；血清素 2c（5-HT2c）受體拮抗劑；類 D2 多巴胺受體拮抗劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "xylometazoline-moa-fda-2026-12-01",
+   "drug": "xylometazoline",
+   "file": "xylometazoline.md",
+   "action": "mechanism",
+   "claim": "目前缺乏詳細的作用機轉資料。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Xylometazoline 作用機轉（非官方翻譯）：「α 腎上腺素受體促效劑」。英文原文：\"Adrenergic receptor alpha agonist\"（[ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400",
+     "accessed": "2026-12-01",
+     "excerpt": "Adrenergic receptor alpha agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1256400",
+     "note": "ChEMBL records this mechanism under the salt form (xylometazoline hydrochloride) of the same active substance",
+     "translation": "α 腎上腺素受體促效劑",
+     "translation_lang": "zh",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

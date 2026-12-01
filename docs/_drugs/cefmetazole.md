@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**多株性高黏滯症候群 (polyclonal hypervis
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。就已知資訊，Cefmetazole 屬於頭黴素類抗生素，作用方式是抑制細菌細胞壁合成（結合細菌的青黴素結合蛋白）。
+ChEMBL（EMBL-EBI）收錄的 Cefmetazole 作用機轉（非官方翻譯）：「細菌青黴素結合蛋白抑制劑」。英文原文："Bacterial penicillin-binding protein inhibitor"（[ChEMBL CHEMBL1201118 (cefmetazole sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201118)，CC BY-SA 3.0；查閱日期 2026-12-01）。就已知資訊，Cefmetazole 屬於頭黴素類抗生素，作用方式是抑制細菌細胞壁合成（結合細菌的青黴素結合蛋白）。
 
 多株性高黏滯症候群是由血中蛋白質（如免疫球蛋白）增多所造成的血液黏滯度升高。抗菌藥物的作用標的是細菌，與這類以蛋白質為主的血液疾病之間，並沒有已知的合理機轉連結。
 
@@ -122,6 +122,19 @@ TxGNN 模型預測它可能對**多株性高黏滯症候群 (polyclonal hypervis
 - 取得任何直接針對此疾病的臨床或前臨床研究
 - 補齊作用機轉（MOA）資料
 - 與血液科專家評估此預測的臨床意義
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|---------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1201118 (cefmetazole sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201118) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

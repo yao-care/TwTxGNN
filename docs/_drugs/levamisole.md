@@ -55,7 +55,7 @@ TxGNN 模型預測它可能對**藥物誘發性骨質疏鬆 (Drug-induced Osteop
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。Levamisole 是一種免疫調節劑兼驅蟲藥，與骨代謝或糖皮質素引起的骨質流失之間沒有已知的機轉關聯。
+ChEMBL（EMBL-EBI）收錄的 Levamisole 作用機轉（非官方翻譯）：「菸鹼型乙醯膽鹼受體 α 次單元促效劑」。英文原文："Nicotinic acetylcholine receptor alpha subunit agonist"（[ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770)，CC BY-SA 3.0；查閱日期 2026-12-01）。Levamisole 是一種免疫調節劑兼驅蟲藥，與骨代謝或糖皮質素引起的骨質流失之間沒有已知的機轉關聯。
 
 這項預測的分數來自 TxGNN 模型（深度學習），可能反映模型從相關疾病之間學到的相似性，而非生物學證據，也無法由現有資料找出合理的生物學路徑。分數雖高，但不應被視為療效證據。在現有資料下，這個預測的可信度有限，應視為待驗證的假說。
 
@@ -117,6 +117,19 @@ TxGNN 模型預測它可能對**藥物誘發性骨質疏鬆 (Drug-induced Osteop
 - 進行前臨床研究（如糖皮質素誘發骨質流失的動物模型）
 - 評估與免疫抑制劑、糖皮質素併用時的安全性（交互作用多為中度至嚴重）
 - 確認文獻回顧中是否有任何直接研究此疾病的報告
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|---------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

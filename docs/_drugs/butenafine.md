@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**髮內型感染症 (endothrix infectious disease
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料（DrugBank 未收錄 MOA）。就一般藥理知識，Butenafine 屬 benzylamine 類抗黴菌劑，推測透過抑制 squalene epoxidase 干擾黴菌麥角固醇合成，對皮膚真菌具廣泛活性。
+ChEMBL（EMBL-EBI）收錄的 Butenafine 作用機轉（非官方翻譯）：「角鯊烯單加氧酶抑制劑」。英文原文："Squalene monooxygenase inhibitor"（[ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397)，CC BY-SA 3.0；查閱日期 2026-12-01）。就一般藥理知識，Butenafine 屬 benzylamine 類抗黴菌劑，推測透過抑制 squalene epoxidase 干擾黴菌麥角固醇合成，對皮膚真菌具廣泛活性。
 
 髮內型感染是皮癬菌侵入毛髮內部的感染。機轉上，抗皮癬菌活性可能適用，但外用藥物不易穿透至毛幹與毛囊深處，實際療效存疑。
 
@@ -129,13 +129,14 @@ TxGNN 模型預測它可能對**髮內型感染症 (endothrix infectious disease
 
 ## 查核紀錄
 
-以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。
+以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-10-03 | benzylamine 譯成「苯胺類」 | 報告重生後已無此錯誤（2026-10-15：新報告寫「苯甲胺類」（benzylamine），譯名正確；原為更正） | [PubChem：Butenafine（CID 2484），Pharmacology and Biochemistry（FDA Pharmacology Summary／Pharmacological Classes）](https://pubchem.ncbi.nlm.nih.gov/compound/2484)；[PubChem：Benzylamine（CID 7504）](https://pubchem.ncbi.nlm.nih.gov/compound/7504)；[環境部化學物質管理署：毒性及關注化學物質快速查詢「苯胺 Aniline」](https://www.cha.gov.tw/sp-toch-form-1768-e4c54ce8734c4b669b9734f873c315e7-1.html) |
 | 2026-10-03 | 文獻摘要中 benzylamine 譯成「苯胺類」 | 報告重生後已無此錯誤（2026-10-15：新報告文獻表未再把 butenafine 歸為苯胺類；原為更正） | [PubChem：Butenafine（CID 2484），Pharmacology and Biochemistry（FDA Pharmacology Summary／Pharmacological Classes）](https://pubchem.ncbi.nlm.nih.gov/compound/2484)；[環境部化學物質管理署：毒性及關注化學物質快速查詢「苯胺 Aniline」](https://www.cha.gov.tw/sp-toch-form-1768-e4c54ce8734c4b669b9734f873c315e7-1.html) |
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L4，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L3）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397) |
 
 <!-- review:end log -->
 

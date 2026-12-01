@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**躁期雙相情感障礙 (Manic Bipolar Affectiv
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Trifluoperazine 屬於吩噻嗪類抗精神病藥，主要作用被認為是阻斷多巴胺 D2 受體，這與臨床上用於急性躁症的抗精神病藥機轉有重疊。此外，它也可能抑制鈣調蛋白（calmodulin），但此途徑與躁症的關聯尚不確定。以上機轉連結是依藥物類別推論，並非來自已確認的藥物機轉資料。
+ChEMBL（EMBL-EBI）收錄的 Trifluoperazine 作用機轉（非官方翻譯）：「血清素 2a（5-HT2a）受體拮抗劑；血清素 2c（5-HT2c）受體拮抗劑；類 D2 多巴胺受體拮抗劑」。英文原文："Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist"（[ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Trifluoperazine 屬於吩噻嗪類抗精神病藥，主要作用被認為是阻斷多巴胺 D2 受體，這與臨床上用於急性躁症的抗精神病藥機轉有重疊。此外，它也可能抑制鈣調蛋白（calmodulin），但此途徑與躁症的關聯尚不確定。以上機轉連結是依藥物類別推論，並非來自已確認的藥物機轉資料。
 
 原適應症（精神病狀態、攻擊性與破壞性行為）與躁期雙相情感障礙在臨床表現上有部分重疊，例如激動、攻擊行為與精神病症狀，因此模型的預測在臨床上有一定合理性。
 
@@ -140,12 +140,13 @@ TxGNN 預測分數雖高，但沒有任何針對躁期雙相情感障礙的臨�
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄；頁首證據等級依本頁「快速總覽」的證據等級列重算，模型預測、總覽表與結論未改寫。
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）；模型預測、證據等級與結論都沒有改寫。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L4，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L3）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L4」改為「證據等級 L5」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040) |
 
 <!-- review:end log -->
 

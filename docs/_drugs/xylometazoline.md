@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據一般藥理知識，Xylometazoline 是局部使用的 α 腎上腺素受體促效劑，會使鼻黏膜血管收縮，減輕腫脹與充血，增加鼻腔通氣。
+ChEMBL（EMBL-EBI）收錄的 Xylometazoline 作用機轉（非官方翻譯）：「α 腎上腺素受體促效劑」。英文原文："Adrenergic receptor alpha agonist"（[ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據一般藥理知識，Xylometazoline 是局部使用的 α 腎上腺素受體促效劑，會使鼻黏膜血管收縮，減輕腫脹與充血，增加鼻腔通氣。
 
 「鼻腔疾病」是涵蓋範圍很廣的類別，鼻炎、過敏性鼻炎與感冒引起的鼻塞都屬其中，因此預測與原適應症高度重疊，可視為原有用途的延伸。目前尚未有資料說明原適應症與新適應症的量化相似度。
 
@@ -146,11 +146,12 @@ TxGNN 模型預測它可能對**鼻腔疾病 (Nasal Cavity Disease)** 有效，
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄；頁首證據等級依本頁「快速總覽」的證據等級列重算，模型預測、總覽表與結論未改寫。
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）；模型預測、證據等級與結論都沒有改寫。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-10-04 | 頁首證據等級 | 頁首等級依總覽表重算（原 L5→L3） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
 
 <!-- review:end log -->
 

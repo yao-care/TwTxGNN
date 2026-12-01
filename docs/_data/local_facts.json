@@ -21,15 +21,15 @@
   "items_current": 5212
  },
  "reviews": {
-  "records": 879,
-  "pages": 287,
-  "public_pages_with_records": 276,
+  "records": 892,
+  "pages": 290,
+  "public_pages_with_records": 279,
   "by_action": {
    "annotate": 185,
    "correct": 280,
    "description_level": 43,
    "header_level": 63,
-   "mechanism": 216,
+   "mechanism": 229,
    "rereview": 41,
    "rereview_result": 41,
    "section": 10
@@ -156,7 +156,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "高維生素症"
   },
   {
@@ -262,6 +262,15 @@
    "i": "colonic neoplasm"
   },
   {
+   "t": "Cyclizine",
+   "u": "/drugs/cyclizine/",
+   "l": "L4",
+   "lt": 9,
+   "lv": 1,
+   "r": 12,
+   "i": "allergic urticaria"
+  },
+  {
    "t": "Cromoglicic Acid",
    "u": "/drugs/cromoglicic-acid/",
    "l": "L5",
@@ -269,15 +278,6 @@
    "lv": 13,
    "r": 11,
    "i": "潰瘍性直腸乙狀結腸炎"
-  },
-  {
-   "t": "Cyclizine",
-   "u": "/drugs/cyclizine/",
-   "l": "L4",
-   "lt": 9,
-   "lv": 1,
-   "r": 11,
-   "i": "allergic urticaria"
   }
  ],
  "example": {

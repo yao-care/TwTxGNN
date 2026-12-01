@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**高維生素症 (hypervitaminosis)** 有效，�
 
 ## 為什麼這個預測合理？
 
-Lorcaserin 為選擇性 5-HT2C 受體致效劑，透過作用於中樞食慾調控路徑來抑制食慾。目前缺乏詳細的作用機轉資料（資料庫中未收錄完整 MOA）。
+Lorcaserin 為選擇性 5-HT2C 受體致效劑，透過作用於中樞食慾調控路徑來抑制食慾。ChEMBL（EMBL-EBI）收錄的 Lorcaserin 作用機轉（非官方翻譯）：「血清素 2c（5-HT2c）受體促效劑」。英文原文："Serotonin 2c (5-HT2c) receptor agonist"（[ChEMBL CHEMBL2095211 (lorcaserin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095211)，CC BY-SA 3.0；查閱日期 2026-12-01）。
 
 就現有資訊而言，5-HT2C 致效作用與維生素過量狀態之間，並未找到合理的機轉關聯。此預測僅來自 TxGNN 模型的計算結果，缺乏機轉或臨床層面的支持，應視為低可信度的假說，不宜直接作為研發依據。
 
@@ -115,6 +115,19 @@ Lorcaserin 為選擇性 5-HT2C 受體致效劑，透過作用於中樞食慾調�
 - 補充完整的作用機轉資料
 - 確認該預測疾病的定義與臨床意義，並評估是否有實際的未滿足需求
 - 評估血清素相關藥物交互作用的安全性監測計畫
+
+<!-- review:begin log -->
+
+## 查核紀錄
+
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）；模型預測、證據等級與結論都沒有改寫。
+
+| 查核日期 | 項目 | 處理 | 依據 |
+|---------|------|------|------|
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2095211 (lorcaserin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095211) |
+
+<!-- review:end log -->
+
 ## 免責聲明
 
 本內容僅供研究參考，不構成醫療建議。

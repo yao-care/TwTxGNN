@@ -56,7 +56,7 @@ TxGNN 模型預測它可能與**高鐵血紅素血症 (methemoglobinemia)** 有�
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。Procaine 屬於芳香胺類酯型局部麻醉藥，一般認為透過阻斷電壓門控鈉通道來產生麻醉效果。
+ChEMBL（EMBL-EBI）收錄的 Procaine 作用機轉（非官方翻譯）：「鈉離子通道 α 次單元阻斷劑」。英文原文："Sodium channel alpha subunit blocker"（[ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841)，CC BY-SA 3.0；查閱日期 2026-12-01）。Procaine 屬於芳香胺類酯型局部麻醉藥，一般認為透過阻斷電壓門控鈉通道來產生麻醉效果。
 
 然而，就預測的疾病而言，現有文獻顯示 procaine（以及 lidocaine 等同類藥物）會氧化血紅素而**造成**高鐵血紅素血症，例如靜脈注射 procaine 後出現高鐵血紅素血症的病例報告。因此，這項預測反映的是藥物與疾病之間的「不良反應關聯」，而不是可用於治療的機轉依據。從機轉上看，該藥不僅不太可能改善此疾病，反而可能使病況惡化。
 
@@ -144,11 +144,12 @@ TxGNN 模型預測它可能與**高鐵血紅素血症 (methemoglobinemia)** 有�
 
 ## 查核紀錄
 
-以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。
+以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-10-03 | 許可證表中三張 procaine penicillin 製劑 | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
 
 <!-- review:end log -->
 

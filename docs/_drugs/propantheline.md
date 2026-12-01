@@ -64,7 +64,7 @@ TxGNN 模型預測它可能對**腸躁症 (Irritable Bowel Syndrome)** 有效，
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料（DrugBank MOA 欄位為空缺）。根據已知藥理，Propantheline 屬周邊作用的抗毒蕈鹼（抗膽鹼）藥物，可減少胃腸道平滑肌痙攣與蠕動亢進。
+ChEMBL（EMBL-EBI）收錄的 Propantheline 作用機轉（非官方翻譯）：「蕈毒鹼型乙醯膽鹼受體 M3 拮抗劑；蕈毒鹼型乙醯膽鹼受體 M1 拮抗劑；蕈毒鹼型乙醯膽鹼受體 M2 拮抗劑」。英文原文："Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist; Muscarinic acetylcholine receptor M2 antagonist"（[ChEMBL CHEMBL1240 (propantheline bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1240)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知藥理，Propantheline 屬周邊作用的抗毒蕈鹼（抗膽鹼）藥物，可減少胃腸道平滑肌痙攣與蠕動亢進。
 
 腸躁症的核心症狀為腹痛、絞痛與腸蠕動異常。Propantheline 在台灣已核准的適應症包含結腸痙攣、腸道運動亢進與幽門痙攣，這些症狀與腸躁症高度重疊，因此機轉上可能緩解腸躁症的腹痛與絞痛。另有一篇動物研究（YM905，另一種 M3 受體拮抗劑）顯示，抗 M3 受體可改善腸躁症模型的腸道功能異常，間接支持此機轉方向，但該研究並未使用 propantheline。
 
@@ -140,7 +140,7 @@ TxGNN 模型預測它可能對**腸躁症 (Irritable Bowel Syndrome)** 有效，
 
 ## 查核紀錄
 
-以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測原文未改寫；證據等級與決策只依重審結果（降級、升級或撤回）更新，原值列在下表。
+以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測原文未改寫；證據等級與決策只依重審結果（降級、升級或撤回）更新，原值列在下表。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
@@ -148,6 +148,7 @@ TxGNN 模型預測它可能對**腸躁症 (Irritable Bowel Syndrome)** 有效，
 | 2026-11-04 | 腸躁症 (Irritable Bowel Syndrome)（主預測）證據等級重審結果 | 重審：升級，證據等級 L5→L2；證據等級：原「證據等級／L5」→「證據等級／L2」 | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/)；[PubMed：Long-term treatment of irritable bowel syndrome: results of a randomized controlled trial（PMID 2697886）](https://pubmed.ncbi.nlm.nih.gov/2697886/) |
 | 2026-11-04 | 頁首證據等級 | 頁首等級依總覽表重算（原 L5→L2） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-04 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L5」改為「證據等級 L2」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1240 (propantheline bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1240) |
 
 <!-- review:end log -->
 

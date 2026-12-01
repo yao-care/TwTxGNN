@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**腎因性抗利尿激素不適當分泌症候群
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料（DrugBank 未提供）。根據已知資訊，Indacaterol 是吸入型長效 β2 受體作用劑。它會提高細胞內 cAMP，使氣道平滑肌持續放鬆，因此用於 COPD（台灣單方許可證只核准 COPD 維持治療，氣喘屬於含吸入型類固醇的複方適應症）。
+ChEMBL（EMBL-EBI）收錄的 Indacaterol 作用機轉（非官方翻譯）：「Beta-2 腎上腺素受體致效劑」。英文原文："Beta-2 adrenergic receptor agonist"（[ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Indacaterol 是吸入型長效 β2 受體作用劑。它會提高細胞內 cAMP，使氣道平滑肌持續放鬆，因此用於 COPD（台灣單方許可證只核准 COPD 維持治療，氣喘屬於含吸入型類固醇的複方適應症）。
 
 <!-- review:begin indacaterol-original-indication-combo-why-2026-10-16 -->
 
@@ -139,13 +139,14 @@ NSIAD 的成因是 AVPR2（血管加壓素 V2 受體）的功能獲得型突變�
 
 ## 查核紀錄
 
-以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。
+以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-10-03 | 「原適應症」寫氣喘維持治療 | 報告重生後已無此錯誤（2026-10-15：新報告「原適應症」列為單方許可證的慢性阻塞性肺疾維持治療；預測理由與其他預測段仍寫 COPD 與氣喘，另有查核紀錄更正；原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-16 | 預測理由稱 indacaterol 用於 COPD 與氣喘 | 更正 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-16 | 其他預測段稱原本有 COPD 與氣喘適應症 | 更正 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

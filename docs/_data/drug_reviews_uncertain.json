@@ -839,7 +839,7 @@
    "file": "butenafine.md",
    "drug": "butenafine",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -850,7 +850,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'butenafine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL990 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'butenafine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL990 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'butenafine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL990 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "butenafine-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "camphor.md",
@@ -873,7 +878,7 @@
    "file": "cefmetazole.md",
    "drug": "cefmetazole",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -884,13 +889,18 @@
    ],
    "reason": "no single-ingredient US prescription label for 'cefmetazole' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1201195 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cefmetazole' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1201195 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cefmetazole' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1201195 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "cefmetazole-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "cefoperazone.md",
    "drug": "cefoperazone",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -901,7 +911,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'cefoperazone' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL507674 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cefoperazone' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL507674 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cefoperazone' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL507674 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "cefoperazone-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "chlorobutanol.md",
@@ -924,7 +939,7 @@
    "file": "choline_salicylate.md",
    "drug": "choline_salicylate",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -935,7 +950,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'choline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL920 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'choline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL920 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'choline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL920 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "choline_salicylate-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "clobetasone.md",
@@ -993,7 +1013,7 @@
    "file": "cyclizine.md",
    "drug": "cyclizine",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1004,7 +1024,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'cyclizine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL648 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cyclizine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL648 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'cyclizine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL648 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "cyclizine-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "dehydrocholic_acid.md",
@@ -1197,7 +1222,7 @@
    "file": "indacaterol.md",
    "drug": "indacaterol",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1208,7 +1233,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'indacaterol' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1095777 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'indacaterol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1095777 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'indacaterol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1095777 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "indacaterol-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "inositol.md",
@@ -1248,7 +1278,7 @@
    "file": "levamisole.md",
    "drug": "levamisole",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1259,13 +1289,18 @@
    ],
    "reason": "no single-ingredient US prescription label for 'levamisole' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1454 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'levamisole' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1454 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'levamisole' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1454 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "levamisole-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "lorcaserin.md",
    "drug": "lorcaserin",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1276,7 +1311,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'lorcaserin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL360328 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'lorcaserin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL360328 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'lorcaserin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL360328 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "lorcaserin-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "lornoxicam.md",
@@ -1350,7 +1390,7 @@
    "file": "naphazoline.md",
    "drug": "naphazoline",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1361,7 +1401,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'naphazoline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL761 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'naphazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL761 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'naphazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL761 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "naphazoline-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "nefopam.md",
@@ -1589,7 +1634,7 @@
    "file": "procaine.md",
    "drug": "procaine",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1600,13 +1645,18 @@
    ],
    "reason": "no single-ingredient US prescription label for 'procaine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL569 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'procaine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL569 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'procaine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL569 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "procaine-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "propantheline.md",
    "drug": "propantheline",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1617,7 +1667,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'propantheline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1180725 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'propantheline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1180725 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'propantheline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1180725 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "propantheline-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "salicylamide.md",
@@ -1810,7 +1865,7 @@
    "file": "trifluoperazine.md",
    "drug": "trifluoperazine",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1821,7 +1876,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'trifluoperazine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL422 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'trifluoperazine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL422 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'trifluoperazine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL422 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "trifluoperazine-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "tyrosine.md",
@@ -1895,7 +1955,7 @@
    "file": "xylometazoline.md",
    "drug": "xylometazoline",
    "source": "mechanism of action",
-   "status": "unresolvable",
+   "status": "resolved",
    "added": "2026-11-19",
    "issue": "Page says mechanism-of-action data is not available; no citable source found",
    "searched": [
@@ -1906,7 +1966,12 @@
    ],
    "reason": "no single-ingredient US prescription label for 'xylometazoline' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL312448 has no mechanism entry",
    "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'xylometazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL312448 has no mechanism entry"
+   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'xylometazoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL312448 has no mechanism entry",
+   "resolved": "2026-12-01",
+   "record_ids": [
+    "xylometazoline-moa-fda-2026-12-01"
+   ],
+   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
   },
   {
    "file": "enfortumab_vedotin.md",

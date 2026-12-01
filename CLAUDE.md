@@ -1080,3 +1080,12 @@ Kramdown 屬性語法在某些情況下不會被正確處理，會直接顯示�
 - 對的 3 頁標 resolved（附理由）：erdafitinib（本藥 Balversa 適應症的摘要，只是寫法不同）、potassium_iodide（本藥衛部藥輸字第027470號「碘化鉀」適應症「袪痰藥」，祛／袪異體字）；vitamin_e（衛部藥製字第060937號「意施乳膏(維他命E)」，主成分 dl-α-生育醇醋酸酯，是維生素 E 製劑，但主成分欄沒有「VIT E」字樣、程式表列在 alpha-tocopherol_acetate 頁，在原適應症列加註 `vitamin_e-original-indication-060937-2026-11-25`）。
 - 衍生檔：generate_search_index.py --levels-from-pages（original 改 1 筆：PEG 400）、generate_data_exports.py（drugs.json／drugs.csv 改 2 筆），跟頁面一致；check_original_indications.py 再跑新增 0、已查過略過 5。
 - 驗證：regenerate_tfda_tables.py 再跑 0 頁、問題 0；apply --check 0；gate exit 0；母目錄 checker 前後相同（P1 292，本機沒還原 bundles，跟許可證無關；M 類 0）。正文有變的 3 頁 last_modified_at 改 2026-11-25。
+
+## 作用機轉節錄防重複（2026-12-01）
+
+用戶 2026-12-01 問「未來不會重複發生吧」：ethinylestradiol 那筆是複方仿單講複方療效的句子被當成本藥機轉，原因在程式，所以補程式防線並照同一規則全量更正。
+- `scripts/build_mechanism_reviews.py`（另成一組，原規則不動，標記 WEAK_EXCERPT_2026_12_01）：`weak_excerpt` 判定節錄沒有本藥作用機轉內容（講複方「the combination of／fixed-dose combination／consists of」、只寫機轉不明而沒有機轉內容、「X and Y is …」複方當主詞而後文不再提本藥）；複方仿單路徑的句子也過這個判定；選到的美國仿單節錄是 weak 時，ChEMBL 有具體機轉（不是 Unknown）就改用 ChEMBL，沒有就照用仿單。`chembl_source` 在本體編號查不到機轉時依 parent_molecule_chembl_id 查同一成分的鹽類（例 doxylamine succinate、minocycline hydrochloride、abacavir sulfate），來源附 note 寫明鹽類。
+- 既有紀錄照同一規則更正：weak 的美國仿單節錄 2 筆同 id 重發改用 ChEMBL（前版存 history；ChEMBL 也沒有具體機轉的 cantharidin、edaravone、pentosan polysulfate、pirfenidone 照留仿單原文）。
+- 之前標 unresolvable、ChEMBL 依鹽類查得到的頁：13 頁、新紀錄 13 筆（待查項目標 resolved，resolution 寫明依鹽類補查；仿單不重查，2026-12-01 已查過）。作用機轉待查剩 unresolvable 57 項（美國仿單與 ChEMBL 本體、鹽類都沒有）。
+- `scripts/apply_drug_reviews.py` 查核紀錄說明寫明「官方仿單或資料庫」的節錄（ChEMBL 來源不是仿單）。
+- 驗證：apply --check 0、gate 通過、逐語言抽頁讀過成品；full_check.sh 通過。

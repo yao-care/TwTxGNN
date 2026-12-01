@@ -55,7 +55,7 @@ TxGNN 模型預測它可能對**硬化性膽管炎 (Sclerosing Cholangitis)** �
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。就已知資訊，Cefoperazone 是 β-內醯胺類抗生素，透過結合細菌的青黴素結合蛋白 (PBP) 來抑制細胞壁合成。它在膽汁中的排泄濃度很高，這是它與膽道疾病之間最直接的連結。
+ChEMBL（EMBL-EBI）收錄的 Cefoperazone 作用機轉（非官方翻譯）：「細菌青黴素結合蛋白抑制劑」。英文原文："Bacterial penicillin-binding protein inhibitor"（[ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482)，CC BY-SA 3.0；查閱日期 2026-12-01）。就已知資訊，Cefoperazone 是 β-內醯胺類抗生素，透過結合細菌的青黴素結合蛋白 (PBP) 來抑制細胞壁合成。它在膽汁中的排泄濃度很高，這是它與膽道疾病之間最直接的連結。
 
 因此，這個預測在機轉上只有一種合理的情況：**硬化性膽管炎併發細菌性膽管炎**。這種情況下，抗生素可以治療感染。
 
@@ -141,12 +141,13 @@ TxGNN 模型預測它可能對**硬化性膽管炎 (Sclerosing Cholangitis)** �
 
 ## 查核紀錄
 
-以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。
+以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-10-03 | 許可證表中 4 列為 cefoperazone＋sulbactam 複方 | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-03 | 把鮑曼不動桿菌列為 cefoperazone 主要抗菌目標 | 報告重生後已無此錯誤（2026-10-15：新報告未再把鮑曼不動桿菌列為 cefoperazone 的抗菌目標；原為加註） | [Drugs@FDA：CEFOBID（cefoperazone）仿單（2017），Microbiology](https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/050551s045lbl.pdf) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482) |
 
 <!-- review:end log -->
 
