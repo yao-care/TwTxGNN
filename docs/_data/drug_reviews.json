@@ -27229,26 +27229,55 @@
    "file": "acitretin.md",
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
-   "replacement": "根據美國 FDA 核准的 Acitretin 仿單（Prescribing Information）「Clinical Pharmacology」段（非官方翻譯）：「Acitretin 的作用機轉不明。」英文原文：\"The mechanism of action of acitretin is unknown.\"（[DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910)，版本日期 2026-10-20；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Acitretin 作用機轉（非官方翻譯）：「類視色素受體促效劑」。英文原文：\"Retinoid receptor agonist\"（[ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: acitretin prescribing information, AvKARE",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of acitretin is unknown.",
-     "label_version": "2026-10-20",
-     "section": "Clinical Pharmacology",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "6af396c2-af3e-436d-ba9a-583637495910",
-     "translation": "Acitretin 的作用機轉不明。",
+     "title": "ChEMBL CHEMBL1131 (acitretin): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131",
+     "accessed": "2026-12-01",
+     "excerpt": "Retinoid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1131",
+     "translation": "類視色素受體促效劑",
      "translation_lang": "zh",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "acitretin-moa-fda-2026-11-19",
+     "drug": "acitretin",
+     "file": "acitretin.md",
+     "action": "mechanism",
+     "claim": "目前缺乏詳細的作用機轉資料。",
+     "replacement": "根據美國 FDA 核准的 Acitretin 仿單（Prescribing Information）「Clinical Pharmacology」段（非官方翻譯）：「Acitretin 的作用機轉不明。」英文原文：\"The mechanism of action of acitretin is unknown.\"（[DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910)，版本日期 2026-10-20；查閱日期 2026-11-19）。",
+     "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: acitretin prescribing information, AvKARE",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of acitretin is unknown.",
+       "label_version": "2026-10-20",
+       "section": "Clinical Pharmacology",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "6af396c2-af3e-436d-ba9a-583637495910",
+       "translation": "Acitretin 的作用機轉不明。",
+       "translation_lang": "zh",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "acyclovir-moa-fda-2026-11-19",
@@ -31854,26 +31883,55 @@
    "file": "riluzole.md",
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
-   "replacement": "根據美國 FDA 核准的 Riluzole 仿單（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Riluzole 對 ALS 患者發揮治療作用的機轉尚不明確。」英文原文：\"The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.\"（[DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857)，版本日期 2026-07-27；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "ChEMBL（EMBL-EBI）收錄的 Riluzole 作用機轉（非官方翻譯）：「鈉離子通道 α 次單元阻斷劑」。英文原文：\"Sodium channel alpha subunit blocker\"（[ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744)，CC BY-SA 3.0；查閱日期 2026-12-01）。",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
-     "label_version": "2026-07-27",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "75d68f19-4208-109e-e053-2991aa0ac857",
-     "translation": "Riluzole 對 ALS 患者發揮治療作用的機轉尚不明確。",
+     "title": "ChEMBL CHEMBL744 (riluzole): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL744",
+     "translation": "鈉離子通道 α 次單元阻斷劑",
      "translation_lang": "zh",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "riluzole-moa-fda-2026-11-19",
+     "drug": "riluzole",
+     "file": "riluzole.md",
+     "action": "mechanism",
+     "claim": "目前缺乏詳細的作用機轉資料。",
+     "replacement": "根據美國 FDA 核准的 Riluzole 仿單（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Riluzole 對 ALS 患者發揮治療作用的機轉尚不明確。」英文原文：\"The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.\"（[DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857)，版本日期 2026-07-27；查閱日期 2026-11-19）。",
+     "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
+       "label_version": "2026-07-27",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "75d68f19-4208-109e-e053-2991aa0ac857",
+       "translation": "Riluzole 對 ALS 患者發揮治療作用的機轉尚不明確。",
+       "translation_lang": "zh",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "ritonavir-moa-fda-2026-11-19",

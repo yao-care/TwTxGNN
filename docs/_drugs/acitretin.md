@@ -55,7 +55,7 @@ TxGNN 模型預測它可能對**痤瘡 (Acne)** 有效，但目前僅有 **1 個
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Acitretin 仿單（Prescribing Information）「Clinical Pharmacology」段（非官方翻譯）：「Acitretin 的作用機轉不明。」英文原文："The mechanism of action of acitretin is unknown."（[DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910)，版本日期 2026-10-20；查閱日期 2026-11-19）。根據已知資訊，Acitretin 屬於口服類視色素，一般認為它透過 RAR/RXR 核受體，調節毛囊角質細胞的分化，並減少角化過度與發炎。
+ChEMBL（EMBL-EBI）收錄的 Acitretin 作用機轉（非官方翻譯）：「類視色素受體促效劑」。英文原文："Retinoid receptor agonist"（[ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131)，CC BY-SA 3.0；查閱日期 2026-12-01）。根據已知資訊，Acitretin 屬於口服類視色素，一般認為它透過 RAR/RXR 核受體，調節毛囊角質細胞的分化，並減少角化過度與發炎。
 
 痤瘡與牛皮癬、角化症都和角質細胞分化異常及發炎有關，因此機轉上有可能適用。同類藥物 isotretinoin 已是重度痤瘡的標準類視色素，這也支持此預測的方向。
 
@@ -134,7 +134,7 @@ TxGNN 模型預測它可能對**痤瘡 (Acne)** 有效，但目前僅有 **1 個
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
-| 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131) |
 
 <!-- review:end log -->
 
