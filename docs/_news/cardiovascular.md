@@ -3,9 +3,9 @@ layout: default
 title: "心血管 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。14 則新聞、1 個相關藥物。"
+description: "心血管 (cardiovascular) 的相關健康新聞報導。15 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-01
 ---
 
 # 心血管 (cardiovascular) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>14 則</strong>相關新聞報導，1 個相關藥物。
+<strong>心血管 (cardiovascular)</strong> 目前有 <strong>15 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-11-27
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
+
+### [握力訓練為什麼是心臟科醫師暗自追蹤的「全身健康指標」？從這個最容易被忽略的部位開始，才能提早發現代謝與心血管的真實狀態 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GaG1va3pPSXdlQnhObEh0UEE2MUx6SEZfS3Y2V1UzUDBnSTQwUjJzcXN1U19lTzQxc1FHV3RHMXpBQQ?oc=5)
+
+2026-12-01
+
+來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GaG1va3pPSXdlQnhObEh0UEE2MUx6SEZfS3Y2V1UzUDBnSTQwUjJzcXN1U19lTzQxc1FHV3RHMXpBQQ?oc=5)
+
+---
 
 ### [你睡對了嗎？ 睡滿「這幾小時」防癡呆、抗衰老效果佳- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dTdqdGlHR1UteDVBOTF2VzFNM3JlUmFWLUhCU1NnN3hBWGwxUXdMel81N2pWMFJINEJlSHhyRHF1TTlDSjdLb0Uwa215akdjMjFYZVhtYTY?oc=5)
 

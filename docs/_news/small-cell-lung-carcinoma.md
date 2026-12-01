@@ -3,9 +3,9 @@ layout: default
 title: "肺癌 (small cell lung carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。3 則新聞、3 個相關藥物。"
+description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。4 則新聞、3 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-01
 ---
 
 # 肺癌 (small cell lung carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
-<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>3 則</strong>相關新聞報導，3 個相關藥物。
+<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>4 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ last_modified_at: 2026-11-27
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
 
 ### [95%肺結節非肺癌 機械人導航抽組織 精準分析結節 免不必要治療](https://news.google.com/rss/articles/CBMixAJBVV95cUxQV0cxSUFCdlIxUzZ1STQ5MWM2SDZyLUo3SW5wNDNtR1VOcWZadHFFMXlCTXp0R2wtWDZiWXRrUEJUWGFvUFpuSVJtQ1JuX2pWTV81ZC05SGxWZ2o0cURWblhoOHhiMWRndkw1RVR1Tjk0S05EZjJHaDd2bHVNRGkwTmtJVzJEYnk4OUJQS1FGTGx3VGRMNlE3QlZaMkdkQUVzbUFTRVBpckRKUktkdU9rMmgyREpKNm1Ob0QwT1U4M3F1QjVOSzV6OTNuNXhHaXN0b3JXTTNUUnJyQ2tGbXJsRGxGOE8wNXNFOV9ZQlN5ajgyWFJVVldpaUlWUi0zNVFxTnR4SVBmTE5pX1lLWDVaSTQ0TTQxazEzTjdRU181bVJXeG5xZUxsY2Y5SGVLMGhhNUFYc2s2NURSSU40MmpWdE9Heno?oc=5)
 
 2026-11-27
 
 來源: [明報健康網](https://news.google.com/rss/articles/CBMixAJBVV95cUxQV0cxSUFCdlIxUzZ1STQ5MWM2SDZyLUo3SW5wNDNtR1VOcWZadHFFMXlCTXp0R2wtWDZiWXRrUEJUWGFvUFpuSVJtQ1JuX2pWTV81ZC05SGxWZ2o0cURWblhoOHhiMWRndkw1RVR1Tjk0S05EZjJHaDd2bHVNRGkwTmtJVzJEYnk4OUJQS1FGTGx3VGRMNlE3QlZaMkdkQUVzbUFTRVBpckRKUktkdU9rMmgyREpKNm1Ob0QwT1U4M3F1QjVOSzV6OTNuNXhHaXN0b3JXTTNUUnJyQ2tGbXJsRGxGOE8wNXNFOV9ZQlN5ajgyWFJVVldpaUlWUi0zNVFxTnR4SVBmTE5pX1lLWDVaSTQ0TTQxazEzTjdRU181bVJXeG5xZUxsY2Y5SGVLMGhhNUFYc2s2NURSSU40MmpWdE9Heno?oc=5)
+
+---
+
+### [癌症疫苗大突破！打一針可預防乳癌、肺癌？科學家揭「癌前攔截」關鍵力 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMid0FVX3lxTFBENlBad3VEa0lycUlRSVdIU19RU1pVQXVCa1JwRk9FSERQUWctcjB0MmNVRWZEZnM2Z0k0LWstUVdmVURlSHBKNXVFdEpFcGlTbEE4UGVXcEt5cDR6dXRHTnVDSDRNU01Yb2lzMlZJdUtXUVB5TUU4?oc=5)
+
+2026-11-26
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMid0FVX3lxTFBENlBad3VEa0lycUlRSVdIU19RU1pVQXVCa1JwRk9FSERQUWctcjB0MmNVRWZEZnM2Z0k0LWstUVdmVURlSHBKNXVFdEpFcGlTbEE4UGVXcEt5cDR6dXRHTnVDSDRNU01Yb2lzMlZJdUtXUVB5TUU4?oc=5)
 
 ---
 

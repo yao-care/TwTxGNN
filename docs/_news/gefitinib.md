@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Gefitinib 的相關健康新聞報導。原適應症：具 EGFR-TK 突變之局部侵犯性或轉移性非小細胞肺癌（NSCLC）第一線治療；先前接受化學治療後...。預測適應症 9 個。"
 permalink: /news/gefitinib/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-01
 ---
 
 # Gefitinib 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="Gefitinib 有什麼相關新聞？">
-<strong>Gefitinib</strong> 目前有 <strong>66 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Gefitinib</strong> 目前有 <strong>69 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ last_modified_at: 2026-11-29
 <p><a href="{{ '/drugs/gefitinib/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（66 則）
+## 相關新聞（69 則）
+
+### [40 項研究統合分析：第二型糖尿病患者罹患阿茲海默症的相對風險高 53% - TechNews 科技新報](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTRXczBlZE40ZHNrdkFHSE5VcHJsOXRDVlV3ZElUemwyZTd6NW15WkhpRTdzbFdCM25IbE9zaUtGSzBYQnR2WXFmRFJuVzAxZjBKLXFVTzJzRXYtUkMzbGlVcjlZTTdubXhYTWFrZG05bU9fSWh5aVFLVGdtT2piLUxwbjdLZ3VudDVvTTdYZGNHOEdIWlhRZWktNjMxZHVwY0gyX20wSGhGNVE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">阿茲海默症</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTRXczBlZE40ZHNrdkFHSE5VcHJsOXRDVlV3ZElUemwyZTd6NW15WkhpRTdzbFdCM25IbE9zaUtGSzBYQnR2WXFmRFJuVzAxZjBKLXFVTzJzRXYtUkMzbGlVcjlZTTdubXhYTWFrZG05bU9fSWh5aVFLVGdtT2piLUxwbjdLZ3VudDVvTTdYZGNHOEdIWlhRZWktNjMxZHVwY0gyX20wSGhGNVE?oc=5)
+
+---
+
+### [研究：移除特殊蛋白質 或減輕阿茲海默症神經損傷](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WcFYzZk9NdER1ZjNxdUxkTi1haTBTSDRIZmphTTJQbFg3cGxSUXRieHphd2huWnNlbE9Kc2xyYV9hMDIwa05Pa2p2UzlRYTB0YzltalFJUklCSW5xODhTOWlHNEU?oc=5)
+
+2026-11-30 <span class="news-indication-tag">失智症</span> <span class="news-indication-tag">阿茲海默症</span> <span class="news-indication-tag">失智</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WcFYzZk9NdER1ZjNxdUxkTi1haTBTSDRIZmphTTJQbFg3cGxSUXRieHphd2huWnNlbE9Kc2xyYV9hMDIwa05Pa2p2UzlRYTB0YzltalFJUklCSW5xODhTOWlHNEU?oc=5)
+
+---
 
 ### [工作流汗和休閒運動差在哪？ 420萬人研究揭失智風險關聯大不同](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rRmR3M0VrLU1tNXdnYmt5N2FKQk9FUzJNVzZpSVpyUXJrVmM5RzhUQXZ3YW1yeXZkLV82UUxjSFJnbE9RVGhwZ0NvcTczakRRRnZwV2FKeERYWXozenkyc0NsTVQ?oc=5)
 
@@ -145,6 +161,14 @@ last_modified_at: 2026-11-29
 2026-11-26 <span class="news-indication-tag">癌症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YcC1PanN2bmRVbDNyTU1fVE1GeFNBbHNDamtrQ2xWdzlBN1JQWkxwaGdPaFRuYXNMZWdUYXJ0NzJMTnI2d3JwVVlOOEN2R29wNGJDQW1B?oc=5)
+
+---
+
+### [癌症疫苗大突破！打一針可預防乳癌、肺癌？科學家揭「癌前攔截」關鍵力 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMid0FVX3lxTFBENlBad3VEa0lycUlRSVdIU19RU1pVQXVCa1JwRk9FSERQUWctcjB0MmNVRWZEZnM2Z0k0LWstUVdmVURlSHBKNXVFdEpFcGlTbEE4UGVXcEt5cDR6dXRHTnVDSDRNU01Yb2lzMlZJdUtXUVB5TUU4?oc=5)
+
+2026-11-26 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMid0FVX3lxTFBENlBad3VEa0lycUlRSVdIU19RU1pVQXVCa1JwRk9FSERQUWctcjB0MmNVRWZEZnM2Z0k0LWstUVdmVURlSHBKNXVFdEpFcGlTbEE4UGVXcEt5cDR6dXRHTnVDSDRNU01Yb2lzMlZJdUtXUVB5TUU4?oc=5)
 
 ---
 

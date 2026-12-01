@@ -3,9 +3,9 @@ layout: default
 title: "阿茲海默症 (dementia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "阿茲海默症 (dementia) 的相關健康新聞報導。28 則新聞、1 個相關藥物。"
+description: "阿茲海默症 (dementia) 的相關健康新聞報導。30 則新聞、1 個相關藥物。"
 permalink: /news/dementia/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # 阿茲海默症 (dementia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="阿茲海默症 (dementia) 有什麼相關新聞？">
-<strong>阿茲海默症 (dementia)</strong> 目前有 <strong>28 則</strong>相關新聞報導，1 個相關藥物。
+<strong>阿茲海默症 (dementia)</strong> 目前有 <strong>30 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-11-30
 </ul>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（30 則）
+
+### [40 項研究統合分析：第二型糖尿病患者罹患阿茲海默症的相對風險高 53% - TechNews 科技新報](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTRXczBlZE40ZHNrdkFHSE5VcHJsOXRDVlV3ZElUemwyZTd6NW15WkhpRTdzbFdCM25IbE9zaUtGSzBYQnR2WXFmRFJuVzAxZjBKLXFVTzJzRXYtUkMzbGlVcjlZTTdubXhYTWFrZG05bU9fSWh5aVFLVGdtT2piLUxwbjdLZ3VudDVvTTdYZGNHOEdIWlhRZWktNjMxZHVwY0gyX20wSGhGNVE?oc=5)
+
+2026-12-01
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTRXczBlZE40ZHNrdkFHSE5VcHJsOXRDVlV3ZElUemwyZTd6NW15WkhpRTdzbFdCM25IbE9zaUtGSzBYQnR2WXFmRFJuVzAxZjBKLXFVTzJzRXYtUkMzbGlVcjlZTTdubXhYTWFrZG05bU9fSWh5aVFLVGdtT2piLUxwbjdLZ3VudDVvTTdYZGNHOEdIWlhRZWktNjMxZHVwY0gyX20wSGhGNVE?oc=5)
+
+---
+
+### [研究：移除特殊蛋白質 或減輕阿茲海默症神經損傷](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WcFYzZk9NdER1ZjNxdUxkTi1haTBTSDRIZmphTTJQbFg3cGxSUXRieHphd2huWnNlbE9Kc2xyYV9hMDIwa05Pa2p2UzlRYTB0YzltalFJUklCSW5xODhTOWlHNEU?oc=5)
+
+2026-11-30
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WcFYzZk9NdER1ZjNxdUxkTi1haTBTSDRIZmphTTJQbFg3cGxSUXRieHphd2huWnNlbE9Kc2xyYV9hMDIwa05Pa2p2UzlRYTB0YzltalFJUklCSW5xODhTOWlHNEU?oc=5)
+
+---
 
 ### [工作流汗和休閒運動差在哪？ 420萬人研究揭失智風險關聯大不同](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rRmR3M0VrLU1tNXdnYmt5N2FKQk9FUzJNVzZpSVpyUXJrVmM5RzhUQXZ3YW1yeXZkLV82UUxjSFJnbE9RVGhwZ0NvcTczakRRRnZwV2FKeERYWXozenkyc0NsTVQ?oc=5)
 
