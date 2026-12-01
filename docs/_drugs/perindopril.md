@@ -5,7 +5,7 @@ parent: 僅模型預測 (L5)
 nav_order: 214
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-01
 description: "Perindopril：預測新適應症為惡性高血壓性腎病變 (Malignant Hypertensive Renal Disease)（證據等級 L5）。原適應症：高血壓、充血性心臟衰竭"
 monitor_inn: "perindopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**惡性高血壓性腎病變 (Malignant Hypertens
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。不過 perindopril 屬於 ACE 抑制劑，一般認為它能減少血管張力素 II 所引起的血管收縮，並降低腎臟出球小動脈的張力，進而降低腎絲球內壓力。
+根據美國 FDA 核准的 Perindopril 仿單（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Perindopril erbumine 是 perindoprilat 的前驅藥，perindoprilat 可抑制人類受試者及動物體內的 ACE。一般認為 perindoprilat 降低血壓的機轉主要是抑制 ACE 活性。」英文原文："Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity."（[DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef)，版本日期 2024-03-13；查閱日期 2026-12-01）。不過 perindopril 屬於 ACE 抑制劑，一般認為它能減少血管張力素 II 所引起的血管收縮，並降低腎臟出球小動脈的張力，進而降低腎絲球內壓力。
 
 高血壓與腎臟損傷關係密切：長期高壓會損傷腎臟微血管，而降低腎絲球內壓力理論上有助於減緩腎臟傷害。因此，從機轉上推論，perindopril 可能對高血壓相關的腎病變有幫助。
 
@@ -138,11 +138,12 @@ TxGNN 模型預測它可能對**惡性高血壓性腎病變 (Malignant Hypertens
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄；頁面描述（description）裡的證據等級依頁首等級更新，其他文字、模型預測、總覽表與結論未改寫。
+以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯與英文原文）；模型預測、證據等級與結論都沒有改寫。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L4」改為「證據等級 L5」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Cromoglicic acid"
 predicted_indications: ["ulcerative proctosigmoiditis", "nocardiosis", "rosacea conjunctivitis", "cap polyposis", "cutaneous photosensitivity-lethal colitis syndrome", "undetermined colitis", "pneumocystosis", "osteoarthritis", "allergic urticaria", "neonatal inflammatory skin and bowel disease"]
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 description: "Cromoglicic Acid：預測新適應症為潰瘍性直腸乙狀結腸炎 (ulcerative proctosigmoiditis)（證據等級 L5）。原適應症：本地許可證資料未記載適應症"
 ---
 
@@ -56,7 +56,7 @@ TxGNN 模型預測它可能對**潰瘍性直腸乙狀結腸炎 (ulcerative proct
 
 ## 為什麼這個預測合理？
 
-目前缺乏詳細的作用機轉資料。根據已知資訊，Cromoglicic acid 屬於肥大細胞穩定劑，可抑制肥大細胞釋放發炎介質。
+根據美國 FDA 核准的 Cromoglicic Acid 仿單（Prescribing Information）「Clinical Pharmacology」段（非官方翻譯）：「體外及體內動物研究顯示，cromolyn sodium 可抑制致敏肥大細胞釋放介質。Cromolyn sodium 的作用方式是抑制肥大細胞釋放組織胺及白三烯素 (SRS-A)。」英文原文："In vitro and in vivo animal studies have shown that cromolyn sodium inhibits the release of mediators from sensitized mast cells. Cromolyn sodium acts by inhibiting the release of histamine and leukotrienes (SRS-A) from the mast cell."（[DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e)，版本日期 2024-06-26；查閱日期 2026-12-01）。根據已知資訊，Cromoglicic acid 屬於肥大細胞穩定劑，可抑制肥大細胞釋放發炎介質。
 
 肥大細胞介質被認為可能參與腸道黏膜的發炎反應。因此在理論上，穩定肥大細胞或許有助於減輕直腸與乙狀結腸黏膜的發炎。但這只是機轉層面的推測，並無本次整理的臨床或文獻資料佐證。
 
@@ -130,7 +130,7 @@ TxGNN 模型預測它可能對**潰瘍性直腸乙狀結腸炎 (ulcerative proct
 
 ## 查核紀錄
 
-以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。
+以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單的節錄（附非官方翻譯與英文原文）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
@@ -144,6 +144,7 @@ TxGNN 模型預測它可能對**潰瘍性直腸乙狀結腸炎 (ulcerative proct
 | 2026-10-16 | 原適應症列氣喘、肥大細胞增生症 | 報告重生後已無此錯誤（2026-10-28：報告重產與事實層改寫後，本紀錄指出的錯誤原文已不在正文（僅見於本頁查核紀錄表或程式產生的許可證表）（2026-10-28 用戶核准的處理方案）；原為更正（2026-10-16 修訂，前版保留於紀錄）） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-09-29；2026-10-16 逐號程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-16 | 標題以氣喘為原用途 | 報告重生後已無此錯誤（2026-10-28：報告重產與事實層改寫後，本紀錄指出的錯誤原文已不在正文（僅見於本頁查核紀錄表或程式產生的許可證表）（2026-10-28 用戶核准的處理方案）；原為更正（2026-10-16 修訂，前版保留於紀錄）） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-09-29；2026-10-16 逐號程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-16 | 一句話總結以氣喘、肥大細胞增生症為原用途 | 報告重生後已無此錯誤（2026-10-28：報告重產與事實層改寫後，本紀錄指出的錯誤原文已不在正文（僅見於本頁查核紀錄表或程式產生的許可證表）（2026-10-28 用戶核准的處理方案）；原為更正（2026-10-16 修訂，前版保留於紀錄）） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-09-29；2026-10-16 逐號程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的仿單節錄 | [DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e) |
 
 <!-- review:end log -->
 

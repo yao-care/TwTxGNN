@@ -21,7 +21,7 @@
   "items_current": 5212
  },
  "reviews": {
-  "records": 877,
+  "records": 879,
   "pages": 287,
   "public_pages_with_records": 276,
   "by_action": {
@@ -29,7 +29,7 @@
    "correct": 280,
    "description_level": 43,
    "header_level": 63,
-   "mechanism": 214,
+   "mechanism": 216,
    "rereview": 41,
    "rereview_result": 41,
    "section": 10
@@ -262,6 +262,15 @@
    "i": "colonic neoplasm"
   },
   {
+   "t": "Cromoglicic Acid",
+   "u": "/drugs/cromoglicic-acid/",
+   "l": "L5",
+   "lt": 46,
+   "lv": 13,
+   "r": 11,
+   "i": "潰瘍性直腸乙狀結腸炎"
+  },
+  {
    "t": "Cyclizine",
    "u": "/drugs/cyclizine/",
    "l": "L4",
@@ -269,15 +278,6 @@
    "lv": 1,
    "r": 11,
    "i": "allergic urticaria"
-  },
-  {
-   "t": "Terbutaline",
-   "u": "/drugs/terbutaline/",
-   "l": "N/A",
-   "lt": 52,
-   "lv": 16,
-   "r": 11,
-   "i": "obstructive lung disease"
   }
  ],
  "example": {
