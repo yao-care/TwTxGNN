@@ -27284,7 +27284,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Alfacalcidol 作用機轉（非官方翻譯）：「維生素 D 受體致效劑」。英文原文：\"Vitamin D receptor agonist\"（[ChEMBL CHEMBL1601669 (alfacalcidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1601669)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -27451,7 +27451,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Amcinonide 作用機轉（非官方翻譯）：「糖皮質激素受體促效劑」。英文原文：\"Glucocorticoid receptor agonist\"（[ChEMBL CHEMBL1200732 (amcinonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200732)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -28054,7 +28054,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料（DrugBank 的 MOA 欄位為空）。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Carbenoxolone 作用機轉（非官方翻譯）：「11-β-羥基類固醇去氫酶抑制劑」。英文原文：\"11-beta-hydroxysteroid dehydrogenase inhibitor\"（[ChEMBL CHEMBL499915 (carbenoxolone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL499915)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -28410,7 +28410,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉（MOA）資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Cyclandelate 作用機轉（非官方翻譯）：「不明」。英文原文：\"Unknown\"（[ChEMBL CHEMBL1480987 (cyclandelate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1480987)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -28550,7 +28550,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Desogestrel 作用機轉（非官方翻譯）：「黃體素受體促效劑」。英文原文：\"Progesterone receptor agonist\"（[ChEMBL CHEMBL1533 (desogestrel): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1533)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -28609,7 +28609,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉登錄資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Dexketoprofen 作用機轉（非官方翻譯）：「環氧化酶抑制劑」。英文原文：\"Cyclooxygenase inhibitor\"（[ChEMBL CHEMBL75435 (dexketoprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL75435)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -28641,7 +28641,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Diosmin 作用機轉（非官方翻譯）：「不明」。英文原文：\"Unknown\"（[ChEMBL CHEMBL231884 (diosmin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL231884)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -28754,7 +28754,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Doripenem 作用機轉（非官方翻譯）：「細菌青黴素結合蛋白抑制劑」。英文原文：\"Bacterial penicillin-binding protein inhibitor\"（[ChEMBL CHEMBL491571 (doripenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL491571)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -29029,7 +29029,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Ethynodiol Diacetate 作用機轉（非官方翻譯）：「黃體素受體促效劑」。英文原文：\"Progesterone receptor agonist\"（[ChEMBL CHEMBL1200624 (ethynodiol diacetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200624)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -29169,7 +29169,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Fenoterol 作用機轉（非官方翻譯）：「Beta-2 腎上腺素受體致效劑」。英文原文：\"Beta-2 adrenergic receptor agonist\"（[ChEMBL CHEMBL32800 (fenoterol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL32800)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -29255,7 +29255,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Flunitrazepam 作用機轉（非官方翻譯）：「GABA-A受體；陰離子通道正向異位調節劑」。英文原文：\"GABA-A receptor; anion channel positive allosteric modulator\"（[ChEMBL CHEMBL13280 (flunitrazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL13280)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -29611,7 +29611,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Hexachlorophene 作用機轉（非官方翻譯）：「細菌烯醯-[醯基載體蛋白]還原酶抑制劑」。英文原文：\"Bacterial enoyl-[acyl-carrier-protein] reductase inhibitor\"（[ChEMBL CHEMBL496 (hexachlorophene): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL496)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -30264,7 +30264,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Lactic Acid 作用機轉（非官方翻譯）：「pH降低劑」。英文原文：\"pH lowering agent\"（[ChEMBL CHEMBL1200559 (lactic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200559)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -30647,7 +30647,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Minoxidil 作用機轉（非官方翻譯）：「磺醯尿素受體 2、Kir6.2 開啟劑」。英文原文：\"Sulfonylurea receptor 2, Kir6.2 opener\"（[ChEMBL CHEMBL802 (minoxidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL802)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -30706,7 +30706,7 @@
    "action": "mechanism",
    "claim": "（本次整理的資料中沒有詳細的作用機轉欄位，以上是依藥理分類與文獻說明。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Moclobemide 作用機轉（非官方翻譯）：「單胺氧化酶A抑制劑」。英文原文：\"Monoamine oxidase A inhibitor\"（[ChEMBL CHEMBL86304 (moclobemide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL86304)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -31008,7 +31008,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料（資料庫中未收錄）。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Oxytetracycline 作用機轉（非官方翻譯）：「細菌 70S 核糖體抑制劑」。英文原文：\"Bacterial 70S ribosome inhibitor\"（[ChEMBL CHEMBL1517 (oxytetracycline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1517)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -31094,7 +31094,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Pancrelipase 作用機轉（非官方翻譯）：「脂肪酸水解酶；澱粉水解酶；多肽水解酶」。英文原文：\"Fatty acids hydrolytic enzyme; Starch hydrolytic enzyme; Polypeptides hydrolytic enzyme\"（[ChEMBL CHEMBL2108074 (pancrelipase): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108074)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -32125,7 +32125,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料（DrugBank 未提供 MOA）。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Simoctocog Alfa 作用機轉（非官方翻譯）：「凝血因子 VIII 外源性蛋白質」。英文原文：\"Coagulation factor VIII exogenous protein\"（[ChEMBL CHEMBL2108319 (simoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108319)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -32211,7 +32211,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Sulfamerazine 作用機轉（非官方翻譯）：「細菌二氫蝶酸合成酶抑制劑」。英文原文：\"Bacterial dihydropteroate synthase inhibitor\"（[ChEMBL CHEMBL438 (sulfamerazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL438)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -32243,7 +32243,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Sulfamethazine 作用機轉（非官方翻譯）：「細菌二氫蝶酸合成酶抑制劑」。英文原文：\"Bacterial dihydropteroate synthase inhibitor\"（[ChEMBL CHEMBL446 (sulfamethazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL446)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -32518,7 +32518,7 @@
    "action": "mechanism",
    "claim": "目前缺乏 DrugBank 的詳細作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Tioconazole 作用機轉（非官方翻譯）：「細胞色素 P450 51 抑制劑」。英文原文：\"Cytochrome P450 51 inhibitor\"（[ChEMBL CHEMBL1200438 (tioconazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200438)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -32793,7 +32793,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Urofollitropin 作用機轉（非官方翻譯）：「濾泡刺激素受體促效劑」。英文原文：\"Follicle stimulating hormone receptor agonist\"（[ChEMBL CHEMBL1201520 (urofollitropin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201520)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -32852,7 +32852,7 @@
    "action": "mechanism",
    "claim": "目前缺乏詳細的作用機轉資料。",
    "replacement": "ChEMBL（EMBL-EBI）收錄的 Verteporfin 作用機轉（非官方翻譯）：「DNA 抑制劑」。英文原文：\"DNA inhibitor\"（[ChEMBL CHEMBL5314346 (verteporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314346)，CC BY-SA 3.0；查閱日期 2026-11-19）。",
-   "summary": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+   "summary": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
