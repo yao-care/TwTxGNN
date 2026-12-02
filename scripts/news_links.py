@@ -151,7 +151,7 @@ def broad_words(entries: list[dict]) -> dict[str, dict]:
         kw = e.get("keywords") if isinstance(e.get("keywords"), dict) else {}
         en = {canon(w) for w in kw.get("en", [])} or {canon(e.get("name", ""))}
         loc = [w for k, v in kw.items() if k != "en" for w in (v or []) if isinstance(w, str)]
-        for d in en:
+        for d in sorted(en):  # 固定順序（set 的順序每次執行不同，會讓理由文字不穩定）
             by_dis.setdefault(d, set()).update(loc)
     keep = BROAD_KEEP if SITE.lang == "zh" else {}
     out = {}
@@ -433,7 +433,7 @@ def check() -> list[str]:
     errs = [f"news_links 規則自我測試失敗：{g}「{n}」應{'對得到' if want else '對不到'}"
             for g, n, want in _SELFTEST if generic_hit(GENERIC_RULES[g], n) != want]
     # 太寬的詞：以前出過問題的這幾個一定要判為太寬（防規則改鬆）
-    if KW_FILES[0].exists():
+    if KW_FILES[0].exists() and SITE.base_from_keywords:  # 這幾個詞是 Tw 條目的實例
         bw = broad_words(_load(KW_FILES[0]).get("indications", []))
         for w in ("關節炎", "風濕", "鏈球菌", "乳癌", "肺癌"):
             if any(w in loc for e in _load(KW_FILES[0]).get("indications", [])
