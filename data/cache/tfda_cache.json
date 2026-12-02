@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-01T00:58:23.567752",
-  "data_hash": "c3b852bcbc34ffc02bbbb0f042a8c31990a67fd56a1673244b3ec6790aec739e",
+  "last_check": "2026-12-02T10:05:58.394165",
+  "data_hash": "e45e27706c200c3a1b6f9a28a6e5c7844c330fdacd0f73015c1d12a734a4b5da",
   "drug_licenses": {
     "Acebutolol": [
       {
@@ -20831,7 +20831,7 @@
         "manufacturers": [
           "元宙化學製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2026/06/23）"
+        "status": "有效（有效日期 2031/06/23）"
       },
       {
         "license_no": "衛署藥製字第048324號",
@@ -53075,7 +53075,7 @@
         "manufacturers": [
           "NORTHEAST PHARMACEUTICAL GROUP CO., LTD."
         ],
-        "status": "有效（有效日期 2026/11/26）"
+        "status": "有效（有效日期 2031/11/26）"
       },
       {
         "license_no": "衛部藥陸輸字第001113號",
@@ -81565,7 +81565,7 @@
         "cn_name": "嘉芙康軟膏40毫克/公克",
         "eng_name": "Shines Cream 40 mg/gm ",
         "form": "軟膏劑",
-        "indication": "黑斑、雀斑。",
+        "indication": "減輕黑斑、雀斑或其他色素沉著。",
         "manufacturers": [
           "健康化學製藥股份有限公司"
         ],
@@ -87081,7 +87081,7 @@
         "manufacturers": [
           "南光化學製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2026/11/18）"
+        "status": "有效（有效日期 2031/11/18）"
       },
       {
         "license_no": "衛部藥製字第061026號",
@@ -92917,7 +92917,7 @@
         "manufacturers": [
           "晟德大藥廠股份有限公司新竹廠"
         ],
-        "status": "有效（有效日期 2027/05/01）"
+        "status": "有效（有效日期 2032/05/01）"
       },
       {
         "license_no": "衛署藥製字第049369號",
@@ -97615,7 +97615,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025173號",
@@ -97626,7 +97626,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025174號",
@@ -97637,7 +97637,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025179號",
@@ -98901,8 +98901,8 @@
         "indication": "1.四歲以上有或無次發性全身發作的局部癲癇發作病人的單一藥物治療。\r\n2.輔助治療以下症狀：\r\n(1) 四歲以上複雜性局部癲癇發作(complex partial seizure)與單純或複雜性局部發作之合併有次發性全身發作(simple or complex partial seizure with secondary generalization)癲癇病人。\r\n(2) 四歲以上原發性全面強直陣攣發作(primary generalized tonic-clonic seizures; PGTCS)合併特發性全面癲癇發作(idiopathic generalized epilepsy)的病人。\r\n",
         "manufacturers": [
           "AESICA PHARMACEUTICALS GmbH",
-          "UCB PHARMA SA",
-          "UNITHER MANUFACTURING LLC"
+          "PATHEON PHARMACEUTICALS INC.",
+          "UCB PHARMA SA"
         ],
         "status": "有效（有效日期 2031/08/17）"
       },
@@ -116979,7 +116979,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025173號",
@@ -116990,7 +116990,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025174號",
@@ -117001,7 +117001,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025179號",
@@ -128435,7 +128435,7 @@
         "manufacturers": [
           "約克製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2027/04/02）"
+        "status": "有效（有效日期 2032/04/02）"
       },
       {
         "license_no": "衛署藥製字第035278號",
@@ -149360,7 +149360,7 @@
         "form": "（粉）",
         "indication": "瀉藥。",
         "manufacturers": [
-          "SYMED LABS LIMITED"
+          "VIYASH SCIENTIFIC LIMITED, UNIT-III"
         ],
         "status": "有效（有效日期 2027/03/11）"
       },
@@ -149520,7 +149520,7 @@
         "cn_name": "癌瑞格膜衣錠40毫克",
         "eng_name": "Stivarga Film-Coated Tablets 40mg",
         "form": "膜衣錠",
-        "indication": "大腸直腸癌：\r\nRegorafenib適用於治療先前曾接受下列療法的轉移性大腸直腸癌(mCRC)患者，療法包括fluoropyrimidine-、oxaliplatin-、irinotecan-為基礎的化療，和抗血管內皮生長因子((anti-VEGF)等療法；若KRAS為原生型(wild type)，則需接受過抗表皮生長因子受體(anti-EGFR)療法。\r\n腸胃道間質腫瘤：\r\n適用於治療先前曾接受imatinib mesylate和sunitinib malate患者之局部晚期、無法切除或轉移性的胃腸道間質瘤。\r\n肝細胞癌：\r\n適用於治療曾接受sorafenib治療的肝細胞癌(HCC)病患。",
+        "indication": "大腸直腸癌：Regorafenib適用於治療先前曾接受下列療法的轉移性大腸直腸癌(mCRC)病人，療法包含fluoropyrimidine-, oxaliplatin- 和 irinotecan- 為基礎的化療，和抗血管內皮生長因子(anti-VEGF)等療法；若KRAS為原生型(wild type)則須接受過抗表皮生長因子受體(anti-EGFR)療法。\n腸胃道間質腫瘤：適用於治療先前曾接受imatinib mesylate與sunitinib malate病人之局部晚期、無法切除或轉移性的腸胃道間質腫瘤病人。\n肝細胞癌：適用於治療曾接受sorafenib治療的肝細胞癌(HCC)病人。",
         "manufacturers": [
           "Bayer AG"
         ],
@@ -149556,8 +149556,7 @@
         "manufacturers": [
           "GILEAD SCIENCES IRELAND UC",
           "Jubilant HollisterStier LLC",
-          "MILLMOUNT HEALTHCARE LTD.",
-          "Patheon Manufacturing Services LLC"
+          "MILLMOUNT HEALTHCARE LTD."
         ],
         "status": "有效（有效日期 2028/06/07）"
       }
@@ -160354,7 +160353,7 @@
         "manufacturers": [
           "SHASHI PHYTOCHEMICAL INDUSTRIES"
         ],
-        "status": "有效（有效日期 2027/05/10）"
+        "status": "有效（有效日期 2032/05/10）"
       },
       {
         "license_no": "衛部藥製字第060857號",
@@ -162399,7 +162398,7 @@
           "B. BRAUN MEDICAL AG",
           "B. BRAUN MELSUNGEN AG."
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025091號",
@@ -162436,7 +162435,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025174號",
@@ -162447,7 +162446,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025203號",
@@ -165422,7 +165421,7 @@
           "ORION CORPORATION",
           "Organon Heist bv"
         ],
-        "status": "有效（有效日期 2026/12/05）"
+        "status": "有效（有效日期 2031/12/05）"
       },
       {
         "license_no": "衛署藥輸字第023324號",
@@ -165434,7 +165433,7 @@
           "ORION CORPORATION",
           "Organon Heist bv"
         ],
-        "status": "有效（有效日期 2026/12/05）"
+        "status": "有效（有效日期 2031/12/05）"
       },
       {
         "license_no": "衛署藥輸字第023325號",
@@ -165446,7 +165445,7 @@
           "ORION CORPORATION",
           "Organon Heist bv"
         ],
-        "status": "有效（有效日期 2026/12/05）"
+        "status": "有效（有效日期 2031/12/05）"
       },
       {
         "license_no": "衛署藥輸字第025027號",
@@ -204333,7 +204332,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025173號",
@@ -204344,7 +204343,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025174號",
@@ -204355,7 +204354,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025179號",
@@ -208166,7 +208165,7 @@
         "cn_name": "優赫得凍晶注射劑100毫克",
         "eng_name": "ENHERTU 100 mg powder for concentrate for solution for infusion",
         "form": "凍晶注射劑",
-        "indication": "一、HER2 陽性早期乳癌(eBC)：本品之後接續使用THP (taxane 類藥物、trastuzumab及pertuzumab)，作為HER2陽性(IHC 3+ or ISH+)第2或第3期乳癌成人病人的前導性治療。\n二、HER2 陽性轉移性乳癌(mBC)\n1.\t與pertuzumab合併使用於無法切除或轉移性HER2陽性(IHC 3+或ISH陽性)乳癌的成人病人，以作為第一線治療。\n2.\t單獨使用於具有無法切除或轉移性HER2陽性(IHC 3+或ISH陽性)乳癌，且曾於以下狀況接受過抗HER2療程的成人病人：\n(1) 轉移性癌症治療；或\n(2) 術前或術後輔助治療，且於治療期間或完成治療後6個月內癌症復發。\n三、HER2弱陽性(HER2-Low)和HER2微陽性(HER2-Ultralow)轉移性乳癌(mBC)\n1.\t單獨使用於具有無法切除或轉移性荷爾蒙受體(HR)陽性、HER2弱陽性(IHC 1+或IHC 2+/ISH-)或HER2微陽性(IHC 0且有細胞膜染色)乳癌，在轉移情況下至少接受過一次荷爾蒙療法且認為不適合接受荷爾蒙療法作為下一線治療的成人病人。\n2.\t單獨使用於具有無法切除或轉移性HER2弱陽性(IHC 1+或IHC 2+/ISH-)乳癌，且曾接受過針對轉移性乳癌之化學療法，或在進行輔助化療(adjuvant chemotherapy)期間或完成輔助化療後6個月內癌症復發的成人病人。\n四、無法切除或轉移性非小細胞肺癌(NSCLC)：單獨使用於具有無法切除或轉移性非小細胞肺癌(NSCLC)的成人病人，其腫瘤具有活化型HER2(ERBB2)突變，且先前曾接受過全身性治療。\n五、局部晚期或轉移性胃癌(GC)：單獨使用於先前曾接受過trastuzumab療程的局部晚期或轉移性HER2陽性(IHC3+ 或IHC 2+/ISH陽性)胃癌或胃食道接合處(GEJ)腺癌成人病人。\n六、其他無法切除或轉移性實體腫瘤(solid tumors)：單獨使用於具有無法切除或轉移性HER2陽性(IHC 3+)實體腫瘤，先前曾接受過全身性治療且無其他適當替代治療選項的成人病人。",
+        "indication": "一、HER2陽性早期乳癌(eBC)\n1. 本品之後接續使用THP(taxane類藥物、trastuzumab及pertuzumab)，作為HER2陽性(IHC 3+或ISH+)第2或第3期乳癌成人病人的前導性治療(Neoadjuvant treatment)。\n2. 單獨使用於有接受過含HER2標靶治療及Taxane類藥物化療之前導性治療後，有殘留侵襲性疾病的HER2陽性(IHC 3+或ISH+)乳癌成人病人之術後輔助治療(Adjuvant treatment)。\n二、HER2陽性轉移性乳癌(mBC)\n1. 與pertuzumab合併使用於無法切除或轉移性HER2陽性(IHC 3+或ISH陽性)乳癌的成人病人，以作為第一線治療。\n2. 單獨使用於具有無法切除或轉移性HER2陽性(IHC 3+或ISH陽性)乳癌，且曾於以下狀況接受過抗HER2療程的成人病人：\n(1) 轉移性癌症治療；或\n(2) 術前或術後輔助治療，且於治療期間或完成治療後6個月內癌症復發。\n三、HER2弱陽性(HER2-Low)和HER2微陽性(HER2-Ultralow)轉移性乳癌(mBC)\n1. 單獨使用於具有無法切除或轉移性荷爾蒙受體(HR)陽性、HER2弱陽性(IHC 1+或IHC 2+/ISH-)或HER2微陽性(IHC 0且有細胞膜染色)乳癌，在轉移情況下至少接受過一次荷爾蒙療法且認為不適合接受荷爾蒙療法作為下一線治療的成人病人。\n2. 單獨使用於具有無法切除或轉移性HER2弱陽性(IHC 1+或IHC 2+/ISH-)乳癌，且曾接受過針對轉移性乳癌之化學療法，或在進行輔助化療(adjuvant chemotherapy)期間或完成輔助化療後6個月內癌症復發的成人病人。\n四、無法切除或轉移性非小細胞肺癌(NSCLC)：單獨使用於具有無法切除或轉移性非小細胞肺癌(NSCLC)的成人病人，其腫瘤具有活化型HER2(ERBB2)突變，且先前曾接受過全身性治療。\n五、局部晚期或轉移性胃癌(GC)：單獨使用於先前曾接受過trastuzumab療程的局部晚期或轉移性HER2陽性(IHC 3+ 或IHC 2+/ISH陽性)胃癌或胃食道接合處(GEJ)腺癌成人病人。\n六、其他無法切除或轉移性實體腫瘤(solid tumors)：單獨使用於具有無法切除或轉移性HER2陽性(IHC 3+)實體腫瘤，先前曾接受過全身性治療且無其他適當替代治療選項的成人病人。",
         "manufacturers": [
           "BOEHRINGER INGELHEIM FREMONT, INC",
           "DAIICHI SANKYO EUROPE GMBH",
@@ -216220,7 +216219,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025173號",
@@ -216231,7 +216230,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025174號",
@@ -216242,7 +216241,7 @@
         "manufacturers": [
           "B. BRAUN MELSUNGEN AG"
         ],
-        "status": "已註銷（日期不明）"
+        "status": "已註銷（2026/06/09）"
       },
       {
         "license_no": "衛署藥輸字第025179號",
