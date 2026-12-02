@@ -375,6 +375,14 @@ def base_keywords(index: dict) -> dict:
             if t and t not in loc:
                 loc.append(t)
         ents.append({"name": name, "keywords": {"en": [canon(name)], SITE.local_key: loc}, "manual_terms": list(loc)})
+    # 每個預測病名也有一個條目（英文標準名；英文站的新聞直接用得到，其他語言站的在地詞由 synonyms_auto.json 併進來）
+    have = {canon(e["name"]) for e in ents} | {w for e in ents for w in e["keywords"]["en"]}
+    for d in index.get("drugs", []):
+        for i in d.get("indications", []):
+            en = canon(pred_en(i.get("name", "")))
+            if en and en not in have:
+                have.add(en)
+                ents.append({"name": en, "keywords": {"en": [en], SITE.local_key: []}})
     old: dict[str, list] = {}
     for d in kw.get("drugs", []) or []:
         if isinstance(d, dict) and d.get("slug"):
