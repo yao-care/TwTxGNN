@@ -73,6 +73,13 @@ GENERIC_RULES = {
 GENERIC_ALIAS = {"cancer": "generic_cancer", "heart disease": "heart_disease", "cardiovascular disease": "cardiovascular"}
 
 
+# 預測病名本身就是泛稱（MONDO 的「disease」等）：英文新聞幾乎每篇都有這個字（2026-12-02 量測 27 站有預測叫「disease」，
+# Ca 一個條目連 192 個藥）。照大類詞處理：只連 L1–L4 預測、不比原適應症
+GENERIC_EN = {"disease", "disorder", "syndrome", "infection", "infectious disease", "inflammation", "pain", "injury",
+              "lesion", "deficiency", "poisoning", "allergy", "hypersensitivity", "anomaly", "neoplasm", "tumor",
+              "tumour", "abnormality", "illness"}
+
+
 def _word(pat: str, text: str, suffix: bool = False) -> bool:
     left = "" if suffix else r"(?<![a-z0-9])"
     return re.search(left + re.escape(pat) + r"(?![a-z0-9])", text) is not None
@@ -303,16 +310,18 @@ def compute(keywords: dict, index: dict, synonyms: dict, originals: dict | None 
         rules = [GENERIC_RULES[k] for k in {GENERIC_ALIAS.get(k, k) for k in keys} if k in GENERIC_RULES]
         exact = {k for k in keys if k not in GENERIC_RULES}
 
+        generic = canon(name) in GENERIC_EN
         related, basis, original = [], {}, []
         for slug, preds, otext in drugs:
             hits = [(disp, lvl) for en, disp, lvl in preds
-                    if en in exact or (any(generic_hit(r, en) for r in rules) and level_num(lvl) <= CATEGORY_MAX_LEVEL)]
+                    if (en in exact and not (generic and level_num(lvl) > CATEGORY_MAX_LEVEL))
+                    or (any(generic_hit(r, en) for r in rules) and level_num(lvl) <= CATEGORY_MAX_LEVEL)]
             if hits:
                 related.append(slug)
                 basis[slug] = [{"name": disp, "level": lvl} for disp, lvl in hits]
             # 通用大類（癌症、腫瘤、心臟病…）不比原適應症：原適應症常順帶提到（如「癌症化療引起之高尿酸血症」），
             # 會把所有癌症新聞連到 allopurinol 這類藥
-            if not rules and any(in_original(w, otext) for w in [name] + local):
+            if not rules and not generic and any(in_original(w, otext) for w in [name] + local):
                 original.append(slug)
         if not related and not original:
             continue
