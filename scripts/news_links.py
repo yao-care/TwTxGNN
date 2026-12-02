@@ -183,7 +183,13 @@ _NON_DISEASE = {"解熱", "鎮痛", "解熱鎮痛", "消炎鎮痛", "殺菌", "�
                 "醣類補充", "骨轉移", "實體腫瘤", "皮膚疾患", "膽道疾患"}
 
 
+# 在地詞本身是一般用字、新聞裡多半不是指這個病的（英文「cold」多半是天氣）
+AMBIGUOUS = {"en": {"cold", "colds", "a cold"}}
+
+
 def non_disease(word: str) -> bool:
+    if (word or "").strip().lower() in AMBIGUOUS.get(SITE.lang, set()):
+        return True
     if SITE.lang != "zh":  # 規則是中文的（原適應症全文切詞只有 Tw 用）
         return False
     w = (word or "").strip()
@@ -311,6 +317,8 @@ def compute(keywords: dict, index: dict, synonyms: dict, originals: dict | None 
         exact = {k for k in keys if k not in GENERIC_RULES}
 
         generic = canon(name) in GENERIC_EN
+        if generic and not local:
+            continue  # 預測病名就叫「disease」之類：說不出跟哪則新聞有關，不當關鍵字（2026-12-02 Us 一輪 94 則新聞對到）
         related, basis, original = [], {}, []
         for slug, preds, otext in drugs:
             hits = [(disp, lvl) for en, disp, lvl in preds

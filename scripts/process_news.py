@@ -813,7 +813,7 @@ def local_hit(kw: str, title: str, summary: str) -> bool:
         return kw in title or kw in summary
     if len(kw) < 4:
         return False
-    return re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", f"{title} {summary}", re.I) is not None
+    return re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", f"{title} {summary}", 0 if _mixed_case(kw) else re.I) is not None
 
 
 _LONGER: dict = {}
@@ -872,6 +872,13 @@ def _lvl(v) -> int:
     return int(m.group(1)) if m else 9
 
 
+def _mixed_case(k: str) -> bool:
+    """縮寫夾小寫（chILD、PH-ILD、mRNA 以外的 iPS…）：第二個字以後有大寫、又不是全大寫。這種詞照原樣大小寫比對，
+    免得 chILD（兒童間質性肺病）撞到 child（2026-12-02 Us 一輪 12 則）。"""
+    letters = [c for c in k if c.isalpha()]
+    return any(c.isupper() for c in letters[1:]) and not all(c.isupper() for c in letters)
+
+
 def en_hit(kw: str, text_lower: str, raw: str = "") -> bool:
     """2026-12-02：英文關鍵字改成整詞比對（前後不是英數字），至少 3 字。以前用子字串，
     英文站「iron」會對到 environment、「ace」對到 race。中文內文夾英文藥名（如「打Ozempic」）照樣對得到。
@@ -879,7 +886,7 @@ def en_hit(kw: str, text_lower: str, raw: str = "") -> bool:
     k = (kw or "").strip()
     if len(k) < 3:
         return False
-    if raw and k.isupper() and len(k) <= 4:
+    if raw and ((k.isupper() and len(k) <= 4) or _mixed_case(k)):
         return re.search(r"(?<![A-Za-z0-9])" + re.escape(k) + r"(?![A-Za-z0-9])", raw) is not None
     k = k.lower()
     return re.search(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", text_lower) is not None
