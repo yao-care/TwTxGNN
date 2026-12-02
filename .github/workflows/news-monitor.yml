@@ -40,6 +40,7 @@ jobs:
       - name: Fetch from all sources (parallel)
         run: |
           python scripts/fetchers/google_rss.py &
+          python scripts/fetchers/google_search.py &  # 2026-12-02：依有預測的在地病名查 Google News 搜尋
           python scripts/fetchers/tzuchi_chiayi.py &
           wait  # 等待所有 fetcher 完成
 

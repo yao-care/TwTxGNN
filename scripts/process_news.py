@@ -26,6 +26,7 @@ NEWS_COLLECTION_DIR = DOCS_DIR / "_news"
 SIMILARITY_THRESHOLD = 0.8  # 標題相似度閾值
 TIME_WINDOW_HOURS = 24  # 去重時間窗口（小時）
 MAX_NEWS_AGE_DAYS = 30  # 最大新聞保留天數
+MAX_NEWS_PER_PAGE = 50  # 2026-12-02：每頁最多列最新的 50 則（新增搜尋來源後，通用大類頁會變很長）
 
 
 LANG_BY_PROJECT = {
@@ -553,7 +554,7 @@ def save_json(data: dict | list, path: Path):
 def load_all_sources() -> list[dict]:
     """載入所有來源的新聞"""
     all_news = []
-    excluded = {"keywords.json", "matched_news.json"}
+    excluded = {"keywords.json", "matched_news.json", "synonyms.json", "synonyms_auto.json"}
 
     for json_file in DATA_DIR.glob("*.json"):
         if json_file.name in excluded:
@@ -883,7 +884,7 @@ def generate_news_pages(matched_news: list[dict], keywords: dict):
         drug_info = drugs_map.get(slug, {})
         drug_detail = drugs_detail_map.get(str(slug).lower(), {})
         drug_search = search_index_map.get(slug, {})
-        news_items = drug_news.get(slug, [])  # 可能為空
+        news_items = sorted(drug_news.get(slug, []), key=lambda x: x["published"], reverse=True)[:MAX_NEWS_PER_PAGE]
         if not news_items:
             write_news_redirect(slug)
             continue
@@ -894,6 +895,7 @@ def generate_news_pages(matched_news: list[dict], keywords: dict):
 
     # 產生適應症新聞頁面（只有匹配到新聞的）
     for name, items in indication_news.items():
+        items = sorted(items, key=lambda x: x["published"], reverse=True)[:MAX_NEWS_PER_PAGE]
         ind_slug, title, rel = generate_indication_news_page(name, items, keywords)
         for s in sorted(rel):
             if drug_url(s):

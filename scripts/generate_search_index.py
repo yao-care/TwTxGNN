@@ -451,6 +451,25 @@ def main():
     _drop_withdrawn()
     _sync_levels_from_pages()
     _sync_originals_from_pages()
+    _news_after_index()
+
+
+def _news_after_index():
+    """2026-12-02：搜尋索引的預測變了，新聞比對跟著更新——新的預測病名用 claude CLI 補在地同義詞（只問沒處理過的，
+    scripts/build_news_synonyms.py），再重算新聞關鍵字的藥物連結（scripts/news_links.py）。
+    claude CLI 不能用時印 ✗，check_seo_docs.py 會擋「有預測病名還沒處理」，不會靜默略過。"""
+    import sys as _sys
+    _sys.path.insert(0, str(Path(__file__).resolve().parent))
+    try:
+        import build_news_synonyms as _bns
+        _bns.main([])
+    except Exception as _e:  # noqa: BLE001
+        print(f"  ✗ 新聞同義詞自動步驟失敗：{_e}")
+    try:
+        import news_links as _nl
+        _nl.main([])
+    except Exception as _e:  # noqa: BLE001
+        print(f"  ✗ 新聞關鍵字藥物連結重算失敗：{_e}")
 
 
 if __name__ == "__main__":

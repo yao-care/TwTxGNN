@@ -668,6 +668,9 @@ errors += _moa_errors()
 # keywords.json 要等於依現行 search-index.json／drugs.json 重算的結果
 from news_links import check as _news_links_errors  # noqa: E402
 errors += _news_links_errors()
+# 新聞比對用的預測適應症在地同義詞（2026-12-02；說明見 scripts/build_news_synonyms.py）：每個詞過程式檢查、每個預測病名都處理過
+from build_news_synonyms import check as _news_syn_errors  # noqa: E402
+errors += _news_syn_errors()
 # 說明頁／證據等級頁的在地資料檔（2026-11-19；docs/_data/local_facts.json、evidence_tier_facts.json，說明見 scripts/local_facts.py）
 import subprocess as _lf_sp  # noqa: E402
 _lf = _lf_sp.run([sys.executable, str(DOCS.parent / "scripts/local_facts.py"), "--check"], capture_output=True, text=True)

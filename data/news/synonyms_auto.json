@@ -1,0 +1,1083 @@
+{
+  "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
+  "generated": "2026-12-02",
+  "synonyms": {
+    "acne": {
+      "terms": [
+        "痤瘡"
+      ],
+      "sources": {
+        "痤瘡": "page"
+      }
+    },
+    "acute laryngopharyngitis": {
+      "terms": [
+        "急性喉咽炎"
+      ],
+      "sources": {
+        "急性喉咽炎": "page"
+      }
+    },
+    "agoraphobia": {
+      "terms": [
+        "懼曠症"
+      ],
+      "sources": {
+        "懼曠症": "page"
+      }
+    },
+    "allergic urticaria": {
+      "terms": [
+        "過敏性蕁麻疹"
+      ],
+      "sources": {
+        "過敏性蕁麻疹": "page"
+      }
+    },
+    "alopecia": {
+      "terms": [
+        "禿髮"
+      ],
+      "sources": {
+        "禿髮": "page"
+      }
+    },
+    "alopecia areata": {
+      "terms": [
+        "斑禿"
+      ],
+      "sources": {
+        "斑禿": "page"
+      }
+    },
+    "alopecia mucinosa": {
+      "terms": [
+        "黏蛋白性禿髮"
+      ],
+      "sources": {
+        "黏蛋白性禿髮": "page"
+      }
+    },
+    "amenorrhea": {
+      "terms": [
+        "閉經"
+      ],
+      "sources": {
+        "閉經": "page"
+      }
+    },
+    "amyotrophic lateral sclerosis": {
+      "terms": [
+        "肌萎縮性側索硬化症"
+      ],
+      "sources": {
+        "肌萎縮性側索硬化症": "page"
+      }
+    },
+    "anaphylaxis": {
+      "terms": [
+        "過敏性休克"
+      ],
+      "sources": {
+        "過敏性休克": "page"
+      }
+    },
+    "antisynthetase syndrome": {
+      "terms": [
+        "抗合成酶症候群"
+      ],
+      "sources": {
+        "抗合成酶症候群": "page"
+      }
+    },
+    "anxiety disorder": {
+      "terms": [
+        "焦慮症"
+      ],
+      "sources": {
+        "焦慮症": "page"
+      }
+    },
+    "aortic malformation": {
+      "terms": [
+        "主動脈畸形"
+      ],
+      "sources": {
+        "主動脈畸形": "page"
+      }
+    },
+    "attention deficit-hyperactivity disorder": {
+      "terms": [
+        "注意力不足過動症"
+      ],
+      "sources": {
+        "注意力不足過動症": "page"
+      }
+    },
+    "atypical coarctation of aorta": {
+      "terms": [
+        "非典型主動脈縮窄"
+      ],
+      "sources": {
+        "非典型主動脈縮窄": "page"
+      }
+    },
+    "beta-ketothiolase deficiency": {
+      "terms": [
+        "β-酮硫解酶缺乏症"
+      ],
+      "sources": {
+        "β-酮硫解酶缺乏症": "page"
+      }
+    },
+    "bilateral parasagittal parieto-occipital polymicrogyria": {
+      "terms": [
+        "雙側副矢狀頂枕多小腦回症"
+      ],
+      "sources": {
+        "雙側副矢狀頂枕多小腦回症": "page"
+      }
+    },
+    "botryoid-type embryonal rhabdomyosarcoma of the vagina": {
+      "terms": [
+        "陰道葡萄狀胚胎型橫紋肌肉瘤"
+      ],
+      "sources": {
+        "陰道葡萄狀胚胎型橫紋肌肉瘤": "page"
+      }
+    },
+    "brachydactyly-syndactyly syndrome": {
+      "terms": [
+        "短指併指症候群"
+      ],
+      "sources": {
+        "短指併指症候群": "page"
+      }
+    },
+    "brain small vessel disease 1 with or without ocular anomalies": {
+      "terms": [
+        "腦小血管病1型"
+      ],
+      "sources": {
+        "腦小血管病1型": "page"
+      }
+    },
+    "bronchitis": {
+      "terms": [
+        "支氣管炎"
+      ],
+      "sources": {
+        "支氣管炎": "page"
+      }
+    },
+    "cauda equina neoplasm": {
+      "terms": [
+        "馬尾腫瘤"
+      ],
+      "sources": {
+        "馬尾腫瘤": "page"
+      }
+    },
+    "cauda equina syndrome": {
+      "terms": [
+        "馬尾症候群"
+      ],
+      "sources": {
+        "馬尾症候群": "page"
+      }
+    },
+    "cerebrovascular disorder": {
+      "terms": [
+        "腦血管疾病"
+      ],
+      "sources": {
+        "腦血管疾病": "page"
+      }
+    },
+    "cholesterol-ester transfer protein deficiency": {
+      "terms": [
+        "膽固醇酯轉運蛋白缺乏症"
+      ],
+      "sources": {
+        "膽固醇酯轉運蛋白缺乏症": "page"
+      }
+    },
+    "choroideremia": {
+      "terms": [
+        "脈絡膜缺失症"
+      ],
+      "sources": {
+        "脈絡膜缺失症": "page"
+      }
+    },
+    "chronic hepatitis b virus infection": {
+      "terms": [
+        "慢性B型肝炎"
+      ],
+      "sources": {
+        "慢性B型肝炎": "page"
+      }
+    },
+    "cold urticaria": {
+      "terms": [
+        "寒冷性蕁麻疹"
+      ],
+      "sources": {
+        "寒冷性蕁麻疹": "page"
+      }
+    },
+    "congenital ichthyosiform erythroderma": {
+      "terms": [
+        "先天性魚鱗癬樣紅皮症"
+      ],
+      "sources": {
+        "先天性魚鱗癬樣紅皮症": "page"
+      }
+    },
+    "conjunctival folliculosis": {
+      "terms": [
+        "結膜濾泡增生"
+      ],
+      "sources": {
+        "結膜濾泡增生": "page"
+      }
+    },
+    "conjunctivitis": {
+      "terms": [
+        "結膜炎"
+      ],
+      "sources": {
+        "結膜炎": "page"
+      }
+    },
+    "craniofacial conodysplasia": {
+      "terms": [
+        "顱顏錐狀發育不良"
+      ],
+      "sources": {
+        "顱顏錐狀發育不良": "page"
+      }
+    },
+    "diabetic cataract": {
+      "terms": [
+        "糖尿病白內障"
+      ],
+      "sources": {
+        "糖尿病白內障": "page"
+      }
+    },
+    "diabetic nephropathy": {
+      "terms": [
+        "糖尿病腎病變"
+      ],
+      "sources": {
+        "糖尿病腎病變": "page"
+      }
+    },
+    "diabetic retinopathy": {
+      "terms": [
+        "糖尿病視網膜病變"
+      ],
+      "sources": {
+        "糖尿病視網膜病變": "page"
+      }
+    },
+    "drug-induced osteoporosis": {
+      "terms": [
+        "藥物性骨質疏鬆"
+      ],
+      "sources": {
+        "藥物性骨質疏鬆": "page"
+      }
+    },
+    "dry eye syndrome": {
+      "terms": [
+        "乾眼症"
+      ],
+      "sources": {
+        "乾眼症": "page"
+      }
+    },
+    "duodenal obstruction": {
+      "terms": [
+        "十二指腸阻塞"
+      ],
+      "sources": {
+        "十二指腸阻塞": "page"
+      }
+    },
+    "duodenal ulcer": {
+      "terms": [
+        "十二指腸潰瘍"
+      ],
+      "sources": {
+        "十二指腸潰瘍": "page"
+      }
+    },
+    "early-onset familial noncirrhotic portal hypertension": {
+      "terms": [
+        "早發性家族性非肝硬化門脈高壓"
+      ],
+      "sources": {
+        "早發性家族性非肝硬化門脈高壓": "page"
+      }
+    },
+    "ectothrix infectious disease": {
+      "terms": [
+        "外毛癬菌感染"
+      ],
+      "sources": {
+        "外毛癬菌感染": "page"
+      }
+    },
+    "endothrix infectious disease": {
+      "terms": [
+        "髮內型感染症"
+      ],
+      "sources": {
+        "髮內型感染症": "page"
+      }
+    },
+    "epiglottis neoplasm": {
+      "terms": [
+        "會厭腫瘤"
+      ],
+      "sources": {
+        "會厭腫瘤": "page"
+      }
+    },
+    "erectile dysfunction": {
+      "terms": [
+        "勃起功能障礙"
+      ],
+      "sources": {
+        "勃起功能障礙": "page"
+      }
+    },
+    "ewing sarcoma": {
+      "terms": [
+        "尤文氏肉瘤"
+      ],
+      "sources": {
+        "尤文氏肉瘤": "page"
+      }
+    },
+    "exercise-induced malignant hyperthermia": {
+      "terms": [
+        "運動誘發惡性高熱"
+      ],
+      "sources": {
+        "運動誘發惡性高熱": "page"
+      }
+    },
+    "fascioliasis": {
+      "terms": [
+        "肝吸蟲症"
+      ],
+      "sources": {
+        "肝吸蟲症": "page"
+      }
+    },
+    "feline acquired immunodeficiency syndrome": {
+      "terms": [
+        "貓後天免疫缺乏症候群"
+      ],
+      "sources": {
+        "貓後天免疫缺乏症候群": "page"
+      }
+    },
+    "female breast carcinoma": {
+      "terms": [
+        "女性乳癌"
+      ],
+      "sources": {
+        "女性乳癌": "page"
+      }
+    },
+    "fibromatosis, gingival": {
+      "terms": [
+        "牙齦纖維瘤病"
+      ],
+      "sources": {
+        "牙齦纖維瘤病": "page"
+      }
+    },
+    "fibromyalgia": {
+      "terms": [
+        "纖維肌痛"
+      ],
+      "sources": {
+        "纖維肌痛": "page"
+      }
+    },
+    "glanzmann thrombasthenia": {
+      "terms": [
+        "血小板無力症"
+      ],
+      "sources": {
+        "血小板無力症": "page"
+      }
+    },
+    "gout": {
+      "terms": [
+        "痛風"
+      ],
+      "sources": {
+        "痛風": "page"
+      }
+    },
+    "headache disorder": {
+      "terms": [
+        "頭痛疾患"
+      ],
+      "sources": {
+        "頭痛疾患": "page"
+      }
+    },
+    "hemoglobinopathy": {
+      "terms": [
+        "血紅素病變"
+      ],
+      "sources": {
+        "血紅素病變": "page"
+      }
+    },
+    "heparin cofactor 2 deficiency": {
+      "terms": [
+        "肝素輔因子II缺乏症"
+      ],
+      "sources": {
+        "肝素輔因子II缺乏症": "page"
+      }
+    },
+    "hepatic porphyria": {
+      "terms": [
+        "肝性紫質症"
+      ],
+      "sources": {
+        "肝性紫質症": "page"
+      }
+    },
+    "hepatoportal sclerosis": {
+      "terms": [
+        "肝門靜脈硬化症"
+      ],
+      "sources": {
+        "肝門靜脈硬化症": "page"
+      }
+    },
+    "her2 positive breast carcinoma": {
+      "terms": [
+        "HER2陽性乳癌"
+      ],
+      "sources": {
+        "HER2陽性乳癌": "page"
+      }
+    },
+    "human herpesvirus 8-related tumor": {
+      "terms": [
+        "人類疱疹病毒8型相關腫瘤"
+      ],
+      "sources": {
+        "人類疱疹病毒8型相關腫瘤": "page"
+      }
+    },
+    "hypermobility of coccyx": {
+      "terms": [
+        "尾骨過度活動"
+      ],
+      "sources": {
+        "尾骨過度活動": "page"
+      }
+    },
+    "hyperthyroidism": {
+      "terms": [
+        "甲狀腺機能亢進"
+      ],
+      "sources": {
+        "甲狀腺機能亢進": "page"
+      }
+    },
+    "hypertrichosis": {
+      "terms": [
+        "毛髮過多症"
+      ],
+      "sources": {
+        "毛髮過多症": "page"
+      }
+    },
+    "hypoalphalipoproteinemia": {
+      "terms": [
+        "低α脂蛋白血症"
+      ],
+      "sources": {
+        "低α脂蛋白血症": "page"
+      }
+    },
+    "hypotrichosis simplex of the scalp": {
+      "terms": [
+        "頭皮單純性毛髮稀疏症"
+      ],
+      "sources": {
+        "頭皮單純性毛髮稀疏症": "page"
+      }
+    },
+    "immune-mediated necrotizing myopathy": {
+      "terms": [
+        "免疫介導壞死性肌病"
+      ],
+      "sources": {
+        "免疫介導壞死性肌病": "page"
+      }
+    },
+    "insomnia": {
+      "terms": [
+        "失眠"
+      ],
+      "sources": {
+        "失眠": "page"
+      }
+    },
+    "irritable bowel syndrome": {
+      "terms": [
+        "腸躁症"
+      ],
+      "sources": {
+        "腸躁症": "page"
+      }
+    },
+    "leprosy": {
+      "terms": [
+        "痲瘋病"
+      ],
+      "sources": {
+        "痲瘋病": "page"
+      }
+    },
+    "liposarcoma": {
+      "terms": [
+        "脂肪肉瘤"
+      ],
+      "sources": {
+        "脂肪肉瘤": "page"
+      }
+    },
+    "malignant hypertensive renal disease": {
+      "terms": [
+        "惡性高血壓腎病"
+      ],
+      "sources": {
+        "惡性高血壓腎病": "page"
+      }
+    },
+    "malignant renovascular hypertension": {
+      "terms": [
+        "惡性腎血管性高血壓"
+      ],
+      "sources": {
+        "惡性腎血管性高血壓": "page"
+      }
+    },
+    "manic bipolar affective disorder": {
+      "terms": [
+        "躁期雙相情感疾病"
+      ],
+      "sources": {
+        "躁期雙相情感疾病": "page"
+      }
+    },
+    "mature cataract": {
+      "terms": [
+        "成熟性白內障"
+      ],
+      "sources": {
+        "成熟性白內障": "page"
+      }
+    },
+    "medulloblastoma with extensive nodularity": {
+      "terms": [
+        "伴有廣泛結節的髓母細胞瘤"
+      ],
+      "sources": {
+        "伴有廣泛結節的髓母細胞瘤": "page"
+      }
+    },
+    "meningococcal infection": {
+      "terms": [
+        "腦膜炎球菌感染"
+      ],
+      "sources": {
+        "腦膜炎球菌感染": "page"
+      }
+    },
+    "methemoglobinemia": {
+      "terms": [
+        "高鐵血紅素血症"
+      ],
+      "sources": {
+        "高鐵血紅素血症": "page"
+      }
+    },
+    "multiple endocrine neoplasia": {
+      "terms": [
+        "多發性內分泌腫瘤"
+      ],
+      "sources": {
+        "多發性內分泌腫瘤": "page"
+      }
+    },
+    "myeloproliferative neoplasm": {
+      "terms": [
+        "骨髓增生性腫瘤"
+      ],
+      "sources": {
+        "骨髓增生性腫瘤": "page"
+      }
+    },
+    "myiasis": {
+      "terms": [
+        "蠅蛆症"
+      ],
+      "sources": {
+        "蠅蛆症": "page"
+      }
+    },
+    "nasal cavity disease": {
+      "terms": [
+        "鼻腔疾病"
+      ],
+      "sources": {
+        "鼻腔疾病": "page"
+      }
+    },
+    "nephrogenic syndrome of inappropriate antidiuresis": {
+      "terms": [
+        "腎因性抗利尿不適當綜合症"
+      ],
+      "sources": {
+        "腎因性抗利尿不適當綜合症": "page"
+      }
+    },
+    "neuroblastoma": {
+      "terms": [
+        "神經母細胞瘤"
+      ],
+      "sources": {
+        "神經母細胞瘤": "page"
+      }
+    },
+    "nipple carcinoma": {
+      "terms": [
+        "乳頭癌"
+      ],
+      "sources": {
+        "乳頭癌": "page"
+      }
+    },
+    "non-syndromic esophageal malformation": {
+      "terms": [
+        "非症候群型食道畸形"
+      ],
+      "sources": {
+        "非症候群型食道畸形": "page"
+      }
+    },
+    "osteoarthritis": {
+      "terms": [
+        "骨關節炎"
+      ],
+      "sources": {
+        "骨關節炎": "page"
+      }
+    },
+    "otitis externa": {
+      "terms": [
+        "外耳炎"
+      ],
+      "sources": {
+        "外耳炎": "page"
+      }
+    },
+    "papillary conjunctivitis": {
+      "terms": [
+        "乳突狀結膜炎"
+      ],
+      "sources": {
+        "乳突狀結膜炎": "page"
+      }
+    },
+    "parameningeal embryonal rhabdomyosarcoma": {
+      "terms": [
+        "腦膜旁胚胎型橫紋肌肉瘤"
+      ],
+      "sources": {
+        "腦膜旁胚胎型橫紋肌肉瘤": "page"
+      }
+    },
+    "peptic ulcer perforation": {
+      "terms": [
+        "消化性潰瘍穿孔"
+      ],
+      "sources": {
+        "消化性潰瘍穿孔": "page"
+      }
+    },
+    "pharyngitis": {
+      "terms": [
+        "咽炎"
+      ],
+      "sources": {
+        "咽炎": "page"
+      }
+    },
+    "pleural adenomatoid tumor": {
+      "terms": [
+        "胸膜腺瘤樣瘤"
+      ],
+      "sources": {
+        "胸膜腺瘤樣瘤": "page"
+      }
+    },
+    "pneumocystosis": {
+      "terms": [
+        "肺囊蟲病"
+      ],
+      "sources": {
+        "肺囊蟲病": "page"
+      }
+    },
+    "polyclonal hyperviscosity syndrome": {
+      "terms": [
+        "多株性高黏滯症候群"
+      ],
+      "sources": {
+        "多株性高黏滯症候群": "page"
+      }
+    },
+    "postmenopausal atrophic vaginitis": {
+      "terms": [
+        "停經後萎縮性陰道炎"
+      ],
+      "sources": {
+        "停經後萎縮性陰道炎": "page"
+      }
+    },
+    "potassium deficiency disease": {
+      "terms": [
+        "鉀缺乏症"
+      ],
+      "sources": {
+        "鉀缺乏症": "page"
+      }
+    },
+    "primary release disorder of platelets": {
+      "terms": [
+        "血小板釋放障礙"
+      ],
+      "sources": {
+        "血小板釋放障礙": "page"
+      }
+    },
+    "prinzmetal angina": {
+      "terms": [
+        "變異型心絞痛"
+      ],
+      "sources": {
+        "變異型心絞痛": "page"
+      }
+    },
+    "pseudo-von willebrand disease": {
+      "terms": [
+        "偽性類血友病"
+      ],
+      "sources": {
+        "偽性類血友病": "page"
+      }
+    },
+    "psychotic disorder": {
+      "terms": [
+        "精神病性疾患"
+      ],
+      "sources": {
+        "精神病性疾患": "page"
+      }
+    },
+    "pulmonary arterial hypertension": {
+      "terms": [
+        "肺動脈高壓"
+      ],
+      "sources": {
+        "肺動脈高壓": "page"
+      }
+    },
+    "pulmonary arteriovenous malformation": {
+      "terms": [
+        "肺動靜脈畸形"
+      ],
+      "sources": {
+        "肺動靜脈畸形": "page"
+      }
+    },
+    "pulmonary hypertension": {
+      "terms": [
+        "肺高壓"
+      ],
+      "sources": {
+        "肺高壓": "page"
+      }
+    },
+    "pulmonary hypertension owing to lung disease and/or hypoxia": {
+      "terms": [
+        "肺疾病及"
+      ],
+      "sources": {
+        "肺疾病及": "page"
+      }
+    },
+    "punctate epithelial keratoconjunctivitis": {
+      "terms": [
+        "點狀上皮角結膜炎"
+      ],
+      "sources": {
+        "點狀上皮角結膜炎": "page"
+      }
+    },
+    "rectum mucinous adenocarcinoma": {
+      "terms": [
+        "直腸黏液腺癌"
+      ],
+      "sources": {
+        "直腸黏液腺癌": "page"
+      }
+    },
+    "renal tubular acidosis": {
+      "terms": [
+        "腎小管酸中毒"
+      ],
+      "sources": {
+        "腎小管酸中毒": "page"
+      }
+    },
+    "renal-hepatic-pancreatic dysplasia": {
+      "terms": [
+        "腎肝胰發育不良"
+      ],
+      "sources": {
+        "腎肝胰發育不良": "page"
+      }
+    },
+    "restless legs syndrome": {
+      "terms": [
+        "不寧腿症候群"
+      ],
+      "sources": {
+        "不寧腿症候群": "page"
+      }
+    },
+    "rheumatoid arthritis": {
+      "terms": [
+        "類風濕性關節炎"
+      ],
+      "sources": {
+        "類風濕性關節炎": "page"
+      }
+    },
+    "rosacea conjunctivitis": {
+      "terms": [
+        "酒糟性結膜炎"
+      ],
+      "sources": {
+        "酒糟性結膜炎": "page"
+      }
+    },
+    "scheie syndrome": {
+      "terms": [
+        "Scheie症候群"
+      ],
+      "sources": {
+        "Scheie症候群": "page"
+      }
+    },
+    "sclerosing cholangitis": {
+      "terms": [
+        "硬化性膽管炎"
+      ],
+      "sources": {
+        "硬化性膽管炎": "page"
+      }
+    },
+    "serpinopathy with toxic serpin polymerization": {
+      "terms": [
+        "毒性絲胺酸蛋白酶抑制劑聚合病"
+      ],
+      "sources": {
+        "毒性絲胺酸蛋白酶抑制劑聚合病": "page"
+      }
+    },
+    "severe nonproliferative diabetic retinopathy": {
+      "terms": [
+        "嚴重非增殖性糖尿病視網膜病變"
+      ],
+      "sources": {
+        "嚴重非增殖性糖尿病視網膜病變": "page"
+      }
+    },
+    "simian immunodeficiency virus infection": {
+      "terms": [
+        "猿猴免疫缺乏病毒感染"
+      ],
+      "sources": {
+        "猿猴免疫缺乏病毒感染": "page"
+      }
+    },
+    "solid pseudopapillary carcinoma of pancreas": {
+      "terms": [
+        "胰臟實體假乳突癌"
+      ],
+      "sources": {
+        "胰臟實體假乳突癌": "page"
+      }
+    },
+    "staphylococcal scalded skin syndrome": {
+      "terms": [
+        "葡萄球菌燙傷樣皮膚症候群"
+      ],
+      "sources": {
+        "葡萄球菌燙傷樣皮膚症候群": "page"
+      }
+    },
+    "stroke disorder": {
+      "terms": [
+        "中風相關疾患"
+      ],
+      "sources": {
+        "中風相關疾患": "page"
+      }
+    },
+    "tendinitis": {
+      "terms": [
+        "肌腱炎"
+      ],
+      "sources": {
+        "肌腱炎": "page"
+      }
+    },
+    "thrombotic disease": {
+      "terms": [
+        "血栓性疾病"
+      ],
+      "sources": {
+        "血栓性疾病": "page"
+      }
+    },
+    "tourette syndrome": {
+      "terms": [
+        "妥瑞氏症"
+      ],
+      "sources": {
+        "妥瑞氏症": "page"
+      }
+    },
+    "treatment-refractory schizophrenia": {
+      "terms": [
+        "難治型思覺失調症"
+      ],
+      "sources": {
+        "難治型思覺失調症": "page"
+      }
+    },
+    "trichotillomania": {
+      "terms": [
+        "拔毛症"
+      ],
+      "sources": {
+        "拔毛症": "page"
+      }
+    },
+    "trigeminal autonomic cephalalgia": {
+      "terms": [
+        "三叉自主神經頭痛"
+      ],
+      "sources": {
+        "三叉自主神經頭痛": "page"
+      }
+    },
+    "urinary bladder neoplasm": {
+      "terms": [
+        "膀胱腫瘤"
+      ],
+      "sources": {
+        "膀胱腫瘤": "page"
+      }
+    },
+    "uterine inflammatory disease": {
+      "terms": [
+        "子宮發炎性疾病"
+      ],
+      "sources": {
+        "子宮發炎性疾病": "page"
+      }
+    },
+    "uterine ligament adenocarcinoma": {
+      "terms": [
+        "子宮韌帶腺癌"
+      ],
+      "sources": {
+        "子宮韌帶腺癌": "page"
+      }
+    },
+    "visceral calciphylaxis": {
+      "terms": [
+        "內臟鈣化防禦症"
+      ],
+      "sources": {
+        "內臟鈣化防禦症": "page"
+      }
+    },
+    "vulvar inverted follicular keratosis": {
+      "terms": [
+        "外陰倒置性毛囊角化症"
+      ],
+      "sources": {
+        "外陰倒置性毛囊角化症": "page"
+      }
+    },
+    "vulvovaginal candidiasis": {
+      "terms": [
+        "外陰陰道念珠菌病"
+      ],
+      "sources": {
+        "外陰陰道念珠菌病": "page"
+      }
+    },
+    "vulvovaginitis": {
+      "terms": [
+        "外陰陰道炎"
+      ],
+      "sources": {
+        "外陰陰道炎": "page"
+      }
+    }
+  },
+  "rejected": {
+    "acromesomelic dysplasia, hunter-thompson type": {
+      "肢端中段發育不良Hunter-Thompson型": "長度不在 2～15"
+    },
+    "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome": {
+      "體染色體顯性家族性血尿-視網膜小動脈迂曲-攣縮症候群": "長度不在 2～15"
+    },
+    "autosomal recessive severe congenital neutropenia due to g6pc3 deficiency": {
+      "體染色體隱性嚴重先天性嗜中性白血球低下症": "長度不在 2～15"
+    },
+    "endometriosis of uterus": {
+      "子宮內膜異位症": "人工同義詞表已把這個詞給「endometriosis」"
+    },
+    "hiv infectious disease": {
+      "HIV感染": "人工同義詞表已把這個詞給「hiv infection」"
+    },
+    "migraine disorder": {
+      "偏頭痛": "人工同義詞表已把這個詞給「migraine」"
+    }
+  },
+  "done": {}
+}

@@ -1,7 +1,7 @@
 {
   "generated": "2026-03-03",
   "drug_count": 189,
-  "indication_count": 847,
+  "indication_count": 860,
   "drugs": [
     {
       "slug": "tenofovir_alafenamide",
@@ -8656,9 +8656,13 @@
         "zh": [
           "乳癌",
           "乳腺癌",
-          "乳房癌"
+          "乳房癌",
+          "女性乳癌"
         ]
       },
+      "auto_terms": [
+        "女性乳癌"
+      ],
       "related_drugs": [
         "cabazitaxel",
         "hydroxyurea",
@@ -9487,9 +9491,13 @@
         ],
         "zh": [
           "直腸癌",
-          "腸癌"
+          "腸癌",
+          "直腸黏液腺癌"
         ]
       },
+      "auto_terms": [
+        "直腸黏液腺癌"
+      ],
       "related_drugs": [
         "carboplatin",
         "gemcitabine",
@@ -11906,8 +11914,13 @@
         "en": [
           "feline acquired immunodeficiency syndrome"
         ],
-        "zh": []
+        "zh": [
+          "貓後天免疫缺乏症候群"
+        ]
       },
+      "auto_terms": [
+        "貓後天免疫缺乏症候群"
+      ],
       "related_drugs": [
         "cobicistat",
         "fulvestrant",
@@ -11983,8 +11996,13 @@
         "en": [
           "simian immunodeficiency virus infection"
         ],
-        "zh": []
+        "zh": [
+          "猿猴免疫缺乏病毒感染"
+        ]
       },
+      "auto_terms": [
+        "猿猴免疫缺乏病毒感染"
+      ],
       "related_drugs": [
         "busulfan",
         "cobicistat",
@@ -12347,8 +12365,13 @@
         "en": [
           "neuroblastoma"
         ],
-        "zh": []
+        "zh": [
+          "神經母細胞瘤"
+        ]
       },
+      "auto_terms": [
+        "神經母細胞瘤"
+      ],
       "related_drugs": [
         "anastrozole",
         "cabazitaxel",
@@ -12381,7 +12404,9 @@
           }
         ]
       },
-      "original_drugs": []
+      "original_drugs": [
+        "doxorubicin"
+      ]
     },
     {
       "name": "Ewing sarcoma",
@@ -12389,8 +12414,13 @@
         "en": [
           "Ewing sarcoma"
         ],
-        "zh": []
+        "zh": [
+          "尤文氏肉瘤"
+        ]
       },
+      "auto_terms": [
+        "尤文氏肉瘤"
+      ],
       "related_drugs": [
         "docetaxel",
         "doxorubicin",
@@ -12431,8 +12461,13 @@
         "en": [
           "botryoid-type embryonal rhabdomyosarcoma of the vagina"
         ],
-        "zh": []
+        "zh": [
+          "陰道葡萄狀胚胎型橫紋肌肉瘤"
+        ]
       },
+      "auto_terms": [
+        "陰道葡萄狀胚胎型橫紋肌肉瘤"
+      ],
       "related_drugs": [
         "cladribine",
         "docetaxel",
@@ -12529,8 +12564,13 @@
         "en": [
           "parameningeal embryonal rhabdomyosarcoma"
         ],
-        "zh": []
+        "zh": [
+          "腦膜旁胚胎型橫紋肌肉瘤"
+        ]
       },
+      "auto_terms": [
+        "腦膜旁胚胎型橫紋肌肉瘤"
+      ],
       "related_drugs": [
         "cladribine",
         "docetaxel",
@@ -12585,8 +12625,13 @@
         "en": [
           "trichotillomania"
         ],
-        "zh": []
+        "zh": [
+          "拔毛症"
+        ]
       },
+      "auto_terms": [
+        "拔毛症"
+      ],
       "related_drugs": [
         "chlorobutanol",
         "disopyramide",
@@ -12641,8 +12686,13 @@
         "en": [
           "manic bipolar affective disorder"
         ],
-        "zh": []
+        "zh": [
+          "躁期雙相情感疾病"
+        ]
       },
+      "auto_terms": [
+        "躁期雙相情感疾病"
+      ],
       "related_drugs": [
         "fluphenazine",
         "lacosamide",
@@ -12697,8 +12747,13 @@
         "en": [
           "insomnia (disease)"
         ],
-        "zh": []
+        "zh": [
+          "失眠"
+        ]
       },
+      "auto_terms": [
+        "失眠"
+      ],
       "related_drugs": [
         "iohexol"
       ],
@@ -12710,7 +12765,9 @@
           }
         ]
       },
-      "original_drugs": []
+      "original_drugs": [
+        "flunitrazepam"
+      ]
     },
     {
       "name": "major affective disorder",
@@ -12739,8 +12796,13 @@
         "en": [
           "attention deficit-hyperactivity disorder"
         ],
-        "zh": []
+        "zh": [
+          "注意力不足過動症"
+        ]
       },
+      "auto_terms": [
+        "注意力不足過動症"
+      ],
       "related_drugs": [
         "chlorobutanol",
         "clomipramine",
@@ -12928,8 +12990,13 @@
         "en": [
           "agoraphobia"
         ],
-        "zh": []
+        "zh": [
+          "懼曠症"
+        ]
       },
+      "auto_terms": [
+        "懼曠症"
+      ],
       "related_drugs": [
         "clomipramine",
         "flunitrazepam",
@@ -13012,8 +13079,13 @@
         "en": [
           "drug-induced osteoporosis"
         ],
-        "zh": []
+        "zh": [
+          "藥物性骨質疏鬆"
+        ]
       },
+      "auto_terms": [
+        "藥物性骨質疏鬆"
+      ],
       "related_drugs": [
         "alpha-tocopherol_acetate",
         "alpha-tocopherol_succinate",
@@ -13117,8 +13189,13 @@
         "en": [
           "cauda equina syndrome"
         ],
-        "zh": []
+        "zh": [
+          "馬尾症候群"
+        ]
       },
+      "auto_terms": [
+        "馬尾症候群"
+      ],
       "related_drugs": [
         "amylmetacresol",
         "atracurium_besylate",
@@ -13229,8 +13306,13 @@
         "en": [
           "hyperthyroidism"
         ],
-        "zh": []
+        "zh": [
+          "甲狀腺機能亢進"
+        ]
       },
+      "auto_terms": [
+        "甲狀腺機能亢進"
+      ],
       "related_drugs": [
         "bempedoic_acid",
         "cabazitaxel",
@@ -13509,8 +13591,13 @@
         "en": [
           "Scheie syndrome"
         ],
-        "zh": []
+        "zh": [
+          "Scheie症候群"
+        ]
       },
+      "auto_terms": [
+        "Scheie症候群"
+      ],
       "related_drugs": [
         "asfotase_alfa",
         "cerliponase_alfa"
@@ -13719,8 +13806,13 @@
         "en": [
           "amenorrhea (disease)"
         ],
-        "zh": []
+        "zh": [
+          "閉經"
+        ]
       },
+      "auto_terms": [
+        "閉經"
+      ],
       "related_drugs": [
         "erdafitinib",
         "lactic_acid",
@@ -13761,8 +13853,13 @@
         "en": [
           "diabetic retinopathy"
         ],
-        "zh": []
+        "zh": [
+          "糖尿病視網膜病變"
+        ]
       },
+      "auto_terms": [
+        "糖尿病視網膜病變"
+      ],
       "related_drugs": [
         "alpha-tocopherol_acetate",
         "ascorbyl_phosphate",
@@ -13831,8 +13928,13 @@
         "en": [
           "diabetic cataract"
         ],
-        "zh": []
+        "zh": [
+          "糖尿病白內障"
+        ]
       },
+      "auto_terms": [
+        "糖尿病白內障"
+      ],
       "related_drugs": [
         "alpha-tocopherol_acetate",
         "alpha-tocopherol_succinate",
@@ -13894,8 +13996,13 @@
         "en": [
           "severe nonproliferative diabetic retinopathy"
         ],
-        "zh": []
+        "zh": [
+          "嚴重非增殖性糖尿病視網膜病變"
+        ]
       },
+      "auto_terms": [
+        "嚴重非增殖性糖尿病視網膜病變"
+      ],
       "related_drugs": [
         "ascorbyl_phosphate",
         "belimumab",
@@ -14034,8 +14141,13 @@
         "en": [
           "mature cataract"
         ],
-        "zh": []
+        "zh": [
+          "成熟性白內障"
+        ]
       },
+      "auto_terms": [
+        "成熟性白內障"
+      ],
       "related_drugs": [
         "alpha-tocopherol_acetate",
         "alpha-tocopherol_succinate",
@@ -14272,8 +14384,13 @@
         "en": [
           "acne (disease)"
         ],
-        "zh": []
+        "zh": [
+          "痤瘡"
+        ]
       },
+      "auto_terms": [
+        "痤瘡"
+      ],
       "related_drugs": [
         "famotidine"
       ],
@@ -14285,7 +14402,9 @@
           }
         ]
       },
-      "original_drugs": []
+      "original_drugs": [
+        "tazarotene"
+      ]
     },
     {
       "name": "pediatric systemic lupus erythematosus",
@@ -14363,8 +14482,13 @@
         "en": [
           "postmenopausal atrophic vaginitis"
         ],
-        "zh": []
+        "zh": [
+          "停經後萎縮性陰道炎"
+        ]
       },
+      "auto_terms": [
+        "停經後萎縮性陰道炎"
+      ],
       "related_drugs": [
         "ivermectin",
         "nystatin",
@@ -14622,8 +14746,13 @@
         "en": [
           "visceral calciphylaxis"
         ],
-        "zh": []
+        "zh": [
+          "內臟鈣化防禦症"
+        ]
       },
+      "auto_terms": [
+        "內臟鈣化防禦症"
+      ],
       "related_drugs": [
         "isosorbide_dinitrate",
         "travoprost"
@@ -15154,8 +15283,13 @@
         "en": [
           "multiple endocrine neoplasia"
         ],
-        "zh": []
+        "zh": [
+          "多發性內分泌腫瘤"
+        ]
       },
+      "auto_terms": [
+        "多發性內分泌腫瘤"
+      ],
       "related_drugs": [
         "bempedoic_acid",
         "berberine",
@@ -15406,8 +15540,13 @@
         "en": [
           "liposarcoma"
         ],
-        "zh": []
+        "zh": [
+          "脂肪肉瘤"
+        ]
       },
+      "auto_terms": [
+        "脂肪肉瘤"
+      ],
       "related_drugs": [
         "axitinib",
         "everolimus",
@@ -15702,8 +15841,13 @@
         "en": [
           "brain small vessel disease 1 with or without ocular anomalies"
         ],
-        "zh": []
+        "zh": [
+          "腦小血管病1型"
+        ]
       },
+      "auto_terms": [
+        "腦小血管病1型"
+      ],
       "related_drugs": [
         "deoxycholic_acid",
         "fludarabine",
@@ -15772,8 +15916,13 @@
         "en": [
           "diabetic nephropathy"
         ],
-        "zh": []
+        "zh": [
+          "糖尿病腎病變"
+        ]
       },
+      "auto_terms": [
+        "糖尿病腎病變"
+      ],
       "related_drugs": [
         "deoxycholic_acid",
         "fludarabine",
@@ -15828,8 +15977,13 @@
         "en": [
           "brachydactyly-syndactyly syndrome"
         ],
-        "zh": []
+        "zh": [
+          "短指併指症候群"
+        ]
       },
+      "auto_terms": [
+        "短指併指症候群"
+      ],
       "related_drugs": [
         "aluminum_oxide",
         "cefoperazone",
@@ -16080,8 +16234,13 @@
         "en": [
           "sclerosing cholangitis"
         ],
-        "zh": []
+        "zh": [
+          "硬化性膽管炎"
+        ]
       },
+      "auto_terms": [
+        "硬化性膽管炎"
+      ],
       "related_drugs": [
         "cefoperazone",
         "gemfibrozil",
@@ -16164,8 +16323,13 @@
         "en": [
           "methemoglobinemia"
         ],
-        "zh": []
+        "zh": [
+          "高鐵血紅素血症"
+        ]
       },
+      "auto_terms": [
+        "高鐵血紅素血症"
+      ],
       "related_drugs": [
         "nitrofurantoin",
         "procaine",
@@ -16227,8 +16391,13 @@
         "en": [
           "duodenal obstruction"
         ],
-        "zh": []
+        "zh": [
+          "十二指腸阻塞"
+        ]
       },
+      "auto_terms": [
+        "十二指腸阻塞"
+      ],
       "related_drugs": [
         "dronedarone",
         "famotidine",
@@ -16269,8 +16438,13 @@
         "en": [
           "peptic ulcer perforation"
         ],
-        "zh": []
+        "zh": [
+          "消化性潰瘍穿孔"
+        ]
       },
+      "auto_terms": [
+        "消化性潰瘍穿孔"
+      ],
       "related_drugs": [
         "vonoprazan"
       ],
@@ -16360,8 +16534,13 @@
         "en": [
           "malignant hypertensive renal disease"
         ],
-        "zh": []
+        "zh": [
+          "惡性高血壓腎病"
+        ]
       },
+      "auto_terms": [
+        "惡性高血壓腎病"
+      ],
       "related_drugs": [
         "acebutolol",
         "aliskiren",
@@ -16437,8 +16616,13 @@
         "en": [
           "malignant renovascular hypertension"
         ],
-        "zh": []
+        "zh": [
+          "惡性腎血管性高血壓"
+        ]
       },
+      "auto_terms": [
+        "惡性腎血管性高血壓"
+      ],
       "related_drugs": [
         "choline_salicylate"
       ],
@@ -16528,8 +16712,13 @@
         "en": [
           "pulmonary hypertension owing to lung disease and/or hypoxia"
         ],
-        "zh": []
+        "zh": [
+          "肺疾病及"
+        ]
       },
+      "auto_terms": [
+        "肺疾病及"
+      ],
       "related_drugs": [
         "aliskiren",
         "benazepril",
@@ -16724,8 +16913,13 @@
         "en": [
           "nipple carcinoma"
         ],
-        "zh": []
+        "zh": [
+          "乳頭癌"
+        ]
       },
+      "auto_terms": [
+        "乳頭癌"
+      ],
       "related_drugs": [
         "letrozole"
       ],
@@ -16745,8 +16939,13 @@
         "en": [
           "congenital ichthyosiform erythroderma"
         ],
-        "zh": []
+        "zh": [
+          "先天性魚鱗癬樣紅皮症"
+        ]
       },
+      "auto_terms": [
+        "先天性魚鱗癬樣紅皮症"
+      ],
       "related_drugs": [
         "polyethylene_glycol",
         "polyethylene_glycol_400",
@@ -16983,8 +17182,13 @@
         "en": [
           "ectothrix infectious disease"
         ],
-        "zh": []
+        "zh": [
+          "外毛癬菌感染"
+        ]
       },
+      "auto_terms": [
+        "外毛癬菌感染"
+      ],
       "related_drugs": [
         "butenafine",
         "naftifine"
@@ -17032,8 +17236,13 @@
         "en": [
           "endothrix infectious disease"
         ],
-        "zh": []
+        "zh": [
+          "髮內型感染症"
+        ]
       },
+      "auto_terms": [
+        "髮內型感染症"
+      ],
       "related_drugs": [
         "butenafine",
         "naftifine"
@@ -17123,8 +17332,13 @@
         "en": [
           "hypotrichosis simplex of the scalp"
         ],
-        "zh": []
+        "zh": [
+          "頭皮單純性毛髮稀疏症"
+        ]
       },
+      "auto_terms": [
+        "頭皮單純性毛髮稀疏症"
+      ],
       "related_drugs": [
         "dorzolamide",
         "glycerin",
@@ -17417,8 +17631,13 @@
         "en": [
           "vulvar inverted follicular keratosis"
         ],
-        "zh": []
+        "zh": [
+          "外陰倒置性毛囊角化症"
+        ]
       },
+      "auto_terms": [
+        "外陰倒置性毛囊角化症"
+      ],
       "related_drugs": [
         "aluminum_chloride",
         "amcinonide",
@@ -17760,8 +17979,13 @@
         "en": [
           "vulvovaginitis"
         ],
-        "zh": []
+        "zh": [
+          "外陰陰道炎"
+        ]
       },
+      "auto_terms": [
+        "外陰陰道炎"
+      ],
       "related_drugs": [
         "ivermectin"
       ],
@@ -17809,8 +18033,13 @@
         "en": [
           "irritable bowel syndrome"
         ],
-        "zh": []
+        "zh": [
+          "腸躁症"
+        ]
       },
+      "auto_terms": [
+        "腸躁症"
+      ],
       "related_drugs": [
         "amylmetacresol",
         "atracurium_besylate",
@@ -17872,8 +18101,13 @@
         "en": [
           "primary release disorder of platelets"
         ],
-        "zh": []
+        "zh": [
+          "血小板釋放障礙"
+        ]
       },
+      "auto_terms": [
+        "血小板釋放障礙"
+      ],
       "related_drugs": [
         "belimumab",
         "caplacizumab",
@@ -17942,8 +18176,13 @@
         "en": [
           "pseudo-von Willebrand disease"
         ],
-        "zh": []
+        "zh": [
+          "偽性類血友病"
+        ]
       },
+      "auto_terms": [
+        "偽性類血友病"
+      ],
       "related_drugs": [
         "belimumab",
         "caplacizumab",
@@ -18005,8 +18244,13 @@
         "en": [
           "Glanzmann thrombasthenia"
         ],
-        "zh": []
+        "zh": [
+          "血小板無力症"
+        ]
       },
+      "auto_terms": [
+        "血小板無力症"
+      ],
       "related_drugs": [
         "belimumab",
         "caplacizumab",
@@ -18929,8 +19173,13 @@
         "en": [
           "alopecia"
         ],
-        "zh": []
+        "zh": [
+          "禿髮"
+        ]
       },
+      "auto_terms": [
+        "禿髮"
+      ],
       "related_drugs": [
         "dorzolamide",
         "glycerin",
@@ -19001,8 +19250,13 @@
         "en": [
           "pulmonary hypertension"
         ],
-        "zh": []
+        "zh": [
+          "肺高壓"
+        ]
       },
+      "auto_terms": [
+        "肺高壓"
+      ],
       "related_drugs": [
         "alpelisib",
         "camphor",
@@ -19185,8 +19439,13 @@
         "en": [
           "hypertrichosis (disease)"
         ],
-        "zh": []
+        "zh": [
+          "毛髮過多症"
+        ]
       },
+      "auto_terms": [
+        "毛髮過多症"
+      ],
       "related_drugs": [
         "tolvaptan"
       ],
@@ -19262,8 +19521,13 @@
         "en": [
           "stroke disorder"
         ],
-        "zh": []
+        "zh": [
+          "中風相關疾患"
+        ]
       },
+      "auto_terms": [
+        "中風相關疾患"
+      ],
       "related_drugs": [
         "dronedarone"
       ],
@@ -19304,8 +19568,13 @@
         "en": [
           "cerebrovascular disorder"
         ],
-        "zh": []
+        "zh": [
+          "腦血管疾病"
+        ]
       },
+      "auto_terms": [
+        "腦血管疾病"
+      ],
       "related_drugs": [
         "aliskiren",
         "dronedarone"
@@ -19458,8 +19727,13 @@
         "en": [
           "cauda equina neoplasm"
         ],
-        "zh": []
+        "zh": [
+          "馬尾腫瘤"
+        ]
       },
+      "auto_terms": [
+        "馬尾腫瘤"
+      ],
       "related_drugs": [
         "temozolomide"
       ],
@@ -19528,8 +19802,13 @@
         "en": [
           "thrombotic disease"
         ],
-        "zh": []
+        "zh": [
+          "血栓性疾病"
+        ]
       },
+      "auto_terms": [
+        "血栓性疾病"
+      ],
       "related_drugs": [
         "aluminum_oxide",
         "atracurium_besylate",
@@ -19696,8 +19975,13 @@
         "en": [
           "alopecia areata"
         ],
-        "zh": []
+        "zh": [
+          "斑禿"
+        ]
       },
+      "auto_terms": [
+        "斑禿"
+      ],
       "related_drugs": [
         "anthralin",
         "cortisone_acetate",
@@ -19745,8 +20029,13 @@
         "en": [
           "alopecia mucinosa"
         ],
-        "zh": []
+        "zh": [
+          "黏蛋白性禿髮"
+        ]
       },
+      "auto_terms": [
+        "黏蛋白性禿髮"
+      ],
       "related_drugs": [
         "anthralin",
         "betamethasone",
@@ -20326,8 +20615,13 @@
         "en": [
           "anaphylaxis"
         ],
-        "zh": []
+        "zh": [
+          "過敏性休克"
+        ]
       },
+      "auto_terms": [
+        "過敏性休克"
+      ],
       "related_drugs": [
         "indacaterol",
         "ipratropium",
@@ -20410,8 +20704,13 @@
         "en": [
           "dry eye syndrome"
         ],
-        "zh": []
+        "zh": [
+          "乾眼症"
+        ]
       },
+      "auto_terms": [
+        "乾眼症"
+      ],
       "related_drugs": [
         "aluminum_chloride",
         "lactic_acid",
@@ -20641,8 +20940,13 @@
         "en": [
           "pharyngitis"
         ],
-        "zh": []
+        "zh": [
+          "咽炎"
+        ]
       },
+      "auto_terms": [
+        "咽炎"
+      ],
       "related_drugs": [
         "ipratropium",
         "magnesium_sulfate",
@@ -20683,8 +20987,13 @@
         "en": [
           "nasal cavity disease"
         ],
-        "zh": []
+        "zh": [
+          "鼻腔疾病"
+        ]
       },
+      "auto_terms": [
+        "鼻腔疾病"
+      ],
       "related_drugs": [
         "cyclizine",
         "guaiacol",
@@ -20767,8 +21076,13 @@
         "en": [
           "psychotic disorder"
         ],
-        "zh": []
+        "zh": [
+          "精神病性疾患"
+        ]
       },
+      "auto_terms": [
+        "精神病性疾患"
+      ],
       "related_drugs": [
         "magnesium_sulfate"
       ],
@@ -20788,8 +21102,13 @@
         "en": [
           "acute laryngopharyngitis"
         ],
-        "zh": []
+        "zh": [
+          "急性喉咽炎"
+        ]
       },
+      "auto_terms": [
+        "急性喉咽炎"
+      ],
       "related_drugs": [
         "ipratropium",
         "magnesium_sulfate",
@@ -20830,8 +21149,13 @@
         "en": [
           "headache disorder"
         ],
-        "zh": []
+        "zh": [
+          "頭痛疾患"
+        ]
       },
+      "auto_terms": [
+        "頭痛疾患"
+      ],
       "related_drugs": [
         "cyclizine",
         "dexketoprofen",
@@ -20900,8 +21224,13 @@
         "en": [
           "trigeminal autonomic cephalalgia"
         ],
-        "zh": []
+        "zh": [
+          "三叉自主神經頭痛"
+        ]
       },
+      "auto_terms": [
+        "三叉自主神經頭痛"
+      ],
       "related_drugs": [
         "aspirin",
         "cyclizine",
@@ -20963,8 +21292,13 @@
         "en": [
           "treatment-refractory schizophrenia"
         ],
-        "zh": []
+        "zh": [
+          "難治型思覺失調症"
+        ]
       },
+      "auto_terms": [
+        "難治型思覺失調症"
+      ],
       "related_drugs": [
         "magnesium_sulfate"
       ],
@@ -20984,8 +21318,13 @@
         "en": [
           "fibromatosis, gingival"
         ],
-        "zh": []
+        "zh": [
+          "牙齦纖維瘤病"
+        ]
       },
+      "auto_terms": [
+        "牙齦纖維瘤病"
+      ],
       "related_drugs": [
         "gefitinib",
         "vinorelbine"
@@ -21215,8 +21554,13 @@
         "en": [
           "chronic hepatitis B virus infection"
         ],
-        "zh": []
+        "zh": [
+          "慢性B型肝炎"
+        ]
       },
+      "auto_terms": [
+        "慢性B型肝炎"
+      ],
       "related_drugs": [
         "ribavirin"
       ],
@@ -21228,7 +21572,9 @@
           }
         ]
       },
-      "original_drugs": []
+      "original_drugs": [
+        "tenofovir_alafenamide"
+      ]
     },
     {
       "name": "hepatopulmonary syndrome",
@@ -21278,8 +21624,13 @@
         "en": [
           "early-onset familial noncirrhotic portal hypertension"
         ],
-        "zh": []
+        "zh": [
+          "早發性家族性非肝硬化門脈高壓"
+        ]
       },
+      "auto_terms": [
+        "早發性家族性非肝硬化門脈高壓"
+      ],
       "related_drugs": [
         "allopurinol",
         "doripenem",
@@ -21355,8 +21706,13 @@
         "en": [
           "hepatoportal sclerosis"
         ],
-        "zh": []
+        "zh": [
+          "肝門靜脈硬化症"
+        ]
       },
+      "auto_terms": [
+        "肝門靜脈硬化症"
+      ],
       "related_drugs": [
         "allopurinol",
         "doripenem",
@@ -21439,8 +21795,13 @@
         "en": [
           "hepatic porphyria"
         ],
-        "zh": []
+        "zh": [
+          "肝性紫質症"
+        ]
       },
+      "auto_terms": [
+        "肝性紫質症"
+      ],
       "related_drugs": [
         "allopurinol",
         "inositol",
@@ -21551,8 +21912,13 @@
         "en": [
           "papillary conjunctivitis"
         ],
-        "zh": []
+        "zh": [
+          "乳突狀結膜炎"
+        ]
       },
+      "auto_terms": [
+        "乳突狀結膜炎"
+      ],
       "related_drugs": [
         "ipratropium",
         "lacosamide",
@@ -21649,8 +22015,13 @@
         "en": [
           "rosacea conjunctivitis"
         ],
-        "zh": []
+        "zh": [
+          "酒糟性結膜炎"
+        ]
       },
+      "auto_terms": [
+        "酒糟性結膜炎"
+      ],
       "related_drugs": [
         "cromoglicic_acid",
         "cyclizine",
@@ -21796,8 +22167,13 @@
         "en": [
           "uterine inflammatory disease"
         ],
-        "zh": []
+        "zh": [
+          "子宮發炎性疾病"
+        ]
       },
+      "auto_terms": [
+        "子宮發炎性疾病"
+      ],
       "related_drugs": [
         "fosfomycin",
         "sodium_acetate"
@@ -21922,8 +22298,13 @@
         "en": [
           "polyclonal hyperviscosity syndrome"
         ],
-        "zh": []
+        "zh": [
+          "多株性高黏滯症候群"
+        ]
       },
+      "auto_terms": [
+        "多株性高黏滯症候群"
+      ],
       "related_drugs": [
         "cefmetazole",
         "fosfomycin"
@@ -22090,8 +22471,13 @@
         "en": [
           "Prinzmetal angina"
         ],
-        "zh": []
+        "zh": [
+          "變異型心絞痛"
+        ]
       },
+      "auto_terms": [
+        "變異型心絞痛"
+      ],
       "related_drugs": [
         "choline_salicylate",
         "conjugated_estrogens",
@@ -22167,8 +22553,13 @@
         "en": [
           "conjunctival folliculosis"
         ],
-        "zh": []
+        "zh": [
+          "結膜濾泡增生"
+        ]
       },
+      "auto_terms": [
+        "結膜濾泡增生"
+      ],
       "related_drugs": [
         "loteprednol_etabonate",
         "prednisolone_acetate"
@@ -22391,8 +22782,13 @@
         "en": [
           "otitis externa"
         ],
-        "zh": []
+        "zh": [
+          "外耳炎"
+        ]
       },
+      "auto_terms": [
+        "外耳炎"
+      ],
       "related_drugs": [
         "loteprednol_etabonate",
         "oxytetracycline"
@@ -22748,8 +23144,13 @@
         "en": [
           "aortic malformation"
         ],
-        "zh": []
+        "zh": [
+          "主動脈畸形"
+        ]
       },
+      "auto_terms": [
+        "主動脈畸形"
+      ],
       "related_drugs": [
         "alprostadil",
         "inclisiran",
@@ -22993,8 +23394,13 @@
         "en": [
           "allergic urticaria"
         ],
-        "zh": []
+        "zh": [
+          "過敏性蕁麻疹"
+        ]
       },
+      "auto_terms": [
+        "過敏性蕁麻疹"
+      ],
       "related_drugs": [
         "cromoglicic_acid",
         "cyclizine",
@@ -23154,8 +23560,13 @@
         "en": [
           "heparin cofactor 2 deficiency"
         ],
-        "zh": []
+        "zh": [
+          "肝素輔因子II缺乏症"
+        ]
       },
+      "auto_terms": [
+        "肝素輔因子II缺乏症"
+      ],
       "related_drugs": [
         "aluminum_oxide",
         "aspirin",
@@ -23210,8 +23621,13 @@
         "en": [
           "hemoglobinopathy"
         ],
-        "zh": []
+        "zh": [
+          "血紅素病變"
+        ]
       },
+      "auto_terms": [
+        "血紅素病變"
+      ],
       "related_drugs": [
         "aluminum_oxide",
         "conjugated_estrogens",
@@ -23469,8 +23885,13 @@
         "en": [
           "osteoarthritis"
         ],
-        "zh": []
+        "zh": [
+          "骨關節炎"
+        ]
       },
+      "auto_terms": [
+        "骨關節炎"
+      ],
       "related_drugs": [
         "cromoglicic_acid",
         "daptomycin",
@@ -23510,7 +23931,12 @@
           }
         ]
       },
-      "original_drugs": []
+      "original_drugs": [
+        "carisoprodol",
+        "naproxen",
+        "prednisolone_acetate",
+        "tolmetin"
+      ]
     },
     {
       "name": "prostatic urethra urothelial carcinoma",
@@ -23588,8 +24014,13 @@
         "en": [
           "uterine ligament adenocarcinoma"
         ],
-        "zh": []
+        "zh": [
+          "子宮韌帶腺癌"
+        ]
       },
+      "auto_terms": [
+        "子宮韌帶腺癌"
+      ],
       "related_drugs": [
         "atezolizumab",
         "durvalumab",
@@ -24015,8 +24446,13 @@
         "en": [
           "beta-ketothiolase deficiency"
         ],
-        "zh": []
+        "zh": [
+          "β-酮硫解酶缺乏症"
+        ]
       },
+      "auto_terms": [
+        "β-酮硫解酶缺乏症"
+      ],
       "related_drugs": [
         "brivaracetam"
       ],
@@ -24036,8 +24472,13 @@
         "en": [
           "bilateral parasagittal parieto-occipital polymicrogyria"
         ],
-        "zh": []
+        "zh": [
+          "雙側副矢狀頂枕多小腦回症"
+        ]
       },
+      "auto_terms": [
+        "雙側副矢狀頂枕多小腦回症"
+      ],
       "related_drugs": [
         "cobimetinib",
         "riluzole"
@@ -24526,8 +24967,13 @@
         "en": [
           "non-syndromic esophageal malformation"
         ],
-        "zh": []
+        "zh": [
+          "非症候群型食道畸形"
+        ]
       },
+      "auto_terms": [
+        "非症候群型食道畸形"
+      ],
       "related_drugs": [
         "carbenoxolone",
         "ferrous_gluconate",
@@ -24883,8 +25329,13 @@
         "en": [
           "choroideremia"
         ],
-        "zh": []
+        "zh": [
+          "脈絡膜缺失症"
+        ]
       },
+      "auto_terms": [
+        "脈絡膜缺失症"
+      ],
       "related_drugs": [
         "ipilimumab"
       ],
@@ -24904,8 +25355,13 @@
         "en": [
           "hypoalphalipoproteinemia"
         ],
-        "zh": []
+        "zh": [
+          "低α脂蛋白血症"
+        ]
       },
+      "auto_terms": [
+        "低α脂蛋白血症"
+      ],
       "related_drugs": [
         "gemfibrozil",
         "prasugrel",
@@ -24953,8 +25409,13 @@
         "en": [
           "cholesterol-ester transfer protein deficiency"
         ],
-        "zh": []
+        "zh": [
+          "膽固醇酯轉運蛋白缺乏症"
+        ]
       },
+      "auto_terms": [
+        "膽固醇酯轉運蛋白缺乏症"
+      ],
       "related_drugs": [
         "pitavastatin",
         "pravastatin"
@@ -24981,8 +25442,13 @@
         "en": [
           "bronchitis"
         ],
-        "zh": []
+        "zh": [
+          "支氣管炎"
+        ]
       },
+      "auto_terms": [
+        "支氣管炎"
+      ],
       "related_drugs": [
         "ascorbyl_phosphate",
         "cefoperazone",
@@ -25043,7 +25509,12 @@
           }
         ]
       },
-      "original_drugs": []
+      "original_drugs": [
+        "fenoterol",
+        "ipratropium",
+        "oxytetracycline",
+        "procaine"
+      ]
     },
     {
       "name": "acne keloid",
@@ -25408,8 +25879,13 @@
         "en": [
           "craniofacial conodysplasia"
         ],
-        "zh": []
+        "zh": [
+          "顱顏錐狀發育不良"
+        ]
       },
+      "auto_terms": [
+        "顱顏錐狀發育不良"
+      ],
       "related_drugs": [
         "alfacalcidol"
       ],
@@ -25450,8 +25926,13 @@
         "en": [
           "renal tubular acidosis"
         ],
-        "zh": []
+        "zh": [
+          "腎小管酸中毒"
+        ]
       },
+      "auto_terms": [
+        "腎小管酸中毒"
+      ],
       "related_drugs": [
         "alfacalcidol"
       ],
@@ -25695,8 +26176,13 @@
         "en": [
           "conjunctivitis"
         ],
-        "zh": []
+        "zh": [
+          "結膜炎"
+        ]
       },
+      "auto_terms": [
+        "結膜炎"
+      ],
       "related_drugs": [
         "flucloxacillin",
         "gadoxetic_acid",
@@ -25750,7 +26236,11 @@
           }
         ]
       },
-      "original_drugs": []
+      "original_drugs": [
+        "loteprednol_etabonate",
+        "procaine",
+        "tetryzoline"
+      ]
     },
     {
       "name": "obsolete bundle branch block",
@@ -26234,8 +26724,13 @@
         "en": [
           "pleural adenomatoid tumor"
         ],
-        "zh": []
+        "zh": [
+          "胸膜腺瘤樣瘤"
+        ]
       },
+      "auto_terms": [
+        "胸膜腺瘤樣瘤"
+      ],
       "related_drugs": [
         "pemetrexed",
         "pralatrexate"
@@ -26458,8 +26953,13 @@
         "en": [
           "potassium deficiency disease"
         ],
-        "zh": []
+        "zh": [
+          "鉀缺乏症"
+        ]
       },
+      "auto_terms": [
+        "鉀缺乏症"
+      ],
       "related_drugs": [
         "inclisiran"
       ],
@@ -26507,8 +27007,13 @@
         "en": [
           "atypical coarctation of aorta"
         ],
-        "zh": []
+        "zh": [
+          "非典型主動脈縮窄"
+        ]
       },
+      "auto_terms": [
+        "非典型主動脈縮窄"
+      ],
       "related_drugs": [
         "inclisiran",
         "lactic_acid"
@@ -26640,8 +27145,13 @@
         "en": [
           "restless legs syndrome"
         ],
-        "zh": []
+        "zh": [
+          "不寧腿症候群"
+        ]
       },
+      "auto_terms": [
+        "不寧腿症候群"
+      ],
       "related_drugs": [
         "oxybutynin",
         "urofollitropin"
@@ -26913,8 +27423,13 @@
         "en": [
           "human herpesvirus 8-related tumor"
         ],
-        "zh": []
+        "zh": [
+          "人類疱疹病毒8型相關腫瘤"
+        ]
       },
+      "auto_terms": [
+        "人類疱疹病毒8型相關腫瘤"
+      ],
       "related_drugs": [
         "avelumab",
         "lutetium_lu_177_dotatate"
@@ -27109,8 +27624,13 @@
         "en": [
           "Tourette syndrome"
         ],
-        "zh": []
+        "zh": [
+          "妥瑞氏症"
+        ]
       },
+      "auto_terms": [
+        "妥瑞氏症"
+      ],
       "related_drugs": [
         "camphor",
         "chlorobutanol",
@@ -27466,8 +27986,13 @@
         "en": [
           "cold urticaria"
         ],
-        "zh": []
+        "zh": [
+          "寒冷性蕁麻疹"
+        ]
       },
+      "auto_terms": [
+        "寒冷性蕁麻疹"
+      ],
       "related_drugs": [
         "cyclizine"
       ],
@@ -27529,8 +28054,13 @@
         "en": [
           "exercise-induced malignant hyperthermia"
         ],
-        "zh": []
+        "zh": [
+          "運動誘發惡性高熱"
+        ]
       },
+      "auto_terms": [
+        "運動誘發惡性高熱"
+      ],
       "related_drugs": [
         "acetazolamide",
         "mannitol"
@@ -27816,8 +28346,13 @@
         "en": [
           "meningococcal infection"
         ],
-        "zh": []
+        "zh": [
+          "腦膜炎球菌感染"
+        ]
       },
+      "auto_terms": [
+        "腦膜炎球菌感染"
+      ],
       "related_drugs": [
         "cefoperazone",
         "xylitol"
@@ -27935,8 +28470,13 @@
         "en": [
           "epiglottis neoplasm"
         ],
-        "zh": []
+        "zh": [
+          "會厭腫瘤"
+        ]
       },
+      "auto_terms": [
+        "會厭腫瘤"
+      ],
       "related_drugs": [
         "cetuximab",
         "levamisole",
@@ -28264,8 +28804,13 @@
         "en": [
           "nephrogenic syndrome of inappropriate antidiuresis"
         ],
-        "zh": []
+        "zh": [
+          "腎因性抗利尿不適當綜合症"
+        ]
       },
+      "auto_terms": [
+        "腎因性抗利尿不適當綜合症"
+      ],
       "related_drugs": [
         "ergometrine",
         "indacaterol",
@@ -28439,8 +28984,13 @@
         "en": [
           "renal-hepatic-pancreatic dysplasia"
         ],
-        "zh": []
+        "zh": [
+          "腎肝胰發育不良"
+        ]
       },
+      "auto_terms": [
+        "腎肝胰發育不良"
+      ],
       "related_drugs": [
         "tetrabenazine",
         "tolvaptan"
@@ -28579,8 +29129,13 @@
         "en": [
           "immune-mediated necrotizing myopathy"
         ],
-        "zh": []
+        "zh": [
+          "免疫介導壞死性肌病"
+        ]
       },
+      "auto_terms": [
+        "免疫介導壞死性肌病"
+      ],
       "related_drugs": [
         "allopurinol",
         "icatibant"
@@ -28607,8 +29162,13 @@
         "en": [
           "antisynthetase syndrome"
         ],
-        "zh": []
+        "zh": [
+          "抗合成酶症候群"
+        ]
       },
+      "auto_terms": [
+        "抗合成酶症候群"
+      ],
       "related_drugs": [
         "allopurinol",
         "icatibant"
@@ -28782,8 +29342,13 @@
         "en": [
           "duodenal ulcer (disease)"
         ],
-        "zh": []
+        "zh": [
+          "十二指腸潰瘍"
+        ]
       },
+      "auto_terms": [
+        "十二指腸潰瘍"
+      ],
       "related_drugs": [
         "teriparatide"
       ],
@@ -28795,7 +29360,15 @@
           }
         ]
       },
-      "original_drugs": []
+      "original_drugs": [
+        "aluminum_oxide",
+        "famotidine",
+        "homatropine_methylbromide",
+        "propantheline",
+        "scopolamine",
+        "timepidium",
+        "vonoprazan"
+      ]
     },
     {
       "name": "Worth syndrome",
@@ -28929,8 +29502,13 @@
         "en": [
           "punctate epithelial keratoconjunctivitis"
         ],
-        "zh": []
+        "zh": [
+          "點狀上皮角結膜炎"
+        ]
       },
+      "auto_terms": [
+        "點狀上皮角結膜炎"
+      ],
       "related_drugs": [
         "acyclovir",
         "fidaxomicin",
@@ -29692,8 +30270,13 @@
         "en": [
           "myiasis"
         ],
-        "zh": []
+        "zh": [
+          "蠅蛆症"
+        ]
       },
+      "auto_terms": [
+        "蠅蛆症"
+      ],
       "related_drugs": [
         "griseofulvin"
       ],
@@ -30084,8 +30667,13 @@
         "en": [
           "medulloblastoma with extensive nodularity"
         ],
-        "zh": []
+        "zh": [
+          "伴有廣泛結節的髓母細胞瘤"
+        ]
       },
+      "auto_terms": [
+        "伴有廣泛結節的髓母細胞瘤"
+      ],
       "related_drugs": [
         "vismodegib"
       ],
@@ -30252,8 +30840,13 @@
         "en": [
           "pulmonary arteriovenous malformation (disease)"
         ],
-        "zh": []
+        "zh": [
+          "肺動靜脈畸形"
+        ]
       },
+      "auto_terms": [
+        "肺動靜脈畸形"
+      ],
       "related_drugs": [
         "minoxidil",
         "treprostinil"
@@ -30413,8 +31006,13 @@
         "en": [
           "hypermobility of coccyx"
         ],
-        "zh": []
+        "zh": [
+          "尾骨過度活動"
+        ]
       },
+      "auto_terms": [
+        "尾骨過度活動"
+      ],
       "related_drugs": [
         "balsalazide",
         "etanercept"
@@ -31302,8 +31900,13 @@
         "en": [
           "serpinopathy with toxic serpin polymerization"
         ],
-        "zh": []
+        "zh": [
+          "毒性絲胺酸蛋白酶抑制劑聚合病"
+        ]
       },
+      "auto_terms": [
+        "毒性絲胺酸蛋白酶抑制劑聚合病"
+      ],
       "related_drugs": [
         "icatibant"
       ],
@@ -31323,8 +31926,13 @@
         "en": [
           "tendinitis"
         ],
-        "zh": []
+        "zh": [
+          "肌腱炎"
+        ]
       },
+      "auto_terms": [
+        "肌腱炎"
+      ],
       "related_drugs": [
         "dexketoprofen",
         "lornoxicam",
@@ -33556,6 +34164,461 @@
       "original_drugs": [
         "zanubrutinib"
       ]
+    },
+    {
+      "name": "amyotrophic lateral sclerosis",
+      "keywords": {
+        "en": [
+          "amyotrophic lateral sclerosis"
+        ],
+        "zh": [
+          "肌萎縮性側索硬化症"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "cobimetinib",
+        "erdafitinib",
+        "pemigatinib"
+      ],
+      "related_basis": {
+        "cobimetinib": [
+          {
+            "name": "肌萎縮性側索硬化症 (amyotrophic lateral sclerosis)",
+            "level": "L5"
+          }
+        ],
+        "erdafitinib": [
+          {
+            "name": "肌萎縮性側索硬化症 (amyotrophic lateral sclerosis)",
+            "level": "L5"
+          }
+        ],
+        "pemigatinib": [
+          {
+            "name": "肌萎縮性側索硬化症 (amyotrophic lateral sclerosis)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "erectile dysfunction",
+      "keywords": {
+        "en": [
+          "erectile dysfunction"
+        ],
+        "zh": [
+          "勃起功能障礙"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "camphor",
+        "chlorobutanol"
+      ],
+      "related_basis": {
+        "camphor": [
+          {
+            "name": "勃起功能障礙 (Erectile Dysfunction) (erectile dysfunction (disease))",
+            "level": "L5"
+          }
+        ],
+        "chlorobutanol": [
+          {
+            "name": "勃起功能障礙 (Erectile Dysfunction) (erectile dysfunction (disease))",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "fascioliasis",
+      "keywords": {
+        "en": [
+          "fascioliasis"
+        ],
+        "zh": [
+          "肝吸蟲症"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "penciclovir"
+      ],
+      "related_basis": {
+        "penciclovir": [
+          {
+            "name": "肝吸蟲症 (fascioliasis)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "fibromyalgia",
+      "keywords": {
+        "en": [
+          "fibromyalgia"
+        ],
+        "zh": [
+          "纖維肌痛"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "dexketoprofen",
+        "procaine",
+        "zonisamide"
+      ],
+      "related_basis": {
+        "dexketoprofen": [
+          {
+            "name": "fibromyalgia",
+            "level": "L5"
+          }
+        ],
+        "procaine": [
+          {
+            "name": "纖維肌痛 (fibromyalgia)",
+            "level": "L5"
+          }
+        ],
+        "zonisamide": [
+          {
+            "name": "纖維肌痛 (fibromyalgia)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "her2 positive breast carcinoma",
+      "keywords": {
+        "en": [
+          "her2 positive breast carcinoma"
+        ],
+        "zh": [
+          "HER2陽性乳癌"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "larotrectinib",
+        "maraviroc",
+        "pemigatinib",
+        "pexidartinib",
+        "sotatercept"
+      ],
+      "related_basis": {
+        "larotrectinib": [
+          {
+            "name": "HER2 陽性乳癌 (HER2 positive breast carcinoma)",
+            "level": "L5"
+          }
+        ],
+        "maraviroc": [
+          {
+            "name": "HER2 positive breast carcinoma",
+            "level": "L5"
+          }
+        ],
+        "pemigatinib": [
+          {
+            "name": "HER2 陽性乳癌 (HER2 positive breast carcinoma)",
+            "level": "L5"
+          }
+        ],
+        "pexidartinib": [
+          {
+            "name": "HER2 positive breast carcinoma",
+            "level": "L3"
+          }
+        ],
+        "sotatercept": [
+          {
+            "name": "HER2 positive breast carcinoma",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "leprosy",
+      "keywords": {
+        "en": [
+          "leprosy"
+        ],
+        "zh": [
+          "痲瘋病"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "enfortumab_vedotin",
+        "ergometrine",
+        "flucloxacillin",
+        "methylprednisone",
+        "peppermint_oil",
+        "prasugrel"
+      ],
+      "related_basis": {
+        "enfortumab_vedotin": [
+          {
+            "name": "痲瘋病 (leprosy)",
+            "level": "L5"
+          }
+        ],
+        "ergometrine": [
+          {
+            "name": "leprosy",
+            "level": "L5"
+          }
+        ],
+        "flucloxacillin": [
+          {
+            "name": "leprosy",
+            "level": "L5"
+          }
+        ],
+        "methylprednisone": [
+          {
+            "name": "痲瘋病 (leprosy)",
+            "level": "L5"
+          }
+        ],
+        "peppermint_oil": [
+          {
+            "name": "leprosy",
+            "level": "L5"
+          }
+        ],
+        "prasugrel": [
+          {
+            "name": "痲瘋病 (leprosy)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "myeloproliferative neoplasm",
+      "keywords": {
+        "en": [
+          "myeloproliferative neoplasm"
+        ],
+        "zh": [
+          "骨髓增生性腫瘤"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "hesperidin"
+      ],
+      "related_basis": {
+        "hesperidin": [
+          {
+            "name": "骨髓增生性腫瘤 (myeloproliferative neoplasm)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "pneumocystosis",
+      "keywords": {
+        "en": [
+          "pneumocystosis"
+        ],
+        "zh": [
+          "肺囊蟲病"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "cromoglicic_acid",
+        "methylprednisone",
+        "peppermint_oil",
+        "posaconazole"
+      ],
+      "related_basis": {
+        "cromoglicic_acid": [
+          {
+            "name": "pneumocystosis",
+            "level": "L5"
+          }
+        ],
+        "methylprednisone": [
+          {
+            "name": "肺囊蟲病 (pneumocystosis)",
+            "level": "L5"
+          }
+        ],
+        "peppermint_oil": [
+          {
+            "name": "pneumocystosis",
+            "level": "L5"
+          }
+        ],
+        "posaconazole": [
+          {
+            "name": "pneumocystosis",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "pulmonary arterial hypertension",
+      "keywords": {
+        "en": [
+          "pulmonary arterial hypertension"
+        ],
+        "zh": [
+          "肺動脈高壓"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "isosorbide_mononitrate",
+        "minoxidil"
+      ],
+      "related_basis": {
+        "isosorbide_mononitrate": [
+          {
+            "name": "pulmonary arterial hypertension",
+            "level": "L4"
+          }
+        ],
+        "minoxidil": [
+          {
+            "name": "肺動脈高壓 (pulmonary arterial hypertension)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": [
+        "sotatercept",
+        "treprostinil"
+      ]
+    },
+    {
+      "name": "solid pseudopapillary carcinoma of pancreas",
+      "keywords": {
+        "en": [
+          "solid pseudopapillary carcinoma of pancreas"
+        ],
+        "zh": [
+          "胰臟實體假乳突癌"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "mitomycin"
+      ],
+      "related_basis": {
+        "mitomycin": [
+          {
+            "name": "胰臟實體假乳突癌 (solid pseudopapillary carcinoma of pancreas)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "staphylococcal scalded skin syndrome",
+      "keywords": {
+        "en": [
+          "staphylococcal scalded skin syndrome"
+        ],
+        "zh": [
+          "葡萄球菌燙傷樣皮膚症候群"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "fidaxomicin"
+      ],
+      "related_basis": {
+        "fidaxomicin": [
+          {
+            "name": "葡萄球菌燙傷樣皮膚症候群 (staphylococcal scalded skin syndrome)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "urinary bladder neoplasm",
+      "keywords": {
+        "en": [
+          "urinary bladder neoplasm"
+        ],
+        "zh": [
+          "膀胱腫瘤"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "alpha-tocopherol_succinate"
+      ],
+      "related_basis": {
+        "alpha-tocopherol_succinate": [
+          {
+            "name": "膀胱腫瘤 (urinary bladder neoplasm)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "vulvovaginal candidiasis",
+      "keywords": {
+        "en": [
+          "vulvovaginal candidiasis"
+        ],
+        "zh": [
+          "外陰陰道念珠菌病"
+        ]
+      },
+      "auto_created": true,
+      "related_drugs": [
+        "acyclovir",
+        "fidaxomicin",
+        "ivermectin"
+      ],
+      "related_basis": {
+        "acyclovir": [
+          {
+            "name": "vulvovaginal candidiasis",
+            "level": "L4"
+          }
+        ],
+        "fidaxomicin": [
+          {
+            "name": "外陰陰道念珠菌病 (vulvovaginal candidiasis)",
+            "level": "L5"
+          }
+        ],
+        "ivermectin": [
+          {
+            "name": "外陰陰道念珠菌病 (vulvovaginal candidiasis)",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
     }
   ],
   "links_note": "related_drugs＝預測適應症對上（related_basis 記是哪個預測）；original_drugs＝原適應症含此詞，不是預測。由 scripts/news_links.py 依 search-index.json 重算。"

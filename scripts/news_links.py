@@ -30,6 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 KW_FILES = [ROOT / "data" / "news" / "keywords.json", ROOT / "docs" / "data" / "keywords.json"]
 SYN_FILE = ROOT / "data" / "news" / "synonyms.json"
+AUTO_FILE = ROOT / "data" / "news" / "synonyms_auto.json"  # 預測適應症在地同義詞（scripts/build_news_synonyms.py）
 INDEX_FILE = ROOT / "docs" / "data" / "search-index.json"
 DRUGS_FILE = ROOT / "docs" / "data" / "drugs.json"  # original_indication 全文（search-index 的 original 截 50 字）
 
@@ -74,6 +75,11 @@ def generic_hit(rule: dict, en_name: str) -> bool:
     return any(_word(p, n, rule.get("suffix", False)) for p in rule["include"])
 
 
+def canon(en: str) -> str:
+    """同一個病的英文寫法對齊：拿掉結尾的「 (disease)」（MONDO 名稱慣例），小寫。"""
+    return re.sub(r"\s*\(disease\)\s*$", "", (en or "").strip().lower())
+
+
 def pred_en(name: str) -> str:
     """search-index 的預測名常寫成「中文 (english)」，取括號裡的英文；沒有括號就整串。"""
     m = re.search(r"\(([^()]*(?:\([^()]*\)[^()]*)*)\)\s*$", name)
@@ -98,27 +104,84 @@ def _load(p: Path):
     return json.loads(p.read_text(encoding="utf-8"))
 
 
-def compute(keywords: dict, index: dict, synonyms: dict, originals: dict | None = None) -> dict:
-    """回傳新的 keywords dict（只改 indications 的藥物欄位、拿掉沒有藥物的關鍵字）。"""
+def _merge_auto(entries: list[dict], auto: dict[str, list[str]]) -> list[dict]:
+    """把預測適應症在地同義詞（synonyms_auto.json）併進關鍵字：已有同一個病（英文名對齊後相同）或已有同一個在地詞的條目就併進去，
+    否則新增一個條目。回傳新的 entries（不改原物件）。"""
+    # 先還原成沒併同義詞前的樣子（上次併進去的記在 auto_terms／auto_en，新增的條目標 auto_created），
+    # 同義詞表刪掉的詞才會真的拿掉
+    base = []
+    for e in entries:
+        if e.get("auto_created"):
+            continue
+        e = json.loads(json.dumps(e))
+        kw = e.get("keywords") if isinstance(e.get("keywords"), dict) else {}
+        drop_t, drop_e = set(e.pop("auto_terms", [])), set(e.pop("auto_en", []))
+        for k in list(kw):
+            kw[k] = [w for w in kw[k] if not (w in drop_t if k != "en" else w in drop_e)]
+        base.append(e)
+    entries = base
+    lk = "zh"
+    for e in entries:
+        kw = e.get("keywords")
+        if isinstance(kw, dict):
+            ks = [k for k in kw if k != "en"]
+            if ks:
+                lk = ks[0]
+                break
+    for en, terms in sorted(auto.items()):
+        en = canon(en)
+        target = None
+        for e in entries:
+            kw = e.get("keywords") if isinstance(e.get("keywords"), dict) else {}
+            if canon(e.get("name", "")) == en or en in {canon(w) for w in kw.get("en", [])}:
+                target = e
+                break
+        if target is None:
+            for e in entries:
+                kw = e.get("keywords") if isinstance(e.get("keywords"), dict) else {}
+                loc = {w for k, v in kw.items() if k != "en" for w in (v or [])}
+                if e.get("name") in terms or loc & set(terms):
+                    target = e
+                    kw.setdefault("en", [])
+                    if en not in [canon(w) for w in kw["en"]]:
+                        kw["en"].append(en)
+                        e.setdefault("auto_en", []).append(en)
+                    break
+        if target is None:
+            target = {"name": en, "keywords": {"en": [en], lk: []}, "auto_created": True}
+            entries.append(target)
+        kw = target.setdefault("keywords", {})
+        lst = kw.setdefault(lk, [])
+        for t in terms:
+            if t not in lst:
+                lst.append(t)
+                if not target.get("auto_created"):
+                    target.setdefault("auto_terms", []).append(t)
+    return entries
+
+
+def compute(keywords: dict, index: dict, synonyms: dict, originals: dict | None = None,
+            auto: dict[str, list[str]] | None = None) -> dict:
+    """回傳新的 keywords dict（重算 indications 的藥物欄位、併入預測適應症同義詞、拿掉沒有藥物的關鍵字）。"""
     syn = synonyms.get("indication_synonyms", {})
     local2keys: dict[str, set[str]] = {}
     for key, locs in syn.items():
         for w in locs:
-            local2keys.setdefault(w, set()).add(key.lstrip("_").lower())
+            local2keys.setdefault(w, set()).add(canon(key.lstrip("_")))
 
     drugs = []
     for d in index.get("drugs", []):
-        preds = [(pred_en(i.get("name", "")), i.get("name", ""), i.get("level", "")) for i in d.get("indications", [])]
+        preds = [(canon(pred_en(i.get("name", ""))), i.get("name", ""), i.get("level", "")) for i in d.get("indications", [])]
         orig = (originals or {}).get(d["slug"]) or d.get("original", "")
         drugs.append((d["slug"], preds, orig))
 
     out = []
-    for ent in keywords.get("indications", []):
+    for ent in _merge_auto(keywords.get("indications", []), auto or {}):
         kw = ent.get("keywords", {})
-        en_words = {w.lower() for w in kw.get("en", []) if isinstance(w, str)} if isinstance(kw, dict) else set()
+        en_words = {canon(w) for w in kw.get("en", []) if isinstance(w, str)} if isinstance(kw, dict) else set()
         local = [w for lang, v in kw.items() if lang != "en" for w in (v or []) if isinstance(w, str)] if isinstance(kw, dict) else []
         name = ent.get("name", "")
-        keys = {name.lstrip("_").lower()} | en_words
+        keys = {canon(name.lstrip("_"))} | en_words
         for w in [name] + local:
             keys |= local2keys.get(w, set())
         rules = [GENERIC_RULES[k] for k in keys if k in GENERIC_RULES]
@@ -157,12 +220,16 @@ def build() -> dict:
         for d in _load(DRUGS_FILE).get("drugs", []):
             if d.get("slug"):
                 originals[d["slug"]] = d.get("original_indication") or ""
+    auto = {}
+    if AUTO_FILE.exists():
+        auto = {en: v.get("terms", []) for en, v in _load(AUTO_FILE).get("synonyms", {}).items()}
     return compute(_load(KW_FILES[0]), _load(INDEX_FILE),
-                   _load(SYN_FILE) if SYN_FILE.exists() else {}, originals)
+                   _load(SYN_FILE) if SYN_FILE.exists() else {}, originals, auto)
 
 
 def _links(k: dict) -> dict:
-    return {e["name"]: (e.get("related_drugs"), e.get("related_basis"), e.get("original_drugs"))
+    return {e["name"]: (e.get("keywords"), e.get("related_drugs"), e.get("related_basis"), e.get("original_drugs"),
+                        e.get("auto_terms"), e.get("auto_en"), e.get("auto_created"))
             for e in k.get("indications", [])}
 
 
