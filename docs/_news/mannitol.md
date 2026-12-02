@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Mannitol 的相關健康新聞報導。原適應症：利尿、降顱內壓、腦水腫、促進毒物之尿中排除、腎小球過濾速率之測定（診斷用）。預測適應症 9 個。"
 permalink: /news/mannitol/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Mannitol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="Mannitol 有什麼相關新聞？">
-<strong>Mannitol</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Mannitol</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-01
 <p><a href="{{ '/drugs/mannitol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（48 則）
+## 相關新聞（49 則）
+
+### [144萬人研究揭常做1種運動 降13種癌症風險兼護腦 醫生教3階段運動方法養成習慣](https://news.google.com/rss/articles/CBMi6ANBVV95cUxQdW0yZ05fUm5fa0p2NURUQThjclFiMTM4R3ZPMTVTeC02UXE5elBoSE9KMWRYM2ZvbG5NSUVVNkxvaF9acmxtaEhROWxlckRnLUNUamtNS1F0ajRzRGNkNkd5U3BEajFsV3pwLTNiM0x1NVJpblMzc1ZKa2JHanBKZ0FMZVJvanJSMTZidU1hZmdDOFRIVDA1WWxvdzVuUm1RWkxkS09lbmotVmR4c21lM1JZT2NYcWI0UFZ4Z3pfUnQtT1czQWJ6dm0ydFZQNXEtYkk5UjY4aWlwamFXZ25lTVFQckY1cTEtSE5YWnlrV3hQVnNzY0N6dVRzMm50MW1hdFNjUWV4QVBIaC05eGRidEJ6SGllQlZTRUR0Vk9zVGtOM3RNWnZIaWdUelBZTUtXZ3Z0aFEwSy16UXVITG43TEsyUkk2QTFiR3hYcDVvVUw5R0RSZlhQREFQekxDSGpZQ2JBaG4tWktMNF8zQ0o3ZElaRkhjYWVTaHpfR3FUYUhfcnhIeDhpWXotdGs4dUhVZTBlWU9zMEdxWjNfZGFhTHc0LVZNNjU1Z2dUTkZvOVRSNWZuWDdCSEZKcTVINzZDLU1UZkJ1c3JXRDdkY0g0eS1SWTBlS2NJOUZESGUxbEMyN0JGYnFDTtIBjwFBVV95cUxQQWMwd3Zxand0WUEtM193ZFFRRHFuYkpwWDhiODZHNFlpemFCcFlubE9IaF9CMFN4LWFvWkN1RXgxTGtTeFZFc0phSWVqR3V6TGVLa1dMNXhqX09raXBucjgtenA4U1BkNEQydEZLMmx4TkdUNWxDaU82UmpRczh2YmljMW1CMEw0TmRFd1J4aw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">癌症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi6ANBVV95cUxQdW0yZ05fUm5fa0p2NURUQThjclFiMTM4R3ZPMTVTeC02UXE5elBoSE9KMWRYM2ZvbG5NSUVVNkxvaF9acmxtaEhROWxlckRnLUNUamtNS1F0ajRzRGNkNkd5U3BEajFsV3pwLTNiM0x1NVJpblMzc1ZKa2JHanBKZ0FMZVJvanJSMTZidU1hZmdDOFRIVDA1WWxvdzVuUm1RWkxkS09lbmotVmR4c21lM1JZT2NYcWI0UFZ4Z3pfUnQtT1czQWJ6dm0ydFZQNXEtYkk5UjY4aWlwamFXZ25lTVFQckY1cTEtSE5YWnlrV3hQVnNzY0N6dVRzMm50MW1hdFNjUWV4QVBIaC05eGRidEJ6SGllQlZTRUR0Vk9zVGtOM3RNWnZIaWdUelBZTUtXZ3Z0aFEwSy16UXVITG43TEsyUkk2QTFiR3hYcDVvVUw5R0RSZlhQREFQekxDSGpZQ2JBaG4tWktMNF8zQ0o3ZElaRkhjYWVTaHpfR3FUYUhfcnhIeDhpWXotdGs4dUhVZTBlWU9zMEdxWjNfZGFhTHc0LVZNNjU1Z2dUTkZvOVRSNWZuWDdCSEZKcTVINzZDLU1UZkJ1c3JXRDdkY0g0eS1SWTBlS2NJOUZESGUxbEMyN0JGYnFDTtIBjwFBVV95cUxQQWMwd3Zxand0WUEtM193ZFFRRHFuYkpwWDhiODZHNFlpemFCcFlubE9IaF9CMFN4LWFvWkN1RXgxTGtTeFZFc0phSWVqR3V6TGVLa1dMNXhqX09raXBucjgtenA4U1BkNEQydEZLMmx4TkdUNWxDaU82UmpRczh2YmljMW1CMEw0TmRFd1J4aw?oc=5)
+
+---
 
 ### [健康網》網傳常生氣易罹癌 專家破迷思 8種癌症風險因子一次看](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNamEydEQ2X2k0aXBybEFtRkVGTnhUVjJwVWlmWFhiaTdJNE1xbWdmaXNwOVRLc1dGZEd0T3RjeGZzbDFBa2pwU3hoQVBURk1JNVRWXzhzUDVmNGpNVlVoNDZER1k?oc=5)
 

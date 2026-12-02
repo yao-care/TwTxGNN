@@ -1,20 +1,482 @@
 {
-  "last_updated": "2026-12-01T08:09:58.211743+00:00",
-  "total_count": 234,
-  "matched_count": 191,
+  "last_updated": "2026-12-02T06:21:33.687632+00:00",
+  "total_count": 241,
+  "matched_count": 195,
   "news": [
     {
-      "id": "f0443c4ac15f",
-      "title": "諾貝爾獎得主在浸大啟動丙型肝炎疫苗研發 - Hong Kong Baptist University",
-      "published": "2026-12-01T06:05:00+00:00",
-      "summary": "諾貝爾獎得主在浸大啟動丙型肝炎疫苗研發&nbsp;&nbsp;Hong Kong Baptist University – HKBU",
+      "id": "7d54bc10aaa3",
+      "title": "印尼近六成愛滋感染者因恐懼延誤就醫 官方推心理支持整合治療",
+      "published": "2026-12-02T00:53:05+00:00",
+      "summary": "印尼近六成愛滋感染者因恐懼延誤就醫 官方推心理支持整合治療&nbsp;&nbsp;商傳媒",
       "sources": [
         {
-          "name": "Hong Kong Baptist University – HKBU",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeGtFdlNzbWU4eDREQjFTMENrN25tcVpMZm5IbDY5aTFsenNnbkVnbTJFbzRHR1hIUzZTVnR3aGZkTmxWVXFhQkxSMUxhRERkTGo1Y0xvT2p0RlkxRzhYdXNzdXVQVFVadkdwX0g3b05yNGxvT0o2YjREa3dSLXVBNmNzUFRkc1JCZTlUYVZLd2w0TUZvM3ItdnJvMjhvV1gzZy03OHV3T29tWEg0VTYxcnk3aktHd0dxNEFrdHd2WGNYUkZCZHQ5QUREQ1p6XzNLeXB1MERZemd6YXRyZ3otbA?oc=5"
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOS3pSZGJVU3lwUjhRQmVIWkxkcmFoOUp2Z0RKaUQxOWl3SHN6X1I2b2RORnkyUUVmMUlyczdLUmEzVFRWSVkzSUpYeEVfRzRyRzM2UWYwdUlfdkxlOXI2MmF3RDctc0M2bEt5Q2dTWjFmbEdUWUVROHFVT3VEZHY0Z205ZHNNR1BzeHNuU2xCV2ljYnpTTHpPMFhPU0plNE9uc0MwSlRLb2FjeDA4U2NwWnhnTWtLM3k1bzVodlRlZ3o5dUFSbm9pbm9DTWd6TFdsTlNiMU0zYXYxc21Rc1VXTnd6cmZCblZjVVhJV0J1S1RqYzNubXJZX29DMFFkMGI2dVRRRS0xelVxdHJlUEN6eFV3QlFRT2lVaXJWTWJzbXpRa1FubV9IYW9OZ1QxRHRFN1ZuMW1JWTRjUUhLUEZWMzFqTkN3aEw0?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "d3f75b529ef8",
+      "title": "144萬人研究揭常做1種運動 降13種癌症風險兼護腦 醫生教3階段運動方法養成習慣",
+      "published": "2026-12-01T23:47:41+00:00",
+      "summary": "144萬人研究揭常做1種運動 降13種癌症風險兼護腦 醫生教3階段運動方法養成習慣&nbsp;&nbsp;singtao.ca",
+      "sources": [
+        {
+          "name": "singtao.ca",
+          "link": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxQdW0yZ05fUm5fa0p2NURUQThjclFiMTM4R3ZPMTVTeC02UXE5elBoSE9KMWRYM2ZvbG5NSUVVNkxvaF9acmxtaEhROWxlckRnLUNUamtNS1F0ajRzRGNkNkd5U3BEajFsV3pwLTNiM0x1NVJpblMzc1ZKa2JHanBKZ0FMZVJvanJSMTZidU1hZmdDOFRIVDA1WWxvdzVuUm1RWkxkS09lbmotVmR4c21lM1JZT2NYcWI0UFZ4Z3pfUnQtT1czQWJ6dm0ydFZQNXEtYkk5UjY4aWlwamFXZ25lTVFQckY1cTEtSE5YWnlrV3hQVnNzY0N6dVRzMm50MW1hdFNjUWV4QVBIaC05eGRidEJ6SGllQlZTRUR0Vk9zVGtOM3RNWnZIaWdUelBZTUtXZ3Z0aFEwSy16UXVITG43TEsyUkk2QTFiR3hYcDVvVUw5R0RSZlhQREFQekxDSGpZQ2JBaG4tWktMNF8zQ0o3ZElaRkhjYWVTaHpfR3FUYUhfcnhIeDhpWXotdGs4dUhVZTBlWU9zMEdxWjNfZGFhTHc0LVZNNjU1Z2dUTkZvOVRSNWZuWDdCSEZKcTVINzZDLU1UZkJ1c3JXRDdkY0g0eS1SWTBlS2NJOUZESGUxbEMyN0JGYnFDTtIBjwFBVV95cUxQQWMwd3Zxand0WUEtM193ZFFRRHFuYkpwWDhiODZHNFlpemFCcFlubE9IaF9CMFN4LWFvWkN1RXgxTGtTeFZFc0phSWVqR3V6TGVLa1dMNXhqX09raXBucjgtenA4U1BkNEQydEZLMmx4TkdUNWxDaU82UmpRczh2YmljMW1CMEw0TmRFd1J4aw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "irbesartan",
+              "name": "Irbesartan",
+              "url": "/drugs/irbesartan/"
+            },
+            {
+              "slug": "paclitaxel",
+              "name": "Paclitaxel",
+              "url": "/drugs/paclitaxel/"
+            },
+            {
+              "slug": "cladribine",
+              "name": "Cladribine",
+              "url": "/drugs/cladribine/"
+            },
+            {
+              "slug": "oteracil",
+              "name": "Oteracil",
+              "url": "/drugs/oteracil/"
+            },
+            {
+              "slug": "amcinonide",
+              "name": "Amcinonide",
+              "url": "/drugs/amcinonide/"
+            },
+            {
+              "slug": "temozolomide",
+              "name": "Temozolomide",
+              "url": "/drugs/temozolomide/"
+            },
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "acebutolol",
+              "name": "Acebutolol",
+              "url": "/drugs/acebutolol/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "Metoprolol",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "hydroxyprogesterone_caproate",
+              "name": "Hydroxyprogesterone caproate",
+              "url": "/drugs/hydroxyprogesterone-caproate/"
+            },
+            {
+              "slug": "durvalumab",
+              "name": "Durvalumab",
+              "url": "/drugs/durvalumab/"
+            },
+            {
+              "slug": "atezolizumab",
+              "name": "Atezolizumab",
+              "url": "/drugs/atezolizumab/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "ipilimumab",
+              "name": "Ipilimumab",
+              "url": "/drugs/ipilimumab/"
+            },
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            },
+            {
+              "slug": "carbenoxolone",
+              "name": "Carbenoxolone",
+              "url": "/drugs/carbenoxolone/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            },
+            {
+              "slug": "interferon_beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "nebivolol",
+              "name": "Nebivolol",
+              "url": "/drugs/nebivolol/"
+            },
+            {
+              "slug": "dehydrocholic_acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            },
+            {
+              "slug": "avelumab",
+              "name": "Avelumab",
+              "url": "/drugs/avelumab/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            },
+            {
+              "slug": "bevacizumab",
+              "name": "Bevacizumab",
+              "url": "/drugs/bevacizumab/"
+            },
+            {
+              "slug": "mannitol",
+              "name": "Mannitol",
+              "url": "/drugs/mannitol/"
+            },
+            {
+              "slug": "levamisole",
+              "name": "levamisole",
+              "url": "/drugs/levamisole/"
+            },
+            {
+              "slug": "oxytetracycline",
+              "name": "Oxytetracycline",
+              "url": "/drugs/oxytetracycline/"
+            },
+            {
+              "slug": "bempedoic_acid",
+              "name": "Bempedoic acid",
+              "url": "/drugs/bempedoic-acid/"
+            },
+            {
+              "slug": "ramucirumab",
+              "name": "Ramucirumab",
+              "url": "/drugs/ramucirumab/"
+            },
+            {
+              "slug": "cefmetazole",
+              "name": "Cefmetazole",
+              "url": "/drugs/cefmetazole/"
+            },
+            {
+              "slug": "benazepril",
+              "name": "Benazepril",
+              "url": "/drugs/benazepril/"
+            },
+            {
+              "slug": "vismodegib",
+              "name": "Vismodegib",
+              "url": "/drugs/vismodegib/"
+            },
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "pemetrexed",
+              "name": "Pemetrexed",
+              "url": "/drugs/pemetrexed/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a201beee18ae",
+      "title": "【科學講堂】自供電生物電子儀器 闢糖尿病治療新徑",
+      "published": "2026-12-01T20:12:06+00:00",
+      "summary": "【科學講堂】自供電生物電子儀器 闢糖尿病治療新徑&nbsp;&nbsp;香港文匯報",
+      "sources": [
+        {
+          "name": "香港文匯報",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRTG8wbjBacDg5Y0FYekc2bGx0VXZzRTB0Y3VyLU5GM241OEJVTXFwVklwSEVuTkJvdmEteElSOHZENGxabFZIZHB4ako2ZWVTN0ZwcGphcmhocGVJN3Fjdkt5bkZ6VG9iU05YTGVtZUZBc2pYNWFJ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a22bba8da73d",
+      "title": "拆解3大飲食提神關鍵 為身體充電 擊退午後疲倦",
+      "published": "2026-12-01T20:00:00+00:00",
+      "summary": "拆解3大飲食提神關鍵 為身體充電 擊退午後疲倦&nbsp;&nbsp;am730入冬容易疲勞、總是睡不飽？中醫曝按壓關鍵3穴位有助提神&nbsp;&nbsp;經濟日報冬天總疲倦沒精神？常見疲勞類型一次看！中醫推5 種補氣食材助提神- 健康新聞&nbsp;&nbsp;PChome Online新聞冬天總疲倦沒精神？常見疲勞類型一次看！中醫推 5 種補氣食材助提神&nbsp;&nbsp;蕃新聞",
+      "sources": [
+        {
+          "name": "am730",
+          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNRS1Wcmd1OFIybDlyOW53SUFablZZOEZKX055MmpORHBib3U4eTE2MDR3NFlMNEo5d2hkc0dEcVQ5SUp6eEZYU0hXdlA5bE5KN3k3QVdjcjB4dWY0dmNnWlI2cldObWItWmtLSFRYbGZIOVExV0xwSk9XTVV2VEx5SXdnal9hS082VmNibzJIOFpyWjA1cVczZXF6WW9EMTBzT0V3SHJBTFFNdXByU0h0SGRpNTdrNl9zR0J6Ym9Hejk4V3h6LVllc3RpQjR1YWlzcXBKTzl4bWJ5MFRnbC1vcXFMZU1OYmVzTmdQTVlCQXdfLU5wUWdPVnlkRFhwUGRIUGNCakRaMDBIbklNRllZYi1iNkhBU25SMFBPenh6cjczajVVZkY1ekp5SjFiQXNiU3ZsdkdMRHE4bkQxNVNrREJEN0xzNjI4ZHpSN1pxdkc1RWVRMDVwbVN2aHZ6S1U?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "afd1874e9fda",
+      "title": "80歲晚期肝癌合併心臟問題增加治療困難 醫建議整合治療成功手術",
+      "published": "2026-12-01T16:00:00+00:00",
+      "summary": "80歲晚期肝癌合併心臟問題增加治療困難 醫建議整合治療成功手術&nbsp;&nbsp;元氣網",
+      "sources": [
+        {
+          "name": "元氣網",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZUjFNMFdmNVZRU2h3dWxrQlZIVTNVMFNPcnNkRVRlaTB4OW5TWEpOb2xWdWZCWmg5NmNOTGpISWY4RFFReWpLQU1xVHBEem4yNU9jMkFCNzZZV2w5?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "肝癌",
+          "related_drugs": [
+            {
+              "slug": "cladribine",
+              "name": "Cladribine",
+              "url": "/drugs/cladribine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f85a654b5e6",
+      "title": "阿茲海默症現新曙光？噴鼻式mRNA療法成功改善小鼠認知功能",
+      "published": "2026-12-01T11:44:06+00:00",
+      "summary": "阿茲海默症現新曙光？噴鼻式mRNA療法成功改善小鼠認知功能&nbsp;&nbsp;蕃新聞研究：移除特殊蛋白質 或減輕阿茲海默症神經損傷&nbsp;&nbsp;自由健康網阿茲海默症試驗趁病徵未現用藥 兩藥廠初步結果料 2027 年起出爐&nbsp;&nbsp;unwire與時間競賽的腦部防衛戰 新藥為阿茲海默症患者重燃曙光&nbsp;&nbsp;明報健康網失智症新藥要打多久？醫揭18個月觀察期 符合條件可停藥&nbsp;&nbsp;TVBS新聞",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WSkhfY2VQNUlUREtlVVJNT3RfVTNQWURLbmlZOFFGbWJEb2gyR1EzZ0RZVEJxX3A0dkp5VGctRTFPaHFVUjlhQTRXZmlYak9QV1E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "dementia",
+          "keyword": "失智症",
+          "related_drugs": [
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "阿茲海默症",
+          "keyword": "阿茲海默症",
+          "related_drugs": [
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "失智",
+          "keyword": "失智",
+          "related_drugs": [
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b18d5abce137",
+      "title": "60歲後就不需要性愛嗎？逾7成單身熟齡族不接受無性生活，專家教3招提升「性」福 - Mombaby 媽媽寶寶懷孕生活網",
+      "published": "2026-12-01T09:35:39+00:00",
+      "summary": "60歲後就不需要性愛嗎？逾7成單身熟齡族不接受無性生活，專家教3招提升「性」福&nbsp;&nbsp;Mombaby 媽媽寶寶懷孕生活網",
+      "sources": [
+        {
+          "name": "Mombaby 媽媽寶寶懷孕生活網",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iNzk0c2FTQWo1OEt2VWt6alRlZHVnMkRpZEk2OTN4ZjdiUUdEQ1MtOWZaLXp4TkxrODc4ejFiMlVZNjY0VXlxMFJhclBpZW1lVGZsNFln?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9edc99b99ad6",
+      "title": "換季日常營養補充受關注！「LGG 與 BB-12 雙菌株益生菌滴劑」提供便利的補充選擇",
+      "published": "2026-12-01T09:04:44+00:00",
+      "summary": "換季日常營養補充受關注！「LGG 與 BB-12 雙菌株益生菌滴劑」提供便利的補充選擇&nbsp;&nbsp;E創傳媒",
+      "sources": [
+        {
+          "name": "E創傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cGNnVWcyMklRN3EyTmVCNEp5emktRDJfUTRraWVINUtCTlUwcTBjYjVveUtjWjNwS0xNRkR3T19KN2JrVzlaQWdxVXFWSFlsV2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c15e0319a456",
+      "title": "愛滋病毒量「測不到」等同康復？ 感染科醫師解開停藥迷思",
+      "published": "2026-12-01T07:19:27+00:00",
+      "summary": "愛滋病毒量「測不到」等同康復？ 感染科醫師解開停藥迷思&nbsp;&nbsp;台灣好新聞響應世界愛滋病日 中市衛生局呼籲定期篩檢、及早治療 共同打造零歧視環境&nbsp;&nbsp;臺中市政府全球資訊網嘉縣18鄉鎮市攜手防愛滋 夜市快閃傳遞愛&nbsp;&nbsp;中華新聞雲／中華日報感染愛滋14年仍難忘「被迫分手」 病友盼有天吃藥不必再解釋&nbsp;&nbsp;自由健康網愛滋病毒測不到 仍須規律用藥 | 中華日報&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "台灣好新聞",
+          "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOZW83Tkd1NHNWS2VPREt1STQ1WUJpM1QtdGhlUzZSZzlSRC1xTlh4cTRySm5md3hJa2NvQTl3bWZYY2pfSC1JR0ZZd3lQaTZtX3hzYm1NdGZ5bGJNZ3BlZElZd2wya0ZweWxwNEUyd1E0dGJPMHlWRjBXUUVEX1ZRNHJ5SzNSMFQ5aEZSODBxbXRFRnM3d3dEZUd4YVBTOGViQzNrOGJUTWRPOEhvcVFnUEYzOTRIUFhSRUI3VTlzVDJ4V3dtS0NJNU5YY0twRWowM2tEVTdvVF9uQUpkWVhDYzVsekhuUElrVlJQUVNzQkl3U3dxTnFpcjhvRXZNa2tDMWZIRzJwSHgwRVFNem1Ca1FITkFoQjJOd1dtLTA4Rk9PeW1lcW9EczA3cEI3SFpCMTRNVUc0YS04eDB6Zmp3ZEo4cV9BTWIweEE5SGlzTS1OcmhDS2V3S2pzMDhIQnBrS0pqZXRRWVRCQk9iT1NtWWlBbC16aFhCUkMybWZZRUE1WVhrMFE5VG5pSU8yMWZZQUtnaGtXdkFvQ2lQNWF4am9palNXZWxEZVFFQ3Jmbw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fe7508d6a7df",
+      "title": "中風人數恐在2050年翻倍！1族群風險增 高血壓.肥胖.糖尿病別輕忽",
+      "published": "2026-12-01T07:00:02+00:00",
+      "summary": "中風人數恐在2050年翻倍！1族群風險增 高血壓.肥胖.糖尿病別輕忽&nbsp;&nbsp;台視新聞網中風8大危險因子 別等發病才後悔&nbsp;&nbsp;UDN中風人數恐在2050年翻倍！1族群風險增加，醫師提醒：高血壓、肥胖、糖尿病別輕忽&nbsp;&nbsp;Yahoo新聞腦中風｜30歲男右手無力以為唔夠瞓 年輕中風率急升83% 醫生揭3症狀不要當成「太攰」&nbsp;&nbsp;am730「我身體不錯，怎麼也中風？」8大危險因子不容輕忽 許多人只是沒症狀&nbsp;&nbsp;元氣網",
+      "sources": [
+        {
+          "name": "台視新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "高血壓",
+          "keyword": "高血壓",
+          "related_drugs": [
+            {
+              "slug": "acebutolol",
+              "name": "Acebutolol",
+              "url": "/drugs/acebutolol/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "Metoprolol",
+              "url": "/drugs/metoprolol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "dipyridamole",
+              "name": "Dipyridamole",
+              "url": "/drugs/dipyridamole/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "腦中風",
+          "keyword": "腦中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "dipyridamole",
+              "name": "Dipyridamole",
+              "url": "/drugs/dipyridamole/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "582aa03b8d28",
@@ -25,32 +487,6 @@
         {
           "name": "星島頭條",
           "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxNYlZBLWN3Q21OQlZydUlxZEpGLVRob0xWVjh0X3A3UW5KZk1KUEtjTlVBeEFSaVFnMmNTdXlaOWZGZzRLa1ZrT0RSbWl5dXllTHRtSHpTX3NXX1Fyd05YUVcyQ1M0SjlDSVRKNlBwUGdDQ3oxYWVOYmNqa3hDSDRUTDg5YU80N0JrQjVwR2tIRjFuVlZMcVZOMVFzU25leGZXSzNVSzJsVHRYNnB3d1F6ajk1NS1qdEM0SVpHTl9vTDh4dDM4VXpTSC1fcG5JYkJHaVM2WGRfTU82ejZvMWxBQjVQWjIxM0w4bUxnWm0wNk1EZDFUaG01TjIwdHZSTFRTTzdJZGRCckJmcTE3M3VwUTY0RWlma2wxTVFfLS1MX2ZuWGFMQVdxZFFydDhWLVZYckNJOTlPV0h0RnZoQ3VSTFhzWW1XZ29wNkVpbXQ3M2ZUVlhtVmRSZy10c01mSHc3bC1VY0drU1UyZUNld09KMktlVkZ1czVZWGpITlAxamJLT3BBRUxsM19IUUdZXzg2R0lwTmhZT1phNjhjU1hnanZkMHNtZDRDcDlwS3ZhcW9RZ3lGZTdTa01GSU54bHJyZElGNDlXSkNTa3l2VkJPc3hma0VkZUlnY1Ftb1Fzdkt5ZDFW?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8d4d8d5c6d59",
-      "title": "情人節、聖誕節或跨年後匿名篩檢愛滋增 光田明年起增列梅毒快篩",
-      "published": "2026-12-01T04:22:11+00:00",
-      "summary": "情人節、聖誕節或跨年後匿名篩檢愛滋增 光田明年起增列梅毒快篩&nbsp;&nbsp;Yahoo新聞前往 Google 新聞瀏覽更多頭條新聞和觀點",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPV3d0WlFUYnlGQlg5Y2xsRXFxSnpLN2VhYVBjbmV0NlE0YUFocDdPamNKblFCQTlZR1RBbTA0V3R2bUtlQ2J6Rl94YTVZdDFPSXpFWHpKaTFrQ0hNUERYTmlCNG5nSEJOTVJMNm8wOTl3S3Y3VjBYdEFlcVFTMzk0d0Y5Wk5jWWxrTFNLZkhsTU1rWTJoOGQ0ZzBxZVFhOHQ5UWpjelhGWFd4ZFNsRDZ3VHVEeFRGalZVQmFmUU1qYlVBMkloS0pIX3h1YWlwYW13NVRReGR3c1JzUmZfaW4wZDVXMl9HMVRyYU9WQWJYRkZzRVpDbHhjb0xWaUJuazhBd3pkak0yVV9lZnpYVElJYkFGazBGSW1lbjlTLVlIRkEyMXNQQmVmVVkxQ1A3cEZJUWoxZ3NBOUxRYUpiQ3VDN1ZrcVZ2eHpQM0dnUXpocXE3NGI5eXRrM1NKQnlsUnpXZ01xNVJ1NktYWG5LTlVHelczb0dLMmxwcGdYNWFXVExRMVl6eExRVWFXOVdlRF9RMnNXY0FSOUMxVTVEVHhWR3NvX1Z5UQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5123e9faee8c",
-      "title": "換季日常營養補充受關注！「LGG 與 BB-12 雙菌株益生菌滴劑」提供便利的補充選擇",
-      "published": "2026-12-01T03:49:54+00:00",
-      "summary": "換季日常營養補充受關注！「LGG 與 BB-12 雙菌株益生菌滴劑」提供便利的補充選擇&nbsp;&nbsp;勢傳媒",
-      "sources": [
-        {
-          "name": "勢傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwdFpHZjVNajBTMmFlSzZPR0h3Si1STzRvWnNiVjhXTklXY0NEd1UyVEVyblpidkM2UElmSXlhMUxqVEVVRjBuYVBOODNWNTQ4?oc=5"
         }
       ],
       "matched_keywords": []
@@ -120,32 +556,6 @@
               "slug": "metoprolol",
               "name": "Metoprolol",
               "url": "/drugs/metoprolol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c6d6d2a3da36",
-      "title": "握力訓練為什麼是心臟科醫師暗自追蹤的「全身健康指標」？從這個最容易被忽略的部位開始，才能提早發現代謝與心血管的真實狀態 - 墨新聞-MORE News",
-      "published": "2026-12-01T03:00:57+00:00",
-      "summary": "握力訓練為什麼是心臟科醫師暗自追蹤的「全身健康指標」？從這個最容易被忽略的部位開始，才能提早發現代謝與心血管的真實狀態&nbsp;&nbsp;墨新聞-MORE News",
-      "sources": [
-        {
-          "name": "墨新聞-MORE News",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GaG1va3pPSXdlQnhObEh0UEE2MUx6SEZfS3Y2V1UzUDBnSTQwUjJzcXN1U19lTzQxc1FHV3RHMXpBQQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular",
-          "keyword": "心血管",
-          "related_drugs": [
-            {
-              "slug": "isosorbide_dinitrate",
-              "name": "Isosorbide dinitrate",
-              "url": "/drugs/isosorbide-dinitrate/"
             }
           ]
         }
@@ -284,19 +694,6 @@
       "matched_keywords": []
     },
     {
-      "id": "3f4fc85d00ee",
-      "title": "沒症狀不代表沒風險！HPV可能潛伏多年 醫提醒中壯年男女別忽略健康盲區",
-      "published": "2026-11-30T19:22:48+00:00",
-      "summary": "沒症狀不代表沒風險！HPV可能潛伏多年 醫提醒中壯年男女別忽略健康盲區&nbsp;&nbsp;住展雜誌前往 Google 新聞瀏覽更多頭條新聞和觀點",
-      "sources": [
-        {
-          "name": "住展雜誌",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tWFIzSzBpSUZPeDVXWC1EYTd0ZUcwT3RLeVpFSmpEbm9CSjFmQ2pVS2ZqMGFwMlY3VjhJNVJfZm9nTjdYNkg3cXJlNUQzNEFXdWZZYU8wQlhlWVZzcmZYdlZLQVFpMmUz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "dacf1d0b962e",
       "title": "日吃3片黑巧克力長肌肉搭配乳品更有感- 醫藥新知- 新聞",
       "published": "2026-11-30T15:08:26+00:00",
@@ -336,13 +733,26 @@
       "matched_keywords": []
     },
     {
-      "id": "850a3e0931d1",
-      "title": "60歲林葉亭根本髮量王者！日常「養髮術」公開，從頭皮到臉部輪廓都顧到，難怪狀態這麼好！ - TVBS 女人我最大",
-      "published": "2026-11-30T07:41:00+00:00",
-      "summary": "60歲林葉亭根本髮量王者！日常「養髮術」公開，從頭皮到臉部輪廓都顧到，難怪狀態這麼好！&nbsp;&nbsp;TVBS 女人我最大",
+      "id": "9e2c42ad6569",
+      "title": "抗老不能只練肌肉！研究揭骨骼與全身老化關係，3運動維持骨骼健康 - Harper's BAZAAR",
+      "published": "2026-11-30T08:44:35+00:00",
+      "summary": "抗老不能只練肌肉！研究揭骨骼與全身老化關係，3運動維持骨骼健康&nbsp;&nbsp;Harper's BAZAAR",
       "sources": [
         {
-          "name": "TVBS 女人我最大",
+          "name": "Harper's BAZAAR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2VmVDhlaFpDVGdpYTFLZUgzbk03UFN4QVhDWXhSbFdZejZwM0hOeHdCRlNXNkk4S3VyNExLcUd4YTlFOFZUM1Z2c3FlcG90VG9CS1FuY1Z2Ul9kU0NidGFEOU5xNm5MeFFjRG1oVEotUjRLdmo1X2JZYUpMZmlrSmpjUXB2dDVVaGpaQkhZZ2NGbWwwMDkyYUp5dVRBV3VvNUNoallvVkd1RDA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "605aa7dab2f9",
+      "title": "60歲林葉亭根本髮量王者！日常「養髮術」公開，從頭皮到臉部輪廓都顧到，難怪狀態這麼好！",
+      "published": "2026-11-30T07:41:00+00:00",
+      "summary": "60歲林葉亭根本髮量王者！日常「養髮術」公開，從頭皮到臉部輪廓都顧到，難怪狀態這麼好！&nbsp;&nbsp;女人我最大",
+      "sources": [
+        {
+          "name": "女人我最大",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rbGZidDdLUUtFTzlHbERacUlhcEVlY3pNbnhjbmFadS1aTmRnNmJUVnU3N2dJOXl0RDYyeTZ1VWpQSm9WSnRXSXotUnpESjQ?oc=5"
         }
       ],
@@ -375,64 +785,14 @@
       "matched_keywords": []
     },
     {
-      "id": "7ffca0a2343a",
-      "title": "研究：移除特殊蛋白質 或減輕阿茲海默症神經損傷",
-      "published": "2026-11-30T05:47:00+00:00",
-      "summary": "研究：移除特殊蛋白質 或減輕阿茲海默症神經損傷&nbsp;&nbsp;自由健康網與時間競賽的腦部防衛戰 新藥為阿茲海默症患者重燃曙光&nbsp;&nbsp;明報健康網阿茲海默症有望降級慢性病？各大藥廠押注預防性試驗，有望改寫大腦退化命運 | 科技新報&nbsp;&nbsp;LINE TODAY阿茲海默症試驗趁病徵未現用藥 兩藥廠初步結果料 2027 年起出爐&nbsp;&nbsp;unwire失智症新藥要打多久？醫揭18個月觀察期 符合條件可停藥&nbsp;&nbsp;TVBS新聞",
+      "id": "a1b1bb3fa8bb",
+      "title": "她年年抹片正常 腹脹竟是晚期婦癌",
+      "published": "2026-11-30T06:00:00+00:00",
+      "summary": "她年年抹片正常 腹脹竟是晚期婦癌&nbsp;&nbsp;世界新聞網",
       "sources": [
         {
-          "name": "自由健康網",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WcFYzZk9NdER1ZjNxdUxkTi1haTBTSDRIZmphTTJQbFg3cGxSUXRieHphd2huWnNlbE9Kc2xyYV9hMDIwa05Pa2p2UzlRYTB0YzltalFJUklCSW5xODhTOWlHNEU?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "失智症",
-          "related_drugs": [
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "阿茲海默症",
-          "keyword": "阿茲海默症",
-          "related_drugs": [
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "失智",
-          "keyword": "失智",
-          "related_drugs": [
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6c3b728382c6",
-      "title": "男確診攝護腺癌！術前檢查「沒轉移」 開刀後竟發現多顆淋巴結遭侵犯",
-      "published": "2026-11-30T05:30:00+00:00",
-      "summary": "男確診攝護腺癌！術前檢查「沒轉移」 開刀後竟發現多顆淋巴結遭侵犯&nbsp;&nbsp;民視新聞網",
-      "sources": [
-        {
-          "name": "民視新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzQmtxbzJoWFNvOTVpTkFneDZWQnZ3SzZSS0xndVZFMFdSdVR4bUNWNXFPLUZBWlY4d1h1RnFIRFNQODVXd2dxR0FaX0lkNzN2RV9QbkdBOXVxc2xnYXVydw?oc=5"
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YdGEzYXc3SjBDT0NvSEdvcEFzaGdjLURabHpKM0JQcFhackMtS1Z1emlZQXpDanZGRjlQbTRZME5oaTM1X0lLUGp4YXpQQUZfdWQwb2tFOEZOaEZNLUZnc0VR0gFnQVVfeXFMTTV5RHFUd2dyX0JXcW9ORno3cHJMVVE0WlAxRG0yZFZDWjJYRU4zUFZ2NTBrM0prMXJ0RW9JQWZRc19RSlpYX0pnY2VaVFJKTmt5TUMyaVpRcEU1VTE2QlQ5UFhzX0ZuYw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -464,19 +824,6 @@
       "matched_keywords": []
     },
     {
-      "id": "a977f0d25b0a",
-      "title": "活動一下就能讓腸胃更順暢？研究揭「這1類運動」有助改善腸道健康",
-      "published": "2026-11-30T03:00:00+00:00",
-      "summary": "活動一下就能讓腸胃更順暢？研究揭「這1類運動」有助改善腸道健康&nbsp;&nbsp;優活健康網",
-      "sources": [
-        {
-          "name": "優活健康網",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOb08teGNObWpmSFR6TlhLRm9zM29iN0xIQ1dpYkNWM3ExcDhfV1gwYzJsVGRzblMxZW45QnpnOWlvTkd1YkN5a2V4MVA1VzdlMG8w?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "e3e98dca9d9c",
       "title": "人為什麼越老越怕冷？——科學家找到脂肪細胞裡的「溫度開關」",
       "published": "2026-11-30T03:00:00+00:00",
@@ -485,19 +832,6 @@
         {
           "name": "巴士的報",
           "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPc0N6SW1jV2IwOXBVRVlTTFBwZjRCODI5M2xDUFV0VE51MzdCZUtaNWZDaWdCbU11UDJpc1lTOVhSOG5vTUNWYTQ2elZHcWNCdVhNNllfU3lGQk1PQVRLbkRmWTF1SDh4alk5UC1Vem5TSUstbDNSdHBpVzd3SktxRkV3UXJmc1IxU0dQbS1zVzBEV2FMWFppb3g4OGdMNldLbW82TFJmSFZLVGo2TUFKRXpCYkxYenJ5QzMtUXFYYnFBcWp5QmFTczYwRU0wYzdSSWhnY29QcEtndFNXY3ZMb3lnd05kUFhnYWVDSi1zVmR4OXNhcWpPUmpQcFFHRnU3X0p5NEUwMVVuWXhOTUtpTmNMWU1sZDNIb1NSeG9yZkxMQVV0UlJtUDE3RWwzdmIzU3RTRUJPa09MemJsZTFIeURYcTNpaWZoY0tVbXdDanhOOHNNcnE4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ae743465c61e",
-      "title": "【歷史奇聞】一場天花竟讓他當上皇帝！康熙如何從染疫皇子變成抗疫先驅？",
-      "published": "2026-11-30T02:09:00+00:00",
-      "summary": "【歷史奇聞】一場天花竟讓他當上皇帝！康熙如何從染疫皇子變成抗疫先驅？&nbsp;&nbsp;鉅聞天下",
-      "sources": [
-        {
-          "name": "鉅聞天下",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yYlNfOENnUmtRTXJRWmFZZ2ZTU2NnVWk1eUZUbjBURk1WdmVMQTFEZEdZSklUTnhmVDlTeHhTbU9nNWVYT3NCbjh2X3FoSTl2N2g3UmwxaVJXb0dNcUE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -556,106 +890,14 @@
       ]
     },
     {
-      "id": "3ed538c883f7",
-      "title": "腦中風｜30歲男右手無力以為唔夠瞓 年輕中風率急升83% 醫生揭3症狀不要當成「太攰」",
-      "published": "2026-11-30T01:00:00+00:00",
-      "summary": "腦中風｜30歲男右手無力以為唔夠瞓 年輕中風率急升83% 醫生揭3症狀不要當成「太攰」&nbsp;&nbsp;am730前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "id": "e505a8b1537c",
+      "title": "男確診攝護腺癌！術前檢查「沒轉移」 開刀後竟發現多顆淋巴結遭侵犯",
+      "published": "2026-11-29T09:00:00+00:00",
+      "summary": "男確診攝護腺癌！術前檢查「沒轉移」 開刀後竟發現多顆淋巴結遭侵犯&nbsp;&nbsp;健康醫療網",
       "sources": [
         {
-          "name": "am730",
-          "link": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxPc3pzWnlQZUlwMDdMRnZOQVJzc1BQdGNpYndnQ3BDOHdWdzJvYWFBdFh0cm5KeDBKMGZvdV8yeVBROVBITlFQUGhlRVlIc2IxQXdWTEZ5X09NU3BMZnZ4aFR0cjZEcTMxd2IwTldXWHp4UEs2cmg3YmQyMnk2eTh4UVllejdESThSclBCREMwemVjZkZiYWhFdWJaRUJ1bWFuNHZXaWM3SlVEN1A4S3JJcjc1U2E1djAwYlE1TTZoazVjNElvVHhWZjZmRWFxMEo0QndtbmN1VFBvSUxmdjhSMk0wbTFyaDlHb1hWZEZfcnhyRHZrbFY0TlpMZGpQU1h5cU5UT3ZvTDA3aWRrb1pVbU5TREM4WlRiN05VZUNVd2p5UGo0NHEyejRpX3VnX3hGVU1GRHZkUno1bHNnbHNEMjh3MWY4NnE5VHRqUDBZRTMyOUFfWU9na2gyNVZ4SU9pM214d2NkbUhlZ0N6NV8zNzhvOHBZaWdMQzhUQXBWTGtjX2NnUk5uUEFLLThRVzVOZjB4WDFiVWlxZktnLWQyUzEzelI0UTgxOVRaU0NHNE1GbkpGMkhKMnBxMm0zcmhWRFpPM2F2SFl4S2EtZVkwUlUwSUhMM1dUVGNnUTFUT0UyYnpXTWRSUjdLbTY1NDQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "dipyridamole",
-              "name": "Dipyridamole",
-              "url": "/drugs/dipyridamole/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "腦中風",
-          "keyword": "腦中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            },
-            {
-              "slug": "dipyridamole",
-              "name": "Dipyridamole",
-              "url": "/drugs/dipyridamole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "142a47f3fa02",
-      "title": "血液太「黏」或增加血栓風險？專家提醒留意5種身體表現 教5 招保護血管健康",
-      "published": "2026-11-29T22:40:00+00:00",
-      "summary": "血液太「黏」或增加血栓風險？專家提醒留意5種身體表現 教5 招保護血管健康&nbsp;&nbsp;巴士的報",
-      "sources": [
-        {
-          "name": "巴士的報",
-          "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPV1RfNzJrNURVeHJISTJZbWl6alFqam9sY1dBc3gySGVPQ3otUWNNUDQ3dFdzNTllS1I1U1ZTbVNhOThwS2xtWkphX0NobU15UjVIYjBUNE42bjBMV3BkUnkybk1GVVNkamtNell0LVh5TGllc0RERHQtMFNvMUNvRXZFdk8tbkpRN21GY1pNZFJ3SHc2WmVaS2RSYlVyX1k0bmExMnlzNEZwV3lYQ1lmamNzc0RuSlNnNjJVY2J6a0pwX3lubTZIVV8zVjNNa0xsLXF5TXhzTGM2OVhmU1c3UGJvTFYwZk1ZNU1QYmRVMFJpWHNsRkFOSFA1Rk02NGJTWDc0a3N1NVkwTjhxTlhWS3NyZFBVcXlNQTFMY0pNVVNYYl9SUGFVNlVScnhZenRaWWIzS3hQVHZpWDg3WDROdzRSUDN0VEhRSko5ZjBRNVNCWEthWGdKeGUtZE9feHdNVk9HbUxOT0hXLUVnX3VF?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "88007963ae09",
-      "title": "醫生拆解頭頸癌2大高危一族 口腔現無痛白斑要留神",
-      "published": "2026-11-29T13:47:00+00:00",
-      "summary": "醫生拆解頭頸癌2大高危一族 口腔現無痛白斑要留神&nbsp;&nbsp;TVB",
-      "sources": [
-        {
-          "name": "TVB",
-          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNZU5Jd3dyX25zb0lMUWZsTHFsbGw0NGZhdzZlQzVLUm1GRmt6TmY3cTluT2NQNU1ud21nUHpzU1R4ZFFBUVRzRXFxSUNDN0ZkejA3U2ZkVUdHTVVBUWFFSVdtMXR2cnp4M2I1akJSZVBXTnROeW5OYnVhNndvUXZCME5Hc1ZvTUxBRVFvVUNKTXM3YldWeDV1bmxqY0RVRXRVcm9JWld4M0RpV3B4QnZXd3RsX1prMkRXeVN6LUpJN2t4bnE1Q3owcmNEVlRkNmVObDZCazVpUEhWQnFKTWk0Qkt4NHpKMzEzR09lNFFnV2lHSE00UjlmRS1laFVGYnNGdTB3bXZfNmIzbDRaYkc5RWJfOUJlNkF0LS1RaGhLUkRid2RWWVRBRi1jdVpqc2lXWGpfWlYxdVNSVm5BS1plNG92SkhwZzMzUG5RNVhYbEU?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "頭頸癌",
-          "keyword": "頭頸癌",
-          "related_drugs": [
-            {
-              "slug": "hydroxyurea",
-              "name": "Hydroxyurea",
-              "url": "/drugs/hydroxyurea/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e41214af84e4",
-      "title": "生酮飲食是否助長發炎？小鼠研究：關鍵在吃哪種脂肪 | 科技新報 - LINE TODAY",
-      "published": "2026-11-29T13:18:28+00:00",
-      "summary": "生酮飲食是否助長發炎？小鼠研究：關鍵在吃哪種脂肪 | 科技新報&nbsp;&nbsp;LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaZW5pNG1qdW81NHYxTUtGc1dXcFNjTHlDdWtiZnpXVWV4U1JNTzNoU1FaLVF4XzN3aF9KdzU4d1FwRHJMb21XRUpMZDlhSGdEMVNRNmJR?oc=5"
+          "name": "健康醫療網",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUDQ5ZGJQa0duRUhBakwtbjZSd2JwMUhzakh5QzZ1N2F2djdfUEVtTUZYTUlBajhia0VQRGF2c3FQYkJFSGpIT3RVbWRHdkhqVGhtOGRR?oc=5"
         }
       ],
       "matched_keywords": []
@@ -930,6 +1172,19 @@
       ]
     },
     {
+      "id": "f05f498b03fb",
+      "title": "熟齡女性養氣血補腎氣 一招踮腳尖運動",
+      "published": "2026-11-29T05:00:00+00:00",
+      "summary": "熟齡女性養氣血補腎氣 一招踮腳尖運動&nbsp;&nbsp;大紀元",
+      "sources": [
+        {
+          "name": "大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1idUxzVmprZVZyZDhCajdVZktOdDUyTU1sbkhRVkJHazBub1Y4NHFiYkhtXzhxaHFSakZuMU40cXRJMHZzSnFTcUx2Y3RJSWczSzZtYXBGVkVWTVdiQzFCRk130gFnQVVfeXFMUDk2TFJXLWFtZVBuZFpGN1lvUEN3Y2RXbEhJMlpCeXY0NDkzRXdfb2RZdXVXMXlKbkt5VDY4YjRsbXljWXpEVnpOLWdZdE5oYTl1UHVHSF9VX2tVRmQ5V0k1b1RoamJZdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "bd5e9a9a08ec",
       "title": "《危機曙光》11月26日開啟測試超大型硬派開放世界生存遊戲| 病毒爆發、文明崩壞1200平方公里末日廢土等你探索！搜刮物資、狩獵採集、建造基地打造武器與改裝裝甲載具對抗恐怖殭屍及變異怪物",
       "published": "2026-11-29T01:35:13+00:00",
@@ -938,6 +1193,19 @@
         {
           "name": "Mobile01",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tR2VMZjRoNlBNem8yeS1YakFKN1NhTXFtM0UtNXBLTHdpdGVBODZoamI1eWdIQnZGRVVhYWJpdktzZHB6LUwzbE1FeGpJVmY3RzN1YWtGUjVVVnRuRzJ6R0szUHVya2M?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0ff5cf395c57",
+      "title": "甲型流感的形狀 / 區聞海 - 20261129 - 作家專欄",
+      "published": "2026-11-28T20:30:00+00:00",
+      "summary": "甲型流感的形狀 / 區聞海 - 20261129 - 作家專欄&nbsp;&nbsp;明報新聞網",
+      "sources": [
+        {
+          "name": "明報新聞網",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTEYyVnFHZUZWazVhVThoaGZfNWNOcWh0X0V5d3BTRHo5LTZtZHFlV0hjTUszUUJBc3p3UUJjUnF3NU5sNkVkTFBFakFPZXdFTE5RLTMxbDhLblVCTHZNaHpiZTdJSXdaaXRzaUxaQVJUVjByTjJjRV9YVTBtUEp4ME82TmdIY2xrTlAtejFtTk5IRGZoS0hzRFZGcVE5M2Z4LWkzYVR3NWduZ05pSkhuaHQzNXZRUE80VkpGcXZsVFI2Z2FOVHdGckc0dXd2cXExZHhHbnFtWkk2cHV2Zkh5WC1Wa0JqWkZEU21MUUdNME14dVBlazVWZ3ZBNA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1042,17 +1310,57 @@
       "matched_keywords": []
     },
     {
-      "id": "426160363f73",
-      "title": "家中有人得流感怎避免被傳染？醫揭病毒量關鍵 9招降低全家中鏢風險",
-      "published": "2026-11-28T02:45:28+00:00",
-      "summary": "家中有人得流感怎避免被傳染？醫揭病毒量關鍵 9招降低全家中鏢風險&nbsp;&nbsp;元氣網",
+      "id": "3869489ae295",
+      "title": "莊哲男腸胃中心迎劉穎恆醫師高品質腸鏡 降低大腸癌風險",
+      "published": "2026-11-28T05:59:00+00:00",
+      "summary": "莊哲男腸胃中心迎劉穎恆醫師高品質腸鏡 降低大腸癌風險&nbsp;&nbsp;世界新聞網",
       "sources": [
         {
-          "name": "元氣網",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DVjVMMU1qM2ZrVWRxZm0wWF8teDhuQ2tHYm5uVF9hY2xjVk85VEtBOWRmdXdYZjRkSkNvdWlfd3M3TUxnem1RNUNDODNyS1JQcGxRT2FwSng2OTNM0gFiQVVfeXFMT2pPSm14MGZ6RzJCMk5rM0lhandQMkl1UVBOazVNU3B0TFB5WXJQY0d5Rkl2SW5tbmVOMEdJSlllNld3QW5GRXdMSWdRZnJZLU94a2JEMnExYjM1Y2R0MWw1OXc?oc=5"
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrX2c4OU5ZMW5vODRwZHZCZU1adXNmNlNjN21TTlR6QTREODlGOC1Gd2VrZGZDam1RNEtwMWRhSWdWRmFsYkkxSkdoSlkzZDZ0VGRiTmNkcUdwNXdTU2pRQ1h30gFnQVVfeXFMUGpRdUxGQmNnTFVYMzhWZWtiRlRKZGdvT2t1UTU1VE1ERXF4X3IxVGZtWkxMVndfNHdyYmhGemJYRVpmRi1kcFZQWXQ0X0MzT0RHUm5NM0pPX0R4MkstSzBUT2hMZkJlUQ?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸癌",
+          "related_drugs": [
+            {
+              "slug": "oteracil",
+              "name": "Oteracil",
+              "url": "/drugs/oteracil/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "腸癌",
+          "keyword": "腸癌",
+          "related_drugs": [
+            {
+              "slug": "oteracil",
+              "name": "Oteracil",
+              "url": "/drugs/oteracil/"
+            },
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fd456dac7a1e",
@@ -1063,6 +1371,19 @@
         {
           "name": "TechNews 科技新報",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTU82QS16aWswb19WLXVBS3hMLXctYXYwTzNHaG5CYnc0RWk0ZXJzSnhxa3hXbmhhZUN3dGNVdndyMEh6QU1oZTZLT24tLVF1Qkw5R2JiYlVTcjFsSElpMzJlUElNSlpVcTZseFlnalFCUzZJeTFfQVl1d0ljNGZpSDZ3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f20cc5469d8e",
+      "title": "柳丁、亞麻籽油為何能顧肺？營養師點名5種維生素，幫助提升免疫力 - TVBS 健康2.0",
+      "published": "2026-11-27T14:09:43+00:00",
+      "summary": "柳丁、亞麻籽油為何能顧肺？營養師點名5種維生素，幫助提升免疫力&nbsp;&nbsp;TVBS 健康2.0",
+      "sources": [
+        {
+          "name": "TVBS 健康2.0",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90Yi14WTNpYS1ScWI2LWdwTl9LM282SmhKdVBsZHpGaEY2VDBfS1FpUmlzQ0pqbW04Qm8ySFMya1hja3BBQmoxSTgtbkpJSnRBSFlqa2g2VTNndzVYTU1mMkpvaU9DMWFBYjJvQnRIMlFESGI2eVFtOQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1092,32 +1413,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "8c8e770ee8fa",
-      "title": "維生素C治感冒？吃過量傷腸胃",
-      "published": "2026-11-27T06:00:00+00:00",
-      "summary": "維生素C治感冒？吃過量傷腸胃&nbsp;&nbsp;世界新聞網維他命C一天吃多少最好？營養師解析高C蔬果與最佳吃法&nbsp;&nbsp;PeoPo 公民新聞",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1od0tnZ3V4blgteVJFeEZIT2hpZEE3dDRxcHk4WmFEU1E5cXFsd0RBQjRWRFYtZzRPTTNPM3UyMGVHdlF5Uzg4THBTcmJTVWNaYnFYZFRIV3ZOYXpCUjFQQU1n0gFnQVVfeXFMUEhIS2hIRGI2YS1KN05xNEZ5dnhVTjMzcndManNKb3Y4Tkh5b0dGVENRS3lrcHN3ZzFiSktQeHBQUl8tY1pLOXlWZmItblVLTlBIN3VwQUw5LXRQZ3RhNVJEdVFHcFdqdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒",
-          "related_drugs": [
-            {
-              "slug": "salicylamide",
-              "name": "Salicylamide",
-              "url": "/drugs/salicylamide/"
-            }
-          ]
-        }
-      ]
     },
     {
       "id": "be5d21e1182c",
@@ -1172,256 +1467,38 @@
       "matched_keywords": []
     },
     {
-      "id": "8649a1cfb731",
-      "title": "癌症心臟保護藥臨床療效分歧 常規預防面臨實證挑戰",
-      "published": "2026-11-27T02:34:21+00:00",
-      "summary": "癌症心臟保護藥臨床療效分歧 常規預防面臨實證挑戰&nbsp;&nbsp;商傳媒",
+      "id": "5a6207d28866",
+      "title": "感染第一型單純疱疹病毒 失智與阿茲海默症風險恐增48%",
+      "published": "2026-11-27T04:41:34+00:00",
+      "summary": "感染第一型單純疱疹病毒 失智與阿茲海默症風險恐增48%&nbsp;&nbsp;商傳媒",
       "sources": [
         {
           "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOHZCcFh3ZG5kWGNmN09OY0RtR2ZsdlV6blRiUzNqWE9zdHRkTUxFUHlHLWFlYVJTWm5pNENUclNTdzNJcnd3a2tKUWIwejl0Q1Rhdm5WQjZIUjl4VVVSbnBfV013b1BMSi03TVJiMnctb01idWtDbjdUbWt2bVpJeWpBSjRQYTFRckh3eG5GVzNXZ21nVGk5RjN4RVZEdm9FczJqa21uaEwzdGxGMUZXZ3poSjR1WHMxNi1wQ3ZRa1phdVo5Q2dHaDZEY2VoNGtoTi14eVVUbTZuUUNfemlST3duVG9TMENnSzNkMTVVOF9HeWVUNnRLMnotQlJSQ2JZaHdpS1pVdW9sd2VYWTVrTlBVSDhBNWgweXFBUXk1TDkzZkxhLV9BRVJDRWtyZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPMkpzdzhRM0YxNEd1TEZPQXdXUS1uRElqNmtUeGJfRUEteEJBNGdObXhiRkV0d0VqajBDVkJNeERJa0ljRGdINGVVVDM2UGZXZ3FIMHFLSmtSVG1mN0xocGNISGl6VG9URWlWOW52QjlZaXJVY0p2eVJsTkY2c0RLTGx6UW54UFlGZGZlREY3dmUxUEhNU2pOMmRHcE0yYk5CaWt3QnVpajRlRDBXdlpDeHhMVWNkWmJvQktPemNvbWhwaEc4bXVMNFY0SzhWVWd2LURWMTdmcHM0TlVuaGpnNnQ4TDlucUFWdVp2cG4xZ0E4Qnl1eHktclpUTWJZWmVYaFk1SEpYUVMtdVppNnFHNDVCaXFrQnIxaENjRXFLYzQwb3FkcUxuWG12dG5jbnpf?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症",
+          "name": "dementia",
+          "keyword": "阿茲海默症",
           "related_drugs": [
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "acitretin",
-              "name": "Acitretin",
-              "url": "/drugs/acitretin/"
-            },
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "paclitaxel",
-              "name": "Paclitaxel",
-              "url": "/drugs/paclitaxel/"
-            },
-            {
-              "slug": "cladribine",
-              "name": "Cladribine",
-              "url": "/drugs/cladribine/"
-            },
-            {
-              "slug": "oteracil",
-              "name": "Oteracil",
-              "url": "/drugs/oteracil/"
-            },
-            {
-              "slug": "amcinonide",
-              "name": "Amcinonide",
-              "url": "/drugs/amcinonide/"
-            },
-            {
-              "slug": "temozolomide",
-              "name": "Temozolomide",
-              "url": "/drugs/temozolomide/"
-            },
             {
               "slug": "gefitinib",
               "name": "Gefitinib",
               "url": "/drugs/gefitinib/"
-            },
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "失智",
+          "keyword": "失智",
+          "related_drugs": [
             {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "acebutolol",
-              "name": "Acebutolol",
-              "url": "/drugs/acebutolol/"
-            },
-            {
-              "slug": "metoprolol",
-              "name": "Metoprolol",
-              "url": "/drugs/metoprolol/"
-            },
-            {
-              "slug": "hydroxyprogesterone_caproate",
-              "name": "Hydroxyprogesterone caproate",
-              "url": "/drugs/hydroxyprogesterone-caproate/"
-            },
-            {
-              "slug": "durvalumab",
-              "name": "Durvalumab",
-              "url": "/drugs/durvalumab/"
-            },
-            {
-              "slug": "atezolizumab",
-              "name": "Atezolizumab",
-              "url": "/drugs/atezolizumab/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "ipilimumab",
-              "name": "Ipilimumab",
-              "url": "/drugs/ipilimumab/"
-            },
-            {
-              "slug": "clobetasone",
-              "name": "Clobetasone",
-              "url": "/drugs/clobetasone/"
-            },
-            {
-              "slug": "carbenoxolone",
-              "name": "Carbenoxolone",
-              "url": "/drugs/carbenoxolone/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            },
-            {
-              "slug": "interferon_beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "nebivolol",
-              "name": "Nebivolol",
-              "url": "/drugs/nebivolol/"
-            },
-            {
-              "slug": "dehydrocholic_acid",
-              "name": "Dehydrocholic acid",
-              "url": "/drugs/dehydrocholic-acid/"
-            },
-            {
-              "slug": "avelumab",
-              "name": "Avelumab",
-              "url": "/drugs/avelumab/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            },
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            },
-            {
-              "slug": "bevacizumab",
-              "name": "Bevacizumab",
-              "url": "/drugs/bevacizumab/"
-            },
-            {
-              "slug": "mannitol",
-              "name": "Mannitol",
-              "url": "/drugs/mannitol/"
-            },
-            {
-              "slug": "levamisole",
-              "name": "levamisole",
-              "url": "/drugs/levamisole/"
-            },
-            {
-              "slug": "oxytetracycline",
-              "name": "Oxytetracycline",
-              "url": "/drugs/oxytetracycline/"
-            },
-            {
-              "slug": "bempedoic_acid",
-              "name": "Bempedoic acid",
-              "url": "/drugs/bempedoic-acid/"
-            },
-            {
-              "slug": "ramucirumab",
-              "name": "Ramucirumab",
-              "url": "/drugs/ramucirumab/"
-            },
-            {
-              "slug": "cefmetazole",
-              "name": "Cefmetazole",
-              "url": "/drugs/cefmetazole/"
-            },
-            {
-              "slug": "benazepril",
-              "name": "Benazepril",
-              "url": "/drugs/benazepril/"
-            },
-            {
-              "slug": "vismodegib",
-              "name": "Vismodegib",
-              "url": "/drugs/vismodegib/"
-            },
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "pemetrexed",
-              "name": "Pemetrexed",
-              "url": "/drugs/pemetrexed/"
-            },
-            {
-              "slug": "hydroxyurea",
-              "name": "Hydroxyurea",
-              "url": "/drugs/hydroxyurea/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
             }
           ]
         }
@@ -1519,10 +1596,23 @@
       "matched_keywords": []
     },
     {
+      "id": "66dc25428621",
+      "title": "從保養品到保健食品，這幾年真的開始有年紀感了🤣",
+      "published": "2026-11-26T10:23:14+00:00",
+      "summary": "從保養品到保健食品，這幾年真的開始有年紀感了🤣&nbsp;&nbsp;Mobile01",
+      "sources": [
+        {
+          "name": "Mobile01",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIQU1CSGpXdFQ5Wm0tdmc4Z05TeDR0UFZPYTRPVXl1em5VaFRIbGRrOEVjMTZrYkN4VGhYb1NuOHJ4Z3ZXaFE3bHRaZkJNNHRDcnZKazZYdWo3UnVvMXo1RklLalcyVlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "5e80f39946f5",
       "title": "美國禽流感再現死亡病例 H5N1跨越乳牛群感染人類、人傳人風險仍低 - 客新聞 HakkaNews",
       "published": "2026-11-26T08:57:53+00:00",
-      "summary": "美國禽流感再現死亡病例 H5N1跨越乳牛群感染人類、人傳人風險仍低&nbsp;&nbsp;客新聞 HakkaNews美國牛傳人H5N1禽流感死亡案例全球首見&nbsp;&nbsp;蕃新聞美國近期有三人染H5N1高致病性禽流感 其中一人死亡&nbsp;&nbsp;TVB禽流感｜美華盛頓州3名乳牛場工人確診 一人死亡&nbsp;&nbsp;香港01世衛：美國報告3人感染禽流感 1死&nbsp;&nbsp;世界新聞網",
+      "summary": "美國禽流感再現死亡病例 H5N1跨越乳牛群感染人類、人傳人風險仍低&nbsp;&nbsp;客新聞 HakkaNews前往 Google 新聞瀏覽更多頭條新聞和觀點",
       "sources": [
         {
           "name": "客新聞 HakkaNews",
@@ -1530,6 +1620,71 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "fbb3a0c29cf4",
+      "title": "運動了卻沒變瘦，代表沒效果？研究發現：跑步8周，從肌肉到肝臟都在改變 | 數位時代 - LINE TODAY",
+      "published": "2026-11-26T07:45:15+00:00",
+      "summary": "運動了卻沒變瘦，代表沒效果？研究發現：跑步8周，從肌肉到肝臟都在改變 | 數位時代&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DWXZMTEZIVWkxQV9MM0Y5ckJ5c0pqaVFBM1FkNXdhc1MzX0Q5RmFsRjJma1RIUW5EMjBpanlPNTZpcXNDdmlsSTBWeXBjYmdyWXFIWHZ3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "03cc87d1cb51",
+      "title": "健身｜女性重訓防肌少症外也有這個好處 11萬人研究：每周重訓兩小時 降心梗風險近四成半",
+      "published": "2026-11-26T07:30:00+00:00",
+      "summary": "健身｜女性重訓防肌少症外也有這個好處 11萬人研究：每周重訓兩小時 降心梗風險近四成半&nbsp;&nbsp;am730",
+      "sources": [
+        {
+          "name": "am730",
+          "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOMzFTdzdCVGRTc2ZKVE41R2JFazJ0bE56NF9UOEZkbDZPX09IbW9raDUyRzM5cy1IbUdzV1RORDRMYTRPejF1NkdDc3MzeXpHSEFNM1FNcW1EY3diZV9QdzBuUVFlOTZZaWZzNmJ5SnhLb0MxTTlDTEJpaEYxMjY1MnZzME9SWEhqdElMNHFrcnhiNmo5UDJKRG9fWkJpYnFqQzRTcFR5d0JyOFMyd01ILUtwc3JTMUxiZDAyclRaVno4azBZTmM5NXR5bkxWYTNxT0U2MVhRSDFpbEJNUlkwejdDNU5ZejIydzhxNmY2Y1hSR3hNZURGTEs0cXIyV3RzYzBUSVFWWTJMcmNMVEthMmhlWjh0eHBHMlJLZVZnTHJYaTBPbWpaaFBROXBpQV9Rc1FVd1RRMVpIY2NGVUxnS0J0d0JXNGtIcEgxTm8zV1VGZXdhLUNYY2lxTU9LY2dpdmhZcThsbjl3RGEyYjI3M1ZJaWNoank3MmlNNUI4Q0Y4czFqaXJxTndZdkg3dUticXF3a2M2T1d2U29LWm9xdDU1Y28xbWsxemliNXBnc0JfaFBzb1U3ZFU3ZmkyVU5HZXRhR2xkRE90ZExxNEM1d1ZaaWw5SkV6ODk1QkQ5NlNaZ2luU2huNTJFcjJSMnV5UlYxT0NuYjJCMWt0b1gtMUdLRkhta210NVFKTWZ5LVVWdDZlWUlRZHJXR3lESGZUMlB4T0pn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心梗",
+          "related_drugs": [
+            {
+              "slug": "ouabain",
+              "name": "Ouabain",
+              "url": "/drugs/ouabain/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eedeb51293cb",
+      "title": "維他命C一天吃多少最好？營養師解析高C蔬果與最佳吃法 - PeoPo 公民新聞",
+      "published": "2026-11-26T06:40:00+00:00",
+      "summary": "維他命C一天吃多少最好？營養師解析高C蔬果與最佳吃法&nbsp;&nbsp;PeoPo 公民新聞維生素C治感冒？吃過量傷腸胃&nbsp;&nbsp;世界新聞網",
+      "sources": [
+        {
+          "name": "PeoPo 公民新聞",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHdFU5SzdVNkZ2RGZ4UjRlQ29UMjNvYmUzYzdybnMtZ21RVnIwdUhBZ3dkWkluN0h5MnFPT1hMVnQyLUF0YnNDbg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": [
+            {
+              "slug": "salicylamide",
+              "name": "Salicylamide",
+              "url": "/drugs/salicylamide/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "50e50e28a11d",
@@ -1566,6 +1721,19 @@
         {
           "name": "自由健康網",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UQzhudEtIaFRLUUhZNXlONVNmQVBNeXk3MHhlQktrazZvX2YwQ0xjQUdZb2d1Sm96MG80RXA2bUV5VmszSVVsSjc1X0RfOHlQOVUyYTVYeXNGeHFvTDlTUzgzS2U?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ac7bbc492bec",
+      "title": "心理健康︱親睹同事猝死衝擊一幕男子反覆頭痛活在焦慮慘被家人斥扮病醫生揭成因：1類人常見",
+      "published": "2026-11-26T04:48:18+00:00",
+      "summary": "心理健康︱親睹同事猝死衝擊一幕男子反覆頭痛活在焦慮慘被家人斥扮病醫生揭成因：1類人常見&nbsp;&nbsp;香港經濟日報HKET",
+      "sources": [
+        {
+          "name": "香港經濟日報HKET",
+          "link": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxQSEEwdWh4ZDBFUG8tRmNfVHk5enZ0SGhHbHp2NTItd1B3YVE0TVJ5RlBBMEdWRDlfT0V0SldvQV9sejEtUW0xakhpR1U4VGM3YjZBQU44NmhQaXdQTDFQanZObW1YcWdEd1lRTktXNjVVRHNwbDR6N1VBOUM2NllHWFdnUFZVd1h5Wmx6b0xnZGJZY3VXR0ZrWERzSEpENDVOUTB3TWN0UHRtX2cwM21jVS1KUUkxTkhfd3dta1hPc1lGalZoX1JldHZyYkVseXFSc1dfbXlpWFFhT1doOExwUkZmdFRTWU9xeFczTVJGX3Q3YkE1RHNHMWVMeFBxNWhtLVZzYXRtM2tpSXRCeS1FRWxhODRpWUx3b1NaOTRQQTVTWTRpMEhrSHM1Q09NZ1R3SVA0NmNVaGowUjVOQ0VpT2FiZFdYUWJWR1k0Y0pUR2xycEIzR2ctaERlU0VjSnBqREN6Zk81QTU2bEpudzU2S3FUd1dPTTAxMERqdVhMaGY2M3g5a2NpZ2tVd29hSnNtbXNEU2tTNUlVdEgzXzNGblpaNkp4eEJDWmFiTVZNUjdBZU8wWUpORURFZ1AtamkzZ05mUnpNVVBSN0t4clJVR1dUU3RKR18xSFQzR1Jqd2JwVXR0U0ttamdqNGh2Um5Fb0puQ29NeHAtVWlxeEY5YkRVdV9KbFRxTmxCa0lPQnBFZ1ViTFpleE1wa2ZqUWpQdExodGl2bERVSFlBZ0FGM0hOb0ZydVpCRFpFeGR2R2ZKbWN4amVnbVFJc0t5bWxJS3J2V0NfNjlRUzZRRG0zSnNDQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2186,30 +2354,441 @@
       "matched_keywords": []
     },
     {
-      "id": "1233a035fbb6",
-      "title": "孩子從小愛閱讀好處多！研究揭記憶力、 學業表現較佳抑鬱徵狀也較少",
-      "published": "2026-11-24T22:40:03+00:00",
-      "summary": "孩子從小愛閱讀好處多！研究揭記憶力、 學業表現較佳抑鬱徵狀也較少&nbsp;&nbsp;巴士的報",
+      "id": "c6d6d2a3da36",
+      "title": "握力訓練為什麼是心臟科醫師暗自追蹤的「全身健康指標」？從這個最容易被忽略的部位開始，才能提早發現代謝與心血管的真實狀態 - 墨新聞-MORE News",
+      "published": "2026-12-01T03:00:57+00:00",
+      "summary": "握力訓練為什麼是心臟科醫師暗自追蹤的「全身健康指標」？從這個最容易被忽略的部位開始，才能提早發現代謝與心血管的真實狀態&nbsp;&nbsp;墨新聞-MORE News",
       "sources": [
         {
-          "name": "巴士的報",
-          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNY3ZfeVVZaWhLQ2UzTVM2b2NTNTFMVlJDSkY1ZG1Vc1dMSDktUkQ3eEFOb2dvSllSNmhVeTJVblU2NFdqSjNBVnhoTjlOZldPNzg4c2pvYm5oMWVwZFlubG40c19hZE14bE9FODhQZ0tucEM0Vy0wYXdsamRFMVlDNFU5dVRiWDRGYlotQmd2X196bFQ2Y3Q3VFRSeW81ZlF0cVZBRDVzV21jbjUxNW9maTBEZGNOS1hXeFpUY1lQSHlkdnJlX2ZYa1hFb3E3MWEycFgwUWRTOXNITklqS2pZLWliMWxqMlluc0lEUWdJY0tEME9fd0tuTURiZkVnWk4xWnZ2bExCUjlfclFIZ3lRMG1icm12dHBiM21adkZWRkNzN2dRbGVGbnFtMTgyeDlhdmZxSzcxT0VYMGF1Zzl6dmRFQkJlNy10cXV3VWVxWlpsbU9QaVBUdVNKN2JmeVVldHpkc01kNWNWTlVJV3c?oc=5"
+          "name": "墨新聞-MORE News",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GaG1va3pPSXdlQnhObEh0UEE2MUx6SEZfS3Y2V1UzUDBnSTQwUjJzcXN1U19lTzQxc1FHV3RHMXpBQQ?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular",
+          "keyword": "心血管",
+          "related_drugs": [
+            {
+              "slug": "isosorbide_dinitrate",
+              "name": "Isosorbide dinitrate",
+              "url": "/drugs/isosorbide-dinitrate/"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "aa3281b6c15e",
-      "title": "愛丁堡大學研究：髓鞘腫脹可逆轉，鈉離子通道可能是決定生死的關鍵 - BigGo 財經",
-      "published": "2026-11-24T11:09:00+00:00",
-      "summary": "愛丁堡大學研究：髓鞘腫脹可逆轉，鈉離子通道可能是決定生死的關鍵&nbsp;&nbsp;BigGo 財經",
+      "id": "7ffca0a2343a",
+      "title": "研究：移除特殊蛋白質 或減輕阿茲海默症神經損傷",
+      "published": "2026-11-30T05:47:00+00:00",
+      "summary": "研究：移除特殊蛋白質 或減輕阿茲海默症神經損傷&nbsp;&nbsp;自由健康網與時間競賽的腦部防衛戰 新藥為阿茲海默症患者重燃曙光&nbsp;&nbsp;明報健康網阿茲海默症有望降級慢性病？各大藥廠押注預防性試驗，有望改寫大腦退化命運 | 科技新報&nbsp;&nbsp;LINE TODAY阿茲海默症試驗趁病徵未現用藥 兩藥廠初步結果料 2027 年起出爐&nbsp;&nbsp;unwire失智症新藥要打多久？醫揭18個月觀察期 符合條件可停藥&nbsp;&nbsp;TVBS新聞",
       "sources": [
         {
-          "name": "BigGo 財經",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BdDRmajhUNTItMGJsVEZlSXBIc1pYSVRKM1VTcHEtaXhVakpFR2drNi1TTHFLS0k4WUdOWG8zNWpBYjlYU05VQWtQaUpYcktEUzFVdnpybEdlcmJlNjEw?oc=5"
+          "name": "自由健康網",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WcFYzZk9NdER1ZjNxdUxkTi1haTBTSDRIZmphTTJQbFg3cGxSUXRieHphd2huWnNlbE9Kc2xyYV9hMDIwa05Pa2p2UzlRYTB0YzltalFJUklCSW5xODhTOWlHNEU?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "dementia",
+          "keyword": "失智症",
+          "related_drugs": [
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "阿茲海默症",
+          "keyword": "阿茲海默症",
+          "related_drugs": [
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "失智",
+          "keyword": "失智",
+          "related_drugs": [
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ed538c883f7",
+      "title": "腦中風｜30歲男右手無力以為唔夠瞓 年輕中風率急升83% 醫生揭3症狀不要當成「太攰」",
+      "published": "2026-11-30T01:00:00+00:00",
+      "summary": "腦中風｜30歲男右手無力以為唔夠瞓 年輕中風率急升83% 醫生揭3症狀不要當成「太攰」&nbsp;&nbsp;am730前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "sources": [
+        {
+          "name": "am730",
+          "link": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxPc3pzWnlQZUlwMDdMRnZOQVJzc1BQdGNpYndnQ3BDOHdWdzJvYWFBdFh0cm5KeDBKMGZvdV8yeVBROVBITlFQUGhlRVlIc2IxQXdWTEZ5X09NU3BMZnZ4aFR0cjZEcTMxd2IwTldXWHp4UEs2cmg3YmQyMnk2eTh4UVllejdESThSclBCREMwemVjZkZiYWhFdWJaRUJ1bWFuNHZXaWM3SlVEN1A4S3JJcjc1U2E1djAwYlE1TTZoazVjNElvVHhWZjZmRWFxMEo0QndtbmN1VFBvSUxmdjhSMk0wbTFyaDlHb1hWZEZfcnhyRHZrbFY0TlpMZGpQU1h5cU5UT3ZvTDA3aWRrb1pVbU5TREM4WlRiN05VZUNVd2p5UGo0NHEyejRpX3VnX3hGVU1GRHZkUno1bHNnbHNEMjh3MWY4NnE5VHRqUDBZRTMyOUFfWU9na2gyNVZ4SU9pM214d2NkbUhlZ0N6NV8zNzhvOHBZaWdMQzhUQXBWTGtjX2NnUk5uUEFLLThRVzVOZjB4WDFiVWlxZktnLWQyUzEzelI0UTgxOVRaU0NHNE1GbkpGMkhKMnBxMm0zcmhWRFpPM2F2SFl4S2EtZVkwUlUwSUhMM1dUVGNnUTFUT0UyYnpXTWRSUjdLbTY1NDQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "dipyridamole",
+              "name": "Dipyridamole",
+              "url": "/drugs/dipyridamole/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "腦中風",
+          "keyword": "腦中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            },
+            {
+              "slug": "dipyridamole",
+              "name": "Dipyridamole",
+              "url": "/drugs/dipyridamole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88007963ae09",
+      "title": "醫生拆解頭頸癌2大高危一族 口腔現無痛白斑要留神",
+      "published": "2026-11-29T13:47:00+00:00",
+      "summary": "醫生拆解頭頸癌2大高危一族 口腔現無痛白斑要留神&nbsp;&nbsp;TVB",
+      "sources": [
+        {
+          "name": "TVB",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNZU5Jd3dyX25zb0lMUWZsTHFsbGw0NGZhdzZlQzVLUm1GRmt6TmY3cTluT2NQNU1ud21nUHpzU1R4ZFFBUVRzRXFxSUNDN0ZkejA3U2ZkVUdHTVVBUWFFSVdtMXR2cnp4M2I1akJSZVBXTnROeW5OYnVhNndvUXZCME5Hc1ZvTUxBRVFvVUNKTXM3YldWeDV1bmxqY0RVRXRVcm9JWld4M0RpV3B4QnZXd3RsX1prMkRXeVN6LUpJN2t4bnE1Q3owcmNEVlRkNmVObDZCazVpUEhWQnFKTWk0Qkt4NHpKMzEzR09lNFFnV2lHSE00UjlmRS1laFVGYnNGdTB3bXZfNmIzbDRaYkc5RWJfOUJlNkF0LS1RaGhLUkRid2RWWVRBRi1jdVpqc2lXWGpfWlYxdVNSVm5BS1plNG92SkhwZzMzUG5RNVhYbEU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "頭頸癌",
+          "keyword": "頭頸癌",
+          "related_drugs": [
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "paclitaxel",
+              "name": "Paclitaxel",
+              "url": "/drugs/paclitaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c8e770ee8fa",
+      "title": "維生素C治感冒？吃過量傷腸胃",
+      "published": "2026-11-27T06:00:00+00:00",
+      "summary": "維生素C治感冒？吃過量傷腸胃&nbsp;&nbsp;世界新聞網維他命C一天吃多少最好？營養師解析高C蔬果與最佳吃法&nbsp;&nbsp;PeoPo 公民新聞",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1od0tnZ3V4blgteVJFeEZIT2hpZEE3dDRxcHk4WmFEU1E5cXFsd0RBQjRWRFYtZzRPTTNPM3UyMGVHdlF5Uzg4THBTcmJTVWNaYnFYZFRIV3ZOYXpCUjFQQU1n0gFnQVVfeXFMUEhIS2hIRGI2YS1KN05xNEZ5dnhVTjMzcndManNKb3Y4Tkh5b0dGVENRS3lrcHN3ZzFiSktQeHBQUl8tY1pLOXlWZmItblVLTlBIN3VwQUw5LXRQZ3RhNVJEdVFHcFdqdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": [
+            {
+              "slug": "salicylamide",
+              "name": "Salicylamide",
+              "url": "/drugs/salicylamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8649a1cfb731",
+      "title": "癌症心臟保護藥臨床療效分歧 常規預防面臨實證挑戰",
+      "published": "2026-11-27T02:34:21+00:00",
+      "summary": "癌症心臟保護藥臨床療效分歧 常規預防面臨實證挑戰&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOHZCcFh3ZG5kWGNmN09OY0RtR2ZsdlV6blRiUzNqWE9zdHRkTUxFUHlHLWFlYVJTWm5pNENUclNTdzNJcnd3a2tKUWIwejl0Q1Rhdm5WQjZIUjl4VVVSbnBfV013b1BMSi03TVJiMnctb01idWtDbjdUbWt2bVpJeWpBSjRQYTFRckh3eG5GVzNXZ21nVGk5RjN4RVZEdm9FczJqa21uaEwzdGxGMUZXZ3poSjR1WHMxNi1wQ3ZRa1phdVo5Q2dHaDZEY2VoNGtoTi14eVVUbTZuUUNfemlST3duVG9TMENnSzNkMTVVOF9HeWVUNnRLMnotQlJSQ2JZaHdpS1pVdW9sd2VYWTVrTlBVSDhBNWgweXFBUXk1TDkzZkxhLV9BRVJDRWtyZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "acitretin",
+              "name": "Acitretin",
+              "url": "/drugs/acitretin/"
+            },
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "irbesartan",
+              "name": "Irbesartan",
+              "url": "/drugs/irbesartan/"
+            },
+            {
+              "slug": "paclitaxel",
+              "name": "Paclitaxel",
+              "url": "/drugs/paclitaxel/"
+            },
+            {
+              "slug": "cladribine",
+              "name": "Cladribine",
+              "url": "/drugs/cladribine/"
+            },
+            {
+              "slug": "oteracil",
+              "name": "Oteracil",
+              "url": "/drugs/oteracil/"
+            },
+            {
+              "slug": "amcinonide",
+              "name": "Amcinonide",
+              "url": "/drugs/amcinonide/"
+            },
+            {
+              "slug": "temozolomide",
+              "name": "Temozolomide",
+              "url": "/drugs/temozolomide/"
+            },
+            {
+              "slug": "gefitinib",
+              "name": "Gefitinib",
+              "url": "/drugs/gefitinib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "acebutolol",
+              "name": "Acebutolol",
+              "url": "/drugs/acebutolol/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "Metoprolol",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "hydroxyprogesterone_caproate",
+              "name": "Hydroxyprogesterone caproate",
+              "url": "/drugs/hydroxyprogesterone-caproate/"
+            },
+            {
+              "slug": "durvalumab",
+              "name": "Durvalumab",
+              "url": "/drugs/durvalumab/"
+            },
+            {
+              "slug": "atezolizumab",
+              "name": "Atezolizumab",
+              "url": "/drugs/atezolizumab/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "ipilimumab",
+              "name": "Ipilimumab",
+              "url": "/drugs/ipilimumab/"
+            },
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            },
+            {
+              "slug": "carbenoxolone",
+              "name": "Carbenoxolone",
+              "url": "/drugs/carbenoxolone/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            },
+            {
+              "slug": "interferon_beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "nebivolol",
+              "name": "Nebivolol",
+              "url": "/drugs/nebivolol/"
+            },
+            {
+              "slug": "dehydrocholic_acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            },
+            {
+              "slug": "avelumab",
+              "name": "Avelumab",
+              "url": "/drugs/avelumab/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "carboplatin",
+              "name": "Carboplatin",
+              "url": "/drugs/carboplatin/"
+            },
+            {
+              "slug": "gemcitabine",
+              "name": "Gemcitabine",
+              "url": "/drugs/gemcitabine/"
+            },
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            },
+            {
+              "slug": "bevacizumab",
+              "name": "Bevacizumab",
+              "url": "/drugs/bevacizumab/"
+            },
+            {
+              "slug": "mannitol",
+              "name": "Mannitol",
+              "url": "/drugs/mannitol/"
+            },
+            {
+              "slug": "levamisole",
+              "name": "levamisole",
+              "url": "/drugs/levamisole/"
+            },
+            {
+              "slug": "oxytetracycline",
+              "name": "Oxytetracycline",
+              "url": "/drugs/oxytetracycline/"
+            },
+            {
+              "slug": "bempedoic_acid",
+              "name": "Bempedoic acid",
+              "url": "/drugs/bempedoic-acid/"
+            },
+            {
+              "slug": "ramucirumab",
+              "name": "Ramucirumab",
+              "url": "/drugs/ramucirumab/"
+            },
+            {
+              "slug": "cefmetazole",
+              "name": "Cefmetazole",
+              "url": "/drugs/cefmetazole/"
+            },
+            {
+              "slug": "benazepril",
+              "name": "Benazepril",
+              "url": "/drugs/benazepril/"
+            },
+            {
+              "slug": "vismodegib",
+              "name": "Vismodegib",
+              "url": "/drugs/vismodegib/"
+            },
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "pemetrexed",
+              "name": "Pemetrexed",
+              "url": "/drugs/pemetrexed/"
+            },
+            {
+              "slug": "hydroxyurea",
+              "name": "Hydroxyurea",
+              "url": "/drugs/hydroxyurea/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "058d61db9dd5",
@@ -2237,59 +2816,6 @@
               "slug": "dipyridamole",
               "name": "Dipyridamole",
               "url": "/drugs/dipyridamole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3869489ae295",
-      "title": "莊哲男腸胃中心迎劉穎恆醫師高品質腸鏡 降低大腸癌風險",
-      "published": "2026-11-28T05:59:00+00:00",
-      "summary": "莊哲男腸胃中心迎劉穎恆醫師高品質腸鏡 降低大腸癌風險&nbsp;&nbsp;世界新聞網",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrX2c4OU5ZMW5vODRwZHZCZU1adXNmNlNjN21TTlR6QTREODlGOC1Gd2VrZGZDam1RNEtwMWRhSWdWRmFsYkkxSkdoSlkzZDZ0VGRiTmNkcUdwNXdTU2pRQ1h30gFnQVVfeXFMUGpRdUxGQmNnTFVYMzhWZWtiRlRKZGdvT2t1UTU1VE1ERXF4X3IxVGZtWkxMVndfNHdyYmhGemJYRVpmRi1kcFZQWXQ0X0MzT0RHUm5NM0pPX0R4MkstSzBUT2hMZkJlUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "大腸癌",
-          "related_drugs": [
-            {
-              "slug": "oteracil",
-              "name": "Oteracil",
-              "url": "/drugs/oteracil/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "腸癌",
-          "keyword": "腸癌",
-          "related_drugs": [
-            {
-              "slug": "oteracil",
-              "name": "Oteracil",
-              "url": "/drugs/oteracil/"
-            },
-            {
-              "slug": "carboplatin",
-              "name": "Carboplatin",
-              "url": "/drugs/carboplatin/"
-            },
-            {
-              "slug": "gemcitabine",
-              "name": "Gemcitabine",
-              "url": "/drugs/gemcitabine/"
-            },
-            {
-              "slug": "hydroxyurea",
-              "name": "Hydroxyurea",
-              "url": "/drugs/hydroxyurea/"
             }
           ]
         }
@@ -2326,32 +2852,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "03cc87d1cb51",
-      "title": "健身｜女性重訓防肌少症外也有這個好處 11萬人研究：每周重訓兩小時 降心梗風險近四成半",
-      "published": "2026-11-26T07:30:00+00:00",
-      "summary": "健身｜女性重訓防肌少症外也有這個好處 11萬人研究：每周重訓兩小時 降心梗風險近四成半&nbsp;&nbsp;am730",
-      "sources": [
-        {
-          "name": "am730",
-          "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOMzFTdzdCVGRTc2ZKVE41R2JFazJ0bE56NF9UOEZkbDZPX09IbW9raDUyRzM5cy1IbUdzV1RORDRMYTRPejF1NkdDc3MzeXpHSEFNM1FNcW1EY3diZV9QdzBuUVFlOTZZaWZzNmJ5SnhLb0MxTTlDTEJpaEYxMjY1MnZzME9SWEhqdElMNHFrcnhiNmo5UDJKRG9fWkJpYnFqQzRTcFR5d0JyOFMyd01ILUtwc3JTMUxiZDAyclRaVno4azBZTmM5NXR5bkxWYTNxT0U2MVhRSDFpbEJNUlkwejdDNU5ZejIydzhxNmY2Y1hSR3hNZURGTEs0cXIyV3RzYzBUSVFWWTJMcmNMVEthMmhlWjh0eHBHMlJLZVZnTHJYaTBPbWpaaFBROXBpQV9Rc1FVd1RRMVpIY2NGVUxnS0J0d0JXNGtIcEgxTm8zV1VGZXdhLUNYY2lxTU9LY2dpdmhZcThsbjl3RGEyYjI3M1ZJaWNoank3MmlNNUI4Q0Y4czFqaXJxTndZdkg3dUticXF3a2M2T1d2U29LWm9xdDU1Y28xbWsxemliNXBnc0JfaFBzb1U3ZFU3ZmkyVU5HZXRhR2xkRE90ZExxNEM1d1ZaaWw5SkV6ODk1QkQ5NlNaZ2luU2huNTJFcjJSMnV5UlYxT0NuYjJCMWt0b1gtMUdLRkhta210NVFKTWZ5LVVWdDZlWUlRZHJXR3lESGZUMlB4T0pn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "心梗",
-          "related_drugs": [
-            {
-              "slug": "ouabain",
-              "name": "Ouabain",
-              "url": "/drugs/ouabain/"
             }
           ]
         }
@@ -3504,44 +4004,6 @@
       ]
     },
     {
-      "id": "5a6207d28866",
-      "title": "感染第一型單純疱疹病毒 失智與阿茲海默症風險恐增48%",
-      "published": "2026-11-27T04:41:34+00:00",
-      "summary": "感染第一型單純疱疹病毒 失智與阿茲海默症風險恐增48%&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPMkpzdzhRM0YxNEd1TEZPQXdXUS1uRElqNmtUeGJfRUEteEJBNGdObXhiRkV0d0VqajBDVkJNeERJa0ljRGdINGVVVDM2UGZXZ3FIMHFLSmtSVG1mN0xocGNISGl6VG9URWlWOW52QjlZaXJVY0p2eVJsTkY2c0RLTGx6UW54UFlGZGZlREY3dmUxUEhNU2pOMmRHcE0yYk5CaWt3QnVpajRlRDBXdlpDeHhMVWNkWmJvQktPemNvbWhwaEc4bXVMNFY0SzhWVWd2LURWMTdmcHM0TlVuaGpnNnQ4TDlucUFWdVp2cG4xZ0E4Qnl1eHktclpUTWJZWmVYaFk1SEpYUVMtdVppNnFHNDVCaXFrQnIxaENjRXFLYzQwb3FkcUxuWG12dG5jbnpf?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "dementia",
-          "keyword": "阿茲海默症",
-          "related_drugs": [
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "失智",
-          "keyword": "失智",
-          "related_drugs": [
-            {
-              "slug": "gefitinib",
-              "name": "Gefitinib",
-              "url": "/drugs/gefitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "606c1bbb5473",
       "title": "科學家追蹤超10萬人30年發現：心梗、卒中預警可提前30年",
       "published": "2026-11-25T08:00:00+00:00",
@@ -4385,32 +4847,6 @@
               "slug": "zanubrutinib",
               "name": "Zanubrutinib",
               "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "eedeb51293cb",
-      "title": "維他命C一天吃多少最好？營養師解析高C蔬果與最佳吃法 - PeoPo 公民新聞",
-      "published": "2026-11-26T06:40:00+00:00",
-      "summary": "維他命C一天吃多少最好？營養師解析高C蔬果與最佳吃法&nbsp;&nbsp;PeoPo 公民新聞吃保健品增抵抗力？ 醫揭改變「關鍵習慣」4事降發炎&nbsp;&nbsp;ETtoday健康雲維生素C治感冒？吃過量傷腸胃&nbsp;&nbsp;世界新聞網秋冬病毒來襲 預防感冒服維他命C無用！補充一個分量症狀降15% 專家推介兩款保健品 病程縮短3日&nbsp;&nbsp;myTV SUPER健康網》感冒別狂吃維生素C！ 醫破迷思：攝取過量反增2風險&nbsp;&nbsp;自由健康網",
-      "sources": [
-        {
-          "name": "PeoPo 公民新聞",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHdFU5SzdVNkZ2RGZ4UjRlQ29UMjNvYmUzYzdybnMtZ21RVnIwdUhBZ3dkWkluN0h5MnFPT1hMVnQyLUF0YnNDbg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒",
-          "related_drugs": [
-            {
-              "slug": "salicylamide",
-              "name": "Salicylamide",
-              "url": "/drugs/salicylamide/"
             }
           ]
         }

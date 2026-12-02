@@ -3,9 +3,9 @@ layout: default
 title: "中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。12 則新聞、2 個相關藥物。"
+description: "中風 (stroke) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # 中風 (stroke) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>12 則</strong>相關新聞報導，2 個相關藥物。
+<strong>中風 (stroke)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-01
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
+
+### [中風人數恐在2050年翻倍！1族群風險增 高血壓.肥胖.糖尿病別輕忽](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5)
+
+2026-12-01
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5)
+
+---
 
 ### [腦中風｜30歲男右手無力以為唔夠瞓 年輕中風率急升83% 醫生揭3症狀不要當成「太攰」](https://news.google.com/rss/articles/CBMi7wNBVV95cUxPc3pzWnlQZUlwMDdMRnZOQVJzc1BQdGNpYndnQ3BDOHdWdzJvYWFBdFh0cm5KeDBKMGZvdV8yeVBROVBITlFQUGhlRVlIc2IxQXdWTEZ5X09NU3BMZnZ4aFR0cjZEcTMxd2IwTldXWHp4UEs2cmg3YmQyMnk2eTh4UVllejdESThSclBCREMwemVjZkZiYWhFdWJaRUJ1bWFuNHZXaWM3SlVEN1A4S3JJcjc1U2E1djAwYlE1TTZoazVjNElvVHhWZjZmRWFxMEo0QndtbmN1VFBvSUxmdjhSMk0wbTFyaDlHb1hWZEZfcnhyRHZrbFY0TlpMZGpQU1h5cU5UT3ZvTDA3aWRrb1pVbU5TREM4WlRiN05VZUNVd2p5UGo0NHEyejRpX3VnX3hGVU1GRHZkUno1bHNnbHNEMjh3MWY4NnE5VHRqUDBZRTMyOUFfWU9na2gyNVZ4SU9pM214d2NkbUhlZ0N6NV8zNzhvOHBZaWdMQzhUQXBWTGtjX2NnUk5uUEFLLThRVzVOZjB4WDFiVWlxZktnLWQyUzEzelI0UTgxOVRaU0NHNE1GbkpGMkhKMnBxMm0zcmhWRFpPM2F2SFl4S2EtZVkwUlUwSUhMM1dUVGNnUTFUT0UyYnpXTWRSUjdLbTY1NDQ?oc=5)
 

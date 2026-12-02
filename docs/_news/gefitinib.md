@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Gefitinib 的相關健康新聞報導。原適應症：具 EGFR-TK 突變之局部侵犯性或轉移性非小細胞肺癌（NSCLC）第一線治療；先前接受化學治療後...。預測適應症 9 個。"
 permalink: /news/gefitinib/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Gefitinib 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="Gefitinib 有什麼相關新聞？">
-<strong>Gefitinib</strong> 目前有 <strong>69 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Gefitinib</strong> 目前有 <strong>71 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ last_modified_at: 2026-12-01
 <p><a href="{{ '/drugs/gefitinib/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（69 則）
+## 相關新聞（71 則）
+
+### [144萬人研究揭常做1種運動 降13種癌症風險兼護腦 醫生教3階段運動方法養成習慣](https://news.google.com/rss/articles/CBMi6ANBVV95cUxQdW0yZ05fUm5fa0p2NURUQThjclFiMTM4R3ZPMTVTeC02UXE5elBoSE9KMWRYM2ZvbG5NSUVVNkxvaF9acmxtaEhROWxlckRnLUNUamtNS1F0ajRzRGNkNkd5U3BEajFsV3pwLTNiM0x1NVJpblMzc1ZKa2JHanBKZ0FMZVJvanJSMTZidU1hZmdDOFRIVDA1WWxvdzVuUm1RWkxkS09lbmotVmR4c21lM1JZT2NYcWI0UFZ4Z3pfUnQtT1czQWJ6dm0ydFZQNXEtYkk5UjY4aWlwamFXZ25lTVFQckY1cTEtSE5YWnlrV3hQVnNzY0N6dVRzMm50MW1hdFNjUWV4QVBIaC05eGRidEJ6SGllQlZTRUR0Vk9zVGtOM3RNWnZIaWdUelBZTUtXZ3Z0aFEwSy16UXVITG43TEsyUkk2QTFiR3hYcDVvVUw5R0RSZlhQREFQekxDSGpZQ2JBaG4tWktMNF8zQ0o3ZElaRkhjYWVTaHpfR3FUYUhfcnhIeDhpWXotdGs4dUhVZTBlWU9zMEdxWjNfZGFhTHc0LVZNNjU1Z2dUTkZvOVRSNWZuWDdCSEZKcTVINzZDLU1UZkJ1c3JXRDdkY0g0eS1SWTBlS2NJOUZESGUxbEMyN0JGYnFDTtIBjwFBVV95cUxQQWMwd3Zxand0WUEtM193ZFFRRHFuYkpwWDhiODZHNFlpemFCcFlubE9IaF9CMFN4LWFvWkN1RXgxTGtTeFZFc0phSWVqR3V6TGVLa1dMNXhqX09raXBucjgtenA4U1BkNEQydEZLMmx4TkdUNWxDaU82UmpRczh2YmljMW1CMEw0TmRFd1J4aw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">癌症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi6ANBVV95cUxQdW0yZ05fUm5fa0p2NURUQThjclFiMTM4R3ZPMTVTeC02UXE5elBoSE9KMWRYM2ZvbG5NSUVVNkxvaF9acmxtaEhROWxlckRnLUNUamtNS1F0ajRzRGNkNkd5U3BEajFsV3pwLTNiM0x1NVJpblMzc1ZKa2JHanBKZ0FMZVJvanJSMTZidU1hZmdDOFRIVDA1WWxvdzVuUm1RWkxkS09lbmotVmR4c21lM1JZT2NYcWI0UFZ4Z3pfUnQtT1czQWJ6dm0ydFZQNXEtYkk5UjY4aWlwamFXZ25lTVFQckY1cTEtSE5YWnlrV3hQVnNzY0N6dVRzMm50MW1hdFNjUWV4QVBIaC05eGRidEJ6SGllQlZTRUR0Vk9zVGtOM3RNWnZIaWdUelBZTUtXZ3Z0aFEwSy16UXVITG43TEsyUkk2QTFiR3hYcDVvVUw5R0RSZlhQREFQekxDSGpZQ2JBaG4tWktMNF8zQ0o3ZElaRkhjYWVTaHpfR3FUYUhfcnhIeDhpWXotdGs4dUhVZTBlWU9zMEdxWjNfZGFhTHc0LVZNNjU1Z2dUTkZvOVRSNWZuWDdCSEZKcTVINzZDLU1UZkJ1c3JXRDdkY0g0eS1SWTBlS2NJOUZESGUxbEMyN0JGYnFDTtIBjwFBVV95cUxQQWMwd3Zxand0WUEtM193ZFFRRHFuYkpwWDhiODZHNFlpemFCcFlubE9IaF9CMFN4LWFvWkN1RXgxTGtTeFZFc0phSWVqR3V6TGVLa1dMNXhqX09raXBucjgtenA4U1BkNEQydEZLMmx4TkdUNWxDaU82UmpRczh2YmljMW1CMEw0TmRFd1J4aw?oc=5)
+
+---
+
+### [阿茲海默症現新曙光？噴鼻式mRNA療法成功改善小鼠認知功能](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WSkhfY2VQNUlUREtlVVJNT3RfVTNQWURLbmlZOFFGbWJEb2gyR1EzZ0RZVEJxX3A0dkp5VGctRTFPaHFVUjlhQTRXZmlYak9QV1E?oc=5)
+
+2026-12-01 <span class="news-indication-tag">失智症</span> <span class="news-indication-tag">阿茲海默症</span> <span class="news-indication-tag">失智</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WSkhfY2VQNUlUREtlVVJNT3RfVTNQWURLbmlZOFFGbWJEb2gyR1EzZ0RZVEJxX3A0dkp5VGctRTFPaHFVUjlhQTRXZmlYak9QV1E?oc=5)
+
+---
 
 ### [40 項研究統合分析：第二型糖尿病患者罹患阿茲海默症的相對風險高 53% - TechNews 科技新報](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTRXczBlZE40ZHNrdkFHSE5VcHJsOXRDVlV3ZElUemwyZTd6NW15WkhpRTdzbFdCM25IbE9zaUtGSzBYQnR2WXFmRFJuVzAxZjBKLXFVTzJzRXYtUkMzbGlVcjlZTTdubXhYTWFrZG05bU9fSWh5aVFLVGdtT2piLUxwbjdLZ3VudDVvTTdYZGNHOEdIWlhRZWktNjMxZHVwY0gyX20wSGhGNVE?oc=5)
 
