@@ -105,8 +105,14 @@ def manual_owner() -> dict[str, str]:
     own = {}
     for k, ws in _load(SYN_FILE, {}).get("indication_synonyms", {}).items():
         for w in ws:
-            own.setdefault(w, news_links.canon(k.lstrip("_")))
+            own.setdefault(okey(w), news_links.canon(k.lstrip("_")))
     return own
+
+
+def okey(t: str) -> str:
+    """比對用的鍵：拼音文字不分大小寫（新聞比對本來就不分），中日韓泰照原樣。"""
+    t = (t or "").strip()
+    return t if SITE.no_space else t.lower()
 
 
 def term_problems(term: str, en: str, owners: dict[str, set[str]], manual: dict[str, str]) -> list[str]:
@@ -130,10 +136,11 @@ def term_problems(term: str, en: str, owners: dict[str, set[str]], manual: dict[
             p.append("跟英文標準名相同（已是比對鍵）")
     if t.lower() in stop_words() or t in stop_words():
         p.append("通用大類或太泛的詞")
-    if len(owners.get(t, set())) > 1:
-        p.append(f"同一個詞指到 {len(owners[t])} 個預測病名（{sorted(owners[t])[:3]}）")
-    if t in manual and manual[t] != news_links.canon(en):
-        p.append(f"人工同義詞表已把這個詞給「{manual[t]}」")
+    o = owners.get(okey(t), set())
+    if len(o) > 1:
+        p.append(f"同一個詞指到 {len(o)} 個預測病名（{sorted(o)[:3]}）")
+    if okey(t) in manual and manual[okey(t)] != news_links.canon(en):
+        p.append(f"人工同義詞表已把這個詞給「{manual[okey(t)]}」")
     return p
 
 
@@ -217,12 +224,16 @@ def assemble(cands: dict[str, dict[str, str]]) -> tuple[dict, dict]:
     owners: dict[str, set[str]] = {}
     for en, ws in cands.items():
         for w in ws:
-            owners.setdefault(w.strip(), set()).add(en)
+            owners.setdefault(okey(w), set()).add(en)
     manual = manual_owner()
     ok, bad = {}, {}
     for en, ws in sorted(cands.items()):
+        seen = set()
         for w, src in ws.items():
             w = w.strip()
+            if okey(w) in seen:  # 大小寫不同的同一個詞只留第一個
+                continue
+            seen.add(okey(w))
             pr = term_problems(w, en, owners, manual)
             if pr:
                 bad.setdefault(en, {})[w] = "；".join(pr)
