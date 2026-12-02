@@ -22,6 +22,7 @@ news_links.py 讀這份建關鍵字；check_seo_docs.py 對整份再跑 term_pro
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -32,18 +33,44 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import news_links  # noqa: E402
+import news_lang  # noqa: E402
+
+SITE = news_links.SITE
 
 AUTO_FILE = ROOT / "data" / "news" / "synonyms_auto.json"
 SYN_FILE = news_links.SYN_FILE
 INDEX_FILE = news_links.INDEX_FILE
 
-LANG_NAME = "繁體中文（台灣用語）"
-SCRIPT = re.compile(r"[㐀-鿿]")
-# 通用大類與太泛的詞：比對範圍太大，交給 GENERIC_RULES 或不收
-STOP = {"癌症", "癌", "腫瘤", "惡性腫瘤", "良性腫瘤", "疾病", "病症", "感染", "感染症", "發炎", "炎症", "症候群", "綜合症",
+LANG_NAME = SITE.lang_name
+SCRIPT = SITE.script
+# 通用大類與太泛的詞：比對範圍太大，交給 GENERIC_RULES 或不收（中文另列；各語言另加人工同義詞表裡通用大類鍵的詞）
+STOP_ZH = {"癌症", "癌", "腫瘤", "惡性腫瘤", "良性腫瘤", "疾病", "病症", "感染", "感染症", "發炎", "炎症", "症候群", "綜合症",
         "病毒", "細菌", "疼痛", "心臟病", "心臟疾病", "心血管疾病", "遺傳病", "罕見疾病", "罕病", "皮膚病", "精神疾病",
         "腎臟病", "肝病", "肺病", "眼疾", "過敏", "中毒", "貧血", "缺乏症", "癌細胞"}
 BATCH = 40
+STOP_COMMON = {"cancer", "tumor", "tumour", "disease", "illness", "infection", "inflammation", "syndrome", "pain",
+               "virus", "bacteria", "allergy", "poisoning", "anemia", "anaemia", "heart disease", "heart problems"}
+# 同語言各站共用的 claude CLI 回答快取（只在本機批次時用，環境變數 NEWS_SYN_CACHE 指向目錄；不進 repo）
+CACHE_DIR = os.environ.get("NEWS_SYN_CACHE")
+
+
+_STOP: set[str] | None = None
+
+
+def stop_words() -> set[str]:
+    global _STOP
+    if _STOP is not None:
+        return _STOP
+    if SITE.lang == "zh":
+        _STOP = set(STOP_ZH)
+        return _STOP
+    out = set(STOP_COMMON)
+    for k, ws in _load(SYN_FILE, {}).get("indication_synonyms", {}).items():
+        key = news_links.GENERIC_ALIAS.get(news_links.canon(k.lstrip("_")), news_links.canon(k.lstrip("_")))
+        if key == "generic_cancer" or key in ("heart_disease", "cardiovascular"):
+            out.update(w.strip().lower() for w in ws if isinstance(w, str))
+    _STOP = out
+    return out
 
 
 def _load(p: Path, default):
@@ -53,7 +80,9 @@ def _load(p: Path, default):
 def norm(term: str) -> str:
     """中文詞拿掉空白（「慢性 B 型肝炎」→「慢性B型肝炎」，新聞多半不空格；比對是子字串）。"""
     t = (term or "").strip()
-    return re.sub(r"\s+", "", t) if SCRIPT.search(t) else t
+    if SITE.no_space and SITE.lang in ("zh", "ja") and SCRIPT.search(t):
+        return re.sub(r"\s+", "", t)
+    return re.sub(r"\s+", " ", t)
 
 
 def predicted_names() -> dict[str, set[str]]:
@@ -65,7 +94,7 @@ def predicted_names() -> dict[str, set[str]]:
             en = news_links.canon(news_links.pred_en(full))
             zh = set()
             head = re.split(r"[(（]", full, maxsplit=1)[0].strip()
-            if "(" in full and SCRIPT.search(head):
+            if "(" in full and SCRIPT.search(head) and news_links.canon(head) != en and SITE.local_key != "local":
                 zh.add(norm(head))
             out.setdefault(en, set()).update(zh)
     return out
@@ -85,13 +114,22 @@ def term_problems(term: str, en: str, owners: dict[str, set[str]], manual: dict[
     t = (term or "").strip()
     p = []
     if not SCRIPT.search(t):
-        p.append("沒有中文字")
-    if not 2 <= len(t) <= 15:
-        p.append("長度不在 2～15")
-    if t in STOP:
+        p.append("不是本站語言的文字")
+    if SITE.lang in ("zh", "ja"):
+        if not 2 <= len(t) <= 15:
+            p.append("長度不在 2～15")
+        if re.search(r"[，。；：、（）()「」\s]", t):
+            p.append("含標點或空白（不是單一說法）")
+    else:
+        lo = 2 if SITE.no_space else 4
+        if not lo <= len(t) <= 60 or len(t.split()) > 6:
+            p.append(f"長度不在 {lo}～60 字或超過 6 個詞")
+        if re.search(r"[,;:()\[\]{}\"“”「」，。；：、/]", t):
+            p.append("含標點（不是單一說法）")
+        if news_links.canon(t) == news_links.canon(en):
+            p.append("跟英文標準名相同（已是比對鍵）")
+    if t.lower() in stop_words() or t in stop_words():
         p.append("通用大類或太泛的詞")
-    if re.search(r"[，。；：、（）()「」\s]", t):
-        p.append("含標點或空白（不是單一說法）")
     if len(owners.get(t, set())) > 1:
         p.append(f"同一個詞指到 {len(owners[t])} 個預測病名（{sorted(owners[t])[:3]}）")
     if t in manual and manual[t] != news_links.canon(en):
@@ -126,11 +164,52 @@ PROMPT = """你要為新聞比對系統列出疾病的{lang}說法。下面每�
 {items}"""
 
 
+PROMPT_OTHER = """You are listing disease names for a news-matching system. Language: {lang}.
+Each item below is an English disease name (in brackets: a name already shown on the website, may be missing).
+For each disease, give 0-4 terms that news articles and patient-education articles in {lang} actually use to refer
+specifically to THIS disease:
+- Only terms that mean this specific disease; never a broader category (e.g. for "HER2-positive breast carcinoma"
+  do not give the plain word for breast cancer; for "rheumatoid arthritis" do not give the plain word for arthritis).
+- Never generic words such as cancer, tumour, disease, infection, inflammation, syndrome, pain.
+- For rare diseases or subtypes that news would not name in {lang}, return an empty list; do not invent translations.
+- Each term is a single word or short phrase without punctuation, written as it appears in {lang} news.
+{english_note}Reply with JSON only: {{"english disease name": ["term", ...], ...}}, keys exactly as given.
+
+{items}"""
+
+
+def _cache_path() -> Path | None:
+    if not CACHE_DIR:
+        return None
+    key = SITE.project if SITE.lang == "zh" else SITE.lang
+    return Path(CACHE_DIR) / f"{key}.json"
+
+
 def ask_llm(batch: dict[str, set[str]]) -> dict[str, list[str]]:
-    items = "\n".join(f"- {en}" + (f"（{'、'.join(sorted(zh))}）" if zh else "") for en, zh in batch.items())
-    got = _claude_json(PROMPT.format(lang=LANG_NAME, items=items))
-    norm = {k.strip().lower(): v for k, v in got.items() if isinstance(v, list)}
-    return {en: [w for w in norm.get(en, []) if isinstance(w, str)] for en in batch}
+    cp = _cache_path()
+    cache = _load(cp, {}) if cp else {}
+    ask = {en: zh for en, zh in batch.items() if en not in cache}
+    got_all: dict[str, list[str]] = {}
+    if ask:
+        if SITE.lang == "zh":
+            items = "\n".join(f"- {en}" + (f"（{'、'.join(sorted(zh))}）" if zh else "") for en, zh in ask.items())
+            got = _claude_json(PROMPT.format(lang=LANG_NAME, items=items))
+        else:
+            items = "\n".join(f"- {en}" + (f" [{'; '.join(sorted(zh))}]" if zh else "") for en, zh in ask.items())
+            note = ("- The language is English: give the common everyday or news names (e.g. \"heart attack\" for "
+                    "myocardial infarction), not the formal name itself.\n") if SITE.lang == "en" else ""
+            got = _claude_json(PROMPT_OTHER.format(lang=LANG_NAME, items=items, english_note=note))
+        norm_ = {k.strip().lower(): v for k, v in got.items() if isinstance(v, list)}
+        for en in ask:
+            got_all[en] = [w for w in norm_.get(en, []) if isinstance(w, str)]
+        if cp:
+            cache = _load(cp, {}) if cp.exists() else {}
+            cache.update(got_all)
+            cp.parent.mkdir(parents=True, exist_ok=True)
+            tmp = cp.with_suffix(f".{os.getpid()}.tmp")
+            tmp.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
+            tmp.replace(cp)
+    return {en: (got_all[en] if en in got_all else cache.get(en, [])) for en in batch}
 
 
 def assemble(cands: dict[str, dict[str, str]]) -> tuple[dict, dict]:

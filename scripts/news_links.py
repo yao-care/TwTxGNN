@@ -28,6 +28,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import news_lang  # noqa: E402
+
+SITE = news_lang.site_for(ROOT)
 KW_FILES = [ROOT / "data" / "news" / "keywords.json", ROOT / "docs" / "data" / "keywords.json"]
 SYN_FILE = ROOT / "data" / "news" / "synonyms.json"
 AUTO_FILE = ROOT / "data" / "news" / "synonyms_auto.json"  # 預測適應症在地同義詞（scripts/build_news_synonyms.py）
@@ -64,6 +68,10 @@ GENERIC_RULES = {
     "menopause": {"include": ["menopause", "menopausal syndrome", "menopausal disorder", "perimenopausal",
                               "climacteric"], "exclude": ["postmenopausal"]},
 }
+
+# 各站人工同義詞表（synonyms.json）的通用大類鍵寫法不同（Tw 用 _generic_cancer，多數站用 cancer），對到同一條規則
+GENERIC_ALIAS = {"cancer": "generic_cancer", "heart disease": "heart_disease", "cardiovascular disease": "cardiovascular"}
+
 
 def _word(pat: str, text: str, suffix: bool = False) -> bool:
     left = "" if suffix else r"(?<![a-z0-9])"
@@ -112,6 +120,27 @@ BROAD_KEEP = {
 }
 
 
+def _longer_than(w: str, w2: str) -> bool:
+    """w2 是 w 加上非修飾字的更長說法。中日韓泰文看子字串；拼音文字看整詞序列（「arthritis」在「rheumatoid arthritis」）。"""
+    if w2 == w:
+        return False
+    if SITE.no_space:
+        trivial = news_lang.TRIVIAL_NOSPACE.get(SITE.lang, _TRIVIAL) if SITE.lang != "zh" else _TRIVIAL
+        return w in w2 and not trivial.match(w2.replace(w, "", 1))
+    a, b = w.lower().split(), w2.lower().split()
+    for i in range(len(b) - len(a) + 1):
+        if b[i:i + len(a)] == a:
+            rest = b[:i] + b[i + len(a):]
+            return any(t.strip("'’-") not in news_lang.TRIVIAL_WORDS for t in rest)
+    return False
+
+
+def _pathogen(w: str) -> bool:
+    if SITE.lang in news_lang.PATHOGEN:
+        return bool(news_lang.PATHOGEN[SITE.lang].search(w))
+    return bool(news_lang.PATHOGEN_LATIN.search(w.split()[-1] if w.split() else w))
+
+
 def broad_words(entries: list[dict]) -> dict[str, dict]:
     """回傳 {在地詞: {"kind": "pathogen"|"genus", "reason": …}}。"""
     by_dis: dict[str, set[str]] = {}
@@ -121,15 +150,16 @@ def broad_words(entries: list[dict]) -> dict[str, dict]:
         loc = [w for k, v in kw.items() if k != "en" for w in (v or []) if isinstance(w, str)]
         for d in en:
             by_dis.setdefault(d, set()).update(loc)
+    keep = BROAD_KEEP if SITE.lang == "zh" else {}
     out = {}
     for d, words in by_dis.items():
         for w in words:
-            if w in BROAD_KEEP or w in out:
+            if w in keep or w in out:
                 continue
-            if re.search(r"(菌|病毒)$", w):
+            if _pathogen(w):
                 out[w] = {"kind": "pathogen", "reason": "病原體名稱或非疾病詞，不是單一疾病"}
                 continue
-            longer = sorted(w2 for w2 in words if w2 != w and w in w2 and not _TRIVIAL.match(w2.replace(w, "", 1)))
+            longer = sorted(w2 for w2 in words if _longer_than(w, w2))
             if longer:
                 out[w] = {"kind": "genus", "reason": f"是「{longer[0]}」（{d}）的截斷說法，範圍比這個病大"}
     return dict(sorted(out.items()))
@@ -144,6 +174,8 @@ _NON_DISEASE = {"解熱", "鎮痛", "解熱鎮痛", "消炎鎮痛", "殺菌", "�
 
 
 def non_disease(word: str) -> bool:
+    if SITE.lang != "zh":  # 規則是中文的（原適應症全文切詞只有 Tw 用）
+        return False
     w = (word or "").strip()
     return w in _NON_DISEASE or bool(_NON_DISEASE_START.search(w)) or bool(_NON_DISEASE_END.search(w))
 
@@ -200,14 +232,7 @@ def _merge_auto(entries: list[dict], auto: dict[str, list[str]]) -> list[dict]:
             kw[k] = [w for w in kw[k] if not (w in drop_t if k != "en" else w in drop_e)]
         base.append(e)
     entries = base
-    lk = "zh"
-    for e in entries:
-        kw = e.get("keywords")
-        if isinstance(kw, dict):
-            ks = [k for k in kw if k != "en"]
-            if ks:
-                lk = ks[0]
-                break
+    lk = SITE.local_key
     for en, terms in sorted(auto.items()):
         en = canon(en)
         target = None
@@ -271,7 +296,8 @@ def compute(keywords: dict, index: dict, synonyms: dict, originals: dict | None 
         keys = {canon(name.lstrip("_"))} | en_words
         for w in [name] + local:
             keys |= local2keys.get(w, set())
-        rules = [GENERIC_RULES[k] for k in keys if k in GENERIC_RULES]
+        # 大類鍵（含別名）走整詞規則；別名本身照樣當專指病名比對（預測就叫「heart disease」的也要對到）
+        rules = [GENERIC_RULES[k] for k in {GENERIC_ALIAS.get(k, k) for k in keys} if k in GENERIC_RULES]
         exact = {k for k in keys if k not in GENERIC_RULES}
 
         related, basis, original = [], {}, []
@@ -312,8 +338,57 @@ def build() -> dict:
     auto = {}
     if AUTO_FILE.exists():
         auto = {en: v.get("terms", []) for en, v in _load(AUTO_FILE).get("synonyms", {}).items()}
-    return compute(_load(KW_FILES[0]), _load(INDEX_FILE),
-                   _load(SYN_FILE) if SYN_FILE.exists() else {}, originals, auto)
+    index = _load(INDEX_FILE)
+    return compute(base_keywords(index), index, _load(SYN_FILE) if SYN_FILE.exists() else {}, originals, auto)
+
+
+def _local_terms(kw, en_too: bool = False) -> list[str]:
+    """條目裡屬於本站語言的在地詞（放錯鍵的也收回本站的鍵；不是本站文字的丟掉）。"""
+    if not isinstance(kw, dict):
+        return []
+    out = []
+    for k, v in kw.items():
+        if k == "en" and not en_too:
+            continue
+        for w in v or []:
+            if isinstance(w, str) and w.strip() and SITE.is_local(w) and w.strip() not in out:
+                out.append(w.strip())
+    return out
+
+
+def base_keywords(index: dict) -> dict:
+    """keywords.json 的底。Tw（news_lang.BASE_FROM_KEYWORDS）沿用既有條目；其他站由 synonyms.json 重建
+    （2026-12-02 量測其他站既有條目的在地詞全部來自 synonyms.json，9 站放錯鍵、12 站是空的）。
+    藥物條目：依 search-index 的藥（現行公開頁），沿用舊條目裡本站文字的商品名。"""
+    kw = _load(KW_FILES[0]) if KW_FILES[0].exists() else {}
+    if SITE.base_from_keywords:
+        return kw
+    ents = []
+    for key, terms in (_load(SYN_FILE) if SYN_FILE.exists() else {}).get("indication_synonyms", {}).items():
+        name = key.lstrip("_")
+        loc = []
+        for t in terms or []:
+            t = t.strip() if isinstance(t, str) else ""
+            if t and t not in loc:
+                loc.append(t)
+        ents.append({"name": name, "keywords": {"en": [canon(name)], SITE.local_key: loc}})
+    old: dict[str, list] = {}
+    for d in kw.get("drugs", []) or []:
+        if isinstance(d, dict) and d.get("slug"):
+            old.setdefault(d["slug"], []).append(d)
+    drugs = []
+    for d in index.get("drugs", []):
+        slug, name = d.get("slug"), d.get("name") or d.get("slug")
+        if not slug:
+            continue
+        prev = old.get(slug) or [{}]
+        for p in prev:
+            k = p.get("keywords") if isinstance(p.get("keywords"), dict) else {}
+            en = [w for w in k.get("en", []) if isinstance(w, str) and w.strip()] or [name.lower()]
+            drugs.append({"slug": slug, "name": p.get("name") or name,
+                          "keywords": {"en": en, SITE.local_key: _local_terms(k)}, "url": f"/drugs/{slug}/"})
+    return {"generated": kw.get("generated", ""), "drug_count": len({x["slug"] for x in drugs}), "drugs": drugs,
+            "indications": ents}
 
 
 def _links(k: dict) -> dict:

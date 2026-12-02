@@ -128,7 +128,15 @@ NEWS_STRINGS = {
         "disc_body": "Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.",
         "desc_drug": "Noticias de salud relacionadas con {name}. Indicación original: {ind}. {m} indicaciones predichas.",
         "sum_ind": "<strong>{title}</strong> tiene actualmente <strong>{n} noticias</strong> y {m} medicamentos relacionados.",
-        "take_ind": "Esta página reúne las últimas noticias de salud sobre «{kw}» y enumera los medicamentos de la base de datos {proj} cuyas indicaciones predichas incluyen esta enfermedad.",
+        "take_ind": "Esta página reúne las últimas noticias de salud sobre «{kw}» y enumera por separado los medicamentos de la base de datos {proj} cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.",
+        "pred_drugs": "Medicamentos con una indicación predicha relacionada",
+        "pred_drugs_p": "Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:",
+        "orig_drugs": "Medicamentos cuya indicación original menciona esta enfermedad",
+        "orig_drugs_p": "El texto de la indicación original de los siguientes medicamentos menciona esta enfermedad. Es un uso existente, no una predicción:",
+        "basis_h": "Relación",
+        "basis_pred": "indicación predicha «{ind}» ({lvl})",
+        "basis_orig": "indicación original",
+        "basis_drug": "la noticia menciona este medicamento",
         "rel_drugs": "Informes de medicamentos relacionados",
         "rel_drugs_p": "Las indicaciones predichas de los siguientes medicamentos pueden estar relacionadas con esta enfermedad:",
         "desc_ind": "Noticias de salud sobre {title}. {n} noticias, {m} medicamentos relacionados.",
@@ -153,7 +161,15 @@ NEWS_STRINGS = {
         "disc_body": "As notícias desta página são recolhidas automaticamente e servem apenas como referência para investigação; não constituem aconselhamento médico.",
         "desc_drug": "Notícias de saúde relacionadas com {name}. Indicação original: {ind}. {m} indicações previstas.",
         "sum_ind": "<strong>{title}</strong> tem atualmente <strong>{n} notícias</strong> e {m} medicamentos relacionados.",
-        "take_ind": "Esta página reúne as notícias de saúde mais recentes sobre «{kw}» e lista os medicamentos da base de dados {proj} cujas indicações previstas incluem esta doença.",
+        "take_ind": "Esta página reúne as notícias de saúde mais recentes sobre «{kw}» e lista separadamente os medicamentos da base de dados {proj} cujas indicações previstas incluem esta doença e aqueles cuja indicação original a menciona.",
+        "pred_drugs": "Medicamentos com uma indicação prevista relacionada",
+        "pred_drugs_p": "As indicações previstas por IA dos seguintes medicamentos incluem esta doença. As previsões não foram validadas clinicamente:",
+        "orig_drugs": "Medicamentos cuja indicação original menciona esta doença",
+        "orig_drugs_p": "O texto da indicação original dos seguintes medicamentos menciona esta doença. É um uso existente, não uma previsão:",
+        "basis_h": "Relação",
+        "basis_pred": "indicação prevista «{ind}» ({lvl})",
+        "basis_orig": "indicação original",
+        "basis_drug": "a notícia menciona este medicamento",
         "rel_drugs": "Relatórios de medicamentos relacionados",
         "rel_drugs_p": "As indicações previstas dos seguintes medicamentos podem estar relacionadas com esta doença:",
         "desc_ind": "Notícias de saúde sobre {title}. {n} notícias, {m} medicamentos relacionados.",
@@ -178,7 +194,15 @@ NEWS_STRINGS = {
         "disc_body": "Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.",
         "desc_drug": "Gesundheitsnachrichten zu {name}. Ursprüngliche Indikation: {ind}. {m} vorhergesagte Indikationen.",
         "sum_ind": "<strong>{title}</strong> hat derzeit <strong>{n} Nachrichtenbeiträge</strong> und {m} verwandte Arzneimittel.",
-        "take_ind": "Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „{kw}“ und listet die Arzneimittel aus der {proj}-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen.",
+        "take_ind": "Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „{kw}“ und listet getrennt die Arzneimittel aus der {proj}-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.",
+        "pred_drugs": "Arzneimittel mit einer passenden vorhergesagten Indikation",
+        "pred_drugs_p": "Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:",
+        "orig_drugs": "Arzneimittel, deren ursprüngliche Indikation diese Krankheit nennt",
+        "orig_drugs_p": "Der Text der ursprünglichen Indikation der folgenden Arzneimittel nennt diese Krankheit. Das ist eine bestehende Anwendung, keine Vorhersage:",
+        "basis_h": "Bezug",
+        "basis_pred": "vorhergesagte Indikation „{ind}“ ({lvl})",
+        "basis_orig": "ursprüngliche Indikation",
+        "basis_drug": "die Meldung nennt dieses Arzneimittel",
         "rel_drugs": "Verwandte Arzneimittelberichte",
         "rel_drugs_p": "Die vorhergesagten Indikationen der folgenden Arzneimittel könnten mit dieser Krankheit zusammenhängen:",
         "desc_ind": "Gesundheitsnachrichten zu {title}. {n} Beiträge, {m} verwandte Arzneimittel.",
@@ -203,7 +227,15 @@ NEWS_STRINGS = {
         "disc_body": "Nyhederne på denne side indsamles automatisk og er kun til forskningsbrug; de udgør ikke medicinsk rådgivning.",
         "desc_drug": "Sundhedsnyheder om {name}. Oprindelig indikation: {ind}. {m} forudsagte indikationer.",
         "sum_ind": "<strong>{title}</strong> har i øjeblikket <strong>{n} nyhedsartikler</strong> og {m} relaterede lægemidler.",
-        "take_ind": "Denne side samler de seneste sundhedsnyheder om “{kw}” og viser de lægemidler i {proj}-databasen, hvis forudsagte indikationer omfatter denne sygdom.",
+        "take_ind": "Denne side samler de seneste sundhedsnyheder om “{kw}” og viser særskilt de lægemidler i {proj}-databasen, hvis forudsagte indikationer omfatter denne sygdom, og dem, hvis oprindelige indikation nævner den.",
+        "pred_drugs": "Lægemidler med en relateret forudsagt indikation",
+        "pred_drugs_p": "De AI-forudsagte indikationer for følgende lægemidler omfatter denne sygdom. Forudsigelserne er ikke klinisk valideret:",
+        "orig_drugs": "Lægemidler, hvis oprindelige indikation nævner denne sygdom",
+        "orig_drugs_p": "Teksten for den oprindelige indikation for følgende lægemidler nævner denne sygdom. Det er en eksisterende anvendelse, ikke en forudsigelse:",
+        "basis_h": "Sammenhæng",
+        "basis_pred": "forudsagt indikation “{ind}” ({lvl})",
+        "basis_orig": "oprindelig indikation",
+        "basis_drug": "nyheden nævner dette lægemiddel",
         "rel_drugs": "Relaterede lægemiddelrapporter",
         "rel_drugs_p": "De forudsagte indikationer for følgende lægemidler kan være relateret til denne sygdom:",
         "desc_ind": "Sundhedsnyheder om {title}. {n} artikler, {m} relaterede lægemidler.",
@@ -228,7 +260,15 @@ NEWS_STRINGS = {
         "disc_body": "Tämän sivun uutiset kerätään automaattisesti ja ne on tarkoitettu vain tutkimuskäyttöön; ne eivät ole lääketieteellistä neuvontaa.",
         "desc_drug": "Lääkkeeseen {name} liittyvät terveysuutiset. Alkuperäinen käyttöaihe: {ind}. {m} ennustettua käyttöaihetta.",
         "sum_ind": "Aiheesta <strong>{title}</strong> on tällä hetkellä <strong>{n} uutista</strong> ja {m} siihen liittyvää lääkettä.",
-        "take_ind": "Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”{kw}” ja listaa {proj}-tietokannan lääkkeet, joiden ennustettuihin käyttöaiheisiin tämä sairaus kuuluu.",
+        "take_ind": "Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”{kw}” ja listaa erikseen {proj}-tietokannan lääkkeet, joiden ennustettuihin käyttöaiheisiin tämä sairaus kuuluu, sekä lääkkeet, joiden alkuperäinen käyttöaihe mainitsee sen.",
+        "pred_drugs": "Lääkkeet, joilla on aiheeseen liittyvä ennustettu käyttöaihe",
+        "pred_drugs_p": "Seuraavien lääkkeiden tekoälyn ennustamiin käyttöaiheisiin kuuluu tämä sairaus. Ennusteita ei ole validoitu kliinisesti:",
+        "orig_drugs": "Lääkkeet, joiden alkuperäinen käyttöaihe mainitsee tämän sairauden",
+        "orig_drugs_p": "Seuraavien lääkkeiden alkuperäisen käyttöaiheen teksti mainitsee tämän sairauden. Kyse on olemassa olevasta käytöstä, ei ennusteesta:",
+        "basis_h": "Yhteys",
+        "basis_pred": "ennustettu käyttöaihe ”{ind}” ({lvl})",
+        "basis_orig": "alkuperäinen käyttöaihe",
+        "basis_drug": "uutinen mainitsee tämän lääkkeen",
         "rel_drugs": "Aiheeseen liittyvät lääkeraportit",
         "rel_drugs_p": "Seuraavien lääkkeiden ennustetut käyttöaiheet voivat liittyä tähän sairauteen:",
         "desc_ind": "Terveysuutiset aiheesta {title}. {n} uutista, {m} liittyvää lääkettä.",
@@ -253,7 +293,15 @@ NEWS_STRINGS = {
         "disc_body": "Les actualités de cette page sont collectées automatiquement et servent uniquement de référence pour la recherche ; elles ne constituent pas un avis médical.",
         "desc_drug": "Actualités santé concernant {name}. Indication initiale : {ind}. {m} indications prédites.",
         "sum_ind": "<strong>{title}</strong> compte actuellement <strong>{n} articles d’actualité</strong> et {m} médicaments associés.",
-        "take_ind": "Cette page rassemble les dernières actualités santé sur «&nbsp;{kw}&nbsp;» et répertorie les médicaments de la base {proj} dont les indications prédites incluent cette maladie.",
+        "take_ind": "Cette page rassemble les dernières actualités santé sur «&nbsp;{kw}&nbsp;» et répertorie séparément les médicaments de la base {proj} dont les indications prédites incluent cette maladie et ceux dont l'indication d'origine la mentionne.",
+        "pred_drugs": "Médicaments ayant une indication prédite liée",
+        "pred_drugs_p": "Les indications prédites par l'IA des médicaments suivants incluent cette maladie. Les prédictions n'ont pas été validées cliniquement :",
+        "orig_drugs": "Médicaments dont l'indication d'origine mentionne cette maladie",
+        "orig_drugs_p": "Le texte de l'indication d'origine des médicaments suivants mentionne cette maladie. Il s'agit d'un usage existant, pas d'une prédiction :",
+        "basis_h": "Lien",
+        "basis_pred": "indication prédite «&nbsp;{ind}&nbsp;» ({lvl})",
+        "basis_orig": "indication d'origine",
+        "basis_drug": "l'article mentionne ce médicament",
         "rel_drugs": "Rapports de médicaments associés",
         "rel_drugs_p": "Les indications prédites des médicaments suivants pourraient être liées à cette maladie :",
         "desc_ind": "Actualités santé sur {title}. {n} articles, {m} médicaments associés.",
@@ -278,7 +326,15 @@ NEWS_STRINGS = {
         "disc_body": "Le notizie di questa pagina sono raccolte automaticamente e hanno solo valore di riferimento per la ricerca; non costituiscono un parere medico.",
         "desc_drug": "Notizie sulla salute relative a {name}. Indicazione originale: {ind}. {m} indicazioni previste.",
         "sum_ind": "<strong>{title}</strong> conta attualmente <strong>{n} notizie</strong> e {m} farmaci correlati.",
-        "take_ind": "Questa pagina raccoglie le ultime notizie sulla salute riguardanti «{kw}» ed elenca i farmaci della banca dati {proj} le cui indicazioni previste includono questa malattia.",
+        "take_ind": "Questa pagina raccoglie le ultime notizie sulla salute riguardanti «{kw}» ed elenca separatamente i farmaci della banca dati {proj} le cui indicazioni previste includono questa malattia e quelli la cui indicazione originale la menziona.",
+        "pred_drugs": "Farmaci con un'indicazione prevista correlata",
+        "pred_drugs_p": "Le indicazioni previste dall'IA dei seguenti farmaci includono questa malattia. Le previsioni non sono state validate clinicamente:",
+        "orig_drugs": "Farmaci la cui indicazione originale menziona questa malattia",
+        "orig_drugs_p": "Il testo dell'indicazione originale dei seguenti farmaci menziona questa malattia. Si tratta di un uso esistente, non di una previsione:",
+        "basis_h": "Collegamento",
+        "basis_pred": "indicazione prevista «{ind}» ({lvl})",
+        "basis_orig": "indicazione originale",
+        "basis_drug": "la notizia menziona questo farmaco",
         "rel_drugs": "Rapporti sui farmaci correlati",
         "rel_drugs_p": "Le indicazioni previste dei seguenti farmaci potrebbero essere correlate a questa malattia:",
         "desc_ind": "Notizie sulla salute su {title}. {n} notizie, {m} farmaci correlati.",
@@ -303,7 +359,15 @@ NEWS_STRINGS = {
         "disc_body": "本ページのニュースはシステムが自動収集したものであり、研究上の参考情報にすぎず、医療アドバイスを構成するものではありません。",
         "desc_drug": "{name} に関する健康ニュース。既存適応症：{ind}。予測適応症 {m} 件。",
         "sum_ind": "<strong>{title}</strong> には現在 <strong>{n} 件</strong>の関連ニュースと {m} 件の関連医薬品があります。",
-        "take_ind": "このページは「{kw}」に関する最新の健康ニュースをまとめ、{proj} データベースで予測適応症にこの疾患を含む医薬品を一覧表示します。",
+        "take_ind": "このページは「{kw}」に関する最新の健康ニュースをまとめ、{proj} データベースで予測適応症にこの疾患を含む医薬品と、既存の適応症にこの疾患が記載されている医薬品を分けて表示します。",
+        "pred_drugs": "予測適応症がこの疾患に関連する医薬品",
+        "pred_drugs_p": "以下の医薬品の AI 予測適応症にこの疾患が含まれます。予測は臨床的に検証されていません：",
+        "orig_drugs": "既存の適応症にこの疾患が記載されている医薬品",
+        "orig_drugs_p": "以下の医薬品の既存の適応症の記載にこの疾患が含まれます。これは既存の用途で、予測ではありません：",
+        "basis_h": "対応",
+        "basis_pred": "予測適応症「{ind}」（{lvl}）",
+        "basis_orig": "既存の適応症",
+        "basis_drug": "ニュースが本剤に言及",
         "rel_drugs": "関連医薬品レポート",
         "rel_drugs_p": "以下の医薬品の予測適応症は、この疾患と関連している可能性があります：",
         "desc_ind": "{title} に関する健康ニュース。ニュース {n} 件、関連医薬品 {m} 件。",
@@ -328,7 +392,15 @@ NEWS_STRINGS = {
         "disc_body": "이 페이지의 뉴스는 시스템이 자동으로 수집한 것으로 연구 참고용일 뿐이며 의학적 조언을 구성하지 않습니다.",
         "desc_drug": "{name} 관련 건강 뉴스. 기존 적응증: {ind}. 예측 적응증 {m}개.",
         "sum_ind": "<strong>{title}</strong> 관련 뉴스는 현재 <strong>{n}건</strong>이며, 관련 의약품은 {m}개입니다.",
-        "take_ind": "이 페이지는 ‘{kw}’ 관련 최신 건강 뉴스를 모으고, {proj} 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품을 보여줍니다.",
+        "take_ind": "이 페이지는 ‘{kw}’ 관련 최신 건강 뉴스를 모으고, {proj} 데이터베이스에서 예측 적응증에 이 질환이 포함된 의약품과 기존 적응증에 이 질환이 언급된 의약품을 나누어 보여줍니다.",
+        "pred_drugs": "예측 적응증이 이 질환과 관련된 의약품",
+        "pred_drugs_p": "다음 의약품의 AI 예측 적응증에 이 질환이 포함됩니다. 예측은 임상적으로 검증되지 않았습니다:",
+        "orig_drugs": "기존 적응증에 이 질환이 언급된 의약품",
+        "orig_drugs_p": "다음 의약품의 기존 적응증 문구에 이 질환이 언급됩니다. 이는 기존 용도이며 예측이 아닙니다:",
+        "basis_h": "연결 근거",
+        "basis_pred": "예측 적응증 ‘{ind}’ ({lvl})",
+        "basis_orig": "기존 적응증",
+        "basis_drug": "뉴스가 이 약을 언급",
         "rel_drugs": "관련 의약품 보고서",
         "rel_drugs_p": "다음 의약품의 예측 적응증이 이 질환과 관련 있을 수 있습니다:",
         "desc_ind": "{title} 관련 건강 뉴스. 뉴스 {n}건, 관련 의약품 {m}개.",
@@ -353,7 +425,15 @@ NEWS_STRINGS = {
         "disc_body": "Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.",
         "desc_drug": "Berita kesihatan berkaitan {name}. Indikasi asal: {ind}. {m} indikasi diramal.",
         "sum_ind": "<strong>{title}</strong> kini mempunyai <strong>{n} berita</strong> dan {m} ubat berkaitan.",
-        "take_ind": "Halaman ini menghimpunkan berita kesihatan terkini tentang “{kw}” dan menyenaraikan ubat dalam pangkalan data {proj} yang indikasi ramalannya merangkumi penyakit ini.",
+        "take_ind": "Halaman ini menghimpunkan berita kesihatan terkini tentang “{kw}” dan menyenaraikan secara berasingan ubat dalam pangkalan data {proj} yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.",
+        "pred_drugs": "Ubat dengan indikasi ramalan yang berkaitan",
+        "pred_drugs_p": "Indikasi ramalan AI bagi ubat berikut merangkumi penyakit ini. Ramalan belum disahkan secara klinikal:",
+        "orig_drugs": "Ubat yang indikasi asalnya menyebut penyakit ini",
+        "orig_drugs_p": "Teks indikasi asal bagi ubat berikut menyebut penyakit ini. Ini ialah kegunaan sedia ada, bukan ramalan:",
+        "basis_h": "Kaitan",
+        "basis_pred": "indikasi ramalan “{ind}” ({lvl})",
+        "basis_orig": "indikasi asal",
+        "basis_drug": "berita menyebut ubat ini",
         "rel_drugs": "Laporan ubat berkaitan",
         "rel_drugs_p": "Indikasi ramalan bagi ubat berikut mungkin berkaitan dengan penyakit ini:",
         "desc_ind": "Berita kesihatan tentang {title}. {n} berita, {m} ubat berkaitan.",
@@ -378,7 +458,15 @@ NEWS_STRINGS = {
         "disc_body": "Het nieuws op deze pagina wordt automatisch verzameld en dient uitsluitend als onderzoeksreferentie; het vormt geen medisch advies.",
         "desc_drug": "Gezondheidsnieuws over {name}. Oorspronkelijke indicatie: {ind}. {m} voorspelde indicaties.",
         "sum_ind": "<strong>{title}</strong> heeft momenteel <strong>{n} nieuwsberichten</strong> en {m} gerelateerde geneesmiddelen.",
-        "take_ind": "Deze pagina bundelt het laatste gezondheidsnieuws over “{kw}” en toont de geneesmiddelen in de {proj}-database waarvan de voorspelde indicaties deze ziekte omvatten.",
+        "take_ind": "Deze pagina bundelt het laatste gezondheidsnieuws over “{kw}” en toont afzonderlijk de geneesmiddelen in de {proj}-database waarvan de voorspelde indicaties deze ziekte omvatten en die waarvan de oorspronkelijke indicatie haar noemt.",
+        "pred_drugs": "Geneesmiddelen met een gerelateerde voorspelde indicatie",
+        "pred_drugs_p": "De door AI voorspelde indicaties van de volgende geneesmiddelen omvatten deze ziekte. De voorspellingen zijn niet klinisch gevalideerd:",
+        "orig_drugs": "Geneesmiddelen waarvan de oorspronkelijke indicatie deze ziekte noemt",
+        "orig_drugs_p": "De tekst van de oorspronkelijke indicatie van de volgende geneesmiddelen noemt deze ziekte. Dit is een bestaand gebruik, geen voorspelling:",
+        "basis_h": "Verband",
+        "basis_pred": "voorspelde indicatie “{ind}” ({lvl})",
+        "basis_orig": "oorspronkelijke indicatie",
+        "basis_drug": "het nieuws noemt dit geneesmiddel",
         "rel_drugs": "Gerelateerde geneesmiddelrapporten",
         "rel_drugs_p": "De voorspelde indicaties van de volgende geneesmiddelen kunnen met deze ziekte samenhangen:",
         "desc_ind": "Gezondheidsnieuws over {title}. {n} berichten, {m} gerelateerde geneesmiddelen.",
@@ -403,7 +491,15 @@ NEWS_STRINGS = {
         "disc_body": "Nyhetene på denne siden samles inn automatisk og er kun ment som forskningsreferanse; de utgjør ikke medisinsk rådgivning.",
         "desc_drug": "Helsenyheter om {name}. Opprinnelig indikasjon: {ind}. {m} predikerte indikasjoner.",
         "sum_ind": "<strong>{title}</strong> har for tiden <strong>{n} nyhetssaker</strong> og {m} relaterte legemidler.",
-        "take_ind": "Denne siden samler de siste helsenyhetene om «{kw}» og viser legemidlene i {proj}-databasen der de predikerte indikasjonene omfatter denne sykdommen.",
+        "take_ind": "Denne siden samler de siste helsenyhetene om «{kw}» og viser separat legemidlene i {proj}-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.",
+        "pred_drugs": "Legemidler med en relatert predikert indikasjon",
+        "pred_drugs_p": "De AI-predikerte indikasjonene for følgende legemidler omfatter denne sykdommen. Prediksjonene er ikke klinisk validert:",
+        "orig_drugs": "Legemidler der den opprinnelige indikasjonen nevner denne sykdommen",
+        "orig_drugs_p": "Teksten for den opprinnelige indikasjonen for følgende legemidler nevner denne sykdommen. Dette er en eksisterende bruk, ikke en prediksjon:",
+        "basis_h": "Sammenheng",
+        "basis_pred": "predikert indikasjon «{ind}» ({lvl})",
+        "basis_orig": "opprinnelig indikasjon",
+        "basis_drug": "nyheten nevner dette legemidlet",
         "rel_drugs": "Relaterte legemiddelrapporter",
         "rel_drugs_p": "De predikerte indikasjonene for følgende legemidler kan være relatert til denne sykdommen:",
         "desc_ind": "Helsenyheter om {title}. {n} saker, {m} relaterte legemidler.",
@@ -428,7 +524,15 @@ NEWS_STRINGS = {
         "disc_body": "Nyheterna på den här sidan samlas in automatiskt och är endast avsedda som forskningsreferens; de utgör inte medicinsk rådgivning.",
         "desc_drug": "Hälsonyheter om {name}. Ursprunglig indikation: {ind}. {m} förutsagda indikationer.",
         "sum_ind": "<strong>{title}</strong> har för närvarande <strong>{n} nyhetsartiklar</strong> och {m} relaterade läkemedel.",
-        "take_ind": "Den här sidan samlar de senaste hälsonyheterna om ”{kw}” och listar de läkemedel i {proj}-databasen vars förutsagda indikationer omfattar denna sjukdom.",
+        "take_ind": "Den här sidan samlar de senaste hälsonyheterna om ”{kw}” och listar separat de läkemedel i {proj}-databasen vars förutsagda indikationer omfattar sjukdomen och de vars ursprungliga indikation nämner den.",
+        "pred_drugs": "Läkemedel med en relaterad förutsagd indikation",
+        "pred_drugs_p": "De AI-förutsagda indikationerna för följande läkemedel omfattar denna sjukdom. Förutsägelserna är inte kliniskt validerade:",
+        "orig_drugs": "Läkemedel vars ursprungliga indikation nämner denna sjukdom",
+        "orig_drugs_p": "Texten för den ursprungliga indikationen för följande läkemedel nämner denna sjukdom. Det är en befintlig användning, inte en förutsägelse:",
+        "basis_h": "Koppling",
+        "basis_pred": "förutsagd indikation ”{ind}” ({lvl})",
+        "basis_orig": "ursprunglig indikation",
+        "basis_drug": "nyheten nämner detta läkemedel",
         "rel_drugs": "Relaterade läkemedelsrapporter",
         "rel_drugs_p": "De förutsagda indikationerna för följande läkemedel kan vara relaterade till denna sjukdom:",
         "desc_ind": "Hälsonyheter om {title}. {n} artiklar, {m} relaterade läkemedel.",
@@ -453,7 +557,15 @@ NEWS_STRINGS = {
         "disc_body": "تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.",
         "desc_drug": "أخبار صحية متعلقة بـ {name}. دواعي الاستعمال الأصلية: {ind}. {m} من دواعي الاستعمال المتوقعة.",
         "sum_ind": "يوجد حاليًا <strong>{n} خبرًا</strong> عن <strong>{title}</strong> و{m} من الأدوية ذات الصلة.",
-        "take_ind": "تجمع هذه الصفحة أحدث الأخبار الصحية عن «{kw}» وتعرض أدوية قاعدة بيانات {proj} التي تشمل دواعي استعمالها المتوقعة هذا المرض.",
+        "take_ind": "تجمع هذه الصفحة أحدث الأخبار الصحية عن «{kw}» وتعرض بشكل منفصل أدوية قاعدة بيانات {proj} التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.",
+        "pred_drugs": "أدوية لها داعٍ متوقع ذو صلة",
+        "pred_drugs_p": "تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:",
+        "orig_drugs": "أدوية تذكر دواعي استعمالها الأصلية هذا المرض",
+        "orig_drugs_p": "يذكر نص دواعي الاستعمال الأصلية للأدوية التالية هذا المرض. هذا استعمال قائم وليس تنبؤًا:",
+        "basis_h": "الصلة",
+        "basis_pred": "داعي الاستعمال المتوقع «{ind}» ({lvl})",
+        "basis_orig": "دواعي الاستعمال الأصلية",
+        "basis_drug": "الخبر يذكر هذا الدواء",
         "rel_drugs": "تقارير الأدوية ذات الصلة",
         "rel_drugs_p": "قد تكون دواعي الاستعمال المتوقعة للأدوية التالية ذات صلة بهذا المرض:",
         "desc_ind": "أخبار صحية عن {title}. {n} خبرًا، {m} من الأدوية ذات الصلة.",
@@ -478,7 +590,15 @@ NEWS_STRINGS = {
         "disc_body": "ข่าวในหน้านี้รวบรวมโดยระบบอัตโนมัติ ใช้เพื่อการอ้างอิงเชิงวิจัยเท่านั้น และไม่ถือเป็นคำแนะนำทางการแพทย์",
         "desc_drug": "ข่าวสุขภาพที่เกี่ยวข้องกับ {name} ข้อบ่งใช้เดิม: {ind} ข้อบ่งใช้ที่คาดการณ์ {m} รายการ",
         "sum_ind": "ขณะนี้ <strong>{title}</strong> มีข่าวที่เกี่ยวข้อง <strong>{n} ข่าว</strong> และยาที่เกี่ยวข้อง {m} รายการ",
-        "take_ind": "หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “{kw}” และแสดงรายการยาในฐานข้อมูล {proj} ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์",
+        "take_ind": "หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “{kw}” และแยกแสดงยาในฐานข้อมูล {proj} ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้",
+        "pred_drugs": "ยาที่มีข้อบ่งใช้ที่คาดการณ์เกี่ยวข้องกับโรคนี้",
+        "pred_drugs_p": "ข้อบ่งใช้ที่ AI คาดการณ์ของยาต่อไปนี้รวมโรคนี้ไว้ การคาดการณ์ยังไม่ผ่านการตรวจสอบทางคลินิก:",
+        "orig_drugs": "ยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้",
+        "orig_drugs_p": "ข้อความข้อบ่งใช้เดิมของยาต่อไปนี้กล่าวถึงโรคนี้ เป็นการใช้ที่มีอยู่แล้ว ไม่ใช่การคาดการณ์:",
+        "basis_h": "ความเกี่ยวข้อง",
+        "basis_pred": "ข้อบ่งใช้ที่คาดการณ์ “{ind}” ({lvl})",
+        "basis_orig": "ข้อบ่งใช้เดิม",
+        "basis_drug": "ข่าวกล่าวถึงยานี้",
         "rel_drugs": "รายงานยาที่เกี่ยวข้อง",
         "rel_drugs_p": "ข้อบ่งใช้ที่คาดการณ์ของยาต่อไปนี้อาจเกี่ยวข้องกับโรคนี้:",
         "desc_ind": "ข่าวสุขภาพเกี่ยวกับ {title} ข่าว {n} รายการ ยาที่เกี่ยวข้อง {m} รายการ",
@@ -752,12 +872,16 @@ def _lvl(v) -> int:
     return int(m.group(1)) if m else 9
 
 
-def en_hit(kw: str, text_lower: str) -> bool:
+def en_hit(kw: str, text_lower: str, raw: str = "") -> bool:
     """2026-12-02：英文關鍵字改成整詞比對（前後不是英數字），至少 3 字。以前用子字串，
-    英文站「iron」會對到 environment、「ace」對到 race。中文內文夾英文藥名（如「打Ozempic」）照樣對得到。"""
-    k = (kw or "").strip().lower()
+    英文站「iron」會對到 environment、「ace」對到 race。中文內文夾英文藥名（如「打Ozempic」）照樣對得到。
+    全大寫的 4 字以內縮寫（ALL、COPD）要大小寫相符（比對原文 raw；Eu 站 2026-11-02 的做法），免得 ALL 撞到 all。"""
+    k = (kw or "").strip()
     if len(k) < 3:
         return False
+    if raw and k.isupper() and len(k) <= 4:
+        return re.search(r"(?<![A-Za-z0-9])" + re.escape(k) + r"(?![A-Za-z0-9])", raw) is not None
+    k = k.lower()
     return re.search(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", text_lower) is not None
 
 
@@ -803,7 +927,7 @@ def match_keywords(news_items: list[dict], keywords: dict) -> list[dict]:
 
             # 英文關鍵字
             for kw in en_keywords:
-                if en_hit(kw, text_to_search):
+                if en_hit(kw, text_to_search, f"{item['title']} {item.get('summary', '')}"):
                     matches.append({
                         "type": "drug",
                         "slug": drug_slug,
@@ -845,7 +969,7 @@ def match_keywords(news_items: list[dict], keywords: dict) -> list[dict]:
 
             # 2026-12-02：先收這個條目所有命中的詞（英文整詞、在地詞做最長詞優先），再決定連結強度：
             # 只命中太寬的詞（keywords.json 的 broad_words）時只連 L1–L4 預測，病原體名稱不連原適應症
-            hits = [kw for kw in ind_en_keywords if en_hit(kw, text_to_search)]
+            hits = [kw for kw in ind_en_keywords if en_hit(kw, text_to_search, f"{item['title']} {item.get('summary', '')}")]
             hits += [kw for kw in ind_zh_keywords
                      if local_hit(kw, item["title"], item.get("summary", ""))
                      and not inside_longer(kw, f"{item['title']} {item.get('summary', '')}")
@@ -1374,7 +1498,11 @@ def carry_over_matched(news_items: list[dict]) -> list[dict]:
         return news_items
     for n in prev:
         if n.get("id") and n.get("matched_keywords"):
-            _PREV_MATCHES[n["id"]] = n["matched_keywords"]
+            # 只沿用以現行比對規則在上次存下的標題摘要裡仍對得到的配對（以前子字串比對的誤配不帶過來；Es 等站 2026-11-02 的做法）
+            t, sm = n.get("title", ""), n.get("summary", "")
+            _PREV_MATCHES[n["id"]] = [m for m in n["matched_keywords"]
+                                      if en_hit(m.get("keyword", ""), f"{t} {sm}".lower(), f"{t} {sm}")
+                                      or local_hit(m.get("keyword", ""), t, sm)]
     seen_ids = {n.get("id") for n in news_items}
     seen_links = {s.get("link") for n in news_items for s in n.get("sources", [])}
     kept = []

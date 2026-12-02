@@ -4334,13 +4334,13 @@
     },
     "aids": {
       "愛滋病": "同一個詞指到 2 個預測病名（['aids', 'hiv infectious disease']）；人工同義詞表已把這個詞給「hiv infection」",
-      "AIDS": "沒有中文字；人工同義詞表已把這個詞給「hiv infection」"
+      "AIDS": "不是本站語言的文字；人工同義詞表已把這個詞給「hiv infection」"
     },
     "atopic eczema": {
       "異位性皮膚炎": "同一個詞指到 2 個預測病名（['atopic eczema', 'dermatitis, atopic']）；人工同義詞表已把這個詞給「eczema」"
     },
     "attention deficit-hyperactivity disorder": {
-      "ADHD": "沒有中文字"
+      "ADHD": "不是本站語言的文字"
     },
     "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome": {
       "體染色體顯性家族性血尿-視網膜小動脈迂曲-攣縮症候群": "長度不在 2～15"
@@ -4393,10 +4393,10 @@
       "偏頭痛": "人工同義詞表已把這個詞給「migraine」"
     },
     "pancreatic intraductal papillary-mucinous neoplasm": {
-      "IPMN": "沒有中文字"
+      "IPMN": "不是本站語言的文字"
     },
     "postural orthostatic tachycardia syndrome": {
-      "POTS": "沒有中文字"
+      "POTS": "不是本站語言的文字"
     },
     "preeclampsia": {
       "子癲前症": "同一個詞指到 3 個預測病名（['preeclampsia', 'preeclampsia/eclampsia', 'toxemia of pregnancy']）",
@@ -4415,7 +4415,7 @@
       "皮膚T細胞淋巴瘤": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）"
     },
     "simian immunodeficiency virus infection": {
-      "SIV": "沒有中文字"
+      "SIV": "不是本站語言的文字"
     },
     "skin disease": {
       "皮膚病": "通用大類或太泛的詞"
@@ -4425,7 +4425,7 @@
       "腦中風": "人工同義詞表已把這個詞給「stroke」"
     },
     "thrombotic thrombocytopenic purpura": {
-      "TTP": "沒有中文字"
+      "TTP": "不是本站語言的文字"
     },
     "toxemia of pregnancy": {
       "妊娠毒血症": "同一個詞指到 3 個預測病名（['preeclampsia', 'preeclampsia/eclampsia', 'toxemia of pregnancy']）",

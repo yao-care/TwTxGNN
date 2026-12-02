@@ -18,14 +18,17 @@ from pathlib import Path
 
 import feedparser
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import news_lang  # noqa: E402
+
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 DATA_DIR = PROJECT_ROOT / "data" / "news"
 
-SEARCH_URL = "https://news.google.com/rss/search?q={q}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+SITE = news_lang.site_for(PROJECT_ROOT)
+SEARCH_URL = SITE.search_url()  # 語言與地區照本站（news_lang.SITES，跟 google_rss.py 相同）
 PER_RUN = 60      # 每小時查幾個詞（2026-12-02：792 個詞約 13 小時輪一遍）
 PER_QUERY = 10    # 每個詞最多收幾則（最新的）
 WINDOW = "7d"     # Google News when: 參數
-CJK = re.compile(r"[㐀-鿿]")
 
 
 def generate_id(title: str, link: str) -> str:
@@ -39,7 +42,8 @@ def clean(text: str) -> str:
 
 
 def query_terms() -> list[str]:
-    """有預測藥物的關鍵字的在地詞（排序固定，輪替才穩定）。"""
+    """有預測藥物的關鍵字的在地詞（排序固定，輪替才穩定）。英文站的在地詞放在 local 鍵；
+    英文標準名（en）只在英文站、而且 3 個詞以內時也查（長的罕見病全名查不到新聞）。"""
     kw = json.loads((DATA_DIR / "keywords.json").read_text(encoding="utf-8"))
     terms = set()
     for e in kw.get("indications", []):
@@ -47,9 +51,16 @@ def query_terms() -> list[str]:
             continue
         k = e.get("keywords", {})
         for lang, words in (k.items() if isinstance(k, dict) else []):
-            if lang == "en":
+            if lang == "en" and not (SITE.lang == "en"):
                 continue
-            terms.update(w.strip() for w in words or [] if isinstance(w, str) and CJK.search(w) and len(w.strip()) >= 2)
+            for w in words or []:
+                if not isinstance(w, str):
+                    continue
+                w = w.strip()
+                if lang == "en" and len(w.split()) > 3:
+                    continue
+                if SITE.is_local(w) and len(w) >= SITE.min_len():
+                    terms.add(w)
     return sorted(terms)
 
 

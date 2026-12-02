@@ -27042,9 +27042,20 @@
         "zh": []
       },
       "related_drugs": [
+        "acetazolamide",
         "pipemidic_acid"
       ],
       "related_basis": {
+        "acetazolamide": [
+          {
+            "name": "hypertrophic cardiomyopathy",
+            "level": "L4"
+          },
+          {
+            "name": "cardiomyopathy",
+            "level": "L1"
+          }
+        ],
         "pipemidic_acid": [
           {
             "name": "heart disease",
