@@ -3,7 +3,7 @@ layout: default
 title: "心血管 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。15 則新聞、4 個相關藥物。"
+description: "心血管 (cardiovascular) 的相關健康新聞報導。25 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
 last_modified_at: 2026-12-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>15 則</strong>相關新聞報導，4 個相關藥物。
+<strong>心血管 (cardiovascular)</strong> 目前有 <strong>25 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -27,19 +27,104 @@ last_modified_at: 2026-12-02
 <p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
 <ul>
 <li><a href="{{ '/drugs/isosorbide-dinitrate/' | relative_url }}">Isosorbide dinitrate</a></li>
-<li><a href="{{ '/drugs/methylprednisone/' | relative_url }}">methylprednisone</a></li>
-<li><a href="{{ '/drugs/peppermint-oil/' | relative_url }}">peppermint_oil</a></li>
-<li><a href="{{ '/drugs/travoprost/' | relative_url }}">travoprost</a></li>
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（25 則）
+
+### [跳繩重新流行不是沒原因？心肺科醫師說「每分鐘120下的節奏」才是活化心血管又不傷關節的精準燃脂甜蜜點 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93alRPbzc1RHJoYW56c3dTbFdVZ2NJX094UExiWjdfZkhaR0Z4M1V3R3gzVS1LQ1A1cHVYdGUzbzJFUQ?oc=5)
+
+2026-12-02
+
+來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93alRPbzc1RHJoYW56c3dTbFdVZ2NJX094UExiWjdfZkhaR0Z4M1V3R3gzVS1LQ1A1cHVYdGUzbzJFUQ?oc=5)
+
+---
+
+### [亞馬生醫攜手史丹佛大學粒線體新品搶心血管保健商機- 商情](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkxPNEJyM0VveGxLbTFac0tfc1Jhb19TbmdaaHZZR0JJTnMwMng5RWNTb1otMUxpSDdUeTNiMmdkTzN2VUpQdTRCSmhxTGhUTkVseS1tM1BtQl94TDlN?oc=5)
+
+2026-12-02
+
+來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkxPNEJyM0VveGxLbTFac0tfc1Jhb19TbmdaaHZZR0JJTnMwMng5RWNTb1otMUxpSDdUeTNiMmdkTzN2VUpQdTRCSmhxTGhUTkVseS1tM1BtQl94TDlN?oc=5)
+
+---
+
+### [即溶咖啡也能護心！研究揭每日喝2至3杯有益心血管 醫曝1關鍵](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2bVlicy1yRG1haEMwMUdpNEtBaENpYVU2NzVXWXN1MFFHa1pWNTFuM1BzamFxS2d3Y1ZnOXlXWF90LVZOaUN0QXRXUWdjX2tv?oc=5)
+
+2026-12-01
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2bVlicy1yRG1haEMwMUdpNEtBaENpYVU2NzVXWXN1MFFHa1pWNTFuM1BzamFxS2d3Y1ZnOXlXWF90LVZOaUN0QXRXUWdjX2tv?oc=5)
+
+---
+
+### [【心血管疾病】醫卓所推臨牀指引：慢性冠心病先用藥改生活習慣 忌直接「通波仔」](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
+
+2026-12-01
+
+來源: [明報健康網](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
+
+---
+
+### [熟年腦筆記專欄｜三高沒症狀就不用吃藥？健檢數字藏失智線索，也能估算10年心血管風險](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aaHBkX0Yxb0RpYWtFdUtOLUZOR0kxTWtSaTdxSWxXVWVoWjNqbkR2TW9aX05qWnIwUm9adThBQnZTU0FDM0Rrd05NWHgzcjg0aXA5WDhB?oc=5)
+
+2026-12-01
+
+來源: [天下雜誌](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aaHBkX0Yxb0RpYWtFdUtOLUZOR0kxTWtSaTdxSWxXVWVoWjNqbkR2TW9aX05qWnIwUm9adThBQnZTU0FDM0Rrd05NWHgzcjg0aXA5WDhB?oc=5)
+
+---
 
 ### [握力訓練為什麼是心臟科醫師暗自追蹤的「全身健康指標」？從這個最容易被忽略的部位開始，才能提早發現代謝與心血管的真實狀態 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GaG1va3pPSXdlQnhObEh0UEE2MUx6SEZfS3Y2V1UzUDBnSTQwUjJzcXN1U19lTzQxc1FHV3RHMXpBQQ?oc=5)
 
 2026-12-01
 
 來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GaG1va3pPSXdlQnhObEh0UEE2MUx6SEZfS3Y2V1UzUDBnSTQwUjJzcXN1U19lTzQxc1FHV3RHMXpBQQ?oc=5)
+
+---
+
+### [醫卓所公布兩項臨床指引 涵蓋心血管風險評估及「通波仔」準則](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRlQwam5TREozMXNMVVhmc1BkM3ZvRlNhc01LSXdZRHFycDlJcGY5R0c4ak1BcndMNTlXU0ZCS2lOcEc0ZnQzOS1WWGVDWUExa2xhTmg3c1ZGVmRUX1NlbFM5Z0FhcEI2dXdEMjhzaVB5ZVBySHdSeGJB?oc=5)
+
+2026-11-30
+
+來源: [dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRlQwam5TREozMXNMVVhmc1BkM3ZvRlNhc01LSXdZRHFycDlJcGY5R0c4ak1BcndMNTlXU0ZCS2lOcEc0ZnQzOS1WWGVDWUExa2xhTmg3c1ZGVmRUX1NlbFM5Z0FhcEI2dXdEMjhzaVB5ZVBySHdSeGJB?oc=5) · [東方日報](https://news.google.com/rss/articles/CBMilwNBVV95cUxQOE5NYm80eVN5Q3I4ekdQY2JfUmstU2NuMGZsZXEzNENXRi1DU1ktNkV1YzRhNkRVdkxaS3MtLWQ5ZmpqaWh2ZV9CLWp6MFhKTEtCTFAzWGp6cmVQNG1qQkRBVXp6bERJeXdyeWlZaGhpdHJUdGxrOHBnaXE0VnZFdmpsbzdXa0RLTzZCMXplMnVYclJOelI5WlkxRTR6YWxvRFg5bGthNHRWUFltZUQ0LXpXNVF4bkxqNDFZUTVhZTVkQ1dZT29ZV0pqTi1FN0RNazUtZ3pMRTZQa3RYU2hBcVFvRFdKZGtGQXFXallLUDB2NXo1S2RSMUw2LXRaTTYwSzlmUld1U0hBRXZ0ZVJfdEFGQi1oWW1sWVIwT2w4bHNxVE1YT2pjYUNxUUh2V0liX1I5YjJxYVB0RFFsVk56V21waWVBbkdJUHRSUy1VZzNIZ1B1cW9GajVWc00ybzNUOGZ6VVNKQWo2TnhSdXJZRWxTOW1uUldqczJCRnEyV1NBeEtXbmxHZnViTlZEU2JLRDN4X1lLaw?oc=5)
+
+---
+
+### [醫卓所發布首兩項臨床指引：聚焦心血管疾病風險評估＋慢性冠心病與「通波仔」應用](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdWtUal9vSC0taVFzaWVGN1h4ZW5icWE2UHZfWTNyMHluaGYxRGpaT1AtUHFWLUhkMGY1ZEdkSmQwa1VJajBUTWJidDlOdVJiNUJGck1IZVExanAtRHRLMVZDSmwtdlpMczRiNWFfZnhDMnVKM2tJQ3BxcVVuQVF4SGFWVVN1clJpa0VDMVV1eU9mSkRWZVlmR1BZQUhfYkhqUzY2dkw1eTd3SjFTOU5IcWJnNS0tUnpZa0VDbVc0a3NqWV82TW9YazRZR0FJRmhHODUwaTRqSXJydVhXY2Z5MjAxNWQ2XzhmblIyMkFZWllqRzB2WjlPTXZzQ2xNSjZvcFFPX2tKVzRBcHdFTURBOTJiTnZzNzVmV2xLcFl2YXlXazNVeDdQOFk4RmFBdlVZNDdIcGJUVnM2ZHpwUzQ0Q3MwYk9uNEpoaWx4Q2djSUw?oc=5)
+
+2026-11-30
+
+來源: [healthyD](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdWtUal9vSC0taVFzaWVGN1h4ZW5icWE2UHZfWTNyMHluaGYxRGpaT1AtUHFWLUhkMGY1ZEdkSmQwa1VJajBUTWJidDlOdVJiNUJGck1IZVExanAtRHRLMVZDSmwtdlpMczRiNWFfZnhDMnVKM2tJQ3BxcVVuQVF4SGFWVVN1clJpa0VDMVV1eU9mSkRWZVlmR1BZQUhfYkhqUzY2dkw1eTd3SjFTOU5IcWJnNS0tUnpZa0VDbVc0a3NqWV82TW9YazRZR0FJRmhHODUwaTRqSXJydVhXY2Z5MjAxNWQ2XzhmblIyMkFZWllqRzB2WjlPTXZzQ2xNSjZvcFFPX2tKVzRBcHdFTURBOTJiTnZzNzVmV2xLcFl2YXlXazNVeDdQOFk4RmFBdlVZNDdIcGJUVnM2ZHpwUzQ0Q3MwYk9uNEpoaWx4Q2djSUw?oc=5)
+
+---
+
+### [醫卓所｜醫卓所發布心血管疾病風險評估指引 慢性冠心病藥物治療應為首選治療方案](https://news.google.com/rss/articles/CBMilwRBVV95cUxOaTloTnVYRUkwby1STU9CSW1fa09IZ0JsSVQ5RlpISklXc0s3LXdLZnVYSWlfVjNZd1k4bDMwb19feU9RdXNxMHNEV3R5OXNNaDZoQ0hJOXhnaHN4OEJRVHBtbmJYMUkydnNnZm9xTlVCQWdmRmhndWpqSmZ4SDduc2RXYjV5UWxpWW9EbnBnSkZJay1FdlRVTmV2R2tJMjUwbEZNMVJtem9zQUZaQnBPVk1aX1JTWm9FeHVfTnRuQ25mNzRDOXlmMjlGQUo1eE56YTFxNzFFQzZiOUg4QmVxT1JmTExkbTRkMHlYbF9STDBCY2kwaEUtTDBYWUl1REhKdHBuS2F2N2ZXaWFHTWVfeVJabUltcXJTc0VzNk53ODIzWWJWOEs1amRmakhmLXd2eHhHeU92c2lwWnBtQjVlQXV3Q0o0MDRqZWkzbHAwUklnV1VQTnExS3VrcE5PZEJDU0hBTzZoVUh1MEtOVXBpQkJQWUI2clk1TFZSbHl2b2NpNjcxbU02Zms0TDAwZE43SHQwRlBTZEhScHBjanNwZHgxWjV3cDFvdjFSMnBKZk9hUWV0WTh5Y2VOamdUVTVCZ01uNWVWTWZFeXVDZGZJcnoycUJaUVpPNEtxYUpHWExoMU1ZV1NlWmVjVG9FdFZ4ZGZzamcyTlhXZUR1M1pGemctTTBlZExtX29mZE5GdFFZWGE0QVJn?oc=5)
+
+2026-11-30
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMilwRBVV95cUxOaTloTnVYRUkwby1STU9CSW1fa09IZ0JsSVQ5RlpISklXc0s3LXdLZnVYSWlfVjNZd1k4bDMwb19feU9RdXNxMHNEV3R5OXNNaDZoQ0hJOXhnaHN4OEJRVHBtbmJYMUkydnNnZm9xTlVCQWdmRmhndWpqSmZ4SDduc2RXYjV5UWxpWW9EbnBnSkZJay1FdlRVTmV2R2tJMjUwbEZNMVJtem9zQUZaQnBPVk1aX1JTWm9FeHVfTnRuQ25mNzRDOXlmMjlGQUo1eE56YTFxNzFFQzZiOUg4QmVxT1JmTExkbTRkMHlYbF9STDBCY2kwaEUtTDBYWUl1REhKdHBuS2F2N2ZXaWFHTWVfeVJabUltcXJTc0VzNk53ODIzWWJWOEs1amRmakhmLXd2eHhHeU92c2lwWnBtQjVlQXV3Q0o0MDRqZWkzbHAwUklnV1VQTnExS3VrcE5PZEJDU0hBTzZoVUh1MEtOVXBpQkJQWUI2clk1TFZSbHl2b2NpNjcxbU02Zms0TDAwZE43SHQwRlBTZEhScHBjanNwZHgxWjV3cDFvdjFSMnBKZk9hUWV0WTh5Y2VOamdUVTVCZ01uNWVWTWZFeXVDZGZJcnoycUJaUVpPNEtxYUpHWExoMU1ZV1NlWmVjVG9FdFZ4ZGZzamcyTlhXZUR1M1pGemctTTBlZExtX29mZE5GdFFZWGE0QVJn?oc=5)
+
+---
+
+### [每天喝茶降11%心血管風險！研究曝「這款」尤其有效](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWSF9GZllkVVZnMzhlWEZDd2pub0dlNkJGdmJrV3Z3Wi1ISDNtcXpZVHJPZ1JVMmVyTVIzSXk5MXl6UlJwbzZQT3VSeU8?oc=5)
+
+2026-11-29
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWSF9GZllkVVZnMzhlWEZDd2pub0dlNkJGdmJrV3Z3Wi1ISDNtcXpZVHJPZ1JVMmVyTVIzSXk5MXl6UlJwbzZQT3VSeU8?oc=5)
+
+---
+
+### [選前之夜恐傷心血管！醫：三高控制不佳慎防心梗、中風](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
+
+2026-11-27
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
+
+---
+
+### [耳朵嗡嗡需要就醫嗎？醫：若耳鳴與心跳同步 小心血管有狀況](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OTTRuQWhqZHBET3NveGJUOGdXbEhuR2dxX1I1OENZLXJfN2hQbWVSeDdXdWFSZDJqV2oxVGY3c2Y3THM1SUdxVWx1NmtjWVBnZmF0YmJFZjMwbjhr0gFiQVVfeXFMTmZ4SlROVllDOWs2VzNKM0t0dXNiUnhIVE4wVzMxVGJURE9GaFJqWDFvdkVKaXlrd0pUS2s2NTFFa2RQajRpYTRpdkxsemtRbF9sUGRCTEhWOHI5OF9PZXRtdGc?oc=5)
+
+2026-11-26
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OTTRuQWhqZHBET3NveGJUOGdXbEhuR2dxX1I1OENZLXJfN2hQbWVSeDdXdWFSZDJqV2oxVGY3c2Y3THM1SUdxVWx1NmtjWVBnZmF0YmJFZjMwbjhr0gFiQVVfeXFMTmZ4SlROVllDOWs2VzNKM0t0dXNiUnhIVE4wVzMxVGJURE9GaFJqWDFvdkVKaXlrd0pUS2s2NTFFa2RQajRpYTRpdkxsemtRbF9sUGRCTEhWOHI5OF9PZXRtdGc?oc=5)
 
 ---
 
@@ -136,14 +221,6 @@ last_modified_at: 2026-12-02
 2026-11-11
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOb2ZzbTEzWjgtTUJiWURpSjJETm41QW9PbnQxNTlkclFON0wxcjBkYURUdW9LQkNkNkFfMVVUVVE5elhaMF9LN19Xb2hLcXV6QlZEcFQweDRlZTRyODBfWHMxaUx6UXJjYlJhT2oxSTNaU0RyUk9JVjBPdFFqdlpJVjVzOXpSLVJ4Mm1aa25BM3gxQ044Qm5wTnZ1WFNkajk0SjlPeFMyUzdRTGlEUHBGS1h3bnBRY0pGYzcxZVdvY0tCSHZ1cU5TNUkzWFU5X2VwMmlpS3duUkFEMkxHY2p4dFVRNG12c1JZSnhPU2xyejBReVYtdjZoWGJvemVubUZsTXJDQ0F2Q2dnNUlOYzlzbFl3c0hVaHR1WnVYQjVzNGlFNG1KUUNZbktzQU50THN2YWlEQUtRbVV3cVByLTQ1Nk9NQzVCT1Y2b0xMeWpHTUE4TnFOYXBGR1FJQlIwR1FlTVd5dmdCaFd5YXIyUjNz?oc=5)
-
----
-
-### [防流感兼護腦？研究：長者打「高劑量」流感疫苗，阿茲海默症風險降近 55% | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE01YS0xYmN0TllVTWdYRDJsSFc0aEgyU04tZlZIeVcwS0EwalF4TDNmNGRKRGdPd2l2VTlTc1JGell6X0x0QTZWZVZ6S3BxVnVHVUVXbktn?oc=5)
-
-2026-11-09
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE01YS0xYmN0TllVTWdYRDJsSFc0aEgyU04tZlZIeVcwS0EwalF4TDNmNGRKRGdPd2l2VTlTc1JGell6X0x0QTZWZVZ6S3BxVnVHVUVXbktn?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Sulfamethazine 有什麼相關新聞？">
-<strong>Sulfamethazine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Sulfamethazine</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,67 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/sulfamethazine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（9 則）
+
+### [皮蛋與青龍椒塞進炸雞堡！週末炸雞漢堡俱樂部聯名痛風老饕開吃|美食 - WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
+
+---
+
+### [它是排濕毒之王！78歲阿嬤喝2年血管變乾淨、三高痛風不見了。這食材膳食纖維是菠菜2倍！白木耳＋它，防血糖飆高、清除血管油垢！腰痠頻尿常疲倦？吃山藥補腎又顧肺｜胡乃文開講_372](https://news.google.com/rss/articles/CBMisAhBVV95cUxNU1ZQN1ppbEVYMkxja1BRektfS3lZdFFyVkZuOUY3N25IRFdPLXh4NDQ2QjRFeVBkbE1pUEUxc0FYdzVFSWd0Y09UenlhSEVuY2dFUEdtUEtWZi12YlJBTVJlNWE1Nlh6SzkzRnhSMHVNUWlsQjFYdm5HOExvX0NTV3JVdE1MYi0wa2ZkcE9CckQ3NmxEcEtDTy1nd0tyXy05Uy1VN0NuaGgxUXpQbTlZdWxfazR3M3NMc1U5MVFqOG5vMUNrZjBRR2NWdnYzVEpsb1lFZlZKbWlEaDVyV3B1Ml8ycWtLd2lUNnpXeDFnNUJ1bVBva2VicXpuQnlVckxlWlRUbUVDX3RwNjktc01yTTVic1FOTmpJYWREc1ZKeVNZbTZiNVNvR3RjTGdseGNBOVRrdXl3ZVdKT2xleU80MnBXVFBYZmdRTjYzUm96MXAzVkk1dl9BU25vMno3b3NMaFNoWTBnSWxMUlJIbzJtUU5nMXZHQTZnZ0JXQm1BcEVSSVo3UkdMM1pxYVJpQnp4WkRyT3dqVi1YMVBOdjZkWGRQeEh4bHlwZ056V2w4SVZIRW5heXRKelpYZ184QVdCajZfdVFjUzFSemNBdmhOT2V3aEY2MGpMT29pOW0wQXNtRHRaUEV2bFE5eWNhUGE4aTlGMmNXLVF4b3k4aUoza0oyVHVOMksxRHlIakw2cVloZGdYYldVUFl2Y3BYLVlmeVBRV1hxU0I4eHFZd0c2NFloSVlOdWdDYlBsV0ZMZ2FVQVZGUEcwakRGR2dRMG8xOWh1MENZOVo3aUZhMnM2bk1XV3dtZ1VURDdubUhzYzVOUU02WUxCRWUzZzFlRzA0QXJTMDlMSHhQTWZDR3NpemxNNjdQSDZheF9PXzBEZ1ZfQ3NVRms3TURxV2hEQTBqWi1CcTdRRWtBQUt0b0k3QnVRN2FlWUw0WThmZjR0N0gzZmdEMUhja1d3WUlhTjRYYWc4Ml9JR1otUWVfU3ZGZlNSTTYteWJjeTFkUlpXMk40UExUVDVRcmVCU0FPV3hNTjdhSkpRaUFKcFY4eVBweGk5WjJYLWtIZmVOQXE3S2pmTHM0aGxvM1ZvZG1fbUV0YVVzYzh6LTlUV2RtVlNIY2o5VHJvOFJWbWNpOVN3OWdPWXh4MHp1RUFSNk56bWpRNDl1NGdmSFVaUEdPYUNfR05SZ0FQRm9jZkFqVU1yb2gxQlBlYUwwc3JzQUNRWUViY0tpZy1uSnpkN0s5RVBtdV9CYmRDVnB5MEhOMlhwWlVhWFlUeUlRWnZIbXpiRmlPQmJ4QWhFcS1HNlgxa2lvWE04dGxBX1JVVUhlMmU4cjBHSTA0SS14ZDZ1cVU5NkVPbFk2Qm1nb19wcnhmbDdoXzM3QWVCdEJCeDJMS1FzSEN5c2c2S0NQbkhiZUxXckp4?oc=5)
+
+2026-11-30 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [新唐人亞太電視台](https://news.google.com/rss/articles/CBMisAhBVV95cUxNU1ZQN1ppbEVYMkxja1BRektfS3lZdFFyVkZuOUY3N25IRFdPLXh4NDQ2QjRFeVBkbE1pUEUxc0FYdzVFSWd0Y09UenlhSEVuY2dFUEdtUEtWZi12YlJBTVJlNWE1Nlh6SzkzRnhSMHVNUWlsQjFYdm5HOExvX0NTV3JVdE1MYi0wa2ZkcE9CckQ3NmxEcEtDTy1nd0tyXy05Uy1VN0NuaGgxUXpQbTlZdWxfazR3M3NMc1U5MVFqOG5vMUNrZjBRR2NWdnYzVEpsb1lFZlZKbWlEaDVyV3B1Ml8ycWtLd2lUNnpXeDFnNUJ1bVBva2VicXpuQnlVckxlWlRUbUVDX3RwNjktc01yTTVic1FOTmpJYWREc1ZKeVNZbTZiNVNvR3RjTGdseGNBOVRrdXl3ZVdKT2xleU80MnBXVFBYZmdRTjYzUm96MXAzVkk1dl9BU25vMno3b3NMaFNoWTBnSWxMUlJIbzJtUU5nMXZHQTZnZ0JXQm1BcEVSSVo3UkdMM1pxYVJpQnp4WkRyT3dqVi1YMVBOdjZkWGRQeEh4bHlwZ056V2w4SVZIRW5heXRKelpYZ184QVdCajZfdVFjUzFSemNBdmhOT2V3aEY2MGpMT29pOW0wQXNtRHRaUEV2bFE5eWNhUGE4aTlGMmNXLVF4b3k4aUoza0oyVHVOMksxRHlIakw2cVloZGdYYldVUFl2Y3BYLVlmeVBRV1hxU0I4eHFZd0c2NFloSVlOdWdDYlBsV0ZMZ2FVQVZGUEcwakRGR2dRMG8xOWh1MENZOVo3aUZhMnM2bk1XV3dtZ1VURDdubUhzYzVOUU02WUxCRWUzZzFlRzA0QXJTMDlMSHhQTWZDR3NpemxNNjdQSDZheF9PXzBEZ1ZfQ3NVRms3TURxV2hEQTBqWi1CcTdRRWtBQUt0b0k3QnVRN2FlWUw0WThmZjR0N0gzZmdEMUhja1d3WUlhTjRYYWc4Ml9JR1otUWVfU3ZGZlNSTTYteWJjeTFkUlpXMk40UExUVDVRcmVCU0FPV3hNTjdhSkpRaUFKcFY4eVBweGk5WjJYLWtIZmVOQXE3S2pmTHM0aGxvM1ZvZG1fbUV0YVVzYzh6LTlUV2RtVlNIY2o5VHJvOFJWbWNpOVN3OWdPWXh4MHp1RUFSNk56bWpRNDl1NGdmSFVaUEdPYUNfR05SZ0FQRm9jZkFqVU1yb2gxQlBlYUwwc3JzQUNRWUViY0tpZy1uSnpkN0s5RVBtdV9CYmRDVnB5MEhOMlhwWlVhWFlUeUlRWnZIbXpiRmlPQmJ4QWhFcS1HNlgxa2lvWE04dGxBX1JVVUhlMmU4cjBHSTA0SS14ZDZ1cVU5NkVPbFk2Qm1nb19wcnhmbDdoXzM3QWVCdEJCeDJMS1FzSEN5c2c2S0NQbkhiZUxXckp4?oc=5)
+
+---
+
+### [痛風發作怎麼吃？少碰紅肉內臟海鮮與降尿酸控制重點- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFR2xxWUJ1aTVKd1ZwdVBfelQ1b1FiRDNjbHV0cHJVYXV4dVkyUXM1Y1dtZlg1Mk04WlpicUk0aHViVE83QTRlOEdDVnF5bTRoMUZBLXZSSnk?oc=5)
+
+2026-11-29 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFR2xxWUJ1aTVKd1ZwdVBfelQ1b1FiRDNjbHV0cHJVYXV4dVkyUXM1Y1dtZlg1Mk04WlpicUk0aHViVE83QTRlOEdDVnF5bTRoMUZBLXZSSnk?oc=5)
+
+---
+
+### [討論牆 | 痛風發作怎麼吃？少碰紅肉內臟海鮮與降尿酸控制重點 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ScV9aX0dhMl9ac0Joc3hJb2VXWC1FWGFpTVM2Z3k2YlFvdERWWlYyVk5TVWFrdTFsRXMycUpHaHFFUzJTVDc0U2RmbmdlVUJMRnVrT0lxcWZTU1J2dnZnLUx3UkM?oc=5)
+
+2026-11-28 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ScV9aX0dhMl9ac0Joc3hJb2VXWC1FWGFpTVM2Z3k2YlFvdERWWlYyVk5TVWFrdTFsRXMycUpHaHFFUzJTVDc0U2RmbmdlVUJMRnVrT0lxcWZTU1J2dnZnLUx3UkM?oc=5)
+
+---
+
+### [週末炸雞聯名「痛風老饕」推2新品　爆量鮭魚卵炸雞回歸](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VTkRMWFU4VmUxSWo1SjdDbWo5WElnNEF3eWZkcUpXMXB2SGJQYXl6dWswQ2VQRV94R0ZpY0JYcy1XRXpKQzVNcHQwY1l2cGFqNVVJMWxYWkFDZWVvNUHSAUtBVV95cUxOYjh3WEVLbFRTREw0UnZSN0IydHNQcmtNSVVNOUhsek92Yk1NWFRsVDB5c3pjU2xxNUduNUZxWXg0MXd5SFlWbkFoc3M?oc=5)
+
+2026-11-28 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VTkRMWFU4VmUxSWo1SjdDbWo5WElnNEF3eWZkcUpXMXB2SGJQYXl6dWswQ2VQRV94R0ZpY0JYcy1XRXpKQzVNcHQwY1l2cGFqNVVJMWxYWkFDZWVvNUHSAUtBVV95cUxOYjh3WEVLbFRTREw0UnZSN0IydHNQcmtNSVVNOUhsek92Yk1NWFRsVDB5c3pjU2xxNUduNUZxWXg0MXd5SFlWbkFoc3M?oc=5)
+
+---
+
+### [青龍搗蛋炸雞堡、鹹蛋海陸炸雙鮮！週末炸雞漢堡俱樂部×痛風老饕聯名](https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFVLY3lha0FzYVZuXzVMaVhnQlRvRWFOcFV2SVJsWXdtMllTU2IySFdxTUZkWG5TMFBqYjk2OTBSNDRkbGg0dHFsWXFCODg0blY2bHN3RUt3emlZYmd2alVYb1hoUk5MQ0EwOHpqckZzMVpiVDBxLWZfaEFCMm9XUmx3?oc=5)
+
+2026-11-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFVLY3lha0FzYVZuXzVMaVhnQlRvRWFOcFV2SVJsWXdtMllTU2IySFdxTUZkWG5TMFBqYjk2OTBSNDRkbGg0dHFsWXFCODg0blY2bHN3RUt3emlZYmd2alVYb1hoUk5MQ0EwOHpqckZzMVpiVDBxLWZfaEFCMm9XUmx3?oc=5)
+
+---
 
 ### [痛風病例激增醫師：做這3件事能減低發作風險| 家居大小事| 生活 | 世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZcF9mU3RYelBPR2MwcFJCd2d4T0V2cGJ6djd5TGtNRGpSMzh3cXh0eVFEb2RkSkphRHhiSldad2JNU3lTNTdudDVLQlJ5R3JqVC1SVEJsYWo4VlNuWXN0bEJR?oc=5)
 

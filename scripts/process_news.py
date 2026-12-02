@@ -696,6 +696,62 @@ def local_hit(kw: str, title: str, summary: str) -> bool:
     return re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", f"{title} {summary}", re.I) is not None
 
 
+_LONGER: dict = {}
+
+
+def init_longer(keywords: dict):
+    """在地關鍵字 → 包含它的更長關鍵字（藥物與適應症都算）。比對時最長詞優先：
+    新聞的「退化性關節炎」不算命中「關節炎」、「腸躁症」不算「躁症」、「肺高血壓」不算「高血壓」。"""
+    words = set()
+    for e in keywords.get("indications", []) + keywords.get("drugs", []):
+        words.update(local_keywords(e.get("keywords", {})))
+    _LONGER.clear()
+    for w in words:
+        if _NO_SPACE_SCRIPT.search(w):
+            longer = [w2 for w2 in words if w2 != w and w in w2]
+            if longer:
+                _LONGER[w] = longer
+
+
+def inside_longer(kw: str, text: str) -> bool:
+    """kw 在 text 的每一次出現都落在某個更長關鍵字裡面，就不算命中。"""
+    longer = _LONGER.get(kw)
+    if not longer:
+        return False
+    covered = set()
+    for w2 in longer:
+        for m in re.finditer(re.escape(w2), text):
+            covered.update(range(m.start(), m.end()))
+    for m in re.finditer(re.escape(kw), text):
+        if not set(range(m.start(), m.end())) <= covered:
+            return False
+    return True
+
+
+_DEPT = re.compile(r"(免疫|過敏)?(內|外)?科")
+
+
+def only_department(kw: str, text: str) -> bool:
+    """kw 每次出現後面都接「科」（風濕免疫科、腫瘤科、心臟內科）：講的是科別，不是疾病。"""
+    occ = list(re.finditer(re.escape(kw), text))
+    return bool(occ) and all(_DEPT.match(text, m.end()) for m in occ)
+
+
+def narrow_links(related: list) -> list:
+    """只留 L1–L4 的預測依據（與 news_links.CATEGORY_MAX_LEVEL 一致）。"""
+    out = []
+    for d in related:
+        b = [x for x in d.get("basis", []) if _lvl(x.get("level")) <= 4]
+        if b:
+            out.append(dict(d, basis=b))
+    return out
+
+
+def _lvl(v) -> int:
+    m = re.match(r"L(\d)", v or "")
+    return int(m.group(1)) if m else 9
+
+
 def en_hit(kw: str, text_lower: str) -> bool:
     """2026-12-02：英文關鍵字改成整詞比對（前後不是英數字），至少 3 字。以前用子字串，
     英文站「iron」會對到 environment、「ace」對到 race。中文內文夾英文藥名（如「打Ozempic」）照樣對得到。"""
@@ -724,6 +780,8 @@ def match_keywords(news_items: list[dict], keywords: dict) -> list[dict]:
 
     # 建立藥物 slug -> name 的對照表
     drug_name_map = {d["slug"]: d["name"] for d in drugs}
+    broad = keywords.get("broad_words", {}) or {}
+    init_longer(keywords)
 
     matched_count = 0
 
@@ -785,31 +843,30 @@ def match_keywords(news_items: list[dict], keywords: dict) -> list[dict]:
                 ind_en_keywords = ind_keywords if isinstance(ind_keywords, list) else []
                 ind_zh_keywords = []
 
-            # 英文關鍵字
-            for kw in ind_en_keywords:
-                if en_hit(kw, text_to_search):
+            # 2026-12-02：先收這個條目所有命中的詞（英文整詞、在地詞做最長詞優先），再決定連結強度：
+            # 只命中太寬的詞（keywords.json 的 broad_words）時只連 L1–L4 預測，病原體名稱不連原適應症
+            hits = [kw for kw in ind_en_keywords if en_hit(kw, text_to_search)]
+            hits += [kw for kw in ind_zh_keywords
+                     if local_hit(kw, item["title"], item.get("summary", ""))
+                     and not inside_longer(kw, f"{item['title']} {item.get('summary', '')}")
+                     and not only_department(kw, f"{item['title']} {item.get('summary', '')}")]
+            if hits:
+                specific = [kw for kw in hits if kw not in broad]
+                kw = (specific or hits)[0]
+                rel, org = related_drugs, original_drugs
+                if not specific:
+                    rel = narrow_links(related_drugs)
+                    if any(broad[k].get("kind") == "pathogen" for k in hits):
+                        org = []
+                # 確保同一關鍵字沒有重複（避免 "感冒" 同時出現在 "common cold" 和 "感冒" 兩個條目）
+                if (rel or org) and not any(m.get("keyword") == kw and m["type"] == "indication" for m in matches):
                     matches.append({
                         "type": "indication",
                         "name": ind_name,
                         "keyword": kw,
-                        "related_drugs": related_drugs,
-                        "original_drugs": original_drugs
+                        "related_drugs": rel,
+                        "original_drugs": org
                     })
-                    break
-
-            # 在地關鍵字
-            for kw in ind_zh_keywords:
-                if local_hit(kw, item["title"], item.get("summary", "")):
-                    # 確保同一關鍵字沒有重複（避免 "感冒" 同時出現在 "common cold" 和 "感冒" 兩個條目）
-                    if not any(m.get("keyword") == kw and m["type"] == "indication" for m in matches):
-                        matches.append({
-                            "type": "indication",
-                            "name": ind_name,
-                            "keyword": kw,
-                            "related_drugs": related_drugs,
-                            "original_drugs": original_drugs
-                        })
-                    break
 
         # keywords.json 只包含有相關藥物的關鍵字，無需再過濾
         item["matched_keywords"] = matches
@@ -1169,7 +1226,9 @@ def generate_indication_news_page(name: str, news_items: list[dict], keywords: d
     drugs_map = {d["slug"]: d for d in keywords.get("drugs", [])}
 
     # 標題：優先使用在地關鍵字，括號內顯示原名
-    display_title = f"{loc_keyword} ({name})" if loc_keyword != name else name
+    # 2026-12-02：synonyms.json 的內部鍵（_generic_cancer、_heart_disease）不顯示在標題（網址不變）
+    internal = bool(re.fullmatch(r"[a-z]+(_[a-z]+)+", name or ""))
+    display_title = loc_keyword if internal else (f"{loc_keyword} ({name})" if loc_keyword != name else name)
 
     all_drugs = related_drugs | original_drugs
     description = N["desc_ind"].format(title=display_title, n=len(news_items), m=len(all_drugs))
@@ -1342,6 +1401,7 @@ def sticky_matches(news_items: list[dict], keywords: dict):
                 if isinstance(w, str):
                     valid.add((kind, e.get(key), w))
     ind_by_name = {e.get("name"): e for e in keywords.get("indications", [])}
+    broad = keywords.get("broad_words", {}) or {}
     drug_names = {d["slug"]: d["name"] for d in keywords.get("drugs", [])}
     added = 0
     for item in news_items:
@@ -1357,8 +1417,19 @@ def sticky_matches(news_items: list[dict], keywords: dict):
             if m.get("type") == "drug" and not drug_url(ident):
                 continue
             if m.get("type") == "indication":
-                # 2026-12-02：藥物連結用現行 keywords.json 重算，不沿用上次的（上次可能是已修掉的誤連）
+                # 2026-12-02：藥物連結用現行 keywords.json 重算，不沿用上次的（上次可能是已修掉的誤連）；
+                # 太寬的詞同樣只連 L1–L4、病原體不連原適應症；這次文字裡被更長關鍵字蓋住的不沿用
+                kw = m.get("keyword", "")
+                _t = f"{item.get('title', '')} {item.get('summary', '')}"
+                if inside_longer(kw, _t) or only_department(kw, _t):
+                    continue
                 rel, org = ind_drug_links(ind_by_name.get(ident, {}), drug_names)
+                if kw in broad:
+                    rel = narrow_links(rel)
+                    if broad[kw].get("kind") == "pathogen":
+                        org = []
+                if not rel and not org:
+                    continue
                 m = dict(m, related_drugs=rel, original_drugs=org)
             cur.append(m)
             have.add((m["type"], ident))

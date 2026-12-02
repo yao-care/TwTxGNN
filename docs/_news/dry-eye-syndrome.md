@@ -1,0 +1,80 @@
+---
+layout: default
+title: "乾眼症 (dry eye syndrome) 相關新聞"
+parent: 📰 健康新聞
+nav_exclude: true
+description: "乾眼症 (dry eye syndrome) 的相關健康新聞報導。5 則新聞、3 個相關藥物。"
+permalink: /news/dry-eye-syndrome/
+last_modified_at: 2026-12-02
+---
+
+# 乾眼症 (dry eye syndrome) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="乾眼症 (dry eye syndrome) 有什麼相關新聞？">
+<strong>乾眼症 (dry eye syndrome)</strong> 目前有 <strong>5 則</strong>相關新聞報導，3 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「乾眼症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/aluminum-chloride/' | relative_url }}">Aluminum chloride</a></li>
+<li><a href="{{ '/drugs/lactic-acid/' | relative_url }}">lactic_acid</a></li>
+<li><a href="{{ '/drugs/sodium-carbonate/' | relative_url }}">Sodium carbonate</a></li>
+</ul>
+</div>
+
+## 相關新聞（5 則）
+
+### [冬天眼睛乾澀刺痛是乾眼症嗎？常見原因與居家照護重點](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EdS1ydG5uMFFyMmxNNnVjOFhfcVlpR0pSUU5Sa2xkOEpCWmEtal8zaTZxeHNyb1lpY3dSeHRwdlhLbFNOdy1RZHROV1Fpbjl6V0xwNXdfRXA?oc=5)
+
+2026-11-29
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EdS1ydG5uMFFyMmxNNnVjOFhfcVlpR0pSUU5Sa2xkOEpCWmEtal8zaTZxeHNyb1lpY3dSeHRwdlhLbFNOdy1RZHROV1Fpbjl6V0xwNXdfRXA?oc=5)
+
+---
+
+### [冬天眼睛乾澀刺痛是乾眼症嗎？常見原因與居家照護重點- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhDaVV1WGZlODBwd2ZIa3pGNUdRdXVXS1J4WkVTVVZ5a0hBZXk3eXBBbmh5MXlHMXQ2aWk1SEJFV2xaN1BFSmxpMzM5VWhfMDQ1cXVmMEFWeXdiQ24xY09xWE1SNWtyMzdLVS1MVEl6Sl9ZYWFsaDhYRWpTWTlxTTNzWUszekZQUVpIbjhjal85ck0?oc=5)
+
+2026-11-29
+
+來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhDaVV1WGZlODBwd2ZIa3pGNUdRdXVXS1J4WkVTVVZ5a0hBZXk3eXBBbmh5MXlHMXQ2aWk1SEJFV2xaN1BFSmxpMzM5VWhfMDQ1cXVmMEFWeXdiQ24xY09xWE1SNWtyMzdLVS1MVEl6Sl9ZYWFsaDhYRWpTWTlxTTNzWUszekZQUVpIbjhjal85ck0?oc=5)
+
+---
+
+### [討論牆 | 冬天眼睛乾澀刺痛是乾眼症嗎？常見原因與居家照護重點 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ramkwa2p3RjUwZ2JndXJwQlphSEFSbF9MMXpXTDRoU2t3TzBuMXhjTGM0VjM3Vk8tdEM2RzhWZWxVWFpiNVVKMnNBYjJqaGpJaUZiS1ZVMXBjekpBUFd6RHJ2Vmw?oc=5)
+
+2026-11-28
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ramkwa2p3RjUwZ2JndXJwQlphSEFSbF9MMXpXTDRoU2t3TzBuMXhjTGM0VjM3Vk8tdEM2RzhWZWxVWFpiNVVKMnNBYjJqaGpJaUZiS1ZVMXBjekpBUFd6RHJ2Vmw?oc=5)
+
+---
+
+### [乾眼症該如何緩解？ 研究：一天「練習微笑4次」竟有望改善](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Z21FV0JLdVdOVVpxTWFvd0lnbTNtTE5peWM4SFRtdGloY09iYkx6Q0VZWmhFX3VlTnBWVFdPRzg4Z1FZX2ZrQ2N0TngtWW5FUFE?oc=5)
+
+2026-11-27
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Z21FV0JLdVdOVVpxTWFvd0lnbTNtTE5peWM4SFRtdGloY09iYkx6Q0VZWmhFX3VlTnBWVFdPRzg4Z1FZX2ZrQ2N0TngtWW5FUFE?oc=5)
+
+---
+
+### [夜間眩光、熟齡老花、乾眼都會影響視覺品質 眼科醫師：視力矯正應先完整評估個人眼睛條件](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XeUpkM3NLS0FDTk42dVEyVnNiUWFfVnFMR1BXQ0R2amhaRlNuQ3RCRmYtRm9fdzFSMFNaeUpVU18xdURHSEVwSzEtZGFSRE1YZG54QQ?oc=5)
+
+2026-11-26
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XeUpkM3NLS0FDTk42dVEyVnNiUWFfVnFMR1BXQ0R2amhaRlNuQ3RCRmYtRm9fdzFSMFNaeUpVU18xdURHSEVwSzEtZGFSRE1YZG54QQ?oc=5) · [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBBSG1HYzU2bHhfd2h1OC1sZGRDVXFHSTcwWjMxNkZpZTBPT1l0RWYybXZkaHFHTlZoRXhLUXdCckwwQQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

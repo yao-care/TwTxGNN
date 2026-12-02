@@ -1,16 +1,152 @@
 ---
-layout: id_redirect
-permalink: /news/aluminum_chloride/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Aluminum chloride 相關新聞"
+parent: 📰 健康新聞
 nav_exclude: true
+description: "Aluminum chloride 的相關健康新聞報導。原適應症：抗多汗。預測適應症 10 個。"
+permalink: /news/aluminum_chloride/
+last_modified_at: 2026-12-02
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/aluminum-chloride/">
-<meta http-equiv="refresh" content="0; url=/drugs/aluminum-chloride/">
-<script>location="/drugs/aluminum-chloride/"</script>
-<a href="/drugs/aluminum-chloride/">/drugs/aluminum-chloride/</a>
-</html>
+
+# Aluminum chloride 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Aluminum chloride 有什麼相關新聞？">
+<strong>Aluminum chloride</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Aluminum chloride 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>原適應症</strong>: 抗多汗</li>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（10 個）</strong>:<ul>
+<li>seborrheic keratosis</li>
+<li>congenital prothrombin deficiency</li>
+<li>seborrheic dermatitis</li>
+<li>acne (disease)</li>
+<li>vulvar inverted follicular keratosis</li>
+<li class="indication-matched">skin disease<span class="indication-tag">📰 皮膚疾病</span></li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 乾眼</span></li>
+<li>eye disease</li>
+<li>von Hippel anomaly</li>
+<li>chronic relapsing inflammatory optic neuropathy</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/aluminum-chloride/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（6 則）
+
+### [冬天眼睛乾澀刺痛是乾眼症嗎？常見原因與居家照護重點](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EdS1ydG5uMFFyMmxNNnVjOFhfcVlpR0pSUU5Sa2xkOEpCWmEtal8zaTZxeHNyb1lpY3dSeHRwdlhLbFNOdy1RZHROV1Fpbjl6V0xwNXdfRXA?oc=5)
+
+2026-11-29 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EdS1ydG5uMFFyMmxNNnVjOFhfcVlpR0pSUU5Sa2xkOEpCWmEtal8zaTZxeHNyb1lpY3dSeHRwdlhLbFNOdy1RZHROV1Fpbjl6V0xwNXdfRXA?oc=5)
+
+---
+
+### [冬天眼睛乾澀刺痛是乾眼症嗎？常見原因與居家照護重點- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhDaVV1WGZlODBwd2ZIa3pGNUdRdXVXS1J4WkVTVVZ5a0hBZXk3eXBBbmh5MXlHMXQ2aWk1SEJFV2xaN1BFSmxpMzM5VWhfMDQ1cXVmMEFWeXdiQ24xY09xWE1SNWtyMzdLVS1MVEl6Sl9ZYWFsaDhYRWpTWTlxTTNzWUszekZQUVpIbjhjal85ck0?oc=5)
+
+2026-11-29 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhDaVV1WGZlODBwd2ZIa3pGNUdRdXVXS1J4WkVTVVZ5a0hBZXk3eXBBbmh5MXlHMXQ2aWk1SEJFV2xaN1BFSmxpMzM5VWhfMDQ1cXVmMEFWeXdiQ24xY09xWE1SNWtyMzdLVS1MVEl6Sl9ZYWFsaDhYRWpTWTlxTTNzWUszekZQUVpIbjhjal85ck0?oc=5)
+
+---
+
+### [討論牆 | 冬天眼睛乾澀刺痛是乾眼症嗎？常見原因與居家照護重點 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ramkwa2p3RjUwZ2JndXJwQlphSEFSbF9MMXpXTDRoU2t3TzBuMXhjTGM0VjM3Vk8tdEM2RzhWZWxVWFpiNVVKMnNBYjJqaGpJaUZiS1ZVMXBjekpBUFd6RHJ2Vmw?oc=5)
+
+2026-11-28 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ramkwa2p3RjUwZ2JndXJwQlphSEFSbF9MMXpXTDRoU2t3TzBuMXhjTGM0VjM3Vk8tdEM2RzhWZWxVWFpiNVVKMnNBYjJqaGpJaUZiS1ZVMXBjekpBUFd6RHJ2Vmw?oc=5)
+
+---
+
+### [乾眼症該如何緩解？ 研究：一天「練習微笑4次」竟有望改善](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Z21FV0JLdVdOVVpxTWFvd0lnbTNtTE5peWM4SFRtdGloY09iYkx6Q0VZWmhFX3VlTnBWVFdPRzg4Z1FZX2ZrQ2N0TngtWW5FUFE?oc=5)
+
+2026-11-27 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Z21FV0JLdVdOVVpxTWFvd0lnbTNtTE5peWM4SFRtdGloY09iYkx6Q0VZWmhFX3VlTnBWVFdPRzg4Z1FZX2ZrQ2N0TngtWW5FUFE?oc=5)
+
+---
+
+### [夜間眩光、熟齡老花、乾眼都會影響視覺品質 眼科醫師：視力矯正應先完整評估個人眼睛條件](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XeUpkM3NLS0FDTk42dVEyVnNiUWFfVnFMR1BXQ0R2amhaRlNuQ3RCRmYtRm9fdzFSMFNaeUpVU18xdURHSEVwSzEtZGFSRE1YZG54QQ?oc=5)
+
+2026-11-26 <span class="news-indication-tag">乾眼</span>
+
+<span class="news-basis">對應：「乾眼」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XeUpkM3NLS0FDTk42dVEyVnNiUWFfVnFMR1BXQ0R2amhaRlNuQ3RCRmYtRm9fdzFSMFNaeUpVU18xdURHSEVwSzEtZGFSRE1YZG54QQ?oc=5) · [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBBSG1HYzU2bHhfd2h1OC1sZGRDVXFHSTcwWjMxNkZpZTBPT1l0RWYybXZkaHFHTlZoRXhLUXdCckwwQQ?oc=5)
+
+---
+
+### [紅疹與搔癢！台灣人罹「異膚」上升 恐造成皮膚疾病累積損害](https://news.google.com/rss/articles/CBMi-AJBVV95cUxNbEpIblZyMmtDWEstYWw4dVlhOXhRTVl5UTZJWl9vdjF2LXByVDFOQXhNMFJIekthNUx5NmxEZ2tqYlRVaEF0ZVhfOXVNYnl3dzh4WDlIdWFQYm9VWV9SdkhOSHJ2U2RSSnNOOTZPZnkxWkZKX2pUZk1LQWpkRHFsVF9PQVV6ZXB3UGhVY2NWSWlHUl82dl9uU0Y3eG8wMlVrcUlpNG5aenM4N0k3UzJUVXRwTURZMmtfWUo5S0ZpSEoyVlFJSWNjcDE5amYtSmxKV1MwZGhOZVlvdktJZmIxRXNSWmJNOWdOQWJ5SnNHbzNSaENLT0ZaRUVYNkIzcTYzcVcycVFpYTZCRDlyRjhWeFNfUjdaUHozdFhvUE9NYkZncWZPbDZFdUhBUUVFNWg4MWVzZzI0QVg3TDB3MnNnUEhYUFhmdjk0TVdDTTJPOTZIN1ZhbmVLSFNTVVdKV2NlYjRLMENDNzFUeDJ3N1JxeWxuRVZsTmtJ?oc=5)
+
+2026-11-25 <span class="news-indication-tag">皮膚疾病</span>
+
+<span class="news-basis">對應：「皮膚疾病」→ 預測適應症「skin disease」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi-AJBVV95cUxNbEpIblZyMmtDWEstYWw4dVlhOXhRTVl5UTZJWl9vdjF2LXByVDFOQXhNMFJIekthNUx5NmxEZ2tqYlRVaEF0ZVhfOXVNYnl3dzh4WDlIdWFQYm9VWV9SdkhOSHJ2U2RSSnNOOTZPZnkxWkZKX2pUZk1LQWpkRHFsVF9PQVV6ZXB3UGhVY2NWSWlHUl82dl9uU0Y3eG8wMlVrcUlpNG5aenM4N0k3UzJUVXRwTURZMmtfWUo5S0ZpSEoyVlFJSWNjcDE5amYtSmxKV1MwZGhOZVlvdktJZmIxRXNSWmJNOWdOQWJ5SnNHbzNSaENLT0ZaRUVYNkIzcTYzcVcycVFpYTZCRDlyRjhWeFNfUjdaUHozdFhvUE9NYkZncWZPbDZFdUhBUUVFNWg4MWVzZzI0QVg3TDB3MnNnUEhYUFhmdjk0TVdDTTJPOTZIN1ZhbmVLSFNTVVdKV2NlYjRLMENDNzFUeDJ3N1JxeWxuRVZsTmtJ?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sZDU0VUJEU3pUTkZvbW9XeEtuVF9fQ1RuYzYtb2lZT3lVZFljN3B1eFhHb21aZ0VsZ0xNcWlFSEhBX1pNZHpHTUNpRDFjMmJVSXc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

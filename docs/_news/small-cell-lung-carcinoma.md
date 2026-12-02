@@ -3,7 +3,7 @@ layout: default
 title: "肺癌 (small cell lung carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。4 則新聞、14 個相關藥物。"
+description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。15 則新聞、14 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
 last_modified_at: 2026-12-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
-<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>4 則</strong>相關新聞報導，14 個相關藥物。
+<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>15 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,95 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（15 則）
+
+### [美國亞裔女性肺癌 近8成患者未吸菸](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jcVQzb3pkb0RhcS10ZHNIN05OeDJkc0cwOFpacnUtVDRURlBlclVoOFJreWdadEZzSnZTWHVEUHZqdlozTV8wUVpIcmJlT21VODdZeQ?oc=5)
+
+2026-12-02
+
+來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jcVQzb3pkb0RhcS10ZHNIN05OeDJkc0cwOFpacnUtVDRURlBlclVoOFJreWdadEZzSnZTWHVEUHZqdlozTV8wUVpIcmJlT21VODdZeQ?oc=5) · [Yahoo新聞](https://news.google.com/rss/articles/CBMiigJBVV95cUxPbXE2dWttWlRwM2l6VDl1RUhwaFNYSWI3dzQtajd1OUNLcU9UVFJWWk1Dbm9rblh6dUxmVVZ0UVByYjY3OFJPdmR5MUw0Rnl5bXR2MWNOQXBnUGFvaXJWMFhGZklUUFFyeE16ZDY4bFhhSEZCZ01XaVFnSkZQSnhZN3hDaXJPakJEclpUcWZXNHEwZExuSjYyUEtpYkdiOXJyY1RSZjFyRFI2QU5TNXBrNGEyMERyZnZ4dVpCUzJ1RFJHdXduZEtDV1hJN2loUEs1NFhVLUFYUkY5cUYyU2h4Wk03b1BfN0V6MXItTzBydXdLM3pKSmNuRXEzZWhnUldwVmdtNURZZkdJdw?oc=5)
+
+---
+
+### [開完胸腔手術別只躺床！食道癌患者術後2天下床 醫揭ERAS康復關鍵 豐原醫院胸腔外科整合術前準備、疼痛管理與術後復健 食道癌、肺癌手術皆可依病況導入](https://news.google.com/rss/articles/CBMid0FVX3lxTE45VmRiVlVjcGhyenBHaG10X3JwZGN0RjZrRVdsZ2wwbUctTUcweFFXMnJmRC1HTDZuTUc0Y2Mzb2ZQbmFmYkVBSlU5NjMyQ1NNdU0yYjFPNE9HeHp5ZmFxUy1ZMjgzY0QtV29JZTk4TjNzcjVBZHp3?oc=5)
+
+2026-12-02
+
+來源: [元丰傳媒](https://news.google.com/rss/articles/CBMid0FVX3lxTE45VmRiVlVjcGhyenBHaG10X3JwZGN0RjZrRVdsZ2wwbUctTUcweFFXMnJmRC1HTDZuTUc0Y2Mzb2ZQbmFmYkVBSlU5NjMyQ1NNdU0yYjFPNE9HeHp5ZmFxUy1ZMjgzY0QtV29JZTk4TjNzcjVBZHp3?oc=5)
+
+---
+
+### [Summit肺癌新藥三期擊敗默沙東！惡化或死亡風險降30%](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IeTdFUDVQenpqUlppcUQwc1ptVEt0YmN4RGZWSkFNTmhESFZVbHYyU3R6N3FxN2dmaUVseTkwdlRoVUoxSXR2VllJelVOalkxU1lMUVdDM3UzTnZVcUszQ2FzM3UtUGM2?oc=5)
+
+2026-12-02
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IeTdFUDVQenpqUlppcUQwc1ptVEt0YmN4RGZWSkFNTmhESFZVbHYyU3R6N3FxN2dmaUVseTkwdlRoVUoxSXR2VllJelVOalkxU1lMUVdDM3UzTnZVcUszQ2FzM3UtUGM2?oc=5)
+
+---
+
+### [研報掘金｜中金：康方生物Harmoni-3鱗狀肺癌無進展生存期獲得強陽性結果，評級“跑贏行業”](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WXNPcmRFS0xvM0VMOFMtdE9taUhPTlpNdks2Q2Y2Z0QxUG42OU9lOXpTVDJTRmttNzBsMFV5NGFYT2xYclUyTGhZY0ZDSDA2Q0NrcG1xNXVMV3c1SzhOVEpfaElfSkZCUVE?oc=5)
+
+2026-12-02
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WXNPcmRFS0xvM0VMOFMtdE9taUhPTlpNdks2Q2Y2Z0QxUG42OU9lOXpTVDJTRmttNzBsMFV5NGFYT2xYclUyTGhZY0ZDSDA2Q0NrcG1xNXVMV3c1SzhOVEpfaElfSkZCUVE?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZVEVfaGM4X0hvX0pqMV9BX2ZtNkdDeDVGZFB4NFdWeUhHYVB5ZmFfdXNqbl9VVVk0ZkMyMWY0YkRubFFUUjg0aW9iWDZsOWItMWdVSlhtczJueFhqcUkzU2xpQnZ0UjRFZEE?oc=5)
+
+---
+
+### [《大行》中金：康方生物(09926.HK)Harmoni-3鱗狀肺癌無進展生存期獲得強陽性結果 評級「跑贏行業」](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRk9SWlNoc3l0bFpYc0xPelNkbDlnd0xLbTU2Qldxd0tSOXJsVGQ3TkVlOVJ4NFpNWmFYd3ZPaXRXbW9ubFB0c2ZuODdObDhfUTFzMUtDYng4YVE4dUpoWlFXQjZyR0twNkQ1Tzc3YUxxcTBJUE1hZllKTnVZc3VkMTFQYw?oc=5)
+
+2026-12-02
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRk9SWlNoc3l0bFpYc0xPelNkbDlnd0xLbTU2Qldxd0tSOXJsVGQ3TkVlOVJ4NFpNWmFYd3ZPaXRXbW9ubFB0c2ZuODdObDhfUTFzMUtDYng4YVE4dUpoWlFXQjZyR0twNkQ1Tzc3YUxxcTBJUE1hZllKTnVZc3VkMTFQYw?oc=5)
+
+---
+
+### [肺癌雙抗三期勝吉舒達 惡化風險降3成](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wU0VQd2E5b3dzWFR4WlRmRXNUczRWd1V3eFhURjFPcG9DdF94TGtnV1BnOUtJZ1IwYkp4dmJSbzR3eTFycmptUjdqeDdaX2FMTHc?oc=5)
+
+2026-12-02
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wU0VQd2E5b3dzWFR4WlRmRXNUczRWd1V3eFhURjFPcG9DdF94TGtnV1BnOUtJZ1IwYkp4dmJSbzR3eTFycmptUjdqeDdaX2FMTHc?oc=5)
+
+---
+
+### [「肺癌癌王」逾9成確診已擴散！一線維持組合療法可望延長存活期](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTU1AxY2Z5UzFFVjFGOC1EV2xZcVdOVWpmMGZfVFdtV1JOVDlZUFRZTFRDWU1DTXE3OHA5blJoekdjWkN5NzgycldhS2oyU1XSAU9BVV95cUxQU1NQMWNmeVMxRVYxRjgtRFdsWXFXTlVqZjBmX1RXbVdSTlQ5WVBUWUxUQ1lNQ01xNzhwOW5SaHpHY1pDeTc4MnJXYUtqMlNV?oc=5)
+
+2026-12-02
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTU1AxY2Z5UzFFVjFGOC1EV2xZcVdOVWpmMGZfVFdtV1JOVDlZUFRZTFRDWU1DTXE3OHA5blJoekdjWkN5NzgycldhS2oyU1XSAU9BVV95cUxQU1NQMWNmeVMxRVYxRjgtRFdsWXFXTlVqZjBmX1RXbVdSTlQ5WVBUWUxUQ1lNQ01xNzhwOW5SaHpHY1pDeTc4MnJXYUtqMlNV?oc=5)
+
+---
+
+### [【02:06 即時新聞】Summit Therapeutics (SMMT) 暴漲逾15% / 肺癌新藥 Phase 3 數據優於 Keytruda 成關鍵催化](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjMyQjVJU0dPYXpqaWZRR0F0N1FWT0dxeGtwVWJOb2pwWHlPZ05XVzdvcHRRUDB3NENWYkRCUWVvd1BYWWdNU2ZqdUVZb1Z5LU0ydzg2THRRS3lXcDJGaFVnRkF5Rnp2b0ZTcThDR05LeHdvcy1sV0ZxNGZkLUNNNFE1R0NrbVFGYzlYS29n?oc=5)
+
+2026-12-01
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjMyQjVJU0dPYXpqaWZRR0F0N1FWT0dxeGtwVWJOb2pwWHlPZ05XVzdvcHRRUDB3NENWYkRCUWVvd1BYWWdNU2ZqdUVZb1Z5LU0ydzg2THRRS3lXcDJGaFVnRkF5Rnp2b0ZTcThDR05LeHdvcy1sV0ZxNGZkLUNNNFE1R0NrbVFGYzlYS29n?oc=5)
+
+---
+
+### [【23:39 即時新聞】Summit Therapeutics(SMMT) 股價飆漲逾10% 受肺癌新藥三期試驗優於Keytruda激勵](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnFTWm1vbE40UVlXLVNyVWNjT1JDTTRzNFZ1c2pGNE5QOTQ5Vm8wOWJTU29LeGEtcDNmejZPM2dURW1pQ2JPYS1zTHRHMFJmVU1rMFJmLS1QQnMzMm03R0pMbjA1d2czR3drSDJKcm1aelVXVC1LY0N1bk1WU0hjRG9iVnI5MDZhUC1qMVV3?oc=5)
+
+2026-12-01
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnFTWm1vbE40UVlXLVNyVWNjT1JDTTRzNFZ1c2pGNE5QOTQ5Vm8wOWJTU29LeGEtcDNmejZPM2dURW1pQ2JPYS1zTHRHMFJmVU1rMFJmLS1QQnMzMm03R0pMbjA1d2czR3drSDJKcm1aelVXVC1LY0N1bk1WU0hjRG9iVnI5MDZhUC1qMVV3?oc=5)
+
+---
+
+### [【23:31 即時新聞】Summit Therapeutics(SMMT) 暴漲80%：肺癌新藥試驗優於現行標準療法激勵股價](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUdhVkpXdXE3UnRUN1BXMWliSmM2TThLWkE4czlVNHdCN21taUJlaWl6c2VyRU5zODZtS1kwaElNa0U0dGFjRDBpUjFqWVo3aGxSREtOSUQ2WVhDMWRheDRfSUl0NU1HaG9OckdQMEFkRGlEc29VWEY3ZTgwcVJpanV5dHZRYUxGcWZlVFd3?oc=5)
+
+2026-11-30
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUdhVkpXdXE3UnRUN1BXMWliSmM2TThLWkE4czlVNHdCN21taUJlaWl6c2VyRU5zODZtS1kwaElNa0U0dGFjRDBpUjFqWVo3aGxSREtOSUQ2WVhDMWRheDRfSUl0NU1HaG9OckdQMEFkRGlEc29VWEY3ZTgwcVJpanV5dHZRYUxGcWZlVFd3?oc=5)
+
+---
+
+### [小細胞肺癌約75%「確診即擴散」！ 肺癌確診後看診可問這三題 - udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZExqWDlQNnJyTEN6REppUWZEaFdmX19MTmpjOWozdFNNWUFlcXVpTDJycDdVdjFHcWUxLXZlbUNEVElYamNibW84TXBVeHE0WXU4UEZVaElkQlNZ0gFiQVVfeXFMTTZfbUYwLTlrazVyRGF6aEt5UXNqWnBmYjhMUEFaRzJFYzRfU1VjcHJFOEplMGs0UlFPeEdWSVNCOFdHeUh0NjZTY2NIR29LZGFtc3JJbmtMVGh1R1lvNmdBLUE?oc=5)
+
+2026-11-30
+
+來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZExqWDlQNnJyTEN6REppUWZEaFdmX19MTmpjOWozdFNNWUFlcXVpTDJycDdVdjFHcWUxLXZlbUNEVElYamNibW84TXBVeHE0WXU4UEZVaElkQlNZ0gFiQVVfeXFMTTZfbUYwLTlrazVyRGF6aEt5UXNqWnBmYjhMUEFaRzJFYzRfU1VjcHJFOEplMGs0UlFPeEdWSVNCOFdHeUh0NjZTY2NIR29LZGFtc3JJbmtMVGh1R1lvNmdBLUE?oc=5)
+
+---
 
 ### [95%肺結節非肺癌 機械人導航抽組織 精準分析結節 免不必要治療](https://news.google.com/rss/articles/CBMixAJBVV95cUxQV0cxSUFCdlIxUzZ1STQ5MWM2SDZyLUo3SW5wNDNtR1VOcWZadHFFMXlCTXp0R2wtWDZiWXRrUEJUWGFvUFpuSVJtQ1JuX2pWTV81ZC05SGxWZ2o0cURWblhoOHhiMWRndkw1RVR1Tjk0S05EZjJHaDd2bHVNRGkwTmtJVzJEYnk4OUJQS1FGTGx3VGRMNlE3QlZaMkdkQUVzbUFTRVBpckRKUktkdU9rMmgyREpKNm1Ob0QwT1U4M3F1QjVOSzV6OTNuNXhHaXN0b3JXTTNUUnJyQ2tGbXJsRGxGOE8wNXNFOV9ZQlN5ajgyWFJVVldpaUlWUi0zNVFxTnR4SVBmTE5pX1lLWDVaSTQ0TTQxazEzTjdRU181bVJXeG5xZUxsY2Y5SGVLMGhhNUFYc2s2NURSSU40MmpWdE9Heno?oc=5)
 

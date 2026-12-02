@@ -1,16 +1,106 @@
 ---
-layout: id_redirect
-permalink: /news/famotidine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Famotidine 相關新聞"
+parent: 📰 健康新聞
 nav_exclude: true
+description: "Famotidine 的相關健康新聞報導。原適應症：胃潰瘍、十二指腸潰瘍、逆流性食道炎、ＺＯＬＬＩＮＧＥＲ－ＥＬＬＩＳＯＮ症候群; 住院病人伴隨有病理性...。預測適應症 4 個。"
+permalink: /news/famotidine/
+last_modified_at: 2026-12-02
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/famotidine/">
-<meta http-equiv="refresh" content="0; url=/drugs/famotidine/">
-<script>location="/drugs/famotidine/"</script>
-<a href="/drugs/famotidine/">/drugs/famotidine/</a>
-</html>
+
+# Famotidine 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Famotidine 有什麼相關新聞？">
+<strong>Famotidine</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 4 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Famotidine 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>原適應症</strong>: 胃潰瘍、十二指腸潰瘍、逆流性食道炎、ＺＯＬＬＩＮＧＥＲ－ＥＬＬＩＳＯＮ症候群; 住院病人伴隨有病理性胃酸分泌過高之症狀，頑固性（難治的）十二指腸潰瘍，或不能口服之病人消化性潰瘍之短期替代療法。; 住院病人伴隨有病理性胃酸分泌過高之症狀，頑固性（難治的）十二指腸潰瘍或不能口服之病人消化性潰瘍之短期替代療法。; 胃潰瘍、十二指腸潰瘍、吻合部潰瘍上部消化管出血（消化性潰瘍、急性ＳＴＲＥＳＳ潰瘍、出血性胃炎而引起的）、逆流性食道炎ＺＯＬＬＩＮＧＥＲ－ＥＬＬＩＳＯＮ症候群。; 院病人伴隨有病理性胃酸分泌過高之症狀，頑固性(難治的)十二指腸潰瘍，或不能口服之病人消化性潰瘍之短期替代療法。; 住院病人伴隨有</li>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（4 個）</strong>:<ul>
+<li>十二指腸阻塞 (duodenal obstruction)</li>
+<li>abnormality of glucagon secretion</li>
+<li>多發性內分泌腫瘤 (multiple endocrine neoplasia)</li>
+<li>痤瘡 (Acne) (acne (disease))</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/famotidine/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（2 則）
+
+### [討論牆 | 口服A酸一定適合你嗎？青春痘治療5大QA一次看懂 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Zi1VX1ZnWHRLVGQwRlZvTlAzb1BlcDlMa2JfMEkyaU9ZVVZiSXdRUWFjZWhINFpwdWM2Q3B0NjVIZEU5Vk9nTzh5Mkt2T3gtcE4xWkdXODhaMXktZjN3c0puRGg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">青春痘</span>
+
+<span class="news-basis">對應：「青春痘」→ 預測適應症「痤瘡 (Acne) (acne (disease))」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Zi1VX1ZnWHRLVGQwRlZvTlAzb1BlcDlMa2JfMEkyaU9ZVVZiSXdRUWFjZWhINFpwdWM2Q3B0NjVIZEU5Vk9nTzh5Mkt2T3gtcE4xWkdXODhaMXktZjN3c0puRGg?oc=5)
+
+---
+
+### [討論牆 | 天氣熱眼角膜長青春痘 眼科醫揭嚴重恐失明 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UZHpnTUEya0NnUERfLWp1V0FHNk1xTTdJQUMyWHFDdnU3S1Fta18tRkx6VHhXcTJTRl81TUlBYVl6QTBVOHNyM2lkT2dReG5ZNENVNjl1WEx0aTFtMmN5RXRkaTI?oc=5)
+
+2026-11-26 <span class="news-indication-tag">青春痘</span>
+
+<span class="news-basis">對應：「青春痘」→ 預測適應症「痤瘡 (Acne) (acne (disease))」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UZHpnTUEya0NnUERfLWp1V0FHNk1xTTdJQUMyWHFDdnU3S1Fta18tRkx6VHhXcTJTRl81TUlBYVl6QTBVOHNyM2lkT2dReG5ZNENVNjl1WEx0aTFtMmN5RXRkaTI?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

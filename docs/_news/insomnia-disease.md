@@ -1,0 +1,134 @@
+---
+layout: default
+title: "失眠 (insomnia (disease)) 相關新聞"
+parent: 📰 健康新聞
+nav_exclude: true
+description: "失眠 (insomnia (disease)) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
+permalink: /news/insomnia-disease/
+last_modified_at: 2026-12-02
+---
+
+# 失眠 (insomnia (disease)) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="失眠 (insomnia (disease)) 有什麼相關新聞？">
+<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「失眠」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/iohexol/' | relative_url }}">iohexol</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>原適應症提及此疾病的藥物</strong>
+<p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
+<ul>
+<li><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Flunitrazepam</a></li>
+</ul>
+</div>
+
+## 相關新聞（11 則）
+
+### [失眠10年睡不好！退休教授睡前「改吃1水果」 3個月後戒掉安眠藥](https://news.google.com/rss/articles/CBMiTEFVX3lxTFByTHlvU3dEblJlamk5M0R3M2FRVDNzaU9EVDYxNy1mWnpiU0VxU0MxeDMxUkF3SlFBWUJhS1pRNEYzWmtsVDJxU0NyLW4?oc=5)
+
+2026-12-02
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFByTHlvU3dEblJlamk5M0R3M2FRVDNzaU9EVDYxNy1mWnpiU0VxU0MxeDMxUkF3SlFBWUJhS1pRNEYzWmtsVDJxU0NyLW4?oc=5)
+
+---
+
+### [全球都用「黑暗浴」改善失眠！睡前這樣做，專家公開「黃金睡眠時數」，睡太多也不行！](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rS0RzdGdYY2RWa0xfdDV0MUtGUGtfaWhadlF2MDdnb2ZoSzVGZFdiVXVKaC1BdkpOUXJ5aG1vR0FnanVjQUx3aGRucjZGQnREMUHSAVJBVV95cUxPa0tEc3RnWGNkVmtMX3Q1dDFLRlBrX2loWnZRdjA3Z29maEs1RmRXYlV1SmgtQXZKTlFyeWhtb0dBZ2p1Y0FMd2hkbnI2RkJ0RDFB?oc=5)
+
+2026-12-02
+
+來源: [BEAUTY美人圈](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rS0RzdGdYY2RWa0xfdDV0MUtGUGtfaWhadlF2MDdnb2ZoSzVGZFdiVXVKaC1BdkpOUXJ5aG1vR0FnanVjQUx3aGRucjZGQnREMUHSAVJBVV95cUxPa0tEc3RnWGNkVmtMX3Q1dDFLRlBrX2loWnZRdjA3Z29maEs1RmRXYlV1SmgtQXZKTlFyeWhtb0dBZ2p1Y0FMd2hkbnI2RkJ0RDFB?oc=5)
+
+---
+
+### [45歲港星鍾欣潼親授治失眠三部曲 一覺睡到天亮](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51bDZ4Q3lJSHBMOFl4cEJGd3JJeEhfdWc5TW41VHBNZ1hsTTU4ZThlaUxiMDVTTS0tMDc1a3dtdGI5X1VGeWdPZnV1ci1STW5YaVI1RzFwUWRCMjB50gFiQVVfeXFMTW16OVJkcjZ4dlI5OEdLYlI4SUEzNDkta29ZRXVyVjJnY003by1WbHdZQXV2ZXVhRlMwR0RnNnRwX2NwdDFveWthMEFRTjZSV3NpNlFlZ2w2U0JRYWJBcjh2T3c?oc=5)
+
+2026-12-02
+
+來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51bDZ4Q3lJSHBMOFl4cEJGd3JJeEhfdWc5TW41VHBNZ1hsTTU4ZThlaUxiMDVTTS0tMDc1a3dtdGI5X1VGeWdPZnV1ci1STW5YaVI1RzFwUWRCMjB50gFiQVVfeXFMTW16OVJkcjZ4dlI5OEdLYlI4SUEzNDkta29ZRXVyVjJnY003by1WbHdZQXV2ZXVhRlMwR0RnNnRwX2NwdDFveWthMEFRTjZSV3NpNlFlZ2w2U0JRYWJBcjh2T3c?oc=5)
+
+---
+
+### [鍾欣潼親授治失眠三部曲 478呼吸配合水果氣味 輕搓耳珠5分鐘：一覺睡到天亮](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNc08zSUFjRzdEakJXVEhWZ21POEVCUm9CR0IzVDNSdy1sUVFCZHpuaVdXaDZTUmNSNHBvUFB0OHV4SUdla01PejBVclp0dU53YkM2aURjWGp1VkFhUEg1bENpeFhadm5VWVFwMmMtaGNaTzdJeGJlMGFMS1hBYmhtQ2lHVE9CNklHeFJTUEF2LUdVbmw4RkNRN09RbTJXaU1TU2hhOXNwZUg4RXd3dm5UcHlZNkFEQUdvWXJCS0ZyRnhnVjdaWnE3d0h0TTlhOWdtNFpCLXpKd1ZFTUNQSXZ1R1hlaVh5R2xoODZGbGhfSV9mUEd2WkRsdENNLUlHXzFUSVBYNklWZGxldDNrclE4LXRCTm0wSFg2VHBaeTV3cF9SM3FBNFdSOVY5TG5uaGNQaXByN0VORUcydmxieW4wNXgyM3ZveFQ5czVsRjVLb2p4cXppU0JuaA?oc=5)
+
+2026-12-02
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNc08zSUFjRzdEakJXVEhWZ21POEVCUm9CR0IzVDNSdy1sUVFCZHpuaVdXaDZTUmNSNHBvUFB0OHV4SUdla01PejBVclp0dU53YkM2aURjWGp1VkFhUEg1bENpeFhadm5VWVFwMmMtaGNaTzdJeGJlMGFMS1hBYmhtQ2lHVE9CNklHeFJTUEF2LUdVbmw4RkNRN09RbTJXaU1TU2hhOXNwZUg4RXd3dm5UcHlZNkFEQUdvWXJCS0ZyRnhnVjdaWnE3d0h0TTlhOWdtNFpCLXpKd1ZFTUNQSXZ1R1hlaVh5R2xoODZGbGhfSV9mUEd2WkRsdENNLUlHXzFUSVBYNklWZGxldDNrclE4LXRCTm0wSFg2VHBaeTV3cF9SM3FBNFdSOVY5TG5uaGNQaXByN0VORUcydmxieW4wNXgyM3ZveFQ5czVsRjVLb2p4cXppU0JuaA?oc=5)
+
+---
+
+### [保健》失眠元凶 天冷加劇「不寧腿」](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVjc3c0h5cFR2NjZxa2xqdy1Ja3d2YW1QWFZ1SVJtRklrdUZ4QVVieFJMU2R2RUVtUExKTnFCR0p0clpCd3JXU1E0bzFQcHVJbE41WGQ1MnlSang1bmxkWFJHS21aendPQ240NTZETlIyOERMUE5Kazd0QlFHZXBfMlJSUElMNzA3WUdhQ2dTbnJ0NG5YYl8wQmVLSlpSZXZJU043SkFCYXRYRWxRdHJyVU11ZGJLaVhsSVlHMnlfZ1htTW52SzhBLTh3MnRxZDVLLXBuYWdkVmVYY2dMTnJQYXlRb2VvNkxGWnp4RUNYT0YzRm8?oc=5)
+
+2026-12-01
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVjc3c0h5cFR2NjZxa2xqdy1Ja3d2YW1QWFZ1SVJtRklrdUZ4QVVieFJMU2R2RUVtUExKTnFCR0p0clpCd3JXU1E0bzFQcHVJbE41WGQ1MnlSang1bmxkWFJHS21aendPQ240NTZETlIyOERMUE5Kazd0QlFHZXBfMlJSUElMNzA3WUdhQ2dTbnJ0NG5YYl8wQmVLSlpSZXZJU043SkFCYXRYRWxRdHJyVU11ZGJLaVhsSVlHMnlfZ1htTW52SzhBLTh3MnRxZDVLLXBuYWdkVmVYY2dMTnJQYXlRb2VvNkxGWnp4RUNYT0YzRm8?oc=5) · [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE90QVdWeVhlTTRBUlJiWDQ5cE1rd091YWRPX2tQOE5qNHl4c01yT1JzY01YYzNZcEpmYmhwOG5KZV9JeHlJZFhEU3BjaktNNl9PTHhVNE5lOTJrVUZCWmxpb244WWk2c1BpTE9z?oc=5)
+
+---
+
+### [那英自揭曾患帶狀皰疹痛到失眠！生蛇入眼恐失明 專家揭預防方法](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVmxfNkhuYlVGRDh0SzB2NFVZRG1XOGFBelNVck1fQ0xPVFVhSHRUQjFlMnVXRnd0cXEzSXE1Z2E2NjZ5UXBGSndzakx4c2k1UXo4aEtDU3QzcWE5VFpLdVZDc1VMaHd5NG10NDlNTXUxSXR2bFE5LUgzUG1qbXZQVVdIUmVOLXE5MS11OFFXXy1NWmJETmZYYm9LQy1IN0E0N3E5eG9wYVpVdldnWDFicXRHQ1JQZXZwX3dFRUtKbG9kdGUzTDN5OHRJSm16RUM0WHFFckVVdms4ck9xQ1NCWVgtREZtNWV6TC1oTlRqT1dGbXBmeFAtVnpiNTBIUlhwLTRvcE9uRDUxU2J5REI3UjZqWnVRQlphTV9ycmpyLW16QXhpN1FIUDRScll3RzNFOGhQdXFLWmlwRnFrY29hSVRpX3RrMVN0dWVsdkUyQ05Xc3BlXzA3cmszNUkxck1VVnpUc25naDlUTW1IYWhoNjRZaFJ3TWZSOXQ0bHpoZUVuVklKMDlnQ3pwMHdFOWgzQ1NmaW10ZURXb0xscTRGa28zT0RfTzN6Ung4bHZLaU1pTm5wcjZoelZBbllTdjVGdTYyc2dTYmc?oc=5)
+
+2026-12-01
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxQVmxfNkhuYlVGRDh0SzB2NFVZRG1XOGFBelNVck1fQ0xPVFVhSHRUQjFlMnVXRnd0cXEzSXE1Z2E2NjZ5UXBGSndzakx4c2k1UXo4aEtDU3QzcWE5VFpLdVZDc1VMaHd5NG10NDlNTXUxSXR2bFE5LUgzUG1qbXZQVVdIUmVOLXE5MS11OFFXXy1NWmJETmZYYm9LQy1IN0E0N3E5eG9wYVpVdldnWDFicXRHQ1JQZXZwX3dFRUtKbG9kdGUzTDN5OHRJSm16RUM0WHFFckVVdms4ck9xQ1NCWVgtREZtNWV6TC1oTlRqT1dGbXBmeFAtVnpiNTBIUlhwLTRvcE9uRDUxU2J5REI3UjZqWnVRQlphTV9ycmpyLW16QXhpN1FIUDRScll3RzNFOGhQdXFLWmlwRnFrY29hSVRpX3RrMVN0dWVsdkUyQ05Xc3BlXzA3cmszNUkxck1VVnpUc25naDlUTW1IYWhoNjRZaFJ3TWZSOXQ0bHpoZUVuVklKMDlnQ3pwMHdFOWgzQ1NmaW10ZURXb0xscTRGa28zT0RfTzN6Ung4bHZLaU1pTm5wcjZoelZBbllTdjVGdTYyc2dTYmc?oc=5)
+
+---
+
+### [何廣沛結婚｜陳浚霆「領獎式」收喜帖笑爆嘴 自認興奮到失眠！陳曉華同框見證](https://news.google.com/rss/articles/CBMi0ANBVV95cUxQcFo2V1BocUlHbU92aXBCeWotSVlIa25EcHRLS1pjQl9RWFpyM09FOU1OQ3BNYzVkZ3hNLU80U21ZQUdKeHBEblBPOGpUSU80NGVOUmNBSmF1ODdYMzYtZ2g1Ui13LVFBS2wwNi1RYmFEdWlTa3hoSUZrZG56WVJIejV6anR6MFU1ek5hMHVwYkxWUnFIOFFVQk1FRWYtaWxDdjJubWR6clFFaWliZGhJN3NOLXVqWFZCTGV0Wjkwdkh4TG1sREU0S21Wd0NCS2h0ZXVHNG9RZ3R6WHMtS2tEUm1wZWFFV2E5bm5zSWVtai1xYUdwX0JFNm81SHpmaTNYOHJ6eUNuTTk1dHlya3EyNlpHanRWV2FiSEU1V3NkMFdwbXZGZHRfeUVCRGJXcWpGOHdXU003SEJiTzZWVGtlWHRqZVBOVFZneVFyd01NRl91R0xxUGlYZHVvd05FLVdZdlFES0YxX0ZZVzN3ZTNieWtFQTR5YzE2VldJQUs5RlM1ODdtZ2FlcVFVQ0NOQlMxck5NeWV2ZUVrUzdsaTJoc1g3aS05UHo4XzB6VG5JWDFoNWtrMDJmdUdzdWk4U2ZFTEJHYjR5Z0E0Mi1OU3M3Zw?oc=5)
+
+2026-12-01
+
+來源: [TVB](https://news.google.com/rss/articles/CBMi0ANBVV95cUxQcFo2V1BocUlHbU92aXBCeWotSVlIa25EcHRLS1pjQl9RWFpyM09FOU1OQ3BNYzVkZ3hNLU80U21ZQUdKeHBEblBPOGpUSU80NGVOUmNBSmF1ODdYMzYtZ2g1Ui13LVFBS2wwNi1RYmFEdWlTa3hoSUZrZG56WVJIejV6anR6MFU1ek5hMHVwYkxWUnFIOFFVQk1FRWYtaWxDdjJubWR6clFFaWliZGhJN3NOLXVqWFZCTGV0Wjkwdkh4TG1sREU0S21Wd0NCS2h0ZXVHNG9RZ3R6WHMtS2tEUm1wZWFFV2E5bm5zSWVtai1xYUdwX0JFNm81SHpmaTNYOHJ6eUNuTTk1dHlya3EyNlpHanRWV2FiSEU1V3NkMFdwbXZGZHRfeUVCRGJXcWpGOHdXU003SEJiTzZWVGtlWHRqZVBOVFZneVFyd01NRl91R0xxUGlYZHVvd05FLVdZdlFES0YxX0ZZVzN3ZTNieWtFQTR5YzE2VldJQUs5RlM1ODdtZ2FlcVFVQ0NOQlMxck5NeWV2ZUVrUzdsaTJoc1g3aS05UHo4XzB6VG5JWDFoNWtrMDJmdUdzdWk4U2ZFTEJHYjR5Z0E0Mi1OU3M3Zw?oc=5)
+
+---
+
+### [譚詠麟因一事憂心失眠冒痘！醫揭「診斷紅線」特定原因失眠恐是適應障礙 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
+
+2026-12-01
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
+
+---
+
+### [躺下腿痠麻像蟲爬別當失眠！冬天易誘發「不寧腿症候群」 醫教改善法](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTA1UUhwWTRqXy01bEFXY0xmd1lrU2JMVzB6QVdwR0M0OXE5eFFOS2I3X2FQWm5XT1ROWm9kdm1INl9qV1h2VWhhVUZIczRnRW9uZk83cGVyWERhcEswQURQcmZSd2tUVDkyNlNSRzVqd3hhOXdjZGItLUJnR0pQRDRDbHQtbmo2UWowOFJkVQ?oc=5)
+
+2026-12-01
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTA1UUhwWTRqXy01bEFXY0xmd1lrU2JMVzB6QVdwR0M0OXE5eFFOS2I3X2FQWm5XT1ROWm9kdm1INl9qV1h2VWhhVUZIczRnRW9uZk83cGVyWERhcEswQURQcmZSd2tUVDkyNlNSRzVqd3hhOXdjZGItLUJnR0pQRDRDbHQtbmo2UWowOFJkVQ?oc=5)
+
+---
+
+### [選後失眠、易怒小心了！醫揭「選舉症候群」13症狀　7招破解](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBka1I0Y2hCUWl1ZVpIQ0NnWmtyUmhaU2ZxNzVGTWU1VHcwc3lyYXpjQTNpZGJMN1VfVWF2czF6aW4xRnBzbDN6dVBvWjNHWjRs0gFPQVVfeXFMT2VfbTR4QnJCSk5KVnpPMHNWeFZOaXFPMVJxckZVbjhCMzA5VTVJTHY4eXhlMlpRT1pnSjZJTDJOTTdJSjhwaXhTTmo5Mktzaw?oc=5)
+
+2026-11-30
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBka1I0Y2hCUWl1ZVpIQ0NnWmtyUmhaU2ZxNzVGTWU1VHcwc3lyYXpjQTNpZGJMN1VfVWF2czF6aW4xRnBzbDN6dVBvWjNHWjRs0gFPQVVfeXFMT2VfbTR4QnJCSk5KVnpPMHNWeFZOaXFPMVJxckZVbjhCMzA5VTVJTHY4eXhlMlpRT1pnSjZJTDJOTTdJSjhwaXhTTmo5Mktzaw?oc=5)
+
+---
+
+### [譚詠麟因一事憂心失眠冒痘！醫揭「診斷紅線」特定原因失眠恐是適應障礙- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80TUdzLUxXZDNSd0RGT2cwTzJ6eWdrM2JXYTh4b3JYc3JjUTVNeW5vdmo4Zk1TWnhFN1p5TzBEbk1tTDc4WWRaZnRQUTB0MXBoUEp4MVl3?oc=5)
+
+2026-11-26
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80TUdzLUxXZDNSd0RGT2cwTzJ6eWdrM2JXYTh4b3JYc3JjUTVNeW5vdmo4Zk1TWnhFN1p5TzBEbk1tTDc4WWRaZnRQUTB0MXBoUEp4MVl3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

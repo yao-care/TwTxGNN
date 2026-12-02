@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Iodixanol 有什麼相關新聞？">
-<strong>Iodixanol</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Iodixanol</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,103 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/iodixanol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（10 則）
+
+### [Enlivex完成膝關節骨關節炎IIb期臨床試驗患者招募 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9wT1daQXl3emg1YjNsdkRHSE4wLTBRUmgzQW5LZEJpYjNaYjBLbnhNMjZ0TVRBazNLdnVPeHFpcE04NnFjaXhTYjNfdl80dHpFd29CWXdJeVhOYzZRZnN3dkpuVlRSMVZrMlo3Zy15TXA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9wT1daQXl3emg1YjNsdkRHSE4wLTBRUmgzQW5LZEJpYjNaYjBLbnhNMjZ0TVRBazNLdnVPeHFpcE04NnFjaXhTYjNfdl80dHpFd29CWXdJeVhOYzZRZnN3dkpuVlRSMVZrMlo3Zy15TXA?oc=5)
+
+---
+
+### [第一台|精靈一點|(主持：鄭萃雯、 何雅莉醫生) 類風濕關節炎與機械臂手術治療/ 皮膚癌的預防和治療](https://news.google.com/rss/articles/CBMiekFVX3lxTE13NXBZZWEyTkZnaGIwMWttZlJCSkFjekhGWkt3bFRZdWJOckw3cU5GaFlwWTBtTTJ3M214VE1IbjZQS3VxSmZkc0c4U1JfUnVhVVJlZkFRNkZPZWVTUERBaFlCRFp0Q1dHS01UMFhoYUtQeFNtM2phRDVn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">皮膚癌</span> <span class="news-indication-tag">類風濕關節炎</span>
+
+<span class="news-basis">對應：「類風濕關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [香港電台](https://news.google.com/rss/articles/CBMiekFVX3lxTE13NXBZZWEyTkZnaGIwMWttZlJCSkFjekhGWkt3bFRZdWJOckw3cU5GaFlwWTBtTTJ3M214VE1IbjZQS3VxSmZkc0c4U1JfUnVhVVJlZkFRNkZPZWVTUERBaFlCRFp0Q1dHS01UMFhoYUtQeFNtM2phRDVn?oc=5)
+
+---
+
+### [討論牆 | 創新博覽會搶先曝光 溫感水膠助退化性關節炎治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BejhGV2RSQXpTeXZtWFVQMlkwcWxTUjhaN2VVUzF1bVgtcWNiSmdaVlBRdjlrY3hWNjlXVDAzdFU4cE5DY1RLUGpmRm1HaXBtRmItUGtfWVViMDQ0enY5SXFDZDM?oc=5)
+
+2026-12-01 <span class="news-indication-tag">退化性關節炎</span>
+
+<span class="news-basis">對應：「退化性關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BejhGV2RSQXpTeXZtWFVQMlkwcWxTUjhaN2VVUzF1bVgtcWNiSmdaVlBRdjlrY3hWNjlXVDAzdFU4cE5DY1RLUGpmRm1HaXBtRmItUGtfWVViMDQ0enY5SXFDZDM?oc=5)
+
+---
+
+### [7自體免疫疾病今起擴大給付 僵直性脊椎炎、類風濕性關節炎入列](https://news.google.com/rss/articles/CBMimwNBVV95cUxOdTA5SEpNa3g5M2YyR3VBQ2V5dzRBbllhMVdjRUNlYWt6OWgyQUUwM21oc1kyUm1PaGhJUzVXZUFfV0lzcUJCUGJReUY4ZUk4SVVBTTdHd3UwZE5XM0RDTU5CU0FfOGZra1hCZGE5ZUp1d3BuT25ZSkhGOHZBRVJkMDU5Mnl6ZEF4QkxNWEwtR3J5d3p0Q1pPVi1ycTZwV0RRVVJNTXFJYjRJSXZmMkkyYS00UWdHZ0VPZnZOM3ZCSVFDbmdQd3RjU2xUSzlhNWk1aF9oSkt2aFg0MTMwVEtIaUNkS2dxZ2J1UGpxRmdVand4TlhhXzVwX29QaWh3OXNTY0dXQmh0NFFxQXhwSDZRLThyeHItYWRheDRIT3gwZ25ocnNLelhQWko4allxYTBzUjBTT1lFMWVDYTdaZDJvNl8wdzZZeko2QkZEYXVoTDh6TG8xaGt6a3FQTl9vTDE3ZDVJZ0MxSVFBZ1J2Qk5YMERGSk1VN1A1YkJ6Q2U5bnNRTTNiN0l3MEZ3ZkRzUTlMY25oVGpibHRzUkE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimwNBVV95cUxOdTA5SEpNa3g5M2YyR3VBQ2V5dzRBbllhMVdjRUNlYWt6OWgyQUUwM21oc1kyUm1PaGhJUzVXZUFfV0lzcUJCUGJReUY4ZUk4SVVBTTdHd3UwZE5XM0RDTU5CU0FfOGZra1hCZGE5ZUp1d3BuT25ZSkhGOHZBRVJkMDU5Mnl6ZEF4QkxNWEwtR3J5d3p0Q1pPVi1ycTZwV0RRVVJNTXFJYjRJSXZmMkkyYS00UWdHZ0VPZnZOM3ZCSVFDbmdQd3RjU2xUSzlhNWk1aF9oSkt2aFg0MTMwVEtIaUNkS2dxZ2J1UGpxRmdVand4TlhhXzVwX29QaWh3OXNTY0dXQmh0NFFxQXhwSDZRLThyeHItYWRheDRIT3gwZ25ocnNLelhQWko4allxYTBzUjBTT1lFMWVDYTdaZDJvNl8wdzZZeko2QkZEYXVoTDh6TG8xaGt6a3FQTl9vTDE3ZDVJZ0MxSVFBZ1J2Qk5YMERGSk1VN1A1YkJ6Q2U5bnNRTTNiN0l3MEZ3ZkRzUTlMY25oVGpibHRzUkE?oc=5) · [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
+
+---
+
+### [酸奶和奶酪或可降低膝骨關節炎風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZ0JhOTRVTnYtU3Y2dl9vU1A4N25hVkM3VElCTTRsc3A0MHdKN2wwN1VnTTZlbmllTldud1NTMHJyOFVpeVJoTGlfSnRWZXRqSTBiM2NPZHpwaVVfbDV6T2RR0gFnQVVfeXFMTWs1bGdpTjZOSnFGcXFxMWwwdUlWWWFlUzJNUFJ3VUtPRWZzTmZjWE1oQ08xNTFzVmlZRTJZR3E1d3BJTjVTVjR1Rjk3RE9qNjlNdU5GbEFxWHdlOWdiYTU5Vzg2clBkaw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZ0JhOTRVTnYtU3Y2dl9vU1A4N25hVkM3VElCTTRsc3A0MHdKN2wwN1VnTTZlbmllTldud1NTMHJyOFVpeVJoTGlfSnRWZXRqSTBiM2NPZHpwaVVfbDV6T2RR0gFnQVVfeXFMTWs1bGdpTjZOSnFGcXFxMWwwdUlWWWFlUzJNUFJ3VUtPRWZzTmZjWE1oQ08xNTFzVmlZRTJZR3E1d3BJTjVTVjR1Rjk3RE9qNjlNdU5GbEFxWHdlOWdiYTU5Vzg2clBkaw?oc=5)
+
+---
+
+### [乾癬、類風濕性關節炎等7大免疫疾病患者福音 健保明起擴大用藥給付](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTDh3Ykw1c20tdXVZdmJWWkhXU2lpUkh0eERheGRaOEtiNmtnS1JHZVI0SUVPSjVPUmRoYTVzS3lvMG5WQi01bHZRY0N5Q0tuczhPQVVEc0VoZ9IBX0FVX3lxTE95bnNfV0xpbzAxVXQybEM2YTFqZlBMcWRWVEM1X1B1Q2tmcWlzcVNLM1dkREtyRkpDSUNUb0VNYkNvc3U5VjBkclY5ZWFDejAtZXl3c1k5OVFjWEZDQmhj?oc=5)
+
+2026-11-30 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTDh3Ykw1c20tdXVZdmJWWkhXU2lpUkh0eERheGRaOEtiNmtnS1JHZVI0SUVPSjVPUmRoYTVzS3lvMG5WQi01bHZRY0N5Q0tuczhPQVVEc0VoZ9IBX0FVX3lxTE95bnNfV0xpbzAxVXQybEM2YTFqZlBMcWRWVEM1X1B1Q2tmcWlzcVNLM1dkREtyRkpDSUNUb0VNYkNvc3U5VjBkclY5ZWFDejAtZXl3c1k5OVFjWEZDQmhj?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE9USmtESW9FdWNrNjJ6NUFJc2tYTS1hZHFrOExJSnZ2QzM3OVM2X2c2V3B6cExVcG9lOEtpeE0zMTRXMFlxUVJ3UEM5SUpxVVZkRGYwUGE2WmxjSWtkQV9XSlREc3hFWDBEd2Ytb3VHNHAxZ9IBVkFVX3lxTE1RRGhMWFUxOUYwYWdjQVZDU1ZjVWlSblVUOTlhMW45eTBmb3BnM1Fjam44Tjd5eFBpelZZbF84bG0ycUloM1Y4QVI0RGNtY3NFNm1jQXRn?oc=5)
+
+---
+
+### [膝蓋早上僵硬上下樓痛？退化性關節炎症狀與運動保養- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWFmWVVTZzFaY1JQYmdKMlJvVVFManBkRDRKUVM4N19kbkdBdVBqcHlXRE1ydXp5U3FiMzMzckJVQVp0SHJTYzNncDhCV0U5elBxTnVnWEtpSGNiVVNGcFNvZUxtN08wb3NXbVpMSmpNMVRIS0gxcnVDT1NmVW9BZDA5Y0Y0REtmRU5iR0VaQVZqbk0?oc=5)
+
+2026-11-29 <span class="news-indication-tag">退化性關節炎</span>
+
+<span class="news-basis">對應：「退化性關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWFmWVVTZzFaY1JQYmdKMlJvVVFManBkRDRKUVM4N19kbkdBdVBqcHlXRE1ydXp5U3FiMzMzckJVQVp0SHJTYzNncDhCV0U5elBxTnVnWEtpSGNiVVNGcFNvZUxtN08wb3NXbVpMSmpNMVRIS0gxcnVDT1NmVW9BZDA5Y0Y0REtmRU5iR0VaQVZqbk0?oc=5)
+
+---
+
+### [浸大聯合研究 | 揭示免疫細胞新機制，預防類風濕關節炎的潛在解決方案](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fVlJFR2Z5ZW5XNDhqd3U5SHNLN3VNNWRKNWJ6QmxvdTVGN1dWRFl1dVozQVFUWV9wa0dfTS04blFRRDRnU3RXSjFNcW1jSVE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">類風濕關節炎</span>
+
+<span class="news-basis">對應：「類風濕關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fVlJFR2Z5ZW5XNDhqd3U5SHNLN3VNNWRKNWJ6QmxvdTVGN1dWRFl1dVozQVFUWV9wa0dfTS04blFRRDRnU3RXSjFNcW1jSVE?oc=5)
+
+---
+
+### [討論牆 | 膝蓋早上僵硬上下樓痛？退化性關節炎症狀與運動保養 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4WlVkYnVobVkwODZmUU1YWDNNOGJaS2oyRnpUWWJLRnEwYVExankyMkFqc09aZlJZWEh1cWxLN1M3eGU2TlE5U1R5U0V2T19Ya0JrcVVEbUJiY3dJLTVJUHc2cXM?oc=5)
+
+2026-11-28 <span class="news-indication-tag">退化性關節炎</span>
+
+<span class="news-basis">對應：「退化性關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4WlVkYnVobVkwODZmUU1YWDNNOGJaS2oyRnpUWWJLRnEwYVExankyMkFqc09aZlJZWEh1cWxLN1M3eGU2TlE5U1R5U0V2T19Ya0JrcVVEbUJiY3dJLTVJUHc2cXM?oc=5)
+
+---
 
 ### [新證據對薑黃改善膝部骨關節炎的效益提出質疑](https://news.google.com/rss/articles/CBMic0FVX3lxTE81cHpWZGJPUVNyc0QtSi0xNGtnS0g5RzA5MU5pUHVXWGRNSUZMOUVrUy15SnloZ3VMV2lXTFNiTFJudXNmdFdaR0JzRnlwMFotN1hnT3hGeVdFODE0NW4xakVtSmlJQ1hJaS15TzFkcTZzeVk?oc=5)
 
-2026-11-19 <span class="news-indication-tag">關節炎</span> <span class="news-indication-tag">骨關節炎</span>
+2026-11-19 <span class="news-indication-tag">骨關節炎</span> <span class="news-indication-tag">骨關節炎</span>
 
-<span class="news-basis">對應：「關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
 
 來源: [EurekAlert!](https://news.google.com/rss/articles/CBMic0FVX3lxTE81cHpWZGJPUVNyc0QtSi0xNGtnS0g5RzA5MU5pUHVXWGRNSUZMOUVrUy15SnloZ3VMV2lXTFNiTFJudXNmdFdaR0JzRnlwMFotN1hnT3hGeVdFODE0NW4xakVtSmlJQ1hJaS15TzFkcTZzeVk?oc=5)
 

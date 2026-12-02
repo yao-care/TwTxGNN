@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "傷風 (common cold) 相關新聞"
+title: "感冒 (common cold) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "傷風 (common cold) 的相關健康新聞報導。28 則新聞、3 個相關藥物。"
+description: "感冒 (common cold) 的相關健康新聞報導。37 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
 last_modified_at: 2026-12-02
 ---
 
-# 傷風 (common cold) 相關新聞
+# 感冒 (common cold) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="傷風 (common cold) 有什麼相關新聞？">
-<strong>傷風 (common cold)</strong> 目前有 <strong>28 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="感冒 (common cold) 有什麼相關新聞？">
+<strong>感冒 (common cold)</strong> 目前有 <strong>37 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「傷風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「感冒」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,77 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（37 則）
+
+### [久咳多痰易喘別當感冒或老化 苗栗醫院提醒恐是肺阻塞警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MdGd5MWRXNkp3ZmRHN2picURMZEhNZWYxZjRpNWhmTXE1RHE5RlBNd3dOMTk2dkFiQnBZODgzenB6OGNCelkydnVMZEtTLTdaTEE?oc=5)
+
+2026-12-02
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MdGd5MWRXNkp3ZmRHN2picURMZEhNZWYxZjRpNWhmTXE1RHE5RlBNd3dOMTk2dkFiQnBZODgzenB6OGNCelkydnVMZEtTLTdaTEE?oc=5)
+
+---
+
+### [RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zS2V2b3N0R01ISUJPT1pwZ0lHQlBqNkZ0Q3VSMGVtcXVsR2h3emNaSmhiWmxBbHk5NXVkWDNiSXFJNmRQbkVlcDJrUnRRQ3E1MWhGcDR0WUF3ZGk5YUlUZ0sxQVZfdw?oc=5)
+
+2026-12-02
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zS2V2b3N0R01ISUJPT1pwZ0lHQlBqNkZ0Q3VSMGVtcXVsR2h3emNaSmhiWmxBbHk5NXVkWDNiSXFJNmRQbkVlcDJrUnRRQ3E1MWhGcDR0WUF3ZGk5YUlUZ0sxQVZfdw?oc=5)
+
+---
+
+### [專家指氣溫「壞回暖」不利健康 警惕誘發感冒及心腦血管疾病風險](https://news.google.com/rss/articles/CBMiiwNBVV95cUxQVy1IUGZXRF9EYW1oazlCaEFTb1l2dWpUMUlrZEtZbU1uMkF4a2x0R3Rha0tueVh5QVNLeWVaUE5ROWkzUDY4VHRINVRPRXJwNDBEWk1GaHJVT05YMTl4bGdraFQ0c25yOWEyY2xJNU5jU1hPLUs2UEIybk40NHQzdFBmb1NNUXBzTldQQ2tKaTY4MGJrd29IVEsyaV9zNUJsWnZzYVhRZFBXUi1HNFA0OHhzQ0tGRzZqWkdRVEZYQ1BWNmdtT1FjM3hwV2xBRXcyTE80Sk5Bc2dRZ1M2eGloeGplWDV3TVpoV3E4dmoydF9Pa2NLMDFzeUw5N3F2ZjJxNTJBNnVNc1pkQWdIazhtNkQta1NWUUZnSlhQR2NCM3NyZWhzb3hRS3AzdFFqUVg3MzJIVUpxZU9yS1lhY2x6MXJwb2k5aHcxYnp3d0JfYzRCQkdGa1ZIaWxjaEpWWklDQXhJVkoyWUt2dWp3NkVhQnYxamhUNDdZUzdUUG9HT3hMRExkMl9LRUk0UQ?oc=5)
+
+2026-12-01
+
+來源: [TVB](https://news.google.com/rss/articles/CBMiiwNBVV95cUxQVy1IUGZXRF9EYW1oazlCaEFTb1l2dWpUMUlrZEtZbU1uMkF4a2x0R3Rha0tueVh5QVNLeWVaUE5ROWkzUDY4VHRINVRPRXJwNDBEWk1GaHJVT05YMTl4bGdraFQ0c25yOWEyY2xJNU5jU1hPLUs2UEIybk40NHQzdFBmb1NNUXBzTldQQ2tKaTY4MGJrd29IVEsyaV9zNUJsWnZzYVhRZFBXUi1HNFA0OHhzQ0tGRzZqWkdRVEZYQ1BWNmdtT1FjM3hwV2xBRXcyTE80Sk5Bc2dRZ1M2eGloeGplWDV3TVpoV3E4dmoydF9Pa2NLMDFzeUw5N3F2ZjJxNTJBNnVNc1pkQWdIazhtNkQta1NWUUZnSlhQR2NCM3NyZWhzb3hRS3AzdFFqUVg3MzJIVUpxZU9yS1lhY2x6MXJwb2k5aHcxYnp3d0JfYzRCQkdGa1ZIaWxjaEpWWklDQXhJVkoyWUt2dWp3NkVhQnYxamhUNDdZUzdUUG9HT3hMRExkMl9LRUk0UQ?oc=5)
+
+---
+
+### [感冒後出現聽覺模糊？恐屬耳咽管障礙！醫生解構成因症狀 長期忽視易誘發中耳炎](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPOFQ3REJQTHRKN2dfN0N6Z2V0WTljR2M3SWpNMmQ4azlMRnpLR1hKSVJxdFdEQmlCTGlXTkZlamlTMGFIQlU2SWVJQzRZVUdXWXBnMHNSUkJlMU1abFRzSlJrU3BvYTBES25pODZWUmpnZFhVSXR4QncwYWNYX3NPcG9KaWF6MlRXM3BlZWN6Sk1yOWdJb3ZPN2NKUTdBSW1SbGNDSkl6VExzdkx0Mm1QR1QwLWJkS3NkRFBlSjRWektxczdLM18yLXRMbks5dml0X2Z3Y3FZdndqd2RYa2l0TEtsRjJGZUo3N3hqemYtLWVNVzdwRkZaanRUemRnWHBsTE5zczZoMmJoLU5HOEtfZW5zM3M4Um9scldjY3ZoMDBTaC1qMEJTNnpqU2tXUnhFMU1fQWhsUHVUYWlub2REbWN5elRlWGIwWUF0V1BYM1lsMlVPM2QwSTE4V0hIZw?oc=5)
+
+2026-12-01
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPOFQ3REJQTHRKN2dfN0N6Z2V0WTljR2M3SWpNMmQ4azlMRnpLR1hKSVJxdFdEQmlCTGlXTkZlamlTMGFIQlU2SWVJQzRZVUdXWXBnMHNSUkJlMU1abFRzSlJrU3BvYTBES25pODZWUmpnZFhVSXR4QncwYWNYX3NPcG9KaWF6MlRXM3BlZWN6Sk1yOWdJb3ZPN2NKUTdBSW1SbGNDSkl6VExzdkx0Mm1QR1QwLWJkS3NkRFBlSjRWektxczdLM18yLXRMbks5dml0X2Z3Y3FZdndqd2RYa2l0TEtsRjJGZUo3N3hqemYtLWVNVzdwRkZaanRUemRnWHBsTE5zczZoMmJoLU5HOEtfZW5zM3M4Um9scldjY3ZoMDBTaC1qMEJTNnpqU2tXUnhFMU1fQWhsUHVUYWlub2REbWN5elRlWGIwWUF0V1BYM1lsMlVPM2QwSTE4V0hIZw?oc=5)
+
+---
+
+### [咳嗽超3週是「感冒沒斷根」？醫揭可能3原因：光吃止咳藥恐難改善](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40bTFJbGJWT19fbWdDaVRHRlhLYktlLXFNS0NUSEd2aFU3elFIQmFLY2p4UnVlNTlvb3ZvY3BXenZoOEhxR1ZMV1NIeldNR1dVVVh1RDhn?oc=5)
+
+2026-11-30
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40bTFJbGJWT19fbWdDaVRHRlhLYktlLXFNS0NUSEd2aFU3elFIQmFLY2p4UnVlNTlvb3ZvY3BXenZoOEhxR1ZMV1NIeldNR1dVVVh1RDhn?oc=5)
+
+---
+
+### [初期感冒作病點紓緩？「溫鹽水漱喉」中醫認證有效 即睇鹽水比例](https://news.google.com/rss/articles/CBMinwNBVV95cUxOOG5WZGRldGx2enBLOFFKYUV0bTRpY2kwUlQ4VExELVlhd09vTFBacnJPSEpZbFdXNTB5OHlIXzJyZ2kwYk5yLUhjMngzOTJBaXNwWExDdkNpdG1acHNCNEVnMXNIYzZCR2JVbk1lUnhCc1VuVlFnTW81b0hISjAxWXpiLUNvNUNRVUlmNmF2QUxKUlE5TkstMjM2OVozYTd0UUhUcGpueEhyZUVsSWFiWVlBYTNuNEcwSkNZbk41UnRrLXMzNnQzN2gxSlZkZG1zdzZRSFFQLXBId3BEWmR0amJvd1lGYlVuakdQdThERjhJVFB1dmVZMnY3RjNJN0VLeHhseWQyTFJkdk9xMWFSQmh3Qm1SNnBmR21hXzZoS0Jyem9uTktURmc0V0Y3cHFGMGJFeFlxOG5mbGdRUnhEcXFhRTc2TnR3RmozeWJ1ZE5MUmxWWkdoMll5OXdiX3VMcFBuNFN4Um5FXy01MUROWjk5dmpyeTRENXhSUlVDejBCZ19wUnZNdVRVTjhobjc0bmlSeFZNaG5HbWpyWG53?oc=5)
+
+2026-11-27
+
+來源: [香港01](https://news.google.com/rss/articles/CBMinwNBVV95cUxOOG5WZGRldGx2enBLOFFKYUV0bTRpY2kwUlQ4VExELVlhd09vTFBacnJPSEpZbFdXNTB5OHlIXzJyZ2kwYk5yLUhjMngzOTJBaXNwWExDdkNpdG1acHNCNEVnMXNIYzZCR2JVbk1lUnhCc1VuVlFnTW81b0hISjAxWXpiLUNvNUNRVUlmNmF2QUxKUlE5TkstMjM2OVozYTd0UUhUcGpueEhyZUVsSWFiWVlBYTNuNEcwSkNZbk41UnRrLXMzNnQzN2gxSlZkZG1zdzZRSFFQLXBId3BEWmR0amJvd1lGYlVuakdQdThERjhJVFB1dmVZMnY3RjNJN0VLeHhseWQyTFJkdk9xMWFSQmh3Qm1SNnBmR21hXzZoS0Jyem9uTktURmc0V0Y3cHFGMGJFeFlxOG5mbGdRUnhEcXFhRTc2TnR3RmozeWJ1ZE5MUmxWWkdoMll5OXdiX3VMcFBuNFN4Um5FXy01MUROWjk5dmpyeTRENXhSUlVDejBCZ19wUnZNdVRVTjhobjc0bmlSeFZNaG5HbWpyWG53?oc=5)
+
+---
+
+### [營養師點名蛋白質不足7症狀　恐掉髮、容易感冒又骨折](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3TWRnbWZfaFBPblVRRWlibWJFbDZaeXZ4amFVQTJlM3hIVTBfYmFYdFdfMjlYV0l5c0RUbW54MjdVRDF6M0IxRNIBTEFVX3lxTE1PZHVzSy1mNng2YzY4bURBX2N3OWhsTV93WXZ0S085NzZ3alNocVNhQ2dZNWt0Q0ViWVZvVjVBaTR4anBPbGNDM3RQNi0?oc=5)
+
+2026-11-27
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3TWRnbWZfaFBPblVRRWlibWJFbDZaeXZ4amFVQTJlM3hIVTBfYmFYdFdfMjlYV0l5c0RUbW54MjdVRDF6M0IxRNIBTEFVX3lxTE1PZHVzSy1mNng2YzY4bURBX2N3OWhsTV93WXZ0S085NzZ3alNocVNhQ2dZNWt0Q0ViWVZvVjVBaTR4anBPbGNDM3RQNi0?oc=5)
+
+---
 
 ### [維生素C治感冒？吃過量傷腸胃](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1od0tnZ3V4blgteVJFeEZIT2hpZEE3dDRxcHk4WmFEU1E5cXFsd0RBQjRWRFYtZzRPTTNPM3UyMGVHdlF5Uzg4THBTcmJTVWNaYnFYZFRIV3ZOYXpCUjFQQU1n0gFnQVVfeXFMUEhIS2hIRGI2YS1KN05xNEZ5dnhVTjMzcndManNKb3Y4Tkh5b0dGVENRS3lrcHN3ZzFiSktQeHBQUl8tY1pLOXlWZmItblVLTlBIN3VwQUw5LXRQZ3RhNVJEdVFHcFdqdw?oc=5)
 
 2026-11-27
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1od0tnZ3V4blgteVJFeEZIT2hpZEE3dDRxcHk4WmFEU1E5cXFsd0RBQjRWRFYtZzRPTTNPM3UyMGVHdlF5Uzg4THBTcmJTVWNaYnFYZFRIV3ZOYXpCUjFQQU1n0gFnQVVfeXFMUEhIS2hIRGI2YS1KN05xNEZ5dnhVTjMzcndManNKb3Y4Tkh5b0dGVENRS3lrcHN3ZzFiSktQeHBQUl8tY1pLOXlWZmItblVLTlBIN3VwQUw5LXRQZ3RhNVJEdVFHcFdqdw?oc=5)
+
+---
+
+### [感冒沙啞用氣音 恐更傷聲帶](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsQlQ2NFdGT3dudUxXcnplNkZVVXpyakRHRGdJSE1qdUJlZGtDQ0xmMGVPQnFsT2UyZlM1dGlnWldFaXhVUm0wSnRydDlLeEc4Mnc?oc=5)
+
+2026-11-26
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsQlQ2NFdGT3dudUxXcnplNkZVVXpyakRHRGdJSE1qdUJlZGtDQ0xmMGVPQnFsT2UyZlM1dGlnWldFaXhVUm0wSnRydDlLeEc4Mnc?oc=5)
 
 ---
 
@@ -50,11 +114,35 @@ last_modified_at: 2026-12-02
 
 ---
 
+### [A流症狀有哪些？A流潛伏期、就醫警訊與感冒差異](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1acmY0MGNnNmFqYlA0UTZCNWdhWFVBZkVGMVhwaUhhSV82NzBLWnhJZ05hWVpsNDd6bHdmMGs4QmJBeTJMSkE?oc=5)
+
+2026-11-26
+
+來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1acmY0MGNnNmFqYlA0UTZCNWdhWFVBZkVGMVhwaUhhSV82NzBLWnhJZ05hWVpsNDd6bHdmMGs4QmJBeTJMSkE?oc=5)
+
+---
+
+### [「一直咳嗽、有痰」恐不是感冒！醫揭1慢性肺病出現4症狀要注意- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVW0xdE5kRUlHSjJlREVtaV85T25tMVZDWkRXdC1POFFab1JkYU9zQWFNTzJCMThyYVc3dWotbmJ1REhJZHEtcmtDbHhycUhoUVB0TXlpU2ZIR1hZV3V3QUM0TS1iV2s0OWlFc1JXREVYX2h3aUJtQ3RhbWpDbmxhc2doMHR0WkN2cVU4dTBSVTBoZw?oc=5)
+
+2026-11-26
+
+來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVW0xdE5kRUlHSjJlREVtaV85T25tMVZDWkRXdC1POFFab1JkYU9zQWFNTzJCMThyYVc3dWotbmJ1REhJZHEtcmtDbHhycUhoUVB0TXlpU2ZIR1hZV3V3QUM0TS1iV2s0OWlFc1JXREVYX2h3aUJtQ3RhbWpDbmxhc2doMHR0WkN2cVU4dTBSVTBoZw?oc=5)
+
+---
+
 ### [維他命C一天吃多少最好？營養師解析高C蔬果與最佳吃法 - PeoPo 公民新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHdFU5SzdVNkZ2RGZ4UjRlQ29UMjNvYmUzYzdybnMtZ21RVnIwdUhBZ3dkWkluN0h5MnFPT1hMVnQyLUF0YnNDbg?oc=5)
 
 2026-11-26
 
 來源: [PeoPo 公民新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHdFU5SzdVNkZ2RGZ4UjRlQ29UMjNvYmUzYzdybnMtZ21RVnIwdUhBZ3dkWkluN0h5MnFPT1hMVnQyLUF0YnNDbg?oc=5)
+
+---
+
+### [感冒只用鹽水漱口就能好？醫破除迷思 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd2NnSzY4dld5cmpYLWM0b0ROUnlHQ3ROZnplZFluMmFYYlFIdnMyWVdDdzhCVmM0bTNHWjRVZFhJcG10bzhhSWEzcV9JQ2VZOFNraktoYVF4WDcx?oc=5)
+
+2026-11-26
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd2NnSzY4dld5cmpYLWM0b0ROUnlHQ3ROZnplZFluMmFYYlFIdnMyWVdDdzhCVmM0bTNHWjRVZFhJcG10bzhhSWEzcV9JQ2VZOFNraktoYVF4WDcx?oc=5)
 
 ---
 
@@ -122,14 +210,6 @@ last_modified_at: 2026-12-02
 
 ---
 
-### [長輩住機構仍怕染流感？ 醫師提醒：高齡、慢病族群防重症做好三件事](https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Rm1yRkRGNjYxN1ZvamxNNU5LT2tQekI5Tjd0STJrT1doQlRpMDhQcnFqQUNlT0JrOS1fQTJrdTFyUkpMdEE?oc=5)
-
-2026-11-19
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Rm1yRkRGNjYxN1ZvamxNNU5LT2tQekI5Tjd0STJrT1doQlRpMDhQcnFqQUNlT0JrOS1fQTJrdTFyUkpMdEE?oc=5)
-
----
-
 ### [過敏人秒懂！醫揭「過敏vs感冒」3大差異](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaQUJmQk8zal9qZlU2VExhcUhfbWF5eXd4MWRxS3lycHFPN1dwU0VMRFF5eFA2aGJtMmVLemU4SU5YTnBFaFJNY1lzSENxT1c2cUhV?oc=5)
 
 2026-11-19
@@ -175,14 +255,6 @@ last_modified_at: 2026-12-02
 2026-11-15
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IMV9xRU02OUJ6ZGZyRnJBSlZjSTliOUl5dUhWaDVlUjIwSDJzend5dmJmZmcwV3dDSEdiSkJ2N09oRFZPQnUydk9zZlcwMGJ6ZmNRREdWZjFWT0RQd2M0OVRR0gFnQVVfeXFMTzgyWXFocl9XWWFfODdtczQyTTBqMEV5MURnYTQwaUR2Tkl2QVVCLWRRWWRfdy0wZy1GMi0tUmhhZ1kwVjIweGxzdVgxUF9LSm1SektKV3A0blM4aFlQcElaamNnOU9WQQ?oc=5)
-
----
-
-### [A型流感來勢洶洶！醫提醒別只靠退燒 出現症狀應及早就醫](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LZlgtUk1WeEgzQU13RU9CYlN2QzFNRjBlSWk0YnItdHN0eHk0dlR3U0pQX0c1ZURUY1NzaVhCOHdnZGctc0ZEaVl0WnZWbkUwRGJvMFhqTQ?oc=5)
-
-2026-11-15
-
-來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LZlgtUk1WeEgzQU13RU9CYlN2QzFNRjBlSWk0YnItdHN0eHk0dlR3U0pQX0c1ZURUY1NzaVhCOHdnZGctc0ZEaVl0WnZWbkUwRGJvMFhqTQ?oc=5)
 
 ---
 

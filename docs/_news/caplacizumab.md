@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/caplacizumab/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Caplacizumab 相關新聞"
+parent: 📰 健康新聞
 nav_exclude: true
+description: "Caplacizumab 的相關健康新聞報導。原適應症：合併血漿置換術及免疫抑制劑，治療成人及 12 歲以上且體重 40 公斤以上青少年的後天性血栓性血小板...。預測適應症 9 個。"
+permalink: /news/caplacizumab/
+last_modified_at: 2026-12-02
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/caplacizumab/">
-<meta http-equiv="refresh" content="0; url=/drugs/caplacizumab/">
-<script>location="/drugs/caplacizumab/"</script>
-<a href="/drugs/caplacizumab/">/drugs/caplacizumab/</a>
-</html>
+
+# Caplacizumab 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Caplacizumab 有什麼相關新聞？">
+<strong>Caplacizumab</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 9 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Caplacizumab 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>原適應症</strong>: 合併血漿置換術及免疫抑制劑，治療成人及 12 歲以上且體重 40 公斤以上青少年的後天性血栓性血小板低下紫斑症（aTTP）</li>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（9 個）</strong>:<ul>
+<li>血小板釋放障礙 (primary release disorder of platelets)</li>
+<li>偽性類血友病 (pseudo-von Willebrand disease)</li>
+<li>血小板無力症 (Glanzmann thrombasthenia)</li>
+<li>Scott syndrome</li>
+<li>bleeding diathesis due to a collagen receptor defect</li>
+<li>hemorrhagic disorder due to a constitutional thrombocytopenia</li>
+<li>fetal and neonatal alloimmune thrombocytopenia</li>
+<li class="indication-matched">hemophilia<span class="indication-tag">📰 血友病</span></li>
+<li>platelet-type bleeding disorder</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（2 則）
+
+### [印度放行兩款血友病新藥後期臨床試驗 諾和諾德與輝瑞搶攻市場](https://news.google.com/rss/articles/CBMisgNBVV95cUxNdDhNSk9naGg1Zm1vRXlwV3g0cjhlbTJwNHVSNTJpa3FLVDRHMkl2clJBR29kT19RVjZhUDVVRmJEM3ctcllRSFhKZnRpOUltamF5MDRrelg0d1dZUnFtVkt2dXhjZnpKVGlVa1FXT0Nyak5YdzhpRzJ0ZnJPM3R1UVNZbV9nNF9MRXZiZjVSeXMzdTFPQkhfaDk4RXZyN190ajhRVUNMZXNsdkUxVE5ac3ZqZWhRaVFzY0pKdGpsZ0VPM2FRZmUtQVc5TGxwWS1hamRreEtwWnVBa0UtajBZWXJsckIzYVc0WVU0RFlqQW05TXhJUzc4anJUUUhaTEhPSlZ3LVdqQlp2M0lrV01tTkJZTjZmQklYcEE3RWZHbWNXSUV1Qk9EMFFxZ3llcVpwYlMyWXZ1MU83OEpTektJd1JmSmFjZ3YtQndtWkdlbUR4aXpoTkx1Uk1pTDY1YXhCTUttZGdOYnhpcThDeUFSVjBMRFVoTUhBYWpZbmxlSTNLRFRkb0RyWS0wOU41LVlvbzlUTXhRZXBDb01xNlI2dEJIZDFOUTBGYk9tSU9JOUxJdw?oc=5)
+
+2026-11-28 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMisgNBVV95cUxNdDhNSk9naGg1Zm1vRXlwV3g0cjhlbTJwNHVSNTJpa3FLVDRHMkl2clJBR29kT19RVjZhUDVVRmJEM3ctcllRSFhKZnRpOUltamF5MDRrelg0d1dZUnFtVkt2dXhjZnpKVGlVa1FXT0Nyak5YdzhpRzJ0ZnJPM3R1UVNZbV9nNF9MRXZiZjVSeXMzdTFPQkhfaDk4RXZyN190ajhRVUNMZXNsdkUxVE5ac3ZqZWhRaVFzY0pKdGpsZ0VPM2FRZmUtQVc5TGxwWS1hamRreEtwWnVBa0UtajBZWXJsckIzYVc0WVU0RFlqQW05TXhJUzc4anJUUUhaTEhPSlZ3LVdqQlp2M0lrV01tTkJZTjZmQklYcEE3RWZHbWNXSUV1Qk9EMFFxZ3llcVpwYlMyWXZ1MU83OEpTektJd1JmSmFjZ3YtQndtWkdlbUR4aXpoTkx1Uk1pTDY1YXhCTUttZGdOYnhpcThDeUFSVjBMRFVoTUhBYWpZbmxlSTNLRFRkb0RyWS0wOU41LVlvbzlUTXhRZXBDb01xNlI2dEJIZDFOUTBGYk9tSU9JOUxJdw?oc=5)
+
+---
+
+### [討論牆 | 高雄長庚舉辦血友病運動會(圖) - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE5jQjlNVU9mMk5ZS2FLTWZDX3F0cERUMTNEZ3VyQm5UeXlEMG1rc1ppcnMweEZJMXZRZFppaG1XRjRrSDNKM1RwODA4M2JHRm5fY1gtVmlvbG5MclVSendwNWJFaFc1ZTNxOUptSXVOR0FSS3FHa2pscg?oc=5)
+
+2026-11-28 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE5jQjlNVU9mMk5ZS2FLTWZDX3F0cERUMTNEZ3VyQm5UeXlEMG1rc1ppcnMweEZJMXZRZFppaG1XRjRrSDNKM1RwODA4M2JHRm5fY1gtVmlvbG5MclVSendwNWJFaFc1ZTNxOUptSXVOR0FSS3FHa2pscg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

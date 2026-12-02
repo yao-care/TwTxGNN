@@ -1,16 +1,202 @@
 ---
-layout: id_redirect
-permalink: /news/naphazoline/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Naphazoline 相關新聞"
+parent: 📰 健康新聞
 nav_exclude: true
+description: "Naphazoline 的相關健康新聞報導。原適應症：交感神經藥（血管收縮藥）。預測適應症 10 個。"
+permalink: /news/naphazoline/
+last_modified_at: 2026-12-02
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/naphazoline/">
-<meta http-equiv="refresh" content="0; url=/drugs/naphazoline/">
-<script>location="/drugs/naphazoline/"</script>
-<a href="/drugs/naphazoline/">/drugs/naphazoline/</a>
-</html>
+
+# Naphazoline 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Naphazoline 有什麼相關新聞？">
+<strong>Naphazoline</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Naphazoline 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>原適應症</strong>: 交感神經藥（血管收縮藥）</li>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（10 個）</strong>:<ul>
+<li>hypotrichosis simplex of the scalp</li>
+<li>congenital hypotrichosis milia</li>
+<li>diffuse alopecia areata</li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 掉髮</span></li>
+<li>primary hereditary glaucoma</li>
+<li>hypertrichosis (disease)</li>
+<li>Ambras type hypertrichosis universalis congenita</li>
+<li>open-angle glaucoma</li>
+<li>malformation syndrome with odontal and/or periodontal component</li>
+<li>syndrome with a Dandy-Walker malformation as major feature</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/naphazoline/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（11 則）
+
+### [脫髮不只因遺傳！專家揭3食物恐加速掉髮 要少吃烏冬麵+薑助改善](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Da1FtTF84ZERvLThYSE9jelkxdzJ3QlFWemdib016OVhyWGlXUXRKNjhybENTVVUyRHQ0LW1oNVY5djRXbVUtZmNlaTlFQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Da1FtTF84ZERvLThYSE9jelkxdzJ3QlFWemdib016OVhyWGlXUXRKNjhybENTVVUyRHQ0LW1oNVY5djRXbVUtZmNlaTlFQQ?oc=5)
+
+---
+
+### [9 成女性為掉髮所擾、一半擔心看起來變老：近 200 位女性的髮量心事，掉髮常從最忙的那段日子開始](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IYUlfdTQ2anpyRGRLVWlYM21aX1BfU3F5NGVfbWlmZklGY2RHOGRVZHNXQzhONUVFZG9iYkxyc2RRYkRMZ0p1eTdVZkJWZ9IBTkFVX3lxTE9LczhoeHNxcmZERFltVHhXWjZFa1dHbEc4TzIwSTNGWThsNmtuaW0weTU1Y2FnUHY2QjVyUVZ0VlBMRzdUem9MRHhtZENGQQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [女人迷Womany](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IYUlfdTQ2anpyRGRLVWlYM21aX1BfU3F5NGVfbWlmZklGY2RHOGRVZHNXQzhONUVFZG9iYkxyc2RRYkRMZ0p1eTdVZkJWZ9IBTkFVX3lxTE9LczhoeHNxcmZERFltVHhXWjZFa1dHbEc4TzIwSTNGWThsNmtuaW0weTU1Y2FnUHY2QjVyUVZ0VlBMRzdUem9MRHhtZENGQQ?oc=5)
+
+---
+
+### [掉髮臉色差？小心是身體在缺鐵！](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ERXhPdG1kY0RVVkVZVVliUDdFQ2tBbWM4TC0tMGJLRDlfSDBKM2o2MEQyUVk3YzM4cy1NbWI5RTYwQXlXNmpMN1NSZFUzMHI0UFl0SA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ERXhPdG1kY0RVVkVZVVliUDdFQ2tBbWM4TC0tMGJLRDlfSDBKM2o2MEQyUVk3YzM4cy1NbWI5RTYwQXlXNmpMN1NSZFUzMHI0UFl0SA?oc=5)
+
+---
+
+### [討論牆 | 狂掉髮找不出原因！醫示警「缺鐵4徵兆」 易累、臉色蒼白都中 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WGtmUHpkNjF5R0Ewd1EydS1VbTcwV25rQ3dLS2VYbG1Ddmtmb0VaN1FKeGZxMHU4T19HckluMmlURjZjT3VRVzg3LWNjOWo2ZG9HcTg5ZTRYMkFZWXpiYk1obWM?oc=5)
+
+2026-11-29 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WGtmUHpkNjF5R0Ewd1EydS1VbTcwV25rQ3dLS2VYbG1Ddmtmb0VaN1FKeGZxMHU4T19HckluMmlURjZjT3VRVzg3LWNjOWo2ZG9HcTg5ZTRYMkFZWXpiYk1obWM?oc=5)
+
+---
+
+### [討論牆 | 沒遺傳禿頭卻一直掉髮？伴隨疲倦、臉色蒼白恐是缺鐵警訊 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XU2Vja2NLN0xLVzZNV0s5Ri1HQm9JclBoQy15WTh2blVWSU0zeUlHTkU5SUx4dWpBVWlrbXhUMG45NklTRG85UXRoQ2R3dzdFampLT2RlVGI0OVlWTjZTLXZUc2M?oc=5)
+
+2026-11-29 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XU2Vja2NLN0xLVzZNV0s5Ri1HQm9JclBoQy15WTh2blVWSU0zeUlHTkU5SUx4dWpBVWlrbXhUMG45NklTRG85UXRoQ2R3dzdFampLT2RlVGI0OVlWTjZTLXZUc2M?oc=5)
+
+---
+
+### [狂掉髮找不出原因！醫示警「缺鐵4徵兆」 易累、臉色蒼白都中](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwdjZBYXNNczZxMHRIY0UwcDRCcjRwT2ZsVFU3LUF0TGVYYk5zR2JPTXBLZ3VocHZ5N0pVbHFSS0VlVUJFRDhNN0c2Z3dKRXJ2?oc=5)
+
+2026-11-29 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwdjZBYXNNczZxMHRIY0UwcDRCcjRwT2ZsVFU3LUF0TGVYYk5zR2JPTXBLZ3VocHZ5N0pVbHFSS0VlVUJFRDhNN0c2Z3dKRXJ2?oc=5)
+
+---
+
+### [找回自我價值！ 美健康教育機構助掉髮患者走出低潮](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVFFIRjM4UEUtQ0FOQUhUUGd6eVVkV1UzMWttRGQ2aldCSWVEZDNmNHRpakw2U0ZlUFRubG1TeGZybU5IWTBUQUxCN0Z0U1RPRlBoXzdCekJGZlAwQncwWA?oc=5)
+
+2026-11-29 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVFFIRjM4UEUtQ0FOQUhUUGd6eVVkV1UzMWttRGQ2aldCSWVEZDNmNHRpakw2U0ZlUFRubG1TeGZybU5IWTBUQUxCN0Z0U1RPRlBoXzdCekJGZlAwQncwWA?oc=5)
+
+---
+
+### [營養師點名蛋白質不足7症狀　恐掉髮、容易感冒又骨折](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3TWRnbWZfaFBPblVRRWlibWJFbDZaeXZ4amFVQTJlM3hIVTBfYmFYdFdfMjlYV0l5c0RUbW54MjdVRDF6M0IxRNIBTEFVX3lxTE1PZHVzSy1mNng2YzY4bURBX2N3OWhsTV93WXZ0S085NzZ3alNocVNhQ2dZNWt0Q0ViWVZvVjVBaTR4anBPbGNDM3RQNi0?oc=5)
+
+2026-11-27 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3TWRnbWZfaFBPblVRRWlibWJFbDZaeXZ4amFVQTJlM3hIVTBfYmFYdFdfMjlYV0l5c0RUbW54MjdVRDF6M0IxRNIBTEFVX3lxTE1PZHVzSy1mNng2YzY4bURBX2N3OWhsTV93WXZ0S085NzZ3alNocVNhQ2dZNWt0Q0ViWVZvVjVBaTR4anBPbGNDM3RQNi0?oc=5)
+
+---
+
+### [化療掉髮 選用溫和洗護產品 忌自行服用生髮藥方](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yMlJTd2FjanVabzZ1VUN2WDc5MTl3c3ZOeGxPaXVpb3NnZk9JNkw2V2I5MHJkb2tZY2t4UVN3R1Z6cWxVSmE3cFNaZmR3QzFIQzEyUXRVb3JnXzR4RE1XS0hn0gFnQVVfeXFMTjlIOUljalE3cm83OXQ1SkRXSlF4MTVyS1pKX18zUWtMd2JTS2oyR1N1SVUxaEt1cVdpQk9vTGJvRWZmRXhTa1h1cklBYWpRYjc0RDMzdHN2UlVVUTd4NG9NLUVoZjZNSQ?oc=5)
+
+2026-11-27 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yMlJTd2FjanVabzZ1VUN2WDc5MTl3c3ZOeGxPaXVpb3NnZk9JNkw2V2I5MHJkb2tZY2t4UVN3R1Z6cWxVSmE3cFNaZmR3QzFIQzEyUXRVb3JnXzR4RE1XS0hn0gFnQVVfeXFMTjlIOUljalE3cm83OXQ1SkRXSlF4MTVyS1pKX18zUWtMd2JTS2oyR1N1SVUxaEt1cVdpQk9vTGJvRWZmRXhTa1h1cklBYWpRYjc0RDMzdHN2UlVVUTd4NG9NLUVoZjZNSQ?oc=5)
+
+---
+
+### [瘦下來卻禿了 醫揭瘦瘦針狂掉髮三大元凶 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTE5FOG03bDNYamQ2WUpwTkhVNjhZemczYjVUWnFkV3JpX2FXSUd3TXhKZWo5MmR2QjVtUlp5YWFuWFhrYU1peFpEa0d3MG1QUGtCV3o1b05NQjFnQzBMZmFPa3FScm1iOVJCc2V3Mw?oc=5)
+
+2026-11-26 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTE5FOG03bDNYamQ2WUpwTkhVNjhZemczYjVUWnFkV3JpX2FXSUd3TXhKZWo5MmR2QjVtUlp5YWFuWFhrYU1peFpEa0d3MG1QUGtCV3o1b05NQjFnQzBMZmFPa3FScm1iOVJCc2V3Mw?oc=5)
+
+---
+
+### [健康網》減重成功卻掉髮一大把！ 醫揭毛囊提前休息原因](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIRWhCRllEaWpqUzBPUnlYWjZOQWJhN2Zjal95ZGNTYlZQdjZkTXMtR1Rlbk93X1BzRzJnWWFvZ19TNXZlb3dNWWdKcVQ5cjlRcngwcElIOXd5R05Qc1BodnlyZTE?oc=5)
+
+2026-11-26 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIRWhCRllEaWpqUzBPUnlYWjZOQWJhN2Zjal95ZGNTYlZQdjZkTXMtR1Rlbk93X1BzRzJnWWFvZ19TNXZlb3dNWWdKcVQ5cjlRcngwcElIOXd5R05Qc1BodnlyZTE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

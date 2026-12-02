@@ -1,16 +1,160 @@
 ---
-layout: id_redirect
-permalink: /news/clomipramine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Clomipramine 相關新聞"
+parent: 📰 健康新聞
 nav_exclude: true
+description: "Clomipramine 的相關健康新聞報導。原適應症：憂鬱病。預測適應症 8 個。"
+permalink: /news/clomipramine/
+last_modified_at: 2026-12-02
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/clomipramine/">
-<meta http-equiv="refresh" content="0; url=/drugs/clomipramine/">
-<script>location="/drugs/clomipramine/"</script>
-<a href="/drugs/clomipramine/">/drugs/clomipramine/</a>
-</html>
+
+# Clomipramine 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Clomipramine 有什麼相關新聞？">
+<strong>Clomipramine</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 8 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Clomipramine 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>原適應症</strong>: 憂鬱病</li>
+<li><strong>證據等級</strong>: L1</li>
+<li><strong>預測適應症（8 個）</strong>:<ul>
+<li>焦慮症 (anxiety disorder)</li>
+<li>benign paroxysmal torticollis of infancy</li>
+<li>paranoid personality disorder</li>
+<li>schizoid personality disorder</li>
+<li>histrionic personality disorder (disease)</li>
+<li>schizotypal personality disorder</li>
+<li>懼曠症 (agoraphobia)</li>
+<li>注意力不足過動症 (attention deficit-hyperactivity disorder)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/clomipramine/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（7 則）
+
+### [華人社區健康資源中心 12/3辦焦慮症免費講座](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTZpVHZZeFdSTVVKblBIV2RpdjdJMUg2WmsxcDFCMWRlQk9iMWx3ZlYwYXpmZzZvXzZmTVJIaHBwY1NpUy1SLTBkMlV6YWplVXIwc2RhZElpT2ZZOExBTkFaSDRpY2QwMVhfdGJZUWRQWG41NF9iTDFlREhvN2ViWk9YcW1RMFRJM01xYjdhZUU5QQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [Singtaousa](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTZpVHZZeFdSTVVKblBIV2RpdjdJMUg2WmsxcDFCMWRlQk9iMWx3ZlYwYXpmZzZvXzZmTVJIaHBwY1NpUy1SLTBkMlV6YWplVXIwc2RhZElpT2ZZOExBTkFaSDRpY2QwMVhfdGJZUWRQWG41NF9iTDFlREhvN2ViWk9YcW1RMFRJM01xYjdhZUU5QQ?oc=5)
+
+---
+
+### [討論牆 | MLB／投球計時器太逼人？運動家投手患焦慮症進傷病名單 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
+
+---
+
+### [大學排名的集體焦慮症](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
+
+2026-11-30 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
+
+---
+
+### [分心型ADHD沒有過動症狀「安靜的隱形患者」常被誤解- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU16OFBpVEg0U2tPVmNhdXBhTXNVMVI0MGJfSUNwc2ppNkhzSVVKUXo2OVBUZGVwYS12M1UyRWdEY1plM1pYUm5kZkgzYjZiSHdlSlpLX1B1am12YXBnSFo0c2NETUZxeUtHcnNTM0xJRVpWTmU1MDJKSTAzTTZFTmFMcVR4TlpCUndSR2RNdVYyVVRj?oc=5)
+
+2026-11-27 <span class="news-indication-tag">過動症</span>
+
+<span class="news-basis">對應：「過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU16OFBpVEg0U2tPVmNhdXBhTXNVMVI0MGJfSUNwc2ppNkhzSVVKUXo2OVBUZGVwYS12M1UyRWdEY1plM1pYUm5kZkgzYjZiSHdlSlpLX1B1am12YXBnSFo0c2NETUZxeUtHcnNTM0xJRVpWTmU1MDJKSTAzTTZFTmFMcVR4TlpCUndSR2RNdVYyVVRj?oc=5)
+
+---
+
+### [選舉焦慮症上身！ 精神科醫解析６大減壓方式助情緒調節](https://news.google.com/rss/articles/CBMiUkFVX3lxTE04UXdBbDBQWE9iQkIxRzBZLUNWQXp5Rkw2dmNkMF9JUTVVaGFVeVFra0V1MlhNYjRvczdMOGFNNEdmWmxlcGs5Vy1BeFNINUt1b0E?oc=5)
+
+2026-11-26 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE04UXdBbDBQWE9iQkIxRzBZLUNWQXp5Rkw2dmNkMF9JUTVVaGFVeVFra0V1MlhNYjRvczdMOGFNNEdmWmxlcGs5Vy1BeFNINUt1b0E?oc=5)
+
+---
+
+### [過動症不一定都是坐不住！2種患者超容易分心、忘東忘西 不是太粗心 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aci1rOGNaLUQxOVl1cWVSZkFWaGIzX2gzMzRXV2NDLUwtZW8yclh6VTFZNHhnS0xzRm9FQzgxLWRsSTFxVk4zNDR6T2NpblFmTXF3?oc=5)
+
+2026-11-26 <span class="news-indication-tag">過動症</span>
+
+<span class="news-basis">對應：「過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aci1rOGNaLUQxOVl1cWVSZkFWaGIzX2gzMzRXV2NDLUwtZW8yclh6VTFZNHhnS0xzRm9FQzgxLWRsSTFxVk4zNDR6T2NpblFmTXF3?oc=5)
+
+---
+
+### [確診前大腦就有跡象！史丹佛醫學院用 AI 找出 ADHD 與焦慮症三種腦型，有望成早期介入指標 - TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVBHQ3czSHlieUZ2cEJrR3cwbUNmNVNjSmRsQWIzVkh2Q2JiUVlGYVRVWWxwdy1OeVpuOU5fejA5RkpFZ1RxaTBuekhoZ0JNanlCeVU3enAxblk0WGt1MV9aVTJfVHc1Ty1RLVNTLXBxNUNKMFlUV3VORG4wZFpVeUJrcExNTW9udnh6YTdNQTZFZzg?oc=5)
+
+2026-11-26 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVBHQ3czSHlieUZ2cEJrR3cwbUNmNVNjSmRsQWIzVkh2Q2JiUVlGYVRVWWxwdy1OeVpuOU5fejA5RkpFZ1RxaTBuekhoZ0JNanlCeVU3enAxblk0WGt1MV9aVTJfVHc1Ty1RLVNTLXBxNUNKMFlUV3VORG4wZFpVeUJrcExNTW9udnh6YTdNQTZFZzg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

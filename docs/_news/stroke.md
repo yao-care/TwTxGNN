@@ -3,7 +3,7 @@ layout: default
 title: "中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
+description: "中風 (stroke) 的相關健康新聞報導。27 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
 last_modified_at: 2026-12-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
+<strong>中風 (stroke)</strong> 目前有 <strong>27 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -26,18 +26,121 @@ last_modified_at: 2026-12-02
 <strong>預測適應症與此疾病相關的藥物</strong>
 <p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
 <ul>
-<li><a href="{{ '/drugs/aliskiren/' | relative_url }}">aliskiren</a></li>
 <li><a href="{{ '/drugs/dronedarone/' | relative_url }}">Dronedarone</a></li>
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（27 則）
+
+### [獨/印尼看護深夜落跑！顧85歲中風嬤僅1月 領完薪2天消失 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94QmFBbGdVSHNBMm9IZ1lDaGkyRDdLMzV4TzZmSmpURFNHM1U1N2p1aVFSVmFkeDZ5OXlJdHBCTFdZaDZhOGgwTjI5VG0tZUJZYVhrYndR?oc=5)
+
+2026-12-02
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94QmFBbGdVSHNBMm9IZ1lDaGkyRDdLMzV4TzZmSmpURFNHM1U1N2p1aVFSVmFkeDZ5OXlJdHBCTFdZaDZhOGgwTjI5VG0tZUJZYVhrYndR?oc=5)
+
+---
+
+### [獨/印尼看護深夜落跑！顧85歲中風嬤僅1月 領完薪2天消失](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MSGJIRGVMclBZMzlTN281emxlNi0yVjFxLVEyR19ZMHhKeTJmSkw1T2FESlNKU3o0RjBTaWJJd0NkbXRKSnVIOEpBTzFMSWc?oc=5)
+
+2026-12-02
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MSGJIRGVMclBZMzlTN281emxlNi0yVjFxLVEyR19ZMHhKeTJmSkw1T2FESlNKU3o0RjBTaWJJd0NkbXRKSnVIOEpBTzFMSWc?oc=5)
+
+---
+
+### [血壓正常卻腸中風！130公分小腸全壞死 病因很多人中](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xYW9VQXdyYXl4OERnWm5wZWlHZE56N19LTjBDVzBkcjQ1T0taLS1GbzlXYlNmeGlUV3BkdTZGLUkyUlpiS3VsRThZQjQyRExrQlZxR3h6Smk4RDFIN2gwbFI5TUdHTV80VDJkeTRn?oc=5)
+
+2026-12-02
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xYW9VQXdyYXl4OERnWm5wZWlHZE56N19LTjBDVzBkcjQ1T0taLS1GbzlXYlNmeGlUV3BkdTZGLUkyUlpiS3VsRThZQjQyRExrQlZxR3h6Smk4RDFIN2gwbFI5TUdHTV80VDJkeTRn?oc=5)
+
+---
+
+### [沒症狀也可能腦中風 AI用3分鐘篩出622例異常](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNaTF3cU0xLWRMQkViWlAzLVJhZnJuMTFvM08xdXJkY2poN3c4bi1qVUpwTlRLM1hHSEZxMFMtd05xY2UwbFRZWXFCc3hGMXdEYWdCZEkxYVRvTWxtT3l2M0ZUSE1EUzVMOWltZjVIVWx2Z2pfYlUtY1hxQzZNdnhVZVhXRGdHSm9kbFJ4bE1mRWdIcGdLV2RLcms3NFd3WDNMeWpOOXktT0lsTUdCX0dHN050UlI2bnpCQm9kZ2otMVI5SDNwN2dnUG1YTHVVVUMyT3BULVhwSzBDaUR2YVZUZFdVRlJwYjllay05MUxoUXpnVkhYUkJPWWRZa1FNYi14SE8wUHd0ZWptS2NGWWpqUnNOZHFMd1ZsaV8wTVI0NXExMU9hbkdycA?oc=5)
+
+2026-12-02
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNaTF3cU0xLWRMQkViWlAzLVJhZnJuMTFvM08xdXJkY2poN3c4bi1qVUpwTlRLM1hHSEZxMFMtd05xY2UwbFRZWXFCc3hGMXdEYWdCZEkxYVRvTWxtT3l2M0ZUSE1EUzVMOWltZjVIVWx2Z2pfYlUtY1hxQzZNdnhVZVhXRGdHSm9kbFJ4bE1mRWdIcGdLV2RLcms3NFd3WDNMeWpOOXktT0lsTUdCX0dHN050UlI2bnpCQm9kZ2otMVI5SDNwN2dnUG1YTHVVVUMyT3BULVhwSzBDaUR2YVZUZFdVRlJwYjllay05MUxoUXpnVkhYUkJPWWRZa1FNYi14SE8wUHd0ZWptS2NGWWpqUnNOZHFMd1ZsaV8wTVI0NXExMU9hbkdycA?oc=5) · [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hekJfVmxsVUFQMzBMa2ZtUVV6ZlozQWhMbk5rV3JHMW9XUHhiSzNwenNNREhTOXNzS0ZnR3VnY0pBb0Rvc2RaajNWYVRBcnR6VWctRzN5c2RlV1RiMmtMbw?oc=5)
+
+---
+
+### [中風前恐有2大隱形殺手AI篩檢3分鐘揪風險專家籲納入例行健檢- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wQW1VeHBaTXMzdjJteFlBSW9TSUZObnMybGxQcThZRF9JVkNHekhyUi14WjE5cDRYX0JZd3JoNE1WOEZ1TU5STWNJWTVUQllSdUU4X0ROTS0?oc=5)
+
+2026-12-02
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wQW1VeHBaTXMzdjJteFlBSW9TSUZObnMybGxQcThZRF9JVkNHekhyUi14WjE5cDRYX0JZd3JoNE1WOEZ1TU5STWNJWTVUQllSdUU4X0ROTS0?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aUDUtbUZZUDktclR0R2piZlhjaGxSUGdIbHJHVVgtc0ppdTRjQkRjVnBiblJXSXlSdGRhYzVHM3VBU2EtYlVDTWxtbFVhR3dyV2ctUzlR0gFWQVVfeXFMTWZ2a1lHTWkxMlBqeUJYeHgyNkhfeW1OYjJCV0k4bFI2QTZoWjNrZDVhLVZ3UUU1dHFZZnE0R2JKeDV6RE5TdU1GUlNLbzhtUGZIWWFxdUE?oc=5)
+
+---
+
+### [腦中風、失智讓長者退化 三分鐘AI篩檢出8成 - 台灣醒報 Awakening News Network](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tRDdueEdnMHdMeWtiaUtrWGhuT0Jia1VHcGRUMmhVdURjMkE0RE1nRHNUcjVub09oeXZ0eFBkT2xuNVVnOHlMNmZuWFFrZTdoS2dwYU9hSQ?oc=5)
+
+2026-12-02
+
+來源: [台灣醒報 Awakening News Network](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tRDdueEdnMHdMeWtiaUtrWGhuT0Jia1VHcGRUMmhVdURjMkE0RE1nRHNUcjVub09oeXZ0eFBkT2xuNVVnOHlMNmZuWFFrZTdoS2dwYU9hSQ?oc=5)
+
+---
+
+### [腦中風、失智讓長者退化 三分鐘AI篩檢出8成 - PChome Online新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnZVWEFCX0pvSTIwcDhRUWJKQXI5Q0R5ajhNc202YktaNHZxVjV1V0o0TXUwcWVkUU9oTjlkM2R2OWh6ZlQ1SWNaTHROREoxbTNhZ0wxZ3VBcnlIb2tWMnZVZThJTjB4RWY3Zmo2ZkdDbG9rcDd5c3duTW1ORmhUUTI1UkxBTE85YjZrXzJpMjhvUQ?oc=5)
+
+2026-12-02
+
+來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnZVWEFCX0pvSTIwcDhRUWJKQXI5Q0R5ajhNc202YktaNHZxVjV1V0o0TXUwcWVkUU9oTjlkM2R2OWh6ZlQ1SWNaTHROREoxbTNhZ0wxZ3VBcnlIb2tWMnZVZThJTjB4RWY3Zmo2ZkdDbG9rcDd5c3duTW1ORmhUUTI1UkxBTE85YjZrXzJpMjhvUQ?oc=5)
+
+---
+
+### [長者免費睇中醫｜深水埗善堂免診金包藥主治中風/癌症/腦退化即睇資格＋12月應診時間表- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMi0ARBVV95cUxNSFRPX3oxaHRqLThheDVZdXlDeWVyV25Mem9oelZCUkhjN1kydC1hcjJaQnp0ZW12bm5HaDIyNWJfZG5OcEtsekZCRmctaWF5c0haSFB2RjZKWHJxM2VacVRuNWU2aE1sQ1FXbndGNGYzM1FhUGFsN1NTaW9Oc1hJNHk5M0luSl9NSExQRGFuOHpXRWlURm9FSEJ5MkRhSkJ5a3pXU01SVldjUk1ub2xsMUVBRVlKT0w3NFZJUktEWWxxVWNaRVEwWjhtYllMX2dVVlZXc1pHcnlQbEVqQ3pKenp2UTNBWTl3NXUwRWViVFlFd1poNG1hNUNmNzlkX19Gc0wzb2xyd1Rsb3YxYnJXVlJreDhsdU85SmRxUU1CTEVzdDZDVUl2QllVMjFNQ2ptTHlVZm93YzVmbTVuaTRQZXlDS1hhUzZ5eTJHT1VFZHI1SDJFUzFRYmFIOUFta1lyVWdyY3NMMXJLOUVLb1BLdFpNRTlLVjY2UXROUVQtaEw4QXVZT3VMbF9NRVlpN2V6dE0yRUtrTFNMeENSWU1HV3lWZE40U1FzbG9sLWVUQW00QzNQbDV1SXpsanVYdnN4NWJVTEdWbGcybGN1UTcxNzB5eTZjZ0txWjBEY1JuZkZoLU1XT1lPSXZxOHY3U05MYkNvdVM5RzdNR19mNGlCOTNGNlJrRFJjTlRFVFo5cXI3NDVhcjRZQmk0VW9Mdzlqazh1MmRkRGliR0xpWXMzVjdBMGZDVGU2RjZidGwzRWNWbi12Y0haTV9LUHRzSnk4?oc=5)
+
+2026-12-02
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMi0ARBVV95cUxNSFRPX3oxaHRqLThheDVZdXlDeWVyV25Mem9oelZCUkhjN1kydC1hcjJaQnp0ZW12bm5HaDIyNWJfZG5OcEtsekZCRmctaWF5c0haSFB2RjZKWHJxM2VacVRuNWU2aE1sQ1FXbndGNGYzM1FhUGFsN1NTaW9Oc1hJNHk5M0luSl9NSExQRGFuOHpXRWlURm9FSEJ5MkRhSkJ5a3pXU01SVldjUk1ub2xsMUVBRVlKT0w3NFZJUktEWWxxVWNaRVEwWjhtYllMX2dVVlZXc1pHcnlQbEVqQ3pKenp2UTNBWTl3NXUwRWViVFlFd1poNG1hNUNmNzlkX19Gc0wzb2xyd1Rsb3YxYnJXVlJreDhsdU85SmRxUU1CTEVzdDZDVUl2QllVMjFNQ2ptTHlVZm93YzVmbTVuaTRQZXlDS1hhUzZ5eTJHT1VFZHI1SDJFUzFRYmFIOUFta1lyVWdyY3NMMXJLOUVLb1BLdFpNRTlLVjY2UXROUVQtaEw4QXVZT3VMbF9NRVlpN2V6dE0yRUtrTFNMeENSWU1HV3lWZE40U1FzbG9sLWVUQW00QzNQbDV1SXpsanVYdnN4NWJVTEdWbGcybGN1UTcxNzB5eTZjZ0txWjBEY1JuZkZoLU1XT1lPSXZxOHY3U05MYkNvdVM5RzdNR19mNGlCOTNGNlJrRFJjTlRFVFo5cXI3NDVhcjRZQmk0VW9Mdzlqazh1MmRkRGliR0xpWXMzVjdBMGZDVGU2RjZidGwzRWNWbi12Y0haTV9LUHRzSnk4?oc=5)
+
+---
+
+### [起床右眼像被窗簾遮住！6旬翁以為滑手機太累 醫：眼中風超過100分鐘恐失明 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Bcnhud1owYTBNYXNVNEVweXVTY00wWkp1bVN0Zk14eEFtcDlvc0R0S2FHZ0RXc2tTY0pJZWp5ZWQ3OVd6TUxmc29CSmE1X1pfd0hn?oc=5)
+
+2026-12-02
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Bcnhud1owYTBNYXNVNEVweXVTY00wWkp1bVN0Zk14eEFtcDlvc0R0S2FHZ0RXc2tTY0pJZWp5ZWQ3OVd6TUxmc29CSmE1X1pfd0hn?oc=5)
+
+---
+
+### [7旬嬤頭痛、頭暈以為睡一下就好！下田跌進水溝才知腦中風 醫揭4大中風警訊 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5taTAwLUxIM3dXVVNiZHJiYmRwaUpSbHNZejNnWURTMkZDYVQ3cklMZkVldktKcHZFVGltSVpCRll6Mk9UZ1NxdFNKQnM5ekttcnhV?oc=5)
+
+2026-12-01
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5taTAwLUxIM3dXVVNiZHJiYmRwaUpSbHNZejNnWURTMkZDYVQ3cklMZkVldktKcHZFVGltSVpCRll6Mk9UZ1NxdFNKQnM5ekttcnhV?oc=5)
+
+---
 
 ### [中風人數恐在2050年翻倍！1族群風險增 高血壓.肥胖.糖尿病別輕忽](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5)
 
 2026-12-01
 
 來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5)
+
+---
+
+### [老父中風失智變3歲童 小女兒竟趁機「左手轉右手」吞2房](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xWXVSLVlMbDZNdjNTSGNpbXdTa0hVRDAwZ0EwQjB4bHpRNjR3MmoybU9yRVlOQTd5ZDZWS1F0NVN5d3pnRXBWX3I0bC0wVnVtZkpzRXcyQlB5UnVlYlZR?oc=5)
+
+2026-11-30
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xWXVSLVlMbDZNdjNTSGNpbXdTa0hVRDAwZ0EwQjB4bHpRNjR3MmoybU9yRVlOQTd5ZDZWS1F0NVN5d3pnRXBWX3I0bC0wVnVtZkpzRXcyQlB5UnVlYlZR?oc=5)
+
+---
+
+### [「我身體不錯，怎麼也中風？」8大危險因子不容輕忽 許多人只是沒症狀](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ENTE0eGdTQTM2VHZNOUVwQ0VkQzc0amVxMUJ0ZWJoZElHeUdGOFIyRElFQlF6MWdiZmlpYWR5R1ZEOU9hOEd2bGsyVHJXZkFNSExZa243NWx3LU90SEhZcERfQWNfemZqOXgybW5B0gFiQVVfeXFMUGV5ZTBzbUNXRXFHaElOT2I3eXp1cVpiUzdRdmthQmZXXzRuZ19IVkExcThLdlFucmpSeWFNeFFkU2hab05sR2NSWlg4NjJiazZXWS0yZnhfc2VlZWFmMmtkckE?oc=5)
+
+2026-11-30
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ENTE0eGdTQTM2VHZNOUVwQ0VkQzc0amVxMUJ0ZWJoZElHeUdGOFIyRElFQlF6MWdiZmlpYWR5R1ZEOU9hOEd2bGsyVHJXZkFNSExZa243NWx3LU90SEhZcERfQWNfemZqOXgybW5B0gFiQVVfeXFMUGV5ZTBzbUNXRXFHaElOT2I3eXp1cVpiUzdRdmthQmZXXzRuZ19IVkExcThLdlFucmpSeWFNeFFkU2hab05sR2NSWlg4NjJiazZXWS0yZnhfc2VlZWFmMmtkckE?oc=5)
+
+---
+
+### [腦中風｜30歲男右手無力以為唔夠瞓 年輕中風率急升83% 醫生揭3症狀不要當成「太攰」](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OaXBtbkQtVmFNN3V2ZTluNjlwVWo5UUJINTl6LXFfdExfVmNINnY2bXg2RHNCV2VybFUtdm1TV0FRd0xFNTg0QU41UE1OMjFEWVE?oc=5)
+
+2026-11-30
+
+來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OaXBtbkQtVmFNN3V2ZTluNjlwVWo5UUJINTl6LXFfdExfVmNINnY2bXg2RHNCV2VybFUtdm1TV0FRd0xFNTg0QU41UE1OMjFEWVE?oc=5)
 
 ---
 
@@ -57,11 +160,35 @@ last_modified_at: 2026-12-02
 
 ---
 
+### [中風8大危險因子 別等發病才後悔](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZNnZZdWs2cG9PLWZxS1dxUDZsUzN5WFlTM29qRkszZUpiV3kydm5VSVRaZGFMV2ZxYkxYUUN6RWxqRTlDMG9aTGdvVmxlS1UwaEhHeHJn0gFWQVVfeXFMTWZQb1JGX3liU2pzOWhFVUpHOGlJcGVua002RlA1LUk4dWxBOV91UkN5QjJVRjJhOV91VW9CbnVSSnhMNVRTbXN2dERJRFhEWEN4di1TYnc?oc=5)
+
+2026-11-29
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZNnZZdWs2cG9PLWZxS1dxUDZsUzN5WFlTM29qRkszZUpiV3kydm5VSVRaZGFMV2ZxYkxYUUN6RWxqRTlDMG9aTGdvVmxlS1UwaEhHeHJn0gFWQVVfeXFMTWZQb1JGX3liU2pzOWhFVUpHOGlJcGVua002RlA1LUk4dWxBOV91UkN5QjJVRjJhOV91VW9CbnVSSnhMNVRTbXN2dERJRFhEWEN4di1TYnc?oc=5)
+
+---
+
 ### [中風8大危險因子 別等發病才後悔](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zZ3dKMmRLWjlsNXVJNHdqb0EzaWdqLTk2dkI1d3NjMUlmZ0UzSURYb1I2M1ZRSmVhVGNGOWJ1VkNsbUlFVURhOUNtOEdGbzVh0gFWQVVfeXFMTWZQb1JGX3liU2pzOWhFVUpHOGlJcGVua002RlA1LUk4dWxBOV91UkN5QjJVRjJhOV91VW9CbnVSSnhMNVRTbXN2dERJRFhEWEN4di1TYnc?oc=5)
 
 2026-11-29
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zZ3dKMmRLWjlsNXVJNHdqb0EzaWdqLTk2dkI1d3NjMUlmZ0UzSURYb1I2M1ZRSmVhVGNGOWJ1VkNsbUlFVURhOUNtOEdGbzVh0gFWQVVfeXFMTWZQb1JGX3liU2pzOWhFVUpHOGlJcGVua002RlA1LUk4dWxBOV91UkN5QjJVRjJhOV91VW9CbnVSSnhMNVRTbXN2dERJRFhEWEN4di1TYnc?oc=5)
+
+---
+
+### [選前之夜恐傷心血管！醫：三高控制不佳慎防心梗、中風](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
+
+2026-11-27
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
+
+---
+
+### [選前之夜非人人適合！ 醫曝「三狀態」恐爆腦中風、心肌梗塞- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDExdGJadzFMYWNqeWNCQ3JDVzZhcEVpbjhJRHZxWlNIWXpmVzItSFBFZmRLS0g4M0hzTGZodlZoTUV6dDQ1U2Q3V0poSFNFNk5CS2JJa2dqYWIxTmRRMUhSZTVBRVZNVlZ2b2N4eTJqR0M0bjl2RnEySlJuVFhCb3owaWdabXpwakZRTw?oc=5)
+
+2026-11-27
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDExdGJadzFMYWNqeWNCQ3JDVzZhcEVpbjhJRHZxWlNIWXpmVzItSFBFZmRLS0g4M0hzTGZodlZoTUV6dDQ1U2Q3V0poSFNFNk5CS2JJa2dqYWIxTmRRMUhSZTVBRVZNVlZ2b2N4eTJqR0M0bjl2RnEySlJuVFhCb3owaWdabXpwakZRTw?oc=5)
 
 ---
 
@@ -78,22 +205,6 @@ last_modified_at: 2026-12-02
 2026-11-23
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMi2ANBVV95cUxQXzFaZ1VrYkVWbUFtd1BOTXVxRXo4V3ZfaElhbV9RTWItZWl4SmVNMTBKTk5zZWp1UlhEY0NhS3g5Y3NIQ1hka1NKdXZJTFF6ZDVUREtjLWZxM1FLc0Q0N1R5REhWQzNXT2k4MzVveEMyajNmTVRqanFwNExfTFY5djFwODJOS01RUlhEV1VqR2JRVEhjQ3pmdm9xVEhjU005eFZqcGVWZzdNd09NV21STm8xY24tb3VRYnNqTVV3clBrd0l1ZVM1NlctNXNrb0o0bnBfbG82VFlVLXVKQ055VlRnRkxadnZ2aWxGU0FsOEo0RjEwQ0lUOTFuc1JaQXlvdVU3ZGFtd2ZaaHk0ckdNdVpVRDNHM3VuWjMzZTFaMGJZeXlGVkQyOHZxNFJsMDJrZTB5ZXphSFJCODNKN3FKVGNzeDhhaTJQSVVWUFFkZGppSFQzVncwNDUzSGxaNXRBOHF4dEo4UWpVZ016cDRBNUcycWNRR2NvU2RLUVY1ek1aNGthZ3hldW96QlRLaG9ERGFjVjJyZHpFUXhYbUtkYWNqMUhsMUJqZENDdi1YTG9aVGhvRVB0YXRjN1BaSkdFaHR2YzFxT1NwLS01dEotdW1IUGM5S0M2?oc=5)
-
----
-
-### [子曰論健康》流感不是吃成藥就會好！ 醫教3原則防重症](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdjVJZkZPR0g3emYxM19TZjNhY2FZM2dPU2tPSWtUY18zei1JQ0FzQjZ5YmdBcnBZcjVlZ09wZ05xcWRBcFZLNzlhUWJKLWJWUlFOZDFpanNsZEo4RWxUTDA5M2s?oc=5)
-
-2026-11-23
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdjVJZkZPR0g3emYxM19TZjNhY2FZM2dPU2tPSWtUY18zei1JQ0FzQjZ5YmdBcnBZcjVlZ09wZ05xcWRBcFZLNzlhUWJKLWJWUlFOZDFpanNsZEo4RWxUTDA5M2s?oc=5)
-
----
-
-### [長輩住機構仍怕染流感？ 醫師提醒：高齡、慢病族群防重症做好三件事](https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Rm1yRkRGNjYxN1ZvamxNNU5LT2tQekI5Tjd0STJrT1doQlRpMDhQcnFqQUNlT0JrOS1fQTJrdTFyUkpMdEE?oc=5)
-
-2026-11-19
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Rm1yRkRGNjYxN1ZvamxNNU5LT2tQekI5Tjd0STJrT1doQlRpMDhQcnFqQUNlT0JrOS1fQTJrdTFyUkpMdEE?oc=5)
 
 ---
 

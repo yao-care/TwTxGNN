@@ -1,0 +1,169 @@
+---
+layout: default
+title: "血癌 (myeloid leukemia) 相關新聞"
+parent: 📰 健康新聞
+nav_exclude: true
+description: "血癌 (myeloid leukemia) 的相關健康新聞報導。14 則新聞、13 個相關藥物。"
+permalink: /news/myeloid-leukemia/
+last_modified_at: 2026-12-02
+---
+
+# 血癌 (myeloid leukemia) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="血癌 (myeloid leukemia) 有什麼相關新聞？">
+<strong>血癌 (myeloid leukemia)</strong> 目前有 <strong>14 則</strong>相關新聞報導，13 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「血癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/anastrozole/' | relative_url }}">Anastrozole</a></li>
+<li><a href="{{ '/drugs/berberine/' | relative_url }}">Berberine</a></li>
+<li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">doxorubicin</a></li>
+<li><a href="{{ '/drugs/hesperidin/' | relative_url }}">hesperidin</a></li>
+<li><a href="{{ '/drugs/interferon-beta-1b/' | relative_url }}">Interferon beta-1b</a></li>
+<li><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">Zanubrutinib</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>原適應症提及此疾病的藥物</strong>
+<p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
+<ul>
+<li><a href="{{ '/drugs/acyclovir/' | relative_url }}">acyclovir</a></li>
+<li><a href="{{ '/drugs/busulfan/' | relative_url }}">busulfan</a></li>
+<li><a href="{{ '/drugs/cytarabine/' | relative_url }}">Cytarabine</a></li>
+<li><a href="{{ '/drugs/fludarabine/' | relative_url }}">fludarabine</a></li>
+<li><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">Hydroxyurea</a></li>
+<li><a href="{{ '/drugs/imatinib/' | relative_url }}">imatinib</a></li>
+<li><a href="{{ '/drugs/mitomycin/' | relative_url }}">mitomycin</a></li>
+</ul>
+</div>
+
+## 相關新聞（14 則）
+
+### [有片│貴州18歲女勇抗血癌5年離世 師生病房辦最後一節英語課圓夢](https://news.google.com/rss/articles/CBMiwANBVV95cUxNWTJxTXZrbUMtUUR6RHN0MWxER2FOVklSWEhfQWFESmpXWVZ6ZFJyTVF0cXpKQTdnWDBtWFhrUi1PcVpTRVZWZlpQZ1pNZHpmZWVvWl9GVW91bEE2QkhiMUR2WGQwOEFsTE1LZzZ0LTNiS0JtbDJ5TVg3U1ZQc0Y1Z1pwaG81UWp5ajZiWFdOd0F5amxZdlVWd1RoSlJJQ1h1ZVIweC14UzE1TmtPSUhDVkdCdnJnVmVkcFpCTlBfeWFXS1hMZE42Ym9pUXBSQk9XNGlXbERIbVVNU2t4RlJuS3VLaHY1bC11R2FoS3laQkFTZDJNN0NSMU5RVlhibVphMWViSkE1aHppR3NaSVdHUWJTb0xwSjduTkpITXo5bXdKQlc5M2JRYlJOYkQtRGd0bmtnU3BtNmlwQWpVb08tbzZ2dUpsYXpzZUYxb2ZGeS1MUDEya29TNmpEWTRMZzZtcTlhU2xOcm1jZUNpcV9kVnlxX2JGLTVxejVjWGdRMWVNYWRIWGpUS0l2TXZRYUhtMnFxSEhqQVpBNmJhUmc5YTRmdnhsMVFVQ3pIWDdBSE9qQ2c3QnJ1aS1ZM1J3UENi?oc=5)
+
+2026-12-02
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiwANBVV95cUxNWTJxTXZrbUMtUUR6RHN0MWxER2FOVklSWEhfQWFESmpXWVZ6ZFJyTVF0cXpKQTdnWDBtWFhrUi1PcVpTRVZWZlpQZ1pNZHpmZWVvWl9GVW91bEE2QkhiMUR2WGQwOEFsTE1LZzZ0LTNiS0JtbDJ5TVg3U1ZQc0Y1Z1pwaG81UWp5ajZiWFdOd0F5amxZdlVWd1RoSlJJQ1h1ZVIweC14UzE1TmtPSUhDVkdCdnJnVmVkcFpCTlBfeWFXS1hMZE42Ym9pUXBSQk9XNGlXbERIbVVNU2t4RlJuS3VLaHY1bC11R2FoS3laQkFTZDJNN0NSMU5RVlhibVphMWViSkE1aHppR3NaSVdHUWJTb0xwSjduTkpITXo5bXdKQlc5M2JRYlJOYkQtRGd0bmtnU3BtNmlwQWpVb08tbzZ2dUpsYXpzZUYxb2ZGeS1MUDEya29TNmpEWTRMZzZtcTlhU2xOcm1jZUNpcV9kVnlxX2JGLTVxejVjWGdRMWVNYWRIWGpUS0l2TXZRYUhtMnFxSEhqQVpBNmJhUmc5YTRmdnhsMVFVQ3pIWDdBSE9qQ2c3QnJ1aS1ZM1J3UENi?oc=5)
+
+---
+
+### [韓國諧星主持「MC康康」金寶圭不敵血癌離世 終年45歲](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQUElmS2FlVW1GaXctZll5Mng4QU13SHU4TnlEdXZGRzBsV0ZTbXZfSVNzd2Joc1hkQTZRc3AzdXFLQldvc2xSN3VDMkVISDhEWnRCaUh3TTFqR05GZnFPSHFCaTZSemZPYVBxd3hMYkpEMzhzZk1tMVFmbUc0Q2pRRTVIa3l6bDJ0OE9KUGZPRjBXa0x5eW1wNnB4SEhtYW4wMnZtRFdBZFN5bFpFYTNINDRkUUlXSWJiUmJWVWpVakloZGVxNGJZQ0habjJoVE01eEZEUnFiY3JBQ1hheGRmSjAtZXRwQWpOQVhoQl9raUo0ZUwtMExiVVpwMEtrZFhsck1fOFFKcFZWZ19WREdWcWc1ZXFjTmZ4Y2ZKWDFLSDUwWGpNODB3TWpmeHdUeDBKZ3FEblN1MUlnLUVqQkplbG9yVUZuc1ZhcnhFX21IMFhCQ0xuOE1GXzh6eG1yYnlvQlZUMDRVVnI?oc=5)
+
+2026-12-02
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQUElmS2FlVW1GaXctZll5Mng4QU13SHU4TnlEdXZGRzBsV0ZTbXZfSVNzd2Joc1hkQTZRc3AzdXFLQldvc2xSN3VDMkVISDhEWnRCaUh3TTFqR05GZnFPSHFCaTZSemZPYVBxd3hMYkpEMzhzZk1tMVFmbUc0Q2pRRTVIa3l6bDJ0OE9KUGZPRjBXa0x5eW1wNnB4SEhtYW4wMnZtRFdBZFN5bFpFYTNINDRkUUlXSWJiUmJWVWpVakloZGVxNGJZQ0habjJoVE01eEZEUnFiY3JBQ1hheGRmSjAtZXRwQWpOQVhoQl9raUo0ZUwtMExiVVpwMEtrZFhsck1fOFFKcFZWZ19WREdWcWc1ZXFjTmZ4Y2ZKWDFLSDUwWGpNODB3TWpmeHdUeDBKZ3FEblN1MUlnLUVqQkplbG9yVUZuc1ZhcnhFX21IMFhCQ0xuOE1GXzh6eG1yYnlvQlZUMDRVVnI?oc=5)
+
+---
+
+### [韓國喜劇演員MC康康血癌復發病逝 享年45歲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE13Mm1pOTVTRFNMXzk4NXF2WG16SFIxMW12WUx1bHpyOHVIOW83ZTJwR2d5RHVGZnQzeF85MWt3MEFnMkNxM0tXYVV5cjBRamg0VmhSQ2thNTVELUt2cmc?oc=5)
+
+2026-12-02
+
+來源: [大紀元時報香港](https://news.google.com/rss/articles/CBMiXkFVX3lxTE13Mm1pOTVTRFNMXzk4NXF2WG16SFIxMW12WUx1bHpyOHVIOW83ZTJwR2d5RHVGZnQzeF85MWt3MEFnMkNxM0tXYVV5cjBRamg0VmhSQ2thNTVELUt2cmc?oc=5)
+
+---
+
+### [沈玉琳才走過血癌鬼門關又抽菸！聚餐被直擊吞雲吐霧 深夜錢櫃歡唱2小時](https://news.google.com/rss/articles/CBMiywNBVV95cUxOWW50V0pJdjF3RTUwYU1OZWpKcVBBQkhaQ29jNUdXUEZGamVPZlFnVm9JYkRHRy1reTNPQXVsanBvNXY5R0Z3d1J1aWJLbl9FNHZrTDRqc3NDVFg5Uk83UmZidlFPcTUtcWk0SlpEb3c2M2xzc3BianVvRVBxajA1UUpTQTdjZFczWnlwVmVwdzRsOHB0MWVueWpSLURKWjdEajc5UTE3cjRNMkRRVUEzWFJiLWl1Ykw1UzlGZXFZdE9CWERUQ0dUdmVldGlMdFZmWklSM0VLcmQ4NEtEZnNZXzlwcWFUbTFWcEpTcG5Ya2UzRndTUVg4Um8yVjVGQ29INl9kMi1nNVBrVG5YVVBYdkItM1o2UkF5RU9Ya0RHcTZlZVhEMHdhajVobUhjNE10dHVmTUZvMHU0MHRRRGZnMWh0QkhtczhLN3VFa2NIQ092UkRic2pNVWZUeFJUNVZTc0JvamwzS3phVDl5MDRSYzVobVVhdndibmp1WVRpUXE4LUtRcjZpTFpmR1BLeHc5eUcxQ3pYa05GUG5PeDZlUHlSNVVIc2xPNWRvSmdWWlBBVTNwQUM3dk13UHhhU3F2ZkJDaTdnVEVlQkk?oc=5)
+
+2026-12-02
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiywNBVV95cUxOWW50V0pJdjF3RTUwYU1OZWpKcVBBQkhaQ29jNUdXUEZGamVPZlFnVm9JYkRHRy1reTNPQXVsanBvNXY5R0Z3d1J1aWJLbl9FNHZrTDRqc3NDVFg5Uk83UmZidlFPcTUtcWk0SlpEb3c2M2xzc3BianVvRVBxajA1UUpTQTdjZFczWnlwVmVwdzRsOHB0MWVueWpSLURKWjdEajc5UTE3cjRNMkRRVUEzWFJiLWl1Ykw1UzlGZXFZdE9CWERUQ0dUdmVldGlMdFZmWklSM0VLcmQ4NEtEZnNZXzlwcWFUbTFWcEpTcG5Ya2UzRndTUVg4Um8yVjVGQ29INl9kMi1nNVBrVG5YVVBYdkItM1o2UkF5RU9Ya0RHcTZlZVhEMHdhajVobUhjNE10dHVmTUZvMHU0MHRRRGZnMWh0QkhtczhLN3VFa2NIQ092UkRic2pNVWZUeFJUNVZTc0JvamwzS3phVDl5MDRSYzVobVVhdndibmp1WVRpUXE4LUtRcjZpTFpmR1BLeHc5eUcxQ3pYa05GUG5PeDZlUHlSNVVIc2xPNWRvSmdWWlBBVTNwQUM3dk13UHhhU3F2ZkJDaTdnVEVlQkk?oc=5)
+
+---
+
+### [剛血癌康復！沈玉琳被目擊「街邊吞雲吐霧」夜唱到凌晨- 娛樂](https://news.google.com/rss/articles/CBMibkFVX3lxTE1OamtkUUJhQ2FXQl9pQlNXWTcxSlNNTDQyaDl0STU5Rm11bjFYTnJZT0M3NDdEQTlORUlmMjJyUDFuWUJicFhtYnNDaFpYV09JUDlrOGlWSVo1UGEyV0xZTkpCZm04bFk0bXFxTnhR?oc=5)
+
+2026-12-02
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1OamtkUUJhQ2FXQl9pQlNXWTcxSlNNTDQyaDl0STU5Rm11bjFYTnJZT0M3NDdEQTlORUlmMjJyUDFuWUJicFhtYnNDaFpYV09JUDlrOGlWSVo1UGEyV0xZTkpCZm04bFk0bXFxTnhR?oc=5)
+
+---
+
+### [曾主持SHINee、RV見面會！韓諧星血癌病逝 享年45歲](https://news.google.com/rss/articles/CBMiWEFVX3lxTE81aXE0emZqV0FYWk9nWDUtTC1GbXlHZXdURUpCajAxN0d1RHRfVHVYRHB1c3NyS3E0Q2JxZ2hkUklJWjdodm52bkpZeGZqWVVZeHMyaGo4dXg?oc=5)
+
+2026-12-02
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE81aXE0emZqV0FYWk9nWDUtTC1GbXlHZXdURUpCajAxN0d1RHRfVHVYRHB1c3NyS3E0Q2JxZ2hkUklJWjdodm52bkpZeGZqWVVZeHMyaGo4dXg?oc=5)
+
+---
+
+### [曾主持SHINee、Red Velvet見面會！金寶圭血癌病逝　享年45歲 - ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTEFVX3lxTE16eVl6Ri1vU3RUaEtReGtZOUdMMFc2YXh2aU1xWFZpbHYzem9NeDM2cV9YQldObGNMN0RvQU9yVWZDQUg1bjlCZk4yME_SAUxBVV95cUxNenlZekYtb1N0VGhLUXhrWTlHTDBXNmF4dmlNcVhWaWx2M3pvTXgzNnFfWEJXTmxjTDdEb0FPclVmQ0FINW45QmZOMjBP?oc=5)
+
+2026-12-01
+
+來源: [ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTEFVX3lxTE16eVl6Ri1vU3RUaEtReGtZOUdMMFc2YXh2aU1xWFZpbHYzem9NeDM2cV9YQldObGNMN0RvQU9yVWZDQUg1bjlCZk4yME_SAUxBVV95cUxNenlZekYtb1N0VGhLUXhrWTlHTDBXNmF4dmlNcVhWaWx2M3pvTXgzNnFfWEJXTmxjTDdEb0FPclVmQ0FINW45QmZOMjBP?oc=5)
+
+---
+
+### [重磅|合源生物源瑞達®兒童復發或難治性 B 細胞急性淋巴細胞白血病適應症獲批，實現三大血液腫瘤適應症全覆蓋](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5QnNOeWNkM1Qyb3ZnZTZLVVcwczhnRTBKTEtZZy1ZTk85VXlNdWx0RGpXbF9ycElFdFhPQnU5Q3M1TnZGVS1NYjNIUlc3STdmZDhQNXlGa21ZYms?oc=5)
+
+2026-12-01
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5QnNOeWNkM1Qyb3ZnZTZLVVcwczhnRTBKTEtZZy1ZTk85VXlNdWx0RGpXbF9ycElFdFhPQnU5Q3M1TnZGVS1NYjNIUlc3STdmZDhQNXlGa21ZYms?oc=5)
+
+---
+
+### [生命倒數只想上英語課！師生將病房化身課室 圓18歲抗血癌女學霸心願 4日後安詳離世](https://news.google.com/rss/articles/CBMi1gJBVV95cUxPcXBZZGVfbXQzSlo4cEpKUFNEdHlodjlmclVtVWUza0xCQlFIRW91MWl5V0xlYzBfeUZpRVRZcjZ6aWR3T1dfZjI0aWNlNTNNSW5zVndnQl9Vc3BIaVg1RXZpcllRUFFlWFg5QXlNcUlOaXhGSmdReW94cC1wbkZxaWJNTXlxaVBpNUZ3blFEUmllMlRPWDZVbjFSYzRJMy1wdVp5d2tVbW82ck5fY2VKZHVOamRMVUl5UE5sSURWMEM4OTV1YVdLM1pTYW1kR2lfSnZvcVU5SlhMdHFkYmFHcGI0YWpoWWFGb29FNEVFT3RXX3pQLTdJeHAtWEpEZ1F5RTI3ay01RURMeTVOMkdCTkJHUk1YeHFUX0dCVzgxMHF1TXozVl9BcUxnM0hucVhsZ093eVhaM2tUZS1Dd01aVTBlQ2kxYWRzNlRBQVF6UlRvSUM3M3c?oc=5)
+
+2026-12-01
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi1gJBVV95cUxPcXBZZGVfbXQzSlo4cEpKUFNEdHlodjlmclVtVWUza0xCQlFIRW91MWl5V0xlYzBfeUZpRVRZcjZ6aWR3T1dfZjI0aWNlNTNNSW5zVndnQl9Vc3BIaVg1RXZpcllRUFFlWFg5QXlNcUlOaXhGSmdReW94cC1wbkZxaWJNTXlxaVBpNUZ3blFEUmllMlRPWDZVbjFSYzRJMy1wdVp5d2tVbW82ck5fY2VKZHVOamRMVUl5UE5sSURWMEM4OTV1YVdLM1pTYW1kR2lfSnZvcVU5SlhMdHFkYmFHcGI0YWpoWWFGb29FNEVFT3RXX3pQLTdJeHAtWEpEZ1F5RTI3ay01RURMeTVOMkdCTkJHUk1YeHFUX0dCVzgxMHF1TXozVl9BcUxnM0hucVhsZ093eVhaM2tUZS1Dd01aVTBlQ2kxYWRzNlRBQVF6UlRvSUM3M3c?oc=5)
+
+---
+
+### [白血病男孩圓夢與梅菲爾德同場_足球新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE94cUxkaTlGZzYwUnlIX1d0UXRXUTF4RU5IZ0NVaU9yaDJpcFlTOFdHbGNzYVQtX3hnb0ZHOVhRQVJ5R0ZaT1ZheC05RVBPaXVBaUE?oc=5)
+
+2026-12-01
+
+來源: [懂球帝](https://news.google.com/rss/articles/CBMiUkFVX3lxTE94cUxkaTlGZzYwUnlIX1d0UXRXUTF4RU5IZ0NVaU9yaDJpcFlTOFdHbGNzYVQtX3hnb0ZHOVhRQVJ5R0ZaT1ZheC05RVBPaXVBaUE?oc=5)
+
+---
+
+### [討論牆| 專訪／母急性白血病驟逝留下這句話...圍棋女神淚崩憶：來不及回答痛揭失去至親唯一療法 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sVW5OZWpTdHloTEd6b0JyeU5YMnNZSnBLUENMOEw0NHc4RXZCNXZHS1FfTVNJRXJwUWE3QzhPRlJad2l3MWUwdEN2cm9VOFdYaFcwa0NZZjV6UFBSTHJ5N2EwUlI?oc=5)
+
+2026-12-01
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sVW5OZWpTdHloTEd6b0JyeU5YMnNZSnBLUENMOEw0NHc4RXZCNXZHS1FfTVNJRXJwUWE3QzhPRlJad2l3MWUwdEN2cm9VOFdYaFcwa0NZZjV6UFBSTHJ5N2EwUlI?oc=5)
+
+---
+
+### [專訪／母急性白血病驟逝留下這句話...圍棋女神淚崩憶：來不及回答 痛揭失去至親唯一療法 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zcEdYU1NsTDYtUllzb1ctblJNUTd2SVFJX0hPcEFEd1V1VDcwZEp3cUhwcGR5VUpuQmZiamtzLVRBQURpUjIwaTllbHlSNHdHSHRpc3pBc0pwdkVVNUl3TEhyOEc?oc=5)
+
+2026-11-30
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zcEdYU1NsTDYtUllzb1ctblJNUTd2SVFJX0hPcEFEd1V1VDcwZEp3cUhwcGR5VUpuQmZiamtzLVRBQURpUjIwaTllbHlSNHdHSHRpc3pBc0pwdkVVNUl3TEhyOEc?oc=5)
+
+---
+
+### [討論牆| 8旬嬤白血球飆八萬好驚慌！醫揪慢性淋巴性白血病「這基因」惹禍，精準標靶助穩定病情 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NdWszWkYzT2VkN1lYUExRLUpaRWF0OFRtSk5MdlJJaWhQQzhkODhidFNjbFEzb1hGaWI2bWtqaWtVMm5JYkd3Mnh4UjJfQTNISm5aYXhDRF9meTl6MHVmU1pCRUc?oc=5)
+
+2026-11-30
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NdWszWkYzT2VkN1lYUExRLUpaRWF0OFRtSk5MdlJJaWhQQzhkODhidFNjbFEzb1hGaWI2bWtqaWtVMm5JYkd3Mnh4UjJfQTNISm5aYXhDRF9meTl6MHVmU1pCRUc?oc=5)
+
+---
+
+### [皇馬與華倫西亞分獲白血病淋巴瘤基金會錦標賽冠軍_籃球新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GVVQ0Zk9LWTFCMFpRcG1CSy1YQVBoV3lSZ296MzNPX1BvNWFLMEJqYjZIV05mMm5MZ2xOSEJYdjRCV0RqR2ZlVEhRTWlBaUVERkE?oc=5)
+
+2026-11-27
+
+來源: [懂球帝](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GVVQ0Zk9LWTFCMFpRcG1CSy1YQVBoV3lSZ296MzNPX1BvNWFLMEJqYjZIV05mMm5MZ2xOSEJYdjRCV0RqR2ZlVEhRTWlBaUVERkE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

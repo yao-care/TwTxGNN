@@ -60,12 +60,92 @@ GENERIC_RULES = {
     "pancreatic cancer": {"include": ["pancreatic cancer", "pancreatic carcinoma", "pancreatic neoplasm",
                                       "pancreatic adenocarcinoma"], "exclude": ["benign"]},
     # 以前另有 estrogen-receptor、hormone-resistant：那是乳癌分型，不是更年期
-    "menopause": {"include": ["menopause", "menopausal", "postmenopausal", "perimenopausal"], "exclude": []},
+    # 2026-12-02：只認更年期本身；postmenopausal X（停經後萎縮性陰道炎、停經後骨質疏鬆）是另一個病
+    "menopause": {"include": ["menopause", "menopausal syndrome", "menopausal disorder", "perimenopausal",
+                              "climacteric"], "exclude": ["postmenopausal"]},
 }
 
 def _word(pat: str, text: str, suffix: bool = False) -> bool:
     left = "" if suffix else r"(?<![a-z0-9])"
     return re.search(left + re.escape(pat) + r"(?![a-z0-9])", text) is not None
+
+
+# 2026-12-02 用戶決定：通用大類詞（癌症、腫瘤、心臟病…）與太寬的在地詞只連 L1–L4 的預測；
+# L5 的預測只能經專指病名連到新聞（避免每則癌症新聞都掛到只靠一個 L5 罕見癌別預測的藥）
+CATEGORY_MAX_LEVEL = 4
+
+
+def level_num(lvl: str) -> int:
+    m = re.match(r"L(\d)", lvl or "")
+    return int(m.group(1)) if m else 9
+
+
+# 太寬的在地詞（2026-12-02 用戶決定「程式找出所有太寬的詞並收緊」）：
+# 一、病原體名稱（…菌、…病毒）不是疾病：「鏈球菌」會把肺炎鏈球菌疫苗新聞連到原適應症寫「鏈球菌感染」的抗生素。
+# 二、截斷的上位詞：同一個病的另一個說法包含這個詞、而且多出的不只是「症／病／腦／性」之類字尾字首
+#     （「關節炎」「風濕」是「類風濕性關節炎」的截斷，退化性關節炎新聞也會連上；「失智」對「失智症」、「中風」對「腦中風」不算）。
+# 太寬的詞照通用大類處理：只連 L1–L4 預測；病原體名稱另不比原適應症。
+_TRIVIAL = re.compile(r"^(症|病|症候群|候群|疾病|腦|性|的|型|症狀|變)*$")
+BROAD_KEEP = {
+    # 程式判為太寬、但就是這個病的通稱（多出的字只是修飾），每筆附理由（2026-12-02 逐條看過）
+    "1型糖尿病": "＝第1型糖尿病",
+    "中膈缺損": "心臟中膈缺損的通稱，沒有別的中膈缺損病名",
+    "冠周炎": "pericoronitis 就是智齒冠周炎",
+    "垂體性侏儒症": "＝腦下垂體性侏儒症",
+    "會厭炎": "epiglottitis 本身，「急性」只是病程",
+    "玻璃體剝離": "vitreous detachment 本身，臨床上幾乎都是後玻璃體剝離",
+    "痛風": "gout 本身",
+    "皮膚B細胞淋巴瘤": "＝原發性皮膚B細胞淋巴瘤",
+    "胃擴張": "gastric dilatation 本身，「急性」只是病程",
+    "胸膜間皮瘤": "pleural mesothelioma 本身，幾乎都是惡性",
+    "腹膜間皮瘤": "peritoneal mesothelioma 本身，幾乎都是惡性",
+    "萎縮性陰道炎": "臨床上即停經後萎縮性陰道炎",
+    "血小板無力症": "＝格蘭茲曼氏血小板無力症",
+    "躁症": "manic disorder 的通稱（腸躁症由比對時的最長詞優先處理）",
+    "過動症": "ADHD 的通稱（膀胱過動症由比對時的最長詞優先處理）",
+    "開放性青光眼": "＝隅角開放性青光眼",
+    "骨疣": "exostosis 本身",
+    "骨髓瘤": "plasma cell myeloma＝多發性骨髓瘤",
+    "內翻性乳突瘤": "inverting papilloma 本身，鼻腔是最常見部位",
+    "光滑念珠菌": "預測就是光滑念珠菌感染，新聞用菌名指這個感染",
+    "猿猴免疫缺乏病毒": "預測就是猿猴免疫缺乏病毒感染",
+}
+
+
+def broad_words(entries: list[dict]) -> dict[str, dict]:
+    """回傳 {在地詞: {"kind": "pathogen"|"genus", "reason": …}}。"""
+    by_dis: dict[str, set[str]] = {}
+    for e in entries:
+        kw = e.get("keywords") if isinstance(e.get("keywords"), dict) else {}
+        en = {canon(w) for w in kw.get("en", [])} or {canon(e.get("name", ""))}
+        loc = [w for k, v in kw.items() if k != "en" for w in (v or []) if isinstance(w, str)]
+        for d in en:
+            by_dis.setdefault(d, set()).update(loc)
+    out = {}
+    for d, words in by_dis.items():
+        for w in words:
+            if w in BROAD_KEEP or w in out:
+                continue
+            if re.search(r"(菌|病毒)$", w):
+                out[w] = {"kind": "pathogen", "reason": "病原體名稱或非疾病詞，不是單一疾病"}
+                continue
+            longer = sorted(w2 for w2 in words if w2 != w and w in w2 and not _TRIVIAL.match(w2.replace(w, "", 1)))
+            if longer:
+                out[w] = {"kind": "genus", "reason": f"是「{longer[0]}」（{d}）的截斷說法，範圍比這個病大"}
+    return dict(sorted(out.items()))
+
+
+# 不是疾病的在地詞（2026-12-02）：generate_news_keywords.py 把原適應症全文切開當關鍵字，切出藥物類別、動作片語、器官名，
+# 例「抗凝血劑」「解熱鎮痛」「局部麻醉」「泌尿道」「預防及治療…」。這類詞不當新聞關鍵字。
+_NON_DISEASE_START = re.compile(r"^(治療|預防|降低|幫助|用以|緩解|或經|目前|適應症|外用|消除)")
+_NON_DISEASE_END = re.compile(r"(劑|藥|補給|補充|麻醉|消除|用藥)$")
+_NON_DISEASE = {"解熱", "鎮痛", "解熱鎮痛", "消炎鎮痛", "殺菌", "抗多汗", "泌尿道", "腦血管", "賦形劑", "營養劑",
+                "醣類補充", "骨轉移", "實體腫瘤", "皮膚疾患", "膽道疾患"}
+
+
+def non_disease(word: str) -> bool:
+    w = (word or "").strip()
+    return w in _NON_DISEASE or bool(_NON_DISEASE_START.search(w)) or bool(_NON_DISEASE_END.search(w))
 
 
 def generic_hit(rule: dict, en_name: str) -> bool:
@@ -181,6 +261,13 @@ def compute(keywords: dict, index: dict, synonyms: dict, originals: dict | None 
         en_words = {canon(w) for w in kw.get("en", []) if isinstance(w, str)} if isinstance(kw, dict) else set()
         local = [w for lang, v in kw.items() if lang != "en" for w in (v or []) if isinstance(w, str)] if isinstance(kw, dict) else []
         name = ent.get("name", "")
+        if isinstance(kw, dict) and any(non_disease(w) for w in local):
+            ent = json.loads(json.dumps(ent))
+            for lang in [x for x in ent["keywords"] if x != "en"]:
+                ent["keywords"][lang] = [w for w in ent["keywords"][lang] if not non_disease(w)]
+            local = [w for w in local if not non_disease(w)]
+        if non_disease(name) and not local:
+            continue
         keys = {canon(name.lstrip("_"))} | en_words
         for w in [name] + local:
             keys |= local2keys.get(w, set())
@@ -190,7 +277,7 @@ def compute(keywords: dict, index: dict, synonyms: dict, originals: dict | None 
         related, basis, original = [], {}, []
         for slug, preds, otext in drugs:
             hits = [(disp, lvl) for en, disp, lvl in preds
-                    if en in exact or any(generic_hit(r, en) for r in rules)]
+                    if en in exact or (any(generic_hit(r, en) for r in rules) and level_num(lvl) <= CATEGORY_MAX_LEVEL)]
             if hits:
                 related.append(slug)
                 basis[slug] = [{"name": disp, "level": lvl} for disp, lvl in hits]
@@ -207,6 +294,8 @@ def compute(keywords: dict, index: dict, synonyms: dict, originals: dict | None 
         out.append(e)
 
     new = dict(keywords)
+    new["broad_words"] = broad_words(out)
+    new["category_max_level"] = CATEGORY_MAX_LEVEL
     new["indications"] = out
     new["indication_count"] = len(out)
     new["links_note"] = ("related_drugs＝預測適應症對上（related_basis 記是哪個預測）；original_drugs＝原適應症含此詞，"
@@ -228,9 +317,11 @@ def build() -> dict:
 
 
 def _links(k: dict) -> dict:
-    return {e["name"]: (e.get("keywords"), e.get("related_drugs"), e.get("related_basis"), e.get("original_drugs"),
-                        e.get("auto_terms"), e.get("auto_en"), e.get("auto_created"))
-            for e in k.get("indications", [])}
+    d = {e["name"]: (e.get("keywords"), e.get("related_drugs"), e.get("related_basis"), e.get("original_drugs"),
+                     e.get("auto_terms"), e.get("auto_en"), e.get("auto_created"))
+         for e in k.get("indications", [])}
+    d["\0broad"] = (k.get("broad_words"), k.get("category_max_level"))
+    return d
 
 
 # 規則自我測試：以前出過的誤連不能回來（benign／premalignant／惡性高血壓／惡性高熱／HHV-8 腫瘤／乳癌分型），
@@ -247,6 +338,7 @@ _SELFTEST = [
     ("generic_cancer", "plasma cell myeloma", True),
     ("herpes zoster", "human herpesvirus 8-related tumor", False),
     ("menopause", "estrogen-receptor positive breast cancer", False),
+    ("menopause", "postmenopausal atrophic vaginitis", False),
 ]
 
 
@@ -254,6 +346,13 @@ def check() -> list[str]:
     """gate 用：規則自我測試沒過、或 keywords.json（兩份）跟重算結果不一致，就回傳問題。"""
     errs = [f"news_links 規則自我測試失敗：{g}「{n}」應{'對得到' if want else '對不到'}"
             for g, n, want in _SELFTEST if generic_hit(GENERIC_RULES[g], n) != want]
+    # 太寬的詞：以前出過問題的這幾個一定要判為太寬（防規則改鬆）
+    if KW_FILES[0].exists():
+        bw = broad_words(_load(KW_FILES[0]).get("indications", []))
+        for w in ("關節炎", "風濕", "鏈球菌", "乳癌", "肺癌"):
+            if any(w in loc for e in _load(KW_FILES[0]).get("indications", [])
+                   for k, loc in (e.get("keywords") or {}).items() if k != "en") and w not in bw:
+                errs.append(f"news_links 規則自我測試失敗：「{w}」應判為太寬的詞")
     if not KW_FILES[0].exists():
         return errs
     want = _links(build())

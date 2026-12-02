@@ -1,0 +1,79 @@
+---
+layout: default
+title: "焦慮症 (anxiety disorder) 相關新聞"
+parent: 📰 健康新聞
+nav_exclude: true
+description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
+permalink: /news/anxiety-disorder/
+last_modified_at: 2026-12-02
+---
+
+# 焦慮症 (anxiety disorder) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="焦慮症 (anxiety disorder) 有什麼相關新聞？">
+<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「焦慮症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/clomipramine/' | relative_url }}">Clomipramine</a></li>
+<li><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">Flunitrazepam</a></li>
+</ul>
+</div>
+
+## 相關新聞（5 則）
+
+### [華人社區健康資源中心 12/3辦焦慮症免費講座](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTZpVHZZeFdSTVVKblBIV2RpdjdJMUg2WmsxcDFCMWRlQk9iMWx3ZlYwYXpmZzZvXzZmTVJIaHBwY1NpUy1SLTBkMlV6YWplVXIwc2RhZElpT2ZZOExBTkFaSDRpY2QwMVhfdGJZUWRQWG41NF9iTDFlREhvN2ViWk9YcW1RMFRJM01xYjdhZUU5QQ?oc=5)
+
+2026-12-01
+
+來源: [Singtaousa](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTZpVHZZeFdSTVVKblBIV2RpdjdJMUg2WmsxcDFCMWRlQk9iMWx3ZlYwYXpmZzZvXzZmTVJIaHBwY1NpUy1SLTBkMlV6YWplVXIwc2RhZElpT2ZZOExBTkFaSDRpY2QwMVhfdGJZUWRQWG41NF9iTDFlREhvN2ViWk9YcW1RMFRJM01xYjdhZUU5QQ?oc=5)
+
+---
+
+### [討論牆 | MLB／投球計時器太逼人？運動家投手患焦慮症進傷病名單 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
+
+2026-11-30
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
+
+---
+
+### [大學排名的集體焦慮症](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
+
+2026-11-30
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
+
+---
+
+### [選舉焦慮症上身！ 精神科醫解析６大減壓方式助情緒調節](https://news.google.com/rss/articles/CBMiUkFVX3lxTE04UXdBbDBQWE9iQkIxRzBZLUNWQXp5Rkw2dmNkMF9JUTVVaGFVeVFra0V1MlhNYjRvczdMOGFNNEdmWmxlcGs5Vy1BeFNINUt1b0E?oc=5)
+
+2026-11-26
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE04UXdBbDBQWE9iQkIxRzBZLUNWQXp5Rkw2dmNkMF9JUTVVaGFVeVFra0V1MlhNYjRvczdMOGFNNEdmWmxlcGs5Vy1BeFNINUt1b0E?oc=5)
+
+---
+
+### [確診前大腦就有跡象！史丹佛醫學院用 AI 找出 ADHD 與焦慮症三種腦型，有望成早期介入指標 - TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVBHQ3czSHlieUZ2cEJrR3cwbUNmNVNjSmRsQWIzVkh2Q2JiUVlGYVRVWWxwdy1OeVpuOU5fejA5RkpFZ1RxaTBuekhoZ0JNanlCeVU3enAxblk0WGt1MV9aVTJfVHc1Ty1RLVNTLXBxNUNKMFlUV3VORG4wZFpVeUJrcExNTW9udnh6YTdNQTZFZzg?oc=5)
+
+2026-11-26
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVBHQ3czSHlieUZ2cEJrR3cwbUNmNVNjSmRsQWIzVkh2Q2JiUVlGYVRVWWxwdy1OeVpuOU5fejA5RkpFZ1RxaTBuekhoZ0JNanlCeVU3enAxblk0WGt1MV9aVTJfVHc1Ty1RLVNTLXBxNUNKMFlUV3VORG4wZFpVeUJrcExNTW9udnh6YTdNQTZFZzg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

@@ -1,16 +1,151 @@
 ---
-layout: id_redirect
-permalink: /news/omalizumab/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Omalizumab 相關新聞"
+parent: 📰 健康新聞
 nav_exclude: true
+description: "Omalizumab 的相關健康新聞報導。原適應症：過敏性氣喘附加療法（重度持續過敏性氣喘，需證實為 IgE 媒介型）；慢性鼻竇炎併鼻息肉附加療法；慢性...。預測適應症 9 個。"
+permalink: /news/omalizumab/
+last_modified_at: 2026-12-02
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/omalizumab/">
-<meta http-equiv="refresh" content="0; url=/drugs/omalizumab/">
-<script>location="/drugs/omalizumab/"</script>
-<a href="/drugs/omalizumab/">/drugs/omalizumab/</a>
-</html>
+
+# Omalizumab 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Omalizumab 有什麼相關新聞？">
+<strong>Omalizumab</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 9 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Omalizumab 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>原適應症</strong>: 過敏性氣喘附加療法（重度持續過敏性氣喘，需證實為 IgE 媒介型）；慢性鼻竇炎併鼻息肉附加療法；慢性自發性蕁麻疹附加療法</li>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（9 個）</strong>:<ul>
+<li>支氣管炎 (bronchitis)</li>
+<li>atopic eczema</li>
+<li class="indication-matched">dermatitis<span class="indication-tag">📰 皮膚炎</span></li>
+<li>bronchial neoplasm (disease)</li>
+<li>acne keloid</li>
+<li>acrodermatitis chronica atrophicans</li>
+<li>hydroa vacciniforme, familial</li>
+<li>neonatal dermatomyositis</li>
+<li>secondary interstitial lung disease specific to childhood associated with a connective tissue disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/omalizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（6 則）
+
+### [一直咳嗽卻不會喘，也可能是氣喘？醫示警：超過「●●週」別再拖延](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SanVITnJHQWktWnVNc1psYmtiVWpKbDM0dEtSbDQtdUE5czduVlpvRXdxTGtYWGt5NWNqSUNaNlZDekNDM19GUzctRjBmSTJCT0M0?oc=5)
+
+2026-12-01 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SanVITnJHQWktWnVNc1psYmtiVWpKbDM0dEtSbDQtdUE5czduVlpvRXdxTGtYWGt5NWNqSUNaNlZDekNDM19GUzctRjBmSTJCT0M0?oc=5)
+
+---
+
+### [天冷夜間頻咳醒 輕熟女確診氣喘](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGdjNfWnItWk5JeS1WdkNPLUFOWVgyQ1c1Qy1LakpQYUN2dkh3WXFvZ3F3Ujdfa0pSNTEtUDJDdDJIUXl0a21LNzJWTnJKZEYwNHc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGdjNfWnItWk5JeS1WdkNPLUFOWVgyQ1c1Qy1LakpQYUN2dkh3WXFvZ3F3Ujdfa0pSNTEtUDJDdDJIUXl0a21LNzJWTnJKZEYwNHc?oc=5)
+
+---
+
+### [行幾步路就氣來氣喘？醫生提醒「肺動脈高壓」警號 頭暈、水腫都要留意](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXYtSTJ4MmRpUjdvbHdjZUtNZTV0WmlmRmVKVlJIa1JXQ294bUl2a3Q3QkJYWlFvbms5d2FSSFNFMnhlNDhSb3FSNHh5REdpTXc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">肺動脈高壓</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXYtSTJ4MmRpUjdvbHdjZUtNZTV0WmlmRmVKVlJIa1JXQ294bUl2a3Q3QkJYWlFvbms5d2FSSFNFMnhlNDhSb3FSNHh5REdpTXc?oc=5)
+
+---
+
+### [平價洗面巾驗出有毒化學物！21款標榜「植物纖維」暗藏劇毒恐致皮膚炎爛面附日本LDK15款安全推介 - UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
+
+2026-11-27 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 預測適應症「dermatitis」（L5）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
+
+---
+
+### [不喘不代表痊癒…40歲女氣喘未治療 急性發作險喪命](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbFRvOTlLSENnempnRDJIOUdHMmYzX1p1UUhqeGVnV1lqQ0pyNzZsMGgzQlA3MFJfZkhfRE9qT1NXRW0taWwxNUJEMEpVTGxM0gFWQVVfeXFMT3pkSkhyQ3dmY0JLdVUySnRXbjI5Um5SSGtaVjhKM2JIenRzZjRrTUxiRXptUTFoV0NXS1NLekdjYW9ucnZGbVhvanVKeW1VTlpPVUpZdXc?oc=5)
+
+2026-11-26 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbFRvOTlLSENnempnRDJIOUdHMmYzX1p1UUhqeGVnV1lqQ0pyNzZsMGgzQlA3MFJfZkhfRE9qT1NXRW0taWwxNUJEMEpVTGxM0gFWQVVfeXFMT3pkSkhyQ3dmY0JLdVUySnRXbjI5Um5SSGtaVjhKM2JIenRzZjRrTUxiRXptUTFoV0NXS1NLekdjYW9ucnZGbVhvanVKeW1VTlpPVUpZdXc?oc=5)
+
+---
+
+### [沒喘不代表氣喘好了！ 醫揭只靠救急藥風險 恐造成肺功能不可逆損傷](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fbkg0WWhmSzRxQWVrM0VEMENCSHR3M1oyQjFENjkyZDM3MDZqbWdQdHRXZk1RaG8zeEIxNXdoVGFWNG1VbllhWGlaYmpENF9JZV9OcDFWU2pGSENi0gFiQVVfeXFMTU91TjhrWFNVeW9RQkVZeWdpcWtMaFBDdnZrYnZJcTEwNEUwLVZXQ3VfdU9POU00WlVkU0UzaW1GbC1pR0N5djNwV2tWSFMyYVNrY3BsaXZqVHNXUTkzYzNWX2c?oc=5)
+
+2026-11-26 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fbkg0WWhmSzRxQWVrM0VEMENCSHR3M1oyQjFENjkyZDM3MDZqbWdQdHRXZk1RaG8zeEIxNXdoVGFWNG1VbllhWGlaYmpENF9JZV9OcDFWU2pGSENi0gFiQVVfeXFMTU91TjhrWFNVeW9RQkVZeWdpcWtMaFBDdnZrYnZJcTEwNEUwLVZXQ3VfdU9POU00WlVkU0UzaW1GbC1pR0N5djNwV2tWSFMyYVNrY3BsaXZqVHNXUTkzYzNWX2c?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE45Zlo3bklOb0xMNlAyR0dYYnFiZ180VF9NTTZibzMtOEFBZDJpWFRDTVM1d1kzUmNnTzljU3BKT2dLcEpQaHFWWlpjY1dZSVR00gFWQVVfeXFMTUJ1RkRIX3ktWGY0VDVqM3pZUTBrOEw2aVdTSlp2RmJqV1dkQXZ0UC1aSTlFQnJES2hnMjItaVJ3Zl9UMzFzbjdWeWpfUmJaSm1SV2t6SEE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

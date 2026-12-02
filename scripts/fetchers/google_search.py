@@ -3,7 +3,7 @@
 
 健康頻道 RSS（google_rss.py）每小時只有幾十則、而且是綜合健康新聞；這支用 data/news/keywords.json 裡
 「有預測藥物」（related_drugs 非空）的在地關鍵字逐一查 Google News 搜尋 RSS，抓近 7 天、每個詞最多 PER_QUERY 則。
-每小時輪替查 PER_RUN 個詞（依整點時數決定從第幾個開始，不需要狀態檔），全部詞大約每天輪一遍。
+每小時輪替查 PER_RUN 個詞（依整點時數決定從第幾個開始，不需要狀態檔），全部詞約半天輪一遍。
 輸出 data/news/google_search.json（格式同 google_rss.json），比對、去重、產生頁面照舊由 process_news.py 做；
 查到的新聞仍要被關鍵字比對到才會上頁面。
 """
@@ -22,7 +22,7 @@ PROJECT_ROOT = Path(__file__).parent.parent.parent
 DATA_DIR = PROJECT_ROOT / "data" / "news"
 
 SEARCH_URL = "https://news.google.com/rss/search?q={q}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-PER_RUN = 30      # 每小時查幾個詞
+PER_RUN = 60      # 每小時查幾個詞（2026-12-02：792 個詞約 13 小時輪一遍）
 PER_QUERY = 10    # 每個詞最多收幾則（最新的）
 WINDOW = "7d"     # Google News when: 參數
 CJK = re.compile(r"[㐀-鿿]")

@@ -1,0 +1,127 @@
+---
+layout: default
+title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
+parent: 📰 健康新聞
+nav_exclude: true
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。11 則新聞、1 個相關藥物。"
+permalink: /news/anogenital-human-papillomavirus-infection/
+last_modified_at: 2026-12-02
+---
+
+# 菜花 (anogenital human papillomavirus infection) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>11 則</strong>相關新聞報導，1 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「菜花」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/ivermectin/' | relative_url }}">ivermectin</a></li>
+</ul>
+</div>
+
+## 相關新聞（11 則）
+
+### [【男大生喉嚨冒肉芽！摳掉又長竟是「菜花親戚」驚：手都沒牽過】
+仔細照鏡子一看才發現 ...  （#豬頭皮）](https://news.google.com/rss/articles/CBMipgRBVV95cUxNOVQ0MzNudGwxNXZqSlMzLTRCSVJPUzU3b0Ntc1A3MnlKRVZ2YkJsOE9nYnFrWU44TVRaTkx0Y3NDT1ZUMjBrUHJaeFpTNkdablpoRG1LMmZxa3kxekFVUWlQY2lHTlhxRUJkejJZcXU3NXNZaWlORzFxZEQ5VFVZbkx2T2ZFZ3dtaDhkeF9sdXNYV2FfdFB2NHo5U0w4SHZOSHpsbkFkQlRWTXo0b1pRZzFIQWRKSW5jdnlGVlh4ODU1d3JpTWR4TEtqeFdPZ1JycXlyQTNlUDM1Yzd3UlFJcDdoOGNvSjhqMzlLVlhGNmY0Rk1qY0I4SzNHYU5hNm1FaWdyQUpRcndSVmJfZWNDRDdYMmppTlBwZ1dQc0ExNGppbm04X0tVQlpyczJVQjg0SlprRGEyWTlRY2NMVGVjeFZRY29KamlUdXZjTExUNDdUMlNvUnVaQkQtN05ObXJNVGM2VllTbGRDUjIzelNTdkdaRHVrd1AtRmxLTUFzTGhLY0FiTjJJQUlLakI4bmU5VTVKSVdCT1I2VEpUMFQ1UDlLN0pYa3FDNUN0TldkZU85QUl4ZXJJUHVESHNiMURnMmkwWWVtX0NuWFE2YU92MmZOYTlGV1RkVXhFazJLc3lJN3RxNHZ5MGpvaHkxSnUzVHZPVTZZR2d5REJfdmpvdmtLbEtKTG5mcWx6S1dVRGJvT2NPcVNzY3FDRGNFNm1LdnNOR0t3?oc=5)
+
+2026-12-02
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMipgRBVV95cUxNOVQ0MzNudGwxNXZqSlMzLTRCSVJPUzU3b0Ntc1A3MnlKRVZ2YkJsOE9nYnFrWU44TVRaTkx0Y3NDT1ZUMjBrUHJaeFpTNkdablpoRG1LMmZxa3kxekFVUWlQY2lHTlhxRUJkejJZcXU3NXNZaWlORzFxZEQ5VFVZbkx2T2ZFZ3dtaDhkeF9sdXNYV2FfdFB2NHo5U0w4SHZOSHpsbkFkQlRWTXo0b1pRZzFIQWRKSW5jdnlGVlh4ODU1d3JpTWR4TEtqeFdPZ1JycXlyQTNlUDM1Yzd3UlFJcDdoOGNvSjhqMzlLVlhGNmY0Rk1qY0I4SzNHYU5hNm1FaWdyQUpRcndSVmJfZWNDRDdYMmppTlBwZ1dQc0ExNGppbm04X0tVQlpyczJVQjg0SlprRGEyWTlRY2NMVGVjeFZRY29KamlUdXZjTExUNDdUMlNvUnVaQkQtN05ObXJNVGM2VllTbGRDUjIzelNTdkdaRHVrd1AtRmxLTUFzTGhLY0FiTjJJQUlLakI4bmU5VTVKSVdCT1I2VEpUMFQ1UDlLN0pYa3FDNUN0TldkZU85QUl4ZXJJUHVESHNiMURnMmkwWWVtX0NuWFE2YU92MmZOYTlGV1RkVXhFazJLc3lJN3RxNHZ5MGpvaHkxSnUzVHZPVTZZR2d5REJfdmpvdmtLbEtKTG5mcWx6S1dVRGJvT2NPcVNzY3FDRGNFNm1LdnNOR0t3?oc=5)
+
+---
+
+### [男大生喉嚨冒肉芽！摳掉又長竟是「菜花親戚」驚：手都沒牽過](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiWEtzYTFEYTFHQmdjaUlHdkhxang4ZU0zeFd5T2IxWVdhb1hxbTRaTThMUnMtNlh0WXV3bDI3cHlQSnN6ZnB3OTJfM3Bad1Mz0gFPQVVfeXFMUFBVR3J5VWlycEJhOXFBdDVIMFFERkZGTms1X2tXUlNORGpVZGxQX21TT3Zkb09Wc05BNm1hZkRrTkQ5SVU0ZGJocHVVRnRMNA?oc=5)
+
+2026-12-02
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiWEtzYTFEYTFHQmdjaUlHdkhxang4ZU0zeFd5T2IxWVdhb1hxbTRaTThMUnMtNlh0WXV3bDI3cHlQSnN6ZnB3OTJfM3Bad1Mz0gFPQVVfeXFMUFBVR3J5VWlycEJhOXFBdDVIMFFERkZGTms1X2tXUlNORGpVZGxQX21TT3Zkb09Wc05BNm1hZkRrTkQ5SVU0ZGJocHVVRnRMNA?oc=5)
+
+---
+
+### [菜花拖10年男下體慘變狼牙棒堵死尿道醫驚：多到不敢數- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BbXBUak5LWG11ZVlReGR1N2d3NGUwampUY2JHWGd3OFhzR04wTk5VeTM5X2tEY3RkVkZSdXctbzFwVENia1JqMGRVQkRDNXk3R3FnSTZSWEM1MmRXRGU4ZnVoZk94cHBGYVlBOEpR?oc=5)
+
+2026-12-02
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BbXBUak5LWG11ZVlReGR1N2d3NGUwampUY2JHWGd3OFhzR04wTk5VeTM5X2tEY3RkVkZSdXctbzFwVENia1JqMGRVQkRDNXk3R3FnSTZSWEM1MmRXRGU4ZnVoZk94cHBGYVlBOEpR?oc=5)
+
+---
+
+### [菜花放10年慘了！男下體慘變「狼牙棒」尿道堵死…醫嚇傻：多到不敢數](https://news.google.com/rss/articles/CBMiTEFVX3lxTE00T2VPQUVLQ3F3UlpNRzNKdkVYVlBmc0NJYk5NOWdiWHdjRHpUTkVRd1NueVpPa1hqczJzckRqdkVlblBqRnF2S1BVQ1c?oc=5)
+
+2026-12-02
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE00T2VPQUVLQ3F3UlpNRzNKdkVYVlBmc0NJYk5NOWdiWHdjRHpUTkVRd1NueVpPa1hqczJzckRqdkVlblBqRnF2S1BVQ1c?oc=5)
+
+---
+
+### [討論牆 | 泡湯坐公共板凳會染菜花？醫：感染機率極低 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3SXhWcjJGSGdoODlfTHBXTTllNjBqYXNxUmppOUFxMTE4VUI5djhQYVJ4Wnp3ZUJ6Q2FaQmVSNG14LW5vZGIxMjhDdW5GT1RYZnRpNGNrd21wd0tranlKV3UzUF8?oc=5)
+
+2026-12-01
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3SXhWcjJGSGdoODlfTHBXTTllNjBqYXNxUmppOUFxMTE4VUI5djhQYVJ4Wnp3ZUJ6Q2FaQmVSNG14LW5vZGIxMjhDdW5GT1RYZnRpNGNrd21wd0tranlKV3UzUF8?oc=5)
+
+---
+
+### [菜花拖10年不切！男GG變「狼牙棒」堵死尿道　醫看傻：不敢數](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRLVd1NmVVWWs3Q3ptZVJHRk9pY1dhcDBUcUU1aEpJaHI0Tm4xVC1kcUVLTXNKTFVzRWhBQ2lEbkFHYXFWSVZuNGNZVERIa3Vs0gFPQVVfeXFMT0xRUWxKTFRBbXU0bWE4ZXh0Qm1wWlFyZTZxS0FWOGZZRmNnVl80SXRHbFhkLUtBdW13UW45NnRJRU9rNTQybjg4cE9jTUpIMA?oc=5)
+
+2026-12-01
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRLVd1NmVVWWs3Q3ptZVJHRk9pY1dhcDBUcUU1aEpJaHI0Tm4xVC1kcUVLTXNKTFVzRWhBQ2lEbkFHYXFWSVZuNGNZVERIa3Vs0gFPQVVfeXFMT0xRUWxKTFRBbXU0bWE4ZXh0Qm1wWlFyZTZxS0FWOGZZRmNnVl80SXRHbFhkLUtBdW13UW45NnRJRU9rNTQybjg4cE9jTUpIMA?oc=5)
+
+---
+
+### [泡湯坐公共板凳會染菜花？醫：感染機率極低](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzZzJ5UDRWYk5hX2Z5WEZVSlZHbEwwUHdjTTZXNHBlNF9fSGJOVjRRUXRZTTRGZmxsSm5XcnBvc3c0ZE5lYWRSVWxvc0VIRnJwdEVB?oc=5)
+
+2026-12-01
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzZzJ5UDRWYk5hX2Z5WEZVSlZHbEwwUHdjTTZXNHBlNF9fSGJOVjRRUXRZTTRGZmxsSm5XcnBvc3c0ZE5lYWRSVWxvc0VIRnJwdEVB?oc=5)
+
+---
+
+### [單日電燒150顆菜花！醫驚「以為在經營花椰菜農場」千萬別做這1動作](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKcUozMmhUSVAwR1NPdDBWNnRDNWN1elBjTDhFZDVBM0hDanFvVFZGLTR4ckNWY0l1cFNYMEdKdXBDV095VzFfZTZJdU1uUEpSQVcxUi0tdHlQVGxNYm0zR3FLUzA?oc=5)
+
+2026-12-01
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKcUozMmhUSVAwR1NPdDBWNnRDNWN1elBjTDhFZDVBM0hDanFvVFZGLTR4ckNWY0l1cFNYMEdKdXBDV095VzFfZTZJdU1uUEpSQVcxUi0tdHlQVGxNYm0zR3FLUzA?oc=5)
+
+---
+
+### [討論牆 | 陰莖猛長「花椰菜小顆粒」 壯年男急就醫才知中菜花 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SMXd1Z0J1ZzhDbWFTaGpPamMzS2lSTUZCd1JMS01MWU43dWotSXU4dmdab1dOR0R3S2xDV0hUNXA1UzZ4YUd6cVRvdkFWTldyUlRRNFBMZVNUMXNVUEZub0xsTVQ?oc=5)
+
+2026-11-30
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SMXd1Z0J1ZzhDbWFTaGpPamMzS2lSTUZCd1JMS01MWU43dWotSXU4dmdab1dOR0R3S2xDV0hUNXA1UzZ4YUd6cVRvdkFWTldyUlRRNFBMZVNUMXNVUEZub0xsTVQ?oc=5)
+
+---
+
+### [十字花科蔬菜｜大腸癌風險降17% 12款菜纖維量比併椰菜花只排第三生食VS煮熟兩類人少食附食譜- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMihAVBVV95cUxNUzFWYWVBRGROUWlWdFdJLUloLThLb3dwa1lVRUg1aE1TRms3ZmJvbk1oZUdoN19LVjFUTFdXQk9iamlSVnRhZVFKMFVtRjZ1SWlOaEF4Z2RuclJuNFg0TUV1b3JnT2RLZlR6cWZySERnOGVGVlRWVlFzU2ZDdFAzR3hVRTBJN2ViUUdUcUtkbF8yTEV6MjZNOHhCelBwOVptcTBqMUgzckRTT1Vha3ZvLUMzQWNFdUxPYXk5VDZqVjQ2RXJ4RHZQamFfcTVGWDJ6eVFjbkluNEpmRjEzRHZhTzBJUDZkTU9PRHIxYVJTUjB5Z2dKTFdNTXFpVXllS1lCYTEzVFVQRkdSN3Ntbk5XaUJyTmlJakVycEQ1RUpEQVpsekJmeEkzZ3VnSWdhbEFLb2ZSWU5CV0I4VWVMUl9QRU5BeXNvclhxaWtYSnJaUVBxVkNrTU5lWUJuc01vRkRBYV9kX0JiSWZJdkk2V3VuWnhZd2VQNGluVFJwaXRZaXNwWF9wLVhoenBVcmt6M2N4aWp4WTJ0aS1XRFBsbDhKWlVqVXA1ZGp2NlV4dWNucDdzc2wwaExhUHg5Y0NrMTZlUS02YVFiekxzZ1E0czAzWWQ5cEJXNXFVVl9LWEpHRGF0cXRyWFc2U2NXXzJuQ1RGVG9TXy1Tc0xGWDFaZThZNGlfX1REMEZmc1JQTDhSdmdOQ0NnTEt0WVpjVjZBSXh3S2ItWXRvckIwWEc1X01EX1E3QzVQY3VWUTFsY2htaVZQcTFId28xSk5NM2FnaV93UFI0OE5zcW5CNGVpaTk0RWtQbC1VY1M3cC14UUNGV1RYcnVFcFA2V3VUYmJvb1ctd0MxUw?oc=5)
+
+2026-11-27
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMihAVBVV95cUxNUzFWYWVBRGROUWlWdFdJLUloLThLb3dwa1lVRUg1aE1TRms3ZmJvbk1oZUdoN19LVjFUTFdXQk9iamlSVnRhZVFKMFVtRjZ1SWlOaEF4Z2RuclJuNFg0TUV1b3JnT2RLZlR6cWZySERnOGVGVlRWVlFzU2ZDdFAzR3hVRTBJN2ViUUdUcUtkbF8yTEV6MjZNOHhCelBwOVptcTBqMUgzckRTT1Vha3ZvLUMzQWNFdUxPYXk5VDZqVjQ2RXJ4RHZQamFfcTVGWDJ6eVFjbkluNEpmRjEzRHZhTzBJUDZkTU9PRHIxYVJTUjB5Z2dKTFdNTXFpVXllS1lCYTEzVFVQRkdSN3Ntbk5XaUJyTmlJakVycEQ1RUpEQVpsekJmeEkzZ3VnSWdhbEFLb2ZSWU5CV0I4VWVMUl9QRU5BeXNvclhxaWtYSnJaUVBxVkNrTU5lWUJuc01vRkRBYV9kX0JiSWZJdkk2V3VuWnhZd2VQNGluVFJwaXRZaXNwWF9wLVhoenBVcmt6M2N4aWp4WTJ0aS1XRFBsbDhKWlVqVXA1ZGp2NlV4dWNucDdzc2wwaExhUHg5Y0NrMTZlUS02YVFiekxzZ1E0czAzWWQ5cEJXNXFVVl9LWEpHRGF0cXRyWFc2U2NXXzJuQ1RGVG9TXy1Tc0xGWDFaZThZNGlfX1REMEZmc1JQTDhSdmdOQ0NnTEt0WVpjVjZBSXh3S2ItWXRvckIwWEc1X01EX1E3QzVQY3VWUTFsY2htaVZQcTFId28xSk5NM2FnaV93UFI0OE5zcW5CNGVpaTk0RWtQbC1VY1M3cC14UUNGV1RYcnVFcFA2V3VUYmJvb1ctd0MxUw?oc=5)
+
+---
+
+### [腸易激｜怎麼吃都脹氣？營養師建議少吃5類食物 椰菜花蘋果不宜](https://news.google.com/rss/articles/CBMimwNBVV95cUxOQlYwNTY4VU53aVVSMUFTYmVLX3ZpdjFqc3p4bk1yS194TW41Q3JkX1ZwNFZVajBkYlRzZzhYdFFEV09SZzBBUk40SVNkZmNjTzctZmFiV2trUzk5ckdGQzh4Z2hOc1Y2c2xJSERyeXVJN1NZV2JfUVhhZDVpSldlcXFlczF6VEM5SkZGQmp5akFwUXBKSnhQUGJWR3A4TVkzTzlyY0tZN3c1a1F6dmdIbFFIVlpkQm5VN0I1RENITk5DcTRDY3hrWDhsUzFyd1R3SDFyS0NqN0phNnZmd2lTd1R5alpHSUhLN2NIaU40MzhNUFB2U19rc3pPckdDMG5wUXRmWi1pUVhFRXp4RVVKUHRENTVKR0tyZUZtaXVhbC0tN05CRXVZYTdvZHlZS2g2MV9GblVlcDBaZFJEd2F0SnhUd0ZQd1llTm1ueU1qYU5GVERBVjk3WUxQMzlWY01SZjNqTWFMcEwyMi1QaHBsNThFOWdYM0k0Szd2SE1vOURJSnVDWGl3OHZOVzNfMVNHYS12N1g3dXotbTA?oc=5)
+
+2026-11-26
+
+來源: [香港01](https://news.google.com/rss/articles/CBMimwNBVV95cUxOQlYwNTY4VU53aVVSMUFTYmVLX3ZpdjFqc3p4bk1yS194TW41Q3JkX1ZwNFZVajBkYlRzZzhYdFFEV09SZzBBUk40SVNkZmNjTzctZmFiV2trUzk5ckdGQzh4Z2hOc1Y2c2xJSERyeXVJN1NZV2JfUVhhZDVpSldlcXFlczF6VEM5SkZGQmp5akFwUXBKSnhQUGJWR3A4TVkzTzlyY0tZN3c1a1F6dmdIbFFIVlpkQm5VN0I1RENITk5DcTRDY3hrWDhsUzFyd1R3SDFyS0NqN0phNnZmd2lTd1R5alpHSUhLN2NIaU40MzhNUFB2U19rc3pPckdDMG5wUXRmWi1pUVhFRXp4RVVKUHRENTVKR0tyZUZtaXVhbC0tN05CRXVZYTdvZHlZS2g2MV9GblVlcDBaZFJEd2F0SnhUd0ZQd1llTm1ueU1qYU5GVERBVjk3WUxQMzlWY01SZjNqTWFMcEwyMi1QaHBsNThFOWdYM0k0Szd2SE1vOURJSnVDWGl3OHZOVzNfMVNHYS12N1g3dXotbTA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
