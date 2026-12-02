@@ -144,6 +144,9 @@ def _pathogen(w: str) -> bool:
 def broad_words(entries: list[dict]) -> dict[str, dict]:
     """回傳 {在地詞: {"kind": "pathogen"|"genus", "reason": …}}。"""
     by_dis: dict[str, set[str]] = {}
+    # 人工同義詞表（synonyms.json）的條目是刻意把一個大類跟它的亞型列在一起（diabetes mellitus：diabetes、type 2 diabetes），
+    # 裡面的詞不做太寬判定（人工看過）；截斷判定只用在依預測病名產生的詞（Tw 的條目另有 BROAD_KEEP 逐條看過）
+    curated = {w for e in entries for w in e.get("manual_terms", [])}
     for e in entries:
         kw = e.get("keywords") if isinstance(e.get("keywords"), dict) else {}
         en = {canon(w) for w in kw.get("en", [])} or {canon(e.get("name", ""))}
@@ -154,7 +157,7 @@ def broad_words(entries: list[dict]) -> dict[str, dict]:
     out = {}
     for d, words in by_dis.items():
         for w in words:
-            if w in keep or w in out:
+            if w in keep or w in out or w in curated:
                 continue
             if _pathogen(w):
                 out[w] = {"kind": "pathogen", "reason": "病原體名稱或非疾病詞，不是單一疾病"}
@@ -371,7 +374,7 @@ def base_keywords(index: dict) -> dict:
             t = t.strip() if isinstance(t, str) else ""
             if t and t not in loc:
                 loc.append(t)
-        ents.append({"name": name, "keywords": {"en": [canon(name)], SITE.local_key: loc}})
+        ents.append({"name": name, "keywords": {"en": [canon(name)], SITE.local_key: loc}, "manual_terms": list(loc)})
     old: dict[str, list] = {}
     for d in kw.get("drugs", []) or []:
         if isinstance(d, dict) and d.get("slug"):
