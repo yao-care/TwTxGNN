@@ -3,9 +3,9 @@ layout: default
 title: "痛風 (gout) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "痛風 (gout) 的相關健康新聞報導。3 則新聞、3 個相關藥物。"
+description: "痛風 (gout) 的相關健康新聞報導。3 則新聞、13 個相關藥物。"
 permalink: /news/gout/
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-02
 ---
 
 # 痛風 (gout) 相關新聞
@@ -15,20 +15,37 @@ last_modified_at: 2026-11-26
 ---
 
 <p class="key-answer" data-question="痛風 (gout) 有什麼相關新聞？">
-<strong>痛風 (gout)</strong> 目前有 <strong>3 則</strong>相關新聞報導，3 個相關藥物。
+<strong>痛風 (gout)</strong> 目前有 <strong>3 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「痛風」相關的最新健康新聞，並列出 TwTxGNN 資料庫中預測適應症包含此疾病的藥物。
+本頁整合「痛風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
-<strong>相關藥物報告</strong>
-<p>以下藥物的預測適應症可能與此疾病相關：</p>
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
 <ul>
+<li><a href="{{ '/drugs/balsalazide/' | relative_url }}">balsalazide</a></li>
+<li><a href="{{ '/drugs/cefoperazone/' | relative_url }}">cefoperazone</a></li>
+<li><a href="{{ '/drugs/cyclandelate/' | relative_url }}">cyclandelate</a></li>
+<li><a href="{{ '/drugs/daptomycin/' | relative_url }}">daptomycin</a></li>
+<li><a href="{{ '/drugs/hymecromone/' | relative_url }}">hymecromone</a></li>
 <li><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Nitrofurantoin</a></li>
 <li><a href="{{ '/drugs/sulfamerazine/' | relative_url }}">Sulfamerazine</a></li>
 <li><a href="{{ '/drugs/sulfamethazine/' | relative_url }}">Sulfamethazine</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>原適應症提及此疾病的藥物</strong>
+<p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
+<ul>
+<li><a href="{{ '/drugs/allopurinol/' | relative_url }}">Allopurinol</a></li>
+<li><a href="{{ '/drugs/naproxen/' | relative_url }}">Naproxen</a></li>
+<li><a href="{{ '/drugs/prednisolone-acetate/' | relative_url }}">Prednisolone acetate</a></li>
+<li><a href="{{ '/drugs/probenecid/' | relative_url }}">Probenecid</a></li>
+<li><a href="{{ '/drugs/tolmetin/' | relative_url }}">Tolmetin</a></li>
 </ul>
 </div>
 

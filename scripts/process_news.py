@@ -64,6 +64,15 @@ NEWS_STRINGS = {
         "rel_drugs": "Related drug reports",
         "rel_drugs_p": "The predicted indications of the following drugs may be related to this disease:",
         "desc_ind": "Health news about {title}. {n} articles, {m} related drugs.",
+        # 2026-12-02：預測與原適應症分開列，每則新聞標出對應依據（news_links.py）
+        "pred_drugs": "Drugs with a related predicted indication",
+        "pred_drugs_p": "The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:",
+        "orig_drugs": "Drugs whose approved use mentions this disease",
+        "orig_drugs_p": "The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:",
+        "basis_h": "Link",
+        "basis_pred": "predicted indication “{ind}” ({lvl})",
+        "basis_orig": "original (approved) indication",
+        "basis_drug": "the news mentions this drug",
     },
     "zh": {
         "parent": "健康新聞",
@@ -85,10 +94,18 @@ NEWS_STRINGS = {
         "disc_body": "本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。",
         "desc_drug": "{name} 的相關健康新聞報導。原適應症：{ind}。預測適應症 {m} 個。",
         "sum_ind": "<strong>{title}</strong> 目前有 <strong>{n} 則</strong>相關新聞報導，{m} 個相關藥物。",
-        "take_ind": "本頁整合「{kw}」相關的最新健康新聞，並列出 {proj} 資料庫中預測適應症包含此疾病的藥物。",
+        "take_ind": "本頁整合「{kw}」相關的最新健康新聞，並分開列出 {proj} 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。",
         "rel_drugs": "相關藥物報告",
         "rel_drugs_p": "以下藥物的預測適應症可能與此疾病相關：",
         "desc_ind": "{title} 的相關健康新聞報導。{n} 則新聞、{m} 個相關藥物。",
+        "pred_drugs": "預測適應症與此疾病相關的藥物",
+        "pred_drugs_p": "以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：",
+        "orig_drugs": "原適應症提及此疾病的藥物",
+        "orig_drugs_p": "以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：",
+        "basis_h": "對應",
+        "basis_pred": "預測適應症「{ind}」（{lvl}）",
+        "basis_orig": "原適應症",
+        "basis_drug": "新聞提到本藥",
     },
     "es": {
         "parent": "Noticias de salud",
@@ -469,7 +486,7 @@ NEWS_STRINGS = {
 
 PROJECT_NAME = PROJECT_ROOT.name
 LANG = LANG_BY_PROJECT.get(PROJECT_NAME, "en")
-N = NEWS_STRINGS.get(LANG, NEWS_STRINGS["en"])
+N = {**NEWS_STRINGS["en"], **NEWS_STRINGS.get(LANG, {})}  # 缺的字串退回英文
 
 
 
@@ -678,6 +695,27 @@ def local_hit(kw: str, title: str, summary: str) -> bool:
     return re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", f"{title} {summary}", re.I) is not None
 
 
+def en_hit(kw: str, text_lower: str) -> bool:
+    """2026-12-02：英文關鍵字改成整詞比對（前後不是英數字），至少 3 字。以前用子字串，
+    英文站「iron」會對到 environment、「ace」對到 race。中文內文夾英文藥名（如「打Ozempic」）照樣對得到。"""
+    k = (kw or "").strip().lower()
+    if len(k) < 3:
+        return False
+    return re.search(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", text_lower) is not None
+
+
+def ind_drug_links(ind: dict, drug_name_map: dict) -> tuple[list, list]:
+    """2026-12-02：適應症關鍵字掛的藥分兩種（scripts/news_links.py 重算）：
+    related_drugs＝預測適應症對上（basis 記是哪個預測、證據等級），original_drugs＝原適應症提到此詞（不是預測）。"""
+    basis = ind.get("related_basis", {}) or {}
+    rel = [{"slug": s, "name": drug_name_map.get(s, s), "url": drug_url(s), "basis": basis.get(s, [])}
+           for s in ind.get("related_drugs", []) if drug_url(s)]
+    rel_set = {d["slug"] for d in rel}
+    org = [{"slug": s, "name": drug_name_map.get(s, s), "url": drug_url(s)}
+           for s in ind.get("original_drugs", []) if drug_url(s) and s not in rel_set]
+    return rel, org
+
+
 def match_keywords(news_items: list[dict], keywords: dict) -> list[dict]:
     """對新聞進行關鍵字匹配"""
     drugs = keywords.get("drugs", [])
@@ -706,7 +744,7 @@ def match_keywords(news_items: list[dict], keywords: dict) -> list[dict]:
 
             # 英文關鍵字
             for kw in en_keywords:
-                if kw.lower() in text_to_search:
+                if en_hit(kw, text_to_search):
                     matches.append({
                         "type": "drug",
                         "slug": drug_slug,
@@ -735,11 +773,7 @@ def match_keywords(news_items: list[dict], keywords: dict) -> list[dict]:
         for ind in indications:
             ind_name = ind["name"]
 
-            # 將 related_drugs 從 slug 轉換為 {slug, name} 格式
-            related_drugs = [
-                {"slug": slug, "name": drug_name_map.get(slug, slug), "url": drug_url(slug)}
-                for slug in ind.get("related_drugs", []) if drug_url(slug)
-            ]
+            related_drugs, original_drugs = ind_drug_links(ind, drug_name_map)
 
             # 處理 indication keywords 可能是 list 或 dict 的情況
             ind_keywords = ind.get("keywords", [])
@@ -752,12 +786,13 @@ def match_keywords(news_items: list[dict], keywords: dict) -> list[dict]:
 
             # 英文關鍵字
             for kw in ind_en_keywords:
-                if kw.lower() in text_to_search:
+                if en_hit(kw, text_to_search):
                     matches.append({
                         "type": "indication",
                         "name": ind_name,
                         "keyword": kw,
-                        "related_drugs": related_drugs
+                        "related_drugs": related_drugs,
+                        "original_drugs": original_drugs
                     })
                     break
 
@@ -770,7 +805,8 @@ def match_keywords(news_items: list[dict], keywords: dict) -> list[dict]:
                             "type": "indication",
                             "name": ind_name,
                             "keyword": kw,
-                            "related_drugs": related_drugs
+                            "related_drugs": related_drugs,
+                            "original_drugs": original_drugs
                         })
                     break
 
@@ -827,8 +863,8 @@ def generate_news_pages(matched_news: list[dict], keywords: dict):
                 if name not in indication_news:
                     indication_news[name] = []
                 indication_news[name].append(item)
-                # 也把新聞加到相關藥物
-                for related_drug in match.get("related_drugs", []):
+                # 也把新聞加到相關藥物（預測與原適應症兩種都算，頁面上分開標示依據）
+                for related_drug in match.get("related_drugs", []) + match.get("original_drugs", []):
                     slug = related_drug.get("slug")
                     if slug:
                         if slug not in drug_news:
@@ -914,6 +950,32 @@ nav_exclude: true
 <a href="{target}">{target}</a>
 </html>
 """, encoding="utf-8")
+
+
+def news_basis(item: dict, slug: str) -> str:
+    """2026-12-02：藥物新聞頁每則新聞下面寫出這則新聞跟本藥的對應依據（只用現有資料，不寫 AI 文字）。"""
+    parts = []
+    for m in item.get("matched_keywords", []):
+        kw = m.get("keyword") or m.get("name", "")
+        if m.get("type") == "drug" and m.get("slug") == slug:
+            parts.append(f"「{kw}」→ {N['basis_drug']}" if LANG in ("zh", "ja") else f"“{kw}” → {N['basis_drug']}")
+        elif m.get("type") == "indication":
+            rel = next((d for d in m.get("related_drugs", []) if d.get("slug") == slug), None)
+            if rel is not None:
+                preds = ("、" if LANG in ("zh", "ja") else ", ").join(N["basis_pred"].format(ind=b.get("name", ""), lvl=b.get("level") or "—")
+                                  for b in rel.get("basis", [])[:3]) or N["basis_pred"].format(ind=m.get("name", ""), lvl="—")
+                parts.append((f"「{kw}」→ " if LANG in ("zh", "ja") else f"“{kw}” → ") + preds)
+            elif any(d.get("slug") == slug for d in m.get("original_drugs", [])):
+                parts.append((f"「{kw}」→ " if LANG in ("zh", "ja") else f"“{kw}” → ") + N["basis_orig"])
+    seen, out = set(), []
+    for x in parts:
+        if x not in seen:
+            seen.add(x); out.append(x)
+    if not out:
+        return ""
+    sep = "；" if LANG in ("zh", "ja") else "; "
+    return f'\n<span class="news-basis">{N["basis_h"]}：{sep.join(out)}</span>\n' if LANG in ("zh", "ja") else \
+           f'\n<span class="news-basis">{N["basis_h"]}: {sep.join(out)}</span>\n'
 
 
 def generate_drug_news_page(slug: str, drug_info: dict, drug_detail: dict, drug_search: dict, news_items: list[dict]):
@@ -1014,11 +1076,12 @@ permalink: /news/{slug}/
                 elif match.get("type") == "drug":
                     keyword_tags.append(f'<span class="news-drug-tag">{match.get("name", "")}</span>')
             keyword_html = " ".join(keyword_tags) if keyword_tags else ""
+            basis_html = news_basis(item, slug)
 
             content += f"""### [{item["title"]}]({first_link})
 
 {date_str} {keyword_html}
-
+{basis_html}
 {N["source"]}: {sources_html}
 
 ---
@@ -1057,6 +1120,11 @@ permalink: /news/{slug}/
   font-size: 0.85em;
   margin-left: 4px;
 }}
+.news-basis {{
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}}
 .news-drug-tag {{
   display: inline-block;
   background: #1565c0;
@@ -1089,10 +1157,11 @@ def generate_indication_news_page(name: str, news_items: list[dict], keywords: d
         if loc_keyword != name:
             break
 
-    related_drugs = set()
+    related_drugs, original_drugs = set(), set()
     for ind in keywords.get("indications", []):
         if ind["name"] == name:
             related_drugs.update(ind.get("related_drugs", []))
+            original_drugs.update(s for s in ind.get("original_drugs", []) if s not in related_drugs)
             break
 
     drugs_map = {d["slug"]: d for d in keywords.get("drugs", [])}
@@ -1100,7 +1169,8 @@ def generate_indication_news_page(name: str, news_items: list[dict], keywords: d
     # 標題：優先使用在地關鍵字，括號內顯示原名
     display_title = f"{loc_keyword} ({name})" if loc_keyword != name else name
 
-    description = N["desc_ind"].format(title=display_title, n=len(news_items), m=len(related_drugs))
+    all_drugs = related_drugs | original_drugs
+    description = N["desc_ind"].format(title=display_title, n=len(news_items), m=len(all_drugs))
     page_title = N["title_news"].format(name=display_title)
 
     content = f"""---
@@ -1119,7 +1189,7 @@ permalink: /news/{slug}/
 ---
 
 <p class="key-answer" data-question="{N["q"].format(name=display_title)}">
-{N["sum_ind"].format(title=display_title, n=len(news_items), m=len(related_drugs))}
+{N["sum_ind"].format(title=display_title, n=len(news_items), m=len(all_drugs))}
 </p>
 
 <div class="key-takeaway">
@@ -1128,20 +1198,21 @@ permalink: /news/{slug}/
 
 """
 
-    if related_drugs:
-        content += f"""<div class="related-drugs-card">
-<strong>{N["rel_drugs"]}</strong>
-<p>{N["rel_drugs_p"]}</p>
-<ul>
-"""
-        for drug_slug in sorted(related_drugs):
-            drug = drugs_map.get(drug_slug, {})
-            drug_name = drug.get("name", drug_slug)
+    # 2026-12-02：預測適應症相關、原適應症提及分開列（以前一律寫成「預測適應症可能相關」）
+    for group, head, intro in ((related_drugs, N["pred_drugs"], N["pred_drugs_p"]),
+                               (original_drugs, N["orig_drugs"], N["orig_drugs_p"])):
+        links = []
+        for drug_slug in sorted(group):
             _u = drug_url(drug_slug)
             if _u:
-                content += f'<li><a href="{{{{ \'{_u}\' | relative_url }}}}">{drug_name}</a></li>\n'
-
-        content += "</ul>\n</div>\n\n"
+                drug_name = drugs_map.get(drug_slug, {}).get("name", drug_slug)
+                links.append(f'<li><a href="{{{{ \'{_u}\' | relative_url }}}}">{drug_name}</a></li>\n')
+        if links:
+            content += f"""<div class="related-drugs-card">
+<strong>{head}</strong>
+<p>{intro}</p>
+<ul>
+""" + "".join(links) + "</ul>\n</div>\n\n"
 
     content += f"""## {N["rel_news_h"].format(n=len(news_items))}
 
@@ -1178,7 +1249,7 @@ permalink: /news/{slug}/
 """
 
     write_news_page(NEWS_COLLECTION_DIR / f"{slug}.md", content)
-    return slug, page_title, related_drugs
+    return slug, page_title, all_drugs
 
 
 def _index_kw(k):
@@ -1189,8 +1260,11 @@ def _index_kw(k):
         k.pop("slug", None); k.pop("url", None)
         if u:
             k["slug"], k["url"] = u.strip("/").split("/")[-1], u
+    # 前端（docs/news.md）只用 related_drugs 的 slug、name；依據（basis）與原適應症藥物只給頁面用，不放進索引
+    k.pop("original_drugs", None)
     if k.get("related_drugs"):
-        k["related_drugs"] = [dict(r, slug=drug_url_slug(r["slug"])) for r in k["related_drugs"] if drug_url_slug(r.get("slug"))]
+        k["related_drugs"] = [{x: v for x, v in dict(r, slug=drug_url_slug(r["slug"])).items() if x != "basis"}
+                              for r in k["related_drugs"] if drug_url_slug(r.get("slug"))]
     return k
 
 
@@ -1265,6 +1339,8 @@ def sticky_matches(news_items: list[dict], keywords: dict):
             for w in words:
                 if isinstance(w, str):
                     valid.add((kind, e.get(key), w))
+    ind_by_name = {e.get("name"): e for e in keywords.get("indications", [])}
+    drug_names = {d["slug"]: d["name"] for d in keywords.get("drugs", [])}
     added = 0
     for item in news_items:
         old = _PREV_MATCHES.get(item.get("id"))
@@ -1279,7 +1355,9 @@ def sticky_matches(news_items: list[dict], keywords: dict):
             if m.get("type") == "drug" and not drug_url(ident):
                 continue
             if m.get("type") == "indication":
-                m = dict(m, related_drugs=[d for d in m.get("related_drugs", []) if drug_url(d.get("slug"))])
+                # 2026-12-02：藥物連結用現行 keywords.json 重算，不沿用上次的（上次可能是已修掉的誤連）
+                rel, org = ind_drug_links(ind_by_name.get(ident, {}), drug_names)
+                m = dict(m, related_drugs=rel, original_drugs=org)
             cur.append(m)
             have.add((m["type"], ident))
             added += 1
@@ -1319,7 +1397,10 @@ def main():
         "matched_count": sum(1 for n in all_news if n.get("matched_keywords")),
         "news": all_news
     }
-    save_json(output, DATA_DIR / "matched_news.json")
+    # 存檔不帶藥物連結（下次由 sticky_matches 依當時的 keywords.json 重算），檔案才不會因依據欄位膨脹
+    slim = dict(output, news=[dict(n, matched_keywords=[{x: v for x, v in m.items() if x not in ("related_drugs", "original_drugs")}
+                                                        for m in n.get("matched_keywords", [])]) for n in all_news])
+    save_json(slim, DATA_DIR / "matched_news.json")
     print(f"\n輸出: {DATA_DIR / 'matched_news.json'}")
 
     # 6. 產生頁面

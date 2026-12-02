@@ -664,6 +664,10 @@ errors += _si_cov_errors()
 #     （drug_reviews.json action=mechanism，由 scripts/build_mechanism_reviews.py 產生），要嘛列在待查清單並寫明補不到的原因。
 from build_mechanism_reviews import gate_errors as _moa_errors  # noqa: E402
 errors += _moa_errors()
+# 新聞關鍵字的藥物連結（2026-12-02；說明見 scripts/news_links.py）：預測與原適應症分開、通用關鍵字不誤連，
+# keywords.json 要等於依現行 search-index.json／drugs.json 重算的結果
+from news_links import check as _news_links_errors  # noqa: E402
+errors += _news_links_errors()
 # 說明頁／證據等級頁的在地資料檔（2026-11-19；docs/_data/local_facts.json、evidence_tier_facts.json，說明見 scripts/local_facts.py）
 import subprocess as _lf_sp  # noqa: E402
 _lf = _lf_sp.run([sys.executable, str(DOCS.parent / "scripts/local_facts.py"), "--check"], capture_output=True, text=True)

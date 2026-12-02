@@ -3,7 +3,7 @@ layout: default
 title: "癌症 (generic_cancer) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "癌症 (generic_cancer) 的相關健康新聞報導。40 則新聞、47 個相關藥物。"
+description: "癌症 (generic_cancer) 的相關健康新聞報導。40 則新聞、58 個相關藥物。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-02
 ---
@@ -15,61 +15,72 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="癌症 (generic_cancer) 有什麼相關新聞？">
-<strong>癌症 (generic_cancer)</strong> 目前有 <strong>40 則</strong>相關新聞報導，47 個相關藥物。
+<strong>癌症 (generic_cancer)</strong> 目前有 <strong>40 則</strong>相關新聞報導，58 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「癌症」相關的最新健康新聞，並列出 TwTxGNN 資料庫中預測適應症包含此疾病的藥物。
+本頁整合「癌症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
-<strong>相關藥物報告</strong>
-<p>以下藥物的預測適應症可能與此疾病相關：</p>
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
 <ul>
-<li><a href="{{ '/drugs/acebutolol/' | relative_url }}">Acebutolol</a></li>
-<li><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Acetazolamide</a></li>
 <li><a href="{{ '/drugs/acitretin/' | relative_url }}">Acitretin</a></li>
+<li><a href="{{ '/drugs/alpha-tocopherol-succinate/' | relative_url }}">alpha-tocopherol_succinate</a></li>
 <li><a href="{{ '/drugs/amcinonide/' | relative_url }}">Amcinonide</a></li>
+<li><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">amylmetacresol</a></li>
 <li><a href="{{ '/drugs/anastrozole/' | relative_url }}">Anastrozole</a></li>
 <li><a href="{{ '/drugs/atezolizumab/' | relative_url }}">Atezolizumab</a></li>
 <li><a href="{{ '/drugs/avelumab/' | relative_url }}">Avelumab</a></li>
-<li><a href="{{ '/drugs/bempedoic-acid/' | relative_url }}">Bempedoic acid</a></li>
-<li><a href="{{ '/drugs/benazepril/' | relative_url }}">Benazepril</a></li>
+<li><a href="{{ '/drugs/axitinib/' | relative_url }}">axitinib</a></li>
 <li><a href="{{ '/drugs/berberine/' | relative_url }}">Berberine</a></li>
 <li><a href="{{ '/drugs/bevacizumab/' | relative_url }}">Bevacizumab</a></li>
+<li><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">cabazitaxel</a></li>
 <li><a href="{{ '/drugs/carbenoxolone/' | relative_url }}">Carbenoxolone</a></li>
 <li><a href="{{ '/drugs/carboplatin/' | relative_url }}">Carboplatin</a></li>
-<li><a href="{{ '/drugs/cefmetazole/' | relative_url }}">Cefmetazole</a></li>
+<li><a href="{{ '/drugs/cetuximab/' | relative_url }}">cetuximab</a></li>
 <li><a href="{{ '/drugs/cladribine/' | relative_url }}">Cladribine</a></li>
 <li><a href="{{ '/drugs/clobetasone/' | relative_url }}">Clobetasone</a></li>
 <li><a href="{{ '/drugs/cytarabine/' | relative_url }}">Cytarabine</a></li>
 <li><a href="{{ '/drugs/dehydrocholic-acid/' | relative_url }}">Dehydrocholic acid</a></li>
 <li><a href="{{ '/drugs/disopyramide/' | relative_url }}">Disopyramide</a></li>
 <li><a href="{{ '/drugs/docetaxel/' | relative_url }}">Docetaxel</a></li>
+<li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">doxorubicin</a></li>
 <li><a href="{{ '/drugs/durvalumab/' | relative_url }}">Durvalumab</a></li>
-<li><a href="{{ '/drugs/felodipine/' | relative_url }}">Felodipine</a></li>
+<li><a href="{{ '/drugs/everolimus/' | relative_url }}">everolimus</a></li>
+<li><a href="{{ '/drugs/fludarabine/' | relative_url }}">fludarabine</a></li>
+<li><a href="{{ '/drugs/fluorouracil/' | relative_url }}">fluorouracil</a></li>
 <li><a href="{{ '/drugs/gefitinib/' | relative_url }}">Gefitinib</a></li>
 <li><a href="{{ '/drugs/gemcitabine/' | relative_url }}">Gemcitabine</a></li>
-<li><a href="{{ '/drugs/hydroxyprogesterone-caproate/' | relative_url }}">Hydroxyprogesterone caproate</a></li>
+<li><a href="{{ '/drugs/hesperidin/' | relative_url }}">hesperidin</a></li>
 <li><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">Hydroxyurea</a></li>
+<li><a href="{{ '/drugs/imatinib/' | relative_url }}">imatinib</a></li>
 <li><a href="{{ '/drugs/interferon-beta-1b/' | relative_url }}">Interferon beta-1b</a></li>
-<li><a href="{{ '/drugs/ipilimumab/' | relative_url }}">Ipilimumab</a></li>
-<li><a href="{{ '/drugs/irbesartan/' | relative_url }}">Irbesartan</a></li>
+<li><a href="{{ '/drugs/larotrectinib/' | relative_url }}">larotrectinib</a></li>
+<li><a href="{{ '/drugs/lenvatinib/' | relative_url }}">lenvatinib</a></li>
+<li><a href="{{ '/drugs/letrozole/' | relative_url }}">letrozole</a></li>
 <li><a href="{{ '/drugs/levamisole/' | relative_url }}">levamisole</a></li>
-<li><a href="{{ '/drugs/mannitol/' | relative_url }}">Mannitol</a></li>
-<li><a href="{{ '/drugs/metoprolol/' | relative_url }}">Metoprolol</a></li>
-<li><a href="{{ '/drugs/nebivolol/' | relative_url }}">Nebivolol</a></li>
-<li><a href="{{ '/drugs/omalizumab/' | relative_url }}">Omalizumab</a></li>
+<li><a href="{{ '/drugs/lutetium-lu-177-dotatate/' | relative_url }}">lutetium_lu_177_dotatate</a></li>
+<li><a href="{{ '/drugs/maraviroc/' | relative_url }}">maraviroc</a></li>
+<li><a href="{{ '/drugs/mitomycin/' | relative_url }}">mitomycin</a></li>
+<li><a href="{{ '/drugs/niraparib/' | relative_url }}">niraparib</a></li>
 <li><a href="{{ '/drugs/oteracil/' | relative_url }}">Oteracil</a></li>
-<li><a href="{{ '/drugs/oxytetracycline/' | relative_url }}">Oxytetracycline</a></li>
 <li><a href="{{ '/drugs/paclitaxel/' | relative_url }}">Paclitaxel</a></li>
+<li><a href="{{ '/drugs/pancrelipase/' | relative_url }}">pancrelipase</a></li>
+<li><a href="{{ '/drugs/pefloxacin/' | relative_url }}">pefloxacin</a></li>
 <li><a href="{{ '/drugs/pemetrexed/' | relative_url }}">Pemetrexed</a></li>
+<li><a href="{{ '/drugs/pemigatinib/' | relative_url }}">pemigatinib</a></li>
+<li><a href="{{ '/drugs/pexidartinib/' | relative_url }}">pexidartinib</a></li>
 <li><a href="{{ '/drugs/pralatrexate/' | relative_url }}">Pralatrexate</a></li>
 <li><a href="{{ '/drugs/ramucirumab/' | relative_url }}">Ramucirumab</a></li>
 <li><a href="{{ '/drugs/regorafenib/' | relative_url }}">Regorafenib</a></li>
+<li><a href="{{ '/drugs/sorafenib/' | relative_url }}">sorafenib</a></li>
+<li><a href="{{ '/drugs/sotatercept/' | relative_url }}">sotatercept</a></li>
 <li><a href="{{ '/drugs/temozolomide/' | relative_url }}">Temozolomide</a></li>
 <li><a href="{{ '/drugs/tinidazole/' | relative_url }}">Tinidazole</a></li>
 <li><a href="{{ '/drugs/trabectedin/' | relative_url }}">Trabectedin</a></li>
+<li><a href="{{ '/drugs/uracil/' | relative_url }}">uracil</a></li>
 <li><a href="{{ '/drugs/vinorelbine/' | relative_url }}">Vinorelbine</a></li>
 <li><a href="{{ '/drugs/vismodegib/' | relative_url }}">Vismodegib</a></li>
 <li><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">Zanubrutinib</a></li>

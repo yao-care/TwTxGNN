@@ -285,6 +285,11 @@ def main():
     print(f"  - 藥物關鍵字: {len(drugs_keywords)} 個")
     print(f"  - 適應症關鍵字: {len(indications_keywords)} 個")
 
+    # 2026-12-02：藥物連結一律交給 news_links.py 重算（預測與原適應症分開、通用關鍵字整詞比對加排除字樣）。
+    # 上面的 related_drugs 只是舊算法的暫存，這一步會覆寫；GENERIC_KEYWORD_PATTERNS 已不再決定連結。
+    import news_links
+    news_links.main([])
+
 
 if __name__ == "__main__":
     main()

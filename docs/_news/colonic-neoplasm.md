@@ -3,9 +3,9 @@ layout: default
 title: "大腸癌 (colonic neoplasm) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。17 則新聞、1 個相關藥物。"
+description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。17 則新聞、8 個相關藥物。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # 大腸癌 (colonic neoplasm) 相關新聞
@@ -15,18 +15,32 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="大腸癌 (colonic neoplasm) 有什麼相關新聞？">
-<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>17 則</strong>相關新聞報導，1 個相關藥物。
+<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>17 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「大腸癌」相關的最新健康新聞，並列出 TwTxGNN 資料庫中預測適應症包含此疾病的藥物。
+本頁整合「大腸癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
-<strong>相關藥物報告</strong>
-<p>以下藥物的預測適應症可能與此疾病相關：</p>
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
 <ul>
-<li><a href="{{ '/drugs/oteracil/' | relative_url }}">Oteracil</a></li>
+<li><a href="{{ '/drugs/carboplatin/' | relative_url }}">Carboplatin</a></li>
+<li><a href="{{ '/drugs/gemcitabine/' | relative_url }}">Gemcitabine</a></li>
+<li><a href="{{ '/drugs/hydroxyurea/' | relative_url }}">Hydroxyurea</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>原適應症提及此疾病的藥物</strong>
+<p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
+<ul>
+<li><a href="{{ '/drugs/bevacizumab/' | relative_url }}">Bevacizumab</a></li>
+<li><a href="{{ '/drugs/cetuximab/' | relative_url }}">cetuximab</a></li>
+<li><a href="{{ '/drugs/fluorouracil/' | relative_url }}">fluorouracil</a></li>
+<li><a href="{{ '/drugs/ipilimumab/' | relative_url }}">Ipilimumab</a></li>
+<li><a href="{{ '/drugs/regorafenib/' | relative_url }}">Regorafenib</a></li>
 </ul>
 </div>
 

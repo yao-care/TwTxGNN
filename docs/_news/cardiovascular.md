@@ -3,9 +3,9 @@ layout: default
 title: "心血管 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。15 則新聞、1 個相關藥物。"
+description: "心血管 (cardiovascular) 的相關健康新聞報導。15 則新聞、4 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # 心血管 (cardiovascular) 相關新聞
@@ -15,18 +15,21 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>15 則</strong>相關新聞報導，1 個相關藥物。
+<strong>心血管 (cardiovascular)</strong> 目前有 <strong>15 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心血管」相關的最新健康新聞，並列出 TwTxGNN 資料庫中預測適應症包含此疾病的藥物。
+本頁整合「心血管」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
-<strong>相關藥物報告</strong>
-<p>以下藥物的預測適應症可能與此疾病相關：</p>
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
 <ul>
 <li><a href="{{ '/drugs/isosorbide-dinitrate/' | relative_url }}">Isosorbide dinitrate</a></li>
+<li><a href="{{ '/drugs/methylprednisone/' | relative_url }}">methylprednisone</a></li>
+<li><a href="{{ '/drugs/peppermint-oil/' | relative_url }}">peppermint_oil</a></li>
+<li><a href="{{ '/drugs/travoprost/' | relative_url }}">travoprost</a></li>
 </ul>
 </div>
 

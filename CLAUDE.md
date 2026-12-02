@@ -1098,3 +1098,15 @@ Kramdown 屬性語法在某些情況下不會被正確處理，會直接顯示�
 - 2026-12-02 補做（用戶：「為什麼又留下一個事情沒做」）：翻譯也改成程式做，不留給人。全新節錄沒有翻譯記憶時，`scripts/build_mechanism_reviews.py` 的 `auto_translate`（標記 AUTO_TRANSLATE_2026_12_02）用 claude CLI 依固定規則翻（不增不減；藥名、基因與受體符號、數字、單位、「[…]」照原文；附本站已核可的譯例），譯文先過 `translation_problems`（空白或沒翻、少數字、少字母數字符號、「[…]」數目、句尾標點跟原文不一致（泰文不比）、沒有本站文字、長度比例），沒過就帶問題重翻一次，再沒過不寫紀錄、頁面維持原句、gate 擋；`auto_after_regen`（sync_notes_to_docs.py 重寫後）與 `--fix-weak` 都會自動翻。claude CLI 不可用時照舊列出、gate 擋。
   - gate（作用機轉那一項，`translation_record_errors`）對所有已存的譯文跑同一支檢查。規則先用 30 站既有 8,037 筆譯文校準（希臘字母名與單一字母可在地化，如 alfa1、bêta2、ดี3；純縮寫可在地化，如 DNA→ADN；中日韓長度下限另訂），全部通過；再以少數字、少 CYP3A4、沒翻、沒有本站文字、空白的假譯文確認會擋。
   - 測試：ES 拿掉 riluzole 紀錄、頁面還原原句、停用翻譯記憶（模擬全新節錄）→ 只跑 auto_after_regen → 自動翻譯通過檢查、補上 ChEMBL 紀錄 → apply、gate 通過；之後還原原紀錄。程式檢查只擋可機械判定的錯，不判斷語意。
+
+## 新聞關鍵字的藥物連結：修誤連、預測與原適應症分開（2026-12-02）
+
+用戶 2026-12-02 決定（新聞擴大曝光的 Tw 試點，先修誤連再擴大來源與同義詞）：試點前量測發現現有新聞比對有誤連，同一份程式 29 站都有。
+- 誤連一：通用關鍵字（癌症、腫瘤、惡性腫瘤）用子字串比對，`malignant` 把預測「惡性高血壓腎病」的 acebutolol、metoprolol、irbesartan、felodipine、benazepril、nebivolol，與「惡性高熱」的 acetazolamide、mannitol 連到所有癌症新聞（acebutolol 新聞頁 43 則多半是癌症新聞）；`benign neoplasm`、`premalignant` 也算成癌症；帶狀皰疹的 `herpes` 對到 human herpesvirus 8-related tumor；更年期的 `estrogen-receptor` 對到乳癌分型。
+- 誤連二：適應症新聞頁一律寫「以下藥物的預測適應症可能與此疾病相關」，但有一部分藥其實是因「原適應症」連上（例：高血壓頁列的 acebutolol、metoprolol，高血壓是原適應症，不是預測）。
+- 另：keywords.json 從產生後就沒依藥物頁更新過，預測撤回或改名後新聞仍連著舊預測。
+- `scripts/news_links.py`：依 `docs/data/search-index.json`（預測，已排除撤回）與 `docs/data/drugs.json` 的 original_indication 全文，重算 keywords.json 每個適應症關鍵字的 `related_drugs`（預測對上，`related_basis` 記哪個預測與證據等級）與 `original_drugs`（原適應症文字提到此詞，不是預測；癌症等通用大類不比原適應症，避免「癌症化療引起之高尿酸血症」把所有癌症新聞連到 allopurinol）。預測比對：一般關鍵字要跟預測英文名完全相同（不用子字串，免得高血壓連到肺動脈高壓）；通用大類用 `GENERIC_RULES` 整詞比對加排除字樣，癌名字根允許複合字（rhabdomyosarcoma 等），每條附理由。關鍵字清單本身不動，沒有任何藥的關鍵字拿掉。
+- `scripts/process_news.py`：比對結果帶兩種藥；藥物新聞頁每則新聞下加一行「對應：「關鍵字」→ 預測適應症「…」（Lx）／原適應症／新聞提到本藥」（只用現有資料，不寫 AI 文字）；適應症新聞頁分成「預測適應症與此疾病相關的藥物」與「原適應症提及此疾病的藥物」兩張卡；英文關鍵字改整詞比對；沿用上次配對（sticky）時藥物連結依現行 keywords.json 重算，不沿用舊誤連；news-index.json 與 matched_news.json 不存依據欄位（檔案不膨脹）。
+- news-monitor 排程每小時在抓新聞前跑 news_links.py（藥物頁改等級、撤回預測後自動跟上），並提交 docs/data/keywords.json；generate_news_keywords.py 結尾也會跑。`scripts/check_seo_docs.py` 擋「keywords.json 跟重算不一致」與規則自我測試（以前出過的誤連不能回來、複合字癌名要對得到）；以舊 keywords.json 與拿掉 benign 排除字樣兩種情況確認會擋。
+- 2026-12-02 套用：關鍵字 1,065→847 個（拿掉的是已沒有任何藥的關鍵字），有預測藥物 678 個、有原適應症藥物 205 個；新聞頁 80 藥物＋35 適應症，55 頁新聞數改變（acebutolol 43→3、acetazolamide 49→9、cefmetazole、omalizumab 40→0 等誤連移除；xylometazoline、ipratropium 因原適應症「感冒」新增、各頁都標明是原適應症）。
+- 待決：「癌症」通用關鍵字連到 58 個藥，其中 40 個只靠 L5 的罕見癌別預測（例 amylmetacresol 的 ciliary body cancer），每則癌症新聞都會出現在這些藥的新聞頁；頁面照實標出依據，要不要對通用大類設證據等級門檻待用戶決定。
