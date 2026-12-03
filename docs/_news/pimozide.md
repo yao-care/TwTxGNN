@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pimozide 的相關健康新聞報導。原適應症：精神病狀態。預測適應症 10 個。"
 permalink: /news/pimozide/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # Pimozide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Pimozide 有什麼相關新聞？">
-<strong>Pimozide</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Pimozide</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [健康網》50歲後沒變胖突罹糖尿病 網紅醫揭胰臟癌隱藏7警訊](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZZFVXUjlkN3NJNk80bnM2dU1WZ3ltVjFmZ0FrME43ZlhOaUFpMjhoNUZwR2ZfVVR0dXVGWk5WZWFUSUhaajBOWXBCakNub0tmQVUxOVVYNzJjMFZqaFY0aEE4bmI?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Pimozide</span> <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「活潑」→ 新聞提到本藥</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZZFVXUjlkN3NJNk80bnM2dU1WZ3ltVjFmZ0FrME43ZlhOaUFpMjhoNUZwR2ZfVVR0dXVGWk5WZWFUSUhaajBOWXBCakNub0tmQVUxOVVYNzJjMFZqaFY0aEE4bmI?oc=5)
+
+---
 
 ### [分心型ADHD沒有過動症狀「安靜的隱形患者」常被誤解- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU16OFBpVEg0U2tPVmNhdXBhTXNVMVI0MGJfSUNwc2ppNkhzSVVKUXo2OVBUZGVwYS12M1UyRWdEY1plM1pYUm5kZkgzYjZiSHdlSlpLX1B1am12YXBnSFo0c2NETUZxeUtHcnNTM0xJRVpWTmU1MDJKSTAzTTZFTmFMcVR4TlpCUndSR2RNdVYyVVRj?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acitretin 的相關健康新聞報導。原適應症：嚴重性牛皮癬、皮膚角化症。預測適應症 4 個。"
 permalink: /news/acitretin/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # Acitretin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Acitretin 有什麼相關新聞？">
-<strong>Acitretin</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Acitretin</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/acitretin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
 
 ### [壯年男嚴重乾癬「有如燒燙傷」得坐輪椅代步 生物製劑助有效控制病情](https://news.google.com/rss/articles/CBMiswNBVV95cUxPVGdubXlLc2k1bS01dkxhalJ4STd2N0tsSlNUQjlNSkh2V1l0a1JsS2xTRDdGZ3V3emx3by0zRFVucHk1ZkRyd1pPcm9BU3NTNFN2MlJfSW82bGVTcUlRUWtqV1VPY1pmMWhONDRlM3pta1NXZnUwOVU5bHR1ZExYT2FrbkM0MmNUX3IzRWVtcXFZeTdCRElSQ1F3bG5ZMlM2UjUtWWRFOUFvTkEzdFlscTdZZk5IMXQxVU9UYUVFcmpmLUpoQlo4MExIc2ZRYzhoTGtNR2pQNWtsTjdlZi1qVUlmU1FPdnhFV0pWLS1VLTI5cWVRMWRWQjJUWFdZbUtFeGJ5Ukh1VFpFMFZBdUpfVG5iQm0yalVUel9TR1Y3RVZqWVU4cjQ3U281RXJQVXZvWG50cmJ1OWo0WWhFTUFyYzUtaGdRYUZDUGxFTDlBUjNwVUlkWkxWUFhuNmI2N0NRaXFGR2FlcTk3MzJ2eGktM1E3Vkg3ZVFGOG4ySDc2dkNqdDZpajc1bUhuOHcyU0dlbVJ0bnBwbjExc2p6LWxQLXEyODJCUE9UdVROXzk0eDlNME0?oc=5)
 
@@ -166,6 +166,16 @@ last_modified_at: 2026-12-02
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTDh3Ykw1c20tdXVZdmJWWkhXU2lpUkh0eERheGRaOEtiNmtnS1JHZVI0SUVPSjVPUmRoYTVzS3lvMG5WQi01bHZRY0N5Q0tuczhPQVVEc0VoZ9IBX0FVX3lxTE95bnNfV0xpbzAxVXQybEM2YTFqZlBMcWRWVEM1X1B1Q2tmcWlzcVNLM1dkREtyRkpDSUNUb0VNYkNvc3U5VjBkclY5ZWFDejAtZXl3c1k5OVFjWEZDQmhj?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE9USmtESW9FdWNrNjJ6NUFJc2tYTS1hZHFrOExJSnZ2QzM3OVM2X2c2V3B6cExVcG9lOEtpeE0zMTRXMFlxUVJ3UEM5SUpxVVZkRGYwUGE2WmxjSWtkQV9XSlREc3hFWDBEd2Ytb3VHNHAxZ9IBVkFVX3lxTE1RRGhMWFUxOUYwYWdjQVZDU1ZjVWlSblVUOTlhMW45eTBmb3BnM1Fjam44Tjd5eFBpelZZbF84bG0ycUloM1Y4QVI0RGNtY3NFNm1jQXRn?oc=5)
+
+---
+
+### [健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性](https://www.mohw.gov.tw/cp-16-88633-1.html)
+
+2026-11-30 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">風濕</span> <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">葡萄膜炎</span> <span class="news-indication-tag">僵直性脊椎炎</span> <span class="news-indication-tag">潰瘍性結腸炎</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88633-1.html)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Famotidine 的相關健康新聞報導。原適應症：胃潰瘍、十二指腸潰瘍、逆流性食道炎、ＺＯＬＬＩＮＧＥＲ－ＥＬＬＩＳＯＮ症候群; 住院病人伴隨有病理性...。預測適應症 4 個。"
 permalink: /news/famotidine/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # Famotidine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Famotidine 有什麼相關新聞？">
-<strong>Famotidine</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Famotidine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [國內新增1例腸病毒感染併發重症病例 籲請民眾落實腸病毒防治措施 並注意嬰幼童重症前兆病徵](https://www.mohw.gov.tw/cp-16-88657-1.html)
+
+2026-12-01 <span class="news-indication-tag">胃炎</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「胃炎」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88657-1.html)
+
+---
 
 ### [討論牆 | 口服A酸一定適合你嗎？青春痘治療5大QA一次看懂 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Zi1VX1ZnWHRLVGQwRlZvTlAzb1BlcDlMa2JfMEkyaU9ZVVZiSXdRUWFjZWhINFpwdWM2Q3B0NjVIZEU5Vk9nTzh5Mkt2T3gtcE4xWkdXODhaMXktZjN3c0puRGg?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cladribine 的相關健康新聞報導。原適應症：復發型多發性硬化症（臨床上有發作，且前二年有二次復發者）。預測適應症 7 個。"
 permalink: /news/cladribine/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # Cladribine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Cladribine 有什麼相關新聞？">
-<strong>Cladribine</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cladribine</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（10 則）
+
+### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+2026-12-03 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">直腸癌</span> <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">多發性骨髓瘤</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+---
 
 ### [80歲晚期肝癌合併心臟問題增加治療困難 醫建議整合治療成功手術](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZUjFNMFdmNVZRU2h3dWxrQlZIVTNVMFNPcnNkRVRlaTB4OW5TWEpOb2xWdWZCWmg5NmNOTGpISWY4RFFReWpLQU1xVHBEem4yNU9jMkFCNzZZV2w5?oc=5)
 
@@ -109,6 +119,16 @@ last_modified_at: 2026-12-02
 <span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51M1ZHUDJoTVBQWTRiLTAzT252Z0UxOUoxRXRya2RpNTBsc0hGUlBDTnJ5akpmNnJEdDNhOXdmbnhVdw?oc=5)
+
+---
+
+### [慎防B、C型肝炎無聲威脅 謹記「護肝3步驟」](https://www.mohw.gov.tw/cp-16-88618-1.html)
+
+2026-11-27 <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">肝硬化</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88618-1.html)
 
 ---
 

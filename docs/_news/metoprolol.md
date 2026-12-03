@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Metoprolol 的相關健康新聞報導。原適應症：高血壓、狹心症; 高血壓、狹心症。; 降血壓劑。; 降壓劑; 降血壓劑; 高血壓; 心室上部心律不整...。預測適應症 6 個。"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # Metoprolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Metoprolol 有什麼相關新聞？">
-<strong>Metoprolol</strong> 目前有 <strong>46 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Metoprolol</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（46 則）
+## 相關新聞（45 則）
 
 ### [健康網》40歲壯男胸痛拒住院 2小時候猝逝！5大心梗警訊](https://news.google.com/rss/articles/CBMiZEFVX3lxTE40TFRYWWNYY09iSUJrZk5XYWdvc1RDbmpvLWhsbEpSWE5Mc0JWX3ZPNXJaRFZ4RXpHRnltcnVXOFlnWUpaWFZsZVRqWGRoRlNLMmN3RmhiQklWVk5wdl9UQ0JQRF8?oc=5)
 
@@ -201,7 +201,7 @@ last_modified_at: 2026-12-02
 
 ---
 
-### [飲食健康｜6旬男患高血壓腎衰竭 憂大腸癌復發 醫生勸吃兩物 護腎改善蛋白尿穩血壓大腸超「靚仔」 - myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxPNnZ4QUM0azh6TGNNTmxtS25WbVNUQ29qUWVPeVNNUW9pQU1BM2ZfcHZHQldfYlk3NndHOGtyaEtuOHQ0QnpxTlUxREloYV82X1VzamZsVDB3Y1ZJSFBBZndUTDN3elRHZkd5VUtSUnRYZVczZk44MkpvanQtWVpNQUhLRXNELVRLMENnaFVrLXdOZ3VCZm0taWQzcXYxaVY0NTB6QXViemJDZFNNY2Zxcm5rRnRBS0JhS0ZZaDN4UV9zVlhiLVVIeGRLQ29CNl9DNnROdUZkQ1pBdWNGZDl3VHJaS0ZxQ2cwN3kwVGtvdkh1b0t4RDBCa2tnWV9zbXotS1lDQWZLMGFNOG8yYnZ1ZkJhYmktWHBVRG5VaFpiS0JjVFJvVlVDTnkxMk1lOWN4Y09ibVZQYU1hSW5JanRtWW1lQlRDNzViLVNOT3BPUnJodV9yeE8yWWhVYzc2clAxZGk0U1J2dncwcERQVXB6bmcxRHotNEx0Q3FtV3NXLU9iN2Q3a3AwNWZRemN1S2l6WFhmLVNFcW52WkFsNTNGcFFWdlVweXFYQ2xUM1VScTZpdXZsaWNwX2hfdzkzQ1daeHlXWTdXZ2h6WmJpOUNtOFlmLVN3QmVLUDlDMnJNUVh2bXBYRzFzR1hkakJnRV8tZ0E4MmhBNmoxR1NxclNiNVRsQzh1ajZKamVZR2tBb2FYaWdFXzNhTTlERzEyTEVxX0pvRGNmOGZpcmRHMHFPRVNieGk4MFZUc0ZBRWdvdVV2NWtvNkUwOGVTUmNEckdhLXJXT3VOSENmYzVaTGtkZEtDYlp6VEpTd2dBSEtjeGl6VzVUX04tR01GSHFpV1AzVG1iSWwzZmhIRE1jQ2pLREtjVlhLclk?oc=5)
+### [飲食健康｜6旬男患高血壓腎衰竭憂大腸癌復發醫生勸吃兩物護腎改善蛋白尿穩血壓大腸超「靚仔」 - 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxPNnZ4QUM0azh6TGNNTmxtS25WbVNUQ29qUWVPeVNNUW9pQU1BM2ZfcHZHQldfYlk3NndHOGtyaEtuOHQ0QnpxTlUxREloYV82X1VzamZsVDB3Y1ZJSFBBZndUTDN3elRHZkd5VUtSUnRYZVczZk44MkpvanQtWVpNQUhLRXNELVRLMENnaFVrLXdOZ3VCZm0taWQzcXYxaVY0NTB6QXViemJDZFNNY2Zxcm5rRnRBS0JhS0ZZaDN4UV9zVlhiLVVIeGRLQ29CNl9DNnROdUZkQ1pBdWNGZDl3VHJaS0ZxQ2cwN3kwVGtvdkh1b0t4RDBCa2tnWV9zbXotS1lDQWZLMGFNOG8yYnZ1ZkJhYmktWHBVRG5VaFpiS0JjVFJvVlVDTnkxMk1lOWN4Y09ibVZQYU1hSW5JanRtWW1lQlRDNzViLVNOT3BPUnJodV9yeE8yWWhVYzc2clAxZGk0U1J2dncwcERQVXB6bmcxRHotNEx0Q3FtV3NXLU9iN2Q3a3AwNWZRemN1S2l6WFhmLVNFcW52WkFsNTNGcFFWdlVweXFYQ2xUM1VScTZpdXZsaWNwX2hfdzkzQ1daeHlXWTdXZ2h6WmJpOUNtOFlmLVN3QmVLUDlDMnJNUVh2bXBYRzFzR1hkakJnRV8tZ0E4MmhBNmoxR1NxclNiNVRsQzh1ajZKamVZR2tBb2FYaWdFXzNhTTlERzEyTEVxX0pvRGNmOGZpcmRHMHFPRVNieGk4MFZUc0ZBRWdvdVV2NWtvNkUwOGVTUmNEckdhLXJXT3VOSENmYzVaTGtkZEtDYlp6VEpTd2dBSEtjeGl6VzVUX04tR01GSHFpV1AzVG1iSWwzZmhIRE1jQ2pLREtjVlhLclk?oc=5)
 
 2026-12-01 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">高血壓</span>
 
@@ -258,6 +258,16 @@ last_modified_at: 2026-12-02
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [TVB](https://news.google.com/rss/articles/CBMitwJBVV95cUxObFNqUXpDRjJ1ZmJtYU5PRGhTUkk5SjA0d3pzOU5nMjdtTzd5WGF3dHBQajAyLTk5MGx2TUtzV0h5b0IyN05HdFFfbzNQaDBMdHUxcDNVOFJvbl9vRlVzTnp1WTJnMTk0eHZBUUNub19BZWd3ZHd6MkRnOGVjRmJpVTAxTzctU1Y0Sm9YVjJfc09VaTg4VV9JZEUySUdadjdvVE1KRzE1ZE9pNllfbUFaSEg0NUx2aVBJZGdxZkJYRlpmRmZ2bGhiRUtyR0VWN0M1T3dKTVN2dTBaYXAwOUFtNUhndmZzUW93VnIwMTI4dWM1bFpsZlBELVdBSmVvTnhBV3l0MGhUckNXUXhkd3RQRzFBc2RrOXd6YXVsNGdKWUR2d2VLNlowaWY1SXJwYmdDZkxTNGlLbw?oc=5)
+
+---
+
+### [AI 可預測未來10年心臟病發風險 英國NHS正式批准使用](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWklPVUs0REZWcXZ0ZGVqOTFKTWowaEItWElQNTl1LVNHYmJCVmo0TTFFdkJkUERyS053ZlI0djlpSW5HTnFaUk9teURHLVk4Y2ZKaVVLWm5zSzZQX1p3RVFCYVlhTDZuakV4MXFPaFYyN2tfMnotWnVQYTlJNVQ2MEYzaEZyV0lrSE1udFpCbHB2WllpQUE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">心臟病發</span>
+
+<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
+
+來源: [GameApps.hk](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWklPVUs0REZWcXZ0ZGVqOTFKTWowaEItWElQNTl1LVNHYmJCVmo0TTFFdkJkUERyS053ZlI0djlpSW5HTnFaUk9teURHLVk4Y2ZKaVVLWm5zSzZQX1p3RVFCYVlhTDZuakV4MXFPaFYyN2tfMnotWnVQYTlJNVQ2MEYzaEZyV0lrSE1udFpCbHB2WllpQUE?oc=5)
 
 ---
 
@@ -369,26 +379,6 @@ last_modified_at: 2026-12-02
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [鉅亨號](https://news.google.com/rss/articles/CBMiSEFVX3lxTE96MXBRS1hQS2hkaUNrd05uWkxpTlM0cFR1LXBvTzUyR1pwUldRdkpqMmNiSlBUenp3ZVRoMXp5T3hHYTFfNU9ycA?oc=5)
-
----
-
-### [子曰論健康》流感不是吃成藥就會好！ 醫教3原則防重症](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdjVJZkZPR0g3emYxM19TZjNhY2FZM2dPU2tPSWtUY18zei1JQ0FzQjZ5YmdBcnBZcjVlZ09wZ05xcWRBcFZLNzlhUWJKLWJWUlFOZDFpanNsZEo4RWxUTDA5M2s?oc=5)
-
-2026-11-23 <span class="news-indication-tag">流感</span> <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdjVJZkZPR0g3emYxM19TZjNhY2FZM2dPU2tPSWtUY18zei1JQ0FzQjZ5YmdBcnBZcjVlZ09wZ05xcWRBcFZLNzlhUWJKLWJWUlFOZDFpanNsZEo4RWxUTDA5M2s?oc=5)
-
----
-
-### [長輩住機構仍怕染流感？ 醫師提醒：高齡、慢病族群防重症做好三件事](https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Rm1yRkRGNjYxN1ZvamxNNU5LT2tQekI5Tjd0STJrT1doQlRpMDhQcnFqQUNlT0JrOS1fQTJrdTFyUkpMdEE?oc=5)
-
-2026-11-19 <span class="news-indication-tag">流感</span> <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Rm1yRkRGNjYxN1ZvamxNNU5LT2tQekI5Tjd0STJrT1doQlRpMDhQcnFqQUNlT0JrOS1fQTJrdTFyUkpMdEE?oc=5)
 
 ---
 

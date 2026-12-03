@@ -3,9 +3,9 @@ layout: default
 title: "肝癌 (liver sarcoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肝癌 (liver sarcoma) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
+description: "肝癌 (liver sarcoma) 的相關健康新聞報導。10 則新聞、2 個相關藥物。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # 肝癌 (liver sarcoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="肝癌 (liver sarcoma) 有什麼相關新聞？">
-<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
+<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>10 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（10 則）
+
+### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+2026-12-03
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+---
 
 ### [80歲晚期肝癌合併心臟問題增加治療困難 醫建議整合治療成功手術](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZUjFNMFdmNVZRU2h3dWxrQlZIVTNVMFNPcnNkRVRlaTB4OW5TWEpOb2xWdWZCWmg5NmNOTGpISWY4RFFReWpLQU1xVHBEem4yNU9jMkFCNzZZV2w5?oc=5)
 
@@ -86,6 +94,14 @@ last_modified_at: 2026-12-02
 2026-11-27
 
 來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51M1ZHUDJoTVBQWTRiLTAzT252Z0UxOUoxRXRya2RpNTBsc0hGUlBDTnJ5akpmNnJEdDNhOXdmbnhVdw?oc=5)
+
+---
+
+### [慎防B、C型肝炎無聲威脅 謹記「護肝3步驟」](https://www.mohw.gov.tw/cp-16-88618-1.html)
+
+2026-11-27
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88618-1.html)
 
 ---
 

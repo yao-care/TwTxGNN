@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "warfarin 的相關健康新聞報導。原適應症：1.預防及/或治療靜脈栓塞症及其相關疾病，以及肺栓塞。2.預防或治療因心房纖維顫動及/或更換心臟瓣膜...。預測適應症 7 個。"
 permalink: /news/warfarin/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # warfarin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="warfarin 有什麼相關新聞？">
-<strong>warfarin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>warfarin</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
 
 ### [第一台|精靈一點|(主持：鄭萃雯、 何雅莉醫生) 類風濕關節炎與機械臂手術治療/ 皮膚癌的預防和治療](https://news.google.com/rss/articles/CBMiekFVX3lxTE13NXBZZWEyTkZnaGIwMWttZlJCSkFjekhGWkt3bFRZdWJOckw3cU5GaFlwWTBtTTJ3M214VE1IbjZQS3VxSmZkc0c4U1JfUnVhVVJlZkFRNkZPZWVTUERBaFlCRFp0Q1dHS01UMFhoYUtQeFNtM2phRDVn?oc=5)
 
@@ -69,6 +69,16 @@ last_modified_at: 2026-12-02
 <span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTDh3Ykw1c20tdXVZdmJWWkhXU2lpUkh0eERheGRaOEtiNmtnS1JHZVI0SUVPSjVPUmRoYTVzS3lvMG5WQi01bHZRY0N5Q0tuczhPQVVEc0VoZ9IBX0FVX3lxTE95bnNfV0xpbzAxVXQybEM2YTFqZlBMcWRWVEM1X1B1Q2tmcWlzcVNLM1dkREtyRkpDSUNUb0VNYkNvc3U5VjBkclY5ZWFDejAtZXl3c1k5OVFjWEZDQmhj?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE9USmtESW9FdWNrNjJ6NUFJc2tYTS1hZHFrOExJSnZ2QzM3OVM2X2c2V3B6cExVcG9lOEtpeE0zMTRXMFlxUVJ3UEM5SUpxVVZkRGYwUGE2WmxjSWtkQV9XSlREc3hFWDBEd2Ytb3VHNHAxZ9IBVkFVX3lxTE1RRGhMWFUxOUYwYWdjQVZDU1ZjVWlSblVUOTlhMW45eTBmb3BnM1Fjam44Tjd5eFBpelZZbF84bG0ycUloM1Y4QVI0RGNtY3NFNm1jQXRn?oc=5)
+
+---
+
+### [健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性](https://www.mohw.gov.tw/cp-16-88633-1.html)
+
+2026-11-30 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">風濕</span> <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">葡萄膜炎</span> <span class="news-indication-tag">僵直性脊椎炎</span> <span class="news-indication-tag">潰瘍性結腸炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88633-1.html)
 
 ---
 

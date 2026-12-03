@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Methocarbamol 的相關健康新聞報導。原適應症：肌肉攣縮症狀、肩痛斜頸、肌肉痙攣。預測適應症 10 個。"
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # Methocarbamol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Methocarbamol 有什麼相關新聞？">
-<strong>Methocarbamol</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Methocarbamol</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性](https://www.mohw.gov.tw/cp-16-88633-1.html)
+
+2026-11-30 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">風濕</span> <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">葡萄膜炎</span> <span class="news-indication-tag">僵直性脊椎炎</span> <span class="news-indication-tag">潰瘍性結腸炎</span>
+
+<span class="news-basis">對應：「葡萄膜炎」→ 預測適應症「uveitis」（L5）</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88633-1.html)
+
+---
 
 ### [腸躁症不只與細菌有關 研究：病毒恐是關鍵之一](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IaVFhNFpWRGdKelp6X3E1NjNyQmJVeVlPSERmdUJ6Y1ZiT2ZZVGlramZQa0FwWU9RLVNkX19ZZ0oxUmU5Wmk3TEFXYVhDaWw0R3lQd3hvRm5SRmpKZ2QyMkREVXE?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "肺癌 (small cell lung carcinoma) 相關新聞"
+title: "小細胞肺癌 (small cell lung carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。15 則新聞、14 個相關藥物。"
+description: "小細胞肺癌 (small cell lung carcinoma) 的相關健康新聞報導。16 則新聞、14 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
-# 肺癌 (small cell lung carcinoma) 相關新聞
+# 小細胞肺癌 (small cell lung carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
-<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>15 則</strong>相關新聞報導，14 個相關藥物。
+<p class="key-answer" data-question="小細胞肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
+<strong>小細胞肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>16 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「肺癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「小細胞肺癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -50,7 +50,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
+
+### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+2026-12-03
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+---
 
 ### [美國亞裔女性肺癌 近8成患者未吸菸](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jcVQzb3pkb0RhcS10ZHNIN05OeDJkc0cwOFpacnUtVDRURlBlclVoOFJreWdadEZzSnZTWHVEUHZqdlozTV8wUVpIcmJlT21VODdZeQ?oc=5)
 

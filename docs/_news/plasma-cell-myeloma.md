@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "骨髓瘤 (plasma cell myeloma) 相關新聞"
+title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。4 則新聞、4 個相關藥物。"
+description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。5 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
-# 骨髓瘤 (plasma cell myeloma) 相關新聞
+# 多發性骨髓瘤 (plasma cell myeloma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>4 則</strong>相關新聞報導，4 個相關藥物。
+<p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
+<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>5 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「骨髓瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「多發性骨髓瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+2026-12-03
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+---
 
 ### [體內CAR-T治骨髓瘤 首例給藥](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzX2liY010SmxKclF0Y0lBZHV4Y1hGYUJTUzFGMVd4Z25JdUxqQkZyRFY3cGdnb2ppTC0xejRNM1lhci0zNmdqSjNsSVh4RnQ3Q1E?oc=5)
 

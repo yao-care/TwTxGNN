@@ -3,9 +3,9 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。35 則新聞、2 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。40 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # 流感 (influenza) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>35 則</strong>相關新聞報導，2 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>40 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（40 則）
+
+### [去年打過流感疫苗，今年還要再打嗎？醫揭每年都要打的「2大原因」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RbE9vMnhUcUYyc0dvMkFCdEpRZGRZSUVvLUw5YmNoUmR6TFJTNVc3cWVlY2NpaFFYS3dVWjdrTlM2X0QzTEJpQkxBWU5jQk9VaHhz?oc=5)
+
+2026-12-03
+
+來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RbE9vMnhUcUYyc0dvMkFCdEpRZGRZSUVvLUw5YmNoUmR6TFJTNVc3cWVlY2NpaFFYS3dVWjdrTlM2X0QzTEJpQkxBWU5jQk9VaHhz?oc=5)
+
+---
+
+### [舊金山流感住院增至去年同期14倍　新冠、RSV病例也上升](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpRnhkSEZPdmNzekpmWFR4Q2l6a2VoNmVDV2hQYjZCWE5wT1JMNGFqVGhFajV1cXhIb0hpVHlHZWtRbndjY19oai1nY3I1V1I2Uld5bVdzUF9NLUFXOHZTaFJn0gFnQVVfeXFMTUdpc3EtWmhnVlpwbGhweXVMNk5VRU5BbWVPcHV2akMtX2FScTJrQnZLYmJZYWZlcjNmSmRXZTM5ZjIwbWdzZ1J2NGRyQXBSdHAyNm5PUFEwcm5GZW13eUN1aTRrZlFSbw?oc=5)
+
+2026-12-03
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpRnhkSEZPdmNzekpmWFR4Q2l6a2VoNmVDV2hQYjZCWE5wT1JMNGFqVGhFajV1cXhIb0hpVHlHZWtRbndjY19oai1nY3I1V1I2Uld5bVdzUF9NLUFXOHZTaFJn0gFnQVVfeXFMTUdpc3EtWmhnVlpwbGhweXVMNk5VRU5BbWVPcHV2akMtX2FScTJrQnZLYmJZYWZlcjNmSmRXZTM5ZjIwbWdzZ1J2NGRyQXBSdHAyNm5PUFEwcm5GZW13eUN1aTRrZlFSbw?oc=5)
+
+---
 
 ### [美國本流感季感染病例已超460萬例- 國際](https://news.google.com/rss/articles/CBMiekFVX3lxTE1wUHk5MVZod3FLWDlKZXVsOTZ1Z3M3QTVfaS1XMUZOQ3Z2SWFJSXJkMGxSN2M4UnM0QXFiWm5ibjgxXzRPV1VUWXRTRkNySmVFcDcyVWx3Z1U1TkpCSk9MZ0NzZUd5bXJDR1ZpcnRyNUdVSVBxdzNQYTV3?oc=5)
 
@@ -61,6 +77,14 @@ last_modified_at: 2026-12-02
 2026-12-02
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYzdnSGZIaUhNbGgwcWhQOV9vc3pINnFoTjhubWEwdndfR18ydjd0dkZuUHVBbG5YQjBoUjg1YXJkUm9YRU15NERCRnhaeUU3dEtZN21RbWh1b1hFTk5qb0FFY3FTNHNTcmgxZ3lQUFlyMmRfNVZZTFpkZktwZW1kSlNVU2t4bGM?oc=5)
+
+---
+
+### [健康網》50歲後沒變胖突罹糖尿病 網紅醫揭胰臟癌隱藏7警訊](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZZFVXUjlkN3NJNk80bnM2dU1WZ3ltVjFmZ0FrME43ZlhOaUFpMjhoNUZwR2ZfVVR0dXVGWk5WZWFUSUhaajBOWXBCakNub0tmQVUxOVVYNzJjMFZqaFY0aEE4bmI?oc=5)
+
+2026-12-02
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZZFVXUjlkN3NJNk80bnM2dU1WZ3ltVjFmZ0FrME43ZlhOaUFpMjhoNUZwR2ZfVVR0dXVGWk5WZWFUSUhaajBOWXBCakNub0tmQVUxOVVYNzJjMFZqaFY0aEE4bmI?oc=5)
 
 ---
 
@@ -112,11 +136,27 @@ last_modified_at: 2026-12-02
 
 ---
 
+### [年末社交聚會活動多 呼籲民眾及早完成流感及新冠疫苗接種 提升保護力](https://www.mohw.gov.tw/cp-16-88656-1.html)
+
+2026-12-01
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88656-1.html)
+
+---
+
 ### [美國德拉瓦州自高病原性家禽流行性感冒非疫區刪除](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQnBkWW02OVZTN2UxdkVFTThyYS1DQmY5RTV5d0tkdnl5ZjZrNmJrenhtWFl1Q3IyRFVnbFR4QmNnRThnOV84aTd3dVU0Z1owbnVaRXFDRVBTY09ibTZKRVZWdS1LS1Vv?oc=5)
 
 2026-12-01
 
 來源: [經貿透視雙周刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQnBkWW02OVZTN2UxdkVFTThyYS1DQmY5RTV5d0tkdnl5ZjZrNmJrenhtWFl1Q3IyRFVnbFR4QmNnRThnOV84aTd3dVU0Z1owbnVaRXFDRVBTY09ibTZKRVZWdS1LS1Vv?oc=5)
+
+---
+
+### [顧健康「幣」有好康！百萬人響應健康幣 12/1起 1.5萬家合作通路開放兌換好康](https://www.mohw.gov.tw/cp-16-88643-1.html)
+
+2026-12-01
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88643-1.html)
 
 ---
 

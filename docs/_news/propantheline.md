@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Propantheline 的相關健康新聞報導。原適應症：胃、十二指腸潰瘍、幽門痙攣、胃炎、胃酸過多、結腸痙攣、輸尿道及膀胱痙攣。預測適應症 1 個。"
 permalink: /news/propantheline/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # Propantheline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Propantheline 有什麼相關新聞？">
-<strong>Propantheline</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Propantheline</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/propantheline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [國內新增1例腸病毒感染併發重症病例 籲請民眾落實腸病毒防治措施 並注意嬰幼童重症前兆病徵](https://www.mohw.gov.tw/cp-16-88657-1.html)
+
+2026-12-01 <span class="news-indication-tag">胃炎</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「胃炎」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88657-1.html)
+
+---
 
 ### [腸躁症不只與細菌有關 研究：病毒恐是關鍵之一](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IaVFhNFpWRGdKelp6X3E1NjNyQmJVeVlPSERmdUJ6Y1ZiT2ZZVGlramZQa0FwWU9RLVNkX19ZZ0oxUmU5Wmk3TEFXYVhDaWw0R3lQd3hvRm5SRmpKZ2QyMkREVXE?oc=5)
 

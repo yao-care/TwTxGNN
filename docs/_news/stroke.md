@@ -3,9 +3,9 @@ layout: default
 title: "中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。27 則新聞、1 個相關藥物。"
+description: "中風 (stroke) 的相關健康新聞報導。29 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # 中風 (stroke) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>27 則</strong>相關新聞報導，1 個相關藥物。
+<strong>中風 (stroke)</strong> 目前有 <strong>29 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（29 則）
 
 ### [獨/印尼看護深夜落跑！顧85歲中風嬤僅1月 領完薪2天消失 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94QmFBbGdVSHNBMm9IZ1lDaGkyRDdLMzV4TzZmSmpURFNHM1U1N2p1aVFSVmFkeDZ5OXlJdHBCTFdZaDZhOGgwTjI5VG0tZUJZYVhrYndR?oc=5)
 
@@ -136,6 +136,14 @@ last_modified_at: 2026-12-02
 
 ---
 
+### [腦中風｜30歲男右手無力以為唔夠瞓 年輕中風率急升83% 醫生揭3症狀不要當成「太攰」](https://news.google.com/rss/articles/CBMi7wNBVV95cUxObS0zZ3kyd0ZHdEktQnY0YTdhWkZLLXVnYTBrT2dVVkZyckVJSjItd2o1NWxrS2QtQ1VQWUhGM093ZHFyWkpYXzZOSXJzSk12YnZ3a1FxZnN2ZVkzamZwRG9pQUttUDJjMzM0SE5waVpJVHB0WUIxbXkzeUFlMU9RVFJlc1ktc2dxR3VGLWpHUnFZUGxXRGZXcF9EdlpvN0M0SWNEcW5EUl80aFAwWkRzTUVkRGpPTXByWG9WSVVtbDAtbmwwLWNnVTl2eU10TlFIU1hfSUd2bDFJOWVLZi1ZVTNGclRtZjIwZmlTQVQxVVFKbTFKTVZBRDZlUTFoS0xBakVhU3ZaOTlPaFAwcVZwZDZ6aDMyLVlwNDE4TWkwY0RPZjVKRkJVYVN0ejhEQ0ZLTy1ZMFlpSDVmZmFyOTk4bXQ0NEN3dFFiRThXTlFESXJTSndRd2EyU2VzVUgweU5Vc1BZa2EyWUpXTmV3NTlnd2tfbmt0ZnJRdGhaSGNVdmp6WC0zWGNhOGZENHY5bWVidzhzS05qZEJNWE1OdGRSYjNWV2NCdkx2TVFfbmZaZmt0dEk4S1U2ZGV2SkIzbE5fZWVwdTFjY01hVVhhX0xhekpUT0ZwNDVZNXpYYmlOeHlLVEQtWHcwWklmN19TUUU?oc=5)
+
+2026-11-30
+
+來源: [am730](https://news.google.com/rss/articles/CBMi7wNBVV95cUxObS0zZ3kyd0ZHdEktQnY0YTdhWkZLLXVnYTBrT2dVVkZyckVJSjItd2o1NWxrS2QtQ1VQWUhGM093ZHFyWkpYXzZOSXJzSk12YnZ3a1FxZnN2ZVkzamZwRG9pQUttUDJjMzM0SE5waVpJVHB0WUIxbXkzeUFlMU9RVFJlc1ktc2dxR3VGLWpHUnFZUGxXRGZXcF9EdlpvN0M0SWNEcW5EUl80aFAwWkRzTUVkRGpPTXByWG9WSVVtbDAtbmwwLWNnVTl2eU10TlFIU1hfSUd2bDFJOWVLZi1ZVTNGclRtZjIwZmlTQVQxVVFKbTFKTVZBRDZlUTFoS0xBakVhU3ZaOTlPaFAwcVZwZDZ6aDMyLVlwNDE4TWkwY0RPZjVKRkJVYVN0ejhEQ0ZLTy1ZMFlpSDVmZmFyOTk4bXQ0NEN3dFFiRThXTlFESXJTSndRd2EyU2VzVUgweU5Vc1BZa2EyWUpXTmV3NTlnd2tfbmt0ZnJRdGhaSGNVdmp6WC0zWGNhOGZENHY5bWVidzhzS05qZEJNWE1OdGRSYjNWV2NCdkx2TVFfbmZaZmt0dEk4S1U2ZGV2SkIzbE5fZWVwdTFjY01hVVhhX0xhekpUT0ZwNDVZNXpYYmlOeHlLVEQtWHcwWklmN19TUUU?oc=5)
+
+---
+
 ### [腦中風｜30歲男右手無力以為唔夠瞓 年輕中風率急升83% 醫生揭3症狀不要當成「太攰」](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OaXBtbkQtVmFNN3V2ZTluNjlwVWo5UUJINTl6LXFfdExfVmNINnY2bXg2RHNCV2VybFUtdm1TV0FRd0xFNTg0QU41UE1OMjFEWVE?oc=5)
 
 2026-11-30
@@ -157,6 +165,14 @@ last_modified_at: 2026-12-02
 2026-11-29
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQWhDaFI5a3RDSzRDd19mSHI3cm91ZXNzd1ltelVfUDBOREVGRmlaYWtJcVJITjhlSHBZWllMSVRkY0hhaURHX3dZRlNNM09VUzRQRk43RW9sMS1xR2k0TG1rQ2dKQm5TOVVIQ3drNDgxaUoxaHRCLU1RSWhoc3pmNmd5OTdIYXltVDM5bjA5QVhsTlEyTEpacFVRSkJFa2NLcEpHZW1vTGFUZTM5Z3pTQjlxZ194YzFkT1NnMkc4bXZBWUlIMThMbzdMbzF6dHVxOTlYWmNPd2hxRG85V3NwMlV4SFhRZGo2QVQtZXZfaDRGTlBZTWN5UEVFUHlaUQ?oc=5)
+
+---
+
+### [聽力突然下降別拖延！耳中風治療與護耳方法](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6Vi1TV1psb0JaOWpCUWZfc0hQVTlwc1FNbHVhbmUwQ24wUUNIdm12dE1RSHg0eE5WZkxYVkRfbzYwZUZIdGdYSzluZ0kzOTIyT3dEZWRnN0dFSnpsOS1kLWtB0gFnQVVfeXFMTURldjB4UlFMN2RFYUdhWU1Fc0ZuRnB1eW4xWW9PQm1pbWhlOEh3QkFseUFCWkJWVGtmaHBmdk93Yjcta25GclhPa3RjSEh4Y1hfMVpDcU9haGZmM1ZicWhDQkRpamNtRQ?oc=5)
+
+2026-11-29
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6Vi1TV1psb0JaOWpCUWZfc0hQVTlwc1FNbHVhbmUwQ24wUUNIdm12dE1RSHg0eE5WZkxYVkRfbzYwZUZIdGdYSzluZ0kzOTIyT3dEZWRnN0dFSnpsOS1kLWtB0gFnQVVfeXFMTURldjB4UlFMN2RFYUdhWU1Fc0ZuRnB1eW4xWW9PQm1pbWhlOEh3QkFseUFCWkJWVGtmaHBmdk93Yjcta25GclhPa3RjSEh4Y1hfMVpDcU9haGZmM1ZicWhDQkRpamNtRQ?oc=5)
 
 ---
 
