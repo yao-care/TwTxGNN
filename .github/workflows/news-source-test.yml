@@ -1,0 +1,33 @@
+# 一次性測試（2026-12-03）：在 GitHub runner 上試抓 Heho健康、衛福部 RSS，確認從 runner 連得到；只印結果、不提交。測完刪除。
+name: News source test (one-off)
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/news-source-test.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install feedparser
+      - name: Fetch Heho / MOHW
+        run: |
+          python scripts/fetchers/tw_health_rss.py
+          python - <<'PY'
+          import json, sys
+          sys.path.insert(0, "scripts")
+          bad = 0
+          for k in ("heho", "mohw"):
+              d = json.load(open(f"data/news/{k}.json"))
+              print(k, d["count"], [n["title"][:30] for n in d["news"][:3]])
+              bad += d["count"] == 0
+          from process_news import source_items
+          for k in ("heho", "mohw"):
+              print(k, "process_news 讀到", len(source_items(json.load(open(f"data/news/{k}.json")), k)), "則")
+          sys.exit(1 if bad else 0)
+          PY
