@@ -45,7 +45,7 @@ jobs:
         run: |
           python scripts/fetchers/google_rss.py &
           python scripts/fetchers/google_search.py &  # 2026-12-02：依有預測的在地病名查 Google News 搜尋
-          python scripts/fetchers/tzuchi_chiayi.py &
+          python scripts/fetchers/tw_health_rss.py &  # 2026-12-03：Heho健康、衛福部焦點新聞（取代擋海外 IP 的嘉義慈濟）
           wait  # 等待所有 fetcher 完成
 
       # Step 3: 統一處理（合併、匹配、去重、產生頁面）

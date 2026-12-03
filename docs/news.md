@@ -44,7 +44,7 @@ permalink: /news/
 <strong>免責聲明</strong><br>
 本頁新聞由系統自動收集，<strong>僅供研究參考</strong>，不構成醫療建議。新聞內容來自各媒體，TwTxGNN 不對新聞內容負責。藥物使用請遵循醫師指示。
 <br><br>
-<small>資料來源：Google News、嘉義慈濟醫院 | 更新頻率：每小時</small>
+<small>資料來源：Google News、Heho健康、衛生福利部 | 更新頻率：每小時</small>
 </div>
 
 <style>
