@@ -2,7 +2,7 @@ name: 健康新聞監測
 
 on:
   schedule:
-    - cron: '0 * * * *'  # 每小時執行
+    - cron: '23 * * * *'  # 每小時執行
   workflow_dispatch:      # 手動觸發
   push:                    # 2026-12-04：雲端 session 不能手動觸發 workflow，改 .github/news-request 推到 main 就跑一次
     branches: [main]
