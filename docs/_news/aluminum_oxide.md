@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Aluminum oxide 的相關健康新聞報導。原適應症：緩解胃部不適或灼熱感、或經診斷為胃及十二指腸潰瘍、胃炎、食道炎所伴隨之胃酸過多。。預測適應症 10 個。"
 permalink: /news/aluminum_oxide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Aluminum oxide 相關新聞
@@ -65,13 +65,13 @@ last_modified_at: 2026-12-03
 
 ---
 
-### [民生醫院深化臺大醫療合作　12月再增風濕免疫及腎臟內科門診 臺大醫院專科醫師定期支援 - 今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzeFg4dkZhcjZnWUZ1NG56NFFaVkpuMUIwM205cHk3eXB1SGFfVVZiZ1d6cG9wbXBoTmFuUXBRczlWUnAtcjBpcmtyZnVxOEl1UVpHUWdoekZEd9IBWkFVX3lxTFAzeFg4dkZhcjZnWUZ1NG56NFFaVkpuMUIwM205cHk3eXB1SGFfVVZiZ1d6cG9wbXBoTmFuUXBRczlWUnAtcjBpcmtyZnVxOEl1UVpHUWdoekZEdw?oc=5)
+### [民生醫院深化臺大醫療合作　12月再增風濕免疫及腎臟內科門診 臺大醫院專科醫師定期支援 - 今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BcHVjMFJyYlg1cnc4N2tsR2JpNWktUnJkM2haRnFEb25MWVZjbkVkc0Fsa2NDdDFjVmNQMGRPN2Z2dXhwb2FQdHV3aHpqdnFHNGfSAVJBVV95cUxNQXB1YzBScmJYNXJ3ODdrbEdiaTVpLVJyZDNoWkZxRG9uTFlWY25FZHNBbGtjQ3QxY1ZjUDBkTzdmdnV4cG9hUHR1d2h6anZxRzRn?oc=5)
 
 2026-12-01 <span class="news-indication-tag">風濕</span>
 
 <span class="news-basis">對應：「風濕」→ 預測適應症「rheumatoid arthritis」（L3）</span>
 
-來源: [今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzeFg4dkZhcjZnWUZ1NG56NFFaVkpuMUIwM205cHk3eXB1SGFfVVZiZ1d6cG9wbXBoTmFuUXBRczlWUnAtcjBpcmtyZnVxOEl1UVpHUWdoekZEd9IBWkFVX3lxTFAzeFg4dkZhcjZnWUZ1NG56NFFaVkpuMUIwM205cHk3eXB1SGFfVVZiZ1d6cG9wbXBoTmFuUXBRczlWUnAtcjBpcmtyZnVxOEl1UVpHUWdoekZEdw?oc=5) · [今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BcHVjMFJyYlg1cnc4N2tsR2JpNWktUnJkM2haRnFEb25MWVZjbkVkc0Fsa2NDdDFjVmNQMGRPN2Z2dXhwb2FQdHV3aHpqdnFHNGfSAVJBVV95cUxNQXB1YzBScmJYNXJ3ODdrbEdiaTVpLVJyZDNoWkZxRG9uTFlWY25FZHNBbGtjQ3QxY1ZjUDBkTzdmdnV4cG9hUHR1d2h6anZxRzRn?oc=5)
+來源: [今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BcHVjMFJyYlg1cnc4N2tsR2JpNWktUnJkM2haRnFEb25MWVZjbkVkc0Fsa2NDdDFjVmNQMGRPN2Z2dXhwb2FQdHV3aHpqdnFHNGfSAVJBVV95cUxNQXB1YzBScmJYNXJ3ODdrbEdiaTVpLVJyZDNoWkZxRG9uTFlWY25FZHNBbGtjQ3QxY1ZjUDBkTzdmdnV4cG9hUHR1d2h6anZxRzRn?oc=5)
 
 ---
 

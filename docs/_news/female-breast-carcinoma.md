@@ -3,7 +3,7 @@ layout: default
 title: "乳癌 (female breast carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。35 則新聞、17 個相關藥物。"
+description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。36 則新聞、17 個相關藥物。"
 permalink: /news/female-breast-carcinoma/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="乳癌 (female breast carcinoma) 有什麼相關新聞？">
-<strong>乳癌 (female breast carcinoma)</strong> 目前有 <strong>35 則</strong>相關新聞報導，17 個相關藥物。
+<strong>乳癌 (female breast carcinoma)</strong> 目前有 <strong>36 則</strong>相關新聞報導，17 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（36 則）
+
+### [12月癌症新藥擴大給付！肺癌、乳癌與卵巢癌新藥納健保，癌友每年最高省百萬藥費](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
+
+2026-12-04
+
+來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
+
+---
 
 ### [GLP-1減重藥物或可改善乳癌患者預後 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE9YRVlBSF9hQURfaWxCMkdiM0hteFhuTnk1UjI5ZkgxZzcyZkhfQlIyVmlCSUdLMkpvTVBUMFAwamx3NWluRWJPODlkMVFJbG5uNDlKTGdzYWc0WEd2TGFkOFRrSHNEbDFSbmJQTlVTcDRPR2lvWUFN?oc=5)
 

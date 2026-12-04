@@ -74,6 +74,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [感冒吃維生素C好得比較快？醫師揭實際效果：不是吃愈多愈好](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NTWRoaXZRbzJ3RkFkUDA1b0MwM3VYU2NsTVdjRTlIV09RcHV6d1RQb3ZzOEctMGp1MDM5V05sVkFVNzc2dG8xV1d5bHhHU2tnZUp6andMYXQ4eE1B0gFiQVVfeXFMUExFU0dIbXE5Z2lIZTB0c0JzR0tnbVRZblpuZXJqWU1IbW1uVmlYR0FURmc2cExhdFFyQ3AzMWlhQ05nM0VxdG9mSDU3RXhyN0Vqb3YzcTRaSGhjcXpuQnNIWHc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NTWRoaXZRbzJ3RkFkUDA1b0MwM3VYU2NsTVdjRTlIV09RcHV6d1RQb3ZzOEctMGp1MDM5V05sVkFVNzc2dG8xV1d5bHhHU2tnZUp6andMYXQ4eE1B0gFiQVVfeXFMUExFU0dIbXE5Z2lIZTB0c0JzR0tnbVRZblpuZXJqWU1IbW1uVmlYR0FURmc2cExhdFFyQ3AzMWlhQ05nM0VxdG9mSDU3RXhyN0Vqb3YzcTRaSGhjcXpuQnNIWHc?oc=5)
+
+---
+
 ### [感冒吃維生素C 效果有限 過量恐腹瀉](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXFNNm5pekd0MDNOaFU2OXg5d1dCTWtCZXRtRUJ3QUNMTV9GZ3JERHQ3bHlRci1qVHFkZTdjcU02em1rNVdoajV5VE5rZEVFbkJienBSRDhCem9DTmF5NnB1Q2VrSjQ0dUdNbVV6RmZJdnFwVzBiWVdscHJKR04xNGhxeVFvUExtNHdMeXdpSk56Q0RHTndkUi0yRmxBNGx4R09IbjZmd0tCOXVqSHNVTnNTY2k2WXFVRjdDbXN6endpY1UyMUtkdTBtdFk3Yi1Ma0FFcmVjbzRLVDhCRWticU42bElGY1BXb3FzTDJFY3hYeXpJdWE4NW1hQjdwM2tsYWctSXZKOUowdE0?oc=5)
 
 2026-12-02 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">腹瀉</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQWGczdDJQWWREQXIxYUFMNEVUSVNacHhaMTRYMHJEaW9vS0d4NEVCbFhYVXFxY0hobl83aXpFd2oxbE8tQ2NZeUs2OW9aMjVQcUR1VUREem1NYVFlNm41aHBuNnVOd2xXcnlHREh4OUoyVFJQcE5qMy1HQ2wtSUVfM0xQcUF0NThNUlFyM1ZpZmFqWkVDQW9BTDVFTVBWeDFGeEpOeTFnVEQ5NmtVblY0VTRicjJDVWxiaU4zRnhmcF9YRGFXdEhZaDNnQ3VjTWFfVVJteEptaC11dy0zZldiX3p0ZDZKQ0I1enotQUtxWUdRZk93Qm1EcndGVm9QZWdobTd0QUx3eTctMXZGX0szampoVEgwcVIzWkFyNkNGRTctZGNSWU5oQndoM25NRk1RVzIyMDdydnBJOTN6UExHQzdOdHh1MWVObDhCZVRNVEFoUndjV0E5UDV5VnVUUW5VSUs5RFlVOEtybHYzOVZ1OUZtTWlwUkNxVWRYUFg3MGFaWVBRSUszWlhOOGdwdTNnOUYyUXhyeldQa00yMHRIbGI0R25rODBCT0dB?oc=5)
-
----
-
-### [健康網》吃完感冒藥竟尿不出 醫揭鎖尿元凶 點名4族群別輕忽](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pRjRFU3lWNU03QU01cFBORElXazNWdjZ6bUxpbmxPTFppa3RIdk5SRENKYy0yWmVsdmdOc3FSXzVDM0FBMm1qRXZmX083OHdNTlFYNFUyLUswYnZJZkhjM2JqbzY?oc=5)
-
-2026-11-11 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pRjRFU3lWNU03QU01cFBORElXazNWdjZ6bUxpbmxPTFppa3RIdk5SRENKYy0yWmVsdmdOc3FSXzVDM0FBMm1qRXZmX083OHdNTlFYNFUyLUswYnZJZkhjM2JqbzY?oc=5)
 
 ---
 

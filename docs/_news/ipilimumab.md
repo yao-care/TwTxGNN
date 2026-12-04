@@ -46,6 +46,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [12月癌症新藥擴大給付！肺癌、乳癌與卵巢癌新藥納健保，癌友每年最高省百萬藥費](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
+
+---
+
 ### [2026 台灣醫療科技展 / 台中榮總聚焦質子與 AI 輔助精準醫療](https://heho.com.tw/archives/390055)
 
 2026-12-04 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">肺癌</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMid0FVX3lxTFBENlBad3VEa0lycUlRSVdIU19RU1pVQXVCa1JwRk9FSERQUWctcjB0MmNVRWZEZnM2Z0k0LWstUVdmVURlSHBKNXVFdEpFcGlTbEE4UGVXcEt5cDR6dXRHTnVDSDRNU01Yb2lzMlZJdUtXUVB5TUU4?oc=5)
-
----
-
-### [癌症成因︱成日嬲易患癌？營養師拆解8種癌症成因 每日吃1種食物腸癌風險升18%](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPalNjdkVoZlpUeWRYV3lIb292OXhXVGVUQXhILTY2MWdQMXEzSDg4T0NiakE4M2xfTHRRUTlPXzhKYUhSSU1iTWR3eks4R1ZrUlE3UFp5OFZCczZLdWZUUUpWSVJMOFJtSlJrVHhfcUd1cHZkNUdxQ0tFY3Z0NWIxTHdGNFZmbVBZNDQtSEZiSGtXenJTVVcwcDRxSjdvVXE0cGFabHhoREhzYnY1Y3JlSUJWN3hma0JOb0ZBaEVQaVNZdjlfT0tNb01venRzTndKSlBtRFlqaVJuclVqc2FiYl81YjJGTXdzX2tVbWdaamlfMGp4b2JmMVdvUkVUQ0I0MGJzdnhEeURhVzZOZ05QOXpsQlFDRDZSUnBnRjBCZF9HNUszbDlBY09ydFpLR29uOVhTS29yUUNvWDVsNTFFNE5IQlRMY0JUSkhEeTJYandqZFpPSzAzRTBvanVUYVJRSHBwVnFQdEVPN1kzU1ZtdFNEQVgwTEp0c0FLVWk0bGpkOU9DV1QxX3pCZFZHZkNBejl1TWNtSUR1OVFadVBMTHRtQ2FSYm5yWmdGWnRibHB2d0luMk9vMzF4azFwbjQ0cGRYOFpUZXd1MEs4ckNnaUJnRzAwdFNlaU9jY0tNWFA0ckhOd2Rsc1pJeUV6Qmd2Qmg2RDZkbHNCWmxsMEE?oc=5)
-
-2026-11-25 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腸癌</span>
-
-<span class="news-basis">對應：「腸癌」→ 原適應症</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPalNjdkVoZlpUeWRYV3lIb292OXhXVGVUQXhILTY2MWdQMXEzSDg4T0NiakE4M2xfTHRRUTlPXzhKYUhSSU1iTWR3eks4R1ZrUlE3UFp5OFZCczZLdWZUUUpWSVJMOFJtSlJrVHhfcUd1cHZkNUdxQ0tFY3Z0NWIxTHdGNFZmbVBZNDQtSEZiSGtXenJTVVcwcDRxSjdvVXE0cGFabHhoREhzYnY1Y3JlSUJWN3hma0JOb0ZBaEVQaVNZdjlfT0tNb01venRzTndKSlBtRFlqaVJuclVqc2FiYl81YjJGTXdzX2tVbWdaamlfMGp4b2JmMVdvUkVUQ0I0MGJzdnhEeURhVzZOZ05QOXpsQlFDRDZSUnBnRjBCZF9HNUszbDlBY09ydFpLR29uOVhTS29yUUNvWDVsNTFFNE5IQlRMY0JUSkhEeTJYandqZFpPSzAzRTBvanVUYVJRSHBwVnFQdEVPN1kzU1ZtdFNEQVgwTEp0c0FLVWk0bGpkOU9DV1QxX3pCZFZHZkNBejl1TWNtSUR1OVFadVBMTHRtQ2FSYm5yWmdGWnRibHB2d0luMk9vMzF4azFwbjQ0cGRYOFpUZXd1MEs4ckNnaUJnRzAwdFNlaU9jY0tNWFA0ckhOd2Rsc1pJeUV6Qmd2Qmg2RDZkbHNCWmxsMEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sodium carbonate 的相關健康新聞報導。原適應症：無菌製劑輔助劑(鹼化藥)（唯一單方原料藥許可證「展旺無菌碳酸鈉」，2023-06-30 已註銷）；現...。預測適應症 6 個。"
 permalink: /news/sodium_carbonate/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 ---
 
 # Sodium carbonate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Sodium carbonate 有什麼相關新聞？">
-<strong>Sodium carbonate</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Sodium carbonate</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/sodium-carbonate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
+
+### [乾眼症該如何緩解？ 研究：一天「練習微笑4次」竟有望改善 - udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
+
+---
+
+### [盯螢幕、冷氣直吹都中！營養師揭5習慣：乾眼症恐找上門](https://news.google.com/rss/articles/CBMiUEFVX3lxTE01TDAwODMxQVhQbDhwdlUtWnY5SVNJTl90eXJ6cjJLWmtNdFlnb2tlaEVLZ3hHendOaHprTTV3bVIzbTZJZ2tNWHNpUS15RWpV?oc=5)
+
+2026-11-29 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE01TDAwODMxQVhQbDhwdlUtWnY5SVNJTl90eXJ6cjJLWmtNdFlnb2tlaEVLZ3hHendOaHprTTV3bVIzbTZJZ2tNWHNpUS15RWpV?oc=5)
+
+---
 
 ### [冬天眼睛乾澀刺痛是乾眼症嗎？常見原因與居家照護重點](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EdS1ydG5uMFFyMmxNNnVjOFhfcVlpR0pSUU5Sa2xkOEpCWmEtal8zaTZxeHNyb1lpY3dSeHRwdlhLbFNOdy1RZHROV1Fpbjl6V0xwNXdfRXA?oc=5)
 

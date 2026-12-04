@@ -49,6 +49,14 @@ last_modified_at: 2026-12-04
 
 ## 相關新聞（50 則）
 
+### [12月癌症新藥擴大給付！肺癌、乳癌與卵巢癌新藥納健保，癌友每年最高省百萬藥費](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
+
+2026-12-04
+
+來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
+
+---
+
 ### [2026 台灣醫療科技展 / 台中榮總聚焦質子與 AI 輔助精準醫療](https://heho.com.tw/archives/390055)
 
 2026-12-04
@@ -86,6 +94,14 @@ last_modified_at: 2026-12-04
 2026-12-03
 
 來源: [Heho健康](https://heho.com.tw/archives/389937)
+
+---
+
+### [癌症不全是命中注定 研究：近4成病例與「可預防」因素有關](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ncEljQzdZNjZldlBFdmNpUF9UVWVuZWlrNnBsR0NwVTBJZEdidm0tREZxTG9OcDlfNVB5OGJzTmRwYXRSNkV5WV9JaVI2ODExWG8tVWJzNFd3VFFCeUVBaEZR0gFnQVVfeXFMTVNwWDhXbnBzLXZqdnN3Rk11eUlrN21ZLS1GeHY3WEk1dHJJTmcxVFUxeERJY0liOHdDTkdYaFZRMmJwSUl5UE1TeGRmcDJLMEZiakMyYlFxdl80TWV0dXh6cGhBdFJsOA?oc=5)
+
+2026-12-03
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ncEljQzdZNjZldlBFdmNpUF9UVWVuZWlrNnBsR0NwVTBJZEdidm0tREZxTG9OcDlfNVB5OGJzTmRwYXRSNkV5WV9JaVI2ODExWG8tVWJzNFd3VFFCeUVBaEZR0gFnQVVfeXFMTVNwWDhXbnBzLXZqdnN3Rk11eUlrN21ZLS1GeHY3WEk1dHJJTmcxVFUxeERJY0liOHdDTkdYaFZRMmJwSUl5UE1TeGRmcDJLMEZiakMyYlFxdl80TWV0dXh6cGhBdFJsOA?oc=5)
 
 ---
 
@@ -265,6 +281,14 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [40歲女高血壓吃藥6年卻沒用 原因竟然是腫瘤！醫揭5大病因及警訊 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
+
+2026-12-01
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
+
+---
+
 ### [第四屆合併腫瘤的冠心病診療策略研討會在京召開](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmlwMVJrYzVfYmFWT1hzZU80NnN3LWdyOUFwUEVCbWotVFR6NHlhQjEzd0FCRUhVaW0xUXRrencxOTVOWmtaakZDRXlad1FYdzFGaHZKSkp1UG1DNVZZZi0zQ25hcUtuY3hpNDRQTVVVY0plbGpoek1nMTNMRWw0RWlFOG04cTNNRUFxX0VRQzY?oc=5)
 
 2026-12-01
@@ -313,11 +337,11 @@ last_modified_at: 2026-12-04
 
 ---
 
-### [年輕女血壓居高不下還低血鉀 醫揭腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHNBYUZJOEVhdlBjMXhxOGhBR2FaYUd1QUgyeXFmS2hQcjg5Q2JERkhQbnI4MUZWRE9jOGZkSjhGRldYQWRQZnA1WE5IOHU2amFYcktCN0lNMi01WEZuVzBIM2Znb1VJclFDVWR3?oc=5)
+### [年輕女子血壓居高不下 還低血鉀腎上腺腫瘤惹禍](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNSFhSWDlYTW96bk1hZVBtLU1DRTNkSGpoeWh1Nl9JUkc0Y2hpSzVORUhHSFZraDBYU3RTcGlDc2xZUkp5S2o5d0M4bnpOang1VmJVUWVhZ2pUMlN4cmtTbC1ueVgyaWNLblEteVhadEhSRkRLSUhWUThTOTFQNDY2bzBWdF9ZQ1RLWUJ3SE9kZEhtbXVnLXhQN19xMFhCQ1JDUk16QzdDVVZLU19TYzRXb0JGMHlDRGNQZ0xtZHluWHJkeWphZHZlYUhVc2wxNjRuREUxb285a21Mb0dBN3gyOEZLWU4wa1JxdHBiVEdValpvN0p5aXVZVDMyUS1WZllPWWtvd0NWc2psRVFkRTBNYnVXZVIzVkkzSjNuOUE4aFRpdlNlZ3R1RWRSOGxnTjlUVzZ5QTVkVW5TQlE5enVfcEhHWGNfdTROak5tVlJlZDU?oc=5)
 
 2026-11-30
 
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHNBYUZJOEVhdlBjMXhxOGhBR2FaYUd1QUgyeXFmS2hQcjg5Q2JERkhQbnI4MUZWRE9jOGZkSjhGRldYQWRQZnA1WE5IOHU2amFYcktCN0lNMi01WEZuVzBIM2Znb1VJclFDVWR3?oc=5)
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNSFhSWDlYTW96bk1hZVBtLU1DRTNkSGpoeWh1Nl9JUkc0Y2hpSzVORUhHSFZraDBYU3RTcGlDc2xZUkp5S2o5d0M4bnpOang1VmJVUWVhZ2pUMlN4cmtTbC1ueVgyaWNLblEteVhadEhSRkRLSUhWUThTOTFQNDY2bzBWdF9ZQ1RLWUJ3SE9kZEhtbXVnLXhQN19xMFhCQ1JDUk16QzdDVVZLU19TYzRXb0JGMHlDRGNQZ0xtZHluWHJkeWphZHZlYUhVc2wxNjRuREUxb285a21Mb0dBN3gyOEZLWU4wa1JxdHBiVEdValpvN0p5aXVZVDMyUS1WZllPWWtvd0NWc2psRVFkRTBNYnVXZVIzVkkzSjNuOUE4aFRpdlNlZ3R1RWRSOGxnTjlUVzZ5QTVkVW5TQlE5enVfcEhHWGNfdTROak5tVlJlZDU?oc=5) · [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHNBYUZJOEVhdlBjMXhxOGhBR2FaYUd1QUgyeXFmS2hQcjg5Q2JERkhQbnI4MUZWRE9jOGZkSjhGRldYQWRQZnA1WE5IOHU2amFYcktCN0lNMi01WEZuVzBIM2Znb1VJclFDVWR3?oc=5)
 
 ---
 
@@ -353,11 +377,19 @@ last_modified_at: 2026-12-04
 
 ---
 
-### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOUkl6MThBa1BjNnVvNjNQcHVnTGowQkhQV1p5MjNtbVdzX0tZSnBYTkR4bExTZkxLRE9iZFMwVjVGZmJ4VHB1b2hPbno2TzNRWTBaUjhkX1c2VjJFaGZkdXRQbW5VRFXSAWdBVV95cUxQTlJJejE4QWtQYzZ1bzYzUHB1Z0xqMEJIUFdaeTIzbW1Xc19LWUpwWE5EeGxMU2ZMS0RPYmRTMFY1RmZieFRwdW9oT256Nk8zUVkwWlI4ZF9XNlYyRWhmZHV0UG1uVURV?oc=5)
+### [高血壓不是老年專利 年輕女血壓居高不下還低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aDJvSmtpZzF4YzdXbmd1cUN0YVZlTGhBZlpwWWx5YzgyMkYzallQaGJkbjhCOGdUOHh2X0wwVDhUOTlBUjRWXzdiZlF1VzRDZGc?oc=5)
 
 2026-11-30
 
-來源: [大紀元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOUkl6MThBa1BjNnVvNjNQcHVnTGowQkhQV1p5MjNtbVdzX0tZSnBYTkR4bExTZkxLRE9iZFMwVjVGZmJ4VHB1b2hPbno2TzNRWTBaUjhkX1c2VjJFaGZkdXRQbW5VRFXSAWdBVV95cUxQTlJJejE4QWtQYzZ1bzYzUHB1Z0xqMEJIUFdaeTIzbW1Xc19LWUpwWE5EeGxMU2ZMS0RPYmRTMFY1RmZieFRwdW9oT256Nk8zUVkwWlI4ZF9XNlYyRWhmZHV0UG1uVURV?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aDJvSmtpZzF4YzdXbmd1cUN0YVZlTGhBZlpwWWx5YzgyMkYzallQaGJkbjhCOGdUOHh2X0wwVDhUOTlBUjRWXzdiZlF1VzRDZGc?oc=5)
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aDJvSmtpZzF4YzdXbmd1cUN0YVZlTGhBZlpwWWx5YzgyMkYzallQaGJkbjhCOGdUOHh2X0wwVDhUOTlBUjRWXzdiZlF1VzRDZGc?oc=5)
+
+---
+
+### [吃降血壓藥6年沒用！40歲女抽筋就醫揪出「腎上腺腫瘤」 手術切除告別藥罐子](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtVlhjYTRsT3lWOHJQZngtZ1NYSERydjNxTFdzX19LWTcxRmREMlBNRzB3c0lJUkUyWlZ1QXJObTRfTFYzRm9jOUxqTkV4MU9oeGg0QXZTWnNCYUtJY1NiQmxWalM?oc=5)
+
+2026-11-30
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtVlhjYTRsT3lWOHJQZngtZ1NYSERydjNxTFdzX19LWTcxRmREMlBNRzB3c0lJUkUyWlZ1QXJObTRfTFYzRm9jOUxqTkV4MU9oeGg0QXZTWnNCYUtJY1NiQmxWalM?oc=5)
 
 ---
 
@@ -414,38 +446,6 @@ last_modified_at: 2026-12-04
 2026-11-27
 
 來源: [Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGaDhQMFRRSTdwS3R0MU9KN3FwaXhyeGRHYW9jMkw2cHlyQjNhTTJ0LWdmWXA5TnRpUENiS3FGZVhqVDh2SGpfVWtMbm9DUmo4Unp0VVZ3?oc=5)
-
----
-
-### [揪出1成分致癌率飆升18%！15歲少女驚見拳頭大腫瘤，常吃3種食物恐增風險 - TVBS 女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nVUJYZHNEdER1RVhvQlZPb3l3b2h0ajNfLXBoRWNBNFRLMjNrbGhZdGs4a3o1VlNDaGx1QWVtcVNWcE1Ucmx0VTYwQ0ZDeDQ?oc=5)
-
-2026-11-27
-
-來源: [TVBS 女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nVUJYZHNEdER1RVhvQlZPb3l3b2h0ajNfLXBoRWNBNFRLMjNrbGhZdGs4a3o1VlNDaGx1QWVtcVNWcE1Ucmx0VTYwQ0ZDeDQ?oc=5)
-
----
-
-### [衛福部表揚115年社研卓越獲獎醫療財團法人 結合醫療創新、人才培育與社會公益守護民眾健康](https://www.mohw.gov.tw/cp-16-88620-1.html)
-
-2026-11-27
-
-來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88620-1.html)
-
----
-
-### [癌症心臟保護藥臨床療效分歧 常規預防面臨實證挑戰](https://news.google.com/rss/articles/CBMirgJBVV95cUxOOHZCcFh3ZG5kWGNmN09OY0RtR2ZsdlV6blRiUzNqWE9zdHRkTUxFUHlHLWFlYVJTWm5pNENUclNTdzNJcnd3a2tKUWIwejl0Q1Rhdm5WQjZIUjl4VVVSbnBfV013b1BMSi03TVJiMnctb01idWtDbjdUbWt2bVpJeWpBSjRQYTFRckh3eG5GVzNXZ21nVGk5RjN4RVZEdm9FczJqa21uaEwzdGxGMUZXZ3poSjR1WHMxNi1wQ3ZRa1phdVo5Q2dHaDZEY2VoNGtoTi14eVVUbTZuUUNfemlST3duVG9TMENnSzNkMTVVOF9HeWVUNnRLMnotQlJSQ2JZaHdpS1pVdW9sd2VYWTVrTlBVSDhBNWgweXFBUXk1TDkzZkxhLV9BRVJDRWtyZw?oc=5)
-
-2026-11-27
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMirgJBVV95cUxOOHZCcFh3ZG5kWGNmN09OY0RtR2ZsdlV6blRiUzNqWE9zdHRkTUxFUHlHLWFlYVJTWm5pNENUclNTdzNJcnd3a2tKUWIwejl0Q1Rhdm5WQjZIUjl4VVVSbnBfV013b1BMSi03TVJiMnctb01idWtDbjdUbWt2bVpJeWpBSjRQYTFRckh3eG5GVzNXZ21nVGk5RjN4RVZEdm9FczJqa21uaEwzdGxGMUZXZ3poSjR1WHMxNi1wQ3ZRa1phdVo5Q2dHaDZEY2VoNGtoTi14eVVUbTZuUUNfemlST3duVG9TMENnSzNkMTVVOF9HeWVUNnRLMnotQlJSQ2JZaHdpS1pVdW9sd2VYWTVrTlBVSDhBNWgweXFBUXk1TDkzZkxhLV9BRVJDRWtyZw?oc=5)
-
----
-
-### [全球40%癌症本可避免　WHO研究揭「致癌因素之首」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kNEdXbVBkQ3VsVmwzTFhDUHZvQTBXQ1FMbnhiR3I1S090NDhvekpnZHVsUXptbVlveEtIeEc5NkM1OEtrcThZNDNuYmdvcEV3LTJjbFdhZE1rdEVhUUHSAUtBVV95cUxPNFJmVHNlV3BienJoM2dpcGJiYzB6WTEwWUtNdnlJc04xai12c2hDU2FoaGlYVjFGdFphNnZsRHNUd1dIUlRfTjJacGM?oc=5)
-
-2026-11-27
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kNEdXbVBkQ3VsVmwzTFhDUHZvQTBXQ1FMbnhiR3I1S090NDhvekpnZHVsUXptbVlveEtIeEc5NkM1OEtrcThZNDNuYmdvcEV3LTJjbFdhZE1rdEVhUUHSAUtBVV95cUxPNFJmVHNlV3BienJoM2dpcGJiYzB6WTEwWUtNdnlJc04xai12c2hDU2FoaGlYVjFGdFphNnZsRHNUd1dIUlRfTjJacGM?oc=5)
 
 ---
 

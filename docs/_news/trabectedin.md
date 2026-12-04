@@ -36,6 +36,16 @@ last_modified_at: 2026-12-04
 
 ## 相關新聞（50 則）
 
+### [12月癌症新藥擴大給付！肺癌、乳癌與卵巢癌新藥納健保，癌友每年最高省百萬藥費](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）；「乳癌」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
+
+---
+
 ### [2026 台灣醫療科技展 / 台中榮總聚焦質子與 AI 輔助精準醫療](https://heho.com.tw/archives/390055)
 
 2026-12-04 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">肺癌</span>
@@ -58,7 +68,7 @@ last_modified_at: 2026-12-04
 
 ### [常覺得「身體熱熱的」！他拖9個月暴瘦　醫一照竟是胰臟癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
 
-2026-12-03 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span> <span class="news-drug-tag">Pimozide</span>
+2026-12-03 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span>
 
 <span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）；「腫瘤」→ 預測適應症「female breast carcinoma」（L2）</span>
 
@@ -103,6 +113,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「female breast carcinoma」（L2）</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/389937)
+
+---
+
+### [癌症不全是命中注定 研究：近4成病例與「可預防」因素有關](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ncEljQzdZNjZldlBFdmNpUF9UVWVuZWlrNnBsR0NwVTBJZEdidm0tREZxTG9OcDlfNVB5OGJzTmRwYXRSNkV5WV9JaVI2ODExWG8tVWJzNFd3VFFCeUVBaEZR0gFnQVVfeXFMTVNwWDhXbnBzLXZqdnN3Rk11eUlrN21ZLS1GeHY3WEk1dHJJTmcxVFUxeERJY0liOHdDTkdYaFZRMmJwSUl5UE1TeGRmcDJLMEZiakMyYlFxdl80TWV0dXh6cGhBdFJsOA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ncEljQzdZNjZldlBFdmNpUF9UVWVuZWlrNnBsR0NwVTBJZEdidm0tREZxTG9OcDlfNVB5OGJzTmRwYXRSNkV5WV9JaVI2ODExWG8tVWJzNFd3VFFCeUVBaEZR0gFnQVVfeXFMTVNwWDhXbnBzLXZqdnN3Rk11eUlrN21ZLS1GeHY3WEk1dHJJTmcxVFUxeERJY0liOHdDTkdYaFZRMmJwSUl5UE1TeGRmcDJLMEZiakMyYlFxdl80TWV0dXh6cGhBdFJsOA?oc=5)
 
 ---
 
@@ -386,6 +406,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [40歲女高血壓吃藥6年卻沒用 原因竟然是腫瘤！醫揭5大病因及警訊 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
+
+---
+
 ### [第四屆合併腫瘤的冠心病診療策略研討會在京召開](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmlwMVJrYzVfYmFWT1hzZU80NnN3LWdyOUFwUEVCbWotVFR6NHlhQjEzd0FCRUhVaW0xUXRrencxOTVOWmtaakZDRXlad1FYdzFGaHZKSkp1UG1DNVZZZi0zQ25hcUtuY3hpNDRQTVVVY0plbGpoek1nMTNMRWw0RWlFOG04cTNNRUFxX0VRQzY?oc=5)
 
 2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">冠心病</span>
@@ -496,43 +526,13 @@ last_modified_at: 2026-12-04
 
 ---
 
-### [年輕女血壓居高不下還低血鉀 醫揭腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHNBYUZJOEVhdlBjMXhxOGhBR2FaYUd1QUgyeXFmS2hQcjg5Q2JERkhQbnI4MUZWRE9jOGZkSjhGRldYQWRQZnA1WE5IOHU2amFYcktCN0lNMi01WEZuVzBIM2Znb1VJclFDVWR3?oc=5)
+### [年輕女子血壓居高不下 還低血鉀腎上腺腫瘤惹禍](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNSFhSWDlYTW96bk1hZVBtLU1DRTNkSGpoeWh1Nl9JUkc0Y2hpSzVORUhHSFZraDBYU3RTcGlDc2xZUkp5S2o5d0M4bnpOang1VmJVUWVhZ2pUMlN4cmtTbC1ueVgyaWNLblEteVhadEhSRkRLSUhWUThTOTFQNDY2bzBWdF9ZQ1RLWUJ3SE9kZEhtbXVnLXhQN19xMFhCQ1JDUk16QzdDVVZLU19TYzRXb0JGMHlDRGNQZ0xtZHluWHJkeWphZHZlYUhVc2wxNjRuREUxb285a21Mb0dBN3gyOEZLWU4wa1JxdHBiVEdValpvN0p5aXVZVDMyUS1WZllPWWtvd0NWc2psRVFkRTBNYnVXZVIzVkkzSjNuOUE4aFRpdlNlZ3R1RWRSOGxnTjlUVzZ5QTVkVW5TQlE5enVfcEhHWGNfdTROak5tVlJlZDU?oc=5)
 
 2026-11-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">低血鉀</span>
 
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「female breast carcinoma」（L2）</span>
 
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHNBYUZJOEVhdlBjMXhxOGhBR2FaYUd1QUgyeXFmS2hQcjg5Q2JERkhQbnI4MUZWRE9jOGZkSjhGRldYQWRQZnA1WE5IOHU2amFYcktCN0lNMi01WEZuVzBIM2Znb1VJclFDVWR3?oc=5)
-
----
-
-### [乳癌倖存者迎新解方 臨床證實針灸能顯著減輕長期疲憊 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxObk11b2lOMjhzMEhDTGlJWnlKMk1IWlRjTFdlUnJ3bkpMNkVkWElhM1hwZGZDU2xSdXdyNjdxTDhZOFU2dlBGV1F5UkpGTE9CcGxDU3hveTVyTEtNYkFWbUtsWU9ldVN3Q0FLZnR4Vnh1N0x2WWdfZXBNVHFxU00yLThGcmtNSE10UTc5UkQ3dzFpUjRLdm5sMDRnQlQtbHRvaHIyUTVyR0dONnZrV21za1Zwb2dnRjlod1FaZzFlS0ptN1VBVEI5X0thamVoZWJ6RzZsaWlUREoyZ25ZRk9WbERrR3ZiQUczOTUxLTZrOUdIT0R0OV94ZmNhUUtrMGVheWNnRmZYN3pVN0tjajczYl9uVmpLRlZfeUVRbnJDaF9kLTJlazJhYUYta1VDQnhRUXMtcFF5ZGs4cmFMcDR3cDMycHRoanRoU196dWpRdmVoVC1oRUl6d0V1MHhNR0hhNjhzRTIzaGU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxObk11b2lOMjhzMEhDTGlJWnlKMk1IWlRjTFdlUnJ3bkpMNkVkWElhM1hwZGZDU2xSdXdyNjdxTDhZOFU2dlBGV1F5UkpGTE9CcGxDU3hveTVyTEtNYkFWbUtsWU9ldVN3Q0FLZnR4Vnh1N0x2WWdfZXBNVHFxU00yLThGcmtNSE10UTc5UkQ3dzFpUjRLdm5sMDRnQlQtbHRvaHIyUTVyR0dONnZrV21za1Zwb2dnRjlod1FaZzFlS0ptN1VBVEI5X0thamVoZWJ6RzZsaWlUREoyZ25ZRk9WbERrR3ZiQUczOTUxLTZrOUdIT0R0OV94ZmNhUUtrMGVheWNnRmZYN3pVN0tjajczYl9uVmpLRlZfeUVRbnJDaF9kLTJlazJhYUYta1VDQnhRUXMtcFF5ZGs4cmFMcDR3cDMycHRoanRoU196dWpRdmVoVC1oRUl6d0V1MHhNR0hhNjhzRTIzaGU?oc=5)
-
----
-
-### [12月新制！健保擴大癌症藥給付 長照系統導入雙因子驗證](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ba25rNmNIOEdMTmRJUkJ1UWxyQTFxcjIxSzVJOGFVcGJ6RVc2ZVhpMHNFcGgxd2RhY2FrSzQ5Q2YtMXVSS2xnZ2dYRTZHMHN6dm5J?oc=5)
-
-2026-11-30 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ba25rNmNIOEdMTmRJUkJ1UWxyQTFxcjIxSzVJOGFVcGJ6RVc2ZVhpMHNFcGgxd2RhY2FrSzQ5Q2YtMXVSS2xnZ2dYRTZHMHN6dm5J?oc=5)
-
----
-
-### [健康幣兌換開跑！12月1日新制一表看 11項癌症與血脂新藥納健保](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvMnEtdFI4NHd5ejAzeURkcWhnclg4Ql9uRnphdm1HbW05eVppdnBLQXhEQzdra2UtV2xweW9YWlhuS185SjRhcGRobw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [鉅亨網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvMnEtdFI4NHd5ejAzeURkcWhnclg4Ql9uRnphdm1HbW05eVppdnBLQXhEQzdra2UtV2xweW9YWlhuS185SjRhcGRobw?oc=5)
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNSFhSWDlYTW96bk1hZVBtLU1DRTNkSGpoeWh1Nl9JUkc0Y2hpSzVORUhHSFZraDBYU3RTcGlDc2xZUkp5S2o5d0M4bnpOang1VmJVUWVhZ2pUMlN4cmtTbC1ueVgyaWNLblEteVhadEhSRkRLSUhWUThTOTFQNDY2bzBWdF9ZQ1RLWUJ3SE9kZEhtbXVnLXhQN19xMFhCQ1JDUk16QzdDVVZLU19TYzRXb0JGMHlDRGNQZ0xtZHluWHJkeWphZHZlYUhVc2wxNjRuREUxb285a21Mb0dBN3gyOEZLWU4wa1JxdHBiVEdValpvN0p5aXVZVDMyUS1WZllPWWtvd0NWc2psRVFkRTBNYnVXZVIzVkkzSjNuOUE4aFRpdlNlZ3R1RWRSOGxnTjlUVzZ5QTVkVW5TQlE5enVfcEhHWGNfdTROak5tVlJlZDU?oc=5) · [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHNBYUZJOEVhdlBjMXhxOGhBR2FaYUd1QUgyeXFmS2hQcjg5Q2JERkhQbnI4MUZWRE9jOGZkSjhGRldYQWRQZnA1WE5IOHU2amFYcktCN0lNMi01WEZuVzBIM2Znb1VJclFDVWR3?oc=5)
 
 ---
 

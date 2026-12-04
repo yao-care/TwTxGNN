@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Nebivolol 的相關健康新聞報導。原適應症：治療原發性高血壓。。預測適應症 4 個。"
 permalink: /news/nebivolol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Nebivolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Nebivolol 有什麼相關新聞？">
-<strong>Nebivolol</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Nebivolol</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/nebivolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
+
+### [高血壓｜女子食3種降血壓藥無效以為過勞驚揭腺瘤醫生拆解「年輕型高血壓」成因中風率高3倍【附專家嚴選降血壓食物名單】](https://news.google.com/rss/articles/CBMigAZBVV95cUxNX3k2OW44Rm1NQkdWNGlzYXNuZzdmSThSVkVHZUZvSGFNSHBNUkZtZEhwNjk1WXJFb29WaHpCSVdyTnk3M19NLUgzN0NubG9LVWZCZ2hsY1dUQTkwTkhOTnhSVmpWdWpRV2E0WjZoQ3RZdTk4cVlmVlNvMkJRVEVfMWxSaEwzRUdLbWhiaXc0SDFPTjB5eThtSTMzU096ZkhnTDUxUjdOR3RIbWJYNGdVS1B0cS0xbXhrNmlDSzBnT2o5OGVya3FLTnQ3aXV4SWpIVlF5dmhoSlkzSWdiWEZzRlh4TXZMWWhQVEZFU3NVbGhTXy00Zjlia25LSE44VTZ5OVp1MGRxbDBJTjV3dVhPNFBtYzFiZGY4YmZ2ZVIwVHdnT3BRcTQ0U2p5NG9GNE1lQlJueVVHcjlmSU5Wdy1RQnBtOEUzQzVyNWpUVk1ET1BPYWNGTXpJUzNqRnJWNnZNZUtKNTREZXBHb2FzZFBkQ0VlUzRnc0FNdW1zZnMycE1sdFhmbnlhZ0w2bF9tampldkJ5X0hxZVB3OXJoQ0JMbGkzTDNva2NndUNHM0VjS0Z4RW9kUDYwMHdlc3BUTUQ5UU9fYjV2REg2MUFBdkNzLUkyRGNEcldCZENER1R1a095MHlVbU1Rd3FxdXZsdEVRcV9ETmtvd3N4SXhGNUFtQ3dUTmtFek0zRGFmZHpxRk1WNGIzeEc1NS13TjJ1cHVqQmxsMjBQVUZVeFhvNkNWbGVvXzAybFVJakdaZlp1YktkN1g3WkQxX2FweGdFRHJFdnRZWG5KLWNyamFVbERkcmVUbUprY3lXZzJlUW9FUE0wV3dJZ3FnOFBBbm9McEJMQnFCNl91NnRKTjRlRnBzNDVhaVduRkh4YmJmYVJuWDZVUTBhOXhXSjA4T1BjN2hlSW8yVUthSnlHYVJSSGJHbXdEbHg5emt0YXNKaXFBU205dHIzQkJsV0ZMUVFwY1VVWWUxeHZpbzh1enUzMC15U2VmYnoyZll2ZHdjRGZFWVg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMigAZBVV95cUxNX3k2OW44Rm1NQkdWNGlzYXNuZzdmSThSVkVHZUZvSGFNSHBNUkZtZEhwNjk1WXJFb29WaHpCSVdyTnk3M19NLUgzN0NubG9LVWZCZ2hsY1dUQTkwTkhOTnhSVmpWdWpRV2E0WjZoQ3RZdTk4cVlmVlNvMkJRVEVfMWxSaEwzRUdLbWhiaXc0SDFPTjB5eThtSTMzU096ZkhnTDUxUjdOR3RIbWJYNGdVS1B0cS0xbXhrNmlDSzBnT2o5OGVya3FLTnQ3aXV4SWpIVlF5dmhoSlkzSWdiWEZzRlh4TXZMWWhQVEZFU3NVbGhTXy00Zjlia25LSE44VTZ5OVp1MGRxbDBJTjV3dVhPNFBtYzFiZGY4YmZ2ZVIwVHdnT3BRcTQ0U2p5NG9GNE1lQlJueVVHcjlmSU5Wdy1RQnBtOEUzQzVyNWpUVk1ET1BPYWNGTXpJUzNqRnJWNnZNZUtKNTREZXBHb2FzZFBkQ0VlUzRnc0FNdW1zZnMycE1sdFhmbnlhZ0w2bF9tampldkJ5X0hxZVB3OXJoQ0JMbGkzTDNva2NndUNHM0VjS0Z4RW9kUDYwMHdlc3BUTUQ5UU9fYjV2REg2MUFBdkNzLUkyRGNEcldCZENER1R1a095MHlVbU1Rd3FxdXZsdEVRcV9ETmtvd3N4SXhGNUFtQ3dUTmtFek0zRGFmZHpxRk1WNGIzeEc1NS13TjJ1cHVqQmxsMjBQVUZVeFhvNkNWbGVvXzAybFVJakdaZlp1YktkN1g3WkQxX2FweGdFRHJFdnRZWG5KLWNyamFVbERkcmVUbUprY3lXZzJlUW9FUE0wV3dJZ3FnOFBBbm9McEJMQnFCNl91NnRKTjRlRnBzNDVhaVduRkh4YmJmYVJuWDZVUTBhOXhXSjA4T1BjN2hlSW8yVUthSnlHYVJSSGJHbXdEbHg5emt0YXNKaXFBU205dHIzQkJsV0ZMUVFwY1VVWWUxeHZpbzh1enUzMC15U2VmYnoyZll2ZHdjRGZFWVg?oc=5)
+
+---
 
 ### [他沒高血壓、糖尿病「突心肌梗塞」 醫揪出元凶竟是「這習慣」](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkRpRmJQUU9BOUdZbUlfVm51T19IUDhuMW5LX3ZqeldLZnhLcldockVONFVZVjJEdUxMSTVEenhNaGNvZ2VDXzZUTmxNT1VhZjdaMmFnbkFCSmw4SnRnUXJqUHVIajkzXzRlN0hpT1NSaFM1eV9IMzM4bldGYXhBUm5NSkhIZDFHMzA1M3gwdXVsUzl0Q2xOSmxZTFlxRE4yajZPbndsQXR5UXBOYWFZQTB6SVYxRFhKWHJCMi11bHU2aGY1bnNKZ052azU4NDE5QlZpUVRyNmI2MlVqOEw1Q25BY29rYzV3NjZrbnFlLTB4OURxTW0teWcwc0Q1dFllR01BVENWcWt0ZURrU1ZkSDJhdlFOYVd0OTVJWU55Yl9fQlFUZXNOXzhzMHRzSm44bEEtT3M5dWlpQnc4R0xiT2k4S2RUX1VjakVKcjNGT2x5SWdZNWU0VnhNMV9QamdhNlNWaF9SbEVDYWpB?oc=5)
 
@@ -46,6 +56,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkRpRmJQUU9BOUdZbUlfVm51T19IUDhuMW5LX3ZqeldLZnhLcldockVONFVZVjJEdUxMSTVEenhNaGNvZ2VDXzZUTmxNT1VhZjdaMmFnbkFCSmw4SnRnUXJqUHVIajkzXzRlN0hpT1NSaFM1eV9IMzM4bldGYXhBUm5NSkhIZDFHMzA1M3gwdXVsUzl0Q2xOSmxZTFlxRE4yajZPbndsQXR5UXBOYWFZQTB6SVYxRFhKWHJCMi11bHU2aGY1bnNKZ052azU4NDE5QlZpUVRyNmI2MlVqOEw1Q25BY29rYzV3NjZrbnFlLTB4OURxTW0teWcwc0Q1dFllR01BVENWcWt0ZURrU1ZkSDJhdlFOYVd0OTVJWU55Yl9fQlFUZXNOXzhzMHRzSm44bEEtT3M5dWlpQnc4R0xiT2k4S2RUX1VjakVKcjNGT2x5SWdZNWU0VnhNMV9QamdhNlNWaF9SbEVDYWpB?oc=5)
+
+---
+
+### [40歲女高血壓吃藥6年卻沒用 原因竟然是腫瘤！醫揭5大病因及警訊 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
 
 ---
 
@@ -69,13 +89,13 @@ last_modified_at: 2026-12-03
 
 ---
 
-### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOUkl6MThBa1BjNnVvNjNQcHVnTGowQkhQV1p5MjNtbVdzX0tZSnBYTkR4bExTZkxLRE9iZFMwVjVGZmJ4VHB1b2hPbno2TzNRWTBaUjhkX1c2VjJFaGZkdXRQbW5VRFXSAWdBVV95cUxQTlJJejE4QWtQYzZ1bzYzUHB1Z0xqMEJIUFdaeTIzbW1Xc19LWUpwWE5EeGxMU2ZMS0RPYmRTMFY1RmZieFRwdW9oT256Nk8zUVkwWlI4ZF9XNlYyRWhmZHV0UG1uVURV?oc=5)
+### [高血壓不是老年專利 年輕女血壓居高不下還低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aDJvSmtpZzF4YzdXbmd1cUN0YVZlTGhBZlpwWWx5YzgyMkYzallQaGJkbjhCOGdUOHh2X0wwVDhUOTlBUjRWXzdiZlF1VzRDZGc?oc=5)
 
 2026-11-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">低血鉀</span>
 
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
-來源: [大紀元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOUkl6MThBa1BjNnVvNjNQcHVnTGowQkhQV1p5MjNtbVdzX0tZSnBYTkR4bExTZkxLRE9iZFMwVjVGZmJ4VHB1b2hPbno2TzNRWTBaUjhkX1c2VjJFaGZkdXRQbW5VRFXSAWdBVV95cUxQTlJJejE4QWtQYzZ1bzYzUHB1Z0xqMEJIUFdaeTIzbW1Xc19LWUpwWE5EeGxMU2ZMS0RPYmRTMFY1RmZieFRwdW9oT256Nk8zUVkwWlI4ZF9XNlYyRWhmZHV0UG1uVURV?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aDJvSmtpZzF4YzdXbmd1cUN0YVZlTGhBZlpwWWx5YzgyMkYzallQaGJkbjhCOGdUOHh2X0wwVDhUOTlBUjRWXzdiZlF1VzRDZGc?oc=5)
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aDJvSmtpZzF4YzdXbmd1cUN0YVZlTGhBZlpwWWx5YzgyMkYzallQaGJkbjhCOGdUOHh2X0wwVDhUOTlBUjRWXzdiZlF1VzRDZGc?oc=5)
 
 ---
 

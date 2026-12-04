@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acitretin 的相關健康新聞報導。原適應症：嚴重性牛皮癬、皮膚角化症。預測適應症 4 個。"
 permalink: /news/acitretin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Acitretin 相關新聞
@@ -69,16 +69,6 @@ last_modified_at: 2026-12-03
 
 ---
 
-### [乾癬](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NeFhGUGZUMFFtMElGYVRSMW1xUF9TQ0FpUWozbnB6ZEItaWtHVTZOa2dFaExxRkdHc2JQZ1J5X3ZwWDF4dmZpTHM2TmVlUTRKR0gtelBrUDlJdTdNbFI0?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NeFhGUGZUMFFtMElGYVRSMW1xUF9TQ0FpUWozbnB6ZEItaWtHVTZOa2dFaExxRkdHc2JQZ1J5X3ZwWDF4dmZpTHM2TmVlUTRKR0gtelBrUDlJdTdNbFI0?oc=5)
-
----
-
 ### [健保12月1日放寬7類疾病用藥給付，克隆氏症、乾癬誰適用？](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cmMzVXRlODU2Rzd3TS16RjctSjlBT3M3eFBiaVM2WllyMTRmRVNlaVhDV09xbjZqbjdaUHNOaGtFalFhRWhLRkJscEI1SEk0VFE?oc=5)
 
 2026-12-01 <span class="news-indication-tag">乾癬</span>
@@ -86,6 +76,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cmMzVXRlODU2Rzd3TS16RjctSjlBT3M3eFBiaVM2WllyMTRmRVNlaVhDV09xbjZqbjdaUHNOaGtFalFhRWhLRkJscEI1SEk0VFE?oc=5)
+
+---
+
+### [乾癬](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NeFhGUGZUMFFtMElGYVRSMW1xUF9TQ0FpUWozbnB6ZEItaWtHVTZOa2dFaExxRkdHc2JQZ1J5X3ZwWDF4dmZpTHM2TmVlUTRKR0gtelBrUDlJdTdNbFI0?oc=5)
+
+2026-12-01 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NeFhGUGZUMFFtMElGYVRSMW1xUF9TQ0FpUWozbnB6ZEItaWtHVTZOa2dFaExxRkdHc2JQZ1J5X3ZwWDF4dmZpTHM2TmVlUTRKR0gtelBrUDlJdTdNbFI0?oc=5)
 
 ---
 

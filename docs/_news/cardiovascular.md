@@ -3,7 +3,7 @@ layout: default
 title: "心血管 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。27 則新聞、1 個相關藥物。"
+description: "心血管 (cardiovascular) 的相關健康新聞報導。28 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>27 則</strong>相關新聞報導，1 個相關藥物。
+<strong>心血管 (cardiovascular)</strong> 目前有 <strong>28 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（28 則）
 
 ### [2026 台灣醫療科技展 / 台中榮總聚焦質子與 AI 輔助精準醫療](https://heho.com.tw/archives/390055)
 
 2026-12-04
 
 來源: [Heho健康](https://heho.com.tw/archives/390055)
+
+---
+
+### [護心臟必吃！最新研究揭常吃1類蔬菜 心血管病死亡風險大降21%](https://news.google.com/rss/articles/CBMinAJBVV95cUxPZFM2UHJIdGswclJwMVlJekN3VDgxYjl1YVAwSTRvZEdhR2VJQUJ3X204ajRSZkNTbnh4Qy1jUXJoTUZKSldkWDZvakxXSVZ3WjktTEYtOTQwVkFQZTJLbmc1eDNIcE1GN1FDZ0t5am9FeUl6M2ZzNVhvY1ZSaWFxN2E3MVBkNjZEdEZDYUNNMU1pQVgwQWhnNFI1emF0WVZ6QVFkLWRxbG9NdTNhZ3JxUE1LNkluRjJ6M1ZSeFZRUU1WT2ljSjRiNnlEeXRlYjhHRElrSnd0YUpoeUZJZk1qY2VHTFBxUjFPVTZOeWRDUUl1ZVozLWNuczhoWUxZaXFkaURTbjJpallIM0YwZU1hT1hfQ2g5ZVVidXBKYtIBjwFBVV95cUxNQ1JvSjFmaVZRQzV0TlJuNktXaXpPbDZPV1oxZ1I5SzV6TnNheWVQMEsyWWI5cGxYb2pBLVRwalo0b3I0UmVOZnhQbWlPcmJPSFVfMXVsY1A2OHg0MzBRLVltT2NEWGZJMEpWWDZncC1hbHhqRGVITGFiNlloMEI1dEc4bldfSGxmWlJhSXVaWQ?oc=5)
+
+2026-12-04
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMinAJBVV95cUxPZFM2UHJIdGswclJwMVlJekN3VDgxYjl1YVAwSTRvZEdhR2VJQUJ3X204ajRSZkNTbnh4Qy1jUXJoTUZKSldkWDZvakxXSVZ3WjktTEYtOTQwVkFQZTJLbmc1eDNIcE1GN1FDZ0t5am9FeUl6M2ZzNVhvY1ZSaWFxN2E3MVBkNjZEdEZDYUNNMU1pQVgwQWhnNFI1emF0WVZ6QVFkLWRxbG9NdTNhZ3JxUE1LNkluRjJ6M1ZSeFZRUU1WT2ljSjRiNnlEeXRlYjhHRElrSnd0YUpoeUZJZk1qY2VHTFBxUjFPVTZOeWRDUUl1ZVozLWNuczhoWUxZaXFkaURTbjJpallIM0YwZU1hT1hfQ2g5ZVVidXBKYtIBjwFBVV95cUxNQ1JvSjFmaVZRQzV0TlJuNktXaXpPbDZPV1oxZ1I5SzV6TnNheWVQMEsyWWI5cGxYb2pBLVRwalo0b3I0UmVOZnhQbWlPcmJPSFVfMXVsY1A2OHg0MzBRLVltT2NEWGZJMEpWWDZncC1hbHhqRGVITGFiNlloMEI1dEc4bldfSGxmWlJhSXVaWQ?oc=5)
 
 ---
 
