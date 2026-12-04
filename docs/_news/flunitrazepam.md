@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Flunitrazepam 有什麼相關新聞？">
-<strong>Flunitrazepam</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Flunitrazepam</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/flunitrazepam/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（29 則）
+
+### [2026 台灣醫療科技展 / 從心理健康到精準治療，經濟部展現創新成果！16 項前瞻醫療科技一次看](https://heho.com.tw/archives/389985)
+
+2026-12-04 <span class="news-indication-tag">食道癌</span> <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/389985)
+
+---
 
 ### [健康日曆｜心寬一寸，病退一丈](https://heho.com.tw/archives/389811)
 

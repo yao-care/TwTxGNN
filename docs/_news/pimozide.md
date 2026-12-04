@@ -47,7 +47,7 @@ last_modified_at: 2026-12-04
 
 ### [常覺得「身體熱熱的」！他拖9個月暴瘦　醫一照竟是胰臟癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
 
-2026-12-03 <span class="news-drug-tag">Pimozide</span> <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span>
+2026-12-03 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span> <span class="news-drug-tag">Pimozide</span>
 
 <span class="news-basis">對應：「活潑」→ 新聞提到本藥</span>
 

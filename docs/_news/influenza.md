@@ -3,7 +3,7 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。45 則新聞、2 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。46 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>45 則</strong>相關新聞報導，2 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>46 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（45 則）
+## 相關新聞（46 則）
+
+### [大陸流感陽性率續升！三類毒株同時活躍 H1N1佔73.8%](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWkFaZTZ3cnYwZHQyMDVIeWtpUV9aLTFHMzVQODFjLVhjd3U1Q1EwLWVrUGxvQlVvYVMzNFlMelBrcHpJYmdta3B0QmVSOTRoTkhld3lVMEY?oc=5)
+
+2026-12-04
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWkFaZTZ3cnYwZHQyMDVIeWtpUV9aLTFHMzVQODFjLVhjd3U1Q1EwLWVrUGxvQlVvYVMzNFlMelBrcHpJYmdta3B0QmVSOTRoTkhld3lVMEY?oc=5)
+
+---
 
 ### [流感｜3歲男童染甲流留院逾月延至今日不治 自6月起累計4名兒童死亡](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOMGpDLVI0R1lxSlhNMU9JcUZuNDNuRjRhQ2NRRHBuSGt6ckhIMGJhaF83ZDFndnFBXzhmdVR0R3Q0RmVKQ182djJ1WUVKeVlGWUlkNzF0TEhNSnh5eVRrV2hBTUF3Q2d0bjFBOE5TU2Y4T1VxRzROektZdWViV09qeHlMV2lDb1hSMEplM0dnRUdfOHVhenIycnNiRHY0YkhGSS1wOTNtV0FwMjNhRzdQSDIycGRkeWJwZEEzRU9sNFpJYnVoMW9LT19VSUFndFkzYjZzMndCZjlVVzFDellONlNBOUZ3YjQ5ZW1GeTN4NGt5RndJVzhOYnFlbDZFdDY1b1JETUlsSy1mRnhIQ2VSTHV6YTlpV0JGdHBRSkU5VVUtSTZ5SmhxR3lSMDV2YlM3QUlscVNaWnVZclpFd2VFZNIBjAFBVV95cUxQeVBndUNQck1CSk9BbzZxQU5TQW02VzFsSzJUdi1mUlZwUzlFWFJpeG9FRDBRT3JBdFg2ZDFfc09pTmVGSWhOOG9VUDZTc21ORDR2S1ZsVFRhTG5GWGdmLWhtVlBjN1gtb2xXYUYzb2w3Q2lFd0lkMHBFUWRYMEJnWjBSTWpkcHI3WmYwSg?oc=5)
 

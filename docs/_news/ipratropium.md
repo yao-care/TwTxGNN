@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Ipratropium 有什麼相關新聞？">
-<strong>Ipratropium</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Ipratropium</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（49 則）
+## 相關新聞（50 則）
+
+### [32歲女染髮後狂嘔兼支氣管炎 腎功能急跌 醫生揭兩大中毒途徑](https://news.google.com/rss/articles/CBMioANBVV95cUxQSnAxYUVPcFFJQzFNNzB4TlpSektCZE95RU5JZUJDUk9qbm9GWm1GOTYxWi1HLXlPanN2ZU5aUXB3T0pIeGpDWENVaXhqUFJ0QlJKZHpHOHdKNTNqbXkxV1BSa0JmeDZMT2ZIb2FBS1I2VXp5VEdCcDNnMnJxRmY4WmxXalExaVJDNll2Nmd4eHpPRTI4SnRXcGlGQ0VydC1tcEREbHVHZm02U04wdm9sS0hfUTVkeWhmWm9uMGRqeFlNNlFHNjNQWUhGdnJnQ2pwdXoyT0FIVmNHeEV3WkJaLS0zRG5id2dxXzY5SVhOZ1lDNFVkTEFXVnlvejN0Qldsc09TVWdueGx1U3pFTkZjbWpteG9yQ0htSmZ4MGZBbGFQazFzeGhZQ1BFQV90Wjl6TlNfeFRIZVVpR0VGdng3SjI0NGc4TkwtcW1SdFBuYWtmQnJRZ2szc1J4cEg4a3M0TE5OOG83X3NZYUp1VWJNamg2RkwtMmZ2cUxQSmtrcmdfWlJtU1VZLWpKTmlmTW5QekU0MWROY2tKYVFSRHpvYw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">支氣管炎</span>
+
+<span class="news-basis">對應：「支氣管炎」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQSnAxYUVPcFFJQzFNNzB4TlpSektCZE95RU5JZUJDUk9qbm9GWm1GOTYxWi1HLXlPanN2ZU5aUXB3T0pIeGpDWENVaXhqUFJ0QlJKZHpHOHdKNTNqbXkxV1BSa0JmeDZMT2ZIb2FBS1I2VXp5VEdCcDNnMnJxRmY4WmxXalExaVJDNll2Nmd4eHpPRTI4SnRXcGlGQ0VydC1tcEREbHVHZm02U04wdm9sS0hfUTVkeWhmWm9uMGRqeFlNNlFHNjNQWUhGdnJnQ2pwdXoyT0FIVmNHeEV3WkJaLS0zRG5id2dxXzY5SVhOZ1lDNFVkTEFXVnlvejN0Qldsc09TVWdueGx1U3pFTkZjbWpteG9yQ0htSmZ4MGZBbGFQazFzeGhZQ1BFQV90Wjl6TlNfeFRIZVVpR0VGdng3SjI0NGc4TkwtcW1SdFBuYWtmQnJRZ2szc1J4cEg4a3M0TE5OOG83X3NZYUp1VWJNamg2RkwtMmZ2cUxQSmtrcmdfWlJtU1VZLWpKTmlmTW5QekU0MWROY2tKYVFSRHpvYw?oc=5)
+
+---
+
+### [鼻塞流鼻血影響睡眠！女患上頜竇後鼻孔息肉　手術後終於通了](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWFh4TS11ZjlzbU1fUEhrR3ZPUUhNZ2V4c3MtLXhfVkQ4M2VTNTJCcjVtSzBqcVlpbTZxcXJRcVlmVFktMjBacmZKSFhSUHFScURtdEFldXpTY3NZamfSAUtBVV95cUxQa1FxZ3daVnNtNFhxMHpSMVJ5bHRoangwbko4M2ZpVGhKVUVfdW1xNXNJU3M1Uk40WnMxYUhhNm5LdFFEaGplTlFDeVE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWFh4TS11ZjlzbU1fUEhrR3ZPUUhNZ2V4c3MtLXhfVkQ4M2VTNTJCcjVtSzBqcVlpbTZxcXJRcVlmVFktMjBacmZKSFhSUHFScURtdEFldXpTY3NZamfSAUtBVV95cUxQa1FxZ3daVnNtNFhxMHpSMVJ5bHRoangwbko4M2ZpVGhKVUVfdW1xNXNJU3M1Uk40WnMxYUhhNm5LdFFEaGplTlFDeVE?oc=5)
+
+---
 
 ### [以為只是過敏竟動手術！31歲女子鼻塞數月　息肉塞住鼻腔](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KSnBkX2ZOUUhvRklMVkV5WU5FQzNVRVNfaXZId3hzQmVLVDlBYUI3UlBaU3dhSlNDZTFSRkJyZTF2Z1NPS2I1eVpfTVhleXpWOXJyOVRn0gFWQVVfeXFMTUpKcGRfZk5RSG9GSUxWRXlZTkVDM1VFU19pdkh3eHNCZUtUOUFhQjdSUFpTd2FKU0NlMVJGQnJlMXZnU09LYjV5Wl9NWGV5elY5cnI5VGc?oc=5)
 
@@ -521,16 +541,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pRjRFU3lWNU03QU01cFBORElXazNWdjZ6bUxpbmxPTFppa3RIdk5SRENKYy0yWmVsdmdOc3FSXzVDM0FBMm1qRXZmX083OHdNTlFYNFUyLUswYnZJZkhjM2JqbzY?oc=5)
-
----
-
-### [不是洗手！新研究曝1天2次「簡單好習慣」助祛感冒病符- 國際](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xVnRZOXVqa0pnbzRHMG40N1VNYmktXzc1S2hmdXpncTNiZF9kYW9yQXRJak5GclI5OUtyLVVSNXJSTDRLLVRCZzAxampRMTIzelJTWGdLWWl5MDVhSlVqeDRKX1lJNElvUjV1Tzln?oc=5)
-
-2026-11-10 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xVnRZOXVqa0pnbzRHMG40N1VNYmktXzc1S2hmdXpncTNiZF9kYW9yQXRJak5GclI5OUtyLVVSNXJSTDRLLVRCZzAxampRMTIzelJTWGdLWWl5MDVhSlVqeDRKX1lJNElvUjV1Tzln?oc=5)
 
 ---
 

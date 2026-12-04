@@ -3,9 +3,9 @@ layout: default
 title: "心血管 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。26 則新聞、1 個相關藥物。"
+description: "心血管 (cardiovascular) 的相關健康新聞報導。27 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # 心血管 (cardiovascular) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>26 則</strong>相關新聞報導，1 個相關藥物。
+<strong>心血管 (cardiovascular)</strong> 目前有 <strong>27 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（27 則）
+
+### [2026 台灣醫療科技展 / 台中榮總聚焦質子與 AI 輔助精準醫療](https://heho.com.tw/archives/390055)
+
+2026-12-04
+
+來源: [Heho健康](https://heho.com.tw/archives/390055)
+
+---
 
 ### [跳繩重新流行不是沒原因？心肺科醫師說「每分鐘120下的節奏」才是活化心血管又不傷關節的精準燃脂甜蜜點 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93alRPbzc1RHJoYW56c3dTbFdVZ2NJX094UExiWjdfZkhaR0Z4M1V3R3gzVS1LQ1A1cHVYdGUzbzJFUQ?oc=5)
 

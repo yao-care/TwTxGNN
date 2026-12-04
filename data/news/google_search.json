@@ -1,8 +1,14 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-04T00:16:19.211020+00:00",
-  "count": 35,
+  "fetched_at": "2026-12-04T13:43:03.815514+00:00",
+  "count": 28,
   "queries": [
+    "慢性B型肝炎",
+    "慢性B肝",
+    "慢性抽動症",
+    "慢性抽動障礙",
+    "慢性濾泡性結膜炎",
+    "慢性篩竇炎",
     "慢性肺心症",
     "慢性鼻竇炎",
     "慢性鼻鼻竇炎",
@@ -56,25 +62,32 @@
     "毒性絲胺酸蛋白酶抑制劑聚合病",
     "毛細胞白血病",
     "毛髮過多症",
-    "水皰型膿痂疹",
-    "汗斑",
-    "泌尿上皮癌",
-    "泌尿生殖道結核",
-    "泌尿道結核",
-    "泌尿道結石",
-    "注意力不足型過動症"
+    "水皰型膿痂疹"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "66dbbc514abc",
-      "title": "「新冠肺炎vs.鼻竇炎」症狀太像？　一圖教你秒分辨 - 三立新聞",
-      "published": "2026-12-03T12:26:27+00:00",
-      "summary": "「新冠肺炎vs.鼻竇炎」症狀太像？ 一圖教你秒分辨&nbsp;&nbsp;三立新聞",
+      "id": "38e926391bc0",
+      "title": "B肝防治邁向精準管理！醫界籲擴大表面抗原定量檢測應用 強化篩檢與治療追蹤 - UDN",
+      "published": "2026-12-01T16:00:00+00:00",
+      "summary": "B肝防治邁向精準管理！醫界籲擴大表面抗原定量檢測應用 強化篩檢與治療追蹤&nbsp;&nbsp;UDN",
       "sources": [
         {
-          "name": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11T2JPMU1RWjh4Q3pJdENKUzV5SXBrelVPYWZKY2ZRYlNFeEI1Q2RQYlFkNXJ5Q0diX2RyNmtlelcyaVVjZFdTWNIBTEFVX3lxTFBrc05TdE1MeC1LWXhOcHI5dXNTZzNWNmkyMklheHh0YzZpdUpDZ0kwcGE1SUlqUW13a3VOTGY0cmZrVTg1WHNYRERpQnQ?oc=5"
+          "name": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LcklZNERkY0txTy1tS1pXcUhHLW9QN2xHWGx3X3hoTHExY3Vac08yeEI5ZFYyUW9vWWtTSTNCVU5idkFIVkx6MTBCb0pPd29F?oc=5"
+        }
+      ],
+      "query": "慢性B型肝炎"
+    },
+    {
+      "id": "d69910089487",
+      "title": "鼻塞流鼻血影響睡眠！女患上頜竇後鼻孔息肉　手術後終於通了 - ETtoday新聞雲",
+      "published": "2026-12-03T09:47:00+00:00",
+      "summary": "鼻塞流鼻血影響睡眠！女患上頜竇後鼻孔息肉 手術後終於通了&nbsp;&nbsp;ETtoday新聞雲",
+      "sources": [
+        {
+          "name": "ETtoday新聞雲",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWFh4TS11ZjlzbU1fUEhrR3ZPUUhNZ2V4c3MtLXhfVkQ4M2VTNTJCcjVtSzBqcVlpbTZxcXJRcVlmVFktMjBacmZKSFhSUHFScURtdEFldXpTY3NZamfSAUtBVV95cUxQa1FxZ3daVnNtNFhxMHpSMVJ5bHRoangwbko4M2ZpVGhKVUVfdW1xNXNJU3M1Uk40WnMxYUhhNm5LdFFEaGplTlFDeVE?oc=5"
         }
       ],
       "query": "慢性鼻竇炎"
@@ -95,7 +108,7 @@
     {
       "id": "ccba1e163949",
       "title": "健檢報告中的EOS，你注意過嗎？萬芳醫院以衛教策展帶民眾認識嗜酸性白血球與全身發炎警訊 - Hello 醫師",
-      "published": "2026-12-01T17:18:01+00:00",
+      "published": "2026-12-01T09:29:51+00:00",
       "summary": "健檢報告中的EOS，你注意過嗎？萬芳醫院以衛教策展帶民眾認識嗜酸性白血球與全身發炎警訊&nbsp;&nbsp;Hello 醫師",
       "sources": [
         {
@@ -121,7 +134,7 @@
     {
       "id": "ca05f6859acc",
       "title": "鼻塞反覆流血 上頜竇後鼻孔息肉惹禍 | 中華日報 - LINE TODAY",
-      "published": "2026-11-27T13:22:53+00:00",
+      "published": "2026-11-27T22:25:56+00:00",
       "summary": "鼻塞反覆流血 上頜竇後鼻孔息肉惹禍 | 中華日報&nbsp;&nbsp;LINE TODAY",
       "sources": [
         {
@@ -145,14 +158,14 @@
       "query": "掉髮"
     },
     {
-      "id": "c17b42908b8a",
-      "title": "切除半身還能活？《我的奇特日常》直擊極限之下的生命韌性 - 三立新聞",
-      "published": "2026-12-03T04:18:00+00:00",
-      "summary": "切除半身還能活？《我的奇特日常》直擊極限之下的生命韌性&nbsp;&nbsp;三立新聞",
+      "id": "4c0828f3bc88",
+      "title": "切除半身還能活？《我的奇特日常》直擊極限之下的生命韌性 - 娛樂星聞",
+      "published": "2026-12-03T04:22:39+00:00",
+      "summary": "切除半身還能活？《我的奇特日常》直擊極限之下的生命韌性&nbsp;&nbsp;娛樂星聞",
       "sources": [
         {
-          "name": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBocUFOcDk5WmVjN1RZV0hSXzF2ZkYzaG1PNUxZcjZmZHN1Vi1EbWlfNHgzVm1zVmhiQ0JmOFhrV0lNLTZ5X1FfUHAxMmLSAUxBVV95cUxQaHFBTnA5OVplYzdUWVdIUl8xdmZGM2htTzVMWXI2ZmRzdVYtRG1pXzR4M1Ztc1ZoYkNCZjhYa1dJTS02eV9RX1BwMTJi?oc=5"
+          "name": "娛樂星聞",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uWnBidlVGR2VfNEptalpXLXFKWjB4U0RmWXdzUzdRcVZkSko3ZXJFNnA4cFlJeDc0LXZvQ0t3dldmSW9qbVVZQVNB0gFfQVVfeXFMTWhnT3dDMlpvMGJraW4xWTlwN3M3bVowalphVl9sZFdVOTNnQnFOWmJnWDZvcTBoUVdOZ21fZXpCUzNSSVRhXzZqM01fVzMxbkNraEFKSlhCb1Yza0JIeWc?oc=5"
         }
       ],
       "query": "掉髮"
@@ -251,7 +264,7 @@
     {
       "id": "066ccb7d588d",
       "title": "韓國Olive Young必買護髮/洗頭水10大推介！$52起護髮油／角蛋白護髮噴霧／防脫髮洗髮水 - U Travel",
-      "published": "2026-12-02T05:53:15+00:00",
+      "published": "2026-12-02T08:00:00+00:00",
       "summary": "韓國Olive Young必買護髮/洗頭水10大推介！$52起護髮油／角蛋白護髮噴霧／防脫髮洗髮水&nbsp;&nbsp;U Travel",
       "sources": [
         {
@@ -260,6 +273,19 @@
         }
       ],
       "query": "掉髮"
+    },
+    {
+      "id": "9a36cd36d75a",
+      "title": "32歲女染髮後狂嘔兼支氣管炎 腎功能急跌 醫生揭兩大中毒途徑 - 香港01",
+      "published": "2026-12-04T04:51:28+00:00",
+      "summary": "32歲女染髮後狂嘔兼支氣管炎 腎功能急跌 醫生揭兩大中毒途徑&nbsp;&nbsp;香港01",
+      "sources": [
+        {
+          "name": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxQSnAxYUVPcFFJQzFNNzB4TlpSektCZE95RU5JZUJDUk9qbm9GWm1GOTYxWi1HLXlPanN2ZU5aUXB3T0pIeGpDWENVaXhqUFJ0QlJKZHpHOHdKNTNqbXkxV1BSa0JmeDZMT2ZIb2FBS1I2VXp5VEdCcDNnMnJxRmY4WmxXalExaVJDNll2Nmd4eHpPRTI4SnRXcGlGQ0VydC1tcEREbHVHZm02U04wdm9sS0hfUTVkeWhmWm9uMGRqeFlNNlFHNjNQWUhGdnJnQ2pwdXoyT0FIVmNHeEV3WkJaLS0zRG5id2dxXzY5SVhOZ1lDNFVkTEFXVnlvejN0Qldsc09TVWdueGx1U3pFTkZjbWpteG9yQ0htSmZ4MGZBbGFQazFzeGhZQ1BFQV90Wjl6TlNfeFRIZVVpR0VGdng3SjI0NGc4TkwtcW1SdFBuYWtmQnJRZ2szc1J4cEg4a3M0TE5OOG83X3NZYUp1VWJNamg2RkwtMmZ2cUxQSmtrcmdfWlJtU1VZLWpKTmlmTW5QekU0MWROY2tKYVFSRHpvYw?oc=5"
+        }
+      ],
+      "query": "支氣管炎"
     },
     {
       "id": "3d426ed411d6",
@@ -296,19 +322,6 @@
         {
           "name": "TVBS新聞",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nUUVWbVhYWEp6ZmNaajlTTHo0WEFIUXZMeTB5Z1FCQ0N1QTYydGM2a3RUNXJ3QTdZRWJYcmpOZWYxdkdvek1aTThGZDMzTG0zT0kwMjl2elBmbnd2QXUxakxPUQ?oc=5"
-        }
-      ],
-      "query": "支氣管炎"
-    },
-    {
-      "id": "80f80a90293e",
-      "title": "美琪賴恩被前助手控告歧視與騷擾 - on.cc東網",
-      "published": "2026-12-03T01:17:37+00:00",
-      "summary": "美琪賴恩被前助手控告歧視與騷擾&nbsp;&nbsp;on.cc東網",
-      "sources": [
-        {
-          "name": "on.cc東網",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHNEdkRGUWRuS09MQTR2SmRwUnFzeDhtREp1R0M4aFhzb1FlYk9YclpWbjNKeGt0X24zNUxHVUgxSk1JcVRmNHJVbm8ydHZiSi1ZWHBtc2tYbWstekpESWVUSWRMYUdVN2NpbVpYS3BNR3UxUXAxeWd0YlRNNFVTM0l3TmxmMXE5RmxZa0NZUWtYWTkxSklF?oc=5"
         }
       ],
       "query": "支氣管炎"
@@ -392,32 +405,6 @@
       "query": "斑禿"
     },
     {
-      "id": "0d6e0e0b44c0",
-      "title": "中大與MicroSigX共同研發自閉症風險檢測技術首階段試點完成檢測結果與專科臨床評估逾九成吻合加推200免費名額 - The Chinese University of Hong Kong",
-      "published": "2026-11-30T09:09:04+00:00",
-      "summary": "中大與MicroSigX共同研發自閉症風險檢測技術首階段試點完成檢測結果與專科臨床評估逾九成吻合加推200免費名額&nbsp;&nbsp;The Chinese University of Hong Kong",
-      "sources": [
-        {
-          "name": "The Chinese University of Hong Kong",
-          "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNNjItb1A2RFdqdmM0Mnd5MHd6U0FlODE4eTRDcWM2X3Zkbk1vczFGaE45SHl3Rmd5MVhvSVBwOEZsRDllWGJRZkZBMFRVaGtING1haHJvV3ZrbXpHdWFZODdFajZvVmloTC1IbDhQNTBpcVdBMEpSbGlOdDJmalo1SFBWd2VQc1ZtUDVyUGl3TVFvbTVxNU5hWDBhbHJ6bEI1c3p2eTI4YVVkdjdHZE5iT3EzNTNCSWs1bEdJcTdHYlVITGhWVWtZT1g0X3ZlRHcyc0g4VVpYZmdaMDhUVnNQekZ4eHVMSlpIUzg1UklXUTV2LXlNdGpBS1JXMWJIZXhoWEs5TjNpM1cxLU04ZzUwNUl6WG5RZ2ZJSkhpVXF4UkxTcUhvUzR5MlphZHkyTEF0UG82SzBrQjctOXFtQUxROTRNOW5EUEZONGJscmlXWkVMRGtzUU5GYg?oc=5"
-        }
-      ],
-      "query": "新冠後遺症"
-    },
-    {
-      "id": "753890e65ecf",
-      "title": "睡滿12小時還是累！醫揭「慢性疲勞症候群」真相：女性發病率是男性2倍 | 黃天如 | 新聞 - 風傳媒",
-      "published": "2026-11-27T04:23:00+00:00",
-      "summary": "睡滿12小時還是累！醫揭「慢性疲勞症候群」真相：女性發病率是男性2倍 | 黃天如 | 新聞&nbsp;&nbsp;風傳媒",
-      "sources": [
-        {
-          "name": "風傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBX0psYTczZ0F4TjJEcXhHSjVlUVBwczA1My1VN0JDREdvWXBMU2lfUUVRNmhDUk55XzNxUlgzaHZhNHp3UENmdkVkLXJYZw?oc=5"
-        }
-      ],
-      "query": "新冠後遺症"
-    },
-    {
       "id": "5d6a49586dd6",
       "title": "AI跨界外泌體研發！佳世達集團陞醫生技開發逾30種功能型外泌體 - 壹蘋新聞網",
       "published": "2026-12-02T07:12:00+00:00",
@@ -442,84 +429,6 @@
         }
       ],
       "query": "會厭炎"
-    },
-    {
-      "id": "534d2e022d74",
-      "title": "初期感冒作病點紓緩？「溫鹽水漱喉」中醫認證有效 即睇鹽水比例 - 香港01",
-      "published": "2026-11-27T09:00:00+00:00",
-      "summary": "初期感冒作病點紓緩？「溫鹽水漱喉」中醫認證有效 即睇鹽水比例&nbsp;&nbsp;香港01",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOOG5WZGRldGx2enBLOFFKYUV0bTRpY2kwUlQ4VExELVlhd09vTFBacnJPSEpZbFdXNTB5OHlIXzJyZ2kwYk5yLUhjMngzOTJBaXNwWExDdkNpdG1acHNCNEVnMXNIYzZCR2JVbk1lUnhCc1VuVlFnTW81b0hISjAxWXpiLUNvNUNRVUlmNmF2QUxKUlE5TkstMjM2OVozYTd0UUhUcGpueEhyZUVsSWFiWVlBYTNuNEcwSkNZbk41UnRrLXMzNnQzN2gxSlZkZG1zdzZRSFFQLXBId3BEWmR0amJvd1lGYlVuakdQdThERjhJVFB1dmVZMnY3RjNJN0VLeHhseWQyTFJkdk9xMWFSQmh3Qm1SNnBmR21hXzZoS0Jyem9uTktURmc0V0Y3cHFGMGJFeFlxOG5mbGdRUnhEcXFhRTc2TnR3RmozeWJ1ZE5MUmxWWkdoMll5OXdiX3VMcFBuNFN4Um5FXy01MUROWjk5dmpyeTRENXhSUlVDejBCZ19wUnZNdVRVTjhobjc0bmlSeFZNaG5HbWpyWG53?oc=5"
-        }
-      ],
-      "query": "會厭炎"
-    },
-    {
-      "id": "84fe646ff494",
-      "title": "陳水扁醫療召集人陳順勝病逝！腎臟癌早期難察覺2警訊別輕忽 - 早安健康",
-      "published": "2026-12-02T04:00:00+00:00",
-      "summary": "陳水扁醫療召集人陳順勝病逝！腎臟癌早期難察覺2警訊別輕忽&nbsp;&nbsp;早安健康",
-      "sources": [
-        {
-          "name": "早安健康",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EYllReXgwbldQUXRidEEwQm1GU2M3aU5jeHNFTUtoYjZ6cGJjNDc0MVZLVTFFT1hUS2xTQVVQVF9CQU9Ddnc?oc=5"
-        }
-      ],
-      "query": "泌尿上皮癌"
-    },
-    {
-      "id": "63a580432e01",
-      "title": "高雄長庚雙鏡聯合微創手術締造治療新里程碑！ 雙側13公分腎結石，115分鐘完成一次性清除！ - LIFE 生活網",
-      "published": "2026-12-01T13:56:15+00:00",
-      "summary": "高雄長庚雙鏡聯合微創手術締造治療新里程碑！ 雙側13公分腎結石，115分鐘完成一次性清除！&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPYTd3UElyZkJLamM1YTJiVGtSTU42TG1JREdUSXA2Z1d0UlBtU25DazZHNmluWTlyekNwUXdmczFtbHlrSjNMYW1wejZheHBqR3FORHZQTzJUTnJoQ3Zxa25YbkJzTmNSc3A5VE5WdFA5bHA1RDZWU1lkaEZ6YXNVTWlkNUFpZVZ2c0UydFBRZVhVZFY1MU5IX2phZEVocDVjNGtsaDN5OUtTQWN5VGxZODZKRzA0ZzM5ZzdUM3J1R3RjLWpQQi1rR3h3ZDFvaUYzMEQxYXVRcWRzWFI2N2RwTWRQU0JaQTZCbnRZWWYzVDU2TEtJUHZlc09uTU1OUmY5d1pEa0xPaVBpUFFjYjdrRWh1VzRja2E0WEl5cHRMQ192aXdoY1NpbXhaZ1haNG9uMDBPbmNyWW95MmdPOG1QZjl6OFFJYjVyRmNyc1NHTS1PbW5mQ0o1YVRYWjFMN2xubS1iUHl3bXhtbnpyYXVnREVDOVo0QUp0aUVnSm1aM1hLdWpteTZ5b2x3ZEdTdmc?oc=5"
-        }
-      ],
-      "query": "泌尿道結石"
-    },
-    {
-      "id": "61f80bbe7514",
-      "title": "男性夏日的困擾 泌尿道結石的中西醫治療 - 台中慈濟醫院",
-      "published": "2026-11-30T07:28:44+00:00",
-      "summary": "男性夏日的困擾 泌尿道結石的中西醫治療&nbsp;&nbsp;台中慈濟醫院",
-      "sources": [
-        {
-          "name": "台中慈濟醫院",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5"
-        }
-      ],
-      "query": "泌尿道結石"
-    },
-    {
-      "id": "924680a29dd6",
-      "title": "喝水太少小心腎結石！軟式輸尿管鏡微創碎石 - 中華新聞雲／中華日報",
-      "published": "2026-11-27T06:53:39+00:00",
-      "summary": "喝水太少小心腎結石！軟式輸尿管鏡微創碎石&nbsp;&nbsp;中華新聞雲／中華日報",
-      "sources": [
-        {
-          "name": "中華新聞雲／中華日報",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6NWZJLTBjb0E0TE14YzQ2VEdUX1ZjRFp2NnM0bnpodklaVlk0eFhWZnRVMzctUjVSYnNUWDNXUEpXZUxUV2FGMW5PdWtPMDBKSWc?oc=5"
-        }
-      ],
-      "query": "泌尿道結石"
-    },
-    {
-      "id": "7b708e5d57d1",
-      "title": "鄭弘儀急性膀胱炎險奪命 醫：無法控制恐致命 - 中天新聞網",
-      "published": "2026-11-27T03:14:42+00:00",
-      "summary": "鄭弘儀急性膀胱炎險奪命 醫：無法控制恐致命&nbsp;&nbsp;中天新聞網",
-      "sources": [
-        {
-          "name": "中天新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55Y1B5TnZwNXFzNnYwWjVOdlhENmlGWGtiN21HaU9KZ1p3b0Y0NVdxMy1idXFWZkJkZnJfZ1VDeTN5aWZZQ3RmbGg5RjVOeEg5YjN3?oc=5"
-        }
-      ],
-      "query": "泌尿道結石"
     }
   ]
 }

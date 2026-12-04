@@ -3,7 +3,7 @@ layout: default
 title: "焦慮 (anxiety) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮 (anxiety) 的相關健康新聞報導。11 則新聞、3 個相關藥物。"
+description: "焦慮 (anxiety) 的相關健康新聞報導。12 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="焦慮 (anxiety) 有什麼相關新聞？">
-<strong>焦慮 (anxiety)</strong> 目前有 <strong>11 則</strong>相關新聞報導，3 個相關藥物。
+<strong>焦慮 (anxiety)</strong> 目前有 <strong>12 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [2026 台灣醫療科技展 / 從心理健康到精準治療，經濟部展現創新成果！16 項前瞻醫療科技一次看](https://heho.com.tw/archives/389985)
+
+2026-12-04
+
+來源: [Heho健康](https://heho.com.tw/archives/389985)
+
+---
 
 ### [健康日曆｜心寬一寸，病退一丈](https://heho.com.tw/archives/389811)
 

@@ -37,9 +37,19 @@ last_modified_at: 2026-12-04
 
 ## 相關新聞（50 則）
 
+### [2026 台灣醫療科技展 / 台中榮總聚焦質子與 AI 輔助精準醫療](https://heho.com.tw/archives/390055)
+
+2026-12-04 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390055)
+
+---
+
 ### [常覺得「身體熱熱的」！他拖9個月暴瘦　醫一照竟是胰臟癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
 
-2026-12-03 <span class="news-drug-tag">Pimozide</span> <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span>
+2026-12-03 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span> <span class="news-drug-tag">Pimozide</span>
 
 <span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）；「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
@@ -47,7 +57,7 @@ last_modified_at: 2026-12-04
 
 ---
 
-### [第 10 屆台灣醫療科技展 / 花蓮慈濟「精準．全人．中西智慧醫療」一次看](https://heho.com.tw/archives/389967)
+### [2026 台灣醫療科技展 / 花蓮慈濟「精準．全人．中西智慧醫療」一次看](https://heho.com.tw/archives/389967)
 
 2026-12-03 <span class="news-indication-tag">腫瘤</span>
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2NXpWMk0zNGpyekJ3dzdhZG1MUzAwZlF3WDB5RmlZWW90a0lwZHFPQzJFRUlFOXVvakFTc2lOaTd1RHlzVEE?oc=5)
-
----
-
-### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOUkl6MThBa1BjNnVvNjNQcHVnTGowQkhQV1p5MjNtbVdzX0tZSnBYTkR4bExTZkxLRE9iZFMwVjVGZmJ4VHB1b2hPbno2TzNRWTBaUjhkX1c2VjJFaGZkdXRQbW5VRFXSAWdBVV95cUxQTlJJejE4QWtQYzZ1bzYzUHB1Z0xqMEJIUFdaeTIzbW1Xc19LWUpwWE5EeGxMU2ZMS0RPYmRTMFY1RmZieFRwdW9oT256Nk8zUVkwWlI4ZF9XNlYyRWhmZHV0UG1uVURV?oc=5)
-
-2026-11-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">低血鉀</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOUkl6MThBa1BjNnVvNjNQcHVnTGowQkhQV1p5MjNtbVdzX0tZSnBYTkR4bExTZkxLRE9iZFMwVjVGZmJ4VHB1b2hPbno2TzNRWTBaUjhkX1c2VjJFaGZkdXRQbW5VRFXSAWdBVV95cUxQTlJJejE4QWtQYzZ1bzYzUHB1Z0xqMEJIUFdaeTIzbW1Xc19LWUpwWE5EeGxMU2ZMS0RPYmRTMFY1RmZieFRwdW9oT256Nk8zUVkwWlI4ZF9XNlYyRWhmZHV0UG1uVURV?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aDJvSmtpZzF4YzdXbmd1cUN0YVZlTGhBZlpwWWx5YzgyMkYzallQaGJkbjhCOGdUOHh2X0wwVDhUOTlBUjRWXzdiZlF1VzRDZGc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。29 則新聞、1 個相關藥物。"
+description: "中風 (stroke) 的相關健康新聞報導。31 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # 中風 (stroke) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>29 則</strong>相關新聞報導，1 個相關藥物。
+<strong>中風 (stroke)</strong> 目前有 <strong>31 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（31 則）
+
+### [2026 台灣醫療科技展 / 彰基展現 AI 搶救腦中風、精準治癌臨床成果](https://heho.com.tw/archives/390065)
+
+2026-12-04
+
+來源: [Heho健康](https://heho.com.tw/archives/390065)
+
+---
+
+### [突然頭暈好想吐！這5種狀況都可能導致暈眩](https://heho.com.tw/archives/334934)
+
+2026-12-04
+
+來源: [Heho健康](https://heho.com.tw/archives/334934)
+
+---
 
 ### [獨/印尼看護深夜落跑！顧85歲中風嬤僅1月 領完薪2天消失 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94QmFBbGdVSHNBMm9IZ1lDaGkyRDdLMzV4TzZmSmpURFNHM1U1N2p1aVFSVmFkeDZ5OXlJdHBCTFdZaDZhOGgwTjI5VG0tZUJZYVhrYndR?oc=5)
 

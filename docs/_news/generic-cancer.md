@@ -49,6 +49,14 @@ last_modified_at: 2026-12-04
 
 ## 相關新聞（50 則）
 
+### [2026 台灣醫療科技展 / 台中榮總聚焦質子與 AI 輔助精準醫療](https://heho.com.tw/archives/390055)
+
+2026-12-04
+
+來源: [Heho健康](https://heho.com.tw/archives/390055)
+
+---
+
 ### [常覺得「身體熱熱的」！他拖9個月暴瘦　醫一照竟是胰臟癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
 
 2026-12-03
@@ -57,7 +65,7 @@ last_modified_at: 2026-12-04
 
 ---
 
-### [第 10 屆台灣醫療科技展 / 花蓮慈濟「精準．全人．中西智慧醫療」一次看](https://heho.com.tw/archives/389967)
+### [2026 台灣醫療科技展 / 花蓮慈濟「精準．全人．中西智慧醫療」一次看](https://heho.com.tw/archives/389967)
 
 2026-12-03
 
@@ -369,6 +377,14 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [健康網》想打造抗癌體質先顧微血管！ 醫揭運動、飲食等6大原則](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HWks2X2pxelpDRzRvVjMwNnA1T21rN3lUY19JQU1hOTNaVGMxaXp2UWdPVTV2a3JFV3IxakZkalczNjRQZmNVXzdKN0FiRDFFNVNTeVNKWFVwQXU3b0cwZS1LOHQ?oc=5)
+
+2026-11-29
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HWks2X2pxelpDRzRvVjMwNnA1T21rN3lUY19JQU1hOTNaVGMxaXp2UWdPVTV2a3JFV3IxakZkalczNjRQZmNVXzdKN0FiRDFFNVNTeVNKWFVwQXU3b0cwZS1LOHQ?oc=5)
+
+---
+
 ### [David Sinclair 的抗老研究更新：人類老化逆轉、癌症治癒與AI 藥物開發#317｜Peter Diamandis - BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXM0FkR0MxTmowaGNRY2RMNlNVNWp2N1lrRDhiaGlyUEZhVEh6SHgtQXpBU1F1MFBSUFRKVmwyY21xbWZuWWhfUldaWG5lTm9RNktEaVpwZ0Exc3ZiZjZCOU84RQ?oc=5)
 
 2026-11-29
@@ -430,22 +446,6 @@ last_modified_at: 2026-12-04
 2026-11-27
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kNEdXbVBkQ3VsVmwzTFhDUHZvQTBXQ1FMbnhiR3I1S090NDhvekpnZHVsUXptbVlveEtIeEc5NkM1OEtrcThZNDNuYmdvcEV3LTJjbFdhZE1rdEVhUUHSAUtBVV95cUxPNFJmVHNlV3BienJoM2dpcGJiYzB6WTEwWUtNdnlJc04xai12c2hDU2FoaGlYVjFGdFphNnZsRHNUd1dIUlRfTjJacGM?oc=5)
-
----
-
-### [這個腫瘤很隱蔽！上腹不適別只當成胃病（美中报导）](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFdIYVp6REJFMWZmc3oyT2lKZ0pzQWQ2OXNxQUZJSVZ1RUNCSnV1MENqTGZMSnJqcFg2d2Qwanh4WURUNGpmVTNtU0xZMGdSa0R3ZzRuUU5xSVdrNzlNS2tSd1F5ZTMtdzc4WkN5bkdxWlQ1NE1ETkt5d01jOE9jQjNTQVpoUS1pQnAxRHln?oc=5)
-
-2026-11-26
-
-來源: [美中報導](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFdIYVp6REJFMWZmc3oyT2lKZ0pzQWQ2OXNxQUZJSVZ1RUNCSnV1MENqTGZMSnJqcFg2d2Qwanh4WURUNGpmVTNtU0xZMGdSa0R3ZzRuUU5xSVdrNzlNS2tSd1F5ZTMtdzc4WkN5bkdxWlQ1NE1ETkt5d01jOE9jQjNTQVpoUS1pQnAxRHln?oc=5)
-
----
-
-### [2026癌症進展報告：40%的癌症，本可以避免，關鍵在這8件事（美中报导）](https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1otenZUTF9OOEJ3NFM5LUdqVE96S2NKc3Y3Z0ZRekhZb3RkeExPOU9NZGI5SWtfM1dua0tUZEQxVWNyMXVxNHY5ZDlKcUllUGJPQTRlalowcVdpNlVWVjMyUzdjWmRBNzFLd3hwN1JVSHQ0eThsQmt4WWhSdE1MMVZTYkFNWU1jSm51YnRn?oc=5)
-
-2026-11-26
-
-來源: [美中報導](https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1otenZUTF9OOEJ3NFM5LUdqVE96S2NKc3Y3Z0ZRekhZb3RkeExPOU9NZGI5SWtfM1dua0tUZEQxVWNyMXVxNHY5ZDlKcUllUGJPQTRlalowcVdpNlVWVjMyUzdjWmRBNzFLd3hwN1JVSHQ0eThsQmt4WWhSdE1MMVZTYkFNWU1jSm51YnRn?oc=5)
 
 ---
 
