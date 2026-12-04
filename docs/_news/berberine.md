@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Berberine 的相關健康新聞報導。原適應症：痢疾菌、大腸菌、葡萄球菌、沙門氏腸內球菌、鏈球菌、變形菌等細菌性腹瀉、腸炎。預測適應症 10 個。"
 permalink: /news/berberine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Berberine 相關新聞
@@ -45,6 +45,16 @@ last_modified_at: 2026-12-03
 
 ## 相關新聞（50 則）
 
+### [常覺得「身體熱熱的」！他拖9個月暴瘦　醫一照竟是胰臟癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
+
+2026-12-03 <span class="news-drug-tag">Pimozide</span> <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）；「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
+
+---
+
 ### [第 10 屆台灣醫療科技展 / 花蓮慈濟「精準．全人．中西智慧醫療」一次看](https://heho.com.tw/archives/389967)
 
 2026-12-03 <span class="news-indication-tag">腫瘤</span>
@@ -82,6 +92,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「腹瀉」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXFNNm5pekd0MDNOaFU2OXg5d1dCTWtCZXRtRUJ3QUNMTV9GZ3JERHQ3bHlRci1qVHFkZTdjcU02em1rNVdoajV5VE5rZEVFbkJienBSRDhCem9DTmF5NnB1Q2VrSjQ0dUdNbVV6RmZJdnFwVzBiWVdscHJKR04xNGhxeVFvUExtNHdMeXdpSk56Q0RHTndkUi0yRmxBNGx4R09IbjZmd0tCOXVqSHNVTnNTY2k2WXFVRjdDbXN6endpY1UyMUtkdTBtdFk3Yi1Ma0FFcmVjbzRLVDhCRWticU42bElGY1BXb3FzTDJFY3hYeXpJdWE4NW1hQjdwM2tsYWctSXZKOUowdE0?oc=5)
+
+---
+
+### [感冒吃維生素C 效果有限 過量恐腹瀉](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「腹瀉」→ 原適應症</span>
+
+來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ba25rNmNIOEdMTmRJUkJ1UWxyQTFxcjIxSzVJOGFVcGJ6RVc2ZVhpMHNFcGgxd2RhY2FrSzQ5Q2YtMXVSS2xnZ2dYRTZHMHN6dm5J?oc=5)
-
----
-
-### [健康幣兌換開跑！12月1日新制一表看 11項癌症與血脂新藥納健保](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvMnEtdFI4NHd5ejAzeURkcWhnclg4Ql9uRnphdm1HbW05eVppdnBLQXhEQzdra2UtV2xweW9YWlhuS185SjRhcGRobw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [鉅亨網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvMnEtdFI4NHd5ejAzeURkcWhnclg4Ql9uRnphdm1HbW05eVppdnBLQXhEQzdra2UtV2xweW9YWlhuS185SjRhcGRobw?oc=5)
-
----
-
-### [明知兒子有癌症卻不予治療 密蘇里媽媽被控謀殺](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNRUdlTkJGYjhaXzlMU1R0dkw3ZjNpT2VnM2JaM08yTjFFZGFaLXdxdWprZERaak4wOTF3d3kzN0VtRzg2SGt2ZjFwaFR1a19XTEliOHVRT0IxXzVUZVhHT25B0gFnQVVfeXFMTnhhUFhrZEVDME84YlA2M0Itd0N1cmFURVNtOWZwUk16WkttaG5NeVk2dGhreDhLVFh5aHBIdzNLMEdwLUZVVzM2YnA3ak5KU0NRZ2ZNRV9rdkVMNmNFcG42cnlwRXNMcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNRUdlTkJGYjhaXzlMU1R0dkw3ZjNpT2VnM2JaM08yTjFFZGFaLXdxdWprZERaak4wOTF3d3kzN0VtRzg2SGt2ZjFwaFR1a19XTEliOHVRT0IxXzVUZVhHT25B0gFnQVVfeXFMTnhhUFhrZEVDME84YlA2M0Itd0N1cmFURVNtOWZwUk16WkttaG5NeVk2dGhreDhLVFh5aHBIdzNLMEdwLUZVVzM2YnA3ak5KU0NRZ2ZNRV9rdkVMNmNFcG42cnlwRXNMcw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pimozide 的相關健康新聞報導。原適應症：精神病狀態。預測適應症 10 個。"
 permalink: /news/pimozide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Pimozide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Pimozide 有什麼相關新聞？">
-<strong>Pimozide</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Pimozide</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [常覺得「身體熱熱的」！他拖9個月暴瘦　醫一照竟是胰臟癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
+
+2026-12-03 <span class="news-drug-tag">Pimozide</span> <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「活潑」→ 新聞提到本藥</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
+
+---
 
 ### [健康網》50歲後沒變胖突罹糖尿病 網紅醫揭胰臟癌隱藏7警訊](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZZFVXUjlkN3NJNk80bnM2dU1WZ3ltVjFmZ0FrME43ZlhOaUFpMjhoNUZwR2ZfVVR0dXVGWk5WZWFUSUhaajBOWXBCakNub0tmQVUxOVVYNzJjMFZqaFY0aEE4bmI?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "焦慮 (anxiety) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮 (anxiety) 的相關健康新聞報導。10 則新聞、3 個相關藥物。"
+description: "焦慮 (anxiety) 的相關健康新聞報導。11 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="焦慮 (anxiety) 有什麼相關新聞？">
-<strong>焦慮 (anxiety)</strong> 目前有 <strong>10 則</strong>相關新聞報導，3 個相關藥物。
+<strong>焦慮 (anxiety)</strong> 目前有 <strong>11 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [健康日曆｜心寬一寸，病退一丈](https://heho.com.tw/archives/389811)
+
+2026-12-03
+
+來源: [Heho健康](https://heho.com.tw/archives/389811)
+
+---
 
 ### [身價上億，卻有金錢焦慮？「最窮的富人」多尷尬：工作不划算、退休不夠花](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yb0c2RXdBRzNwYzBXc1p0Mlp3RzczeUhtR0VDRVlEYS1DT0NZNzdOaFdRVmV5OXM2Q19mSzdTYTRldFJsR1JEV0xRT0Rta1BjQnc5MGNCUWRFTlRjekMtSg?oc=5)
 

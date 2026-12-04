@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Docetaxel 的相關健康新聞報導。原適應症：抗癌藥。; 乳癌、非小細胞肺癌、前列腺癌、頭頸癌、胃腺癌。; 抗乳癌、非小細胞肺癌、前列腺癌藥物。;...。預測適應症 7 個。"
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Docetaxel 相關新聞
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-03
 </div>
 
 ## 相關新聞（50 則）
+
+### [常覺得「身體熱熱的」！他拖9個月暴瘦　醫一照竟是胰臟癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
+
+2026-12-03 <span class="news-drug-tag">Pimozide</span> <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）；「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
+
+---
+
+### [甜食吃太多恐增加乳癌風險？最新研究揭：每週攝取超過2次，罹癌風險恐上升28%](https://news.google.com/rss/articles/CBMihgFBVV95cUxNeERUMl9YYnBfWmIwMVBUNFExcVBuVzZJMENRY2pURFEwVjd4aHpNWHpCZ24tUkp3aGpMSFVXakVYa1BVRzl2eVJ1NEtGYkhQOXBURGZpRy1UbGd0c1JhQzJZRDcxejlBQkZFVjVwekJCRmNKNmgwUmdjMFpaNFFVblhOTGRjZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [ELLE](https://news.google.com/rss/articles/CBMihgFBVV95cUxNeERUMl9YYnBfWmIwMVBUNFExcVBuVzZJMENRY2pURFEwVjd4aHpNWHpCZ24tUkp3aGpMSFVXakVYa1BVRzl2eVJ1NEtGYkhQOXBURGZpRy1UbGd0c1JhQzJZRDcxejlBQkZFVjVwekJCRmNKNmgwUmdjMFpaNFFVblhOTGRjZw?oc=5)
+
+---
 
 ### [第 10 屆台灣醫療科技展 / 花蓮慈濟「精準．全人．中西智慧醫療」一次看](https://heho.com.tw/archives/389967)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
 
 來源: [TCnews慈善新聞網](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RTTlYanZ5bDB0czVtQ0hmS2lmSFRKNURFZGFoazA0SWJWOFptU3ZuQ29DQ1V3QnpRb0tTN281OEJ6M09tLVdHOTVZbVNVeVRqSXQ2UF9KT1lpa19aMllB?oc=5)
-
----
-
-### [美研究：瘦瘦針 乳癌術後復發風險低27%](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zLTBJT2xkVDZBbWtzUDBraFlzaGVaUXJlTHdlY0NUZHNyakR4VGVvb0JYYzRLZ2ZSZEFnd3o4OUVWaXkwRkJQRGJQTFN1b2Z4NkE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zLTBJT2xkVDZBbWtzUDBraFlzaGVaUXJlTHdlY0NUZHNyakR4VGVvb0JYYzRLZ2ZSZEFnd3o4OUVWaXkwRkJQRGJQTFN1b2Z4NkE?oc=5)
-
----
-
-### [【23:31 即時新聞】Summit Therapeutics(SMMT) 暴漲80%：肺癌新藥試驗優於現行標準療法激勵股價](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUdhVkpXdXE3UnRUN1BXMWliSmM2TThLWkE4czlVNHdCN21taUJlaWl6c2VyRU5zODZtS1kwaElNa0U0dGFjRDBpUjFqWVo3aGxSREtOSUQ2WVhDMWRheDRfSUl0NU1HaG9OckdQMEFkRGlEc29VWEY3ZTgwcVJpanV5dHZRYUxGcWZlVFd3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUdhVkpXdXE3UnRUN1BXMWliSmM2TThLWkE4czlVNHdCN21taUJlaWl6c2VyRU5zODZtS1kwaElNa0U0dGFjRDBpUjFqWVo3aGxSREtOSUQ2WVhDMWRheDRfSUl0NU1HaG9OckdQMEFkRGlEc29VWEY3ZTgwcVJpanV5dHZRYUxGcWZlVFd3?oc=5)
 
 ---
 

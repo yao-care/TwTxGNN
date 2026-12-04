@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Naphazoline 的相關健康新聞報導。原適應症：交感神經藥（血管收縮藥）。預測適應症 10 個。"
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 ---
 
 # Naphazoline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Naphazoline 有什麼相關新聞？">
-<strong>Naphazoline</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Naphazoline</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [梳頭狂掉髮？醫揭雄性禿搶救關鍵](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
+
+---
 
 ### [脫髮不只因遺傳！專家揭3食物恐加速掉髮 要少吃烏冬麵+薑助改善](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Da1FtTF84ZERvLThYSE9jelkxdzJ3QlFWemdib016OVhyWGlXUXRKNjhybENTVVUyRHQ0LW1oNVY5djRXbVUtZmNlaTlFQQ?oc=5)
 

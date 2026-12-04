@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Paclitaxel 的相關健康新聞報導。原適應症：晚期卵巢癌、腋下淋巴轉移之乳癌，作為接續含杜薩魯比辛（DOXORUBICIN）在內之輔助化學療法、已...。預測適應症 2 個。"
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Paclitaxel 相關新聞
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-03
 </div>
 
 ## 相關新聞（50 則）
+
+### [甜食吃太多恐增加乳癌風險？最新研究揭：每週攝取超過2次，罹癌風險恐上升28%](https://news.google.com/rss/articles/CBMihgFBVV95cUxNeERUMl9YYnBfWmIwMVBUNFExcVBuVzZJMENRY2pURFEwVjd4aHpNWHpCZ24tUkp3aGpMSFVXakVYa1BVRzl2eVJ1NEtGYkhQOXBURGZpRy1UbGd0c1JhQzJZRDcxejlBQkZFVjVwekJCRmNKNmgwUmdjMFpaNFFVblhOTGRjZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [ELLE](https://news.google.com/rss/articles/CBMihgFBVV95cUxNeERUMl9YYnBfWmIwMVBUNFExcVBuVzZJMENRY2pURFEwVjd4aHpNWHpCZ24tUkp3aGpMSFVXakVYa1BVRzl2eVJ1NEtGYkhQOXBURGZpRy1UbGd0c1JhQzJZRDcxejlBQkZFVjVwekJCRmNKNmgwUmdjMFpaNFFVblhOTGRjZw?oc=5)
+
+---
 
 ### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQOXdNZU4yX0VkNzFKQndiYzBXdHlMLW9aS1lYZlNzLVNwOTY0SnNpbkpBUWxsM1U0ZjNmTTQ5UUowcDUzZXJrV0VWcmpxMDhqRE5oNlNsc1ZiR0dWOEtRVzgwMk9qelBjMjZKRE5iWXI4QUp0Nzd3RWlXRk5hcDhqTkxxdGZWOXppSV9nbklQSUlBSU1HUFNjYTg1dDdLSlFyQWVVN3ZidVVwbXE2TVdkeXBkaWwxWFVsMFV3eGZLcGRNU05rTXJrLU92SzNxRURqaDdYZ2Qza2d4VVBqZFFyRFBQT0JNUWt3eE5BRzNOdi03RDRPMXp6MHhuR2lHTkZyMlhQTWlHU0hHWWhtaWV0a2JudjdKZEIyaFAwWmZDcEtkeXhZcXBRRFlLRm1FVkg0LWVrWUxvVURiN2EySXg4cU9fNmVHeTVZcWJMTnFfa0pmQ1drTUNNY1Z6Uk1ZZmM?oc=5)
-
----
-
-### [東森深度周報／塑膠微粒可能致癌 攝護腺、乳癌機率高](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WUmhjdlFweURNdW1UNHo0MG9NazNlSEpYcGtBcW5LbzVabXlDYlB5ekV0TjJKWlUtOGhTZE51UUE2YW9kMEwxZklESlVueHdyWkFhTA?oc=5)
-
-2026-11-15 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WUmhjdlFweURNdW1UNHo0MG9NazNlSEpYcGtBcW5LbzVabXlDYlB5ekV0TjJKWlUtOGhTZE51UUE2YW9kMEwxZklESlVueHdyWkFhTA?oc=5)
 
 ---
 

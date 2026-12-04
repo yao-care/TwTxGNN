@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Isosorbide dinitrate 有什麼相關新聞？">
-<strong>Isosorbide dinitrate</strong> 目前有 <strong>38 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Isosorbide dinitrate</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/isosorbide-dinitrate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（38 則）
+## 相關新聞（39 則）
+
+### [梳頭狂掉髮？醫揭雄性禿搶救關鍵](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
+
+---
 
 ### [跳繩重新流行不是沒原因？心肺科醫師說「每分鐘120下的節奏」才是活化心血管又不傷關節的精準燃脂甜蜜點 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93alRPbzc1RHJoYW56c3dTbFdVZ2NJX094UExiWjdfZkhaR0Z4M1V3R3gzVS1LQ1A1cHVYdGUzbzJFUQ?oc=5)
 

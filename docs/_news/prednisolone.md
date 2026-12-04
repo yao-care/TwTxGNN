@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone 的相關健康新聞報導。原適應症：風濕性疾患、支氣管氣喘、腎炎症候群、過敏性皮膚疾患。預測適應症 9 個。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Prednisolone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Prednisolone 有什麼相關新聞？">
-<strong>Prednisolone</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Prednisolone</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/prednisolone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（22 則）
+
+### [網民實測「最見效養髮洗頭水」！HK$148起入手：連鬼剃頭都救到！ - U Beauty](https://news.google.com/rss/articles/CBMinwNBVV95cUxQUmthX3JUZG4xVUt2VHRFNmhUMlVna3hhOXc2YmVWQVZnYTFuamxNcUJpeFBDN2ZfZFhOZV9LWFdWeEpUS1l2cnFDYUtTdFB0LWplNVBRckJIS053ZXdmd05TRkdrcDdtQ21GS3RpT1EtU0xhUXV3ek5yc1p4UmVKdWpSTzVIS0FGdTdraXEtXzd2X3gxTTdiblRId0xPNnlhU2hhaExKbGtWU2g2bE9YeEtzSFlnMmFBaXhDUlJqelV6N2w1YUhybkJlZ05Ic19CeUpSeVpEay1fZ2ZyQnIwb09oa2dtYXk0SVBvWXhNbUJ4aWVoMnRWTXZ5bF9ZS1U3aGMzRDBxRHJnclBfQTUybWRGRjVwS21SYURQMGRTdmhWM1A4Q1owLVF3VjNqUUZEMGs1OW5fQkJseEVxWmo1NWljczdadnlWWElfSl9DVTQ1a1l3dVBBU203UERXMldFTUp3RUdYV3RxSHdSY3NmM2ZmXzFJUTNMMUhqd1BSclhJVU1WSWpuZE5qVVVPMWlmaW13cm9LQ2E0R1diZUdr?oc=5)
+
+2026-12-03 <span class="news-indication-tag">鬼剃頭</span>
+
+<span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [U Beauty](https://news.google.com/rss/articles/CBMinwNBVV95cUxQUmthX3JUZG4xVUt2VHRFNmhUMlVna3hhOXc2YmVWQVZnYTFuamxNcUJpeFBDN2ZfZFhOZV9LWFdWeEpUS1l2cnFDYUtTdFB0LWplNVBRckJIS053ZXdmd05TRkdrcDdtQ21GS3RpT1EtU0xhUXV3ek5yc1p4UmVKdWpSTzVIS0FGdTdraXEtXzd2X3gxTTdiblRId0xPNnlhU2hhaExKbGtWU2g2bE9YeEtzSFlnMmFBaXhDUlJqelV6N2w1YUhybkJlZ05Ic19CeUpSeVpEay1fZ2ZyQnIwb09oa2dtYXk0SVBvWXhNbUJ4aWVoMnRWTXZ5bF9ZS1U3aGMzRDBxRHJnclBfQTUybWRGRjVwS21SYURQMGRTdmhWM1A4Q1owLVF3VjNqUUZEMGs1OW5fQkJseEVxWmo1NWljczdadnlWWElfSl9DVTQ1a1l3dVBBU203UERXMldFTUp3RUdYV3RxSHdSY3NmM2ZmXzFJUTNMMUhqd1BSclhJVU1WSWpuZE5qVVVPMWlmaW13cm9LQ2E0R1diZUdr?oc=5)
+
+---
+
+### [邁威生物(02493.HK)9MW5211注射液獲批斑禿臨床試驗](https://news.google.com/rss/articles/CBMicEFVX3lxTE9rMnFDLUdBYUdVYzNJdnhvSXlrYTdUVHgtYjFlRFdiX1dQMXdDZ1ZfU0xadDhTVXVqRnVRc2NqR3RYa3JBMnExbE9RUkpMQlJWMkVvUERtNW10cEpVbU5zc0RjNHRPQmZwdWU4T2JwUkc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">斑禿</span>
+
+<span class="news-basis">對應：「斑禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMicEFVX3lxTE9rMnFDLUdBYUdVYzNJdnhvSXlrYTdUVHgtYjFlRFdiX1dQMXdDZ1ZfU0xadDhTVXVqRnVRc2NqR3RYa3JBMnExbE9RUkpMQlJWMkVvUERtNW10cEpVbU5zc0RjNHRPQmZwdWU4T2JwUkc?oc=5)
+
+---
+
+### [邁威生物-B(02493)：9MW5211注射液用於斑禿適應症的臨牀試驗申請獲得批准 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFB4dkRyb3N5Y1BTQmp4QVVCbi1qYzNCZlRRamlsUHdPS2NwUlREcHlGbHo0T1kxU2RiZ2FybWdBTXJ5aHRVN1pBRmllM2VFek83NDY3OS04Sk9KSXFSbGNlTV85a1JOTVkzdng1b1d1ZGM?oc=5)
+
+2026-12-02 <span class="news-indication-tag">斑禿</span>
+
+<span class="news-basis">對應：「斑禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFB4dkRyb3N5Y1BTQmp4QVVCbi1qYzNCZlRRamlsUHdPS2NwUlREcHlGbHo0T1kxU2RiZ2FybWdBTXJ5aHRVN1pBRmllM2VFek83NDY3OS04Sk9KSXFSbGNlTV85a1JOTVkzdng1b1d1ZGM?oc=5)
+
+---
 
 ### [中國邁威生物9MW5211斑禿適應症獲准臨床，為全球首個靶向該分子候選藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE90cW9TVzFZcGppa1A4VUlpV1VxdjZKTHlWZW5lLThNajVaOU1wQlRNbndpM2o5QmFxU1BIaVVzeUtmalRHSk5FV2w4V2E4cEhkWEFNWmZnWUh6MFhUckxsbWszZzJ4elV1eU8wYXVVc1VuVDJrWl9DRjhR?oc=5)
 

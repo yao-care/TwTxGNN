@@ -3,9 +3,9 @@ layout: default
 title: "失眠 (insomnia (disease)) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia (disease)) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
+description: "失眠 (insomnia (disease)) 的相關健康新聞報導。12 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia (disease)) 有什麼相關新聞？">
-<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
+<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>12 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [[心得]遺傳失眠體質 分享GABA+甘胺酸鎂還有色胺酸吃後心得](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zXzk4N0tneXkzcHdwZG44OXhtcUJuSk9rX25aQWk3aWt0Vkt0YWs2Uzhod09tQUJGM0pJbmg5YXFDQUhOcm8yNndRaVFpTDVuQ1NPQ1RLWmJDWjU5MWhCbzE3SDhNWUU?oc=5)
+
+2026-12-03
+
+來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zXzk4N0tneXkzcHdwZG44OXhtcUJuSk9rX25aQWk3aWt0Vkt0YWs2Uzhod09tQUJGM0pJbmg5YXFDQUhOcm8yNndRaVFpTDVuQ1NPQ1RLWmJDWjU5MWhCbzE3SDhNWUU?oc=5)
+
+---
 
 ### [失眠10年睡不好！退休教授睡前「改吃1水果」 3個月後戒掉安眠藥](https://news.google.com/rss/articles/CBMiTEFVX3lxTFByTHlvU3dEblJlamk5M0R3M2FRVDNzaU9EVDYxNy1mWnpiU0VxU0MxeDMxUkF3SlFBWUJhS1pRNEYzWmtsVDJxU0NyLW4?oc=5)
 

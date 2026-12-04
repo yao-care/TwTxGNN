@@ -3,9 +3,9 @@ layout: default
 title: "流感 (influenza) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "流感 (influenza) 的相關健康新聞報導。40 則新聞、2 個相關藥物。"
+description: "流感 (influenza) 的相關健康新聞報導。45 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # 流感 (influenza) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="流感 (influenza) 有什麼相關新聞？">
-<strong>流感 (influenza)</strong> 目前有 <strong>40 則</strong>相關新聞報導，2 個相關藥物。
+<strong>流感 (influenza)</strong> 目前有 <strong>45 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,53 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 相關新聞（40 則）
+## 相關新聞（45 則）
+
+### [流感｜3歲男童染甲流留院逾月延至今日不治 自6月起累計4名兒童死亡](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOMGpDLVI0R1lxSlhNMU9JcUZuNDNuRjRhQ2NRRHBuSGt6ckhIMGJhaF83ZDFndnFBXzhmdVR0R3Q0RmVKQ182djJ1WUVKeVlGWUlkNzF0TEhNSnh5eVRrV2hBTUF3Q2d0bjFBOE5TU2Y4T1VxRzROektZdWViV09qeHlMV2lDb1hSMEplM0dnRUdfOHVhenIycnNiRHY0YkhGSS1wOTNtV0FwMjNhRzdQSDIycGRkeWJwZEEzRU9sNFpJYnVoMW9LT19VSUFndFkzYjZzMndCZjlVVzFDellONlNBOUZ3YjQ5ZW1GeTN4NGt5RndJVzhOYnFlbDZFdDY1b1JETUlsSy1mRnhIQ2VSTHV6YTlpV0JGdHBRSkU5VVUtSTZ5SmhxR3lSMDV2YlM3QUlscVNaWnVZclpFd2VFZNIBjAFBVV95cUxQeVBndUNQck1CSk9BbzZxQU5TQW02VzFsSzJUdi1mUlZwUzlFWFJpeG9FRDBRT3JBdFg2ZDFfc09pTmVGSWhOOG9VUDZTc21ORDR2S1ZsVFRhTG5GWGdmLWhtVlBjN1gtb2xXYUYzb2w3Q2lFd0lkMHBFUWRYMEJnWjBSTWpkcHI3WmYwSg?oc=5)
+
+2026-12-03
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOMGpDLVI0R1lxSlhNMU9JcUZuNDNuRjRhQ2NRRHBuSGt6ckhIMGJhaF83ZDFndnFBXzhmdVR0R3Q0RmVKQ182djJ1WUVKeVlGWUlkNzF0TEhNSnh5eVRrV2hBTUF3Q2d0bjFBOE5TU2Y4T1VxRzROektZdWViV09qeHlMV2lDb1hSMEplM0dnRUdfOHVhenIycnNiRHY0YkhGSS1wOTNtV0FwMjNhRzdQSDIycGRkeWJwZEEzRU9sNFpJYnVoMW9LT19VSUFndFkzYjZzMndCZjlVVzFDellONlNBOUZ3YjQ5ZW1GeTN4NGt5RndJVzhOYnFlbDZFdDY1b1JETUlsSy1mRnhIQ2VSTHV6YTlpV0JGdHBRSkU5VVUtSTZ5SmhxR3lSMDV2YlM3QUlscVNaWnVZclpFd2VFZNIBjAFBVV95cUxQeVBndUNQck1CSk9BbzZxQU5TQW02VzFsSzJUdi1mUlZwUzlFWFJpeG9FRDBRT3JBdFg2ZDFfc09pTmVGSWhOOG9VUDZTc21ORDR2S1ZsVFRhTG5GWGdmLWhtVlBjN1gtb2xXYUYzb2w3Q2lFd0lkMHBFUWRYMEJnWjBSTWpkcHI3WmYwSg?oc=5)
+
+---
+
+### [施打流感疫苗 醫破解3迷思](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaHl6LUZ6RUVxSXA1cm1HZGhWRmN6NjdnU1huSDk4MTJHejRFTVpVUXVUTmwzbjQxLXZac1NMbUhSMGdrR2dtRkRhYTJmWFN1VTJCWmJ5aEFLb190NnFzb1U3YkRUQVRjckY0ZFY5alhLZ3d6b3Q4YWg0SUFiTTEtMGJ1MkFqMTAwQ2dHWDZwblg1Yi1VTEFaTjRyMWZEUlg2V090N21TZlNyTi1pTUdzYzZUWUIyUjdkY3EtS2hISEpUb2ZOVWZKWm1RQWZuNjVyaGR4c2pfWC0xQQ?oc=5)
+
+2026-12-03
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaHl6LUZ6RUVxSXA1cm1HZGhWRmN6NjdnU1huSDk4MTJHejRFTVpVUXVUTmwzbjQxLXZac1NMbUhSMGdrR2dtRkRhYTJmWFN1VTJCWmJ5aEFLb190NnFzb1U3YkRUQVRjckY0ZFY5alhLZ3d6b3Q4YWg0SUFiTTEtMGJ1MkFqMTAwQ2dHWDZwblg1Yi1VTEFaTjRyMWZEUlg2V090N21TZlNyTi1pTUdzYzZUWUIyUjdkY3EtS2hISEpUb2ZOVWZKWm1RQWZuNjVyaGR4c2pfWC0xQQ?oc=5)
+
+---
+
+### [常覺得「身體熱熱的」！他拖9個月暴瘦　醫一照竟是胰臟癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
+
+2026-12-03
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
+
+---
+
+### [近期上海流感活動增強 專家：進入流感季再接種疫苗仍為時未晚](https://news.google.com/rss/articles/CBMicEFVX3lxTE14WHEycWlxWUVmbmVsdzV6VkpXS3BxSTctMm1hUHVYeGVrSDN3TFk3b2dkQjJpM2UtT0FPcTVWd1piM3ZzYWFqUXk1YUlPME5HeDhheGhzZGdPZXVLUzRLM1Z2WUdIYldyYjh5ejh2RnM?oc=5)
+
+2026-12-03
+
+來源: [人民网-上海频道](https://news.google.com/rss/articles/CBMicEFVX3lxTE14WHEycWlxWUVmbmVsdzV6VkpXS3BxSTctMm1hUHVYeGVrSDN3TFk3b2dkQjJpM2UtT0FPcTVWd1piM3ZzYWFqUXk1YUlPME5HeDhheGhzZGdPZXVLUzRLM1Z2WUdIYldyYjh5ejh2RnM?oc=5)
+
+---
 
 ### [去年打過流感疫苗，今年還要再打嗎？醫揭每年都要打的「2大原因」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RbE9vMnhUcUYyc0dvMkFCdEpRZGRZSUVvLUw5YmNoUmR6TFJTNVc3cWVlY2NpaFFYS3dVWjdrTlM2X0QzTEJpQkxBWU5jQk9VaHhz?oc=5)
 
 2026-12-03
 
 來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RbE9vMnhUcUYyc0dvMkFCdEpRZGRZSUVvLUw5YmNoUmR6TFJTNVc3cWVlY2NpaFFYS3dVWjdrTlM2X0QzTEJpQkxBWU5jQk9VaHhz?oc=5)
+
+---
+
+### [美國流感季提前報到 CDC估已460萬人感染、3400人死亡 - 客新聞 HakkaNews](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XMlhqM1dQY3B2Y1N0RTBjb1JLV3V6bXZ4ekVBYUNyTnljRFZzVEJZbXdraU8ycUExZ29fRlN1Mzc5eDA1OXltekZ6ZkxpY2d2?oc=5)
+
+2026-12-03
+
+來源: [客新聞 HakkaNews](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XMlhqM1dQY3B2Y1N0RTBjb1JLV3V6bXZ4ekVBYUNyTnljRFZzVEJZbXdraU8ycUExZ29fRlN1Mzc5eDA1OXltekZ6ZkxpY2d2?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dorzolamide 的相關健康新聞報導。原適應症：碳酸酐脢抑制劑，用於高眼壓和開角型青光眼患者，以降低眼內壓; 高眼壓症，廣角性青光眼。; 高眼壓症、...。預測適應症 7 個。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Dorzolamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Dorzolamide 有什麼相關新聞？">
-<strong>Dorzolamide</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Dorzolamide</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
 
 ### [肺纖維化影響呼吸 嚴重可致呼吸衰竭](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNcW12UGEtSGx1TzhaZ0h3UFBoeE1OOGFDUjBsZUVscWo5M2VnYkVqaVhCOGszZ0FaMnBYMGRseXNaRmZYTmJBdUZaNTF4NjJUZk9WdXYzZXplV3YxU21qM1Q5bmJOdU8xS0VIZjBKWVNaVHZCMEdlR1NfOWwyT0ZBbUlTVkFZSDhaTjBZa1MwY2NmbWJMaVJqZEpoLUpjWWhkaVZ5RUNVMkR6MUdFOXBibzdwS0x5a0hnQ05UNl9mWmJkd2hZazRMeWxrcEdMQ212RjFKQWlod1hkTDI5ZVFPdWliSmFGMzE0NTNrN2RGY0VraThoMWwyR2pFaUxyanFkc2FpUHJFSkxfUnlaN25TTTBuMnh3TldYOV8xaFVUWDFKcFUtNy1URjZjaw?oc=5)
 
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「呼吸衰竭」→ 預測適應症「respiratory failure」（L5）</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNcW12UGEtSGx1TzhaZ0h3UFBoeE1OOGFDUjBsZUVscWo5M2VnYkVqaVhCOGszZ0FaMnBYMGRseXNaRmZYTmJBdUZaNTF4NjJUZk9WdXYzZXplV3YxU21qM1Q5bmJOdU8xS0VIZjBKWVNaVHZCMEdlR1NfOWwyT0ZBbUlTVkFZSDhaTjBZa1MwY2NmbWJMaVJqZEpoLUpjWWhkaVZ5RUNVMkR6MUdFOXBibzdwS0x5a0hnQ05UNl9mWmJkd2hZazRMeWxrcEdMQ212RjFKQWlod1hkTDI5ZVFPdWliSmFGMzE0NTNrN2RGY0VraThoMWwyR2pFaUxyanFkc2FpUHJFSkxfUnlaN25TTTBuMnh3TldYOV8xaFVUWDFKcFUtNy1URjZjaw?oc=5)
+
+---
+
+### [梳頭狂掉髮？醫揭雄性禿搶救關鍵](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "直腸癌 (colonic neoplasm) 相關新聞"
+title: "大腸癌 (colonic neoplasm) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "直腸癌 (colonic neoplasm) 的相關健康新聞報導。34 則新聞、8 個相關藥物。"
+description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。35 則新聞、8 個相關藥物。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
-# 直腸癌 (colonic neoplasm) 相關新聞
+# 大腸癌 (colonic neoplasm) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="直腸癌 (colonic neoplasm) 有什麼相關新聞？">
-<strong>直腸癌 (colonic neoplasm)</strong> 目前有 <strong>34 則</strong>相關新聞報導，8 個相關藥物。
+<p class="key-answer" data-question="大腸癌 (colonic neoplasm) 有什麼相關新聞？">
+<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>35 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「直腸癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「大腸癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 相關新聞（34 則）
+## 相關新聞（35 則）
+
+### [腹痛10多天以為小毛病！75歲婦回診發現「血紅素僅7.1」竟罹大腸癌](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAySXB6OUlZUU8tQjBiQWVoRHphVEEtN2JDN1pnZDVqWjllMlNINjhsaVVKS2tGTEdVckVDcFFQOS1JTTFHYVRfOWIzeXhkUGZraW1hZ05R?oc=5)
+
+2026-12-03
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAySXB6OUlZUU8tQjBiQWVoRHphVEEtN2JDN1pnZDVqWjllMlNINjhsaVVKS2tGTEdVckVDcFFQOS1JTTFHYVRfOWIzeXhkUGZraW1hZ05R?oc=5)
+
+---
 
 ### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
 
