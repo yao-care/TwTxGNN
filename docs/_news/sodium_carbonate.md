@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sodium carbonate 的相關健康新聞報導。原適應症：無菌製劑輔助劑(鹼化藥)（唯一單方原料藥許可證「展旺無菌碳酸鈉」，2023-06-30 已註銷）；現...。預測適應症 6 個。"
 permalink: /news/sodium_carbonate/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Sodium carbonate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Sodium carbonate 有什麼相關新聞？">
-<strong>Sodium carbonate</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Sodium carbonate</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ last_modified_at: 2026-12-04
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（6 個）</strong>:<ul>
 <li>cauda equina syndrome</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 過敏性休克</span></li>
 <li>food-dependent exercise-induced anaphylaxis</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 乾眼</span></li>
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/sodium-carbonate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
 
 ### [乾眼症該如何緩解？ 研究：一天「練習微笑4次」竟有望改善 - udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
 
@@ -48,6 +48,26 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
 
 來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
+
+---
+
+### [討論牆 | 遭蜂螫後呼吸困難、喉嚨緊縮 醫：當心致命過敏性休克 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">過敏性休克</span>
+
+<span class="news-basis">對應：「過敏性休克」→ 預測適應症「anaphylaxis」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
+
+---
+
+### [討論牆 | 優格姐姐蕁麻疹突發過敏性休克 胞弟CPR救命！親揭生死瞬間 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
+
+2026-12-02 <span class="news-indication-tag">過敏性休克</span>
+
+<span class="news-basis">對應：「過敏性休克」→ 預測適應症「anaphylaxis」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
 
 ---
 

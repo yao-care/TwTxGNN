@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Pravastatin 有什麼相關新聞？">
-<strong>Pravastatin</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Pravastatin</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/pravastatin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（49 則）
+## 相關新聞（50 則）
+
+### [美國疫苗接種率停滯，Griffin：心臟病發後打流感疫苗可降47%一年內死亡風險 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">心臟病發</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
+
+---
 
 ### [糖尿病越瘦越致命！206萬人研究震驚醫界：過瘦心梗飆69% 比重度肥胖更危險- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fQ3NvQmpERXlTcEtobWJWSldmRlFyQ2RqbEF2Uk5HM2ZQZS1hd1BvMXVaZXctT2ZDNWxhWUtiZ2JKU3d3TzczNDJRbXYxTktoZ3pYaWlB?oc=5)
 
@@ -78,6 +88,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE40TFRYWWNYY09iSUJrZk5XYWdvc1RDbmpvLWhsbEpSWE5Mc0JWX3ZPNXJaRFZ4RXpHRnltcnVXOFlnWUpaWFZsZVRqWGRoRlNLMmN3RmhiQklWVk5wdl9UQ0JQRF8?oc=5)
+
+---
+
+### [「旺來」染貓愛滋等不到家！ 新北市動保處曝「不會傳染給人類」：別被病名嚇退 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSl82ejdDU2JKd2RGMWVtS0VmbmlDZ2V1MmJVMGI1eUZxTFRzc1pVanFWWl9jbkJTbGpCTENremItM3pSLXhFRklhNTZGYXFZZTItTW5KYmdLTmVhNmktT1hsVlY?oc=5)
+
+2026-12-02 <span class="news-indication-tag">貓愛滋</span>
+
+<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSl82ejdDU2JKd2RGMWVtS0VmbmlDZ2V1MmJVMGI1eUZxTFRzc1pVanFWWl9jbkJTbGpCTENremItM3pSLXhFRklhNTZGYXFZZTItTW5KYmdLTmVhNmktT1hsVlY?oc=5)
 
 ---
 
@@ -148,6 +168,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiwANBVV95cUxQWFBpaGZaLWJSMXVpeVZjNEVmUm9iQUJxSWswTVkzS2dXWGVMV2RYS1JEa21VYnZ1OWREUV9RSjh6dHBCQjVzYWpyUm5iWGVfSTNvZ1J1WXVweU5UdWwzRnFIWmdhSzI2dVVuSDFjanZZTGZmN3lxTFZCbmhEbG1Vb3YwcDhjUDhCeXlUam9UZHRWMUQ5enMwS0lkWkZTZ3gwNGNoblJDNk9Ca3EtVWctS0R4aC1LUG05c0R4SHdhME16MGlhTXMzdDVGN0JIX0o4dExYdEstLW5kbWZGNWV4eHBGQV9DdHJ4aHBKRUh3bGIxLUdpWnBaWkZyRkR5TXdOVkZQaU93X3VPUm1Qal9BSmpidlpMZkNUZDFMcG9WQkxYSzlHbHMyaktqdFJNS0lieC1odUpTODgyVEwxeWFVLU9rVEZ5Um5JTk8yUmRrNEhFLUhITlJUQVB0NDlRVEhvNjlqZXRZdVBKZUFTVG5jSEQ4WFRweE5HZFV4Wmo4RmNVZlhRVjRGMWcyZ2dHUE43b3M5Z1pLZWJEbkRESHNqRlZiYzlUVjFzX0hvdW82X1BKTm9QVEVaSENPUkZZUTBV?oc=5)
+
+---
+
+### [「旺來」染貓愛滋等不到家！　新北市動保處曝「不會傳染給人類」：別被病名嚇退 | 生活 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tUUk4UDlmVW9yX21sbjBKaTQ2MDZPLVp3ZWJtMlczS3luZVpTR0lRZjVqLTJEZjBEN0o3WFNMRmhNbFJYdFNvUWZUME0tdmvSAVRBVV95cUxPOG9nVVBlTDdGeVRta0dlQWFjekRxdE5jdDlJUTBQMWhJUUp3S3Q0QmJ1VWtaWnZyUFFlOEFneHNISnB6eWVtRGk4NHRXTVpheW5SX1g?oc=5)
+
+2026-12-02 <span class="news-indication-tag">貓愛滋</span>
+
+<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tUUk4UDlmVW9yX21sbjBKaTQ2MDZPLVp3ZWJtMlczS3luZVpTR0lRZjVqLTJEZjBEN0o3WFNMRmhNbFJYdFNvUWZUME0tdmvSAVRBVV95cUxPOG9nVVBlTDdGeVRta0dlQWFjekRxdE5jdDlJUTBQMWhJUUp3S3Q0QmJ1VWtaWnZyUFFlOEFneHNISnB6eWVtRGk4NHRXTVpheW5SX1g?oc=5)
 
 ---
 
@@ -241,6 +271,16 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [染貓愛滋卻超溫馴親人！傷癒貓「旺來」等兩年盼有緣人](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVSGwtbmhoUTF5SFl6SWJMNUpJN3N5Mm5Bb0FsbG9uNWNTWVZPR1N2VUV1bGJKTG5LT1haOFZkVlNaZDFqVXllN0xGZ1lNejdKYm9z?oc=5)
+
+2026-12-01 <span class="news-indication-tag">貓愛滋</span>
+
+<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVSGwtbmhoUTF5SFl6SWJMNUpJN3N5Mm5Bb0FsbG9uNWNTWVZPR1N2VUV1bGJKTG5LT1haOFZkVlNaZDFqVXllN0xGZ1lNejdKYm9z?oc=5)
+
+---
+
 ### [討論牆 | 每天「這時間」心梗風險狂飆3倍！研究證實：1族群更危險 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OWG5WSWF6UHFOSU1zaTBYcXYxcXBKV05aSHlmQlV3V3hWX2xQNFZwUlI2b0drWUFkdVNGV1JnWExoVkxVVzFEdTdKeTAyQUpNYXZzQnA1SXFmODN2V2swc3MzRG8?oc=5)
 
 2026-12-01 <span class="news-indication-tag">心梗</span>
@@ -271,6 +311,16 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [曾遭橡皮筋緊勒脖子、腋下！「旺來」染貓愛滋康復 苦等新家](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PT2gzWHB6SXlIZEs2VDFJcG9QbHBkT0kwWDRWeXYyN3NhaGhKd29GZXE2WEZIYzBPeUJOYUF0SGxtRlVKVXN2RG13WEluODJ0U2ZDQ3U4c285bFRZakZlMmJDTVdFYVZvVmY0bFp3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">貓愛滋</span>
+
+<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PT2gzWHB6SXlIZEs2VDFJcG9QbHBkT0kwWDRWeXYyN3NhaGhKd29GZXE2WEZIYzBPeUJOYUF0SGxtRlVKVXN2RG13WEluODJ0U2ZDQ3U4c285bFRZakZlMmJDTVdFYVZvVmY0bFp3?oc=5)
+
+---
+
 ### [手肘長肉瘤是警訊！21歲士兵心肌梗塞險死](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GOV9zNWViam9ZNzhvWUM2d0dkWEdzRnZnWUVBdW1uSHdtaGRtbUFERTBfMVlzV3lHSkdieC1ZdnV5QnA1SThF0gFLQVVfeXFMTUw4eEJlVDhNeXNOdWk4TksxQmZackJ4WFdFR2pUNnlfWEstMEo3WFNmZmU0WDJBMEtJNGk2T3lMaWxzajg5a0s5SWxR?oc=5)
 
 2026-12-01 <span class="news-indication-tag">心肌梗塞</span>
@@ -298,6 +348,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjcGprYkc1OFA4OFRaTDdVeGpYTWtzT3U0cFBRc0hIVlZURlJaWGpUdUlBV0hGZllYU1pHRS15SlFOdURKaDdFMC1jZ29ETTB2TEE?oc=5) · [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xMzU3UDFLb25PTHprQ01neVlFZkZsMFJjTFlsV05xWnBLTDl1clVlc1I4OHdNSWdicEtlVFNIemVxSmYtRDZLUDhINmx0UkFlT3dV?oc=5)
+
+---
+
+### [世界愛滋日為貓愛滋平反 八里動物之家「旺來」親人又撒嬌盼找到新家](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">貓愛滋</span>
+
+<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
+
+來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
 
 ---
 
@@ -479,56 +539,6 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4wNBVV95cUxPNzlqQU5EcE1BZ3NkRE82N1QxdkgxNDdLalhqOXltR0ZQVEpLS0ZxaUsxVmQ0aUo2X0xTSlZSQkM2emtHanVhMGxULS1temFCNjRPaU1TY0p1RFZveXRwaWk0RmZNUTlHVHFzQ0JpalhieDhDdUdiNmxFRDM5bEpvWVFjb2ItdkM3UXhOdGw5Q2FJQ3Z6anU1cDZsemQzTGdNazU0QTVCclFiaTlTNDFMaERJem5MelA5ZzNNbEJtdjdnUXlaaG5oR0tzR1BvaGZ4Wk5uM2x2MXVieHpwZ0VFYV83dWIxSDZlYVZxYlVCRVJrMnNYdTUtZUtwX0ttNWxzY3NmZkswLUl1NXJPYlhJWjZkVVpBcWp5dWlDbG0wdy1aTlRiNzVjdko4b19zdUVQQlpLanFWd3dCN2EwcEZyQXdldi05MTRxWGxTbXAwWHluMzhFcDhfcWJyNnNfZks3RHlkb3l6Vnc4LWFEZEpWbVRVTHk4TGJVNi1ORXVZZjltbDR5TlpjOFhJbFFnUmpXQ0l0UlJRYmNLRmZoRTc5QWZ2WGdEYVVmRURZbU5yZmJGRU1ybks0MnJESG9sdGZobWE5aHlPdC1WZ203X1VNOHM2YkNUanhJanZlUER3VVhJVjQ?oc=5)
-
----
-
-### [女性每周重訓超過1時數 研究揭：重大心血管疾病風險降20%](https://news.google.com/rss/articles/CBMi_gJBVV95cUxNUXYzYzJYQlhQWWVWbklkVl92WW1oSTdNV2FlVjVjNzhaR3RuQ2NrQlFqbmZmTU5fbVNZcUpiRG81RGREb3B3dmtUbnlyRnVFSkF3cUdya0JfaHIyLV9LUnRjYjl2a0NqSVlTZFliSW5oZUdEU1pKbEJJVlV0NlFFeXpmYnpodk50SUdaQ1Q3eldXbFNZWC00TExrSFBLaFNRdHIxclgyR1EtSDUtTFN2VkpwYjk4MTFUenVkVkZOTmVkeTZhU2dLWVA2NTVIQWpOWTdjTGdSVDRVbWpMXzVtdmUtdHV2UTlmS3gtLWs4OGwtT3lGUk5NTE01WnVrWjJrTno3Z3hZdG10VVVoUEJfejlEb3JkN3NrWEJoRTloVVRBUUd1RUxIdjY1ZzhURWlLN3RxRzF6dDd0RmlDMDBSdXg1MnBuY29hYU1NTW13RjFra09MWlozbVBaVjdLMXAxUFR0VHVIUGxlUF9mS014OU5ydmJCdm51WkdaZWln?oc=5)
-
-2026-11-12 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [AM730](https://news.google.com/rss/articles/CBMi_gJBVV95cUxNUXYzYzJYQlhQWWVWbklkVl92WW1oSTdNV2FlVjVjNzhaR3RuQ2NrQlFqbmZmTU5fbVNZcUpiRG81RGREb3B3dmtUbnlyRnVFSkF3cUdya0JfaHIyLV9LUnRjYjl2a0NqSVlTZFliSW5oZUdEU1pKbEJJVlV0NlFFeXpmYnpodk50SUdaQ1Q3eldXbFNZWC00TExrSFBLaFNRdHIxclgyR1EtSDUtTFN2VkpwYjk4MTFUenVkVkZOTmVkeTZhU2dLWVA2NTVIQWpOWTdjTGdSVDRVbWpMXzVtdmUtdHV2UTlmS3gtLWs4OGwtT3lGUk5NTE01WnVrWjJrTno3Z3hZdG10VVVoUEJfejlEb3JkN3NrWEJoRTloVVRBUUd1RUxIdjY1ZzhURWlLN3RxRzF6dDd0RmlDMDBSdXg1MnBuY29hYU1NTW13RjFra09MWlozbVBaVjdLMXAxUFR0VHVIUGxlUF9mS014OU5ydmJCdm51WkdaZWln?oc=5)
-
----
-
-### [打流感疫苗不只防病毒！也能穩定血管斑塊預防心肌梗塞「五大高風險族」需注意](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QOGJZSExkS2FpNTRPUDFsd1RocFl0S3ZoRTZjbVd6cWNycUFYTXJzNDNpZWs1RmZRbDVrazZsVjlLMFlhS2ZWcUpfNA?oc=5)
-
-2026-11-12 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [Heho健康](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QOGJZSExkS2FpNTRPUDFsd1RocFl0S3ZoRTZjbVd6cWNycUFYTXJzNDNpZWs1RmZRbDVrazZsVjlLMFlhS2ZWcUpfNA?oc=5)
-
----
-
-### [女性每週重訓超過「1時數」 研究揭：重大心血管疾病風險降20%](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOb2ZzbTEzWjgtTUJiWURpSjJETm41QW9PbnQxNTlkclFON0wxcjBkYURUdW9LQkNkNkFfMVVUVVE5elhaMF9LN19Xb2hLcXV6QlZEcFQweDRlZTRyODBfWHMxaUx6UXJjYlJhT2oxSTNaU0RyUk9JVjBPdFFqdlpJVjVzOXpSLVJ4Mm1aa25BM3gxQ044Qm5wTnZ1WFNkajk0SjlPeFMyUzdRTGlEUHBGS1h3bnBRY0pGYzcxZVdvY0tCSHZ1cU5TNUkzWFU5X2VwMmlpS3duUkFEMkxHY2p4dFVRNG12c1JZSnhPU2xyejBReVYtdjZoWGJvemVubUZsTXJDQ0F2Q2dnNUlOYzlzbFl3c0hVaHR1WnVYQjVzNGlFNG1KUUNZbktzQU50THN2YWlEQUtRbVV3cVByLTQ1Nk9NQzVCT1Y2b0xMeWpHTUE4TnFOYXBGR1FJQlIwR1FlTVd5dmdCaFd5YXIyUjNz?oc=5)
-
-2026-11-11 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">心血管疾病</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOb2ZzbTEzWjgtTUJiWURpSjJETm41QW9PbnQxNTlkclFON0wxcjBkYURUdW9LQkNkNkFfMVVUVVE5elhaMF9LN19Xb2hLcXV6QlZEcFQweDRlZTRyODBfWHMxaUx6UXJjYlJhT2oxSTNaU0RyUk9JVjBPdFFqdlpJVjVzOXpSLVJ4Mm1aa25BM3gxQ044Qm5wTnZ1WFNkajk0SjlPeFMyUzdRTGlEUHBGS1h3bnBRY0pGYzcxZVdvY0tCSHZ1cU5TNUkzWFU5X2VwMmlpS3duUkFEMkxHY2p4dFVRNG12c1JZSnhPU2xyejBReVYtdjZoWGJvemVubUZsTXJDQ0F2Q2dnNUlOYzlzbFl3c0hVaHR1WnVYQjVzNGlFNG1KUUNZbktzQU50THN2YWlEQUtRbVV3cVByLTQ1Nk9NQzVCT1Y2b0xMeWpHTUE4TnFOYXBGR1FJQlIwR1FlTVd5dmdCaFd5YXIyUjNz?oc=5)
-
----
-
-### [流感傷肺也傷心！研究揭心肌梗塞風險增6倍 中醫推2穴道、2茶飲護心肺 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81YTdpam5xYkFoQmlKVHBNT3lGcGQ0cldUMGNTRjR1WS11OGlsUTg0QU5WcUVNdmwtUG9feTI0dUVLRktxRWtFcEs1N1dJMjNMQ2c?oc=5)
-
-2026-11-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81YTdpam5xYkFoQmlKVHBNT3lGcGQ0cldUMGNTRjR1WS11OGlsUTg0QU5WcUVNdmwtUG9feTI0dUVLRktxRWtFcEs1N1dJMjNMQ2c?oc=5)
-
----
-
-### [防流感兼護腦？研究：長者打「高劑量」流感疫苗，阿茲海默症風險降近 55% | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE01YS0xYmN0TllVTWdYRDJsSFc0aEgyU04tZlZIeVcwS0EwalF4TDNmNGRKRGdPd2l2VTlTc1JGell6X0x0QTZWZVZ6S3BxVnVHVUVXbktn?oc=5)
-
-2026-11-09 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE01YS0xYmN0TllVTWdYRDJsSFc0aEgyU04tZlZIeVcwS0EwalF4TDNmNGRKRGdPd2l2VTlTc1JGell6X0x0QTZWZVZ6S3BxVnVHVUVXbktn?oc=5)
 
 ---
 

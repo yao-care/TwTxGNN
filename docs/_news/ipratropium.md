@@ -84,6 +84,16 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [討論牆 | 遭蜂螫後呼吸困難、喉嚨緊縮 醫：當心致命過敏性休克 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
+
+2026-12-03 <span class="news-indication-tag">過敏性休克</span>
+
+<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
+
+---
+
 ### [以為只是過敏竟動手術！31歲女子鼻塞數月　息肉塞住鼻腔](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KSnBkX2ZOUUhvRklMVkV5WU5FQzNVRVNfaXZId3hzQmVLVDlBYUI3UlBaU3dhSlNDZTFSRkJyZTF2Z1NPS2I1eVpfTVhleXpWOXJyOVRn0gFWQVVfeXFMTUpKcGRfZk5RSG9GSUxWRXlZTkVDM1VFU19pdkh3eHNCZUtUOUFhQjdSUFpTd2FKU0NlMVJGQnJlMXZnU09LYjV5Wl9NWGV5elY5cnI5VGc?oc=5)
 
 2026-12-03 <span class="news-indication-tag">鼻塞</span>
@@ -120,7 +130,17 @@ last_modified_at: 2026-12-05
 
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
+來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
+
+---
+
+### [討論牆 | 優格姐姐蕁麻疹突發過敏性休克 胞弟CPR救命！親揭生死瞬間 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
+
+2026-12-02 <span class="news-indication-tag">過敏性休克</span>
+
+<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
 
 ---
 
@@ -141,6 +161,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MdGd5MWRXNkp3ZmRHN2picURMZEhNZWYxZjRpNWhmTXE1RHE5RlBNd3dOMTk2dkFiQnBZODgzenB6OGNCelkydnVMZEtTLTdaTEE?oc=5)
+
+---
+
+### [喝酒不只傷肝！英25萬人大型研究 揭2類酒與急性腎損傷風險有關](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NQzJTVFJhejgyZnZqWENVaVhURTl6bW9fWUtwd0tUQWx2Q3FtY0hGSFZac19DMTNSaGZSLUljTmdVU1hGV29DZ1psa3dRa0NHeUNHMnpONA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">傷風</span>
+
+<span class="news-basis">對應：「傷風」→ 原適應症</span>
+
+來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NQzJTVFJhejgyZnZqWENVaVhURTl6bW9fWUtwd0tUQWx2Q3FtY0hGSFZac19DMTNSaGZSLUljTmdVU1hGV29DZ1psa3dRa0NHeUNHMnpONA?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [三立新聞網SETN.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEbURPNkEwWGQ0R2FTSmZkLTlhcU94dlJJNGJ2MnZLMWhSZ1RwMzVJQXVWNmJwUmZaV3VIM244eldDN1hQYS1Wb09Zbm8?oc=5)
-
----
-
-### [感冒一有症狀就看醫生會好更快？醫揭真相 出現2症狀才急就醫 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Umg1T1IzQ1JYSVlKWVM4bUY4ZVBvNHJTMkVLVHVfZHF6SEtyOUh2d0dkRE82Qm5kTFZ0cnBxVkFjTzlLV3RtNHNwOS14Wk1jblJCX2xB?oc=5)
-
-2026-11-13 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Umg1T1IzQ1JYSVlKWVM4bUY4ZVBvNHJTMkVLVHVfZHF6SEtyOUh2d0dkRE82Qm5kTFZ0cnBxVkFjTzlLV3RtNHNwOS14Wk1jblJCX2xB?oc=5)
-
----
-
-### [新冠變異株症狀像感冒？喉嚨痛像吞刀片 醫師提醒要快篩](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeGVrVXZQckVOcXBIOFN1VEVHN3VNM3ZERWhEYnFXdWNlSXJFWndfQ094ZXdoMDRTcGpSX0xtN0NvQXNLV01sbERhdUFpejlRWnp4cE82eEd3TUlCMV9nQlJn0gFnQVVfeXFMUDQ3OHFLb3otWVNTUWdDMVZLWEV2UmFQRTUzd212VDJ0b3AyZDBndUp5NE1VQzhMNmt3ajhvZWRiSVBCUFNyYm5Gb0JBQWtpUEN5NDd6bkE5alIzbkJ0NnpWNEotTjRscw?oc=5)
-
-2026-11-13 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeGVrVXZQckVOcXBIOFN1VEVHN3VNM3ZERWhEYnFXdWNlSXJFWndfQ094ZXdoMDRTcGpSX0xtN0NvQXNLV01sbERhdUFpejlRWnp4cE82eEd3TUlCMV9nQlJn0gFnQVVfeXFMUDQ3OHFLb3otWVNTUWdDMVZLWEV2UmFQRTUzd212VDJ0b3AyZDBndUp5NE1VQzhMNmt3ajhvZWRiSVBCUFNyYm5Gb0JBQWtpUEN5NDd6bkE5alIzbkJ0NnpWNEotTjRscw?oc=5)
-
----
-
-### [感冒一有症狀就看醫生會好更快？醫揭真相 出現2症狀才急就醫](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tRXM0eGhPcnc2Zjk3SHhZaWgxaXFTLWJEUHR4SklCdHpzclQ0OV9TT3ZxOTh1WkFKb2JyM0lyME9SSGxLbDFCMlZxWm9QNzZ2?oc=5)
-
-2026-11-13 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [TVBS新聞網](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tRXM0eGhPcnc2Zjk3SHhZaWgxaXFTLWJEUHR4SklCdHpzclQ0OV9TT3ZxOTh1WkFKb2JyM0lyME9SSGxLbDFCMlZxWm9QNzZ2?oc=5)
 
 ---
 

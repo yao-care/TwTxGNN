@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Alirocumab 有什麼相關新聞？">
-<strong>Alirocumab</strong> 目前有 <strong>43 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Alirocumab</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,27 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/alirocumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（43 則）
+## 相關新聞（45 則）
+
+### [美國疫苗接種率停滯，Griffin：心臟病發後打流感疫苗可降47%一年內死亡風險 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">心臟病發</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
+
+---
+
+### [代謝健康與泛血管疾病國際學術會議在合肥召開](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSFZzOTRXYm5oMjdlVjVrTVF6aGdrS1J6MHRkbjcyV29xMlM2U0VPRHZGSTZUcHNaNWw0LUI4YVlJRVh5V0x6SVVLYUd0ci1qNFB2bWdPbEJVNkZpY0l4N01CZ3NnZ3F2LXF2QVFaaVM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [人民网－安徽频道](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSFZzOTRXYm5oMjdlVjVrTVF6aGdrS1J6MHRkbjcyV29xMlM2U0VPRHZGSTZUcHNaNWw0LUI4YVlJRVh5V0x6SVVLYUd0ci1qNFB2bWdPbEJVNkZpY0l4N01CZ3NnZ3F2LXF2QVFaaVM?oc=5)
+
+---
 
 ### [糖尿病越瘦越致命！206萬人研究震驚醫界：過瘦心梗飆69% 比重度肥胖更危險- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fQ3NvQmpERXlTcEtobWJWSldmRlFyQ2RqbEF2Uk5HM2ZQZS1hd1BvMXVaZXctT2ZDNWxhWUtiZ2JKU3d3TzczNDJRbXYxTktoZ3pYaWlB?oc=5)
 

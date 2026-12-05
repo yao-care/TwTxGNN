@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Ouabain 有什麼相關新聞？">
-<strong>Ouabain</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ouabain</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-05
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
 <li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心肌梗塞</span></li>
-<li>thrombotic disease</li>
+<li class="indication-matched">thrombotic disease<span class="indication-tag">📰 血栓症</span></li>
 <li>hyperthyroidism</li>
 <li>homozygous familial hypercholesterolemia</li>
 <li>partial deletion of the short arm of chromosome 16</li>
@@ -43,7 +43,27 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/ouabain/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（49 則）
+## 相關新聞（50 則）
+
+### [美國疫苗接種率停滯，Griffin：心臟病發後打流感疫苗可降47%一年內死亡風險 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">心臟病發</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「心臟病發」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
+
+---
+
+### [【歐力士猛牛】育成的元謙太以減少一百萬日圓的九百萬日圓簽約「正以接近零不安的狀態進行」朝向右鎖骨下靜脈血栓症的完全復活前進｜洋聯.com｜職業棒球](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jU0tIZ1lPeEw0VmxhbEdTQ3JFNUJMaFFYSHlrbXBmdGdZaG9mRGsxa29RU21rLVF6SWJkZEx4bFRyT0ZGZ1N3SVRBa1VFa1VRb2pKTGtTV0YyajlLR0thSThTT00?oc=5)
+
+2026-12-04 <span class="news-indication-tag">血栓症</span>
+
+<span class="news-basis">對應：「血栓症」→ 預測適應症「thrombotic disease」（L5）</span>
+
+來源: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jU0tIZ1lPeEw0VmxhbEdTQ3JFNUJMaFFYSHlrbXBmdGdZaG9mRGsxa29RU21rLVF6SWJkZEx4bFRyT0ZGZ1N3SVRBa1VFa1VRb2pKTGtTV0YyajlLR0thSThTT00?oc=5)
+
+---
 
 ### [糖尿病越瘦越致命！206萬人研究震驚醫界：過瘦心梗飆69% 比重度肥胖更危險- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fQ3NvQmpERXlTcEtobWJWSldmRlFyQ2RqbEF2Uk5HM2ZQZS1hd1BvMXVaZXctT2ZDNWxhWUtiZ2JKU3d3TzczNDJRbXYxTktoZ3pYaWlB?oc=5)
 
@@ -523,16 +543,6 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81YTdpam5xYkFoQmlKVHBNT3lGcGQ0cldUMGNTRjR1WS11OGlsUTg0QU5WcUVNdmwtUG9feTI0dUVLRktxRWtFcEs1N1dJMjNMQ2c?oc=5)
-
----
-
-### [防流感兼護腦？研究：長者打「高劑量」流感疫苗，阿茲海默症風險降近 55% | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE01YS0xYmN0TllVTWdYRDJsSFc0aEgyU04tZlZIeVcwS0EwalF4TDNmNGRKRGdPd2l2VTlTc1JGell6X0x0QTZWZVZ6S3BxVnVHVUVXbktn?oc=5)
-
-2026-11-09 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE01YS0xYmN0TllVTWdYRDJsSFc0aEgyU04tZlZIeVcwS0EwalF4TDNmNGRKRGdPd2l2VTlTc1JGell6X0x0QTZWZVZ6S3BxVnVHVUVXbktn?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Oxybutynin 有什麼相關新聞？">
-<strong>Oxybutynin</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Oxybutynin</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
+
+### [討論牆 | 生達首發膀胱過動症藥明年Q1上市；看好日本機會 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VMWhYV0oya0JDbnFOdWpYUzZkMFM3bkNKN1ExcWZuc3BSZ0R6T21oVDIzbWs4Qk9td01EUjV1TTAzWmRlZzU4c2dnZFREdUNnVFhuYWEzTEdyS1l4V215Snh3Wko?oc=5)
+
+2026-12-05 <span class="news-indication-tag">膀胱過動症</span>
+
+<span class="news-basis">對應：「膀胱過動症」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VMWhYV0oya0JDbnFOdWpYUzZkMFM3bkNKN1ExcWZuc3BSZ0R6T21oVDIzbWs4Qk9td01EUjV1TTAzWmRlZzU4c2dnZFREdUNnVFhuYWEzTEdyS1l4V215Snh3Wko?oc=5)
+
+---
+
+### [美國藥品短缺期拉長衝擊醫療 降血糖藥與過動症用藥首當其衝](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPeTBmcmhPd3hlYmg1el9IWTBQemoxMzlOLWhWeTRyRE5QcjJHTTMzSkNiazFMM0dVQ0ZrRDA5Um9leU5uZnpqYU9VS2c2dEh5NzlWYXdqZDVqQTFDbWV5X2RabGl5RWFTTy1zMG9MdXNFSHVySWlUUFlLUzNXLTdsZkJERkFudGV2ekxBZTVQdmJMMFNCOENaZUV3MHM0SXBsQUVqQVdRWGJ2cmlqQWtnZXo4M21GNVlYdTBabFBKZUpzRnhacnY4bTdjaElIUGhzVS1XN3dTQmwxME9jQkY5MGVhLTlldWQ2Z19OT080ZU1VRW0xVHRJaTVOYlBCekdiZXhlZW1fQVVWaWdlV1dWbjFJY1JEdW1kZ2dkWlVhNklqelhyVm9nbFozRS02UWlGMERIcTZ0NDZDTUFQLVVvZ0xSYw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">過動症</span>
+
+<span class="news-basis">對應：「過動症」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPeTBmcmhPd3hlYmg1el9IWTBQemoxMzlOLWhWeTRyRE5QcjJHTTMzSkNiazFMM0dVQ0ZrRDA5Um9leU5uZnpqYU9VS2c2dEh5NzlWYXdqZDVqQTFDbWV5X2RabGl5RWFTTy1zMG9MdXNFSHVySWlUUFlLUzNXLTdsZkJERkFudGV2ekxBZTVQdmJMMFNCOENaZUV3MHM0SXBsQUVqQVdRWGJ2cmlqQWtnZXo4M21GNVlYdTBabFBKZUpzRnhacnY4bTdjaElIUGhzVS1XN3dTQmwxME9jQkY5MGVhLTlldWQ2Z19OT080ZU1VRW0xVHRJaTVOYlBCekdiZXhlZW1fQVVWaWdlV1dWbjFJY1JEdW1kZ2dkWlVhNklqelhyVm9nbFozRS02UWlGMERIcTZ0NDZDTUFQLVVvZ0xSYw?oc=5)
+
+---
 
 ### [美國藥品短缺期拉長衝擊醫療 降血糖藥與過動症用藥首當其衝 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPSmc1OWNBUV9EcjBLRnAxRWdvZ1pIQXlBbS1rN1NuOUg1UnFpejBIc3BISXJzeFFma1BnWUxnc25GLUI3eUg3azNaV3MtaXRQdm9QVTRlMkkybl9Gbm44RnRGT2ZhcURVY2VXdVViU2RJOE4wTERQRDJYSWlhQjY1bFhZbHRRa2hrU1hycTlJQWQtZGo2TW1aZGxQdmNOV2FuNTBXbW11LUprVHNOemMxWnRDSDMyc1dwSDBER1dVZExEVEh2MWg5R1FIcFYyVkN0WmozRkxHMXViS3hqT1BuczZBa1NBTGhLMU9mSUgyYlo0S2hrTjUwUkFyVHFWcmlpcF9LQWZsZnNTZmYyeXNINmY5UUpES1VBT2t0Z3VsMzE3X0FTME12VVM4bDJmeGI3djlPX0lFb2d3djNQa3JWc3J4ckszOFpldTVUbXNIRzJ1NVdyeHVvU2hGNlBHbzVJNEwtV1hrWVc0eC1veElwMTJoWnZYelpyR3NrWGJhT240NGdRTlRlRGRCTnM?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "針眼 (hordeolum) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "針眼 (hordeolum) 的相關健康新聞報導。1 則新聞、2 個相關藥物。"
+description: "針眼 (hordeolum) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
 permalink: /news/hordeolum/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # 針眼 (hordeolum) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="針眼 (hordeolum) 有什麼相關新聞？">
-<strong>針眼 (hordeolum)</strong> 目前有 <strong>1 則</strong>相關新聞報導，2 個相關藥物。
+<strong>針眼 (hordeolum)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [中秋節烤肉吃太油！小心免疫力下降、眼睛發炎長針眼| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTE53QXc1WDdxallfbHJCNXNEdXdwVDRsNFRaaGlVX3NxbkpFNjBfcmhWaDd0Z1QwaDNnMFBCMFF0eTVrRHNHUGc?oc=5)
+
+2026-12-03
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE53QXc1WDdxallfbHJCNXNEdXdwVDRsNFRaaGlVX3NxbkpFNjBfcmhWaDd0Z1QwaDNnMFBCMFF0eTVrRHNHUGc?oc=5)
+
+---
 
 ### [秋冬針眼患者增！醫師提醒：反覆發作恐是「瞼板腺功能障礙」警訊](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4SEl6MU1IeVd4V0xqQTNQVXR0cHpoQV9IZDV5aEdVeVNpbTdGMWE1eUR6NzBxOG1vaTgwT1RDWVlhZXFkNk16OGNwOXl6UQ?oc=5)
 

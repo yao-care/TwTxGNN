@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腫瘤 相關新聞"
+title: "癌症 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腫瘤 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
+description: "癌症 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-05
 ---
 
-# 腫瘤 相關新聞
+# 癌症 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腫瘤 有什麼相關新聞？">
-<strong>腫瘤</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
+<p class="key-answer" data-question="癌症 有什麼相關新聞？">
+<strong>癌症</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腫瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「癌症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -48,6 +48,22 @@ last_modified_at: 2026-12-05
 </div>
 
 ## 相關新聞（50 則）
+
+### [每年做抹片就安全？停經後內褲出現「一點血絲」恐是癌症警訊 醫曝3症狀中了快就醫](https://news.google.com/rss/articles/CBMi5gNBVV95cUxQMWtWc0ZXTVIwalpTdTFkOUU1X0cxcEJQazF5Zm5RZThJdlBRdzZ6eGFqUTdRSmhfdWM3Rm1lOGEzUEJqYUthaEJmVGJucDdrYmhabXJBRS1fYW5JQWZmQUxsZ3lDeS1zaEN5aE5nMlZxcEk5TTZMYS01RDdfa3ZuVzRIaXR0LXVnMHB0dDhSMTkybVpqcDlnQnJGekdlQjFmT1JTR21yZ0t4WTJsbktPbW56UGdmaU90RUg3bVNrbnk1LURwUWtHdTh5bmE2N3JldGpYQk1rNFZnbkYySDNjOHk4ZFgyVFYzbFFFVEt0eF9fMmd1YjkyeDZpVzBoNnc4a0g1djhrVGZSZGtBbVlockFocHBQM0xPNEFGUFJScFR5UDZwNGtVWWxjRUVfM3lOS3FhWThfMWRzZHoxdFJfTmJ5WVZJOUNQclBINDN3X0dHY2dBMUdFMG5mVFFKZVdXODlKQWxsMnEzY2hhbW51bjBDWDJENUFmN1pMTVRleDZWOHVLOXN0S1ZfYU9EMjdldHE1d016RkxYU0k4Ym1kU29CSWRCdDh1Ul8xM2o1UlAxZElyeFphbUpaZVk3X2t3bFViazVMY3dhV0p1bXdnWXhqUUFJM3lxREJJRGo1aUtkeU1hRUE?oc=5)
+
+2026-12-05
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi5gNBVV95cUxQMWtWc0ZXTVIwalpTdTFkOUU1X0cxcEJQazF5Zm5RZThJdlBRdzZ6eGFqUTdRSmhfdWM3Rm1lOGEzUEJqYUthaEJmVGJucDdrYmhabXJBRS1fYW5JQWZmQUxsZ3lDeS1zaEN5aE5nMlZxcEk5TTZMYS01RDdfa3ZuVzRIaXR0LXVnMHB0dDhSMTkybVpqcDlnQnJGekdlQjFmT1JTR21yZ0t4WTJsbktPbW56UGdmaU90RUg3bVNrbnk1LURwUWtHdTh5bmE2N3JldGpYQk1rNFZnbkYySDNjOHk4ZFgyVFYzbFFFVEt0eF9fMmd1YjkyeDZpVzBoNnc4a0g1djhrVGZSZGtBbVlockFocHBQM0xPNEFGUFJScFR5UDZwNGtVWWxjRUVfM3lOS3FhWThfMWRzZHoxdFJfTmJ5WVZJOUNQclBINDN3X0dHY2dBMUdFMG5mVFFKZVdXODlKQWxsMnEzY2hhbW51bjBDWDJENUFmN1pMTVRleDZWOHVLOXN0S1ZfYU9EMjdldHE1d016RkxYU0k4Ym1kU29CSWRCdDh1Ul8xM2o1UlAxZElyeFphbUpaZVk3X2t3bFViazVMY3dhV0p1bXdnWXhqUUFJM3lxREJJRGo1aUtkeU1hRUE?oc=5)
+
+---
+
+### [英學界啟動新研究 防範血癌 CAR-T 療法誘發次發性癌症](https://news.google.com/rss/articles/CBMirwJBVV95cUxPQTRtd1ZuOGVCd2NOYVRnYWo1cVJuMnduSE5DRmtfODV5MEt2ZF9Ka1dJNDYwNTJSbEFJdWl0S2NfR0x2U2lMOVp5R1FhbjJYS0FVbDVQVmVEOFhQWGZBbFhIUEZ4ZDJnWm9WanlJN0c1aGVySm1nU21BRm54d1d6UURNN1RMaHJKcXlmRmlUNklnY0Z5RER0RTQzcjM5a2luMnZmRzFfd2FYRmltNEtKZHptSkJhcVNxaXUzcHpDbnZZOTAtcTNrX00tTW53ZU5rQkN3SzNjUGZvV0lySlprc1V1Q1dhVkhoX2N2Vy1zbl84UHJjcVRtVzh6S01PLVVsbGFrTlA2dWZJN09yUlpmaWZHOUdxZUxnS0ZMNjJNY1Zmd3lWcHZCUHdJWFpCbW8?oc=5)
+
+2026-12-05
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMirwJBVV95cUxPQTRtd1ZuOGVCd2NOYVRnYWo1cVJuMnduSE5DRmtfODV5MEt2ZF9Ka1dJNDYwNTJSbEFJdWl0S2NfR0x2U2lMOVp5R1FhbjJYS0FVbDVQVmVEOFhQWGZBbFhIUEZ4ZDJnWm9WanlJN0c1aGVySm1nU21BRm54d1d6UURNN1RMaHJKcXlmRmlUNklnY0Z5RER0RTQzcjM5a2luMnZmRzFfd2FYRmltNEtKZHptSkJhcVNxaXUzcHpDbnZZOTAtcTNrX00tTW53ZU5rQkN3SzNjUGZvV0lySlprc1V1Q1dhVkhoX2N2Vy1zbl84UHJjcVRtVzh6S01PLVVsbGFrTlA2dWZJN09yUlpmaWZHOUdxZUxnS0ZMNjJNY1Zmd3lWcHZCUHdJWFpCbW8?oc=5)
+
+---
 
 ### [第四代肺癌標靶藥 neladalkib 獲美 FDA 核准 腫瘤縮小率達 86%](https://news.google.com/rss/articles/CBMitgJBVV95cUxPU09Xai14cXVaaXdlc05HZmp6QjlEYXFEU3QtNXdfMHhhal9odVJ3X2FVWjFrTllickxWZEhDTmZhMzNFZGhXem9OTEQ0MlRvaTFTZUFUV0FiU0g3Ul84V3ctbVJ3ZENmcnFwUTlJYWl1MmVuOHRvRmpTcEw2aXduSmt5aTBzcXJuLTJ0aW50MUVfRFdtdUhjek1LZFRHSGtHVU0tRVBHZ2pYbllmTmZOSGhfcFdhckY3cy04c2phWTFrOThhSFRUZHZtLUtrTjh0X0RwcEVaUERidThqNU5mbTNTNjhmdURwd0Rna1hCem5XM2UtV0N5OE02U1ZKa0FmU0tBY1d1VjBodm9QUEpDNGlQMXMyaG04a3A2Rzd6d05iR2RDb1JScGVVXzZYb2w4MXNfRm9R?oc=5)
 
@@ -430,22 +446,6 @@ last_modified_at: 2026-12-05
 2026-11-29
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNamEydEQ2X2k0aXBybEFtRkVGTnhUVjJwVWlmWFhiaTdJNE1xbWdmaXNwOVRLc1dGZEd0T3RjeGZzbDFBa2pwU3hoQVBURk1JNVRWXzhzUDVmNGpNVlVoNDZER1k?oc=5)
-
----
-
-### [健康網》想打造抗癌體質先顧微血管！ 醫揭運動、飲食等6大原則](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HWks2X2pxelpDRzRvVjMwNnA1T21rN3lUY19JQU1hOTNaVGMxaXp2UWdPVTV2a3JFV3IxakZkalczNjRQZmNVXzdKN0FiRDFFNVNTeVNKWFVwQXU3b0cwZS1LOHQ?oc=5)
-
-2026-11-29
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HWks2X2pxelpDRzRvVjMwNnA1T21rN3lUY19JQU1hOTNaVGMxaXp2UWdPVTV2a3JFV3IxakZkalczNjRQZmNVXzdKN0FiRDFFNVNTeVNKWFVwQXU3b0cwZS1LOHQ?oc=5)
-
----
-
-### [David Sinclair 的抗老研究更新：人類老化逆轉、癌症治癒與AI 藥物開發#317｜Peter Diamandis - BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXM0FkR0MxTmowaGNRY2RMNlNVNWp2N1lrRDhiaGlyUEZhVEh6SHgtQXpBU1F1MFBSUFRKVmwyY21xbWZuWWhfUldaWG5lTm9RNktEaVpwZ0Exc3ZiZjZCOU84RQ?oc=5)
-
-2026-11-29
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXM0FkR0MxTmowaGNRY2RMNlNVNWp2N1lrRDhiaGlyUEZhVEh6SHgtQXpBU1F1MFBSUFRKVmwyY21xbWZuWWhfUldaWG5lTm9RNktEaVpwZ0Exc3ZiZjZCOU84RQ?oc=5)
 
 ---
 

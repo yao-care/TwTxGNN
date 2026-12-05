@@ -37,6 +37,16 @@ last_modified_at: 2026-12-05
 
 ## 相關新聞（50 則）
 
+### [熱門減肥藥能抗卵巢癌？專家示警：非治癌藥物](https://news.google.com/rss/articles/CBMib0FVX3lxTE1oREd2cmJ0Uk92UVdVYWJXMXBRaEdsLVplRkZ1Qzg5R3pmZXVURlpTZ1lybzhWREJITUdIZUVYYlI0STd6Q0J5YS1EOHBhdDVhcGd2MFpKc1ZPR0VMaWtIQm82ZHFjVFBsbVNLdXVmWQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE1oREd2cmJ0Uk92UVdVYWJXMXBRaEdsLVplRkZ1Qzg5R3pmZXVURlpTZ1lybzhWREJITUdIZUVYYlI0STd6Q0J5YS1EOHBhdDVhcGd2MFpKc1ZPR0VMaWtIQm82ZHFjVFBsbVNLdXVmWQ?oc=5)
+
+---
+
 ### [第四代肺癌標靶藥 neladalkib 獲美 FDA 核准 腫瘤縮小率達 86%](https://news.google.com/rss/articles/CBMitgJBVV95cUxPU09Xai14cXVaaXdlc05HZmp6QjlEYXFEU3QtNXdfMHhhal9odVJ3X2FVWjFrTllickxWZEhDTmZhMzNFZGhXem9OTEQ0MlRvaTFTZUFUV0FiU0g3Ul84V3ctbVJ3ZENmcnFwUTlJYWl1MmVuOHRvRmpTcEw2aXduSmt5aTBzcXJuLTJ0aW50MUVfRFdtdUhjek1LZFRHSGtHVU0tRVBHZ2pYbllmTmZOSGhfcFdhckY3cy04c2phWTFrOThhSFRUZHZtLUtrTjh0X0RwcEVaUERidThqNU5mbTNTNjhmdURwd0Rna1hCem5XM2UtV0N5OE02U1ZKa0FmU0tBY1d1VjBodm9QUEpDNGlQMXMyaG04a3A2Rzd6d05iR2RDb1JScGVVXzZYb2w4MXNfRm9R?oc=5)
 
 2026-12-05 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
@@ -74,6 +84,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOM0cwQkE5MTczbjdkbXNIenZCakpoM1gwWFZYc1kzR09IX2lPRTc2dExSaVdHNmhsd2tmckU0SHBEZE5XR0xVV0xxelVFSUFTRGxzVTZ2YXV5OVc3dkhlYk5ocFZZaUQ1ZzJxX3ZSRTF6UGQyVnh3cUdFbTVya0RDaU8xSDRJT0M5WHlPMlZVVkdEUHpVVTdNUG1GTFhkR0phQ0xsQVR2Q1NSWDBEam5KR21xR3BQYmEzbmRPMEk5UmhtcFpnNzdzMDg1dWlVTG5IMEo5Y0hobzFRcklLTXZRTTBjYllmVVktYWhxdFY0U1ZwdHc1bVFPTUFYdkkzNUR5REFYZjMtZDNXOW16OGk3aFZFdWE5am4tWkFlWE0wS2l5NFp4cVdXRFZ0WFppMDRVN1pIdWVCbDVpX2EtYzNMNHV3NTE3a1RvYmN6MnVJWlduMnVreURQMDBTd0Y?oc=5)
+
+---
+
+### [微創手術新突破！關節止痛、乳癌重建一次看懂](https://news.google.com/rss/articles/CBMitwJBVV95cUxPcG1jSDU2VFV3TkctalRhclIzbzExVlZYRmU5ZUNWY1lWWG0wbnBoWUExQmxEZU9SWnpKZnk5VFotRGJMNTNRQmlQRGdjVlhUaDl1R2xfd0dsMHN3Yk5pdEZjeE9lNU9uZVpMdVVhaDBkcklqSWxDS1ZiMzZndnZraHItMFJVYXRjTkdOc1d1M29nRzd4TDZwZWN6dHBFVlFXeXNqN0ZjaWt4U00tMnFxNUdLVGxrRGExQlBLUE5nQzBneFFTQ2hxZVZVWXY5Q1hhaTQxMXN4b2NXcHZ1X0gyRmltY0UyOVFBUUtLTjZBblh4dTdOckVIQXlCMHZUQ2xCaVlOamJOYnliZ3R1MjJrdktGZDlCc0Fjel9KVWN6Q1hHdG1lYksyTHFTcEZOMVZ1aTRvbm5Ccw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [引新聞](https://news.google.com/rss/articles/CBMitwJBVV95cUxPcG1jSDU2VFV3TkctalRhclIzbzExVlZYRmU5ZUNWY1lWWG0wbnBoWUExQmxEZU9SWnpKZnk5VFotRGJMNTNRQmlQRGdjVlhUaDl1R2xfd0dsMHN3Yk5pdEZjeE9lNU9uZVpMdVVhaDBkcklqSWxDS1ZiMzZndnZraHItMFJVYXRjTkdOc1d1M29nRzd4TDZwZWN6dHBFVlFXeXNqN0ZjaWt4U00tMnFxNUdLVGxrRGExQlBLUE5nQzBneFFTQ2hxZVZVWXY5Q1hhaTQxMXN4b2NXcHZ1X0gyRmltY0UyOVFBUUtLTjZBblh4dTdOckVIQXlCMHZUQ2xCaVlOamJOYnliZ3R1MjJrdktGZDlCc0Fjel9KVWN6Q1hHdG1lYksyTHFTcEZOMVZ1aTRvbm5Ccw?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9palhTX1JUaGU5VVJOMEwzRGdGUzl0blRLeUxGQWsxZGRSS0RURFU4UllyeHRBZ3RWY0V5THhONGVHUDUyQjFFTFEybnI3MUo4X1BKT21ZcTVLZw?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [明報健康網](https://news.google.com/rss/articles/CBMixAJBVV95cUxQV0cxSUFCdlIxUzZ1STQ5MWM2SDZyLUo3SW5wNDNtR1VOcWZadHFFMXlCTXp0R2wtWDZiWXRrUEJUWGFvUFpuSVJtQ1JuX2pWTV81ZC05SGxWZ2o0cURWblhoOHhiMWRndkw1RVR1Tjk0S05EZjJHaDd2bHVNRGkwTmtJVzJEYnk4OUJQS1FGTGx3VGRMNlE3QlZaMkdkQUVzbUFTRVBpckRKUktkdU9rMmgyREpKNm1Ob0QwT1U4M3F1QjVOSzV6OTNuNXhHaXN0b3JXTTNUUnJyQ2tGbXJsRGxGOE8wNXNFOV9ZQlN5ajgyWFJVVldpaUlWUi0zNVFxTnR4SVBmTE5pX1lLWDVaSTQ0TTQxazEzTjdRU181bVJXeG5xZUxsY2Y5SGVLMGhhNUFYc2s2NURSSU40MmpWdE9Heno?oc=5)
-
----
-
-### [美60歲抗癌女網紅乳癌病逝 IG預錄告別片親宣死訊：正與亡夫重逢](https://news.google.com/rss/articles/CBMitgNBVV95cUxQUENleUdhRlVRazFLSmgtVEt3OG9xbmhxS1NrYm9BRU50blUxMm8tNUpCeG5FZTFxS1dpRm1SSlpQLU9ERlFObFFGclRTc0xWVHI1eDBtYnBrTGFab0x3dWRJT2JQNEdCb0pYUU5CTXNPREtaUzZkeEhLSktYRWJuZkF5aTZoaXNfeWhPYVpPVUtYZldaNnRteVliZ0J4eWVQME9BN0pvTlRVdTVLMGY0RU14YURGTElwYXNnaDlTRUZwN2pLRDVzazFhNVcyOFpPT1dxSGVSWDBzX3o1TDA4Z3FvTFRQS3ZsS2VKUWEzdmswLVNXLVRzR2NIVUdLRmV1dlJpVXVjTW84a3hZQzlxZGVrOERaVm5zS2xoVFBNVFVpYzJiTXpkSEdtQ0d3TXFTeXV3eTYxN01YbVl1cGVZai1IU2ZRNGZwQ3ZHV3NTU1lJT2ZiODAtTTNSUTVWREVOYU1meGpHYThWZHRYd2lJOVBTWWdNSFNBYVVCdXdYQjdkTWJaVWRPZUhnWTdNeTlXWFN4b1dPOVRBT1RhWlZ1Slg5dGJ6YUM4SmhFYklmY0J4VE5wRmc?oc=5)
-
-2026-11-27 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMitgNBVV95cUxQUENleUdhRlVRazFLSmgtVEt3OG9xbmhxS1NrYm9BRU50blUxMm8tNUpCeG5FZTFxS1dpRm1SSlpQLU9ERlFObFFGclRTc0xWVHI1eDBtYnBrTGFab0x3dWRJT2JQNEdCb0pYUU5CTXNPREtaUzZkeEhLSktYRWJuZkF5aTZoaXNfeWhPYVpPVUtYZldaNnRteVliZ0J4eWVQME9BN0pvTlRVdTVLMGY0RU14YURGTElwYXNnaDlTRUZwN2pLRDVzazFhNVcyOFpPT1dxSGVSWDBzX3o1TDA4Z3FvTFRQS3ZsS2VKUWEzdmswLVNXLVRzR2NIVUdLRmV1dlJpVXVjTW84a3hZQzlxZGVrOERaVm5zS2xoVFBNVFVpYzJiTXpkSEdtQ0d3TXFTeXV3eTYxN01YbVl1cGVZai1IU2ZRNGZwQ3ZHV3NTU1lJT2ZiODAtTTNSUTVWREVOYU1meGpHYThWZHRYd2lJOVBTWWdNSFNBYVVCdXdYQjdkTWJaVWRPZUhnWTdNeTlXWFN4b1dPOVRBT1RhWlZ1Slg5dGJ6YUM4SmhFYklmY0J4VE5wRmc?oc=5)
-
----
-
-### [癌症疫苗大突破！打一針可預防乳癌、肺癌？科學家揭「癌前攔截」關鍵力 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMid0FVX3lxTFBENlBad3VEa0lycUlRSVdIU19RU1pVQXVCa1JwRk9FSERQUWctcjB0MmNVRWZEZnM2Z0k0LWstUVdmVURlSHBKNXVFdEpFcGlTbEE4UGVXcEt5cDR6dXRHTnVDSDRNU01Yb2lzMlZJdUtXUVB5TUU4?oc=5)
-
-2026-11-26 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMid0FVX3lxTFBENlBad3VEa0lycUlRSVdIU19RU1pVQXVCa1JwRk9FSERQUWctcjB0MmNVRWZEZnM2Z0k0LWstUVdmVURlSHBKNXVFdEpFcGlTbEE4UGVXcEt5cDR6dXRHTnVDSDRNU01Yb2lzMlZJdUtXUVB5TUU4?oc=5)
 
 ---
 

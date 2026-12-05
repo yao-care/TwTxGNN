@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Theophylline 的相關健康新聞報導。原適應症：氣喘及支氣管痙攣。預測適應症 6 個。"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # Theophylline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Theophylline 有什麼相關新聞？">
-<strong>Theophylline</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Theophylline</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [【歐力士猛牛】育成的元謙太以減少一百萬日圓的九百萬日圓簽約「正以接近零不安的狀態進行」朝向右鎖骨下靜脈血栓症的完全復活前進｜洋聯.com｜職業棒球](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jU0tIZ1lPeEw0VmxhbEdTQ3JFNUJMaFFYSHlrbXBmdGdZaG9mRGsxa29RU21rLVF6SWJkZEx4bFRyT0ZGZ1N3SVRBa1VFa1VRb2pKTGtTV0YyajlLR0thSThTT00?oc=5)
+
+2026-12-04 <span class="news-indication-tag">血栓症</span>
+
+<span class="news-basis">對應：「血栓症」→ 預測適應症「血栓性疾病 (thrombotic disease)」（L5）</span>
+
+來源: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jU0tIZ1lPeEw0VmxhbEdTQ3JFNUJMaFFYSHlrbXBmdGdZaG9mRGsxa29RU21rLVF6SWJkZEx4bFRyT0ZGZ1N3SVRBa1VFa1VRb2pKTGtTV0YyajlLR0thSThTT00?oc=5)
+
+---
 
 ### [一直咳嗽卻不會喘，也可能是氣喘？醫示警：超過「●●週」別再拖延](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SanVITnJHQWktWnVNc1psYmtiVWpKbDM0dEtSbDQtdUE5czduVlpvRXdxTGtYWGt5NWNqSUNaNlZDekNDM19GUzctRjBmSTJCT0M0?oc=5)
 

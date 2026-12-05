@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "travoprost 的相關健康新聞報導。原適應症：降低隅角開放性青光眼、慢性隅角閉鎖性青光眼且曾施行週邊虹膜切開術之病人或高眼壓患者之眼壓。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="travoprost 有什麼相關新聞？">
-<strong>travoprost</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>travoprost</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-02
 <li>venous thoracic outlet syndrome</li>
 <li>arterial thoracic outlet syndrome</li>
 <li>neurogenic thoracic outlet syndrome</li>
-<li>vascular disease</li>
+<li class="indication-matched">vascular disease<span class="indication-tag">📰 血管疾病</span></li>
 <li>angiodysplasia of stomach</li>
 <li>blue toe syndrome</li>
 <li>lymphangiectasis</li>
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [代謝健康與泛血管疾病國際學術會議在合肥召開](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSFZzOTRXYm5oMjdlVjVrTVF6aGdrS1J6MHRkbjcyV29xMlM2U0VPRHZGSTZUcHNaNWw0LUI4YVlJRVh5V0x6SVVLYUd0ci1qNFB2bWdPbEJVNkZpY0l4N01CZ3NnZ3F2LXF2QVFaaVM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [人民网－安徽频道](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSFZzOTRXYm5oMjdlVjVrTVF6aGdrS1J6MHRkbjcyV29xMlM2U0VPRHZGSTZUcHNaNWw0LUI4YVlJRVh5V0x6SVVLYUd0ci1qNFB2bWdPbEJVNkZpY0l4N01CZ3NnZ3F2LXF2QVFaaVM?oc=5)
+
+---
 
 ### [健保大數據／青光眼治療特色院所](https://news.google.com/rss/articles/CBMiYkFVX3lxTE10UHExTzdqSnlXN0VHY2FPRW9QMXAyQVA2VUNXMTltR0k4dmhIMHkxdGFmRGlDcTUtY0ZtNHZ2azUtYjF2ZVRmc2FWenp5cU9USW53TFVIMGFFblUyWTJLX2tB0gFiQVVfeXFMTXRQcTFPN2pKeVc3RUdjYU9Fb1AxcDJBUDZVQ1cxOW1HSTh2aEgweTF0YWZEaUNxNS1jRm00dnZrNS1iMXZlVGZzYVZ6enlxT1RJbndMVUgwYUVuVTJZMktfa0E?oc=5)
 

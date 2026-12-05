@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Cytarabine 有什麼相關新聞？">
-<strong>Cytarabine</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Cytarabine</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（26 則）
+
+### [上班途中遭5噸怪手砸死！43歲男留血癌妻、3幼子](https://news.google.com/rss/articles/CBMiVkFVX3lxTE51alR0ZHZya0phY1FLbDFFUWNveVpPVnFaeDdpWW9QeWg3SkFwa3VqYXZVcHdtYjVfQ1pibHNaZVB1QW5pZ0R0eHljc1dSSDlhT1JKU2hR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVkFVX3lxTE51alR0ZHZya0phY1FLbDFFUWNveVpPVnFaeDdpWW9QeWg3SkFwa3VqYXZVcHdtYjVfQ1pibHNaZVB1QW5pZ0R0eHljc1dSSDlhT1JKU2hR?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lSHVDdlJ3eEw3bXIxYVcyYWxDcFd0RmVFV3dVOXZjM041dTM0QUtlY1NDNF8yWW9sek5YVVJkOHJXbjFNVVJ4MHpwdjBtSVk5NHBVNUlGLUVkQQ?oc=5)
+
+---
+
+### [5噸怪手掉落砸死屏東騎士！留血癌妻與3幼子 司機認「沒綁好」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UT2RRM0V6RkYwS1RXR095YjhYZUNiN09DQ3BHUUVCaWpXOERHaVJualR4YUpUcmN2a3B4Ml9OOGxfVGRWbDE1UHAzSnVPZlU?oc=5)
+
+2026-12-05 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UT2RRM0V6RkYwS1RXR095YjhYZUNiN09DQ3BHUUVCaWpXOERHaVJualR4YUpUcmN2a3B4Ml9OOGxfVGRWbDE1UHAzSnVPZlU?oc=5)
+
+---
+
+### [英學界啟動新研究 防範血癌 CAR-T 療法誘發次發性癌症](https://news.google.com/rss/articles/CBMirwJBVV95cUxPQTRtd1ZuOGVCd2NOYVRnYWo1cVJuMnduSE5DRmtfODV5MEt2ZF9Ka1dJNDYwNTJSbEFJdWl0S2NfR0x2U2lMOVp5R1FhbjJYS0FVbDVQVmVEOFhQWGZBbFhIUEZ4ZDJnWm9WanlJN0c1aGVySm1nU21BRm54d1d6UURNN1RMaHJKcXlmRmlUNklnY0Z5RER0RTQzcjM5a2luMnZmRzFfd2FYRmltNEtKZHptSkJhcVNxaXUzcHpDbnZZOTAtcTNrX00tTW53ZU5rQkN3SzNjUGZvV0lySlprc1V1Q1dhVkhoX2N2Vy1zbl84UHJjcVRtVzh6S01PLVVsbGFrTlA2dWZJN09yUlpmaWZHOUdxZUxnS0ZMNjJNY1Zmd3lWcHZCUHdJWFpCbW8?oc=5)
+
+2026-12-05 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMirwJBVV95cUxPQTRtd1ZuOGVCd2NOYVRnYWo1cVJuMnduSE5DRmtfODV5MEt2ZF9Ka1dJNDYwNTJSbEFJdWl0S2NfR0x2U2lMOVp5R1FhbjJYS0FVbDVQVmVEOFhQWGZBbFhIUEZ4ZDJnWm9WanlJN0c1aGVySm1nU21BRm54d1d6UURNN1RMaHJKcXlmRmlUNklnY0Z5RER0RTQzcjM5a2luMnZmRzFfd2FYRmltNEtKZHptSkJhcVNxaXUzcHpDbnZZOTAtcTNrX00tTW53ZU5rQkN3SzNjUGZvV0lySlprc1V1Q1dhVkhoX2N2Vy1zbl84UHJjcVRtVzh6S01PLVVsbGFrTlA2dWZJN09yUlpmaWZHOUdxZUxnS0ZMNjJNY1Zmd3lWcHZCUHdJWFpCbW8?oc=5)
+
+---
 
 ### [小細胞肺癌新維持療法不減生活品質 臨床三期病患自評結果出爐 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQOTZGYnItYWx4c1pBeDhBNVhta2ZmV0FPcFowTVFlSTNwaHIySlNGQWhEcnBoZjhmSzA4TURUeGtRRnpxSlVXb1RmNndYdndfTUdUSEZocVB4V1E1X0x2WmhSbkpoa2hxb3c2bU9lYl9iVGk5YnNhQ3E4SFRUd1RKcThhaklxUWgzaXpyOXM2dnMwRUZVVkxEcUk5WnZmWkE4dzd6OVdrZGNyU2VhWDYwZjBubTFMb0VPdUVzMENieE4zMHhlaG1xNk1ISEl2VDc1cURLVEdQTENnUzd4SU02R1dfb2N5a0RnU21pMjJ3YlJzYUZ5MklHbVVJeFVIdW5oRksyN3VSZVEtT2p4Qi10T0huWTBlb0Ftc1RHcGNJeDV3aXNmMS1kajZobzJvRjdwN3dfUjZaUklvdGhMSzhrMjcxUkRudk9wT2pUeHFlYkt0RXJyX0tDbDZVYjBFQ0t6NjNTSnZTVlNSdHM5SGVZX1BjOTNjZlVQUDI3VXdVYVFWTnpPaVhCMWNIWUVHU19DN1dNZk9uZHU?oc=5)
 
@@ -51,6 +81,46 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「小細胞肺癌」→ 預測適應症「small cell lung carcinoma」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQOTZGYnItYWx4c1pBeDhBNVhta2ZmV0FPcFowTVFlSTNwaHIySlNGQWhEcnBoZjhmSzA4TURUeGtRRnpxSlVXb1RmNndYdndfTUdUSEZocVB4V1E1X0x2WmhSbkpoa2hxb3c2bU9lYl9iVGk5YnNhQ3E4SFRUd1RKcThhaklxUWgzaXpyOXM2dnMwRUZVVkxEcUk5WnZmWkE4dzd6OVdrZGNyU2VhWDYwZjBubTFMb0VPdUVzMENieE4zMHhlaG1xNk1ISEl2VDc1cURLVEdQTENnUzd4SU02R1dfb2N5a0RnU21pMjJ3YlJzYUZ5MklHbVVJeFVIdW5oRksyN3VSZVEtT2p4Qi10T0huWTBlb0Ftc1RHcGNJeDV3aXNmMS1kajZobzJvRjdwN3dfUjZaUklvdGhMSzhrMjcxUkRudk9wT2pUeHFlYkt0RXJyX0tDbDZVYjBFQ0t6NjNTSnZTVlNSdHM5SGVZX1BjOTNjZlVQUDI3VXdVYVFWTnpPaVhCMWNIWUVHU19DN1dNZk9uZHU?oc=5)
+
+---
+
+### [討論牆 | 背痛逾月竟是血癌 揪出多發性骨髓瘤 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wa2Myc1VyUHkzQkRPYjM1QmJnbnJLQXZaa1U1ZUpOZVNSMWJFSklpdllsdGVUaWJCVjJnX0NPY2JTY294VXpSODVaNERBd0dpNTJqRnF4TFIyWktDVEN1QkJISlE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">多發性骨髓瘤</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wa2Myc1VyUHkzQkRPYjM1QmJnbnJLQXZaa1U1ZUpOZVNSMWJFSklpdllsdGVUaWJCVjJnX0NPY2JTY294VXpSODVaNERBd0dpNTJqRnF4TFIyWktDVEN1QkJISlE?oc=5)
+
+---
+
+### [貴州18 歲血癌少女臨終盼再上英語課師生赴病房暖心圓人生最後一課](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaWRxNS13QmpvVksyMWJhTEZUOEF0aE93U0xPb3FUNXpFdlBkOFFUQkloc25aMkp5eENTZXlrNm5fOUdfckpXQjFlcldIZjFQeXRqNmlpam0wOEd2cHhMQXFGQlZEXzJnelFpcWdsUl9QNWs2SEdrVGgzYkU1RFpjdTJMX0ZWZU5ENXM1eUZVQzJkOUpZM0VwR2Jyc1RpeEswRkNTT3NIZHlTdDA5aXd2b1dibUxqYzhBZm5uOGRLMVh5Q21NWDU5ZzZLLTZpbmFFWHFjSFk3MkR1Q0VfdG9TQXBfT0xJMFl6TGVqd01GNEN6NTNtc0EwZWhFc3RYX0RNWWNVX2hDTk5meDFFNzlTQkoxcTZVdldEd3JpNEYyampGcWgwMlhEZUJpSThxcEU0Mmp5VE9UcUlIU0JYVHNDaTBEcVQ2cnJxdGhUSzE0dFdFYXlHMmp5cmpKdjVnLVV2VUdYbkN3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaWRxNS13QmpvVksyMWJhTEZUOEF0aE93U0xPb3FUNXpFdlBkOFFUQkloc25aMkp5eENTZXlrNm5fOUdfckpXQjFlcldIZjFQeXRqNmlpam0wOEd2cHhMQXFGQlZEXzJnelFpcWdsUl9QNWs2SEdrVGgzYkU1RFpjdTJMX0ZWZU5ENXM1eUZVQzJkOUpZM0VwR2Jyc1RpeEswRkNTT3NIZHlTdDA5aXd2b1dibUxqYzhBZm5uOGRLMVh5Q21NWDU5ZzZLLTZpbmFFWHFjSFk3MkR1Q0VfdG9TQXBfT0xJMFl6TGVqd01GNEN6NTNtc0EwZWhFc3RYX0RNWWNVX2hDTk5meDFFNzlTQkoxcTZVdldEd3JpNEYyampGcWgwMlhEZUJpSThxcEU0Mmp5VE9UcUlIU0JYVHNDaTBEcVQ2cnJxdGhUSzE0dFdFYXlHMmp5cmpKdjVnLVV2VUdYbkN3?oc=5)
+
+---
+
+### [傅子純急性血癌驟逝 遺孀悲痛吐心聲：每天都想回到前一天](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9weHZpTUVIanREWjI3RHNqbHpJZ1p5MXB0eFgxRGEzOE9FMUlHcHhiNUdUQVFnSWthMU5TbFlJNW1TUXBsRXlpZk11SldMcHRrRjlsdm9EME84dTl1Rk9SVTFB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9weHZpTUVIanREWjI3RHNqbHpJZ1p5MXB0eFgxRGEzOE9FMUlHcHhiNUdUQVFnSWthMU5TbFlJNW1TUXBsRXlpZk11SldMcHRrRjlsdm9EME84dTl1Rk9SVTFB?oc=5)
+
+---
+
+### [淚！女作家陳雪弟血癌 8歲女病榻前唱〈紅蜻蜓〉送爸爸安詳離世](https://news.google.com/rss/articles/CBMihgNBVV95cUxOT21KYmtiWl9ITUdISGNSSnlfY05WVnBlU1FleURybUZ5eGZHOGl6LVBLWEVwYjAxVFhMYklQYkhJcFFIN3pyUGdMN0xGcTBEcEsyRnZtYThqTzE0ZFNFeklWN01hZ25faWJVRVVrVmhtaDVQLWtLSUgzbDJKaHdqckZCYlk2djYtbnFRNTdnUWpvb0M3ZW9rUmdiQjBET2pHWG9YbGdPQVpJSU1KcnVWcEEtZXVCSnUwbk1sRVo0RWFYMk1FM2pfbTBQaTRsVl81bk8tRzRMTU1fVGtnYzh0dFNpMVlMd1lUTnQ1dFExcVltUDVBb2JCdEJ0TVoyQjBpUU0wcC1UZHFKRVptWEw0X085aGJrd0JOZlZXZDBmUWl5dmVWMV8zSzBienpOYkxRb3d4U0FsMkJ1bl9HbExuQ2pqbmpyV09FT2pXS09idTFBMmZkZDJoMThHZm9oWnluQ3JRaTNJNmNPVHpCUXJLRzllcFFVTmJBdlRneGpwVDVlTi1SRnc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMihgNBVV95cUxOT21KYmtiWl9ITUdISGNSSnlfY05WVnBlU1FleURybUZ5eGZHOGl6LVBLWEVwYjAxVFhMYklQYkhJcFFIN3pyUGdMN0xGcTBEcEsyRnZtYThqTzE0ZFNFeklWN01hZ25faWJVRVVrVmhtaDVQLWtLSUgzbDJKaHdqckZCYlk2djYtbnFRNTdnUWpvb0M3ZW9rUmdiQjBET2pHWG9YbGdPQVpJSU1KcnVWcEEtZXVCSnUwbk1sRVo0RWFYMk1FM2pfbTBQaTRsVl81bk8tRzRMTU1fVGtnYzh0dFNpMVlMd1lUTnQ1dFExcVltUDVBb2JCdEJ0TVoyQjBpUU0wcC1UZHFKRVptWEw0X085aGJrd0JOZlZXZDBmUWl5dmVWMV8zSzBienpOYkxRb3d4U0FsMkJ1bl9HbExuQ2pqbmpyV09FT2pXS09idTFBMmZkZDJoMThHZm9oWnluQ3JRaTNJNmNPVHpCUXJLRzllcFFVTmJBdlRneGpwVDVlTi1SRnc?oc=5)
 
 ---
 
