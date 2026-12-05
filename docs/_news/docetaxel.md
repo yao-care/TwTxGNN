@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Docetaxel 的相關健康新聞報導。原適應症：抗癌藥。; 乳癌、非小細胞肺癌、前列腺癌、頭頸癌、胃腺癌。; 抗乳癌、非小細胞肺癌、前列腺癌藥物。;...。預測適應症 7 個。"
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Docetaxel 相關新聞
@@ -42,13 +42,23 @@ last_modified_at: 2026-12-04
 
 ## 相關新聞（50 則）
 
-### [紐約公園土壤藏抗癌細菌 研究發現17種菌株能殺死肺癌細胞](https://news.google.com/rss/articles/CBMickFVX3lxTE1NOFZETTd3aUVtVU9tdzE5OUlRQTRHLU5TM2pOZzVlX0dpZVJJUHdmb0xXVXJNWW5PVVotQnc0VVl6ckZxSUMySnRMYXNmRWRkZ2RsY2p2c0dacEVCSTVtdS1WWnBCajk1RUFHSnIwUnBTUdIBVkFVX3lxTFByUGtzRHpLV2tPZzJxSkcwemFhNzlFUHg1NlNMTjFOVTZMdGFEM2N4OFVkRjk3dEVuZzBJV1czM0tYMEpVd25BSGkydDV6MzVURVlvZlJB?oc=5)
+### [癌症新藥研發突破 美研究證實病患衍生模型能精準預測人體療效 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPVjZ3UzVHZW1CVENaLWNsX0dxX05faHFIbnE0WXY0WUdFSS1OeDJGS2lLVkoxUnhJSlZUWnpEdmIzcGNpX1kwOWhCLTBLZFJDMWg5NmI0c1NhZVVvMmFqY2VrZ28yMEttbndSNExkVDZaOFVjbGhJc18yTHBKaXFLTkdoaGM3VVBya2JXR0RoV1lBSlltcXBUbWR1YnA1SG8xa2xvN1g1eVp2eGhLYXptU1JNQzNHbmJWQ2tQTVdReEZhaGVDVExnYXpzQWJOOHl2eW5UYVFSRkJHUzdqR3B2WFJKMjZ1YTg5eFVYRmhkZ21laDRiMUd2bmdVa3haZ0F0UmNmakVoSnhsQWtHc2RCMG4xaERXZEc4S2tjQTJqc19IR1ZKVGlSdXFPbW9pNEd1aVlKcmFSWWlYS2FicTAyeDdTNDN6bnRxekR2ZGxsSVZPZ29LRkswX3R1ZFJyWGFVNktuQUlUU1ZIaWhRUmdDYVBETHMydV8tbTYxcUttRnJURVZkNmRRMkxERGJESjV1eU0xdXRkc2Y?oc=5)
+
+2026-12-05 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPVjZ3UzVHZW1CVENaLWNsX0dxX05faHFIbnE0WXY0WUdFSS1OeDJGS2lLVkoxUnhJSlZUWnpEdmIzcGNpX1kwOWhCLTBLZFJDMWg5NmI0c1NhZVVvMmFqY2VrZ28yMEttbndSNExkVDZaOFVjbGhJc18yTHBKaXFLTkdoaGM3VVBya2JXR0RoV1lBSlltcXBUbWR1YnA1SG8xa2xvN1g1eVp2eGhLYXptU1JNQzNHbmJWQ2tQTVdReEZhaGVDVExnYXpzQWJOOHl2eW5UYVFSRkJHUzdqR3B2WFJKMjZ1YTg5eFVYRmhkZ21laDRiMUd2bmdVa3haZ0F0UmNmakVoSnhsQWtHc2RCMG4xaERXZEc4S2tjQTJqc19IR1ZKVGlSdXFPbW9pNEd1aVlKcmFSWWlYS2FicTAyeDdTNDN6bnRxekR2ZGxsSVZPZ29LRkswX3R1ZFJyWGFVNktuQUlUU1ZIaWhRUmdDYVBETHMydV8tbTYxcUttRnJURVZkNmRRMkxERGJESjV1eU0xdXRkc2Y?oc=5)
+
+---
+
+### [紐約公園土壤藏抗癌細菌 研究發現17種菌株能殺死肺癌細胞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlpGNEpwVm51dHRIOXVFLWx1cmNCYXpQTVlSSU9HNXRvazNQZjNreDIwUHZhdm43NmtxSGxuU3lqYmRNQ1ZnSWJCZFhjLTh0VFZwdzNtVjBHd05PUEZzczhIdFJ2NnZsNzdqSU4xSjJKbWxyanRQMFhaeEtXbVhxdG1n?oc=5)
 
 2026-12-04 <span class="news-indication-tag">肺癌</span>
 
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
-來源: [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE1NOFZETTd3aUVtVU9tdzE5OUlRQTRHLU5TM2pOZzVlX0dpZVJJUHdmb0xXVXJNWW5PVVotQnc0VVl6ckZxSUMySnRMYXNmRWRkZ2RsY2p2c0dacEVCSTVtdS1WWnBCajk1RUFHSnIwUnBTUdIBVkFVX3lxTFByUGtzRHpLV2tPZzJxSkcwemFhNzlFUHg1NlNMTjFOVTZMdGFEM2N4OFVkRjk3dEVuZzBJV1czM0tYMEpVd25BSGkydDV6MzVURVlvZlJB?oc=5)
+來源: [元氣網](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlpGNEpwVm51dHRIOXVFLWx1cmNCYXpQTVlSSU9HNXRvazNQZjNreDIwUHZhdm43NmtxSGxuU3lqYmRNQ1ZnSWJCZFhjLTh0VFZwdzNtVjBHd05PUEZzczhIdFJ2NnZsNzdqSU4xSjJKbWxyanRQMFhaeEtXbVhxdG1n?oc=5) · [UDN](https://news.google.com/rss/articles/CBMidEFVX3lxTE1DOXFuSnRWY0lXX1YyUFNtVERldFlHOVM0b1VsOWFLSnpFajdfbGNMUGtGaklXN2lOSVV2Nkc1MmhJOHBZZm5PUXU4Y29CZldjUkxva2RPOWhobk5WNTh4cWQyZlVsNkNrMzRlRzAwMTVENFdP0gFWQVVfeXFMUHJQa3NEektXa09nMnFKRzB6YWE3OUVQeDU2U0xOMU5VNkx0YUQzY3g4VWRGOTd0RW5nMElXVzMzS1gwSlV3bkFIaTJ0NXozNVRFWW9mUkE?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE1NOFZETTd3aUVtVU9tdzE5OUlRQTRHLU5TM2pOZzVlX0dpZVJJUHdmb0xXVXJNWW5PVVotQnc0VVl6ckZxSUMySnRMYXNmRWRkZ2RsY2p2c0dacEVCSTVtdS1WWnBCajk1RUFHSnIwUnBTUdIBVkFVX3lxTFByUGtzRHpLV2tPZzJxSkcwemFhNzlFUHg1NlNMTjFOVTZMdGFEM2N4OFVkRjk3dEVuZzBJV1czM0tYMEpVd25BSGkydDV6MzVURVlvZlJB?oc=5)
 
 ---
 
@@ -132,6 +142,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [間質性肺病5年存活率45%較乳癌更低 醫生籲勿忽視持續乾咳氣促](https://news.google.com/rss/articles/CBMiogNBVV95cUxNYW1oVFdQV2p0U21IUFh6RDFvQ1pJRHFSTndBa2I4LW5yNTRLY05GLTNUT2V0UEoxUUlYTXBZMXpTRGZVOUpsaXMwZDRsay1jVkN5M1JZbDJSb243dDJ4Qmc1bWcyV1FvS0hJYnNuWExwdUs4WjNiZkp1dmt5dGlnN0pmTFEzTFpPaWFmbnZGMHNVdlpYbVlwQlBZd3FuQncxYV9mSDFoVHZLeHJ1MlVaOWxuUVFvOF9EZlBINzJFTTBOSDIyNGl3c0FpU2NZZk1zN0hpVHdrV19nT01CVzc2aGJZT1hqYWh2ZkctVmFnR0gxZHNQcW9heDVDRGNQS1B0d2pjck5BOC1vYW9lU0kxWU5jdm5ISklzU3FqUWZBdnBSWFp1dl9UbnJmWllGM2NXU2lOa2lFQ2RMdm51d2Z1U09mOGNKTEZXUjlmRGxvQTFqUTMwNld4SmtsSzFTdUVYd0pCby1CR011Qk52X25maVp0dXpQRF94dGZZbUFGc0E4RlFKUDhadzJOQ0Z4QUk3TG9kUk5GbXFTVFExUXZsTENB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiogNBVV95cUxNYW1oVFdQV2p0U21IUFh6RDFvQ1pJRHFSTndBa2I4LW5yNTRLY05GLTNUT2V0UEoxUUlYTXBZMXpTRGZVOUpsaXMwZDRsay1jVkN5M1JZbDJSb243dDJ4Qmc1bWcyV1FvS0hJYnNuWExwdUs4WjNiZkp1dmt5dGlnN0pmTFEzTFpPaWFmbnZGMHNVdlpYbVlwQlBZd3FuQncxYV9mSDFoVHZLeHJ1MlVaOWxuUVFvOF9EZlBINzJFTTBOSDIyNGl3c0FpU2NZZk1zN0hpVHdrV19nT01CVzc2aGJZT1hqYWh2ZkctVmFnR0gxZHNQcW9heDVDRGNQS1B0d2pjck5BOC1vYW9lU0kxWU5jdm5ISklzU3FqUWZBdnBSWFp1dl9UbnJmWllGM2NXU2lOa2lFQ2RMdm51d2Z1U09mOGNKTEZXUjlmRGxvQTFqUTMwNld4SmtsSzFTdUVYd0pCby1CR011Qk52X25maVp0dXpQRF94dGZZbUFGc0E4RlFKUDhadzJOQ0Z4QUk3TG9kUk5GbXFTVFExUXZsTENB?oc=5)
+
+---
+
 ### [83 歲婦胰臟癌術後胃輕癱，狂嘔吐還吃不下！中醫師用 1 輔助治療改善](https://heho.com.tw/archives/389937)
 
 2026-12-03 <span class="news-indication-tag">腫瘤</span>
@@ -149,6 +169,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ncEljQzdZNjZldlBFdmNpUF9UVWVuZWlrNnBsR0NwVTBJZEdidm0tREZxTG9OcDlfNVB5OGJzTmRwYXRSNkV5WV9JaVI2ODExWG8tVWJzNFd3VFFCeUVBaEZR0gFnQVVfeXFMTVNwWDhXbnBzLXZqdnN3Rk11eUlrN21ZLS1GeHY3WEk1dHJJTmcxVFUxeERJY0liOHdDTkdYaFZRMmJwSUl5UE1TeGRmcDJLMEZiakMyYlFxdl80TWV0dXh6cGhBdFJsOA?oc=5)
+
+---
+
+### [關節卡卡、腰圍變粗都是警訊？醫揭更年期身體變化 乳癌風險增](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDZHBGTlM1R3pUODgyNlRMV0JVRmcxckptckQ5eXBBT0pRdWlJeElFTXdnY3ZKQnRqa3RVRmlpWDNBbm93cHJLTk5sb0pwekI2?oc=5)
+
+2026-12-02 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDZHBGTlM1R3pUODgyNlRMV0JVRmcxckptckQ5eXBBT0pRdWlJeElFTXdnY3ZKQnRqa3RVRmlpWDNBbm93cHJLTk5sb0pwekI2?oc=5)
 
 ---
 
@@ -209,6 +239,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jcVQzb3pkb0RhcS10ZHNIN05OeDJkc0cwOFpacnUtVDRURlBlclVoOFJreWdadEZzSnZTWHVEUHZqdlozTV8wUVpIcmJlT21VODdZeQ?oc=5) · [Yahoo新聞](https://news.google.com/rss/articles/CBMiigJBVV95cUxPbXE2dWttWlRwM2l6VDl1RUhwaFNYSWI3dzQtajd1OUNLcU9UVFJWWk1Dbm9rblh6dUxmVVZ0UVByYjY3OFJPdmR5MUw0Rnl5bXR2MWNOQXBnUGFvaXJWMFhGZklUUFFyeE16ZDY4bFhhSEZCZ01XaVFnSkZQSnhZN3hDaXJPakJEclpUcWZXNHEwZExuSjYyUEtpYkdiOXJyY1RSZjFyRFI2QU5TNXBrNGEyMERyZnZ4dVpCUzJ1RFJHdXduZEtDV1hJN2loUEs1NFhVLUFYUkY5cUYyU2h4Wk03b1BfN0V6MXItTzBydXdLM3pKSmNuRXEzZWhnUldwVmdtNURZZkdJdw?oc=5)
+
+---
+
+### [年輕女子血壓高且低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">低血鉀</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
 
 ---
 
@@ -309,16 +349,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）；「乳癌」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMizgNBVV95cUxONlNqS1ZUNVExVzd3WkhtZE1fMDU3OE1iaUQtVG51bUVJaFN6NkZheGs1WG9tRERJNXc2cFFnV2NqLVNGQ2J2ZDdydmF6VmxwemxOcl9QS1JLMUI4ODVkMExDLWlqU0JwVERtS0dORVVvTk52am9QN05oSGZwYmh0UUt5YlV6SktSaWREbGtoUWNSbGpYWnZaVjVDSVlrR1NCTk9jcFZLUjRtODNySUJjNmFrSDU1RWhXaXI1c2p4NjlWdVFfV2VqajluMnV4ZDVCWWdTVEdIUnlzQTdJbGZkalFRY0FKQXpUM25HbE9NdGtMeWk2Z3J5ZWMwX1lMUmxMZ04wd3F0UEQzQWwtR254NTk1eFAwUV83ZTdnVkNnazVrbjl4MXFkTDQ5U1ZNd29NUWhhZWFVektmU3BBcHlDRmc5UGdMVFd2YlZib3hoV2x4ckY5bUJpY3JQbTRXWGZxMFJWc0JySHk2TmRkMTdTczF0bTRTWDQ3TjFUM3NfMHRBakFvcS0tc1M2QzZnS0stTThNbUplY1FaclJlOGRQVml5UHhvbVljbjVqcDA5cXloNmhsMGZaNEd4Q0VJbzR3U3dYeWhDX1cyVTQwcFE?oc=5)
-
----
-
-### [年輕女子血壓高且低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">低血鉀</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wQVhGN1U3ZzYwLWlEazMxTXBxRzNkQWxKdlZ4cHhkNG80Ui1NdVQ4LUhxa19FWG1yTGpRU1Q3Q2Z2X2gzMzVubzZIQm9qUThK0gFWQVVfeXFMUF9rLW9UX3BtdWRmRnVWWDZzUGxhNVl0ZkZ4M3BnakpwRlgxOVFVc1hIQ2dTSUhUdVE4d1hEMFBoTlNvS2RjY1M5ODU4SnNZR3ZWckFoekE?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）；「乳癌」→ 原適應症</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3azlyOTJBTnFEZ3FhSTRya0E1NzdlZVkzWHlwNjBhRkpHMXJUR1pPOFloRDVrd0wyTjNjM2dRVHE4dVp2Q3dFamxDV3lHV1lzM2ZDVA?oc=5)
-
----
-
-### [健康網》心臟衰竭不只傷心臟！ 研究揭癌症風險增16％](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uMlgxa3VUUVo5QUtWb1lIWFp0T0Z3aTFTczZzVTEwR2ZQSi1IanZ0eS1SVnVTVnVnMjBhOHB0OW1aMHdDUGx6R2Y0Ul9tS2ZKNjBIRWpQbkhxYU9VbGdLVHNrekY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心臟衰竭</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uMlgxa3VUUVo5QUtWb1lIWFp0T0Z3aTFTczZzVTEwR2ZQSi1IanZ0eS1SVnVTVnVnMjBhOHB0OW1aMHdDUGx6R2Y0Ul9tS2ZKNjBIRWpQbkhxYU9VbGdLVHNrekY?oc=5)
-
----
-
-### [40歲女高血壓吃藥6年卻沒用 原因竟然是腫瘤！醫揭5大病因及警訊 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
-
----
-
-### [第四屆合併腫瘤的冠心病診療策略研討會在京召開](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmlwMVJrYzVfYmFWT1hzZU80NnN3LWdyOUFwUEVCbWotVFR6NHlhQjEzd0FCRUhVaW0xUXRrencxOTVOWmtaakZDRXlad1FYdzFGaHZKSkp1UG1DNVZZZi0zQ25hcUtuY3hpNDRQTVVVY0plbGpoek1nMTNMRWw0RWlFOG04cTNNRUFxX0VRQzY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">冠心病</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
-
-來源: [紫荊雜誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmlwMVJrYzVfYmFWT1hzZU80NnN3LWdyOUFwUEVCbWotVFR6NHlhQjEzd0FCRUhVaW0xUXRrencxOTVOWmtaakZDRXlad1FYdzFGaHZKSkp1UG1DNVZZZi0zQ25hcUtuY3hpNDRQTVVVY0plbGpoek1nMTNMRWw0RWlFOG04cTNNRUFxX0VRQzY?oc=5)
 
 ---
 

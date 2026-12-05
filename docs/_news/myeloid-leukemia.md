@@ -3,9 +3,9 @@ layout: default
 title: "血癌 (myeloid leukemia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "血癌 (myeloid leukemia) 的相關健康新聞報導。14 則新聞、13 個相關藥物。"
+description: "血癌 (myeloid leukemia) 的相關健康新聞報導。15 則新聞、13 個相關藥物。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # 血癌 (myeloid leukemia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="血癌 (myeloid leukemia) 有什麼相關新聞？">
-<strong>血癌 (myeloid leukemia)</strong> 目前有 <strong>14 則</strong>相關新聞報導，13 個相關藥物。
+<strong>血癌 (myeloid leukemia)</strong> 目前有 <strong>15 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
+
+### [貴州少女勇抗血癌5年離世臨終盼再上英語課母校師生病房圓夢- 兩岸](https://news.google.com/rss/articles/CBMiekFVX3lxTE1vMTd6ekh0RXVMY0hRdnNhVkRKcmJha1o0cVFkUVFTMFYwZFZMQ3lzTnVkZHlJODJuUUVJc2s2Vnk3dVJKRTQzTVdyb210S2s2Z0lhMzBNNjl5QkxHVFhuVGI0TG5lTmlDeXBYMm1oUnhWbjhTRWNJN3NB?oc=5)
+
+2026-12-03
+
+來源: [dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTE1vMTd6ekh0RXVMY0hRdnNhVkRKcmJha1o0cVFkUVFTMFYwZFZMQ3lzTnVkZHlJODJuUUVJc2s2Vnk3dVJKRTQzTVdyb210S2s2Z0lhMzBNNjl5QkxHVFhuVGI0TG5lTmlDeXBYMm1oUnhWbjhTRWNJN3NB?oc=5)
+
+---
 
 ### [有片│貴州18歲女勇抗血癌5年離世 師生病房辦最後一節英語課圓夢](https://news.google.com/rss/articles/CBMiwANBVV95cUxNWTJxTXZrbUMtUUR6RHN0MWxER2FOVklSWEhfQWFESmpXWVZ6ZFJyTVF0cXpKQTdnWDBtWFhrUi1PcVpTRVZWZlpQZ1pNZHpmZWVvWl9GVW91bEE2QkhiMUR2WGQwOEFsTE1LZzZ0LTNiS0JtbDJ5TVg3U1ZQc0Y1Z1pwaG81UWp5ajZiWFdOd0F5amxZdlVWd1RoSlJJQ1h1ZVIweC14UzE1TmtPSUhDVkdCdnJnVmVkcFpCTlBfeWFXS1hMZE42Ym9pUXBSQk9XNGlXbERIbVVNU2t4RlJuS3VLaHY1bC11R2FoS3laQkFTZDJNN0NSMU5RVlhibVphMWViSkE1aHppR3NaSVdHUWJTb0xwSjduTkpITXo5bXdKQlc5M2JRYlJOYkQtRGd0bmtnU3BtNmlwQWpVb08tbzZ2dUpsYXpzZUYxb2ZGeS1MUDEya29TNmpEWTRMZzZtcTlhU2xOcm1jZUNpcV9kVnlxX2JGLTVxejVjWGdRMWVNYWRIWGpUS0l2TXZRYUhtMnFxSEhqQVpBNmJhUmc5YTRmdnhsMVFVQ3pIWDdBSE9qQ2c3QnJ1aS1ZM1J3UENi?oc=5)
 

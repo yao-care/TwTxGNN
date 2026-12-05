@@ -3,9 +3,9 @@ layout: default
 title: "心臟病 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心臟病 的相關健康新聞報導。22 則新聞、1 個相關藥物。"
+description: "心臟病 的相關健康新聞報導。23 則新聞、1 個相關藥物。"
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # 心臟病 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="心臟病 有什麼相關新聞？">
-<strong>心臟病</strong> 目前有 <strong>22 則</strong>相關新聞報導，1 個相關藥物。
+<strong>心臟病</strong> 目前有 <strong>23 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（23 則）
+
+### [乳酪｜每周食兩份心臟病風險降30% 預防糖尿病高血壓紓緩火燒心 希臘VS希臘式勿買錯 日食幾多先夠？ - myTV SUPER](https://news.google.com/rss/articles/CBMimwVBVV95cUxPVmRaUHYtekRVa0xUNEg0dE5qVFdmem1nVmFYQVZRM2pRU1ZVbnMyN0N3WjUyTXlxRHY0ZTk2OGUzdFlKWmhtdklnOV9TaVdfazdnSFZhaWRnMFRrOFVINTV4THN4RXlpd3dEZy1Kc3MzRUxOMXpxQ2xTMko0SVlfSTQ5RlM3SzZzbENWRm1PRTliZGMxUldoel94c0FzTGhSMTFGaUdaWDcwYXd2ekk3RnNZbmw3eTByOTZKYWZlNmtFTlNTZ2lyOUZMN0FLeUlsd3RNV2lvNldHQzBwVHVGRUQtVEJoeDZBZW9pQ0ttbnVUMzdjUEZWLUJPRHQ0SEw0SmFhTGVybkQtbTB0UWJ4RW1tVEdpbEtWbjFYM1lHZVlRTjdEdHNYdVJQcVl1ZThOTVBIc0htNnlXS1dycXF1VFFZNmF0aEJieW5fWVlPSkVRNmg2d25Ub1FmX2JRVkNKeXF4TzdURWtRUV8yMGZuem1xWk1wRktIUmMyQTFlalhlZDUwVnctMnRNR0xkX1UxVDEwbjktd1hBWmhiMEQ2NnBsWmIxUmYtNldGcHZWdE9ZLWxqWTA2LWJrZEg5ME9LY0tZZmR1TGpGeUNvc1J1NTVsemNBRmVoN3o3VTVlM21COXNCNGR4VERzdF8zZU9QZlRPMFlXOTRKTkhGSDdmMGpPNnRvVmd0VzBKOS1BNWpVekFON0tibk1ycUtGYUNEV1pNYmx3RlYwMUtnRXFCRF85UVI4RGx5dDMyblRrd2Y1VjE1bUNKMzQxYWFCNVEtckxmREJnVktSa2YxUlJEaTB3d08yRUJXaUZQT29yQk1mUFNOdWJsQ25fR3NzQmxGal96QXBxTlkyUV9lMjFLdGdnQzUzbHprLU9j?oc=5)
+
+2026-12-04
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMimwVBVV95cUxPVmRaUHYtekRVa0xUNEg0dE5qVFdmem1nVmFYQVZRM2pRU1ZVbnMyN0N3WjUyTXlxRHY0ZTk2OGUzdFlKWmhtdklnOV9TaVdfazdnSFZhaWRnMFRrOFVINTV4THN4RXlpd3dEZy1Kc3MzRUxOMXpxQ2xTMko0SVlfSTQ5RlM3SzZzbENWRm1PRTliZGMxUldoel94c0FzTGhSMTFGaUdaWDcwYXd2ekk3RnNZbmw3eTByOTZKYWZlNmtFTlNTZ2lyOUZMN0FLeUlsd3RNV2lvNldHQzBwVHVGRUQtVEJoeDZBZW9pQ0ttbnVUMzdjUEZWLUJPRHQ0SEw0SmFhTGVybkQtbTB0UWJ4RW1tVEdpbEtWbjFYM1lHZVlRTjdEdHNYdVJQcVl1ZThOTVBIc0htNnlXS1dycXF1VFFZNmF0aEJieW5fWVlPSkVRNmg2d25Ub1FmX2JRVkNKeXF4TzdURWtRUV8yMGZuem1xWk1wRktIUmMyQTFlalhlZDUwVnctMnRNR0xkX1UxVDEwbjktd1hBWmhiMEQ2NnBsWmIxUmYtNldGcHZWdE9ZLWxqWTA2LWJrZEg5ME9LY0tZZmR1TGpGeUNvc1J1NTVsemNBRmVoN3o3VTVlM21COXNCNGR4VERzdF8zZU9QZlRPMFlXOTRKTkhGSDdmMGpPNnRvVmd0VzBKOS1BNWpVekFON0tibk1ycUtGYUNEV1pNYmx3RlYwMUtnRXFCRF85UVI4RGx5dDMyblRrd2Y1VjE1bUNKMzQxYWFCNVEtckxmREJnVktSa2YxUlJEaTB3d08yRUJXaUZQT29yQk1mUFNOdWJsQ25fR3NzQmxGal96QXBxTlkyUV9lMjFLdGdnQzUzbHprLU9j?oc=5)
+
+---
 
 ### [更年期心悸熱潮紅心臟病風險升 醫示警：觀察3因子中1個就該看心臟科 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE44U1VNNzN1OEhONzY3RnJzQ2VRdGc2TmJmcU5nTmp4SGg4b2tiZDRQeUp4ai1tR1g3dzBCRzRFYmk1c1gtdVBha3BMdVNwLTdUd1E?oc=5)
 

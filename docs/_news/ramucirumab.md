@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ramucirumab 的相關健康新聞報導。原適應症：胃癌：與 paclitaxel 併用，或單一藥物用於接受過 fluoropyrimidine 和 p...。預測適應症 10 個。"
 permalink: /news/ramucirumab/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # Ramucirumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Ramucirumab 有什麼相關新聞？">
-<strong>Ramucirumab</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ramucirumab</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/ramucirumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [討論牆 | 他消化不良 驗出胃癌第3期！醫師示警「2壞習慣」很多人中 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14djBabFlweF8zY2xPelZ1cjJqTGpaSjVJdjBXb04tWmpJUVU1M29KSTJXTGc2S2NBeV9uT2llNTJ5b05VWlpHRnhNVDRTd3NkcHQtX3pnRzRUUjJKbkI4WWsyekY?oc=5)
+
+2026-12-02 <span class="news-indication-tag">胃癌</span> <span class="news-indication-tag">消化不良</span>
+
+<span class="news-basis">對應：「胃癌」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14djBabFlweF8zY2xPelZ1cjJqTGpaSjVJdjBXb04tWmpJUVU1M29KSTJXTGc2S2NBeV9uT2llNTJ5b05VWlpHRnhNVDRTd3NkcHQtX3pnRzRUUjJKbkI4WWsyekY?oc=5)
+
+---
 
 ### [釐清成因風險 比對檢測結果 晚期胃癌治療新方案](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNRGdkVEFTRldsWmFsRXVBTUZZZTVUSWZ0ODRMQWpsQmhFZWRqZy1Gak9IdkF6ekJFdlQ1UWFnOWZqQmRaeE90d3pnX0dad25mZ2JBZWRpclhaVHM0ZzB1QXZTUGU4LU1sdHFaYURHeWdEb2E0ZDhUUUh2bnl1RE13WDREdXYxa1ZLODBIV1ZBUV8tRC12d2tOV2wzaVZsV1pTbGh6ZmJSQzFONnRqdEZCUnFteE9RWmV5U3VEb1hESlBTQUx2Y2QzSmI4OWFFQm1BdVVWTjZubzNOV2FEaTJ1WUVLMkd3MDlkaVBHcHI4TmF2SmhtVlpFZHE2cl9vS0xCc1VMRnd0aDhrUklTdE5lUVZXN2RDVnVsNEVLbHFOYW1FOHpRdFIxZEF0Z1kyc0wwN2ZRcW1aR0p4UnRwX0taaVJGU3Ywejk4SmtUV2s0Y3VOT3NBRm5GZFd2YTVPMmJRdnV3?oc=5)
 

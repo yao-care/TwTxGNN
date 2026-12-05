@@ -3,9 +3,9 @@ layout: default
 title: "焦慮症 (anxiety disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
+description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。7 則新聞、2 個相關藥物。"
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # 焦慮症 (anxiety disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="焦慮症 (anxiety disorder) 有什麼相關新聞？">
-<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
+<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>7 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
+
+### [焦慮只是心理作用？焦慮症5大常見迷思解析：原來這些觀念都錯了！ - Harper's BAZAAR](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHV3WnZZM2VBWm9YUlEwTGFfNEpsb3U0VWtOaTJJdkFYOEdwLXNGVktOakZtaG9MS1dybHNleXVsY2dmOWpYZ1MzVjIwTkZBWXNqVE0yeGhYRjVoV0x3NGpqRzhSdkV3RnVUdnVqVHlXS09lWHlSREdqNTZlQ21ocHVta1pKOEZRTVM3a1VFYlEwUUJLYU1LYQ?oc=5)
+
+2026-12-04
+
+來源: [Harper's BAZAAR](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHV3WnZZM2VBWm9YUlEwTGFfNEpsb3U0VWtOaTJJdkFYOEdwLXNGVktOakZtaG9MS1dybHNleXVsY2dmOWpYZ1MzVjIwTkZBWXNqVE0yeGhYRjVoV0x3NGpqRzhSdkV3RnVUdnVqVHlXS09lWHlSREdqNTZlQ21ocHVta1pKOEZRTVM3a1VFYlEwUUJLYU1LYQ?oc=5)
+
+---
+
+### [Mina確診罹患焦慮症！回歸TWICE時間JYP說話了](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nMnFDRUdNTk5yUUZ1NXc4VEdQZTBoV1BKUHZ2SGgxalFWUXYtRTUwNmlld1hrVEVEalFadDREMTJNRTh6R3Z30gFLQVVfeXFMUDN2ZXQtTWd1RXI2S3kwUzZlMDlMRkNWTTdNcU8xWFBMTG4yQ1RadVFPb2dyR2VBQzY4S21QdHZaUHpzMkNjOVdfWlJR?oc=5)
+
+2026-12-03
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nMnFDRUdNTk5yUUZ1NXc4VEdQZTBoV1BKUHZ2SGgxalFWUXYtRTUwNmlld1hrVEVEalFadDREMTJNRTh6R3Z30gFLQVVfeXFMUDN2ZXQtTWd1RXI2S3kwUzZlMDlMRkNWTTdNcU8xWFBMTG4yQ1RadVFPb2dyR2VBQzY4S21QdHZaUHpzMkNjOVdfWlJR?oc=5)
+
+---
 
 ### [華人社區健康資源中心 12/3辦焦慮症免費講座](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTZpVHZZeFdSTVVKblBIV2RpdjdJMUg2WmsxcDFCMWRlQk9iMWx3ZlYwYXpmZzZvXzZmTVJIaHBwY1NpUy1SLTBkMlV6YWplVXIwc2RhZElpT2ZZOExBTkFaSDRpY2QwMVhfdGJZUWRQWG41NF9iTDFlREhvN2ViWk9YcW1RMFRJM01xYjdhZUU5QQ?oc=5)
 

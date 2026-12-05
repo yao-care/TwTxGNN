@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pralatrexate 的相關健康新聞報導。原適應症：治療復發或頑固型周邊T細胞淋巴瘤(PTCL)。適應症依據為腫瘤反應率，目前沒有資料證實無惡化存活期或...。預測適應症 10 個。"
 permalink: /news/pralatrexate/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Pralatrexate 相關新聞
@@ -45,6 +45,46 @@ last_modified_at: 2026-12-04
 
 ## 相關新聞（50 則）
 
+### [癌症新藥研發突破 美研究證實病患衍生模型能精準預測人體療效 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPVjZ3UzVHZW1CVENaLWNsX0dxX05faHFIbnE0WXY0WUdFSS1OeDJGS2lLVkoxUnhJSlZUWnpEdmIzcGNpX1kwOWhCLTBLZFJDMWg5NmI0c1NhZVVvMmFqY2VrZ28yMEttbndSNExkVDZaOFVjbGhJc18yTHBKaXFLTkdoaGM3VVBya2JXR0RoV1lBSlltcXBUbWR1YnA1SG8xa2xvN1g1eVp2eGhLYXptU1JNQzNHbmJWQ2tQTVdReEZhaGVDVExnYXpzQWJOOHl2eW5UYVFSRkJHUzdqR3B2WFJKMjZ1YTg5eFVYRmhkZ21laDRiMUd2bmdVa3haZ0F0UmNmakVoSnhsQWtHc2RCMG4xaERXZEc4S2tjQTJqc19IR1ZKVGlSdXFPbW9pNEd1aVlKcmFSWWlYS2FicTAyeDdTNDN6bnRxekR2ZGxsSVZPZ29LRkswX3R1ZFJyWGFVNktuQUlUU1ZIaWhRUmdDYVBETHMydV8tbTYxcUttRnJURVZkNmRRMkxERGJESjV1eU0xdXRkc2Y?oc=5)
+
+2026-12-05 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPVjZ3UzVHZW1CVENaLWNsX0dxX05faHFIbnE0WXY0WUdFSS1OeDJGS2lLVkoxUnhJSlZUWnpEdmIzcGNpX1kwOWhCLTBLZFJDMWg5NmI0c1NhZVVvMmFqY2VrZ28yMEttbndSNExkVDZaOFVjbGhJc18yTHBKaXFLTkdoaGM3VVBya2JXR0RoV1lBSlltcXBUbWR1YnA1SG8xa2xvN1g1eVp2eGhLYXptU1JNQzNHbmJWQ2tQTVdReEZhaGVDVExnYXpzQWJOOHl2eW5UYVFSRkJHUzdqR3B2WFJKMjZ1YTg5eFVYRmhkZ21laDRiMUd2bmdVa3haZ0F0UmNmakVoSnhsQWtHc2RCMG4xaERXZEc4S2tjQTJqc19IR1ZKVGlSdXFPbW9pNEd1aVlKcmFSWWlYS2FicTAyeDdTNDN6bnRxekR2ZGxsSVZPZ29LRkswX3R1ZFJyWGFVNktuQUlUU1ZIaWhRUmdDYVBETHMydV8tbTYxcUttRnJURVZkNmRRMkxERGJESjV1eU0xdXRkc2Y?oc=5)
+
+---
+
+### [阿斯利康：康可期聯合免疫化療在中國獲批用於套細胞淋巴瘤一線治療](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWlnRTY1dTctdXVEekdPTUx4UkxON2NCM28tTmh6ZXEzdXZhbWt4N0NuMGZUUS0zSTRKRVpoOGxRdkVROUpSWFp2QW9JOTl6QVRjWVBiQW1LZXpFbVQwMjNoYWg4Z2VlT2RmUTZPWmpTWVR2UUlSYmNWRjhJaFdTc0xrbzNaaGh5cFE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWlnRTY1dTctdXVEekdPTUx4UkxON2NCM28tTmh6ZXEzdXZhbWt4N0NuMGZUUS0zSTRKRVpoOGxRdkVROUpSWFp2QW9JOTl6QVRjWVBiQW1LZXpFbVQwMjNoYWg4Z2VlT2RmUTZPWmpTWVR2UUlSYmNWRjhJaFdTc0xrbzNaaGh5cFE?oc=5)
+
+---
+
+### [法國單車手柏列比安查確診淋巴癌 團隊指已接受治療](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMHNjd1pYRFZEYnNjV2dneVQ4SEo1TnhJTW9ZQlIwNXkxWWJBajNNZDUwRXozY3MxVVhONFhPaUREcU5RQThrMWFTT3dvOTZmZVdQQ1locUVZTzV6TE5mX2sxTXdmdkR3S3BNcmJrRUVKS1lZVHduOTNLMWNFeF9QSk55SUd3dFU2R0FBMG04V01sNTloZmYxSmtsM3Jyd18zQ2JRbE9GSlpnWjQ1eUZOU09GYzlCU3FnNVB1N1pjck5FYW9zNmF3VWh3VVBFR1p5N1hMTjlwZklsY09obnM0dC12Z1ZKd3pma3RVT0YxUUxYQmFIbU1SdGhxLVdvcTBlQU00SVFmNlkxOWY5Mzh1clZ3ZGsyeDcycHZKSENnREk2V01ScnlMTkhZNHZCTEZKYUFDWWc3LThYblZnMGhqMDhkazRVNjhzV05sakVkNnBrYlE2SndpVjNmdHFtNDlfOGl3N2FjakdwVFRGQnJB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMHNjd1pYRFZEYnNjV2dneVQ4SEo1TnhJTW9ZQlIwNXkxWWJBajNNZDUwRXozY3MxVVhONFhPaUREcU5RQThrMWFTT3dvOTZmZVdQQ1locUVZTzV6TE5mX2sxTXdmdkR3S3BNcmJrRUVKS1lZVHduOTNLMWNFeF9QSk55SUd3dFU2R0FBMG04V01sNTloZmYxSmtsM3Jyd18zQ2JRbE9GSlpnWjQ1eUZOU09GYzlCU3FnNVB1N1pjck5FYW9zNmF3VWh3VVBFR1p5N1hMTjlwZklsY09obnM0dC12Z1ZKd3pma3RVT0YxUUxYQmFIbU1SdGhxLVdvcTBlQU00SVFmNlkxOWY5Mzh1clZ3ZGsyeDcycHZKSENnREk2V01ScnlMTkhZNHZCTEZKYUFDWWc3LThYblZnMGhqMDhkazRVNjhzV05sakVkNnBrYlE2SndpVjNmdHFtNDlfOGl3N2FjakdwVFRGQnJB?oc=5)
+
+---
+
+### [曾奪環義賽單站冠軍 法國車手Paret-Peintre驚傳罹淋巴癌](https://news.google.com/rss/articles/CBMiY0FVX3lxTE01MkgzN2cyRmRoczZOYjV3eThKLXZSZVA2Y0ptSENidjlkbV9MTTRfNEhxUFFPSWR3SkZud19UZVRwNEhOQzR0eWh4a1p6RTVmVnpIbzFZNUpyeHZ3M1U2WDJqUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
+
+來源: [民視運動網](https://news.google.com/rss/articles/CBMiY0FVX3lxTE01MkgzN2cyRmRoczZOYjV3eThKLXZSZVA2Y0ptSENidjlkbV9MTTRfNEhxUFFPSWR3SkZud19UZVRwNEhOQzR0eWh4a1p6RTVmVnpIbzFZNUpyeHZ3M1U2WDJqUQ?oc=5)
+
+---
+
 ### [12月癌症新藥擴大給付！肺癌、乳癌與卵巢癌新藥納健保，癌友每年最高省百萬藥費](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
 
 2026-12-04 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
@@ -62,6 +102,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/390055)
+
+---
+
+### [【即時新聞】Genmab(GMAB)與艾伯維延遲向FDA提交淋巴瘤藥物申請，ADR股價應聲下跌](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXh6NjRIVlU1WXVKRFh5SjhjM2FBb1o3MF9qeW9sb0xJQkhLUXVfYU92QldER05hcTBRNmd1LUd3Njh3c2xHMDNzU3g3VVRNSWdXYUh2ZEdST3g3dFBYUUx4V1NlWWJJYXVPcHdkTFFydlhKV1oyRl9jQmNrX2F4amM3R3F5Qm9xZC05R0xtWGM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXh6NjRIVlU1WXVKRFh5SjhjM2FBb1o3MF9qeW9sb0xJQkhLUXVfYU92QldER05hcTBRNmd1LUd3Njh3c2xHMDNzU3g3VVRNSWdXYUh2ZEdST3g3dFBYUUx4V1NlWWJJYXVPcHdkTFFydlhKV1oyRl9jQmNrX2F4amM3R3F5Qm9xZC05R0xtWGM?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiNVhCZUt3Z3dwWGdKZjk0MXZKOG4tN2d4d3gyNFJaTWxJVTVQc1huU2l2eUZ5bEdFM1E4YWwzNzR5UXlBYUxUNGVTMEdCZmdtWHhqRTRTZWI?oc=5)
 
 ---
 
@@ -115,6 +165,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [瀰漫性大B細胞淋巴瘤別絕望，CAR-T精準擊殺癌細胞！什麼是CAR-T療法、治療前評估、治療過程、健保給付條件一次看](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUlCTHpTcWpEQjVRUmdBMG5VZUZXQ0JSa2VCbG00NmlsbnVNZzRkLWIyb3dnb3loMC1kcTEwNkVNdGRjTFlXcFpHSnZJMFphREZIQlVxS1hza3IyVHFQdS1IUi1xZlktdHZCdWF3aE02elRBbFNFWUhCa1V3R1FibA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [今周刊](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUlCTHpTcWpEQjVRUmdBMG5VZUZXQ0JSa2VCbG00NmlsbnVNZzRkLWIyb3dnb3loMC1kcTEwNkVNdGRjTFlXcFpHSnZJMFphREZIQlVxS1hza3IyVHFQdS1IUi1xZlktdHZCdWF3aE02elRBbFNFWUhCa1V3R1FibA?oc=5)
+
+---
+
 ### [義大醫院攜手癌症希望基金會 導入智慧化轉介工具 讓癌友跨機構照護與支持不中斷](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HYUhaZmttb3FLcEI3a3hiMmNhemtHbklKVzBhUlh0M2YtMFBMVVYtSHJMV0ZHMHVGWUFiUV9YM0hnaTFXNHhKVVY0Wlg2VDBvOU9PMXZKQkk4UURzSGN6ajZHRQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">癌症</span>
@@ -152,6 +212,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPdHg2aDZIUlY5dGt2UmtGRU01NDZQZkRKNXpQdmpDQVpuY2cyYnVWc3EwQWlZTXZOc0x2VkNRSk5ib3BLTzRDYm4wbzJfdm5mUUJWZGNZYUhKcHJqdHEtZTZ4bTdjcmtCNXBmR3M5bEJXaDJSX2tTNlhmaGNiSjN5YllUVy1ual9IVnVRNE52bTZfdzJpUlk5Y1U2SXdIejdoSWVvQ3dySUkxay1MbnZFZnRoYlh2Nkt0X1B4ZVVRT1JycDktX1VLbDRrZU9EUzViTzZnbUhab2ZXSVM3NUVRcFpycUNTcjh6cFNSZkNOdEM5dGtnY2JueVFORVAtZVJoTEdXVkdJcjhoVVFiYzFPM3FQQzVkbmRSdTM1aUY4bnhwdVc5am9ValRPcXIzRW8xZy1zdElxWTgtR1hiSzd0YXlxMHQ3VHphTy1BaHBqamRpMVg4eElTZTh1djZvblctd19wcWUzUHhJRlZE?oc=5)
+
+---
+
+### [年輕女子血壓高且低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">低血鉀</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
 
 ---
 
@@ -232,16 +302,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMizgNBVV95cUxONlNqS1ZUNVExVzd3WkhtZE1fMDU3OE1iaUQtVG51bUVJaFN6NkZheGs1WG9tRERJNXc2cFFnV2NqLVNGQ2J2ZDdydmF6VmxwemxOcl9QS1JLMUI4ODVkMExDLWlqU0JwVERtS0dORVVvTk52am9QN05oSGZwYmh0UUt5YlV6SktSaWREbGtoUWNSbGpYWnZaVjVDSVlrR1NCTk9jcFZLUjRtODNySUJjNmFrSDU1RWhXaXI1c2p4NjlWdVFfV2VqajluMnV4ZDVCWWdTVEdIUnlzQTdJbGZkalFRY0FKQXpUM25HbE9NdGtMeWk2Z3J5ZWMwX1lMUmxMZ04wd3F0UEQzQWwtR254NTk1eFAwUV83ZTdnVkNnazVrbjl4MXFkTDQ5U1ZNd29NUWhhZWFVektmU3BBcHlDRmc5UGdMVFd2YlZib3hoV2x4ckY5bUJpY3JQbTRXWGZxMFJWc0JySHk2TmRkMTdTczF0bTRTWDQ3TjFUM3NfMHRBakFvcS0tc1M2QzZnS0stTThNbUplY1FaclJlOGRQVml5UHhvbVljbjVqcDA5cXloNmhsMGZaNEd4Q0VJbzR3U3dYeWhDX1cyVTQwcFE?oc=5)
-
----
-
-### [年輕女子血壓高且低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">低血鉀</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wQVhGN1U3ZzYwLWlEazMxTXBxRzNkQWxKdlZ4cHhkNG80Ui1NdVQ4LUhxa19FWG1yTGpRU1Q3Q2Z2X2gzMzVubzZIQm9qUThK0gFWQVVfeXFMUF9rLW9UX3BtdWRmRnVWWDZzUGxhNVl0ZkZ4M3BnakpwRlgxOVFVc1hIQ2dTSUhUdVE4d1hEMFBoTlNvS2RjY1M5ODU4SnNZR3ZWckFoekE?oc=5)
 
 ---
 
@@ -482,66 +542,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [鉅亨網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvMnEtdFI4NHd5ejAzeURkcWhnclg4Ql9uRnphdm1HbW05eVppdnBLQXhEQzdra2UtV2xweW9YWlhuS185SjRhcGRobw?oc=5)
-
----
-
-### [明知兒子有癌症卻不予治療 密蘇里媽媽被控謀殺](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNRUdlTkJGYjhaXzlMU1R0dkw3ZjNpT2VnM2JaM08yTjFFZGFaLXdxdWprZERaak4wOTF3d3kzN0VtRzg2SGt2ZjFwaFR1a19XTEliOHVRT0IxXzVUZVhHT25B0gFnQVVfeXFMTnhhUFhrZEVDME84YlA2M0Itd0N1cmFURVNtOWZwUk16WkttaG5NeVk2dGhreDhLVFh5aHBIdzNLMEdwLUZVVzM2YnA3ak5KU0NRZ2ZNRV9rdkVMNmNFcG42cnlwRXNMcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNRUdlTkJGYjhaXzlMU1R0dkw3ZjNpT2VnM2JaM08yTjFFZGFaLXdxdWprZERaak4wOTF3d3kzN0VtRzg2SGt2ZjFwaFR1a19XTEliOHVRT0IxXzVUZVhHT25B0gFnQVVfeXFMTnhhUFhrZEVDME84YlA2M0Itd0N1cmFURVNtOWZwUk16WkttaG5NeVk2dGhreDhLVFh5aHBIdzNLMEdwLUZVVzM2YnA3ak5KU0NRZ2ZNRV9rdkVMNmNFcG42cnlwRXNMcw?oc=5)
-
----
-
-### [腫瘤早在腸道醞釀中！34歲男不理潛血紅字，一查已早期大腸癌](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2NXpWMk0zNGpyekJ3dzdhZG1MUzAwZlF3WDB5RmlZWW90a0lwZHFPQzJFRUlFOXVvakFTc2lOaTd1RHlzVEE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2NXpWMk0zNGpyekJ3dzdhZG1MUzAwZlF3WDB5RmlZWW90a0lwZHFPQzJFRUlFOXVvakFTc2lOaTd1RHlzVEE?oc=5)
-
----
-
-### [高血壓不是老年專利 年輕女血壓居高不下還低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aDJvSmtpZzF4YzdXbmd1cUN0YVZlTGhBZlpwWWx5YzgyMkYzallQaGJkbjhCOGdUOHh2X0wwVDhUOTlBUjRWXzdiZlF1VzRDZGc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">低血鉀</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aDJvSmtpZzF4YzdXbmd1cUN0YVZlTGhBZlpwWWx5YzgyMkYzallQaGJkbjhCOGdUOHh2X0wwVDhUOTlBUjRWXzdiZlF1VzRDZGc?oc=5)
-
----
-
-### [吃降血壓藥6年沒用！40歲女抽筋就醫揪出「腎上腺腫瘤」 手術切除告別藥罐子](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtVlhjYTRsT3lWOHJQZngtZ1NYSERydjNxTFdzX19LWTcxRmREMlBNRzB3c0lJUkUyWlZ1QXJObTRfTFYzRm9jOUxqTkV4MU9oeGg0QXZTWnNCYUtJY1NiQmxWalM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtVlhjYTRsT3lWOHJQZngtZ1NYSERydjNxTFdzX19LWTcxRmREMlBNRzB3c0lJUkUyWlZ1QXJObTRfTFYzRm9jOUxqTkV4MU9oeGg0QXZTWnNCYUtJY1NiQmxWalM?oc=5)
-
----
-
-### [照鏡發現這6個異樣恐是癌症最後求救！50歲男求醫驚揭大腸癌4期：醫生警告持續逾2星期高危 - UHK 港生活](https://news.google.com/rss/articles/CBMiwANBVV95cUxQYVpQUUNETC1MUHc3LU1lT1cwNzVEQ2hNVnVXSnNkWmx2MDVGQlNXTzBPWjZNd3ktMlF3XzZtVDhWdW5Bc3JyVUpXc3BtWnRqRUFFaE1pNDBlQXhSQTE5OHFPYU9zSHdkRXpKaldNWnVFSS1pYl9VR0daX1JOYkx1TGFob0xoUDd2bFFHeElkS29fTEZyRE93aGFVTXpYMkYtZC1TZW93TV85ek9OOTBKTFVjYUxwY0JiNlAwYTJFa1MwNjZjSXNxV3ZTMTYzRlVnME1TUzhlOXI0eFFkSFA3VDVHMzhHaGVmSVFDZm05SExZWE5GSXdRYjh6Qnk2UHRvRnRDaXpHbnJCM2pFYVFOazdmdzFSN0lWOWpfVE9TbmhnYUhyNnhvNDRHZzJHQlh1R1BacFdoa1R1aUNIeXRHVV9tdm1zZVdtRG5mbU1uekcxMkdHc2dITjYtRFUweXBWMC1XbEwxS3BXWUY4c0Mtck1SS1NSZHBGUWZGRXREYWFCVlFjbWpJMzkwdWNES21QVy1KeW1haE1ONGUwQUFVQUxaN0J0Z3pDLWt5R3lhX3FheTVaeVFFbHlDeW9LZUNK?oc=5)
-
-2026-11-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMiwANBVV95cUxQYVpQUUNETC1MUHc3LU1lT1cwNzVEQ2hNVnVXSnNkWmx2MDVGQlNXTzBPWjZNd3ktMlF3XzZtVDhWdW5Bc3JyVUpXc3BtWnRqRUFFaE1pNDBlQXhSQTE5OHFPYU9zSHdkRXpKaldNWnVFSS1pYl9VR0daX1JOYkx1TGFob0xoUDd2bFFHeElkS29fTEZyRE93aGFVTXpYMkYtZC1TZW93TV85ek9OOTBKTFVjYUxwY0JiNlAwYTJFa1MwNjZjSXNxV3ZTMTYzRlVnME1TUzhlOXI0eFFkSFA3VDVHMzhHaGVmSVFDZm05SExZWE5GSXdRYjh6Qnk2UHRvRnRDaXpHbnJCM2pFYVFOazdmdzFSN0lWOWpfVE9TbmhnYUhyNnhvNDRHZzJHQlh1R1BacFdoa1R1aUNIeXRHVV9tdm1zZVdtRG5mbU1uekcxMkdHc2dITjYtRFUweXBWMC1XbEwxS3BXWUY4c0Mtck1SS1NSZHBGUWZGRXREYWFCVlFjbWpJMzkwdWNES21QVy1KeW1haE1ONGUwQUFVQUxaN0J0Z3pDLWt5R3lhX3FheTVaeVFFbHlDeW9LZUNK?oc=5)
-
----
-
-### [健康網》網傳常生氣易罹癌 專家破迷思 8種癌症風險因子一次看](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNamEydEQ2X2k0aXBybEFtRkVGTnhUVjJwVWlmWFhiaTdJNE1xbWdmaXNwOVRLc1dGZEd0T3RjeGZzbDFBa2pwU3hoQVBURk1JNVRWXzhzUDVmNGpNVlVoNDZER1k?oc=5)
-
-2026-11-29 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNamEydEQ2X2k0aXBybEFtRkVGTnhUVjJwVWlmWFhiaTdJNE1xbWdmaXNwOVRLc1dGZEd0T3RjeGZzbDFBa2pwU3hoQVBURk1JNVRWXzhzUDVmNGpNVlVoNDZER1k?oc=5)
 
 ---
 

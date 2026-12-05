@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Oxybutynin 的相關健康新聞報導。原適應症：適用於12歲以上之原發性手掌多汗症病人（擦劑）；錠劑、貼片則用於膀胱過動症及排尿症狀緩解。預測適應症 3 個。"
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # Oxybutynin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Oxybutynin 有什麼相關新聞？">
-<strong>Oxybutynin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Oxybutynin</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [美國藥品短缺期拉長衝擊醫療 降血糖藥與過動症用藥首當其衝 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPSmc1OWNBUV9EcjBLRnAxRWdvZ1pIQXlBbS1rN1NuOUg1UnFpejBIc3BISXJzeFFma1BnWUxnc25GLUI3eUg3azNaV3MtaXRQdm9QVTRlMkkybl9Gbm44RnRGT2ZhcURVY2VXdVViU2RJOE4wTERQRDJYSWlhQjY1bFhZbHRRa2hrU1hycTlJQWQtZGo2TW1aZGxQdmNOV2FuNTBXbW11LUprVHNOemMxWnRDSDMyc1dwSDBER1dVZExEVEh2MWg5R1FIcFYyVkN0WmozRkxHMXViS3hqT1BuczZBa1NBTGhLMU9mSUgyYlo0S2hrTjUwUkFyVHFWcmlpcF9LQWZsZnNTZmYyeXNINmY5UUpES1VBT2t0Z3VsMzE3X0FTME12VVM4bDJmeGI3djlPX0lFb2d3djNQa3JWc3J4ckszOFpldTVUbXNIRzJ1NVdyeHVvU2hGNlBHbzVJNEwtV1hrWVc0eC1veElwMTJoWnZYelpyR3NrWGJhT240NGdRTlRlRGRCTnM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">過動症</span>
+
+<span class="news-basis">對應：「過動症」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPSmc1OWNBUV9EcjBLRnAxRWdvZ1pIQXlBbS1rN1NuOUg1UnFpejBIc3BISXJzeFFma1BnWUxnc25GLUI3eUg3azNaV3MtaXRQdm9QVTRlMkkybl9Gbm44RnRGT2ZhcURVY2VXdVViU2RJOE4wTERQRDJYSWlhQjY1bFhZbHRRa2hrU1hycTlJQWQtZGo2TW1aZGxQdmNOV2FuNTBXbW11LUprVHNOemMxWnRDSDMyc1dwSDBER1dVZExEVEh2MWg5R1FIcFYyVkN0WmozRkxHMXViS3hqT1BuczZBa1NBTGhLMU9mSUgyYlo0S2hrTjUwUkFyVHFWcmlpcF9LQWZsZnNTZmYyeXNINmY5UUpES1VBT2t0Z3VsMzE3X0FTME12VVM4bDJmeGI3djlPX0lFb2d3djNQa3JWc3J4ckszOFpldTVUbXNIRzJ1NVdyeHVvU2hGNlBHbzVJNEwtV1hrWVc0eC1veElwMTJoWnZYelpyR3NrWGJhT240NGdRTlRlRGRCTnM?oc=5)
+
+---
 
 ### [女睡覺雙腿不受控狂踢 醫揪「不寧腿症候群」天冷更嚴重](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh?oc=5)
 

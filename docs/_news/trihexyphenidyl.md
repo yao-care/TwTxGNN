@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Trihexyphenidyl 的相關健康新聞報導。原適應症：帕金森氏症候群。預測適應症 10 個。"
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # Trihexyphenidyl 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 有什麼相關新聞？">
-<strong>Trihexyphenidyl</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Trihexyphenidyl</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [美國藥品短缺期拉長衝擊醫療 降血糖藥與過動症用藥首當其衝 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPSmc1OWNBUV9EcjBLRnAxRWdvZ1pIQXlBbS1rN1NuOUg1UnFpejBIc3BISXJzeFFma1BnWUxnc25GLUI3eUg3azNaV3MtaXRQdm9QVTRlMkkybl9Gbm44RnRGT2ZhcURVY2VXdVViU2RJOE4wTERQRDJYSWlhQjY1bFhZbHRRa2hrU1hycTlJQWQtZGo2TW1aZGxQdmNOV2FuNTBXbW11LUprVHNOemMxWnRDSDMyc1dwSDBER1dVZExEVEh2MWg5R1FIcFYyVkN0WmozRkxHMXViS3hqT1BuczZBa1NBTGhLMU9mSUgyYlo0S2hrTjUwUkFyVHFWcmlpcF9LQWZsZnNTZmYyeXNINmY5UUpES1VBT2t0Z3VsMzE3X0FTME12VVM4bDJmeGI3djlPX0lFb2d3djNQa3JWc3J4ckszOFpldTVUbXNIRzJ1NVdyeHVvU2hGNlBHbzVJNEwtV1hrWVc0eC1veElwMTJoWnZYelpyR3NrWGJhT240NGdRTlRlRGRCTnM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">過動症</span>
+
+<span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPSmc1OWNBUV9EcjBLRnAxRWdvZ1pIQXlBbS1rN1NuOUg1UnFpejBIc3BISXJzeFFma1BnWUxnc25GLUI3eUg3azNaV3MtaXRQdm9QVTRlMkkybl9Gbm44RnRGT2ZhcURVY2VXdVViU2RJOE4wTERQRDJYSWlhQjY1bFhZbHRRa2hrU1hycTlJQWQtZGo2TW1aZGxQdmNOV2FuNTBXbW11LUprVHNOemMxWnRDSDMyc1dwSDBER1dVZExEVEh2MWg5R1FIcFYyVkN0WmozRkxHMXViS3hqT1BuczZBa1NBTGhLMU9mSUgyYlo0S2hrTjUwUkFyVHFWcmlpcF9LQWZsZnNTZmYyeXNINmY5UUpES1VBT2t0Z3VsMzE3X0FTME12VVM4bDJmeGI3djlPX0lFb2d3djNQa3JWc3J4ckszOFpldTVUbXNIRzJ1NVdyeHVvU2hGNlBHbzVJNEwtV1hrWVc0eC1veElwMTJoWnZYelpyR3NrWGJhT240NGdRTlRlRGRCTnM?oc=5)
+
+---
 
 ### [分心型ADHD沒有過動症狀「安靜的隱形患者」常被誤解- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU16OFBpVEg0U2tPVmNhdXBhTXNVMVI0MGJfSUNwc2ppNkhzSVVKUXo2OVBUZGVwYS12M1UyRWdEY1plM1pYUm5kZkgzYjZiSHdlSlpLX1B1am12YXBnSFo0c2NETUZxeUtHcnNTM0xJRVpWTmU1MDJKSTAzTTZFTmFMcVR4TlpCUndSR2RNdVYyVVRj?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。8 則新聞、8 個相關藥物。"
+description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。13 則新聞、8 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>8 則</strong>相關新聞報導，8 個相關藥物。
+<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>13 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,47 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（13 則）
+
+### [阿斯利康：康可期聯合免疫化療在中國獲批用於套細胞淋巴瘤一線治療](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWlnRTY1dTctdXVEekdPTUx4UkxON2NCM28tTmh6ZXEzdXZhbWt4N0NuMGZUUS0zSTRKRVpoOGxRdkVROUpSWFp2QW9JOTl6QVRjWVBiQW1LZXpFbVQwMjNoYWg4Z2VlT2RmUTZPWmpTWVR2UUlSYmNWRjhJaFdTc0xrbzNaaGh5cFE?oc=5)
+
+2026-12-05
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWlnRTY1dTctdXVEekdPTUx4UkxON2NCM28tTmh6ZXEzdXZhbWt4N0NuMGZUUS0zSTRKRVpoOGxRdkVROUpSWFp2QW9JOTl6QVRjWVBiQW1LZXpFbVQwMjNoYWg4Z2VlT2RmUTZPWmpTWVR2UUlSYmNWRjhJaFdTc0xrbzNaaGh5cFE?oc=5)
+
+---
+
+### [法國單車手柏列比安查確診淋巴癌 團隊指已接受治療](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMHNjd1pYRFZEYnNjV2dneVQ4SEo1TnhJTW9ZQlIwNXkxWWJBajNNZDUwRXozY3MxVVhONFhPaUREcU5RQThrMWFTT3dvOTZmZVdQQ1locUVZTzV6TE5mX2sxTXdmdkR3S3BNcmJrRUVKS1lZVHduOTNLMWNFeF9QSk55SUd3dFU2R0FBMG04V01sNTloZmYxSmtsM3Jyd18zQ2JRbE9GSlpnWjQ1eUZOU09GYzlCU3FnNVB1N1pjck5FYW9zNmF3VWh3VVBFR1p5N1hMTjlwZklsY09obnM0dC12Z1ZKd3pma3RVT0YxUUxYQmFIbU1SdGhxLVdvcTBlQU00SVFmNlkxOWY5Mzh1clZ3ZGsyeDcycHZKSENnREk2V01ScnlMTkhZNHZCTEZKYUFDWWc3LThYblZnMGhqMDhkazRVNjhzV05sakVkNnBrYlE2SndpVjNmdHFtNDlfOGl3N2FjakdwVFRGQnJB?oc=5)
+
+2026-12-04
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMHNjd1pYRFZEYnNjV2dneVQ4SEo1TnhJTW9ZQlIwNXkxWWJBajNNZDUwRXozY3MxVVhONFhPaUREcU5RQThrMWFTT3dvOTZmZVdQQ1locUVZTzV6TE5mX2sxTXdmdkR3S3BNcmJrRUVKS1lZVHduOTNLMWNFeF9QSk55SUd3dFU2R0FBMG04V01sNTloZmYxSmtsM3Jyd18zQ2JRbE9GSlpnWjQ1eUZOU09GYzlCU3FnNVB1N1pjck5FYW9zNmF3VWh3VVBFR1p5N1hMTjlwZklsY09obnM0dC12Z1ZKd3pma3RVT0YxUUxYQmFIbU1SdGhxLVdvcTBlQU00SVFmNlkxOWY5Mzh1clZ3ZGsyeDcycHZKSENnREk2V01ScnlMTkhZNHZCTEZKYUFDWWc3LThYblZnMGhqMDhkazRVNjhzV05sakVkNnBrYlE2SndpVjNmdHFtNDlfOGl3N2FjakdwVFRGQnJB?oc=5)
+
+---
+
+### [曾奪環義賽單站冠軍 法國車手Paret-Peintre驚傳罹淋巴癌](https://news.google.com/rss/articles/CBMiY0FVX3lxTE01MkgzN2cyRmRoczZOYjV3eThKLXZSZVA2Y0ptSENidjlkbV9MTTRfNEhxUFFPSWR3SkZud19UZVRwNEhOQzR0eWh4a1p6RTVmVnpIbzFZNUpyeHZ3M1U2WDJqUQ?oc=5)
+
+2026-12-04
+
+來源: [民視運動網](https://news.google.com/rss/articles/CBMiY0FVX3lxTE01MkgzN2cyRmRoczZOYjV3eThKLXZSZVA2Y0ptSENidjlkbV9MTTRfNEhxUFFPSWR3SkZud19UZVRwNEhOQzR0eWh4a1p6RTVmVnpIbzFZNUpyeHZ3M1U2WDJqUQ?oc=5)
+
+---
+
+### [【即時新聞】Genmab(GMAB)與艾伯維延遲向FDA提交淋巴瘤藥物申請，ADR股價應聲下跌](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXh6NjRIVlU1WXVKRFh5SjhjM2FBb1o3MF9qeW9sb0xJQkhLUXVfYU92QldER05hcTBRNmd1LUd3Njh3c2xHMDNzU3g3VVRNSWdXYUh2ZEdST3g3dFBYUUx4V1NlWWJJYXVPcHdkTFFydlhKV1oyRl9jQmNrX2F4amM3R3F5Qm9xZC05R0xtWGM?oc=5)
+
+2026-12-04
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXh6NjRIVlU1WXVKRFh5SjhjM2FBb1o3MF9qeW9sb0xJQkhLUXVfYU92QldER05hcTBRNmd1LUd3Njh3c2xHMDNzU3g3VVRNSWdXYUh2ZEdST3g3dFBYUUx4V1NlWWJJYXVPcHdkTFFydlhKV1oyRl9jQmNrX2F4amM3R3F5Qm9xZC05R0xtWGM?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiNVhCZUt3Z3dwWGdKZjk0MXZKOG4tN2d4d3gyNFJaTWxJVTVQc1huU2l2eUZ5bEdFM1E4YWwzNzR5UXlBYUxUNGVTMEdCZmdtWHhqRTRTZWI?oc=5)
+
+---
+
+### [瀰漫性大B細胞淋巴瘤別絕望，CAR-T精準擊殺癌細胞！什麼是CAR-T療法、治療前評估、治療過程、健保給付條件一次看](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUlCTHpTcWpEQjVRUmdBMG5VZUZXQ0JSa2VCbG00NmlsbnVNZzRkLWIyb3dnb3loMC1kcTEwNkVNdGRjTFlXcFpHSnZJMFphREZIQlVxS1hza3IyVHFQdS1IUi1xZlktdHZCdWF3aE02elRBbFNFWUhCa1V3R1FibA?oc=5)
+
+2026-12-03
+
+來源: [今周刊](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUlCTHpTcWpEQjVRUmdBMG5VZUZXQ0JSa2VCbG00NmlsbnVNZzRkLWIyb3dnb3loMC1kcTEwNkVNdGRjTFlXcFpHSnZJMFphREZIQlVxS1hza3IyVHFQdS1IUi1xZlktdHZCdWF3aE02elRBbFNFWUhCa1V3R1FibA?oc=5)
+
+---
 
 ### [美國FDA單月核准6款抗癌新藥快速審查 涵蓋大腸癌與淋巴瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPQUVxc3REY0NPLTU0Z2l4eVlmR1pXZXJPbTh4VHpVM0lLVHlicWhsMXFNTmdaNXJTaHZySFE0SGdsckdIWUNFcjN3Q2E3eVk2T2xNTDBKMXNEOWlzMlJQUDBQc2ZIRGhDVW9iQW91dzc0Q25fRUxDVTZWWGs0d1Jmci1CT2IwZzE1dmhDZkFOSHY4LURESjB6UUVQamZaT091ZFgyM2p2eWRzUXE4cUxLenBkLV9aOWRNWDViY0FaQW1sZm11LTYydnZ4bF9qemtPcEtKWks5Ui10empvcnRIRHp2N1ZOdWVVd3JUbHJ5OFVkTDNzSFRhaXNDWVNlTnYzZnpYZHhhbWYxNE5pMm5FbkVZZlp5TngzLVFFVVE5QVFENUQ5WnAwdEZoWkZjbm5XTjJndlJ2V1hTWmp6X0dvMjc1VC15UlItdTRQdzE0Q2ZiMXVETnQzUU9hTURZdV9BMUJfN1VjdXA3OE9mSWc?oc=5)
 

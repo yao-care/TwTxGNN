@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。5 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # 多發性骨髓瘤 (plasma cell myeloma) 相關新聞
@@ -50,11 +50,11 @@ last_modified_at: 2026-12-03
 
 ---
 
-### [體內CAR-T治骨髓瘤 首例給藥](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzX2liY010SmxKclF0Y0lBZHV4Y1hGYUJTUzFGMVd4Z25JdUxqQkZyRFY3cGdnb2ppTC0xejRNM1lhci0zNmdqSjNsSVh4RnQ3Q1E?oc=5)
+### [體內CAR-T治骨髓瘤 首例給藥](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xSGpKOE1ZUWdrNlQxZkNCOXJybUJoQnFyQXpvTS1nRy1rVGhKYkplYWtaekFQY3pPUnNKRGZQUHlWdThPN0k3eGhQTi01VThHSVp5Qw?oc=5)
 
 2026-12-01
 
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzX2liY010SmxKclF0Y0lBZHV4Y1hGYUJTUzFGMVd4Z25JdUxqQkZyRFY3cGdnb2ppTC0xejRNM1lhci0zNmdqSjNsSVh4RnQ3Q1E?oc=5) · [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xSGpKOE1ZUWdrNlQxZkNCOXJybUJoQnFyQXpvTS1nRy1rVGhKYkplYWtaekFQY3pPUnNKRGZQUHlWdThPN0k3eGhQTi01VThHSVp5Qw?oc=5)
+來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xSGpKOE1ZUWdrNlQxZkNCOXJybUJoQnFyQXpvTS1nRy1rVGhKYkplYWtaekFQY3pPUnNKRGZQUHlWdThPN0k3eGhQTi01VThHSVp5Qw?oc=5)
 
 ---
 
