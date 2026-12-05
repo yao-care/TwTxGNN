@@ -30,7 +30,7 @@ last_modified_at: 2026-12-05
 <li><strong>預測適應症（8 個）</strong>:<ul>
 <li>liposarcoma</li>
 <li>ovarian myxoid liposarcoma</li>
-<li class="indication-matched">clear cell renal carcinoma<span class="indication-tag">📰 腎臟癌</span></li>
+<li class="indication-matched">clear cell renal carcinoma<span class="indication-tag">📰 腎細胞癌</span></li>
 <li>unclassified renal cell carcinoma</li>
 <li>renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions</li>
 <li>renal cell carcinoma associated with neuroblastoma</li>
@@ -42,6 +42,97 @@ last_modified_at: 2026-12-05
 </div>
 
 ## 相關新聞（50 則）
+
+### [【「大便變稀」以為腸躁症！34歲男不菸酒罹大腸癌 醫揭5警訊】
+持續拉稀便一年！  （#01J）](https://news.google.com/rss/articles/CBMi0ANBVV95cUxNTk1iN2daR0ZQMHd1bV82NzFJdE1iRDg3TFpZSWlCSW1WRlhTM1BoZjFCdEIyOU4zOUZnMzV5NlE3cU1TNjRra1BfWEt3WmhGbnZwTURGWVo1cjhmVEZFTXcxUEVNQlFZN2RMU1lpdGxFZ1htOHlUN1lJRmVVbDlHZjZRc2pnaUlxRk9OS3dETF80RklhRmVCYndhSG9fV3MtYWVkYWpocE5LMnRVbDh3R0tIOXd1YWtVVUpWdldFQVBJaTFyclJJODY1RWwycVhXMzVaNzl5ZTBVYjVLSF9iZGtONm1yQk1KRWRlTGNoMjd3SHpoWmU0dzRBYTFSVDBNV2NFUXNRT2p6dzRpTnFtWDlseWFlWHJzamM1NzZSREwxa0RXQjFIUGhaYW5oejU3Z0FQV2ZNMG5GNTVfSFNWSU45dGpycTdhM2g1bzU1d25ablVWSFdJejhtZF8zVVU2LUI3eDRJQzJSVFVrRW1WS2g4VDc5cmEzZjM1RHFDdzQxQ2xJb1dvVlZpVEt0NHFtTVNSeWVKMldlWjZvRzR0ZEN6N2doYURvWHlpYTZ2Y3ZKR3VCamI2M1QxOG9lbUt2SjdobFpDSmJCUXJ6OF9PQw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMi0ANBVV95cUxNTk1iN2daR0ZQMHd1bV82NzFJdE1iRDg3TFpZSWlCSW1WRlhTM1BoZjFCdEIyOU4zOUZnMzV5NlE3cU1TNjRra1BfWEt3WmhGbnZwTURGWVo1cjhmVEZFTXcxUEVNQlFZN2RMU1lpdGxFZ1htOHlUN1lJRmVVbDlHZjZRc2pnaUlxRk9OS3dETF80RklhRmVCYndhSG9fV3MtYWVkYWpocE5LMnRVbDh3R0tIOXd1YWtVVUpWdldFQVBJaTFyclJJODY1RWwycVhXMzVaNzl5ZTBVYjVLSF9iZGtONm1yQk1KRWRlTGNoMjd3SHpoWmU0dzRBYTFSVDBNV2NFUXNRT2p6dzRpTnFtWDlseWFlWHJzamM1NzZSREwxa0RXQjFIUGhaYW5oejU3Z0FQV2ZNMG5GNTVfSFNWSU45dGpycTdhM2g1bzU1d25ablVWSFdJejhtZF8zVVU2LUI3eDRJQzJSVFVrRW1WS2g4VDc5cmEzZjM1RHFDdzQxQ2xJb1dvVlZpVEt0NHFtTVNSeWVKMldlWjZvRzR0ZEN6N2doYURvWHlpYTZ2Y3ZKR3VCamI2M1QxOG9lbUt2SjdobFpDSmJCUXJ6OF9PQw?oc=5)
+
+---
+
+### [「大便變稀」以為腸躁症！34歲男不菸酒罹大腸癌　醫揭5警訊](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51N0JDMWZadlVHd1FBTWJybTc2cGttZG1aZmRyT1RPUVZFMENUN2RMUnVVaFVGbkhXSkU1RXJLMlN0MFRXMGVGWHdRZ3pxc0x60gFPQVVfeXFMUGF6MTNubTBvRi1JTDZ0b2FuSmRYRW9WYl82SjRlM3VNc2duV0J4aFFRdDAwNHBBQ0ltUGNQU0Mwc2JvMHdUV0hYcGlLT2Z3TQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51N0JDMWZadlVHd1FBTWJybTc2cGttZG1aZmRyT1RPUVZFMENUN2RMUnVVaFVGbkhXSkU1RXJLMlN0MFRXMGVGWHdRZ3pxc0x60gFPQVVfeXFMUGF6MTNubTBvRi1JTDZ0b2FuSmRYRW9WYl82SjRlM3VNc2duV0J4aFFRdDAwNHBBQ0ltUGNQU0Mwc2JvMHdUV0hYcGlLT2Z3TQ?oc=5)
+
+---
+
+### [海帶為什麼要打結？揭4大用途增口感防黏鍋 常吃抗炎助防大腸癌](https://news.google.com/rss/articles/CBMipgNBVV95cUxPQnAwcFp3TmZqaUlJcFo4eTNkaTRSdTR4ZlFVZ3VVdEZyRDQ0TF9kbmtia3dSMWs0amtmejdYRXE4bEE2S2ZHdWdTT3Ffak82Nk53bjlSWDlBU3dkdHYwLTg4eG00bDQ2MjBTa3lHZVJ5RjFSWHB2N3dzV1JicHdaLWhKOWxhQnJkS0QydjQ4ZUhMTDNvNFd2RzV6cWpmT3A0RkxPVy1VWnlsRmR2QUVDMDBBUmdDSl83ME1xNEt5VUUwTWNjTXZFSm9rdXdGd0F1Y3RyR3BkckxvbXV4aEZBZVlja0pFQWpyUEY0R2NWUm1OQjUtMWRITG5QOTBHNDlOZG9wcmdYVmtHT2pzWkFKLTk1bXAxeTRTOXhfV2EyWkkydlZzMmxvcDlkVG9hSV96SktPQXd1REx2RXVMR0FBZ0lCaHpPa18yeUZUbTRPdGRSSElsMDdyUEN6Um1acFVpdm8wamlSaVpNRWxvbWpnTVE4dzYyY3JwVmVlT2ZnMmJOUGVYZGladDYtMk5ESnVRQklIOUpDMmVXY095Umo4VDFVdUZuZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMipgNBVV95cUxPQnAwcFp3TmZqaUlJcFo4eTNkaTRSdTR4ZlFVZ3VVdEZyRDQ0TF9kbmtia3dSMWs0amtmejdYRXE4bEE2S2ZHdWdTT3Ffak82Nk53bjlSWDlBU3dkdHYwLTg4eG00bDQ2MjBTa3lHZVJ5RjFSWHB2N3dzV1JicHdaLWhKOWxhQnJkS0QydjQ4ZUhMTDNvNFd2RzV6cWpmT3A0RkxPVy1VWnlsRmR2QUVDMDBBUmdDSl83ME1xNEt5VUUwTWNjTXZFSm9rdXdGd0F1Y3RyR3BkckxvbXV4aEZBZVlja0pFQWpyUEY0R2NWUm1OQjUtMWRITG5QOTBHNDlOZG9wcmdYVmtHT2pzWkFKLTk1bXAxeTRTOXhfV2EyWkkydlZzMmxvcDlkVG9hSV96SktPQXd1REx2RXVMR0FBZ0lCaHpPa18yeUZUbTRPdGRSSElsMDdyUEN6Um1acFVpdm8wamlSaVpNRWxvbWpnTVE4dzYyY3JwVmVlT2ZnMmJOUGVYZGladDYtMk5ESnVRQklIOUpDMmVXY095Umo4VDFVdUZuZw?oc=5) · [GitHub](https://news.google.com/rss/articles/CBMirwNBVV95cUxNZzBUcXZGUDlhYmFQWWFLTy1SRjg3VTlQRUFValRDVzhRalpzSWgyb1ZHUlRDWnBEM3hZYndtSm00YWE1TlFoWWhaTFc3WlEyX0psc3NxT3lybk9QZTIzcXJqS1l0SXhCekJ6QUZZYzR0Z1FaamFaQnFGVGVUTTQ2dWQ2MzFnbG1fVGJFVmhuNEIzMHZNYUlET0dqTlBTM0xMd3FjWmlwaHB4cF9wNWlkSTJTTV9WZjh0NGJRUDFWWFdZSDZ2TDh6TWR6d2w3OW5tT3pteWc2M3pkWWhIUkRtS055akhKMWxGTTFRa1Z2Z2FEMkZfOC1SLU5MWC1jczJhcVJ6dF9HMU9iV0JNY2JsVzlLdnBDZUl6blAzSk9zaC1xMTh2ZFpPZEF6UGhiU0FZTzlPb3dvTVpqQTRJMkNPSjliNHo1SzEwM2pVaXEtd2h1TVhBMHpvaFRfVGRXMTFuQkxQSkZyWGVUeVhFYnRERHFoZTBhZUlfQUppX25BcEVaVk5FZXF4el9fWnpIaTF3YjlSb3FWU0QyTWZ4bmhBUTdCQ0ptR0VoSlp3b1pudw?oc=5)
+
+---
+
+### [34歲男忽略健檢異常慘了！排便變稀就醫驚見「早期大腸癌」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pcUZ0enlrSENxZjFCRmVjSTVBY1JtYU1GbmlGVDJoMjU0MHJHakkxdjNXNE11ZTE4XzBxelNYMWZVQkhJZnV5cmh6QUFwdHdhc3E4?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pcUZ0enlrSENxZjFCRmVjSTVBY1JtYU1GbmlGVDJoMjU0MHJHakkxdjNXNE11ZTE4XzBxelNYMWZVQkhJZnV5cmh6QUFwdHdhc3E4?oc=5)
+
+---
+
+### [美國40歲馬拉松跑者罹大腸癌四期 靠「手術之母」逆轉病情 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxPUnFfMldIcjh3aHE5Q2pUbWlWZ1VfZUZBWEJiM0JCcnNZUHJpbjYtY2NCZ214MzFTNGZvcFJjWlJTaWVtWHozOVVpcHVyaGRtRXFwYUUxVnRKdEhoaW56djJMZXkyVzkxbEt4UWtTQ3FDNldQMXlwSmNCMmtCZkNqdVoyT3RNeHA0OWlOU3pLQUY0QktoMEFiTS1YVjdlUHZwa2FDX1RYcEljaVZvQUlsSTMzdmFUUGlLLV9jaGV5OWV1SFlGREhWTWFKaWZFTXVmSUhWTjNfU2NUMzhyTkd3SzBRN296N1gwbFlTYV9NcnhwbjRmUnIzNVJZN0JVaTAzQ1NTeWpmaFlpaURMZHQwNFV0Z25ScGdZdGNhOXh3YmV2WUZ5YUVMQnNvVG9rSVZJX1V0TTUyZXJmTHB0UmV4VUd6TTVpQ3ZkVHphS3ZzQmNsUkZlU3hUZ3dwbTh1aHNpb0E?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxPUnFfMldIcjh3aHE5Q2pUbWlWZ1VfZUZBWEJiM0JCcnNZUHJpbjYtY2NCZ214MzFTNGZvcFJjWlJTaWVtWHozOVVpcHVyaGRtRXFwYUUxVnRKdEhoaW56djJMZXkyVzkxbEt4UWtTQ3FDNldQMXlwSmNCMmtCZkNqdVoyT3RNeHA0OWlOU3pLQUY0QktoMEFiTS1YVjdlUHZwa2FDX1RYcEljaVZvQUlsSTMzdmFUUGlLLV9jaGV5OWV1SFlGREhWTWFKaWZFTXVmSUhWTjNfU2NUMzhyTkd3SzBRN296N1gwbFlTYV9NcnhwbjRmUnIzNVJZN0JVaTAzQ1NTeWpmaFlpaURMZHQwNFV0Z25ScGdZdGNhOXh3YmV2WUZ5YUVMQnNvVG9rSVZJX1V0TTUyZXJmTHB0UmV4VUd6TTVpQ3ZkVHphS3ZzQmNsUkZlU3hUZ3dwbTh1aHNpb0E?oc=5) · [商傳媒](https://news.google.com/rss/articles/CBMitAJBVV95cUxQZ09zcVU4c3VnMzBaZk54Yi1qc3V5eHlENjBEX3lvenRpZzA4SEl0Rk1fLVppUDR6NDVYTUtET3g1SnhfcUZQaWo4VHpqVkY5SDh0aHJ0MXFrakxxRVlwWTFVcHByVV9JSm9HemZMV3k1VFBFaW8xNjIyWXlHU0dVVW5MallJYl8xMWpvc3JQdG04QXMwMElkcW5ZeEdkTWpTVFJZZ1dJZGw3M0Nab2NDV081TDFkUE4tcUk4YjVtY1gyX0dndmFqWVFxNTY3alpKVVpXYXQ2blJVenhFdTZ3eFhaYUVROVFCTXZCbWp1NldVSm9ITC1vVzlqaUU0MERmc01XcEtGSjVvbHpsWXU0NV9NTjVsUHR3emVpbHNzQ0JYamJBRXNKWUN6LUkwUnhJYVgxVg?oc=5)
+
+---
+
+### [以為腸躁症…34歲男「拉稀便一年」竟罹大腸癌 醫揭5警訊快檢查](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKd09KT3NCV2RPYkF0ZDRYR1VlSnFZYndVcmtiZ0pDYnFMdUYwRF9FZ2QxSHdETnAwMWlQUEJHV2xSbW5OZkhRSmhrV1ZiQ0dS?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKd09KT3NCV2RPYkF0ZDRYR1VlSnFZYndVcmtiZ0pDYnFMdUYwRF9FZ2QxSHdETnAwMWlQUEJHV2xSbW5OZkhRSmhrV1ZiQ0dS?oc=5)
+
+---
+
+### [第四代肺癌標靶藥 neladalkib 獲美 FDA 核准 腫瘤縮小率達 86%](https://news.google.com/rss/articles/CBMitgJBVV95cUxPU09Xai14cXVaaXdlc05HZmp6QjlEYXFEU3QtNXdfMHhhal9odVJ3X2FVWjFrTllickxWZEhDTmZhMzNFZGhXem9OTEQ0MlRvaTFTZUFUV0FiU0g3Ul84V3ctbVJ3ZENmcnFwUTlJYWl1MmVuOHRvRmpTcEw2aXduSmt5aTBzcXJuLTJ0aW50MUVfRFdtdUhjek1LZFRHSGtHVU0tRVBHZ2pYbllmTmZOSGhfcFdhckY3cy04c2phWTFrOThhSFRUZHZtLUtrTjh0X0RwcEVaUERidThqNU5mbTNTNjhmdURwd0Rna1hCem5XM2UtV0N5OE02U1ZKa0FmU0tBY1d1VjBodm9QUEpDNGlQMXMyaG04a3A2Rzd6d05iR2RDb1JScGVVXzZYb2w4MXNfRm9R?oc=5)
+
+2026-12-05 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMitgJBVV95cUxPU09Xai14cXVaaXdlc05HZmp6QjlEYXFEU3QtNXdfMHhhal9odVJ3X2FVWjFrTllickxWZEhDTmZhMzNFZGhXem9OTEQ0MlRvaTFTZUFUV0FiU0g3Ul84V3ctbVJ3ZENmcnFwUTlJYWl1MmVuOHRvRmpTcEw2aXduSmt5aTBzcXJuLTJ0aW50MUVfRFdtdUhjek1LZFRHSGtHVU0tRVBHZ2pYbllmTmZOSGhfcFdhckY3cy04c2phWTFrOThhSFRUZHZtLUtrTjh0X0RwcEVaUERidThqNU5mbTNTNjhmdURwd0Rna1hCem5XM2UtV0N5OE02U1ZKa0FmU0tBY1d1VjBodm9QUEpDNGlQMXMyaG04a3A2Rzd6d05iR2RDb1JScGVVXzZYb2w4MXNfRm9R?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU3MtOHVmQmhKaC1ZQmR6RHZUaVlGM19MaXp1dXFGMk9BSDRVYVhOUkFqN2dtT1RhX1hmZ3NlVURMX1MxSmNrcEpQODd4MDJnbzhEdmlUV2k4cUFLRm83WnJxdXZQanhhdkNPaFNiUnc4OURXbndJYlI3WGFqeEhRMDBFRUpaRjFjYWNRZmpDdFFTWWhXZS1KUmh1UFYwSERDVVhZNnMwQUV0a25VdVNqeDR1bUwzMHJqVENIZGt3WWhPb0xZc3lGQnhuYlM4Wm1iYVp3a0lpMTdHSEhkdWlVbWs4eTBaYUNtTDE3VHd3?oc=5)
+
+---
+
+### [長期拉稀便以為腸躁症！34歲男不菸不酒竟罹大腸癌…健檢「1異常」救命](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yX1pjeW1maGNkak52d3Z1R0dfY1plZEJ2R3BnZGk5dzN3bmpLTzNkMHlXZTFYejAwVzcxTVpKRkdrSE96SzJ2a0I3dXk?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yX1pjeW1maGNkak52d3Z1R0dfY1plZEJ2R3BnZGk5dzN3bmpLTzNkMHlXZTFYejAwVzcxTVpKRkdrSE96SzJ2a0I3dXk?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE55bWNQMU51YmVDVF9nWFFFSjdERE5jOGw3Tk4yWENOUjlxc1JZV1JOUDF6d2dKam9Ld2xMWDZiSE85dDVkQUxwS21zdTHSAUxBVV95cUxOeW1jUDFOdWJlQ1RfZ1hRRUo3REROYzhsN05OMlhDTlI5cXNSWVdSTlAxendnSmpvS3dsTFg2YkhPOXQ1ZEFMcEttc3Ux?oc=5)
+
+---
+
+### [腸道菌群改變牽動大腸癌療效 特定菌種有助預測存活率 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNX3hxWlVZeGk2T1hCdkVMZW4zWDlyWFRpLTBOTWltT1dvUTdNWHlXeGRVWFNSN2hUV2ZHem9oQnBlbVRzTkdCaVU2M0d5eDQ4N0lEc0g1MXBMX2FRM2hGbFZWZlR0SDJtTW9tZERmZHhpd2lhOGtEYkNVTU9KbC12dWdwZ3VsYzVVbVFJTm5sYzF1N25mdnc4MjQ3TVhvTWV6LVpMNEg4aVZBRkhfN19iTXZyZGRmUVphQjRsN2hEc0dMcUc0N3I2RzQ4Z20yNDhZbDlyMEJXRUYwVnlCbGZTM19wLS1iWnhpQm9EM0RWTVJBcEFFa2Z5TTlRWDJMSHh4VGIyRmRsLTZPeUdYeVRSS0lMNW1mUzZVVkZkYVpmaFAtSnhtWDVRRm5ja0NPTjMxN2MxRm1aQVFUQ0c0WlJIZF8wTU9fdURyU1NYVDRFUlRBVmRoZFhEeGFHdllySWw1UUV2M3Z2Z1g?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNX3hxWlVZeGk2T1hCdkVMZW4zWDlyWFRpLTBOTWltT1dvUTdNWHlXeGRVWFNSN2hUV2ZHem9oQnBlbVRzTkdCaVU2M0d5eDQ4N0lEc0g1MXBMX2FRM2hGbFZWZlR0SDJtTW9tZERmZHhpd2lhOGtEYkNVTU9KbC12dWdwZ3VsYzVVbVFJTm5sYzF1N25mdnc4MjQ3TVhvTWV6LVpMNEg4aVZBRkhfN19iTXZyZGRmUVphQjRsN2hEc0dMcUc0N3I2RzQ4Z20yNDhZbDlyMEJXRUYwVnlCbGZTM19wLS1iWnhpQm9EM0RWTVJBcEFFa2Z5TTlRWDJMSHh4VGIyRmRsLTZPeUdYeVRSS0lMNW1mUzZVVkZkYVpmaFAtSnhtWDVRRm5ja0NPTjMxN2MxRm1aQVFUQ0c0WlJIZF8wTU9fdURyU1NYVDRFUlRBVmRoZFhEeGFHdllySWw1UUV2M3Z2Z1g?oc=5)
+
+---
 
 ### [癌症新藥研發突破 美研究證實病患衍生模型能精準預測人體療效 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPVjZ3UzVHZW1CVENaLWNsX0dxX05faHFIbnE0WXY0WUdFSS1OeDJGS2lLVkoxUnhJSlZUWnpEdmIzcGNpX1kwOWhCLTBLZFJDMWg5NmI0c1NhZVVvMmFqY2VrZ28yMEttbndSNExkVDZaOFVjbGhJc18yTHBKaXFLTkdoaGM3VVBya2JXR0RoV1lBSlltcXBUbWR1YnA1SG8xa2xvN1g1eVp2eGhLYXptU1JNQzNHbmJWQ2tQTVdReEZhaGVDVExnYXpzQWJOOHl2eW5UYVFSRkJHUzdqR3B2WFJKMjZ1YTg5eFVYRmhkZ21laDRiMUd2bmdVa3haZ0F0UmNmakVoSnhsQWtHc2RCMG4xaERXZEc4S2tjQTJqc19IR1ZKVGlSdXFPbW9pNEd1aVlKcmFSWWlYS2FicTAyeDdTNDN6bnRxekR2ZGxsSVZPZ29LRkswX3R1ZFJyWGFVNktuQUlUU1ZIaWhRUmdDYVBETHMydV8tbTYxcUttRnJURVZkNmRRMkxERGJESjV1eU0xdXRkc2Y?oc=5)
 
@@ -75,11 +166,11 @@ last_modified_at: 2026-12-05
 
 ### [腹痛10多天以為小毛病！75歲婦回診發現「血紅素僅7.1」竟罹大腸癌](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oSEpzd0gxMkVWd2ZNTFFsX0hsRF9taEN0dXZMVHVocGFqdjlUMmNBQ1pEUUd3dDNPRFNqQ3dhRFBTUkYtM1ZUWE1RSUc4WDY1THROMHdHN3diVnFCLVhELQ?oc=5)
 
-2026-12-03 <span class="news-indication-tag">大腸癌</span>
+2026-12-04 <span class="news-indication-tag">大腸癌</span>
 
 <span class="news-basis">對應：「大腸癌」→ 原適應症</span>
 
-來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oSEpzd0gxMkVWd2ZNTFFsX0hsRF9taEN0dXZMVHVocGFqdjlUMmNBQ1pEUUd3dDNPRFNqQ3dhRFBTUkYtM1ZUWE1RSUc4WDY1THROMHdHN3diVnFCLVhELQ?oc=5) · [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAySXB6OUlZUU8tQjBiQWVoRHphVEEtN2JDN1pnZDVqWjllMlNINjhsaVVKS2tGTEdVckVDcFFQOS1JTTFHYVRfOWIzeXhkUGZraW1hZ05R?oc=5)
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oSEpzd0gxMkVWd2ZNTFFsX0hsRF9taEN0dXZMVHVocGFqdjlUMmNBQ1pEUUd3dDNPRFNqQ3dhRFBTUkYtM1ZUWE1RSUc4WDY1THROMHdHN3diVnFCLVhELQ?oc=5)
 
 ---
 
@@ -450,96 +541,6 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uMlgxa3VUUVo5QUtWb1lIWFp0T0Z3aTFTczZzVTEwR2ZQSi1IanZ0eS1SVnVTVnVnMjBhOHB0OW1aMHdDUGx6R2Y0Ul9tS2ZKNjBIRWpQbkhxYU9VbGdLVHNrekY?oc=5)
-
----
-
-### [40歲女高血壓吃藥6年卻沒用 原因竟然是腫瘤！醫揭5大病因及警訊 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
-
----
-
-### [第四屆合併腫瘤的冠心病診療策略研討會在京召開](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmlwMVJrYzVfYmFWT1hzZU80NnN3LWdyOUFwUEVCbWotVFR6NHlhQjEzd0FCRUhVaW0xUXRrencxOTVOWmtaakZDRXlad1FYdzFGaHZKSkp1UG1DNVZZZi0zQ25hcUtuY3hpNDRQTVVVY0plbGpoek1nMTNMRWw0RWlFOG04cTNNRUFxX0VRQzY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">冠心病</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [紫荊雜誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmlwMVJrYzVfYmFWT1hzZU80NnN3LWdyOUFwUEVCbWotVFR6NHlhQjEzd0FCRUhVaW0xUXRrencxOTVOWmtaakZDRXlad1FYdzFGaHZKSkp1UG1DNVZZZi0zQ25hcUtuY3hpNDRQTVVVY0plbGpoek1nMTNMRWw0RWlFOG04cTNNRUFxX0VRQzY?oc=5)
-
----
-
-### [中醫醫院再推專病項目包括腫瘤協同治療 對象為完成西醫治療患者](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMFlSVmJMaFg2YU9vWThWcnNGWUxEcHh5U2xpQ3NyVXJsVmlnQU5MbF9hNS04RVVXTUJjOVdzelhqbTV2YndhTFdlS0xqWmpMYVpMMkJhY2phVVFVZEdiRjcyZ0hjalVZNmJCOHBYdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMFlSVmJMaFg2YU9vWThWcnNGWUxEcHh5U2xpQ3NyVXJsVmlnQU5MbF9hNS04RVVXTUJjOVdzelhqbTV2YndhTFdlS0xqWmpMYVpMMkJhY2phVVFVZEdiRjcyZ0hjalVZNmJCOHBYdw?oc=5)
-
----
-
-### [中醫醫院即日起增腫瘤協同治療、柏金遜病和小兒發育遲緩等五專病 - Now 新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE13bklNelhscHQwZ0piVVc3V2cwMnBkSDgtS0NvUUI4UXRtM0lWdkxjRVFhbHdqbFloeFJ3Wm9kSzk5Zkd0R2VpVFdHVm1ubUVueE5rTHhWZnUtUHhPUjBXVktR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [Now 新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE13bklNelhscHQwZ0piVVc3V2cwMnBkSDgtS0NvUUI4UXRtM0lWdkxjRVFhbHdqbFloeFJ3Wm9kSzk5Zkd0R2VpVFdHVm1ubUVueE5rTHhWZnUtUHhPUjBXVktR?oc=5)
-
----
-
-### [王彩樺親眼看豬哥亮大腸癌清潔人口造口！每兩、三年就會安排大腸鏡、胃鏡檢查](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fY2JPblpNaUtMYnd1MGplN3otMklkeGIzLW5BZER4LUFuZUF4akloalBMRHpyeXhGOW9QWUxRcFRRTlA1aF9lcXdydmUzTnVqQmlLRHdqODZMdkFwTTBYRA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
-
-來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fY2JPblpNaUtMYnd1MGplN3otMklkeGIzLW5BZER4LUFuZUF4akloalBMRHpyeXhGOW9QWUxRcFRRTlA1aF9lcXdydmUzTnVqQmlLRHdqODZMdkFwTTBYRA?oc=5)
-
----
-
-### [名醫陳順勝腎臟癌逝 醫嘆抽血也驗不出 中年後必做1檢查](https://news.google.com/rss/articles/CBMibkFVX3lxTE8ycUhsXzB0RTRuc3VBcU9GUWZfOXM2QktYb0ZfNXNEMmgtRk0zc0NOcGF1c1dmMFhWbzgtYlctVzRIM3JKVGgtc3o1Und4UTRndFozdUxaVWFTVnV4a05mSVVYRFJJMVJ6RzZldVNR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腎臟癌</span>
-
-<span class="news-basis">對應：「腎臟癌」→ 預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE8ycUhsXzB0RTRuc3VBcU9GUWZfOXM2QktYb0ZfNXNEMmgtRk0zc0NOcGF1c1dmMFhWbzgtYlctVzRIM3JKVGgtc3o1Und4UTRndFozdUxaVWFTVnV4a05mSVVYRFJJMVJ6RzZldVNR?oc=5)
-
----
-
-### [飲食健康｜6旬男患高血壓腎衰竭憂大腸癌復發醫生勸吃兩物護腎改善蛋白尿穩血壓大腸超「靚仔」 - 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxPNnZ4QUM0azh6TGNNTmxtS25WbVNUQ29qUWVPeVNNUW9pQU1BM2ZfcHZHQldfYlk3NndHOGtyaEtuOHQ0QnpxTlUxREloYV82X1VzamZsVDB3Y1ZJSFBBZndUTDN3elRHZkd5VUtSUnRYZVczZk44MkpvanQtWVpNQUhLRXNELVRLMENnaFVrLXdOZ3VCZm0taWQzcXYxaVY0NTB6QXViemJDZFNNY2Zxcm5rRnRBS0JhS0ZZaDN4UV9zVlhiLVVIeGRLQ29CNl9DNnROdUZkQ1pBdWNGZDl3VHJaS0ZxQ2cwN3kwVGtvdkh1b0t4RDBCa2tnWV9zbXotS1lDQWZLMGFNOG8yYnZ1ZkJhYmktWHBVRG5VaFpiS0JjVFJvVlVDTnkxMk1lOWN4Y09ibVZQYU1hSW5JanRtWW1lQlRDNzViLVNOT3BPUnJodV9yeE8yWWhVYzc2clAxZGk0U1J2dncwcERQVXB6bmcxRHotNEx0Q3FtV3NXLU9iN2Q3a3AwNWZRemN1S2l6WFhmLVNFcW52WkFsNTNGcFFWdlVweXFYQ2xUM1VScTZpdXZsaWNwX2hfdzkzQ1daeHlXWTdXZ2h6WmJpOUNtOFlmLVN3QmVLUDlDMnJNUVh2bXBYRzFzR1hkakJnRV8tZ0E4MmhBNmoxR1NxclNiNVRsQzh1ajZKamVZR2tBb2FYaWdFXzNhTTlERzEyTEVxX0pvRGNmOGZpcmRHMHFPRVNieGk4MFZUc0ZBRWdvdVV2NWtvNkUwOGVTUmNEckdhLXJXT3VOSENmYzVaTGtkZEtDYlp6VEpTd2dBSEtjeGl6VzVUX04tR01GSHFpV1AzVG1iSWwzZmhIRE1jQ2pLREtjVlhLclk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
-
-來源: [myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxPNnZ4QUM0azh6TGNNTmxtS25WbVNUQ29qUWVPeVNNUW9pQU1BM2ZfcHZHQldfYlk3NndHOGtyaEtuOHQ0QnpxTlUxREloYV82X1VzamZsVDB3Y1ZJSFBBZndUTDN3elRHZkd5VUtSUnRYZVczZk44MkpvanQtWVpNQUhLRXNELVRLMENnaFVrLXdOZ3VCZm0taWQzcXYxaVY0NTB6QXViemJDZFNNY2Zxcm5rRnRBS0JhS0ZZaDN4UV9zVlhiLVVIeGRLQ29CNl9DNnROdUZkQ1pBdWNGZDl3VHJaS0ZxQ2cwN3kwVGtvdkh1b0t4RDBCa2tnWV9zbXotS1lDQWZLMGFNOG8yYnZ1ZkJhYmktWHBVRG5VaFpiS0JjVFJvVlVDTnkxMk1lOWN4Y09ibVZQYU1hSW5JanRtWW1lQlRDNzViLVNOT3BPUnJodV9yeE8yWWhVYzc2clAxZGk0U1J2dncwcERQVXB6bmcxRHotNEx0Q3FtV3NXLU9iN2Q3a3AwNWZRemN1S2l6WFhmLVNFcW52WkFsNTNGcFFWdlVweXFYQ2xUM1VScTZpdXZsaWNwX2hfdzkzQ1daeHlXWTdXZ2h6WmJpOUNtOFlmLVN3QmVLUDlDMnJNUVh2bXBYRzFzR1hkakJnRV8tZ0E4MmhBNmoxR1NxclNiNVRsQzh1ajZKamVZR2tBb2FYaWdFXzNhTTlERzEyTEVxX0pvRGNmOGZpcmRHMHFPRVNieGk4MFZUc0ZBRWdvdVV2NWtvNkUwOGVTUmNEckdhLXJXT3VOSENmYzVaTGtkZEtDYlp6VEpTd2dBSEtjeGl6VzVUX04tR01GSHFpV1AzVG1iSWwzZmhIRE1jQ2pLREtjVlhLclk?oc=5)
-
----
-
-### [港股異動| 映恩生物-B(09606)漲超7% 近日DB-1324獲FDA快速通道認定用於治療轉移性結直腸癌作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5NbGdNV3lLalNwVEMxOUlvdUdtWmhSNVB5Q0hVS2FiOUdrTVU1S1FTaXdNdVZmMnZ4Snl5TVpEeGhjX3lVR093b041b0JXdk5POWowQlI3a1VCR0hlZldEc0p4Z21KSVZuT3BnMWRPaTY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">直腸癌</span>
-
-<span class="news-basis">對應：「直腸癌」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5NbGdNV3lLalNwVEMxOUlvdUdtWmhSNVB5Q0hVS2FiOUdrTVU1S1FTaXdNdVZmMnZ4Snl5TVpEeGhjX3lVR093b041b0JXdk5POWowQlI3a1VCR0hlZldEc0p4Z21KSVZuT3BnMWRPaTY?oc=5)
-
----
-
-### [健康網》陳水扁醫療召集人陳順勝病逝 醫：腎臟癌出現血尿、腰痛要警覺](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04OU5lWW1PMEQ3cUV5dHRzS2xkTURQcEdpbVNqbTlkTEI3aHBmTTlsMEZPNzZaVWR5VWxkazZKM09KMHhMdlNobHluN2g0b3ROZFR0YTF2YzUxTHNXVWQ4UFhHbFg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腎臟癌</span>
-
-<span class="news-basis">對應：「腎臟癌」→ 預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04OU5lWW1PMEQ3cUV5dHRzS2xkTURQcEdpbVNqbTlkTEI3aHBmTTlsMEZPNzZaVWR5VWxkazZKM09KMHhMdlNobHluN2g0b3ROZFR0YTF2YzUxTHNXVWQ4UFhHbFg?oc=5)
 
 ---
 

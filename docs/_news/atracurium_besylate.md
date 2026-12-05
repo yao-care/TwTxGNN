@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Atracurium besylate 的相關健康新聞報導。原適應症：本藥乃一高選擇性及競爭性的非去極化神經肌肉阻斷劑。可作為手術全身麻醉或加護病房鎮靜的輔助劑、以鬆弛骨...。預測適應症 10 個。"
 permalink: /news/atracurium_besylate/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # Atracurium besylate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Atracurium besylate 有什麼相關新聞？">
-<strong>Atracurium besylate</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Atracurium besylate</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,48 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/atracurium-besylate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（6 則）
+
+### [【「大便變稀」以為腸躁症！34歲男不菸酒罹大腸癌 醫揭5警訊】
+持續拉稀便一年！  （#01J）](https://news.google.com/rss/articles/CBMi0ANBVV95cUxNTk1iN2daR0ZQMHd1bV82NzFJdE1iRDg3TFpZSWlCSW1WRlhTM1BoZjFCdEIyOU4zOUZnMzV5NlE3cU1TNjRra1BfWEt3WmhGbnZwTURGWVo1cjhmVEZFTXcxUEVNQlFZN2RMU1lpdGxFZ1htOHlUN1lJRmVVbDlHZjZRc2pnaUlxRk9OS3dETF80RklhRmVCYndhSG9fV3MtYWVkYWpocE5LMnRVbDh3R0tIOXd1YWtVVUpWdldFQVBJaTFyclJJODY1RWwycVhXMzVaNzl5ZTBVYjVLSF9iZGtONm1yQk1KRWRlTGNoMjd3SHpoWmU0dzRBYTFSVDBNV2NFUXNRT2p6dzRpTnFtWDlseWFlWHJzamM1NzZSREwxa0RXQjFIUGhaYW5oejU3Z0FQV2ZNMG5GNTVfSFNWSU45dGpycTdhM2g1bzU1d25ablVWSFdJejhtZF8zVVU2LUI3eDRJQzJSVFVrRW1WS2g4VDc5cmEzZjM1RHFDdzQxQ2xJb1dvVlZpVEt0NHFtTVNSeWVKMldlWjZvRzR0ZEN6N2doYURvWHlpYTZ2Y3ZKR3VCamI2M1QxOG9lbUt2SjdobFpDSmJCUXJ6OF9PQw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「腸躁症」→ 預測適應症「irritable bowel syndrome」（L5）</span>
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMi0ANBVV95cUxNTk1iN2daR0ZQMHd1bV82NzFJdE1iRDg3TFpZSWlCSW1WRlhTM1BoZjFCdEIyOU4zOUZnMzV5NlE3cU1TNjRra1BfWEt3WmhGbnZwTURGWVo1cjhmVEZFTXcxUEVNQlFZN2RMU1lpdGxFZ1htOHlUN1lJRmVVbDlHZjZRc2pnaUlxRk9OS3dETF80RklhRmVCYndhSG9fV3MtYWVkYWpocE5LMnRVbDh3R0tIOXd1YWtVVUpWdldFQVBJaTFyclJJODY1RWwycVhXMzVaNzl5ZTBVYjVLSF9iZGtONm1yQk1KRWRlTGNoMjd3SHpoWmU0dzRBYTFSVDBNV2NFUXNRT2p6dzRpTnFtWDlseWFlWHJzamM1NzZSREwxa0RXQjFIUGhaYW5oejU3Z0FQV2ZNMG5GNTVfSFNWSU45dGpycTdhM2g1bzU1d25ablVWSFdJejhtZF8zVVU2LUI3eDRJQzJSVFVrRW1WS2g4VDc5cmEzZjM1RHFDdzQxQ2xJb1dvVlZpVEt0NHFtTVNSeWVKMldlWjZvRzR0ZEN6N2doYURvWHlpYTZ2Y3ZKR3VCamI2M1QxOG9lbUt2SjdobFpDSmJCUXJ6OF9PQw?oc=5)
+
+---
+
+### [「大便變稀」以為腸躁症！34歲男不菸酒罹大腸癌　醫揭5警訊](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51N0JDMWZadlVHd1FBTWJybTc2cGttZG1aZmRyT1RPUVZFMENUN2RMUnVVaFVGbkhXSkU1RXJLMlN0MFRXMGVGWHdRZ3pxc0x60gFPQVVfeXFMUGF6MTNubTBvRi1JTDZ0b2FuSmRYRW9WYl82SjRlM3VNc2duV0J4aFFRdDAwNHBBQ0ltUGNQU0Mwc2JvMHdUV0hYcGlLT2Z3TQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「腸躁症」→ 預測適應症「irritable bowel syndrome」（L5）</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE51N0JDMWZadlVHd1FBTWJybTc2cGttZG1aZmRyT1RPUVZFMENUN2RMUnVVaFVGbkhXSkU1RXJLMlN0MFRXMGVGWHdRZ3pxc0x60gFPQVVfeXFMUGF6MTNubTBvRi1JTDZ0b2FuSmRYRW9WYl82SjRlM3VNc2duV0J4aFFRdDAwNHBBQ0ltUGNQU0Mwc2JvMHdUV0hYcGlLT2Z3TQ?oc=5)
+
+---
+
+### [以為腸躁症…34歲男「拉稀便一年」竟罹大腸癌 醫揭5警訊快檢查](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKd09KT3NCV2RPYkF0ZDRYR1VlSnFZYndVcmtiZ0pDYnFMdUYwRF9FZ2QxSHdETnAwMWlQUEJHV2xSbW5OZkhRSmhrV1ZiQ0dS?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「腸躁症」→ 預測適應症「irritable bowel syndrome」（L5）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKd09KT3NCV2RPYkF0ZDRYR1VlSnFZYndVcmtiZ0pDYnFMdUYwRF9FZ2QxSHdETnAwMWlQUEJHV2xSbW5OZkhRSmhrV1ZiQ0dS?oc=5)
+
+---
+
+### [長期拉稀便以為腸躁症！34歲男不菸不酒竟罹大腸癌…健檢「1異常」救命](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yX1pjeW1maGNkak52d3Z1R0dfY1plZEJ2R3BnZGk5dzN3bmpLTzNkMHlXZTFYejAwVzcxTVpKRkdrSE96SzJ2a0I3dXk?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「腸躁症」→ 預測適應症「irritable bowel syndrome」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yX1pjeW1maGNkak52d3Z1R0dfY1plZEJ2R3BnZGk5dzN3bmpLTzNkMHlXZTFYejAwVzcxTVpKRkdrSE96SzJ2a0I3dXk?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE55bWNQMU51YmVDVF9nWFFFSjdERE5jOGw3Tk4yWENOUjlxc1JZV1JOUDF6d2dKam9Ld2xMWDZiSE85dDVkQUxwS21zdTHSAUxBVV95cUxOeW1jUDFOdWJlQ1RfZ1hRRUo3REROYzhsN05OMlhDTlI5cXNSWVdSTlAxendnSmpvS3dsTFg2YkhPOXQ1ZEFMcEttc3Ux?oc=5)
+
+---
 
 ### [眼睛眨不停、打不開？「眼瞼痙攣」的原因、症狀、怎麼治療| 專欄](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DTDctTWZBdC1rTWkxUTlFYy1IUjhyUWRzbFkxRXU4VTNrdGpDRmppRnJxQ056XzJMZHY2QXBXRzB6Y2ljRGc?oc=5)
 

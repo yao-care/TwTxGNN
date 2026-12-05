@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "癌症 相關新聞"
+title: "腫瘤 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "癌症 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
+description: "腫瘤 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-05
 ---
 
-# 癌症 相關新聞
+# 腫瘤 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="癌症 有什麼相關新聞？">
-<strong>癌症</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
+<p class="key-answer" data-question="腫瘤 有什麼相關新聞？">
+<strong>腫瘤</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「癌症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腫瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -48,6 +48,14 @@ last_modified_at: 2026-12-05
 </div>
 
 ## 相關新聞（50 則）
+
+### [第四代肺癌標靶藥 neladalkib 獲美 FDA 核准 腫瘤縮小率達 86%](https://news.google.com/rss/articles/CBMitgJBVV95cUxPU09Xai14cXVaaXdlc05HZmp6QjlEYXFEU3QtNXdfMHhhal9odVJ3X2FVWjFrTllickxWZEhDTmZhMzNFZGhXem9OTEQ0MlRvaTFTZUFUV0FiU0g3Ul84V3ctbVJ3ZENmcnFwUTlJYWl1MmVuOHRvRmpTcEw2aXduSmt5aTBzcXJuLTJ0aW50MUVfRFdtdUhjek1LZFRHSGtHVU0tRVBHZ2pYbllmTmZOSGhfcFdhckY3cy04c2phWTFrOThhSFRUZHZtLUtrTjh0X0RwcEVaUERidThqNU5mbTNTNjhmdURwd0Rna1hCem5XM2UtV0N5OE02U1ZKa0FmU0tBY1d1VjBodm9QUEpDNGlQMXMyaG04a3A2Rzd6d05iR2RDb1JScGVVXzZYb2w4MXNfRm9R?oc=5)
+
+2026-12-05
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMitgJBVV95cUxPU09Xai14cXVaaXdlc05HZmp6QjlEYXFEU3QtNXdfMHhhal9odVJ3X2FVWjFrTllickxWZEhDTmZhMzNFZGhXem9OTEQ0MlRvaTFTZUFUV0FiU0g3Ul84V3ctbVJ3ZENmcnFwUTlJYWl1MmVuOHRvRmpTcEw2aXduSmt5aTBzcXJuLTJ0aW50MUVfRFdtdUhjek1LZFRHSGtHVU0tRVBHZ2pYbllmTmZOSGhfcFdhckY3cy04c2phWTFrOThhSFRUZHZtLUtrTjh0X0RwcEVaUERidThqNU5mbTNTNjhmdURwd0Rna1hCem5XM2UtV0N5OE02U1ZKa0FmU0tBY1d1VjBodm9QUEpDNGlQMXMyaG04a3A2Rzd6d05iR2RDb1JScGVVXzZYb2w4MXNfRm9R?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU3MtOHVmQmhKaC1ZQmR6RHZUaVlGM19MaXp1dXFGMk9BSDRVYVhOUkFqN2dtT1RhX1hmZ3NlVURMX1MxSmNrcEpQODd4MDJnbzhEdmlUV2k4cUFLRm83WnJxdXZQanhhdkNPaFNiUnc4OURXbndJYlI3WGFqeEhRMDBFRUpaRjFjYWNRZmpDdFFTWWhXZS1KUmh1UFYwSERDVVhZNnMwQUV0a25VdVNqeDR1bUwzMHJqVENIZGt3WWhPb0xZc3lGQnhuYlM4Wm1iYVp3a0lpMTdHSEhkdWlVbWs4eTBaYUNtTDE3VHd3?oc=5)
+
+---
 
 ### [癌症新藥研發突破 美研究證實病患衍生模型能精準預測人體療效 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPVjZ3UzVHZW1CVENaLWNsX0dxX05faHFIbnE0WXY0WUdFSS1OeDJGS2lLVkoxUnhJSlZUWnpEdmIzcGNpX1kwOWhCLTBLZFJDMWg5NmI0c1NhZVVvMmFqY2VrZ28yMEttbndSNExkVDZaOFVjbGhJc18yTHBKaXFLTkdoaGM3VVBya2JXR0RoV1lBSlltcXBUbWR1YnA1SG8xa2xvN1g1eVp2eGhLYXptU1JNQzNHbmJWQ2tQTVdReEZhaGVDVExnYXpzQWJOOHl2eW5UYVFSRkJHUzdqR3B2WFJKMjZ1YTg5eFVYRmhkZ21laDRiMUd2bmdVa3haZ0F0UmNmakVoSnhsQWtHc2RCMG4xaERXZEc4S2tjQTJqc19IR1ZKVGlSdXFPbW9pNEd1aVlKcmFSWWlYS2FicTAyeDdTNDN6bnRxekR2ZGxsSVZPZ29LRkswX3R1ZFJyWGFVNktuQUlUU1ZIaWhRUmdDYVBETHMydV8tbTYxcUttRnJURVZkNmRRMkxERGJESjV1eU0xdXRkc2Y?oc=5)
 
@@ -353,6 +361,14 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [男眼白泛黃竟罹胰臟癌 北榮化療併重粒子助新生|新創臺灣](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VVXVqcC1uTXlTX3VEUVFFMWtxclB2aWxGNU5lT20tdFB5blc1SVl2d0FMS2RHQ05zQk9ETGxJZkRCRHBjX3FLRG9rMA?oc=5)
+
+2026-11-30
+
+來源: [僑新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VVXVqcC1uTXlTX3VEUVFFMWtxclB2aWxGNU5lT20tdFB5blc1SVl2d0FMS2RHQ05zQk9ETGxJZkRCRHBjX3FLRG9rMA?oc=5)
+
+---
+
 ### [12月新制！健保擴大癌症藥給付 長照系統導入雙因子驗證](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ba25rNmNIOEdMTmRJUkJ1UWxyQTFxcjIxSzVJOGFVcGJ6RVc2ZVhpMHNFcGgxd2RhY2FrSzQ5Q2YtMXVSS2xnZ2dYRTZHMHN6dm5J?oc=5)
 
 2026-11-30
@@ -430,22 +446,6 @@ last_modified_at: 2026-12-05
 2026-11-29
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXM0FkR0MxTmowaGNRY2RMNlNVNWp2N1lrRDhiaGlyUEZhVEh6SHgtQXpBU1F1MFBSUFRKVmwyY21xbWZuWWhfUldaWG5lTm9RNktEaVpwZ0Exc3ZiZjZCOU84RQ?oc=5)
-
----
-
-### [晚期腎癌口服新藥 腫瘤反應率22%](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWa2UybThBNnI2QW1kQk12VjhyWmlCX3d5ZF8yUXFXRTFFVFhfQ083T19KclFSNEdCS20yblBVc3l6b0c5Ty03TXowcmRLaHZ1aXc?oc=5)
-
-2026-11-28
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWa2UybThBNnI2QW1kQk12VjhyWmlCX3d5ZF8yUXFXRTFFVFhfQ083T19KclFSNEdCS20yblBVc3l6b0c5Ty03TXowcmRLaHZ1aXc?oc=5)
-
----
-
-### [乳房腫瘤明明是良性！38歲女「半年後竟確診乳癌」醫揭關鍵原因 - LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOSmZPLURoaHI1MEpVS0VBejNOREhNOGVWVG9nc0pRS25KdDA5UG5mcV8ydklRVEZpVEhvbGdiLVFFWkFGZl9qNzFYdUFVakFKYm11eHRFN3kwbUVnNE9OTVh6TldSTkxBWFdZWE4zeDRvekROZ3FfRU9YQWI0X1MwdUpiblhEdS1la1JqZlZybElNM2JVWFNvMkEydE9feWlkaWRsS0c2dzBFVGxVTEowTnJ6Ni1OVWdGSDlzMGEzTTM2aGpwTXdaY0xVT2RvRmhyRzI5eE9DNUl4ZE52ZXRia3R3NWlZUXk3czlSOTBLdUtaMC0zVjhsNnQ1cFd3U3l4d29OX28xV2s4VXVMcGlHc2syVTd3YXBCdXduUVp0SG0tcHFQa3RRdVFfeUQ3Sloxd0lqekpVR25LdHBmM0VGazlCT3VvV3VnbFhOVC00b3AzSnZZX1ZXUDFsanF2dk9yWHhGZWw4bWNjbHExU3ZPYWZnYVVGV2hWVWc?oc=5)
-
-2026-11-27
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOSmZPLURoaHI1MEpVS0VBejNOREhNOGVWVG9nc0pRS25KdDA5UG5mcV8ydklRVEZpVEhvbGdiLVFFWkFGZl9qNzFYdUFVakFKYm11eHRFN3kwbUVnNE9OTVh6TldSTkxBWFdZWE4zeDRvekROZ3FfRU9YQWI0X1MwdUpiblhEdS1la1JqZlZybElNM2JVWFNvMkEydE9feWlkaWRsS0c2dzBFVGxVTEowTnJ6Ni1OVWdGSDlzMGEzTTM2aGpwTXdaY0xVT2RvRmhyRzI5eE9DNUl4ZE52ZXRia3R3NWlZUXk3czlSOTBLdUtaMC0zVjhsNnQ1cFd3U3l4d29OX28xV2s4VXVMcGlHc2syVTd3YXBCdXduUVp0SG0tcHFQa3RRdVFfeUQ3Sloxd0lqekpVR25LdHBmM0VGazlCT3VvV3VnbFhOVC00b3AzSnZZX1ZXUDFsanF2dk9yWHhGZWw4bWNjbHExU3ZPYWZnYVVGV2hWVWc?oc=5) · [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVVlvUHJkbEd4cnctMFVXbUdFWjFDUlhKYmRQSEVscV9TMkR4aUVka1Fod0ZTeHlkWS1wclZTMDQzZXNXOVFJM2hyaEpza2lIS3RYS25n?oc=5)
 
 ---
 

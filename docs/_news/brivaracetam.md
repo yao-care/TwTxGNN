@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Brivaracetam 有什麼相關新聞？">
-<strong>Brivaracetam</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Brivaracetam</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/brivaracetam/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [兒童癲癇基因療法 一年後發作中位降9成](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Tbnc1Z2dESlU4Y0RYYWthbERnNHEyNlc0UHpPZjduX19CNEVzc2UtVFJoemxVR2t2c3Z0bUc4eUp5OFEzWC03U2I1WTZjZk9zS21faA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">癲癇</span>
+
+<span class="news-basis">對應：「癲癇」→ 原適應症</span>
+
+來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Tbnc1Z2dESlU4Y0RYYWthbERnNHEyNlc0UHpPZjduX19CNEVzc2UtVFJoemxVR2t2c3Z0bUc4eUp5OFEzWC03U2I1WTZjZk9zS21faA?oc=5)
+
+---
 
 ### [維生素D驚見抗癲癇藥混入 美國FDA急令下架多款藥品補品](https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVkhyNEUzMHJnQ2hGajhlUm5wM292M2lzU2FwOUhkMHh6Z2IwSDhqUk5QZXV2d3A0MVlUYzN0WG1nTzY1elpCZXBjWGc4SUFTRTZRVk5uV3ZFZE4tZzBqbk9oQXhaRVZRUlI5bEVzYw?oc=5)
 

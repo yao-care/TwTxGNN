@@ -40,6 +40,14 @@ last_modified_at: 2026-12-05
 
 ## 相關新聞（50 則）
 
+### [去年打過流感疫苗今年還要打！醫師點出兩大原因：保護力會逐漸減弱](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jOGh3V2RRLTlJMi0yblNUaTkxWUp1bm9lcjdsd1pSX1ZhSWhQaUFZRkNWcXR4eGROQjlwZ1JxNUlQb2Zfb1Nwc1JDcndsdFVWY1MtR1h3?oc=5)
+
+2026-12-05
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jOGh3V2RRLTlJMi0yblNUaTkxWUp1bm9lcjdsd1pSX1ZhSWhQaUFZRkNWcXR4eGROQjlwZ1JxNUlQb2Zfb1Nwc1JDcndsdFVWY1MtR1h3?oc=5)
+
+---
+
 ### [流感感染率續上升 整體處中流行水平](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOWVRHTXlrQk9FRVNJRmlpbzJnMHJqOGxFdXA5RlpzVGs4YUpEMHFMb1FCSHk4ZmNYNldTSXF5bWJwT2xOQy1SN0FwWHpYVE9qeE1EVWNjSU1hYjNyMnlZM280WW10VkEtZnRJZEpfNEZLV19aY250eVkzWVVqZ1dOVlU0TzUwUkpya010NlJGR0dqeU5vVlBrR0NJRGItQTVhNTJ1NEZ4WG5EbERiV2hWLXVVNTdUanY4NzBERmVKTThYc3NiSzNIQ2RkZDhqek50VzlBNDMta0RZUXgxdmtQS0lxdEFPT21MU2FCNVZXRWFKWkV3ZGN2XzFtVGRPQXJHaFFsWkVucEVvam5ERkV4aFlRWHBWZTN0a2RUQ3prN2VEV2RfU0JXMzlrQVg5RFMwZUxUTUZBR1BETHdqdUpnWENGTHozSWFrRVIySHdkbzBkWUlueC1tZVQydGs5LTE1SzE2TkxR?oc=5)
 
 2026-12-04
@@ -112,19 +120,19 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [大陸流感陽性率續升！三類毒株同時活躍 H1N1佔73.8%](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWkFaZTZ3cnYwZHQyMDVIeWtpUV9aLTFHMzVQODFjLVhjd3U1Q1EwLWVrUGxvQlVvYVMzNFlMelBrcHpJYmdta3B0QmVSOTRoTkhld3lVMEY?oc=5)
+
+2026-12-04
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWkFaZTZ3cnYwZHQyMDVIeWtpUV9aLTFHMzVQODFjLVhjd3U1Q1EwLWVrUGxvQlVvYVMzNFlMelBrcHpJYmdta3B0QmVSOTRoTkhld3lVMEY?oc=5)
+
+---
+
 ### [討論牆 | 公費流感、新冠疫苗2階段開跑 50歲以上接種可賺1350健康幣 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fNjlvMVVOLWZuRjZrV1dyd3dScExmQkV0LTI0Uk9mZDNkRF9BZEpLY05rMi01X1p1NHpkNU1FczB6T2VhTl9INVQ4NlZISlMzaTBITzctWFRTczZBQXA5MVYxVE4?oc=5)
 
 2026-12-04
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fNjlvMVVOLWZuRjZrV1dyd3dScExmQkV0LTI0Uk9mZDNkRF9BZEpLY05rMi01X1p1NHpkNU1FczB6T2VhTl9INVQ4NlZISlMzaTBITzctWFRTczZBQXA5MVYxVE4?oc=5)
-
----
-
-### [大陸流感陽性率續升！三類毒株同時活躍 H1N1佔73.8%](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWkFaZTZ3cnYwZHQyMDVIeWtpUV9aLTFHMzVQODFjLVhjd3U1Q1EwLWVrUGxvQlVvYVMzNFlMelBrcHpJYmdta3B0QmVSOTRoTkhld3lVMEY?oc=5)
-
-2026-12-04
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWkFaZTZ3cnYwZHQyMDVIeWtpUV9aLTFHMzVQODFjLVhjd3U1Q1EwLWVrUGxvQlVvYVMzNFlMelBrcHpJYmdta3B0QmVSOTRoTkhld3lVMEY?oc=5) · [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yRU5ISzNBZlBkTHh2M3FPcGlPMXpCWXdVSEttTExINHFPSWJSMExxTjNZbkxla1RNZm9DX0ctdTdlS1ZQV1V1RkpmS3l0QXZRVWxhdzlJeFpJcjFvOUHSAUtBVV95cUxPel9CVkp2aHRQalFsWHJKTU4xdzFxTXJnR0ZCaF9XNXZRZDk5XzhlY3VnYnBfdW0xdFBEVm9pWjliOW9FSUoxbE5xUkU?oc=5)
 
 ---
 
@@ -352,6 +360,14 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [男眼白泛黃竟罹胰臟癌 北榮化療併重粒子助新生|新創臺灣](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VVXVqcC1uTXlTX3VEUVFFMWtxclB2aWxGNU5lT20tdFB5blc1SVl2d0FMS2RHQ05zQk9ETGxJZkRCRHBjX3FLRG9rMA?oc=5)
+
+2026-11-30
+
+來源: [僑新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VVXVqcC1uTXlTX3VEUVFFMWtxclB2aWxGNU5lT20tdFB5blc1SVl2d0FMS2RHQ05zQk9ETGxJZkRCRHBjX3FLRG9rMA?oc=5)
+
+---
+
 ### [沈伯洋展開「洋流感謝祭」謝票車掃！ 賈永婕戴「Puma帽」現身高喊：加油](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xRGw1YUFIVUFvT2pLVXBScWRiY1l2ajk3NkVXU1E0UHRMMksxMGx3U3JuZjlHSUZiaURDaFZtNW93NTJTVnRXblJxMEZiRVY3MmNUa2JQZ3BmZXRyRnhjU0VMZUk?oc=5)
 
 2026-11-29
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-05
 2026-11-19
 
 來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE41Rm1yRkRGNjYxN1ZvamxNNU5LT2tQekI5Tjd0STJrT1doQlRpMDhQcnFqQUNlT0JrOS1fQTJrdTFyUkpMdEE?oc=5)
-
----
-
-### [秋冬流感威脅不容輕忽！ 高齡長者慎防肺炎、失能風險 醫師籲主動升級疫苗](https://news.google.com/rss/articles/CBMiywNBVV95cUxNTDhORDQzcmVmMW1RSVZjLUYtc2lCWVVnRUhtYUxnX3A2TzFUQmxCUnN2YUxHLTl6NVI2MWdxRUNxS1Q2cEs1emxzUC1EUXgtYTlmTXprSUlLaVdlNHdDQXRxcU9XRzNRY1htMmdRc0k0Zk5XbHFKa1pTSDI2Z1BfWmloOU9CQU91X0NZM2VMQXRQTXhNOHRDUWlWYUxqQUl1dHk5dmFPRV9Xa0ZZTGtrYkNlVXhLRWF3VnM0dmpiYnlkU3NjR3RNc08wSmx1dkQyUFlVanpJdXBCZ1N3YzUwX1REX0JaQURKNC16MklnUmFwNklfTUF6SktRRlhobFdkZ1p0bW42R0dOVGo4bFRnRkRtTktkRHh2a21DNi1ITnoxZEEtOVpQNkU5bk4zakZXUTJOenc1WFVNVUtPdGFFeGZLb3o3M0U4My10OUs2MkFDVTAwSTFyYUE2Y3A2LU5lT1ZaXzlaTFl2YkFkakZva182OGJFQ3J5bk1uaUd4amJDTnQwMHU3YlJ6OFhDM1pDREt1NXVRMlRzbkVjaXpoUHloeTFOWVhiUnhxTHlEcHZyN0Z2NXdFRGFoNUNZZDZVSUQxSTVXLUo2elk?oc=5)
-
-2026-11-19
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiywNBVV95cUxNTDhORDQzcmVmMW1RSVZjLUYtc2lCWVVnRUhtYUxnX3A2TzFUQmxCUnN2YUxHLTl6NVI2MWdxRUNxS1Q2cEs1emxzUC1EUXgtYTlmTXprSUlLaVdlNHdDQXRxcU9XRzNRY1htMmdRc0k0Zk5XbHFKa1pTSDI2Z1BfWmloOU9CQU91X0NZM2VMQXRQTXhNOHRDUWlWYUxqQUl1dHk5dmFPRV9Xa0ZZTGtrYkNlVXhLRWF3VnM0dmpiYnlkU3NjR3RNc08wSmx1dkQyUFlVanpJdXBCZ1N3YzUwX1REX0JaQURKNC16MklnUmFwNklfTUF6SktRRlhobFdkZ1p0bW42R0dOVGo4bFRnRkRtTktkRHh2a21DNi1ITnoxZEEtOVpQNkU5bk4zakZXUTJOenc1WFVNVUtPdGFFeGZLb3o3M0U4My10OUs2MkFDVTAwSTFyYUE2Y3A2LU5lT1ZaXzlaTFl2YkFkakZva182OGJFQ3J5bk1uaUd4amJDTnQwMHU3YlJ6OFhDM1pDREt1NXVRMlRzbkVjaXpoUHloeTFOWVhiUnhxTHlEcHZyN0Z2NXdFRGFoNUNZZDZVSUQxSTVXLUo2elk?oc=5)
-
----
-
-### [Al Qoubaiyat 感冒與流感預報 - The Weather Channel](https://news.google.com/rss/articles/CBMihgFBVV95cUxONjREa0tvcWtia1JYVGR0ZTFRcTcxTE9XWEM0R0kyT0tSQ25JN2xYZmppa0NvNThFNGRPT0NXRXo1bmFwbGhqemJMWC1zcVBsTzlwVk9VbmY0eXNOZ0tvS0FpOWJzaWQ5R1cxd3ROQ2dzaTVRUHVDZk1jYjlxRzJKbW5ZdWY4dw?oc=5)
-
-2026-11-18
-
-來源: [The Weather Channel](https://news.google.com/rss/articles/CBMihgFBVV95cUxONjREa0tvcWtia1JYVGR0ZTFRcTcxTE9XWEM0R0kyT0tSQ25JN2xYZmppa0NvNThFNGRPT0NXRXo1bmFwbGhqemJMWC1zcVBsTzlwVk9VbmY0eXNOZ0tvS0FpOWJzaWQ5R1cxd3ROQ2dzaTVRUHVDZk1jYjlxRzJKbW5ZdWY4dw?oc=5)
 
 ---
 

@@ -45,6 +45,16 @@ last_modified_at: 2026-12-05
 
 ## 相關新聞（50 則）
 
+### [第四代肺癌標靶藥 neladalkib 獲美 FDA 核准 腫瘤縮小率達 86%](https://news.google.com/rss/articles/CBMitgJBVV95cUxPU09Xai14cXVaaXdlc05HZmp6QjlEYXFEU3QtNXdfMHhhal9odVJ3X2FVWjFrTllickxWZEhDTmZhMzNFZGhXem9OTEQ0MlRvaTFTZUFUV0FiU0g3Ul84V3ctbVJ3ZENmcnFwUTlJYWl1MmVuOHRvRmpTcEw2aXduSmt5aTBzcXJuLTJ0aW50MUVfRFdtdUhjek1LZFRHSGtHVU0tRVBHZ2pYbllmTmZOSGhfcFdhckY3cy04c2phWTFrOThhSFRUZHZtLUtrTjh0X0RwcEVaUERidThqNU5mbTNTNjhmdURwd0Rna1hCem5XM2UtV0N5OE02U1ZKa0FmU0tBY1d1VjBodm9QUEpDNGlQMXMyaG04a3A2Rzd6d05iR2RDb1JScGVVXzZYb2w4MXNfRm9R?oc=5)
+
+2026-12-05 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMitgJBVV95cUxPU09Xai14cXVaaXdlc05HZmp6QjlEYXFEU3QtNXdfMHhhal9odVJ3X2FVWjFrTllickxWZEhDTmZhMzNFZGhXem9OTEQ0MlRvaTFTZUFUV0FiU0g3Ul84V3ctbVJ3ZENmcnFwUTlJYWl1MmVuOHRvRmpTcEw2aXduSmt5aTBzcXJuLTJ0aW50MUVfRFdtdUhjek1LZFRHSGtHVU0tRVBHZ2pYbllmTmZOSGhfcFdhckY3cy04c2phWTFrOThhSFRUZHZtLUtrTjh0X0RwcEVaUERidThqNU5mbTNTNjhmdURwd0Rna1hCem5XM2UtV0N5OE02U1ZKa0FmU0tBY1d1VjBodm9QUEpDNGlQMXMyaG04a3A2Rzd6d05iR2RDb1JScGVVXzZYb2w4MXNfRm9R?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU3MtOHVmQmhKaC1ZQmR6RHZUaVlGM19MaXp1dXFGMk9BSDRVYVhOUkFqN2dtT1RhX1hmZ3NlVURMX1MxSmNrcEpQODd4MDJnbzhEdmlUV2k4cUFLRm83WnJxdXZQanhhdkNPaFNiUnc4OURXbndJYlI3WGFqeEhRMDBFRUpaRjFjYWNRZmpDdFFTWWhXZS1KUmh1UFYwSERDVVhZNnMwQUV0a25VdVNqeDR1bUwzMHJqVENIZGt3WWhPb0xZc3lGQnhuYlM4Wm1iYVp3a0lpMTdHSEhkdWlVbWs4eTBaYUNtTDE3VHd3?oc=5)
+
+---
+
 ### [癌症新藥研發突破 美研究證實病患衍生模型能精準預測人體療效 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPVjZ3UzVHZW1CVENaLWNsX0dxX05faHFIbnE0WXY0WUdFSS1OeDJGS2lLVkoxUnhJSlZUWnpEdmIzcGNpX1kwOWhCLTBLZFJDMWg5NmI0c1NhZVVvMmFqY2VrZ28yMEttbndSNExkVDZaOFVjbGhJc18yTHBKaXFLTkdoaGM3VVBya2JXR0RoV1lBSlltcXBUbWR1YnA1SG8xa2xvN1g1eVp2eGhLYXptU1JNQzNHbmJWQ2tQTVdReEZhaGVDVExnYXpzQWJOOHl2eW5UYVFSRkJHUzdqR3B2WFJKMjZ1YTg5eFVYRmhkZ21laDRiMUd2bmdVa3haZ0F0UmNmakVoSnhsQWtHc2RCMG4xaERXZEc4S2tjQTJqc19IR1ZKVGlSdXFPbW9pNEd1aVlKcmFSWWlYS2FicTAyeDdTNDN6bnRxekR2ZGxsSVZPZ29LRkswX3R1ZFJyWGFVNktuQUlUU1ZIaWhRUmdDYVBETHMydV8tbTYxcUttRnJURVZkNmRRMkxERGJESjV1eU0xdXRkc2Y?oc=5)
 
 2026-12-05 <span class="news-indication-tag">癌症</span>
@@ -495,6 +505,16 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [男眼白泛黃竟罹胰臟癌 北榮化療併重粒子助新生|新創臺灣](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VVXVqcC1uTXlTX3VEUVFFMWtxclB2aWxGNU5lT20tdFB5blc1SVl2d0FMS2RHQ05zQk9ETGxJZkRCRHBjX3FLRG9rMA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）；「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [僑新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VVXVqcC1uTXlTX3VEUVFFMWtxclB2aWxGNU5lT20tdFB5blc1SVl2d0FMS2RHQ05zQk9ETGxJZkRCRHBjX3FLRG9rMA?oc=5)
+
+---
+
 ### [12月新制！健保擴大癌症藥給付 長照系統導入雙因子驗證](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ba25rNmNIOEdMTmRJUkJ1UWxyQTFxcjIxSzVJOGFVcGJ6RVc2ZVhpMHNFcGgxd2RhY2FrSzQ5Q2YtMXVSS2xnZ2dYRTZHMHN6dm5J?oc=5)
 
 2026-11-30 <span class="news-indication-tag">癌症</span>
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNRUdlTkJGYjhaXzlMU1R0dkw3ZjNpT2VnM2JaM08yTjFFZGFaLXdxdWprZERaak4wOTF3d3kzN0VtRzg2SGt2ZjFwaFR1a19XTEliOHVRT0IxXzVUZVhHT25B0gFnQVVfeXFMTnhhUFhrZEVDME84YlA2M0Itd0N1cmFURVNtOWZwUk16WkttaG5NeVk2dGhreDhLVFh5aHBIdzNLMEdwLUZVVzM2YnA3ak5KU0NRZ2ZNRV9rdkVMNmNFcG42cnlwRXNMcw?oc=5)
-
----
-
-### [腫瘤早在腸道醞釀中！34歲男不理潛血紅字，一查已早期大腸癌](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2NXpWMk0zNGpyekJ3dzdhZG1MUzAwZlF3WDB5RmlZWW90a0lwZHFPQzJFRUlFOXVvakFTc2lOaTd1RHlzVEE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2NXpWMk0zNGpyekJ3dzdhZG1MUzAwZlF3WDB5RmlZWW90a0lwZHFPQzJFRUlFOXVvakFTc2lOaTd1RHlzVEE?oc=5)
-
----
-
-### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tSmFPbEZEa1NvenU3OG5vTFF4dURzSGF4REZrVllWdHFsaW9xRVZ5V0ZuVXkzYTFhTXUwWjdwYzdBelRseFIxN01qRExtaUFMUGttOF9IcjZUQ2tydHpLNGlB0gFnQVVfeXFMUE5SSXoxOEFrUGM2dW82M1BwdWdMajBCSFBXWnkyM21tV3NfS1lKcFhORHhsTFNmTEtET2JkUzBWNUZmYnhUcHVvaE9uejZPM1FZMFpSOGRfVzZWMkVoZmR1dFBtblVEVQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">低血鉀</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tSmFPbEZEa1NvenU3OG5vTFF4dURzSGF4REZrVllWdHFsaW9xRVZ5V0ZuVXkzYTFhTXUwWjdwYzdBelRseFIxN01qRExtaUFMUGttOF9IcjZUQ2tydHpLNGlB0gFnQVVfeXFMUE5SSXoxOEFrUGM2dW82M1BwdWdMajBCSFBXWnkyM21tV3NfS1lKcFhORHhsTFNmTEtET2JkUzBWNUZmYnhUcHVvaE9uejZPM1FZMFpSOGRfVzZWMkVoZmR1dFBtblVEVQ?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aDJvSmtpZzF4YzdXbmd1cUN0YVZlTGhBZlpwWWx5YzgyMkYzallQaGJkbjhCOGdUOHh2X0wwVDhUOTlBUjRWXzdiZlF1VzRDZGc?oc=5)
 
 ---
 
