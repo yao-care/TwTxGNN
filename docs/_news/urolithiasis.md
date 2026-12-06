@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "泌尿道結石 (urolithiasis) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
 permalink: /news/urolithiasis/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-06
 ---
 
 # 泌尿道結石 (urolithiasis) 相關新聞
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-02
 
 ### [男性夏日的困擾 泌尿道結石的中西醫治療](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
 
-2026-11-30
+2026-12-05
 
 來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
 

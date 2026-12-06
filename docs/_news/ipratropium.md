@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。原適應症：慢性阻塞性支氣管炎、支氣管氣喘。; 慢性阻塞性支氣管炎、支氣管氣喘; 慢性阻塞性肺疾、支氣管氣喘; ...。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Ipratropium 相關新聞
@@ -150,7 +150,7 @@ last_modified_at: 2026-12-05
 
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
-來源: [HK01](https://news.google.com/rss/articles/CBMihgNBVV95cUxNTkFKVldnOWtWUHdaX2NIR3JQcFRSc004UWRaQzZBNDVTSmhBcU4zQWhYdHJDQ1FqcldjaTFHZzRtRTVoRWExa21KQ2k2SVVFekEwamNWdWFSQ0ZZZ29nOERXd0FaY1RkdEJjNFlFaGJmLUNPejBXNTFoUWRocFlNbVF2NEdtWWdaekYzTDktUEgtSEloWWptemlBaEM2TUxmeXp1Q05ZZEFIdV91UDRRMk1VckYzV1A2Q1RJNFR5ZTZWY0FIRW1ZVjV4bnh6aWFJNUdWZHMwZk5jMXZaazdSZmFKRnNucjZxQWhXVVBMaTlhS2Z6VV9sUzVCWGt5YjliRnVmNFdfWEotYkY5cVNjQzNmOXVsdGQ1aFB6TkdfdWZTenVESTJ6SFFHandhazFiSEJJbnVMY2toa2xISTFzS2c1TlZhSUEtWnpYQk1YSndRTDR0MzJOZmZxbl9QNjBHM0JteE51ZnB3Y3pjMFVWQnA0WEtlTDgxaV9rQ2ljdzZqak1iRHc?oc=5)
+來源: [香港01](https://news.google.com/rss/articles/CBMihgNBVV95cUxNTkFKVldnOWtWUHdaX2NIR3JQcFRSc004UWRaQzZBNDVTSmhBcU4zQWhYdHJDQ1FqcldjaTFHZzRtRTVoRWExa21KQ2k2SVVFekEwamNWdWFSQ0ZZZ29nOERXd0FaY1RkdEJjNFlFaGJmLUNPejBXNTFoUWRocFlNbVF2NEdtWWdaekYzTDktUEgtSEloWWptemlBaEM2TUxmeXp1Q05ZZEFIdV91UDRRMk1VckYzV1A2Q1RJNFR5ZTZWY0FIRW1ZVjV4bnh6aWFJNUdWZHMwZk5jMXZaazdSZmFKRnNucjZxQWhXVVBMaTlhS2Z6VV9sUzVCWGt5YjliRnVmNFdfWEotYkY5cVNjQzNmOXVsdGQ1aFB6TkdfdWZTenVESTJ6SFFHandhazFiSEJJbnVMY2toa2xISTFzS2c1TlZhSUEtWnpYQk1YSndRTDR0MzJOZmZxbl9QNjBHM0JteE51ZnB3Y3pjMFVWQnA0WEtlTDgxaV9rQ2ljdzZqak1iRHc?oc=5)
 
 ---
 

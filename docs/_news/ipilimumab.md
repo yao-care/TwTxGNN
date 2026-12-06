@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipilimumab 的相關健康新聞報導。原適應症：無法切除或轉移性黑色素瘤（併用 nivolumab）、晚期腎細胞癌、MSI-H/dMMR 轉移性大腸...。預測適應症 1 個。"
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Ipilimumab 相關新聞
@@ -107,13 +107,13 @@ last_modified_at: 2026-12-05
 
 ---
 
-### [第四代肺癌標靶藥 neladalkib 獲美 FDA 核准 腫瘤縮小率達 86%](https://news.google.com/rss/articles/CBMitgJBVV95cUxPU09Xai14cXVaaXdlc05HZmp6QjlEYXFEU3QtNXdfMHhhal9odVJ3X2FVWjFrTllickxWZEhDTmZhMzNFZGhXem9OTEQ0MlRvaTFTZUFUV0FiU0g3Ul84V3ctbVJ3ZENmcnFwUTlJYWl1MmVuOHRvRmpTcEw2aXduSmt5aTBzcXJuLTJ0aW50MUVfRFdtdUhjek1LZFRHSGtHVU0tRVBHZ2pYbllmTmZOSGhfcFdhckY3cy04c2phWTFrOThhSFRUZHZtLUtrTjh0X0RwcEVaUERidThqNU5mbTNTNjhmdURwd0Rna1hCem5XM2UtV0N5OE02U1ZKa0FmU0tBY1d1VjBodm9QUEpDNGlQMXMyaG04a3A2Rzd6d05iR2RDb1JScGVVXzZYb2w4MXNfRm9R?oc=5)
+### [第四代肺癌標靶藥 neladalkib 獲美 FDA 核准 腫瘤縮小率達 86% - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU3MtOHVmQmhKaC1ZQmR6RHZUaVlGM19MaXp1dXFGMk9BSDRVYVhOUkFqN2dtT1RhX1hmZ3NlVURMX1MxSmNrcEpQODd4MDJnbzhEdmlUV2k4cUFLRm83WnJxdXZQanhhdkNPaFNiUnc4OURXbndJYlI3WGFqeEhRMDBFRUpaRjFjYWNRZmpDdFFTWWhXZS1KUmh1UFYwSERDVVhZNnMwQUV0a25VdVNqeDR1bUwzMHJqVENIZGt3WWhPb0xZc3lGQnhuYlM4Wm1iYVp3a0lpMTdHSEhkdWlVbWs4eTBaYUNtTDE3VHd3?oc=5)
 
 2026-12-05 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
 
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
-來源: [商傳媒](https://news.google.com/rss/articles/CBMitgJBVV95cUxPU09Xai14cXVaaXdlc05HZmp6QjlEYXFEU3QtNXdfMHhhal9odVJ3X2FVWjFrTllickxWZEhDTmZhMzNFZGhXem9OTEQ0MlRvaTFTZUFUV0FiU0g3Ul84V3ctbVJ3ZENmcnFwUTlJYWl1MmVuOHRvRmpTcEw2aXduSmt5aTBzcXJuLTJ0aW50MUVfRFdtdUhjek1LZFRHSGtHVU0tRVBHZ2pYbllmTmZOSGhfcFdhckY3cy04c2phWTFrOThhSFRUZHZtLUtrTjh0X0RwcEVaUERidThqNU5mbTNTNjhmdURwd0Rna1hCem5XM2UtV0N5OE02U1ZKa0FmU0tBY1d1VjBodm9QUEpDNGlQMXMyaG04a3A2Rzd6d05iR2RDb1JScGVVXzZYb2w4MXNfRm9R?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU3MtOHVmQmhKaC1ZQmR6RHZUaVlGM19MaXp1dXFGMk9BSDRVYVhOUkFqN2dtT1RhX1hmZ3NlVURMX1MxSmNrcEpQODd4MDJnbzhEdmlUV2k4cUFLRm83WnJxdXZQanhhdkNPaFNiUnc4OURXbndJYlI3WGFqeEhRMDBFRUpaRjFjYWNRZmpDdFFTWWhXZS1KUmh1UFYwSERDVVhZNnMwQUV0a25VdVNqeDR1bUwzMHJqVENIZGt3WWhPb0xZc3lGQnhuYlM4Wm1iYVp3a0lpMTdHSEhkdWlVbWs4eTBaYUNtTDE3VHd3?oc=5)
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU3MtOHVmQmhKaC1ZQmR6RHZUaVlGM19MaXp1dXFGMk9BSDRVYVhOUkFqN2dtT1RhX1hmZ3NlVURMX1MxSmNrcEpQODd4MDJnbzhEdmlUV2k4cUFLRm83WnJxdXZQanhhdkNPaFNiUnc4OURXbndJYlI3WGFqeEhRMDBFRUpaRjFjYWNRZmpDdFFTWWhXZS1KUmh1UFYwSERDVVhZNnMwQUV0a25VdVNqeDR1bUwzMHJqVENIZGt3WWhPb0xZc3lGQnhuYlM4Wm1iYVp3a0lpMTdHSEhkdWlVbWs4eTBaYUNtTDE3VHd3?oc=5)
 
 ---
 
@@ -207,16 +207,6 @@ last_modified_at: 2026-12-05
 
 ---
 
-### [討論牆| 肺癌中的大魔王！「小細胞肺癌」長得快、散得快，確診多已擴散期...有哪些症狀、該如何治療？ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q01SM1FrcVRmd1ZBSEg3dHgyVjVtc3p4THBTTEJhUWlVOU4tMUtMbHBIT1VtNXNTZ3VMUElROFNqeERveU1MVzVZNEJjcFpRalY2Ry1iQmp3aWNDZEF0ZWhscXk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「小細胞肺癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q01SM1FrcVRmd1ZBSEg3dHgyVjVtc3p4THBTTEJhUWlVOU4tMUtMbHBIT1VtNXNTZ3VMUElROFNqeERveU1MVzVZNEJjcFpRalY2Ry1iQmp3aWNDZEF0ZWhscXk?oc=5)
-
----
-
 ### [中生製藥(01177.HK)：肺癌一線聯合療法臨床數據於ESMO Asia公布 PFS顯著改善](https://news.google.com/rss/articles/CBMicEFVX3lxTE04QUVDUGEyNHEyMEEyOGZPbGpUcjB4QzA3cTNiemJnaXpyNlR6MGVaZ0o4V19VcmlUN0Z6N3ozcGVEc3pqY0F6YnNoZTBucTRUemt1bXlRUHZxdEE2UnZ2VUdZLWlmQllqdk1NY0VXVHM?oc=5)
 
 2026-12-04 <span class="news-indication-tag">肺癌</span>
@@ -247,6 +237,16 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [討論牆| 肺癌中的大魔王！「小細胞肺癌」長得快、散得快，確診多已擴散期...有哪些症狀、該如何治療？ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q01SM1FrcVRmd1ZBSEg3dHgyVjVtc3p4THBTTEJhUWlVOU4tMUtMbHBIT1VtNXNTZ3VMUElROFNqeERveU1MVzVZNEJjcFpRalY2Ry1iQmp3aWNDZEF0ZWhscXk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「小細胞肺癌」→ 原適應症；「肺癌」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q01SM1FrcVRmd1ZBSEg3dHgyVjVtc3p4THBTTEJhUWlVOU4tMUtMbHBIT1VtNXNTZ3VMUElROFNqeERveU1MVzVZNEJjcFpRalY2Ry1iQmp3aWNDZEF0ZWhscXk?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE45b2dKakZYb3BTek1sQXktWHo5VjZSbkE2eWVoNl9vYUZHTEtZNjRGdGJaaTA3U3FYaW1RN1hTdEtvdXZ2M1lVNUhWczYzNTRmTk5USWhB?oc=5)
+
+---
+
 ### [肺癌不只關乎吸煙？一文拆解日常生活風險 雙標靶組合治療為晚期患者帶來新選擇](https://news.google.com/rss/articles/CBMikwRBVV95cUxOU1RTMFhfWXRwc3JqbzZpRDZaZ1hOUGFGdGFSS0VwWElVOFVLRnQtMExIcXRIazRidE1rS0ZmWERQalgtQlJpRlZxdWY1ZWFqWHNvQ25fZ1l6MW5yZXBRTHVNU1NrZEpOU1Vwem44MTQ4UVdoei16azV6NXhfbUc4NXZLYlNVSWhIZ3BNQkpyOWNqX05URmJvVWMzamI0YVhUdXhMdGhCdjBfNlIwR0tCWGRJdElLdTZuenpuY1J5WkdjOTAxLS10ejE0dHNuX2RlcmlaTmlzMVFWZmNncmt1V1BkLWtWdW9CNG9jQTVZeTJHNUhfYlJJcHZaQ3lfOE04R01HYzRNRWVGWXJoanFwRVFXc3B0MS1ZNldONW96aEEwQUtuVlJuNTNQWEM0TXVuY3ZFc0tKX2JXS0E4dEpNbmJVZ29pTDNfd2J3cFdZZnlQMG82QTlsZkhuSllMUTFDTWFUZm1KdGR3b3R3Yk9Sb0hTU3c2ejZBdkF1VE1ObmdHSjZVUFNFZHUtRGhmMkZPVnc4bnh5aXpJZXpYUUE3RXphUmNxZHg1QUxtQzZ6N3BfcDdUUjhlUWQ1c1pqVXlnRzlxY0lyZjhhcGNuWXhmekNtSTJyNUNFN3A1T1JEQW9pU044TTNVbGJIdUZKSFZBQUpZRG53SklEUU5reHA3MFBSX3lGaTdfTWJOSUxUU2g2d28?oc=5)
 
 2026-12-04 <span class="news-indication-tag">肺癌</span>
@@ -254,6 +254,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMikwRBVV95cUxOU1RTMFhfWXRwc3JqbzZpRDZaZ1hOUGFGdGFSS0VwWElVOFVLRnQtMExIcXRIazRidE1rS0ZmWERQalgtQlJpRlZxdWY1ZWFqWHNvQ25fZ1l6MW5yZXBRTHVNU1NrZEpOU1Vwem44MTQ4UVdoei16azV6NXhfbUc4NXZLYlNVSWhIZ3BNQkpyOWNqX05URmJvVWMzamI0YVhUdXhMdGhCdjBfNlIwR0tCWGRJdElLdTZuenpuY1J5WkdjOTAxLS10ejE0dHNuX2RlcmlaTmlzMVFWZmNncmt1V1BkLWtWdW9CNG9jQTVZeTJHNUhfYlJJcHZaQ3lfOE04R01HYzRNRWVGWXJoanFwRVFXc3B0MS1ZNldONW96aEEwQUtuVlJuNTNQWEM0TXVuY3ZFc0tKX2JXS0E4dEpNbmJVZ29pTDNfd2J3cFdZZnlQMG82QTlsZkhuSllMUTFDTWFUZm1KdGR3b3R3Yk9Sb0hTU3c2ejZBdkF1VE1ObmdHSjZVUFNFZHUtRGhmMkZPVnc4bnh5aXpJZXpYUUE3RXphUmNxZHg1QUxtQzZ6N3BfcDdUUjhlUWQ1c1pqVXlnRzlxY0lyZjhhcGNuWXhmekNtSTJyNUNFN3A1T1JEQW9pU044TTNVbGJIdUZKSFZBQUpZRG53SklEUU5reHA3MFBSX3lGaTdfTWJOSUxUU2g2d28?oc=5)
+
+---
+
+### [肺癌篩檢前必看！醫解析何謂肺陰影、肺結節 打破肺癌常見迷思](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zaHRUOUQ3blRzQ3JhYkd5bFRkLW12ZktoZXZlWlgtR3hjeEdldUFGTUVmbVN6R0EwSFVVcFJjMTMwTnotZWR6Wmt4XzBKenRaTmlyeGFn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zaHRUOUQ3blRzQ3JhYkd5bFRkLW12ZktoZXZlWlgtR3hjeEdldUFGTUVmbVN6R0EwSFVVcFJjMTMwTnotZWR6Wmt4XzBKenRaTmlyeGFn?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「直腸癌」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5NbGdNV3lLalNwVEMxOUlvdUdtWmhSNVB5Q0hVS2FiOUdrTVU1S1FTaXdNdVZmMnZ4Snl5TVpEeGhjX3lVR093b041b0JXdk5POWowQlI3a1VCR0hlZldEc0p4Z21KSVZuT3BnMWRPaTY?oc=5)
-
----
-
-### [健康網》陳水扁醫療召集人陳順勝病逝 醫：腎臟癌出現血尿、腰痛要警覺](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04OU5lWW1PMEQ3cUV5dHRzS2xkTURQcEdpbVNqbTlkTEI3aHBmTTlsMEZPNzZaVWR5VWxkazZKM09KMHhMdlNobHluN2g0b3ROZFR0YTF2YzUxTHNXVWQ4UFhHbFg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腎臟癌</span>
-
-<span class="news-basis">對應：「腎臟癌」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04OU5lWW1PMEQ3cUV5dHRzS2xkTURQcEdpbVNqbTlkTEI3aHBmTTlsMEZPNzZaVWR5VWxkazZKM09KMHhMdlNobHluN2g0b3ROZFR0YTF2YzUxTHNXVWQ4UFhHbFg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Timepidium 的相關健康新聞報導。原適應症：胃炎、胃、十二指腸潰瘍，腸炎、膽道疾患、尿路結石症、胰炎所引起之痙攣性疼痛。預測適應症 1 個。"
 permalink: /news/timepidium/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Timepidium 相關新聞
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-03
 
 ## 相關新聞（3 則）
 
+### [男性夏日的困擾 泌尿道結石的中西醫治療](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
+
+2026-12-05 <span class="news-indication-tag">泌尿道結石</span>
+
+<span class="news-basis">對應：「泌尿道結石」→ 原適應症</span>
+
+來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
+
+---
+
 ### [國內新增1例腸病毒感染併發重症病例 籲請民眾落實腸病毒防治措施 並注意嬰幼童重症前兆病徵](https://www.mohw.gov.tw/cp-16-88657-1.html)
 
 2026-12-01 <span class="news-indication-tag">胃炎</span> <span class="news-indication-tag">腹瀉</span>
@@ -43,16 +53,6 @@ last_modified_at: 2026-12-03
 <span class="news-basis">對應：「胃炎」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88657-1.html)
-
----
-
-### [男性夏日的困擾 泌尿道結石的中西醫治療](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
-
-2026-11-30 <span class="news-indication-tag">泌尿道結石</span>
-
-<span class="news-basis">對應：「泌尿道結石」→ 原適應症</span>
-
-來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
 
 ---
 

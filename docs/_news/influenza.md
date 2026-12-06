@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 流感 (influenza) 相關新聞
@@ -45,6 +45,14 @@ last_modified_at: 2026-12-05
 2026-12-05
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
+
+---
+
+### [流感疫情持續蔓延 30州逾640萬人患病](https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2dwX0VUSDRwUFFLeTNmX2J3VGFxY3NVR2xSTTVndDdLeWVpckNsbUJkUGdPamFKM1lBLXc5UDIxVTBCOVFqQW84YWI5cTUzeDNBWFlra0p0aTQtM3hNVmlEVE5WdmFrWGxDNEllNEdWZk9SZzNHNFpxODdqbGRadlVEeXRfa1hoZUxURV9Pbw?oc=5)
+
+2026-12-05
+
+來源: [on.cc東網](https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2dwX0VUSDRwUFFLeTNmX2J3VGFxY3NVR2xSTTVndDdLeWVpckNsbUJkUGdPamFKM1lBLXc5UDIxVTBCOVFqQW84YWI5cTUzeDNBWFlra0p0aTQtM3hNVmlEVE5WdmFrWGxDNEllNEdWZk9SZzNHNFpxODdqbGRadlVEeXRfa1hoZUxURV9Pbw?oc=5)
 
 ---
 
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-05
 2026-11-23
 
 來源: [BusinessFocus](https://news.google.com/rss/articles/CBMi4ANBVV95cUxPQjM0YVIzeTZQU3lVbksxekFRWHQ5WVJNMmdXVm1oRDI4eF9ianVrbzhWckxSaWtfWGNPandGV05GQUdwdDRIem9XbFJoV2Ruek1DcnhTMzJWYnVPbVFGZTZEeExhQ1NpQjhjam9QZDVpblk2VUtrNHVzc1hzNi1qV1Y3a3JORXVuTEdRUnBaNy1IVVgtQ2tpb2s2djM3c0N5MFktWGI4UHU4S3dSdl9xcm8yZUxST0hvcEI1RFpCQ19wMU5iMEJudGdCWnRjeUVmTnBSNEFSYnBOQnpDS3VWUzAxRWNfeG5HdURUb0tsWjNvZUR3V1lUcktJTFhsZGZzYWt1TkZTOFZxaDBhMFZVazdsY1JuNjQzUVE5bVVQUmxhT1czVGpSRTJYS1ZEY0w4OUhfN0tTOEZaa0VHVWpKRmlJVlJQUDdaUXJjRW5wMGcwU2g0SUdfTkJpSVZrbE1vU253SFlKQlhqekFDdVBrUDBMbEpnNDZyal9heW5mT2lwbnJ4OWhGdGxHUGhWRTgtdTZiWFlXWGJrQk5MMmc0dlc3M3JEUS10S1V3dGpwUld2dXIwXzJLbTluR0ZQSXRXRWVsX3ExMWg0MUR2NGE4SjIzV3BhWlRxLXV2M3lPSlE?oc=5)
-
----
-
-### [安寶醫療發布秋冬健康管理指南 灣仔醫生推薦預防感冒、流感及持續咳嗽建議 | 國際現場 | 商情](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52cjgxOHVtN1FkRWUwWTJhRXBRdUZTc1VTeFFiZ013b1h0QlNZZ2lMeXVYV0tLZElKaDJGSjVOYzVKMjN0X0RkYnAtY19XRHdhenRpSG5kUF9lWlU?oc=5)
-
-2026-11-23
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52cjgxOHVtN1FkRWUwWTJhRXBRdUZTc1VTeFFiZ013b1h0QlNZZ2lMeXVYV0tLZElKaDJGSjVOYzVKMjN0X0RkYnAtY19XRHdhenRpSG5kUF9lWlU?oc=5)
 
 ---
 

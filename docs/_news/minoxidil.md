@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "minoxidil 的相關健康新聞報導。原適應症：雄激素禿髮（ＡＬＯＰＥＣＩＡ　ＡＮＤＲＯＧＥＮＥＴＩＣＡ）; 雄激素性禿髮; 雄激素性禿髮。; 雄激...。預測適應症 10 個。"
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # minoxidil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="minoxidil 有什麼相關新聞？">
-<strong>minoxidil</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>minoxidil</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,15 +43,15 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（24 則）
 
-### [英國最新研究：孕期高血壓大幅推升長期心臟病風險](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSWRNUEhMOEFJSndGNnk5WHVyWDg1dnRQR0V6ZFFIYnM3VFFSZlNtYnNXenJ3bE40ektXLXJYSFdPZlowMFdmb0MzWHpCaEk2aklwdW1mWC1idW5aME9sSTBEVkgwTUlvczZpSnNkdjVkTmNKelFIN3RscmJQVkVSdDVHMFl0YVlMRkcyWkNyOEFVdHhSd1ZCWER2bW8wdkdNN0gwbVBtcE9TazdVRzBYTjNiaEdIZTZyblpVZUZIeDM5eWhjaWxLUGt5RG5CSjdNdThNbDdoSWxScHB3WDFJVTB1Q1FyN0JFV3p4UDZTbFY3c0NvS2tzZXNEUTRWTkxXVXBwQlRPdkhya1pXSkYxZzg3cWZyRlZheW9vUW8ySGF0VnRWaV9oTw?oc=5)
+### [英國最新研究：孕期高血壓大幅推升長期心臟病風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQ3hwZWcxOXVEQllvTkZNVWRoZEFRZjgtOFRvM1FUc2dDQVI2VDlCWV80SzVrdWtjaUFscHplS19pVU13aDdCcFJ4bEl5ZDNrYzBkQjVrcVJyYng5aTFCSVhCZFlMZ1ZCY0tDbHQzemZHZzJLWG9UcVRPZms3LVluWV93QWJXbjMtQ0xCdm4zVjRHR2k2T3JiWnNlNG14Zko1MGZSUnd6QXM2WGw4VEZjNGhpVlBsRkduS2pPdUR0bjhjSndqR2ZxOFYtUFN3U090S2VoM1UxYk5MYndNRDZ1eU84SjZzaDRhcVdBV29UZWV3X0pDNVk1UXl5LVZ3RmZZMEtGOU5VNzBSLWZ6S0REYnlOdDQwcnVPWFpjbGhyeWczX0U5YzAzUnU3X2FYRkszWUpSdjdfNFVrbUJ4a0xsZ1E1b2lWaU16RjhHblAwM28?oc=5)
 
 2026-12-05 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span>
 
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSWRNUEhMOEFJSndGNnk5WHVyWDg1dnRQR0V6ZFFIYnM3VFFSZlNtYnNXenJ3bE40ektXLXJYSFdPZlowMFdmb0MzWHpCaEk2aklwdW1mWC1idW5aME9sSTBEVkgwTUlvczZpSnNkdjVkTmNKelFIN3RscmJQVkVSdDVHMFl0YVlMRkcyWkNyOEFVdHhSd1ZCWER2bW8wdkdNN0gwbVBtcE9TazdVRzBYTjNiaEdIZTZyblpVZUZIeDM5eWhjaWxLUGt5RG5CSjdNdThNbDdoSWxScHB3WDFJVTB1Q1FyN0JFV3p4UDZTbFY3c0NvS2tzZXNEUTRWTkxXVXBwQlRPdkhya1pXSkYxZzg3cWZyRlZheW9vUW8ySGF0VnRWaV9oTw?oc=5)
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQ3hwZWcxOXVEQllvTkZNVWRoZEFRZjgtOFRvM1FUc2dDQVI2VDlCWV80SzVrdWtjaUFscHplS19pVU13aDdCcFJ4bEl5ZDNrYzBkQjVrcVJyYng5aTFCSVhCZFlMZ1ZCY0tDbHQzemZHZzJLWG9UcVRPZms3LVluWV93QWJXbjMtQ0xCdm4zVjRHR2k2T3JiWnNlNG14Zko1MGZSUnd6QXM2WGw4VEZjNGhpVlBsRkduS2pPdUR0bjhjSndqR2ZxOFYtUFN3U090S2VoM1UxYk5MYndNRDZ1eU84SjZzaDRhcVdBV29UZWV3X0pDNVk1UXl5LVZ3RmZZMEtGOU5VNzBSLWZ6S0REYnlOdDQwcnVPWFpjbGhyeWczX0U5YzAzUnU3X2FYRkszWUpSdjdfNFVrbUJ4a0xsZ1E1b2lWaU16RjhHblAwM28?oc=5) · [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSWRNUEhMOEFJSndGNnk5WHVyWDg1dnRQR0V6ZFFIYnM3VFFSZlNtYnNXenJ3bE40ektXLXJYSFdPZlowMFdmb0MzWHpCaEk2aklwdW1mWC1idW5aME9sSTBEVkgwTUlvczZpSnNkdjVkTmNKelFIN3RscmJQVkVSdDVHMFl0YVlMRkcyWkNyOEFVdHhSd1ZCWER2bW8wdkdNN0gwbVBtcE9TazdVRzBYTjNiaEdIZTZyblpVZUZIeDM5eWhjaWxLUGt5RG5CSjdNdThNbDdoSWxScHB3WDFJVTB1Q1FyN0JFV3p4UDZTbFY3c0NvS2tzZXNEUTRWTkxXVXBwQlRPdkhya1pXSkYxZzg3cWZyRlZheW9vUW8ySGF0VnRWaV9oTw?oc=5)
 
 ---
 
@@ -62,6 +62,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMimwVBVV95cUxPVmRaUHYtekRVa0xUNEg0dE5qVFdmem1nVmFYQVZRM2pRU1ZVbnMyN0N3WjUyTXlxRHY0ZTk2OGUzdFlKWmhtdklnOV9TaVdfazdnSFZhaWRnMFRrOFVINTV4THN4RXlpd3dEZy1Kc3MzRUxOMXpxQ2xTMko0SVlfSTQ5RlM3SzZzbENWRm1PRTliZGMxUldoel94c0FzTGhSMTFGaUdaWDcwYXd2ekk3RnNZbmw3eTByOTZKYWZlNmtFTlNTZ2lyOUZMN0FLeUlsd3RNV2lvNldHQzBwVHVGRUQtVEJoeDZBZW9pQ0ttbnVUMzdjUEZWLUJPRHQ0SEw0SmFhTGVybkQtbTB0UWJ4RW1tVEdpbEtWbjFYM1lHZVlRTjdEdHNYdVJQcVl1ZThOTVBIc0htNnlXS1dycXF1VFFZNmF0aEJieW5fWVlPSkVRNmg2d25Ub1FmX2JRVkNKeXF4TzdURWtRUV8yMGZuem1xWk1wRktIUmMyQTFlalhlZDUwVnctMnRNR0xkX1UxVDEwbjktd1hBWmhiMEQ2NnBsWmIxUmYtNldGcHZWdE9ZLWxqWTA2LWJrZEg5ME9LY0tZZmR1TGpGeUNvc1J1NTVsemNBRmVoN3o3VTVlM21COXNCNGR4VERzdF8zZU9QZlRPMFlXOTRKTkhGSDdmMGpPNnRvVmd0VzBKOS1BNWpVekFON0tibk1ycUtGYUNEV1pNYmx3RlYwMUtnRXFCRF85UVI4RGx5dDMyblRrd2Y1VjE1bUNKMzQxYWFCNVEtckxmREJnVktSa2YxUlJEaTB3d08yRUJXaUZQT29yQk1mUFNOdWJsQ25fR3NzQmxGal96QXBxTlkyUV9lMjFLdGdnQzUzbHprLU9j?oc=5)
+
+---
+
+### [全台近3成成人有高血壓！冬季低溫恐引發心肌梗塞、中風國健署提醒掌握722量血壓原則- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHFBMmEtczhhZGZKWVVmYXFaanZTVVJqMzFjNkQ5a3RHYmxwYU92U1RFUEFMNmVTaWNMQU5UcmdSUTVMczltY00tRmE3SmxYdmZ2ZmRBaGdhdS11aEk3VW0xUWxCX3hpRmRzUDZjLUI1dEZzV2ZXb3hSR1lXYmRyTExQRFJHZ3R6?oc=5)
+
+2026-12-04 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHFBMmEtczhhZGZKWVVmYXFaanZTVVJqMzFjNkQ5a3RHYmxwYU92U1RFUEFMNmVTaWNMQU5UcmdSUTVMczltY00tRmE3SmxYdmZ2ZmRBaGdhdS11aEk3VW0xUWxCX3hpRmRzUDZjLUI1dEZzV2ZXb3hSR1lXYmRyTExQRFJHZ3R6?oc=5)
 
 ---
 

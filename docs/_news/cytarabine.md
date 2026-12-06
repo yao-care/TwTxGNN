@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cytarabine 的相關健康新聞報導。原適應症：急性顆粒白血病及其他急性白血病（衛署藥輸字第001879號）；抗腫瘤劑（衛署藥輸字第025603號、...。預測適應症 9 個。"
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Cytarabine 相關新聞
@@ -130,7 +130,7 @@ last_modified_at: 2026-12-05
 
 <span class="news-basis">對應：「小細胞肺癌」→ 預測適應症「small cell lung carcinoma」（L5）</span>
 
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q01SM1FrcVRmd1ZBSEg3dHgyVjVtc3p4THBTTEJhUWlVOU4tMUtMbHBIT1VtNXNTZ3VMUElROFNqeERveU1MVzVZNEJjcFpRalY2Ry1iQmp3aWNDZEF0ZWhscXk?oc=5)
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q01SM1FrcVRmd1ZBSEg3dHgyVjVtc3p4THBTTEJhUWlVOU4tMUtMbHBIT1VtNXNTZ3VMUElROFNqeERveU1MVzVZNEJjcFpRalY2Ry1iQmp3aWNDZEF0ZWhscXk?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE45b2dKakZYb3BTek1sQXktWHo5VjZSbkE2eWVoNl9vYUZHTEtZNjRGdGJaaTA3U3FYaW1RN1hTdEtvdXZ2M1lVNUhWczYzNTRmTk5USWhB?oc=5)
 
 ---
 

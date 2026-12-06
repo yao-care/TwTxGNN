@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Anastrozole 的相關健康新聞報導。原適應症：治療停經後婦女晚期乳癌。其療效對於雌激素接受器陰性之病患尚未被證實，除非這些病患曾經對TAMOXIF...。預測適應症 5 個。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Anastrozole 相關新聞
@@ -127,6 +127,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
+
+---
+
+### [乳癌新藥給付放寬 年增一萬人受惠](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsRXRKRS1qbXVGUC1hV3ZITEFBMDJfZHg2UUJvQ25YNGc5UTJhTHhOSWhmcHBpU0lvc18zaGx6Z2M1ZVpQaGNCREozd0dONFRqUVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsRXRKRS1qbXVGUC1hV3ZITEFBMDJfZHg2UUJvQ25YNGc5UTJhTHhOSWhmcHBpU0lvc18zaGx6Z2M1ZVpQaGNCREozd0dONFRqUVE?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [民生電子報](https://news.google.com/rss/articles/CBMiREFVX3lxTE9HNzNPc2F0LUlxOUk0RFJZaV96NzBRTVlyYkNHVmxMa2llbVdlZVFZdFpsa2dtS3VqZnUyblM2UDN4UVBC?oc=5)
-
----
-
-### [乳癌切除不一定放假體！40歲婦罹乳癌憂切乳 自體組織重建保留腹直肌](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pdjk0QnFlajNPV3dQNFdhaWlLWFpMLWZwWFRINVZfclZhdnN0WEhFRW1GMmRTaWE5anFncXhjTG1aMk5LNmkwNlJtRFBFM1hzckdlZzRB?oc=5)
-
-2026-11-23 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pdjk0QnFlajNPV3dQNFdhaWlLWFpMLWZwWFRINVZfclZhdnN0WEhFRW1GMmRTaWE5anFncXhjTG1aMk5LNmkwNlJtRFBFM1hzckdlZzRB?oc=5)
 
 ---
 

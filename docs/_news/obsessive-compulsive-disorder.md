@@ -3,9 +3,9 @@ layout: default
 title: "強迫症 (obsessive-compulsive disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "強迫症 (obsessive-compulsive disorder) 的相關健康新聞報導。3 則新聞、1 個相關藥物。"
+description: "強迫症 (obsessive-compulsive disorder) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-06
 ---
 
 # 強迫症 (obsessive-compulsive disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="強迫症 (obsessive-compulsive disorder) 有什麼相關新聞？">
-<strong>強迫症 (obsessive-compulsive disorder)</strong> 目前有 <strong>3 則</strong>相關新聞報導，1 個相關藥物。
+<strong>強迫症 (obsessive-compulsive disorder)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（5 則）
+
+### [一直擔心犯罪、做得不夠？小心「宗教型強迫症」](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRmF5T29kczlzVWpsejMxelFNcXY0N1BNWVlfVHB1NzlaNWRGaTVEdVVyN0hBbnFiNGt0YVpzSmZkaGtRTzJYNnhGNTJpV1YyeTVpOHF2MTdjQlo2LXdTZERkNmlVcDBieVRKX2UxMC1KM3cxOVpTQ2xjRnptRmJydmRLYWlEWmVvOUVRMTN2bnl1a1FuZWo1ZDBpYU4?oc=5)
+
+2026-12-05
+
+來源: [基督教今日報](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRmF5T29kczlzVWpsejMxelFNcXY0N1BNWVlfVHB1NzlaNWRGaTVEdVVyN0hBbnFiNGt0YVpzSmZkaGtRTzJYNnhGNTJpV1YyeTVpOHF2MTdjQlo2LXdTZERkNmlVcDBieVRKX2UxMC1KM3cxOVpTQ2xjRnptRmJydmRLYWlEWmVvOUVRMTN2bnl1a1FuZWo1ZDBpYU4?oc=5)
+
+---
+
+### [討論牆 | 34歲男星租屋處「3天2火災」嚇傻搬離 兒時家被法拍…強迫症復發 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VcExCbTNFNzVxQ3JsY0l0YUpjSFRIZFg5ZzJFNDBnT0tjYkFjTnk5bHNtZGtadjhVSFEzYVRKTHh3dkV6MnpYUy1xOWdxUGpVT3k0c2pCc2pxMExKdTVXWjRnS24?oc=5)
+
+2026-12-03
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VcExCbTNFNzVxQ3JsY0l0YUpjSFRIZFg5ZzJFNDBnT0tjYkFjTnk5bHNtZGtadjhVSFEzYVRKTHh3dkV6MnpYUy1xOWdxUGpVT3k0c2pCc2pxMExKdTVXWjRnS24?oc=5)
+
+---
 
 ### [討論牆 | 強迫症百百種！KEVIN老師最受不了的居然是『這個』！ - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFBoOTBRd1JYOXJDVjhSN0xzQzNZM1k4N0lrUWtWS1NDYmJGR3dRRkc1RnVVbXFSTktyNWhucGUxUG1LaE92Uy1iTElodk42dTFzVDFNa2FkWkF3d1J4bkh0M09IeXo4T2ZrY29EX2ZqMkp0eC1PQktBMA?oc=5)
 
