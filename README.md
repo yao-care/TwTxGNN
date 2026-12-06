@@ -249,7 +249,7 @@ flowchart TD
 | node.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144482) | `data/node.csv` | 節點資料 |
 | kg.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144484) | `data/kg.csv` | 知識圖譜 |
 | edges.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144483) | `data/edges.csv` | 邊資料（深度學習用） |
-| model_ckpt.zip | [Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj) | 解壓縮到 `model_ckpt/` | 預訓練模型（深度學習用） |
+| TwTxGNN-model_ckpt.tar.gz.part-* | [GitHub Release（data-20261016）](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016) | `cat TwTxGNN-model_ckpt.tar.gz.part-* | tar xzf -` 後取出 `model_ckpt/` | 預訓練模型（深度學習用） |
 
 ### 步驟 2：安裝環境
 
@@ -373,7 +373,7 @@ python scripts/run_txgnn_prediction.py
 
 | 檔案 | 下載 | 說明 |
 |------|------|------|
-| TxGNN 預訓練模型 | [Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj) | model_ckpt.zip |
+| TxGNN 預訓練模型 | [GitHub Release（data-20261016）](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016) | TwTxGNN-model_ckpt.tar.gz.part-* |
 | DL 預測結果 | [Google Drive](https://drive.google.com/file/d/1aNQHgq2Jae99p1CtItwHz8_zj0cn1bfq/view?usp=sharing) | 683MB, txgnn_dl_predictions.csv |
 | node.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144482) | TxGNN 節點資料 |
 | kg.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144484) | TxGNN 知識圖譜 |

@@ -99,7 +99,7 @@ python3 -c "import pandas as pd;c=pd.read_csv('data/processed/repurposing_candid
 
 深度學習方法需要額外環境設定，請告知使用者：
 
-1. 需要手動下載模型檔案：[Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj)
+1. 需要手動下載模型檔案：[GitHub Release data-20261016](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016)（TwTxGNN-model_ckpt.tar.gz.part-*，`cat … | tar xzf -`；原 Google Drive 連結 2026-12 起要登入）
 2. 需要設定 Conda 環境（Python 3.11 + PyTorch + DGL）
 3. 執行時間較長（數小時）且需要 16GB+ RAM
 
