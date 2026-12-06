@@ -3,9 +3,9 @@ layout: default
 title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。6 則新聞、4 個相關藥物。"
+description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。8 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # 多發性骨髓瘤 (plasma cell myeloma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>6 則</strong>相關新聞報導，4 個相關藥物。
+<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>8 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,29 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（8 則）
+
+### [「多發性骨髓瘤」20年發生率翻倍 3成患者撐不到二線治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE56OGxSbHplc19MVUx5WU1tM0pBMWxub0ZlV0VhbE91S0hBSUlSUEFrb2xqSGE5Q0pyaF9IT3RfdDlOZjF3VnN0MTIyMG5XTE9vRDRINmRtaC1vemotVDNkXzNmWS0?oc=5)
+
+2026-12-05
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE56OGxSbHplc19MVUx5WU1tM0pBMWxub0ZlV0VhbE91S0hBSUlSUEFrb2xqSGE5Q0pyaF9IT3RfdDlOZjF3VnN0MTIyMG5XTE9vRDRINmRtaC1vemotVDNkXzNmWS0?oc=5)
+
+---
 
 ### [討論牆 | 背痛逾月竟是血癌 揪出多發性骨髓瘤 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wa2Myc1VyUHkzQkRPYjM1QmJnbnJLQXZaa1U1ZUpOZVNSMWJFSklpdllsdGVUaWJCVjJnX0NPY2JTY294VXpSODVaNERBd0dpNTJqRnF4TFIyWktDVEN1QkJISlE?oc=5)
 
 2026-12-04
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wa2Myc1VyUHkzQkRPYjM1QmJnbnJLQXZaa1U1ZUpOZVNSMWJFSklpdllsdGVUaWJCVjJnX0NPY2JTY294VXpSODVaNERBd0dpNTJqRnF4TFIyWktDVEN1QkJISlE?oc=5)
+
+---
+
+### [討論牆 | 多發性骨髓瘤患者20年增逾一倍！台英專家籲重視高齡患者治療需求 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE01T2M1WW9JLWRfTkFpcnJFYWJYM1dTOUw2LVV1VkZLdEtkV2Q1WnVYbDdLYktCb3lfY19xRTdLMFdxdW9sMzlZSXJsU1VhdFdUU2NSaG9kV2E4ZmNNV2N1UzVndWw?oc=5)
+
+2026-12-03
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE01T2M1WW9JLWRfTkFpcnJFYWJYM1dTOUw2LVV1VkZLdEtkV2Q1WnVYbDdLYktCb3lfY19xRTdLMFdxdW9sMzlZSXJsU1VhdFdUU2NSaG9kV2E4ZmNNV2N1UzVndWw?oc=5)
 
 ---
 

@@ -45,6 +45,26 @@ last_modified_at: 2026-12-06
 
 ## 相關新聞（50 則）
 
+### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
+
+---
+
+### [醫藥／每天運動30分鐘 降低罹癌風險、防止癌症復發](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aazlINVV3dEtZS2lSRlhFbmNXa0lZYld3OVV2cUxKWkU3cjREUVBJWk91QmdOdmJHYUh1SC1EMFdLeks2dVFsYTlGZWkxUmJWWm5EQVJxbUUzQWRzQ01IUkVn0gFnQVVfeXFMT2xYWTVBdnVXZDN1VnNRX1owMGI3X0lHUWdqc01CWkRMbmhLS05LVFFybjFsTkUydkNRbHdCV25Wc0NnQklSZXgwZ0tibzF3R1hVV3hVajlmQlFhbDJnNmlHTDJTSVg5UQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aazlINVV3dEtZS2lSRlhFbmNXa0lZYld3OVV2cUxKWkU3cjREUVBJWk91QmdOdmJHYUh1SC1EMFdLeks2dVFsYTlGZWkxUmJWWm5EQVJxbUUzQWRzQ01IUkVn0gFnQVVfeXFMT2xYWTVBdnVXZDN1VnNRX1owMGI3X0lHUWdqc01CWkRMbmhLS05LVFFybjFsTkUydkNRbHdCV25Wc0NnQklSZXgwZ0tibzF3R1hVV3hVajlmQlFhbDJnNmlHTDJTSVg5UQ?oc=5)
+
+---
+
 ### [男性夏日的困擾 泌尿道結石的中西醫治療](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
 
 2026-12-05 <span class="news-indication-tag">泌尿道結石</span>
@@ -62,6 +82,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi5gNBVV95cUxQMWtWc0ZXTVIwalpTdTFkOUU1X0cxcEJQazF5Zm5RZThJdlBRdzZ6eGFqUTdRSmhfdWM3Rm1lOGEzUEJqYUthaEJmVGJucDdrYmhabXJBRS1fYW5JQWZmQUxsZ3lDeS1zaEN5aE5nMlZxcEk5TTZMYS01RDdfa3ZuVzRIaXR0LXVnMHB0dDhSMTkybVpqcDlnQnJGekdlQjFmT1JTR21yZ0t4WTJsbktPbW56UGdmaU90RUg3bVNrbnk1LURwUWtHdTh5bmE2N3JldGpYQk1rNFZnbkYySDNjOHk4ZFgyVFYzbFFFVEt0eF9fMmd1YjkyeDZpVzBoNnc4a0g1djhrVGZSZGtBbVlockFocHBQM0xPNEFGUFJScFR5UDZwNGtVWWxjRUVfM3lOS3FhWThfMWRzZHoxdFJfTmJ5WVZJOUNQclBINDN3X0dHY2dBMUdFMG5mVFFKZVdXODlKQWxsMnEzY2hhbW51bjBDWDJENUFmN1pMTVRleDZWOHVLOXN0S1ZfYU9EMjdldHE1d016RkxYU0k4Ym1kU29CSWRCdDh1Ul8xM2o1UlAxZElyeFphbUpaZVk3X2t3bFViazVMY3dhV0p1bXdnWXhqUUFJM3lxREJJRGo1aUtkeU1hRUE?oc=5)
+
+---
+
+### [社區癌症診所擴大生物標記檢測 轉移性乳癌存活期大幅延長 8 個月 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPQjhnYjZMVm50NHlGc3R5OWwyWGtUbVpid0pGbVpKZWdudC1jb1hWUG5zUGEteGhlMHBHODVCZk5zS2lWT1gxZ0dQblpqdW1Fcy14dlo0QnFfVjdGcFJPZ1N1NzFaNHRISXY2U3d6UDRZLVU2VUxyb1JVSHlUM2Q2SURPaGtNSC1lS09NWlFGMVV0alpfeE42cGVhR0M5bC1Jc1VqSjBKRFpHVnA2OHcyU0RIazFrRzBhVnFURnFJMFhCazEtbnk3Rk0xd21oYkJkMHVNbVZFM1AtbXNZankyUERpa2Z1ZGF3ZmJEelBVNUhPMmlzQjZDcm8wb0EtZVJDVEJnZUtBbk1QbDJfektFRWdyLU5zc3pMUHdjMnFiMDZTQTYzRGJ4R2NtbFRnZGJYejF3cFJhcjJpbm91akZkeXI1WG1QNkhTOUprczlHalJfa2NKUW9xM2xsMkkxU1pCNW9jbk9rVnVXbGdCT1BGSW5LS0F1a0pvNzVVZ1A1aFJ2cFE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">轉移性乳癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPQjhnYjZMVm50NHlGc3R5OWwyWGtUbVpid0pGbVpKZWdudC1jb1hWUG5zUGEteGhlMHBHODVCZk5zS2lWT1gxZ0dQblpqdW1Fcy14dlo0QnFfVjdGcFJPZ1N1NzFaNHRISXY2U3d6UDRZLVU2VUxyb1JVSHlUM2Q2SURPaGtNSC1lS09NWlFGMVV0alpfeE42cGVhR0M5bC1Jc1VqSjBKRFpHVnA2OHcyU0RIazFrRzBhVnFURnFJMFhCazEtbnk3Rk0xd21oYkJkMHVNbVZFM1AtbXNZankyUERpa2Z1ZGF3ZmJEelBVNUhPMmlzQjZDcm8wb0EtZVJDVEJnZUtBbk1QbDJfektFRWdyLU5zc3pMUHdjMnFiMDZTQTYzRGJ4R2NtbFRnZGJYejF3cFJhcjJpbm91akZkeXI1WG1QNkhTOUprczlHalJfa2NKUW9xM2xsMkkxU1pCNW9jbk9rVnVXbGdCT1BGSW5LS0F1a0pvNzVVZ1A1aFJ2cFE?oc=5) · [商傳媒](https://news.google.com/rss/articles/CBMizgJBVV95cUxPSjdkaDRTX2dXZUVHWnV6ZGQ4cDZwRkRETUhEMlQ3a0g4US12NTNtcVNoNUhDQ1NWSmx5alhRTXdiMnZQZVBzVUNFdnpBM0E1RXlsTG9xUjJVNWN2SWxmSHVTRDg0Z241Z3ItUDRFUmREaFNoMGNhaUdXbG4ySlNidG16S1ZjMEVVN2ZqbDM5Z0treGxHWjVnb2UzUWdFR0Z5YnpSY3U3Y3JLVnJXUGNLMm9fZHpnbHlGS0NoaENuTy1ha0M2SFM0ODdMdUpYZmhJSVkwMC0wdmJYRUJGYm1TaVFMckdnNzFHRWs4bDdIMHUxcEtoZnpLRXg3Wi1sRlZDQ3pMN0JzdkdNVmkyeXhIVS1JMGNDbGlNNjBPZFl0MlJvNFVfS3Q4X2ljVm1wRUpVeG9RZGtBTENnRHc2RkR2MnNnM1pwNUtERjVCTk9R?oc=5)
 
 ---
 
@@ -162,6 +192,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）；「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5RzFsS3pwZ0dSdmJSZ3luWjFXREhjbEJ5Rl94THBGUXRtbGdiaU1sRVNmbnVpdXVPc3drZEdfMmVPNzFUSllDSDM3TzJyWlZF0gFPQVVfeXFMT0czUmVLOUQ1WE1Ja1hjYTlMdG5KMDJiTER0TU9oT3JzcHMwcXBiLTRGMmtsYjUwS2lYdzBxZDhZX1Y5UXdwOUtGd3p6QXZiYw?oc=5)
+
+---
+
+### [健保癌症用藥擴大給付！「這6類人」受惠條件一次看| 生活](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBveHlUV09KcUZQcm9jbDZqRW4zTU1xY2ZURU9BcG5jWk9nZFRXZDVjQXpwZ1UtNHZhbTlFcjVfa21FMlFob1h1d0ctaTFsdVliNUdUREZNdGNwT2M?oc=5)
+
+2026-12-03 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [Newtalk新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBveHlUV09KcUZQcm9jbDZqRW4zTU1xY2ZURU9BcG5jWk9nZFRXZDVjQXpwZ1UtNHZhbTlFcjVfa21FMlFob1h1d0ctaTFsdVliNUdUREZNdGNwT2M?oc=5)
 
 ---
 
@@ -502,46 +542,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「腎結石」→ 預測適應症「nephrolithiasis」（L4）</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OcVIxX3kwQWxMV1h0YVRyV19XeXJQbDFyN3BSN2JXYm56ZnBHNUJsZkpxb1VjVHV5VUw1Q0N0dExubFRydkQxZjlUM1B0TkUzZTRwU1JiV2k5M1VQ0gFiQVVfeXFMUHdEQ0FhTEI2S3puSFdZd2xkYTJDUjlPbE9ERWFUNmlsWV9yRXliTzNnMVY3bGFBeHBKOFVJTndCN1Y2M2E1SXZyZDY0b1d0eVBFUXR2QWVNOUxlczNvRW1HR1E?oc=5)
-
----
-
-### [腎結石｜醫生點名3大水果黑名單食錯恐致腎石復發嚴重可致命3款水果如「結石救星」尿酸大降近20%](https://news.google.com/rss/articles/CBMi6ARBVV95cUxNY0VNeGVtUXk0WmZ2SGF5UzBPQTF3Z2h3aW5BelliSWk1ekxnZ1hzMXlSbFpEcVBRckJWTEcwUjhWZHhXSUUzbW01a2pFSGFKTmd6eG9LbEFjVGtuV0lmTkpnQkV0X3p4eVpGU0NWamc1cXNxc2J5WFphZ25RX1VzMWc3SDNEUW94dEpkbGtZMDh2Nl9IUXFkYVJZb2FJT3VEQWd6aUwtajBpeHBOaDcxTnlWYVFlelRleDItTlJIdHNxQlljY202Z0h1TUVCZWxWNWNwQi1sWWtjTlo3cUlyNkxDclM2Rl9fandYa3hDWXJhcjA4ZVpOSURQRWZXX2hva0dPR2lzVk9HRXczZllNdWFMeW5hVHN0QkdBck9UcUFHRFI1R2JYQ2hRc3pibHZoYXFjNkFfMVBab2JsRUh0UllNcmxOMVVIcUREWndXel9SUVBzTDc4OVJKN1plUHNucWJmM1ZZWGZES0QyMU5JUndBNGt2dE9BbmI4RTJEMUlsbmxRYUwyeHFqTXBxWU95NFltMjF4SHI4OUZueTFMNm52dm1GdUpWQmpwdUFvUnVwLWwxTDd2MkJfOG50RkFIY0tTMTRDMHdvZDhubW5WSC1PeGVYbkp0TFZka1pHeGxQbkJjUVhuOEJjWEpCRlVSd084QzR6QWExbXN2RGJWalh0dkFVaFoyRHd3QkNEb3p1SFMxYm5GT3pwT2ZxY3NvbGZQLTlTT3pwT3lkTmZsY180Vi1XRkprN01MdjJ6SjllWTEyMlJsajFITVNBSlRuZzhkczJGUVB4NnVDX2VQcWhZWHJId2ll?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腎結石</span>
-
-<span class="news-basis">對應：「腎結石」→ 預測適應症「nephrolithiasis」（L4）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi6ARBVV95cUxNY0VNeGVtUXk0WmZ2SGF5UzBPQTF3Z2h3aW5BelliSWk1ekxnZ1hzMXlSbFpEcVBRckJWTEcwUjhWZHhXSUUzbW01a2pFSGFKTmd6eG9LbEFjVGtuV0lmTkpnQkV0X3p4eVpGU0NWamc1cXNxc2J5WFphZ25RX1VzMWc3SDNEUW94dEpkbGtZMDh2Nl9IUXFkYVJZb2FJT3VEQWd6aUwtajBpeHBOaDcxTnlWYVFlelRleDItTlJIdHNxQlljY202Z0h1TUVCZWxWNWNwQi1sWWtjTlo3cUlyNkxDclM2Rl9fandYa3hDWXJhcjA4ZVpOSURQRWZXX2hva0dPR2lzVk9HRXczZllNdWFMeW5hVHN0QkdBck9UcUFHRFI1R2JYQ2hRc3pibHZoYXFjNkFfMVBab2JsRUh0UllNcmxOMVVIcUREWndXel9SUVBzTDc4OVJKN1plUHNucWJmM1ZZWGZES0QyMU5JUndBNGt2dE9BbmI4RTJEMUlsbmxRYUwyeHFqTXBxWU95NFltMjF4SHI4OUZueTFMNm52dm1GdUpWQmpwdUFvUnVwLWwxTDd2MkJfOG50RkFIY0tTMTRDMHdvZDhubW5WSC1PeGVYbkp0TFZka1pHeGxQbkJjUVhuOEJjWEpCRlVSd084QzR6QWExbXN2RGJWalh0dkFVaFoyRHd3QkNEb3p1SFMxYm5GT3pwT2ZxY3NvbGZQLTlTT3pwT3lkTmZsY180Vi1XRkprN01MdjJ6SjllWTEyMlJsajFITVNBSlRuZzhkczJGUVB4NnVDX2VQcWhZWHJId2ll?oc=5)
-
----
-
-### [從癌症治療到免疫重塑 花蓮慈院開啟CAR-T細胞治療新篇章](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RTTlYanZ5bDB0czVtQ0hmS2lmSFRKNURFZGFoazA0SWJWOFptU3ZuQ29DQ1V3QnpRb0tTN281OEJ6M09tLVdHOTVZbVNVeVRqSXQ2UF9KT1lpa19aMllB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [TCnews慈善新聞網](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RTTlYanZ5bDB0czVtQ0hmS2lmSFRKNURFZGFoazA0SWJWOFptU3ZuQ29DQ1V3QnpRb0tTN281OEJ6M09tLVdHOTVZbVNVeVRqSXQ2UF9KT1lpa19aMllB?oc=5)
-
----
-
-### [討論牆 | 週一好累小心！恐罹惡性腫瘤 醫警告「這種累」快就醫 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE53TlZvRkxTVFVHSEhoV1hQSV9seXlsdWZJYV9CNHN3WW54eUctR0tCcUprUTFtaVVQQ2dGRGJ2aHFSQWNSdVdNNnlMbEZ3RFdnLW9uZE9jdDdxV1NNcWV3Vk1vS0ZHMVBTdDcwQll6ZU9XX3BvVmpKZQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">惡性腫瘤</span>
-
-<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE53TlZvRkxTVFVHSEhoV1hQSV9seXlsdWZJYV9CNHN3WW54eUctR0tCcUprUTFtaVVQQ2dGRGJ2aHFSQWNSdVdNNnlMbEZ3RFdnLW9uZE9jdDdxV1NNcWV3Vk1vS0ZHMVBTdDcwQll6ZU9XX3BvVmpKZQ?oc=5)
-
----
-
-### [【張文亮專欄】重視自己的衛生習慣，減少罹患癌症的風險](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYVN6YnI1aFllMjB0Z0VJX3BYMHhnem05ZDhFV1A4M1NOaGdWZGRqdXdNcHU3WGdmakY2d3pxalV0bFFrektUUGNZVVJ1UFZFYWJzU0xUNkJza3JNUUx0ZlZsTW5DcEVJVHJqdXotOFlfdlhENE1hUUZTNHBBdEdLSjI3Z192Yml6OE05Yzk4NXVQdzJyOGdaWjhuanl3SW5ua29Wd2w3ZWxXTkwwTFZ2MDgwQmVDYkt0RkF1UW9UTXBfUQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [基督教今日報](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYVN6YnI1aFllMjB0Z0VJX3BYMHhnem05ZDhFV1A4M1NOaGdWZGRqdXdNcHU3WGdmakY2d3pxalV0bFFrektUUGNZVVJ1UFZFYWJzU0xUNkJza3JNUUx0ZlZsTW5DcEVJVHJqdXotOFlfdlhENE1hUUZTNHBBdEdLSjI3Z192Yml6OE05Yzk4NXVQdzJyOGdaWjhuanl3SW5ua29Wd2w3ZWxXTkwwTFZ2MDgwQmVDYkt0RkF1UW9UTXBfUQ?oc=5)
 
 ---
 

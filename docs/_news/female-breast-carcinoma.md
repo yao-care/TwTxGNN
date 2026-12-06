@@ -3,7 +3,7 @@ layout: default
 title: "乳癌 (female breast carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。40 則新聞、17 個相關藥物。"
+description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。45 則新聞、17 個相關藥物。"
 permalink: /news/female-breast-carcinoma/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="乳癌 (female breast carcinoma) 有什麼相關新聞？">
-<strong>乳癌 (female breast carcinoma)</strong> 目前有 <strong>40 則</strong>相關新聞報導，17 個相關藥物。
+<strong>乳癌 (female breast carcinoma)</strong> 目前有 <strong>45 則</strong>相關新聞報導，17 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（40 則）
+## 相關新聞（45 則）
+
+### [晚期乳癌腦膜轉移迎突破 實驗療法助患者中位存活期飆至36個月 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPN2dPOVFIMkRxSS1HbmxMMFlsQVRCUXdzbnA3LURBNHMzUkdzZzIyRzFGMDZBREFKVVV4cVFfOFJacmpSU3d5eEF5Vk9fTXJuUURqVDNucVFFT2l1Ny1DZUpLdm9oNUZlYWw3UEFqRV8zZmJuc0RCQklnZTVlYnA3aGRaVkZwNlNlMnZjbVl0OTQ5Zk9nQWRkNFVEQmZOc2ZtY2lQWENSaHdvN09pWFI4bmltU2FlSEhjNk5LRHBzRzl3MHR6SXJKQWVTNTFVbTdQNXhJV3hiUUF1eU4tQ01lSDAtSmxtaDhfUS1lanRRcm00cEdhUFBsZUo5cjJzTEs3U0dNam8tRFVGcWx1S0xyX2pFWUlpWWhiVlRHQzRNaWwxZklBbnVaVHBfT3d4a1BnZlVObFRZbkRpSkFpdEotVTdVcWl0bFg5cXJHTEU3aUEwVDZucGZaNFNoOUJsdndrcjRXUkc1MFU4Rmh1VXEyTzI3Uk1IVTYzY3daZnFYZTY1M1FBbHBOUU9HYloyakk?oc=5)
+
+2026-12-05
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPN2dPOVFIMkRxSS1HbmxMMFlsQVRCUXdzbnA3LURBNHMzUkdzZzIyRzFGMDZBREFKVVV4cVFfOFJacmpSU3d5eEF5Vk9fTXJuUURqVDNucVFFT2l1Ny1DZUpLdm9oNUZlYWw3UEFqRV8zZmJuc0RCQklnZTVlYnA3aGRaVkZwNlNlMnZjbVl0OTQ5Zk9nQWRkNFVEQmZOc2ZtY2lQWENSaHdvN09pWFI4bmltU2FlSEhjNk5LRHBzRzl3MHR6SXJKQWVTNTFVbTdQNXhJV3hiUUF1eU4tQ01lSDAtSmxtaDhfUS1lanRRcm00cEdhUFBsZUo5cjJzTEs3U0dNam8tRFVGcWx1S0xyX2pFWUlpWWhiVlRHQzRNaWwxZklBbnVaVHBfT3d4a1BnZlVObFRZbkRpSkFpdEotVTdVcWl0bFg5cXJHTEU3aUEwVDZucGZaNFNoOUJsdndrcjRXUkc1MFU4Rmh1VXEyTzI3Uk1IVTYzY3daZnFYZTY1M1FBbHBOUU9HYloyakk?oc=5)
+
+---
 
 ### [微創手術新突破！關節止痛、乳癌重建一次看懂](https://news.google.com/rss/articles/CBMitwJBVV95cUxPcG1jSDU2VFV3TkctalRhclIzbzExVlZYRmU5ZUNWY1lWWG0wbnBoWUExQmxEZU9SWnpKZnk5VFotRGJMNTNRQmlQRGdjVlhUaDl1R2xfd0dsMHN3Yk5pdEZjeE9lNU9uZVpMdVVhaDBkcklqSWxDS1ZiMzZndnZraHItMFJVYXRjTkdOc1d1M29nRzd4TDZwZWN6dHBFVlFXeXNqN0ZjaWt4U00tMnFxNUdLVGxrRGExQlBLUE5nQzBneFFTQ2hxZVZVWXY5Q1hhaTQxMXN4b2NXcHZ1X0gyRmltY0UyOVFBUUtLTjZBblh4dTdOckVIQXlCMHZUQ2xCaVlOamJOYnliZ3R1MjJrdktGZDlCc0Fjel9KVWN6Q1hHdG1lYksyTHFTcEZOMVZ1aTRvbm5Ccw?oc=5)
 
@@ -79,6 +87,14 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [年增1萬人受惠！健保癌藥給付擴大 肺癌、乳癌治療「提前至早期」](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yVlNDbVZnQmdlTURjZmwwWkR0elIyTkVMcTd2dzNHMzVwYmk2MnN0c2VGUnJoRU5qMXNQcXU2VWJjOXNvMGxlUkNIckY?oc=5)
+
+2026-12-04
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yVlNDbVZnQmdlTURjZmwwWkR0elIyTkVMcTd2dzNHMzVwYmk2MnN0c2VGUnJoRU5qMXNQcXU2VWJjOXNvMGxlUkNIckY?oc=5)
+
+---
+
 ### [GLP-1減重藥物或可改善乳癌患者預後 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMid0FVX3lxTE9YRVlBSF9hQURfaWxCMkdiM0hteFhuTnk1UjI5ZkgxZzcyZkhfQlIyVmlCSUdLMkpvTVBUMFAwamx3NWluRWJPODlkMVFJbG5uNDlKTGdzYWc0WEd2TGFkOFRrSHNEbDFSbmJQTlVTcDRPR2lvWUFN?oc=5)
 
 2026-12-03
@@ -92,6 +108,22 @@ last_modified_at: 2026-12-06
 2026-12-03
 
 來源: [ELLE](https://news.google.com/rss/articles/CBMihgFBVV95cUxNeERUMl9YYnBfWmIwMVBUNFExcVBuVzZJMENRY2pURFEwVjd4aHpNWHpCZ24tUkp3aGpMSFVXakVYa1BVRzl2eVJ1NEtGYkhQOXBURGZpRy1UbGd0c1JhQzJZRDcxejlBQkZFVjVwekJCRmNKNmgwUmdjMFpaNFFVblhOTGRjZw?oc=5)
+
+---
+
+### [健保癌藥給付擴大！乳癌、肺癌治療提前布局接軌國際照護標準新增早期肺癌、乳癌術後輔助治療給付，涵蓋卵巢癌、大腸直腸癌等癌別，預估每年逾萬名病友受惠](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dnhmMUMtMjB4Q0FaaUpFRjltdGVyQi1DV3E1MkF1YnlhcjRuY0ZDUE9qbWZVaXdjX3REZWpFR01NNGFxbjZRclc5Wi1SZnNtVEE?oc=5)
+
+2026-12-03
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dnhmMUMtMjB4Q0FaaUpFRjltdGVyQi1DV3E1MkF1YnlhcjRuY0ZDUE9qbWZVaXdjX3REZWpFR01NNGFxbjZRclc5Wi1SZnNtVEE?oc=5)
+
+---
+
+### [健保癌藥給付年增萬人受惠 乳癌、肺癌治療接軌國際 | 中央廣播電臺 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KbzI4QVJ5ZGtTc1AtX195LWRfb0pJbEM1ZVlyWGxWWWE5WlduVkh6V2sxWUJJV1JEVW9UajNJQm9rQVZpTFJfXy1UTGFJWGlCNDhIVjdn?oc=5)
+
+2026-12-03
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KbzI4QVJ5ZGtTc1AtX195LWRfb0pJbEM1ZVlyWGxWWWE5WlduVkh6V2sxWUJJV1JEVW9UajNJQm9rQVZpTFJfXy1UTGFJWGlCNDhIVjdn?oc=5)
 
 ---
 
@@ -220,6 +252,14 @@ last_modified_at: 2026-12-06
 2026-11-30
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMi2ANBVV95cUxNcDZtMkxVOHRUUVFKTW1JdTRxRGtFRkJlTmQxQXcxcVY1OWN6RkctRWk5cXBoallZQ01XVnZITGI3RnlaZnhnbVpaTHo5S1FrS2VucVdyaHRlazBsYXVRQWxRMVRHdGFaM3Fmbk9jYnlRamM1eWMxQ25RYjE3NFE2QkRUc1dPNElzT2JPTnRDcDNUd0cxYjR4MUdJQ01OYzJ0Mi1fUXd0S2Z6bUVTUUxJY0dyNUZSd0E3TExJRGVBMmJFQUVjcFlZM1ZELVZSb0NGdVFwOThBZlJGV3lzaGVtSnpHTmVXb193dlJJamQ3SmJiWk8zeUNSU3hjWlVDNzdHZGJ0MmdTN1pYUzV3akNOMjZudmVjYjhFZlViSnFQdVc5YzJmS2thd2phT3ZTaGVUOWtqQTFBdndILUdkSkJFRWZqTGxRdS01S0pHRkprdUo4UEIxZ0x5TGVtd1FYclZtNHpxcHZSTExNV2Z4X29pb0trQ1FJbVhwT2syWU5ONVRhNGlGYUsySXJwSThRdW1LQklHZ3lGLXpTcmZYSDhMSzNMLUE4ZVJvbnQ4T0RuUjlUbnpSUEN3RWk2STBKWWRXcmNOdVFURF82WFBFMEtoMms2RGZmQ2tO0gGPAUFVX3lxTE5SWnRnRlp4aEZmN3d2OE9HeG1KS1NlaktHcU82ODFtUEVzMlBURThjMVl0VU1kcDBYaFJaWmxyekM1STU4QmJUNXBRM2RWS2U4LXY1M1A3aW1qZVNmQm11QnNRU0xJakVEYXdDRTU3VHYtTGx2MWx3YjlXVHU1RWRhZDNjb2N0QjdMY3JRa3J3?oc=5)
+
+---
+
+### [60歲抗癌網紅預錄影片宣告離世 抗乳癌4年笑看生死 臨終遺言：勇敢生活](https://news.google.com/rss/articles/CBMiugNBVV95cUxNQ0xKampSZUNRTHNTU25mX0pjUVd3MkxUSUpoQTN0bDd1YlI4UkI5QUpEdlBfandLdnhVUjNRcjBUaGpjUXl0RnlQOHU5Z3VnYXYySmFMM3dERVlxNGI3LXowd25kdjBQczdBQkdIMWdHVjhsdDk3ZlVaYXZDeTY2RGVTUHZhSVVDdUtpendwOHBUUTQzR2NvazIwUk9EQmhPWGRiZXl5WTUwUXEzc3JiU1BFdzB4MUdzQWE0djBsVVAzYXZFUFBacldpLXBaOHdnRS0tZjZMUk0wYWZiZ2RFbXcwenFVd1ktNEgzelBqdERTZFRZR1ozTWJIazJXR05ydmRDRGpSSTVvM1IyNVQ4WVRaNGRMTXRzbFowWVZ3cFZZS3JYM1RSREU3cW1tc2VzR1ZEc19PSkhqSFBQTGpac29yVHFDYUNiM0w5S0ZfSVJPY3JMSnQ5WjVzbGVJMVY4d3lFc0JOQmtudExIMHJvM1h4WVpTdmxDTF82QmN5dGtDMUVMRGx3dFZibElFVTY0SGhhZUd1Q3BUdzlVcXRDYk12S2EtM0tYT2V0SENoYVdMNjRZN2tHVmhn?oc=5)
+
+2026-11-30
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMiugNBVV95cUxNQ0xKampSZUNRTHNTU25mX0pjUVd3MkxUSUpoQTN0bDd1YlI4UkI5QUpEdlBfandLdnhVUjNRcjBUaGpjUXl0RnlQOHU5Z3VnYXYySmFMM3dERVlxNGI3LXowd25kdjBQczdBQkdIMWdHVjhsdDk3ZlVaYXZDeTY2RGVTUHZhSVVDdUtpendwOHBUUTQzR2NvazIwUk9EQmhPWGRiZXl5WTUwUXEzc3JiU1BFdzB4MUdzQWE0djBsVVAzYXZFUFBacldpLXBaOHdnRS0tZjZMUk0wYWZiZ2RFbXcwenFVd1ktNEgzelBqdERTZFRZR1ozTWJIazJXR05ydmRDRGpSSTVvM1IyNVQ4WVRaNGRMTXRzbFowWVZ3cFZZS3JYM1RSREU3cW1tc2VzR1ZEc19PSkhqSFBQTGpac29yVHFDYUNiM0w5S0ZfSVJPY3JMSnQ5WjVzbGVJMVY4d3lFc0JOQmtudExIMHJvM1h4WVpTdmxDTF82QmN5dGtDMUVMRGx3dFZibElFVTY0SGhhZUd1Q3BUdzlVcXRDYk12S2EtM0tYT2V0SENoYVdMNjRZN2tHVmhn?oc=5)
 
 ---
 

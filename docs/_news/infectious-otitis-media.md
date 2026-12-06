@@ -3,9 +3,9 @@ layout: default
 title: "中耳炎 (infectious otitis media) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中耳炎 (infectious otitis media) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
+description: "中耳炎 (infectious otitis media) 的相關健康新聞報導。3 則新聞、4 個相關藥物。"
 permalink: /news/infectious-otitis-media/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-06
 ---
 
 # 中耳炎 (infectious otitis media) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="中耳炎 (infectious otitis media) 有什麼相關新聞？">
-<strong>中耳炎 (infectious otitis media)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
+<strong>中耳炎 (infectious otitis media)</strong> 目前有 <strong>3 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（3 則）
+
+### [討論牆 | 擤鼻涕做錯恐害中耳炎！醫示警「2現象」代表過頭 正確3擤法曝 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rZlVkZ3RqanpTMDhqd2lTeG9McVZxQkJObEc2OVZRWWlvRGlCS3Vvb2xNQ3d1Z05TTmdrYjBGWFFyTi1GQ2M5MVd4Zm9pcUdSWHphWDlzR1NDQTNmTU9WOUdMWEg?oc=5)
+
+2026-12-04
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rZlVkZ3RqanpTMDhqd2lTeG9McVZxQkJObEc2OVZRWWlvRGlCS3Vvb2xNQ3d1Z05TTmdrYjBGWFFyTi1GQ2M5MVd4Zm9pcUdSWHphWDlzR1NDQTNmTU9WOUdMWEg?oc=5)
+
+---
+
+### [感冒後出現聽覺模糊？恐屬耳咽管障礙！醫生解構成因症狀 長期忽視易誘發中耳炎](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
+
+2026-12-01
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
+
+---
 
 ### [感冒後出現聽覺模糊？恐屬耳咽管障礙！醫生解構成因症狀 長期忽視易誘發中耳炎](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPOFQ3REJQTHRKN2dfN0N6Z2V0WTljR2M3SWpNMmQ4azlMRnpLR1hKSVJxdFdEQmlCTGlXTkZlamlTMGFIQlU2SWVJQzRZVUdXWXBnMHNSUkJlMU1abFRzSlJrU3BvYTBES25pODZWUmpnZFhVSXR4QncwYWNYX3NPcG9KaWF6MlRXM3BlZWN6Sk1yOWdJb3ZPN2NKUTdBSW1SbGNDSkl6VExzdkx0Mm1QR1QwLWJkS3NkRFBlSjRWektxczdLM18yLXRMbks5dml0X2Z3Y3FZdndqd2RYa2l0TEtsRjJGZUo3N3hqemYtLWVNVzdwRkZaanRUemRnWHBsTE5zczZoMmJoLU5HOEtfZW5zM3M4Um9scldjY3ZoMDBTaC1qMEJTNnpqU2tXUnhFMU1fQWhsUHVUYWlub2REbWN5elRlWGIwWUF0V1BYM1lsMlVPM2QwSTE4V0hIZw?oc=5)
 

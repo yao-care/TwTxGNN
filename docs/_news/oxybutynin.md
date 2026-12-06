@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Oxybutynin 的相關健康新聞報導。原適應症：適用於12歲以上之原發性手掌多汗症病人（擦劑）；錠劑、貼片則用於膀胱過動症及排尿症狀緩解。預測適應症 3 個。"
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Oxybutynin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Oxybutynin 有什麼相關新聞？">
-<strong>Oxybutynin</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Oxybutynin</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
 
 ### [討論牆 | 生達首發膀胱過動症藥明年Q1上市；看好日本機會 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VMWhYV0oya0JDbnFOdWpYUzZkMFM3bkNKN1ExcWZuc3BSZ0R6T21oVDIzbWs4Qk9td01EUjV1TTAzWmRlZzU4c2dnZFREdUNnVFhuYWEzTEdyS1l4V215Snh3Wko?oc=5)
 
@@ -68,6 +68,16 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [女睡覺雙腿不受控狂踢　醫揪「不寧腿症候群」天冷更嚴重](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh0gFPQVVfeXFMT3ZVYzVZMTNrSkVFV241dENkNlR6dS1SZGRaM1dDb3hzMG9DUFRGZ05ZUkVfU2N5TlN4cG5GWUVJck1mY0ExcmNYbXFzVzJmOA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">不寧腿症候群</span>
+
+<span class="news-basis">對應：「不寧腿症候群」→ 預測適應症「restless legs syndrome」（L5）</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh0gFPQVVfeXFMT3ZVYzVZMTNrSkVFV241dENkNlR6dS1SZGRaM1dDb3hzMG9DUFRGZ05ZUkVfU2N5TlN4cG5GWUVJck1mY0ExcmNYbXFzVzJmOA?oc=5)
+
+---
+
 ### [女睡覺雙腿不受控狂踢 醫揪「不寧腿症候群」天冷更嚴重](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh?oc=5)
 
 2026-12-02 <span class="news-indication-tag">不寧腿症候群</span>
@@ -75,6 +85,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「不寧腿症候群」→ 預測適應症「restless legs syndrome」（L5）</span>
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVXN4TElBRk5qMnVSQ3pJVk9kX1dFSVlMSEJBOVlLSHJrdzMwdHdwV0d1Ml9PVUhvNDZwMl9kRUZvbnBDVUpOZW5IMUd2NzZh?oc=5) · [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCa3NmTFdGVy1hSzBqcGVYZjBKV2pzNVBBbjZlSkJIbnl6WG80eVdKUTlLY1A5RFY3MzhVV0N0dDZBdDVVa0hMdW5WN0ZDUlp6WDhqRk9yOGY2eklTSlE?oc=5)
+
+---
+
+### [躺下腿痠麻像蟲爬別當失眠！冬天易誘發「不寧腿症候群」 醫教改善法](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
+
+2026-12-01 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">不寧腿症候群</span>
+
+<span class="news-basis">對應：「不寧腿症候群」→ 預測適應症「restless legs syndrome」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
 
 ---
 

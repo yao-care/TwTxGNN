@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Flunitrazepam 的相關健康新聞報導。原適應症：失眠; 失眠。; 寧神藥; 寧神藥。; 鎮靜、安眠; 安眠、鎮靜; 失眠症。預測適應症 8 個。"
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Flunitrazepam 相關新聞
@@ -200,6 +200,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/389985)
+
+---
+
+### [每月花幾千元買助眠保健品還是睡不好？醫揭6大盲點：先找出失眠真正原因 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE96M1JqT29nT0gzTTZJMXNVdnd2R1gwck5IRVkwZVBZX2VyTnNoZGhoQUxUT09DdWhmRThiODUwanZtSEJyV1diMEM4cVdqbmcxZ01vWnR3VS1oVEFBUnBEMjhjTzI?oc=5)
+
+2026-12-04 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE96M1JqT29nT0gzTTZJMXNVdnd2R1gwck5IRVkwZVBZX2VyTnNoZGhoQUxUT09DdWhmRThiODUwanZtSEJyV1diMEM4cVdqbmcxZ01vWnR3VS1oVEFBUnBEMjhjTzI?oc=5)
 
 ---
 
@@ -463,6 +473,16 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [躺下腿痠麻像蟲爬別當失眠！冬天易誘發「不寧腿症候群」 醫教改善法](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
+
+2026-12-01 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">不寧腿症候群</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
+
+---
+
 ### [躺下腿痠麻像蟲爬別當失眠！冬天易誘發「不寧腿症候群」 醫教改善法](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTA1UUhwWTRqXy01bEFXY0xmd1lrU2JMVzB6QVdwR0M0OXE5eFFOS2I3X2FQWm5XT1ROWm9kdm1INl9qV1h2VWhhVUZIczRnRW9uZk83cGVyWERhcEswQURQcmZSd2tUVDkyNlNSRzVqd3hhOXdjZGItLUJnR0pQRDRDbHQtbmo2UWowOFJkVQ?oc=5)
 
 2026-12-01 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">不寧腿症候群</span>
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80TUdzLUxXZDNSd0RGT2cwTzJ6eWdrM2JXYTh4b3JYc3JjUTVNeW5vdmo4Zk1TWnhFN1p5TzBEbk1tTDc4WWRaZnRQUTB0MXBoUEp4MVl3?oc=5)
-
----
-
-### [心理健康︱親睹同事猝死衝擊一幕男子反覆頭痛活在焦慮慘被家人斥扮病醫生揭成因：1類人常見](https://news.google.com/rss/articles/CBMi4wRBVV95cUxQSEEwdWh4ZDBFUG8tRmNfVHk5enZ0SGhHbHp2NTItd1B3YVE0TVJ5RlBBMEdWRDlfT0V0SldvQV9sejEtUW0xakhpR1U4VGM3YjZBQU44NmhQaXdQTDFQanZObW1YcWdEd1lRTktXNjVVRHNwbDR6N1VBOUM2NllHWFdnUFZVd1h5Wmx6b0xnZGJZY3VXR0ZrWERzSEpENDVOUTB3TWN0UHRtX2cwM21jVS1KUUkxTkhfd3dta1hPc1lGalZoX1JldHZyYkVseXFSc1dfbXlpWFFhT1doOExwUkZmdFRTWU9xeFczTVJGX3Q3YkE1RHNHMWVMeFBxNWhtLVZzYXRtM2tpSXRCeS1FRWxhODRpWUx3b1NaOTRQQTVTWTRpMEhrSHM1Q09NZ1R3SVA0NmNVaGowUjVOQ0VpT2FiZFdYUWJWR1k0Y0pUR2xycEIzR2ctaERlU0VjSnBqREN6Zk81QTU2bEpudzU2S3FUd1dPTTAxMERqdVhMaGY2M3g5a2NpZ2tVd29hSnNtbXNEU2tTNUlVdEgzXzNGblpaNkp4eEJDWmFiTVZNUjdBZU8wWUpORURFZ1AtamkzZ05mUnpNVVBSN0t4clJVR1dUU3RKR18xSFQzR1Jqd2JwVXR0U0ttamdqNGh2Um5Fb0puQ29NeHAtVWlxeEY5YkRVdV9KbFRxTmxCa0lPQnBFZ1ViTFpleE1wa2ZqUWpQdExodGl2bERVSFlBZ0FGM0hOb0ZydVpCRFpFeGR2R2ZKbWN4amVnbVFJc0t5bWxJS3J2V0NfNjlRUzZRRG0zSnNDQQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi4wRBVV95cUxQSEEwdWh4ZDBFUG8tRmNfVHk5enZ0SGhHbHp2NTItd1B3YVE0TVJ5RlBBMEdWRDlfT0V0SldvQV9sejEtUW0xakhpR1U4VGM3YjZBQU44NmhQaXdQTDFQanZObW1YcWdEd1lRTktXNjVVRHNwbDR6N1VBOUM2NllHWFdnUFZVd1h5Wmx6b0xnZGJZY3VXR0ZrWERzSEpENDVOUTB3TWN0UHRtX2cwM21jVS1KUUkxTkhfd3dta1hPc1lGalZoX1JldHZyYkVseXFSc1dfbXlpWFFhT1doOExwUkZmdFRTWU9xeFczTVJGX3Q3YkE1RHNHMWVMeFBxNWhtLVZzYXRtM2tpSXRCeS1FRWxhODRpWUx3b1NaOTRQQTVTWTRpMEhrSHM1Q09NZ1R3SVA0NmNVaGowUjVOQ0VpT2FiZFdYUWJWR1k0Y0pUR2xycEIzR2ctaERlU0VjSnBqREN6Zk81QTU2bEpudzU2S3FUd1dPTTAxMERqdVhMaGY2M3g5a2NpZ2tVd29hSnNtbXNEU2tTNUlVdEgzXzNGblpaNkp4eEJDWmFiTVZNUjdBZU8wWUpORURFZ1AtamkzZ05mUnpNVVBSN0t4clJVR1dUU3RKR18xSFQzR1Jqd2JwVXR0U0ttamdqNGh2Um5Fb0puQ29NeHAtVWlxeEY5YkRVdV9KbFRxTmxCa0lPQnBFZ1ViTFpleE1wa2ZqUWpQdExodGl2bERVSFlBZ0FGM0hOb0ZydVpCRFpFeGR2R2ZKbWN4amVnbVFJc0t5bWxJS3J2V0NfNjlRUzZRRG0zSnNDQQ?oc=5)
-
----
-
-### [確診前大腦就有跡象！史丹佛醫學院用 AI 找出 ADHD 與焦慮症三種腦型，有望成早期介入指標 - TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVBHQ3czSHlieUZ2cEJrR3cwbUNmNVNjSmRsQWIzVkh2Q2JiUVlGYVRVWWxwdy1OeVpuOU5fejA5RkpFZ1RxaTBuekhoZ0JNanlCeVU3enAxblk0WGt1MV9aVTJfVHc1Ty1RLVNTLXBxNUNKMFlUV3VORG4wZFpVeUJrcExNTW9udnh6YTdNQTZFZzg?oc=5)
-
-2026-11-26 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
-
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVBHQ3czSHlieUZ2cEJrR3cwbUNmNVNjSmRsQWIzVkh2Q2JiUVlGYVRVWWxwdy1OeVpuOU5fejA5RkpFZ1RxaTBuekhoZ0JNanlCeVU3enAxblk0WGt1MV9aVTJfVHc1Ty1RLVNTLXBxNUNKMFlUV3VORG4wZFpVeUJrcExNTW9udnh6YTdNQTZFZzg?oc=5)
 
 ---
 

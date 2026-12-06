@@ -3,9 +3,9 @@ layout: default
 title: "鬼剃頭 (alopecia areata) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "鬼剃頭 (alopecia areata) 的相關健康新聞報導。6 則新聞、5 個相關藥物。"
+description: "鬼剃頭 (alopecia areata) 的相關健康新聞報導。7 則新聞、5 個相關藥物。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # 鬼剃頭 (alopecia areata) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="鬼剃頭 (alopecia areata) 有什麼相關新聞？">
-<strong>鬼剃頭 (alopecia areata)</strong> 目前有 <strong>6 則</strong>相關新聞報導，5 個相關藥物。
+<strong>鬼剃頭 (alopecia areata)</strong> 目前有 <strong>7 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,21 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
 
 ### [網民實測「最見效養髮洗頭水」！HK$148起入手：連鬼剃頭都救到！ - U Beauty](https://news.google.com/rss/articles/CBMinwNBVV95cUxQUmthX3JUZG4xVUt2VHRFNmhUMlVna3hhOXc2YmVWQVZnYTFuamxNcUJpeFBDN2ZfZFhOZV9LWFdWeEpUS1l2cnFDYUtTdFB0LWplNVBRckJIS053ZXdmd05TRkdrcDdtQ21GS3RpT1EtU0xhUXV3ek5yc1p4UmVKdWpSTzVIS0FGdTdraXEtXzd2X3gxTTdiblRId0xPNnlhU2hhaExKbGtWU2g2bE9YeEtzSFlnMmFBaXhDUlJqelV6N2w1YUhybkJlZ05Ic19CeUpSeVpEay1fZ2ZyQnIwb09oa2dtYXk0SVBvWXhNbUJ4aWVoMnRWTXZ5bF9ZS1U3aGMzRDBxRHJnclBfQTUybWRGRjVwS21SYURQMGRTdmhWM1A4Q1owLVF3VjNqUUZEMGs1OW5fQkJseEVxWmo1NWljczdadnlWWElfSl9DVTQ1a1l3dVBBU203UERXMldFTUp3RUdYV3RxSHdSY3NmM2ZmXzFJUTNMMUhqd1BSclhJVU1WSWpuZE5qVVVPMWlmaW13cm9LQ2E0R1diZUdr?oc=5)
 
 2026-12-03
 
 來源: [U Beauty](https://news.google.com/rss/articles/CBMinwNBVV95cUxQUmthX3JUZG4xVUt2VHRFNmhUMlVna3hhOXc2YmVWQVZnYTFuamxNcUJpeFBDN2ZfZFhOZV9LWFdWeEpUS1l2cnFDYUtTdFB0LWplNVBRckJIS053ZXdmd05TRkdrcDdtQ21GS3RpT1EtU0xhUXV3ek5yc1p4UmVKdWpSTzVIS0FGdTdraXEtXzd2X3gxTTdiblRId0xPNnlhU2hhaExKbGtWU2g2bE9YeEtzSFlnMmFBaXhDUlJqelV6N2w1YUhybkJlZ05Ic19CeUpSeVpEay1fZ2ZyQnIwb09oa2dtYXk0SVBvWXhNbUJ4aWVoMnRWTXZ5bF9ZS1U3aGMzRDBxRHJnclBfQTUybWRGRjVwS21SYURQMGRTdmhWM1A4Q1owLVF3VjNqUUZEMGs1OW5fQkJseEVxWmo1NWljczdadnlWWElfSl9DVTQ1a1l3dVBBU203UERXMldFTUp3RUdYV3RxSHdSY3NmM2ZmXzFJUTNMMUhqd1BSclhJVU1WSWpuZE5qVVVPMWlmaW13cm9LQ2E0R1diZUdr?oc=5)
+
+---
+
+### [量販店旁百元快剪成「鬼剃頭」 男子氣炸投訴| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEZUJVVFpBSnlwMF9UR0ZMci02Ui1rcUJBWHlaSEFkSGpzVld6bWt1NnlXLUVkNnFXanY0STh1QzY5QXJnMHc?oc=5)
+
+2026-12-03
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEZUJVVFpBSnlwMF9UR0ZMci02Ui1rcUJBWHlaSEFkSGpzVld6bWt1NnlXLUVkNnFXanY0STh1QzY5QXJnMHc?oc=5)
 
 ---
 

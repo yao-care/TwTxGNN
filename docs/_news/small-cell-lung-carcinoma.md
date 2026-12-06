@@ -3,7 +3,7 @@ layout: default
 title: "肺癌 (small cell lung carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。27 則新聞、14 個相關藥物。"
+description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。31 則新聞、14 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
-<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>27 則</strong>相關新聞報導，14 個相關藥物。
+<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>31 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（31 則）
 
 ### [第四代肺癌標靶藥 neladalkib 獲美 FDA 核准 腫瘤縮小率達 86% - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU3MtOHVmQmhKaC1ZQmR6RHZUaVlGM19MaXp1dXFGMk9BSDRVYVhOUkFqN2dtT1RhX1hmZ3NlVURMX1MxSmNrcEpQODd4MDJnbzhEdmlUV2k4cUFLRm83WnJxdXZQanhhdkNPaFNiUnc4OURXbndJYlI3WGFqeEhRMDBFRUpaRjFjYWNRZmpDdFFTWWhXZS1KUmh1UFYwSERDVVhZNnMwQUV0a25VdVNqeDR1bUwzMHJqVENIZGt3WWhPb0xZc3lGQnhuYlM4Wm1iYVp3a0lpMTdHSEhkdWlVbWs4eTBaYUNtTDE3VHd3?oc=5)
 
@@ -116,11 +116,27 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [肺癌不只關乎吸煙？一文拆解日常生活風險 雙標靶組合治療為晚期患者帶來新選擇](https://news.google.com/rss/articles/CBMihgRBVV95cUxNdm9kSzBSYmNsYVg2TkJCbzk4VWdLTElEX0hmZkRyaDBOOE01a2JZdl9jdnBjcGliSXhMcUpxWjBUblRlNkJfTWJvNUduZlU1QjJOTWVud1RXVzMyX1E1UlRjaGJTY3NyMm03NXphd1BxTmw4MGoyRHJaemh6OFpKV0lNYjVpb3A4dktPbnBhMURsM2JVTkw5c3BXck9iUHJIQzFjVTVuYTQ2YkdwdTc5cjY1dzVxc3l0azN2Y096eGdTU1czWGphV3diVE1EY0FESUx5SkRNYWQ4Y0dxejBNMVZZd3dRMUNyYXl2SFBFZEtlSnY2VUtWZHBiWEZBaE1MN3FOX3NNNUdUcjRiS1pTeW1UZjRxTnRrRHdfQzdqcXZUNFBzYVctLWN6Nk02QW92eEdpMFpJQTlzLUxxVVlodmFiMTJtQmVMTUttUXdqdFJwMzdXLXlNdm5Uc2pxR3pWaEM2S1pCbWt0Q1A2ZXFNaC1XMmtPd3BmQkZXTFNnN2R1WDdEdlA2SE5SaU1VaE11bThmYkxOMGlEa2tUdUlXMC1DN0tKZlg2M3BKeGM5WGdjQnlwRGU4NFdxTDJMaW5BRFMxTnJhYWhFSnpXUm9sX1Q4NThhZVctdXAtRVJSb1ZLN0lNWUEyVUhEbDJjX3A0cjJiZ0NKR2hoSVNUU0VaUVhUM0dNdw?oc=5)
+
+2026-12-04
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMihgRBVV95cUxNdm9kSzBSYmNsYVg2TkJCbzk4VWdLTElEX0hmZkRyaDBOOE01a2JZdl9jdnBjcGliSXhMcUpxWjBUblRlNkJfTWJvNUduZlU1QjJOTWVud1RXVzMyX1E1UlRjaGJTY3NyMm03NXphd1BxTmw4MGoyRHJaemh6OFpKV0lNYjVpb3A4dktPbnBhMURsM2JVTkw5c3BXck9iUHJIQzFjVTVuYTQ2YkdwdTc5cjY1dzVxc3l0azN2Y096eGdTU1czWGphV3diVE1EY0FESUx5SkRNYWQ4Y0dxejBNMVZZd3dRMUNyYXl2SFBFZEtlSnY2VUtWZHBiWEZBaE1MN3FOX3NNNUdUcjRiS1pTeW1UZjRxTnRrRHdfQzdqcXZUNFBzYVctLWN6Nk02QW92eEdpMFpJQTlzLUxxVVlodmFiMTJtQmVMTUttUXdqdFJwMzdXLXlNdm5Uc2pxR3pWaEM2S1pCbWt0Q1A2ZXFNaC1XMmtPd3BmQkZXTFNnN2R1WDdEdlA2SE5SaU1VaE11bThmYkxOMGlEa2tUdUlXMC1DN0tKZlg2M3BKeGM5WGdjQnlwRGU4NFdxTDJMaW5BRFMxTnJhYWhFSnpXUm9sX1Q4NThhZVctdXAtRVJSb1ZLN0lNWUEyVUhEbDJjX3A0cjJiZ0NKR2hoSVNUU0VaUVhUM0dNdw?oc=5)
+
+---
+
 ### [討論牆| 肺癌中的大魔王！「小細胞肺癌」長得快、散得快，確診多已擴散期...有哪些症狀、該如何治療？ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q01SM1FrcVRmd1ZBSEg3dHgyVjVtc3p4THBTTEJhUWlVOU4tMUtMbHBIT1VtNXNTZ3VMUElROFNqeERveU1MVzVZNEJjcFpRalY2Ry1iQmp3aWNDZEF0ZWhscXk?oc=5)
 
 2026-12-04
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q01SM1FrcVRmd1ZBSEg3dHgyVjVtc3p4THBTTEJhUWlVOU4tMUtMbHBIT1VtNXNTZ3VMUElROFNqeERveU1MVzVZNEJjcFpRalY2Ry1iQmp3aWNDZEF0ZWhscXk?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE45b2dKakZYb3BTek1sQXktWHo5VjZSbkE2eWVoNl9vYUZHTEtZNjRGdGJaaTA3U3FYaW1RN1hTdEtvdXZ2M1lVNUhWczYzNTRmTk5USWhB?oc=5)
+
+---
+
+### [年增1萬人受惠！健保癌藥給付擴大 肺癌、乳癌治療「提前至早期」](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yVlNDbVZnQmdlTURjZmwwWkR0elIyTkVMcTd2dzNHMzVwYmk2MnN0c2VGUnJoRU5qMXNQcXU2VWJjOXNvMGxlUkNIckY?oc=5)
+
+2026-12-04
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yVlNDbVZnQmdlTURjZmwwWkR0elIyTkVMcTd2dzNHMzVwYmk2MnN0c2VGUnJoRU5qMXNQcXU2VWJjOXNvMGxlUkNIckY?oc=5)
 
 ---
 
@@ -137,6 +153,22 @@ last_modified_at: 2026-12-06
 2026-12-04
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zaHRUOUQ3blRzQ3JhYkd5bFRkLW12ZktoZXZlWlgtR3hjeEdldUFGTUVmbVN6R0EwSFVVcFJjMTMwTnotZWR6Wmt4XzBKenRaTmlyeGFn?oc=5)
+
+---
+
+### [健保癌藥給付擴大！乳癌、肺癌治療提前布局接軌國際照護標準新增早期肺癌、乳癌術後輔助治療給付，涵蓋卵巢癌、大腸直腸癌等癌別，預估每年逾萬名病友受惠](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dnhmMUMtMjB4Q0FaaUpFRjltdGVyQi1DV3E1MkF1YnlhcjRuY0ZDUE9qbWZVaXdjX3REZWpFR01NNGFxbjZRclc5Wi1SZnNtVEE?oc=5)
+
+2026-12-03
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dnhmMUMtMjB4Q0FaaUpFRjltdGVyQi1DV3E1MkF1YnlhcjRuY0ZDUE9qbWZVaXdjX3REZWpFR01NNGFxbjZRclc5Wi1SZnNtVEE?oc=5)
+
+---
+
+### [健保癌藥給付年增萬人受惠 乳癌、肺癌治療接軌國際 | 中央廣播電臺 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KbzI4QVJ5ZGtTc1AtX195LWRfb0pJbEM1ZVlyWGxWWWE5WlduVkh6V2sxWUJJV1JEVW9UajNJQm9rQVZpTFJfXy1UTGFJWGlCNDhIVjdn?oc=5)
+
+2026-12-03
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KbzI4QVJ5ZGtTc1AtX195LWRfb0pJbEM1ZVlyWGxWWWE5WlduVkh6V2sxWUJJV1JEVW9UajNJQm9rQVZpTFJfXy1UTGFJWGlCNDhIVjdn?oc=5)
 
 ---
 

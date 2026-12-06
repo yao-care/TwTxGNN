@@ -3,9 +3,9 @@ layout: default
 title: "鼻炎 (rhinitis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "鼻炎 (rhinitis) 的相關健康新聞報導。1 則新聞、4 個相關藥物。"
+description: "鼻炎 (rhinitis) 的相關健康新聞報導。2 則新聞、4 個相關藥物。"
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-06
 ---
 
 # 鼻炎 (rhinitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="鼻炎 (rhinitis) 有什麼相關新聞？">
-<strong>鼻炎 (rhinitis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，4 個相關藥物。
+<strong>鼻炎 (rhinitis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [西九人造草皮疑脫色有市民報稱鼻腔染綠色 醫生指含有機化合物或引發鼻炎](https://news.google.com/rss/articles/CBMiowNBVV95cUxQSGlKUnhqQWcwTkl4V2EzX21oc2FJUjhaRnNRS1NSNWxZOUZVY0xJbHdJamtFTkFCS2pCNGtZaTJIbEhabm1aNl9ibTg4V1UtX2I2T2xhSkRUd2RjMkRNaHBKUlE0TDRVTi12a1d3cW9zMXMxc2FjNlNQYllpM0N1NWZUN2dod0E4aXpxX20wTGdVQmJfYTc0cnRMdHltd3EwRnljd0xFYmxZWG16LUZmeXA2LU9oaVloOGlEQVdNX2hlbkppWDlwUWxZaFhDZ2tnZUFTNW5ldHJZMVNjQkxKcTdibU5ael9jaWRhNm0wMlBacGdXNkNZN1kyTXRjenRhVW5rV1ZUZ0ZJb05ER3VVemRMTUFqbUxmb1RoVWNvMDcxMHQ3czlmM2NoX0p4R0tZOFE2ekdvakVCRHVYZmVkTWdEN1ljY2w5Yjd6WW5DVFhzSWlrT2FVenktX2tCZ1FlWnNtRlo1U051RGh1eXpNM2JuY2tDb0JTU2tzOGpqcjlTN2hVV2lMeU9BUWZNVE1TNEJLVFZZN2ZLY3h3S3Q5c01SSQ?oc=5)
+
+2026-12-03
+
+來源: [TVB](https://news.google.com/rss/articles/CBMiowNBVV95cUxQSGlKUnhqQWcwTkl4V2EzX21oc2FJUjhaRnNRS1NSNWxZOUZVY0xJbHdJamtFTkFCS2pCNGtZaTJIbEhabm1aNl9ibTg4V1UtX2I2T2xhSkRUd2RjMkRNaHBKUlE0TDRVTi12a1d3cW9zMXMxc2FjNlNQYllpM0N1NWZUN2dod0E4aXpxX20wTGdVQmJfYTc0cnRMdHltd3EwRnljd0xFYmxZWG16LUZmeXA2LU9oaVloOGlEQVdNX2hlbkppWDlwUWxZaFhDZ2tnZUFTNW5ldHJZMVNjQkxKcTdibU5ael9jaWRhNm0wMlBacGdXNkNZN1kyTXRjenRhVW5rV1ZUZ0ZJb05ER3VVemRMTUFqbUxmb1RoVWNvMDcxMHQ3czlmM2NoX0p4R0tZOFE2ekdvakVCRHVYZmVkTWdEN1ljY2w5Yjd6WW5DVFhzSWlrT2FVenktX2tCZ1FlWnNtRlo1U051RGh1eXpNM2JuY2tDb0JTU2tzOGpqcjlTN2hVV2lMeU9BUWZNVE1TNEJLVFZZN2ZLY3h3S3Q5c01SSQ?oc=5)
+
+---
 
 ### [貓咪鼻炎看中醫！ 針灸前後態度「大反轉」全網笑翻- 社會](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CSXdZY0YxU2o2WDYtSEV6dUJzcGJtV3VNTG44ZWtXanJKU0tGU3ZTUm8wcEtyUFA5S1h2QkNVN2NZUWJxOVFjd290djVmQzZJN05MNE13azY0T2duTmlPOVkyLWszTXV0RTZ2Sk9n?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Denosumab 的相關健康新聞報導。原適應症：多發性骨髓瘤及實質腫瘤骨轉移：適用於實體腫瘤已有骨轉移及多發性骨髓瘤之成人病人，預防發生骨骼相關事件。預測適應症 2 個。"
 permalink: /news/denosumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Denosumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Denosumab 有什麼相關新聞？">
-<strong>Denosumab</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Denosumab</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（8 則）
+
+### [「多發性骨髓瘤」20年發生率翻倍 3成患者撐不到二線治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE56OGxSbHplc19MVUx5WU1tM0pBMWxub0ZlV0VhbE91S0hBSUlSUEFrb2xqSGE5Q0pyaF9IT3RfdDlOZjF3VnN0MTIyMG5XTE9vRDRINmRtaC1vemotVDNkXzNmWS0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">多發性骨髓瘤</span>
+
+<span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE56OGxSbHplc19MVUx5WU1tM0pBMWxub0ZlV0VhbE91S0hBSUlSUEFrb2xqSGE5Q0pyaF9IT3RfdDlOZjF3VnN0MTIyMG5XTE9vRDRINmRtaC1vemotVDNkXzNmWS0?oc=5)
+
+---
 
 ### [討論牆 | 背痛逾月竟是血癌 揪出多發性骨髓瘤 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wa2Myc1VyUHkzQkRPYjM1QmJnbnJLQXZaa1U1ZUpOZVNSMWJFSklpdllsdGVUaWJCVjJnX0NPY2JTY294VXpSODVaNERBd0dpNTJqRnF4TFIyWktDVEN1QkJISlE?oc=5)
 
@@ -44,6 +54,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wa2Myc1VyUHkzQkRPYjM1QmJnbnJLQXZaa1U1ZUpOZVNSMWJFSklpdllsdGVUaWJCVjJnX0NPY2JTY294VXpSODVaNERBd0dpNTJqRnF4TFIyWktDVEN1QkJISlE?oc=5)
+
+---
+
+### [討論牆 | 多發性骨髓瘤患者20年增逾一倍！台英專家籲重視高齡患者治療需求 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE01T2M1WW9JLWRfTkFpcnJFYWJYM1dTOUw2LVV1VkZLdEtkV2Q1WnVYbDdLYktCb3lfY19xRTdLMFdxdW9sMzlZSXJsU1VhdFdUU2NSaG9kV2E4ZmNNV2N1UzVndWw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">多發性骨髓瘤</span>
+
+<span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE01T2M1WW9JLWRfTkFpcnJFYWJYM1dTOUw2LVV1VkZLdEtkV2Q1WnVYbDdLYktCb3lfY19xRTdLMFdxdW9sMzlZSXJsU1VhdFdUU2NSaG9kV2E4ZmNNV2N1UzVndWw?oc=5)
 
 ---
 

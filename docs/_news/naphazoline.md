@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Naphazoline 的相關健康新聞報導。原適應症：交感神經藥（血管收縮藥）。預測適應症 10 個。"
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Naphazoline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Naphazoline 有什麼相關新聞？">
-<strong>Naphazoline</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Naphazoline</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
 
 ### [梳頭狂掉髮？醫揭雄性禿搶救關鍵](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
 
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
+
+---
+
+### [脫髮不只因遺傳！專家揭3食物恐加速掉髮 要少吃烏冬麵+薑助改善](https://news.google.com/rss/articles/CBMipwNBVV95cUxPR0NoMnhhVXNZMUduaE5naDZydW1zQUQzUmtkejdHeDdwMlk5aXIyU05YU2kzRnFmMXVSaXFpWWNHcjBxWU54NnNnR1FuSGdEemJzeUVkZDNvckVtVmhZU0RUVVNCWkc0MUQzV3AzR2pQc3ZoazY0N29tdk9CZ3p4RDR5TkNkQmpiMmRnaTNFUjJ5MkJCZnI4ZFdYbThnYk5XMEFsdTlkanFsUmZ0TTU1Z21sNTN5OHhiNjltdkoyUzB0R3JOWU5HN0QySWVsNENSN0xPdk92dUNJSlhZOUlnY0w0SkJCbVJScmw2VnhnWmdfMzNFcTZCcHprWjNJZVZ5aXUzWllYb0Y2dlN4VFVQajZCZE9UNzZZdUxhTGFRbEtUbFVXWW5yNHM0LUFDMFc2SzJKX0diWXc4X29fN3pmbXRLTGFUTDI4aXVOZGRodlZ3dkY3V19CN2ZGWG12QVRBclFOT1QtQkRQQnlndTNjV2lKYnpNLVpGallpcmw3SHVKM3AteldxcTE3Mk43Snk0blRQWXJWZHBBMHY4OWpwLUlaSVlPLTg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMipwNBVV95cUxPR0NoMnhhVXNZMUduaE5naDZydW1zQUQzUmtkejdHeDdwMlk5aXIyU05YU2kzRnFmMXVSaXFpWWNHcjBxWU54NnNnR1FuSGdEemJzeUVkZDNvckVtVmhZU0RUVVNCWkc0MUQzV3AzR2pQc3ZoazY0N29tdk9CZ3p4RDR5TkNkQmpiMmRnaTNFUjJ5MkJCZnI4ZFdYbThnYk5XMEFsdTlkanFsUmZ0TTU1Z21sNTN5OHhiNjltdkoyUzB0R3JOWU5HN0QySWVsNENSN0xPdk92dUNJSlhZOUlnY0w0SkJCbVJScmw2VnhnWmdfMzNFcTZCcHprWjNJZVZ5aXUzWllYb0Y2dlN4VFVQajZCZE9UNzZZdUxhTGFRbEtUbFVXWW5yNHM0LUFDMFc2SzJKX0diWXc4X29fN3pmbXRLTGFUTDI4aXVOZGRodlZ3dkY3V19CN2ZGWG12QVRBclFOT1QtQkRQQnlndTNjV2lKYnpNLVpGallpcmw3SHVKM3AteldxcTE3Mk43Snk0blRQWXJWZHBBMHY4OWpwLUlaSVlPLTg?oc=5)
 
 ---
 

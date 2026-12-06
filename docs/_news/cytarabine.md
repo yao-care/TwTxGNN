@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Cytarabine 有什麼相關新聞？">
-<strong>Cytarabine</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Cytarabine</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（32 則）
 
 ### [上班途中遭5噸怪手砸死！43歲男留血癌妻、3幼子](https://news.google.com/rss/articles/CBMiVkFVX3lxTE51alR0ZHZya0phY1FLbDFFUWNveVpPVnFaeDdpWW9QeWg3SkFwa3VqYXZVcHdtYjVfQ1pibHNaZVB1QW5pZ0R0eHljc1dSSDlhT1JKU2hR?oc=5)
 
@@ -124,6 +124,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [殺癌也要保造血 白血病細胞療法新進展](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lRUs2dnNnMzR5ZFp5OFI2NDdiMzdQNy1WV2RjMF94Tzk3WXhUcjVjZTJBR1R6MjdSdDZFYXRiRDd1VVFMc1o5TS00TUswR0U3c3c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lRUs2dnNnMzR5ZFp5OFI2NDdiMzdQNy1WV2RjMF94Tzk3WXhUcjVjZTJBR1R6MjdSdDZFYXRiRDd1VVFMc1o5TS00TUswR0U3c3c?oc=5)
+
+---
+
 ### [討論牆| 肺癌中的大魔王！「小細胞肺癌」長得快、散得快，確診多已擴散期...有哪些症狀、該如何治療？ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q01SM1FrcVRmd1ZBSEg3dHgyVjVtc3p4THBTTEJhUWlVOU4tMUtMbHBIT1VtNXNTZ3VMUElROFNqeERveU1MVzVZNEJjcFpRalY2Ry1iQmp3aWNDZEF0ZWhscXk?oc=5)
 
 2026-12-04 <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span>
@@ -131,6 +141,26 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「小細胞肺癌」→ 預測適應症「small cell lung carcinoma」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q01SM1FrcVRmd1ZBSEg3dHgyVjVtc3p4THBTTEJhUWlVOU4tMUtMbHBIT1VtNXNTZ3VMUElROFNqeERveU1MVzVZNEJjcFpRalY2Ry1iQmp3aWNDZEF0ZWhscXk?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE45b2dKakZYb3BTek1sQXktWHo5VjZSbkE2eWVoNl9vYUZHTEtZNjRGdGJaaTA3U3FYaW1RN1hTdEtvdXZ2M1lVNUhWczYzNTRmTk5USWhB?oc=5)
+
+---
+
+### [血癌｜5旬媽媽背痛腦霧極度疲勞確診血癌無法治癒：盡情享受每一天認清3大徵狀與更年期極似- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMiigVBVV95cUxQZ2dRS2ozNEFoWjV4ejV4YTFRR1VxWW9aQ0JwcnQ4d1A4YlFnd0lxZXc4NG5WQVRLcFN1eXBySGZyZHZDbGZrNVl3RWFRYmN4eWlQMnVjNFVFSkpVSFNBQUNTMnhSTkV2TzBaajVfWUNMLVZkdmRrSDQ5UmRQS2pzSkFjV3J5YzZVZU1HTzBwZTRaTkdDdGU3SmhabHNWY0pHWWZpdzVKSF90cTRqQXJZSzlOSS0zM3ZDUkFHVGFtVWR1UEgwWm5zUjU4eFRjVk91RGlJQWMtRkt6M1FrVUpWcW1BOGJFUDNkb0dCVnZSYS0tUURFeVJfNHM5eVRfenJaOUZKZzJWc0F0RVpGcU9aM0I0U19pbUwyUmtkT1gyanFHcUl0Ujg5VVktam9hRi04SHVLY2w5RGdGejRWYW1vT3dxbTNpT1VKUDhBN0ZLNEt6Q3A0bHVEc1l5cVRJT21oUFVlckhKb3dTNTRNRE42ajhoSlVrR05ETEp0ZFhDeEhQOWxjZExVTEszb1puWGhURjU5MktqNnZ3VzNZMnNPQUd0Q1JkWkRSSld4bVl2QjI2eDUybTFEUjhpd0xGdEtsY0VTODItbW1fT1drN2RpNlVaSUc0cnItSWp4UmVYM2NIZGVqT1gzRUVlRDk3akhLQmZReVhrWnFxaUxUdGg0YUlfT25aSmthZXQ1Wm1sMy04ajA5VTBJX3NQaXNkalo0US1FT1VCZTVGYmdrdUp1NzlWSTFyTEEzUDR0OWZfdk92M19MOTVqT0pvUkU5RE10QmQ3RzRsTGIzQ0o3UWNDZFVlZ2I1U2Q5QnZNN0E0aW5MelQ4dTcxcmdtYVBCWXNWcDNlLVhLWlYzZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMiigVBVV95cUxQZ2dRS2ozNEFoWjV4ejV4YTFRR1VxWW9aQ0JwcnQ4d1A4YlFnd0lxZXc4NG5WQVRLcFN1eXBySGZyZHZDbGZrNVl3RWFRYmN4eWlQMnVjNFVFSkpVSFNBQUNTMnhSTkV2TzBaajVfWUNMLVZkdmRrSDQ5UmRQS2pzSkFjV3J5YzZVZU1HTzBwZTRaTkdDdGU3SmhabHNWY0pHWWZpdzVKSF90cTRqQXJZSzlOSS0zM3ZDUkFHVGFtVWR1UEgwWm5zUjU4eFRjVk91RGlJQWMtRkt6M1FrVUpWcW1BOGJFUDNkb0dCVnZSYS0tUURFeVJfNHM5eVRfenJaOUZKZzJWc0F0RVpGcU9aM0I0U19pbUwyUmtkT1gyanFHcUl0Ujg5VVktam9hRi04SHVLY2w5RGdGejRWYW1vT3dxbTNpT1VKUDhBN0ZLNEt6Q3A0bHVEc1l5cVRJT21oUFVlckhKb3dTNTRNRE42ajhoSlVrR05ETEp0ZFhDeEhQOWxjZExVTEszb1puWGhURjU5MktqNnZ3VzNZMnNPQUd0Q1JkWkRSSld4bVl2QjI2eDUybTFEUjhpd0xGdEtsY0VTODItbW1fT1drN2RpNlVaSUc0cnItSWp4UmVYM2NIZGVqT1gzRUVlRDk3akhLQmZReVhrWnFxaUxUdGg0YUlfT25aSmthZXQ1Wm1sMy04ajA5VTBJX3NQaXNkalo0US1FT1VCZTVGYmdrdUp1NzlWSTFyTEEzUDR0OWZfdk92M19MOTVqT0pvUkU5RE10QmQ3RzRsTGIzQ0o3UWNDZFVlZ2I1U2Q5QnZNN0E0aW5MelQ4dTcxcmdtYVBCWXNWcDNlLVhLWlYzZw?oc=5)
+
+---
+
+### [瞄準急性骨髓性白血病治療市場！ 博研醫藥BYT-1007完成澳洲臨床啟動訪視、一期試驗收案展開](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCSEVmNXFZT203OVIwVlVvMTFJQzJDc1BiNHR5ekF1YkUtQTRNZkxaSDY1d1RfQnQxdkhVMmZvdU5RbENRZXRweEZ5aFFYLTdhejJLQWQ5WV9VQmo3aVZtT29Iejl1ZHA0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">骨髓性白血病</span>
+
+<span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCSEVmNXFZT203OVIwVlVvMTFJQzJDc1BiNHR5ekF1YkUtQTRNZkxaSDY1d1RfQnQxdkhVMmZvdU5RbENRZXRweEZ5aFFYLTdhejJLQWQ5WV9VQmo3aVZtT29Iejl1ZHA0?oc=5)
 
 ---
 
@@ -144,6 +174,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [Moleculin Biotech公佈FLT3突變急性骨髓性白血病完全緩解率達38% 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5rZzJlMkx5eUhhZnpUOUpvQmdPTG1ZV1owUjFWZU9XT3VqT3AwckUwU2lrTklhYjJvSHViNE9ZUll2ZGp2WEJqRTAyMVEzLVJnSnZDdkF6Q3dybDVyLUhTTmp5YTVBN3VHcnhSbTYwTEU?oc=5)
+
+2026-12-03 <span class="news-indication-tag">骨髓性白血病</span>
+
+<span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5rZzJlMkx5eUhhZnpUOUpvQmdPTG1ZV1owUjFWZU9XT3VqT3AwckUwU2lrTklhYjJvSHViNE9ZUll2ZGp2WEJqRTAyMVEzLVJnSnZDdkF6Q3dybDVyLUhTTmp5YTVBN3VHcnhSbTYwTEU?oc=5)
+
+---
+
 ### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
 
 2026-12-03 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">直腸癌</span> <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">多發性骨髓瘤</span>
@@ -151,6 +191,26 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「小細胞肺癌」→ 預測適應症「small cell lung carcinoma」（L5）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+---
+
+### [白血球飆高竟是血癌？口服TKI標靶讓「慢性骨髓性白血病」變慢性病，醫師教你破解腹瀉副作用 - PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4UktoR2o2M2tlLTNtOU9oMDRWRW81WUlMVjhNUDlmYWg3b0l0Y3B2dWxac0FTelA5VkVQa2JkNnUzRGxSR1BWcHVIbw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">腹瀉</span> <span class="news-indication-tag">慢性骨髓性白血病</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4UktoR2o2M2tlLTNtOU9oMDRWRW81WUlMVjhNUDlmYWg3b0l0Y3B2dWxac0FTelA5VkVQa2JkNnUzRGxSR1BWcHVIbw?oc=5)
+
+---
+
+### [Ipsen 的 Roxanne Ferdinand 直言「搶第一還不夠」，ASH 2026 聚焦急性骨髓性白血病與骨髓纖維化 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdExwa0pHQ0xyME5NTTZFdldVaHJ3R3poR0pkdy1NUEQ3MXI3cUVUWXQweS14MktBMDBQZWdEOTMtVGppdHlhS3M2ZXBxX0oxdGhrbDZaRHVZZTMyLS1v?oc=5)
+
+2026-12-02 <span class="news-indication-tag">骨髓性白血病</span>
+
+<span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdExwa0pHQ0xyME5NTTZFdldVaHJ3R3poR0pkdy1NUEQ3MXI3cUVUWXQweS14MktBMDBQZWdEOTMtVGppdHlhS3M2ZXBxX0oxdGhrbDZaRHVZZTMyLS1v?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Amcinonide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Amcinonide 有什麼相關新聞？">
-<strong>Amcinonide</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Amcinonide</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/amcinonide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（33 則）
 
 ### [法國單車手柏列比安查確診淋巴癌 團隊指已接受治療](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMHNjd1pYRFZEYnNjV2dneVQ4SEo1TnhJTW9ZQlIwNXkxWWJBajNNZDUwRXozY3MxVVhONFhPaUREcU5RQThrMWFTT3dvOTZmZVdQQ1locUVZTzV6TE5mX2sxTXdmdkR3S3BNcmJrRUVKS1lZVHduOTNLMWNFeF9QSk55SUd3dFU2R0FBMG04V01sNTloZmYxSmtsM3Jyd18zQ2JRbE9GSlpnWjQ1eUZOU09GYzlCU3FnNVB1N1pjck5FYW9zNmF3VWh3VVBFR1p5N1hMTjlwZklsY09obnM0dC12Z1ZKd3pma3RVT0YxUUxYQmFIbU1SdGhxLVdvcTBlQU00SVFmNlkxOWY5Mzh1clZ3ZGsyeDcycHZKSENnREk2V01ScnlMTkhZNHZCTEZKYUFDWWc3LThYblZnMGhqMDhkazRVNjhzV05sakVkNnBrYlE2SndpVjNmdHFtNDlfOGl3N2FjakdwVFRGQnJB?oc=5)
 
@@ -259,6 +259,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88633-1.html)
+
+---
+
+### [港男共用浴巾全家同患香港腳生癬醫生警告易傳染體癬3類人士高危| 皮膚護理](https://news.google.com/rss/articles/CBMilAJBVV95cUxQYnBMeFdRVVR1SVFJdm9zVzVuVG8yWXhORkNFaHVBVlNQdjU1YjVfeDdHMDdwNEpEU2hibWU1akR1dXVzN0J4MFZScXJmRHJzeXBRTUhXNTZuOEpNNU8xRHNyLTFiZ3hRSEpINWEyYTBONWpKanFfSXNhMFU2RkJFQUR1NmdPNGxyLWNJX0swS0hQVlZ3bXRpckdjQUFqOEpWUWQ2Z0s0aUpwMm55c1RyM29XRDJna1ZlSWJ5M2JtWTRCLUNLRTFBSDJBYU1PNVp1cDdXalNJcU9TeEhFcG5xVlNISTRBNEEzMGxld3dIc1ZUODh6UkNKMldZdkkyV1pLU29lR0c2WXRZRkRlQXdjTkJkWnE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">體癬</span>
+
+<span class="news-basis">對應：「體癬」→ 原適應症</span>
+
+來源: [東方新地](https://news.google.com/rss/articles/CBMilAJBVV95cUxQYnBMeFdRVVR1SVFJdm9zVzVuVG8yWXhORkNFaHVBVlNQdjU1YjVfeDdHMDdwNEpEU2hibWU1akR1dXVzN0J4MFZScXJmRHJzeXBRTUhXNTZuOEpNNU8xRHNyLTFiZ3hRSEpINWEyYTBONWpKanFfSXNhMFU2RkJFQUR1NmdPNGxyLWNJX0swS0hQVlZ3bXRpckdjQUFqOEpWUWQ2Z0s0aUpwMm55c1RyM29XRDJna1ZlSWJ5M2JtWTRCLUNLRTFBSDJBYU1PNVp1cDdXalNJcU9TeEhFcG5xVlNISTRBNEEzMGxld3dIc1ZUODh6UkNKMldZdkkyV1pLU29lR0c2WXRZRkRlQXdjTkJkWnE?oc=5)
 
 ---
 
