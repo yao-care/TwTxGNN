@@ -391,7 +391,7 @@
     "l": "L4",
     "i": "頭皮單純性毛髮稀少症",
     "lt": 102,
-    "lv": 61,
+    "lv": 60,
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄",
     "x": 0
@@ -500,7 +500,7 @@
     "l": "L5",
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 421,
-    "lv": 187,
+    "lv": 188,
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
     "x": 0
@@ -544,7 +544,7 @@
     "l": "L5",
     "i": "drug-induced osteoporosis",
     "lt": 803,
-    "lv": 103,
+    "lv": 104,
     "r": 1,
     "rs": "",
     "x": 0
@@ -1012,6 +1012,17 @@
     "x": 0
    },
    {
+    "t": "Butenafine",
+    "u": "/drugs/butenafine/",
+    "l": "L5",
+    "i": "髮內型感染症",
+    "lt": 17,
+    "lv": 15,
+    "r": 4,
+    "rs": "頁首證據等級",
+    "x": 0
+   },
+   {
     "t": "Dehydrocholic Acid",
     "u": "/drugs/dehydrocholic-acid/",
     "l": "L5",
@@ -1042,17 +1053,6 @@
     "lv": 15,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Butenafine",
-    "u": "/drugs/butenafine/",
-    "l": "L5",
-    "i": "髮內型感染症",
-    "lt": 17,
-    "lv": 14,
-    "r": 4,
-    "rs": "頁首證據等級",
     "x": 0
    },
    {

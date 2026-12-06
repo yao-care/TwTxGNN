@@ -17,8 +17,8 @@
   "drugs_none_current": 12,
   "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 18474,
-  "items_current": 5212
+  "items_total": 18475,
+  "items_current": 5215
  },
  "reviews": {
   "records": 892,
@@ -62,8 +62,8 @@
    "t": "Aluminum Hydroxide",
    "u": "/drugs/aluminum-hydroxide/",
    "l": "N/A",
-   "lt": 849,
-   "lv": 218,
+   "lt": 850,
+   "lv": 219,
    "r": 6,
    "i": ""
   },
@@ -81,7 +81,7 @@
    "u": "/drugs/ibuprofen/",
    "l": "L5",
    "lt": 421,
-   "lv": 187,
+   "lv": 188,
    "r": 1,
    "i": "acromesomelic dysplasia, Hunter-Thompson type"
   },

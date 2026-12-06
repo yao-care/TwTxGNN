@@ -96,9 +96,9 @@ ChEMBL（EMBL-EBI）收錄的 Lactic Acid 作用機轉（非官方翻譯）：�
 
 ### 台灣許可證（依 TFDA 資料集自動產生）
 
-依衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）（檔案日期 2026-11-24），主成分含 Lactic Acid 的不重複許可證共 **31 張**：有效單方 9 張、有效複方 7 張、已過期 1 張（未註銷但有效日期早於資料集日期）、已註銷 14 張。本表由程式依主成分比對產生，適應症為許可證原文（過長者截斷）。資料來源：[TFDA 開放資料](https://data.fda.gov.tw/data/opendata/export/36/json)。
+依衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）（檔案日期 2026-12-01），主成分含 Lactic Acid 的不重複許可證共 **31 張**：有效單方 9 張、有效複方 7 張、已過期 1 張（未註銷但有效日期早於資料集日期）、已註銷 14 張。本表由程式依主成分比對產生，適應症為許可證原文（過長者截斷）。資料來源：[TFDA 開放資料](https://data.fda.gov.tw/data/opendata/export/36/json)。
 
-**有效・單方（截至資料集日期 2026-11-24）**（9 張）
+**有效・單方（截至資料集日期 2026-12-01）**（9 張）
 
 | 許可證字號 | 品名 | 劑型 | 申請商 | 有效日期 | 核准適應症 |
 |------|------|------|------|------|------|
@@ -112,23 +112,23 @@ ChEMBL（EMBL-EBI）收錄的 Lactic Acid 作用機轉（非官方翻譯）：�
 | 衛署藥製字第048008號 | 新歡婦女洗潔濃縮液 | 外用液劑 | 天良生物科技企業股份有限公司 | 2031/06/07 | 婦女陰道及陰部之洗潔、除臭及日常洗潔、治療及預防陰道滴蟲性膣炎、白帶、外陰搔癢。 |
 | 衛署藥製字第048338號 | 恆婦佳液 | 外用液劑 | 健康化學製藥股份有限公司 | 2031/10/27 | 婦女陰道及陰部之洗潔與除臭、白帶之預防與治療。 |
 
-**有效・複方（截至資料集日期 2026-11-24；適應症屬整個複方，不是本藥單獨的適應症）**（7 張）
+**有效・複方（截至資料集日期 2026-12-01；適應症屬整個複方，不是本藥單獨的適應症）**（7 張）
 
 | 許可證字號 | 品名 | 主成分 | 劑型 | 核准適應症 |
 |------|------|------|------|------|
 | 衛署藥製字第009474號 | 啟力多注射液 | LACTIC ACID、SODIUM CHLORIDE、POTASSIUM CHLORIDE、GLUCOSE | 注射劑 | 大量出血、心臟衰弱、虛脫、大手術時之出血時用以補給水分電解質 |
 | 衛署藥製字第020252號 | 洗汝潔濃縮殺菌液（乳酸） | LACTIC ACID、L-MENTHOL | 外用液劑 | 婦女陰道及陰部之洗潔與除臭、白帶之預防與治療、膀胱洗淨、皮膚腫瘍 |
-| 衛署藥製字第030547號 | 利夫妥注射液 | POTASSIUM CHLORIDE、POTASSIUM PHOSPHATE ( eq to POTASSIUM PHO… | 注射劑 | 取代含有葡萄糖或轉化糖液劑之治療及其他非經口的水、電解質之補給 |
-| 衛署藥輸字第017603號 | 史達德 治疣液 | LACTIC ACID、SALICYLIC ACID | 外用液劑 | 除疣劑 |
-| 衛署藥輸字第025386號 | 補利壽血液過濾及血液透析液 (4mmol/l鉀) | MAGNESIUM CHLORIDE HEXAHYDRATE (EQ TO MAGNESIUM CHLORIDE 6H2… | 透析用液劑 | 連續性血液過濾或連續性血液透析過濾所使用的補充液,連續性血液透析或連續性血液透析過濾所使用之透析液。 |
-| 衛署藥輸字第025387號 | 補利壽B0血液過濾及血液透析液 | MAGNESIUM CHLORIDE HEXAHYDRATE (EQ TO MAGNESIUM CHLORIDE 6H2… | 透析用液劑 | 連續性血液過濾或連續性血液透析過濾所使用的補充液,連續性血液透析或連續性血液透析過濾所使用之透析液。 |
-| 衛署藥輸字第025388號 | 補利壽血液過濾及血液透析液 (2mmol/l鉀) | MAGNESIUM CHLORIDE HEXAHYDRATE (EQ TO MAGNESIUM CHLORIDE 6H2… | 透析用液劑 | 連續性血液過濾或連續性血液透析過濾所使用的補充液,連續性血液透析或連續性血液透析過濾所使用之透析液。 |
+| 衛署藥製字第030547號 | 利夫妥注射液 | SODIUM CHLORIDE、LACTIC ACID、SODIUM BISULFITE (EQ TO SODIUM H… | 注射劑 | 取代含有葡萄糖或轉化糖液劑之治療及其他非經口的水、電解質之補給 |
+| 衛署藥輸字第017603號 | 史達德 治疣液 | SALICYLIC ACID、LACTIC ACID | 外用液劑 | 除疣劑 |
+| 衛署藥輸字第025386號 | 補利壽血液過濾及血液透析液 (4mmol/l鉀) | POTASSIUM CHLORIDE、GLUCOSE ANHYDROUS、SODIUM CHLORIDE、CALCIUM… | 透析用液劑 | 連續性血液過濾或連續性血液透析過濾所使用的補充液,連續性血液透析或連續性血液透析過濾所使用之透析液。 |
+| 衛署藥輸字第025387號 | 補利壽B0血液過濾及血液透析液 | SODIUM BICARBONATE ( EQ TO SODIUM HYDROGEN CARBONATE)、MAGNES… | 透析用液劑 | 連續性血液過濾或連續性血液透析過濾所使用的補充液,連續性血液透析或連續性血液透析過濾所使用之透析液。 |
+| 衛署藥輸字第025388號 | 補利壽血液過濾及血液透析液 (2mmol/l鉀) | POTASSIUM CHLORIDE、MAGNESIUM CHLORIDE HEXAHYDRATE (EQ TO MAG… | 透析用液劑 | 連續性血液過濾或連續性血液透析過濾所使用的補充液,連續性血液透析或連續性血液透析過濾所使用之透析液。 |
 
-<details><summary><strong>已過期（未註銷但有效日期早於資料集日期 2026-11-24）</strong>（1 張，展開）</summary>
+<details><summary><strong>已過期（未註銷但有效日期早於資料集日期 2026-12-01）</strong>（1 張，展開）</summary>
 <table><thead><tr><th>許可證字號</th><th>品名</th><th>主成分</th><th>有效日期</th></tr></thead><tbody><tr><td>衛署藥製字第048269號</td><td>健婦友液</td><td>LACTIC ACID</td><td>2026/09/25</td></tr></tbody></table></details>
 
 <details><summary><strong>已註銷</strong>（14 張，展開）</summary>
-<table><thead><tr><th>許可證字號</th><th>品名</th><th>主成分</th><th>註銷日期</th></tr></thead><tbody><tr><td>內衛藥輸字第001404號</td><td>表舒鳴</td><td>BIFIDOBACTERIUM、STREPTOCOCCUS FAECALIS、LACTIC ACID</td><td>1986/04/10</td></tr><tr><td>內衛藥輸字第002646號</td><td>乳鉀寧</td><td>POTASSIUM、LACTIC ACID</td><td>1986/10/20</td></tr><tr><td>內衛藥輸字第005381號</td><td>腹膜灌流液二號</td><td>CALCIUM CHLORIDE、MAGNESIUM CHLORIDE、LACTIC ACID、SODIUM CHLOR…</td><td>1985/06/24</td></tr><tr><td>內衛藥輸字第006168號</td><td>喜多納</td><td>CALCIUM LACTATE、METHIONINE DL-、AMINO ACID L-、THIAMINE (VITAM…</td><td>1986/03/01</td></tr><tr><td>衛署藥製字第002997號</td><td>寶兒康顆粒</td><td>NIACINAMIDE (NICOTINAMIDE)、PANTOTHENATE CALCIUM、PYRIDOXINE H…</td><td>2010/02/08</td></tr><tr><td>衛署藥製字第012856號</td><td>蓋寧妥滴劑</td><td>HALOPERIDOL、LACTIC ACID</td><td>1999/08/23</td></tr><tr><td>衛署藥製字第027078號</td><td>複方乳酸鈉注射液</td><td>LACTIC ACID、SODIUM CHLORIDE、POTASSIUM CHLORIDE、CALCIUM CHLOR…</td><td>1987/09/14</td></tr><tr><td>衛署藥製字第047719號</td><td>立可潔婦女洗潔濃縮液</td><td>LACTIC ACID</td><td>2017/07/10</td></tr><tr><td>衛署藥輸字第005862號</td><td>乳酸８５－９０％</td><td>LACTIC ACID</td><td>1999/09/22</td></tr><tr><td>衛署藥輸字第009620號</td><td>體維素液</td><td>GLUCOSE、NIACINAMIDE (NICOTINAMIDE)、SORBITOL D- SOLUTION、PYRI…</td><td>2000/10/18</td></tr><tr><td>衛署藥輸字第014810號</td><td>喜多納內服液</td><td>AMINO ACID、METHIONINE DL-、ETHANOL ( EQ TO ETHYL ALCOHOL) (EQ…</td><td>2010/05/31</td></tr><tr><td>衛署藥輸字第016478號</td><td>洗腎液Ｄ—０１型</td><td>POTASSIUM CHLORIDE、MAGNESIUM CHLORIDE、SODIUM CHLORIDE、LACTIC…</td><td>1990/03/27</td></tr><tr><td>衛署藥輸字第017660號</td><td>洗腎液Ｄ—０１型</td><td>LACTIC ACID、SODIUM CHLORIDE、POTASSIUM CHLORIDE、ACETIC ACID、C…</td><td>2010/05/31</td></tr><tr><td>衛署藥輸字第025101號</td><td>立朵舒潔浴露</td><td>ATOMIZED LACTOSERUM (SPRAY DRIED LACTOSERUM)、LACTIC ACID</td><td>2018/07/03</td></tr></tbody></table></details>
+<table><thead><tr><th>許可證字號</th><th>品名</th><th>主成分</th><th>註銷日期</th></tr></thead><tbody><tr><td>內衛藥輸字第001404號</td><td>表舒鳴</td><td>BIFIDOBACTERIUM、LACTIC ACID、STREPTOCOCCUS FAECALIS</td><td>1986/04/10</td></tr><tr><td>內衛藥輸字第002646號</td><td>乳鉀寧</td><td>POTASSIUM、LACTIC ACID</td><td>1986/10/20</td></tr><tr><td>內衛藥輸字第005381號</td><td>腹膜灌流液二號</td><td>MAGNESIUM CHLORIDE、LACTIC ACID、SODIUM CHLORIDE、CALCIUM CHLOR…</td><td>1985/06/24</td></tr><tr><td>內衛藥輸字第006168號</td><td>喜多納</td><td>METHIONINE DL-、AMINO ACID L-、RIBOFLAVIN (VIT B2)、CALCIUM LAC…</td><td>1986/03/01</td></tr><tr><td>衛署藥製字第002997號</td><td>寶兒康顆粒</td><td>RIBOFLAVIN (VIT B2)、PYRIDOXINE HCL、NIACINAMIDE (NICOTINAMIDE…</td><td>2010/02/08</td></tr><tr><td>衛署藥製字第012856號</td><td>蓋寧妥滴劑</td><td>HALOPERIDOL、LACTIC ACID</td><td>1999/08/23</td></tr><tr><td>衛署藥製字第027078號</td><td>複方乳酸鈉注射液</td><td>CALCIUM CHLORIDE 6H2O、LACTIC ACID、SODIUM CHLORIDE、POTASSIUM…</td><td>1987/09/14</td></tr><tr><td>衛署藥製字第047719號</td><td>立可潔婦女洗潔濃縮液</td><td>LACTIC ACID</td><td>2017/07/10</td></tr><tr><td>衛署藥輸字第005862號</td><td>乳酸８５－９０％</td><td>LACTIC ACID</td><td>1999/09/22</td></tr><tr><td>衛署藥輸字第009620號</td><td>體維素液</td><td>SORBITOL D- SOLUTION、TAURINE (EQ TO 2-AMINOETHANE SULFONIC A…</td><td>2000/10/18</td></tr><tr><td>衛署藥輸字第014810號</td><td>喜多納內服液</td><td>TAURINE (EQ TO 2-AMINOETHANE SULFONIC ACID)、CALCIUM LACTATE、…</td><td>2010/05/31</td></tr><tr><td>衛署藥輸字第016478號</td><td>洗腎液Ｄ—０１型</td><td>LACTIC ACID、CALCIUM CHLORIDE、SODIUM CHLORIDE、POTASSIUM CHLOR…</td><td>1990/03/27</td></tr><tr><td>衛署藥輸字第017660號</td><td>洗腎液Ｄ—０１型</td><td>SODIUM CHLORIDE、LACTIC ACID、MAGNESIUM CHLORIDE HEXAHYDRATE (…</td><td>2010/05/31</td></tr><tr><td>衛署藥輸字第025101號</td><td>立朵舒潔浴露</td><td>ATOMIZED LACTOSERUM (SPRAY DRIED LACTOSERUM)、LACTIC ACID</td><td>2018/07/03</td></tr></tbody></table></details>
 
 <!-- tfda-licenses:end -->
 
