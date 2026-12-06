@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Acetazolamide 有什麼相關新聞？">
-<strong>Acetazolamide</strong> 目前有 <strong>38 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Acetazolamide</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（38 則）
+## 相關新聞（39 則）
+
+### [討論牆 | 爬樓梯就喘、胸悶甚至暈倒？認識肥厚性心肌病變的診斷與新治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rSDMzeHZYVm9MZzFMbHpkZVMzRFFDempCdXNqU0pwNHFRQldVejYya2xSTWlSYzhXZ2xmdmFhbFR4WmtTLXdhTkhkQ3Y5VjhuWlFWSEs1RjV1MXNiaTJ3QXJIbTk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">肥厚性心肌病變</span>
+
+<span class="news-basis">對應：「肥厚性心肌病變」→ 預測適應症「hypertrophic cardiomyopathy」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rSDMzeHZYVm9MZzFMbHpkZVMzRFFDempCdXNqU0pwNHFRQldVejYya2xSTWlSYzhXZ2xmdmFhbFR4WmtTLXdhTkhkQ3Y5VjhuWlFWSEs1RjV1MXNiaTJ3QXJIbTk?oc=5)
+
+---
 
 ### [爬樓梯就喘、胸悶甚至暈倒？認識肥厚性心肌病變的診斷與新治療 | 信傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5feWZYNzVDMm9NVzEtOTMtX0Z3MkJBTlRNMDMtY0RUYXhEMTRLR1lFT0NSSlkxRUMxR29xc0d0X3BnMWhHUXA5SC1wbXUwbFMxcDdEcW93?oc=5)
 

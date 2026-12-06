@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Sacituzumab govitecan 有什麼相關新聞？">
-<strong>Sacituzumab govitecan</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Sacituzumab govitecan</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/sacituzumab-govitecan/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（48 則）
+## 相關新聞（49 則）
 
 ### [社區癌症診所擴大生物標記檢測 轉移性乳癌存活期大幅延長 8 個月 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPQjhnYjZMVm50NHlGc3R5OWwyWGtUbVpid0pGbVpKZWdudC1jb1hWUG5zUGEteGhlMHBHODVCZk5zS2lWT1gxZ0dQblpqdW1Fcy14dlo0QnFfVjdGcFJPZ1N1NzFaNHRISXY2U3d6UDRZLVU2VUxyb1JVSHlUM2Q2SURPaGtNSC1lS09NWlFGMVV0alpfeE42cGVhR0M5bC1Jc1VqSjBKRFpHVnA2OHcyU0RIazFrRzBhVnFURnFJMFhCazEtbnk3Rk0xd21oYkJkMHVNbVZFM1AtbXNZankyUERpa2Z1ZGF3ZmJEelBVNUhPMmlzQjZDcm8wb0EtZVJDVEJnZUtBbk1QbDJfektFRWdyLU5zc3pMUHdjMnFiMDZTQTYzRGJ4R2NtbFRnZGJYejF3cFJhcjJpbm91akZkeXI1WG1QNkhTOUprczlHalJfa2NKUW9xM2xsMkkxU1pCNW9jbk9rVnVXbGdCT1BGSW5LS0F1a0pvNzVVZ1A1aFJ2cFE?oc=5)
 
@@ -66,6 +66,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [引新聞](https://news.google.com/rss/articles/CBMitwJBVV95cUxPcG1jSDU2VFV3TkctalRhclIzbzExVlZYRmU5ZUNWY1lWWG0wbnBoWUExQmxEZU9SWnpKZnk5VFotRGJMNTNRQmlQRGdjVlhUaDl1R2xfd0dsMHN3Yk5pdEZjeE9lNU9uZVpMdVVhaDBkcklqSWxDS1ZiMzZndnZraHItMFJVYXRjTkdOc1d1M29nRzd4TDZwZWN6dHBFVlFXeXNqN0ZjaWt4U00tMnFxNUdLVGxrRGExQlBLUE5nQzBneFFTQ2hxZVZVWXY5Q1hhaTQxMXN4b2NXcHZ1X0gyRmltY0UyOVFBUUtLTjZBblh4dTdOckVIQXlCMHZUQ2xCaVlOamJOYnliZ3R1MjJrdktGZDlCc0Fjel9KVWN6Q1hHdG1lYksyTHFTcEZOMVZ1aTRvbm5Ccw?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9palhTX1JUaGU5VVJOMEwzRGdGUzl0blRLeUxGQWsxZGRSS0RURFU4UllyeHRBZ3RWY0V5THhONGVHUDUyQjFFTFEybnI3MUo4X1BKT21ZcTVLZw?oc=5)
+
+---
+
+### [肺癌標靶藥一年自費破百萬！健保12月擴大癌藥給付，乳癌、卵巢癌也受惠…癌友淚謝「真的很需要」](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [幸福熟齡](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
 
 ---
 

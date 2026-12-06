@@ -3,7 +3,7 @@ layout: default
 title: "肥厚性心肌病變 (hypertrophic cardiomyopathy) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肥厚性心肌病變 (hypertrophic cardiomyopathy) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
+description: "肥厚性心肌病變 (hypertrophic cardiomyopathy) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
 permalink: /news/hypertrophic-cardiomyopathy/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="肥厚性心肌病變 (hypertrophic cardiomyopathy) 有什麼相關新聞？">
-<strong>肥厚性心肌病變 (hypertrophic cardiomyopathy)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
+<strong>肥厚性心肌病變 (hypertrophic cardiomyopathy)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [討論牆 | 爬樓梯就喘、胸悶甚至暈倒？認識肥厚性心肌病變的診斷與新治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rSDMzeHZYVm9MZzFMbHpkZVMzRFFDempCdXNqU0pwNHFRQldVejYya2xSTWlSYzhXZ2xmdmFhbFR4WmtTLXdhTkhkQ3Y5VjhuWlFWSEs1RjV1MXNiaTJ3QXJIbTk?oc=5)
+
+2026-12-06
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rSDMzeHZYVm9MZzFMbHpkZVMzRFFDempCdXNqU0pwNHFRQldVejYya2xSTWlSYzhXZ2xmdmFhbFR4WmtTLXdhTkhkQ3Y5VjhuWlFWSEs1RjV1MXNiaTJ3QXJIbTk?oc=5)
+
+---
 
 ### [爬樓梯就喘、胸悶甚至暈倒？認識肥厚性心肌病變的診斷與新治療 | 信傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5feWZYNzVDMm9NVzEtOTMtX0Z3MkJBTlRNMDMtY0RUYXhEMTRLR1lFT0NSSlkxRUMxR29xc0d0X3BnMWhHUXA5SC1wbXUwbFMxcDdEcW93?oc=5)
 

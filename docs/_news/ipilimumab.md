@@ -177,6 +177,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [肺癌標靶藥一年自費破百萬！健保12月擴大癌藥給付，乳癌、卵巢癌也受惠…癌友淚謝「真的很需要」](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [幸福熟齡](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
+
+---
+
 ### [12月癌症新藥擴大給付！肺癌、乳癌與卵巢癌新藥納健保，癌友每年最高省百萬藥費](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
 
 2026-12-04 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「腎細胞癌」→ 原適應症</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE04YXhUQjFuOVhfYUdPRWhYdkFUZVB3bnNHU2oxTy13VWZjNU1vM3N0QkYyWXJfRGpBTU1NelJhbkNVNmZ5SmN3YlRkd1FuSVVqSi1mekxrbHpodWI50gFiQVVfeXFMTTM3UUdTWXY4OVVhSkg0bUcxeUVGWVRNRWJGZ3NxYTg3LXlKbUp6czFpVVpXQjQzb2t6MThrMFZIWkludHk5ekc0T0poc3VtUnVWZXIzNUlRLTJFS3VJYzg3M2c?oc=5) · [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zN1FHU1l2ODlVYUpING1HMXlFRllUTUViRmdzcWE4Ny15Sm1KenMxaVVaV0I0M29rejE4azBWSFpJbnR5OXpHNE9KaHN1bVJ1VmVyMzVJUS0yRUt1SWM4NzNn0gFiQVVfeXFMTTM3UUdTWXY4OVVhSkg0bUcxeUVGWVRNRWJGZ3NxYTg3LXlKbUp6czFpVVpXQjQzb2t6MThrMFZIWkludHk5ekc0T0poc3VtUnVWZXIzNUlRLTJFS3VJYzg3M2c?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNNndtcTVLV2FQUmdPc3VZcm9UdWltTFVETHRGNlo2bTN6UkY1VEw1TnFianpYeHA5YnB5NHdUdU1SZ242VUsyUkMxYVFneElBVGJLa3pR0gFWQVVfeXFMUE02d21xNUtXYVBSZ09zdVlyb1R1aW1MVURMdEY2WjZtM3pSRjVUTDVOcWJqelh4cDlicHk0d1R1TVJnbjZVSzJSQzFhUWd4SUFUYktrelE?oc=5)
-
----
-
-### [【23:39 即時新聞】Summit Therapeutics(SMMT) 股價飆漲逾10% 受肺癌新藥三期試驗優於Keytruda激勵](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnFTWm1vbE40UVlXLVNyVWNjT1JDTTRzNFZ1c2pGNE5QOTQ5Vm8wOWJTU29LeGEtcDNmejZPM2dURW1pQ2JPYS1zTHRHMFJmVU1rMFJmLS1QQnMzMm03R0pMbjA1d2czR3drSDJKcm1aelVXVC1LY0N1bk1WU0hjRG9iVnI5MDZhUC1qMVV3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnFTWm1vbE40UVlXLVNyVWNjT1JDTTRzNFZ1c2pGNE5QOTQ5Vm8wOWJTU29LeGEtcDNmejZPM2dURW1pQ2JPYS1zTHRHMFJmVU1rMFJmLS1QQnMzMm03R0pMbjA1d2czR3drSDJKcm1aelVXVC1LY0N1bk1WU0hjRG9iVnI5MDZhUC1qMVV3?oc=5)
 
 ---
 
