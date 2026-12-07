@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "乾眼症 (dry eye syndrome) 相關新聞"
+title: "乾眼 (dry eye syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乾眼症 (dry eye syndrome) 的相關健康新聞報導。7 則新聞、3 個相關藥物。"
+description: "乾眼 (dry eye syndrome) 的相關健康新聞報導。10 則新聞、3 個相關藥物。"
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
-# 乾眼症 (dry eye syndrome) 相關新聞
+# 乾眼 (dry eye syndrome) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="乾眼症 (dry eye syndrome) 有什麼相關新聞？">
-<strong>乾眼症 (dry eye syndrome)</strong> 目前有 <strong>7 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="乾眼 (dry eye syndrome) 有什麼相關新聞？">
+<strong>乾眼 (dry eye syndrome)</strong> 目前有 <strong>10 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「乾眼症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「乾眼」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,37 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（10 則）
+
+### [日本LDK嚴選7款日本最強眼藥水！12元起極速擊退眼乾眼矇CP值高 - U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
+
+2026-12-06
+
+來源: [U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
+
+---
+
+### [【她健康】乾眼症反覆發作？3穴位+1杯護眼茶](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5Zk1LVjFmOFFVQ3VuQUJlMUxkeGhDczFBMHNJVy11ZG9acnFDQ2ZRWFoxdXdIM2xtenVDVy1ORDRoVVJSQUd2WjFVSFMxSmgwODJRS0p6UVJJNkpQVUNya9IBZkFVX3lxTE9xYnN2NHNjcGZrTDduSmNMOWN2SW1KYzBkQU9YWFQzOVBKT2Z3QW9GN1BxYVFQVEs1UjlaMmp3ODhXRFdDV3FrSXVuQ0JZVUVpQmtkSDVIZERFNVVYdXFiLTJlMmVBZw?oc=5)
+
+2026-12-06
+
+來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5Zk1LVjFmOFFVQ3VuQUJlMUxkeGhDczFBMHNJVy11ZG9acnFDQ2ZRWFoxdXdIM2xtenVDVy1ORDRoVVJSQUd2WjFVSFMxSmgwODJRS0p6UVJJNkpQVUNya9IBZkFVX3lxTE9xYnN2NHNjcGZrTDduSmNMOWN2SW1KYzBkQU9YWFQzOVBKT2Z3QW9GN1BxYVFQVEs1UjlaMmp3ODhXRFdDV3FrSXVuQ0JZVUVpQmtkSDVIZERFNVVYdXFiLTJlMmVBZw?oc=5)
+
+---
 
 ### [乾眼症該如何緩解？ 研究：一天「練習微笑4次」竟有望改善 - udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
 
 2026-12-03
 
 來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
+
+---
+
+### [《壹起下午茶》新設備最好？審慎評估非人人能雷射 高度近視與乾眼族群 二修須嚴格評估](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWFwVTJWSlRBWXF3MUdKTVlYWGJhY2czSzFQaVdtdjh0TWFLZ0xWNUpVX2lKdjh0ZWF3NUNvNWM5WVB4WThnaEIyN293US1SUU5MM1hLaHA0aDBtUDE2WVM1cWJCQkIyV245V1JnMVJJZjJIZGdyNW9lZ1dyeXJqNkZ3QXNMRDVL?oc=5)
+
+2026-12-03
+
+來源: [壹電視](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWFwVTJWSlRBWXF3MUdKTVlYWGJhY2czSzFQaVdtdjh0TWFLZ0xWNUpVX2lKdjh0ZWF3NUNvNWM5WVB4WThnaEIyN293US1SUU5MM1hLaHA0aDBtUDE2WVM1cWJCQkIyV245V1JnMVJJZjJIZGdyNW9lZ1dyeXJqNkZ3QXNMRDVL?oc=5)
 
 ---
 

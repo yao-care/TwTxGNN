@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Amcinonide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Amcinonide 有什麼相關新聞？">
-<strong>Amcinonide</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Amcinonide</strong> 目前有 <strong>42 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/amcinonide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（33 則）
+## 相關新聞（42 則）
+
+### [乾癬治療大幅進展 日本醫學專家籲病友勿放棄生活樂趣 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNUVF5QWJIanppLUw2NUlxVHhQdHlJN0hQSmZ1MnFYd1RYOGdVaUFOVEI4OENaVmZwcHZKSXNwSUZlREs5UV82dDRYU25UOVVIckhtdExDWk1xQW4wQXdjZVpkX1BDdndtalFRMXhEdXBLT1lIb1dRUEZJQlViRjN4Z0NkaHVEZmxNVXFvS2NwRkh1dmFKS212bUZ0U0hNN3ZFUHQtOFF4U201MFAyN0hvQUcxMzRTZlNYNUZPbnNfa1A0bkZNeGx2Z0NfOTNjNkRuX0gtcmxnSHVSZTFNU0hWVXphOGlkdXdNT0Jjb294bjJmRmp5R29wRmZjWkdld2xnbHJoNlNsRjh0UXJDUlkyaEwtblNzWVE3RmtnSEJRSF9KMk1SRVBsbVhCUV9pREZfanVOb2NQamsxYXZlNm5VZ05BQVFneEJwZDVNQUNocFA1aUxaTEhnVzZGNld6amNudFJQQVJqZ1M?oc=5)
+
+2026-12-07 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNUVF5QWJIanppLUw2NUlxVHhQdHlJN0hQSmZ1MnFYd1RYOGdVaUFOVEI4OENaVmZwcHZKSXNwSUZlREs5UV82dDRYU25UOVVIckhtdExDWk1xQW4wQXdjZVpkX1BDdndtalFRMXhEdXBLT1lIb1dRUEZJQlViRjN4Z0NkaHVEZmxNVXFvS2NwRkh1dmFKS212bUZ0U0hNN3ZFUHQtOFF4U201MFAyN0hvQUcxMzRTZlNYNUZPbnNfa1A0bkZNeGx2Z0NfOTNjNkRuX0gtcmxnSHVSZTFNU0hWVXphOGlkdXdNT0Jjb294bjJmRmp5R29wRmZjWkdld2xnbHJoNlNsRjh0UXJDUlkyaEwtblNzWVE3RmtnSEJRSF9KMk1SRVBsbVhCUV9pREZfanVOb2NQamsxYXZlNm5VZ05BQVFneEJwZDVNQUNocFA1aUxaTEhnVzZGNld6amNudFJQQVJqZ1M?oc=5)
+
+---
+
+### [乾癬會傳染嗎？紅斑脫屑原因、誘發因素與治療一次看- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNE1JZmlZZE1vS1ZJYThoODg1cUZ0c1hYS3JrY2o2SkpnbmtQVjEwUnhFSGhFZGdRMFhFMTE4TTZlZ1pUdF9YNFJuUU9icDlWT1drbEhVSHc3ZldzSjBfbkc0czlia0l0U3hOellCS05YZE80LTVnQVVWOW5mM24yeFRNLVFDQmVNN0VVSV9Ed2o4X1k?oc=5)
+
+2026-12-06 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNE1JZmlZZE1vS1ZJYThoODg1cUZ0c1hYS3JrY2o2SkpnbmtQVjEwUnhFSGhFZGdRMFhFMTE4TTZlZ1pUdF9YNFJuUU9icDlWT1drbEhVSHc3ZldzSjBfbkc0czlia0l0U3hOellCS05YZE80LTVnQVVWOW5mM24yeFRNLVFDQmVNN0VVSV9Ed2o4X1k?oc=5)
+
+---
+
+### [討論牆 | 乾癬會傳染嗎？紅斑脫屑原因、誘發因素與治療一次看 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JQVlIV3YzNVhMVzF0WmJCY1Y2RGJ5VjF6d0Z3Yi1FX3ByWEppTjUta04tUU9VakNzVTRwYXBPcjBOcDlUdzBhajZxb1FicFN4NXZIR0hnSDJ6OG40TWFiVW1JZ1o?oc=5)
+
+2026-12-05 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JQVlIV3YzNVhMVzF0WmJCY1Y2RGJ5VjF6d0Z3Yi1FX3ByWEppTjUta04tUU9VakNzVTRwYXBPcjBOcDlUdzBhajZxb1FicFN4NXZIR0hnSDJ6OG40TWFiVW1JZ1o?oc=5)
+
+---
+
+### [壯男「紅皮性乾癬」上身 只能坐輪椅！ 全身皮膚發炎如燒燙傷](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yeXZlcnNoZWxfZW02UjdUXzFNWlhUYUItanBjNWhuOENVSlQ5c0syUzdWaXl1MDZvUmZRLURqVm5MdUpSNVVMVTB3?oc=5)
+
+2026-12-05 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [匯流新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yeXZlcnNoZWxfZW02UjdUXzFNWlhUYUItanBjNWhuOENVSlQ5c0syUzdWaXl1MDZvUmZRLURqVm5MdUpSNVVMVTB3?oc=5)
+
+---
 
 ### [法國單車手柏列比安查確診淋巴癌 團隊指已接受治療](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMHNjd1pYRFZEYnNjV2dneVQ4SEo1TnhJTW9ZQlIwNXkxWWJBajNNZDUwRXozY3MxVVhONFhPaUREcU5RQThrMWFTT3dvOTZmZVdQQ1locUVZTzV6TE5mX2sxTXdmdkR3S3BNcmJrRUVKS1lZVHduOTNLMWNFeF9QSk55SUd3dFU2R0FBMG04V01sNTloZmYxSmtsM3Jyd18zQ2JRbE9GSlpnWjQ1eUZOU09GYzlCU3FnNVB1N1pjck5FYW9zNmF3VWh3VVBFR1p5N1hMTjlwZklsY09obnM0dC12Z1ZKd3pma3RVT0YxUUxYQmFIbU1SdGhxLVdvcTBlQU00SVFmNlkxOWY5Mzh1clZ3ZGsyeDcycHZKSENnREk2V01ScnlMTkhZNHZCTEZKYUFDWWc3LThYblZnMGhqMDhkazRVNjhzV05sakVkNnBrYlE2SndpVjNmdHFtNDlfOGl3N2FjakdwVFRGQnJB?oc=5)
 
@@ -62,6 +102,26 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [準新娘婚前受濕疹所苦 採生物製劑治療一個月告別搔癢 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNNGJ4V3dHTU41R3JhQ0ZESjhxeEp0c1VDQmh5YW5hYTY1SVBCVkFtaS1oZTdnbnZVMk9UYWVwUHBFakJ4X0Vfa0M5eFFkb21ucktkSW01dy1uMDRfY2ZsTlZqRkZBV1Y4WG94TG9mVzN5Yk9Ba0ZEYU1WNVJBSGVfSkRuU1VtaFF3dklkSzYyVWYySTIwU2xaZ19nSmlBeHg2aU92RE9KZHdEUG5lU3FoMzUzZVVBaFktZ0plVFRJNUNyTXJFN1dBVENTT29wT1NUVG9LWWxGQVduMTMtWFFnSWIybjVsbVplUEo2REMxZGdfTWJKZUFEaHBscW9QaUVMYUp4dC1DRVdHVm83eUd4ejVxZHVsbE5SREJRTjVXMXY2OE9uZTQ3VWtZNWN6RkZVQzlVVHoteklaQjhEc0hYd3pXS3lqYVIxSFUxT0luNUZ1SHdkWnY3UXhDSkxPSjRjNzR4eXVuM2I?oc=5)
+
+2026-12-04 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNNGJ4V3dHTU41R3JhQ0ZESjhxeEp0c1VDQmh5YW5hYTY1SVBCVkFtaS1oZTdnbnZVMk9UYWVwUHBFakJ4X0Vfa0M5eFFkb21ucktkSW01dy1uMDRfY2ZsTlZqRkZBV1Y4WG94TG9mVzN5Yk9Ba0ZEYU1WNVJBSGVfSkRuU1VtaFF3dklkSzYyVWYySTIwU2xaZ19nSmlBeHg2aU92RE9KZHdEUG5lU3FoMzUzZVVBaFktZ0plVFRJNUNyTXJFN1dBVENTT29wT1NUVG9LWWxGQVduMTMtWFFnSWIybjVsbVplUEo2REMxZGdfTWJKZUFEaHBscW9QaUVMYUp4dC1DRVdHVm83eUd4ejVxZHVsbE5SREJRTjVXMXY2OE9uZTQ3VWtZNWN6RkZVQzlVVHoteklaQjhEc0hYd3pXS3lqYVIxSFUxT0luNUZ1SHdkWnY3UXhDSkxPSjRjNzR4eXVuM2I?oc=5)
+
+---
+
+### [討論牆 | 45歲男嚴重乾癬需靠輪椅代步 生物製劑助成功穩控病情 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bUk1aTFmanJvRVVxaVE0czBqaTc2d291SHdQaVFZemVJLXlkdWdsbFVGbzhMN28waWxnb3loTlIzSnJsaVFzSzNIb3g1ckw0SFBHN0E5alJTY05rZlgtaEFrdnE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bUk1aTFmanJvRVVxaVE0czBqaTc2d291SHdQaVFZemVJLXlkdWdsbFVGbzhMN28waWxnb3loTlIzSnJsaVFzSzNIb3g1ckw0SFBHN0E5alJTY05rZlgtaEFrdnE?oc=5)
+
+---
+
 ### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMisgJBVV95cUxNQXZSMFBNeHYtOTB4Tk8tc3hOWnhmOGJVbGE5MDR6eDZGd213a1lvLWJwSHRiZHZ0VUlIcF9xV1Q4V1NxZjlaazhzb2xQU3F5VGluQXQ2U2tRNl9KODIwSGNabXVLR0RQbjNEc3R0aEJJX1JoZFBWeWJ6NkNELWtQMHl1aFQzYmVNQWptOUU4QVAxTWF0bU9VTmYwT1BEcjB0SGI4cnhjdlg1Z0NJQXROZkVna0pXajVQYy1ZMDFfejBXM1lsNk1oWnluUFZ1NEZ3em4wSjBuWkVzN1J3cGJZYlVwWnRRVjkzT1Q2SFJRSmx2QUQ1R2xmX2Y3ejdRS2pOX1FpQnNjX19zd1ZVQVVBcW9oZ2hjYWxGSk1XWGhUN2cwaTdYMEpTWl9Tc25zaGtRVmc?oc=5)
 
 2026-12-02 <span class="news-indication-tag">乾癬</span>
@@ -69,6 +129,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMisgJBVV95cUxNQXZSMFBNeHYtOTB4Tk8tc3hOWnhmOGJVbGE5MDR6eDZGd213a1lvLWJwSHRiZHZ0VUlIcF9xV1Q4V1NxZjlaazhzb2xQU3F5VGluQXQ2U2tRNl9KODIwSGNabXVLR0RQbjNEc3R0aEJJX1JoZFBWeWJ6NkNELWtQMHl1aFQzYmVNQWptOUU4QVAxTWF0bU9VTmYwT1BEcjB0SGI4cnhjdlg1Z0NJQXROZkVna0pXajVQYy1ZMDFfejBXM1lsNk1oWnluUFZ1NEZ3em4wSjBuWkVzN1J3cGJZYlVwWnRRVjkzT1Q2SFJRSmx2QUQ1R2xmX2Y3ejdRS2pOX1FpQnNjX19zd1ZVQVVBcW9oZ2hjYWxGSk1XWGhUN2cwaTdYMEpTWl9Tc25zaGtRVmc?oc=5)
+
+---
+
+### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jLXU4VHlGUUFwLXhOaTZydTFmQVJQakJJb3hJRjJiclVUMkd2VGxWcUZrZzY2cGlxemRuckJETDFDX24yTElkN1N1QlJOc2V4R3c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jLXU4VHlGUUFwLXhOaTZydTFmQVJQakJJb3hJRjJiclVUMkd2VGxWcUZrZzY2cGlxemRuckJETDFDX24yTElkN1N1QlJOc2V4R3c?oc=5)
 
 ---
 
@@ -82,6 +152,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [壯年男嚴重乾癬「有如燒燙傷」得坐輪椅代步 生物製劑助有效控制病情 | 黃天如 | 新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NZ0xaRjVGNVVFUkxHNUI1YmVfdGlBZUZ5UnkwT280d3BUQU41MU1ubm9xOEZuVUw1anc1Sk5NdW9HRWRqRDNFN2ozaldPdw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NZ0xaRjVGNVVFUkxHNUI1YmVfdGlBZUZ5UnkwT280d3BUQU41MU1ubm9xOEZuVUw1anc1Sk5NdW9HRWRqRDNFN2ozaldPdw?oc=5)
+
+---
+
 ### [嚴重乾癬如燒燙傷 生物製劑有效控制病情](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCM3BsV01TODBYYnVoZVlyVjZIaHEwVF9ybnc3bnZBOFNEQ0NqXzhjdjREeHZfNm03TWh5MEVoQzRmcFNsaWNEcm1vTUVSTEtnek9WbUFROFJHb1k?oc=5)
 
 2026-12-01 <span class="news-indication-tag">乾癬</span>
@@ -89,6 +169,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCM3BsV01TODBYYnVoZVlyVjZIaHEwVF9ybnc3bnZBOFNEQ0NqXzhjdjREeHZfNm03TWh5MEVoQzRmcFNsaWNEcm1vTUVSTEtnek9WbUFROFJHb1k?oc=5)
+
+---
+
+### [45歲男嚴重乾癬需靠輪椅代步 生物製劑助成功穩控病情](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lblJrT0JCc2FMaFVWYzZTS0xrWHVPUGxwRzYzcnhrNUM4WTZqa0dWcFE1N3h3NTNZQWlIX0dpZ2NRbjc3RWI4MG5ZZkVsUGFzLUE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lblJrT0JCc2FMaFVWYzZTS0xrWHVPUGxwRzYzcnhrNUM4WTZqa0dWcFE1N3h3NTNZQWlIX0dpZ2NRbjc3RWI4MG5ZZkVsUGFzLUE?oc=5)
 
 ---
 

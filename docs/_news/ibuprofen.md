@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ibuprofen 的相關健康新聞報導。原適應症：(僅用於成人)解熱、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰...。預測適應症 7 個。"
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Ibuprofen 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Ibuprofen 有什麼相關新聞？">
-<strong>Ibuprofen</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Ibuprofen</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
 
 ### [代謝血管功能失調 揭可致關節炎](https://news.google.com/rss/articles/CBMizgJBVV95cUxQMWl3ZEc4cVQ3SnlHTmdleHpKNXVrMjdOYU5tbUg1OXp4UVY4Q0tFQzE1MENkX0ZCdUhJZGNqcUhBMk1tbjE2Y09kRnV6YnJwNkZCay1XUGlCVmRMcTNZekRBNExtWXRodVBvd29wNGNJYktHZXk0V1BkcXFESGZ4ckVFSy12SVBJdTZEMkRBN0Y3RUFGN0tIVWdQX3c1Q3Jrc2NwVW9mcmcxZk5raElxZkJ6NUNEa1EzUzh5RVpvWGkxT2Q3bEEzUTB6MlU5b0FzV1VLY1p6VzlYaF9NTEtmZC1rMUtsUkw0SHktem9NYVE4Zlc5VUtWMXhGLVV1cnFpM3dQS3FNM1JpWV9VSHlESjFzX01BcE16LTU2ZDlneld4NXRGQk80OWt1MWxEdTFZMmxQWHdFclRPZm0yeV9SMjhrRjRBR2RNUWVaT0dB?oc=5)
 
@@ -89,6 +89,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
+
+---
+
+### [分級醫療暨轉銜照護管理中心- 風濕免疫相關檢驗判讀及轉介](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [台灣大學醫學院附設醫院](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
 
 ---
 

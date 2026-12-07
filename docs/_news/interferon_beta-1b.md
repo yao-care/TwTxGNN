@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Interferon beta-1b 的相關健康新聞報導。原適應症：降低反覆發作型多發性硬化症的發作頻率及嚴重度。降低續發型多發性硬化症(secondary progr...。預測適應症 2 個。"
 permalink: /news/interferon_beta-1b/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Interferon beta-1b 相關新聞
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-06
 </div>
 
 ## 相關新聞（50 則）
+
+### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOcEowTDQtRVU1NkZ4aV9LWUdxRW1FZDBEbHNhQ0tLYUZGSmlacTg1dUt3TWE0NWNqS0JBUWprZGVYaGpsYU10bnplbVA1WjB2a3BpZUZ5bEo5U1RkQVRuU05EWEc2alFsT1JpQ21UOElMd2NmWU9scElBQmgxMF9XcWFZcmZyWEpnR2hEbVUwMDczRWp2dVQ0a2VpQVExc0pSVjZneGJwS0VLR0Z3ZnUyLWJaT0tzbzNGWnM3bTZJSHUwc2RiR2JwTEtKZHd5M09haVpYRFNqVnQxQlJ5UUR0Rm1HZC1ESHVmblVDZW91aWlKdmIwR2dmOXowUUFnblM0S3BWNUNuNnF0aE4xT1U5ajl5RHFVSHZtbWdidjA4QVVaU3NKMGpkVGJLRlFXMURYX040MHplcnNpM1NwZmRKdERibXVHeUt1eTlwOWpBQ3NNRGJvX1FhZWZPUmRUVnFv?oc=5)
+
+2026-12-07 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">低血鉀</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [台灣大紀元](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOcEowTDQtRVU1NkZ4aV9LWUdxRW1FZDBEbHNhQ0tLYUZGSmlacTg1dUt3TWE0NWNqS0JBUWprZGVYaGpsYU10bnplbVA1WjB2a3BpZUZ5bEo5U1RkQVRuU05EWEc2alFsT1JpQ21UOElMd2NmWU9scElBQmgxMF9XcWFZcmZyWEpnR2hEbVUwMDczRWp2dVQ0a2VpQVExc0pSVjZneGJwS0VLR0Z3ZnUyLWJaT0tzbzNGWnM3bTZJSHUwc2RiR2JwTEtKZHd5M09haVpYRFNqVnQxQlJ5UUR0Rm1HZC1ESHVmblVDZW91aWlKdmIwR2dmOXowUUFnblM0S3BWNUNuNnF0aE4xT1U5ajl5RHFVSHZtbWdidjA4QVVaU3NKMGpkVGJLRlFXMURYX040MHplcnNpM1NwZmRKdERibXVHeUt1eTlwOWpBQ3NNRGJvX1FhZWZPUmRUVnFv?oc=5)
+
+---
 
 ### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
 
@@ -257,6 +267,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [Faeth Therapeutics出席花旗年度全球醫療健康會議：口服癌症療法備受關注 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE45NDRjSkZKTzlEaVFaQS1kejJ5M215MkFEbThDeWhIVWRDbHVVdVZkTmJCNDZRS19KSEtmZ3Bka2FlRjJmVmdwc3NvR0l1RUlWZ0FsSWZ3Rkp6djVmWFlxelFxTDlBMjNpMHNrOHYwbw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE45NDRjSkZKTzlEaVFaQS1kejJ5M215MkFEbThDeWhIVWRDbHVVdVZkTmJCNDZRS19KSEtmZ3Bka2FlRjJmVmdwc3NvR0l1RUlWZ0FsSWZ3Rkp6djVmWFlxelFxTDlBMjNpMHNrOHYwbw?oc=5)
+
+---
+
 ### [Moleculin Biotech公佈FLT3突變急性骨髓性白血病完全緩解率達38% 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5rZzJlMkx5eUhhZnpUOUpvQmdPTG1ZV1owUjFWZU9XT3VqT3AwckUwU2lrTklhYjJvSHViNE9ZUll2ZGp2WEJqRTAyMVEzLVJnSnZDdkF6Q3dybDVyLUhTTmp5YTVBN3VHcnhSbTYwTEU?oc=5)
 
 2026-12-03 <span class="news-indication-tag">骨髓性白血病</span>
@@ -427,16 +447,6 @@ last_modified_at: 2026-12-06
 
 ---
 
-### [年輕女子血壓高且低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">低血鉀</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
-
----
-
 ### [免疫治療開啟癌症新局 健保給付持續擴大 病團籲新藥預算同步成長](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YVVkydXE2OERDWmM4cFM2cnR3cW5JNHo2TnJWLUI2SFVwM2VQQmZKLW9DX3p1a2NzUy1DUmVWbVJlY0hIY0tBSTRYYXBSUkR6WGVJTHNCQQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">癌症</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMi0ARBVV95cUxNSFRPX3oxaHRqLThheDVZdXlDeWVyV25Mem9oelZCUkhjN1kydC1hcjJaQnp0ZW12bm5HaDIyNWJfZG5OcEtsekZCRmctaWF5c0haSFB2RjZKWHJxM2VacVRuNWU2aE1sQ1FXbndGNGYzM1FhUGFsN1NTaW9Oc1hJNHk5M0luSl9NSExQRGFuOHpXRWlURm9FSEJ5MkRhSkJ5a3pXU01SVldjUk1ub2xsMUVBRVlKT0w3NFZJUktEWWxxVWNaRVEwWjhtYllMX2dVVlZXc1pHcnlQbEVqQ3pKenp2UTNBWTl3NXUwRWViVFlFd1poNG1hNUNmNzlkX19Gc0wzb2xyd1Rsb3YxYnJXVlJreDhsdU85SmRxUU1CTEVzdDZDVUl2QllVMjFNQ2ptTHlVZm93YzVmbTVuaTRQZXlDS1hhUzZ5eTJHT1VFZHI1SDJFUzFRYmFIOUFta1lyVWdyY3NMMXJLOUVLb1BLdFpNRTlLVjY2UXROUVQtaEw4QXVZT3VMbF9NRVlpN2V6dE0yRUtrTFNMeENSWU1HV3lWZE40U1FzbG9sLWVUQW00QzNQbDV1SXpsanVYdnN4NWJVTEdWbGcybGN1UTcxNzB5eTZjZ0txWjBEY1JuZkZoLU1XT1lPSXZxOHY3U05MYkNvdVM5RzdNR19mNGlCOTNGNlJrRFJjTlRFVFo5cXI3NDVhcjRZQmk0VW9Mdzlqazh1MmRkRGliR0xpWXMzVjdBMGZDVGU2RjZidGwzRWNWbi12Y0haTV9LUHRzSnk4?oc=5)
-
----
-
-### [「乳房腫瘤穿刺良性」就安了？她拖6個月沒追蹤竟確診乳癌！醫破解「會痛才是癌」迷思：5警訊快就醫](https://news.google.com/rss/articles/CBMizgNBVV95cUxONlNqS1ZUNVExVzd3WkhtZE1fMDU3OE1iaUQtVG51bUVJaFN6NkZheGs1WG9tRERJNXc2cFFnV2NqLVNGQ2J2ZDdydmF6VmxwemxOcl9QS1JLMUI4ODVkMExDLWlqU0JwVERtS0dORVVvTk52am9QN05oSGZwYmh0UUt5YlV6SktSaWREbGtoUWNSbGpYWnZaVjVDSVlrR1NCTk9jcFZLUjRtODNySUJjNmFrSDU1RWhXaXI1c2p4NjlWdVFfV2VqajluMnV4ZDVCWWdTVEdIUnlzQTdJbGZkalFRY0FKQXpUM25HbE9NdGtMeWk2Z3J5ZWMwX1lMUmxMZ04wd3F0UEQzQWwtR254NTk1eFAwUV83ZTdnVkNnazVrbjl4MXFkTDQ5U1ZNd29NUWhhZWFVektmU3BBcHlDRmc5UGdMVFd2YlZib3hoV2x4ckY5bUJpY3JQbTRXWGZxMFJWc0JySHk2TmRkMTdTczF0bTRTWDQ3TjFUM3NfMHRBakFvcS0tc1M2QzZnS0stTThNbUplY1FaclJlOGRQVml5UHhvbVljbjVqcDA5cXloNmhsMGZaNEd4Q0VJbzR3U3dYeWhDX1cyVTQwcFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMizgNBVV95cUxONlNqS1ZUNVExVzd3WkhtZE1fMDU3OE1iaUQtVG51bUVJaFN6NkZheGs1WG9tRERJNXc2cFFnV2NqLVNGQ2J2ZDdydmF6VmxwemxOcl9QS1JLMUI4ODVkMExDLWlqU0JwVERtS0dORVVvTk52am9QN05oSGZwYmh0UUt5YlV6SktSaWREbGtoUWNSbGpYWnZaVjVDSVlrR1NCTk9jcFZLUjRtODNySUJjNmFrSDU1RWhXaXI1c2p4NjlWdVFfV2VqajluMnV4ZDVCWWdTVEdIUnlzQTdJbGZkalFRY0FKQXpUM25HbE9NdGtMeWk2Z3J5ZWMwX1lMUmxMZ04wd3F0UEQzQWwtR254NTk1eFAwUV83ZTdnVkNnazVrbjl4MXFkTDQ5U1ZNd29NUWhhZWFVektmU3BBcHlDRmc5UGdMVFd2YlZib3hoV2x4ckY5bUJpY3JQbTRXWGZxMFJWc0JySHk2TmRkMTdTczF0bTRTWDQ3TjFUM3NfMHRBakFvcS0tc1M2QzZnS0stTThNbUplY1FaclJlOGRQVml5UHhvbVljbjVqcDA5cXloNmhsMGZaNEd4Q0VJbzR3U3dYeWhDX1cyVTQwcFE?oc=5)
 
 ---
 

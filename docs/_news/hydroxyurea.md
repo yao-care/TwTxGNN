@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Hydroxyurea 的相關健康新聞報導。原適應症：慢性骨髓性白血病（治療前期與安寧療護）、復發／轉移／不可開刀之卵巢癌、與放射線併用於除唇外之原發性頭...。預測適應症 6 個。"
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Hydroxyurea 相關新聞
@@ -302,6 +302,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [藥捷安康-B現漲超15% 替恩戈替尼聯合氟維司群治療乳腺癌II期臨床完成入組](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54a0tsNXZhRUxzcmhwbFJnRTJqSm11Ulk3WVhTc3ZNSjFHV1RYVlVFR1JqS28xUkpwYjIxdGhBMWNoczJKRlBrUEh4aW9MeUdPbmQza05ydXhVbHEwZ2gxeWtDS3I?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乳腺癌</span>
+
+<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [風火輪傳媒有限公司](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54a0tsNXZhRUxzcmhwbFJnRTJqSm11Ulk3WVhTc3ZNSjFHV1RYVlVFR1JqS28xUkpwYjIxdGhBMWNoczJKRlBrUEh4aW9MeUdPbmQza05ydXhVbHEwZ2gxeWtDS3I?oc=5)
+
+---
+
 ### [健保癌藥給付擴大！乳癌、肺癌治療提前布局接軌國際照護標準新增早期肺癌、乳癌術後輔助治療給付，涵蓋卵巢癌、大腸直腸癌等癌別，預估每年逾萬名病友受惠](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dnhmMUMtMjB4Q0FaaUpFRjltdGVyQi1DV3E1MkF1YnlhcjRuY0ZDUE9qbWZVaXdjX3REZWpFR01NNGFxbjZRclc5Wi1SZnNtVEE?oc=5)
 
 2026-12-03 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">直腸癌</span> <span class="news-indication-tag">卵巢癌</span>
@@ -329,6 +339,36 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XS0VZekMxUF8wcklUSVNUc19lQjlCQ2xsQUpKQTQxWng2Rl9vaXFLOGZnaTRzcFBNYXpHU1J3aUFyTFA2TmlGcGVBbk5MeE1kXzRkbjBR?oc=5)
+
+---
+
+### [異動股丨藥捷安康飆37% 推進乳腺癌藥III期試驗](https://news.google.com/rss/articles/CBMiygJBVV95cUxOTHBYdjdxSmhvWm9Gd21aOEZJeWozMTZzamViYVFwWXNFRjVrbVRXYmVKQmhzWkhWXzhETkZDTnBablhXTFpqV3VPUHRXT1V3bFZuWUtMWXJsaVZCRmREU2t3T0FMZ2QyYmNLWU9oZVZNMG1ZdTVIQXBmZlpNekRPX1Nnb1hFa3ZKdDRYWmgxTURVcGZWdlBuMDhYTWJieFI4UF9TX1J0TVoxVzNoUVhSN0ZnWDRWSWRoOTU2b0NreUlBa0JxRWJPVnp2eW5EWkJiOWhVNUhqSXFURTZSb1c1SFRYZU41LTJvWlphU1I0SlNDMnlBRk8tUlRyaHF1M3NVU1VHWFlEV3hxVjhDdEFSNzdlalBlT3gwLUVMLVZhdEVoYzJObG9TVFBYYlowRndsRHFGd3RndEsyWE1wRlZmeXZOZHF6QkttRnc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乳腺癌</span>
+
+<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [信報網站](https://news.google.com/rss/articles/CBMiygJBVV95cUxOTHBYdjdxSmhvWm9Gd21aOEZJeWozMTZzamViYVFwWXNFRjVrbVRXYmVKQmhzWkhWXzhETkZDTnBablhXTFpqV3VPUHRXT1V3bFZuWUtMWXJsaVZCRmREU2t3T0FMZ2QyYmNLWU9oZVZNMG1ZdTVIQXBmZlpNekRPX1Nnb1hFa3ZKdDRYWmgxTURVcGZWdlBuMDhYTWJieFI4UF9TX1J0TVoxVzNoUVhSN0ZnWDRWSWRoOTU2b0NreUlBa0JxRWJPVnp2eW5EWkJiOWhVNUhqSXFURTZSb1c1SFRYZU41LTJvWlphU1I0SlNDMnlBRk8tUlRyaHF1M3NVU1VHWFlEV3hxVjhDdEFSNzdlalBlT3gwLUVMLVZhdEVoYzJObG9TVFBYYlowRndsRHFGd3RndEsyWE1wRlZmeXZOZHF6QkttRnc?oc=5)
+
+---
+
+### [港股異動丨藥捷安康放量飆升超37%，替恩戈替尼乳腺癌II期研究完成入組、擬推進III期](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUUl0RE5GekRtdXZJQmxad1ZockNhYlp1Mm83RHdFTWZ2VTJlVmpucjBTVjhXMjJfa0VKLXBYcVVTSzVVTUpTSk1WWk1RLXpaeHZhUzJfQXNIQUNUOERBQ1dZcV9Sd0hqbm1kUkZfUTgydkpOaHJBVC1zMS1jMTZUSmJiVQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乳腺癌</span>
+
+<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUUl0RE5GekRtdXZJQmxad1ZockNhYlp1Mm83RHdFTWZ2VTJlVmpucjBTVjhXMjJfa0VKLXBYcVVTSzVVTUpTSk1WWk1RLXpaeHZhUzJfQXNIQUNUOERBQ1dZcV9Sd0hqbm1kUkZfUTgydkpOaHJBVC1zMS1jMTZUSmJiVQ?oc=5)
+
+---
+
+### [藥捷安康(02617.HK)替恩戈替尼聯合氟維司群治療經治失敗乳腺癌患者II期臨床完成入組](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHlCVkNPWWZBS1V6RWVnZ19vQnMzOVRkWWp5NWRCRDdoWkhqZkwwRGQ0R01xSUpUMUxGSXZ6cDhySDBRc1dLZm5wajNhakRKbEJxQ2xIQlp1dUFGLU1PbFJqR01MWjB3WlY3QTY4c0ZudXo5TElQdFdCYVVPTTlMOXNuT0g?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乳腺癌</span>
+
+<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHlCVkNPWWZBS1V6RWVnZ19vQnMzOVRkWWp5NWRCRDdoWkhqZkwwRGQ0R01xSUpUMUxGSXZ6cDhySDBRc1dLZm5wajNhakRKbEJxQ2xIQlp1dUFGLU1PbFJqR01MWjB3WlY3QTY4c0ZudXo5TElQdFdCYVVPTTlMOXNuT0g?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPQUVxc3REY0NPLTU0Z2l4eVlmR1pXZXJPbTh4VHpVM0lLVHlicWhsMXFNTmdaNXJTaHZySFE0SGdsckdIWUNFcjN3Q2E3eVk2T2xNTDBKMXNEOWlzMlJQUDBQc2ZIRGhDVW9iQW91dzc0Q25fRUxDVTZWWGs0d1Jmci1CT2IwZzE1dmhDZkFOSHY4LURESjB6UUVQamZaT091ZFgyM2p2eWRzUXE4cUxLenBkLV9aOWRNWDViY0FaQW1sZm11LTYydnZ4bF9qemtPcEtKWks5Ui10empvcnRIRHp2N1ZOdWVVd3JUbHJ5OFVkTDNzSFRhaXNDWVNlTnYzZnpYZHhhbWYxNE5pMm5FbkVZZlp5TngzLVFFVVE5QVFENUQ5WnAwdEZoWkZjbm5XTjJndlJ2V1hTWmp6X0dvMjc1VC15UlItdTRQdzE0Q2ZiMXVETnQzUU9hTURZdV9BMUJfN1VjdXA3OE9mSWc?oc=5)
-
----
-
-### [重磅|合源生物源瑞達®兒童復發或難治性 B 細胞急性淋巴細胞白血病適應症獲批，實現三大血液腫瘤適應症全覆蓋](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5QnNOeWNkM1Qyb3ZnZTZLVVcwczhnRTBKTEtZZy1ZTk85VXlNdWx0RGpXbF9ycElFdFhPQnU5Q3M1TnZGVS1NYjNIUlc3STdmZDhQNXlGa21ZYms?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5QnNOeWNkM1Qyb3ZnZTZLVVcwczhnRTBKTEtZZy1ZTk85VXlNdWx0RGpXbF9ycElFdFhPQnU5Q3M1TnZGVS1NYjNIUlc3STdmZDhQNXlGa21ZYms?oc=5)
-
----
-
-### [王彩樺親眼看豬哥亮大腸癌清潔人口造口！每兩、三年就會安排大腸鏡、胃鏡檢查](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fY2JPblpNaUtMYnd1MGplN3otMklkeGIzLW5BZER4LUFuZUF4akloalBMRHpyeXhGOW9QWUxRcFRRTlA1aF9lcXdydmUzTnVqQmlLRHdqODZMdkFwTTBYRA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
-
-來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fY2JPblpNaUtMYnd1MGplN3otMklkeGIzLW5BZER4LUFuZUF4akloalBMRHpyeXhGOW9QWUxRcFRRTlA1aF9lcXdydmUzTnVqQmlLRHdqODZMdkFwTTBYRA?oc=5)
-
----
-
-### [生命倒數只想上英語課！師生將病房化身課室 圓18歲抗血癌女學霸心願 4日後安詳離世](https://news.google.com/rss/articles/CBMi1gJBVV95cUxPcXBZZGVfbXQzSlo4cEpKUFNEdHlodjlmclVtVWUza0xCQlFIRW91MWl5V0xlYzBfeUZpRVRZcjZ6aWR3T1dfZjI0aWNlNTNNSW5zVndnQl9Vc3BIaVg1RXZpcllRUFFlWFg5QXlNcUlOaXhGSmdReW94cC1wbkZxaWJNTXlxaVBpNUZ3blFEUmllMlRPWDZVbjFSYzRJMy1wdVp5d2tVbW82ck5fY2VKZHVOamRMVUl5UE5sSURWMEM4OTV1YVdLM1pTYW1kR2lfSnZvcVU5SlhMdHFkYmFHcGI0YWpoWWFGb29FNEVFT3RXX3pQLTdJeHAtWEpEZ1F5RTI3ay01RURMeTVOMkdCTkJHUk1YeHFUX0dCVzgxMHF1TXozVl9BcUxnM0hucVhsZ093eVhaM2tUZS1Dd01aVTBlQ2kxYWRzNlRBQVF6UlRvSUM3M3c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [singtao.ca](https://news.google.com/rss/articles/CBMi1gJBVV95cUxPcXBZZGVfbXQzSlo4cEpKUFNEdHlodjlmclVtVWUza0xCQlFIRW91MWl5V0xlYzBfeUZpRVRZcjZ6aWR3T1dfZjI0aWNlNTNNSW5zVndnQl9Vc3BIaVg1RXZpcllRUFFlWFg5QXlNcUlOaXhGSmdReW94cC1wbkZxaWJNTXlxaVBpNUZ3blFEUmllMlRPWDZVbjFSYzRJMy1wdVp5d2tVbW82ck5fY2VKZHVOamRMVUl5UE5sSURWMEM4OTV1YVdLM1pTYW1kR2lfSnZvcVU5SlhMdHFkYmFHcGI0YWpoWWFGb29FNEVFT3RXX3pQLTdJeHAtWEpEZ1F5RTI3ay01RURMeTVOMkdCTkJHUk1YeHFUX0dCVzgxMHF1TXozVl9BcUxnM0hucVhsZ093eVhaM2tUZS1Dd01aVTBlQ2kxYWRzNlRBQVF6UlRvSUM3M3c?oc=5)
-
----
-
-### [白血病男孩圓夢與梅菲爾德同場_足球新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE94cUxkaTlGZzYwUnlIX1d0UXRXUTF4RU5IZ0NVaU9yaDJpcFlTOFdHbGNzYVQtX3hnb0ZHOVhRQVJ5R0ZaT1ZheC05RVBPaXVBaUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [懂球帝](https://news.google.com/rss/articles/CBMiUkFVX3lxTE94cUxkaTlGZzYwUnlIX1d0UXRXUTF4RU5IZ0NVaU9yaDJpcFlTOFdHbGNzYVQtX3hnb0ZHOVhRQVJ5R0ZaT1ZheC05RVBPaXVBaUE?oc=5)
 
 ---
 

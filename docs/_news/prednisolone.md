@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone 的相關健康新聞報導。原適應症：風濕性疾患、支氣管氣喘、腎炎症候群、過敏性皮膚疾患。預測適應症 9 個。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Prednisolone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Prednisolone 有什麼相關新聞？">
-<strong>Prednisolone</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Prednisolone</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/prednisolone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（29 則）
 
 ### [代謝血管功能失調 揭可致關節炎](https://news.google.com/rss/articles/CBMizgJBVV95cUxQMWl3ZEc4cVQ3SnlHTmdleHpKNXVrMjdOYU5tbUg1OXp4UVY4Q0tFQzE1MENkX0ZCdUhJZGNqcUhBMk1tbjE2Y09kRnV6YnJwNkZCay1XUGlCVmRMcTNZekRBNExtWXRodVBvd29wNGNJYktHZXk0V1BkcXFESGZ4ckVFSy12SVBJdTZEMkRBN0Y3RUFGN0tIVWdQX3c1Q3Jrc2NwVW9mcmcxZk5raElxZkJ6NUNEa1EzUzh5RVpvWGkxT2Q3bEEzUTB6MlU5b0FzV1VLY1p6VzlYaF9NTEtmZC1rMUtsUkw0SHktem9NYVE4Zlc5VUtWMXhGLVV1cnFpM3dQS3FNM1JpWV9VSHlESjFzX01BcE16LTU2ZDlneld4NXRGQk80OWt1MWxEdTFZMmxQWHdFclRPZm0yeV9SMjhrRjRBR2RNUWVaT0dB?oc=5)
 
@@ -101,6 +101,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
 
 來源: [U Beauty](https://news.google.com/rss/articles/CBMinwNBVV95cUxQUmthX3JUZG4xVUt2VHRFNmhUMlVna3hhOXc2YmVWQVZnYTFuamxNcUJpeFBDN2ZfZFhOZV9LWFdWeEpUS1l2cnFDYUtTdFB0LWplNVBRckJIS053ZXdmd05TRkdrcDdtQ21GS3RpT1EtU0xhUXV3ek5yc1p4UmVKdWpSTzVIS0FGdTdraXEtXzd2X3gxTTdiblRId0xPNnlhU2hhaExKbGtWU2g2bE9YeEtzSFlnMmFBaXhDUlJqelV6N2w1YUhybkJlZ05Ic19CeUpSeVpEay1fZ2ZyQnIwb09oa2dtYXk0SVBvWXhNbUJ4aWVoMnRWTXZ5bF9ZS1U3aGMzRDBxRHJnclBfQTUybWRGRjVwS21SYURQMGRTdmhWM1A4Q1owLVF3VjNqUUZEMGs1OW5fQkJseEVxWmo1NWljczdadnlWWElfSl9DVTQ1a1l3dVBBU203UERXMldFTUp3RUdYV3RxSHdSY3NmM2ZmXzFJUTNMMUhqd1BSclhJVU1WSWpuZE5qVVVPMWlmaW13cm9LQ2E0R1diZUdr?oc=5)
+
+---
+
+### [分級醫療暨轉銜照護管理中心- 風濕免疫相關檢驗判讀及轉介](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [台灣大學醫學院附設醫院](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
 
 ---
 

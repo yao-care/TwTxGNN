@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "癌症 相關新聞"
+title: "腫瘤 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "癌症 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
+description: "腫瘤 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# 癌症 相關新聞
+# 腫瘤 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="癌症 有什麼相關新聞？">
-<strong>癌症</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
+<p class="key-answer" data-question="腫瘤 有什麼相關新聞？">
+<strong>腫瘤</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「癌症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腫瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -48,6 +48,14 @@ last_modified_at: 2026-12-06
 </div>
 
 ## 相關新聞（50 則）
+
+### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOcEowTDQtRVU1NkZ4aV9LWUdxRW1FZDBEbHNhQ0tLYUZGSmlacTg1dUt3TWE0NWNqS0JBUWprZGVYaGpsYU10bnplbVA1WjB2a3BpZUZ5bEo5U1RkQVRuU05EWEc2alFsT1JpQ21UOElMd2NmWU9scElBQmgxMF9XcWFZcmZyWEpnR2hEbVUwMDczRWp2dVQ0a2VpQVExc0pSVjZneGJwS0VLR0Z3ZnUyLWJaT0tzbzNGWnM3bTZJSHUwc2RiR2JwTEtKZHd5M09haVpYRFNqVnQxQlJ5UUR0Rm1HZC1ESHVmblVDZW91aWlKdmIwR2dmOXowUUFnblM0S3BWNUNuNnF0aE4xT1U5ajl5RHFVSHZtbWdidjA4QVVaU3NKMGpkVGJLRlFXMURYX040MHplcnNpM1NwZmRKdERibXVHeUt1eTlwOWpBQ3NNRGJvX1FhZWZPUmRUVnFv?oc=5)
+
+2026-12-07
+
+來源: [台灣大紀元](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOcEowTDQtRVU1NkZ4aV9LWUdxRW1FZDBEbHNhQ0tLYUZGSmlacTg1dUt3TWE0NWNqS0JBUWprZGVYaGpsYU10bnplbVA1WjB2a3BpZUZ5bEo5U1RkQVRuU05EWEc2alFsT1JpQ21UOElMd2NmWU9scElBQmgxMF9XcWFZcmZyWEpnR2hEbVUwMDczRWp2dVQ0a2VpQVExc0pSVjZneGJwS0VLR0Z3ZnUyLWJaT0tzbzNGWnM3bTZJSHUwc2RiR2JwTEtKZHd5M09haVpYRFNqVnQxQlJ5UUR0Rm1HZC1ESHVmblVDZW91aWlKdmIwR2dmOXowUUFnblM0S3BWNUNuNnF0aE4xT1U5ajl5RHFVSHZtbWdidjA4QVVaU3NKMGpkVGJLRlFXMURYX040MHplcnNpM1NwZmRKdERibXVHeUt1eTlwOWpBQ3NNRGJvX1FhZWZPUmRUVnFv?oc=5)
+
+---
 
 ### [醫療科技展3》癌症新療法、微創手術有進展 腦癌患者緩解逾500天](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzSXFuZHl4TVBkTDRxQUFvaWlEcnV2dm93OFBjUHVCQks3YXpnbUt1NWJNMTg0Y0dMSnZDRXpEQjhOMnRyVGJJVkxWX2tobFdKaGZXREVSd25pUVJsVlE5bQ?oc=5)
 
@@ -142,6 +150,14 @@ last_modified_at: 2026-12-06
 2026-12-04
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxPeUx5YzNwR1k2SFRwZXJFbEVTVk9Qc25zVEw5RldOcFFEZGdPRE4xUGdvcDlSV3hjbUh3T1FrVWNnbUlWYzJqR0ROclBNUzlCRkNjRElKWW9CWkx3U2FaWklkaER1VkxxRV9idEl0d0lJcUhpOVczU2ZTUXFibGhHd1FoMmRrNzFaeTlqbUpNU0RRSFdnTEpzWE5pVDhkMEw2NzQyU3RkYk00dW9KT0xFWHNTUnhod0tsVmp3LU82QXh3ejBhZ245dHJGbHhzaVVsS2xkcE1lY3g5amxpWW1wRGozY1FJbFJDcDhZVVl5Sm1tbFRZWXcxbEFVUHpyVlR3cVdubFFVaEgtazkwWVJoUURNWEZ3aHFrbFpHRmE5Q3p6LVRLT3pjR21sRUFBenRTQ2wtX1ZTY1A4cjdCWTN1Ynd5Wmg?oc=5)
+
+---
+
+### [Faeth Therapeutics出席花旗年度全球醫療健康會議：口服癌症療法備受關注 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE45NDRjSkZKTzlEaVFaQS1kejJ5M215MkFEbThDeWhIVWRDbHVVdVZkTmJCNDZRS19KSEtmZ3Bka2FlRjJmVmdwc3NvR0l1RUlWZ0FsSWZ3Rkp6djVmWFlxelFxTDlBMjNpMHNrOHYwbw?oc=5)
+
+2026-12-03
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE45NDRjSkZKTzlEaVFaQS1kejJ5M215MkFEbThDeWhIVWRDbHVVdVZkTmJCNDZRS19KSEtmZ3Bka2FlRjJmVmdwc3NvR0l1RUlWZ0FsSWZ3Rkp6djVmWFlxelFxTDlBMjNpMHNrOHYwbw?oc=5)
 
 ---
 
@@ -249,14 +265,6 @@ last_modified_at: 2026-12-06
 
 ---
 
-### [年輕女子血壓高且低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
-
-2026-12-02
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
-
----
-
 ### [免疫治療開啟癌症新局 健保給付持續擴大 病團籲新藥預算同步成長](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YVVkydXE2OERDWmM4cFM2cnR3cW5JNHo2TnJWLUI2SFVwM2VQQmZKLW9DX3p1a2NzUy1DUmVWbVJlY0hIY0tBSTRYYXBSUkR6WGVJTHNCQQ?oc=5)
 
 2026-12-02
@@ -321,6 +329,14 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [年輕女子血壓高且低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5)
+
+2026-12-02
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wQVhGN1U3ZzYwLWlEazMxTXBxRzNkQWxKdlZ4cHhkNG80Ui1NdVQ4LUhxa19FWG1yTGpRU1Q3Q2Z2X2gzMzVubzZIQm9qUThK0gFWQVVfeXFMUF9rLW9UX3BtdWRmRnVWWDZzUGxhNVl0ZkZ4M3BnakpwRlgxOVFVc1hIQ2dTSUhUdVE4d1hEMFBoTlNvS2RjY1M5ODU4SnNZR3ZWckFoekE?oc=5)
+
+---
+
 ### [Freenome Inc 出席Piper Sandler大會：加速推進多癌症檢測策略 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE9tQU9uZEZoSVY5OUg0OXdTMnlIdXdNdVFacTBTS3hjVXJ5bU1sR080SEdTVF83T0ZQam9wLW9iQklnSHBka21jaTdaN1JKZWRHVmVodktKeGhFWUJzSm9COEpNSmlzeG5sbm1NcndRbw?oc=5)
 
 2026-12-02
@@ -377,7 +393,7 @@ last_modified_at: 2026-12-06
 
 ---
 
-### [良性腫瘤不管？醫曝乳癌3警訊](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3azlyOTJBTnFEZ3FhSTRya0E1NzdlZVkzWHlwNjBhRkpHMXJUR1pPOFloRDVrd0wyTjNjM2dRVHE4dVp2Q3dFamxDV3lHV1lzM2ZDVA?oc=5)
+### [良性腫瘤就不管？醫曝這3個轉變才是乳癌致命訊號！](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3azlyOTJBTnFEZ3FhSTRya0E1NzdlZVkzWHlwNjBhRkpHMXJUR1pPOFloRDVrd0wyTjNjM2dRVHE4dVp2Q3dFamxDV3lHV1lzM2ZDVA?oc=5)
 
 2026-12-01
 
@@ -430,22 +446,6 @@ last_modified_at: 2026-12-06
 2026-12-01
 
 來源: [TCnews慈善新聞網](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RTTlYanZ5bDB0czVtQ0hmS2lmSFRKNURFZGFoazA0SWJWOFptU3ZuQ29DQ1V3QnpRb0tTN281OEJ6M09tLVdHOTVZbVNVeVRqSXQ2UF9KT1lpa19aMllB?oc=5)
-
----
-
-### [討論牆 | 週一好累小心！恐罹惡性腫瘤 醫警告「這種累」快就醫 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE53TlZvRkxTVFVHSEhoV1hQSV9seXlsdWZJYV9CNHN3WW54eUctR0tCcUprUTFtaVVQQ2dGRGJ2aHFSQWNSdVdNNnlMbEZ3RFdnLW9uZE9jdDdxV1NNcWV3Vk1vS0ZHMVBTdDcwQll6ZU9XX3BvVmpKZQ?oc=5)
-
-2026-11-30
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE53TlZvRkxTVFVHSEhoV1hQSV9seXlsdWZJYV9CNHN3WW54eUctR0tCcUprUTFtaVVQQ2dGRGJ2aHFSQWNSdVdNNnlMbEZ3RFdnLW9uZE9jdDdxV1NNcWV3Vk1vS0ZHMVBTdDcwQll6ZU9XX3BvVmpKZQ?oc=5)
-
----
-
-### [【張文亮專欄】重視自己的衛生習慣，減少罹患癌症的風險](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYVN6YnI1aFllMjB0Z0VJX3BYMHhnem05ZDhFV1A4M1NOaGdWZGRqdXdNcHU3WGdmakY2d3pxalV0bFFrektUUGNZVVJ1UFZFYWJzU0xUNkJza3JNUUx0ZlZsTW5DcEVJVHJqdXotOFlfdlhENE1hUUZTNHBBdEdLSjI3Z192Yml6OE05Yzk4NXVQdzJyOGdaWjhuanl3SW5ua29Wd2w3ZWxXTkwwTFZ2MDgwQmVDYkt0RkF1UW9UTXBfUQ?oc=5)
-
-2026-11-30
-
-來源: [基督教今日報](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYVN6YnI1aFllMjB0Z0VJX3BYMHhnem05ZDhFV1A4M1NOaGdWZGRqdXdNcHU3WGdmakY2d3pxalV0bFFrektUUGNZVVJ1UFZFYWJzU0xUNkJza3JNUUx0ZlZsTW5DcEVJVHJqdXotOFlfdlhENE1hUUZTNHBBdEdLSjI3Z192Yml6OE05Yzk4NXVQdzJyOGdaWjhuanl3SW5ua29Wd2w3ZWxXTkwwTFZ2MDgwQmVDYkt0RkF1UW9UTXBfUQ?oc=5)
 
 ---
 

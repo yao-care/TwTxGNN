@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sodium carbonate 的相關健康新聞報導。原適應症：無菌製劑輔助劑(鹼化藥)（唯一單方原料藥許可證「展旺無菌碳酸鈉」，2023-06-30 已註銷）；現...。預測適應症 6 個。"
 permalink: /news/sodium_carbonate/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Sodium carbonate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Sodium carbonate 有什麼相關新聞？">
-<strong>Sodium carbonate</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Sodium carbonate</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/sodium-carbonate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（12 則）
+
+### [日本LDK嚴選7款日本最強眼藥水！12元起極速擊退眼乾眼矇CP值高 - U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
+
+2026-12-06 <span class="news-indication-tag">乾眼</span>
+
+<span class="news-basis">對應：「乾眼」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
+
+---
+
+### [【她健康】乾眼症反覆發作？3穴位+1杯護眼茶](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5Zk1LVjFmOFFVQ3VuQUJlMUxkeGhDczFBMHNJVy11ZG9acnFDQ2ZRWFoxdXdIM2xtenVDVy1ORDRoVVJSQUd2WjFVSFMxSmgwODJRS0p6UVJJNkpQVUNya9IBZkFVX3lxTE9xYnN2NHNjcGZrTDduSmNMOWN2SW1KYzBkQU9YWFQzOVBKT2Z3QW9GN1BxYVFQVEs1UjlaMmp3ODhXRFdDV3FrSXVuQ0JZVUVpQmtkSDVIZERFNVVYdXFiLTJlMmVBZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5Zk1LVjFmOFFVQ3VuQUJlMUxkeGhDczFBMHNJVy11ZG9acnFDQ2ZRWFoxdXdIM2xtenVDVy1ORDRoVVJSQUd2WjFVSFMxSmgwODJRS0p6UVJJNkpQVUNya9IBZkFVX3lxTE9xYnN2NHNjcGZrTDduSmNMOWN2SW1KYzBkQU9YWFQzOVBKT2Z3QW9GN1BxYVFQVEs1UjlaMmp3ODhXRFdDV3FrSXVuQ0JZVUVpQmtkSDVIZERFNVVYdXFiLTJlMmVBZw?oc=5)
+
+---
 
 ### [乾眼症該如何緩解？ 研究：一天「練習微笑4次」竟有望改善 - udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
 
@@ -48,6 +68,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
 
 來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
+
+---
+
+### [《壹起下午茶》新設備最好？審慎評估非人人能雷射 高度近視與乾眼族群 二修須嚴格評估](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWFwVTJWSlRBWXF3MUdKTVlYWGJhY2czSzFQaVdtdjh0TWFLZ0xWNUpVX2lKdjh0ZWF3NUNvNWM5WVB4WThnaEIyN293US1SUU5MM1hLaHA0aDBtUDE2WVM1cWJCQkIyV245V1JnMVJJZjJIZGdyNW9lZ1dyeXJqNkZ3QXNMRDVL?oc=5)
+
+2026-12-03 <span class="news-indication-tag">乾眼</span>
+
+<span class="news-basis">對應：「乾眼」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [壹電視](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWFwVTJWSlRBWXF3MUdKTVlYWGJhY2czSzFQaVdtdjh0TWFLZ0xWNUpVX2lKdjh0ZWF3NUNvNWM5WVB4WThnaEIyN293US1SUU5MM1hLaHA0aDBtUDE2WVM1cWJCQkIyV245V1JnMVJJZjJIZGdyNW9lZ1dyeXJqNkZ3QXNMRDVL?oc=5)
 
 ---
 
