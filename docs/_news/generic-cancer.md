@@ -265,6 +265,14 @@ last_modified_at: 2026-12-07
 
 ---
 
+### [74歲翁肛門癢痛多年！以為只是瘻管發炎 切片竟驗出癌症](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bnh6Rks5aWhoR25rZDBOWUdvTUpQdmFVQ3FKM3A0VXh1RzhSTW9sZy1RRWVwR2FRTS1WNDJZQm5vQmhUYUdwNURaaV9oamRtU0dOMWZB?oc=5)
+
+2026-12-02
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bnh6Rks5aWhoR25rZDBOWUdvTUpQdmFVQ3FKM3A0VXh1RzhSTW9sZy1RRWVwR2FRTS1WNDJZQm5vQmhUYUdwNURaaV9oamRtU0dOMWZB?oc=5)
+
+---
+
 ### [74歲翁肛門癢痛多年！以為只是瘻管發炎 切片竟驗出癌症 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FRG5WSEpmSEVtUC1YREJSRXIwZVJrblYxX0tXcW9YQ0xDa3ZMZlR4Wi1HNHhhVXUtYU1PZlVMRmNEUy16WnM1d1haaHVIRTNfNmJhYzU3bURkd2hleUZOMjlB?oc=5)
 
 2026-12-02
@@ -438,14 +446,6 @@ last_modified_at: 2026-12-07
 2026-12-01
 
 來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PNng5SWM2UW5lX1pEXzFqYWVJY0RIZ0pzX3JoNE9MODQ4Zll0MHJFTm4zZVFrVEN6NGxySVRkWG9tSlEwWXZGcFBuWGtGb2JU0gFWQVVfeXFMTUQ4SE9ac2FZdGlwOTNSdlh3WmZlTzkwbFZpWHRkcm0yWncxcXgtVG1FLWFxQ05LNC0tR1U3YW5Ud2lUM0dXcDlWSzBQd1RtRlRNSGV4bXc?oc=5)
-
----
-
-### [中醫醫院再推專病項目包括腫瘤協同治療 對象為完成西醫治療患者](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMFlSVmJMaFg2YU9vWThWcnNGWUxEcHh5U2xpQ3NyVXJsVmlnQU5MbF9hNS04RVVXTUJjOVdzelhqbTV2YndhTFdlS0xqWmpMYVpMMkJhY2phVVFVZEdiRjcyZ0hjalVZNmJCOHBYdw?oc=5)
-
-2026-12-01
-
-來源: [香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMFlSVmJMaFg2YU9vWThWcnNGWUxEcHh5U2xpQ3NyVXJsVmlnQU5MbF9hNS04RVVXTUJjOVdzelhqbTV2YndhTFdlS0xqWmpMYVpMMkJhY2phVVFVZEdiRjcyZ0hjalVZNmJCOHBYdw?oc=5)
 
 ---
 

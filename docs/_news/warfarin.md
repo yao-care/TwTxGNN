@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="warfarin 有什麼相關新聞？">
-<strong>warfarin</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>warfarin</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（8 則）
 
 ### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-07
 
 ---
 
+### [科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - TechNews 科技新報](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc053VXVqa1UtY19vZ2szbk9TRHBFQzdDOEdST0NWX1lDOE1tZzZOd1M4TmpycUpvakVzakxRenZGNzhhUmNaV2M3TTNrMFI0VV81Q3loOExnNnhJMnBZMUh2S1Y3VDhOZFdueTFJeTJyMERrVGhKSHcwOWR4dDhvd1RXVTZBUlVnYzUtSFk3Z3A5eWdXRTJSRQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">類風濕性關節炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc053VXVqa1UtY19vZ2szbk9TRHBFQzdDOEdST0NWX1lDOE1tZzZOd1M4TmpycUpvakVzakxRenZGNzhhUmNaV2M3TTNrMFI0VV81Q3loOExnNnhJMnBZMUh2S1Y3VDhOZFdueTFJeTJyMERrVGhKSHcwOWR4dDhvd1RXVTZBUlVnYzUtSFk3Z3A5eWdXRTJSRQ?oc=5)
+
+---
+
 ### [第一台|精靈一點|(主持：鄭萃雯、 何雅莉醫生) 類風濕關節炎與機械臂手術治療/ 皮膚癌的預防和治療](https://news.google.com/rss/articles/CBMiekFVX3lxTE13NXBZZWEyTkZnaGIwMWttZlJCSkFjekhGWkt3bFRZdWJOckw3cU5GaFlwWTBtTTJ3M214VE1IbjZQS3VxSmZkc0c4U1JfUnVhVVJlZkFRNkZPZWVTUERBaFlCRFp0Q1dHS01UMFhoYUtQeFNtM2phRDVn?oc=5)
 
 2026-12-02 <span class="news-indication-tag">皮膚癌</span> <span class="news-indication-tag">類風濕關節炎</span>
@@ -59,6 +69,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「類風濕關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [香港電台](https://news.google.com/rss/articles/CBMiekFVX3lxTE13NXBZZWEyTkZnaGIwMWttZlJCSkFjekhGWkt3bFRZdWJOckw3cU5GaFlwWTBtTTJ3M214VE1IbjZQS3VxSmZkc0c4U1JfUnVhVVJlZkFRNkZPZWVTUERBaFlCRFp0Q1dHS01UMFhoYUtQeFNtM2phRDVn?oc=5)
+
+---
+
+### [7自體免疫疾病今起擴大給付 僵直性脊椎炎、類風濕性關節炎入列](https://news.google.com/rss/articles/CBMimwNBVV95cUxOdTA5SEpNa3g5M2YyR3VBQ2V5dzRBbllhMVdjRUNlYWt6OWgyQUUwM21oc1kyUm1PaGhJUzVXZUFfV0lzcUJCUGJReUY4ZUk4SVVBTTdHd3UwZE5XM0RDTU5CU0FfOGZra1hCZGE5ZUp1d3BuT25ZSkhGOHZBRVJkMDU5Mnl6ZEF4QkxNWEwtR3J5d3p0Q1pPVi1ycTZwV0RRVVJNTXFJYjRJSXZmMkkyYS00UWdHZ0VPZnZOM3ZCSVFDbmdQd3RjU2xUSzlhNWk1aF9oSkt2aFg0MTMwVEtIaUNkS2dxZ2J1UGpxRmdVand4TlhhXzVwX29QaWh3OXNTY0dXQmh0NFFxQXhwSDZRLThyeHItYWRheDRIT3gwZ25ocnNLelhQWko4allxYTBzUjBTT1lFMWVDYTdaZDJvNl8wdzZZeko2QkZEYXVoTDh6TG8xaGt6a3FQTl9vTDE3ZDVJZ0MxSVFBZ1J2Qk5YMERGSk1VN1A1YkJ6Q2U5bnNRTTNiN0l3MEZ3ZkRzUTlMY25oVGpibHRzUkE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimwNBVV95cUxOdTA5SEpNa3g5M2YyR3VBQ2V5dzRBbllhMVdjRUNlYWt6OWgyQUUwM21oc1kyUm1PaGhJUzVXZUFfV0lzcUJCUGJReUY4ZUk4SVVBTTdHd3UwZE5XM0RDTU5CU0FfOGZra1hCZGE5ZUp1d3BuT25ZSkhGOHZBRVJkMDU5Mnl6ZEF4QkxNWEwtR3J5d3p0Q1pPVi1ycTZwV0RRVVJNTXFJYjRJSXZmMkkyYS00UWdHZ0VPZnZOM3ZCSVFDbmdQd3RjU2xUSzlhNWk1aF9oSkt2aFg0MTMwVEtIaUNkS2dxZ2J1UGpxRmdVand4TlhhXzVwX29QaWh3OXNTY0dXQmh0NFFxQXhwSDZRLThyeHItYWRheDRIT3gwZ25ocnNLelhQWko4allxYTBzUjBTT1lFMWVDYTdaZDJvNl8wdzZZeko2QkZEYXVoTDh6TG8xaGt6a3FQTl9vTDE3ZDVJZ0MxSVFBZ1J2Qk5YMERGSk1VN1A1YkJ6Q2U5bnNRTTNiN0l3MEZ3ZkRzUTlMY25oVGpibHRzUkE?oc=5)
 
 ---
 

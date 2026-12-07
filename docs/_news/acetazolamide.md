@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Acetazolamide 有什麼相關新聞？">
-<strong>Acetazolamide</strong> 目前有 <strong>43 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Acetazolamide</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（43 則）
+## 相關新聞（45 則）
 
 ### [73歲醫生研究長壽50年！ 公開4大秘訣可預防心臟病 附一日三餐餐單晚飯竟吃1邪惡食物？](https://news.google.com/rss/articles/CBMilwRBVV95cUxPNXNpTmh1b29VazY4czBGSk9UdnpYYlMzc1hLaGt4WlktWGsyZjFneUgwQlg2c29yaFNHaXdWY2FTZnJGRl9DR1JCak1yTHVINXpGdC1FajF1c1l2anVxa0xtcWFQZFZyY1JmT0twTngxQ2dKRDlCTXJlbWxyQm5ZSkU4QzA5TnhyWjRDc0E4ZnVnLWVaSm5TNFdwUFp4TTZJWW1XNWFkS1JSdGdkYzVVNmp5bUlaZURfWlE3clRCeXFfakNheXZaMC1nWW1OTmMxM29NYW1QWUlmZ3czdTNFb0lKRmRnRlVBUGlnUi1FRUVidnp4T3R5TjdGbFE5S25Kd0F5eDRnb29keE5lVklFRk5OU3FSbjhTTFhqai1oWGh3Z2lMVXNpY2w5cmZXYTZpdFVFd0pBQUppLUtvYTViZXAwOVdjWEpub3MwYm9GMkk4Mnd3LTFoWGxjM0I0dEJ6aGJjdjBYcFdwVGFucGdYS2xOWUhhZnVGODRTOEo2ejZJU2owWVEzRGRGRXVGdUxqRUhocUpvWHpaOUhVM1BfRUhPY1drbTk4MUtfaG9fem4xdnRCOG80Rmotam5vd3JuQTR5VVU5MGZIZ2J6U2Q0RnFXZFczVnZ0elV3VGd3eTN4MzVmNkNqTE5qU09HRGNpbi1QUm4zQU5wZ0lzYXR5dDBWdFBydmd4YzVGQi1HdHhOd2lCV3BR0gGPAUFVX3lxTE12Tl8tZ1hfdklCV0NRSkJMQ0VNcGZPT0dVT2ZJbVAxbF9ITXF6bXIxeWgtb05wTFlQbEtkUWl6WHBhZVRvRW8yb1lLdDNPYmtOWHhLMzZHZ2FMMDktQVZfMUo2cEJucFpUQ0lScGJVUzBtcXJFM0hUOUstZ2c1ajBCdkstaVFjNmxVY2pLOHpN?oc=5)
 
@@ -62,6 +62,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bGk1ei1ldFF1VFhWLTZFeDVCUGJBR3haZ01SdWsyQWEwcHZxdU9EWGZjb09pREpLRHBzeHg5Vi16ZHJtNWN5TkxjZGoxYW4tOXAxaHh6czNMV3YwR21DeGVR0gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
+
+---
+
+### [關燈看手機眼壓狂飆3倍！56歲婦急性青光眼險盲 醫生揭4大前兆](https://news.google.com/rss/articles/CBMilwNBVV95cUxPRS1saDFsOGp0SzhEWkdCQkVkS0pJZDU5NTdyeXAwcjIyS3Y4amE5dk9Ba0VRdklWY3V2R1dLQlNUeGt1ZXpIQUx2aTU4UTlnRWp5M0JjbHR0SnVVS01MOXN5dmZIYk8zWlVqYVVybnNYM2xqMWtXNFVyb0JleDkzVG5kUW9qMHE0cUlSd0U4Z19IdzV2RldRYmp5Tmh3TFlTSEVXdnJlc1h0NmhiQ2trTEFZT3RHUm80Wk9tbGZsYUsycXJ2dUR0S2FiSkpkT1pNSDNBc3hodnE3ZkZUaVN4bHhaRFJkcHNFX1dWSl9XaEVURTRWVmc0RzhKT1JEdWlmd2pxWmlJRzFEdnNoTlV4N0lESWV3YnV4OXpxbWxnRDc0SGlyTGVXdWRPVWZ4VXZUdnZ0QzR6R29jSDhWUXBZQlRTRnVwZXkyaDY3ZzVQb05CYno5TEFlSWZMV0hhQl8wSFFwMnNKcnZpaEgza25mbmI2WWZpWXIzUjJ2TEFhbHdldEpTR2lJYkU4bGdUT19wYjBhN0FJcw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMilwNBVV95cUxPRS1saDFsOGp0SzhEWkdCQkVkS0pJZDU5NTdyeXAwcjIyS3Y4amE5dk9Ba0VRdklWY3V2R1dLQlNUeGt1ZXpIQUx2aTU4UTlnRWp5M0JjbHR0SnVVS01MOXN5dmZIYk8zWlVqYVVybnNYM2xqMWtXNFVyb0JleDkzVG5kUW9qMHE0cUlSd0U4Z19IdzV2RldRYmp5Tmh3TFlTSEVXdnJlc1h0NmhiQ2trTEFZT3RHUm80Wk9tbGZsYUsycXJ2dUR0S2FiSkpkT1pNSDNBc3hodnE3ZkZUaVN4bHhaRFJkcHNFX1dWSl9XaEVURTRWVmc0RzhKT1JEdWlmd2pxWmlJRzFEdnNoTlV4N0lESWV3YnV4OXpxbWxnRDc0SGlyTGVXdWRPVWZ4VXZUdnZ0QzR6R29jSDhWUXBZQlRTRnVwZXkyaDY3ZzVQb05CYno5TEFlSWZMV0hhQl8wSFFwMnNKcnZpaEgza25mbmI2WWZpWXIzUjJ2TEFhbHdldEpTR2lJYkU4bGdUT19wYjBhN0FJcw?oc=5)
 
 ---
 
@@ -202,6 +212,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNckx0RHl5UWFqbHpMR0JHem5uTHI2Mjg0OWpHbWhxMjBra3lTLV9vUnRQenRGVGJZYTN3czZTMTJNR09BVkJ1RkJ0cVMwWU5TYmVrbnZWdkRhMXI3Z2FoLTl4Z1FpQk9JNkZtRkdwdFoyNXcwcEd5ZWRlZTQyU2h1X3FYOUt1MzZPNnVVMmgxMXR3VXdiN0NpTWVma0xURWpqRHJoMjd6NlNzNGF0eWZ5ODhKRXNRa1VLelVZSTQzRmlLblpOSEJRRXFmQ0VhRjBNU2Z1Q2d1SGNhTGxOLXlMX3RGVk5KU2J3dzhHLS0xeEYwVFAwZGdvV1Q2MEF6RHhkVlRrXzFYX1ZsNnFROWhQelNiamRjeFZZSWp5cldUU3dYYlFjWHgxWnBaTElmWGw1czdnbnh2Sm96WDJBZEktcG5PZw?oc=5)
+
+---
+
+### [眼壓高患青光眼風險大 有氧運動充分睡眠預防](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lVDRJME9DbmFSX3A4Z09xMzVaRXpNckIxMnFGZnBBZlIwSnE5aGhmMzJNeVJoV0hxMzdmcjVMbGlEV1pHLWRoMnJ4Y3F2aVFwZTJBZk9pSEJyRmRWcWlCcG1uemZpN0E?oc=5)
+
+2026-12-03 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [人間福報電子報](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lVDRJME9DbmFSX3A4Z09xMzVaRXpNckIxMnFGZnBBZlIwSnE5aGhmMzJNeVJoV0hxMzdmcjVMbGlEV1pHLWRoMnJ4Y3F2aVFwZTJBZk9pSEJyRmRWcWlCcG1uemZpN0E?oc=5)
 
 ---
 

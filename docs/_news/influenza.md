@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 流感 (influenza) 相關新聞
@@ -368,6 +368,14 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [流感高峰期4大慢性病速接種- 國際新聞- 旺報](https://news.google.com/rss/articles/CBMia0FVX3lxTE13bTJaRi1YSS1kUHB6WnNuSHd1eUZIWk03RUFGYlhndml3bXR6bmFlR01KbWsyUEh3dVFGNlU5YUFsdUpQRmRIOXhMa0JFMG9qNmhqa2dOSFlyd19ZU2V5Z3drdFpER291clN3?oc=5)
+
+2026-11-30
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE13bTJaRi1YSS1kUHB6WnNuSHd1eUZIWk03RUFGYlhndml3bXR6bmFlR01KbWsyUEh3dVFGNlU5YUFsdUpQRmRIOXhMa0JFMG9qNmhqa2dOSFlyd19ZU2V5Z3drdFpER291clN3?oc=5)
+
+---
+
 ### [面對H1N1新流感 中醫的治療防疫](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa1ZPVl9mVlJlbWh2OHU2VFY5aVY5Mi00TkVmQXpDN1Qwdmt0S09vcHktLWFJdnliUkRhOTVVTXhnZXF4ektLd2tWQXVsU0pqc3lCdmJjc3d6a3B1ZHg3SlNOamh6ZVRzRlZpbXN4OTVoU0xHY2lyak11MU1vN0J5UjhfQTRaZlRLcXBZa0N1Q21JTURjOGRwZlNMMFJkLUNYNVp0WkgtRC02dnFTN0NBRTdxSnFuTDdKa3J3WXRfMXZKcUI2Q0hKbjNTLTBYVllCLTBjZ002RzVwQ3lhTmdqTA?oc=5)
 
 2026-11-30
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-06
 2026-11-23
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdjVJZkZPR0g3emYxM19TZjNhY2FZM2dPU2tPSWtUY18zei1JQ0FzQjZ5YmdBcnBZcjVlZ09wZ05xcWRBcFZLNzlhUWJKLWJWUlFOZDFpanNsZEo4RWxUTDA5M2s?oc=5)
-
----
-
-### [安寶醫療發布秋冬健康管理指南 灣仔醫生推薦預防感冒、流感及持續咳嗽建議](https://news.google.com/rss/articles/CBMi4ANBVV95cUxPQjM0YVIzeTZQU3lVbksxekFRWHQ5WVJNMmdXVm1oRDI4eF9ianVrbzhWckxSaWtfWGNPandGV05GQUdwdDRIem9XbFJoV2Ruek1DcnhTMzJWYnVPbVFGZTZEeExhQ1NpQjhjam9QZDVpblk2VUtrNHVzc1hzNi1qV1Y3a3JORXVuTEdRUnBaNy1IVVgtQ2tpb2s2djM3c0N5MFktWGI4UHU4S3dSdl9xcm8yZUxST0hvcEI1RFpCQ19wMU5iMEJudGdCWnRjeUVmTnBSNEFSYnBOQnpDS3VWUzAxRWNfeG5HdURUb0tsWjNvZUR3V1lUcktJTFhsZGZzYWt1TkZTOFZxaDBhMFZVazdsY1JuNjQzUVE5bVVQUmxhT1czVGpSRTJYS1ZEY0w4OUhfN0tTOEZaa0VHVWpKRmlJVlJQUDdaUXJjRW5wMGcwU2g0SUdfTkJpSVZrbE1vU253SFlKQlhqekFDdVBrUDBMbEpnNDZyal9heW5mT2lwbnJ4OWhGdGxHUGhWRTgtdTZiWFlXWGJrQk5MMmc0dlc3M3JEUS10S1V3dGpwUld2dXIwXzJLbTluR0ZQSXRXRWVsX3ExMWg0MUR2NGE4SjIzV3BhWlRxLXV2M3lPSlE?oc=5)
-
-2026-11-23
-
-來源: [BusinessFocus](https://news.google.com/rss/articles/CBMi4ANBVV95cUxPQjM0YVIzeTZQU3lVbksxekFRWHQ5WVJNMmdXVm1oRDI4eF9ianVrbzhWckxSaWtfWGNPandGV05GQUdwdDRIem9XbFJoV2Ruek1DcnhTMzJWYnVPbVFGZTZEeExhQ1NpQjhjam9QZDVpblk2VUtrNHVzc1hzNi1qV1Y3a3JORXVuTEdRUnBaNy1IVVgtQ2tpb2s2djM3c0N5MFktWGI4UHU4S3dSdl9xcm8yZUxST0hvcEI1RFpCQ19wMU5iMEJudGdCWnRjeUVmTnBSNEFSYnBOQnpDS3VWUzAxRWNfeG5HdURUb0tsWjNvZUR3V1lUcktJTFhsZGZzYWt1TkZTOFZxaDBhMFZVazdsY1JuNjQzUVE5bVVQUmxhT1czVGpSRTJYS1ZEY0w4OUhfN0tTOEZaa0VHVWpKRmlJVlJQUDdaUXJjRW5wMGcwU2g0SUdfTkJpSVZrbE1vU253SFlKQlhqekFDdVBrUDBMbEpnNDZyal9heW5mT2lwbnJ4OWhGdGxHUGhWRTgtdTZiWFlXWGJrQk5MMmc0dlc3M3JEUS10S1V3dGpwUld2dXIwXzJLbTluR0ZQSXRXRWVsX3ExMWg0MUR2NGE4SjIzV3BhWlRxLXV2M3lPSlE?oc=5)
 
 ---
 

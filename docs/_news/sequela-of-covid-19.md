@@ -3,9 +3,9 @@ layout: default
 title: "長新冠 (sequela of covid-19) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "長新冠 (sequela of covid-19) 的相關健康新聞報導。1 則新聞、1 個相關藥物。"
+description: "長新冠 (sequela of covid-19) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-07
 ---
 
 # 長新冠 (sequela of covid-19) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="長新冠 (sequela of covid-19) 有什麼相關新聞？">
-<strong>長新冠 (sequela of covid-19)</strong> 目前有 <strong>1 則</strong>相關新聞報導，1 個相關藥物。
+<strong>長新冠 (sequela of covid-19)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [殷瑋拿COVID比喻沈伯洋「洋流」，酸變「長流」就是長新冠？周軒撰文：攻擊「洋流」將是國民黨未來一年的主旋律 - 放言Fount Media](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsM3VpV19jT2ZBcVBqZXl6VDBUa0ZMcEd2S0UwazR6SF9XeEFJX1dST2l0dVNkbjVaalNLU19YRWF1bTJWMDhDcDlCZWlUT2tSYmc?oc=5)
+
+2026-12-07
+
+來源: [放言Fount Media](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsM3VpV19jT2ZBcVBqZXl6VDBUa0ZMcEd2S0UwazR6SF9XeEFJX1dST2l0dVNkbjVaalNLU19YRWF1bTJWMDhDcDlCZWlUT2tSYmc?oc=5)
+
+---
 
 ### [卑詩收緊網上集體診療規定 長新冠診所裁員](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UWUta0U5UmVjMFZINWRQb1doVU50UFhHNkhHTmJBS0dzZGJuX0JSdWQySEdSQW02b1dheVBzbmI1bGhoZllUZ3VFQnNfQ0V2WXpaa3VJNWdnMmxRQmxoaGZR0gFnQVVfeXFMT205czJuaTlhUkpNa09jMHVJeDZoWl96Yzk0ZDN6QmgzaU94SDduMzg4N0hYb3lpZG90TDhjTW51dzlYLVM1ZlRrei10S1FKLUkxdU1UVWNpbFBETW1tdW80Q1p5VU54NA?oc=5)
 

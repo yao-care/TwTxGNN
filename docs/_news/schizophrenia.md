@@ -3,9 +3,9 @@ layout: default
 title: "思覺失調症 (schizophrenia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "思覺失調症 (schizophrenia) 的相關健康新聞報導。6 則新聞、2 個相關藥物。"
+description: "思覺失調症 (schizophrenia) 的相關健康新聞報導。7 則新聞、2 個相關藥物。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 思覺失調症 (schizophrenia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="思覺失調症 (schizophrenia) 有什麼相關新聞？">
-<strong>思覺失調症 (schizophrenia)</strong> 目前有 <strong>6 則</strong>相關新聞報導，2 個相關藥物。
+<strong>思覺失調症 (schizophrenia)</strong> 目前有 <strong>7 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
 
 ### [有思覺失調症家族史 9成機率不發病](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPaklMdUwtRlJjc01wNzZKYlZvZ2hDd3Y0WmhwSEtHbGtwNS1mZDMxWDh5bjl3akZjUk10cFlUMVJTSDN4RWxHN092NnNoTUhwNjgtTnB5RHR5QTVnc1g2eVVR0gFnQVVfeXFMUEpBZllhWUpxNkdrVGxKTVY1bjVZeWdSdTVicDk1aV9NZXlNWjh1MjgzZnpSRVl6bFlOcG9zb3NaVlVCd1VYZEFPb2ZaNFY1SENfOGphLWFBVmVlUFA0ZDRRNVAxNEh4RQ?oc=5)
 
 2026-12-04
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPaklMdUwtRlJjc01wNzZKYlZvZ2hDd3Y0WmhwSEtHbGtwNS1mZDMxWDh5bjl3akZjUk10cFlUMVJTSDN4RWxHN092NnNoTUhwNjgtTnB5RHR5QTVnc1g2eVVR0gFnQVVfeXFMUEpBZllhWUpxNkdrVGxKTVY1bjVZeWdSdTVicDk1aV9NZXlNWjh1MjgzZnpSRVl6bFlOcG9zb3NaVlVCd1VYZEFPb2ZaNFY1SENfOGphLWFBVmVlUFA0ZDRRNVAxNEh4RQ?oc=5)
+
+---
+
+### [從害怕人群到獨立賺錢養自己！20多歲思覺失調症康復者走出人生新道路](https://news.google.com/rss/articles/CBMivwNBVV95cUxPQlc0MllzaDVSclVreG9KLXBUTGZsdURjSW14RWtQZ0tZbXY5MnVDVlFVdWhaa010WVVmNUN1Z0xEZHM0emoyTlFkcWtPMTRYS1dKXzg1a3l0VEN3dllieDRDeTNnNE01b1I2ZnM5NVluMmFPWGRFWDFjUlkwRW94RU1uZ0lLZng1WUhzSHo4dlN5bXJDR3owSlVnVldjZ09SWmRUT2k0dFZDTkZUU2RkaDc3YmctenBfVzRqTlI4LUs2WEMwc2RYeS1IbTJxUWlGTlBoVG13S3ZvY01yOEJSZlVIU19jLWdSdWR0djZpWFlRNU9pTkZxSGlzTTF0MGJvVVhScHVFdWt0djJsbVNRZC1vR0JDd0ZFcnc4MW93cmhlV0RtRTlyWFEtdkp6ck9GNmc5WUFzRkpsNm5VZTgwd28zelpnSHI4SG5kVmR5T215VDgwODJYcHY1YUpUcmtuZDJDbmVwVHd5LWVPZW5nakVVaUNMUWV5UkZ2UHBMamhGalVvd0h2ck9qMjRxSENDcndLRjNBT1pxSEIxZGRITlNYQ1p3TjRSSGJzQk51ekE0ZHhRQTVFWkZBRWlEUU0?oc=5)
+
+2026-12-02
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivwNBVV95cUxPQlc0MllzaDVSclVreG9KLXBUTGZsdURjSW14RWtQZ0tZbXY5MnVDVlFVdWhaa010WVVmNUN1Z0xEZHM0emoyTlFkcWtPMTRYS1dKXzg1a3l0VEN3dllieDRDeTNnNE01b1I2ZnM5NVluMmFPWGRFWDFjUlkwRW94RU1uZ0lLZng1WUhzSHo4dlN5bXJDR3owSlVnVldjZ09SWmRUT2k0dFZDTkZUU2RkaDc3YmctenBfVzRqTlI4LUs2WEMwc2RYeS1IbTJxUWlGTlBoVG13S3ZvY01yOEJSZlVIU19jLWdSdWR0djZpWFlRNU9pTkZxSGlzTTF0MGJvVVhScHVFdWt0djJsbVNRZC1vR0JDd0ZFcnc4MW93cmhlV0RtRTlyWFEtdkp6ck9GNmc5WUFzRkpsNm5VZTgwd28zelpnSHI4SG5kVmR5T215VDgwODJYcHY1YUpUcmtuZDJDbmVwVHd5LWVPZW5nakVVaUNMUWV5UkZ2UHBMamhGalVvd0h2ck9qMjRxSENDcndLRjNBT1pxSEIxZGRITlNYQ1p3TjRSSGJzQk51ekE0ZHhRQTVFWkZBRWlEUU0?oc=5)
 
 ---
 
