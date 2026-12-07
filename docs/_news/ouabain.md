@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ouabain 的相關健康新聞報導。原適應症：心臟衰竭、心房撲動、心房纖維顫動、陣發性上室性心博過速。預測適應症 10 個。"
 permalink: /news/ouabain/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Ouabain 相關新聞
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-06
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
-<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心肌梗塞</span></li>
+<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心梗</span></li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 血栓症</span></li>
 <li>hyperthyroidism</li>
 <li>homozygous familial hypercholesterolemia</li>
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-06
 </div>
 
 ## 相關新聞（50 則）
+
+### [有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
+
+---
 
 ### [健康網》「1生1死」壯男胸痛拒住院猝逝！5大心梗警訊](https://news.google.com/rss/articles/CBMiZEFVX3lxTE40TFRYWWNYY09iSUJrZk5XYWdvc1RDbmpvLWhsbEpSWE5Mc0JWX3ZPNXJaRFZ4RXpHRnltcnVXOFlnWUpaWFZsZVRqWGRoRlNLMmN3RmhiQklWVk5wdl9UQ0JQRF8?oc=5)
 
@@ -533,16 +543,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
-
----
-
-### [選前之夜非人人適合！ 醫曝「三狀態」恐爆腦中風、心肌梗塞- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDExdGJadzFMYWNqeWNCQ3JDVzZhcEVpbjhJRHZxWlNIWXpmVzItSFBFZmRLS0g4M0hzTGZodlZoTUV6dDQ1U2Q3V0poSFNFNk5CS2JJa2dqYWIxTmRRMUhSZTVBRVZNVlZ2b2N4eTJqR0M0bjl2RnEySlJuVFhCb3owaWdabXpwakZRTw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDExdGJadzFMYWNqeWNCQ3JDVzZhcEVpbjhJRHZxWlNIWXpmVzItSFBFZmRLS0g4M0hzTGZodlZoTUV6dDQ1U2Q3V0poSFNFNk5CS2JJa2dqYWIxTmRRMUhSZTVBRVZNVlZ2b2N4eTJqR0M0bjl2RnEySlJuVFhCb3owaWdabXpwakZRTw?oc=5)
 
 ---
 

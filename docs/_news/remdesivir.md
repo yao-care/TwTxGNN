@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Remdesivir 的相關健康新聞報導。原適應症：適用於治療新型冠狀病毒疾病 (COVID-19)：發生肺炎並須給予氧氣治療的成人與 28 天大以上且...。預測適應症 6 個。"
 permalink: /news/remdesivir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Remdesivir 相關新聞
@@ -137,7 +137,7 @@ last_modified_at: 2026-12-05
 
 <span class="news-basis">對應：「貓愛滋」→ 預測適應症「feline acquired immunodeficiency syndrome」（L5）</span>
 
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
 
 ---
 

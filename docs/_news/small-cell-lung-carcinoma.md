@@ -3,9 +3,9 @@ layout: default
 title: "肺癌 (small cell lung carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。32 則新聞、14 個相關藥物。"
+description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。34 則新聞、14 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 肺癌 (small cell lung carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
-<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>32 則</strong>相關新聞報導，14 個相關藥物。
+<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>34 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,23 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（34 則）
+
+### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5)
+
+2026-12-07
+
+來源: [Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5)
+
+---
+
+### [英國常規篩檢揪出無症狀肺癌 早期發現率衝破七成](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSDl6anZDZ1BYTTJmaW92Tjk2cWV6LWxqSzFWYXhfMU9qNFQwd0VtY1Rwa2phZkpmOUpKUW9jd1V1bzNPWGE2d3h4YktEMjVDQTNtb0FRTFRzNGZzbjJjTk15dVBYcUd0bzMxeEQxRXY3MFd2WkFjSXJ4allibE1lUUlZTjBRaTZFS20wMjZuc0NSV2g4Nnl0S1ZoaG5abEdHV2VCZ1h3WUxvNlpEdTBGM3FJSV9BQ2JRTFJMTVY2VVFVSFdGbFZQWVF0QTNpYjdMMEo2VDlOODZiZWE1YjF0d1J5ZEF5em4xZDY0cHFmTE1KRTNYdTVEQm50WllYRklhUGx3WGVQYWhQTlF1NWhnNnI4VWRibXNCSFRpb2lFQkZWSDBZNGt6bg?oc=5)
+
+2026-12-07
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSDl6anZDZ1BYTTJmaW92Tjk2cWV6LWxqSzFWYXhfMU9qNFQwd0VtY1Rwa2phZkpmOUpKUW9jd1V1bzNPWGE2d3h4YktEMjVDQTNtb0FRTFRzNGZzbjJjTk15dVBYcUd0bzMxeEQxRXY3MFd2WkFjSXJ4allibE1lUUlZTjBRaTZFS20wMjZuc0NSV2g4Nnl0S1ZoaG5abEdHV2VCZ1h3WUxvNlpEdTBGM3FJSV9BQ2JRTFJMTVY2VVFVSFdGbFZQWVF0QTNpYjdMMEo2VDlOODZiZWE1YjF0d1J5ZEF5em4xZDY0cHFmTE1KRTNYdTVEQm50WllYRklhUGx3WGVQYWhQTlF1NWhnNnI4VWRibXNCSFRpb2lFQkZWSDBZNGt6bg?oc=5)
+
+---
 
 ### [第四代肺癌標靶藥 neladalkib 獲美 FDA 核准 腫瘤縮小率達 86% - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU3MtOHVmQmhKaC1ZQmR6RHZUaVlGM19MaXp1dXFGMk9BSDRVYVhOUkFqN2dtT1RhX1hmZ3NlVURMX1MxSmNrcEpQODd4MDJnbzhEdmlUV2k4cUFLRm83WnJxdXZQanhhdkNPaFNiUnc4OURXbndJYlI3WGFqeEhRMDBFRUpaRjFjYWNRZmpDdFFTWWhXZS1KUmh1UFYwSERDVVhZNnMwQUV0a25VdVNqeDR1bUwzMHJqVENIZGt3WWhPb0xZc3lGQnhuYlM4Wm1iYVp3a0lpMTdHSEhkdWlVbWs4eTBaYUNtTDE3VHd3?oc=5)
 

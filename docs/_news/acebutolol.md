@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Acebutolol 有什麼相關新聞？">
-<strong>Acebutolol</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Acebutolol</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/acebutolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（15 則）
+
+### [高血壓不只引發中風 醫學專家示警恐成精神疾病導火線 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPclpqMWprakxmLWVfNzkxeDlOcUlLcGZxRF9xWklyNThBbUllNGIxbW8xQ1ZkNVhtazhqb0hZU3BZeW1kYS1OT0c4LXc3UjFhVXRreVFxMlA2cm9qSlBGRk9MYzdIVEFiUHRWN3ZrT08tbnozOEQwMGFXMlBIWG9Ldlp5S3BSNnNqWDhuVEwxTDVaWnRNVTlhZDhiWFVPemR5aFlKNHlyZC1ndWxRLXJoSzB4akFkOGJxOUE1cHo0WHhnYkFjR2IySGdxa0tuVDZoczVLWEFTemo3eFJtMndHay04dUIxdDRYbl83Q05zb3UxcXVoalRLMktQWnd2LW9VbEgzWWpNMlpLalN1SzhIczNkbHdwbzgyc2lHX0E2aFNMbzA2RV9Ldm9QNlZDUXBGYVlUOUx3REpNWHNOSWQ2SzNmcUd3eEVZTFp2ai13N0NYc0plVGNnZThuZkV6WXFEREZIaHdFTEc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPclpqMWprakxmLWVfNzkxeDlOcUlLcGZxRF9xWklyNThBbUllNGIxbW8xQ1ZkNVhtazhqb0hZU3BZeW1kYS1OT0c4LXc3UjFhVXRreVFxMlA2cm9qSlBGRk9MYzdIVEFiUHRWN3ZrT08tbnozOEQwMGFXMlBIWG9Ldlp5S3BSNnNqWDhuVEwxTDVaWnRNVTlhZDhiWFVPemR5aFlKNHlyZC1ndWxRLXJoSzB4akFkOGJxOUE1cHo0WHhnYkFjR2IySGdxa0tuVDZoczVLWEFTemo3eFJtMndHay04dUIxdDRYbl83Q05zb3UxcXVoalRLMktQWnd2LW9VbEgzWWpNMlpLalN1SzhIczNkbHdwbzgyc2lHX0E2aFNMbzA2RV9Ldm9QNlZDUXBGYVlUOUx3REpNWHNOSWQ2SzNmcUd3eEVZTFp2ai13N0NYc0plVGNnZThuZkV6WXFEREZIaHdFTEc?oc=5)
+
+---
 
 ### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOcEowTDQtRVU1NkZ4aV9LWUdxRW1FZDBEbHNhQ0tLYUZGSmlacTg1dUt3TWE0NWNqS0JBUWprZGVYaGpsYU10bnplbVA1WjB2a3BpZUZ5bEo5U1RkQVRuU05EWEc2alFsT1JpQ21UOElMd2NmWU9scElBQmgxMF9XcWFZcmZyWEpnR2hEbVUwMDczRWp2dVQ0a2VpQVExc0pSVjZneGJwS0VLR0Z3ZnUyLWJaT0tzbzNGWnM3bTZJSHUwc2RiR2JwTEtKZHd5M09haVpYRFNqVnQxQlJ5UUR0Rm1HZC1ESHVmblVDZW91aWlKdmIwR2dmOXowUUFnblM0S3BWNUNuNnF0aE4xT1U5ajl5RHFVSHZtbWdidjA4QVVaU3NKMGpkVGJLRlFXMURYX040MHplcnNpM1NwZmRKdERibXVHeUt1eTlwOWpBQ3NNRGJvX1FhZWZPUmRUVnFv?oc=5)
 
@@ -53,6 +63,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「心律不整」→ 原適應症</span>
 
 來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE9INzhkdURnUGxCX1lrRVBSQk5IUTNQVVdTVVcwbEwzMWNmM1FMb01zOW5zdW5JZ0RrNm5BWDhteTRqQmcxWE5GUTBBZldpSUtDcTZsMXBlMU5kMDNoNGtZV1FaQXFEbmtrMlhmc2xqRC1Ic2FYVWtWZzJqbnE?oc=5)
+
+---
+
+### [英國最新研究：孕期高血壓大幅推升長期心臟病風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQ3hwZWcxOXVEQllvTkZNVWRoZEFRZjgtOFRvM1FUc2dDQVI2VDlCWV80SzVrdWtjaUFscHplS19pVU13aDdCcFJ4bEl5ZDNrYzBkQjVrcVJyYng5aTFCSVhCZFlMZ1ZCY0tDbHQzemZHZzJLWG9UcVRPZms3LVluWV93QWJXbjMtQ0xCdm4zVjRHR2k2T3JiWnNlNG14Zko1MGZSUnd6QXM2WGw4VEZjNGhpVlBsRkduS2pPdUR0bjhjSndqR2ZxOFYtUFN3U090S2VoM1UxYk5MYndNRDZ1eU84SjZzaDRhcVdBV29UZWV3X0pDNVk1UXl5LVZ3RmZZMEtGOU5VNzBSLWZ6S0REYnlOdDQwcnVPWFpjbGhyeWczX0U5YzAzUnU3X2FYRkszWUpSdjdfNFVrbUJ4a0xsZ1E1b2lWaU16RjhHblAwM28?oc=5)
+
+2026-12-05 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQ3hwZWcxOXVEQllvTkZNVWRoZEFRZjgtOFRvM1FUc2dDQVI2VDlCWV80SzVrdWtjaUFscHplS19pVU13aDdCcFJ4bEl5ZDNrYzBkQjVrcVJyYng5aTFCSVhCZFlMZ1ZCY0tDbHQzemZHZzJLWG9UcVRPZms3LVluWV93QWJXbjMtQ0xCdm4zVjRHR2k2T3JiWnNlNG14Zko1MGZSUnd6QXM2WGw4VEZjNGhpVlBsRkduS2pPdUR0bjhjSndqR2ZxOFYtUFN3U090S2VoM1UxYk5MYndNRDZ1eU84SjZzaDRhcVdBV29UZWV3X0pDNVk1UXl5LVZ3RmZZMEtGOU5VNzBSLWZ6S0REYnlOdDQwcnVPWFpjbGhyeWczX0U5YzAzUnU3X2FYRkszWUpSdjdfNFVrbUJ4a0xsZ1E1b2lWaU16RjhHblAwM28?oc=5)
 
 ---
 
@@ -93,6 +113,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMigAZBVV95cUxNX3k2OW44Rm1NQkdWNGlzYXNuZzdmSThSVkVHZUZvSGFNSHBNUkZtZEhwNjk1WXJFb29WaHpCSVdyTnk3M19NLUgzN0NubG9LVWZCZ2hsY1dUQTkwTkhOTnhSVmpWdWpRV2E0WjZoQ3RZdTk4cVlmVlNvMkJRVEVfMWxSaEwzRUdLbWhiaXc0SDFPTjB5eThtSTMzU096ZkhnTDUxUjdOR3RIbWJYNGdVS1B0cS0xbXhrNmlDSzBnT2o5OGVya3FLTnQ3aXV4SWpIVlF5dmhoSlkzSWdiWEZzRlh4TXZMWWhQVEZFU3NVbGhTXy00Zjlia25LSE44VTZ5OVp1MGRxbDBJTjV3dVhPNFBtYzFiZGY4YmZ2ZVIwVHdnT3BRcTQ0U2p5NG9GNE1lQlJueVVHcjlmSU5Wdy1RQnBtOEUzQzVyNWpUVk1ET1BPYWNGTXpJUzNqRnJWNnZNZUtKNTREZXBHb2FzZFBkQ0VlUzRnc0FNdW1zZnMycE1sdFhmbnlhZ0w2bF9tampldkJ5X0hxZVB3OXJoQ0JMbGkzTDNva2NndUNHM0VjS0Z4RW9kUDYwMHdlc3BUTUQ5UU9fYjV2REg2MUFBdkNzLUkyRGNEcldCZENER1R1a095MHlVbU1Rd3FxdXZsdEVRcV9ETmtvd3N4SXhGNUFtQ3dUTmtFek0zRGFmZHpxRk1WNGIzeEc1NS13TjJ1cHVqQmxsMjBQVUZVeFhvNkNWbGVvXzAybFVJakdaZlp1YktkN1g3WkQxX2FweGdFRHJFdnRZWG5KLWNyamFVbERkcmVUbUprY3lXZzJlUW9FUE0wV3dJZ3FnOFBBbm9McEJMQnFCNl91NnRKTjRlRnBzNDVhaVduRkh4YmJmYVJuWDZVUTBhOXhXSjA4T1BjN2hlSW8yVUthSnlHYVJSSGJHbXdEbHg5emt0YXNKaXFBU205dHIzQkJsV0ZMUVFwY1VVWWUxeHZpbzh1enUzMC15U2VmYnoyZll2ZHdjRGZFWVg?oc=5)
+
+---
+
+### [劍橋大學追蹤370萬名產婦：孕期高血壓大幅推升未來心臟病風險](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNckx0RHl5UWFqbHpMR0JHem5uTHI2Mjg0OWpHbWhxMjBra3lTLV9vUnRQenRGVGJZYTN3czZTMTJNR09BVkJ1RkJ0cVMwWU5TYmVrbnZWdkRhMXI3Z2FoLTl4Z1FpQk9JNkZtRkdwdFoyNXcwcEd5ZWRlZTQyU2h1X3FYOUt1MzZPNnVVMmgxMXR3VXdiN0NpTWVma0xURWpqRHJoMjd6NlNzNGF0eWZ5ODhKRXNRa1VLelVZSTQzRmlLblpOSEJRRXFmQ0VhRjBNU2Z1Q2d1SGNhTGxOLXlMX3RGVk5KU2J3dzhHLS0xeEYwVFAwZGdvV1Q2MEF6RHhkVlRrXzFYX1ZsNnFROWhQelNiamRjeFZZSWp5cldUU3dYYlFjWHgxWnBaTElmWGw1czdnbnh2Sm96WDJBZEktcG5PZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNckx0RHl5UWFqbHpMR0JHem5uTHI2Mjg0OWpHbWhxMjBra3lTLV9vUnRQenRGVGJZYTN3czZTMTJNR09BVkJ1RkJ0cVMwWU5TYmVrbnZWdkRhMXI3Z2FoLTl4Z1FpQk9JNkZtRkdwdFoyNXcwcEd5ZWRlZTQyU2h1X3FYOUt1MzZPNnVVMmgxMXR3VXdiN0NpTWVma0xURWpqRHJoMjd6NlNzNGF0eWZ5ODhKRXNRa1VLelVZSTQzRmlLblpOSEJRRXFmQ0VhRjBNU2Z1Q2d1SGNhTGxOLXlMX3RGVk5KU2J3dzhHLS0xeEYwVFAwZGdvV1Q2MEF6RHhkVlRrXzFYX1ZsNnFROWhQelNiamRjeFZZSWp5cldUU3dYYlFjWHgxWnBaTElmWGw1czdnbnh2Sm96WDJBZEktcG5PZw?oc=5)
 
 ---
 

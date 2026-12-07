@@ -41,6 +41,26 @@ last_modified_at: 2026-12-07
 
 ## 相關新聞（50 則）
 
+### [高血壓不只引發中風 醫學專家示警恐成精神疾病導火線 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPclpqMWprakxmLWVfNzkxeDlOcUlLcGZxRF9xWklyNThBbUllNGIxbW8xQ1ZkNVhtazhqb0hZU3BZeW1kYS1OT0c4LXc3UjFhVXRreVFxMlA2cm9qSlBGRk9MYzdIVEFiUHRWN3ZrT08tbnozOEQwMGFXMlBIWG9Ldlp5S3BSNnNqWDhuVEwxTDVaWnRNVTlhZDhiWFVPemR5aFlKNHlyZC1ndWxRLXJoSzB4akFkOGJxOUE1cHo0WHhnYkFjR2IySGdxa0tuVDZoczVLWEFTemo3eFJtMndHay04dUIxdDRYbl83Q05zb3UxcXVoalRLMktQWnd2LW9VbEgzWWpNMlpLalN1SzhIczNkbHdwbzgyc2lHX0E2aFNMbzA2RV9Ldm9QNlZDUXBGYVlUOUx3REpNWHNOSWQ2SzNmcUd3eEVZTFp2ai13N0NYc0plVGNnZThuZkV6WXFEREZIaHdFTEc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPclpqMWprakxmLWVfNzkxeDlOcUlLcGZxRF9xWklyNThBbUllNGIxbW8xQ1ZkNVhtazhqb0hZU3BZeW1kYS1OT0c4LXc3UjFhVXRreVFxMlA2cm9qSlBGRk9MYzdIVEFiUHRWN3ZrT08tbnozOEQwMGFXMlBIWG9Ldlp5S3BSNnNqWDhuVEwxTDVaWnRNVTlhZDhiWFVPemR5aFlKNHlyZC1ndWxRLXJoSzB4akFkOGJxOUE1cHo0WHhnYkFjR2IySGdxa0tuVDZoczVLWEFTemo3eFJtMndHay04dUIxdDRYbl83Q05zb3UxcXVoalRLMktQWnd2LW9VbEgzWWpNMlpLalN1SzhIczNkbHdwbzgyc2lHX0E2aFNMbzA2RV9Ldm9QNlZDUXBGYVlUOUx3REpNWHNOSWQ2SzNmcUd3eEVZTFp2ai13N0NYc0plVGNnZThuZkV6WXFEREZIaHdFTEc?oc=5)
+
+---
+
+### [有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
+
+---
+
 ### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOcEowTDQtRVU1NkZ4aV9LWUdxRW1FZDBEbHNhQ0tLYUZGSmlacTg1dUt3TWE0NWNqS0JBUWprZGVYaGpsYU10bnplbVA1WjB2a3BpZUZ5bEo5U1RkQVRuU05EWEc2alFsT1JpQ21UOElMd2NmWU9scElBQmgxMF9XcWFZcmZyWEpnR2hEbVUwMDczRWp2dVQ0a2VpQVExc0pSVjZneGJwS0VLR0Z3ZnUyLWJaT0tzbzNGWnM3bTZJSHUwc2RiR2JwTEtKZHd5M09haVpYRFNqVnQxQlJ5UUR0Rm1HZC1ESHVmblVDZW91aWlKdmIwR2dmOXowUUFnblM0S3BWNUNuNnF0aE4xT1U5ajl5RHFVSHZtbWdidjA4QVVaU3NKMGpkVGJLRlFXMURYX040MHplcnNpM1NwZmRKdERibXVHeUt1eTlwOWpBQ3NNRGJvX1FhZWZPUmRUVnFv?oc=5)
 
 2026-12-07 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">低血鉀</span>
@@ -108,6 +128,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNR2ZrSHd5ZzR2d0lyQjFDTXVFcFIxbHhtdGxQWWx6TF95Wk5BbEl6WFVuLWF5V1VYWGE3TmxEYU9qVFd6OXJSNzRiMGtZN0I3dEluTmhudHBaTWtqeVJPYzM4Tk1qNHVTd0s0M18wenlmbUtSR0tNakU3bEdEWk8ycmtfRXlBVTRLcTB4TV9IdUQzd1RkRGtHc01YSFlUMWt5NzgwUHhqTFhNTk52b1NtaVBxQ0NRLWlWUmEzLVJZN1dURTVYMHljX3dtNmNyMEVob0dDV2MwZTdnVHZPMWJaeEtaaHljZFZGMm96R2tUbmcwVzZsYTZ3U2V6emkyUnpPZUhWVnByU19WS0pRay1VVzFQRlRtbkZHMGN0ci1mVXdIUkcxbkxTUkNWbi10VVlZNEZTSUtrTlB4QW16dzZvczFpSjl2TnphdlB2eVFWOHlCVXRDTmNkSVVUN2lnWldH?oc=5)
+
+---
+
+### [英國最新研究：孕期高血壓大幅推升長期心臟病風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQ3hwZWcxOXVEQllvTkZNVWRoZEFRZjgtOFRvM1FUc2dDQVI2VDlCWV80SzVrdWtjaUFscHplS19pVU13aDdCcFJ4bEl5ZDNrYzBkQjVrcVJyYng5aTFCSVhCZFlMZ1ZCY0tDbHQzemZHZzJLWG9UcVRPZms3LVluWV93QWJXbjMtQ0xCdm4zVjRHR2k2T3JiWnNlNG14Zko1MGZSUnd6QXM2WGw4VEZjNGhpVlBsRkduS2pPdUR0bjhjSndqR2ZxOFYtUFN3U090S2VoM1UxYk5MYndNRDZ1eU84SjZzaDRhcVdBV29UZWV3X0pDNVk1UXl5LVZ3RmZZMEtGOU5VNzBSLWZ6S0REYnlOdDQwcnVPWFpjbGhyeWczX0U5YzAzUnU3X2FYRkszWUpSdjdfNFVrbUJ4a0xsZ1E1b2lWaU16RjhHblAwM28?oc=5)
+
+2026-12-05 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQ3hwZWcxOXVEQllvTkZNVWRoZEFRZjgtOFRvM1FUc2dDQVI2VDlCWV80SzVrdWtjaUFscHplS19pVU13aDdCcFJ4bEl5ZDNrYzBkQjVrcVJyYng5aTFCSVhCZFlMZ1ZCY0tDbHQzemZHZzJLWG9UcVRPZms3LVluWV93QWJXbjMtQ0xCdm4zVjRHR2k2T3JiWnNlNG14Zko1MGZSUnd6QXM2WGw4VEZjNGhpVlBsRkduS2pPdUR0bjhjSndqR2ZxOFYtUFN3U090S2VoM1UxYk5MYndNRDZ1eU84SjZzaDRhcVdBV29UZWV3X0pDNVk1UXl5LVZ3RmZZMEtGOU5VNzBSLWZ6S0REYnlOdDQwcnVPWFpjbGhyeWczX0U5YzAzUnU3X2FYRkszWUpSdjdfNFVrbUJ4a0xsZ1E1b2lWaU16RjhHblAwM28?oc=5)
 
 ---
 
@@ -258,6 +288,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wbFNCT3BNdkN4YWVSbHpfbVpYQ1F2R2dDenh5VzZjZm5RRTlnaW1nUGUyYkxweThyMGwwSnN2MzNNb3lFQlhydWNSYzNBOHdSalJB?oc=5)
+
+---
+
+### [劍橋大學追蹤370萬名產婦：孕期高血壓大幅推升未來心臟病風險](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNckx0RHl5UWFqbHpMR0JHem5uTHI2Mjg0OWpHbWhxMjBra3lTLV9vUnRQenRGVGJZYTN3czZTMTJNR09BVkJ1RkJ0cVMwWU5TYmVrbnZWdkRhMXI3Z2FoLTl4Z1FpQk9JNkZtRkdwdFoyNXcwcEd5ZWRlZTQyU2h1X3FYOUt1MzZPNnVVMmgxMXR3VXdiN0NpTWVma0xURWpqRHJoMjd6NlNzNGF0eWZ5ODhKRXNRa1VLelVZSTQzRmlLblpOSEJRRXFmQ0VhRjBNU2Z1Q2d1SGNhTGxOLXlMX3RGVk5KU2J3dzhHLS0xeEYwVFAwZGdvV1Q2MEF6RHhkVlRrXzFYX1ZsNnFROWhQelNiamRjeFZZSWp5cldUU3dYYlFjWHgxWnBaTElmWGw1czdnbnh2Sm96WDJBZEktcG5PZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNckx0RHl5UWFqbHpMR0JHem5uTHI2Mjg0OWpHbWhxMjBra3lTLV9vUnRQenRGVGJZYTN3czZTMTJNR09BVkJ1RkJ0cVMwWU5TYmVrbnZWdkRhMXI3Z2FoLTl4Z1FpQk9JNkZtRkdwdFoyNXcwcEd5ZWRlZTQyU2h1X3FYOUt1MzZPNnVVMmgxMXR3VXdiN0NpTWVma0xURWpqRHJoMjd6NlNzNGF0eWZ5ODhKRXNRa1VLelVZSTQzRmlLblpOSEJRRXFmQ0VhRjBNU2Z1Q2d1SGNhTGxOLXlMX3RGVk5KU2J3dzhHLS0xeEYwVFAwZGdvV1Q2MEF6RHhkVlRrXzFYX1ZsNnFROWhQelNiamRjeFZZSWp5cldUU3dYYlFjWHgxWnBaTElmWGw1czdnbnh2Sm96WDJBZEktcG5PZw?oc=5)
 
 ---
 
@@ -498,47 +538,6 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tSmFPbEZEa1NvenU3OG5vTFF4dURzSGF4REZrVllWdHFsaW9xRVZ5V0ZuVXkzYTFhTXUwWjdwYzdBelRseFIxN01qRExtaUFMUGttOF9IcjZUQ2tydHpLNGlB0gFnQVVfeXFMUE5SSXoxOEFrUGM2dW82M1BwdWdMajBCSFBXWnkyM21tV3NfS1lKcFhORHhsTFNmTEtET2JkUzBWNUZmYnhUcHVvaE9uejZPM1FZMFpSOGRfVzZWMkVoZmR1dFBtblVEVQ?oc=5)
-
----
-
-### [心肌梗塞搶救不能等！救護車上的關鍵檢查，可能影響治療時機- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHktUm1xbkR5TzVGUGRxNkM1OF80dmx0YzNjbk9JMHgwSVpuUkZZRGxBQXl3UVJzMTJldG1BdDNaTW5PejFoLUE1RWhGMjd5YVg1Mk1lY1U3aHBQQks1eVE5eWpsenE3RWhPRk1ta1lFWi1qMHJOa1U3XzQ5UzU2WUx6Q0Y0b1JzNmd1anktOHJtZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHktUm1xbkR5TzVGUGRxNkM1OF80dmx0YzNjbk9JMHgwSVpuUkZZRGxBQXl3UVJzMTJldG1BdDNaTW5PejFoLUE1RWhGMjd5YVg1Mk1lY1U3aHBQQks1eVE5eWpsenE3RWhPRk1ta1lFWi1qMHJOa1U3XzQ5UzU2WUx6Q0Y0b1JzNmd1anktOHJtZw?oc=5)
-
----
-
-### [【花蓮開票／雙破4萬票僅差699票！花蓮人喊快心臟病發：有史以來最緊張】
-（#大表哥）](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPWWFKRUJ5WXhKUDJlMUFabFNWTGRZelZMRlBtRW84NC0wM2I4enYzd0UtOUJzUExVNVZPLW1YRFo1NlRqYTVTemhOcFlUaXVmRUF3QW5mOVhKVFl0WENESVZxMlQ1aDhnaUZORk92VEVxWXdVQmRmTTZoRDJiZEpWYTRRWWJfMnlrWklJOC1vSHNkY3ZqTzJsaDJMd1FYT1Nrak5GMFlmS1F4VWZDYlpmbnV2YTRWcXp3Z1dtSVU4enE0dm9RMHppTXdrRC1ueDlkdEtIN0pZak1TQnE1bWVKcmZyRXJ1dHZham4xaHdQNVpESk5VamstUlpEdE5PdFZ0OW1WQUZUSGtPZHBMbkg4djhpYUR4eFVZVjN2Vl8zRTJRNS1ZQ2lXTV9NVGM2aGRUNzlaRzQwWXZ3Y2lzY2gtdWRvTXJuN2RJOHVRU1NmbmtnSFVVSGlURUpPNGJUWWVZNjlCaXRWMXd5ZWtPdTNtTmdIQV91c1N3QUxoNGVnTWY0akgwbzYxWDNsTVNza01qRXZxMDVzMmp1bGFoQUlwRlA2cmhYWThjLWNkSmlYbnV1djJSM0pyT2Jlak1uNHYtd1JYUjVkVC1WZFQxR0pQcDNjeDJ5XzQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
-
-來源: [Facebook](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPWWFKRUJ5WXhKUDJlMUFabFNWTGRZelZMRlBtRW84NC0wM2I4enYzd0UtOUJzUExVNVZPLW1YRFo1NlRqYTVTemhOcFlUaXVmRUF3QW5mOVhKVFl0WENESVZxMlQ1aDhnaUZORk92VEVxWXdVQmRmTTZoRDJiZEpWYTRRWWJfMnlrWklJOC1vSHNkY3ZqTzJsaDJMd1FYT1Nrak5GMFlmS1F4VWZDYlpmbnV2YTRWcXp3Z1dtSVU4enE0dm9RMHppTXdrRC1ueDlkdEtIN0pZak1TQnE1bWVKcmZyRXJ1dHZham4xaHdQNVpESk5VamstUlpEdE5PdFZ0OW1WQUZUSGtPZHBMbkg4djhpYUR4eFVZVjN2Vl8zRTJRNS1ZQ2lXTV9NVGM2aGRUNzlaRzQwWXZ3Y2lzY2gtdWRvTXJuN2RJOHVRU1NmbmtnSFVVSGlURUpPNGJUWWVZNjlCaXRWMXd5ZWtPdTNtTmdIQV91c1N3QUxoNGVnTWY0akgwbzYxWDNsTVNza01qRXZxMDVzMmp1bGFoQUlwRlA2cmhYWThjLWNkSmlYbnV1djJSM0pyT2Jlak1uNHYtd1JYUjVkVC1WZFQxR0pQcDNjeDJ5XzQ?oc=5)
-
----
-
-### [選前之夜太亢奮恐釀心梗 三高患者需謹慎](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdHdGbkY5RkdjWFBLMzdFT1ZJYzJkTjQ0RjhEZ1UzTE5tc2hpWDFJNWdXXzNwcjhYTFcteDVaZ2hRcnEyRUdURHBaM0djMUExVkc0?oc=5)
-
-2026-11-27 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdHdGbkY5RkdjWFBLMzdFT1ZJYzJkTjQ0RjhEZ1UzTE5tc2hpWDFJNWdXXzNwcjhYTFcteDVaZ2hRcnEyRUdURHBaM0djMUExVkc0?oc=5)
-
----
-
-### [選前之夜恐傷心血管！醫：三高控制不佳慎防心梗、中風](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
-
-2026-11-27 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
 
 ---
 

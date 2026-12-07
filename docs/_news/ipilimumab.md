@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipilimumab 的相關健康新聞報導。原適應症：無法切除或轉移性黑色素瘤（併用 nivolumab）、晚期腎細胞癌、MSI-H/dMMR 轉移性大腸...。預測適應症 1 個。"
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Ipilimumab 相關新聞
@@ -35,6 +35,26 @@ last_modified_at: 2026-12-06
 </div>
 
 ## 相關新聞（50 則）
+
+### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5)
+
+---
+
+### [英國常規篩檢揪出無症狀肺癌 早期發現率衝破七成](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSDl6anZDZ1BYTTJmaW92Tjk2cWV6LWxqSzFWYXhfMU9qNFQwd0VtY1Rwa2phZkpmOUpKUW9jd1V1bzNPWGE2d3h4YktEMjVDQTNtb0FRTFRzNGZzbjJjTk15dVBYcUd0bzMxeEQxRXY3MFd2WkFjSXJ4allibE1lUUlZTjBRaTZFS20wMjZuc0NSV2g4Nnl0S1ZoaG5abEdHV2VCZ1h3WUxvNlpEdTBGM3FJSV9BQ2JRTFJMTVY2VVFVSFdGbFZQWVF0QTNpYjdMMEo2VDlOODZiZWE1YjF0d1J5ZEF5em4xZDY0cHFmTE1KRTNYdTVEQm50WllYRklhUGx3WGVQYWhQTlF1NWhnNnI4VWRibXNCSFRpb2lFQkZWSDBZNGt6bg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSDl6anZDZ1BYTTJmaW92Tjk2cWV6LWxqSzFWYXhfMU9qNFQwd0VtY1Rwa2phZkpmOUpKUW9jd1V1bzNPWGE2d3h4YktEMjVDQTNtb0FRTFRzNGZzbjJjTk15dVBYcUd0bzMxeEQxRXY3MFd2WkFjSXJ4allibE1lUUlZTjBRaTZFS20wMjZuc0NSV2g4Nnl0S1ZoaG5abEdHV2VCZ1h3WUxvNlpEdTBGM3FJSV9BQ2JRTFJMTVY2VVFVSFdGbFZQWVF0QTNpYjdMMEo2VDlOODZiZWE1YjF0d1J5ZEF5em4xZDY0cHFmTE1KRTNYdTVEQm50WllYRklhUGx3WGVQYWhQTlF1NWhnNnI4VWRibXNCSFRpb2lFQkZWSDBZNGt6bg?oc=5)
+
+---
 
 ### [【「大便變稀」以為腸躁症！34歲男不菸酒罹大腸癌 醫揭5警訊】
 持續拉稀便一年！  （#01J）](https://news.google.com/rss/articles/CBMi0ANBVV95cUxNTk1iN2daR0ZQMHd1bV82NzFJdE1iRDg3TFpZSWlCSW1WRlhTM1BoZjFCdEIyOU4zOUZnMzV5NlE3cU1TNjRra1BfWEt3WmhGbnZwTURGWVo1cjhmVEZFTXcxUEVNQlFZN2RMU1lpdGxFZ1htOHlUN1lJRmVVbDlHZjZRc2pnaUlxRk9OS3dETF80RklhRmVCYndhSG9fV3MtYWVkYWpocE5LMnRVbDh3R0tIOXd1YWtVVUpWdldFQVBJaTFyclJJODY1RWwycVhXMzVaNzl5ZTBVYjVLSF9iZGtONm1yQk1KRWRlTGNoMjd3SHpoWmU0dzRBYTFSVDBNV2NFUXNRT2p6dzRpTnFtWDlseWFlWHJzamM1NzZSREwxa0RXQjFIUGhaYW5oejU3Z0FQV2ZNMG5GNTVfSFNWSU45dGpycTdhM2g1bzU1d25ablVWSFdJejhtZF8zVVU2LUI3eDRJQzJSVFVrRW1WS2g4VDc5cmEzZjM1RHFDdzQxQ2xJb1dvVlZpVEt0NHFtTVNSeWVKMldlWjZvRzR0ZEN6N2doYURvWHlpYTZ2Y3ZKR3VCamI2M1QxOG9lbUt2SjdobFpDSmJCUXJ6OF9PQw?oc=5)
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「大腸癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPQUVxc3REY0NPLTU0Z2l4eVlmR1pXZXJPbTh4VHpVM0lLVHlicWhsMXFNTmdaNXJTaHZySFE0SGdsckdIWUNFcjN3Q2E3eVk2T2xNTDBKMXNEOWlzMlJQUDBQc2ZIRGhDVW9iQW91dzc0Q25fRUxDVTZWWGs0d1Jmci1CT2IwZzE1dmhDZkFOSHY4LURESjB6UUVQamZaT091ZFgyM2p2eWRzUXE4cUxLenBkLV9aOWRNWDViY0FaQW1sZm11LTYydnZ4bF9qemtPcEtKWks5Ui10empvcnRIRHp2N1ZOdWVVd3JUbHJ5OFVkTDNzSFRhaXNDWVNlTnYzZnpYZHhhbWYxNE5pMm5FbkVZZlp5TngzLVFFVVE5QVFENUQ5WnAwdEZoWkZjbm5XTjJndlJ2V1hTWmp6X0dvMjc1VC15UlItdTRQdzE0Q2ZiMXVETnQzUU9hTURZdV9BMUJfN1VjdXA3OE9mSWc?oc=5)
-
----
-
-### [【02:06 即時新聞】Summit Therapeutics (SMMT) 暴漲逾15% / 肺癌新藥 Phase 3 數據優於 Keytruda 成關鍵催化](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjMyQjVJU0dPYXpqaWZRR0F0N1FWT0dxeGtwVWJOb2pwWHlPZ05XVzdvcHRRUDB3NENWYkRCUWVvd1BYWWdNU2ZqdUVZb1Z5LU0ydzg2THRRS3lXcDJGaFVnRkF5Rnp2b0ZTcThDR05LeHdvcy1sV0ZxNGZkLUNNNFE1R0NrbVFGYzlYS29n?oc=5)
-
-2026-12-01 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjMyQjVJU0dPYXpqaWZRR0F0N1FWT0dxeGtwVWJOb2pwWHlPZ05XVzdvcHRRUDB3NENWYkRCUWVvd1BYWWdNU2ZqdUVZb1Z5LU0ydzg2THRRS3lXcDJGaFVnRkF5Rnp2b0ZTcThDR05LeHdvcy1sV0ZxNGZkLUNNNFE1R0NrbVFGYzlYS29n?oc=5)
-
----
-
-### [腎細胞癌早期無症狀 3大警訊別輕忽](https://news.google.com/rss/articles/CBMiXEFVX3lxTE04YXhUQjFuOVhfYUdPRWhYdkFUZVB3bnNHU2oxTy13VWZjNU1vM3N0QkYyWXJfRGpBTU1NelJhbkNVNmZ5SmN3YlRkd1FuSVVqSi1mekxrbHpodWI50gFiQVVfeXFMTTM3UUdTWXY4OVVhSkg0bUcxeUVGWVRNRWJGZ3NxYTg3LXlKbUp6czFpVVpXQjQzb2t6MThrMFZIWkludHk5ekc0T0poc3VtUnVWZXIzNUlRLTJFS3VJYzg3M2c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腎細胞癌</span>
-
-<span class="news-basis">對應：「腎細胞癌」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE04YXhUQjFuOVhfYUdPRWhYdkFUZVB3bnNHU2oxTy13VWZjNU1vM3N0QkYyWXJfRGpBTU1NelJhbkNVNmZ5SmN3YlRkd1FuSVVqSi1mekxrbHpodWI50gFiQVVfeXFMTTM3UUdTWXY4OVVhSkg0bUcxeUVGWVRNRWJGZ3NxYTg3LXlKbUp6czFpVVpXQjQzb2t6MThrMFZIWkludHk5ekc0T0poc3VtUnVWZXIzNUlRLTJFS3VJYzg3M2c?oc=5) · [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zN1FHU1l2ODlVYUpING1HMXlFRllUTUViRmdzcWE4Ny15Sm1KenMxaVVaV0I0M29rejE4azBWSFpJbnR5OXpHNE9KaHN1bVJ1VmVyMzVJUS0yRUt1SWM4NzNn0gFiQVVfeXFMTTM3UUdTWXY4OVVhSkg0bUcxeUVGWVRNRWJGZ3NxYTg3LXlKbUp6czFpVVpXQjQzb2t6MThrMFZIWkludHk5ekc0T0poc3VtUnVWZXIzNUlRLTJFS3VJYzg3M2c?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNNndtcTVLV2FQUmdPc3VZcm9UdWltTFVETHRGNlo2bTN6UkY1VEw1TnFianpYeHA5YnB5NHdUdU1SZ242VUsyUkMxYVFneElBVGJLa3pR0gFWQVVfeXFMUE02d21xNUtXYVBSZ09zdVlyb1R1aW1MVURMdEY2WjZtM3pSRjVUTDVOcWJqelh4cDlicHk0d1R1TVJnbjZVSzJSQzFhUWd4SUFUYktrelE?oc=5)
 
 ---
 

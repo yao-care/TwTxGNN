@@ -3,9 +3,9 @@ layout: default
 title: "心血管 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。37 則新聞、1 個相關藥物。"
+description: "心血管 (cardiovascular) 的相關健康新聞報導。40 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # 心血管 (cardiovascular) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>37 則</strong>相關新聞報導，1 個相關藥物。
+<strong>心血管 (cardiovascular)</strong> 目前有 <strong>40 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（37 則）
+## 相關新聞（40 則）
+
+### [南韓約216萬女性研究 3種不良習慣心血管風險升高 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFBUMzRSMlRpaEh4aDA0blFvLW9MMUg2aVFrWHh1ZDZFSUQxVE4wX1AzWDlTdVpkWlNRMjU1dUFPNVdoU3pZd2RsNHdzMzZ3UUJNU0RNMkZ0LUJ3dTFTQWE3QTdVSm1EOE5WXzdaX0EzSGRPaDVwSjU0?oc=5)
+
+2026-12-07
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFBUMzRSMlRpaEh4aDA0blFvLW9MMUg2aVFrWHh1ZDZFSUQxVE4wX1AzWDlTdVpkWlNRMjU1dUFPNVdoU3pZd2RsNHdzMzZ3UUJNU0RNMkZ0LUJ3dTFTQWE3QTdVSm1EOE5WXzdaX0EzSGRPaDVwSjU0?oc=5)
+
+---
+
+### [WHO示警吸食大麻恐致癌 研究指心血管疾病與思覺失調風險同步攀升 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNVTRiSFNlcTVuUklSbFY5SkNXTkJwb3ZNeEJsZ1Q3T2NSZVUtY2xyTUJNbURxb3RreFZHcjljVWtHUlA4RTk0bUhMaE9xQzl6Q3JmbERpMGpWY09uaXNMM1RnRWM4M0tkTGNLc0IwZXI1NHppV1hidkxOSDdXNi1OQU9WWDRSTWpUSC1sR3dRZFZwbVMya1huY3YzNF96VjlmWFBpZjBTbUY2eHRxZDluVTRjbWpoOWdDemlPcUx2UzZ6Sk9hZ0JNWkdBVVlNMEw5UWp4MTkzNHNBdGhUamRuMGMzY2lQR2p3TmcyWlZVVFBhSG1qU19oSy1qS3IzWDJMdFF3eUJWU0ZQXzdjajZ2YUZQSkg3dGlBeVF1cE5kMEJFUC12N0JzRmxGcXEtLV80T1BiUmlTdXV0YlBMeGgwWDJ0Mkt5Q096d19DNXYwckFfSEI5ZUdEZ0hpTFRPRGhQNDNJQlNqZjZ2dGNjUGNtc3VoT2t1ZTFfdmxKNXoxVFhXWUlG?oc=5)
+
+2026-12-07
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNVTRiSFNlcTVuUklSbFY5SkNXTkJwb3ZNeEJsZ1Q3T2NSZVUtY2xyTUJNbURxb3RreFZHcjljVWtHUlA4RTk0bUhMaE9xQzl6Q3JmbERpMGpWY09uaXNMM1RnRWM4M0tkTGNLc0IwZXI1NHppV1hidkxOSDdXNi1OQU9WWDRSTWpUSC1sR3dRZFZwbVMya1huY3YzNF96VjlmWFBpZjBTbUY2eHRxZDluVTRjbWpoOWdDemlPcUx2UzZ6Sk9hZ0JNWkdBVVlNMEw5UWp4MTkzNHNBdGhUamRuMGMzY2lQR2p3TmcyWlZVVFBhSG1qU19oSy1qS3IzWDJMdFF3eUJWU0ZQXzdjajZ2YUZQSkg3dGlBeVF1cE5kMEJFUC12N0JzRmxGcXEtLV80T1BiUmlTdXV0YlBMeGgwWDJ0Mkt5Q096d19DNXYwckFfSEI5ZUdEZ0hpTFRPRGhQNDNJQlNqZjZ2dGNjUGNtc3VoT2t1ZTFfdmxKNXoxVFhXWUlG?oc=5)
+
+---
+
+### [耳垂出現斜向皺褶是心臟病警訊？醫揭6種易忽略心血管疾病徵兆](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bGk1ei1ldFF1VFhWLTZFeDVCUGJBR3haZ01SdWsyQWEwcHZxdU9EWGZjb09pREpLRHBzeHg5Vi16ZHJtNWN5TkxjZGoxYW4tOXAxaHh6czNMV3YwR21DeGVR0gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
+
+2026-12-07
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bGk1ei1ldFF1VFhWLTZFeDVCUGJBR3haZ01SdWsyQWEwcHZxdU9EWGZjb09pREpLRHBzeHg5Vi16ZHJtNWN5TkxjZGoxYW4tOXAxaHh6czNMV3YwR21DeGVR0gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
+
+---
 
 ### [可可護心血管又降膽固醇！ 專家提醒：配3水果一起吃營養恐大打折](https://news.google.com/rss/articles/CBMikANBVV95cUxNVVE3VlRwczl1bjBpbHB6VmdUNlEtQXdRRm9WSWFTc2c4XzI4d3JCRHJueENFSVpUaEJtQllJMnliME9zNUgtbmdldWZzcVB1NVBsYzVid21vcGk0ZGs4dXNYbmtOY3JiUnpYYmFGbG9laXVjNjlxcWhmR0JWeDR0bjNnUXNRRmdUa3ZrR244ZUJfT2NOQ0RoOE85dlZsbm9JZTFfYjF5TDJPM3EzdFhocW1NS3JQZzdYZDVhNmdJNF93ZnYzUDF6NXpKRWdBcWswY3FuTU5ZY280S2V0NG9GY3JrdHBaUG0zak5RelVoVG1oMkNxOVBkX2V2bDB3MU9kODVNX1hSMkZkQWxyVWhDdENJdF9QenpiWFEwNWR3ODdzSE15WjZhX1lNTGNlVEZMZU1kWS16SWk4Yk5kNGgtZ2tfZk1pcElteHFLVG5KM0JJZFI3MHBzTjEwb3VLeWlzTHNGRU5vWERhZHZwZzZHQ0lINHFBbUlUZXpwcjdVdnZhOXBiRVBqeUl6d3BFYXd4?oc=5)
 
@@ -52,7 +76,7 @@ last_modified_at: 2026-12-06
 
 2026-12-05
 
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5dVhkZ0hNdDFNam42RVdMSjd3Y3M0RlFtR2dHcnl4OFpHZ3NPQllteWFtZWtyMjFFRUVINVRRR2RhVFlTLTAzaEF6UkJISUdIU1E?oc=5) · [商傳媒](https://news.google.com/rss/articles/CBMi6wJBVV95cUxQTkRMWVBMRHNvY0NGUjJGVU1TOG5sa0JUY2QyemlfYXNOeTRRRWNESXBYcTA5U05tYWlrWWtvX3Mxc3h4U0hpOXZrRTZ6OHg2QnJxTF9YNUhwNGpsc2E5dVBzWTZTRjhOYzN3TFBzUUx1eUxwMW1WS3FXSFdzUHM1Z053b1VZNjhFRllVX01qU09ybmF1WkZhbVZoTFJ2SFZ6aGdOS0pMSWRkSXh5cHNnbk96bDM5ZTFhY0F5NDFLampZaVVGb0hwbTJlSnlkbm5QYTVFblI2RW5KYTYtQWM3ZVA3T2FpUVBQUGV3bWR2Uk5ROXpiOHQ1UDlUNm9rU1ZONTJXaEsxV1JlOUEzd0tucUFHNTNqT1owYUFBWDdZWTFybFFiZ3VoUnQ0QkRvNjRZa2dwcXlOY3JNNTlKVXdqa0lwUkRydG91QmtqeUttMzhiOEItSnhlY1BCMkZ6Rk4yRC1KY1c4TkdsR1E?oc=5)
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5dVhkZ0hNdDFNam42RVdMSjd3Y3M0RlFtR2dHcnl4OFpHZ3NPQllteWFtZWtyMjFFRUVINVRRR2RhVFlTLTAzaEF6UkJISUdIU1E?oc=5)
 
 ---
 

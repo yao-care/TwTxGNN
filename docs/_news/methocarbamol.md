@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Methocarbamol 的相關健康新聞報導。原適應症：肌肉攣縮症狀、肩痛斜頸、肌肉痙攣。預測適應症 10 個。"
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Methocarbamol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Methocarbamol 有什麼相關新聞？">
-<strong>Methocarbamol</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Methocarbamol</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [從「間諜氣球」到「晶片獵巫」：華盛頓患上「唐老鴨腸躁症」](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQelpjTzFJTWNoaVN1ZDRGTjMwcDlTXy0yaUI2U3ZGY1kwQktqMlRVdjRwdmQ2Tk03cTVySEctZ01tMTFNTFJLVGo5QmxyWTc0VXp4ZVNtWFBmWEVYcEVwT3JyVTRjemt3MWdIWnM4T212dy1PSkRPdVJqZUNtQ0RDdUZfVEp1NEpEbVlnbVN0NjhmUURmNEktNWotSEpJZDI3U2NnQnVFTkg4T2VvQW15c0ZyTGtibE5INmZVaXJFWVVKeTNmXzZWd01CVFliampsMmdYSWlROTJoMzRFWDFjbEJXeEpHNGRyNzYtRGdHNktUQ013VTdqeHUwY0dyUDhlOFJWeXN1eFo0b2lIN3ZuU0JQYi1tTVZ4SlhUVUdRQks4Uk9QZGNtdUVnaFQ1SnlwQmNkLTJLQTJnSktyUFowaUVobWtvOTVLeFJhX1hCYUI5ODlBYnNOUW9jM0NpYWFReGpwbjQ5WkZGcmdiWkJQR0I3cDFDazln?oc=5)
+
+2026-12-06 <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「腸躁症」→ 預測適應症「irritable bowel syndrome」（L5）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQelpjTzFJTWNoaVN1ZDRGTjMwcDlTXy0yaUI2U3ZGY1kwQktqMlRVdjRwdmQ2Tk03cTVySEctZ01tMTFNTFJLVGo5QmxyWTc0VXp4ZVNtWFBmWEVYcEVwT3JyVTRjemt3MWdIWnM4T212dy1PSkRPdVJqZUNtQ0RDdUZfVEp1NEpEbVlnbVN0NjhmUURmNEktNWotSEpJZDI3U2NnQnVFTkg4T2VvQW15c0ZyTGtibE5INmZVaXJFWVVKeTNmXzZWd01CVFliampsMmdYSWlROTJoMzRFWDFjbEJXeEpHNGRyNzYtRGdHNktUQ013VTdqeHUwY0dyUDhlOFJWeXN1eFo0b2lIN3ZuU0JQYi1tTVZ4SlhUVUdRQks4Uk9QZGNtdUVnaFQ1SnlwQmNkLTJLQTJnSktyUFowaUVobWtvOTVLeFJhX1hCYUI5ODlBYnNOUW9jM0NpYWFReGpwbjQ5WkZGcmdiWkJQR0I3cDFDazln?oc=5)
+
+---
 
 ### [【「大便變稀」以為腸躁症！34歲男不菸酒罹大腸癌 醫揭5警訊】
 持續拉稀便一年！  （#01J）](https://news.google.com/rss/articles/CBMi0ANBVV95cUxNTk1iN2daR0ZQMHd1bV82NzFJdE1iRDg3TFpZSWlCSW1WRlhTM1BoZjFCdEIyOU4zOUZnMzV5NlE3cU1TNjRra1BfWEt3WmhGbnZwTURGWVo1cjhmVEZFTXcxUEVNQlFZN2RMU1lpdGxFZ1htOHlUN1lJRmVVbDlHZjZRc2pnaUlxRk9OS3dETF80RklhRmVCYndhSG9fV3MtYWVkYWpocE5LMnRVbDh3R0tIOXd1YWtVVUpWdldFQVBJaTFyclJJODY1RWwycVhXMzVaNzl5ZTBVYjVLSF9iZGtONm1yQk1KRWRlTGNoMjd3SHpoWmU0dzRBYTFSVDBNV2NFUXNRT2p6dzRpTnFtWDlseWFlWHJzamM1NzZSREwxa0RXQjFIUGhaYW5oejU3Z0FQV2ZNMG5GNTVfSFNWSU45dGpycTdhM2g1bzU1d25ablVWSFdJejhtZF8zVVU2LUI3eDRJQzJSVFVrRW1WS2g4VDc5cmEzZjM1RHFDdzQxQ2xJb1dvVlZpVEt0NHFtTVNSeWVKMldlWjZvRzR0ZEN6N2doYURvWHlpYTZ2Y3ZKR3VCamI2M1QxOG9lbUt2SjdobFpDSmJCUXJ6OF9PQw?oc=5)

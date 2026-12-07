@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Simoctocog alfa 的相關健康新聞報導。原適應症：治療與預防A型血友病(先天性第八凝血因子缺乏)病人的出血。預測適應症 9 個。"
 permalink: /news/simoctocog_alfa/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-07
 ---
 
 # Simoctocog alfa 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Simoctocog alfa 有什麼相關新聞？">
-<strong>Simoctocog alfa</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Simoctocog alfa</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/simoctocog-alfa/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [討論牆 | 敘利亞血友病男遭警毆打致死 官方逮捕7人誓言追責 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKaW95WVpZMGVmN3pISVF4RzVOR2VkN2pxbnlwMG1RMVJ3dThaVEVaS2tlRllRbTBvTnBJUjZCQlBOV1h2NjhneU5MSUVFN19Ocjk5NUdJUmhwWkZnWkU5clhHenU?oc=5)
+
+2026-12-03 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKaW95WVpZMGVmN3pISVF4RzVOR2VkN2pxbnlwMG1RMVJ3dThaVEVaS2tlRllRbTBvTnBJUjZCQlBOV1h2NjhneU5MSUVFN19Ocjk5NUdJUmhwWkZnWkU5clhHenU?oc=5)
+
+---
 
 ### [印度放行兩款血友病新藥後期臨床試驗 諾和諾德與輝瑞搶攻市場](https://news.google.com/rss/articles/CBMisgNBVV95cUxNdDhNSk9naGg1Zm1vRXlwV3g0cjhlbTJwNHVSNTJpa3FLVDRHMkl2clJBR29kT19RVjZhUDVVRmJEM3ctcllRSFhKZnRpOUltamF5MDRrelg0d1dZUnFtVkt2dXhjZnpKVGlVa1FXT0Nyak5YdzhpRzJ0ZnJPM3R1UVNZbV9nNF9MRXZiZjVSeXMzdTFPQkhfaDk4RXZyN190ajhRVUNMZXNsdkUxVE5ac3ZqZWhRaVFzY0pKdGpsZ0VPM2FRZmUtQVc5TGxwWS1hamRreEtwWnVBa0UtajBZWXJsckIzYVc0WVU0RFlqQW05TXhJUzc4anJUUUhaTEhPSlZ3LVdqQlp2M0lrV01tTkJZTjZmQklYcEE3RWZHbWNXSUV1Qk9EMFFxZ3llcVpwYlMyWXZ1MU83OEpTektJd1JmSmFjZ3YtQndtWkdlbUR4aXpoTkx1Uk1pTDY1YXhCTUttZGdOYnhpcThDeUFSVjBMRFVoTUhBYWpZbmxlSTNLRFRkb0RyWS0wOU41LVlvbzlUTXhRZXBDb01xNlI2dEJIZDFOUTBGYk9tSU9JOUxJdw?oc=5)
 

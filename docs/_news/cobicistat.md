@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cobicistat 的相關健康新聞報導。原適應症：感染第一型人類免疫缺乏病毒（HIV-1）（僅有複方許可證，無單方許可證）。預測適應症 3 個。"
 permalink: /news/cobicistat/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Cobicistat 相關新聞
@@ -124,7 +124,7 @@ last_modified_at: 2026-12-05
 
 <span class="news-basis">對應：「貓愛滋」→ 預測適應症「feline acquired immunodeficiency syndrome」（L5）</span>
 
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
 
 ---
 

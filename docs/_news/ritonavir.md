@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ritonavir 的相關健康新聞報導。原適應症：與其他抗反轉錄病毒藥物併用，治療曾接受抗病毒治療、對蛋白酶抑制劑產生抗藥性之 HIV-1 感染成人及...。預測適應症 3 個。"
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Ritonavir 相關新聞
@@ -124,7 +124,7 @@ last_modified_at: 2026-12-05
 
 <span class="news-basis">對應：「貓愛滋」→ 預測適應症「feline acquired immunodeficiency syndrome」（L2）</span>
 
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
 
 ---
 

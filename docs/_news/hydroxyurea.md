@@ -41,6 +41,46 @@ last_modified_at: 2026-12-07
 
 ## 相關新聞（50 則）
 
+### [美准血癌藥治狼瘡 76.7%病情改善](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZjduN2hQVDNSZS02QkYyVkllM21PVUY4OGg3cW96dUtDLW1KUVZPczFjUjZaTFRVdGNzTURwc21fQk1EdTNodlBSUUVkdkFDckE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZjduN2hQVDNSZS02QkYyVkllM21PVUY4OGg3cW96dUtDLW1KUVZPczFjUjZaTFRVdGNzTURwc21fQk1EdTNodlBSUUVkdkFDckE?oc=5)
+
+---
+
+### [越南網紅Dan Thy不敵血癌終年23歲 生前拍片紀錄抗癌歲月盼分享故事](https://news.google.com/rss/articles/CBMiUkFVX3lxTE83SDIwMUtfVVZkWl9qT1FCaDNnallBbFhhOEZJZlpvRmJuMWNtQUQ0b2dvRmNEdDQ5NHpJT2REWFFnbzZKal9KcnJ2UllXZG1EZGc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE83SDIwMUtfVVZkWl9qT1FCaDNnallBbFhhOEZJZlpvRmJuMWNtQUQ0b2dvRmNEdDQ5NHpJT2REWFFnbzZKal9KcnJ2UllXZG1EZGc?oc=5)
+
+---
+
+### [不敵病魔！千萬粉絲網紅抗血癌失敗病逝、得年23歲](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrRVpocE1PZGo3Z2Q5ZUtSMWdtR1BJQlMyTEljN0gyc1JhTWlwYU5SZlVHNEpsajVRV3gxamNjbG5IMkxSbHk2QUQ5X3lUNk1PbUNJ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrRVpocE1PZGo3Z2Q5ZUtSMWdtR1BJQlMyTEljN0gyc1JhTWlwYU5SZlVHNEpsajVRV3gxamNjbG5IMkxSbHk2QUQ5X3lUNk1PbUNJ?oc=5)
+
+---
+
+### [台灣球迷的驕傲！旅日名將陳大豐驚傳血癌病逝 享年51歲](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1TZWZ2bF9pRFUzVmVqaUo3WHhTR1ZJQWZ4RE83eGtjTlNQeDBaVW44VlFBMjRxalUtOEdrMC1kRHcyVnBBakE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1TZWZ2bF9pRFUzVmVqaUo3WHhTR1ZJQWZ4RE83eGtjTlNQeDBaVW44VlFBMjRxalUtOEdrMC1kRHcyVnBBakE?oc=5)
+
+---
+
 ### [熱門減肥藥能抗卵巢癌？專家示警：非治癌藥物](https://news.google.com/rss/articles/CBMib0FVX3lxTE1oREd2cmJ0Uk92UVdVYWJXMXBRaEdsLVplRkZ1Qzg5R3pmZXVURlpTZ1lybzhWREJITUdIZUVYYlI0STd6Q0J5YS1EOHBhdDVhcGd2MFpKc1ZPR0VMaWtIQm82ZHFjVFBsbVNLdXVmWQ?oc=5)
 
 2026-12-05 <span class="news-indication-tag">卵巢癌</span>
@@ -57,7 +97,7 @@ last_modified_at: 2026-12-07
 
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVkFVX3lxTE51alR0ZHZya0phY1FLbDFFUWNveVpPVnFaeDdpWW9QeWg3SkFwa3VqYXZVcHdtYjVfQ1pibHNaZVB1QW5pZ0R0eHljc1dSSDlhT1JKU2hR?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lSHVDdlJ3eEw3bXIxYVcyYWxDcFd0RmVFV3dVOXZjM041dTM0QUtlY1NDNF8yWW9sek5YVVJkOHJXbjFNVVJ4MHpwdjBtSVk5NHBVNUlGLUVkQQ?oc=5)
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVkFVX3lxTE51alR0ZHZya0phY1FLbDFFUWNveVpPVnFaeDdpWW9QeWg3SkFwa3VqYXZVcHdtYjVfQ1pibHNaZVB1QW5pZ0R0eHljc1dSSDlhT1JKU2hR?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1OamtkUUJhQ2FXQl9pQlNXWTcxSlNNTDQyaDl0STU5Rm11bjFYTnJZT0M3NDdEQTlORUlmMjJyUDFuWUJicFhtYnNDaFpYV09JUDlrOGlWSVo1UGEyV0xZTkpCZm04bFk0bXFxTnhR?oc=5)
-
----
-
-### [曾主持SHINee、RV見面會！韓諧星血癌病逝 享年45歲](https://news.google.com/rss/articles/CBMiWEFVX3lxTE81aXE0emZqV0FYWk9nWDUtTC1GbXlHZXdURUpCajAxN0d1RHRfVHVYRHB1c3NyS3E0Q2JxZ2hkUklJWjdodm52bkpZeGZqWVVZeHMyaGo4dXg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE81aXE0emZqV0FYWk9nWDUtTC1GbXlHZXdURUpCajAxN0d1RHRfVHVYRHB1c3NyS3E0Q2JxZ2hkUklJWjdodm52bkpZeGZqWVVZeHMyaGo4dXg?oc=5)
-
----
-
-### [身體警號｜5旬男臉色蒼白確診末期大腸癌！醫生示警臉部6大特徵=身體求救一個部位生無痛腫塊極危險- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMirwVBVV95cUxPQXBHbVNKNlFPbkV2MGF6Ym56RlFxckJJODhOUlZNcWRXSDdlanJJRDJXT0pBYThob3dORDBHMWNJM1BmN1NveGRpZzFEUUhUWGhiT1RmOGpBSk9VbHFxMFdzdmdmV3MxNnRvQjI1OTNLbE44N1preDc5TzYyTldWQlhQNGlOVWJlQ2dlZHo0bUlqM1VYUGtRbHhBNzRtWGF3WVlXSDBGRnUzSU1QLVhmTnBqNXB6VW45bW04Qkk1YlBpczllQ204Nk8wOXhSRUxVMGNHbFdoYjRtYlJVTUxwb1NtTXhuSzVzdEc0aG1uZEJYX2k5M3daVnlnRFlEX014Vm4xR2E3VnlkSnhkazdVMFZrUUU4amE2RVQ4cksxTENHNmlWY2pqMUVvRW1zcF9ZZV9nX0tkSVFIOXo5dU9SYzVvX0hhQThiY0dvelpmZXhYajVtN1hfVURQQ21WeGZsVHdiRTlmZGRZcFQ2UDlUTFJXTzJ1QjhFNTQ0dEh2bGhSUkRZS1A0cUYwOUN1R2xZeWk2SG1MeEdiT1VkN2lpdDRMc2E3QXpvM2xTR2l4WERwMUlBcDJGZWNUR0E2MFVsbDU2MXNIUnl4UEpvR2w4cnFmbTZMR05UVTZTUkc3RS0xU1BhWk95U05hRUVCTDd6b0o2RExXMkNQdEtmNWJSLTJObms5T3FPX3ZHODJpM3JDaXUzenh1b3p1bF9sbkVkQkYtTGVCMzJmMkE3dG1HOUFYcTRpRlY2RjdIZ2ZXdGxGTVhjTTg5ci15czB0Q0dEX3FPY0ZqMmlUbmwwSHR1RzJ4SGdySWxhc054dVVCQVpjX0JJeWMxYmNHUmdyMUp1MGl3QlVBcW1NTXVqdWg4cW01cno0RjVocWNITVQ1emlpRU5LTW9fS1B1ZExLZHM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
-
-來源: [myTV SUPER](https://news.google.com/rss/articles/CBMirwVBVV95cUxPQXBHbVNKNlFPbkV2MGF6Ym56RlFxckJJODhOUlZNcWRXSDdlanJJRDJXT0pBYThob3dORDBHMWNJM1BmN1NveGRpZzFEUUhUWGhiT1RmOGpBSk9VbHFxMFdzdmdmV3MxNnRvQjI1OTNLbE44N1preDc5TzYyTldWQlhQNGlOVWJlQ2dlZHo0bUlqM1VYUGtRbHhBNzRtWGF3WVlXSDBGRnUzSU1QLVhmTnBqNXB6VW45bW04Qkk1YlBpczllQ204Nk8wOXhSRUxVMGNHbFdoYjRtYlJVTUxwb1NtTXhuSzVzdEc0aG1uZEJYX2k5M3daVnlnRFlEX014Vm4xR2E3VnlkSnhkazdVMFZrUUU4amE2RVQ4cksxTENHNmlWY2pqMUVvRW1zcF9ZZV9nX0tkSVFIOXo5dU9SYzVvX0hhQThiY0dvelpmZXhYajVtN1hfVURQQ21WeGZsVHdiRTlmZGRZcFQ2UDlUTFJXTzJ1QjhFNTQ0dEh2bGhSUkRZS1A0cUYwOUN1R2xZeWk2SG1MeEdiT1VkN2lpdDRMc2E3QXpvM2xTR2l4WERwMUlBcDJGZWNUR0E2MFVsbDU2MXNIUnl4UEpvR2w4cnFmbTZMR05UVTZTUkc3RS0xU1BhWk95U05hRUVCTDd6b0o2RExXMkNQdEtmNWJSLTJObms5T3FPX3ZHODJpM3JDaXUzenh1b3p1bF9sbkVkQkYtTGVCMzJmMkE3dG1HOUFYcTRpRlY2RjdIZ2ZXdGxGTVhjTTg5ci15czB0Q0dEX3FPY0ZqMmlUbmwwSHR1RzJ4SGdySWxhc054dVVCQVpjX0JJeWMxYmNHUmdyMUp1MGl3QlVBcW1NTXVqdWg4cW01cno0RjVocWNITVQ1emlpRU5LTW9fS1B1ZExLZHM?oc=5)
-
----
-
-### [曾主持SHINee、Red Velvet見面會！金寶圭血癌病逝　享年45歲 - ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTEFVX3lxTE16eVl6Ri1vU3RUaEtReGtZOUdMMFc2YXh2aU1xWFZpbHYzem9NeDM2cV9YQldObGNMN0RvQU9yVWZDQUg1bjlCZk4yME_SAUxBVV95cUxNenlZekYtb1N0VGhLUXhrWTlHTDBXNmF4dmlNcVhWaWx2M3pvTXgzNnFfWEJXTmxjTDdEb0FPclVmQ0FINW45QmZOMjBP?oc=5)
-
-2026-12-01 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTEFVX3lxTE16eVl6Ri1vU3RUaEtReGtZOUdMMFc2YXh2aU1xWFZpbHYzem9NeDM2cV9YQldObGNMN0RvQU9yVWZDQUg1bjlCZk4yME_SAUxBVV95cUxNenlZekYtb1N0VGhLUXhrWTlHTDBXNmF4dmlNcVhWaWx2M3pvTXgzNnFfWEJXTmxjTDdEb0FPclVmQ0FINW45QmZOMjBP?oc=5)
-
----
-
-### [美國FDA單月核准6款抗癌新藥快速審查 涵蓋大腸癌與淋巴瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPQUVxc3REY0NPLTU0Z2l4eVlmR1pXZXJPbTh4VHpVM0lLVHlicWhsMXFNTmdaNXJTaHZySFE0SGdsckdIWUNFcjN3Q2E3eVk2T2xNTDBKMXNEOWlzMlJQUDBQc2ZIRGhDVW9iQW91dzc0Q25fRUxDVTZWWGs0d1Jmci1CT2IwZzE1dmhDZkFOSHY4LURESjB6UUVQamZaT091ZFgyM2p2eWRzUXE4cUxLenBkLV9aOWRNWDViY0FaQW1sZm11LTYydnZ4bF9qemtPcEtKWks5Ui10empvcnRIRHp2N1ZOdWVVd3JUbHJ5OFVkTDNzSFRhaXNDWVNlTnYzZnpYZHhhbWYxNE5pMm5FbkVZZlp5TngzLVFFVVE5QVFENUQ5WnAwdEZoWkZjbm5XTjJndlJ2V1hTWmp6X0dvMjc1VC15UlItdTRQdzE0Q2ZiMXVETnQzUU9hTURZdV9BMUJfN1VjdXA3OE9mSWc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">淋巴瘤</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPQUVxc3REY0NPLTU0Z2l4eVlmR1pXZXJPbTh4VHpVM0lLVHlicWhsMXFNTmdaNXJTaHZySFE0SGdsckdIWUNFcjN3Q2E3eVk2T2xNTDBKMXNEOWlzMlJQUDBQc2ZIRGhDVW9iQW91dzc0Q25fRUxDVTZWWGs0d1Jmci1CT2IwZzE1dmhDZkFOSHY4LURESjB6UUVQamZaT091ZFgyM2p2eWRzUXE4cUxLenBkLV9aOWRNWDViY0FaQW1sZm11LTYydnZ4bF9qemtPcEtKWks5Ui10empvcnRIRHp2N1ZOdWVVd3JUbHJ5OFVkTDNzSFRhaXNDWVNlTnYzZnpYZHhhbWYxNE5pMm5FbkVZZlp5TngzLVFFVVE5QVFENUQ5WnAwdEZoWkZjbm5XTjJndlJ2V1hTWmp6X0dvMjc1VC15UlItdTRQdzE0Q2ZiMXVETnQzUU9hTURZdV9BMUJfN1VjdXA3OE9mSWc?oc=5)
 
 ---
 

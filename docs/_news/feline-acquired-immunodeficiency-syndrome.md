@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "貓愛滋 (feline acquired immunodeficiency syndrome) 的相關健康新聞報導。9 則新聞、9 個相關藥物。"
 permalink: /news/feline-acquired-immunodeficiency-syndrome/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # 貓愛滋 (feline acquired immunodeficiency syndrome) 相關新聞
@@ -108,7 +108,7 @@ last_modified_at: 2026-12-05
 
 2026-12-01
 
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
 
 ---
 
