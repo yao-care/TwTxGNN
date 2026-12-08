@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "aspirin 的相關健康新聞報導。原適應症：退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）; 退燒、止痛(緩解頭痛、牙痛...。預測適應症 7 個。"
 permalink: /news/aspirin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # aspirin 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-07
 </div>
 
 ## 相關新聞（50 則）
+
+### [中國疫情進入高流行期 心梗腦梗猝死風險大](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNY0gyRFNwTEhPVGZzUEQ5SjF2Wnk4X1RtS1EzWXpRU19YQzVzcERzYVdXTXFubWhiT3ZKbEl2YnhFRl9DRnlnRHZzUHd2ME5uZ0pJTW0zZGFQYURwV2FRLdIBZkFVX3lxTE9xbE00aWgwMktfN3ZNdFNQTTVBM3hOQTVUWFVaRDJXcjRDbVdWT1ZxeGxndWctellpdEFzRUJUb19fZzE4RExKSWJCa0x6VU1ybjhlWS1iNS02NS12NEIyaW1SdHBWdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNY0gyRFNwTEhPVGZzUEQ5SjF2Wnk4X1RtS1EzWXpRU19YQzVzcERzYVdXTXFubWhiT3ZKbEl2YnhFRl9DRnlnRHZzUHd2ME5uZ0pJTW0zZGFQYURwV2FRLdIBZkFVX3lxTE9xbE00aWgwMktfN3ZNdFNQTTVBM3hOQTVUWFVaRDJXcjRDbVdWT1ZxeGxndWctellpdEFzRUJUb19fZzE4RExKSWJCa0x6VU1ybjhlWS1iNS02NS12NEIyaW1SdHBWdw?oc=5)
+
+---
 
 ### [有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
 
@@ -229,6 +239,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wbFNCT3BNdkN4YWVSbHpfbVpYQ1F2R2dDenh5VzZjZm5RRTlnaW1nUGUyYkxweThyMGwwSnN2MzNNb3lFQlhydWNSYzNBOHdSalJB?oc=5)
+
+---
+
+### [30歲工程師半身無力拖2天　就醫竟已「腦中風合併心肌梗塞」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KM0Z5RzdfaW0wazZVSkFJTTN4cVprc180cnhSVDZjYVdyS2dvQjIzVTNtVXF4MkZhTHpzaTRGdTJBSk5sb05UNjJZeXR3Wndm0gFPQVVfeXFMTkdTemhaQXRwaEFMNm9ad1dZNWVuTWxKOHNfbk1CQUh3bHJBcHZQTUx0LXR2STVCdkxTc3dlaG5uT0JuSnZtS0ljYmNINU0xMA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KM0Z5RzdfaW0wazZVSkFJTTN4cVprc180cnhSVDZjYVdyS2dvQjIzVTNtVXF4MkZhTHpzaTRGdTJBSk5sb05UNjJZeXR3Wndm0gFPQVVfeXFMTkdTemhaQXRwaEFMNm9ad1dZNWVuTWxKOHNfbk1CQUh3bHJBcHZQTUx0LXR2STVCdkxTc3dlaG5uT0JuSnZtS0ljYmNINU0xMA?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [華人今日網](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHblNBdWFEd2d5UDJENlpnMTRycHJja05faVpfYTRRR0lOMXA5LVJIREU3VHhDeWZNcE1sMFFsY3VtWHlfYkhBY1BJMW1UeTBXTElyTU51bUpoS3pkTU41NW1zcW1NQQ?oc=5)
-
----
-
-### [壞膽固醇過高無症狀 拖久恐心梗](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lZ0pyZTh3RXBZNTlJeGNsbGVSTUhOVWczR2IzS0oyQXRBZVB0MVFqM3VkUnBVYk9PbmhTSHhuMTBSTXB0YzdkZUttYkhaUGx6Qmc?oc=5)
-
-2026-11-25 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lZ0pyZTh3RXBZNTlJeGNsbGVSTUhOVWczR2IzS0oyQXRBZVB0MVFqM3VkUnBVYk9PbmhTSHhuMTBSTXB0YzdkZUttYkhaUGx6Qmc?oc=5)
-
----
-
-### [科學家追蹤超10萬人30年發現：心梗、卒中預警可提前30年](https://news.google.com/rss/articles/CBMiSEFVX3lxTE96MXBRS1hQS2hkaUNrd05uWkxpTlM0cFR1LXBvTzUyR1pwUldRdkpqMmNiSlBUenp3ZVRoMXp5T3hHYTFfNU9ycA?oc=5)
-
-2026-11-25 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [鉅亨號](https://news.google.com/rss/articles/CBMiSEFVX3lxTE96MXBRS1hQS2hkaUNrd05uWkxpTlM0cFR1LXBvTzUyR1pwUldRdkpqMmNiSlBUenp3ZVRoMXp5T3hHYTFfNU9ycA?oc=5)
 
 ---
 

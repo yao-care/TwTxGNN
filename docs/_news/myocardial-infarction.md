@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # 心梗 (myocardial infarction) 相關新聞
@@ -44,6 +44,14 @@ last_modified_at: 2026-12-07
 </div>
 
 ## 相關新聞（50 則）
+
+### [中國疫情進入高流行期 心梗腦梗猝死風險大](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNY0gyRFNwTEhPVGZzUEQ5SjF2Wnk4X1RtS1EzWXpRU19YQzVzcERzYVdXTXFubWhiT3ZKbEl2YnhFRl9DRnlnRHZzUHd2ME5uZ0pJTW0zZGFQYURwV2FRLdIBZkFVX3lxTE9xbE00aWgwMktfN3ZNdFNQTTVBM3hOQTVUWFVaRDJXcjRDbVdWT1ZxeGxndWctellpdEFzRUJUb19fZzE4RExKSWJCa0x6VU1ybjhlWS1iNS02NS12NEIyaW1SdHBWdw?oc=5)
+
+2026-12-08
+
+來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNY0gyRFNwTEhPVGZzUEQ5SjF2Wnk4X1RtS1EzWXpRU19YQzVzcERzYVdXTXFubWhiT3ZKbEl2YnhFRl9DRnlnRHZzUHd2ME5uZ0pJTW0zZGFQYURwV2FRLdIBZkFVX3lxTE9xbE00aWgwMktfN3ZNdFNQTTVBM3hOQTVUWFVaRDJXcjRDbVdWT1ZxeGxndWctellpdEFzRUJUb19fZzE4RExKSWJCa0x6VU1ybjhlWS1iNS02NS12NEIyaW1SdHBWdw?oc=5)
+
+---
 
 ### [有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
 
@@ -194,6 +202,14 @@ last_modified_at: 2026-12-07
 2026-12-03
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wbFNCT3BNdkN4YWVSbHpfbVpYQ1F2R2dDenh5VzZjZm5RRTlnaW1nUGUyYkxweThyMGwwSnN2MzNNb3lFQlhydWNSYzNBOHdSalJB?oc=5)
+
+---
+
+### [30歲工程師半身無力拖2天　就醫竟已「腦中風合併心肌梗塞」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KM0Z5RzdfaW0wazZVSkFJTTN4cVprc180cnhSVDZjYVdyS2dvQjIzVTNtVXF4MkZhTHpzaTRGdTJBSk5sb05UNjJZeXR3Wndm0gFPQVVfeXFMTkdTemhaQXRwaEFMNm9ad1dZNWVuTWxKOHNfbk1CQUh3bHJBcHZQTUx0LXR2STVCdkxTc3dlaG5uT0JuSnZtS0ljYmNINU0xMA?oc=5)
+
+2026-12-03
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KM0Z5RzdfaW0wazZVSkFJTTN4cVprc180cnhSVDZjYVdyS2dvQjIzVTNtVXF4MkZhTHpzaTRGdTJBSk5sb05UNjJZeXR3Wndm0gFPQVVfeXFMTkdTemhaQXRwaEFMNm9ad1dZNWVuTWxKOHNfbk1CQUh3bHJBcHZQTUx0LXR2STVCdkxTc3dlaG5uT0JuSnZtS0ljYmNINU0xMA?oc=5)
 
 ---
 
@@ -427,22 +443,6 @@ last_modified_at: 2026-12-07
 2026-11-25
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lZ0pyZTh3RXBZNTlJeGNsbGVSTUhOVWczR2IzS0oyQXRBZVB0MVFqM3VkUnBVYk9PbmhTSHhuMTBSTXB0YzdkZUttYkhaUGx6Qmc?oc=5)
-
----
-
-### [科學家追蹤超10萬人30年發現：心梗、卒中預警可提前30年](https://news.google.com/rss/articles/CBMiSEFVX3lxTE96MXBRS1hQS2hkaUNrd05uWkxpTlM0cFR1LXBvTzUyR1pwUldRdkpqMmNiSlBUenp3ZVRoMXp5T3hHYTFfNU9ycA?oc=5)
-
-2026-11-25
-
-來源: [鉅亨號](https://news.google.com/rss/articles/CBMiSEFVX3lxTE96MXBRS1hQS2hkaUNrd05uWkxpTlM0cFR1LXBvTzUyR1pwUldRdkpqMmNiSlBUenp3ZVRoMXp5T3hHYTFfNU9ycA?oc=5)
-
----
-
-### [秋冬流感威脅不容輕忽！ 高齡長者慎防肺炎、失能風險 醫師籲主動升級疫苗](https://news.google.com/rss/articles/CBMiywNBVV95cUxNTDhORDQzcmVmMW1RSVZjLUYtc2lCWVVnRUhtYUxnX3A2TzFUQmxCUnN2YUxHLTl6NVI2MWdxRUNxS1Q2cEs1emxzUC1EUXgtYTlmTXprSUlLaVdlNHdDQXRxcU9XRzNRY1htMmdRc0k0Zk5XbHFKa1pTSDI2Z1BfWmloOU9CQU91X0NZM2VMQXRQTXhNOHRDUWlWYUxqQUl1dHk5dmFPRV9Xa0ZZTGtrYkNlVXhLRWF3VnM0dmpiYnlkU3NjR3RNc08wSmx1dkQyUFlVanpJdXBCZ1N3YzUwX1REX0JaQURKNC16MklnUmFwNklfTUF6SktRRlhobFdkZ1p0bW42R0dOVGo4bFRnRkRtTktkRHh2a21DNi1ITnoxZEEtOVpQNkU5bk4zakZXUTJOenc1WFVNVUtPdGFFeGZLb3o3M0U4My10OUs2MkFDVTAwSTFyYUE2Y3A2LU5lT1ZaXzlaTFl2YkFkakZva182OGJFQ3J5bk1uaUd4amJDTnQwMHU3YlJ6OFhDM1pDREt1NXVRMlRzbkVjaXpoUHloeTFOWVhiUnhxTHlEcHZyN0Z2NXdFRGFoNUNZZDZVSUQxSTVXLUo2elk?oc=5)
-
-2026-11-19
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiywNBVV95cUxNTDhORDQzcmVmMW1RSVZjLUYtc2lCWVVnRUhtYUxnX3A2TzFUQmxCUnN2YUxHLTl6NVI2MWdxRUNxS1Q2cEs1emxzUC1EUXgtYTlmTXprSUlLaVdlNHdDQXRxcU9XRzNRY1htMmdRc0k0Zk5XbHFKa1pTSDI2Z1BfWmloOU9CQU91X0NZM2VMQXRQTXhNOHRDUWlWYUxqQUl1dHk5dmFPRV9Xa0ZZTGtrYkNlVXhLRWF3VnM0dmpiYnlkU3NjR3RNc08wSmx1dkQyUFlVanpJdXBCZ1N3YzUwX1REX0JaQURKNC16MklnUmFwNklfTUF6SktRRlhobFdkZ1p0bW42R0dOVGo4bFRnRkRtTktkRHh2a21DNi1ITnoxZEEtOVpQNkU5bk4zakZXUTJOenc1WFVNVUtPdGFFeGZLb3o3M0U4My10OUs2MkFDVTAwSTFyYUE2Y3A2LU5lT1ZaXzlaTFl2YkFkakZva182OGJFQ3J5bk1uaUd4amJDTnQwMHU3YlJ6OFhDM1pDREt1NXVRMlRzbkVjaXpoUHloeTFOWVhiUnhxTHlEcHZyN0Z2NXdFRGFoNUNZZDZVSUQxSTVXLUo2elk?oc=5)
 
 ---
 

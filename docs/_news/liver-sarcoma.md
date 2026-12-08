@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "肝腫瘤 (liver sarcoma) 相關新聞"
+title: "肝癌 (liver sarcoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肝腫瘤 (liver sarcoma) 的相關健康新聞報導。15 則新聞、2 個相關藥物。"
+description: "肝癌 (liver sarcoma) 的相關健康新聞報導。16 則新聞、2 個相關藥物。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
-# 肝腫瘤 (liver sarcoma) 相關新聞
+# 肝癌 (liver sarcoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="肝腫瘤 (liver sarcoma) 有什麼相關新聞？">
-<strong>肝腫瘤 (liver sarcoma)</strong> 目前有 <strong>15 則</strong>相關新聞報導，2 個相關藥物。
+<p class="key-answer" data-question="肝癌 (liver sarcoma) 有什麼相關新聞？">
+<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>16 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「肝腫瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「肝癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
+
+### [醫療室｜免疫治療近年起應用於肝癌 增加T細胞數量](https://news.google.com/rss/articles/CBMixAJBVV95cUxQZVRUZlJtOGlzQ3c1VFpXeDhLM2JEaTl3X1ltS0FwM2FRdUtXZ3lkUkpldGtjUTV5TVVpT0QxOGdUYWNIcTVVRmptbVRYZ0pOTjYyMDNZa0t5NVJnOENKa3R0T2JQZWdzdi01cFR6SXJvTkk1bmJIT0hTLTJzUHY1V0NScmd5bzBDN0Vwa05zUmdRZlpqUzNYblVoZnpWcjg4Z082XzZuVzNzM0VFRG96VERaZ19LZHZCeEk1UWlrN1RrakhtXzh2X1hEZVV6OXBMb2pWZ2ZiT2JuMXR2RlQxWXRadHo0cUFLRGFMbk9Ha21ZQmtCcmpHLVQwWXQxTnE4VVNzcDZmb2NyTURUTG4yeEVDQklJXzNTcHloaC16Sm92LWJQbmdzeWl0YkxRSzlGZ25YQ0hLUWN3MWNNQmRsRGE3TVU?oc=5)
+
+2026-12-07
+
+來源: [TVB](https://news.google.com/rss/articles/CBMixAJBVV95cUxQZVRUZlJtOGlzQ3c1VFpXeDhLM2JEaTl3X1ltS0FwM2FRdUtXZ3lkUkpldGtjUTV5TVVpT0QxOGdUYWNIcTVVRmptbVRYZ0pOTjYyMDNZa0t5NVJnOENKa3R0T2JQZWdzdi01cFR6SXJvTkk1bmJIT0hTLTJzUHY1V0NScmd5bzBDN0Vwa05zUmdRZlpqUzNYblVoZnpWcjg4Z082XzZuVzNzM0VFRG96VERaZ19LZHZCeEk1UWlrN1RrakhtXzh2X1hEZVV6OXBMb2pWZ2ZiT2JuMXR2RlQxWXRadHo0cUFLRGFMbk9Ha21ZQmtCcmpHLVQwWXQxTnE4VVNzcDZmb2NyTURUTG4yeEVDQklJXzNTcHloaC16Sm92LWJQbmdzeWl0YkxRSzlGZ25YQ0hLUWN3MWNNQmRsRGE3TVU?oc=5)
+
+---
 
 ### [B肝未追蹤慘了！他血尿就醫揪出「肝腎雙瘤」 肝腫瘤逾10公分](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUFhQQWpYeGNTcXJoMDZPN3pPNE1DaTZZUzBjRS14N0ZleFB0c3k0QkZ3cUJlTmhwNE1LWlVOak9aZjZBQ1NkTEk4d3FQQ2pMSmtpVlVLRkJpSl9pMDEwbUtWVnJncGxKV3lIa1VLR1g4UmlGV0tSY2x2aldibGtfQlI3Z1BaWXdjOGNocW9zdV9CdVJyVkxob1lJRHlFLUVxMUt0MklCVC1iWjNVbjRZeHUwZkJlaWdmLURYUXVqRmFndE01UmZzbE1qZS1lcTItLVJzZVVNdGtYNThiWTN5ZmstempWWUtqWjB2bm1yR0g5Q0NGcUViLXlwOXVBWjFhWENGMWRJc09yc2gyZkxhWVEzYUdLNjJSdHpzWVhSSWM1MzZybXhXMEVwVHhQek9FZ0VfMTduUERlNHpyckFnd3A3VGNfemd3QjNrR1B6Tl9mU0U4N2NTYWswUDN3MHNSaGxJRHJCb1hpRmxpRlg0?oc=5)
 

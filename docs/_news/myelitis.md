@@ -1,0 +1,55 @@
+---
+layout: default
+title: "脊髓炎 (myelitis) 相關新聞"
+parent: 📰 健康新聞
+nav_exclude: true
+description: "脊髓炎 (myelitis) 的相關健康新聞報導。1 則新聞、3 個相關藥物。"
+permalink: /news/myelitis/
+last_modified_at: 2026-12-08
+---
+
+# 脊髓炎 (myelitis) 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="脊髓炎 (myelitis) 有什麼相關新聞？">
+<strong>脊髓炎 (myelitis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，3 個相關藥物。
+</p>
+
+<div class="key-takeaway">
+本頁整合「脊髓炎」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+</div>
+
+<div class="related-drugs-card">
+<strong>預測適應症與此疾病相關的藥物</strong>
+<p>以下藥物的 AI 預測適應症包含此疾病；預測尚未經臨床驗證：</p>
+<ul>
+<li><a href="{{ '/drugs/safinamide/' | relative_url }}">safinamide</a></li>
+<li><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">Trihexyphenidyl</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>原適應症提及此疾病的藥物</strong>
+<p>以下藥物的原適應症文字提到此疾病；這是已有的用途，不是預測：</p>
+<ul>
+<li><a href="{{ '/drugs/ravulizumab/' | relative_url }}">ravulizumab</a></li>
+</ul>
+</div>
+
+## 相關新聞（1 則）
+
+### [討論牆 | 醫學突破為僵直性脊髓炎帶來希望 席琳·迪翁所患罕病露曙光 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xWnFFMkFwdkc1Z2NFZzF5ZE5Fd09oZldzX2MwajRvVkpaRE1Jem9tRlEzMkJBaUd0MmxTb2xTVDdVeWZTekhLeS1Bc192R2pWck1mNURtSHFqX2JBaE9qaGxrNHU?oc=5)
+
+2026-12-02
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xWnFFMkFwdkc1Z2NFZzF5ZE5Fd09oZldzX2MwajRvVkpaRE1Jem9tRlEzMkJBaUd0MmxTb2xTVDdVeWZTekhLeS1Bc192R2pWck1mNURtSHFqX2JBaE9qaGxrNHU?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>

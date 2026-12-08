@@ -3,9 +3,9 @@ layout: default
 title: "失眠 (insomnia (disease)) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia (disease)) 的相關健康新聞報導。20 則新聞、2 個相關藥物。"
+description: "失眠 (insomnia (disease)) 的相關健康新聞報導。21 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia (disease)) 有什麼相關新聞？">
-<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>20 則</strong>相關新聞報導，2 個相關藥物。
+<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>21 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（21 則）
+
+### [反覆腹脹痛跑遍各科都找不到病因？醫揭恐與長期壓力、失眠有關- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GS19WZExnekFWMFYzbU9vWF9vaEFUZHZVczJXZVZUc0NvQUR1YVlMc294cXBWY2hWVGNlRDJjM3JqemZ2S2ZpWW1GOWN4UjhnR21zMHNn?oc=5)
+
+2026-12-08
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GS19WZExnekFWMFYzbU9vWF9vaEFUZHZVczJXZVZUc0NvQUR1YVlMc294cXBWY2hWVGNlRDJjM3JqemZ2S2ZpWW1GOWN4UjhnR21zMHNn?oc=5)
+
+---
 
 ### [失眠10年睡不好！退休教授睡前「改吃1水果」 3個月後戒掉安眠藥](https://news.google.com/rss/articles/CBMiTEFVX3lxTFByTHlvU3dEblJlamk5M0R3M2FRVDNzaU9EVDYxNy1mWnpiU0VxU0MxeDMxUkF3SlFBWUJhS1pRNEYzWmtsVDJxU0NyLW4?oc=5)
 

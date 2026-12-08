@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Pemetrexed 有什麼相關新聞？">
-<strong>Pemetrexed</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Pemetrexed</strong> 目前有 <strong>41 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/pemetrexed/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（39 則）
+## 相關新聞（41 則）
+
+### [打新冠mRNA疫苗助攻肺癌免疫治療 研究：死亡風險降18% - LIFE 生活網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQX3dtZm1CY05PeEJUR0tIU2V6MVpncVFEdGJXWG80b0xKNHB5ZWVVS25TTnBvZVl0dzdLcWJKM2pXVDh1UFJFMTkzR2dvLWlRZlNXOEEwaExHWXZheUFtTzlYdmkzQlZ4R0x2cnNvX00yYTE3aU5tX1ZzUk9CNmV4U2hrUEFub01laExFMHZCZ21pWDZFeWdoaXUyZE12Mzlfd0RNU0hwd0hxZHNvVThyX0dzZDB2TUJ0dHdPRV9ZNWlXRGJ0M2RlbFRfWlp1bTdsSFFHR0JwMjJSNmM0eG1WY21IbTlYN0pyWmUxbG5fMVVLVU9HalJTMkd6bnJYM2NocjlqM3FWZndscEE3YWdZTld2QXR3RkUwSjg5eWgwc0pFTHhTRnVsbTNFTldqcWRCQjU1SWpWSkxabzY3WE1xYTNB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQX3dtZm1CY05PeEJUR0tIU2V6MVpncVFEdGJXWG80b0xKNHB5ZWVVS25TTnBvZVl0dzdLcWJKM2pXVDh1UFJFMTkzR2dvLWlRZlNXOEEwaExHWXZheUFtTzlYdmkzQlZ4R0x2cnNvX00yYTE3aU5tX1ZzUk9CNmV4U2hrUEFub01laExFMHZCZ21pWDZFeWdoaXUyZE12Mzlfd0RNU0hwd0hxZHNvVThyX0dzZDB2TUJ0dHdPRV9ZNWlXRGJ0M2RlbFRfWlp1bTdsSFFHR0JwMjJSNmM0eG1WY21IbTlYN0pyWmUxbG5fMVVLVU9HalJTMkd6bnJYM2NocjlqM3FWZndscEE3YWdZTld2QXR3RkUwSjg5eWgwc0pFTHhTRnVsbTNFTldqcWRCQjU1SWpWSkxabzY3WE1xYTNB?oc=5)
+
+---
 
 ### [免疫合併放化療現突破 肺癌二期試驗展現存活優勢](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQb2lvVjg4ekJhQmV6UUtpakVwVUdQRFZFeUtuYWc5NUczOHN0M3AzUVhRVXFwQURiQ2NpTEU2TW1OS0RYRTl1ckl5YkhCeHdfdHdVV2dhODNCS1BMaFlqck9PZ1BXeWdhbk5sdlAxZjFDdFg2QjZWb1ItaW40bWQzV25LM0xEbGhzc0I5UXhnZzdKaDVYaGRfRUpCZmNvaG5Lb2FwRnBaT0tuNUljWE01WVBYSVRUNFJ1OW9ncS02OWkxOVN2R3RSSkRHT2lUdVVzaF8tbVFnd2M0Yk5nUWVrd05lMkFCOXFPUDB2X2Y4MHoxQVMwbUVET1VXSnJQNHpqSERBcjFIb1hUcmtlbmVTejE3QXBPaUlKSjF5WUF6aGd4N29hUmtqRg?oc=5)
 
@@ -65,6 +75,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSDl6anZDZ1BYTTJmaW92Tjk2cWV6LWxqSzFWYXhfMU9qNFQwd0VtY1Rwa2phZkpmOUpKUW9jd1V1bzNPWGE2d3h4YktEMjVDQTNtb0FRTFRzNGZzbjJjTk15dVBYcUd0bzMxeEQxRXY3MFd2WkFjSXJ4allibE1lUUlZTjBRaTZFS20wMjZuc0NSV2g4Nnl0S1ZoaG5abEdHV2VCZ1h3WUxvNlpEdTBGM3FJSV9BQ2JRTFJMTVY2VVFVSFdGbFZQWVF0QTNpYjdMMEo2VDlOODZiZWE1YjF0d1J5ZEF5em4xZDY0cHFmTE1KRTNYdTVEQm50WllYRklhUGx3WGVQYWhQTlF1NWhnNnI4VWRibXNCSFRpb2lFQkZWSDBZNGt6bg?oc=5)
+
+---
+
+### [乳房攝影結合AI揪癌最準 肺癌術後持續CT追蹤助降死亡率 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOM0ZGRDdaSTBtZFZUYjZldzQ3UWppSFlyU1k3djdfVmZnbHFLOXBFdnV3WGF6ZHJzS3l0dEhCeGphMDJnU2ZNVjhON01Oa3UxSWdVYU1oLTI0bm5nTnoxUGdjdmtfcWgwSWFjWHZISUJYUEljNkRxeF9vRHBvNlVwZXdnbjNsN0ZldHAwclJ6UHNMQmdvdHFCcmJhZlEzUGVUVTdzSEoxbkR5X1o0b040Y1NNaUVyaERkUzY2ZEFWemt3R3BTM1MtOTgyV1V3VFl3bFB1aTc5QlZ5R2ZPbnVWWHFsUG5BTklkZldQM1JJUDlRMWNweEpfMG5wR3dnSTdnbTVka3ZoT05ab3dseHIycFA0bnhTdFZwZ214b1llNk0wN3k5dlpPLXBheURyczU4SzVZSzJoMTN2MU52Zjh1NUdLXy1UbDdrVURfcXVsdEt6M2ZIWENzcHVoNUExNGxkTUE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOM0ZGRDdaSTBtZFZUYjZldzQ3UWppSFlyU1k3djdfVmZnbHFLOXBFdnV3WGF6ZHJzS3l0dEhCeGphMDJnU2ZNVjhON01Oa3UxSWdVYU1oLTI0bm5nTnoxUGdjdmtfcWgwSWFjWHZISUJYUEljNkRxeF9vRHBvNlVwZXdnbjNsN0ZldHAwclJ6UHNMQmdvdHFCcmJhZlEzUGVUVTdzSEoxbkR5X1o0b040Y1NNaUVyaERkUzY2ZEFWemt3R3BTM1MtOTgyV1V3VFl3bFB1aTc5QlZ5R2ZPbnVWWHFsUG5BTklkZldQM1JJUDlRMWNweEpfMG5wR3dnSTdnbTVka3ZoT05ab3dseHIycFA0bnhTdFZwZ214b1llNk0wN3k5dlpPLXBheURyczU4SzVZSzJoMTN2MU52Zjh1NUdLXy1UbDdrVURfcXVsdEt6M2ZIWENzcHVoNUExNGxkTUE?oc=5)
 
 ---
 

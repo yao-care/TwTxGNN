@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pravastatin 的相關健康新聞報導。原適應症：高脂血症、家族性高膽固醇血症。; 1.高血脂症：對於原發性高膽固醇血症及合併高膽固醇血症與高三酸甘油...。預測適應症 6 個。"
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Pravastatin 相關新聞
@@ -40,6 +40,26 @@ last_modified_at: 2026-12-07
 </div>
 
 ## 相關新聞（50 則）
+
+### [回應網傳人類免疫缺乏病毒感染者捐血貼文 疾病管制署表示相關訊息將依法移送法辦 並澄清我國捐血已具多重安全把關機制](https://www.mohw.gov.tw/cp-16-88718-1.html)
+
+2026-12-08 <span class="news-indication-tag">人類免疫缺乏病毒感染</span>
+
+<span class="news-basis">對應：「人類免疫缺乏病毒感染」→ 預測適應症「HIV 感染 (HIV infectious disease)」（L2）</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88718-1.html)
+
+---
+
+### [中國疫情進入高流行期 心梗腦梗猝死風險大](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNY0gyRFNwTEhPVGZzUEQ5SjF2Wnk4X1RtS1EzWXpRU19YQzVzcERzYVdXTXFubWhiT3ZKbEl2YnhFRl9DRnlnRHZzUHd2ME5uZ0pJTW0zZGFQYURwV2FRLdIBZkFVX3lxTE9xbE00aWgwMktfN3ZNdFNQTTVBM3hOQTVUWFVaRDJXcjRDbVdWT1ZxeGxndWctellpdEFzRUJUb19fZzE4RExKSWJCa0x6VU1ybjhlWS1iNS02NS12NEIyaW1SdHBWdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNY0gyRFNwTEhPVGZzUEQ5SjF2Wnk4X1RtS1EzWXpRU19YQzVzcERzYVdXTXFubWhiT3ZKbEl2YnhFRl9DRnlnRHZzUHd2ME5uZ0pJTW0zZGFQYURwV2FRLdIBZkFVX3lxTE9xbE00aWgwMktfN3ZNdFNQTTVBM3hOQTVUWFVaRDJXcjRDbVdWT1ZxeGxndWctellpdEFzRUJUb19fZzE4RExKSWJCa0x6VU1ybjhlWS1iNS02NS12NEIyaW1SdHBWdw?oc=5)
+
+---
 
 ### [有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍](https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5)
 
@@ -228,6 +248,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wbFNCT3BNdkN4YWVSbHpfbVpYQ1F2R2dDenh5VzZjZm5RRTlnaW1nUGUyYkxweThyMGwwSnN2MzNNb3lFQlhydWNSYzNBOHdSalJB?oc=5)
+
+---
+
+### [30歲工程師半身無力拖2天　就醫竟已「腦中風合併心肌梗塞」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KM0Z5RzdfaW0wazZVSkFJTTN4cVprc180cnhSVDZjYVdyS2dvQjIzVTNtVXF4MkZhTHpzaTRGdTJBSk5sb05UNjJZeXR3Wndm0gFPQVVfeXFMTkdTemhaQXRwaEFMNm9ad1dZNWVuTWxKOHNfbk1CQUh3bHJBcHZQTUx0LXR2STVCdkxTc3dlaG5uT0JuSnZtS0ljYmNINU0xMA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KM0Z5RzdfaW0wazZVSkFJTTN4cVprc180cnhSVDZjYVdyS2dvQjIzVTNtVXF4MkZhTHpzaTRGdTJBSk5sb05UNjJZeXR3Wndm0gFPQVVfeXFMTkdTemhaQXRwaEFMNm9ad1dZNWVuTWxKOHNfbk1CQUh3bHJBcHZQTUx0LXR2STVCdkxTc3dlaG5uT0JuSnZtS0ljYmNINU0xMA?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
-
----
-
-### [討論牆 | 被警告五年內一定心臟病發 這位奶奶游泳找回健康還愛玩滑水道 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE8wbTIwZkJ0b3NUOVdtaWtkNE41bXMxSlliMm44bFc1V0V0cVBTempZaXJ6X2VwUEc5SFNSdkFVUG9CdFItRDZJX0RvTmJVeDRaOHdVSC1nZzN5MTNvMmNZcmtvQzVhbjdTNGFBWTg1OVk3RXE2RTdvUA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE8wbTIwZkJ0b3NUOVdtaWtkNE41bXMxSlliMm44bFc1V0V0cVBTempZaXJ6X2VwUEc5SFNSdkFVUG9CdFItRDZJX0RvTmJVeDRaOHdVSC1nZzN5MTNvMmNZcmtvQzVhbjdTNGFBWTg1OVk3RXE2RTdvUA?oc=5)
-
----
-
-### [吉林女救命藥遭鄰居偷走 癲癇心臟病發獲民警孭落樓送院保命](https://news.google.com/rss/articles/CBMiuwNBVV95cUxOYkU5REZzcU1sQUZLeTJSdEMyOGl6LXJWWlBhenl1Zi13TlZFX2hlbU1CRkV6d29EMEZOZ2RwZ3NsSlVQWjRxX1ZpU0hvbEE1Y2JBMGc5ZDRnLVg5UDA0Z0JjdHlBc0lSMFhrWkJTX041YnQ1N1M2NzNuUE9DLUJvTDZOY1dHc1lvMGlpaXRhSzFNOU9DVWhsYjVvQ2hRaENpdENWYzVSVzZYdlBwQnFWamtwdnVwWEp5MUJzQ214QkhYazB2UkRfWHNZWGJ4NEl3NkFHd1FHd0k3ZC1jWHkwZEVsaFA5alhhbk1xb0MzSERNZktrcEpzX3RkRzJVNG0xYVMtNE9OeUxraTZjS2o3SWdEOVg4NWd4SmRoWWl5Q2JUeFp0S0dQakx4Z2YwZjhhQVptOGctUGMtUzRtb2llc3hCUjItYnc1QmdFa3JKZ3kzdUpYbE1NQnRQZm1GLU95VXhWWFVhcEN1UXlydDduVDd0dnhmVFlIOUp5cmc4R2FJVnNUVUxpUnp4b1M1YXR0dm4yS1ZmR1RsdFZ2elFVWUlqbmExbHNRZEg2R2F6R2ppZHpjNVhwWUFNcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心臟病發</span> <span class="news-indication-tag">癲癇</span>
-
-<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiuwNBVV95cUxOYkU5REZzcU1sQUZLeTJSdEMyOGl6LXJWWlBhenl1Zi13TlZFX2hlbU1CRkV6d29EMEZOZ2RwZ3NsSlVQWjRxX1ZpU0hvbEE1Y2JBMGc5ZDRnLVg5UDA0Z0JjdHlBc0lSMFhrWkJTX041YnQ1N1M2NzNuUE9DLUJvTDZOY1dHc1lvMGlpaXRhSzFNOU9DVWhsYjVvQ2hRaENpdENWYzVSVzZYdlBwQnFWamtwdnVwWEp5MUJzQ214QkhYazB2UkRfWHNZWGJ4NEl3NkFHd1FHd0k3ZC1jWHkwZEVsaFA5alhhbk1xb0MzSERNZktrcEpzX3RkRzJVNG0xYVMtNE9OeUxraTZjS2o3SWdEOVg4NWd4SmRoWWl5Q2JUeFp0S0dQakx4Z2YwZjhhQVptOGctUGMtUzRtb2llc3hCUjItYnc1QmdFa3JKZ3kzdUpYbE1NQnRQZm1GLU95VXhWWFVhcEN1UXlydDduVDd0dnhmVFlIOUp5cmc4R2FJVnNUVUxpUnp4b1M1YXR0dm4yS1ZmR1RsdFZ2elFVWUlqbmExbHNRZEg2R2F6R2ppZHpjNVhwWUFNcw?oc=5)
-
----
-
-### [醫療室｜心肌梗塞往往毫無預兆 及時急救可救命](https://news.google.com/rss/articles/CBMitwJBVV95cUxObFNqUXpDRjJ1ZmJtYU5PRGhTUkk5SjA0d3pzOU5nMjdtTzd5WGF3dHBQajAyLTk5MGx2TUtzV0h5b0IyN05HdFFfbzNQaDBMdHUxcDNVOFJvbl9vRlVzTnp1WTJnMTk0eHZBUUNub19BZWd3ZHd6MkRnOGVjRmJpVTAxTzctU1Y0Sm9YVjJfc09VaTg4VV9JZEUySUdadjdvVE1KRzE1ZE9pNllfbUFaSEg0NUx2aVBJZGdxZkJYRlpmRmZ2bGhiRUtyR0VWN0M1T3dKTVN2dTBaYXAwOUFtNUhndmZzUW93VnIwMTI4dWM1bFpsZlBELVdBSmVvTnhBV3l0MGhUckNXUXhkd3RQRzFBc2RrOXd6YXVsNGdKWUR2d2VLNlowaWY1SXJwYmdDZkxTNGlLbw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [TVB](https://news.google.com/rss/articles/CBMitwJBVV95cUxObFNqUXpDRjJ1ZmJtYU5PRGhTUkk5SjA0d3pzOU5nMjdtTzd5WGF3dHBQajAyLTk5MGx2TUtzV0h5b0IyN05HdFFfbzNQaDBMdHUxcDNVOFJvbl9vRlVzTnp1WTJnMTk0eHZBUUNub19BZWd3ZHd6MkRnOGVjRmJpVTAxTzctU1Y0Sm9YVjJfc09VaTg4VV9JZEUySUdadjdvVE1KRzE1ZE9pNllfbUFaSEg0NUx2aVBJZGdxZkJYRlpmRmZ2bGhiRUtyR0VWN0M1T3dKTVN2dTBaYXAwOUFtNUhndmZzUW93VnIwMTI4dWM1bFpsZlBELVdBSmVvTnhBV3l0MGhUckNXUXhkd3RQRzFBc2RrOXd6YXVsNGdKWUR2d2VLNlowaWY1SXJwYmdDZkxTNGlLbw?oc=5)
 
 ---
 

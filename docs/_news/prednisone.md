@@ -44,6 +44,16 @@ last_modified_at: 2026-12-08
 
 ## 相關新聞（50 則）
 
+### [印度高齡關節炎患者破千萬 機器人輔助手術精準度成新解方](https://news.google.com/rss/articles/CBMivgJBVV95cUxOXzBKSG5ONEs1dmxFbU1zQklLQ2ZCaGFnMlFzTXVFZlpEaV9PeGU5VTdjZVV6T3VDSFlGb2JEdE1NZmM5TVRseVpjekp1aXdxMTh1cDRfNGdyaXVXOFBoY1dsZGxmM0dNZ0RDQUREdUc1VC1JWmhjazlRVEdoWk5YWDAyVVRqTXNhU3JDbnZWenlOT3dKN1VsdmNmTU83YnBJMzA0X3hmTk5rbEdMOTZIRzF1S3ZCVk43QTZVMFBrTGY1WWhaaE9EYWhhd3NydVA4YzF6M0xicjFVd0pRdUFFRE9fQ0RXblVjckk2cWRwU1ItTUxuQURTT0kyeVRMZzVjT0Q4c0dQd3BUT0lIalhDbFNscXJXNWF3WDhmVVJNNnpTSGlkYVg1M01TNmNBbDNLMEJrTFdxc2tnTUZVR1E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxOXzBKSG5ONEs1dmxFbU1zQklLQ2ZCaGFnMlFzTXVFZlpEaV9PeGU5VTdjZVV6T3VDSFlGb2JEdE1NZmM5TVRseVpjekp1aXdxMTh1cDRfNGdyaXVXOFBoY1dsZGxmM0dNZ0RDQUREdUc1VC1JWmhjazlRVEdoWk5YWDAyVVRqTXNhU3JDbnZWenlOT3dKN1VsdmNmTU83YnBJMzA0X3hmTk5rbEdMOTZIRzF1S3ZCVk43QTZVMFBrTGY1WWhaaE9EYWhhd3NydVA4YzF6M0xicjFVd0pRdUFFRE9fQ0RXblVjckk2cWRwU1ItTUxuQURTT0kyeVRMZzVjT0Q4c0dQd3BUT0lIalhDbFNscXJXNWF3WDhmVVJNNnpTSGlkYVg1M01TNmNBbDNLMEJrTFdxc2tnTUZVR1E?oc=5)
+
+---
+
 ### [Kolon TissueGene 膝關節炎細胞基因治療劑TG-C 美國三期臨床連兩敗，股價跌停鎖死8,880 韓元 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5vWVNLZFFZTDIyREs0bTZQenpJZU16UWhnbldnaUdWQVB6aVZSSUE5b01uT0o1MGU1SERnN1J0dGRMWHcxS1plNDRaWlJLcERZYVRiLTNxSzlmM0JwakxiQWh5cEpkZE00UHA1S2ViMkFjbFYzSHpwZmZR?oc=5)
 
 2026-12-07 <span class="news-indication-tag">關節炎</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「風濕」→ 原適應症</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SamNRU2NZSVZvQVpQaGN2VS1iVmo2SnJxcEZMbExaZDVuQ0l0bTNDYktIZE95UHZoX0ZHNEVKZlF0SDJwZERfS0hyMTB4QmxOa3VlNFBybUdKSkduR2dHcE1B?oc=5)
-
----
-
-### [12/1起健保擴大7疾病用藥給付！僵直性脊椎炎放寬門檻、乾癬取消半年換藥限制 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMF8yZnFoZkVrZDVFRElqbHRBbXRzWmRqNUgycnZfNE10Smh4dE9VWlVVVjNQb3Atd3UwYlc3UllZbEhoX0ZDTnFvZHBuLW1OWHAw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">僵直性脊椎炎</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMF8yZnFoZkVrZDVFRElqbHRBbXRzWmRqNUgycnZfNE10Smh4dE9VWlVVVjNQb3Atd3UwYlc3UllZbEhoX0ZDTnFvZHBuLW1OWHAw?oc=5)
 
 ---
 

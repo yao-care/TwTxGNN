@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腎臟癌 (clear cell renal carcinoma) 相關新聞"
+title: "腎癌 (clear cell renal carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎臟癌 (clear cell renal carcinoma) 的相關健康新聞報導。10 則新聞、6 個相關藥物。"
+description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。17 則新聞、6 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-08
 ---
 
-# 腎臟癌 (clear cell renal carcinoma) 相關新聞
+# 腎癌 (clear cell renal carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腎臟癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎臟癌 (clear cell renal carcinoma)</strong> 目前有 <strong>10 則</strong>相關新聞報導，6 個相關藥物。
+<p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
+<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>17 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腎臟癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腎癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,55 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（17 則）
+
+### [腎癌早期近9成沒症狀！AI判讀免顯影劑CT 13例確診全辨識](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U0x4ZmhNTGVKTjRfN2sxYTFic2luRGRvb3htTmJRRmRkc2RUcW1UNXg3eGplU01ianR1Rm1URDdHSjc0WDFoTkhYTzVGZXBDZ3ZvR1Z3N29XNG1hZUNMNElCemU?oc=5)
+
+2026-12-07
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U0x4ZmhNTGVKTjRfN2sxYTFic2luRGRvb3htTmJRRmRkc2RUcW1UNXg3eGplU01ianR1Rm1URDdHSjc0WDFoTkhYTzVGZXBDZ3ZvR1Z3N29XNG1hZUNMNElCemU?oc=5)
+
+---
+
+### [沒有血尿、沒有腰痛，竟已罹患腎臟癌！健康檢查揪出3.8公分腫瘤！](https://news.google.com/rss/articles/CBMihwNBVV95cUxOSXdOUUpmelhCX2o1bEZIYV80eS1BSDU0OTMzQ1U0ZXZBVWpfZ1M2dV8yRmtIcG9rbnh2aHFIeHlEWXRXVkp0c1Nob3JPMk1XZDRzNWs1QWR5M1EtWFFHTlZOZFZZY0hXM3hURnJ5a1BNczExaEpIYzZtWEJMQ21RckpHM0QzSVg0Q2FZYVZhNEJaemNidHdtS09xYW1TNE41aGtvV1d6ODlWOTZsSjcxOS1ubnBBWVNSS2FDUFhPaFNJaTBja2tlS1NBcUgyTDZNZjZYZlh5ZWRkazV0eDhqQklwRHQxckZhd1A4UHE1aGVOd09hd1IxQlZfNGxET3lwZ1QtdzZWNHdJUWI0R3Y3OUIzbmMwT3BjSU81TkYxMGN6NDdsdXFFTjBicldId1pCdEZmVWo5b1FLVFQwYWxBak5SdGktVXBlM3VRQTY5T1FvZ2F5LUkxQlJFeXozb1dPc2VZLXVFeVY1Y2F3clN5dDZ1N1B4RHp1djQ3LTFtS1pPS2RqYVNJ?oc=5)
+
+2026-12-07
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMihwNBVV95cUxOSXdOUUpmelhCX2o1bEZIYV80eS1BSDU0OTMzQ1U0ZXZBVWpfZ1M2dV8yRmtIcG9rbnh2aHFIeHlEWXRXVkp0c1Nob3JPMk1XZDRzNWs1QWR5M1EtWFFHTlZOZFZZY0hXM3hURnJ5a1BNczExaEpIYzZtWEJMQ21RckpHM0QzSVg0Q2FZYVZhNEJaemNidHdtS09xYW1TNE41aGtvV1d6ODlWOTZsSjcxOS1ubnBBWVNSS2FDUFhPaFNJaTBja2tlS1NBcUgyTDZNZjZYZlh5ZWRkazV0eDhqQklwRHQxckZhd1A4UHE1aGVOd09hd1IxQlZfNGxET3lwZ1QtdzZWNHdJUWI0R3Y3OUIzbmMwT3BjSU81TkYxMGN6NDdsdXFFTjBicldId1pCdEZmVWo5b1FLVFQwYWxBak5SdGktVXBlM3VRQTY5T1FvZ2F5LUkxQlJFeXozb1dPc2VZLXVFeVY1Y2F3clN5dDZ1N1B4RHp1djQ3LTFtS1pPS2RqYVNJ?oc=5)
+
+---
+
+### [晚期腎細胞癌一線治療 專家提出醫病溝通三大關鍵提問](https://news.google.com/rss/articles/CBMiswJBVV95cUxNUEpLVWZrQlpZbFhUM0VkVWZzbE13MkZzVEhSV1ZySG90aVpOaU96cHNHOXYxU1NGZjVXRkl2MzVGRTZkZWtSYnlZdUMwZzhWNDdkbkFmMlhtLWlzT3VycFA2TjIwamVGaWxPMUE3akVFOHBPMlVYajR3dzFJQjFiR0ROMHVla2ZnUTV6QUxUeG1yMjYyNlVnRW4yeWxiWnAwS1JGbjEyWmVGTnVFX1QtQTAzRWxQTExRX3FaNU5LaXN3bjIzbGhTQ01qS3VuMU9rNHZmdnNhbWMtZVdDY0loTU9MeHJ4VG1rWHJaT2Z6eVo3Q3hveFl6UkRIR2lGMnEtMnhpMkdLRFhKRXhaclRPaGQ0d29LU01LR191RWxFUGZrODNweldHdjlaVHRTOUxkVDlZ?oc=5)
+
+2026-12-07
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiswJBVV95cUxNUEpLVWZrQlpZbFhUM0VkVWZzbE13MkZzVEhSV1ZySG90aVpOaU96cHNHOXYxU1NGZjVXRkl2MzVGRTZkZWtSYnlZdUMwZzhWNDdkbkFmMlhtLWlzT3VycFA2TjIwamVGaWxPMUE3akVFOHBPMlVYajR3dzFJQjFiR0ROMHVla2ZnUTV6QUxUeG1yMjYyNlVnRW4yeWxiWnAwS1JGbjEyWmVGTnVFX1QtQTAzRWxQTExRX3FaNU5LaXN3bjIzbGhTQ01qS3VuMU9rNHZmdnNhbWMtZVdDY0loTU9MeHJ4VG1rWHJaT2Z6eVo3Q3hveFl6UkRIR2lGMnEtMnhpMkdLRFhKRXhaclRPaGQ0d29LU01LR191RWxFUGZrODNweldHdjlaVHRTOUxkVDlZ?oc=5)
+
+---
+
+### [家裡有這2種衣服快檢查！專家曝「很常驗出致癌物、增加膀胱癌、腎癌風險」： 洗再多次也洗不掉| 王浩三| 風生活](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSHhPbTZ6eW9zWkQzT01BRkZoR2dTVWpIbmhyeTFPU2hYQXBZbklvWGNCcGljS1BFbmVxNkxIM2E5OGlNRzZUcjRzUC1YQQ?oc=5)
+
+2026-12-05
+
+來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSHhPbTZ6eW9zWkQzT01BRkZoR2dTVWpIbmhyeTFPU2hYQXBZbklvWGNCcGljS1BFbmVxNkxIM2E5OGlNRzZUcjRzUC1YQQ?oc=5)
+
+---
+
+### [劍橋大學研發腎癌 AI 檢測工具 免顯影劑揪出全數早期腫瘤](https://news.google.com/rss/articles/CBMiugJBVV95cUxQWmZyZFd5WnVHaVdCbGVEenlNMklybkFzdDlrb05hdXoxRkk3X3ZxOWd6VXFYZUkwTGVoN0p2eUY0dGFmNUc1VXNndTZWUHJxcHJmQzh6TUE4WEN0ZF8xVV9BeEpiYmFONHpnQmFrV0tQMXNtdWFWRjB6S3FvU2EyUHlFMW5qbEhUM2FFQWt5cjZ4VHhPTmhJU09rYlRIYXFoTUNNcEZOYUxXLXNDVXI3UGlobU9ETVAxdFl5T2pld0otZ0c3OEpNZUNjREVDYTd0RWMydnE5d0xab1RkNVBxTDhsekVhZzd3WmtqQkJDRkdLZUZ5cHJ0elRmMEVIeDRIVHd2U0J3eWR4TzVkMjh0T3B3dWVjSnJZRUJtMy1GdEpobXBMYko0dF8tTm5FMUZpVmZEQTBzb1lBUQ?oc=5)
+
+2026-12-05
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiugJBVV95cUxQWmZyZFd5WnVHaVdCbGVEenlNMklybkFzdDlrb05hdXoxRkk3X3ZxOWd6VXFYZUkwTGVoN0p2eUY0dGFmNUc1VXNndTZWUHJxcHJmQzh6TUE4WEN0ZF8xVV9BeEpiYmFONHpnQmFrV0tQMXNtdWFWRjB6S3FvU2EyUHlFMW5qbEhUM2FFQWt5cjZ4VHhPTmhJU09rYlRIYXFoTUNNcEZOYUxXLXNDVXI3UGlobU9ETVAxdFl5T2pld0otZ0c3OEpNZUNjREVDYTd0RWMydnE5d0xab1RkNVBxTDhsekVhZzd3WmtqQkJDRkdLZUZ5cHJ0elRmMEVIeDRIVHd2U0J3eWR4TzVkMjh0T3B3dWVjSnJZRUJtMy1GdEpobXBMYko0dF8tTm5FMUZpVmZEQTBzb1lBUQ?oc=5)
+
+---
+
+### [機械臂新技術 腎癌患者佳音 保留半個腎臟 續享健康生活](https://news.google.com/rss/articles/CBMiygRBVV95cUxNZ2FXMEdwOUtUdUFKNS1BZ09BWHdidFdoei1kdGdPSUNfU0pjY1VWZUVDNHZrS00tSjlNaHIzQVoxZ3F5MFc5YWVGTHZ3XzkwTVgwSzlaWC1MZEtuU1ZHMnhGRDBiZFZyYktiU3ZSRThJaWtFbkcwRmxUSHE4MV9rSlZPcU12QUd4d3lvaGpfWGZXSnRsN0pibDFTWlF1MWw2TkpMSHYtLUxWR0ZUaFZlRW1Da01id1hrWXNpZjBsSzVOWGFqQzQ5c1pwbURfSVhBZ0FZVFlBUXNaY05vQkhQRVUzZnA5cHBDMEtRenlQdVZXQW5kZGUtTGl1QUNFOG50V3hfUzgzVmpJY1JmYl94TU9vLXducmJsVEY4UlhxTlViZXFQaDhoSjJtMkdzWk55dkhGbzZwOFdkQVZnRHA4Q1FjNU5qSXQ5RVN1NmdOMlJaN1VLbEhlbVBHU3AxWWJJWGZtQXNCZ1gyMDh5djF0TnFuVkxNQnIxd05sanlHc3RlRGhqd1E1aUZxUW1sMllEMWR4WkJQSmZkZnNUSUhGTGJRUWVaenJud0lpbFBCMkpuSXhRVDJabTlUVDdRcnBqUGZraXhzWjVIWmVGTkJGMGpOMVZUbl92ZTVlbzNjYlhsUEY4UHdrYjVrM1VGLTdXRjliWjlrZWxCbTFtNlNrRXlEOGVwQS0yTEpFMENCQWx2OE50dUgtcGFadDdYdlIwb2VNOVd0d3JCWHV3LXJGdjVVdEl5eU1IbUV0d0xNUC1oR0I4Wll1VkV3?oc=5)
+
+2026-12-02
+
+來源: [信報網站](https://news.google.com/rss/articles/CBMiygRBVV95cUxNZ2FXMEdwOUtUdUFKNS1BZ09BWHdidFdoei1kdGdPSUNfU0pjY1VWZUVDNHZrS00tSjlNaHIzQVoxZ3F5MFc5YWVGTHZ3XzkwTVgwSzlaWC1MZEtuU1ZHMnhGRDBiZFZyYktiU3ZSRThJaWtFbkcwRmxUSHE4MV9rSlZPcU12QUd4d3lvaGpfWGZXSnRsN0pibDFTWlF1MWw2TkpMSHYtLUxWR0ZUaFZlRW1Da01id1hrWXNpZjBsSzVOWGFqQzQ5c1pwbURfSVhBZ0FZVFlBUXNaY05vQkhQRVUzZnA5cHBDMEtRenlQdVZXQW5kZGUtTGl1QUNFOG50V3hfUzgzVmpJY1JmYl94TU9vLXducmJsVEY4UlhxTlViZXFQaDhoSjJtMkdzWk55dkhGbzZwOFdkQVZnRHA4Q1FjNU5qSXQ5RVN1NmdOMlJaN1VLbEhlbVBHU3AxWWJJWGZtQXNCZ1gyMDh5djF0TnFuVkxNQnIxd05sanlHc3RlRGhqd1E1aUZxUW1sMllEMWR4WkJQSmZkZnNUSUhGTGJRUWVaenJud0lpbFBCMkpuSXhRVDJabTlUVDdRcnBqUGZraXhzWjVIWmVGTkJGMGpOMVZUbl92ZTVlbzNjYlhsUEY4UHdrYjVrM1VGLTdXRjliWjlrZWxCbTFtNlNrRXlEOGVwQS0yTEpFMENCQWx2OE50dUgtcGFadDdYdlIwb2VNOVd0d3JCWHV3LXJGdjVVdEl5eU1IbUV0d0xNUC1oR0I4Wll1VkV3?oc=5)
+
+---
 
 ### [陳水扁醫療召集人陳順勝病逝！腎臟癌早期難察覺2警訊別輕忽](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EYllReXgwbldQUXRidEEwQm1GU2M3aU5jeHNFTUtoYjZ6cGJjNDc0MVZLVTFFT1hUS2xTQVVQVF9CQU9Ddnc?oc=5)
 
@@ -57,6 +105,14 @@ last_modified_at: 2026-12-02
 2026-12-02
 
 來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZzdsVmlLY3dPcC1JdlVyWVYzbHAwRmc2TUFQSUp6RC1XNzdVQ0t3Uk9NdDE1cHNDWGt6SWhFUnNidThZMmdFTmRLQzU4MWlwZThwTlhnQU1WY2RlNXBmZXYxUjRVNnY5RWNLR1diNzFSXzcxcXVaTklBUURQWGRwbUxYWQ?oc=5)
+
+---
+
+### [名醫陳順勝病逝…腎細胞癌早期無症狀 3大警訊別輕忽](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0ODRPb2pTOVg2enc4RGlaS3FRQi13OWVCcGRQZWJlQnktRTdwMjJ0M0w4bHNGVnN4cldadkZCSTBFMG04eWtYWHZud1N0Y2s20gFWQVVfeXFMUE02d21xNUtXYVBSZ09zdVlyb1R1aW1MVURMdEY2WjZtM3pSRjVUTDVOcWJqelh4cDlicHk0d1R1TVJnbjZVSzJSQzFhUWd4SUFUYktrelE?oc=5)
+
+2026-12-01
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0ODRPb2pTOVg2enc4RGlaS3FRQi13OWVCcGRQZWJlQnktRTdwMjJ0M0w4bHNGVnN4cldadkZCSTBFMG04eWtYWHZud1N0Y2s20gFWQVVfeXFMUE02d21xNUtXYVBSZ09zdVlyb1R1aW1MVURMdEY2WjZtM3pSRjVUTDVOcWJqelh4cDlicHk0d1R1TVJnbjZVSzJSQzFhUWd4SUFUYktrelE?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腰椎狹窄 (lumbar spinal stenosis) 相關新聞"
+title: "腰椎管狹窄 (lumbar spinal stenosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腰椎狹窄 (lumbar spinal stenosis) 的相關健康新聞報導。2 則新聞、3 個相關藥物。"
+description: "腰椎管狹窄 (lumbar spinal stenosis) 的相關健康新聞報導。3 則新聞、3 個相關藥物。"
 permalink: /news/lumbar-spinal-stenosis/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-08
 ---
 
-# 腰椎狹窄 (lumbar spinal stenosis) 相關新聞
+# 腰椎管狹窄 (lumbar spinal stenosis) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腰椎狹窄 (lumbar spinal stenosis) 有什麼相關新聞？">
-<strong>腰椎狹窄 (lumbar spinal stenosis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="腰椎管狹窄 (lumbar spinal stenosis) 有什麼相關新聞？">
+<strong>腰椎管狹窄 (lumbar spinal stenosis)</strong> 目前有 <strong>3 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腰椎狹窄」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腰椎管狹窄」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [楊子矜 麥尚中 趙梓烽中醫師 關志康 洪思樂醫生/什麽是腰椎管狹窄症？/從指甲了解中醫望診/社會熱點話題](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUZwN3ZKSGdvM0VRalJvQmxnTHFfMko2WGx6Z1ViMEFyN0dmci1LaXBiaTJiZnBnQkRVQlhVa09EYWs0bUFEb2htS1Y4VGt0My1QZnNIM0RkeS1oMXVRV251QTB3MVduYnNqaGVETVM0QlBfSF9FLVh1X0xVcU5mTg?oc=5)
+
+2026-12-08
+
+來源: [香港電台](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUZwN3ZKSGdvM0VRalJvQmxnTHFfMko2WGx6Z1ViMEFyN0dmci1LaXBiaTJiZnBnQkRVQlhVa09EYWs0bUFEb2htS1Y4VGt0My1QZnNIM0RkeS1oMXVRV251QTB3MVduYnNqaGVETVM0QlBfSF9FLVh1X0xVcU5mTg?oc=5)
+
+---
 
 ### [腰痛腳麻難行 翁腰椎狹窄壓神經 | 中華日報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lWE9yUzJqa24tQzVlYVkyZUZLQjNQYVdaUFhwYnRkYlRoM29vZFhWdEQ3eVQya0FBS2wxTE5VVXMyZTgtWXhKZ21yX0dBSjA0MVloX213?oc=5)
 

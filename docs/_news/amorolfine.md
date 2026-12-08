@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amorolfine 的相關健康新聞報導。原適應症：由皮真菌、酵母菌及黴菌引起之遠端及外側之輕度甲癬。預測適應症 10 個。"
 permalink: /news/amorolfine/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-08
 ---
 
 # Amorolfine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Amorolfine 有什麼相關新聞？">
-<strong>Amorolfine</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Amorolfine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/amorolfine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [楊子矜 麥尚中 趙梓烽中醫師 關志康 洪思樂醫生/什麽是腰椎管狹窄症？/從指甲了解中醫望診/社會熱點話題](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUZwN3ZKSGdvM0VRalJvQmxnTHFfMko2WGx6Z1ViMEFyN0dmci1LaXBiaTJiZnBnQkRVQlhVa09EYWs0bUFEb2htS1Y4VGt0My1QZnNIM0RkeS1oMXVRV251QTB3MVduYnNqaGVETVM0QlBfSF9FLVh1X0xVcU5mTg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">腰椎管狹窄</span>
+
+<span class="news-basis">對應：「腰椎管狹窄」→ 預測適應症「lumbar spinal stenosis」（L5）</span>
+
+來源: [香港電台](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUZwN3ZKSGdvM0VRalJvQmxnTHFfMko2WGx6Z1ViMEFyN0dmci1LaXBiaTJiZnBnQkRVQlhVa09EYWs0bUFEb2htS1Y4VGt0My1QZnNIM0RkeS1oMXVRV251QTB3MVduYnNqaGVETVM0QlBfSF9FLVh1X0xVcU5mTg?oc=5)
+
+---
 
 ### [腰痛腳麻難行 翁腰椎狹窄壓神經 | 中華日報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lWE9yUzJqa24tQzVlYVkyZUZLQjNQYVdaUFhwYnRkYlRoM29vZFhWdEQ3eVQya0FBS2wxTE5VVXMyZTgtWXhKZ21yX0dBSjA0MVloX213?oc=5)
 

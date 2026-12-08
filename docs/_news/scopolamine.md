@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Scopolamine 的相關健康新聞報導。原適應症：胃、十二指腸潰瘍、胃炎、十二指腸炎、腸疝痛、膽管尿路痙攣。預測適應症 6 個。"
 permalink: /news/scopolamine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
 # Scopolamine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Scopolamine 有什麼相關新聞？">
-<strong>Scopolamine</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Scopolamine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/scopolamine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（3 則）
+
+### [腹痛、發燒別只當腸胃炎！ 醫提醒當心腸穿孔](https://news.google.com/rss/articles/CBMi2wJBVV95cUxNakhpaGNTSUl2bWFlbTBTUjBydm1KdXZ0S2pELThCckVMTTBLNzQwejBjOG9JQlZZT29tNlZsSGR1Tm5jMWYwNkNPdmRvRXdEY1JPZHJTVU5qb2NJVW5oZjJIRHY3UjNaWHl3akpaNndnRU5vM2c4REdXLXA5UHI3UVRrY2VXa3djUnZyVnR0X0F5Y1BMV0RRRWRJUW16MkUtMFB5eF9xLXlRLXJIc0pFTTJXVlV1aXpkTFNycWRLNTdWZjV1S0czd1ZKcXh2SFNuZjRHTVM3RU53UWtjRi1PRWpPQUNaUXJ3X1pKN2pJd012Tm16eVp4NzNWV0dKLXc4S1BFVWV5RDVvWTAyVGR6ZDBiMHlsMDZrVlVhdkxXQzc3U1JMWWUxcjZzYmVodlhUOUFNRlR1ZmFNQ3RhdldxY2NGNXkzOXVDWEduSk5CY3lKLW9tMUdmQk9hOA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">對應：「胃炎」→ 原適應症</span>
+
+來源: [行銷人](https://news.google.com/rss/articles/CBMi2wJBVV95cUxNakhpaGNTSUl2bWFlbTBTUjBydm1KdXZ0S2pELThCckVMTTBLNzQwejBjOG9JQlZZT29tNlZsSGR1Tm5jMWYwNkNPdmRvRXdEY1JPZHJTVU5qb2NJVW5oZjJIRHY3UjNaWHl3akpaNndnRU5vM2c4REdXLXA5UHI3UVRrY2VXa3djUnZyVnR0X0F5Y1BMV0RRRWRJUW16MkUtMFB5eF9xLXlRLXJIc0pFTTJXVlV1aXpkTFNycWRLNTdWZjV1S0czd1ZKcXh2SFNuZjRHTVM3RU53UWtjRi1PRWpPQUNaUXJ3X1pKN2pJd012Tm16eVp4NzNWV0dKLXc4S1BFVWV5RDVvWTAyVGR6ZDBiMHlsMDZrVlVhdkxXQzc3U1JMWWUxcjZzYmVodlhUOUFNRlR1ZmFNQ3RhdldxY2NGNXkzOXVDWEduSk5CY3lKLW9tMUdmQk9hOA?oc=5) · [焦點時報](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hcndsbEFHN0ZKWDBIQXBNSjE5WUd0V1NvTmxfVUZKRDdKREVqc3ZJXy1nbFBqZ2U4anczbWpZNlAweWJxc09SVlNwMThxS0k5S3N2S0lmVQ?oc=5)
+
+---
+
+### [腹痛、發燒別只當腸胃炎 醫示警：當心腸穿孔！](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnU3ZMZ0R6UkRNVXlXLURhT1NmTVdHV3hJbGFlQjlxa2lkc0YwbGE4NVU3R01FSzZ3OEdJMTc3V3BtVlJfUDZRNDRHY1JSNkhmT3BWVEtmT0dlVjVMN3FRY3ZmUUY?oc=5)
+
+2026-12-04 <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">對應：「胃炎」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnU3ZMZ0R6UkRNVXlXLURhT1NmTVdHV3hJbGFlQjlxa2lkc0YwbGE4NVU3R01FSzZ3OEdJMTc3V3BtVlJfUDZRNDRHY1JSNkhmT3BWVEtmT0dlVjVMN3FRY3ZmUUY?oc=5)
+
+---
 
 ### [國內新增1例腸病毒感染併發重症病例 籲請民眾落實腸病毒防治措施 並注意嬰幼童重症前兆病徵](https://www.mohw.gov.tw/cp-16-88657-1.html)
 

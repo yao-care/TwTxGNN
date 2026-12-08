@@ -3,9 +3,9 @@ layout: default
 title: "腎結石 (nephrolithiasis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
+description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。9 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # 腎結石 (nephrolithiasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>9 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（9 則）
+
+### [綠拿鐵天天喝恐傷腎？醫師提醒：菠菜加太多恐增腎結石風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE81TlcwZFR4YzA3bXU1VDR4Z3NBX1VGR3VEaThjeWpMX1c1UHgwMVFNNk9fSVN0cGdmNXVSWndraXg0SXp1b2w4cmx1SjN0YVhnS0Zubl9PWGlxZzAtcG13S3dR0gFiQVVfeXFMTzVOVzBkVHhjMDdtdTVUNHhnc0FfVUZHdURpOGN5akxfVzVQeDAxUU02T19JU3RwZ2Y1dVJad2tpeDRJenVvbDhybHVKM3RhWGdLRm5uX09YaXFnMC1wbXdLd1E?oc=5)
+
+2026-12-08
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE81TlcwZFR4YzA3bXU1VDR4Z3NBX1VGR3VEaThjeWpMX1c1UHgwMVFNNk9fSVN0cGdmNXVSWndraXg0SXp1b2w4cmx1SjN0YVhnS0Zubl9PWGlxZzAtcG13S3dR0gFiQVVfeXFMTzVOVzBkVHhjMDdtdTVUNHhnc0FfVUZHdURpOGN5akxfVzVQeDAxUU02T19JU3RwZ2Y1dVJad2tpeDRJenVvbDhybHVKM3RhWGdLRm5uX09YaXFnMC1wbXdLd1E?oc=5)
+
+---
+
+### [菠菜配豆腐會腎結石？菜販揭多年迷思真相，原來很多人都搞錯](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBobzNUS21DaWRuV3A3Mk0yUmlDV1hoWTJRZFhqT05qYlFiNGdDekxhRXZFOVdCUzY3YnRNdFc1V1JDVFRhRGp0RnVjdXBmWjFJVk1V?oc=5)
+
+2026-12-07
+
+來源: [食尚玩家](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBobzNUS21DaWRuV3A3Mk0yUmlDV1hoWTJRZFhqT05qYlFiNGdDekxhRXZFOVdCUzY3YnRNdFc1V1JDVFRhRGp0RnVjdXBmWjFJVk1V?oc=5)
+
+---
+
+### [俄羅斯古墓驚見5300年前腎結石 大如葡萄](https://news.google.com/rss/articles/CBMinAJBVV95cUxOeXI2RmJvSWFlX0Y1LUE0Zl9NZzZrd01WaW9ZaEM5UTdrMVAwU3BoRFpwR01uNDdPUEl2QVlNbDZvNE9VMUFGVDc1RkdlZ2Zyd2ZKNnhyYk1WVXpxc1N0V0NLM0prYTJpbWFVZzBlTkxxamNMa3hwbHpQandFclRDOFBaaEJlUDZhSld5YWlZTHpnS2Vob2dLN0Y0NEdjLXl1VC1lZUlNQTk3MDBqZ1ZuX0ZwT0czMFlDOUItYmNPRUdPNUpkNVEyekMxQk1qcHZIMVJVQnBtY1ltTDhrWkRWYlZyQU54bTVVR0gxRzRmWnpCczAwRURieDRaSS1JQ0ZHNjBVMXNJX3ZJQ1k3cjZTNjdLRGRXSm5RVk45dQ?oc=5)
+
+2026-12-07
+
+來源: [台灣大紀元](https://news.google.com/rss/articles/CBMinAJBVV95cUxOeXI2RmJvSWFlX0Y1LUE0Zl9NZzZrd01WaW9ZaEM5UTdrMVAwU3BoRFpwR01uNDdPUEl2QVlNbDZvNE9VMUFGVDc1RkdlZ2Zyd2ZKNnhyYk1WVXpxc1N0V0NLM0prYTJpbWFVZzBlTkxxamNMa3hwbHpQandFclRDOFBaaEJlUDZhSld5YWlZTHpnS2Vob2dLN0Y0NEdjLXl1VC1lZUlNQTk3MDBqZ1ZuX0ZwT0czMFlDOUItYmNPRUdPNUpkNVEyekMxQk1qcHZIMVJVQnBtY1ltTDhrWkRWYlZyQU54bTVVR0gxRzRmWnpCczAwRURieDRaSS1JQ0ZHNjBVMXNJX3ZJQ1k3cjZTNjdLRGRXSm5RVk45dQ?oc=5)
+
+---
+
+### [健康網》腎結石 很多食物禁吃？營養師：少「它」才是風險](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpdlZOLVVLb2xMbDBHYm1CM25XLW90V2NLcGloMUl5bkZqdVR2RHhaSjBlWHg5YjRiZkxUYmg5ZGozSWlqZW5OME5PU3hTVDNpWU80cDExbG4yZUkzQURnTUYtYTc?oc=5)
+
+2026-12-06
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpdlZOLVVLb2xMbDBHYm1CM25XLW90V2NLcGloMUl5bkZqdVR2RHhaSjBlWHg5YjRiZkxUYmg5ZGozSWlqZW5OME5PU3hTVDNpWU80cDExbG4yZUkzQURnTUYtYTc?oc=5)
+
+---
+
+### [討論牆 | 柯文哲重病？陳佩琪再爆料：他患腸胃出血有血便、腎結石還在 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CSFJOOGZWQlJYc1VMd1Bqd1o1U29HTU5OYXBxWnNUUnd1SldQdzVfYXRwV0lqNHpOUUVwRUNnN2xOR2NGWHRFaDA2YVNFaVJWb09SQVYtbmVKSE9zSDY0UDdiTEw?oc=5)
+
+2026-12-05
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CSFJOOGZWQlJYc1VMd1Bqd1o1U29HTU5OYXBxWnNUUnd1SldQdzVfYXRwV0lqNHpOUUVwRUNnN2xOR2NGWHRFaDA2YVNFaVJWb09SQVYtbmVKSE9zSDY0UDdiTEw?oc=5)
+
+---
 
 ### [高雄長庚雙鏡聯合微創手術締造治療新里程碑！ 雙側13公分腎結石，115分鐘完成一次性清除！ - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPYTd3UElyZkJLamM1YTJiVGtSTU42TG1JREdUSXA2Z1d0UlBtU25DazZHNmluWTlyekNwUXdmczFtbHlrSjNMYW1wejZheHBqR3FORHZQTzJUTnJoQ3Zxa25YbkJzTmNSc3A5VE5WdFA5bHA1RDZWU1lkaEZ6YXNVTWlkNUFpZVZ2c0UydFBRZVhVZFY1MU5IX2phZEVocDVjNGtsaDN5OUtTQWN5VGxZODZKRzA0ZzM5ZzdUM3J1R3RjLWpQQi1rR3h3ZDFvaUYzMEQxYXVRcWRzWFI2N2RwTWRQU0JaQTZCbnRZWWYzVDU2TEtJUHZlc09uTU1OUmY5d1pEa0xPaVBpUFFjYjdrRWh1VzRja2E0WEl5cHRMQ192aXdoY1NpbXhaZ1haNG9uMDBPbmNyWW95MmdPOG1QZjl6OFFJYjVyRmNyc1NHTS1PbW5mQ0o1YVRYWjFMN2xubS1iUHl3bXhtbnpyYXVnREVDOVo0QUp0aUVnSm1aM1hLdWpteTZ5b2x3ZEdTdmc?oc=5)
 

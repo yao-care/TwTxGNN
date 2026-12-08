@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Durvalumab 有什麼相關新聞？">
-<strong>Durvalumab</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Durvalumab</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/durvalumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（44 則）
+## 相關新聞（50 則）
+
+### [打新冠mRNA疫苗助攻肺癌免疫治療 研究：死亡風險降18% - LIFE 生活網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQX3dtZm1CY05PeEJUR0tIU2V6MVpncVFEdGJXWG80b0xKNHB5ZWVVS25TTnBvZVl0dzdLcWJKM2pXVDh1UFJFMTkzR2dvLWlRZlNXOEEwaExHWXZheUFtTzlYdmkzQlZ4R0x2cnNvX00yYTE3aU5tX1ZzUk9CNmV4U2hrUEFub01laExFMHZCZ21pWDZFeWdoaXUyZE12Mzlfd0RNU0hwd0hxZHNvVThyX0dzZDB2TUJ0dHdPRV9ZNWlXRGJ0M2RlbFRfWlp1bTdsSFFHR0JwMjJSNmM0eG1WY21IbTlYN0pyWmUxbG5fMVVLVU9HalJTMkd6bnJYM2NocjlqM3FWZndscEE3YWdZTld2QXR3RkUwSjg5eWgwc0pFTHhTRnVsbTNFTldqcWRCQjU1SWpWSkxabzY3WE1xYTNB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQX3dtZm1CY05PeEJUR0tIU2V6MVpncVFEdGJXWG80b0xKNHB5ZWVVS25TTnBvZVl0dzdLcWJKM2pXVDh1UFJFMTkzR2dvLWlRZlNXOEEwaExHWXZheUFtTzlYdmkzQlZ4R0x2cnNvX00yYTE3aU5tX1ZzUk9CNmV4U2hrUEFub01laExFMHZCZ21pWDZFeWdoaXUyZE12Mzlfd0RNU0hwd0hxZHNvVThyX0dzZDB2TUJ0dHdPRV9ZNWlXRGJ0M2RlbFRfWlp1bTdsSFFHR0JwMjJSNmM0eG1WY21IbTlYN0pyWmUxbG5fMVVLVU9HalJTMkd6bnJYM2NocjlqM3FWZndscEE3YWdZTld2QXR3RkUwSjg5eWgwc0pFTHhTRnVsbTNFTldqcWRCQjU1SWpWSkxabzY3WE1xYTNB?oc=5)
+
+---
 
 ### [免疫合併放化療現突破 肺癌二期試驗展現存活優勢](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQb2lvVjg4ekJhQmV6UUtpakVwVUdQRFZFeUtuYWc5NUczOHN0M3AzUVhRVXFwQURiQ2NpTEU2TW1OS0RYRTl1ckl5YkhCeHdfdHdVV2dhODNCS1BMaFlqck9PZ1BXeWdhbk5sdlAxZjFDdFg2QjZWb1ItaW40bWQzV25LM0xEbGhzc0I5UXhnZzdKaDVYaGRfRUpCZmNvaG5Lb2FwRnBaT0tuNUljWE01WVBYSVRUNFJ1OW9ncS02OWkxOVN2R3RSSkRHT2lUdVVzaF8tbVFnd2M0Yk5nUWVrd05lMkFCOXFPUDB2X2Y4MHoxQVMwbUVET1VXSnJQNHpqSERBcjFIb1hUcmtlbmVTejE3QXBPaUlKSjF5WUF6aGd4N29hUmtqRg?oc=5)
 
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [7旬翁膀胱癌怕開刀 反覆血尿致重度貧血](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84LTRqS2FVU0xBbTMzWHJJNTRlcHVJX2M3MmZ4dllQM09CTERFemhsN2Fwcmp3YVh6Y0ZWY21jTEhucDBDN19HOTRaZ3dIekFFV1FYajg3YUtPWGt0VkhLdFp3dk8?oc=5)
+
+2026-12-07 <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84LTRqS2FVU0xBbTMzWHJJNTRlcHVJX2M3MmZ4dllQM09CTERFemhsN2Fwcmp3YVh6Y0ZWY21jTEhucDBDN19HOTRaZ3dIekFFV1FYajg3YUtPWGt0VkhLdFp3dk8?oc=5)
+
+---
+
 ### [英國常規篩檢揪出無症狀肺癌 早期發現率衝破七成](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSDl6anZDZ1BYTTJmaW92Tjk2cWV6LWxqSzFWYXhfMU9qNFQwd0VtY1Rwa2phZkpmOUpKUW9jd1V1bzNPWGE2d3h4YktEMjVDQTNtb0FRTFRzNGZzbjJjTk15dVBYcUd0bzMxeEQxRXY3MFd2WkFjSXJ4allibE1lUUlZTjBRaTZFS20wMjZuc0NSV2g4Nnl0S1ZoaG5abEdHV2VCZ1h3WUxvNlpEdTBGM3FJSV9BQ2JRTFJMTVY2VVFVSFdGbFZQWVF0QTNpYjdMMEo2VDlOODZiZWE1YjF0d1J5ZEF5em4xZDY0cHFmTE1KRTNYdTVEQm50WllYRklhUGx3WGVQYWhQTlF1NWhnNnI4VWRibXNCSFRpb2lFQkZWSDBZNGt6bg?oc=5)
 
 2026-12-07 <span class="news-indication-tag">肺癌</span>
@@ -68,6 +88,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSDl6anZDZ1BYTTJmaW92Tjk2cWV6LWxqSzFWYXhfMU9qNFQwd0VtY1Rwa2phZkpmOUpKUW9jd1V1bzNPWGE2d3h4YktEMjVDQTNtb0FRTFRzNGZzbjJjTk15dVBYcUd0bzMxeEQxRXY3MFd2WkFjSXJ4allibE1lUUlZTjBRaTZFS20wMjZuc0NSV2g4Nnl0S1ZoaG5abEdHV2VCZ1h3WUxvNlpEdTBGM3FJSV9BQ2JRTFJMTVY2VVFVSFdGbFZQWVF0QTNpYjdMMEo2VDlOODZiZWE1YjF0d1J5ZEF5em4xZDY0cHFmTE1KRTNYdTVEQm50WllYRklhUGx3WGVQYWhQTlF1NWhnNnI4VWRibXNCSFRpb2lFQkZWSDBZNGt6bg?oc=5)
+
+---
+
+### [乳房攝影結合AI揪癌最準 肺癌術後持續CT追蹤助降死亡率 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOM0ZGRDdaSTBtZFZUYjZldzQ3UWppSFlyU1k3djdfVmZnbHFLOXBFdnV3WGF6ZHJzS3l0dEhCeGphMDJnU2ZNVjhON01Oa3UxSWdVYU1oLTI0bm5nTnoxUGdjdmtfcWgwSWFjWHZISUJYUEljNkRxeF9vRHBvNlVwZXdnbjNsN0ZldHAwclJ6UHNMQmdvdHFCcmJhZlEzUGVUVTdzSEoxbkR5X1o0b040Y1NNaUVyaERkUzY2ZEFWemt3R3BTM1MtOTgyV1V3VFl3bFB1aTc5QlZ5R2ZPbnVWWHFsUG5BTklkZldQM1JJUDlRMWNweEpfMG5wR3dnSTdnbTVka3ZoT05ab3dseHIycFA0bnhTdFZwZ214b1llNk0wN3k5dlpPLXBheURyczU4SzVZSzJoMTN2MU52Zjh1NUdLXy1UbDdrVURfcXVsdEt6M2ZIWENzcHVoNUExNGxkTUE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOM0ZGRDdaSTBtZFZUYjZldzQ3UWppSFlyU1k3djdfVmZnbHFLOXBFdnV3WGF6ZHJzS3l0dEhCeGphMDJnU2ZNVjhON01Oa3UxSWdVYU1oLTI0bm5nTnoxUGdjdmtfcWgwSWFjWHZISUJYUEljNkRxeF9vRHBvNlVwZXdnbjNsN0ZldHAwclJ6UHNMQmdvdHFCcmJhZlEzUGVUVTdzSEoxbkR5X1o0b040Y1NNaUVyaERkUzY2ZEFWemt3R3BTM1MtOTgyV1V3VFl3bFB1aTc5QlZ5R2ZPbnVWWHFsUG5BTklkZldQM1JJUDlRMWNweEpfMG5wR3dnSTdnbTVka3ZoT05ab3dseHIycFA0bnhTdFZwZ214b1llNk0wN3k5dlpPLXBheURyczU4SzVZSzJoMTN2MU52Zjh1NUdLXy1UbDdrVURfcXVsdEt6M2ZIWENzcHVoNUExNGxkTUE?oc=5)
 
 ---
 
@@ -81,6 +111,26 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [膀胱癌免切除新突破 器官保留療法結合精準醫學成新趨勢 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNakxVdkM2XzJiVnJnYjdHdUFGWkxzVlZVOXBjWjI0SkxNUDB6VzBWNENTcWJhdlVHMk5BWXRLblM0VEdPVFhIQVBMU0JiNXhDQUd3MkhER0M4MjBURHE4S2dKYWVtNE51Zlh3b2taYUlraUtXQTMxd3F1SVlkOXFCeVF0WWFMZExxOUlMRXdwbzBCeWFOdUN6b2c1YmdEMVVxWkdfNUhsQzNwY2FVc2lRQXVicTdLZ01FRWR5eEFRTjI1c3l5amV6UE1Id2w4V0lfR0dhallmUnhxeGs5b3dVVklSOEJ4dV9zSzNJb3hyYk1MSEY5QmhvOVNic2dZSkdHTV9ZX0FwamlTeHhkMF9aOVpmMlRFT3c3M2NHV1FPTEdNalVTNHFCMTNSYTJUWG5lbGN4M1ZLeWRpbl9iVmduS1dSbXFMOGJQLURDVlF2OUVMdUFkbTNfLUxLS3JyMzdpNGdCSFlmbFE0VTVwZHVkYVljd2Y?oc=5)
+
+2026-12-05 <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNakxVdkM2XzJiVnJnYjdHdUFGWkxzVlZVOXBjWjI0SkxNUDB6VzBWNENTcWJhdlVHMk5BWXRLblM0VEdPVFhIQVBMU0JiNXhDQUd3MkhER0M4MjBURHE4S2dKYWVtNE51Zlh3b2taYUlraUtXQTMxd3F1SVlkOXFCeVF0WWFMZExxOUlMRXdwbzBCeWFOdUN6b2c1YmdEMVVxWkdfNUhsQzNwY2FVc2lRQXVicTdLZ01FRWR5eEFRTjI1c3l5amV6UE1Id2w4V0lfR0dhallmUnhxeGs5b3dVVklSOEJ4dV9zSzNJb3hyYk1MSEY5QmhvOVNic2dZSkdHTV9ZX0FwamlTeHhkMF9aOVpmMlRFT3c3M2NHV1FPTEdNalVTNHFCMTNSYTJUWG5lbGN4M1ZLeWRpbl9iVmduS1dSbXFMOGJQLURDVlF2OUVMdUFkbTNfLUxLS3JyMzdpNGdCSFlmbFE0VTVwZHVkYVljd2Y?oc=5)
+
+---
+
+### [家裡有這2種衣服快檢查！專家曝「很常驗出致癌物、增加膀胱癌、腎癌風險」： 洗再多次也洗不掉| 王浩三| 風生活](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSHhPbTZ6eW9zWkQzT01BRkZoR2dTVWpIbmhyeTFPU2hYQXBZbklvWGNCcGljS1BFbmVxNkxIM2E5OGlNRzZUcjRzUC1YQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">腎癌</span> <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
+
+來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSHhPbTZ6eW9zWkQzT01BRkZoR2dTVWpIbmhyeTFPU2hYQXBZbklvWGNCcGljS1BFbmVxNkxIM2E5OGlNRzZUcjRzUC1YQQ?oc=5)
+
+---
+
 ### [小細胞肺癌新維持療法不減生活品質 臨床三期病患自評結果出爐 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQOTZGYnItYWx4c1pBeDhBNVhta2ZmV0FPcFowTVFlSTNwaHIySlNGQWhEcnBoZjhmSzA4TURUeGtRRnpxSlVXb1RmNndYdndfTUdUSEZocVB4V1E1X0x2WmhSbkpoa2hxb3c2bU9lYl9iVGk5YnNhQ3E4SFRUd1RKcThhaklxUWgzaXpyOXM2dnMwRUZVVkxEcUk5WnZmWkE4dzd6OVdrZGNyU2VhWDYwZjBubTFMb0VPdUVzMENieE4zMHhlaG1xNk1ISEl2VDc1cURLVEdQTENnUzd4SU02R1dfb2N5a0RnU21pMjJ3YlJzYUZ5MklHbVVJeFVIdW5oRksyN3VSZVEtT2p4Qi10T0huWTBlb0Ftc1RHcGNJeDV3aXNmMS1kajZobzJvRjdwN3dfUjZaUklvdGhMSzhrMjcxUkRudk9wT2pUeHFlYkt0RXJyX0tDbDZVYjBFQ0t6NjNTSnZTVlNSdHM5SGVZX1BjOTNjZlVQUDI3VXdVYVFWTnpPaVhCMWNIWUVHU19DN1dNZk9uZHU?oc=5)
 
 2026-12-05 <span class="news-indication-tag">小細胞肺癌</span>
@@ -88,6 +138,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「小細胞肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQOTZGYnItYWx4c1pBeDhBNVhta2ZmV0FPcFowTVFlSTNwaHIySlNGQWhEcnBoZjhmSzA4TURUeGtRRnpxSlVXb1RmNndYdndfTUdUSEZocVB4V1E1X0x2WmhSbkpoa2hxb3c2bU9lYl9iVGk5YnNhQ3E4SFRUd1RKcThhaklxUWgzaXpyOXM2dnMwRUZVVkxEcUk5WnZmWkE4dzd6OVdrZGNyU2VhWDYwZjBubTFMb0VPdUVzMENieE4zMHhlaG1xNk1ISEl2VDc1cURLVEdQTENnUzd4SU02R1dfb2N5a0RnU21pMjJ3YlJzYUZ5MklHbVVJeFVIdW5oRksyN3VSZVEtT2p4Qi10T0huWTBlb0Ftc1RHcGNJeDV3aXNmMS1kajZobzJvRjdwN3dfUjZaUklvdGhMSzhrMjcxUkRudk9wT2pUeHFlYkt0RXJyX0tDbDZVYjBFQ0t6NjNTSnZTVlNSdHM5SGVZX1BjOTNjZlVQUDI3VXdVYVFWTnpPaVhCMWNIWUVHU19DN1dNZk9uZHU?oc=5)
+
+---
+
+### [膀胱癌標靶給藥系統三期臨床報捷 無病存活期顯著優於傳統化療 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxNVi1xMWhXQTFJeWcwN01qX0lyS3BvR3F3VDRUX1lfdEFpX2tjb0txTVcwdzFnUjZ3b3pRbjVPSGhNNFd1WUpYOEd2VTl1VzlFY0tRVnpsS2JRcDlZSWRaWTRjdzhIQWxLdHRwb3NOMERaaW0xdHlWR2VHcFhXYUJ4S3NiYXg2RlFvdjFOM0pRbThQa0ZQQUszU1ZKYmV2WlZYOUJieU5fM0ZKYWVfSDl3NndLMXZLRlJLRWRLMjVDbFlwMkcybFBsUzFFVXNYNFRHZFYwSEhrX1hYVkhaWXdadFllMk1vNG9CM0ZzNy1aS3JOZkVNT1VsblRUNHFjTWpuTjQzcVBGR3hZTGRMQ19xZFFOMmtrNDVtVEVyNEZmQ19xNkU5ZllqdlZ0aVh3NlNXaGZsOTZLVG5FVVdXdTk1dWExd1AxX0Ryb3F2QWpxeEl2LUQzN2dsS2xGWDF3b2NXRGdNWG1JU0djeFZnWDhFaUlaM3hmTnBaaEI1UllUSGR0VDNzSGU5Y3hacEx4MmFlRnVSLUI2Rzk?oc=5)
+
+2026-12-05 <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxNVi1xMWhXQTFJeWcwN01qX0lyS3BvR3F3VDRUX1lfdEFpX2tjb0txTVcwdzFnUjZ3b3pRbjVPSGhNNFd1WUpYOEd2VTl1VzlFY0tRVnpsS2JRcDlZSWRaWTRjdzhIQWxLdHRwb3NOMERaaW0xdHlWR2VHcFhXYUJ4S3NiYXg2RlFvdjFOM0pRbThQa0ZQQUszU1ZKYmV2WlZYOUJieU5fM0ZKYWVfSDl3NndLMXZLRlJLRWRLMjVDbFlwMkcybFBsUzFFVXNYNFRHZFYwSEhrX1hYVkhaWXdadFllMk1vNG9CM0ZzNy1aS3JOZkVNT1VsblRUNHFjTWpuTjQzcVBGR3hZTGRMQ19xZFFOMmtrNDVtVEVyNEZmQ19xNkU5ZllqdlZ0aVh3NlNXaGZsOTZLVG5FVVdXdTk1dWExd1AxX0Ryb3F2QWpxeEl2LUQzN2dsS2xGWDF3b2NXRGdNWG1JU0djeFZnWDhFaUlaM3hmTnBaaEI1UllUSGR0VDNzSGU5Y3hacEx4MmFlRnVSLUI2Rzk?oc=5)
 
 ---
 

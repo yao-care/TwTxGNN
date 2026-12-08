@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Timepidium 的相關健康新聞報導。原適應症：胃炎、胃、十二指腸潰瘍，腸炎、膽道疾患、尿路結石症、胰炎所引起之痙攣性疼痛。預測適應症 1 個。"
 permalink: /news/timepidium/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Timepidium 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Timepidium 有什麼相關新聞？">
-<strong>Timepidium</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Timepidium</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,15 +34,35 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/timepidium/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（5 則）
+
+### [腹痛、發燒別只當腸胃炎！ 醫提醒當心腸穿孔](https://news.google.com/rss/articles/CBMi2wJBVV95cUxNakhpaGNTSUl2bWFlbTBTUjBydm1KdXZ0S2pELThCckVMTTBLNzQwejBjOG9JQlZZT29tNlZsSGR1Tm5jMWYwNkNPdmRvRXdEY1JPZHJTVU5qb2NJVW5oZjJIRHY3UjNaWHl3akpaNndnRU5vM2c4REdXLXA5UHI3UVRrY2VXa3djUnZyVnR0X0F5Y1BMV0RRRWRJUW16MkUtMFB5eF9xLXlRLXJIc0pFTTJXVlV1aXpkTFNycWRLNTdWZjV1S0czd1ZKcXh2SFNuZjRHTVM3RU53UWtjRi1PRWpPQUNaUXJ3X1pKN2pJd012Tm16eVp4NzNWV0dKLXc4S1BFVWV5RDVvWTAyVGR6ZDBiMHlsMDZrVlVhdkxXQzc3U1JMWWUxcjZzYmVodlhUOUFNRlR1ZmFNQ3RhdldxY2NGNXkzOXVDWEduSk5CY3lKLW9tMUdmQk9hOA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">對應：「胃炎」→ 原適應症</span>
+
+來源: [行銷人](https://news.google.com/rss/articles/CBMi2wJBVV95cUxNakhpaGNTSUl2bWFlbTBTUjBydm1KdXZ0S2pELThCckVMTTBLNzQwejBjOG9JQlZZT29tNlZsSGR1Tm5jMWYwNkNPdmRvRXdEY1JPZHJTVU5qb2NJVW5oZjJIRHY3UjNaWHl3akpaNndnRU5vM2c4REdXLXA5UHI3UVRrY2VXa3djUnZyVnR0X0F5Y1BMV0RRRWRJUW16MkUtMFB5eF9xLXlRLXJIc0pFTTJXVlV1aXpkTFNycWRLNTdWZjV1S0czd1ZKcXh2SFNuZjRHTVM3RU53UWtjRi1PRWpPQUNaUXJ3X1pKN2pJd012Tm16eVp4NzNWV0dKLXc4S1BFVWV5RDVvWTAyVGR6ZDBiMHlsMDZrVlVhdkxXQzc3U1JMWWUxcjZzYmVodlhUOUFNRlR1ZmFNQ3RhdldxY2NGNXkzOXVDWEduSk5CY3lKLW9tMUdmQk9hOA?oc=5) · [焦點時報](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hcndsbEFHN0ZKWDBIQXBNSjE5WUd0V1NvTmxfVUZKRDdKREVqc3ZJXy1nbFBqZ2U4anczbWpZNlAweWJxc09SVlNwMThxS0k5S3N2S0lmVQ?oc=5)
+
+---
 
 ### [男性夏日的困擾 泌尿道結石的中西醫治療](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
 
-2026-12-05 <span class="news-indication-tag">泌尿道結石</span>
+2026-12-07 <span class="news-indication-tag">泌尿道結石</span>
 
 <span class="news-basis">對應：「泌尿道結石」→ 原適應症</span>
 
 來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
+
+---
+
+### [腹痛、發燒別只當腸胃炎 醫示警：當心腸穿孔！](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnU3ZMZ0R6UkRNVXlXLURhT1NmTVdHV3hJbGFlQjlxa2lkc0YwbGE4NVU3R01FSzZ3OEdJMTc3V3BtVlJfUDZRNDRHY1JSNkhmT3BWVEtmT0dlVjVMN3FRY3ZmUUY?oc=5)
+
+2026-12-04 <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">對應：「胃炎」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnU3ZMZ0R6UkRNVXlXLURhT1NmTVdHV3hJbGFlQjlxa2lkc0YwbGE4NVU3R01FSzZ3OEdJMTc3V3BtVlJfUDZRNDRHY1JSNkhmT3BWVEtmT0dlVjVMN3FRY3ZmUUY?oc=5)
 
 ---
 

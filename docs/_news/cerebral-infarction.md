@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "缺血性腦中風 (cerebral infarction) 相關新聞"
+title: "腦梗塞 (cerebral infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "缺血性腦中風 (cerebral infarction) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
+description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
 permalink: /news/cerebral-infarction/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
-# 缺血性腦中風 (cerebral infarction) 相關新聞
+# 腦梗塞 (cerebral infarction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="缺血性腦中風 (cerebral infarction) 有什麼相關新聞？">
-<strong>缺血性腦中風 (cerebral infarction)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="腦梗塞 (cerebral infarction) 有什麼相關新聞？">
+<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「缺血性腦中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腦梗塞」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（4 則）
+
+### [伊達腦梗塞後復工！森公美子一句話促成回歸！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlZzVmLVl3ejkxRnV1Q0ZSMkRra2ZKdzBzdnBEdUVfMTRhYnFJODJoOV9lQ0UwWllHOUdERlB0eDlTdlJHbnFGSGNOcm8?oc=5)
+
+2026-12-06
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlZzVmLVl3ejkxRnV1Q0ZSMkRra2ZKdzBzdnBEdUVfMTRhYnFJODJoOV9lQ0UwWllHOUdERlB0eDlTdlJHbnFGSGNOcm8?oc=5)
+
+---
 
 ### [提升急重症照護 急性缺血性腦中風整合治療評估加碼](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HSU84ZDNWX3k2UWFOdUhwWDJLeWVKTGVwVnI0OVBudnJJTHdCeGw4VFk2cEFFRE9aNDUzamd0WTcxMEljN1Nnem1rY2F4TG9m?oc=5)
 
@@ -45,6 +53,14 @@ last_modified_at: 2026-12-06
 2026-12-05
 
 來源: [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QeTBKMFJmVnhvaWpPRldkblp4V2YxOHdUVjZMU0lreVZmUmNlQVR5Y3F2OFZvRUNlLW4td1JfN1hPcjg0blpEWkJmTTBVMFBESktUU055dDZlQQ?oc=5) · [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQkNKMXc1UHJObnJxTUI5YnhCejBoQXZiRTFIZWF2WFdib2lXaEJoTUFCdVN5VnNOMWhDakhkOHphTEVZUFJrYVdMdTR5Q1RZbkdiNjQ2cTRBUzM4MVNFaXJEcWk?oc=5)
+
+---
+
+### [澎湖男疑似腦梗塞 啟動空中後送轉診高雄長庚搶救](https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVQ5UGRIaXZXQTFORnRIZU5CSWZIMU95clZyRUFabjhCRjhsMC0wMW1VZjBnazFwN0ZaSFZTejBUQW1PR1dEc3dKVUdOQllQdm9hOVdndWhMMWhoTXJYTVNMemxHNVJuSHJRTG0ta04zOWtMdGdxaWZ1THhYclZHUE9n?oc=5)
+
+2026-12-05
+
+來源: [波新聞](https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVQ5UGRIaXZXQTFORnRIZU5CSWZIMU95clZyRUFabjhCRjhsMC0wMW1VZjBnazFwN0ZaSFZTejBUQW1PR1dEc3dKVUdOQllQdm9hOVdndWhMMWhoTXJYTVNMemxHNVJuSHJRTG0ta04zOWtMdGdxaWZ1THhYclZHUE9n?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qeGZjVlR1bXhZeGVWUnhhWEZZUmF4d2NvZ2xQN05PbXVSRno2UFpGdmt4dHJZZERkaE5IbWowNEdSaWRYcnMwNWdGVXBNNjdaNUE?oc=5)
 
 ---
 

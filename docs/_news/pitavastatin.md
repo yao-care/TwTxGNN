@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pitavastatin 的相關健康新聞報導。原適應症：原發性高膽固醇血症及混合型血脂異常與10歲以上兒童家族性高膽固醇血症。; 原發性高膽固醇血症及混合型...。預測適應症 4 個。"
 permalink: /news/pitavastatin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Pitavastatin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Pitavastatin 有什麼相關新聞？">
-<strong>Pitavastatin</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Pitavastatin</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/pitavastatin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [回應網傳人類免疫缺乏病毒感染者捐血貼文 疾病管制署表示相關訊息將依法移送法辦 並澄清我國捐血已具多重安全把關機制](https://www.mohw.gov.tw/cp-16-88718-1.html)
+
+2026-12-08 <span class="news-indication-tag">人類免疫缺乏病毒感染</span>
+
+<span class="news-basis">對應：「人類免疫缺乏病毒感染」→ 預測適應症「HIV 感染 (HIV infectious disease)」（L5）</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88718-1.html)
+
+---
 
 ### [「旺來」染貓愛滋等不到家！ 新北市動保處曝「不會傳染給人類」：別被病名嚇退 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSl82ejdDU2JKd2RGMWVtS0VmbmlDZ2V1MmJVMGI1eUZxTFRzc1pVanFWWl9jbkJTbGpCTENremItM3pSLXhFRklhNTZGYXFZZTItTW5KYmdLTmVhNmktT1hsVlY?oc=5)
 

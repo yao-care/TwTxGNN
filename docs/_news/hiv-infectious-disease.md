@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "愛滋病毒感染 (HIV infectious disease) 相關新聞"
+title: "人類免疫缺乏病毒感染 (HIV infectious disease) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "愛滋病毒感染 (HIV infectious disease) 的相關健康新聞報導。1 則新聞、13 個相關藥物。"
+description: "人類免疫缺乏病毒感染 (HIV infectious disease) 的相關健康新聞報導。2 則新聞、13 個相關藥物。"
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-08
 ---
 
-# 愛滋病毒感染 (HIV infectious disease) 相關新聞
+# 人類免疫缺乏病毒感染 (HIV infectious disease) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="愛滋病毒感染 (HIV infectious disease) 有什麼相關新聞？">
-<strong>愛滋病毒感染 (HIV infectious disease)</strong> 目前有 <strong>1 則</strong>相關新聞報導，13 個相關藥物。
+<p class="key-answer" data-question="人類免疫缺乏病毒感染 (HIV infectious disease) 有什麼相關新聞？">
+<strong>人類免疫缺乏病毒感染 (HIV infectious disease)</strong> 目前有 <strong>2 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「愛滋病毒感染」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「人類免疫缺乏病毒感染」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [回應網傳人類免疫缺乏病毒感染者捐血貼文 疾病管制署表示相關訊息將依法移送法辦 並澄清我國捐血已具多重安全把關機制](https://www.mohw.gov.tw/cp-16-88718-1.html)
+
+2026-12-08
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88718-1.html)
+
+---
 
 ### [全臺今年新增804名愛滋病毒感染者 臺南強化篩檢資源打造友善就醫環境](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ld083UjhELVZ3UGY2bmgyWXJKcXBzczBUekFiQ2dlQnZnTkJnUGhIS0hycjktd2FOSy1STGt3bXpNYTJXTkY4cEdWLUNvZk40THc?oc=5)
 
