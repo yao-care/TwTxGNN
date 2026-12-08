@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sodium carbonate 的相關健康新聞報導。原適應症：無菌製劑輔助劑(鹼化藥)（唯一單方原料藥許可證「展旺無菌碳酸鈉」，2023-06-30 已註銷）；現...。預測適應症 6 個。"
 permalink: /news/sodium_carbonate/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Sodium carbonate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Sodium carbonate 有什麼相關新聞？">
-<strong>Sodium carbonate</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Sodium carbonate</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/sodium-carbonate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（13 則）
+
+### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWFNFcU1hZEZXQTRQZzdZU3RBOEZYa1gwN3h1VGRSRE1ZenlQbjZ1NUQ3a19MdXpiZWE3b1d0ZDhuV3NZQ2JRYjA5NmpiaWZCUWFMQjN4TQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">過敏性休克</span>
+
+<span class="news-basis">對應：「過敏性休克」→ 預測適應症「anaphylaxis」（L5）</span>
+
+來源: [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWFNFcU1hZEZXQTRQZzdZU3RBOEZYa1gwN3h1VGRSRE1ZenlQbjZ1NUQ3a19MdXpiZWE3b1d0ZDhuV3NZQ2JRYjA5NmpiaWZCUWFMQjN4TQ?oc=5)
+
+---
 
 ### [日本LDK嚴選7款日本最強眼藥水！12元起極速擊退眼乾眼矇CP值高 - U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
 

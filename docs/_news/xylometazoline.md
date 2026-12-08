@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。原適應症：暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水症狀。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Xylometazoline 相關新聞
@@ -35,6 +35,26 @@ last_modified_at: 2026-12-07
 </div>
 
 ## 相關新聞（50 則）
+
+### [咳嗽也會咳到頭痛！合併4種症狀小心是腦部有病灶](https://heho.com.tw/archives/163907)
+
+2026-12-08 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/163907)
+
+---
+
+### [感冒發燒、咳嗽、流鼻水都不是壞事！專家揭免疫系統6大防禦機制](https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5)
+
+---
 
 ### [流感症狀｜流感定普通感冒點樣分？把握48小時治療黃金期一文看清檢測時機、3大應對方法| 呼吸道疾病](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNYk9xemFTclM3UUN5cTNCUEVBank3R0VId3h0NG9hSUVQRUFuUEZJM2NwNW15SE9hZ0FHUTBTOGZxNW0tRHVrWlJTX2Qtal9POWhDcEtTYURON2JxS0JFWDZMSVFuekVmbjNwRFFsYUdyVUlmcC1JOXZKcndzaVJCRmNNS3hNWi05MFZUb1dqQ0VCVUZadVBjS1NpU0lrbmx1TC1mR0ZjdGhlMnBkX0RXODVHdzA0WGdzeVpuekhCcmt5ZXFNUjFXS0pDZnMySFQycWN6SjlTNXdpUzdtLWVld1pkbHhwYWdyMHB2ZlU5Rm5xUzFSNlk1ejZVWlppdmlJMDFWdzlDcHRGT3EzRmJMWjU4TTM0Z2x2M1JoSldsOF9wX2VfQWZ6UDBaelBvdFlpNExzMl8yM2lBdnpVOGJfQ0lERjJxM1EwYnF0OGpnRmU?oc=5)
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeGVrVXZQckVOcXBIOFN1VEVHN3VNM3ZERWhEYnFXdWNlSXJFWndfQ094ZXdoMDRTcGpSX0xtN0NvQXNLV01sbERhdUFpejlRWnp4cE82eEd3TUlCMV9nQlJn0gFnQVVfeXFMUDQ3OHFLb3otWVNTUWdDMVZLWEV2UmFQRTUzd212VDJ0b3AyZDBndUp5NE1VQzhMNmt3ajhvZWRiSVBCUFNyYm5Gb0JBQWtpUEN5NDd6bkE5alIzbkJ0NnpWNEotTjRscw?oc=5)
-
----
-
-### [感冒一有症狀就看醫生會好更快？醫揭真相 出現2症狀才急就醫](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tRXM0eGhPcnc2Zjk3SHhZaWgxaXFTLWJEUHR4SklCdHpzclQ0OV9TT3ZxOTh1WkFKb2JyM0lyME9SSGxLbDFCMlZxWm9QNzZ2?oc=5)
-
-2026-11-13 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [TVBS新聞網](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tRXM0eGhPcnc2Zjk3SHhZaWgxaXFTLWJEUHR4SklCdHpzclQ0OV9TT3ZxOTh1WkFKb2JyM0lyME9SSGxLbDFCMlZxWm9QNzZ2?oc=5)
-
----
-
-### [A、B流都有重症風險 醫：接種疫苗預防](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94a3lIaXlreFhrLVFkeThiSlFRTk1GMS1udkF6Qk1GbXphUGpZTVJKUHZOZWRlM010Uk1JTmM1TDBidVRRdGFXM0NPRnJuZjh0NHBRdkctZUZrV2NYRVNXVmlYT2lKTVU?oc=5)
-
-2026-11-13 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">肌炎</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [人間福報電子報](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94a3lIaXlreFhrLVFkeThiSlFRTk1GMS1udkF6Qk1GbXphUGpZTVJKUHZOZWRlM010Uk1JTmM1TDBidVRRdGFXM0NPRnJuZjh0NHBRdkctZUZrV2NYRVNXVmlYT2lKTVU?oc=5)
 
 ---
 

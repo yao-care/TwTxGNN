@@ -20,12 +20,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide 相關新聞",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/癲癇/",
@@ -332,12 +332,12 @@
     {
       "url": "/news/atezolizumab/",
       "title": "Atezolizumab 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/肺癌/",
@@ -615,13 +615,13 @@
   ],
   "/drugs/cabazitaxel/": [
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -937,7 +937,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1074,19 +1074,19 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/肺癌/",
@@ -1143,19 +1143,19 @@
   ],
   "/drugs/doxorubicin/": [
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1241,12 +1241,12 @@
     {
       "url": "/news/durvalumab/",
       "title": "Durvalumab 相關新聞",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/膀胱癌/",
@@ -1516,7 +1516,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/liver-sarcoma/",
@@ -1619,12 +1619,12 @@
     {
       "url": "/news/gefitinib/",
       "title": "Gefitinib 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/肺癌/",
@@ -1656,7 +1656,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/卵巢癌/",
@@ -1734,7 +1734,7 @@
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1951,7 +1951,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/interferon-beta-1b/": [
@@ -2068,7 +2068,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/clear-cell-renal-carcinoma/",
@@ -2105,7 +2105,7 @@
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/鼻塞/",
@@ -2120,7 +2120,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/bronchitis/",
@@ -2149,7 +2149,7 @@
     {
       "url": "/news/cardiovascular/",
       "title": "心血管 (cardiovascular) 相關新聞",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/alopecia/",
@@ -2335,7 +2335,7 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Methocarbamol 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2345,7 +2345,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/uveitis/",
@@ -2425,7 +2425,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -2681,7 +2681,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/卵巢癌/",
@@ -2769,12 +2769,12 @@
     {
       "url": "/news/pemetrexed/",
       "title": "Pemetrexed 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/肺癌/",
@@ -3110,6 +3110,11 @@
       "count": 6
     },
     {
+      "url": "/news/anaphylaxis/",
+      "title": "過敏性休克 (anaphylaxis) 相關新聞",
+      "count": 3
+    },
+    {
       "url": "/news/infectious-otitis-media/",
       "title": "中耳炎 (infectious otitis media) 相關新聞",
       "count": 3
@@ -3117,11 +3122,6 @@
     {
       "url": "/news/hordeolum/",
       "title": "針眼 (hordeolum) 相關新聞",
-      "count": 2
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "過敏性休克 (anaphylaxis) 相關新聞",
       "count": 2
     },
     {
@@ -3420,7 +3420,7 @@
     {
       "url": "/news/sodium_carbonate/",
       "title": "Sodium carbonate 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -3430,7 +3430,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/sodium-citrate/": [
@@ -3641,13 +3641,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -3680,7 +3680,7 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/胃癌/",
@@ -3773,19 +3773,19 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/肺癌/",
@@ -3844,7 +3844,7 @@
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/鼻塞/",

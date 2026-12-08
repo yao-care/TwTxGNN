@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone acetate 的相關健康新聞報導。原適應症：僂麻質斯性關節炎、骨關節炎、痛風性關節炎、僂麻質斯性脊椎炎、肌肉僂麻質斯、滑液囊炎。預測適應症 10 個。"
 permalink: /news/prednisolone_acetate/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Prednisolone acetate 相關新聞
@@ -135,6 +135,16 @@ last_modified_at: 2026-12-07
 
 ---
 
+### [Alvotech聯手Teva兩款新核准生物相似藥衝擊市場──Gomosdi直指J&J暢銷抗風濕藥Simponi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
+
+2026-12-05 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
+
+---
+
 ### [脛骨膝關節置換組件市場展望至2035年：高齡化與骨關節炎負擔支撐需求穩定成長 - 新聞與統計](https://news.google.com/rss/articles/CBMihwJBVV95cUxNemstQUpXb2E2MDA1cElhR2p6WG9BNVBRbVVtZkk5a0IwYXRwZ1NNaEVMeW5xOEUwbWZsV3AwbTRYdjQxN2NOalQ3XzhxcmJGVWlwTkdzeFlUQUtvd0dtU1RCcTB0RXdiOVdQSXhIQlg5N3NtSXhFbFhidkFaS0R4Q3RiTEh0cEJ1ZVZfR1NuWDJ3Zi1lWnJRQlhBSl9fbDN4WnM2ZnVPaEtJWnE3aHpjSXFBYllJS0Y4QWtWVGFpNHZWWGk2bTlSamtRM0xrX3IydmsyT2swMnlTeXotTHZSSHgxUjZLTmVqV0t1N19hN2VaWnRTYXhVRGxJOXE3ZWRxVVdzTzVndw?oc=5)
 
 2026-12-04 <span class="news-indication-tag">骨關節炎</span>
@@ -182,16 +192,6 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
 來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yejgwbzM1S0FZVU9wRDFoS1NzVWR4T2s4ajBNaVpWckJPaWpGaVR2MERxR2xsemtvZ3prMFkxTXdRLVRkUlhrdWlxNWlOdlU?oc=5)
-
----
-
-### [Alvotech聯手Teva兩款新核准生物相似藥衝擊市場──Gomosdi直指J&J暢銷抗風濕藥Simponi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HTWZLTUV2czJSTWVmR2ZBNjRPNGZnZWF5ak5hdl9UVlBaODM1OEotQldfb2RhNEpWRnE5c2pzd25IMDdZOUhIdVU0YXJpMjY1NjZZYnlsTVQ?oc=5)
 
 ---
 

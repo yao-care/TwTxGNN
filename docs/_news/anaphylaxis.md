@@ -3,9 +3,9 @@ layout: default
 title: "過敏性休克 (anaphylaxis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "過敏性休克 (anaphylaxis) 的相關健康新聞報導。2 則新聞、5 個相關藥物。"
+description: "過敏性休克 (anaphylaxis) 的相關健康新聞報導。3 則新聞、5 個相關藥物。"
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # 過敏性休克 (anaphylaxis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="過敏性休克 (anaphylaxis) 有什麼相關新聞？">
-<strong>過敏性休克 (anaphylaxis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，5 個相關藥物。
+<strong>過敏性休克 (anaphylaxis)</strong> 目前有 <strong>3 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWFNFcU1hZEZXQTRQZzdZU3RBOEZYa1gwN3h1VGRSRE1ZenlQbjZ1NUQ3a19MdXpiZWE3b1d0ZDhuV3NZQ2JRYjA5NmpiaWZCUWFMQjN4TQ?oc=5)
+
+2026-12-07
+
+來源: [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWFNFcU1hZEZXQTRQZzdZU3RBOEZYa1gwN3h1VGRSRE1ZenlQbjZ1NUQ3a19MdXpiZWE3b1d0ZDhuV3NZQ2JRYjA5NmpiaWZCUWFMQjN4TQ?oc=5)
+
+---
 
 ### [討論牆 | 遭蜂螫後呼吸困難、喉嚨緊縮 醫：當心致命過敏性休克 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxMHRoZU9yaVRBMGxSTmVCOFB5c2NCVFR3MGttZmliZzhTMTdPbGk4S094OU9pdnFBZ205bVpnS0RpUVkyZHlycXJJM1pIOWRId1k4b3lTUTQxeTdBUVZ1ejJBZmM?oc=5)
 

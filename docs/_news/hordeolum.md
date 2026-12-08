@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "針眼 (hordeolum) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
 permalink: /news/hordeolum/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # 針眼 (hordeolum) 相關新聞
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-05
 
 ### [中秋節烤肉吃太油！小心免疫力下降、眼睛發炎長針眼| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTE53QXc1WDdxallfbHJCNXNEdXdwVDRsNFRaaGlVX3NxbkpFNjBfcmhWaDd0Z1QwaDNnMFBCMFF0eTVrRHNHUGc?oc=5)
 
-2026-12-03
+2026-12-06
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE53QXc1WDdxallfbHJCNXNEdXdwVDRsNFRaaGlVX3NxbkpFNjBfcmhWaDd0Z1QwaDNnMFBCMFF0eTVrRHNHUGc?oc=5)
 

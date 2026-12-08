@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # 流感 (influenza) 相關新聞
@@ -39,6 +39,22 @@ last_modified_at: 2026-12-07
 </div>
 
 ## 相關新聞（50 則）
+
+### [新冠及流感病例增加 美國部分醫院恢復口罩令](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QVm5VejBpQ3JUYVh3VDBrdmlHejNqU3l6SlV0SXh3bWpTYzBmX3QtcFFRcUYzX2RjRGU3MVVfR1RrZ25wdm0wX2d1aWIweUNSaXcxNk9Pa1FhVGp2Smpseg?oc=5)
+
+2026-12-08
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QVm5VejBpQ3JUYVh3VDBrdmlHejNqU3l6SlV0SXh3bWpTYzBmX3QtcFFRcUYzX2RjRGU3MVVfR1RrZ25wdm0wX2d1aWIweUNSaXcxNk9Pa1FhVGp2Smpseg?oc=5)
+
+---
+
+### [加州流感季提前 灣區62死、馬連縣4名死者均逾60歲](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94UThKNTE4VEQ5U3ZraWtKMTNpRWNTRm1UTTIxVWNoRXNOeExkdXhXTVJkaTRCU2YtMHpKZm5JRjB6Y3NvRFJHQVNNZXhIRUtwcXRXWDVOUnB2N3FidFYwV1RR0gFnQVVfeXFMTThyOTVDbEs3N0NVU0M4X09xNmUzVzRNdWtURGpsdjJqWFZ2RHdEMXhpS1Q2MGhFaFJZQzhTdlFVN3lMR0s4SG90NlpHN1dKTjBrcElpZWZTUzcyNzhHM0RHbUJSNFFkYw?oc=5)
+
+2026-12-07
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94UThKNTE4VEQ5U3ZraWtKMTNpRWNTRm1UTTIxVWNoRXNOeExkdXhXTVJkaTRCU2YtMHpKZm5JRjB6Y3NvRFJHQVNNZXhIRUtwcXRXWDVOUnB2N3FidFYwV1RR0gFnQVVfeXFMTThyOTVDbEs3N0NVU0M4X09xNmUzVzRNdWtURGpsdjJqWFZ2RHdEMXhpS1Q2MGhFaFJZQzhTdlFVN3lMR0s4SG90NlpHN1dKTjBrcElpZWZTUzcyNzhHM0RHbUJSNFFkYw?oc=5)
+
+---
 
 ### [美國疫苗接種率停滯，Griffin：心臟病發後打流感疫苗可降47%一年內死亡風險 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
 
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-07
 2026-11-26
 
 來源: [客新聞 HakkaNews](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PLTNSZmUzY1ptQ0tlTDJhSGhJZ0Y0ZFl1LWVoQm1jNkdZR1lyZXFKN2pSa1B2Y19Ob3d2bVcwY2pRbDZ2Xzc4WlBMVEVhcFcz?oc=5)
-
----
-
-### [乾咳呼吸急促以為流感竟是心肌梗塞- 醫療保健- 新聞](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHblNBdWFEd2d5UDJENlpnMTRycHJja05faVpfYTRRR0lOMXA5LVJIREU3VHhDeWZNcE1sMFFsY3VtWHlfYkhBY1BJMW1UeTBXTElyTU51bUpoS3pkTU41NW1zcW1NQQ?oc=5)
-
-2026-11-26
-
-來源: [華人今日網](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHblNBdWFEd2d5UDJENlpnMTRycHJja05faVpfYTRRR0lOMXA5LVJIREU3VHhDeWZNcE1sMFFsY3VtWHlfYkhBY1BJMW1UeTBXTElyTU51bUpoS3pkTU41NW1zcW1NQQ?oc=5)
-
----
-
-### [子曰論健康》流感不是吃成藥就會好！ 醫教3原則防重症](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdjVJZkZPR0g3emYxM19TZjNhY2FZM2dPU2tPSWtUY18zei1JQ0FzQjZ5YmdBcnBZcjVlZ09wZ05xcWRBcFZLNzlhUWJKLWJWUlFOZDFpanNsZEo4RWxUTDA5M2s?oc=5)
-
-2026-11-23
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdjVJZkZPR0g3emYxM19TZjNhY2FZM2dPU2tPSWtUY18zei1JQ0FzQjZ5YmdBcnBZcjVlZ09wZ05xcWRBcFZLNzlhUWJKLWJWUlFOZDFpanNsZEo4RWxUTDA5M2s?oc=5)
 
 ---
 
