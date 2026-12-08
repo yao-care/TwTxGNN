@@ -622,13 +622,13 @@
   ],
   "/drugs/cabazitaxel/": [
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -664,14 +664,14 @@
   ],
   "/drugs/camphor/": [
     {
+      "url": "/news/tourette-syndrome/",
+      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
+      "count": 3
+    },
+    {
       "url": "/news/erectile-dysfunction/",
       "title": "陽痿 (erectile dysfunction) 相關新聞",
       "count": 2
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 1
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -801,14 +801,14 @@
       "count": 4
     },
     {
+      "url": "/news/tourette-syndrome/",
+      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
+      "count": 3
+    },
+    {
       "url": "/news/erectile-dysfunction/",
       "title": "陽痿 (erectile dysfunction) 相關新聞",
       "count": 2
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/cholic-acid/": [
@@ -1076,7 +1076,7 @@
     {
       "url": "/news/disopyramide/",
       "title": "Disopyramide 相關新聞",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1086,7 +1086,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/docetaxel/": [
@@ -1096,13 +1096,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -1165,13 +1165,13 @@
   ],
   "/drugs/doxorubicin/": [
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -1978,7 +1978,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/interferon-beta-1b/": [
@@ -2147,7 +2147,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
@@ -2232,7 +2232,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/lactic-acid/": [
@@ -2367,7 +2367,7 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Methocarbamol 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2377,7 +2377,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/uveitis/",
@@ -3142,13 +3142,18 @@
       "count": 8
     },
     {
-      "url": "/news/rhinitis/",
-      "title": "鼻炎 (rhinitis) 相關新聞",
+      "url": "/news/anaphylaxis/",
+      "title": "過敏性休克 (anaphylaxis) 相關新聞",
+      "count": 4
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
       "count": 3
     },
     {
-      "url": "/news/anaphylaxis/",
-      "title": "過敏性休克 (anaphylaxis) 相關新聞",
+      "url": "/news/rhinitis/",
+      "title": "鼻炎 (rhinitis) 相關新聞",
       "count": 3
     },
     {
@@ -3165,11 +3170,6 @@
       "url": "/news/fibromyalgia/",
       "title": "纖維肌痛症 (fibromyalgia) 相關新聞",
       "count": 2
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 1
     },
     {
       "url": "/news/bronchitis/",
@@ -3471,7 +3471,7 @@
     {
       "url": "/news/sodium_carbonate/",
       "title": "Sodium carbonate 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -3481,7 +3481,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "過敏性休克 (anaphylaxis) 相關新聞",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/sodium-citrate/": [
@@ -3645,12 +3645,12 @@
     {
       "url": "/news/tizanidine/",
       "title": "Tizanidine 相關新聞",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/tolmetin/": [
@@ -3704,13 +3704,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -3841,13 +3841,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -3959,14 +3959,14 @@
       "count": 6
     },
     {
+      "url": "/news/tourette-syndrome/",
+      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
+      "count": 3
+    },
+    {
       "url": "/news/fibromyalgia/",
       "title": "纖維肌痛症 (fibromyalgia) 相關新聞",
       "count": 2
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 1
     }
   ]
 }

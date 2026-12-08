@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Disopyramide 有什麼相關新聞？">
-<strong>Disopyramide</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Disopyramide</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
 
 ### [眨眼、清喉嚨停不下來？竟是妥瑞氏症惹禍](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5SZGpqNk9vaFIzcGhPYmIwTVU4bVVNby1vWVRPWnNOWTdsU2VESnh0ZWZFZWVhaWhmdEZ5MHIwWmJRVHgzOHc?oc=5)
 
@@ -52,6 +52,26 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「妥瑞氏症」→ 預測適應症「Tourette syndrome」（L5）</span>
 
 來源: [台灣新聞雲報](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5SZGpqNk9vaFIzcGhPYmIwTVU4bVVNby1vWVRPWnNOWTdsU2VESnh0ZWZFZWVhaWhmdEZ5MHIwWmJRVHgzOHc?oc=5)
+
+---
+
+### [孩子頻繁眨眼、清喉嚨恐是「妥瑞氏症」 醫師：近8成輕症不必吃藥](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9lTlFBeGpNejQxT1VrYzZyWC1uNEJkRGdUT1NvbVkyVHo1d0hpWmFuXzJqY2FPaFk3N09BdA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">妥瑞氏症</span>
+
+<span class="news-basis">對應：「妥瑞氏症」→ 預測適應症「Tourette syndrome」（L5）</span>
+
+來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9lTlFBeGpNejQxT1VrYzZyWC1uNEJkRGdUT1NvbVkyVHo1d0hpWmFuXzJqY2FPaFk3N09BdA?oc=5)
+
+---
+
+### [5歲童常眨眼、清喉嚨吸鼻涕怪聲 醫澄清非搗蛋：妥瑞氏症作祟](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpQ2VnSHNUVUhQUVFGNFBHaTRjQWpLei1FcUpNdU9FZVdKaEVzTldPcWRlWWNFMWJzVG9BZzd4a294X1NEckFYZXF5ZXIwQ3pTZEwxTDNOdWowMVIwMGVSU1RwQzY?oc=5)
+
+2026-12-08 <span class="news-indication-tag">妥瑞氏症</span>
+
+<span class="news-basis">對應：「妥瑞氏症」→ 預測適應症「Tourette syndrome」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpQ2VnSHNUVUhQUVFGNFBHaTRjQWpLei1FcUpNdU9FZVdKaEVzTldPcWRlWWNFMWJzVG9BZzd4a294X1NEckFYZXF5ZXIwQ3pTZEwxTDNOdWowMVIwMGVSU1RwQzY?oc=5)
 
 ---
 
