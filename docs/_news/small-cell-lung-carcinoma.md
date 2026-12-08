@@ -3,7 +3,7 @@ layout: default
 title: "肺癌 (small cell lung carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。35 則新聞、14 個相關藥物。"
+description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。36 則新聞、14 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
-<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>35 則</strong>相關新聞報導，14 個相關藥物。
+<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>36 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,7 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（36 則）
 
 ### [免疫合併放化療現突破 肺癌二期試驗展現存活優勢](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQb2lvVjg4ekJhQmV6UUtpakVwVUdQRFZFeUtuYWc5NUczOHN0M3AzUVhRVXFwQURiQ2NpTEU2TW1OS0RYRTl1ckl5YkhCeHdfdHdVV2dhODNCS1BMaFlqck9PZ1BXeWdhbk5sdlAxZjFDdFg2QjZWb1ItaW40bWQzV25LM0xEbGhzc0I5UXhnZzdKaDVYaGRfRUpCZmNvaG5Lb2FwRnBaT0tuNUljWE01WVBYSVRUNFJ1OW9ncS02OWkxOVN2R3RSSkRHT2lUdVVzaF8tbVFnd2M0Yk5nUWVrd05lMkFCOXFPUDB2X2Y4MHoxQVMwbUVET1VXSnJQNHpqSERBcjFIb1hUcmtlbmVTejE3QXBPaUlKSjF5WUF6aGd4N29hUmtqRg?oc=5)
 
@@ -185,6 +185,14 @@ last_modified_at: 2026-12-08
 2026-12-04
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zaHRUOUQ3blRzQ3JhYkd5bFRkLW12ZktoZXZlWlgtR3hjeEdldUFGTUVmbVN6R0EwSFVVcFJjMTMwTnotZWR6Wmt4XzBKenRaTmlyeGFn?oc=5)
+
+---
+
+### [健保癌症新藥給付擴大！肺癌、乳癌治療提前至早期 估1萬人受惠](https://news.google.com/rss/articles/CBMiowNBVV95cUxNd2pidTRIMUF2OHJucFhNYVJ2RHFKMFhNei1saUtJaXZjbU95VkRHbHhjYWJRa2lxX0drcDlGbFIwM2lhZE9hUWJOYjlJdllUU2gtY01ubjdmN3FRVlRUUW56Si1vaWtXWW54czRVM2tqa1RFQWtfQlRxYzlHSncwdmc1WXhtdDRPNE1wbFVqZm9xYm0tdU1FY3hfNmVlQ3BEc2p2S0t3VVR4YkpnRHBRYWozTVA0MmI0VTdFVG04WWw4WjdWN2VnUjVnTkoxbmwwUXRsNVl4TVhXUmpYNTdBSFlOaUItRmxJOFJmY3hrUGpJbmt5SWQ1YnBvdVQtNFItVU0zZFhLV1JpMTRYWUZOd0ptdjdSeUdZRG95MG1sQWdrbXNQVVNuQWNKTHp4OG81VjZKYTYxS3lFOHdGV0psZjE5NkNRUk1mVzB1TDRadF9iR2hOT3ZjbE9LRVd5WmF4cnNlbnpRS1VJdUh6VGlkemFrTXZkb3dyNzJNNURmZWVDa21oZ1JucWVmaDVRTVZHRHg4NEp0bjh6YUx0Y0Nhbk9MMA?oc=5)
+
+2026-12-03
+
+來源: [台灣好新聞](https://news.google.com/rss/articles/CBMiowNBVV95cUxNd2pidTRIMUF2OHJucFhNYVJ2RHFKMFhNei1saUtJaXZjbU95VkRHbHhjYWJRa2lxX0drcDlGbFIwM2lhZE9hUWJOYjlJdllUU2gtY01ubjdmN3FRVlRUUW56Si1vaWtXWW54czRVM2tqa1RFQWtfQlRxYzlHSncwdmc1WXhtdDRPNE1wbFVqZm9xYm0tdU1FY3hfNmVlQ3BEc2p2S0t3VVR4YkpnRHBRYWozTVA0MmI0VTdFVG04WWw4WjdWN2VnUjVnTkoxbmwwUXRsNVl4TVhXUmpYNTdBSFlOaUItRmxJOFJmY3hrUGpJbmt5SWQ1YnBvdVQtNFItVU0zZFhLV1JpMTRYWUZOd0ptdjdSeUdZRG95MG1sQWdrbXNQVVNuQWNKTHp4OG81VjZKYTYxS3lFOHdGV0psZjE5NkNRUk1mVzB1TDRadF9iR2hOT3ZjbE9LRVd5WmF4cnNlbnpRS1VJdUh6VGlkemFrTXZkb3dyNzJNNURmZWVDa21oZ1JucWVmaDVRTVZHRHg4NEp0bjh6YUx0Y0Nhbk9MMA?oc=5)
 
 ---
 

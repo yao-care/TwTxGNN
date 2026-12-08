@@ -106,16 +106,6 @@ last_modified_at: 2026-12-08
 
 ---
 
-### [去年打過流感疫苗今年還要打！醫師點出兩大原因：保護力會逐漸減弱](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZXBpenctRXFyQkRvSDM4c0hFRFZaZ005eVdTTGpyaVNhbGhvWWZsQ0NvZmpNbFBOMHpIQzYxTFgycEdLU2VIVHU4TW1vRDhEM1RhUGFqNVF0aWREcXNiMDN6aFU5Zw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">肌炎</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「肌炎」→ 原適應症</span>
-
-來源: [民視財經網](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZXBpenctRXFyQkRvSDM4c0hFRFZaZ005eVdTTGpyaVNhbGhvWWZsQ0NvZmpNbFBOMHpIQzYxTFgycEdLU2VIVHU4TW1vRDhEM1RhUGFqNVF0aWREcXNiMDN6aFU5Zw?oc=5)
-
----
-
 ### [讓軟骨再生 逆轉退化性膝關節炎](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUTTBEWEdod0lhbFNpVkxEcE83aHJCUUZkVWc2aXNxYXBsUlluWkRkdWFmb3Z2UGdyVklmM0dEdnI1c3R0RGxtQnJmTFhrUVZNQXkyd1B3eERSdXBDcWtqMEl30gFnQVVfeXFMTjlCWUp2SVFmbUFLUXNpcGh3dHBaSnFUYVU0ZkxsUmU5WVFBM05tanJIWnRVRWZTMHlFdEpfbF9qYW42amNzclBmOERhcGk2b0tXWXdycTY1V2Y5VVZEd1UzQnJnb1BnZw?oc=5)
 
 2026-12-05 <span class="news-indication-tag">關節炎</span>
@@ -133,16 +123,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOenU5UUlxWFR5bkY4WGk1YUplMWZJZ1NjTVhTVUNja1ZZdDhQWElaSnFFaEFRRHlBYUNmREllZE14TVNIU1p5UUxpTUk4SzZFdEFLc2xVbnZUdUJ1Z2l6Q0RhQkFCZGhpMG1oaHlEVnNCd00yamk1TUFJbnlvdnlIR0tDSXZWNFZwLVQyQm5YeVc?oc=5)
-
----
-
-### [Alvotech聯手Teva兩款新核准生物相似藥衝擊市場──Gomosdi直指J&J暢銷抗風濕藥Simponi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
-
-2026-12-05 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
 
 ---
 
@@ -296,6 +276,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [Alvotech聯手Teva兩款新核准生物相似藥衝擊市場──Gomosdi直指J&J暢銷抗風濕藥Simponi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
+
+2026-12-04 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HTWZLTUV2czJSTWVmR2ZBNjRPNGZnZWF5ak5hdl9UVlBaODM1OEotQldfb2RhNEpWRnE5c2pzd25IMDdZOUhIdVU0YXJpMjY1NjZZYnlsTVQ?oc=5)
+
+---
+
 ### [2026 台灣醫療科技展 / 從心理健康到精準治療，經濟部展現創新成果！16 項前瞻醫療科技一次看](https://heho.com.tw/archives/389985)
 
 2026-12-04 <span class="news-indication-tag">食道癌</span> <span class="news-indication-tag">焦慮</span>
@@ -393,6 +383,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPdThKc2cyQjlabjlZNkNrRFFlOXlvc2ZaR3Z0NG9rQmUyOGhYVV9kTEhCS0lWcHlLZ0d4Nlk2OGJaSVhkbEFyVFFacDRKNlpzMTZWVF8zWlp6MGVtSjJuWnZhaEs3MlRXZG1OVkFZcm9WZFk4TGR6ZFRaRHpES2hfM19JRGNoZ21NOE1ZbnNhd1BoWnF2cHlSWFlHVzN6Tm9rc2otWkRLU1c2ZTNIY3ZUVTFfeENmZHduQkllcVV2V0RMZUtDZGdGaTExUDcwU3V2eDV0N2tSRzExN1lOUVhHUW9RODhBTjJrWUJrR2FWWHU5b0JWT3R3UFlKUU9DRjhoX01BZmhBRkdWd3pyUlYyTXRBRmhlQmNHZ25XZm1ZOU5zdGFPSlI1RV81ejZhc08zUHpoZzlGUlJKakJsVEJjRkZibmVSY05veFQ0S2xzM1NReWFOeFF4UjJpcmU5ckZldzhTVnBySVBhbDdPakZjcy1jTjI?oc=5)
+
+---
+
+### [理大揭骨關節炎「血管病因」 新機制開拓治療新靶點](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMjFWMGNzWWNWT2h0WVo2RHJuWUdRYnlNcTIxalZfQW45YmZXcFFzY0l6dVRPcUJzRkZ6Rzl0UWk5YmQ0NTZVVUtUNnFKRmpZRXFhal9JWEhwR1NMZHVvS0x6LVVaeFYzVy1uVlRVM2hHR0wtS3Jpd2hvWWFWbGc3ZV82Vk9VZFp2TmJxeTlNNlR1bG1FNUhyRXNsSHNFcFFXSkF2T1FET3RSSG5KU1FSN3c3bURraVAwMURlekxKN3R0N2JhNzBrWnJScUMzek5CZXg0WXFGSkNkb3RYUnpsNnVaUDNjQllIczNtUWdaOFMzaHBvTklTYWFCbEcyUGFVLVc2SmpvZU9ubVY3d3V3ZTlCTkFUWVF2bjVKbEhiZ2gyTlFibndTcjNURnJlUm8waC15R0lDUEVtZ1pza0tlZWk1RDNCVmtXUFN5YklqOU56Ylhxei1MamNhczI0a2NaQ01QaDV5SlU2dmZUcmQ0?oc=5)
+
+2026-12-03 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMjFWMGNzWWNWT2h0WVo2RHJuWUdRYnlNcTIxalZfQW45YmZXcFFzY0l6dVRPcUJzRkZ6Rzl0UWk5YmQ0NTZVVUtUNnFKRmpZRXFhal9JWEhwR1NMZHVvS0x6LVVaeFYzVy1uVlRVM2hHR0wtS3Jpd2hvWWFWbGc3ZV82Vk9VZFp2TmJxeTlNNlR1bG1FNUhyRXNsSHNFcFFXSkF2T1FET3RSSG5KU1FSN3c3bURraVAwMURlekxKN3R0N2JhNzBrWnJScUMzek5CZXg0WXFGSkNkb3RYUnpsNnVaUDNjQllIczNtUWdaOFMzaHBvTklTYWFCbEcyUGFVLVc2SmpvZU9ubVY3d3V3ZTlCTkFUWVF2bjVKbEhiZ2gyTlFibndTcjNURnJlUm8waC15R0lDUEVtZ1pza0tlZWk1RDNCVmtXUFN5YklqOU56Ylhxei1MamNhczI0a2NaQ01QaDV5SlU2dmZUcmQ0?oc=5)
 
 ---
 

@@ -46,6 +46,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [鼻水關不住、鼻塞睡不好 複合手術住院一晚終結多年鼻炎](https://news.google.com/rss/articles/CBMiOkFVX3lxTE9mSm1fWnBFMnpiVGZCYXNvcklUX3VoR1A2MDdTR1VnRTlNcUZEMFBiSzZIeTI4cHM3NHc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">鼻炎</span> <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「鼻炎」→ 原適應症；「鼻塞」→ 原適應症</span>
+
+來源: [ENN台灣電報](https://news.google.com/rss/articles/CBMiOkFVX3lxTE9mSm1fWnBFMnpiVGZCYXNvcklUX3VoR1A2MDdTR1VnRTlNcUZEMFBiSzZIeTI4cHM3NHc?oc=5)
+
+---
+
 ### [感冒發燒、咳嗽、流鼻水都不是壞事！專家揭免疫系統6大防禦機制](https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5)
 
 2026-12-07 <span class="news-indication-tag">感冒</span>
@@ -53,6 +63,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5)
+
+---
+
+### [咳嗽超過3週還沒好？別以為是感冒沒斷根，醫揭3大可能原因- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ05MVmJ6QWtJTThLc3NNQTNneHl3Rk52RWxhM2NNWE82ZVJ4MFl2anN2b01rc1JFU0N5X3ZBWVpVc1dEdUZMV2hwdjdoaXM2b0Y2ME1sdVVxYTItbUdDSC1wZ2dzLTBYN09HQVVXT1JkVEtQb1pqWWdEbEtxNXRTY3ZlQ01MUFhiOGZEN0xsVXB0Zw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ05MVmJ6QWtJTThLc3NNQTNneHl3Rk52RWxhM2NNWE82ZVJ4MFl2anN2b01rc1JFU0N5X3ZBWVpVc1dEdUZMV2hwdjdoaXM2b0Y2ME1sdVVxYTItbUdDSC1wZ2dzLTBYN09HQVVXT1JkVEtQb1pqWWdEbEtxNXRTY3ZlQ01MUFhiOGZEN0xsVXB0Zw?oc=5)
 
 ---
 
@@ -83,6 +103,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「鼻塞」→ 原適應症</span>
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWFh4TS11ZjlzbU1fUEhrR3ZPUUhNZ2V4c3MtLXhfVkQ4M2VTNTJCcjVtSzBqcVlpbTZxcXJRcVlmVFktMjBacmZKSFhSUHFScURtdEFldXpTY3NZamfSAUtBVV95cUxQa1FxZ3daVnNtNFhxMHpSMVJ5bHRoangwbko4M2ZpVGhKVUVfdW1xNXNJU3M1Uk40WnMxYUhhNm5LdFFEaGplTlFDeVE?oc=5)
+
+---
+
+### [鼻塞狂吸薄荷棒緩解？醫曝真相：常用恐害鼻黏膜乾裂流鼻血](https://news.google.com/rss/articles/CBMiTEFVX3lxTE93ZnhlVW9NN1FaYnFvUHpfLVdoa2xaSlVfMTY0eG1XblU0YkFvSW9adDltRUJoY01hV0p4OVZlTHhnOEhTTElGTm1XODA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE93ZnhlVW9NN1FaYnFvUHpfLVdoa2xaSlVfMTY0eG1XblU0YkFvSW9adDltRUJoY01hV0p4OVZlTHhnOEhTTElGTm1XODA?oc=5)
 
 ---
 
@@ -503,36 +533,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [The Weather Channel](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTbmo4Y3RxbDZrVTIxUjZxbmRNUlE2eGFlMFZqZjk0dnZLSzREUXA5WldzSW5yZ1JBT1JidWF0TDBCaEFyZFR5amNDbXF4bTNieWZOTjh6SXRvdkhVeTIySHlwdHdlR3pv?oc=5)
-
----
-
-### [感冒越早看醫生好越快？醫揭殘酷真相：3關鍵才是康復主因](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEbURPNkEwWGQ0R2FTSmZkLTlhcU94dlJJNGJ2MnZLMWhSZ1RwMzVJQXVWNmJwUmZaV3VIM244eldDN1hQYS1Wb09Zbm8?oc=5)
-
-2026-11-13 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [三立新聞網SETN.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEbURPNkEwWGQ0R2FTSmZkLTlhcU94dlJJNGJ2MnZLMWhSZ1RwMzVJQXVWNmJwUmZaV3VIM244eldDN1hQYS1Wb09Zbm8?oc=5)
-
----
-
-### [感冒一有症狀就看醫生會好更快？醫揭真相 出現2症狀才急就醫 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Umg1T1IzQ1JYSVlKWVM4bUY4ZVBvNHJTMkVLVHVfZHF6SEtyOUh2d0dkRE82Qm5kTFZ0cnBxVkFjTzlLV3RtNHNwOS14Wk1jblJCX2xB?oc=5)
-
-2026-11-13 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Umg1T1IzQ1JYSVlKWVM4bUY4ZVBvNHJTMkVLVHVfZHF6SEtyOUh2d0dkRE82Qm5kTFZ0cnBxVkFjTzlLV3RtNHNwOS14Wk1jblJCX2xB?oc=5)
-
----
-
-### [新冠變異株症狀像感冒？喉嚨痛像吞刀片 醫師提醒要快篩](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeGVrVXZQckVOcXBIOFN1VEVHN3VNM3ZERWhEYnFXdWNlSXJFWndfQ094ZXdoMDRTcGpSX0xtN0NvQXNLV01sbERhdUFpejlRWnp4cE82eEd3TUlCMV9nQlJn0gFnQVVfeXFMUDQ3OHFLb3otWVNTUWdDMVZLWEV2UmFQRTUzd212VDJ0b3AyZDBndUp5NE1VQzhMNmt3ajhvZWRiSVBCUFNyYm5Gb0JBQWtpUEN5NDd6bkE5alIzbkJ0NnpWNEotTjRscw?oc=5)
-
-2026-11-13 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeGVrVXZQckVOcXBIOFN1VEVHN3VNM3ZERWhEYnFXdWNlSXJFWndfQ094ZXdoMDRTcGpSX0xtN0NvQXNLV01sbERhdUFpejlRWnp4cE82eEd3TUlCMV9nQlJn0gFnQVVfeXFMUDQ3OHFLb3otWVNTUWdDMVZLWEV2UmFQRTUzd212VDJ0b3AyZDBndUp5NE1VQzhMNmt3ajhvZWRiSVBCUFNyYm5Gb0JBQWtpUEN5NDd6bkE5alIzbkJ0NnpWNEotTjRscw?oc=5)
 
 ---
 

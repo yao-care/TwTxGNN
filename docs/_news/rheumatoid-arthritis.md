@@ -138,14 +138,6 @@ last_modified_at: 2026-12-08
 
 ---
 
-### [Alvotech聯手Teva兩款新核准生物相似藥衝擊市場──Gomosdi直指J&J暢銷抗風濕藥Simponi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
-
-2026-12-05
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
-
----
-
 ### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 
 2026-12-04
@@ -159,6 +151,14 @@ last_modified_at: 2026-12-08
 2026-12-04
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RYWZvbnlUYTBZX1B6T2lRdW1iRlZxbzY5NXM1dWZMM09HQ2laTkJTeXVrWjh5ZFFLNWlVbGl3UTMzbVlOTDViXzNjX01xYUk?oc=5)
+
+---
+
+### [Alvotech聯手Teva兩款新核准生物相似藥衝擊市場──Gomosdi直指J&J暢銷抗風濕藥Simponi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
+
+2026-12-04
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HTWZLTUV2czJSTWVmR2ZBNjRPNGZnZWF5ak5hdl9UVlBaODM1OEotQldfb2RhNEpWRnE5c2pzd25IMDdZOUhIdVU0YXJpMjY1NjZZYnlsTVQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "退化性關節炎 (osteoarthritis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "退化性關節炎 (osteoarthritis) 的相關健康新聞報導。10 則新聞、9 個相關藥物。"
+description: "退化性關節炎 (osteoarthritis) 的相關健康新聞報導。11 則新聞、9 個相關藥物。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # 退化性關節炎 (osteoarthritis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="退化性關節炎 (osteoarthritis) 有什麼相關新聞？">
-<strong>退化性關節炎 (osteoarthritis)</strong> 目前有 <strong>10 則</strong>相關新聞報導，9 個相關藥物。
+<strong>退化性關節炎 (osteoarthritis)</strong> 目前有 <strong>11 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
 
 ### [打一針效果持續數週，美國團隊開發退化性關節炎新型水凝膠 - TechNews 科技新報](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVTNObGJ0TFZPMnBoNkUzUURBbFo2aVpzYVpscnRIczY1VENyekQxYUNwRDR6bTBDUzRQOHhLdXFkUWEwWFdNNHdPQUsyQ0NHX2FIY3l6T1FTczJjXzhWbnhGVi1HRVlUajZQV0pvTjhqNm5pTGRoNnZYcWRvUUZEWi1rY0lZOWVkWGdnbGRDWWlTclBybGtoamt3R2EwUjlfYXo5cjhoYjBJTENT?oc=5)
 
@@ -76,6 +76,14 @@ last_modified_at: 2026-12-05
 2026-12-04
 
 來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yejgwbzM1S0FZVU9wRDFoS1NzVWR4T2s4ajBNaVpWckJPaWpGaVR2MERxR2xsemtvZ3prMFkxTXdRLVRkUlhrdWlxNWlOdlU?oc=5)
+
+---
+
+### [理大揭骨關節炎「血管病因」 新機制開拓治療新靶點](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMjFWMGNzWWNWT2h0WVo2RHJuWUdRYnlNcTIxalZfQW45YmZXcFFzY0l6dVRPcUJzRkZ6Rzl0UWk5YmQ0NTZVVUtUNnFKRmpZRXFhal9JWEhwR1NMZHVvS0x6LVVaeFYzVy1uVlRVM2hHR0wtS3Jpd2hvWWFWbGc3ZV82Vk9VZFp2TmJxeTlNNlR1bG1FNUhyRXNsSHNFcFFXSkF2T1FET3RSSG5KU1FSN3c3bURraVAwMURlekxKN3R0N2JhNzBrWnJScUMzek5CZXg0WXFGSkNkb3RYUnpsNnVaUDNjQllIczNtUWdaOFMzaHBvTklTYWFCbEcyUGFVLVc2SmpvZU9ubVY3d3V3ZTlCTkFUWVF2bjVKbEhiZ2gyTlFibndTcjNURnJlUm8waC15R0lDUEVtZ1pza0tlZWk1RDNCVmtXUFN5YklqOU56Ylhxei1MamNhczI0a2NaQ01QaDV5SlU2dmZUcmQ0?oc=5)
+
+2026-12-03
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMjFWMGNzWWNWT2h0WVo2RHJuWUdRYnlNcTIxalZfQW45YmZXcFFzY0l6dVRPcUJzRkZ6Rzl0UWk5YmQ0NTZVVUtUNnFKRmpZRXFhal9JWEhwR1NMZHVvS0x6LVVaeFYzVy1uVlRVM2hHR0wtS3Jpd2hvWWFWbGc3ZV82Vk9VZFp2TmJxeTlNNlR1bG1FNUhyRXNsSHNFcFFXSkF2T1FET3RSSG5KU1FSN3c3bURraVAwMURlekxKN3R0N2JhNzBrWnJScUMzek5CZXg0WXFGSkNkb3RYUnpsNnVaUDNjQllIczNtUWdaOFMzaHBvTklTYWFCbEcyUGFVLVc2SmpvZU9ubVY3d3V3ZTlCTkFUWVF2bjVKbEhiZ2gyTlFibndTcjNURnJlUm8waC15R0lDUEVtZ1pza0tlZWk1RDNCVmtXUFN5YklqOU56Ylhxei1MamNhczI0a2NaQ01QaDV5SlU2dmZUcmQ0?oc=5)
 
 ---
 

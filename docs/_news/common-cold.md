@@ -3,7 +3,7 @@ layout: default
 title: "感冒 (common cold) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "感冒 (common cold) 的相關健康新聞報導。47 則新聞、3 個相關藥物。"
+description: "感冒 (common cold) 的相關健康新聞報導。48 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="感冒 (common cold) 有什麼相關新聞？">
-<strong>感冒 (common cold)</strong> 目前有 <strong>47 則</strong>相關新聞報導，3 個相關藥物。
+<strong>感冒 (common cold)</strong> 目前有 <strong>48 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（47 則）
+## 相關新聞（48 則）
 
 ### [咳嗽也會咳到頭痛！合併4種症狀小心是腦部有病灶](https://heho.com.tw/archives/163907)
 
@@ -47,6 +47,14 @@ last_modified_at: 2026-12-08
 2026-12-07
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5)
+
+---
+
+### [咳嗽超過3週還沒好？別以為是感冒沒斷根，醫揭3大可能原因- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ05MVmJ6QWtJTThLc3NNQTNneHl3Rk52RWxhM2NNWE82ZVJ4MFl2anN2b01rc1JFU0N5X3ZBWVpVc1dEdUZMV2hwdjdoaXM2b0Y2ME1sdVVxYTItbUdDSC1wZ2dzLTBYN09HQVVXT1JkVEtQb1pqWWdEbEtxNXRTY3ZlQ01MUFhiOGZEN0xsVXB0Zw?oc=5)
+
+2026-12-04
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ05MVmJ6QWtJTThLc3NNQTNneHl3Rk52RWxhM2NNWE82ZVJ4MFl2anN2b01rc1JFU0N5X3ZBWVpVc1dEdUZMV2hwdjdoaXM2b0Y2ME1sdVVxYTItbUdDSC1wZ2dzLTBYN09HQVVXT1JkVEtQb1pqWWdEbEtxNXRTY3ZlQ01MUFhiOGZEN0xsVXB0Zw?oc=5)
 
 ---
 

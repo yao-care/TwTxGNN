@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Denosumab 的相關健康新聞報導。原適應症：多發性骨髓瘤及實質腫瘤骨轉移：適用於實體腫瘤已有骨轉移及多發性骨髓瘤之成人病人，預防發生骨骼相關事件。預測適應症 2 個。"
 permalink: /news/denosumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Denosumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Denosumab 有什麼相關新聞？">
-<strong>Denosumab</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Denosumab</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（10 則）
+
+### [賽默飛世爾質譜儀獲美FDA核准 骨髓瘤微量殘存偵測率增36% - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxOVmtEOXY4VzJQbjZHMlcwX2Q3Q040YUsxY29ialNtT1BSY1dxazl1YUNzVG04QTY2QTF4cm1aaXhXSkpaTUMzQXhaWFk1b3pYc1ROWUwwbFNpblNVeVNFTnlUbTVHb0dTUENXTzlscFRPSVp3OWM5MXd5UDh1OTRUU1prQkUyWUhFelFIOURPOU1ZbVVDcHpvVVdKcm9iT29Ra1F1MkVYWlJ0N2dVQllJM3dnQ21BSnR4NlA1bktfQ0l2RDFYWjlGempiMkR1VGx5dVhNNVZuYVIyTktfWGtId0J6a29LWVpRT05GMWlxUU9BS2VMNFdsamY4c21CNEFXT1hQWjhiYnNRUEpjOFg0OE43MlJiZnZQb094amRvM05RWUtuY3loY3lfZ1VQN1Q2MVRWN1NFWkh2WWtVNGcxd0Nld29CNHRIU3ZfRm9RUVFwZGtSajR0NnhjOTFJX1NwOUdv?oc=5)
+
+2026-12-07 <span class="news-indication-tag">骨髓瘤</span>
+
+<span class="news-basis">對應：「骨髓瘤」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxOVmtEOXY4VzJQbjZHMlcwX2Q3Q040YUsxY29ialNtT1BSY1dxazl1YUNzVG04QTY2QTF4cm1aaXhXSkpaTUMzQXhaWFk1b3pYc1ROWUwwbFNpblNVeVNFTnlUbTVHb0dTUENXTzlscFRPSVp3OWM5MXd5UDh1OTRUU1prQkUyWUhFelFIOURPOU1ZbVVDcHpvVVdKcm9iT29Ra1F1MkVYWlJ0N2dVQllJM3dnQ21BSnR4NlA1bktfQ0l2RDFYWjlGempiMkR1VGx5dVhNNVZuYVIyTktfWGtId0J6a29LWVpRT05GMWlxUU9BS2VMNFdsamY4c21CNEFXT1hQWjhiYnNRUEpjOFg0OE43MlJiZnZQb094amRvM05RWUtuY3loY3lfZ1VQN1Q2MVRWN1NFWkh2WWtVNGcxd0Nld29CNHRIU3ZfRm9RUVFwZGtSajR0NnhjOTFJX1NwOUdv?oc=5)
+
+---
 
 ### [「多發性骨髓瘤」20年發生率翻倍 3成患者撐不到二線治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE56OGxSbHplc19MVUx5WU1tM0pBMWxub0ZlV0VhbE91S0hBSUlSUEFrb2xqSGE5Q0pyaF9IT3RfdDlOZjF3VnN0MTIyMG5XTE9vRDRINmRtaC1vemotVDNkXzNmWS0?oc=5)
 
@@ -74,6 +84,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+---
+
+### [體內CAR-T治骨髓瘤 首例給藥](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzX2liY010SmxKclF0Y0lBZHV4Y1hGYUJTUzFGMVd4Z25JdUxqQkZyRFY3cGdnb2ppTC0xejRNM1lhci0zNmdqSjNsSVh4RnQ3Q1E?oc=5)
+
+2026-12-01 <span class="news-indication-tag">骨髓瘤</span>
+
+<span class="news-basis">對應：「骨髓瘤」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzX2liY010SmxKclF0Y0lBZHV4Y1hGYUJTUzFGMVd4Z25JdUxqQkZyRFY3cGdnb2ppTC0xejRNM1lhci0zNmdqSjNsSVh4RnQ3Q1E?oc=5)
 
 ---
 
