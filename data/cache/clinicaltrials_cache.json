@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-07T05:46:18.756132",
+  "last_check": "2026-12-08T01:07:49.039067",
   "seen_trials": {
     "Acetazolamide": [
       "NCT05470283",
@@ -1781,6 +1781,9 @@
     ],
     "Nepafenac": [
       "NCT07962981"
+    ],
+    "Acyclovir": [
+      "NCT07978256"
     ]
   }
 }

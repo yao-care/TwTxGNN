@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-06T19:54:32.289060",
-  "data_hash": "e45e27706c200c3a1b6f9a28a6e5c7844c330fdacd0f73015c1d12a734a4b5da",
+  "last_check": "2026-12-08T01:14:26.584250",
+  "data_hash": "d06e5dda761f78fa3d2149641255f6e3fd5e7849035368277a17fe35c4459e38",
   "drug_licenses": {
     "Acebutolol": [
       {
@@ -1724,7 +1724,7 @@
         "manufacturers": [
           "漁人製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2027/04/30）"
+        "status": "有效（有效日期 2032/04/30）"
       },
       {
         "license_no": "衛署藥製字第041388號",
@@ -24688,7 +24688,7 @@
         "manufacturers": [
           "政德製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2026/12/26）"
+        "status": "有效（有效日期 2031/12/26）"
       },
       {
         "license_no": "衛署藥製字第040929號",
@@ -37930,7 +37930,8 @@
         "form": "膜衣錠",
         "indication": "避孕。",
         "manufacturers": [
-          "LABORATORIOS LEON FARMA, S.A."
+          "LABORATORIOS LEON FARMA, S.A.",
+          "Manantial Integra S.L.U."
         ],
         "status": "有效（有效日期 2027/07/05）"
       },
@@ -45175,7 +45176,7 @@
         "manufacturers": [
           "羅得化學製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2026/11/19）"
+        "status": "有效（有效日期 2031/11/19）"
       },
       {
         "license_no": "衛署藥製字第037644號",
@@ -45948,7 +45949,7 @@
           "DELPHARM REIMS",
           "Glenwood GmbH Pharmazeutische Erzeugnisse"
         ],
-        "status": "有效（有效日期 2027/02/20）"
+        "status": "有效（有效日期 2032/02/20）"
       },
       {
         "license_no": "衛署藥陸輸字第000004號",
@@ -49148,7 +49149,7 @@
         "form": "原料藥結晶性粉末",
         "indication": "組織胺H2接受體對抗劑。",
         "manufacturers": [
-          "SMS Lifesciences India Limited, UNIT-I"
+          "HALEOS LABS LIMITED"
         ],
         "status": "有效（有效日期 2028/08/06）"
       },
@@ -49928,7 +49929,7 @@
         "manufacturers": [
           "永勝藥品工業股份有限公司"
         ],
-        "status": "有效（有效日期 2027/04/29）"
+        "status": "有效（有效日期 2032/04/29）"
       },
       {
         "license_no": "衛署藥製字第035415號",
@@ -81598,7 +81599,7 @@
         "cn_name": "\"壽元\" 易麗白乳膏４％（氫醌）",
         "eng_name": "ELIQUE CREAM 4% \"S.Y.\" (HYDROQUINONE)",
         "form": "乳膏劑",
-        "indication": "漂白皮膚的色素沈著、及各種皮膚斑點（如雀斑、黑斑、老化形成的老斑）。",
+        "indication": "減輕黑斑、雀斑或其它色素沉著。",
         "manufacturers": [
           "壽元化學工業股份有限公司"
         ],
@@ -82411,7 +82412,7 @@
         "manufacturers": [
           "生達化學製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2030/03/11）"
+        "status": "已註銷（2026/02/15）"
       },
       {
         "license_no": "衛署藥製字第015274號",
@@ -82433,7 +82434,7 @@
         "manufacturers": [
           "大豐製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2028/11/11）"
+        "status": "已註銷（2026/02/15）"
       },
       {
         "license_no": "衛署藥製字第025803號",
@@ -82444,7 +82445,7 @@
         "manufacturers": [
           "大豐製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2028/05/25）"
+        "status": "已註銷（2026/02/15）"
       },
       {
         "license_no": "衛署藥輸字第001013號",
@@ -84461,7 +84462,7 @@
         "cn_name": "\"國嘉\"可朗膜衣錠２００毫克（異布洛芬）",
         "eng_name": "KELANG F.C. TABLETS 200MG ( IBUPROFEN ) \"KOJAR\"",
         "form": "膜衣錠",
-        "indication": "風濕性關節炎、關節痛、以及手術、外傷後各科之消炎及鎮痛",
+        "indication": "退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）及暫時性消炎",
         "manufacturers": [
           "國嘉製藥工業股份有限公司幼獅三廠"
         ],
@@ -87044,7 +87045,7 @@
         "cn_name": "\"長安\"消炎止痛伊百芬錠",
         "eng_name": "YIPAIFEN Tablet \"C.A.\" IB400 ibuprofen",
         "form": "膜衣錠",
-        "indication": "（僅用於成人）解熱、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰痛、手術及外傷後之消炎、鎮痛。",
+        "indication": "退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）及暫時性消炎。",
         "manufacturers": [
           "長安化學工業股份有限公司"
         ],
@@ -87800,7 +87801,7 @@
         "cn_name": "樂脂益注射劑",
         "eng_name": "Leqvio solution for injection in pre-filled syringe",
         "form": "注射液劑",
-        "indication": "原發性高血脂症(其中之家族性高膽固醇血症僅適用於異合子家族性高膽固醇血症(HeFH))：作為飲食及其他降血脂藥品(例如:最大耐受劑量statin類藥品)的輔助治療，以降低原發性高血脂症成人病人之低密度脂蛋白膽固醇 (LDL-C)。",
+        "indication": "原發性高血脂症(其中之家族性高膽固醇血症僅適用於異合子家族性高膽固醇血症(HeFH))：作為飲食及其他降血脂藥品(例如：最大耐受劑量statin類藥品)的輔助治療，以降低12歲以上原發性高血脂症病人之低密度脂蛋白膽固醇(LDL-C)。",
         "manufacturers": [
           "NOVARTIS PHARMA. AG",
           "Novartis Pharmaceutical Manufacturing GmbH",
@@ -108864,7 +108865,7 @@
         "manufacturers": [
           "溫士頓醫藥股份有限公司"
         ],
-        "status": "有效（有效日期 2027/02/28）"
+        "status": "有效（有效日期 2032/02/28）"
       },
       {
         "license_no": "內衛藥製字第011048號",
@@ -112472,7 +112473,7 @@
         "manufacturers": [
           "華興化學製藥廠股份有限公司"
         ],
-        "status": "有效（有效日期 2026/09/02）"
+        "status": "已註銷（日期不明）"
       },
       {
         "license_no": "衛署藥製字第034374號",
@@ -128244,7 +128245,7 @@
       {
         "license_no": "衛部菌疫輸字第001316號",
         "cn_name": "休敏樂注射液劑150毫克/毫升",
-        "eng_name": "Omlyclo soluiton for injection",
+        "eng_name": "Omlyclo solution for injection",
         "form": "注射液劑",
         "indication": "1.\t過敏性氣喘附加療法：為附加療法用於改善已接受高劑量吸入性類固醇製劑及長效乙二型作用劑(ß2- agonist) 治療下仍有頻繁之日間症狀或夜間覺醒且具有多次重度氣喘惡化紀錄之重度持續過敏性氣喘成人、青少年及兒童(6 歲及以上)病人之氣喘控制。這些氣喘病人必須有經由皮膚測試或體外試驗顯示長期對空氣中過敏原呈陽性且肺功能降低(FEV1 < 80%)。僅適用於證實為IgE 媒介型之氣喘病人。\n2.\t慢性鼻竇炎併鼻息肉附加療法：適用於對鼻腔內皮質類固醇製劑治療無法達到適當的疾病控制之慢性鼻竇炎併鼻息肉成人(18 歲以上) 病人作為附加療法。適用於病人血清IgE 濃度有相對應建議的投與劑量。\n3.\t慢性自發性蕁麻疹(Chronic Spontaneous Urticaria, CSU) 附加療法：適用於治療對H1 抗組織胺製劑治療反應不佳之慢性自發性蕁麻疹成人及青少年(12歲及以上) 病人作為附加療法。",
         "manufacturers": [
@@ -128446,7 +128447,7 @@
         "manufacturers": [
           "生達化學製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2027/05/23）"
+        "status": "有效（有效日期 2032/05/23）"
       },
       {
         "license_no": "衛署藥製字第035467號",
@@ -130547,7 +130548,7 @@
           "Pfizer Manufacturing Deutschland GmbH",
           "久裕企業股份有限公司"
         ],
-        "status": "有效（有效日期 2027/05/04）"
+        "status": "有效（有效日期 2032/05/04）"
       },
       {
         "license_no": "衛部藥輸字第027103號",
@@ -130559,7 +130560,7 @@
           "Pfizer Manufacturing Deutschland GmbH",
           "久裕企業股份有限公司"
         ],
-        "status": "有效（有效日期 2027/05/04）"
+        "status": "有效（有效日期 2032/05/04）"
       },
       {
         "license_no": "衛部藥輸字第027104號",
@@ -130571,7 +130572,7 @@
           "Pfizer Manufacturing Deutschland GmbH",
           "久裕企業股份有限公司"
         ],
-        "status": "有效（有效日期 2027/05/04）"
+        "status": "有效（有效日期 2032/05/04）"
       },
       {
         "license_no": "衛部藥輸字第028005號",
@@ -186313,7 +186314,7 @@
         "manufacturers": [
           "新喜國際企業股份有限公司"
         ],
-        "status": "有效（有效日期 2026/05/25）"
+        "status": "有效（有效日期 2031/05/25）"
       },
       {
         "license_no": "衛署藥製字第025168號",
@@ -223301,7 +223302,7 @@
         "manufacturers": [
           "保瑞藥業股份有限公司"
         ],
-        "status": "有效（有效日期 2027/05/02）"
+        "status": "有效（有效日期 2032/05/02）"
       }
     ]
   },
