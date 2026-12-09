@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Acetazolamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Acetazolamide 有什麼相關新聞？">
-<strong>Acetazolamide</strong> 目前有 <strong>47 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Acetazolamide</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（47 則）
+## 相關新聞（48 則）
+
+### [孩子胸口痛是心臟病嗎？兒科醫來解答！出現 1 狀況快就醫](https://heho.com.tw/archives/390335)
+
+2026-12-09 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">心律不整</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）；「心臟疾病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390335)
+
+---
 
 ### [抗藥性與年輕心臟病夾擊 印度盤點年度十大公衛威脅](https://news.google.com/rss/articles/CBMirgJBVV95cUxNOF9Hc3FSSWxwa1VWV1Y3Mk1PMFVJZU1FYlRZRmg0UFJGS2RJTU1XOUhxcWg0TGItWlI0YlhBbmhqN29NX0VrMG5ybTNHWlFHeE1kcGJlSjlwRUxzZThJMjFiY2VxSG5vUTN5WTdKQWpMRVBuaF9KSTFLei1xVkxPMHNscDRpdE9aWkNqVW5ic0F4YTM1LTBKZ0p3VS16NFVHS3NuaUoxWlcxbktIeUxqWGdYTUhfTjRSM3ZqODFyTFhtbDNBYnpjdUhCdkdRZ1J6WGdsWDF3eWNzMUZyLURCdktEZlRtNHJKWkdJWXQ2WTRtd3hHZEpEWk95NFNzMTN1MUwySjVwZ3RvTFpqdkhyVkxISER6V1ZYTmlnMWlaTm12YXFBSnh5dFNzejB5dw?oc=5)
 

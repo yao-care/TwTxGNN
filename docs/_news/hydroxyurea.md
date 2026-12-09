@@ -141,6 +141,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [23歲千萬網紅抗血癌7個月病逝 生前曾自揭2大壞習慣 粉絲不捨表示「前幾天才看她影片」](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSlI2b3VzSUFMT1dSY2VHakk5QXZuYUlNR0EzRS1XaUViZk9rUUFCSkhMNnRwYnpKNjltRm9VS1hkcXRRS1ZfRzdWOVRfdzdKYm9abFBfRC1WYXdkbEFDRF9iSFhyamE5NlpZUlFBdlZhY1g1dHo1QnJIa3hJdEJBT1JkMWRvSkdiSHpfSHV3MNIBjwFBVV95cUxNSlI2b3VzSUFMT1dSY2VHakk5QXZuYUlNR0EzRS1XaUViZk9rUUFCSkhMNnRwYnpKNjltRm9VS1hkcXRRS1ZfRzdWOVRfdzdKYm9abFBfRC1WYXdkbEFDRF9iSFhyamE5NlpZUlFBdlZhY1g1dHo1QnJIa3hJdEJBT1JkMWRvSkdiSHpfSHV3MA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSlI2b3VzSUFMT1dSY2VHakk5QXZuYUlNR0EzRS1XaUViZk9rUUFCSkhMNnRwYnpKNjltRm9VS1hkcXRRS1ZfRzdWOVRfdzdKYm9abFBfRC1WYXdkbEFDRF9iSFhyamE5NlpZUlFBdlZhY1g1dHo1QnJIa3hJdEJBT1JkMWRvSkdiSHpfSHV3MNIBjwFBVV95cUxNSlI2b3VzSUFMT1dSY2VHakk5QXZuYUlNR0EzRS1XaUViZk9rUUFCSkhMNnRwYnpKNjltRm9VS1hkcXRRS1ZfRzdWOVRfdzdKYm9abFBfRC1WYXdkbEFDRF9iSFhyamE5NlpZUlFBdlZhY1g1dHo1QnJIa3hJdEJBT1JkMWRvSkdiSHpfSHV3MA?oc=5)
+
+---
+
 ### [23歲千萬網紅抗血癌7個月病逝 生前曾自揭2大壞習慣 粉絲不捨表示「前幾天才看她影片」](https://news.google.com/rss/articles/CBMi2AJBVV95cUxPbk5OZXd4eFk5S2hqdW9aQ3dsdm5FRzJ2NXhkMThObzFEdlNpd2xKaTlYSExSQlF0eV8wb0g3WGtISXVkc3JPQlNKalFsczlENnA3YXRtdzVJakdSMVpMSnlER0hwZ3ZRMWc1ZzZZZHlWVFFGS0FfcFBQT2ROS2FlVHUxSnI4YU8yMDdKUmE4dVJ5QWRGd3VaT3AzUGZwWFFhSGJUQldaRF9fal91UW54TVZKT2ZueTVWOXRkenZNU000aVlOT3h5RHoxLVpObXBSQV9aeF9WYXdLTTNldlJaVGJKRzFmcllpQmxyanZfYkZFc3Z3ajhvb1dGeHlaQmp4cVBjTTF1T3cwSXA2cWt6b3ZfX2l4bEY3SUltRmY0b0xSOUNmWno2R1IyYUlYRlVnVkFFQWRVcW4xQXh6U0xBMHh1dG1OYzNBOFdYN28tV1FuMEFpdmNycA?oc=5)
 
 2026-12-08 <span class="news-indication-tag">血癌</span>
@@ -502,6 +512,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [太可怕！名醫揭晚餐後3習慣養出大腸癌 多數人天天都在犯 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHdE5WczNTUldqYTJwOTBVa1NncmhBMWptUElHQ002YnpiUU1IeHE4QXc4Z0tHcFFQa1NBVm45X05UT2xlYWFLMGozX2hjNVJLaXc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHdE5WczNTUldqYTJwOTBVa1NncmhBMWptUElHQ002YnpiUU1IeHE4QXc4Z0tHcFFQa1NBVm45X05UT2xlYWFLMGozX2hjNVJLaXc?oc=5)
+
+---
+
 ### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
 
 2026-12-03 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">直腸癌</span> <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">多發性骨髓瘤</span>
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XS0VZekMxUF8wcklUSVNUc19lQjlCQ2xsQUpKQTQxWng2Rl9vaXFLOGZnaTRzcFBNYXpHU1J3aUFyTFA2TmlGcGVBbk5MeE1kXzRkbjBR?oc=5)
-
----
-
-### [異動股丨藥捷安康飆37% 推進乳腺癌藥III期試驗](https://news.google.com/rss/articles/CBMiygJBVV95cUxOTHBYdjdxSmhvWm9Gd21aOEZJeWozMTZzamViYVFwWXNFRjVrbVRXYmVKQmhzWkhWXzhETkZDTnBablhXTFpqV3VPUHRXT1V3bFZuWUtMWXJsaVZCRmREU2t3T0FMZ2QyYmNLWU9oZVZNMG1ZdTVIQXBmZlpNekRPX1Nnb1hFa3ZKdDRYWmgxTURVcGZWdlBuMDhYTWJieFI4UF9TX1J0TVoxVzNoUVhSN0ZnWDRWSWRoOTU2b0NreUlBa0JxRWJPVnp2eW5EWkJiOWhVNUhqSXFURTZSb1c1SFRYZU41LTJvWlphU1I0SlNDMnlBRk8tUlRyaHF1M3NVU1VHWFlEV3hxVjhDdEFSNzdlalBlT3gwLUVMLVZhdEVoYzJObG9TVFBYYlowRndsRHFGd3RndEsyWE1wRlZmeXZOZHF6QkttRnc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [信報網站](https://news.google.com/rss/articles/CBMiygJBVV95cUxOTHBYdjdxSmhvWm9Gd21aOEZJeWozMTZzamViYVFwWXNFRjVrbVRXYmVKQmhzWkhWXzhETkZDTnBablhXTFpqV3VPUHRXT1V3bFZuWUtMWXJsaVZCRmREU2t3T0FMZ2QyYmNLWU9oZVZNMG1ZdTVIQXBmZlpNekRPX1Nnb1hFa3ZKdDRYWmgxTURVcGZWdlBuMDhYTWJieFI4UF9TX1J0TVoxVzNoUVhSN0ZnWDRWSWRoOTU2b0NreUlBa0JxRWJPVnp2eW5EWkJiOWhVNUhqSXFURTZSb1c1SFRYZU41LTJvWlphU1I0SlNDMnlBRk8tUlRyaHF1M3NVU1VHWFlEV3hxVjhDdEFSNzdlalBlT3gwLUVMLVZhdEVoYzJObG9TVFBYYlowRndsRHFGd3RndEsyWE1wRlZmeXZOZHF6QkttRnc?oc=5)
-
----
-
-### [港股異動丨藥捷安康放量飆升超37%，替恩戈替尼乳腺癌II期研究完成入組、擬推進III期](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUUl0RE5GekRtdXZJQmxad1ZockNhYlp1Mm83RHdFTWZ2VTJlVmpucjBTVjhXMjJfa0VKLXBYcVVTSzVVTUpTSk1WWk1RLXpaeHZhUzJfQXNIQUNUOERBQ1dZcV9Sd0hqbm1kUkZfUTgydkpOaHJBVC1zMS1jMTZUSmJiVQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUUl0RE5GekRtdXZJQmxad1ZockNhYlp1Mm83RHdFTWZ2VTJlVmpucjBTVjhXMjJfa0VKLXBYcVVTSzVVTUpTSk1WWk1RLXpaeHZhUzJfQXNIQUNUOERBQ1dZcV9Sd0hqbm1kUkZfUTgydkpOaHJBVC1zMS1jMTZUSmJiVQ?oc=5)
 
 ---
 

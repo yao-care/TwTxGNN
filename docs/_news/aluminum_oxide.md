@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Aluminum oxide 有什麼相關新聞？">
-<strong>Aluminum oxide</strong> 目前有 <strong>31 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aluminum oxide</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/aluminum-oxide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（31 則）
+## 相關新聞（33 則）
+
+### [血清素代謝異常與反應性關節炎關聯性研究取得新進展](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L3）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5)
+
+---
 
 ### [印度高齡關節炎患者破千萬 機器人輔助手術精準度成新解方](https://news.google.com/rss/articles/CBMivgJBVV95cUxOXzBKSG5ONEs1dmxFbU1zQklLQ2ZCaGFnMlFzTXVFZlpEaV9PeGU5VTdjZVV6T3VDSFlGb2JEdE1NZmM5TVRseVpjekp1aXdxMTh1cDRfNGdyaXVXOFBoY1dsZGxmM0dNZ0RDQUREdUc1VC1JWmhjazlRVEdoWk5YWDAyVVRqTXNhU3JDbnZWenlOT3dKN1VsdmNmTU83YnBJMzA0X3hmTk5rbEdMOTZIRzF1S3ZCVk43QTZVMFBrTGY1WWhaaE9EYWhhd3NydVA4YzF6M0xicjFVd0pRdUFFRE9fQ0RXblVjckk2cWRwU1ItTUxuQURTT0kyeVRMZzVjT0Q4c0dQd3BUT0lIalhDbFNscXJXNWF3WDhmVVJNNnpTSGlkYVg1M01TNmNBbDNLMEJrTFdxc2tnTUZVR1E?oc=5)
 
@@ -61,7 +71,7 @@ last_modified_at: 2026-12-09
 
 <span class="news-basis">對應：「胃炎」→ 原適應症</span>
 
-來源: [行銷人](https://news.google.com/rss/articles/CBMi2wJBVV95cUxNakhpaGNTSUl2bWFlbTBTUjBydm1KdXZ0S2pELThCckVMTTBLNzQwejBjOG9JQlZZT29tNlZsSGR1Tm5jMWYwNkNPdmRvRXdEY1JPZHJTVU5qb2NJVW5oZjJIRHY3UjNaWHl3akpaNndnRU5vM2c4REdXLXA5UHI3UVRrY2VXa3djUnZyVnR0X0F5Y1BMV0RRRWRJUW16MkUtMFB5eF9xLXlRLXJIc0pFTTJXVlV1aXpkTFNycWRLNTdWZjV1S0czd1ZKcXh2SFNuZjRHTVM3RU53UWtjRi1PRWpPQUNaUXJ3X1pKN2pJd012Tm16eVp4NzNWV0dKLXc4S1BFVWV5RDVvWTAyVGR6ZDBiMHlsMDZrVlVhdkxXQzc3U1JMWWUxcjZzYmVodlhUOUFNRlR1ZmFNQ3RhdldxY2NGNXkzOXVDWEduSk5CY3lKLW9tMUdmQk9hOA?oc=5) · [焦點時報](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hcndsbEFHN0ZKWDBIQXBNSjE5WUd0V1NvTmxfVUZKRDdKREVqc3ZJXy1nbFBqZ2U4anczbWpZNlAweWJxc09SVlNwMThxS0k5S3N2S0lmVQ?oc=5)
+來源: [行銷人](https://news.google.com/rss/articles/CBMi2wJBVV95cUxNakhpaGNTSUl2bWFlbTBTUjBydm1KdXZ0S2pELThCckVMTTBLNzQwejBjOG9JQlZZT29tNlZsSGR1Tm5jMWYwNkNPdmRvRXdEY1JPZHJTVU5qb2NJVW5oZjJIRHY3UjNaWHl3akpaNndnRU5vM2c4REdXLXA5UHI3UVRrY2VXa3djUnZyVnR0X0F5Y1BMV0RRRWRJUW16MkUtMFB5eF9xLXlRLXJIc0pFTTJXVlV1aXpkTFNycWRLNTdWZjV1S0czd1ZKcXh2SFNuZjRHTVM3RU53UWtjRi1PRWpPQUNaUXJ3X1pKN2pJd012Tm16eVp4NzNWV0dKLXc4S1BFVWV5RDVvWTAyVGR6ZDBiMHlsMDZrVlVhdkxXQzc3U1JMWWUxcjZzYmVodlhUOUFNRlR1ZmFNQ3RhdldxY2NGNXkzOXVDWEduSk5CY3lKLW9tMUdmQk9hOA?oc=5)
 
 ---
 
@@ -162,6 +172,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「rheumatoid arthritis」（L3）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
+
+---
+
+### [腹痛、發燒別只當腸胃炎！ 新竹臺大分院提醒當心腸穿孔](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yck80UFNzNnJJa0JaWUhONXROSUNzU25GUnd0ZzFNUy0wODdvRjEwVzRXQnJ3eHFlanFyNmJJeUFJWnlEY2VZRWM1Z28?oc=5)
+
+2026-12-04 <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">對應：「胃炎」→ 原適應症</span>
+
+來源: [https://www.atanews.net/](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yck80UFNzNnJJa0JaWUhONXROSUNzU25GUnd0ZzFNUy0wODdvRjEwVzRXQnJ3eHFlanFyNmJJeUFJWnlEY2VZRWM1Z28?oc=5)
 
 ---
 

@@ -41,6 +41,26 @@ last_modified_at: 2026-12-09
 
 ## 相關新聞（50 則）
 
+### [體檢「無紅字」就等於無癌症？呂卓如醫生：應按個人風險考慮癌症篩查](https://news.google.com/rss/articles/CBMi3wJBVV95cUxNc3hvZ2ZFdGtqX0RLMkhINkNFSVFjZU43WkNDZlhDTjZobUNNbzMxMmM3VlA2aE5KSE1TT1lqdFJkWlJhZG1pYjdPLXFwTXB6RXh5LVpNWmd3bHFiTXdtdmoxMFE5N0c1Tmw3T3N6N21kMml5bS1aNHY3TXJvZzhHdHBUWjN3TTNGSmpDbFBRb1gtZlVsVUFhcjB5VzRacUpYN1NtcGRqU2xPWUhaMExzeG9oZ0RUY2p5ejZnYUstdzROMW5Xdjhlb0s0VERvNXZZUjBldG1lbk9TdzNXSk5IX054SWpuaFdENk5iM3J2UHE5MGwxNm5ILW42cW1lYlpzbHQ3clFzeEJrSzliZ0tNbWlhT3JUcnZCTkNibkttcXE4NlNqZUxKTmhsbGlJVmJYX2cxSnpvSFpCcmg3bEY2eHU0SFFzYXlfQ1doSUExUU9wWkF5QTYzYXNGMnE1a28?oc=5)
+
+2026-12-09 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [醫理說](https://news.google.com/rss/articles/CBMi3wJBVV95cUxNc3hvZ2ZFdGtqX0RLMkhINkNFSVFjZU43WkNDZlhDTjZobUNNbzMxMmM3VlA2aE5KSE1TT1lqdFJkWlJhZG1pYjdPLXFwTXB6RXh5LVpNWmd3bHFiTXdtdmoxMFE5N0c1Tmw3T3N6N21kMml5bS1aNHY3TXJvZzhHdHBUWjN3TTNGSmpDbFBRb1gtZlVsVUFhcjB5VzRacUpYN1NtcGRqU2xPWUhaMExzeG9oZ0RUY2p5ejZnYUstdzROMW5Xdjhlb0s0VERvNXZZUjBldG1lbk9TdzNXSk5IX054SWpuaFdENk5iM3J2UHE5MGwxNm5ILW42cW1lYlpzbHQ3clFzeEJrSzliZ0tNbWlhT3JUcnZCTkNibkttcXE4NlNqZUxKTmhsbGlJVmJYX2cxSnpvSFpCcmg3bEY2eHU0SFFzYXlfQ1doSUExUU9wWkF5QTYzYXNGMnE1a28?oc=5)
+
+---
+
+### [打新冠mRNA疫苗助攻肺癌免疫治療 研究：存活期可延長逾3個月 - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNcllPM1Nqcl9HWDlDb3lRT0xObzlCQUZsRWRMT1NLOVRzazZRelV4UHU2THRDeW5VUDZMV1NHMjVUZFU5TzVNTTZiMDdoYWNENkFpUXE3bkk2a1hsem1wZ01qUDNyaUpRaHZzSEhlZlNUT3VERHRYcVF5cFV0eTRnSmp0N3V1eUNVZU0ybXRhWW1vLW1YSXI3Wnd4OHpPbmxFWFFHejBwZE9mUVREZzN5QlhjMzg3WHlGbUdfSC05Q01YTndscFVVRzZ0SmJDNExqV2VNMzdNSHAtWldIazlMTVp1WWkwQ0lXazI2ZmVsUFhuRmI2QnM4NGxibjhoYjY3N2FKakdFdEJlRTRkd2NzUzY1SjV2T01udTc3YnJOaWMtUUpncHUzYzVvMEdlaWF6QWhuV3prYzZmUlphQWpjemt6dkdCZHIweDlnbm1raXhwc3UyTVJ3bkoyUVdYbDRmUkZNaQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNcllPM1Nqcl9HWDlDb3lRT0xObzlCQUZsRWRMT1NLOVRzazZRelV4UHU2THRDeW5VUDZMV1NHMjVUZFU5TzVNTTZiMDdoYWNENkFpUXE3bkk2a1hsem1wZ01qUDNyaUpRaHZzSEhlZlNUT3VERHRYcVF5cFV0eTRnSmp0N3V1eUNVZU0ybXRhWW1vLW1YSXI3Wnd4OHpPbmxFWFFHejBwZE9mUVREZzN5QlhjMzg3WHlGbUdfSC05Q01YTndscFVVRzZ0SmJDNExqV2VNMzdNSHAtWldIazlMTVp1WWkwQ0lXazI2ZmVsUFhuRmI2QnM4NGxibjhoYjY3N2FKakdFdEJlRTRkd2NzUzY1SjV2T01udTc3YnJOaWMtUUpncHUzYzVvMEdlaWF6QWhuV3prYzZmUlphQWpjemt6dkdCZHIweDlnbm1raXhwc3UyTVJ3bkoyUVdYbDRmUkZNaQ?oc=5)
+
+---
+
 ### [肺癌第四期能活多久？醫師說明平均壽命與存活率！基因檢測與標靶治療全解析](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FRjBJVTVXZENUUEhfUDhEU2Rmd2dvZ09jMW8zTk5XWW1vNXZwYk5tU2kzZ1lIWE9WQUNJX1NjSkRqWkR2LXpQV2pJQkhUcERwNUh5MHAtSUU?oc=5)
 
 2026-12-09 <span class="news-indication-tag">肺癌</span>
@@ -528,26 +548,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [AAstocks](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRk9SWlNoc3l0bFpYc0xPelNkbDlnd0xLbTU2Qldxd0tSOXJsVGQ3TkVlOVJ4NFpNWmFYd3ZPaXRXbW9ubFB0c2ZuODdObDhfUTFzMUtDYng4YVE4dUpoWlFXQjZyR0twNkQ1Tzc3YUxxcTBJUE1hZllKTnVZc3VkMTFQYw?oc=5)
-
----
-
-### [肺癌雙抗三期勝吉舒達 惡化風險降3成](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wU0VQd2E5b3dzWFR4WlRmRXNUczRWd1V3eFhURjFPcG9DdF94TGtnV1BnOUtJZ1IwYkp4dmJSbzR3eTFycmptUjdqeDdaX2FMTHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wU0VQd2E5b3dzWFR4WlRmRXNUczRWd1V3eFhURjFPcG9DdF94TGtnV1BnOUtJZ1IwYkp4dmJSbzR3eTFycmptUjdqeDdaX2FMTHc?oc=5)
-
----
-
-### [「肺癌癌王」逾9成確診已擴散！一線維持組合療法可望延長存活期](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTU1AxY2Z5UzFFVjFGOC1EV2xZcVdOVWpmMGZfVFdtV1JOVDlZUFRZTFRDWU1DTXE3OHA5blJoekdjWkN5NzgycldhS2oyU1XSAU9BVV95cUxQU1NQMWNmeVMxRVYxRjgtRFdsWXFXTlVqZjBmX1RXbVdSTlQ5WVBUWUxUQ1lNQ01xNzhwOW5SaHpHY1pDeTc4MnJXYUtqMlNV?oc=5)
-
-2026-12-02 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTU1AxY2Z5UzFFVjFGOC1EV2xZcVdOVWpmMGZfVFdtV1JOVDlZUFRZTFRDWU1DTXE3OHA5blJoekdjWkN5NzgycldhS2oyU1XSAU9BVV95cUxQU1NQMWNmeVMxRVYxRjgtRFdsWXFXTlVqZjBmX1RXbVdSTlQ5WVBUWUxUQ1lNQ01xNzhwOW5SaHpHY1pDeTc4MnJXYUtqMlNV?oc=5)
 
 ---
 

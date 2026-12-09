@@ -3,9 +3,9 @@ layout: default
 title: "會厭炎 (epiglottitis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "會厭炎 (epiglottitis) 的相關健康新聞報導。1 則新聞、2 個相關藥物。"
+description: "會厭炎 (epiglottitis) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
 permalink: /news/epiglottitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # 會厭炎 (epiglottitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="會厭炎 (epiglottitis) 有什麼相關新聞？">
-<strong>會厭炎 (epiglottitis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，2 個相關藥物。
+<strong>會厭炎 (epiglottitis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [喉嚨痛怎麼辦？多數一週內自己好，這些情況要快就醫](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5neEk1RU8wYl9rS09ENTg1OUxFQkVTdTE3Vk01TVhKSk9oNEIyY3JlbmJEQ1ctSHpyZUFOVC1kMHFueVFWbTdpOTgzUTljUVdDYnc?oc=5)
+
+2026-12-08
+
+來源: [華人健康網](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5neEk1RU8wYl9rS09ENTg1OUxFQkVTdTE3Vk01TVhKSk9oNEIyY3JlbmJEQ1ctSHpyZUFOVC1kMHFueVFWbTdpOTgzUTljUVdDYnc?oc=5)
+
+---
 
 ### [喉嚨痛狂流口水？小心會厭炎奪命](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wZjU3QUlZV29KVFBlNXRDQW9hUWdaeDVkNXhCYjdOMnNEZFduM1NlVzdVWkNRSko3ZkphMjliVDlsSThHWnpob3JiWXlFZzVWU2dHYw?oc=5)
 

@@ -325,6 +325,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [太可怕！名醫揭晚餐後3習慣養出大腸癌 多數人天天都在犯 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHdE5WczNTUldqYTJwOTBVa1NncmhBMWptUElHQ002YnpiUU1IeHE4QXc4Z0tHcFFQa1NBVm45X05UT2xlYWFLMGozX2hjNVJLaXc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHdE5WczNTUldqYTJwOTBVa1NncmhBMWptUElHQ002YnpiUU1IeHE4QXc4Z0tHcFFQa1NBVm45X05UT2xlYWFLMGozX2hjNVJLaXc?oc=5)
+
+---
+
 ### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
 
 2026-12-03 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">直腸癌</span> <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">多發性骨髓瘤</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
 
 來源: [https://www.yesmedia.com.tw/](https://news.google.com/rss/articles/CBMixAJBVV95cUxPX2NmdGhFQlI0SmxPbzZTNU9SS1dFeHY0bTNmRXhsaU1meXl1WWRVY0pBYnRLMWxCU3lsMDQ0LUVDVW81VWtqT1VQalZzdDdGXzJPOWl3N1ZJWkloamVzRXVTeFphM3c2U1dRTlVSVHl0RjJSRDVlODdPcnNWdDh4NUdhdGFqUE5JZGhIR2tsZjFMYTlpajVvd3RkNTQ4RzMxTklPbEJmU0xfVnRiN1JFR2hDU21oMXNGSS1vMmNhc290SjJuc2M5M2lNSmE4R0pMRUQzWWgwelVMYWYwVDdjOHhlLVpsZmJPRUpqMTZ1aFVfTmQ3SWpxdl9zUnNlaXVhUjB6YVI3Zjl4NHJBZ2xERVRyWnJ1VldRNndEVEVycEdpdFNpY2RrR0JMaUlDRWRqbW0yVlN3cjFRelQtXzRrQUloaEY?oc=5)
-
----
-
-### [莊哲男腸胃中心迎劉穎恆醫師高品質腸鏡 降低大腸癌風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrX2c4OU5ZMW5vODRwZHZCZU1adXNmNlNjN21TTlR6QTREODlGOC1Gd2VrZGZDam1RNEtwMWRhSWdWRmFsYkkxSkdoSlkzZDZ0VGRiTmNkcUdwNXdTU2pRQ1h30gFnQVVfeXFMUGpRdUxGQmNnTFVYMzhWZWtiRlRKZGdvT2t1UTU1VE1ERXF4X3IxVGZtWkxMVndfNHdyYmhGemJYRVpmRi1kcFZQWXQ0X0MzT0RHUm5NM0pPX0R4MkstSzBUT2hMZkJlUQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrX2c4OU5ZMW5vODRwZHZCZU1adXNmNlNjN21TTlR6QTREODlGOC1Gd2VrZGZDam1RNEtwMWRhSWdWRmFsYkkxSkdoSlkzZDZ0VGRiTmNkcUdwNXdTU2pRQ1h30gFnQVVfeXFMUGpRdUxGQmNnTFVYMzhWZWtiRlRKZGdvT2t1UTU1VE1ERXF4X3IxVGZtWkxMVndfNHdyYmhGemJYRVpmRi1kcFZQWXQ0X0MzT0RHUm5NM0pPX0R4MkstSzBUT2hMZkJlUQ?oc=5)
 
 ---
 

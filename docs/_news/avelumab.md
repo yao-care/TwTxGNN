@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Avelumab 的相關健康新聞報導。原適應症：轉移性默克細胞癌 (Merkel Cell Carcinoma)；併用 axitinib 用於晚期腎...。預測適應症 9 個。"
 permalink: /news/avelumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Avelumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Avelumab 有什麼相關新聞？">
-<strong>Avelumab</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Avelumab</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,35 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/avelumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（20 則）
 
-### [腎癌早期近9成沒症狀！AI判讀免顯影劑CT 13例確診全辨識](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U0x4ZmhNTGVKTjRfN2sxYTFic2luRGRvb3htTmJRRmRkc2RUcW1UNXg3eGplU01ianR1Rm1URDdHSjc0WDFoTkhYTzVGZXBDZ3ZvR1Z3N29XNG1hZUNMNElCemU?oc=5)
+### [英國劍橋研發AI篩檢腎癌 無顯影劑電腦斷層揪出全部病例 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNeWU5M3N3cF9DcTdLM0t4RnpYOWhhRndsd3VpZ0RDLTVUa29CSDM0ZGRYYjhXMlBEU3dMM2lPTFpfWF9HWVRxb081bjhUVjNNRzBoRDNxVGFwVVh0Yi1qQXl4eUhYemZ2Y1FMOXgtOFpvV0tNVjQ3MzVCcDEyOFZjaVI3VU1FWDNHdjltQWw1RkhZNVJ4RC1XM09pNE9fNkJKa0ZXNzcwWlp5NWRtbGpWRlhNSTF4S0J4Tm1IMUh6WTNuVlpIb0hlNThSOWw4d0NreUc2czZON2tTOWhsalhVMlRid1NSbkE1QVRMWFFHUEkyS0xvcVZCM1R1aEpNMTZpVUNpOUpSWTVlNEdLUkdBSlltaV9JdWEwa3h4RUd2YjFOLTVnQ3lZZHVwOVBLMFZ0ZVItVEF5dTlwQ09ONUZMTDNRNnM3cVBwUmxPYXFlQlZVaVFaNFlQenNuRHhwdml5QVBKcDdzOVViQXc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腎癌</span>
+
+<span class="news-basis">對應：「腎癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNeWU5M3N3cF9DcTdLM0t4RnpYOWhhRndsd3VpZ0RDLTVUa29CSDM0ZGRYYjhXMlBEU3dMM2lPTFpfWF9HWVRxb081bjhUVjNNRzBoRDNxVGFwVVh0Yi1qQXl4eUhYemZ2Y1FMOXgtOFpvV0tNVjQ3MzVCcDEyOFZjaVI3VU1FWDNHdjltQWw1RkhZNVJ4RC1XM09pNE9fNkJKa0ZXNzcwWlp5NWRtbGpWRlhNSTF4S0J4Tm1IMUh6WTNuVlpIb0hlNThSOWw4d0NreUc2czZON2tTOWhsalhVMlRid1NSbkE1QVRMWFFHUEkyS0xvcVZCM1R1aEpNMTZpVUNpOUpSWTVlNEdLUkdBSlltaV9JdWEwa3h4RUd2YjFOLTVnQ3lZZHVwOVBLMFZ0ZVItVEF5dTlwQ09ONUZMTDNRNnM3cVBwUmxPYXFlQlZVaVFaNFlQenNuRHhwdml5QVBKcDdzOVViQXc?oc=5)
+
+---
+
+### [RADAR 腎癌篩查於英國研究中找出全部 13 宗確診個案](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMVY1aU5RT0N4ZE5mZVNyajNGVG5sd2RPQXFzc2RZZUJ1ZFZHWUNKUUotYVJpbTl3QjNqdE82NzlvZWhiQWpxLVJmdHdCcHljanZSeFdMLXhraThkUHJVT1FnRHZvc2pFNDlKS2dIc2hRSTFjVDdONGNJNnFuOTNtOFRJcEQ2TGw3TWRxdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">腎癌</span>
+
+<span class="news-basis">對應：「腎癌」→ 原適應症</span>
+
+來源: [remio](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMVY1aU5RT0N4ZE5mZVNyajNGVG5sd2RPQXFzc2RZZUJ1ZFZHWUNKUUotYVJpbTl3QjNqdE82NzlvZWhiQWpxLVJmdHdCcHljanZSeFdMLXhraThkUHJVT1FnRHZvc2pFNDlKS2dIc2hRSTFjVDdONGNJNnFuOTNtOFRJcEQ2TGw3TWRxdw?oc=5)
+
+---
+
+### [腎癌早期近9成沒症狀！AI判讀免顯影劑CT 13例確診全辨識- 尋夢新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE80N21UM01iN0FfQ1NFUmZFQWZteVhUaGhBUHJWMnVHQlZBRU1RdFluM3FtY25SVmREM3UyLWk2NVQ5cDd5ZElKb2dSQlNucU9VZ1ZMczg3Z3FfZw?oc=5)
 
 2026-12-07 <span class="news-indication-tag">腎癌</span>
 
 <span class="news-basis">對應：「腎癌」→ 原適應症</span>
 
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U0x4ZmhNTGVKTjRfN2sxYTFic2luRGRvb3htTmJRRmRkc2RUcW1UNXg3eGplU01ianR1Rm1URDdHSjc0WDFoTkhYTzVGZXBDZ3ZvR1Z3N29XNG1hZUNMNElCemU?oc=5)
+來源: [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE80N21UM01iN0FfQ1NFUmZFQWZteVhUaGhBUHJWMnVHQlZBRU1RdFluM3FtY25SVmREM3UyLWk2NVQ5cDd5ZElKb2dSQlNucU9VZ1ZMczg3Z3FfZw?oc=5) · [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U0x4ZmhNTGVKTjRfN2sxYTFic2luRGRvb3htTmJRRmRkc2RUcW1UNXg3eGplU01ianR1Rm1URDdHSjc0WDFoTkhYTzVGZXBDZ3ZvR1Z3N29XNG1hZUNMNElCemU?oc=5)
 
 ---
 
@@ -81,6 +101,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「腎癌」→ 原適應症</span>
 
 來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSHhPbTZ6eW9zWkQzT01BRkZoR2dTVWpIbmhyeTFPU2hYQXBZbklvWGNCcGljS1BFbmVxNkxIM2E5OGlNRzZUcjRzUC1YQQ?oc=5)
+
+---
+
+### [劍橋大學研發腎癌 AI 檢測工具 免顯影劑揪出全數早期腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNODJFc0F2VEZBNFJnMGF1OXFUcjRZVDBfMnowazFLNzY1ZHU5cmhuNG4tUWlLNzNTSzJHdlpfellXNE1ONURiS0QwNTZRUHhmeVc5QVJ2S2twWkZNWS1vNTB6dkcyODJoQm85YlZVTjFxZFpnOXNaUXkwbmJiNXZVZi1yNmVIaVd1eHNRSlk3SXJId0x3SzFpMmU3akN5RS1fVjFOSVZETlN3OHZSU0Fhb0hLZ0NEeUhGR0tyWVBoRnNYRkRWX0NnS2dWUGg1dGJXTnNibTE0VFR3cGtjXy1ycEpxdGxCU1QxekpIZ18yY1gzX09SVEt6Q1p3bGVFNGQxcHVZcmpucG9GNm9hOEhSQ2dEbTVHT2pGX2pDdm9xbTd1WWVlbWJkUzh0UzJWeXVjYjFydlFEeFBvc1JFVG1qOTBNZ3N0bVVoa1VJV2JlaGpoYWh3aXBXTDlzYkZGRUhBUmxZOVhFZ2JaYkoxZUE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">腎癌</span>
+
+<span class="news-basis">對應：「腎癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNODJFc0F2VEZBNFJnMGF1OXFUcjRZVDBfMnowazFLNzY1ZHU5cmhuNG4tUWlLNzNTSzJHdlpfellXNE1ONURiS0QwNTZRUHhmeVc5QVJ2S2twWkZNWS1vNTB6dkcyODJoQm85YlZVTjFxZFpnOXNaUXkwbmJiNXZVZi1yNmVIaVd1eHNRSlk3SXJId0x3SzFpMmU3akN5RS1fVjFOSVZETlN3OHZSU0Fhb0hLZ0NEeUhGR0tyWVBoRnNYRkRWX0NnS2dWUGg1dGJXTnNibTE0VFR3cGtjXy1ycEpxdGxCU1QxekpIZ18yY1gzX09SVEt6Q1p3bGVFNGQxcHVZcmpucG9GNm9hOEhSQ2dEbTVHT2pGX2pDdm9xbTd1WWVlbWJkUzh0UzJWeXVjYjFydlFEeFBvc1JFVG1qOTBNZ3N0bVVoa1VJV2JlaGpoYWh3aXBXTDlzYkZGRUhBUmxZOVhFZ2JaYkoxZUE?oc=5)
 
 ---
 

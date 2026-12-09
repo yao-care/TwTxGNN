@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tazarotene 的相關健康新聞報導。原適應症：乾癬及尋常性痤瘡。預測適應症 3 個。"
 permalink: /news/tazarotene/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Tazarotene 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Tazarotene 有什麼相關新聞？">
-<strong>Tazarotene</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Tazarotene</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ last_modified_at: 2026-12-07
 <li><strong>原適應症</strong>: 乾癬及尋常性痤瘡</li>
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（3 個）</strong>:<ul>
-<li>seborrheic dermatitis</li>
+<li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 脂漏性皮膚炎</span></li>
 <li>seborrheic keratosis</li>
 <li>vulvar inverted follicular keratosis</li>
 </ul></li>
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/tazarotene/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（27 則）
 
 ### [乾癬治療大幅進展 日本醫學專家籲病友勿放棄生活樂趣 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNUVF5QWJIanppLUw2NUlxVHhQdHlJN0hQSmZ1MnFYd1RYOGdVaUFOVEI4OENaVmZwcHZKSXNwSUZlREs5UV82dDRYU25UOVVIckhtdExDWk1xQW4wQXdjZVpkX1BDdndtalFRMXhEdXBLT1lIb1dRUEZJQlViRjN4Z0NkaHVEZmxNVXFvS2NwRkh1dmFKS212bUZ0U0hNN3ZFUHQtOFF4U201MFAyN0hvQUcxMzRTZlNYNUZPbnNfa1A0bkZNeGx2Z0NfOTNjNkRuX0gtcmxnSHVSZTFNU0hWVXphOGlkdXdNT0Jjb294bjJmRmp5R29wRmZjWkdld2xnbHJoNlNsRjh0UXJDUlkyaEwtblNzWVE3RmtnSEJRSF9KMk1SRVBsbVhCUV9pREZfanVOb2NQamsxYXZlNm5VZ05BQVFneEJwZDVNQUNocFA1aUxaTEhnVzZGNld6amNudFJQQVJqZ1M?oc=5)
 
@@ -75,6 +75,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [匯流新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yeXZlcnNoZWxfZW02UjdUXzFNWlhUYUItanBjNWhuOENVSlQ5c0syUzdWaXl1MDZvUmZRLURqVm5MdUpSNVVMVTB3?oc=5)
+
+---
+
+### [脂漏兩年不再發作！我只是做對「這件事」，月月發作的脂漏性皮膚炎終於放過我啦#酒糟 #敏感 #脂漏性皮膚炎#痊癒 #皮膚科#綺麗健康生技#肌膚自癒力](https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzVk9tcUpoUHM5LS1SN1liQ0lpc2xLSVZBNWZCSzNtY0lnVjl0c3htRENzbk03Y21uWFBOQ1VHR05Edw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">脂漏性皮膚炎</span>
+
+<span class="news-basis">對應：「脂漏性皮膚炎」→ 預測適應症「seborrheic dermatitis」（L3）</span>
+
+來源: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzVk9tcUpoUHM5LS1SN1liQ0lpc2xLSVZBNWZCSzNtY0lnVjl0c3htRENzbk03Y21uWFBOQ1VHR05Edw?oc=5)
 
 ---
 

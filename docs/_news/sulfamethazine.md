@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sulfamethazine 的相關健康新聞報導。原適應症：細菌性感染症。預測適應症 5 個。"
 permalink: /news/sulfamethazine/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-09
 ---
 
 # Sulfamethazine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Sulfamethazine 有什麼相關新聞？">
-<strong>Sulfamethazine</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Sulfamethazine</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/sulfamethazine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [運動能防糖尿病腎病變與神經損傷 國際期刊統合分析255萬人數據](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNWmFZWW1NNndXNktZYlh4b1VMRXhndlRsbjNBMUtiOXFmU0xPaEVLOTl6eUszdnVGejZfLUxPdk83OEtocWZMYXF4ZEp4bGRhU0ltQjZSSlpqcC1CU3BOSUdhYWxkcUpBVXZNVTd4LXFzeW42QU5DWkw1REdTV2lnS0xJUjhoRGxmOEs2XzNJUWZuQ2lneHktTU5TOUlnMlJzMml4RzNCWDZBSnRKUHpLdnhVc1dwNHBfSjdCN3FhTTZqcVVVUzloZ2dibXYxVEZlS3pFTUozWUZraEZUdGJscy1yVXFidVJRXzM2X3dHQXJGV25FeXZ5Z0JSMk9ERjIwZVVKQ1VmSTFmTHpRQUJOSDhUdEo3dnYtVkU2S1VqZ0hEaXViNS1wVnhreFBubFRtV29FeHVMOTRHZ1FlR2JSa0tlV01EZUVD?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病腎病變</span>
+
+<span class="news-basis">對應：「糖尿病腎病變」→ 預測適應症「糖尿病腎病變 (diabetic nephropathy)」（L5）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNWmFZWW1NNndXNktZYlh4b1VMRXhndlRsbjNBMUtiOXFmU0xPaEVLOTl6eUszdnVGejZfLUxPdk83OEtocWZMYXF4ZEp4bGRhU0ltQjZSSlpqcC1CU3BOSUdhYWxkcUpBVXZNVTd4LXFzeW42QU5DWkw1REdTV2lnS0xJUjhoRGxmOEs2XzNJUWZuQ2lneHktTU5TOUlnMlJzMml4RzNCWDZBSnRKUHpLdnhVc1dwNHBfSjdCN3FhTTZqcVVVUzloZ2dibXYxVEZlS3pFTUozWUZraEZUdGJscy1yVXFidVJRXzM2X3dHQXJGV25FeXZ5Z0JSMk9ERjIwZVVKQ1VmSTFmTHpRQUJOSDhUdEo3dnYtVkU2S1VqZ0hEaXViNS1wVnhreFBubFRtV29FeHVMOTRHZ1FlR2JSa0tlV01EZUVD?oc=5)
+
+---
 
 ### [皮蛋與青龍椒塞進炸雞堡！週末炸雞漢堡俱樂部聯名痛風老饕開吃|美食 - WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
 

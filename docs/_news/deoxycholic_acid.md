@@ -1,16 +1,95 @@
 ---
-layout: id_redirect
-permalink: /news/deoxycholic_acid/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Deoxycholic acid 相關新聞"
+parent: 📰 健康新聞
 nav_exclude: true
+description: "Deoxycholic acid 的相關健康新聞報導。原適應症：適用於改善成人頦下脂肪堆積所致的中度至重度隆起或肥厚的外觀。; 乳化劑；頦下脂肪消除劑(注射); 緩...。預測適應症 3 個。"
+permalink: /news/deoxycholic_acid/
+last_modified_at: 2026-12-09
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/deoxycholic-acid/">
-<meta http-equiv="refresh" content="0; url=/drugs/deoxycholic-acid/">
-<script>location="/drugs/deoxycholic-acid/"</script>
-<a href="/drugs/deoxycholic-acid/">/drugs/deoxycholic-acid/</a>
-</html>
+
+# Deoxycholic acid 相關新聞
+
+[← 返回新聞總覽]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Deoxycholic acid 有什麼相關新聞？">
+<strong>Deoxycholic acid</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 3 個。
+</p>
+
+<div class="key-takeaway">
+本頁整合 Deoxycholic acid 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
+</div>
+
+<div class="drug-info-card">
+<strong>藥物資訊</strong>
+<ul>
+<li><strong>原適應症</strong>: 適用於改善成人頦下脂肪堆積所致的中度至重度隆起或肥厚的外觀。; 乳化劑；頦下脂肪消除劑(注射); 緩瀉劑; 肝炎、肝硬變</li>
+<li><strong>證據等級</strong>: L5</li>
+<li><strong>預測適應症（3 個）</strong>:<ul>
+<li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
+<li>brain small vessel disease 1 with or without ocular anomalies</li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 糖尿病腎病變</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/deoxycholic-acid/' | relative_url }}">查看完整藥物報告 →</a></p>
+</div>
+
+## 相關新聞（1 則）
+
+### [運動能防糖尿病腎病變與神經損傷 國際期刊統合分析255萬人數據](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNWmFZWW1NNndXNktZYlh4b1VMRXhndlRsbjNBMUtiOXFmU0xPaEVLOTl6eUszdnVGejZfLUxPdk83OEtocWZMYXF4ZEp4bGRhU0ltQjZSSlpqcC1CU3BOSUdhYWxkcUpBVXZNVTd4LXFzeW42QU5DWkw1REdTV2lnS0xJUjhoRGxmOEs2XzNJUWZuQ2lneHktTU5TOUlnMlJzMml4RzNCWDZBSnRKUHpLdnhVc1dwNHBfSjdCN3FhTTZqcVVVUzloZ2dibXYxVEZlS3pFTUozWUZraEZUdGJscy1yVXFidVJRXzM2X3dHQXJGV25FeXZ5Z0JSMk9ERjIwZVVKQ1VmSTFmTHpRQUJOSDhUdEo3dnYtVkU2S1VqZ0hEaXViNS1wVnhreFBubFRtV29FeHVMOTRHZ1FlR2JSa0tlV01EZUVD?oc=5)
+
+2026-12-09 <span class="news-indication-tag">糖尿病腎病變</span>
+
+<span class="news-basis">對應：「糖尿病腎病變」→ 預測適應症「diabetic nephropathy」（L4）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNWmFZWW1NNndXNktZYlh4b1VMRXhndlRsbjNBMUtiOXFmU0xPaEVLOTl6eUszdnVGejZfLUxPdk83OEtocWZMYXF4ZEp4bGRhU0ltQjZSSlpqcC1CU3BOSUdhYWxkcUpBVXZNVTd4LXFzeW42QU5DWkw1REdTV2lnS0xJUjhoRGxmOEs2XzNJUWZuQ2lneHktTU5TOUlnMlJzMml4RzNCWDZBSnRKUHpLdnhVc1dwNHBfSjdCN3FhTTZqcVVVUzloZ2dibXYxVEZlS3pFTUozWUZraEZUdGJscy1yVXFidVJRXzM2X3dHQXJGV25FeXZ5Z0JSMk9ERjIwZVVKQ1VmSTFmTHpRQUJOSDhUdEo3dnYtVkU2S1VqZ0hEaXViNS1wVnhreFBubFRtV29FeHVMOTRHZ1FlR2JSa0tlV01EZUVD?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

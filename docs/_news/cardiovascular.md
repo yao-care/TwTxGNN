@@ -3,9 +3,9 @@ layout: default
 title: "心血管 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。42 則新聞、1 個相關藥物。"
+description: "心血管 (cardiovascular) 的相關健康新聞報導。41 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # 心血管 (cardiovascular) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>42 則</strong>相關新聞報導，1 個相關藥物。
+<strong>心血管 (cardiovascular)</strong> 目前有 <strong>41 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（42 則）
+## 相關新聞（41 則）
 
 ### [歐洲大型研究追蹤15年 51種食品污染物增心血管與糖尿病風險](https://news.google.com/rss/articles/CBMivwJBVV95cUxQdmFrOVhFTVY3SS13cXo3cHpRbzNFR0JIWDllcEV6WnctN0RDZnBweFMtQ3dMay12Q3lQUUw0Si1iWE1oLUFMQ2x5dTVFcjM4QzEyR1RVdmVRSzJ3M1c4U1dXaGV2VGRLaXU5Z0p4ZmlKTXNsc2IyaTZjOHR1VHdjbGhzZS1aVnZVb3VGUXQ4OTBNVTJQcGhqWEZvekpFWkV0ek5kWHVHRHpkLWVVRjZfY2JBOWZZWXdValVpUzIxUFlEUjBFNUpMR1E1OHZvbFBpckdaS3VkRGoycjhzVXZkcEI4NGRNdllyODZuUjFfakhyWDlzdHJuYk81R0RIWllTZE5Rc2VPSFhmeGZyNUFXMV9JVUlvYjZmVko3ellkU01DbnFpTXlKamdITElXTWN2cGNwN1VCTFdMUkdHaVdn?oc=5)
 
@@ -357,14 +357,6 @@ last_modified_at: 2026-12-08
 2026-11-11
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOb2ZzbTEzWjgtTUJiWURpSjJETm41QW9PbnQxNTlkclFON0wxcjBkYURUdW9LQkNkNkFfMVVUVVE5elhaMF9LN19Xb2hLcXV6QlZEcFQweDRlZTRyODBfWHMxaUx6UXJjYlJhT2oxSTNaU0RyUk9JVjBPdFFqdlpJVjVzOXpSLVJ4Mm1aa25BM3gxQ044Qm5wTnZ1WFNkajk0SjlPeFMyUzdRTGlEUHBGS1h3bnBRY0pGYzcxZVdvY0tCSHZ1cU5TNUkzWFU5X2VwMmlpS3duUkFEMkxHY2p4dFVRNG12c1JZSnhPU2xyejBReVYtdjZoWGJvemVubUZsTXJDQ0F2Q2dnNUlOYzlzbFl3c0hVaHR1WnVYQjVzNGlFNG1KUUNZbktzQU50THN2YWlEQUtRbVV3cVByLTQ1Nk9NQzVCT1Y2b0xMeWpHTUE4TnFOYXBGR1FJQlIwR1FlTVd5dmdCaFd5YXIyUjNz?oc=5)
-
----
-
-### [左流右新護健康 有效降低心血管風險](https://news.google.com/rss/articles/CBMilAJBVV95cUxPQkJVbEJoUnU5eE5PdlZub05QMUY0aG1JUGxFQS0wZjZUVmdXV0RGOTAxUzVCN2JwbDhaWlZKY2dTdGw2LUZKRXVwb2VCZEtGRWpJOE1QdXcyTnJqSGtDZzQwRjVPWFdwSkFUYWszTWx1M2xIbUdpdTVRa3dHSGp5a3VobFNERTFUNExNMVhCVVRHUE41YlVFTTBTMUJ0clJXWWNuZ2d5aVR2SXU5OGJneXV6Uk9fVEpob3pvbDhrc1h4bjZseDlyVEVNS2JhQ1Q3N1VKMGI0bmVyeEtzUU90aEhDUjRpS3R4OTdFN0czem1HdUpCY3pLcjhiNVNBcWx6NlBKdG9wR295bkwtTTNlUTR4STQ?oc=5)
-
-2026-11-09
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMilAJBVV95cUxPQkJVbEJoUnU5eE5PdlZub05QMUY0aG1JUGxFQS0wZjZUVmdXV0RGOTAxUzVCN2JwbDhaWlZKY2dTdGw2LUZKRXVwb2VCZEtGRWpJOE1QdXcyTnJqSGtDZzQwRjVPWFdwSkFUYWszTWx1M2xIbUdpdTVRa3dHSGp5a3VobFNERTFUNExNMVhCVVRHUE41YlVFTTBTMUJ0clJXWWNuZ2d5aVR2SXU5OGJneXV6Uk9fVEpob3pvbDhrc1h4bjZseDlyVEVNS2JhQ1Q3N1VKMGI0bmVyeEtzUU90aEhDUjRpS3R4OTdFN0czem1HdUpCY3pLcjhiNVNBcWx6NlBKdG9wR295bkwtTTNlUTR4STQ?oc=5)
 
 ---
 

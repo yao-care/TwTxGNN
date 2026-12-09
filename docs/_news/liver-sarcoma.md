@@ -3,7 +3,7 @@ layout: default
 title: "肝癌 (liver sarcoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肝癌 (liver sarcoma) 的相關健康新聞報導。24 則新聞、2 個相關藥物。"
+description: "肝癌 (liver sarcoma) 的相關健康新聞報導。25 則新聞、2 個相關藥物。"
 permalink: /news/liver-sarcoma/
 last_modified_at: 2026-12-09
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="肝癌 (liver sarcoma) 有什麼相關新聞？">
-<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>24 則</strong>相關新聞報導，2 個相關藥物。
+<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>25 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（25 則）
+
+### [東大追蹤265萬人證實 服用低劑量避孕藥不增肝癌風險](https://news.google.com/rss/articles/CBMirgJBVV95cUxQS0tPNTNtUEViUVdQRmVUdm42bUZ1d0pfQjF2ZGkxQXU5dEtaTjhFNWVTcE1hbXNodlNPQnd0S3RPQW5aNEd1eC1iWVBUeHFvVjhENjBhdjByZ3Z0dklhbzNKQkRKOTRjUlZZNDB6Q3o1c0tQV2pHbHV0bXRhVEYtSkFkemZ1QzI5MEx5cXppQ2VDRHpHRnZmc2hRYkx0OHd5Rm8tdExxR0lOY0thTi1JZGhOQzh2RmRPdkM0NVZVTFpRbi1vdkI4TmpVQ2t2UTlta1ZzNmVVRjZleWY0Z2k5bVdPeDB3blgtdnRaNk84a2g1Z3ZROFhlcDZ3Skk2c2RBd2dHWVdiNmpQUkJITnBqRFVhaFk3QkJPRVBQdlRqeHVuakkxN1NKb1EzdVZ5Zw?oc=5)
+
+2026-12-09
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMirgJBVV95cUxQS0tPNTNtUEViUVdQRmVUdm42bUZ1d0pfQjF2ZGkxQXU5dEtaTjhFNWVTcE1hbXNodlNPQnd0S3RPQW5aNEd1eC1iWVBUeHFvVjhENjBhdjByZ3Z0dklhbzNKQkRKOTRjUlZZNDB6Q3o1c0tQV2pHbHV0bXRhVEYtSkFkemZ1QzI5MEx5cXppQ2VDRHpHRnZmc2hRYkx0OHd5Rm8tdExxR0lOY0thTi1JZGhOQzh2RmRPdkM0NVZVTFpRbi1vdkI4TmpVQ2t2UTlta1ZzNmVVRjZleWY0Z2k5bVdPeDB3blgtdnRaNk84a2g1Z3ZROFhlcDZ3Skk2c2RBd2dHWVdiNmpQUkJITnBqRFVhaFk3QkJPRVBQdlRqeHVuakkxN1NKb1EzdVZ5Zw?oc=5)
+
+---
 
 ### [信《藍調時光》演落魄中年！演法被酸像肝癌末期　網急勸照超音波](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xa1VqUHlmbDYyUUY0UDI2dGlNRzhfb0plelRNdW9haExZVTd5RWlMbU91ano4Y1M5c2puYl9SZkZST1A0b0lYeENUWXTSAVJBVV95cUxPbEg4MUtNdE1mNGN3UmFTU2EyeENVNlprYmNIcUx1YWVlOVM4ejdzNWExNDBka2NGeHgyMWwwUXpDZ1dpVDhXOXlnVGFfYS1mcG5n?oc=5)
 
@@ -65,19 +73,19 @@ last_modified_at: 2026-12-09
 
 ---
 
-### [醫療室｜疲倦乏力、食慾不振 或屬患肝癌警號](https://news.google.com/rss/articles/CBMinwJBVV95cUxPbEZSVkFmNFNDNjk3NVduZmVlTExiVDRmMWtVRVZ5M2thY3g0VjQwb2E1dDI2THVYaXl0enpRRW1Qd0p3NGMyc3BrVnN3dUtLMXVHYUJHd19ranU5M0N4UjN4MEpaMVhjLXNNTVU5eTM4d0Y1OXlOZm9HdUJtM3dCLWwxeXZtd0hKSTZqSEkyOTVmcFo5S01jcDAtZVptY3B3cHpsYWluWjB4NktKd1hZQjJRSUl5RHlldldYWS1EeHZtcHlKbW1ZSHl2NEdPSkQ5MEZ1cnBhazFCT18zR0xUSF9RdjZJU0d0V2N2X0tFMURBMDV6clVBSk4tMEVxZC0wUXRmUHBSajNXLUtadFVVWnFiOGFVZGt6eWNlSEVnQQ?oc=5)
-
-2026-12-07
-
-來源: [TVB](https://news.google.com/rss/articles/CBMinwJBVV95cUxPbEZSVkFmNFNDNjk3NVduZmVlTExiVDRmMWtVRVZ5M2thY3g0VjQwb2E1dDI2THVYaXl0enpRRW1Qd0p3NGMyc3BrVnN3dUtLMXVHYUJHd19ranU5M0N4UjN4MEpaMVhjLXNNTVU5eTM4d0Y1OXlOZm9HdUJtM3dCLWwxeXZtd0hKSTZqSEkyOTVmcFo5S01jcDAtZVptY3B3cHpsYWluWjB4NktKd1hZQjJRSUl5RHlldldYWS1EeHZtcHlKbW1ZSHl2NEdPSkQ5MEZ1cnBhazFCT18zR0xUSF9RdjZJU0d0V2N2X0tFMURBMDV6clVBSk4tMEVxZC0wUXRmUHBSajNXLUtadFVVWnFiOGFVZGt6eWNlSEVnQQ?oc=5)
-
----
-
 ### [醫療室｜免疫治療近年起應用於肝癌 增加T細胞數量](https://news.google.com/rss/articles/CBMixAJBVV95cUxQZVRUZlJtOGlzQ3c1VFpXeDhLM2JEaTl3X1ltS0FwM2FRdUtXZ3lkUkpldGtjUTV5TVVpT0QxOGdUYWNIcTVVRmptbVRYZ0pOTjYyMDNZa0t5NVJnOENKa3R0T2JQZWdzdi01cFR6SXJvTkk1bmJIT0hTLTJzUHY1V0NScmd5bzBDN0Vwa05zUmdRZlpqUzNYblVoZnpWcjg4Z082XzZuVzNzM0VFRG96VERaZ19LZHZCeEk1UWlrN1RrakhtXzh2X1hEZVV6OXBMb2pWZ2ZiT2JuMXR2RlQxWXRadHo0cUFLRGFMbk9Ha21ZQmtCcmpHLVQwWXQxTnE4VVNzcDZmb2NyTURUTG4yeEVDQklJXzNTcHloaC16Sm92LWJQbmdzeWl0YkxRSzlGZ25YQ0hLUWN3MWNNQmRsRGE3TVU?oc=5)
 
 2026-12-07
 
 來源: [TVB](https://news.google.com/rss/articles/CBMixAJBVV95cUxQZVRUZlJtOGlzQ3c1VFpXeDhLM2JEaTl3X1ltS0FwM2FRdUtXZ3lkUkpldGtjUTV5TVVpT0QxOGdUYWNIcTVVRmptbVRYZ0pOTjYyMDNZa0t5NVJnOENKa3R0T2JQZWdzdi01cFR6SXJvTkk1bmJIT0hTLTJzUHY1V0NScmd5bzBDN0Vwa05zUmdRZlpqUzNYblVoZnpWcjg4Z082XzZuVzNzM0VFRG96VERaZ19LZHZCeEk1UWlrN1RrakhtXzh2X1hEZVV6OXBMb2pWZ2ZiT2JuMXR2RlQxWXRadHo0cUFLRGFMbk9Ha21ZQmtCcmpHLVQwWXQxTnE4VVNzcDZmb2NyTURUTG4yeEVDQklJXzNTcHloaC16Sm92LWJQbmdzeWl0YkxRSzlGZ25YQ0hLUWN3MWNNQmRsRGE3TVU?oc=5)
+
+---
+
+### [醫療室｜疲倦乏力、食慾不振 或屬患肝癌警號](https://news.google.com/rss/articles/CBMinwJBVV95cUxPbEZSVkFmNFNDNjk3NVduZmVlTExiVDRmMWtVRVZ5M2thY3g0VjQwb2E1dDI2THVYaXl0enpRRW1Qd0p3NGMyc3BrVnN3dUtLMXVHYUJHd19ranU5M0N4UjN4MEpaMVhjLXNNTVU5eTM4d0Y1OXlOZm9HdUJtM3dCLWwxeXZtd0hKSTZqSEkyOTVmcFo5S01jcDAtZVptY3B3cHpsYWluWjB4NktKd1hZQjJRSUl5RHlldldYWS1EeHZtcHlKbW1ZSHl2NEdPSkQ5MEZ1cnBhazFCT18zR0xUSF9RdjZJU0d0V2N2X0tFMURBMDV6clVBSk4tMEVxZC0wUXRmUHBSajNXLUtadFVVWnFiOGFVZGt6eWNlSEVnQQ?oc=5)
+
+2026-12-07
+
+來源: [TVB](https://news.google.com/rss/articles/CBMinwJBVV95cUxPbEZSVkFmNFNDNjk3NVduZmVlTExiVDRmMWtVRVZ5M2thY3g0VjQwb2E1dDI2THVYaXl0enpRRW1Qd0p3NGMyc3BrVnN3dUtLMXVHYUJHd19ranU5M0N4UjN4MEpaMVhjLXNNTVU5eTM4d0Y1OXlOZm9HdUJtM3dCLWwxeXZtd0hKSTZqSEkyOTVmcFo5S01jcDAtZVptY3B3cHpsYWluWjB4NktKd1hZQjJRSUl5RHlldldYWS1EeHZtcHlKbW1ZSHl2NEdPSkQ5MEZ1cnBhazFCT18zR0xUSF9RdjZJU0d0V2N2X0tFMURBMDV6clVBSk4tMEVxZC0wUXRmUHBSajNXLUtadFVVWnFiOGFVZGt6eWNlSEVnQQ?oc=5)
 
 ---
 

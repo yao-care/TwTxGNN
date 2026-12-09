@@ -41,6 +41,16 @@ last_modified_at: 2026-12-09
 
 ## 相關新聞（50 則）
 
+### [孩子胸口痛是心臟病嗎？兒科醫來解答！出現 1 狀況快就醫](https://heho.com.tw/archives/390335)
+
+2026-12-09 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">心律不整</span>
+
+<span class="news-basis">對應：「心律不整」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390335)
+
+---
+
 ### [中國疫情進入高流行期 心梗腦梗猝死風險大](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNY0gyRFNwTEhPVGZzUEQ5SjF2Wnk4X1RtS1EzWXpRU19YQzVzcERzYVdXTXFubWhiT3ZKbEl2YnhFRl9DRnlnRHZzUHd2ME5uZ0pJTW0zZGFQYURwV2FRLdIBZkFVX3lxTE9xbE00aWgwMktfN3ZNdFNQTTVBM3hOQTVUWFVaRDJXcjRDbVdWT1ZxeGxndWctellpdEFzRUJUb19fZzE4RExKSWJCa0x6VU1ybjhlWS1iNS02NS12NEIyaW1SdHBWdw?oc=5)
 
 2026-12-08 <span class="news-indication-tag">心梗</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjcGprYkc1OFA4OFRaTDdVeGpYTWtzT3U0cFBRc0hIVlZURlJaWGpUdUlBV0hGZllYU1pHRS15SlFOdURKaDdFMC1jZ29ETTB2TEE?oc=5) · [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xMzU3UDFLb25PTHprQ01neVlFZkZsMFJjTFlsV05xWnBLTDl1clVlc1I4OHdNSWdicEtlVFNIemVxSmYtRDZLUDhINmx0UkFlT3dV?oc=5)
-
----
-
-### [討論牆 | 被警告五年內一定心臟病發 這位奶奶游泳找回健康還愛玩滑水道 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE8wbTIwZkJ0b3NUOVdtaWtkNE41bXMxSlliMm44bFc1V0V0cVBTempZaXJ6X2VwUEc5SFNSdkFVUG9CdFItRDZJX0RvTmJVeDRaOHdVSC1nZzN5MTNvMmNZcmtvQzVhbjdTNGFBWTg1OVk3RXE2RTdvUA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE8wbTIwZkJ0b3NUOVdtaWtkNE41bXMxSlliMm44bFc1V0V0cVBTempZaXJ6X2VwUEc5SFNSdkFVUG9CdFItRDZJX0RvTmJVeDRaOHdVSC1nZzN5MTNvMmNZcmtvQzVhbjdTNGFBWTg1OVk3RXE2RTdvUA?oc=5)
 
 ---
 

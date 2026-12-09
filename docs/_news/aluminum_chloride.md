@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Aluminum chloride 的相關健康新聞報導。原適應症：抗多汗。預測適應症 10 個。"
 permalink: /news/aluminum_chloride/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Aluminum chloride 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Aluminum chloride 有什麼相關新聞？">
-<strong>Aluminum chloride</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aluminum chloride</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-07
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>seborrheic keratosis</li>
 <li>congenital prothrombin deficiency</li>
-<li>seborrheic dermatitis</li>
+<li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 脂漏性皮膚炎</span></li>
 <li>acne (disease)</li>
 <li>vulvar inverted follicular keratosis</li>
 <li class="indication-matched">skin disease<span class="indication-tag">📰 皮膚疾病</span></li>
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/aluminum-chloride/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
 
 ### [日本LDK嚴選7款日本最強眼藥水！12元起極速擊退眼乾眼矇CP值高 - U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
 
@@ -72,6 +72,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
 
 來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
+
+---
+
+### [脂漏兩年不再發作！我只是做對「這件事」，月月發作的脂漏性皮膚炎終於放過我啦#酒糟 #敏感 #脂漏性皮膚炎#痊癒 #皮膚科#綺麗健康生技#肌膚自癒力](https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzVk9tcUpoUHM5LS1SN1liQ0lpc2xLSVZBNWZCSzNtY0lnVjl0c3htRENzbk03Y21uWFBOQ1VHR05Edw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">脂漏性皮膚炎</span>
+
+<span class="news-basis">對應：「脂漏性皮膚炎」→ 預測適應症「seborrheic dermatitis」（L5）</span>
+
+來源: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzVk9tcUpoUHM5LS1SN1liQ0lpc2xLSVZBNWZCSzNtY0lnVjl0c3htRENzbk03Y21uWFBOQ1VHR05Edw?oc=5)
 
 ---
 

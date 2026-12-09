@@ -3,9 +3,9 @@ layout: default
 title: "腎結石 (nephrolithiasis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。9 則新聞、1 個相關藥物。"
+description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。12 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # 腎結石 (nephrolithiasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>9 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>12 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（12 則）
+
+### [補鈣少做這件事恐變腎結石](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uTURaT2NXYTlwLVFTUlhSa0M4WWcwLXUxREVSVm9McG85bVBpSDAwUWotcnBKR3ZtYnFJNEhXWDJlNXhrWVMxekNIM0RpX2JJc1V6NQ?oc=5)
+
+2026-12-09
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uTURaT2NXYTlwLVFTUlhSa0M4WWcwLXUxREVSVm9McG85bVBpSDAwUWotcnBKR3ZtYnFJNEhXWDJlNXhrWVMxekNIM0RpX2JJc1V6NQ?oc=5)
+
+---
+
+### [骨本需靠訓練儲存 醫：狂補鈣反增腎結石風險](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUVk0S2JaWVMwVHRTdms2cjV2ZmttRWRIeGVXSDFFU1hySFdiLThYbmJFRzQ0UkVGbWxDZG53YkN4Uk1FNEdYa3hoZWxkdmFRdzlr?oc=5)
+
+2026-12-09
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUVk0S2JaWVMwVHRTdms2cjV2ZmttRWRIeGVXSDFFU1hySFdiLThYbmJFRzQ0UkVGbWxDZG53YkN4Uk1FNEdYa3hoZWxkdmFRdzlr?oc=5)
+
+---
+
+### [每天吞鈣片還是骨質疏鬆？醫揭關鍵原因：「少做1事」腎結石風險大增](https://news.google.com/rss/articles/CBMinANBVV95cUxPY1dzWlV1bGxDYXdIUTJJSVFOSV84Z3pKbzBSUTh0enBqR2hmcG0tWU1uNHk2NjBUYjZObTY0Z3h2R2pncy1BNl93REpaYWlsWVEwc2FMOGJQTElUSmM1bHRmU0JiOVg3SGlLUy1OdlR0b1g2b2tCTmNyaTJFeDJSNkpiWmdVTG5SRktmdVBGVlFKOGNjbmVnOHZTdWwyRDJXM0J6U3RmU0JqV0pENXl0ZFFqdXJxVmF0eHJnLUpLdWFkYTZpbHZ3M1NEMnB3cmJuQ1RCSEYxejNPSVFRTlhWSW5RNVM2UEsxV1JZck1MZGMzQUNRM28wUkV4ZUE3STdhaHE5eWIwblUxdVpCcElxWklqYXlOcUlqamdrWmZXNFVzM2xwMk95cGI1QmpkX0VHSUVVZUxZMWc4UkR0S1NzRkxGdkN0V28yWTI2VVYybk5IXzZ3dU5HTkhSdGNWX3JzYlhKNGI1aWtveGxwUGJaamF6SXNPQ19JYTJrRk9QWVFZSGR0OG45Snd0anVNVjJBVU9lT1VobV9tVU91?oc=5)
+
+2026-12-08
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinANBVV95cUxPY1dzWlV1bGxDYXdIUTJJSVFOSV84Z3pKbzBSUTh0enBqR2hmcG0tWU1uNHk2NjBUYjZObTY0Z3h2R2pncy1BNl93REpaYWlsWVEwc2FMOGJQTElUSmM1bHRmU0JiOVg3SGlLUy1OdlR0b1g2b2tCTmNyaTJFeDJSNkpiWmdVTG5SRktmdVBGVlFKOGNjbmVnOHZTdWwyRDJXM0J6U3RmU0JqV0pENXl0ZFFqdXJxVmF0eHJnLUpLdWFkYTZpbHZ3M1NEMnB3cmJuQ1RCSEYxejNPSVFRTlhWSW5RNVM2UEsxV1JZck1MZGMzQUNRM28wUkV4ZUE3STdhaHE5eWIwblUxdVpCcElxWklqYXlOcUlqamdrWmZXNFVzM2xwMk95cGI1QmpkX0VHSUVVZUxZMWc4UkR0S1NzRkxGdkN0V28yWTI2VVYybk5IXzZ3dU5HTkhSdGNWX3JzYlhKNGI1aWtveGxwUGJaamF6SXNPQ19JYTJrRk9QWVFZSGR0OG45Snd0anVNVjJBVU9lT1VobV9tVU91?oc=5)
+
+---
 
 ### [綠拿鐵天天喝恐傷腎？醫師提醒：菠菜加太多恐增腎結石風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE81TlcwZFR4YzA3bXU1VDR4Z3NBX1VGR3VEaThjeWpMX1c1UHgwMVFNNk9fSVN0cGdmNXVSWndraXg0SXp1b2w4cmx1SjN0YVhnS0Zubl9PWGlxZzAtcG13S3dR0gFiQVVfeXFMTzVOVzBkVHhjMDdtdTVUNHhnc0FfVUZHdURpOGN5akxfVzVQeDAxUU02T19JU3RwZ2Y1dVJad2tpeDRJenVvbDhybHVKM3RhWGdLRm5uX09YaXFnMC1wbXdLd1E?oc=5)
 
