@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "minoxidil 的相關健康新聞報導。原適應症：雄激素禿髮（ＡＬＯＰＥＣＩＡ　ＡＮＤＲＯＧＥＮＥＴＩＣＡ）; 雄激素性禿髮; 雄激素性禿髮。; 雄激...。預測適應症 10 個。"
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # minoxidil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="minoxidil 有什麼相關新聞？">
-<strong>minoxidil</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>minoxidil</strong> 目前有 <strong>31 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（31 則）
+
+### [小蠻從掉髮危機到髮量逆襲！公開「養髮豆漿」食譜，每天1杯養回濃密秀髮！](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fM0xjS0NpZFpMcFJKOFZEdFF0TFFvNlhJREVRLWpROC0xS0hvaG15b2tMTXJRMkd5YXpRWXk4eXpydUlFbHRGTzF2R3FrS3M?oc=5)
+
+2026-12-08 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 原適應症</span>
+
+來源: [女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fM0xjS0NpZFpMcFJKOFZEdFF0TFFvNlhJREVRLWpROC0xS0hvaG15b2tMTXJRMkd5YXpRWXk4eXpydUlFbHRGTzF2R3FrS3M?oc=5)
+
+---
 
 ### [高血壓不只引發中風 醫學專家示警恐成精神疾病導火線 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPclpqMWprakxmLWVfNzkxeDlOcUlLcGZxRF9xWklyNThBbUllNGIxbW8xQ1ZkNVhtazhqb0hZU3BZeW1kYS1OT0c4LXc3UjFhVXRreVFxMlA2cm9qSlBGRk9MYzdIVEFiUHRWN3ZrT08tbnozOEQwMGFXMlBIWG9Ldlp5S3BSNnNqWDhuVEwxTDVaWnRNVTlhZDhiWFVPemR5aFlKNHlyZC1ndWxRLXJoSzB4akFkOGJxOUE1cHo0WHhnYkFjR2IySGdxa0tuVDZoczVLWEFTemo3eFJtMndHay04dUIxdDRYbl83Q05zb3UxcXVoalRLMktQWnd2LW9VbEgzWWpNMlpLalN1SzhIczNkbHdwbzgyc2lHX0E2aFNMbzA2RV9Ldm9QNlZDUXBGYVlUOUx3REpNWHNOSWQ2SzNmcUd3eEVZTFp2ai13N0NYc0plVGNnZThuZkV6WXFEREZIaHdFTEc?oc=5)
 
@@ -62,6 +72,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [台灣大紀元](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOcEowTDQtRVU1NkZ4aV9LWUdxRW1FZDBEbHNhQ0tLYUZGSmlacTg1dUt3TWE0NWNqS0JBUWprZGVYaGpsYU10bnplbVA1WjB2a3BpZUZ5bEo5U1RkQVRuU05EWEc2alFsT1JpQ21UOElMd2NmWU9scElBQmgxMF9XcWFZcmZyWEpnR2hEbVUwMDczRWp2dVQ0a2VpQVExc0pSVjZneGJwS0VLR0Z3ZnUyLWJaT0tzbzNGWnM3bTZJSHUwc2RiR2JwTEtKZHd5M09haVpYRFNqVnQxQlJ5UUR0Rm1HZC1ESHVmblVDZW91aWlKdmIwR2dmOXowUUFnblM0S3BWNUNuNnF0aE4xT1U5ajl5RHFVSHZtbWdidjA4QVVaU3NKMGpkVGJLRlFXMURYX040MHplcnNpM1NwZmRKdERibXVHeUt1eTlwOWpBQ3NNRGJvX1FhZWZPUmRUVnFv?oc=5)
+
+---
+
+### [健康醫療網／董至成搶救掉髮找上機器人植髮幫忙| 專欄](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
 
 ---
 

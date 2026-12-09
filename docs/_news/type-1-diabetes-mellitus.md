@@ -3,9 +3,9 @@ layout: default
 title: "第一型糖尿病 (type 1 diabetes mellitus) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
+description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。7 則新聞、1 個相關藥物。"
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # 第一型糖尿病 (type 1 diabetes mellitus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="第一型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
-<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
+<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>7 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（7 則）
+
+### [美知名主持人辭職照護病童 吐露第一型糖尿病家庭煎熬 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQLVoyOFRCM3hjT3p3VF81dENSZjE4YmVaM0JSSXdDTzdNREk5Undvbkh6NXFxUUNmRzltcWZsZDhPX3ZnRmMxZjhGS29xbFJFWmpBVUhqV29CSWt6QmpkSFVTdzRjNFVCQ2hZcHhSZkpRSUFrVzl3S3RMWE1zaHFxaUdQSzRldEtTbS16VDlpR1ZVY25tXzBVWUZ1NmhMMmxTVUpUeHdyVHkwQ2RGWTJrNms4Qy05RnBVSnVLV21FTC1VNTBtV3RtQUJpNE9INGhFajJNWG9CckF4QUdEeDBManJVeERJS2xDd09mQ2JCWmItdVE0RGstSjFWbGY0ajFqaS05dFMxUTBEY01WOWx2RHRDekp6cmRVUE94V0tjRUxaQ2RwNXdZTmEwUXVWVGFwMXcxM0RHYXRFT09HYlNsZkZ2TnEyblN3LXV2UlZMbHQ1Wm01N3BNdEpiN3J1OTRiRWx0cnhITUg?oc=5)
+
+2026-12-08
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQLVoyOFRCM3hjT3p3VF81dENSZjE4YmVaM0JSSXdDTzdNREk5Undvbkh6NXFxUUNmRzltcWZsZDhPX3ZnRmMxZjhGS29xbFJFWmpBVUhqV29CSWt6QmpkSFVTdzRjNFVCQ2hZcHhSZkpRSUFrVzl3S3RMWE1zaHFxaUdQSzRldEtTbS16VDlpR1ZVY25tXzBVWUZ1NmhMMmxTVUpUeHdyVHkwQ2RGWTJrNms4Qy05RnBVSnVLV21FTC1VNTBtV3RtQUJpNE9INGhFajJNWG9CckF4QUdEeDBManJVeERJS2xDd09mQ2JCWmItdVE0RGstSjFWbGY0ajFqaS05dFMxUTBEY01WOWx2RHRDekp6cmRVUE94V0tjRUxaQ2RwNXdZTmEwUXVWVGFwMXcxM0RHYXRFT09HYlNsZkZ2TnEyblN3LXV2UlZMbHQ1Wm01N3BNdEpiN3J1OTRiRWx0cnhITUg?oc=5)
+
+---
 
 ### [高血糖竟能喚醒抗癌免疫細胞！科學家揭第一型糖尿病「抗癌關鍵」](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGSzZhb1daVGxYaDV5NktVV19qNjNFNEVkQWVlQ1NYRGNIVTNpWlpPbnA5TkNfaXFPcE1GbmczTTctQmRTRFlaOG41MzY4M09ieS1nS1JQRXRPb3JvaUdNdnBueGw?oc=5)
 
@@ -45,6 +53,22 @@ last_modified_at: 2026-12-08
 2026-12-07
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90a3VMTTA2UzNrVFhENmR5VzBvSjN0eHRKaEJsWUV6SkxWODVvdXRyUUdETzdnal9YVnBodnpaRG5KN3BvZnRpWktSWmFKeG82LTVjRFM3M2FrdmM2TXp6ddIBZkFVX3lxTE05RHRYaE15dC0wSi1zNjU0MkVCRF9BRE8wanZVTmU4elBybFNYQUVVQ0NKdHhjdmt3d3ZTdE10NFROWWJnUW1pWF9BZy1PcjI5U1pEUFMyTEMxZnJiTHVTUk5WeXJTdw?oc=5)
+
+---
+
+### [高血糖意外助攻免疫細胞 第一型糖尿病機制成抗癌新契機](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOekxNV254TXdZMFV5c25YMFpCZzVYUHRXMFNWQkRJLW5WdjVscHpEUG5rYmdVQUJ1SjNKd1pDVktpVDJCT2h3dklzejdGUzV1NkVlZkxyM0w2cW9DaWJTbXRmWFZseE5FNEh6dHlucjB0eFo2eWVoeHlMb1dxRlB0eUU5Xy14TFAwM21xMUlDaG1LTU9PemVGbXhhOG10ZExteHFQMWVOVVBGRUY1WFBFay1qZzBhUk9lakRnSXdFZk9fMUxUY0dpY3ZkcnFQRDJONDZUM002bXh0bE55QzhjbWRUaUF2cE1GYzlPR1JlM2p2ZmNqVF9keURib2kwbkYyRUJ5Z2hGVlFwUmI4dkZPajcxQ0RlZlk5Y00zOXZUdWtYWWJtcWpPNzZ0Vl9OcnhaVWNyUnl2ak0?oc=5)
+
+2026-12-07
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOekxNV254TXdZMFV5c25YMFpCZzVYUHRXMFNWQkRJLW5WdjVscHpEUG5rYmdVQUJ1SjNKd1pDVktpVDJCT2h3dklzejdGUzV1NkVlZkxyM0w2cW9DaWJTbXRmWFZseE5FNEh6dHlucjB0eFo2eWVoeHlMb1dxRlB0eUU5Xy14TFAwM21xMUlDaG1LTU9PemVGbXhhOG10ZExteHFQMWVOVVBGRUY1WFBFay1qZzBhUk9lakRnSXdFZk9fMUxUY0dpY3ZkcnFQRDJONDZUM002bXh0bE55QzhjbWRUaUF2cE1GYzlPR1JlM2p2ZmNqVF9keURib2kwbkYyRUJ5Z2hGVlFwUmI4dkZPajcxQ0RlZlk5Y00zOXZUdWtYWWJtcWpPNzZ0Vl9OcnhaVWNyUnl2ak0?oc=5)
+
+---
+
+### [WHO發布首份成人第一型糖尿病指南 鎖定2030年胰島素普及目標](https://news.google.com/rss/articles/CBMivwJBVV95cUxOOFhrM2NrcXJ5blBqX3JNOUd3YjZiZGhZQjlpYnM2RHJEbnBpQjhYbmZrZzVDZVZ1c01obFc5YlNmZGNmaDVUcUFuUnFEMXhaZ3RtQTlMYmlZYnZ2d0E0YW81UnMxbGIxUTZpWnZhYm1GSFRpcXpHazlxcWFjeHhhelA3bF9VLVVPTng4WW01V3VJSDVJNlJJLVJKMUt2Z1hWVGZsdGhOTHpmSWdzS0RzWjJfTUlZRzdiMm8tNUkwOERLRmRvT0hZVGlmd1dSM0QwSjh3c3pEMGxKWTVfT05tWGstbFd4QVJXRXZYUnoxQUJNYTBFcWNHRzlSVG5QUWVScmxwb29BY3UyTHFRY1hEeV96ZEx1alQ3emdpSVBSSURvUkhGYWsyRHJvbjkxdnMxMzNicmozZzZPODZQNG9V?oc=5)
+
+2026-12-06
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMivwJBVV95cUxOOFhrM2NrcXJ5blBqX3JNOUd3YjZiZGhZQjlpYnM2RHJEbnBpQjhYbmZrZzVDZVZ1c01obFc5YlNmZGNmaDVUcUFuUnFEMXhaZ3RtQTlMYmlZYnZ2d0E0YW81UnMxbGIxUTZpWnZhYm1GSFRpcXpHazlxcWFjeHhhelA3bF9VLVVPTng4WW01V3VJSDVJNlJJLVJKMUt2Z1hWVGZsdGhOTHpmSWdzS0RzWjJfTUlZRzdiMm8tNUkwOERLRmRvT0hZVGlmd1dSM0QwSjh3c3pEMGxKWTVfT05tWGstbFd4QVJXRXZYUnoxQUJNYTBFcWNHRzlSVG5QUWVScmxwb29BY3UyTHFRY1hEeV96ZEx1alQ3emdpSVBSSURvUkhGYWsyRHJvbjkxdnMxMzNicmozZzZPODZQNG9V?oc=5)
 
 ---
 

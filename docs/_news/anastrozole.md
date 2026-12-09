@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Anastrozole 的相關健康新聞報導。原適應症：治療停經後婦女晚期乳癌。其療效對於雌激素接受器陰性之病患尚未被證實，除非這些病患曾經對TAMOXIF...。預測適應症 5 個。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Anastrozole 相關新聞
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 相關新聞（50 則）
+
+### [破解頭號癌症殺手——從全面基因檢測到肺癌精準治療新突破| 腫瘤及癌症](https://news.google.com/rss/articles/CBMilAJBVV95cUxQNGZpU1IyNUhKYm9paXJWTWMya3FGdmJiQm5pT2wzXzhDdnV6ZkEwRHUxd2hsVVlMTThmYXBjTU5oQm5UVlZzWVBBcG1FZ3d1Uno2OG5Jcl9JdnN2ZWpGU3Vjcktfd2xaWVhSRWQtVlhISWVNaXFmSWotaTBRdUkzTXNCV283czhybjBwVnpiZXNzcy1zVzQ1VjRaR3BUaWFYR0ZtZmVscDBHT0ZTb2ZyMWZVdldXSlRRcVc4Q3hQd0FEc0NFYVozNVJYQk9Hd05tQkhBRWdib0RPRTNwUDR1Y1lNT0RJNUF3T3RsSUxjMnEyWEwtT2lqWmx5RkpZb0xMSlc2c0NIazB0NXl6MDR6Q2hJX2M?oc=5)
+
+2026-12-08 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [東方新地](https://news.google.com/rss/articles/CBMilAJBVV95cUxQNGZpU1IyNUhKYm9paXJWTWMya3FGdmJiQm5pT2wzXzhDdnV6ZkEwRHUxd2hsVVlMTThmYXBjTU5oQm5UVlZzWVBBcG1FZ3d1Uno2OG5Jcl9JdnN2ZWpGU3Vjcktfd2xaWVhSRWQtVlhISWVNaXFmSWotaTBRdUkzTXNCV283czhybjBwVnpiZXNzcy1zVzQ1VjRaR3BUaWFYR0ZtZmVscDBHT0ZTb2ZyMWZVdldXSlRRcVc4Q3hQd0FEc0NFYVozNVJYQk9Hd05tQkhBRWdib0RPRTNwUDR1Y1lNT0RJNUF3T3RsSUxjMnEyWEwtT2lqWmx5RkpZb0xMSlc2c0NIazB0NXl6MDR6Q2hJX2M?oc=5)
+
+---
 
 ### [健康新視界》兩種永久化學物質 增加乳癌罹患風險（潘懷宗）](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsTUZwcVVkek9hQkZIX29hV2Q3ZEl5V0tkdDREamdMeUctcVpnZDBGSXpuUlJ2Q3pWaUFMb2tXVlE4ZWc2S21CcDRpamlEZk9nQ0ZzWGxNSUgtNndVY21KaVVOenFsMmc?oc=5)
 
@@ -77,6 +87,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMizgJBVV95cUxQalA3WGNqbFpSTEFPMFRXR1VZNTEtNTEtamNvMzAybUVacVk0UVV2RzE5eUszZVJGdUZhdmIzNVROSGdIZ1ROZlVHYnhxOEFBemhuYWRURnNFU1Z4WS1tOE9YaUFFWWU5RVllN0JfT2F1YlZoX0lueS1SRGlZZV93NTRRQ0RfOVpSRXBpZ1dGYjJjaVZSeDdBa0FfSWYxSFpWMkQ3VGp1ZjlDY0Q4WlNZZUpGY3hGSVVwcnowNHhFTWtuUU13eVY4YXVhbFE3SDFJWllSUHdHaFpybU15TmpEb2IzMkVBOHhwckh5bXpVOGl1UWR0TFRNc3N4YXpnRm5OR3MwLWVOVjlSRWVua2NxMzF0VGNEa1VxckFzV2Y1UmdGcW55UHhLTnF3RzBBQU56WU8tNDZ6STVrSm8waWpBMWFEU0p1bnlvLW5IQWl3?oc=5)
+
+---
+
+### [聖安東尼奧乳癌研討會登場 破紀錄2400篇論文聚焦臨床突破 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPNDlvSkZkZDVadmh1UE5PaXlCUXdiOXNQbWYtV00wVGstUFVIbkVyWUNqdWgyUXpDcmROMTVJSTg1VTJmT0c4aEVHczYtZV9TZHlyN1pQRWptVm05dmVQZVNyM1paNDhnQmxfWDFoV0pycm9ldWtRU0EwdmMzeG5aanB4STA3SkYwdmVGUmk1LS15S1NDTEI1ZU9EbGZyZ3h2TjM0ejd2RmlxajA1M1E3clhoc2ZVTGVMX2pHNkM5MFc0UTZWWGJrd2pyaWJCenk1U2F0cHlmQjF1ak4ydnpxV3NnNEFQZThCUlhlLUVWNlFhNnNXUFRaZFhxd3owMkFvRFd3SWNpYVpWZVM3U0VtakE0dUdDeEUtRXFqWjlVdUQwOFZIdjZjMm92T0lqQ2dPd2ZETGs1SF94cUNPTFJFejRzRTJmLTI3eWk4aXoxNzNTVk56MTVOeFB1c2xZTEFWT2ZrUXJneFY5dklnRVE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPNDlvSkZkZDVadmh1UE5PaXlCUXdiOXNQbWYtV00wVGstUFVIbkVyWUNqdWgyUXpDcmROMTVJSTg1VTJmT0c4aEVHczYtZV9TZHlyN1pQRWptVm05dmVQZVNyM1paNDhnQmxfWDFoV0pycm9ldWtRU0EwdmMzeG5aanB4STA3SkYwdmVGUmk1LS15S1NDTEI1ZU9EbGZyZ3h2TjM0ejd2RmlxajA1M1E3clhoc2ZVTGVMX2pHNkM5MFc0UTZWWGJrd2pyaWJCenk1U2F0cHlmQjF1ak4ydnpxV3NnNEFQZThCUlhlLUVWNlFhNnNXUFRaZFhxd3owMkFvRFd3SWNpYVpWZVM3U0VtakE0dUdDeEUtRXFqWjlVdUQwOFZIdjZjMm92T0lqQ2dPd2ZETGs1SF94cUNPTFJFejRzRTJmLTI3eWk4aXoxNzNTVk56MTVOeFB1c2xZTEFWT2ZrUXJneFY5dklnRVE?oc=5)
 
 ---
 
@@ -127,6 +147,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
 
 來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE83SDIwMUtfVVZkWl9qT1FCaDNnallBbFhhOEZJZlpvRmJuMWNtQUQ0b2dvRmNEdDQ5NHpJT2REWFFnbzZKal9KcnJ2UllXZG1EZGc?oc=5)
+
+---
+
+### [乳癌免挨刀成新趨勢？美法頂尖醫學中心探討冷凍消融取代手術 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxNal9yWmlCNXE3eDE3dDR5QWFCZDhHbVhSVklyVUIxMkYzQWVhRHhlbzlNT1owUDRFVkExSzZ3U2k0dE16UTJiZVpOakFRVmwzQlNoeUxoRmtCUXJ5QkdpWDF4cEhvNE9JSzB6TG5vT3dlb1pJeTcycVpneTNuTFhKVE9aSEVCNXlfdjB0WEgxUHh6ejZ5T1RLaXczV1ZsWl9DbTF3aWJjVnl5dUd0bmFiLTM1SVNSTXBDR21KRC1SWkpVU1M0SzgxYWk5RGxQbkRodXhRWFVod3QxZWZKdHhuMi1oNXBMTWhTdDMySmJEUU54SkIwa2xENTJCdlFMek9uY1JXY3ZLVU5oLWxPYUJBX0owNk9DeWRYc0dvdlZTS1BtWmJvOGJPaWR1alZ0a3d4akZWSkk0OXB5d3ZMQ3lqS0FTTWxTMGpXWGNXbGxETEkwXzhLQkt0ZzFwQjdIaDB6dmhMY2hld1U3a3BERlBaOFNnN2xGbDRsVWV3NkVLdnliQmdWcWluV0xnUlg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxNal9yWmlCNXE3eDE3dDR5QWFCZDhHbVhSVklyVUIxMkYzQWVhRHhlbzlNT1owUDRFVkExSzZ3U2k0dE16UTJiZVpOakFRVmwzQlNoeUxoRmtCUXJ5QkdpWDF4cEhvNE9JSzB6TG5vT3dlb1pJeTcycVpneTNuTFhKVE9aSEVCNXlfdjB0WEgxUHh6ejZ5T1RLaXczV1ZsWl9DbTF3aWJjVnl5dUd0bmFiLTM1SVNSTXBDR21KRC1SWkpVU1M0SzgxYWk5RGxQbkRodXhRWFVod3QxZWZKdHhuMi1oNXBMTWhTdDMySmJEUU54SkIwa2xENTJCdlFMek9uY1JXY3ZLVU5oLWxPYUJBX0owNk9DeWRYc0dvdlZTS1BtWmJvOGJPaWR1alZ0a3d4akZWSkk0OXB5d3ZMQ3lqS0FTTWxTMGpXWGNXbGxETEkwXzhLQkt0ZzFwQjdIaDB6dmhMY2hld1U3a3BERlBaOFNnN2xGbDRsVWV3NkVLdnliQmdWcWluV0xnUlg?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
 
 來源: [AAstocks](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUUl0RE5GekRtdXZJQmxad1ZockNhYlp1Mm83RHdFTWZ2VTJlVmpucjBTVjhXMjJfa0VKLXBYcVVTSzVVTUpTSk1WWk1RLXpaeHZhUzJfQXNIQUNUOERBQ1dZcV9Sd0hqbm1kUkZfUTgydkpOaHJBVC1zMS1jMTZUSmJiVQ?oc=5)
-
----
-
-### [藥捷安康(02617.HK)替恩戈替尼聯合氟維司群治療經治失敗乳腺癌患者II期臨床完成入組](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHlCVkNPWWZBS1V6RWVnZ19vQnMzOVRkWWp5NWRCRDdoWkhqZkwwRGQ0R01xSUpUMUxGSXZ6cDhySDBRc1dLZm5wajNhakRKbEJxQ2xIQlp1dUFGLU1PbFJqR01MWjB3WlY3QTY4c0ZudXo5TElQdFdCYVVPTTlMOXNuT0g?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHlCVkNPWWZBS1V6RWVnZ19vQnMzOVRkWWp5NWRCRDdoWkhqZkwwRGQ0R01xSUpUMUxGSXZ6cDhySDBRc1dLZm5wajNhakRKbEJxQ2xIQlp1dUFGLU1PbFJqR01MWjB3WlY3QTY4c0ZudXo5TElQdFdCYVVPTTlMOXNuT0g?oc=5)
-
----
-
-### [白血球飆高竟是血癌？口服TKI標靶讓「慢性骨髓性白血病」變慢性病，醫師教你破解腹瀉副作用 - PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4UktoR2o2M2tlLTNtOU9oMDRWRW81WUlMVjhNUDlmYWg3b0l0Y3B2dWxac0FTelA5VkVQa2JkNnUzRGxSR1BWcHVIbw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">腹瀉</span> <span class="news-indication-tag">慢性骨髓性白血病</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4UktoR2o2M2tlLTNtOU9oMDRWRW81WUlMVjhNUDlmYWg3b0l0Y3B2dWxac0FTelA5VkVQa2JkNnUzRGxSR1BWcHVIbw?oc=5)
-
----
-
-### [Ipsen 的 Roxanne Ferdinand 直言「搶第一還不夠」，ASH 2026 聚焦急性骨髓性白血病與骨髓纖維化 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdExwa0pHQ0xyME5NTTZFdldVaHJ3R3poR0pkdy1NUEQ3MXI3cUVUWXQweS14MktBMDBQZWdEOTMtVGppdHlhS3M2ZXBxX0oxdGhrbDZaRHVZZTMyLS1v?oc=5)
-
-2026-12-02 <span class="news-indication-tag">骨髓性白血病</span>
-
-<span class="news-basis">對應：「骨髓性白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdExwa0pHQ0xyME5NTTZFdldVaHJ3R3poR0pkdy1NUEQ3MXI3cUVUWXQweS14MktBMDBQZWdEOTMtVGppdHlhS3M2ZXBxX0oxdGhrbDZaRHVZZTMyLS1v?oc=5)
 
 ---
 

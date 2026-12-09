@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone 的相關健康新聞報導。原適應症：風濕性疾患、支氣管氣喘、腎炎症候群、過敏性皮膚疾患。預測適應症 9 個。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Prednisolone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Prednisolone 有什麼相關新聞？">
-<strong>Prednisolone</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Prednisolone</strong> 目前有 <strong>40 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,25 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/prednisolone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（39 則）
+## 相關新聞（40 則）
 
-### [印度高齡關節炎患者破千萬 機器人輔助手術精準度成新解方 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQS1g1SEIxYU9idDRuVFZGSlAyVXEwM0J1MGFQcU5NNWhjN0kxOUMtZHNKNkVxd2tWWFhsc1N0SnVmbXZDWG8waFFUaFoyT0VLZWhoQ01RTXBPeWhIamRBNjFSUlZGS3M1ckdmcmpIN0xMRllNVUU0d2EyUnA5T2Y0M21lbG93T1IzYzl5TmZNNC11eFBPTW93TktXbGJHT2RyM3BxWkt3M1k0MWVqak1XVUpabEJFVkNqNWlPbk8zZ200TlVobkltYWZHWG5JNVJnQm9PalBETk9PcXItSFBERGdoTGpzaDZIeWJ1TjV5MUtNa3NVOU4wQ0hwc25ILUxCd1UwQUt1enF2OUhGLUE2ZkRlWHVGVHNEWGM0Ri1EbFZacDhJRnVQNEFfNWtkdEZnUEZSSE0tM1lKNzBwQks2RHRkRmwzR3N2SzV0YVRtTVRyZTAtNnVON0VGQ2tsMkk2TW80cnN1dm1ud0JKWXhGZUZ2S3o2NElkVFg5MzVkaXM?oc=5)
+### [天氣變化大，小心咳不停！亞東醫院提醒慎防肺阻塞、氣喘 - Far Eastern Group](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpVlBpYXQtVXAwRk1BUElJVTZFM2RzaG5hM3JCaEJvNDREelZDRWV6OW0zdkttX0g3ZkR4MmxTQ1RXNGNqekRZVm9WNEpaTDdNcnVvY2dUc0o1Y0F0QmRNQ1JHQ3VGVFk?oc=5)
+
+2026-12-08 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [Far Eastern Group](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpVlBpYXQtVXAwRk1BUElJVTZFM2RzaG5hM3JCaEJvNDREelZDRWV6OW0zdkttX0g3ZkR4MmxTQ1RXNGNqekRZVm9WNEpaTDdNcnVvY2dUc0o1Y0F0QmRNQ1JHQ3VGVFk?oc=5)
+
+---
+
+### [印度高齡關節炎患者破千萬 機器人輔助手術精準度成新解方](https://news.google.com/rss/articles/CBMivgJBVV95cUxOXzBKSG5ONEs1dmxFbU1zQklLQ2ZCaGFnMlFzTXVFZlpEaV9PeGU5VTdjZVV6T3VDSFlGb2JEdE1NZmM5TVRseVpjekp1aXdxMTh1cDRfNGdyaXVXOFBoY1dsZGxmM0dNZ0RDQUREdUc1VC1JWmhjazlRVEdoWk5YWDAyVVRqTXNhU3JDbnZWenlOT3dKN1VsdmNmTU83YnBJMzA0X3hmTk5rbEdMOTZIRzF1S3ZCVk43QTZVMFBrTGY1WWhaaE9EYWhhd3NydVA4YzF6M0xicjFVd0pRdUFFRE9fQ0RXblVjckk2cWRwU1ItTUxuQURTT0kyeVRMZzVjT0Q4c0dQd3BUT0lIalhDbFNscXJXNWF3WDhmVVJNNnpTSGlkYVg1M01TNmNBbDNLMEJrTFdxc2tnTUZVR1E?oc=5)
 
 2026-12-08 <span class="news-indication-tag">關節炎</span>
 
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQS1g1SEIxYU9idDRuVFZGSlAyVXEwM0J1MGFQcU5NNWhjN0kxOUMtZHNKNkVxd2tWWFhsc1N0SnVmbXZDWG8waFFUaFoyT0VLZWhoQ01RTXBPeWhIamRBNjFSUlZGS3M1ckdmcmpIN0xMRllNVUU0d2EyUnA5T2Y0M21lbG93T1IzYzl5TmZNNC11eFBPTW93TktXbGJHT2RyM3BxWkt3M1k0MWVqak1XVUpabEJFVkNqNWlPbk8zZ200TlVobkltYWZHWG5JNVJnQm9PalBETk9PcXItSFBERGdoTGpzaDZIeWJ1TjV5MUtNa3NVOU4wQ0hwc25ILUxCd1UwQUt1enF2OUhGLUE2ZkRlWHVGVHNEWGM0Ri1EbFZacDhJRnVQNEFfNWtkdEZnUEZSSE0tM1lKNzBwQks2RHRkRmwzR3N2SzV0YVRtTVRyZTAtNnVON0VGQ2tsMkk2TW80cnN1dm1ud0JKWXhGZUZ2S3o2NElkVFg5MzVkaXM?oc=5) · [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxOXzBKSG5ONEs1dmxFbU1zQklLQ2ZCaGFnMlFzTXVFZlpEaV9PeGU5VTdjZVV6T3VDSFlGb2JEdE1NZmM5TVRseVpjekp1aXdxMTh1cDRfNGdyaXVXOFBoY1dsZGxmM0dNZ0RDQUREdUc1VC1JWmhjazlRVEdoWk5YWDAyVVRqTXNhU3JDbnZWenlOT3dKN1VsdmNmTU83YnBJMzA0X3hmTk5rbEdMOTZIRzF1S3ZCVk43QTZVMFBrTGY1WWhaaE9EYWhhd3NydVA4YzF6M0xicjFVd0pRdUFFRE9fQ0RXblVjckk2cWRwU1ItTUxuQURTT0kyeVRMZzVjT0Q4c0dQd3BUT0lIalhDbFNscXJXNWF3WDhmVVJNNnpTSGlkYVg1M01TNmNBbDNLMEJrTFdxc2tnTUZVR1E?oc=5)
+來源: [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxOXzBKSG5ONEs1dmxFbU1zQklLQ2ZCaGFnMlFzTXVFZlpEaV9PeGU5VTdjZVV6T3VDSFlGb2JEdE1NZmM5TVRseVpjekp1aXdxMTh1cDRfNGdyaXVXOFBoY1dsZGxmM0dNZ0RDQUREdUc1VC1JWmhjazlRVEdoWk5YWDAyVVRqTXNhU3JDbnZWenlOT3dKN1VsdmNmTU83YnBJMzA0X3hmTk5rbEdMOTZIRzF1S3ZCVk43QTZVMFBrTGY1WWhaaE9EYWhhd3NydVA4YzF6M0xicjFVd0pRdUFFRE9fQ0RXblVjckk2cWRwU1ItTUxuQURTT0kyeVRMZzVjT0Q4c0dQd3BUT0lIalhDbFNscXJXNWF3WDhmVVJNNnpTSGlkYVg1M01TNmNBbDNLMEJrTFdxc2tnTUZVR1E?oc=5)
 
 ---
 

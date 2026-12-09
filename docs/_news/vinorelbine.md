@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Vinorelbine 的相關健康新聞報導。原適應症：非小細胞肺癌，移轉性乳癌。; 1.非小細胞肺癌。2.轉移性乳癌。; 非小細胞肺癌、轉移性乳癌; 非小...。預測適應症 8 個。"
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Vinorelbine 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 相關新聞（50 則）
+
+### [破解頭號癌症殺手——從全面基因檢測到肺癌精準治療新突破| 腫瘤及癌症](https://news.google.com/rss/articles/CBMilAJBVV95cUxQNGZpU1IyNUhKYm9paXJWTWMya3FGdmJiQm5pT2wzXzhDdnV6ZkEwRHUxd2hsVVlMTThmYXBjTU5oQm5UVlZzWVBBcG1FZ3d1Uno2OG5Jcl9JdnN2ZWpGU3Vjcktfd2xaWVhSRWQtVlhISWVNaXFmSWotaTBRdUkzTXNCV283czhybjBwVnpiZXNzcy1zVzQ1VjRaR3BUaWFYR0ZtZmVscDBHT0ZTb2ZyMWZVdldXSlRRcVc4Q3hQd0FEc0NFYVozNVJYQk9Hd05tQkhBRWdib0RPRTNwUDR1Y1lNT0RJNUF3T3RsSUxjMnEyWEwtT2lqWmx5RkpZb0xMSlc2c0NIazB0NXl6MDR6Q2hJX2M?oc=5)
+
+2026-12-08 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）；「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）；「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
+
+來源: [東方新地](https://news.google.com/rss/articles/CBMilAJBVV95cUxQNGZpU1IyNUhKYm9paXJWTWMya3FGdmJiQm5pT2wzXzhDdnV6ZkEwRHUxd2hsVVlMTThmYXBjTU5oQm5UVlZzWVBBcG1FZ3d1Uno2OG5Jcl9JdnN2ZWpGU3Vjcktfd2xaWVhSRWQtVlhISWVNaXFmSWotaTBRdUkzTXNCV283czhybjBwVnpiZXNzcy1zVzQ1VjRaR3BUaWFYR0ZtZmVscDBHT0ZTb2ZyMWZVdldXSlRRcVc4Q3hQd0FEc0NFYVozNVJYQk9Hd05tQkhBRWdib0RPRTNwUDR1Y1lNT0RJNUF3T3RsSUxjMnEyWEwtT2lqWmx5RkpZb0xMSlc2c0NIazB0NXl6MDR6Q2hJX2M?oc=5)
+
+---
 
 ### [乳房良性腫瘤一定要留長疤？ 醫解析微創vs傳統手術優缺點與適用條件](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwZ0tUU05wZXVhVWdNNzJmbm5jUDVzWHVYeWItMGJaNl90YzVEOWxuOGtPX2lySmJxa0t2NllXWFNjXzMzLWQteGVLbG5rSE90SlJNWDl6Yw?oc=5)
 
@@ -83,6 +93,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [富邦人壽男女專屬癌症險 31至40歲投保占比最高 | 財富管理 | 商情](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zbkJvbk5NMFZ1TXpQUjY1a3NGSGlhTVlfVEd5ZlRrZ1NfbFc0Vm5zMVNOTExyb015S3cwVENuMi1lV1kxRnJhV3p3d0FSN2d4ZlEySUhWZDFZQzd6RzNuWF9ZOWtFeXV1U191dVpkcl82di03ZDZkdVpjd1M?oc=5)
+
+2026-12-08 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zbkJvbk5NMFZ1TXpQUjY1a3NGSGlhTVlfVEd5ZlRrZ1NfbFc0Vm5zMVNOTExyb015S3cwVENuMi1lV1kxRnJhV3p3d0FSN2d4ZlEySUhWZDFZQzd6RzNuWF9ZOWtFeXV1U191dVpkcl82di03ZDZkdVpjd1M?oc=5)
+
+---
+
 ### [居家規律運動助攻癌症免疫治療 76%病友生活品質大幅改善](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZndmT3pqOEZ1blcwV0cxelBRN1UyOUs0V21SUHlXQjRNVlA4TVJZTW5FLXlUZlFrU0Nqb3hnclRvRm1MNXAtTEpYV1RmWUFpeGNFRGNKaGhqdl9iQlJIYy1ReXUzbWh2endKaWlrZWZ4bUdOYTQxNk5ZZkM2R0p6QXNYUEVZVTYxSVBGckdDcWRiNF9ta0lYby1pYVRkY1lTT0IxeUFKOV9KcW52eFB2cEN2RzRCd0VNLUk0dEM0ZzJkUnE3YTdRX1VvUEVmVm9zZnZBcHR3eFYwY1VoOGZUbHgyZzl5ay1DbzhUb1dKQkUtMzBmZ3FSUUQ1a1lmbjh5a2NnS1FHRFVkbTBQM2ZtTTBrdGFhR1g1Vlp3SnI0YmNUT1BOanM5emlncTdaUFVWRlY0dTdEaUc?oc=5)
 
 2026-12-08 <span class="news-indication-tag">癌症</span>
@@ -113,13 +133,13 @@ last_modified_at: 2026-12-08
 
 ---
 
-### [日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOV0JrWEx6dEd0VmZPbE8tbmNfZTgwazV3OEhoeVN3X2ZHNTJKdXl2QnVWMHF5ZjJ4ek1LVHJMUGo4U3BSUm5WSUpLb1JqX3NOYmppZHBiLWVYX0ZnUENkUU5YRlhsWHA2ajVsc3VLeDZGVUxZVjdFM2NkX0ZqeGVqZE4tQ2F2bHNaM0hLT25iNjN2NGNoQWE1R1NXaFRkUHdVVnRlRnJpR19UYjVPd1IyQXV0S3hYMUw1emNOUVp3QkRjWVFGXzhRem9lVXh1MXZQZWZYUTAwUmJ4M281djN1VHU1ZU4xT0htSDFaQ1Q5SUgtV1gySEZueE9GODNpbjlLcVlsRUFLMzc2ay1Lci1sd2poMHN1STRCc3hmMUxxbHhOUmZvcjJCMC1meWRDWVl3bXd6TG1qUFR0Tk1NTDg1c1pR?oc=5)
+### [日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUlpFT2NTNWFvaWVNb041UEc5YTB6ZHk4bDBpd0FSa3M0SFhVc1FvUU1uZFRfYkZseENHTnNwdFhFMjVvUGxpNXY4NGRvOVE2WXUyS0poVU5sVGxJX05hSmc3b3JyV19OYTRFYWYyQWE2Q2FkaDhYazhHZGsyMXRYbjNCajhQLXF4REd6QWhDcUt5SWd4TW9DREVNRmJXUi05ck5BS2xORllPOC1qZ3JCOHVyTE4wUFhaZUhfRm1XMmMzakJCRTlxWDk4UWEybnE1SjlaMTJCMFhiSWJLcG9OXy04VjlKdkJYbnBXVE93UjNPdlRjTVZQM0FKcGNqcmZCSUJlVVBFZzlmamJsWGhKS3BiRWNQN3pRNVF0Vm5BVmY1YV8xRkRWbU5FZURDMVVwNVJ4czBJT0h5OG8yQ1RtM0k0bGY2XzREaVEtZzNWRmxPWUExZUZ2aU9xcmVKTkhFQm9XMU16RmxsWHFDSlNV?oc=5)
 
 2026-12-08 <span class="news-indication-tag">癌症</span>
 
 <span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
 
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOV0JrWEx6dEd0VmZPbE8tbmNfZTgwazV3OEhoeVN3X2ZHNTJKdXl2QnVWMHF5ZjJ4ek1LVHJMUGo4U3BSUm5WSUpLb1JqX3NOYmppZHBiLWVYX0ZnUENkUU5YRlhsWHA2ajVsc3VLeDZGVUxZVjdFM2NkX0ZqeGVqZE4tQ2F2bHNaM0hLT25iNjN2NGNoQWE1R1NXaFRkUHdVVnRlRnJpR19UYjVPd1IyQXV0S3hYMUw1emNOUVp3QkRjWVFGXzhRem9lVXh1MXZQZWZYUTAwUmJ4M281djN1VHU1ZU4xT0htSDFaQ1Q5SUgtV1gySEZueE9GODNpbjlLcVlsRUFLMzc2ay1Lci1sd2poMHN1STRCc3hmMUxxbHhOUmZvcjJCMC1meWRDWVl3bXd6TG1qUFR0Tk1NTDg1c1pR?oc=5)
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUlpFT2NTNWFvaWVNb041UEc5YTB6ZHk4bDBpd0FSa3M0SFhVc1FvUU1uZFRfYkZseENHTnNwdFhFMjVvUGxpNXY4NGRvOVE2WXUyS0poVU5sVGxJX05hSmc3b3JyV19OYTRFYWYyQWE2Q2FkaDhYazhHZGsyMXRYbjNCajhQLXF4REd6QWhDcUt5SWd4TW9DREVNRmJXUi05ck5BS2xORllPOC1qZ3JCOHVyTE4wUFhaZUhfRm1XMmMzakJCRTlxWDk4UWEybnE1SjlaMTJCMFhiSWJLcG9OXy04VjlKdkJYbnBXVE93UjNPdlRjTVZQM0FKcGNqcmZCSUJlVVBFZzlmamJsWGhKS3BiRWNQN3pRNVF0Vm5BVmY1YV8xRkRWbU5FZURDMVVwNVJ4czBJT0h5OG8yQ1RtM0k0bGY2XzREaVEtZzNWRmxPWUExZUZ2aU9xcmVKTkhFQm9XMU16RmxsWHFDSlNV?oc=5) · [商傳媒](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOV0JrWEx6dEd0VmZPbE8tbmNfZTgwazV3OEhoeVN3X2ZHNTJKdXl2QnVWMHF5ZjJ4ek1LVHJMUGo4U3BSUm5WSUpLb1JqX3NOYmppZHBiLWVYX0ZnUENkUU5YRlhsWHA2ajVsc3VLeDZGVUxZVjdFM2NkX0ZqeGVqZE4tQ2F2bHNaM0hLT25iNjN2NGNoQWE1R1NXaFRkUHdVVnRlRnJpR19UYjVPd1IyQXV0S3hYMUw1emNOUVp3QkRjWVFGXzhRem9lVXh1MXZQZWZYUTAwUmJ4M281djN1VHU1ZU4xT0htSDFaQ1Q5SUgtV1gySEZueE9GODNpbjlLcVlsRUFLMzc2ay1Lci1sd2poMHN1STRCc3hmMUxxbHhOUmZvcjJCMC1meWRDWVl3bXd6TG1qUFR0Tk1NTDg1c1pR?oc=5)
 
 ---
 
@@ -130,6 +150,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQX3dtZm1CY05PeEJUR0tIU2V6MVpncVFEdGJXWG80b0xKNHB5ZWVVS25TTnBvZVl0dzdLcWJKM2pXVDh1UFJFMTkzR2dvLWlRZlNXOEEwaExHWXZheUFtTzlYdmkzQlZ4R0x2cnNvX00yYTE3aU5tX1ZzUk9CNmV4U2hrUEFub01laExFMHZCZ21pWDZFeWdoaXUyZE12Mzlfd0RNU0hwd0hxZHNvVThyX0dzZDB2TUJ0dHdPRV9ZNWlXRGJ0M2RlbFRfWlp1bTdsSFFHR0JwMjJSNmM0eG1WY21IbTlYN0pyWmUxbG5fMVVLVU9HalJTMkd6bnJYM2NocjlqM3FWZndscEE3YWdZTld2QXR3RkUwSjg5eWgwc0pFTHhTRnVsbTNFTldqcWRCQjU1SWpWSkxabzY3WE1xYTNB?oc=5)
+
+---
+
+### [惡性腦瘤免疫治療露曙光 美研究啟動蛋白開關助殺腫瘤 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPaVA2cUM0akZWYTZwVWtyT1ZPeW9BcTdGMEJ0Z1AxQWdhNkRDZjkxbGdTZThxZHUzQklFemdMZXgzX0JCMENFLXloTU1TdnV3SXVtVVJQOHpxTmpBWVM3U1h5bHd2M1Q5a2ptSlB4YzNpUlBXZ21ncFNzX2lEOFlJc1ZPYlB6SkJiMThaamd2emdnTHNzQ2IyU004bE5QSmRLcUpoQkI0N2ZUeG5Ta2RIMVZCUVNZVThEdy1sdFpnbjZWZlNSR3JDZkhHakpoUzFxR3gwUjlVd294SjVnRm4wY0xEUjBEejU5QTJYXzNjOHl5czJPZkFJTW1oeUh1dHRDWW14Z3liaWVBaDJVWDZUTHUxTWZHU1ZMN2FWanNIQnN5UFVveW83eU1faWs5Ukx1WTVwWEZFXzZmMmlHclYwWlUxV0pzcmF3MHU3U3loTVFUdDlGazIwcWhXSVNTTXZHMDRVSWxtcDc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPaVA2cUM0akZWYTZwVWtyT1ZPeW9BcTdGMEJ0Z1AxQWdhNkRDZjkxbGdTZThxZHUzQklFemdMZXgzX0JCMENFLXloTU1TdnV3SXVtVVJQOHpxTmpBWVM3U1h5bHd2M1Q5a2ptSlB4YzNpUlBXZ21ncFNzX2lEOFlJc1ZPYlB6SkJiMThaamd2emdnTHNzQ2IyU004bE5QSmRLcUpoQkI0N2ZUeG5Ta2RIMVZCUVNZVThEdy1sdFpnbjZWZlNSR3JDZkhHakpoUzFxR3gwUjlVd294SjVnRm4wY0xEUjBEejU5QTJYXzNjOHl5czJPZkFJTW1oeUh1dHRDWW14Z3liaWVBaDJVWDZUTHUxTWZHU1ZMN2FWanNIQnN5UFVveW83eU1faWs5Ukx1WTVwWEZFXzZmMmlHclYwWlUxV0pzcmF3MHU3U3loTVFUdDlGazIwcWhXSVNTTXZHMDRVSWxtcDc?oc=5)
 
 ---
 
@@ -153,6 +183,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [致命兒童癌症迎新契機 實驗性mRNA疫苗縮小腫瘤達70%](https://news.google.com/rss/articles/CBMiqAJBVV95cUxORXFaT3BDTktFVmlURnl6MU1qME4tM2JOOVBvLXJOUEpuTnBmOHpOQWN6SzZyRFRtMXNOWUtEY2RWdXQwVkRTMFQxaHVMeDRzOU4zUmlsZWt0MWh0a0tkdUhvUW9Pek1OaXNqZkJGZ0tSc0tmZWc2Uk1YTkMtbFp3OFVoZ2U4cXJZeVFHT0VlNXZuemEwbmo2RXlfYklxUWZqTV90VWlFUF84N2Nael85UGRhbjdQbmllOWlpZy0yUHhwNmxFaUhHM0pmVFVlSnd5QmFsaFIzY1QtRlkxb1dQNmZ6Vl85cEgtOWFuWWVlWWRtSE1CeGlKWWFOdGctUWVVN2E3V0tvaERiVnh2VllQRHFYU2dmaURxWnFUSV9XdWNnRTlXOWdQTw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）；「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxORXFaT3BDTktFVmlURnl6MU1qME4tM2JOOVBvLXJOUEpuTnBmOHpOQWN6SzZyRFRtMXNOWUtEY2RWdXQwVkRTMFQxaHVMeDRzOU4zUmlsZWt0MWh0a0tkdUhvUW9Pek1OaXNqZkJGZ0tSc0tmZWc2Uk1YTkMtbFp3OFVoZ2U4cXJZeVFHT0VlNXZuemEwbmo2RXlfYklxUWZqTV90VWlFUF84N2Nael85UGRhbjdQbmllOWlpZy0yUHhwNmxFaUhHM0pmVFVlSnd5QmFsaFIzY1QtRlkxb1dQNmZ6Vl85cEgtOWFuWWVlWWRtSE1CeGlKWWFOdGctUWVVN2E3V0tvaERiVnh2VllQRHFYU2dmaURxWnFUSV9XdWNnRTlXOWdQTw?oc=5)
+
+---
+
 ### [愛爾蘭研究揪出乳癌擴散幫凶 阻斷凝血蛋白讓腫瘤轉移大降近八成](https://news.google.com/rss/articles/CBMizgJBVV95cUxQalA3WGNqbFpSTEFPMFRXR1VZNTEtNTEtamNvMzAybUVacVk0UVV2RzE5eUszZVJGdUZhdmIzNVROSGdIZ1ROZlVHYnhxOEFBemhuYWRURnNFU1Z4WS1tOE9YaUFFWWU5RVllN0JfT2F1YlZoX0lueS1SRGlZZV93NTRRQ0RfOVpSRXBpZ1dGYjJjaVZSeDdBa0FfSWYxSFpWMkQ3VGp1ZjlDY0Q4WlNZZUpGY3hGSVVwcnowNHhFTWtuUU13eVY4YXVhbFE3SDFJWllSUHdHaFpybU15TmpEb2IzMkVBOHhwckh5bXpVOGl1UWR0TFRNc3N4YXpnRm5OR3MwLWVOVjlSRWVua2NxMzF0VGNEa1VxckFzV2Y1UmdGcW55UHhLTnF3RzBBQU56WU8tNDZ6STVrSm8waWpBMWFEU0p1bnlvLW5IQWl3?oc=5)
 
 2026-12-08 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
@@ -160,6 +200,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）；「乳癌」→ 原適應症</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMizgJBVV95cUxQalA3WGNqbFpSTEFPMFRXR1VZNTEtNTEtamNvMzAybUVacVk0UVV2RzE5eUszZVJGdUZhdmIzNVROSGdIZ1ROZlVHYnhxOEFBemhuYWRURnNFU1Z4WS1tOE9YaUFFWWU5RVllN0JfT2F1YlZoX0lueS1SRGlZZV93NTRRQ0RfOVpSRXBpZ1dGYjJjaVZSeDdBa0FfSWYxSFpWMkQ3VGp1ZjlDY0Q4WlNZZUpGY3hGSVVwcnowNHhFTWtuUU13eVY4YXVhbFE3SDFJWllSUHdHaFpybU15TmpEb2IzMkVBOHhwckh5bXpVOGl1UWR0TFRNc3N4YXpnRm5OR3MwLWVOVjlSRWVua2NxMzF0VGNEa1VxckFzV2Y1UmdGcW55UHhLTnF3RzBBQU56WU8tNDZ6STVrSm8waWpBMWFEU0p1bnlvLW5IQWl3?oc=5)
+
+---
+
+### [聖安東尼奧乳癌研討會登場 破紀錄2400篇論文聚焦臨床突破 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPNDlvSkZkZDVadmh1UE5PaXlCUXdiOXNQbWYtV00wVGstUFVIbkVyWUNqdWgyUXpDcmROMTVJSTg1VTJmT0c4aEVHczYtZV9TZHlyN1pQRWptVm05dmVQZVNyM1paNDhnQmxfWDFoV0pycm9ldWtRU0EwdmMzeG5aanB4STA3SkYwdmVGUmk1LS15S1NDTEI1ZU9EbGZyZ3h2TjM0ejd2RmlxajA1M1E3clhoc2ZVTGVMX2pHNkM5MFc0UTZWWGJrd2pyaWJCenk1U2F0cHlmQjF1ak4ydnpxV3NnNEFQZThCUlhlLUVWNlFhNnNXUFRaZFhxd3owMkFvRFd3SWNpYVpWZVM3U0VtakE0dUdDeEUtRXFqWjlVdUQwOFZIdjZjMm92T0lqQ2dPd2ZETGs1SF94cUNPTFJFejRzRTJmLTI3eWk4aXoxNzNTVk56MTVOeFB1c2xZTEFWT2ZrUXJneFY5dklnRVE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPNDlvSkZkZDVadmh1UE5PaXlCUXdiOXNQbWYtV00wVGstUFVIbkVyWUNqdWgyUXpDcmROMTVJSTg1VTJmT0c4aEVHczYtZV9TZHlyN1pQRWptVm05dmVQZVNyM1paNDhnQmxfWDFoV0pycm9ldWtRU0EwdmMzeG5aanB4STA3SkYwdmVGUmk1LS15S1NDTEI1ZU9EbGZyZ3h2TjM0ejd2RmlxajA1M1E3clhoc2ZVTGVMX2pHNkM5MFc0UTZWWGJrd2pyaWJCenk1U2F0cHlmQjF1ak4ydnpxV3NnNEFQZThCUlhlLUVWNlFhNnNXUFRaZFhxd3owMkFvRFd3SWNpYVpWZVM3U0VtakE0dUdDeEUtRXFqWjlVdUQwOFZIdjZjMm92T0lqQ2dPd2ZETGs1SF94cUNPTFJFejRzRTJmLTI3eWk4aXoxNzNTVk56MTVOeFB1c2xZTEFWT2ZrUXJneFY5dklnRVE?oc=5)
 
 ---
 
@@ -190,6 +240,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMitgJBVV95cUxNLTJpRHNlMlNRc3VTYndteEhMSnBUWm80YjY4U1E5R2RGdVRhZmpPZC0wTVpIVV8wdF9tMUpYQW9yRGRySk4wMXpNd0xuaEQyaC1JQXdVc1ZRdEZVSjd1MHdLOXBoeUxteDJCbmMyczVwdTk3M2ptTGdwVDVreUFaUUJnYUFVeHVMV3BDOEE5b0tsbzc3RTJIblUxc1hCY2FrWnozQ01PQnU4a043RmdLNkp1bnJmQzVmTzZwdGV6cDRfeTkxUUE1d0pNblc3X3pxcTRnWE4tc2ZLVE43dDJoWEtMTWFLQnJNOFJZVkhpczJ3Wkp4aWs5ZzBFbmJaLTRhaXlpaUNCVkpvekI5VHVpQXRLRWVNTXh5SFRfcjh2aHlQUGxFMGpRZ0RFVHR3bkJIS3ZxWUJn?oc=5)
+
+---
+
+### [Agenus在2026年ESMO亞洲大會上報告BOT+BAL在五種過去對免疫治療抗藥之癌症中的長期生存獲益與廣泛臨床活性 - Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [Business Wire](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rUXFSVnExVGUtXzhfaFVZZlBHUThVMUs1bWNydFhobWUtM2tUcjZjaU9pNmdYeDRYR25KRlNibE1RN0tWeTQyMUl4UXhBakpJYWVmVENMZFVsekNyOUpvMnQ4S2JCSHNRR1hN?oc=5)
 
 ---
 
@@ -243,6 +303,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [乳癌免挨刀成新趨勢？美法頂尖醫學中心探討冷凍消融取代手術 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxNal9yWmlCNXE3eDE3dDR5QWFCZDhHbVhSVklyVUIxMkYzQWVhRHhlbzlNT1owUDRFVkExSzZ3U2k0dE16UTJiZVpOakFRVmwzQlNoeUxoRmtCUXJ5QkdpWDF4cEhvNE9JSzB6TG5vT3dlb1pJeTcycVpneTNuTFhKVE9aSEVCNXlfdjB0WEgxUHh6ejZ5T1RLaXczV1ZsWl9DbTF3aWJjVnl5dUd0bmFiLTM1SVNSTXBDR21KRC1SWkpVU1M0SzgxYWk5RGxQbkRodXhRWFVod3QxZWZKdHhuMi1oNXBMTWhTdDMySmJEUU54SkIwa2xENTJCdlFMek9uY1JXY3ZLVU5oLWxPYUJBX0owNk9DeWRYc0dvdlZTS1BtWmJvOGJPaWR1alZ0a3d4akZWSkk0OXB5d3ZMQ3lqS0FTTWxTMGpXWGNXbGxETEkwXzhLQkt0ZzFwQjdIaDB6dmhMY2hld1U3a3BERlBaOFNnN2xGbDRsVWV3NkVLdnliQmdWcWluV0xnUlg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxNal9yWmlCNXE3eDE3dDR5QWFCZDhHbVhSVklyVUIxMkYzQWVhRHhlbzlNT1owUDRFVkExSzZ3U2k0dE16UTJiZVpOakFRVmwzQlNoeUxoRmtCUXJ5QkdpWDF4cEhvNE9JSzB6TG5vT3dlb1pJeTcycVpneTNuTFhKVE9aSEVCNXlfdjB0WEgxUHh6ejZ5T1RLaXczV1ZsWl9DbTF3aWJjVnl5dUd0bmFiLTM1SVNSTXBDR21KRC1SWkpVU1M0SzgxYWk5RGxQbkRodXhRWFVod3QxZWZKdHhuMi1oNXBMTWhTdDMySmJEUU54SkIwa2xENTJCdlFMek9uY1JXY3ZLVU5oLWxPYUJBX0owNk9DeWRYc0dvdlZTS1BtWmJvOGJPaWR1alZ0a3d4akZWSkk0OXB5d3ZMQ3lqS0FTTWxTMGpXWGNXbGxETEkwXzhLQkt0ZzFwQjdIaDB6dmhMY2hld1U3a3BERlBaOFNnN2xGbDRsVWV3NkVLdnliQmdWcWluV0xnUlg?oc=5)
+
+---
+
 ### [乳癌免挨刀成新趨勢？美法頂尖醫學中心探討冷凍消融取代手術](https://news.google.com/rss/articles/CBMiwwJBVV95cUxORENDUUtYa0pld0YwQzA0SGtwTVRmT1ZNekZWVXhvZm9iN29LdTc4YjBidTVzem9KUG05cXNJYVg4ZGRud3Y1U25DZ3Q2cG9CcTU4TnhFMGtGWjBRUmx0SlV5RERHZkFYaVdwZ19QSHNqNzgxXzVuZ1UxSlh0MDUtenRsV0hBRHFKRFNyancwMGRMaWNrbHpiZWRRdTZwZkFXeFhDMmRTWWtiOXpvQkRqXzUwaFFfUjRrWVVsOXl2R2QteWZsVFFkT2tEVnNPZHFESk9iQXhqMWxhNkFSa0VJNXd1N2swQlVwREYzSlFVYW1iVVU5RXpaOFo3Q09HU3JqdEtQOFlQU2JjeDhCSi1ISmZfWllDY0RmTnhfd1ktTnRvTTN4N1dVRmk1S0dBTjZ0QUJLb0F0UHNWS3Y1bm9keWsxbw?oc=5)
 
 2026-12-07 <span class="news-indication-tag">乳癌</span>
@@ -280,6 +350,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxQODRqY1RxT0o0X3VhZEJFbUdoV2VYWlRnRThWM2QtNWYtX29kSE8xUTUtTkJLU2REU2RFYzZ3dzd2OEZQVnhjYmJsQjYwWkZ3LXdrMVBtOEZnV2NNMGdEOV95U2lnclZoc3RNeVppX0lOZlFrQWc4XzIwTFgtOGV2Sk91V3dpUGxmam8yb3Q5NnBxckpBX2tmTi03T0NTSnFldjhPY2ZuaGFONWE3em1ybHlfNkQ5TXJnZEdiSjdiZmdGU1NMSHlHYWJkMnVMeWtIYjRWU2luNF9yNGotOW54RUZzYkFocTQyNlVzNklfSmJ3QkJMb3daZmU3Nm1DYlBlVmtQMExJTHlRNXh5dkpPMDU0cFh6VlU3ZmN1akZRSjJjQVhOczdKdDRZSWNWbnFKSHdDVzBKclNPdlFyc1FZa1FfUU91dFhrMTlSQXd2M19GUlhsdHZNb2Fzd2JPSVI4b0d0Tw?oc=5)
+
+---
+
+### [Agenus雙抗組合BOT+BAL於晚期癌症早期試驗展現14%–22%腫瘤反應，耐久性可期但生存獲益仍待關鍵三期驗證](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTThTUmtLNjNOY2E0b2pWSXg2eWw2bTdzTGhGT19nR190QUpvSTQwejJHdEV4OXA1VEU0R2tERjZKU0h3ZGwyOFpDZWdmcEZCNm5SYVI1TWFBZXBDYlh2WGYybEVZWnJMZFhsMG9zOWhCQXp6TG16bTV2LWZfd0drQUpGbUxxSTRUODdlNXNB?oc=5)
+
+2026-12-06 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）；「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTThTUmtLNjNOY2E0b2pWSXg2eWw2bTdzTGhGT19nR190QUpvSTQwejJHdEV4OXA1VEU0R2tERjZKU0h3ZGwyOFpDZWdmcEZCNm5SYVI1TWFBZXBDYlh2WGYybEVZWnJMZFhsMG9zOWhCQXp6TG16bTV2LWZfd0drQUpGbUxxSTRUODdlNXNB?oc=5)
 
 ---
 
@@ -460,86 +540,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiugJBVV95cUxQWmZyZFd5WnVHaVdCbGVEenlNMklybkFzdDlrb05hdXoxRkk3X3ZxOWd6VXFYZUkwTGVoN0p2eUY0dGFmNUc1VXNndTZWUHJxcHJmQzh6TUE4WEN0ZF8xVV9BeEpiYmFONHpnQmFrV0tQMXNtdWFWRjB6S3FvU2EyUHlFMW5qbEhUM2FFQWt5cjZ4VHhPTmhJU09rYlRIYXFoTUNNcEZOYUxXLXNDVXI3UGlobU9ETVAxdFl5T2pld0otZ0c3OEpNZUNjREVDYTd0RWMydnE5d0xab1RkNVBxTDhsekVhZzd3WmtqQkJDRkdLZUZ5cHJ0elRmMEVIeDRIVHd2U0J3eWR4TzVkMjh0T3B3dWVjSnJZRUJtMy1GdEpobXBMYko0dF8tTm5FMUZpVmZEQTBzb1lBUQ?oc=5)
-
----
-
-### [晚期肺癌標靶合併化療大突破 五年存活率首度突破四成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaUlOalFrZW94RVBibzlkbUpseVN1SkFnOHhqczVOeUhXYXc0LVlySXJsR1dLWm1kbWt2ai1uSEVDUG9VbnVJajUtT1JlX1BHREdNT3pxd29IenlOUEpFZmtTTUpfTV9WdEhxWEwtRnRaTDB0OVphcnRBbVNrTmVHbGJCN0lxMWh3OWhuYllYbmZmTlE0SjRnS0p3ZHRnWl9naXp3M0VpZEVmQ3B3TjAwT05OVHlfQ1o1Q2tuRGJnQ2pPWmFwX0hSVHFGcHN5cWJlMG9QMGxXdUVxRWJaZUFMZGJtbUZ1RWotSFZSczd1QVdFMm4wY3ZVTE43cWVpR0NLMWpBbTIzc1FVelhYb0tUUHhlVWV2MnJUUEFrTGQ5V3g4NmxsOTVLeWNNemJHMUxHamtGWFAwbS1rQnNhOEhGQlFCazdqV3gzN2dhZWZRdUViQlZPTmFiTGc1SWVlTVBRNUtHdGVrWGk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaUlOalFrZW94RVBibzlkbUpseVN1SkFnOHhqczVOeUhXYXc0LVlySXJsR1dLWm1kbWt2ai1uSEVDUG9VbnVJajUtT1JlX1BHREdNT3pxd29IenlOUEpFZmtTTUpfTV9WdEhxWEwtRnRaTDB0OVphcnRBbVNrTmVHbGJCN0lxMWh3OWhuYllYbmZmTlE0SjRnS0p3ZHRnWl9naXp3M0VpZEVmQ3B3TjAwT05OVHlfQ1o1Q2tuRGJnQ2pPWmFwX0hSVHFGcHN5cWJlMG9QMGxXdUVxRWJaZUFMZGJtbUZ1RWotSFZSczd1QVdFMm4wY3ZVTE43cWVpR0NLMWpBbTIzc1FVelhYb0tUUHhlVWV2MnJUUEFrTGQ5V3g4NmxsOTVLeWNNemJHMUxHamtGWFAwbS1rQnNhOEhGQlFCazdqV3gzN2dhZWZRdUViQlZPTmFiTGc1SWVlTVBRNUtHdGVrWGk?oc=5)
-
----
-
-### [全球肺癌權威齊聚開羅 聚焦精準醫療與早期手術治療 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOM0cwQkE5MTczbjdkbXNIenZCakpoM1gwWFZYc1kzR09IX2lPRTc2dExSaVdHNmhsd2tmckU0SHBEZE5XR0xVV0xxelVFSUFTRGxzVTZ2YXV5OVc3dkhlYk5ocFZZaUQ1ZzJxX3ZSRTF6UGQyVnh3cUdFbTVya0RDaU8xSDRJT0M5WHlPMlZVVkdEUHpVVTdNUG1GTFhkR0phQ0xsQVR2Q1NSWDBEam5KR21xR3BQYmEzbmRPMEk5UmhtcFpnNzdzMDg1dWlVTG5IMEo5Y0hobzFRcklLTXZRTTBjYllmVVktYWhxdFY0U1ZwdHc1bVFPTUFYdkkzNUR5REFYZjMtZDNXOW16OGk3aFZFdWE5am4tWkFlWE0wS2l5NFp4cVdXRFZ0WFppMDRVN1pIdWVCbDVpX2EtYzNMNHV3NTE3a1RvYmN6MnVJWlduMnVreURQMDBTd0Y?oc=5)
-
-2026-12-05 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOM0cwQkE5MTczbjdkbXNIenZCakpoM1gwWFZYc1kzR09IX2lPRTc2dExSaVdHNmhsd2tmckU0SHBEZE5XR0xVV0xxelVFSUFTRGxzVTZ2YXV5OVc3dkhlYk5ocFZZaUQ1ZzJxX3ZSRTF6UGQyVnh3cUdFbTVya0RDaU8xSDRJT0M5WHlPMlZVVkdEUHpVVTdNUG1GTFhkR0phQ0xsQVR2Q1NSWDBEam5KR21xR3BQYmEzbmRPMEk5UmhtcFpnNzdzMDg1dWlVTG5IMEo5Y0hobzFRcklLTXZRTTBjYllmVVktYWhxdFY0U1ZwdHc1bVFPTUFYdkkzNUR5REFYZjMtZDNXOW16OGk3aFZFdWE5am4tWkFlWE0wS2l5NFp4cVdXRFZ0WFppMDRVN1pIdWVCbDVpX2EtYzNMNHV3NTE3a1RvYmN6MnVJWlduMnVreURQMDBTd0Y?oc=5)
-
----
-
-### [微創手術新突破！關節止痛、乳癌重建一次看懂](https://news.google.com/rss/articles/CBMitwJBVV95cUxPcG1jSDU2VFV3TkctalRhclIzbzExVlZYRmU5ZUNWY1lWWG0wbnBoWUExQmxEZU9SWnpKZnk5VFotRGJMNTNRQmlQRGdjVlhUaDl1R2xfd0dsMHN3Yk5pdEZjeE9lNU9uZVpMdVVhaDBkcklqSWxDS1ZiMzZndnZraHItMFJVYXRjTkdOc1d1M29nRzd4TDZwZWN6dHBFVlFXeXNqN0ZjaWt4U00tMnFxNUdLVGxrRGExQlBLUE5nQzBneFFTQ2hxZVZVWXY5Q1hhaTQxMXN4b2NXcHZ1X0gyRmltY0UyOVFBUUtLTjZBblh4dTdOckVIQXlCMHZUQ2xCaVlOamJOYnliZ3R1MjJrdktGZDlCc0Fjel9KVWN6Q1hHdG1lYksyTHFTcEZOMVZ1aTRvbm5Ccw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [引新聞](https://news.google.com/rss/articles/CBMitwJBVV95cUxPcG1jSDU2VFV3TkctalRhclIzbzExVlZYRmU5ZUNWY1lWWG0wbnBoWUExQmxEZU9SWnpKZnk5VFotRGJMNTNRQmlQRGdjVlhUaDl1R2xfd0dsMHN3Yk5pdEZjeE9lNU9uZVpMdVVhaDBkcklqSWxDS1ZiMzZndnZraHItMFJVYXRjTkdOc1d1M29nRzd4TDZwZWN6dHBFVlFXeXNqN0ZjaWt4U00tMnFxNUdLVGxrRGExQlBLUE5nQzBneFFTQ2hxZVZVWXY5Q1hhaTQxMXN4b2NXcHZ1X0gyRmltY0UyOVFBUUtLTjZBblh4dTdOckVIQXlCMHZUQ2xCaVlOamJOYnliZ3R1MjJrdktGZDlCc0Fjel9KVWN6Q1hHdG1lYksyTHFTcEZOMVZ1aTRvbm5Ccw?oc=5)
-
----
-
-### [討論牆| 嘴唇黑斑竟藏癌變警訊？醫揭「黑斑息肉症候群」致病1關鍵，不只長息肉還恐致腸癌、乳癌 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZ1pXS2tqQlN1RjI3MVl6S3pGUHNiSTZkcTk0RzBjSUhrNkRYQURuUG1HdEJVcF94UWdrYU5CRFBNbU1tNklKZ1k3ckh1X1ZNWFR3MnB1R1VadHNhNldYQW9BUkw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">腸癌</span> <span class="news-indication-tag">黑斑</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZ1pXS2tqQlN1RjI3MVl6S3pGUHNiSTZkcTk0RzBjSUhrNkRYQURuUG1HdEJVcF94UWdrYU5CRFBNbU1tNklKZ1k3ckh1X1ZNWFR3MnB1R1VadHNhNldYQW9BUkw?oc=5)
-
----
-
-### [紐約公園土壤藏抗癌細菌 研究發現17種菌株能殺死肺癌細胞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlpGNEpwVm51dHRIOXVFLWx1cmNCYXpQTVlSSU9HNXRvazNQZjNreDIwUHZhdm43NmtxSGxuU3lqYmRNQ1ZnSWJCZFhjLTh0VFZwdzNtVjBHd05PUEZzczhIdFJ2NnZsNzdqSU4xSjJKbWxyanRQMFhaeEtXbVhxdG1n?oc=5)
-
-2026-12-04 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlpGNEpwVm51dHRIOXVFLWx1cmNCYXpQTVlSSU9HNXRvazNQZjNreDIwUHZhdm43NmtxSGxuU3lqYmRNQ1ZnSWJCZFhjLTh0VFZwdzNtVjBHd05PUEZzczhIdFJ2NnZsNzdqSU4xSjJKbWxyanRQMFhaeEtXbVhxdG1n?oc=5) · [UDN](https://news.google.com/rss/articles/CBMidEFVX3lxTE1DOXFuSnRWY0lXX1YyUFNtVERldFlHOVM0b1VsOWFLSnpFajdfbGNMUGtGaklXN2lOSVV2Nkc1MmhJOHBZZm5PUXU4Y29CZldjUkxva2RPOWhobk5WNTh4cWQyZlVsNkNrMzRlRzAwMTVENFdP0gFWQVVfeXFMUHJQa3NEektXa09nMnFKRzB6YWE3OUVQeDU2U0xOMU5VNkx0YUQzY3g4VWRGOTd0RW5nMElXVzMzS1gwSlV3bkFIaTJ0NXozNVRFWW9mUkE?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE1NOFZETTd3aUVtVU9tdzE5OUlRQTRHLU5TM2pOZzVlX0dpZVJJUHdmb0xXVXJNWW5PVVotQnc0VVl6ckZxSUMySnRMYXNmRWRkZ2RsY2p2c0dacEVCSTVtdS1WWnBCajk1RUFHSnIwUnBTUdIBVkFVX3lxTFByUGtzRHpLV2tPZzJxSkcwemFhNzlFUHg1NlNMTjFOVTZMdGFEM2N4OFVkRjk3dEVuZzBJV1czM0tYMEpVd25BSGkydDV6MzVURVlvZlJB?oc=5)
-
----
-
-### [【午青Live】賴總統德政+1！全民健保擴大給付，納入癌症用藥減負擔！](https://news.google.com/rss/articles/CBMijgNBVV95cUxOVFE1cmpSb0pnNmFNWnI1YWI1MUl4ZDVqcGhwZG45RjZUR3hOSlZFY0JaLUhqU1BjSzFxZW5taVMxa21RR1UzM1BQRDAyRjkyaVlNNlppdzg4T1VWYjVaTjItLWVSaE51Z25vbjI2QWRTVFhRYXpFUGhRMUthNFJOaEFQNGRQWUFqNDkxbVY4UTNlSHJZWHJBbTlaR3dqSExsRTdkZ1RZSUdiQTdCbE5qY1g1N1NOVUFUTmtpWHFEQmlJdDBId3ZjcnAwOHUzZ0FuNkpETHBtLXQwM0pLTThlZW5lQ1FzME50SlJJc1JQR19LU1QwMklMZXkwSm94algteEZmOVhxeEYwYUpRcXpwTmhOM0Q4TEN2bzhhR0FycmhQQXhEOExoM2dzZ054UUFBMDNlTEJVSElFM1ZJMkVYbTdqNDc1YXc2ZVlDa2dPTXctdk5MOHdQUF82YXZEZmZVVkUzd2tiTG8wMEVDaFNsVG9SRFFpTzhtVjUxM1BjS2lXblFOUWRLeWhvTHZ6UQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
-
-來源: [Facebook](https://news.google.com/rss/articles/CBMijgNBVV95cUxOVFE1cmpSb0pnNmFNWnI1YWI1MUl4ZDVqcGhwZG45RjZUR3hOSlZFY0JaLUhqU1BjSzFxZW5taVMxa21RR1UzM1BQRDAyRjkyaVlNNlppdzg4T1VWYjVaTjItLWVSaE51Z25vbjI2QWRTVFhRYXpFUGhRMUthNFJOaEFQNGRQWUFqNDkxbVY4UTNlSHJZWHJBbTlaR3dqSExsRTdkZ1RZSUdiQTdCbE5qY1g1N1NOVUFUTmtpWHFEQmlJdDBId3ZjcnAwOHUzZ0FuNkpETHBtLXQwM0pLTThlZW5lQ1FzME50SlJJc1JQR19LU1QwMklMZXkwSm94algteEZmOVhxeEYwYUpRcXpwTmhOM0Q4TEN2bzhhR0FycmhQQXhEOExoM2dzZ054UUFBMDNlTEJVSElFM1ZJMkVYbTdqNDc1YXc2ZVlDa2dPTXctdk5MOHdQUF82YXZEZmZVVkUzd2tiTG8wMEVDaFNsVG9SRFFpTzhtVjUxM1BjS2lXblFOUWRLeWhvTHZ6UQ?oc=5)
-
----
-
-### [肺癌標靶藥一年自費破百萬！健保12月擴大癌藥給付，乳癌、卵巢癌也受惠…癌友淚謝「真的很需要」](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [幸福熟齡](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
-
----
-
-### [12月癌症新藥擴大給付！肺癌、乳癌與卵巢癌新藥納健保，癌友每年最高省百萬藥費](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）；「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
 
 ---
 

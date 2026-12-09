@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "aspirin 的相關健康新聞報導。原適應症：退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）; 退燒、止痛(緩解頭痛、牙痛...。預測適應症 7 個。"
 permalink: /news/aspirin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # aspirin 相關新聞
@@ -172,6 +172,26 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [討論牆 | 腦轉移、三叉神經痛有哪些治療選擇？不可不知精準放射手術...關鍵是它 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdnNrcmpnb0QzdDF6VUpJeWQxVW1kaERwaHh2Y1ZHdTlzeVdlTWpBZTVKOEdyeVpCX25VVnNwRTVXSVlsNGNHZXlmcE1veV9jX3pkWTl5c19mZUV6OGhXTVhtZ00?oc=5)
+
+2026-12-04 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdnNrcmpnb0QzdDF6VUpJeWQxVW1kaERwaHh2Y1ZHdTlzeVdlTWpBZTVKOEdyeVpCX25VVnNwRTVXSVlsNGNHZXlmcE1veV9jX3pkWTl5c19mZUV6OGhXTVhtZ00?oc=5)
+
+---
+
+### [腦轉移、三叉神經痛有哪些治療選擇？不可不知精準放射手術...關鍵是它](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TWVprMUpEMjFheHpLa3gwNUtoY2xXdDJ1ajNCRkFrbWh6MFFXNktvY2dzRnNFNXRHOGQtZFFiQmV6X2xBdHRfNFlqUzFNZDlV?oc=5)
+
+2026-12-04 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TWVprMUpEMjFheHpLa3gwNUtoY2xXdDJ1ajNCRkFrbWh6MFFXNktvY2dzRnNFNXRHOGQtZFFiQmV6X2xBdHRfNFlqUzFNZDlV?oc=5)
+
+---
+
 ### [全台近3成成人有高血壓！冬季低溫恐引發心肌梗塞、中風國健署提醒掌握722量血壓原則- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHFBMmEtczhhZGZKWVVmYXFaanZTVVJqMzFjNkQ5a3RHYmxwYU92U1RFUEFMNmVTaWNMQU5UcmdSUTVMczltY00tRmE3SmxYdmZ2ZmRBaGdhdS11aEk3VW0xUWxCX3hpRmRzUDZjLUI1dEZzV2ZXb3hSR1lXYmRyTExQRFJHZ3R6?oc=5)
 
 2026-12-04 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
@@ -272,6 +292,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [討論牆 | 冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWlEZVZwdFhlQVYxZ3dNcy1PazBUNVF5bkg5TGZjZ1JnUVdyUDBBdm1FVWlkaENQZS10bmlhV0ZfVm5iQTFmWUtZTzMtb21jcDlLQ1lLX2NYeEJqdWRaRFNSNDI?oc=5)
+
+2026-12-02 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWlEZVZwdFhlQVYxZ3dNcy1PazBUNVF5bkg5TGZjZ1JnUVdyUDBBdm1FVWlkaENQZS10bmlhV0ZfVm5iQTFmWUtZTzMtb21jcDlLQ1lLX2NYeEJqdWRaRFNSNDI?oc=5)
+
+---
+
 ### [台商剛入境突發心梗 搶回一命大嘆：還好回台灣了!](https://news.google.com/rss/articles/CBMixwJBVV95cUxPV0loSTRpZ1lwdERoczEyWjZZeE4zM3MzNUQ4b2M5SWZGN21GTzlxQ0FKRW00S1JUSnhpcXBYN2U4RHpiakhhYXdVa1FwS2ludXdCWVc4WUo1UjRjTjV2WV82em90MVZyNGJ1cHNWT0xpb0MwTGJmS011RlU2UXZuQ19UYlNCQzU4eFR0UW15TmxvTGNfQmtUOXN6QVN6U0t5V0RleEFoVG1TdGJnQlY1dWxYSU5oWmJtYjJmOWVpS1FsbGtVblZwcFVTa2k2QjJEb1RqMk40MDBEMDlJZm1MLXJFcHh2TUtDU2lDUGZNa1ppemdqdm01dGdfN1dMQzV1UUhndTJ6QVB2dnV1SFF2UUwtZFpxVW05WXFNQ2VwUGx2WDdLdUJCZVRYTU5DUFNVOHhtcDRyaDRubGpSLS1SLXk5Zm5KXzQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">心梗</span>
@@ -289,6 +319,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiygJBVV95cUxPTTdZTXNxdU54Q0VxamNPbDhKOGY2Mm1ac1BwRUZablR6UVVDX3FGTF8yMGx2RUlzeXVUNU1CWDVUZFBneVNJdzg3LVpPXzAzY3ZoejZjM3JNUlZmdEt5U0FlSUxwRjE0SzBLVDZwX2g1WkRIRjRzVkZiYW1uUFI0Z3ZCU2hJZE02NU9FbGdsMjRwOHZaMDJ0VjJZbnU2X0FwS3hvek81LVoxZ0ZjS0NsZlByTC1uNHAzS1AxNEtwdzhHVlBBQmdzbjRjcmdnZjhheERLXzdpRjVITndyRTVBOEtyTV9vZFhYdGR6QjBuNmNqcEhUZURaNWM2bHlJV3ZFVXpWbVRvZFVWOEVwZF9Ma0RuNFlxU09ydW45cEhtYzhJRnFiUjNGcWlmdlNBQ21jdEpXX1NvUlAyV3FzS0hFaTdXMVRHOVlrQ2c?oc=5)
+
+---
+
+### [冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXk1cHVjdDdYbnhqRE4yZnVjd0lWOUFsY3VzT2puaWduQVlXaDBQejkySzhIRmhSVUVJckFiNElsZkFoS3BSMjFoS0ZURnQtWkNhYTVYY1ZoZVVMLS1kWlJmNDRWOFNLbTVya2kxbmRMTC1weVREMk1MT3JBNEFJLVVneVl2WENiLWc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXk1cHVjdDdYbnhqRE4yZnVjd0lWOUFsY3VzT2puaWduQVlXaDBQejkySzhIRmhSVUVJckFiNElsZkFoS3BSMjFoS0ZURnQtWkNhYTVYY1ZoZVVMLS1kWlJmNDRWOFNLbTVya2kxbmRMTC1weVREMk1MT3JBNEFJLVVneVl2WENiLWc?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
-
----
-
-### [選前之夜非人人適合！ 醫曝「三狀態」恐爆腦中風、心肌梗塞- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDExdGJadzFMYWNqeWNCQ3JDVzZhcEVpbjhJRHZxWlNIWXpmVzItSFBFZmRLS0g4M0hzTGZodlZoTUV6dDQ1U2Q3V0poSFNFNk5CS2JJa2dqYWIxTmRRMUhSZTVBRVZNVlZ2b2N4eTJqR0M0bjl2RnEySlJuVFhCb3owaWdabXpwakZRTw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDExdGJadzFMYWNqeWNCQ3JDVzZhcEVpbjhJRHZxWlNIWXpmVzItSFBFZmRLS0g4M0hzTGZodlZoTUV6dDQ1U2Q3V0poSFNFNk5CS2JJa2dqYWIxTmRRMUhSZTVBRVZNVlZ2b2N4eTJqR0M0bjl2RnEySlJuVFhCb3owaWdabXpwakZRTw?oc=5)
-
----
-
-### [討論牆 | 颱風來襲氣候濕冷 醫：留意心臟病發徵兆 - LINE TODAY](https://news.google.com/rss/articles/CBMid0FVX3lxTE40SXdaVEdWVXFfZXFyRFpHMy1jUDczaWJ5cjJTTmF0NEJoRlR4UVY3NnNrYTdmOXRIX3pOdGNvSlJTeVE2UkRicmJ6bFNRSzNaN2hNU3dfWDRRZzVrSURPdHV3ZnFQendHMlp3azRPbXdPdDZ4MFF3?oc=5)
-
-2026-11-26 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMid0FVX3lxTE40SXdaVEdWVXFfZXFyRFpHMy1jUDczaWJ5cjJTTmF0NEJoRlR4UVY3NnNrYTdmOXRIX3pOdGNvSlJTeVE2UkRicmJ6bFNRSzNaN2hNU3dfWDRRZzVrSURPdHV3ZnFQendHMlp3azRPbXdPdDZ4MFF3?oc=5)
-
----
-
-### [健身｜女性重訓防肌少症外也有這個好處 11萬人研究：每周重訓兩小時 降心梗風險近四成半](https://news.google.com/rss/articles/CBMipgRBVV95cUxOMzFTdzdCVGRTc2ZKVE41R2JFazJ0bE56NF9UOEZkbDZPX09IbW9raDUyRzM5cy1IbUdzV1RORDRMYTRPejF1NkdDc3MzeXpHSEFNM1FNcW1EY3diZV9QdzBuUVFlOTZZaWZzNmJ5SnhLb0MxTTlDTEJpaEYxMjY1MnZzME9SWEhqdElMNHFrcnhiNmo5UDJKRG9fWkJpYnFqQzRTcFR5d0JyOFMyd01ILUtwc3JTMUxiZDAyclRaVno4azBZTmM5NXR5bkxWYTNxT0U2MVhRSDFpbEJNUlkwejdDNU5ZejIydzhxNmY2Y1hSR3hNZURGTEs0cXIyV3RzYzBUSVFWWTJMcmNMVEthMmhlWjh0eHBHMlJLZVZnTHJYaTBPbWpaaFBROXBpQV9Rc1FVd1RRMVpIY2NGVUxnS0J0d0JXNGtIcEgxTm8zV1VGZXdhLUNYY2lxTU9LY2dpdmhZcThsbjl3RGEyYjI3M1ZJaWNoank3MmlNNUI4Q0Y4czFqaXJxTndZdkg3dUticXF3a2M2T1d2U29LWm9xdDU1Y28xbWsxemliNXBnc0JfaFBzb1U3ZFU3ZmkyVU5HZXRhR2xkRE90ZExxNEM1d1ZaaWw5SkV6ODk1QkQ5NlNaZ2luU2huNTJFcjJSMnV5UlYxT0NuYjJCMWt0b1gtMUdLRkhta210NVFKTWZ5LVVWdDZlWUlRZHJXR3lESGZUMlB4T0pn?oc=5)
-
-2026-11-26 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [am730](https://news.google.com/rss/articles/CBMipgRBVV95cUxOMzFTdzdCVGRTc2ZKVE41R2JFazJ0bE56NF9UOEZkbDZPX09IbW9raDUyRzM5cy1IbUdzV1RORDRMYTRPejF1NkdDc3MzeXpHSEFNM1FNcW1EY3diZV9QdzBuUVFlOTZZaWZzNmJ5SnhLb0MxTTlDTEJpaEYxMjY1MnZzME9SWEhqdElMNHFrcnhiNmo5UDJKRG9fWkJpYnFqQzRTcFR5d0JyOFMyd01ILUtwc3JTMUxiZDAyclRaVno4azBZTmM5NXR5bkxWYTNxT0U2MVhRSDFpbEJNUlkwejdDNU5ZejIydzhxNmY2Y1hSR3hNZURGTEs0cXIyV3RzYzBUSVFWWTJMcmNMVEthMmhlWjh0eHBHMlJLZVZnTHJYaTBPbWpaaFBROXBpQV9Rc1FVd1RRMVpIY2NGVUxnS0J0d0JXNGtIcEgxTm8zV1VGZXdhLUNYY2lxTU9LY2dpdmhZcThsbjl3RGEyYjI3M1ZJaWNoank3MmlNNUI4Q0Y4czFqaXJxTndZdkg3dUticXF3a2M2T1d2U29LWm9xdDU1Y28xbWsxemliNXBnc0JfaFBzb1U3ZFU3ZmkyVU5HZXRhR2xkRE90ZExxNEM1d1ZaaWw5SkV6ODk1QkQ5NlNaZ2luU2huNTJFcjJSMnV5UlYxT0NuYjJCMWt0b1gtMUdLRkhta210NVFKTWZ5LVVWdDZlWUlRZHJXR3lESGZUMlB4T0pn?oc=5)
-
----
-
-### [乾咳呼吸急促以為流感竟是心肌梗塞- 醫療保健- 新聞](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHblNBdWFEd2d5UDJENlpnMTRycHJja05faVpfYTRRR0lOMXA5LVJIREU3VHhDeWZNcE1sMFFsY3VtWHlfYkhBY1BJMW1UeTBXTElyTU51bUpoS3pkTU41NW1zcW1NQQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [華人今日網](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHblNBdWFEd2d5UDJENlpnMTRycHJja05faVpfYTRRR0lOMXA5LVJIREU3VHhDeWZNcE1sMFFsY3VtWHlfYkhBY1BJMW1UeTBXTElyTU51bUpoS3pkTU41NW1zcW1NQQ?oc=5)
 
 ---
 

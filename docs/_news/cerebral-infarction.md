@@ -3,9 +3,9 @@ layout: default
 title: "腦梗塞 (cerebral infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
+description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
 permalink: /news/cerebral-infarction/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # 腦梗塞 (cerebral infarction) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="腦梗塞 (cerebral infarction) 有什麼相關新聞？">
-<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
 
 ### [伊達腦梗塞後復工！森公美子一句話促成回歸！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlZzVmLVl3ejkxRnV1Q0ZSMkRra2ZKdzBzdnBEdUVfMTRhYnFJODJoOV9lQ0UwWllHOUdERlB0eDlTdlJHbnFGSGNOcm8?oc=5)
 
@@ -48,11 +48,19 @@ last_modified_at: 2026-12-08
 
 ---
 
-### [元旦起夜間假日缺血性腦中風評估費翻倍健保最高給6千點- 尋夢新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QeTBKMFJmVnhvaWpPRldkblp4V2YxOHdUVjZMU0lreVZmUmNlQVR5Y3F2OFZvRUNlLW4td1JfN1hPcjg0blpEWkJmTTBVMFBESktUU055dDZlQQ?oc=5)
+### [提升急重症照護急性缺血性腦中風整合治療評估加碼| 生活 - 中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ud0JmMDRXSHhYZDkyMjlNQkd5Y01hSXRSV3FfOE11NFR0QklLWHJMRFJjTHdyTGlaamVnX2ZfdUJoWTBiWXVQMmtWNFhXZXVvaFJlQkkzN2ZkM242M1pN?oc=5)
 
 2026-12-05
 
-來源: [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QeTBKMFJmVnhvaWpPRldkblp4V2YxOHdUVjZMU0lreVZmUmNlQVR5Y3F2OFZvRUNlLW4td1JfN1hPcjg0blpEWkJmTTBVMFBESktUU055dDZlQQ?oc=5) · [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQkNKMXc1UHJObnJxTUI5YnhCejBoQXZiRTFIZWF2WFdib2lXaEJoTUFCdVN5VnNOMWhDakhkOHphTEVZUFJrYVdMdTR5Q1RZbkdiNjQ2cTRBUzM4MVNFaXJEcWk?oc=5)
+來源: [中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ud0JmMDRXSHhYZDkyMjlNQkd5Y01hSXRSV3FfOE11NFR0QklLWHJMRFJjTHdyTGlaamVnX2ZfdUJoWTBiWXVQMmtWNFhXZXVvaFJlQkkzN2ZkM242M1pN?oc=5)
+
+---
+
+### [元旦起夜間假日缺血性腦中風評估費翻倍 健保最高給6千點](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQkNKMXc1UHJObnJxTUI5YnhCejBoQXZiRTFIZWF2WFdib2lXaEJoTUFCdVN5VnNOMWhDakhkOHphTEVZUFJrYVdMdTR5Q1RZbkdiNjQ2cTRBUzM4MVNFaXJEcWk?oc=5)
+
+2026-12-05
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQkNKMXc1UHJObnJxTUI5YnhCejBoQXZiRTFIZWF2WFdib2lXaEJoTUFCdVN5VnNOMWhDakhkOHphTEVZUFJrYVdMdTR5Q1RZbkdiNjQ2cTRBUzM4MVNFaXJEcWk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Durvalumab 的相關健康新聞報導。原適應症：非小細胞肺癌（可切除之前導性／輔助治療，及局部晚期無法切除且放化療後未惡化者）、小細胞肺癌、膽道癌、...。預測適應症 6 個。"
 permalink: /news/durvalumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Durvalumab 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-08
 
 ## 相關新聞（50 則）
 
+### [破解頭號癌症殺手——從全面基因檢測到肺癌精準治療新突破| 腫瘤及癌症](https://news.google.com/rss/articles/CBMilAJBVV95cUxQNGZpU1IyNUhKYm9paXJWTWMya3FGdmJiQm5pT2wzXzhDdnV6ZkEwRHUxd2hsVVlMTThmYXBjTU5oQm5UVlZzWVBBcG1FZ3d1Uno2OG5Jcl9JdnN2ZWpGU3Vjcktfd2xaWVhSRWQtVlhISWVNaXFmSWotaTBRdUkzTXNCV283czhybjBwVnpiZXNzcy1zVzQ1VjRaR3BUaWFYR0ZtZmVscDBHT0ZTb2ZyMWZVdldXSlRRcVc4Q3hQd0FEc0NFYVozNVJYQk9Hd05tQkhBRWdib0RPRTNwUDR1Y1lNT0RJNUF3T3RsSUxjMnEyWEwtT2lqWmx5RkpZb0xMSlc2c0NIazB0NXl6MDR6Q2hJX2M?oc=5)
+
+2026-12-08 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [東方新地](https://news.google.com/rss/articles/CBMilAJBVV95cUxQNGZpU1IyNUhKYm9paXJWTWMya3FGdmJiQm5pT2wzXzhDdnV6ZkEwRHUxd2hsVVlMTThmYXBjTU5oQm5UVlZzWVBBcG1FZ3d1Uno2OG5Jcl9JdnN2ZWpGU3Vjcktfd2xaWVhSRWQtVlhISWVNaXFmSWotaTBRdUkzTXNCV283czhybjBwVnpiZXNzcy1zVzQ1VjRaR3BUaWFYR0ZtZmVscDBHT0ZTb2ZyMWZVdldXSlRRcVc4Q3hQd0FEc0NFYVozNVJYQk9Hd05tQkhBRWdib0RPRTNwUDR1Y1lNT0RJNUF3T3RsSUxjMnEyWEwtT2lqWmx5RkpZb0xMSlc2c0NIazB0NXl6MDR6Q2hJX2M?oc=5)
+
+---
+
 ### [打新冠mRNA疫苗助攻肺癌免疫治療 研究：死亡風險降18% - LIFE 生活網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQX3dtZm1CY05PeEJUR0tIU2V6MVpncVFEdGJXWG80b0xKNHB5ZWVVS25TTnBvZVl0dzdLcWJKM2pXVDh1UFJFMTkzR2dvLWlRZlNXOEEwaExHWXZheUFtTzlYdmkzQlZ4R0x2cnNvX00yYTE3aU5tX1ZzUk9CNmV4U2hrUEFub01laExFMHZCZ21pWDZFeWdoaXUyZE12Mzlfd0RNU0hwd0hxZHNvVThyX0dzZDB2TUJ0dHdPRV9ZNWlXRGJ0M2RlbFRfWlp1bTdsSFFHR0JwMjJSNmM0eG1WY21IbTlYN0pyWmUxbG5fMVVLVU9HalJTMkd6bnJYM2NocjlqM3FWZndscEE3YWdZTld2QXR3RkUwSjg5eWgwc0pFTHhTRnVsbTNFTldqcWRCQjU1SWpWSkxabzY3WE1xYTNB?oc=5)
 
 2026-12-08 <span class="news-indication-tag">肺癌</span>
@@ -48,6 +58,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQX3dtZm1CY05PeEJUR0tIU2V6MVpncVFEdGJXWG80b0xKNHB5ZWVVS25TTnBvZVl0dzdLcWJKM2pXVDh1UFJFMTkzR2dvLWlRZlNXOEEwaExHWXZheUFtTzlYdmkzQlZ4R0x2cnNvX00yYTE3aU5tX1ZzUk9CNmV4U2hrUEFub01laExFMHZCZ21pWDZFeWdoaXUyZE12Mzlfd0RNU0hwd0hxZHNvVThyX0dzZDB2TUJ0dHdPRV9ZNWlXRGJ0M2RlbFRfWlp1bTdsSFFHR0JwMjJSNmM0eG1WY21IbTlYN0pyWmUxbG5fMVVLVU9HalJTMkd6bnJYM2NocjlqM3FWZndscEE3YWdZTld2QXR3RkUwSjg5eWgwc0pFTHhTRnVsbTNFTldqcWRCQjU1SWpWSkxabzY3WE1xYTNB?oc=5)
+
+---
+
+### [膀胱癌個人化 mRNA 免疫療法露曙光 臨床試驗入選權威期刊觀察名單 - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNbVRwcUlWeUswcjVKRGczTFd1WUpWUUl5WUF1a3dkTWh5UkZiZl9JM1prazljQnV0Z1FyQmstMDltT2Q1VGZBU2lwQU9YdW5RYWt2cEdSVmotSWllOFlBQUVOVm85U1VnT2JCaV9JdEdSU0NQVDgyTWFyYS1OZzJ6cnRHSHZJVHNBcm01YXFvZzJLOVVoWGRteXhoTkpBR1VRdHNPTlVhUVZoeE1IRGx6Y21sWjZCLWVJTjRJRmNPbjBiT002d0d1N2dTVGM0QzNDblJvcGE2RFZXTFNVblpQVVhWcEExdGdrR09FX3RLc1JQb0hjMnd1Z0RYdDFLLUhjZGVOa1FIZFdtUzF6cTlld1JJdUhJTUdaMDZyX0tLcTZsUnYyTjVCd1ZKUG9iOGpTSkNSTmdyNUY3bUtiRnJ2dUcyY3VNUFRPZ2gyQkh0bXNYMVZNckpva1pocFRyU2t2aVhZRQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNbVRwcUlWeUswcjVKRGczTFd1WUpWUUl5WUF1a3dkTWh5UkZiZl9JM1prazljQnV0Z1FyQmstMDltT2Q1VGZBU2lwQU9YdW5RYWt2cEdSVmotSWllOFlBQUVOVm85U1VnT2JCaV9JdEdSU0NQVDgyTWFyYS1OZzJ6cnRHSHZJVHNBcm01YXFvZzJLOVVoWGRteXhoTkpBR1VRdHNPTlVhUVZoeE1IRGx6Y21sWjZCLWVJTjRJRmNPbjBiT002d0d1N2dTVGM0QzNDblJvcGE2RFZXTFNVblpQVVhWcEExdGdrR09FX3RLc1JQb0hjMnd1Z0RYdDFLLUhjZGVOa1FIZFdtUzF6cTlld1JJdUhJTUdaMDZyX0tLcTZsUnYyTjVCd1ZKUG9iOGpTSkNSTmdyNUY3bUtiRnJ2dUcyY3VNUFRPZ2gyQkh0bXNYMVZNckpva1pocFRyU2t2aVhZRQ?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMid0FVX3lxTFBENlBad3VEa0lycUlRSVdIU19RU1pVQXVCa1JwRk9FSERQUWctcjB0MmNVRWZEZnM2Z0k0LWstUVdmVURlSHBKNXVFdEpFcGlTbEE4UGVXcEt5cDR6dXRHTnVDSDRNU01Yb2lzMlZJdUtXUVB5TUU4?oc=5)
-
----
-
-### [柑橘、洋葱 含天然化合物 或有助抵抗肺癌細胞](https://news.google.com/rss/articles/CBMiygJBVV95cUxPak12OVBsVUZIUl9oNkU0RWtxbXZpZ3B5NmdadEFGcmhvY3lnVTd4RVA0VDB5VGtxb2tQb2JDcU9rcVEwc3EyLXpLQlhPWFlHamp0WXc5bUhHekdUc1IzSlNpZE5DanRFSG5YbWNmMnpNcm5zaWdvSlFSVERFOHJENFZKRGdpam1CVmMwVDNWcDl6aEphVmN0bkQ1TEdOU0RQaDdFd3J0YldpdmxONWc2TEFiUEd2SHhWU2ZhUHcxak14c0hyNDJ0el9wUzZLd3ZJSm5fVXl2bmd2a3FMbjd2X01lcjhIX0ZKTHdsVU41SWhZOXRLTDl1UkhWcDNjSFZBSWpGV3AxUExfaU0xU2pBQ2YwcGV0dlNya010eXB1SWNEWXNaemw1MWRKWkpVN0VaS3FENmE4LWxqUjJWcnJYRTlxbng5ZlByc2c?oc=5)
-
-2026-11-13 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [AM730](https://news.google.com/rss/articles/CBMiygJBVV95cUxPak12OVBsVUZIUl9oNkU0RWtxbXZpZ3B5NmdadEFGcmhvY3lnVTd4RVA0VDB5VGtxb2tQb2JDcU9rcVEwc3EyLXpLQlhPWFlHamp0WXc5bUhHekdUc1IzSlNpZE5DanRFSG5YbWNmMnpNcm5zaWdvSlFSVERFOHJENFZKRGdpam1CVmMwVDNWcDl6aEphVmN0bkQ1TEdOU0RQaDdFd3J0YldpdmxONWc2TEFiUEd2SHhWU2ZhUHcxak14c0hyNDJ0el9wUzZLd3ZJSm5fVXl2bmd2a3FMbjd2X01lcjhIX0ZKTHdsVU41SWhZOXRLTDl1UkhWcDNjSFZBSWpGV3AxUExfaU0xU2pBQ2YwcGV0dlNya010eXB1SWNEWXNaemw1MWRKWkpVN0VaS3FENmE4LWxqUjJWcnJYRTlxbng5ZlByc2c?oc=5)
-
----
-
-### [沙特醫療集團 為從未吸菸女性篩查肺癌](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93NWQxMThXWXlSU2kyODZVSXMweEdiZWxxd3NjVnE5REhoRHBnNU1xMVJzUzVTTmQ1YTlaT2NzUGZhdDVOT1hjblUtYXIzS3pRTWVvUFNhNHhZWDhsQjJHMDF30gFnQVVfeXFMT21ybVNPLTlrQ3lIRXNsZTUtZG1tRDRXSTBBaUxWYUZDQWlQMUxaWHBRbFo1Z1JtUWxGNzFxZDhVWUtsdDJzWWpQWVZQSlNEdjctalFIY1Rwb3ZTV3FxUGVyTHRjSTdwWQ?oc=5)
-
-2026-11-12 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93NWQxMThXWXlSU2kyODZVSXMweEdiZWxxd3NjVnE5REhoRHBnNU1xMVJzUzVTTmQ1YTlaT2NzUGZhdDVOT1hjblUtYXIzS3pRTWVvUFNhNHhZWDhsQjJHMDF30gFnQVVfeXFMT21ybVNPLTlrQ3lIRXNsZTUtZG1tRDRXSTBBaUxWYUZDQWlQMUxaWHBRbFo1Z1JtUWxGNzFxZDhVWUtsdDJzWWpQWVZQSlNEdjctalFIY1Rwb3ZTV3FxUGVyTHRjSTdwWQ?oc=5)
 
 ---
 

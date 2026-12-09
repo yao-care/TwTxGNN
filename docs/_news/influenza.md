@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # 流感 (influenza) 相關新聞
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-08
 </div>
 
 ## 相關新聞（50 則）
+
+### [紐約市單周流感病例增17% 兒童急診占比升至逾8%](https://news.google.com/rss/articles/CBMiYkFVX3lxTE41NWhQX2l5UHQySVhNdzZxOTgtZVJnWVJ3WWpGbXZVRnBkQnlCeVpCZU5FZVRvZzFOMTctOUVXWld5MWUwYVRNT0M5T1pjNXAycDM2OU1PT3RHY01QTDZHQ2N30gFnQVVfeXFMT0plQ3ZqdERIN3lCem9ma0lnVjFZT1djNU5XQ0pJS3VmSVBnTmVOVXVWenE4S2hXLXFHSV9TV0pQUW96VDFiaHhsQ0o3dzZKeExfMUtsMU1LaU5fUWdzV1lTRHREdU54aw?oc=5)
+
+2026-12-08
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE41NWhQX2l5UHQySVhNdzZxOTgtZVJnWVJ3WWpGbXZVRnBkQnlCeVpCZU5FZVRvZzFOMTctOUVXWld5MWUwYVRNT0M5T1pjNXAycDM2OU1PT3RHY01QTDZHQ2N30gFnQVVfeXFMT0plQ3ZqdERIN3lCem9ma0lnVjFZT1djNU5XQ0pJS3VmSVBnTmVOVXVWenE4S2hXLXFHSV9TV0pQUW96VDFiaHhsQ0o3dzZKeExfMUtsMU1LaU5fUWdzV1lTRHREdU54aw?oc=5)
+
+---
 
 ### [加州流感住院人數持續增加 麥林縣已四人因併發症不治](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZU1tTUo3SURjT01UVmVGN0ZFR2FMT1VlSUNEOFFOTnBTbS12Sm56WmVKR0htMVU1U2R4bE5lYVBMYXdnMzMxcFZpM1V4ZHpKUWlQa3dQeEN1d3JzblFYVmdobkdseTJyUzV2aDcwaFhHUUM3SzBuemppT29TWUk5Z09IcF9zVHdBVnBrMXkzeEpfUQ?oc=5)
 
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-08
 2026-12-01
 
 來源: [Hello 醫師](https://news.google.com/rss/articles/CBMieEFVX3lxTE5aenhYZmd6RDFQM25MRjlLS1NoZktTU1BXZGdCZmQ2Vlk5ekxOWV9mRUREb1AzX3oxY296d2xIMnJjRVI1WDlZcDRzMGFYdTBhSkFYblJ1Q0FXMzRCa1puLTZqaWtCalJRMERCb1dKZW5xM1NsOVpsbg?oc=5)
-
----
-
-### [流感高峰期4大慢性病速接種- 國際](https://news.google.com/rss/articles/CBMiakFVX3lxTE5neWFMaE5HOTlIWl9MN3BkNWx3V0Y2eE1QN3djNXVMOUN0NENqOEtGdUR0M0lDaWhtX3pLaGd6WkRyMklPemt3WlE1enJfbTh1aFNpNDlXT0R2cGpBdlNjaW5LeEE4QVJQN3c?oc=5)
-
-2026-11-30
-
-來源: [旺得富理財網](https://news.google.com/rss/articles/CBMiakFVX3lxTE5neWFMaE5HOTlIWl9MN3BkNWx3V0Y2eE1QN3djNXVMOUN0NENqOEtGdUR0M0lDaWhtX3pLaGd6WkRyMklPemt3WlE1enJfbTh1aFNpNDlXT0R2cGpBdlNjaW5LeEE4QVJQN3c?oc=5)
 
 ---
 

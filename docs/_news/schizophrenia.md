@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "思覺失調症 (schizophrenia) 的相關健康新聞報導。7 則新聞、2 個相關藥物。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # 思覺失調症 (schizophrenia) 相關新聞
@@ -33,6 +33,14 @@ last_modified_at: 2026-12-07
 
 ## 相關新聞（7 則）
 
+### [《思覺失調症》神經精神疾病療法開發公司Neurosterix 獲得 1.05 億美元B 輪融資，並招募Karuna Therapeutics 前高管團隊，推進思覺失調症新藥二期臨床- 生技投資第一站](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
+
+2026-12-06
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
+
+---
+
 ### [有思覺失調症家族史 9成機率不發病](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPaklMdUwtRlJjc01wNzZKYlZvZ2hDd3Y0WmhwSEtHbGtwNS1mZDMxWDh5bjl3akZjUk10cFlUMVJTSDN4RWxHN092NnNoTUhwNjgtTnB5RHR5QTVnc1g2eVVR0gFnQVVfeXFMUEpBZllhWUpxNkdrVGxKTVY1bjVZeWdSdTVicDk1aV9NZXlNWjh1MjgzZnpSRVl6bFlOcG9zb3NaVlVCd1VYZEFPb2ZaNFY1SENfOGphLWFBVmVlUFA0ZDRRNVAxNEh4RQ?oc=5)
 
 2026-12-04
@@ -54,14 +62,6 @@ last_modified_at: 2026-12-07
 2026-12-02
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X2Z2V25NaTR4TDlZTF9pU1pKVEgxYXVQWDZwTlVEYlg2Z0cwZ0ZSSlY5OGFwTE1fTVE4cHYtQWc0Vk5VMkt3WTJIRnpwSkc0Rk50cG13?oc=5)
-
----
-
-### [《思覺失調症》神經精神疾病療法開發公司Neurosterix 獲得1.05億美元B輪融資，並招募Karuna Therapeutics 前高管團隊，推進思覺失調症新藥二期臨床- 生技投資第一站](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
-
-2026-12-02
-
-來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
 
 ---
 
