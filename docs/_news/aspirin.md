@@ -292,6 +292,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
+
+---
+
 ### [討論牆 | 冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWlEZVZwdFhlQVYxZ3dNcy1PazBUNVF5bkg5TGZjZ1JnUVdyUDBBdm1FVWlkaENQZS10bmlhV0ZfVm5iQTFmWUtZTzMtb21jcDlLQ1lLX2NYeEJqdWRaRFNSNDI?oc=5)
 
 2026-12-02 <span class="news-indication-tag">神經痛</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdHdGbkY5RkdjWFBLMzdFT1ZJYzJkTjQ0RjhEZ1UzTE5tc2hpWDFJNWdXXzNwcjhYTFcteDVaZ2hRcnEyRUdURHBaM0djMUExVkc0?oc=5)
-
----
-
-### [選前之夜恐傷心血管！醫：三高控制不佳慎防心梗、中風](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
-
-2026-11-27 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
 
 ---
 

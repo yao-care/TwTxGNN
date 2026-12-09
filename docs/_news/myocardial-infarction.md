@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # 心梗 (myocardial infarction) 相關新聞
@@ -229,6 +229,14 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
+
+2026-12-02
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
+
+---
+
 ### [台商剛入境突發心梗 搶回一命大嘆：還好回台灣了!](https://news.google.com/rss/articles/CBMixwJBVV95cUxPV0loSTRpZ1lwdERoczEyWjZZeE4zM3MzNUQ4b2M5SWZGN21GTzlxQ0FKRW00S1JUSnhpcXBYN2U4RHpiakhhYXdVa1FwS2ludXdCWVc4WUo1UjRjTjV2WV82em90MVZyNGJ1cHNWT0xpb0MwTGJmS011RlU2UXZuQ19UYlNCQzU4eFR0UW15TmxvTGNfQmtUOXN6QVN6U0t5V0RleEFoVG1TdGJnQlY1dWxYSU5oWmJtYjJmOWVpS1FsbGtVblZwcFVTa2k2QjJEb1RqMk40MDBEMDlJZm1MLXJFcHh2TUtDU2lDUGZNa1ppemdqdm01dGdfN1dMQzV1UUhndTJ6QVB2dnV1SFF2UUwtZFpxVW05WXFNQ2VwUGx2WDdLdUJCZVRYTU5DUFNVOHhtcDRyaDRubGpSLS1SLXk5Zm5KXzQ?oc=5)
 
 2026-12-02
@@ -435,14 +443,6 @@ last_modified_at: 2026-12-08
 2026-11-26
 
 來源: [華人今日網](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHblNBdWFEd2d5UDJENlpnMTRycHJja05faVpfYTRRR0lOMXA5LVJIREU3VHhDeWZNcE1sMFFsY3VtWHlfYkhBY1BJMW1UeTBXTElyTU51bUpoS3pkTU41NW1zcW1NQQ?oc=5)
-
----
-
-### [壞膽固醇過高無症狀 拖久恐心梗](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lZ0pyZTh3RXBZNTlJeGNsbGVSTUhOVWczR2IzS0oyQXRBZVB0MVFqM3VkUnBVYk9PbmhTSHhuMTBSTXB0YzdkZUttYkhaUGx6Qmc?oc=5)
-
-2026-11-25
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lZ0pyZTh3RXBZNTlJeGNsbGVSTUhOVWczR2IzS0oyQXRBZVB0MVFqM3VkUnBVYk9PbmhTSHhuMTBSTXB0YzdkZUttYkhaUGx6Qmc?oc=5)
 
 ---
 

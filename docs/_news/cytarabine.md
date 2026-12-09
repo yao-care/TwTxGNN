@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cytarabine 的相關健康新聞報導。原適應症：急性顆粒白血病及其他急性白血病（衛署藥輸字第001879號）；抗腫瘤劑（衛署藥輸字第025603號、...。預測適應症 9 個。"
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Cytarabine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Cytarabine 有什麼相關新聞？">
-<strong>Cytarabine</strong> 目前有 <strong>37 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Cytarabine</strong> 目前有 <strong>38 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（37 則）
+## 相關新聞（38 則）
 
 ### [23歲千萬網紅抗血癌7個月病逝 生前曾自揭2大壞習慣 粉絲不捨表示「前幾天才看她影片」](https://news.google.com/rss/articles/CBMi2AJBVV95cUxPbk5OZXd4eFk5S2hqdW9aQ3dsdm5FRzJ2NXhkMThObzFEdlNpd2xKaTlYSExSQlF0eV8wb0g3WGtISXVkc3JPQlNKalFsczlENnA3YXRtdzVJakdSMVpMSnlER0hwZ3ZRMWc1ZzZZZHlWVFFGS0FfcFBQT2ROS2FlVHUxSnI4YU8yMDdKUmE4dVJ5QWRGd3VaT3AzUGZwWFFhSGJUQldaRF9fal91UW54TVZKT2ZueTVWOXRkenZNU000aVlOT3h5RHoxLVpObXBSQV9aeF9WYXdLTTNldlJaVGJKRzFmcllpQmxyanZfYkZFc3Z3ajhvb1dGeHlaQmp4cVBjTTF1T3cwSXA2cWt6b3ZfX2l4bEY3SUltRmY0b0xSOUNmWno2R1IyYUlYRlVnVkFFQWRVcW4xQXh6U0xBMHh1dG1OYzNBOFdYN28tV1FuMEFpdmNycA?oc=5)
 
@@ -241,6 +241,26 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「小細胞肺癌」→ 預測適應症「small cell lung carcinoma」（L5）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
+
+---
+
+### [ETtoday新聞雲. . 【肺癌健康衛教分享】
+⚠️ 咳嗽一直好不了，真的只是普通感冒嗎？
+義大癌治療醫院內科部長魏裕峯醫師指出小細胞肺癌可能出現咳嗽、胸痛、喘，甚至咳血等症狀，容易與一般呼吸道疾病混淆
+尤其長期吸菸、暴露於粉塵等環境的族群，更應留意肺部健康
+
+隨著醫療持續進展，小細胞肺癌的治療也有更多選擇
+在接受第一線治療後，針對疾病未惡化的擴散期患者，也可由醫師評估使用新型海鞘化療藥物合併免疫檢查點抑制劑，作為後續維持治療的選項之一，幫助持續控制疾病
+
+📌 提醒：相關症狀不一定代表罹癌，若持續未改善，應尋求專業醫師評估；治療方式須依個別病況決定
+更多內容: https://pse.is/9xmddr 
+#肺癌衛教 #小細胞肺癌 #肺部健康 #健康知識](https://news.google.com/rss/articles/CBMiowNBVV95cUxPZlJBbXk3V2JXYXJmeFYxN0UyYXlUOGFLMHJYSWVJNThILW1CRmFGWVZVal83SEJPQjRQZDNKYVV5WmxDV3VVYVdlc2xSQS0yclo3Z3AzTFoxaWJla1hhZnFYREp6MDdSaGRuaEtJWFBPdVRxcmZ2dnlPUEpCdjdscktfc3lIRXpiWTZWWHc3Y1pGazV2TC0tUUkza2JkbkxjeTU1XzFxVzA5cXZLZjRUSkpJbjRKZjU1dkg1M1M5UUZLZHN0b2QtZTd5TkJCc0doX3h1WmlwakdWdGdCVjJOMXN1d2p3SkVKS3NxUEg3YUx1SWptTjZTZldlQ3BSU0k1NVJNU0JoaTY1SEt1NFlJTGFTdGx6WHRfYkFfYjlraWpDN0hhR2tLUEtydTRhblZJVk16SEZMalBWQWtBczU2VUltNF91d2wtR3pXVlVuSHBOMjQzLW9KNC1BcklSajd6Q2dnYWlwZlVrbFNLaUE0ZGNPR0pLZnRZTjR3enhsRXQwcG9FZEdZV1JsS3dvSnhaQ0JOT1NMeGc3N09obTRObjdhWQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「小細胞肺癌」→ 預測適應症「small cell lung carcinoma」（L5）</span>
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMiowNBVV95cUxPZlJBbXk3V2JXYXJmeFYxN0UyYXlUOGFLMHJYSWVJNThILW1CRmFGWVZVal83SEJPQjRQZDNKYVV5WmxDV3VVYVdlc2xSQS0yclo3Z3AzTFoxaWJla1hhZnFYREp6MDdSaGRuaEtJWFBPdVRxcmZ2dnlPUEpCdjdscktfc3lIRXpiWTZWWHc3Y1pGazV2TC0tUUkza2JkbkxjeTU1XzFxVzA5cXZLZjRUSkpJbjRKZjU1dkg1M1M5UUZLZHN0b2QtZTd5TkJCc0doX3h1WmlwakdWdGdCVjJOMXN1d2p3SkVKS3NxUEg3YUx1SWptTjZTZldlQ3BSU0k1NVJNU0JoaTY1SEt1NFlJTGFTdGx6WHRfYkFfYjlraWpDN0hhR2tLUEtydTRhblZJVk16SEZMalBWQWtBczU2VUltNF91d2wtR3pXVlVuSHBOMjQzLW9KNC1BcklSajd6Q2dnYWlwZlVrbFNLaUE0ZGNPR0pLZnRZTjR3enhsRXQwcG9FZEdZV1JsS3dvSnhaQ0JOT1NMeGc3N09obTRObjdhWQ?oc=5)
 
 ---
 

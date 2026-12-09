@@ -1,7 +1,7 @@
 {
   "source": "google_rss",
-  "fetched_at": "2026-12-09T00:57:28.154699+00:00",
-  "count": 68,
+  "fetched_at": "2026-12-09T01:57:43.856655+00:00",
+  "count": 67,
   "news": [
     {
       "id": "32ef869839f3",
@@ -40,6 +40,18 @@
       ]
     },
     {
+      "id": "470c2d717a14",
+      "title": "美國防癌權威引數據呼籲：八成挽救生命靠預防而非治療 - 商傳媒",
+      "published": "2026-12-09T00:27:47+00:00",
+      "summary": "美國防癌權威引數據呼籲：八成挽救生命靠預防而非治療&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNNGI4SzN3QUk0LWliYlVPRXNqQ3FMYkNnRUxEeWM2c2tpNWNyVlhOTmdKNmxhNTJabTNsOFB3X25qZUNfLWNScXUzWTBUTVd0cDh1UkMwUHRzSTRlM3lfR29LbHhCMG5Uajh0UnU2a2RlR0tNN0JFekpWUUw0dW9vVy01TG5MaUZRdkdBTERzRTJJLVRxWk5xUVcwUnZmcDV5ak56OU9wdW00WjROU0drcXkzelJOZ2c2UkxBZGoySlFPNUd1bDlmcGdHSkRVOE82SWJnVGF5R3lJVDVyMU04Zk5DeHVFaTVXY0lDZ3BJT21Rb2haNU5ybzhIUTNBRzRIWEpRZXc1Ri0zczk3M3BXU1VJMnk0ZWhuQVFLVkV1VkZwTVJDbTJva2hfbmtXM0lFZC1N?oc=5"
+        }
+      ]
+    },
+    {
       "id": "6df7223afd34",
       "title": "不只肥胖有影響 研究：高脂飲食恐誘發身體發炎 - 自由健康網",
       "published": "2026-12-08T05:52:00+00:00",
@@ -64,18 +76,6 @@
       ]
     },
     {
-      "id": "c0d7d8180371",
-      "title": "每晚翻來覆去睡不好？研究指出缺乏「維生素D」恐是罪魁禍首 - 蕃新聞",
-      "published": "2026-12-08T11:41:31+00:00",
-      "summary": "每晚翻來覆去睡不好？研究指出缺乏「維生素D」恐是罪魁禍首&nbsp;&nbsp;蕃新聞",
-      "sources": [
-        {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2NFR0eFQ0VzQta0o4Z2tHN2JHdDdZZVJrbU1MYUxsNDlUaXNIZTVZczBQZGMyaExTbzJkT1MwUVpmUnpvSmxVWkh2ajdxN0IwMFE?oc=5"
-        }
-      ]
-    },
-    {
       "id": "07a61abb05ee",
       "title": "歐洲大型研究追蹤15年 51種食品污染物增心血管與糖尿病風險 - 商傳媒",
       "published": "2026-12-08T01:11:34+00:00",
@@ -84,6 +84,18 @@
         {
           "name": "商傳媒",
           "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdmFrOVhFTVY3SS13cXo3cHpRbzNFR0JIWDllcEV6WnctN0RDZnBweFMtQ3dMay12Q3lQUUw0Si1iWE1oLUFMQ2x5dTVFcjM4QzEyR1RVdmVRSzJ3M1c4U1dXaGV2VGRLaXU5Z0p4ZmlKTXNsc2IyaTZjOHR1VHdjbGhzZS1aVnZVb3VGUXQ4OTBNVTJQcGhqWEZvekpFWkV0ek5kWHVHRHpkLWVVRjZfY2JBOWZZWXdValVpUzIxUFlEUjBFNUpMR1E1OHZvbFBpckdaS3VkRGoycjhzVXZkcEI4NGRNdllyODZuUjFfakhyWDlzdHJuYk81R0RIWllTZE5Rc2VPSFhmeGZyNUFXMV9JVUlvYjZmVko3ellkU01DbnFpTXlKamdITElXTWN2cGNwN1VCTFdMUkdHaVdn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c0d7d8180371",
+      "title": "每晚翻來覆去睡不好？研究指出缺乏「維生素D」恐是罪魁禍首 - 蕃新聞",
+      "published": "2026-12-08T11:41:31+00:00",
+      "summary": "每晚翻來覆去睡不好？研究指出缺乏「維生素D」恐是罪魁禍首&nbsp;&nbsp;蕃新聞",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2NFR0eFQ0VzQta0o4Z2tHN2JHdDdZZVJrbU1MYUxsNDlUaXNIZTVZczBQZGMyaExTbzJkT1MwUVpmUnpvSmxVWkh2ajdxN0IwMFE?oc=5"
         }
       ]
     },
@@ -151,7 +163,7 @@
       "id": "b32ded16911c",
       "title": "基因碰上壞習慣 美研究：大腸癌風險呈倍數暴增 - 商傳媒",
       "published": "2026-12-08T05:28:10+00:00",
-      "summary": "基因碰上壞習慣 美研究：大腸癌風險呈倍數暴增&nbsp;&nbsp;商傳媒",
+      "summary": "基因碰上壞習慣 美研究：大腸癌風險呈倍數暴增&nbsp;&nbsp;商傳媒前往 Google 新聞瀏覽更多頭條新聞和觀點",
       "sources": [
         {
           "name": "商傳媒",
@@ -220,30 +232,6 @@
       ]
     },
     {
-      "id": "cea96a01e835",
-      "title": "半年有感！糖尿病患日做2事：糖化血色素低於6.5％ - 中時新聞網",
-      "published": "2026-12-08T07:37:59+00:00",
-      "summary": "半年有感！糖尿病患日做2事：糖化血色素低於6.5％&nbsp;&nbsp;中時新聞網沒症狀不代表血糖正常！第二型糖尿病難察覺 帶你從飲食與運動找回健康&nbsp;&nbsp;Yahoo新聞糖胖症減重3% 能改善血糖水平&nbsp;&nbsp;東方日報逆轉糖尿病前期毋須極端節食！40歲男戒3類食物 兩個月激減逾33磅&nbsp;&nbsp;香港01",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GLWFZWVlOX2R3UUlwSktHNGxvVzM5N3pDanAwQlc1MUpZRVBEblFXc0lXMDcxT0RzSFlaZGVxOHlIQl9Lc0ZlMGFsUUVnT1pOVzMxSW5nMlFUUTBUa3VDMHMwZkFkNm5ldEo1Y3Z3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b6e62cf93133",
-      "title": "長壽的人不一定愛吃保健食品？哈佛研究揭「健康飲食」關鍵，這3類食物別漏吃 - Cosmopolitan",
-      "published": "2026-12-08T19:41:34+00:00",
-      "summary": "長壽的人不一定愛吃保健食品？哈佛研究揭「健康飲食」關鍵，這3類食物別漏吃&nbsp;&nbsp;Cosmopolitan健康網》不靠節食也能改善慢性發炎！ 耶魯研究揭抗老飲食關鍵&nbsp;&nbsp;自由健康網少吃一成老得慢！專家揭江戶智慧獲現代科學證實&nbsp;&nbsp;商傳媒悄悄變年輕耶魯研究曝逆齡關鍵：日少14％熱量抗發炎- 健康&nbsp;&nbsp;中時新聞網少吃真能抗老延壽？研究揭適度減少熱量好處 3個溫和減食技巧&nbsp;&nbsp;元氣網",
-      "sources": [
-        {
-          "name": "Cosmopolitan",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdnB0Z2RWTi1JZ1dGQmhrUm9oU2ptS2ZEa29wZXNkemR5SUdSLWFneXVBM3F0OVlKRXZvLW9CTHNUNS0xVUNOTzJBdVlUNFNFck5pdV9NRTEtcjB6bExsRHh3RUtIX29Gd1kzUHVBS0dsMUpOOFhJVEtQakNsQ0tUSGw3ZkdvX2Vi?oc=5"
-        }
-      ]
-    },
-    {
       "id": "5512c1f85a63",
       "title": "愛爾蘭研究揪出乳癌擴散幫凶 阻斷凝血蛋白讓腫瘤轉移大降近八成 - 商傳媒",
       "published": "2026-12-08T02:26:23+00:00",
@@ -264,6 +252,30 @@
         {
           "name": "世界新聞網",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41NWhQX2l5UHQySVhNdzZxOTgtZVJnWVJ3WWpGbXZVRnBkQnlCeVpCZU5FZVRvZzFOMTctOUVXWld5MWUwYVRNT0M5T1pjNXAycDM2OU1PT3RHY01QTDZHQ2N30gFnQVVfeXFMT0plQ3ZqdERIN3lCem9ma0lnVjFZT1djNU5XQ0pJS3VmSVBnTmVOVXVWenE4S2hXLXFHSV9TV0pQUW96VDFiaHhsQ0o3dzZKeExfMUtsMU1LaU5fUWdzV1lTRHREdU54aw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b6e62cf93133",
+      "title": "長壽的人不一定愛吃保健食品？哈佛研究揭「健康飲食」關鍵，這3類食物別漏吃 - Cosmopolitan",
+      "published": "2026-12-08T19:41:34+00:00",
+      "summary": "長壽的人不一定愛吃保健食品？哈佛研究揭「健康飲食」關鍵，這3類食物別漏吃&nbsp;&nbsp;Cosmopolitan健康網》不靠節食也能改善慢性發炎！ 耶魯研究揭抗老飲食關鍵&nbsp;&nbsp;自由健康網少吃一成老得慢！專家揭江戶智慧獲現代科學證實&nbsp;&nbsp;商傳媒悄悄變年輕耶魯研究曝逆齡關鍵：日少14％熱量抗發炎- 健康&nbsp;&nbsp;中時新聞網少吃真能抗老延壽？研究揭適度減少熱量好處 3個溫和減食技巧&nbsp;&nbsp;元氣網",
+      "sources": [
+        {
+          "name": "Cosmopolitan",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdnB0Z2RWTi1JZ1dGQmhrUm9oU2ptS2ZEa29wZXNkemR5SUdSLWFneXVBM3F0OVlKRXZvLW9CTHNUNS0xVUNOTzJBdVlUNFNFck5pdV9NRTEtcjB6bExsRHh3RUtIX29Gd1kzUHVBS0dsMUpOOFhJVEtQakNsQ0tUSGw3ZkdvX2Vi?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cea96a01e835",
+      "title": "半年有感！糖尿病患日做2事：糖化血色素低於6.5％ - 中時新聞網",
+      "published": "2026-12-08T07:37:59+00:00",
+      "summary": "半年有感！糖尿病患日做2事：糖化血色素低於6.5％&nbsp;&nbsp;中時新聞網沒症狀不代表血糖正常！第二型糖尿病難察覺 帶你從飲食與運動找回健康&nbsp;&nbsp;Yahoo新聞糖胖症減重3% 能改善血糖水平&nbsp;&nbsp;東方日報逆轉糖尿病前期毋須極端節食！40歲男戒3類食物 兩個月激減逾33磅&nbsp;&nbsp;香港01",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GLWFZWVlOX2R3UUlwSktHNGxvVzM5N3pDanAwQlc1MUpZRVBEblFXc0lXMDcxT0RzSFlaZGVxOHlIQl9Lc0ZlMGFsUUVnT1pOVzMxSW5nMlFUUTBUa3VDMHMwZkFkNm5ldEo1Y3Z3?oc=5"
         }
       ]
     },
@@ -364,18 +376,6 @@
       ]
     },
     {
-      "id": "4fa8693fb64c",
-      "title": "感冒發燒、咳嗽、流鼻水都不是壞事！專家揭免疫系統6大防禦機制 - 元氣網",
-      "published": "2026-12-07T00:53:30+00:00",
-      "summary": "感冒發燒、咳嗽、流鼻水都不是壞事！專家揭免疫系統6大防禦機制&nbsp;&nbsp;元氣網",
-      "sources": [
-        {
-          "name": "元氣網",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "714d61cd54be",
       "title": "大陸流感陽性率續升！三類毒株同時活躍 H1N1佔73.8% - CMoney",
       "published": "2026-12-04T03:29:47+00:00",
@@ -396,18 +396,6 @@
         {
           "name": "元氣網",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uVzBwV1ZmMC1TbWxsMWNINU9XNXVkbnk5eXVrbjRIRW9oYS14Xy1DU2loY0tfVk0wbVhKTWRyYUtzN3N5UjcwdktxcVBLQ3JqN1UycnZyVGdPYklP0gFiQVVfeXFMUDk0aUJfMW9oWDZlbEt2UFA1clRRYUVqNS1GcVdLM3ZHazV6QndUU1pxQlRBYXd6NkI5T2IxOWxjbGF6dzV0RHpIWTJSWElDVXY2M1hvbFZ4VXZxdXZydjZmVnc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d73adbd53dbb",
-      "title": "血壓高可能讓身體老得快？研究揭收縮壓與生物老化的關聯 - 元氣網",
-      "published": "2026-12-06T08:16:15+00:00",
-      "summary": "血壓高可能讓身體老得快？研究揭收縮壓與生物老化的關聯&nbsp;&nbsp;元氣網",
-      "sources": [
-        {
-          "name": "元氣網",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8teDJxQm41UExXeDBlYVRHcDJUNkxqSHpoTlRmc1pHM0dZelc0QzhfOEJRQjJLMGZZdV9FaU1VOHprQlJUQk40N1lEenl1alpld2VmQ1FVMll3VmN10gFiQVVfeXFMTnIzeWg5Z1lqazJQSDhMbWVjQUJaTHNVaUZXeTFSQXdMZkVLMy1aRy1tRzNxN0t0Smx2NUUzcjNWRi0xMmV6dGllTGpzbFpWWjdVdU9PMWNfUE9BZ0FNM3NDRmc?oc=5"
         }
       ]
     },
@@ -520,6 +508,18 @@
       ]
     },
     {
+      "id": "3de686391253",
+      "title": "感冒吃維生素C 效果有限 過量恐腹瀉 - UDN",
+      "published": "2026-12-02T17:49:09+00:00",
+      "summary": "感冒吃維生素C 效果有限 過量恐腹瀉&nbsp;&nbsp;UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "3cd8ab3871c1",
       "title": "叛徒變救星？科學家驚見「助癌蛋白」反助免疫細胞強力殺敵- 自由健康網- 股市爆料同學會 - CMoney",
       "published": "2026-12-02T11:33:45+00:00",
@@ -528,18 +528,6 @@
         {
           "name": "CMoney",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fQWxQNFdqZEVQcFc0VVAwYkNkQ0xmc2VsVkFTTXNvTllzNWVDNUV3VFVsNVYxYmExSW4wRFNUcFNhbDhCSFFCYk9CQTAwWlJ1NFljUXdXekQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "38818fbd6597",
-      "title": "相親7次被騙 貴州41歲HIV感染者全網徵婚：想生子 - 世界新聞網",
-      "published": "2026-12-02T01:38:55+00:00",
-      "summary": "相親7次被騙 貴州41歲HIV感染者全網徵婚：想生子&nbsp;&nbsp;世界新聞網貴州染HIV男公開徵婚 稱已無病毒盼結婚生子&nbsp;&nbsp;力報父母一度分餐怕傳染！41歲HIV男全網徵婚想生子 網傻眼酸「有皇位要繼承？」&nbsp;&nbsp;鏡週刊Mirror Media「測不到病毒了」 貴州41歲HIV感染者全網徵婚想生子| 大陸傳真| 兩岸&nbsp;&nbsp;UDN",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04MDl5UVhXQnJYNU9JZFdWQ25ERHZRelZwTXhTbmZWejlycERuOTRHYnk4blhNdVRheE9JNnFhY3l2dWl3dXczNFN1YXFsZzBhR1JLb2s2OWdPTENpY2pneU1n0gFnQVVfeXFMTjFnY1hubVA3dy16SzNjSnl6ZXFVM1REY29tcGZ1SUVHaS1tNzh2N0NyOTF5TE8tSDUtZ3NjLVVyTjFkTE5EcTNGa3hDSFNDcXE2TWFOZ0xuODZVTVJvSGVpUjFMbS12VQ?oc=5"
         }
       ]
     },
@@ -580,6 +568,18 @@
       ]
     },
     {
+      "id": "87793087d60a",
+      "title": "日常護心新選項：「接地」自然保健法 - 大紀元",
+      "published": "2026-12-09T01:00:00+00:00",
+      "summary": "日常護心新選項：「接地」自然保健法&nbsp;&nbsp;大紀元",
+      "sources": [
+        {
+          "name": "大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzeVB4TnN6UHJoRzJxMjVjMUpOVVJsRUN0ZnpCRXVLaDIxQmIwSDhzY3dYX1JVTEtGWEIxeGpoWGl0QmVqWHZOQldneXRMc19nWjRDRHNQRG5TZ3Nsamx3YtIBZkFVX3lxTFBKNjhHMUNJNFRVemtUQ3huaXFYa1R0MUR3Wjk4WkRIa1VQNFEzcnlEMkpOY2tRdEw4SFNaYkN1NG5JSnE2enZQMGRCNFh3a2FKUnVKRkpFTFBFNmN6Uml0THAwd3Jxdw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "2df59f05ed8b",
       "title": "飛躍皇后皮膚專科引進新緊膚技術成人與兒童全方位皮膚醫療及美容專家 - 世界新聞網",
       "published": "2026-12-07T05:59:00+00:00",
@@ -616,18 +616,6 @@
       ]
     },
     {
-      "id": "8d170587f1b7",
-      "title": "73歲醫生研究長壽50年！ 公開4大秘訣可預防心臟病 附一日三餐餐單晚飯竟吃1邪惡食物？ - singtao.ca",
-      "published": "2026-12-07T04:14:09+00:00",
-      "summary": "73歲醫生研究長壽50年！ 公開4大秘訣可預防心臟病 附一日三餐餐單晚飯竟吃1邪惡食物？&nbsp;&nbsp;singtao.ca",
-      "sources": [
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxPNXNpTmh1b29VazY4czBGSk9UdnpYYlMzc1hLaGt4WlktWGsyZjFneUgwQlg2c29yaFNHaXdWY2FTZnJGRl9DR1JCak1yTHVINXpGdC1FajF1c1l2anVxa0xtcWFQZFZyY1JmT0twTngxQ2dKRDlCTXJlbWxyQm5ZSkU4QzA5TnhyWjRDc0E4ZnVnLWVaSm5TNFdwUFp4TTZJWW1XNWFkS1JSdGdkYzVVNmp5bUlaZURfWlE3clRCeXFfakNheXZaMC1nWW1OTmMxM29NYW1QWUlmZ3czdTNFb0lKRmRnRlVBUGlnUi1FRUVidnp4T3R5TjdGbFE5S25Kd0F5eDRnb29keE5lVklFRk5OU3FSbjhTTFhqai1oWGh3Z2lMVXNpY2w5cmZXYTZpdFVFd0pBQUppLUtvYTViZXAwOVdjWEpub3MwYm9GMkk4Mnd3LTFoWGxjM0I0dEJ6aGJjdjBYcFdwVGFucGdYS2xOWUhhZnVGODRTOEo2ejZJU2owWVEzRGRGRXVGdUxqRUhocUpvWHpaOUhVM1BfRUhPY1drbTk4MUtfaG9fem4xdnRCOG80Rmotam5vd3JuQTR5VVU5MGZIZ2J6U2Q0RnFXZFczVnZ0elV3VGd3eTN4MzVmNkNqTE5qU09HRGNpbi1QUm4zQU5wZ0lzYXR5dDBWdFBydmd4YzVGQi1HdHhOd2lCV3BR0gGPAUFVX3lxTE12Tl8tZ1hfdklCV0NRSkJMQ0VNcGZPT0dVT2ZJbVAxbF9ITXF6bXIxeWgtb05wTFlQbEtkUWl6WHBhZVRvRW8yb1lLdDNPYmtOWHhLMzZHZ2FMMDktQVZfMUo2cEJucFpUQ0lScGJVUzBtcXJFM0hUOUstZ2c1ajBCdkstaVFjNmxVY2pLOHpN?oc=5"
-        }
-      ]
-    },
-    {
       "id": "41c9cdb2b42a",
       "title": "甲型流感︱一場甲流帶走摯愛男友男子確診甲流入ICU極速離世女友發訊息給手機空號淚別：再也等不到你回覆 - 香港經濟日報HKET",
       "published": "2026-12-08T08:53:49+00:00",
@@ -652,6 +640,18 @@
       ]
     },
     {
+      "id": "8d170587f1b7",
+      "title": "73歲醫生研究長壽50年！ 公開4大秘訣可預防心臟病 附一日三餐餐單晚飯竟吃1邪惡食物？ - singtao.ca",
+      "published": "2026-12-07T04:14:09+00:00",
+      "summary": "73歲醫生研究長壽50年！ 公開4大秘訣可預防心臟病 附一日三餐餐單晚飯竟吃1邪惡食物？&nbsp;&nbsp;singtao.ca",
+      "sources": [
+        {
+          "name": "singtao.ca",
+          "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxPNXNpTmh1b29VazY4czBGSk9UdnpYYlMzc1hLaGt4WlktWGsyZjFneUgwQlg2c29yaFNHaXdWY2FTZnJGRl9DR1JCak1yTHVINXpGdC1FajF1c1l2anVxa0xtcWFQZFZyY1JmT0twTngxQ2dKRDlCTXJlbWxyQm5ZSkU4QzA5TnhyWjRDc0E4ZnVnLWVaSm5TNFdwUFp4TTZJWW1XNWFkS1JSdGdkYzVVNmp5bUlaZURfWlE3clRCeXFfakNheXZaMC1nWW1OTmMxM29NYW1QWUlmZ3czdTNFb0lKRmRnRlVBUGlnUi1FRUVidnp4T3R5TjdGbFE5S25Kd0F5eDRnb29keE5lVklFRk5OU3FSbjhTTFhqai1oWGh3Z2lMVXNpY2w5cmZXYTZpdFVFd0pBQUppLUtvYTViZXAwOVdjWEpub3MwYm9GMkk4Mnd3LTFoWGxjM0I0dEJ6aGJjdjBYcFdwVGFucGdYS2xOWUhhZnVGODRTOEo2ejZJU2owWVEzRGRGRXVGdUxqRUhocUpvWHpaOUhVM1BfRUhPY1drbTk4MUtfaG9fem4xdnRCOG80Rmotam5vd3JuQTR5VVU5MGZIZ2J6U2Q0RnFXZFczVnZ0elV3VGd3eTN4MzVmNkNqTE5qU09HRGNpbi1QUm4zQU5wZ0lzYXR5dDBWdFBydmd4YzVGQi1HdHhOd2lCV3BR0gGPAUFVX3lxTE12Tl8tZ1hfdklCV0NRSkJMQ0VNcGZPT0dVT2ZJbVAxbF9ITXF6bXIxeWgtb05wTFlQbEtkUWl6WHBhZVRvRW8yb1lLdDNPYmtOWHhLMzZHZ2FMMDktQVZfMUo2cEJucFpUQ0lScGJVUzBtcXJFM0hUOUstZ2c1ajBCdkstaVFjNmxVY2pLOHpN?oc=5"
+        }
+      ]
+    },
+    {
       "id": "505e25ffd758",
       "title": "研究：吃這種肉與憂鬱症風險降低有關 - 大紀元",
       "published": "2026-12-07T11:06:00+00:00",
@@ -660,18 +660,6 @@
         {
           "name": "大紀元",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZTDhsTUVVbmh1Uk5VaEZpN25nU25uNnlJLWR5OV9vMHZWbVFOMDZMbjNZYzZoM1dvZ1JfU0pHTUF1ZWJmcm5kOVctMk1uQkFpd3puX1BMbVpOWEtsaThFctIBZkFVX3lxTE94aFk4LUo3Z3JQUDVyR1JuenUzcmoycDdzYXdDajlVbnBxaDNZSlF3eWZicmdIRENFMjBCdWhPYk55a0t2cEFmRG1SbDU4MVpSVU9NckdSbzJhMVJoTEh6OTM2dm4tZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "60450aeec20b",
-      "title": "有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍 - 中時新聞網",
-      "published": "2026-12-07T02:50:30+00:00",
-      "summary": "有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍&nbsp;&nbsp;中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5"
         }
       ]
     },
@@ -696,6 +684,18 @@
         {
           "name": "東方新地",
           "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNGZpU1IyNUhKYm9paXJWTWMya3FGdmJiQm5pT2wzXzhDdnV6ZkEwRHUxd2hsVVlMTThmYXBjTU5oQm5UVlZzWVBBcG1FZ3d1Uno2OG5Jcl9JdnN2ZWpGU3Vjcktfd2xaWVhSRWQtVlhISWVNaXFmSWotaTBRdUkzTXNCV283czhybjBwVnpiZXNzcy1zVzQ1VjRaR3BUaWFYR0ZtZmVscDBHT0ZTb2ZyMWZVdldXSlRRcVc4Q3hQd0FEc0NFYVozNVJYQk9Hd05tQkhBRWdib0RPRTNwUDR1Y1lNT0RJNUF3T3RsSUxjMnEyWEwtT2lqWmx5RkpZb0xMSlc2c0NIazB0NXl6MDR6Q2hJX2M?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "60450aeec20b",
+      "title": "有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍 - 中時新聞網",
+      "published": "2026-12-07T02:50:30+00:00",
+      "summary": "有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍&nbsp;&nbsp;中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5"
         }
       ]
     },
@@ -748,26 +748,14 @@
       ]
     },
     {
-      "id": "6b93879f481c",
-      "title": "電子菸也傷眼？ 韓研究見眼底結構差異 - Yahoo新聞",
-      "published": "2026-12-04T11:00:00+00:00",
-      "summary": "電子菸也傷眼？ 韓研究見眼底結構差異&nbsp;&nbsp;Yahoo新聞",
+      "id": "430d2e79e471",
+      "title": "每週吃1顆以上的雞蛋，阿茲海默症風險降低？研究揭關鍵營養素：膽鹼有助大腦健康 - Yahoo新聞",
+      "published": "2026-12-07T00:40:55+00:00",
+      "summary": "每週吃1顆以上的雞蛋，阿茲海默症風險降低？研究揭關鍵營養素：膽鹼有助大腦健康&nbsp;&nbsp;Yahoo新聞",
       "sources": [
         {
           "name": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaDMxb1FtUzNPbkNfQ3dfd3BhWEdoU3BoWmk2aVhYTTZpcV9BeWtjUjUybXVSR1IzcXVKYmViSWEzRnFLNm5OdXVUNkxCUk5RdHl1OEpKXzFLYTloSDBBRk9CVl9jeDdGS2dUSDdxVG9EMjlpYW9jY2RnLThiS09XNmVLVlo1Ty1Ka2ViWXRadUN0UGlKaHlKa21HNHJ5V294bjBuS3FFWWw3dXpkSVhvOG9kZ1p4Rk9lZkVsT1ZyQTVVU3phckpPWjdRcHZJMm84RHVITHJkcDdkSTZPcFhGd25MbHc3cmZMNnZVbC12TzJyZmN3MUh1aUZwZHBBYUVmNGlqWUEzNGV0NlE0d21KVzlCZjU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0b24b0329971",
-      "title": "每週吃1顆以上的雞蛋，阿茲海默症風險降低？研究揭關鍵營養素：膽鹼有助大腦健康- 健康新聞 - PChome Online 新聞",
-      "published": "2026-12-07T00:30:09+00:00",
-      "summary": "每週吃1顆以上的雞蛋，阿茲海默症風險降低？研究揭關鍵營養素：膽鹼有助大腦健康- 健康新聞&nbsp;&nbsp;PChome Online 新聞",
-      "sources": [
-        {
-          "name": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRFFPTjhsbVBEMElISFV4dUN0eG5qQXpjNzdfVFZPSHkxMU5QaWdEdVdRWDQ4RENjY3NUak1RT3RYbzFPU3VZbFI1bDMta2xiVjhxNDB2aTdqdHNBcEl6UVQyU3VWd3dIN3pmT0N3d0s4ZkNlTUJSekJtdktZNGJKaGczWlhkLU1kanF2akJOcDhoUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOcG1MdmhQcm5LQU1UZW91ckppZ3JZZk83SGM0U3VOa01QZmc3N1hoUkhRdzlVZXVqYzdBakVOXzJoNGNHWnBrTGRuY29kbmZHV3h3My1tajJtZ0lmS3Q2UUMxUTVpQk9hMmlIdnhtdU9FblFlVHUxNlIyeml3V0xHTTRDRFVkS3pldUt4QllTZks2MnlOMmFGUlJjQmk3ZE5jNWlDdUR5MGtMSVNNbjRsUzlWX3c4UUsxOU5jc3FFaXBaRGQ3NjlncEsxR3BPdHZjNXpvbzJvOUk2RVdYdFp1MWRaVy1nUUxDMmwzZF8xWnN3RGlucXhKQnZVR3hhZXJvWmk5Y1pjSVdkVVVhMkp5ODE1UHVDeFJ1NFE3akZia09GNzlhTHNsdGZCUGp2Zkpxb19Fek5OZUVZanF5R3JVS09iYTV1T09QY1p0ZUdkM1pWaUdsOFl0ZnZRbUoxSmswZ25Qb3FBNlpVdlBHekVSYjR0QW9xeHhRdUN0eHNzTEJveTlvRXNCSG5zcTA0aTB3YzJBQTMza25JTWdtbDFYbUplaU1oMEZqalc4a1RtcGt1el9qLW84cmdrNS1McUpSM0FPOVF0ZHBPZHpZM29OSEdqRWQ5b3dkZjB6T2lGT3Q3Z2JPUHFvMWM1LUpRLU9K?oc=5"
         }
       ]
     },

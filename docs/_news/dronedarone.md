@@ -414,7 +414,7 @@ last_modified_at: 2026-12-09
 
 ---
 
-### [血壓正常卻腸中風！130公分小腸全壞死 病因很多人中](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xYW9VQXdyYXl4OERnWm5wZWlHZE56N19LTjBDVzBkcjQ1T0taLS1GbzlXYlNmeGlUV3BkdTZGLUkyUlpiS3VsRThZQjQyRExrQlZxR3h6Smk4RDFIN2gwbFI5TUdHTV80VDJkeTRn?oc=5)
+### [血壓正常卻腸中風！130公分小腸全壞死病因很多人中- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xYW9VQXdyYXl4OERnWm5wZWlHZE56N19LTjBDVzBkcjQ1T0taLS1GbzlXYlNmeGlUV3BkdTZGLUkyUlpiS3VsRThZQjQyRExrQlZxR3h6Smk4RDFIN2gwbFI5TUdHTV80VDJkeTRn?oc=5)
 
 2026-12-02 <span class="news-indication-tag">中風</span>
 

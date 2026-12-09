@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ouabain 的相關健康新聞報導。原適應症：心臟衰竭、心房撲動、心房纖維顫動、陣發性上室性心博過速。預測適應症 10 個。"
 permalink: /news/ouabain/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Ouabain 相關新聞
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-08
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
-<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心臟病發</span></li>
+<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心肌梗塞</span></li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 血栓症</span></li>
 <li>hyperthyroidism</li>
 <li>homozygous familial hypercholesterolemia</li>
@@ -305,6 +305,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
+
+---
+
 ### [台商剛入境突發心梗 搶回一命大嘆：還好回台灣了!](https://news.google.com/rss/articles/CBMixwJBVV95cUxPV0loSTRpZ1lwdERoczEyWjZZeE4zM3MzNUQ4b2M5SWZGN21GTzlxQ0FKRW00S1JUSnhpcXBYN2U4RHpiakhhYXdVa1FwS2ludXdCWVc4WUo1UjRjTjV2WV82em90MVZyNGJ1cHNWT0xpb0MwTGJmS011RlU2UXZuQ19UYlNCQzU4eFR0UW15TmxvTGNfQmtUOXN6QVN6U0t5V0RleEFoVG1TdGJnQlY1dWxYSU5oWmJtYjJmOWVpS1FsbGtVblZwcFVTa2k2QjJEb1RqMk40MDBEMDlJZm1MLXJFcHh2TUtDU2lDUGZNa1ppemdqdm01dGdfN1dMQzV1UUhndTJ6QVB2dnV1SFF2UUwtZFpxVW05WXFNQ2VwUGx2WDdLdUJCZVRYTU5DUFNVOHhtcDRyaDRubGpSLS1SLXk5Zm5KXzQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">心梗</span>
@@ -532,17 +542,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「心臟衰竭」→ 原適應症</span>
 
 來源: [metrohk.com.hk](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOMnlaOGdZZHZfVmJpMm1vRG1tQ3RhanFrcmdkcUJ0U3BtNWpPa21BX3hoWTZaQm1ITV82SUs5Z2d0TjhRWjJ0amo0cTU2MkVweV9OUF8xeTdtR0tVQVdmU3hTVTFuQk1NaDZ0S2k1TlBZYzhOeUFsclNqaEZjUzB1UFdyaTBvSy1pSWF5elFwcGdsVFpOUVFrT1BiYXd2cFlxRC1BZGZLS1VxQWNWMl9JQUVkQzM4amxUb2xZbFRCY0VVTzFJVmdJNExTMDBybnBydXBnd0tOYXZ3dUpyTnUxVjRvQUlPMVpyTUlrREYyZmpZZWVYVmtydk9PU181cG5VOUJhVl9zWVdURFV5eXV4Tmtub19MeUV3MnJTb3ctbHF4RDZFQVNZTzF4UktESzJnZVBKekxjUWRNVzFTZF9FdEdCNA?oc=5)
-
----
-
-### [【花蓮開票／雙破4萬票僅差699票！花蓮人喊快心臟病發：有史以來最緊張】
-（#大表哥）](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPWWFKRUJ5WXhKUDJlMUFabFNWTGRZelZMRlBtRW84NC0wM2I4enYzd0UtOUJzUExVNVZPLW1YRFo1NlRqYTVTemhOcFlUaXVmRUF3QW5mOVhKVFl0WENESVZxMlQ1aDhnaUZORk92VEVxWXdVQmRmTTZoRDJiZEpWYTRRWWJfMnlrWklJOC1vSHNkY3ZqTzJsaDJMd1FYT1Nrak5GMFlmS1F4VWZDYlpmbnV2YTRWcXp3Z1dtSVU4enE0dm9RMHppTXdrRC1ueDlkdEtIN0pZak1TQnE1bWVKcmZyRXJ1dHZham4xaHdQNVpESk5VamstUlpEdE5PdFZ0OW1WQUZUSGtPZHBMbkg4djhpYUR4eFVZVjN2Vl8zRTJRNS1ZQ2lXTV9NVGM2aGRUNzlaRzQwWXZ3Y2lzY2gtdWRvTXJuN2RJOHVRU1NmbmtnSFVVSGlURUpPNGJUWWVZNjlCaXRWMXd5ZWtPdTNtTmdIQV91c1N3QUxoNGVnTWY0akgwbzYxWDNsTVNza01qRXZxMDVzMmp1bGFoQUlwRlA2cmhYWThjLWNkSmlYbnV1djJSM0pyT2Jlak1uNHYtd1JYUjVkVC1WZFQxR0pQcDNjeDJ5XzQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [Facebook](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPWWFKRUJ5WXhKUDJlMUFabFNWTGRZelZMRlBtRW84NC0wM2I4enYzd0UtOUJzUExVNVZPLW1YRFo1NlRqYTVTemhOcFlUaXVmRUF3QW5mOVhKVFl0WENESVZxMlQ1aDhnaUZORk92VEVxWXdVQmRmTTZoRDJiZEpWYTRRWWJfMnlrWklJOC1vSHNkY3ZqTzJsaDJMd1FYT1Nrak5GMFlmS1F4VWZDYlpmbnV2YTRWcXp3Z1dtSVU4enE0dm9RMHppTXdrRC1ueDlkdEtIN0pZak1TQnE1bWVKcmZyRXJ1dHZham4xaHdQNVpESk5VamstUlpEdE5PdFZ0OW1WQUZUSGtPZHBMbkg4djhpYUR4eFVZVjN2Vl8zRTJRNS1ZQ2lXTV9NVGM2aGRUNzlaRzQwWXZ3Y2lzY2gtdWRvTXJuN2RJOHVRU1NmbmtnSFVVSGlURUpPNGJUWWVZNjlCaXRWMXd5ZWtPdTNtTmdIQV91c1N3QUxoNGVnTWY0akgwbzYxWDNsTVNza01qRXZxMDVzMmp1bGFoQUlwRlA2cmhYWThjLWNkSmlYbnV1djJSM0pyT2Jlak1uNHYtd1JYUjVkVC1WZFQxR0pQcDNjeDJ5XzQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Oteracil 有什麼相關新聞？">
-<strong>Oteracil</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Oteracil</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/oteracil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（8 則）
 
 ### [26歲女患胃癌晚期剃光頭抗癌 拖病軀帶7旬爺爺遊北京 天安門前拍全家福圓一生心願](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN3dzcVB1WV9zeTJnV2tSZy01UGdubU5xSG4tQmVCNkJLOVFaeEdXRVY4UVBxZHZhRmxkakRTVEVacFdfcHBDSjUzTnZBdEJZYU1tRzBQZS0yQnZUNW8zSnNUTVYwTUNRX0twM0Q4d0lvcVFFYzRycnlrUkdEcW5WTTdRSFlVcThWUlFZQlFpdkx5OG1IZmxaTUV0LUh1NlJoRmhGU2pheFdCbkUzOTBjZ0huci1iVG0xVmh1SjJnRTBiWlkyNE9lMlB4YUQzZ1VSVlBBamNBekF4S2Z4Q05mZWpDOHRzM0pkM3VZYm5B0gGPAUFVX3lxTE9aTTVBYkNkS1NpYnhqaFBkS0RiN2pzRy1lWnNyc3FVZUlaREk5MzhiV2YzS3FyY2Z2QkViSTdUNFBta1RCaXNIWHJyVWNNc3lNQ3FDMFkzYVY5Tkd5LU1UVkh2U3QyODFydUJ3OEJwQlpQMDk3VEhEaEdtLTQzSkl4QUNyeS0ySFBwNTFhSFI4?oc=5)
 
@@ -51,6 +51,26 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「胃癌」→ 原適應症</span>
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN3dzcVB1WV9zeTJnV2tSZy01UGdubU5xSG4tQmVCNkJLOVFaeEdXRVY4UVBxZHZhRmxkakRTVEVacFdfcHBDSjUzTnZBdEJZYU1tRzBQZS0yQnZUNW8zSnNUTVYwTUNRX0twM0Q4d0lvcVFFYzRycnlrUkdEcW5WTTdRSFlVcThWUlFZQlFpdkx5OG1IZmxaTUV0LUh1NlJoRmhGU2pheFdCbkUzOTBjZ0huci1iVG0xVmh1SjJnRTBiWlkyNE9lMlB4YUQzZ1VSVlBBamNBekF4S2Z4Q05mZWpDOHRzM0pkM3VZYm5B0gGPAUFVX3lxTE9aTTVBYkNkS1NpYnhqaFBkS0RiN2pzRy1lWnNyc3FVZUlaREk5MzhiV2YzS3FyY2Z2QkViSTdUNFBta1RCaXNIWHJyVWNNc3lNQ3FDMFkzYVY5Tkd5LU1UVkh2U3QyODFydUJ3OEJwQlpQMDk3VEhEaEdtLTQzSkl4QUNyeS0ySFBwNTFhSFI4?oc=5)
+
+---
+
+### [癌前病變與胃癌（叶华青医师，MD/Ph.D）（美中报导）](https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3A3MHdvSGZlaVJlLVBva3c3RnlzSHRpU3RHblBRZzdpNGJRT2p3T3lvSkhBSnBsS1Y5Y2tKNzRtUm9tZVU0OTJYVE9mZ09SZDNVRGZoUG1CN3hfM2FGRld2ZWdzeHl3QU56SHhkcTJFT1FVNE1uY0YxbWZRUTFrUjBpQkpCNWc3UWlnaC1B?oc=5)
+
+2026-12-03 <span class="news-indication-tag">胃癌</span> <span class="news-indication-tag">癌前病變</span>
+
+<span class="news-basis">對應：「胃癌」→ 原適應症</span>
+
+來源: [美中報導](https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3A3MHdvSGZlaVJlLVBva3c3RnlzSHRpU3RHblBRZzdpNGJRT2p3T3lvSkhBSnBsS1Y5Y2tKNzRtUm9tZVU0OTJYVE9mZ09SZDNVRGZoUG1CN3hfM2FGRld2ZWdzeHl3QU56SHhkcTJFT1FVNE1uY0YxbWZRUTFrUjBpQkpCNWc3UWlnaC1B?oc=5)
+
+---
+
+### [【有影】公費幽門桿菌檢測助防胃癌 專家病團籲持續完善晚期治療可近性、落實全程照護](https://news.google.com/rss/articles/CBMihwRBVV95cUxOT05Oem9NdjUwSnp5OHByamRuMXliQVdYTVJKWXp0VU9rUTdjNjlDXzNHSnc1QUxvTEFqRzQxM2xDWFJBWTdZSER0UnBnSDFWcVVjTmJWR3FkNkdyM3cyQVNBdDhnSTc0WjV3T3luVUstODdHSEVXQ01YVE16RmYybW55Y2FNdnN6YjlRakJJNEQzY1NxQ1pkQ2hMNk1qWEFzVFRMbnZMWFV4TFJjUEdUb1BoX3plUzVhV0V2OXpvU0JfYVJoWnZoUmhGc3JVcUJWdnJHUENTQ1NweEl3My0xZkFyRzVTWnpzdGpuSUZRbjI5WVN3VzU4YWt1bEZ5N0NDRnRDQnpsTG1adnM4WUFUREEyYmJVbmpWM242cFRRc19yODViUEdYNEZFY1FvT0ZjZDYydG5reUt2SzdoQWJlall2aDEzc0dodnlrQU10OV9wa1VXYXYyYVQ4X0stN2ZQS1BfVXlleUlITnZJZ2dtTG5YRVFfRW9FNF9qM044T1MwWHRFcEZRQnFpU3FueXRBRlRxOFRxY2hGSVdmT1p1T3R5Q0JETmRoNDh2bGRpcWoydHZCVDNPU3ZJSzJ3OU5nZThRelpiLTZjc2RiVUIxc3JEYW9PaXJrcVNzNUpwejd4MkdxZU1BTTJOUHp6UGlLbEJlRmRfVjFHay1jdFN4NlpEd3NLdlE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">胃癌</span>
+
+<span class="news-basis">對應：「胃癌」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMihwRBVV95cUxOT05Oem9NdjUwSnp5OHByamRuMXliQVdYTVJKWXp0VU9rUTdjNjlDXzNHSnc1QUxvTEFqRzQxM2xDWFJBWTdZSER0UnBnSDFWcVVjTmJWR3FkNkdyM3cyQVNBdDhnSTc0WjV3T3luVUstODdHSEVXQ01YVE16RmYybW55Y2FNdnN6YjlRakJJNEQzY1NxQ1pkQ2hMNk1qWEFzVFRMbnZMWFV4TFJjUEdUb1BoX3plUzVhV0V2OXpvU0JfYVJoWnZoUmhGc3JVcUJWdnJHUENTQ1NweEl3My0xZkFyRzVTWnpzdGpuSUZRbjI5WVN3VzU4YWt1bEZ5N0NDRnRDQnpsTG1adnM4WUFUREEyYmJVbmpWM242cFRRc19yODViUEdYNEZFY1FvT0ZjZDYydG5reUt2SzdoQWJlall2aDEzc0dodnlrQU10OV9wa1VXYXYyYVQ4X0stN2ZQS1BfVXlleUlITnZJZ2dtTG5YRVFfRW9FNF9qM044T1MwWHRFcEZRQnFpU3FueXRBRlRxOFRxY2hGSVdmT1p1T3R5Q0JETmRoNDh2bGRpcWoydHZCVDNPU3ZJSzJ3OU5nZThRelpiLTZjc2RiVUIxc3JEYW9PaXJrcVNzNUpwejd4MkdxZU1BTTJOUHp6UGlLbEJlRmRfVjFHay1jdFN4NlpEd3NLdlE?oc=5)
 
 ---
 
