@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心血管 (cardiovascular) 相關新聞"
+title: "心血管疾病 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。41 則新聞、1 個相關藥物。"
+description: "心血管疾病 (cardiovascular) 的相關健康新聞報導。45 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# 心血管 (cardiovascular) 相關新聞
+# 心血管疾病 (cardiovascular) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>41 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="心血管疾病 (cardiovascular) 有什麼相關新聞？">
+<strong>心血管疾病 (cardiovascular)</strong> 目前有 <strong>45 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心血管」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心血管疾病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,39 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 相關新聞（41 則）
+## 相關新聞（45 則）
+
+### [預防心血管疾病 歐盟加強心臟健康檢查](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hNTlkNFF4T2tGN2hFVTA0NzhNUGlrVWNwWFlYN3ZFWXdwMEM1dm9LWkRKNzd6cEV1ek1ia2YtOW92dnlFU1ZwM2ZiSnA3bzVxXzFsWUE1UWsxVC1fbDNGTtIBZkFVX3lxTE5QZ0tjUUVQZ1lrQ3BfXzQ2RUs3SXVBdHJsX3hXbEhiMXg5eGw1TDQ1X2MxTjV1MUJ2ZzU2c3ZHbVVtcDVDNXlxdkxqbHVwOVlBQUxjV3ZYczBwZnlJVXlkckNlR2FFZw?oc=5)
+
+2026-12-10
+
+來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hNTlkNFF4T2tGN2hFVTA0NzhNUGlrVWNwWFlYN3ZFWXdwMEM1dm9LWkRKNzd6cEV1ek1ia2YtOW92dnlFU1ZwM2ZiSnA3bzVxXzFsWUE1UWsxVC1fbDNGTtIBZkFVX3lxTE5QZ0tjUUVQZ1lrQ3BfXzQ2RUs3SXVBdHJsX3hXbEhiMXg5eGw1TDQ1X2MxTjV1MUJ2ZzU2c3ZHbVVtcDVDNXlxdkxqbHVwOVlBQUxjV3ZYczBwZnlJVXlkckNlR2FFZw?oc=5)
+
+---
+
+### [冬天便秘恐傷心血管？ 醫提醒3類人：排便別憋氣硬擠](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNE5oTnQtVWF1Y2N1ZVdHYi11UGJuZVYzRDNkTVN3ejlrYVBHU1hkR3N4bVlobEZNTFZUYnVWYm5rWFhoR1VGU3dqb29WR2NL?oc=5)
+
+2026-12-09
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNE5oTnQtVWF1Y2N1ZVdHYi11UGJuZVYzRDNkTVN3ejlrYVBHU1hkR3N4bVlobEZNTFZUYnVWYm5rWFhoR1VGU3dqb29WR2NL?oc=5)
+
+---
+
+### [天氣熱死人？醫師：氣溫過高容易引發心血管疾病| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tV25BT0x5MWc5V29RX0t0RWkxTDBfMXN5RDRmLTNJdzRleXhUS3NyQTlBeS1VVWN0cDFWamhXQjEzcUItdnc?oc=5)
+
+2026-12-09
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tV25BT0x5MWc5V29RX0t0RWkxTDBfMXN5RDRmLTNJdzRleXhUS3NyQTlBeS1VVWN0cDFWamhXQjEzcUItdnc?oc=5)
+
+---
+
+### [研究：能量飲食影響心血管 45%為年輕人](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80OVBna3I5bHdTVW5TUXNDM2lNTjQ0U3d2TExzbVNNRVdFaHVKbzdwcnZKOTR3MF9zaUlWeW9XY256LTN6bGItMEp3M0NnemthNWpsSElnWEI0SEszc01qRklLVjhNaVHSAWdBVV95cUxPNDlQZ2tyOWx3U1VuU1FzQzNpTU40NFN3dkxMc21TTUVXRWh1Sm83cHJ2Sjk0dzBfc2lJVnlvV2Nuei0zemxiLTBKdzNDZ3prYTVqbEhJZ1hCNEhLM3NNakZJS1Y4TWlR?oc=5)
+
+2026-12-09
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80OVBna3I5bHdTVW5TUXNDM2lNTjQ0U3d2TExzbVNNRVdFaHVKbzdwcnZKOTR3MF9zaUlWeW9XY256LTN6bGItMEp3M0NnemthNWpsSElnWEI0SEszc01qRklLVjhNaVHSAWdBVV95cUxPNDlQZ2tyOWx3U1VuU1FzQzNpTU40NFN3dkxMc21TTUVXRWh1Sm83cHJ2Sjk0dzBfc2lJVnlvV2Nuei0zemxiLTBKdzNDZ3prYTVqbEhJZ1hCNEhLM3NNakZJS1Y4TWlR?oc=5)
+
+---
 
 ### [歐洲大型研究追蹤15年 51種食品污染物增心血管與糖尿病風險](https://news.google.com/rss/articles/CBMivwJBVV95cUxQdmFrOVhFTVY3SS13cXo3cHpRbzNFR0JIWDllcEV6WnctN0RDZnBweFMtQ3dMay12Q3lQUUw0Si1iWE1oLUFMQ2x5dTVFcjM4QzEyR1RVdmVRSzJ3M1c4U1dXaGV2VGRLaXU5Z0p4ZmlKTXNsc2IyaTZjOHR1VHdjbGhzZS1aVnZVb3VGUXQ4OTBNVTJQcGhqWEZvekpFWkV0ek5kWHVHRHpkLWVVRjZfY2JBOWZZWXdValVpUzIxUFlEUjBFNUpMR1E1OHZvbFBpckdaS3VkRGoycjhzVXZkcEI4NGRNdllyODZuUjFfakhyWDlzdHJuYk81R0RIWllTZE5Rc2VPSFhmeGZyNUFXMV9JVUlvYjZmVko3ellkU01DbnFpTXlKamdITElXTWN2cGNwN1VCTFdMUkdHaVdn?oc=5)
 
@@ -56,19 +88,19 @@ last_modified_at: 2026-12-09
 
 ---
 
-### [耳垂出現斜向皺褶是心臟病警訊？醫揭6種易忽略心血管疾病徵兆](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZjFZdFI0UUFKa0RUSDRpbThVazVFX0ZmT2o2TnM3eDI1bUM1QVpPSE40c1ZmdC00SUsyZHdXUHBPOHFVRmtvak9qRGwzaHBpZ3RuZTFJbWRXNTB00gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
-
-2026-12-07
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZjFZdFI0UUFKa0RUSDRpbThVazVFX0ZmT2o2TnM3eDI1bUM1QVpPSE40c1ZmdC00SUsyZHdXUHBPOHFVRmtvak9qRGwzaHBpZ3RuZTFJbWRXNTB00gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
-
----
-
 ### [耳垂出現斜向皺褶是心臟病警訊？醫揭6種易忽略心血管疾病徵兆](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bGk1ei1ldFF1VFhWLTZFeDVCUGJBR3haZ01SdWsyQWEwcHZxdU9EWGZjb09pREpLRHBzeHg5Vi16ZHJtNWN5TkxjZGoxYW4tOXAxaHh6czNMV3YwR21DeGVR0gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
 
 2026-12-07
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bGk1ei1ldFF1VFhWLTZFeDVCUGJBR3haZ01SdWsyQWEwcHZxdU9EWGZjb09pREpLRHBzeHg5Vi16ZHJtNWN5TkxjZGoxYW4tOXAxaHh6czNMV3YwR21DeGVR0gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
+
+---
+
+### [耳垂出現斜向皺褶是心臟病警訊？醫揭6種易忽略心血管疾病徵兆](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZjFZdFI0UUFKa0RUSDRpbThVazVFX0ZmT2o2TnM3eDI1bUM1QVpPSE40c1ZmdC00SUsyZHdXUHBPOHFVRmtvak9qRGwzaHBpZ3RuZTFJbWRXNTB00gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
+
+2026-12-07
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZjFZdFI0UUFKa0RUSDRpbThVazVFX0ZmT2o2TnM3eDI1bUM1QVpPSE40c1ZmdC00SUsyZHdXUHBPOHFVRmtvak9qRGwzaHBpZ3RuZTFJbWRXNTB00gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
 
 ---
 

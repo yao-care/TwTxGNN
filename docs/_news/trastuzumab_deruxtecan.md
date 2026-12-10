@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Trastuzumab deruxtecan 的相關健康新聞報導。原適應症：轉移性乳癌（HER2 陽性、HER2 弱陽性／微陽性）、HER2 突變之無法切除或轉移性非小細胞肺癌...。預測適應症 1 個。"
 permalink: /news/trastuzumab_deruxtecan/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Trastuzumab deruxtecan 相關新聞
@@ -35,6 +35,46 @@ last_modified_at: 2026-12-09
 </div>
 
 ## 相關新聞（50 則）
+
+### [乳癌康復後要看心臟科嗎？美研究開發十年心臟病風險評估工具](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQQ1E2cWtVb3B3MUZ4RFdRSU9CcGQ2Y3pNRTFTUjI5QVpBOWVYQnRLUGtJLUhZVkRFOUw0NkVpUFNiNDJoRHBsc1BNV0xWcFBRbGVMcjFScU50Q05lLVVSZUVrUzNnX3preV8yVGdib2ctblNGSHdnOHVpeW1ZeDR3aUZkN2t6VTZJc2NkNFZOcnZUdHZjNndXVDllMWxlUEgzT1BpRkw2UzBDQVc3ZHoyaHM2dVhhSjBrLW1qT2ZPSFFKcFd3MUtCRDhha3UxNTN3X0pzYngxS3RHbXE3OGVDTDNqSE1qZmZadjJfSlZhS1NsQ1QyVWV6X0NJNGxkTDFwZzhWNHNvTmJiMkdQcVpFcFVoYmZVM0tFWFBwU1ozeWtGU3NSLVp0N1ZyWGNpVU83NmxXRW95YUhTYUZyLWdmQ3dyZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQQ1E2cWtVb3B3MUZ4RFdRSU9CcGQ2Y3pNRTFTUjI5QVpBOWVYQnRLUGtJLUhZVkRFOUw0NkVpUFNiNDJoRHBsc1BNV0xWcFBRbGVMcjFScU50Q05lLVVSZUVrUzNnX3preV8yVGdib2ctblNGSHdnOHVpeW1ZeDR3aUZkN2t6VTZJc2NkNFZOcnZUdHZjNndXVDllMWxlUEgzT1BpRkw2UzBDQVc3ZHoyaHM2dVhhSjBrLW1qT2ZPSFFKcFd3MUtCRDhha3UxNTN3X0pzYngxS3RHbXE3OGVDTDNqSE1qZmZadjJfSlZhS1NsQ1QyVWV6X0NJNGxkTDFwZzhWNHNvTmJiMkdQcVpFcFVoYmZVM0tFWFBwU1ozeWtGU3NSLVp0N1ZyWGNpVU83NmxXRW95YUhTYUZyLWdmQ3dyZw?oc=5)
+
+---
+
+### [三陰性乳癌術前化療奏效 患者復發風險驟降逾八成](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQmlSbGZIb2pBbVBXdVdtSEFQN1FQbURwNVAzT3MybGJLV0xmc25ZTHBrWDYtUGpzZGlQOTEyUWZodVJKYkdQcXJ2dHE4Sk52R2hnOEdhVXltTWRJNm9CY2VVb1dQRmdoNVFsZFFhNTJvUDB2VHh3bEl2REVrb1RmU0J4bHZmVDVxUlV1TVUzaGh2aXlyd3NxNU82SVZnUXphVXJweVlJV2F5UmdvQXdwb2g1UTV2Rm5LcFJ4Ulc0SWt1WDl0aXNuRDNQU1UxZFdVRXM4X0FOMlNPa2lGSV9QcmdFUXZsQ1ZkQzJ3Mnk4QTh5aWd6cnBLZGZXOE5SSTJXVkJpNVBxRHBXYWVnb21ycGpncWd1OHhFYVRyclRpa3hXOHg3ZFFUZg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">三陰性乳癌</span>
+
+<span class="news-basis">對應：「三陰性乳癌」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQmlSbGZIb2pBbVBXdVdtSEFQN1FQbURwNVAzT3MybGJLV0xmc25ZTHBrWDYtUGpzZGlQOTEyUWZodVJKYkdQcXJ2dHE4Sk52R2hnOEdhVXltTWRJNm9CY2VVb1dQRmdoNVFsZFFhNTJvUDB2VHh3bEl2REVrb1RmU0J4bHZmVDVxUlV1TVUzaGh2aXlyd3NxNU82SVZnUXphVXJweVlJV2F5UmdvQXdwb2g1UTV2Rm5LcFJ4Ulc0SWt1WDl0aXNuRDNQU1UxZFdVRXM4X0FOMlNPa2lGSV9QcmdFUXZsQ1ZkQzJ3Mnk4QTh5aWd6cnBLZGZXOE5SSTJXVkJpNVBxRHBXYWVnb21ycGpncWd1OHhFYVRyclRpa3hXOHg3ZFFUZg?oc=5)
+
+---
+
+### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUVkwZm1MRV9GVm5kWXhhS2tSLV9tMTROOV85bjFFZGhxVHhXRy1XTEZHRm1tRmQ1bWpHeFlnOGxtbW1OWm9TS3dKU25faFp4dEE?oc=5)
+
+---
+
+### [小細胞肺癌臨床試驗受挫 四藥合併療法未能延長總存活期](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNa2hwTFBlVk05WmhQc3doV0dlbElUMklmYVJIOEFSLWxvUEs5UnJJQ25uTXljZ2RfRFhKSzdiWWhrNm1mRWdpMG4tSzA0TGFDam1PWWpwSWJFQVpmNGtEYUdGUzVTY1d1XzQ0UTc0Vkx5aGlaMEY1ck5rUERQWEdSWHJMaW1tczNJU1pPa3c0QlNMVGJwYkRnQ3B6Z3FfZ0JKQ090LUgtVEtLR01CeXdXYmY3VG5BVTRZNkhQZ25WM1NHMExaWnhDMW94a3NnUGs5N2VkZUxUYl9wN0QySzZ6dzhGSGRyWTYzYk1nMWVuN3Y2SUFKTEpHaV92aHQyWTBNcFJYSmxFenZWRnF3N1FYQ3h5VHRYSUY3RXhrUF9peVI1OUlqS1NtLWZKQnM2VC1DLWZzVW9Xck4?oc=5)
+
+2026-12-10 <span class="news-indication-tag">小細胞肺癌</span>
+
+<span class="news-basis">對應：「小細胞肺癌」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNa2hwTFBlVk05WmhQc3doV0dlbElUMklmYVJIOEFSLWxvUEs5UnJJQ25uTXljZ2RfRFhKSzdiWWhrNm1mRWdpMG4tSzA0TGFDam1PWWpwSWJFQVpmNGtEYUdGUzVTY1d1XzQ0UTc0Vkx5aGlaMEY1ck5rUERQWEdSWHJMaW1tczNJU1pPa3c0QlNMVGJwYkRnQ3B6Z3FfZ0JKQ090LUgtVEtLR01CeXdXYmY3VG5BVTRZNkhQZ25WM1NHMExaWnhDMW94a3NnUGs5N2VkZUxUYl9wN0QySzZ6dzhGSGRyWTYzYk1nMWVuN3Y2SUFKTEpHaV92aHQyWTBNcFJYSmxFenZWRnF3N1FYQ3h5VHRYSUY3RXhrUF9peVI1OUlqS1NtLWZKQnM2VC1DLWZzVW9Xck4?oc=5)
+
+---
 
 ### [Midi Health研究： 平台用戶乳癌篩查率高揭示倖存者更年期需求](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMnZIQnppamlNWXRqbzVlSHo2eUdSbUlkREpkUURpeS1FUkZvZHllaThNSHNNZ183bXVZQkFhb2xDWnl1d3pJUi0wRTF5RUR5bm56RnluNUpJaU9zRkYxSW02LTBEdHhPWkgwd3ZkVTZtamNsMklONGxhQ0N3SGQ4TDYyUnB5Y29NaVJvR1liRXVMZ3NwZFc0b0tvRVNVaHpwSDNjZWFnV3I2UW0tYWI4MUFnLUhlRkhFS0wzZG9SM3QzMEhYVVd5OHF5RWFDWWh1dTdXVDJaT21QNU9kc0lJYnRncVNUR1o4TzQzUWN6TXBQU2xKYzdlNzJuT1JuUGJkRXpVSGpjN09lWVRwVWZfSWdzS1pKSEhUdVlwcFlnd285TndxM0xpamNhWTZybER3d0hEUm15cWNlUzRoVU5iTE5BQmZrVzh2NWw0T2xWVWE4dThLSTJWU0c2clFOUHdxbU9ya3l3?oc=5)
 
@@ -66,6 +106,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [曾被宣告僅剩一年壽命 美退休教師抗轉移性乳癌逾七年](https://news.google.com/rss/articles/CBMiswJBVV95cUxNWElvbDhzSFBXM2N5UnZiVkxUZmFrTXZLMmZLM2o5dl9kajFIaXZ0a0EybXp1UmZNbF9FX1phMW9ZbWFtTjg1cmsyNnlDV291aVFLNjdSZkRDNHFueHhubW1LWEVoWjhYWXpuYzNUNTVQNUtvd1RTWmllQ2wtQ3dyT0ZOaHFxMFliZFNBeUktR2ZXTFNmS0l1dDRmQWVLLUNmbW5tYmpvY21SU0c5Zk9WazlNX3JuYVNLTFRJZlpQZ1lGRFlVVzdqeVJMRFRqU0l5T0xxdUNQRXhLVExseEIyU2hkUnRxWjhGQjluVHlzOGlMN0RGTUJSM3JwQUxjcldNa1lIUGdYdjVmclh3SHlRWWo4VldzUUZRZVYxZ0QtYlBBX2JXSHhwSlVMWVRuamhXTjhV?oc=5)
+
+2026-12-09 <span class="news-indication-tag">轉移性乳癌</span>
+
+<span class="news-basis">對應：「轉移性乳癌」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiswJBVV95cUxNWElvbDhzSFBXM2N5UnZiVkxUZmFrTXZLMmZLM2o5dl9kajFIaXZ0a0EybXp1UmZNbF9FX1phMW9ZbWFtTjg1cmsyNnlDV291aVFLNjdSZkRDNHFueHhubW1LWEVoWjhYWXpuYzNUNTVQNUtvd1RTWmllQ2wtQ3dyT0ZOaHFxMFliZFNBeUktR2ZXTFNmS0l1dDRmQWVLLUNmbW5tYmpvY21SU0c5Zk9WazlNX3JuYVNLTFRJZlpQZ1lGRFlVVzdqeVJMRFRqU0l5T0xxdUNQRXhLVExseEIyU2hkUnRxWjhGQjluVHlzOGlMN0RGTUJSM3JwQUxjcldNa1lIUGdYdjVmclh3SHlRWWo4VldzUUZRZVYxZ0QtYlBBX2JXSHhwSlVMWVRuamhXTjhV?oc=5)
+
+---
+
 ### [曾被宣告僅剩一年壽命 美退休教師抗轉移性乳癌逾七年 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQdGNETzdKdFBoWUdOd3NNRXgtbUd6WmVDNlY2alhfNjFqbzFQMFRuZUs1RWlyRkltN2pYZm4yejh6Z2dOWERiVG9rcVJUekh3Y05kbmJpNGNZc2RuLXBEclJxVkNuQ0tyRmFVeHhncm1HekozYklxNGxzanQwY0xWZ2JGZ3o3bV9TWWxjMGFKYUxNcklraWhYX0hCOHl4aEVfZXktX2c1ZUhxd2RrMUZoV0hGWmdBR1kyM3U2TjlkQnpDaTFOaVJzWV9CMVJUX1ZUZHRWVlV4VV9veDdhc1UtNUpBQ1FpS2NQRC0zSF9xMFUxelZXb2pBWkNDb0M3RzRHd0NmVW5FcmdrM3pZLUxZUzNkdk5yWFJVd0R4VlhnRml2dzRtaU1EbFg1NTY4aVFfN0NHM3dvTFBKSDNfa0ZKdWZOa3p1Q280Tl9iTGI5TzFEOU9BdDlmaWYxajdEMFhjaVhPaUNNZks?oc=5)
 
 2026-12-09 <span class="news-indication-tag">轉移性乳癌</span>
@@ -93,6 +143,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [台灣好新聞](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQY1lQQ0JpSVRVNHdkVVI4UjB1UlY1SXN2M1poVU1wRzQwTzhGOVI0alR6blhnc3Rpa0VVU1R1MnU2N3dfOEtpaUJxMmtjMmNmMXFPQnNJS2ZmSGp4SjJsR3JGLVUzMVNPU1ZEd1RpeDN5SllQN3VtTWFkVTdRNUo5WWhKWkxHeXhVa2hCZEVZS3pLM2NqdzlWRXRYS2RNclI1MVFoTE1zb1UzYlBCV0FRVTlfSS1lS1Q5ZWVhOFlRNWtMN2ZvU1lCU0hzbzNVcVQ1aHhBb2x6TTgxemh4OVhWUlA4cWVTZTk1LUg5NUdpaVJ5a0IzWlg1OU5tbE83Y0xkOEJGeFBuWlctT0xLOE9iXzhTQjZPTHNCU3h1aGNNOHFiQ0R6YWhpNlBuLUJ1UGJ1SldnU3JEcmx1WmZ0OHdQUGtpQWF2WTFPNGZqYnpDT2I4aFBUakRmal9OWUpwTjUwTVJoZjBhdw?oc=5)
+
+---
+
+### [美大型研究：特定永久化學物質恐增特定乳癌風險最高達九成](https://news.google.com/rss/articles/CBMivgJBVV95cUxPUTRtWW1XM29vckVYenNKUXFoT0dkSU1WSzdTaTMwRGU1WWlJZTg4LXhKbzl0aXVPVUJOMkFzbkxGclF6Nm9UVHVzaWd1RkRxYzU4a19MdTFEN25EeU1CQ1BJX3A2eWgwZklMU2Q5UV90OWFKUTE5QTZFaFJmalJIWEdLdlJRRmhkV21hTzExeWxXam5FSFdIRG9sMFJYQnFNeHVQMlRpck1BR01UZEdmTGxKQVRNT1RsLXlJWUVQQlROT1RVNV9kSnlpaklUbjVDX0RaY01MVUx6WTBfNFp0dmhBTllTY21md0g2Y1ZhVnVVdkpnWHNyMVJrSlhqS21iMHk2Qm9Nd19YS0dlQXNRWURkN2FtQ2ZOczJFb1hvS3MtY0lneThvS1QzaUlPakZpbVlXYTFpOVlGMTg0Qmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxPUTRtWW1XM29vckVYenNKUXFoT0dkSU1WSzdTaTMwRGU1WWlJZTg4LXhKbzl0aXVPVUJOMkFzbkxGclF6Nm9UVHVzaWd1RkRxYzU4a19MdTFEN25EeU1CQ1BJX3A2eWgwZklMU2Q5UV90OWFKUTE5QTZFaFJmalJIWEdLdlJRRmhkV21hTzExeWxXam5FSFdIRG9sMFJYQnFNeHVQMlRpck1BR01UZEdmTGxKQVRNT1RsLXlJWUVQQlROT1RVNV9kSnlpaklUbjVDX0RaY01MVUx6WTBfNFp0dmhBTllTY21md0g2Y1ZhVnVVdkpnWHNyMVJrSlhqS21iMHk2Qm9Nd19YS0dlQXNRWURkN2FtQ2ZOczJFb1hvS3MtY0lneThvS1QzaUlPakZpbVlXYTFpOVlGMTg0Qmc?oc=5)
 
 ---
 
@@ -473,66 +533,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOM0cwQkE5MTczbjdkbXNIenZCakpoM1gwWFZYc1kzR09IX2lPRTc2dExSaVdHNmhsd2tmckU0SHBEZE5XR0xVV0xxelVFSUFTRGxzVTZ2YXV5OVc3dkhlYk5ocFZZaUQ1ZzJxX3ZSRTF6UGQyVnh3cUdFbTVya0RDaU8xSDRJT0M5WHlPMlZVVkdEUHpVVTdNUG1GTFhkR0phQ0xsQVR2Q1NSWDBEam5KR21xR3BQYmEzbmRPMEk5UmhtcFpnNzdzMDg1dWlVTG5IMEo5Y0hobzFRcklLTXZRTTBjYllmVVktYWhxdFY0U1ZwdHc1bVFPTUFYdkkzNUR5REFYZjMtZDNXOW16OGk3aFZFdWE5am4tWkFlWE0wS2l5NFp4cVdXRFZ0WFppMDRVN1pIdWVCbDVpX2EtYzNMNHV3NTE3a1RvYmN6MnVJWlduMnVreURQMDBTd0Y?oc=5)
-
----
-
-### [微創手術新突破！關節止痛、乳癌重建一次看懂](https://news.google.com/rss/articles/CBMitwJBVV95cUxPcG1jSDU2VFV3TkctalRhclIzbzExVlZYRmU5ZUNWY1lWWG0wbnBoWUExQmxEZU9SWnpKZnk5VFotRGJMNTNRQmlQRGdjVlhUaDl1R2xfd0dsMHN3Yk5pdEZjeE9lNU9uZVpMdVVhaDBkcklqSWxDS1ZiMzZndnZraHItMFJVYXRjTkdOc1d1M29nRzd4TDZwZWN6dHBFVlFXeXNqN0ZjaWt4U00tMnFxNUdLVGxrRGExQlBLUE5nQzBneFFTQ2hxZVZVWXY5Q1hhaTQxMXN4b2NXcHZ1X0gyRmltY0UyOVFBUUtLTjZBblh4dTdOckVIQXlCMHZUQ2xCaVlOamJOYnliZ3R1MjJrdktGZDlCc0Fjel9KVWN6Q1hHdG1lYksyTHFTcEZOMVZ1aTRvbm5Ccw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [引新聞](https://news.google.com/rss/articles/CBMitwJBVV95cUxPcG1jSDU2VFV3TkctalRhclIzbzExVlZYRmU5ZUNWY1lWWG0wbnBoWUExQmxEZU9SWnpKZnk5VFotRGJMNTNRQmlQRGdjVlhUaDl1R2xfd0dsMHN3Yk5pdEZjeE9lNU9uZVpMdVVhaDBkcklqSWxDS1ZiMzZndnZraHItMFJVYXRjTkdOc1d1M29nRzd4TDZwZWN6dHBFVlFXeXNqN0ZjaWt4U00tMnFxNUdLVGxrRGExQlBLUE5nQzBneFFTQ2hxZVZVWXY5Q1hhaTQxMXN4b2NXcHZ1X0gyRmltY0UyOVFBUUtLTjZBblh4dTdOckVIQXlCMHZUQ2xCaVlOamJOYnliZ3R1MjJrdktGZDlCc0Fjel9KVWN6Q1hHdG1lYksyTHFTcEZOMVZ1aTRvbm5Ccw?oc=5)
-
----
-
-### [討論牆| 嘴唇黑斑竟藏癌變警訊？醫揭「黑斑息肉症候群」致病1關鍵，不只長息肉還恐致腸癌、乳癌 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZ1pXS2tqQlN1RjI3MVl6S3pGUHNiSTZkcTk0RzBjSUhrNkRYQURuUG1HdEJVcF94UWdrYU5CRFBNbU1tNklKZ1k3ckh1X1ZNWFR3MnB1R1VadHNhNldYQW9BUkw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">腸癌</span> <span class="news-indication-tag">黑斑</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZ1pXS2tqQlN1RjI3MVl6S3pGUHNiSTZkcTk0RzBjSUhrNkRYQURuUG1HdEJVcF94UWdrYU5CRFBNbU1tNklKZ1k3ckh1X1ZNWFR3MnB1R1VadHNhNldYQW9BUkw?oc=5)
-
----
-
-### [紐約公園土壤藏抗癌細菌 研究發現17種菌株能殺死肺癌細胞](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlpGNEpwVm51dHRIOXVFLWx1cmNCYXpQTVlSSU9HNXRvazNQZjNreDIwUHZhdm43NmtxSGxuU3lqYmRNQ1ZnSWJCZFhjLTh0VFZwdzNtVjBHd05PUEZzczhIdFJ2NnZsNzdqSU4xSjJKbWxyanRQMFhaeEtXbVhxdG1n?oc=5)
-
-2026-12-04 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlpGNEpwVm51dHRIOXVFLWx1cmNCYXpQTVlSSU9HNXRvazNQZjNreDIwUHZhdm43NmtxSGxuU3lqYmRNQ1ZnSWJCZFhjLTh0VFZwdzNtVjBHd05PUEZzczhIdFJ2NnZsNzdqSU4xSjJKbWxyanRQMFhaeEtXbVhxdG1n?oc=5) · [UDN](https://news.google.com/rss/articles/CBMidEFVX3lxTE1DOXFuSnRWY0lXX1YyUFNtVERldFlHOVM0b1VsOWFLSnpFajdfbGNMUGtGaklXN2lOSVV2Nkc1MmhJOHBZZm5PUXU4Y29CZldjUkxva2RPOWhobk5WNTh4cWQyZlVsNkNrMzRlRzAwMTVENFdP0gFWQVVfeXFMUHJQa3NEektXa09nMnFKRzB6YWE3OUVQeDU2U0xOMU5VNkx0YUQzY3g4VWRGOTd0RW5nMElXVzMzS1gwSlV3bkFIaTJ0NXozNVRFWW9mUkE?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE1NOFZETTd3aUVtVU9tdzE5OUlRQTRHLU5TM2pOZzVlX0dpZVJJUHdmb0xXVXJNWW5PVVotQnc0VVl6ckZxSUMySnRMYXNmRWRkZ2RsY2p2c0dacEVCSTVtdS1WWnBCajk1RUFHSnIwUnBTUdIBVkFVX3lxTFByUGtzRHpLV2tPZzJxSkcwemFhNzlFUHg1NlNMTjFOVTZMdGFEM2N4OFVkRjk3dEVuZzBJV1czM0tYMEpVd25BSGkydDV6MzVURVlvZlJB?oc=5)
-
----
-
-### [肺癌標靶藥一年自費破百萬！健保12月擴大癌藥給付，乳癌、卵巢癌也受惠…癌友淚謝「真的很需要」](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [幸福熟齡](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pT19FdkZKT3U0V2wwb01OT3hwdE5KSmYtWFVvWlJuQXlKYUJmZGNzdUFUeG9zbDhMcUhGSGk1WUpZSWZHZXVqd09GRl9wa3ozRS04WEZSWTdQOHJHZ3Q1eFUzWGE1Sk9jU0psOEVJYTVHQ1U2b2I2d1BsTQ?oc=5)
-
----
-
-### [12月癌症新藥擴大給付！肺癌、乳癌與卵巢癌新藥納健保，癌友每年最高省百萬藥費](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
-
----
-
-### [2026 台灣醫療科技展 / 台中榮總聚焦質子與 AI 輔助精準醫療](https://heho.com.tw/archives/390055)
-
-2026-12-04 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390055)
 
 ---
 

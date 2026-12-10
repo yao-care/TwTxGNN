@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Simoctocog alfa 的相關健康新聞報導。原適應症：治療與預防A型血友病(先天性第八凝血因子缺乏)病人的出血。預測適應症 9 個。"
 permalink: /news/simoctocog_alfa/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Simoctocog alfa 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Simoctocog alfa 有什麼相關新聞？">
-<strong>Simoctocog alfa</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Simoctocog alfa</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/simoctocog-alfa/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [神州細胞(688520.SH)：SCT810擬用於A型/B型血友病](https://news.google.com/rss/articles/CBMiakFVX3lxTE44eEFtYmZfS2pNQUhBUTZBbXE1YmtsbDhVV3Y4d3pDTjhVcS03T3dzb2N3MGJNNXV1cTFXMWFCajRMV1hJV3JnN2szWklSYTBXTGpxNTFURGtkSGpkSUpodkJqMHF6RzFDc0E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 原適應症</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE44eEFtYmZfS2pNQUhBUTZBbXE1YmtsbDhVV3Y4d3pDTjhVcS03T3dzb2N3MGJNNXV1cTFXMWFCajRMV1hJV3JnN2szWklSYTBXTGpxNTFURGtkSGpkSUpodkJqMHF6RzFDc0E?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE9RTWFtNjNVd1VwOTdJcWI2THA1WkRTc2gzdjVxTzFIVW5wb1M1MzJ6WElOLW9oTFQ0STRaVUpMYzNNdTlEX0h1a3RZYzRyS0ZKYjY5T2tETUcwN0Z0OWV0SlBFcGllTXgwM2c?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE5IRWxvemdfOF8tS3BxZDNWRjVjbHV6Y0NSRDF4b2NoZ0JsLWl5WG52OVJfRDVhd2U3TS1jTS0xcEdvSFJfX3VYVlhvQjBSSlN4UW9sU2Y2LVpTeUdHRl9fTFdFdmtWU3Uya2c?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTFBFX1Z1S0l6SlJCSWtBSjRaMWZneWZ6VFJjNkplSU1vVWhINVBjLTVMRVBCVFRLb3I1a0dWLV83SkpMbGFMTHA0OWVjZ2lOc19oelNnaXhwNG9LQUtxX2lObUk1eEVYNWhScHc?oc=5)
+
+---
 
 ### [討論牆 | 敘利亞血友病男遭警毆打致死 官方逮捕7人誓言追責 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKaW95WVpZMGVmN3pISVF4RzVOR2VkN2pxbnlwMG1RMVJ3dThaVEVaS2tlRllRbTBvTnBJUjZCQlBOV1h2NjhneU5MSUVFN19Ocjk5NUdJUmhwWkZnWkU5clhHenU?oc=5)
 

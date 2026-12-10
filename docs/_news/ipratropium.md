@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。原適應症：慢性阻塞性支氣管炎、支氣管氣喘。; 慢性阻塞性支氣管炎、支氣管氣喘; 慢性阻塞性肺疾、支氣管氣喘; ...。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Ipratropium 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-09
 </div>
 
 ## 相關新聞（50 則）
+
+### [感冒流鼻水是排毒？醫示警4大就醫警訊：不是快好了](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YX0JMcWZYMXk2bXVKSElXNk1YeXVpTW96V2ZzdTh3bnNBNTBYVXhRNk5uTmZDX2ExODhvUGxDekc2d3hOTXc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">會厭炎</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YX0JMcWZYMXk2bXVKSElXNk1YeXVpTW96V2ZzdTh3bnNBNTBYVXhRNk5uTmZDX2ExODhvUGxDekc2d3hOTXc?oc=5)
+
+---
 
 ### [RSV無特效藥 醫揭重症警訊！專家詳解RSV是什麼、常見症狀與影響](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UQ1JFdzdUZ0NNWU5CZFNfcTdCMGJUaGNnakZMWjRvTlRpOEZkbTRXVjIyXzR6aTNmTU9hekVNMUctNU4ta2VUSDlBTDF0cmZhOEE?oc=5)
 
@@ -541,16 +551,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [U Lifestyle](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNTmVfb1ZQMkhHQm1QVnlhMW1fa3ZZZ1h5WVZ4LU43UlBmN2t2SzVhNUxSbU1CQXpUMHNSWUZzQlRjRjFrVUpxRmwyVXJSbWpoV2ZaRjAtWEdNRWpueFM1SXlQOTZYWXBqUGpaTHdabld5UElic2FSM0tFeVZpMWR6LXg0dXFFWFhQZm42c09OOE16TU9rTEtVeThIcmNzaldDWjlmblU5YzRpM1pCclJxSEhyQnZQUXdLRThJTDFHaWVFZWJYVzBGY3NwVkNPUnRUc2hmcVFlR3lBdnBLbFd1R3NNdzREQVpvb2xrM1R2ajBwWS1lc1V5ZDE5MGotWFl4a0EwMDhUc1AtWjcxNmpFRDRTRV9MZWU3dmtzZEhVME5OVy1nSHNPVjM2cjNfYTc0UFR0ZnpNLUFpaU0?oc=5)
-
----
-
-### [安寶醫療發布秋冬健康管理指南 灣仔醫生推薦預防感冒、流感及持續咳嗽建議](https://news.google.com/rss/articles/CBMi4ANBVV95cUxPQjM0YVIzeTZQU3lVbksxekFRWHQ5WVJNMmdXVm1oRDI4eF9ianVrbzhWckxSaWtfWGNPandGV05GQUdwdDRIem9XbFJoV2Ruek1DcnhTMzJWYnVPbVFGZTZEeExhQ1NpQjhjam9QZDVpblk2VUtrNHVzc1hzNi1qV1Y3a3JORXVuTEdRUnBaNy1IVVgtQ2tpb2s2djM3c0N5MFktWGI4UHU4S3dSdl9xcm8yZUxST0hvcEI1RFpCQ19wMU5iMEJudGdCWnRjeUVmTnBSNEFSYnBOQnpDS3VWUzAxRWNfeG5HdURUb0tsWjNvZUR3V1lUcktJTFhsZGZzYWt1TkZTOFZxaDBhMFZVazdsY1JuNjQzUVE5bVVQUmxhT1czVGpSRTJYS1ZEY0w4OUhfN0tTOEZaa0VHVWpKRmlJVlJQUDdaUXJjRW5wMGcwU2g0SUdfTkJpSVZrbE1vU253SFlKQlhqekFDdVBrUDBMbEpnNDZyal9heW5mT2lwbnJ4OWhGdGxHUGhWRTgtdTZiWFlXWGJrQk5MMmc0dlc3M3JEUS10S1V3dGpwUld2dXIwXzJLbTluR0ZQSXRXRWVsX3ExMWg0MUR2NGE4SjIzV3BhWlRxLXV2M3lPSlE?oc=5)
-
-2026-11-23 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [BusinessFocus](https://news.google.com/rss/articles/CBMi4ANBVV95cUxPQjM0YVIzeTZQU3lVbksxekFRWHQ5WVJNMmdXVm1oRDI4eF9ianVrbzhWckxSaWtfWGNPandGV05GQUdwdDRIem9XbFJoV2Ruek1DcnhTMzJWYnVPbVFGZTZEeExhQ1NpQjhjam9QZDVpblk2VUtrNHVzc1hzNi1qV1Y3a3JORXVuTEdRUnBaNy1IVVgtQ2tpb2s2djM3c0N5MFktWGI4UHU4S3dSdl9xcm8yZUxST0hvcEI1RFpCQ19wMU5iMEJudGdCWnRjeUVmTnBSNEFSYnBOQnpDS3VWUzAxRWNfeG5HdURUb0tsWjNvZUR3V1lUcktJTFhsZGZzYWt1TkZTOFZxaDBhMFZVazdsY1JuNjQzUVE5bVVQUmxhT1czVGpSRTJYS1ZEY0w4OUhfN0tTOEZaa0VHVWpKRmlJVlJQUDdaUXJjRW5wMGcwU2g0SUdfTkJpSVZrbE1vU253SFlKQlhqekFDdVBrUDBMbEpnNDZyal9heW5mT2lwbnJ4OWhGdGxHUGhWRTgtdTZiWFlXWGJrQk5MMmc0dlc3M3JEUS10S1V3dGpwUld2dXIwXzJLbTluR0ZQSXRXRWVsX3ExMWg0MUR2NGE4SjIzV3BhWlRxLXV2M3lPSlE?oc=5)
 
 ---
 

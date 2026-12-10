@@ -3,9 +3,9 @@ layout: default
 title: "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "三陰性乳癌 (estrogen-receptor negative breast cancer) 的相關健康新聞報導。1 則新聞、17 個相關藥物。"
+description: "三陰性乳癌 (estrogen-receptor negative breast cancer) 的相關健康新聞報導。2 則新聞、17 個相關藥物。"
 permalink: /news/estrogen-receptor-negative-breast-cancer/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-10
 ---
 
 # 三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="三陰性乳癌 (estrogen-receptor negative breast cancer) 有什麼相關新聞？">
-<strong>三陰性乳癌 (estrogen-receptor negative breast cancer)</strong> 目前有 <strong>1 則</strong>相關新聞報導，17 個相關藥物。
+<strong>三陰性乳癌 (estrogen-receptor negative breast cancer)</strong> 目前有 <strong>2 則</strong>相關新聞報導，17 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [三陰性乳癌術前化療奏效 患者復發風險驟降逾八成](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQmlSbGZIb2pBbVBXdVdtSEFQN1FQbURwNVAzT3MybGJLV0xmc25ZTHBrWDYtUGpzZGlQOTEyUWZodVJKYkdQcXJ2dHE4Sk52R2hnOEdhVXltTWRJNm9CY2VVb1dQRmdoNVFsZFFhNTJvUDB2VHh3bEl2REVrb1RmU0J4bHZmVDVxUlV1TVUzaGh2aXlyd3NxNU82SVZnUXphVXJweVlJV2F5UmdvQXdwb2g1UTV2Rm5LcFJ4Ulc0SWt1WDl0aXNuRDNQU1UxZFdVRXM4X0FOMlNPa2lGSV9QcmdFUXZsQ1ZkQzJ3Mnk4QTh5aWd6cnBLZGZXOE5SSTJXVkJpNVBxRHBXYWVnb21ycGpncWd1OHhFYVRyclRpa3hXOHg3ZFFUZg?oc=5)
+
+2026-12-10
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNQmlSbGZIb2pBbVBXdVdtSEFQN1FQbURwNVAzT3MybGJLV0xmc25ZTHBrWDYtUGpzZGlQOTEyUWZodVJKYkdQcXJ2dHE4Sk52R2hnOEdhVXltTWRJNm9CY2VVb1dQRmdoNVFsZFFhNTJvUDB2VHh3bEl2REVrb1RmU0J4bHZmVDVxUlV1TVUzaGh2aXlyd3NxNU82SVZnUXphVXJweVlJV2F5UmdvQXdwb2g1UTV2Rm5LcFJ4Ulc0SWt1WDl0aXNuRDNQU1UxZFdVRXM4X0FOMlNPa2lGSV9QcmdFUXZsQ1ZkQzJ3Mnk4QTh5aWd6cnBLZGZXOE5SSTJXVkJpNVBxRHBXYWVnb21ycGpncWd1OHhFYVRyclRpa3hXOHg3ZFFUZg?oc=5)
+
+---
 
 ### [治療遇挫想放棄？醫揭轉移性三陰性乳癌兩大關卡](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZRVpDblNraHo3SlMxVUhYem92LV9JYmFkdmwxRVJsazR6Y21vUFdhTEMyTzRwSjM5VktPZE54MGNDT1ZnWVJoam9hV2zSAVJBVV95cUxQYkxoWDB0U25zRDhRWE1vaTQ4Z1VUMDV0akNkNk9EUHhKVjkyV3I5MHZpWFFlR0ZJVTZHV3hTbGZXR2s3VW5PbGl4NTVPN3dKcV93?oc=5)
 

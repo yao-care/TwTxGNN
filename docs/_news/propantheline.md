@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Propantheline 的相關健康新聞報導。原適應症：胃、十二指腸潰瘍、幽門痙攣、胃炎、胃酸過多、結腸痙攣、輸尿道及膀胱痙攣。預測適應症 1 個。"
 permalink: /news/propantheline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Propantheline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Propantheline 有什麼相關新聞？">
-<strong>Propantheline</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Propantheline</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/propantheline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
 
 ### [腹痛、發燒別只當腸胃炎！ 醫提醒當心腸穿孔](https://news.google.com/rss/articles/CBMi2wJBVV95cUxNakhpaGNTSUl2bWFlbTBTUjBydm1KdXZ0S2pELThCckVMTTBLNzQwejBjOG9JQlZZT29tNlZsSGR1Tm5jMWYwNkNPdmRvRXdEY1JPZHJTVU5qb2NJVW5oZjJIRHY3UjNaWHl3akpaNndnRU5vM2c4REdXLXA5UHI3UVRrY2VXa3djUnZyVnR0X0F5Y1BMV0RRRWRJUW16MkUtMFB5eF9xLXlRLXJIc0pFTTJXVlV1aXpkTFNycWRLNTdWZjV1S0czd1ZKcXh2SFNuZjRHTVM3RU53UWtjRi1PRWpPQUNaUXJ3X1pKN2pJd012Tm16eVp4NzNWV0dKLXc4S1BFVWV5RDVvWTAyVGR6ZDBiMHlsMDZrVlVhdkxXQzc3U1JMWWUxcjZzYmVodlhUOUFNRlR1ZmFNQ3RhdldxY2NGNXkzOXVDWEduSk5CY3lKLW9tMUdmQk9hOA?oc=5)
 
@@ -63,7 +63,17 @@ last_modified_at: 2026-12-09
 
 <span class="news-basis">對應：「腸躁症」→ 預測適應症「腸躁症 (irritable bowel syndrome)」（L2）</span>
 
-來源: [Facebook](https://news.google.com/rss/articles/CBMi0ANBVV95cUxNTk1iN2daR0ZQMHd1bV82NzFJdE1iRDg3TFpZSWlCSW1WRlhTM1BoZjFCdEIyOU4zOUZnMzV5NlE3cU1TNjRra1BfWEt3WmhGbnZwTURGWVo1cjhmVEZFTXcxUEVNQlFZN2RMU1lpdGxFZ1htOHlUN1lJRmVVbDlHZjZRc2pnaUlxRk9OS3dETF80RklhRmVCYndhSG9fV3MtYWVkYWpocE5LMnRVbDh3R0tIOXd1YWtVVUpWdldFQVBJaTFyclJJODY1RWwycVhXMzVaNzl5ZTBVYjVLSF9iZGtONm1yQk1KRWRlTGNoMjd3SHpoWmU0dzRBYTFSVDBNV2NFUXNRT2p6dzRpTnFtWDlseWFlWHJzamM1NzZSREwxa0RXQjFIUGhaYW5oejU3Z0FQV2ZNMG5GNTVfSFNWSU45dGpycTdhM2g1bzU1d25ablVWSFdJejhtZF8zVVU2LUI3eDRJQzJSVFVrRW1WS2g4VDc5cmEzZjM1RHFDdzQxQ2xJb1dvVlZpVEt0NHFtTVNSeWVKMldlWjZvRzR0ZEN6N2doYURvWHlpYTZ2Y3ZKR3VCamI2M1QxOG9lbUt2SjdobFpDSmJCUXJ6OF9PQw?oc=5) · [Facebook](https://news.google.com/rss/articles/CBMi0ANBVV95cUxNOVdzQnVQcTFGUVVUc0N1R2JXOVdOUmhxYTdqclIxd0FRS05RRDN0aTc3aUJBcU5nTDJFaXdWcFRfM09xNG1KUmROWmtfZFRFVkREQ1JnYkluZW5rNXA1M1VCaXNBamhkWUI5MmJYMERBUDN6NnhXVTI4YVFpUXJEbmwwYmxNeEtaOHo3TDRiWF9TNFJuejRZa2pyM3Jrc0w4eHhjR1JFektDT3o5VnNXNFd6Wi10RU5za3lsT0RtdXlxRWtMT285QjMyZWNPSF9OdXVMZGs3d01MYmJNWktlS3Z0OFp5RndKVGhsdkJBQVpzNERJMWh6WVZVVUd2Ni1Vb2NRS3l0TEVMQzNhWEYzUkxjSE1OWVEycE1NNkhDa1U1STNPOVlac01mWGJkckhMUy1lMWU5eV91V2VFNUNBUkdYWkZRYVVqUDZsMUo4Z0xHSmtrY1pPSWhqTDNWZG1xRF8tOTdhR2NPYnpuanhFaTVDSlpmY214cEdvUndkYTRGRE5sT0tDZVV4andRWGVIaUV0Q1hYd094LVlMQ000X3FzNlpocmFpV0hfYVVKRjhjZ2dMZ1JscnpmOWhVTzlpRnRPSldsZjhpRTNzRENiMw?oc=5)
+來源: [Facebook](https://news.google.com/rss/articles/CBMi0ANBVV95cUxNTk1iN2daR0ZQMHd1bV82NzFJdE1iRDg3TFpZSWlCSW1WRlhTM1BoZjFCdEIyOU4zOUZnMzV5NlE3cU1TNjRra1BfWEt3WmhGbnZwTURGWVo1cjhmVEZFTXcxUEVNQlFZN2RMU1lpdGxFZ1htOHlUN1lJRmVVbDlHZjZRc2pnaUlxRk9OS3dETF80RklhRmVCYndhSG9fV3MtYWVkYWpocE5LMnRVbDh3R0tIOXd1YWtVVUpWdldFQVBJaTFyclJJODY1RWwycVhXMzVaNzl5ZTBVYjVLSF9iZGtONm1yQk1KRWRlTGNoMjd3SHpoWmU0dzRBYTFSVDBNV2NFUXNRT2p6dzRpTnFtWDlseWFlWHJzamM1NzZSREwxa0RXQjFIUGhaYW5oejU3Z0FQV2ZNMG5GNTVfSFNWSU45dGpycTdhM2g1bzU1d25ablVWSFdJejhtZF8zVVU2LUI3eDRJQzJSVFVrRW1WS2g4VDc5cmEzZjM1RHFDdzQxQ2xJb1dvVlZpVEt0NHFtTVNSeWVKMldlWjZvRzR0ZEN6N2doYURvWHlpYTZ2Y3ZKR3VCamI2M1QxOG9lbUt2SjdobFpDSmJCUXJ6OF9PQw?oc=5)
+
+---
+
+### [以為腸躁症…34歲男「拉稀便一年」竟罹大腸癌 醫揭5警訊快檢查 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMicEFVX3lxTFBpR2p5RFdKQ0wxVkFsekFibk1VNHJqekZtQzlwajAzUkY5MXpCZUgtbVBydWlNZ2FjMDZ3aVc4N2dzVnBTNURjRk5ZUnlUMVNZVXFUUl9Md0lmUXE2Z3cyYlpfZUEzYTRjSThZSG9kU0c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「腸躁症」→ 預測適應症「腸躁症 (irritable bowel syndrome)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMicEFVX3lxTFBpR2p5RFdKQ0wxVkFsekFibk1VNHJqekZtQzlwajAzUkY5MXpCZUgtbVBydWlNZ2FjMDZ3aVc4N2dzVnBTNURjRk5ZUnlUMVNZVXFUUl9Md0lmUXE2Z3cyYlpfZUEzYTRjSThZSG9kU0c?oc=5)
 
 ---
 

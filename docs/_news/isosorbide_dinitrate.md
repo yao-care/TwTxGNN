@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -44,6 +44,46 @@ last_modified_at: 2026-12-09
 </div>
 
 ## 相關新聞（50 則）
+
+### [預防心血管疾病 歐盟加強心臟健康檢查](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hNTlkNFF4T2tGN2hFVTA0NzhNUGlrVWNwWFlYN3ZFWXdwMEM1dm9LWkRKNzd6cEV1ek1ia2YtOW92dnlFU1ZwM2ZiSnA3bzVxXzFsWUE1UWsxVC1fbDNGTtIBZkFVX3lxTE5QZ0tjUUVQZ1lrQ3BfXzQ2RUs3SXVBdHJsX3hXbEhiMXg5eGw1TDQ1X2MxTjV1MUJ2ZzU2c3ZHbVVtcDVDNXlxdkxqbHVwOVlBQUxjV3ZYczBwZnlJVXlkckNlR2FFZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hNTlkNFF4T2tGN2hFVTA0NzhNUGlrVWNwWFlYN3ZFWXdwMEM1dm9LWkRKNzd6cEV1ek1ia2YtOW92dnlFU1ZwM2ZiSnA3bzVxXzFsWUE1UWsxVC1fbDNGTtIBZkFVX3lxTE5QZ0tjUUVQZ1lrQ3BfXzQ2RUs3SXVBdHJsX3hXbEhiMXg5eGw1TDQ1X2MxTjV1MUJ2ZzU2c3ZHbVVtcDVDNXlxdkxqbHVwOVlBQUxjV3ZYczBwZnlJVXlkckNlR2FFZw?oc=5)
+
+---
+
+### [冬天便秘恐傷心血管？ 醫提醒3類人：排便別憋氣硬擠](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNE5oTnQtVWF1Y2N1ZVdHYi11UGJuZVYzRDNkTVN3ejlrYVBHU1hkR3N4bVlobEZNTFZUYnVWYm5rWFhoR1VGU3dqb29WR2NL?oc=5)
+
+2026-12-09 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNE5oTnQtVWF1Y2N1ZVdHYi11UGJuZVYzRDNkTVN3ejlrYVBHU1hkR3N4bVlobEZNTFZUYnVWYm5rWFhoR1VGU3dqb29WR2NL?oc=5)
+
+---
+
+### [天氣熱死人？醫師：氣溫過高容易引發心血管疾病| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tV25BT0x5MWc5V29RX0t0RWkxTDBfMXN5RDRmLTNJdzRleXhUS3NyQTlBeS1VVWN0cDFWamhXQjEzcUItdnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tV25BT0x5MWc5V29RX0t0RWkxTDBfMXN5RDRmLTNJdzRleXhUS3NyQTlBeS1VVWN0cDFWamhXQjEzcUItdnc?oc=5)
+
+---
+
+### [研究：能量飲食影響心血管 45%為年輕人](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80OVBna3I5bHdTVW5TUXNDM2lNTjQ0U3d2TExzbVNNRVdFaHVKbzdwcnZKOTR3MF9zaUlWeW9XY256LTN6bGItMEp3M0NnemthNWpsSElnWEI0SEszc01qRklLVjhNaVHSAWdBVV95cUxPNDlQZ2tyOWx3U1VuU1FzQzNpTU40NFN3dkxMc21TTUVXRWh1Sm83cHJ2Sjk0dzBfc2lJVnlvV2Nuei0zemxiLTBKdzNDZ3prYTVqbEhJZ1hCNEhLM3NNakZJS1Y4TWlR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80OVBna3I5bHdTVW5TUXNDM2lNTjQ0U3d2TExzbVNNRVdFaHVKbzdwcnZKOTR3MF9zaUlWeW9XY256LTN6bGItMEp3M0NnemthNWpsSElnWEI0SEszc01qRklLVjhNaVHSAWdBVV95cUxPNDlQZ2tyOWx3U1VuU1FzQzNpTU40NFN3dkxMc21TTUVXRWh1Sm83cHJ2Sjk0dzBfc2lJVnlvV2Nuei0zemxiLTBKdzNDZ3prYTVqbEhJZ1hCNEhLM3NNakZJS1Y4TWlR?oc=5)
+
+---
 
 ### [小蠻從掉髮危機到髮量逆襲！公開「養髮豆漿」食譜，每天1杯養回濃密秀髮！](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fM0xjS0NpZFpMcFJKOFZEdFF0TFFvNlhJREVRLWpROC0xS0hvaG15b2tMTXJRMkd5YXpRWXk4eXpydUlFbHRGTzF2R3FrS3M?oc=5)
 
@@ -85,16 +125,6 @@ last_modified_at: 2026-12-09
 
 ---
 
-### [耳垂出現斜向皺褶是心臟病警訊？醫揭6種易忽略心血管疾病徵兆](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZjFZdFI0UUFKa0RUSDRpbThVazVFX0ZmT2o2TnM3eDI1bUM1QVpPSE40c1ZmdC00SUsyZHdXUHBPOHFVRmtvak9qRGwzaHBpZ3RuZTFJbWRXNTB00gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZjFZdFI0UUFKa0RUSDRpbThVazVFX0ZmT2o2TnM3eDI1bUM1QVpPSE40c1ZmdC00SUsyZHdXUHBPOHFVRmtvak9qRGwzaHBpZ3RuZTFJbWRXNTB00gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
-
----
-
 ### [耳垂出現斜向皺褶是心臟病警訊？醫揭6種易忽略心血管疾病徵兆](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bGk1ei1ldFF1VFhWLTZFeDVCUGJBR3haZ01SdWsyQWEwcHZxdU9EWGZjb09pREpLRHBzeHg5Vi16ZHJtNWN5TkxjZGoxYW4tOXAxaHh6czNMV3YwR21DeGVR0gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
 
 2026-12-07 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟病</span>
@@ -102,6 +132,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84bGk1ei1ldFF1VFhWLTZFeDVCUGJBR3haZ01SdWsyQWEwcHZxdU9EWGZjb09pREpLRHBzeHg5Vi16ZHJtNWN5TkxjZGoxYW4tOXAxaHh6czNMV3YwR21DeGVR0gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
+
+---
+
+### [耳垂出現斜向皺褶是心臟病警訊？醫揭6種易忽略心血管疾病徵兆](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZjFZdFI0UUFKa0RUSDRpbThVazVFX0ZmT2o2TnM3eDI1bUM1QVpPSE40c1ZmdC00SUsyZHdXUHBPOHFVRmtvak9qRGwzaHBpZ3RuZTFJbWRXNTB00gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZjFZdFI0UUFKa0RUSDRpbThVazVFX0ZmT2o2TnM3eDI1bUM1QVpPSE40c1ZmdC00SUsyZHdXUHBPOHFVRmtvak9qRGwzaHBpZ3RuZTFJbWRXNTB00gFiQVVfeXFMTzhsaTV6LWV0UXVUWFYtNkV4NUJQYkFHeFpnTVJ1azJBYTBwdnF1T0RYZmNvT2lESktEcHN4eDlWLXpkcm01Y3lOTGNkajFhbi05cDFoeHpzM0xXdjBHbUN4ZVE?oc=5)
 
 ---
 
@@ -502,46 +542,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dTdqdGlHR1UteDVBOTF2VzFNM3JlUmFWLUhCU1NnN3hBWGwxUXdMel81N2pWMFJINEJlSHhyRHF1TTlDSjdLb0Uwa215akdjMjFYZVhtYTY?oc=5)
-
----
-
-### [健康網》減重成功卻掉髮一大把！ 醫揭毛囊提前休息原因](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIRWhCRllEaWpqUzBPUnlYWjZOQWJhN2Zjal95ZGNTYlZQdjZkTXMtR1Rlbk93X1BzRzJnWWFvZ19TNXZlb3dNWWdKcVQ5cjlRcngwcElIOXd5R05Qc1BodnlyZTE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIRWhCRllEaWpqUzBPUnlYWjZOQWJhN2Zjal95ZGNTYlZQdjZkTXMtR1Rlbk93X1BzRzJnWWFvZ19TNXZlb3dNWWdKcVQ5cjlRcngwcElIOXd5R05Qc1BodnlyZTE?oc=5)
-
----
-
-### [健康網》心血管病友該少碳水？醫：吃進什麼更重要](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oUUVfcHRzc0VjeFdVMjV1QkFDV05NdnpvTC1VNksxT01FTjFPQ19fU2FBaG5TUnhaWW5ydjZHTEZEUFJvVXNFSC1JaWk1QTFTNXJOSW5nWWFoTE1EU2NoWXhsd3U?oc=5)
-
-2026-11-25 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oUUVfcHRzc0VjeFdVMjV1QkFDV05NdnpvTC1VNksxT01FTjFPQ19fU2FBaG5TUnhaWW5ydjZHTEZEUFJvVXNFSC1JaWk1QTFTNXJOSW5nWWFoTE1EU2NoWXhsd3U?oc=5)
-
----
-
-### [降血糖｜美國最新研究證開一件電器瞓覺起身早餐血糖大降17% 遠離糖尿病中風癌症心血管疾病- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMiigVBVV95cUxQcWVZRDAwMWxCZ1EzYUZ3aUVYUnFOSXd1WVg0dy00TjNXb09Eb0c3TzdJUDRPOTlGY3dzeHQxQTV0NHVyRUxZalVueHlpZ2oxSEtNSGtFYmNkeGZlZlZLTVNmb0xrU2NFM3MtRHJscjdVT3dUTHRiNXVmZzVfdncweWtUQ3k1TUVVSEh5UFdLTEYxUVNCd1BoQlp4c3J3VnltQWZBRGJ5M1c5UnVLajJsR3pLLXJnaDJaeU9qWUszWVBrQXFmNkxKUjZnR3gxajZLdUp1M2lOTElScjVZZU15RW4ybkhTa01tY3c5ZEl2Q3E4UEtvR2h2N21rcTFtcE51R3VSeEZzcy00elpISjRZT2F2LVVBTEZqcTVJVFo0YUtEbXVjb3ppUjVRcFd0dXBiSUc5Z0lvNTA2UVdqOU9lNkFxa1FjOFJKQzlHbmVycllnV2t5bEFteEdvRzU0LXhYMGdUWGZMM2RTUHRPQWZPeUtOSi1fR2c3SDlnUVlXX2d4WG5vSGNlcFhycUVlX0ZXSjgzQnZmanpYX1RQakRhZGdud3dDaW03Qm92V1ZKeS1VV1FSLVRYRkd3VnY2TW1TWlI2Nm1mSkVvbk90ZGxXcEl0RVh4emJhb0pmYUFzR21OVmsxNmptTmxERkRYNnZKd3BWSVdrdWFUV2pudTlCaW9QaUpiX0NpM2VkVWZObjM5TVV4VVJzQkYtRlduRHBQelpLUFdvQjhhUUlVNlVFX0ZUWExSU1VVbkk4MEtJVUQyM3E1NzhTdThpSnc4Mnc2THZvVEFPYVVyQnhvUVBXeHIzeHpzQ2RGcXowNGRrMmtIaFo0N2pYR3czQUlwQ0FNUmZ4bjVKQzVfUQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">心血管疾病</span>
-
-<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [myTV SUPER](https://news.google.com/rss/articles/CBMiigVBVV95cUxQcWVZRDAwMWxCZ1EzYUZ3aUVYUnFOSXd1WVg0dy00TjNXb09Eb0c3TzdJUDRPOTlGY3dzeHQxQTV0NHVyRUxZalVueHlpZ2oxSEtNSGtFYmNkeGZlZlZLTVNmb0xrU2NFM3MtRHJscjdVT3dUTHRiNXVmZzVfdncweWtUQ3k1TUVVSEh5UFdLTEYxUVNCd1BoQlp4c3J3VnltQWZBRGJ5M1c5UnVLajJsR3pLLXJnaDJaeU9qWUszWVBrQXFmNkxKUjZnR3gxajZLdUp1M2lOTElScjVZZU15RW4ybkhTa01tY3c5ZEl2Q3E4UEtvR2h2N21rcTFtcE51R3VSeEZzcy00elpISjRZT2F2LVVBTEZqcTVJVFo0YUtEbXVjb3ppUjVRcFd0dXBiSUc5Z0lvNTA2UVdqOU9lNkFxa1FjOFJKQzlHbmVycllnV2t5bEFteEdvRzU0LXhYMGdUWGZMM2RTUHRPQWZPeUtOSi1fR2c3SDlnUVlXX2d4WG5vSGNlcFhycUVlX0ZXSjgzQnZmanpYX1RQakRhZGdud3dDaW03Qm92V1ZKeS1VV1FSLVRYRkd3VnY2TW1TWlI2Nm1mSkVvbk90ZGxXcEl0RVh4emJhb0pmYUFzR21OVmsxNmptTmxERkRYNnZKd3BWSVdrdWFUV2pudTlCaW9QaUpiX0NpM2VkVWZObjM5TVV4VVJzQkYtRlduRHBQelpLUFdvQjhhUUlVNlVFX0ZUWExSU1VVbkk4MEtJVUQyM3E1NzhTdThpSnc4Mnc2THZvVEFPYVVyQnhvUVBXeHIzeHpzQ2RGcXowNGRrMmtIaFo0N2pYR3czQUlwQ0FNUmZ4bjVKQzVfUQ?oc=5)
-
----
-
-### [別只看每天睡多久！ 研究揭睡眠落差「這分鐘數」心血管風險增24％](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pRXFUVzctM25sZzBKTW9xR1dBeldvcGhSdnRfazFOcDhvQm9RMDIzd0Vic0RERW4zWmNZUEM3WUxuZHRZWl8yRlp0QU5weFpNZlQ5WlZsWTB4RVAzLU5qR05LU1U?oc=5)
-
-2026-11-23 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pRXFUVzctM25sZzBKTW9xR1dBeldvcGhSdnRfazFOcDhvQm9RMDIzd0Vic0RERW4zWmNZUEM3WUxuZHRZWl8yRlp0QU5weFpNZlQ5WlZsWTB4RVAzLU5qR05LU1U?oc=5)
 
 ---
 

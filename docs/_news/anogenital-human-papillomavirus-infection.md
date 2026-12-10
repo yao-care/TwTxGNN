@@ -3,9 +3,9 @@ layout: default
 title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。11 則新聞、1 個相關藥物。"
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。17 則新聞、1 個相關藥物。"
 permalink: /news/anogenital-human-papillomavirus-infection/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-10
 ---
 
 # 菜花 (anogenital human papillomavirus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
-<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>11 則</strong>相關新聞報導，1 個相關藥物。
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>17 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,57 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（17 則）
+
+### [【醫驚揭「肛門跟嘴巴蠻像」！難怪都長菜花 2病恐同時找上門】
+小心喔  （#嘴邊肉）](https://news.google.com/rss/articles/CBMiygNBVV95cUxQTUdzNFhlRFpNMGJvWVVxU1FrQWtrV3NLZUg5Sy1jeDZsRUR3VjR6N1o3OGdXX2h2N1AxT2lYSGV6cUdYWDVSeG01ZHNQS0ZLU0l3UHlhU3p2eWo2MWlUeUJVaGhDeGlZbzR6TjBEbEJVR2pkWi1kWnNsQkkzbVhrYm1ZX2djTkJRZzhDWVBPZlo3UlVEVkhDWUl2YXVybzFDSERBeXFZc2tQSzAtejRVc2FfZjFTVHcwQjZjSVNVSEc0b2w2cnJzazJsdlhDTF9YUndaaUl6LTAtbWZxazFLcXpGSXZ1Q2h0T0lpQ1RMZ2JEZEdOVk9feDlycWFWczJWYlhsSmthdEpraml5V3gxUklrUXpKNV8wYmVyNFhtbU9GZEJQMG9JZG1rMlBEQnVnQzAwM1hWYlI1dzRMbEZtNmJhWlVJMkRvb0xHQ1pFbWdxLWs1dnNaUzBOaFVYSEZxd0lSWVFuZzdRLUl0OFZSem5pOURsODYzc0s1cXlkRDlxdFVZbFdnNWZWUURxOEpFYUdDMFR3cnVzZm5rdlBEM0w0RDhjaThzNVJ1UlFoVTd2OHpHMFdPTUhrWkFCTm0tY3BpRE82QTVHUQ?oc=5)
+
+2026-12-10
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMiygNBVV95cUxQTUdzNFhlRFpNMGJvWVVxU1FrQWtrV3NLZUg5Sy1jeDZsRUR3VjR6N1o3OGdXX2h2N1AxT2lYSGV6cUdYWDVSeG01ZHNQS0ZLU0l3UHlhU3p2eWo2MWlUeUJVaGhDeGlZbzR6TjBEbEJVR2pkWi1kWnNsQkkzbVhrYm1ZX2djTkJRZzhDWVBPZlo3UlVEVkhDWUl2YXVybzFDSERBeXFZc2tQSzAtejRVc2FfZjFTVHcwQjZjSVNVSEc0b2w2cnJzazJsdlhDTF9YUndaaUl6LTAtbWZxazFLcXpGSXZ1Q2h0T0lpQ1RMZ2JEZEdOVk9feDlycWFWczJWYlhsSmthdEpraml5V3gxUklrUXpKNV8wYmVyNFhtbU9GZEJQMG9JZG1rMlBEQnVnQzAwM1hWYlI1dzRMbEZtNmJhWlVJMkRvb0xHQ1pFbWdxLWs1dnNaUzBOaFVYSEZxd0lSWVFuZzdRLUl0OFZSem5pOURsODYzc0s1cXlkRDlxdFVZbFdnNWZWUURxOEpFYUdDMFR3cnVzZm5rdlBEM0w0RDhjaThzNVJ1UlFoVTd2OHpHMFdPTUhrWkFCTm0tY3BpRE82QTVHUQ?oc=5)
+
+---
+
+### [「肛門跟嘴唇皮膚同一種」是真的？醫驚揭「超像」：都會長菜花](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Rd1JKQ29xWUtlN2YtVFE0bTR2Q19jM1pqZ1ZjUk9QZ1VNWDB1eUloaTFBNjhWWkI1VlV3cGRLTGs5cFUxMzNJLWF5ZDZybll0ZFlWYjF0QVhaTTZucFhLSQ?oc=5)
+
+2026-12-10
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Rd1JKQ29xWUtlN2YtVFE0bTR2Q19jM1pqZ1ZjUk9QZ1VNWDB1eUloaTFBNjhWWkI1VlV3cGRLTGs5cFUxMzNJLWF5ZDZybll0ZFlWYjF0QVhaTTZucFhLSQ?oc=5)
+
+---
+
+### [醫驚揭「肛門跟嘴巴蠻像」！難怪都長菜花　2病恐同時找上門](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VdS1OR1B0T05nUjdpRDZfc2hGZUpiNUVDMkZiUFRuU241NlVkMzI2TllLYnJfN1IxZGc0aGFoUThJUEdSSU5sWldTMXk2MHZH0gFPQVVfeXFMTTgzc2pHQ2t6Tm9rYjNreGNnZ3JEbmFlc2hQa2FtRWlabE9ienFHdVQ0bFg2QTNWbmVORnd5bVozTmNSMjBVdUFRUU12Sl83UQ?oc=5)
+
+2026-12-09
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VdS1OR1B0T05nUjdpRDZfc2hGZUpiNUVDMkZiUFRuU241NlVkMzI2TllLYnJfN1IxZGc0aGFoUThJUEdSSU5sWldTMXk2MHZH0gFPQVVfeXFMTTgzc2pHQ2t6Tm9rYjNreGNnZ3JEbmFlc2hQa2FtRWlabE9ienFHdVQ0bFg2QTNWbmVORnd5bVozTmNSMjBVdUFRUU12Sl83UQ?oc=5)
+
+---
+
+### [私密處長「白色小凸起」以為染菜花？醫揭關鍵差異　這動作千萬別做 | 生活 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YVjV1YU1YYi1EblFIYzAwVGFXeHNZNExBdzF4UDA5SkVoeGw1TE03enFGLWRSVmZGd0hEaWFYc2d1VzJUTFNBQ2hpeUZKazjSAVRBVV95cUxNYlNVWGp1UU5md3U1MW15anNRWjAwTWhJYkd3c0lKbkk2VWsydExBc3hTdUNpS0JuRkZLVEQ5bk1nUkctREs3X3VYWkZaQ19XaGw4OXQ?oc=5)
+
+2026-12-09
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YVjV1YU1YYi1EblFIYzAwVGFXeHNZNExBdzF4UDA5SkVoeGw1TE03enFGLWRSVmZGd0hEaWFYc2d1VzJUTFNBQ2hpeUZKazjSAVRBVV95cUxNYlNVWGp1UU5md3U1MW15anNRWjAwTWhJYkd3c0lKbkk2VWsydExBc3hTdUNpS0JuRkZLVEQ5bk1nUkctREs3X3VYWkZaQ19XaGw4OXQ?oc=5)
+
+---
+
+### [【下體冒「白色小珍珠」不是菜花！醫警告千萬別摳 病毒恐擴散】
+（#大表哥）](https://news.google.com/rss/articles/CBMirgNBVV95cUxQbU9XSVREOFRzWk9PS2dNa3Q1TlhYM1ZrRnQ5MU5GRENSTXRrZWhmcVlJeDIwaXhVMXR3aHAwSXZ4bHFPT2dPN2FwSEViUHBVaVd5SldEVy14Q2tNOC1WSWRKU0RmSkRpREVTVzlGNUpjajBmMnBabEt1anJrZkhPTDdNWEwzMmlVTmtONEh2TWNFRzBkOUs2bUQwVkQ4TUlhRlY2LTRLTWhkR01mOVh3bmpscmJCcEFpVjNybDMzcFRXNHRTV01Zak5USGcwU1JwYnhhSndiZWN2ck9ISlI0M2xnbEpmUVNRb0lCamhNZDFJNkV5b3h1ODU3X1EtcEQyeXlwb3lLUHMzSHcxa05FeDVvZjV4eE1PYVNxWmd3SmVrSFk5UFFTVlpWZkxsdGtWWDcxaWphblhxdm1yRWRRVHdTWFlVNmtoWFNsaG13cnRjRGx4OFliX2ZsemdPcDlubjg2NTFCX2FyQUVwTzd5Q0twZWtOS0JaVXVyZExqYVRzNUVvcWd3YmFCMHdIRHJVbG9lUTdSV2gxQU1reFZOR3RKb2VmeE1YcWJMVmVR?oc=5)
+
+2026-12-09
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMirgNBVV95cUxQbU9XSVREOFRzWk9PS2dNa3Q1TlhYM1ZrRnQ5MU5GRENSTXRrZWhmcVlJeDIwaXhVMXR3aHAwSXZ4bHFPT2dPN2FwSEViUHBVaVd5SldEVy14Q2tNOC1WSWRKU0RmSkRpREVTVzlGNUpjajBmMnBabEt1anJrZkhPTDdNWEwzMmlVTmtONEh2TWNFRzBkOUs2bUQwVkQ4TUlhRlY2LTRLTWhkR01mOVh3bmpscmJCcEFpVjNybDMzcFRXNHRTV01Zak5USGcwU1JwYnhhSndiZWN2ck9ISlI0M2xnbEpmUVNRb0lCamhNZDFJNkV5b3h1ODU3X1EtcEQyeXlwb3lLUHMzSHcxa05FeDVvZjV4eE1PYVNxWmd3SmVrSFk5UFFTVlpWZkxsdGtWWDcxaWphblhxdm1yRWRRVHdTWFlVNmtoWFNsaG13cnRjRGx4OFliX2ZsemdPcDlubjg2NTFCX2FyQUVwTzd5Q0twZWtOS0JaVXVyZExqYVRzNUVvcWd3YmFCMHdIRHJVbG9lUTdSV2gxQU1reFZOR3RKb2VmeE1YcWJMVmVR?oc=5) · [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96WEh6RWYzYTBHLThWdFNMLUlLZGMzN0k4VFQxUGtFNzU4SnhaZ2d0bXNtdEhvVXlZNS1zejV1VzYyeW1iNm11WFBvSWJnN2N40gFPQVVfeXFMT1QzdzJYcndoenFsZEIzSU54ZkEtckJ2ZFcwX2t3cmw3aFhMdEtvcWR4NVMzbkR6elF4RDNJdFlqMmxELVpaT1JLc1ViRV9QWQ?oc=5)
+
+---
+
+### [菜花朵朵開！小鮮肉破處一夜戰三回全程戴套竟中鏢| 生活](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBhMkE3ZzFvRlhWOHJET1pMWmQ0cUZTNm56bWxzQnF5X3VTcEo5ZUk2QkJTSTM3dG1GQXR1U01mbTR3a05NUDJV?oc=5)
+
+2026-12-07
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBhMkE3ZzFvRlhWOHJET1pMWmQ0cUZTNm56bWxzQnF5X3VTcEo5ZUk2QkJTSTM3dG1GQXR1U01mbTR3a05NUDJV?oc=5)
+
+---
 
 ### [【男大生喉嚨冒肉芽！摳掉又長竟是「菜花親戚」驚：手都沒牽過】
 仔細照鏡子一看才發現 ...  （#豬頭皮）](https://news.google.com/rss/articles/CBMipgRBVV95cUxNOVQ0MzNudGwxNXZqSlMzLTRCSVJPUzU3b0Ntc1A3MnlKRVZ2YkJsOE9nYnFrWU44TVRaTkx0Y3NDT1ZUMjBrUHJaeFpTNkdablpoRG1LMmZxa3kxekFVUWlQY2lHTlhxRUJkejJZcXU3NXNZaWlORzFxZEQ5VFVZbkx2T2ZFZ3dtaDhkeF9sdXNYV2FfdFB2NHo5U0w4SHZOSHpsbkFkQlRWTXo0b1pRZzFIQWRKSW5jdnlGVlh4ODU1d3JpTWR4TEtqeFdPZ1JycXlyQTNlUDM1Yzd3UlFJcDdoOGNvSjhqMzlLVlhGNmY0Rk1qY0I4SzNHYU5hNm1FaWdyQUpRcndSVmJfZWNDRDdYMmppTlBwZ1dQc0ExNGppbm04X0tVQlpyczJVQjg0SlprRGEyWTlRY2NMVGVjeFZRY29KamlUdXZjTExUNDdUMlNvUnVaQkQtN05ObXJNVGM2VllTbGRDUjIzelNTdkdaRHVrd1AtRmxLTUFzTGhLY0FiTjJJQUlLakI4bmU5VTVKSVdCT1I2VEpUMFQ1UDlLN0pYa3FDNUN0TldkZU85QUl4ZXJJUHVESHNiMURnMmkwWWVtX0NuWFE2YU92MmZOYTlGV1RkVXhFazJLc3lJN3RxNHZ5MGpvaHkxSnUzVHZPVTZZR2d5REJfdmpvdmtLbEtKTG5mcWx6S1dVRGJvT2NPcVNzY3FDRGNFNm1LdnNOR0t3?oc=5)

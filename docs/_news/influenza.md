@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # 流感 (influenza) 相關新聞
@@ -40,11 +40,27 @@ last_modified_at: 2026-12-09
 
 ## 相關新聞（50 則）
 
+### [假期前流感疫情升溫：喬州居民應注意哪些事項？](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pSW82cU1rMGNPTnUzZU9TV09EZjc1QmpUVlVKblhMYlh1MHY3Nm9sTGtPdnM3Y2J3eGtYWjBfVWNhYXBiTFp4UXNHZGRsNUpVdkQ2RFVJYk90dHllYXViQWNR0gFnQVVfeXFMTmlzQ0E0Z0REWjJMVm9fbGtPTzc1bFN3OEpYOWtXLS1OTS1ZUTNMOHRvd0hjX2VwYmRhYzJ6TXRXMVUyX3plZnhPdHVFMEdJV2E4cVRhZzRKV1g5Nm5CMmhIM1F6YVhKaw?oc=5)
+
+2026-12-10
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pSW82cU1rMGNPTnUzZU9TV09EZjc1QmpUVlVKblhMYlh1MHY3Nm9sTGtPdnM3Y2J3eGtYWjBfVWNhYXBiTFp4UXNHZGRsNUpVdkQ2RFVJYk90dHllYXViQWNR0gFnQVVfeXFMTmlzQ0E0Z0REWjJMVm9fbGtPTzc1bFN3OEpYOWtXLS1OTS1ZUTNMOHRvd0hjX2VwYmRhYzJ6TXRXMVUyX3plZnhPdHVFMEdJV2E4cVRhZzRKV1g5Nm5CMmhIM1F6YVhKaw?oc=5)
+
+---
+
 ### [慢性病、癌友更要打流感疫苗！醫指益處及影響，各族群疫苗打法一次看](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ReWV1a0dhVTZhaDVfY1hMQUIxQTF4bUdXdGI5SWNrbktJVFpUcURUeFVRek9ERGt4Ykhfc291emtvbC1TVW1LM2VMUnQwcGdHUHc?oc=5)
 
 2026-12-09
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ReWV1a0dhVTZhaDVfY1hMQUIxQTF4bUdXdGI5SWNrbktJVFpUcURUeFVRek9ERGt4Ykhfc291emtvbC1TVW1LM2VMUnQwcGdHUHc?oc=5)
+
+---
+
+### [北上注意｜內地流感進入高發期 醫生提醒留意「一繞二痛三乏力」 - Now 新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9XdDNRZWZzNzZ4aXY3YUN6Z19fVEduYy1VbDB2ODF5RFd1U3RwcFoxc0JXa2FwbHFaYzBjTDQ4S0RUUEMtcEF4N3pZU3M0b3hjbjRqSDVLSkgyZUh3bHB4emUzUEIxaXVURE1rTg?oc=5)
+
+2026-12-09
+
+來源: [Now 新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9XdDNRZWZzNzZ4aXY3YUN6Z19fVEduYy1VbDB2ODF5RFd1U3RwcFoxc0JXa2FwbHFaYzBjTDQ4S0RUUEMtcEF4N3pZU3M0b3hjbjRqSDVLSkgyZUh3bHB4emUzUEIxaXVURE1rTg?oc=5)
 
 ---
 
@@ -69,6 +85,14 @@ last_modified_at: 2026-12-09
 2026-12-09
 
 來源: [Now 新聞](https://news.google.com/rss/articles/CBMidkFVX3lxTFBISDJqLUVkd051djlDbEJhWkVMY2xCdWN2UTlSTkZWakJ5OUJrbHluQkRTRTkwS29TVDJfellId3ZvUENsS08zOGhkT0NVQkp2T2s5QVZrdWgxSmlSdW10YWdSeGFBbzNvV1VQY3BxeFp3RFNnamc?oc=5)
+
+---
+
+### [打流感疫苗能防失智？逾億人醫學研究曝顯著關聯](https://news.google.com/rss/articles/CBMiowJBVV95cUxObFFRSjJXLTZGSjBiaTk5TERvSDZIbEstaDd3bGwyLVBtdHREZmFiOHF1aTZENGthdlVabmVackMzQTcyRkk2Sk04TUo0SmNBdl8tcTg5OFRyZkcwMU4xUm5ncVRyb2JXUzdXbnloUEppN19zRjNZcjBkVDZrWnFhWmFZVFNFaHpBcXpNa3F5RUw4dFluOWdDWUdzSHBKdlBUaXNKekJqdENFYjhQejZfWVZINWozV3FxdnRtVlhINEpLRUlSVTM0TzJvRGRRWjg3WU5ZeEtpWXBJTFVrdW5FSVlDTlZ1d2ZWcnY2MFVINXVPTUdBS3pWdUpYVDdfbDdzalJ3YXFjdW95NjFUaXNCTi1NdzJKRWQtcDhHcFRYdkdrWFE?oc=5)
+
+2026-12-09
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiowJBVV95cUxObFFRSjJXLTZGSjBiaTk5TERvSDZIbEstaDd3bGwyLVBtdHREZmFiOHF1aTZENGthdlVabmVackMzQTcyRkk2Sk04TUo0SmNBdl8tcTg5OFRyZkcwMU4xUm5ncVRyb2JXUzdXbnloUEppN19zRjNZcjBkVDZrWnFhWmFZVFNFaHpBcXpNa3F5RUw4dFluOWdDWUdzSHBKdlBUaXNKekJqdENFYjhQejZfWVZINWozV3FxdnRtVlhINEpLRUlSVTM0TzJvRGRRWjg3WU5ZeEtpWXBJTFVrdW5FSVlDTlZ1d2ZWcnY2MFVINXVPTUdBS3pWdUpYVDdfbDdzalJ3YXFjdW95NjFUaXNCTi1NdzJKRWQtcDhHcFRYdkdrWFE?oc=5)
 
 ---
 
@@ -413,30 +437,6 @@ last_modified_at: 2026-12-09
 2026-12-02
 
 來源: [臺南市政府全球資訊網](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zcnN1WVBsM2lwX18wRGtOVDVjU2tpanE4OV8wVFJkekxPS0tDRFZsR0Z1RGJ5dm9IeFFobTluWkU0QXQzYnlGdUVBWU1OcUZBMTZBRktTdHY4bzcta0ctbHpHZUdrVjBrdElIeXlB?oc=5)
-
----
-
-### [討論牆 | 流感脫離流行期 上週仍增24死 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16MmVNaXZsam4tYnVhSUM4UV9IeUJ6VWJIM0RTeUJpNEgyNjFlN3pfWVBkWHczbGppYmRBQXZQamQ1OExtYW5lOEZNUXp5S3ZqZGd6d1ptM2V0NWxsTVpYWmdPV3c?oc=5)
-
-2026-12-02
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE16MmVNaXZsam4tYnVhSUM4UV9IeUJ6VWJIM0RTeUJpNEgyNjFlN3pfWVBkWHczbGppYmRBQXZQamQ1OExtYW5lOEZNUXp5S3ZqZGd6d1ptM2V0NWxsTVpYWmdPV3c?oc=5)
-
----
-
-### [身體不適但新冠與流感快篩都呈陰性 到底是什麼病毒在作祟](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EdmRFZDJlNU4zdEs2Wmc5blNfS3J1alJYM2VMN1VTLXZDVTllWENwTlRjNnJPR2ptMEh2eHlnWGxrMi1BYU8yRk5qNk5YRGd1ZnFxLV9KZFZVQ3ZTbWNmMDltSDBxbTDSAWdBVV95cUxPRHZkRWQyZTVOM3RLNlpnOW5TX0tydWpSWDNlTDdVUy12Q1U5ZVhDcE5UYzZyT0dqbTBIdnh5Z1hsazItQWFPMkZOajZOWERndWZxcS1fSmRWVUN2U21jZjA5bUgwcW0w?oc=5)
-
-2026-12-02
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EdmRFZDJlNU4zdEs2Wmc5blNfS3J1alJYM2VMN1VTLXZDVTllWENwTlRjNnJPR2ptMEh2eHlnWGxrMi1BYU8yRk5qNk5YRGd1ZnFxLV9KZFZVQ3ZTbWNmMDltSDBxbTDSAWdBVV95cUxPRHZkRWQyZTVOM3RLNlpnOW5TX0tydWpSWDNlTDdVUy12Q1U5ZVhDcE5UYzZyT0dqbTBIdnh5Z1hsazItQWFPMkZOajZOWERndWZxcS1fSmRWVUN2U21jZjA5bUgwcW0w?oc=5)
-
----
-
-### [流感脫離流行期 上週仍增24死](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WQUhvNm9hdjlyN0NBc21xd0ozeHRFcWl0SHNjNDRzTGVidUZtU2JmUkhMYWpOXzRHWjVVNTJvbmFZd1drY2dVQXN6bDZXa25nNmc?oc=5)
-
-2026-12-01
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WQUhvNm9hdjlyN0NBc21xd0ozeHRFcWl0SHNjNDRzTGVidUZtU2JmUkhMYWpOXzRHWjVVNTJvbmFZd1drY2dVQXN6bDZXa25nNmc?oc=5)
 
 ---
 
