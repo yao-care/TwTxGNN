@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。原適應症：血管擴張劑。（另一張許可證：最近 6 個月內有陣發性或持續性 AF/AFL，且目前處於竇性節律者，降...。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Dronedarone 相關新聞
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-09
 </div>
 
 ## 相關新聞（50 則）
+
+### [中風失能拖垮全家！醫提醒：別讓 3 個直覺小偷偷走黃金治療時間](https://heho.com.tw/archives/390374)
+
+2026-12-10 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）；「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390374)
+
+---
+
+### [入冬「翻倍溫差」頻頻，三高、心房顫動注意！醫揭歲末 10 大中風地雷](https://heho.com.tw/archives/390366)
+
+2026-12-10 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）；「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390366)
+
+---
 
 ### [腦中風學會公布10大急性誘發因子，掌握黃金4.5小時搶救關鍵](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xblZWWVB6azhfcnpJclJ3N2NISUZCN0JJSHUzVGdTMTFIZWpsbUl4ZFVCUDVrRnRNYXdkRGNuWTBpMlJfQnB1UQ?oc=5)
 
@@ -201,6 +221,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/75580)
+
+---
+
+### [高血壓正常就自行停藥！40多歲男2個月後中風，醫揭血壓這個數字也要看 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE83MVdTT1FlSjdlRGg4SFIyRnRtenJPMk9ZTWZ4RTI1bHdaM3pvcGhJekdSVVNMVjZsd2FQb2Fhckd6VHItbENRemxCaENRRXJubWdCMENsWE8yXzBLTk1IcnhVdVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE83MVdTT1FlSjdlRGg4SFIyRnRtenJPMk9ZTWZ4RTI1bHdaM3pvcGhJekdSVVNMVjZsd2FQb2Fhckd6VHItbENRemxCaENRRXJubWdCMENsWE8yXzBLTk1IcnhVdVE?oc=5)
 
 ---
 
@@ -444,6 +474,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [血壓降回正常就停藥？40歲男2個月後中風 醫示警：別輕忽1事](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZNUlTTUZYY3hNakkyTDRFYTZfQ2ZPcHNXankyZklhc3BidHRBWlNwcWRaNmFhVWtDb0o5a0JRUVBuVDRtdmQ2QkNwT0M?oc=5)
+
+2026-12-04 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZNUlTTUZYY3hNakkyTDRFYTZfQ2ZPcHNXankyZklhc3BidHRBWlNwcWRaNmFhVWtDb0o5a0JRUVBuVDRtdmQ2QkNwT0M?oc=5)
+
+---
+
 ### [突然頭暈好想吐！這5種狀況都可能導致暈眩](https://heho.com.tw/archives/334934)
 
 2026-12-04 <span class="news-indication-tag">腦中風</span>
@@ -501,46 +541,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94QmFBbGdVSHNBMm9IZ1lDaGkyRDdLMzV4TzZmSmpURFNHM1U1N2p1aVFSVmFkeDZ5OXlJdHBCTFdZaDZhOGgwTjI5VG0tZUJZYVhrYndR?oc=5)
-
----
-
-### [獨/印尼看護深夜落跑！顧85歲中風嬤僅1月 領完薪2天消失](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MSGJIRGVMclBZMzlTN281emxlNi0yVjFxLVEyR19ZMHhKeTJmSkw1T2FESlNKU3o0RjBTaWJJd0NkbXRKSnVIOEpBTzFMSWc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MSGJIRGVMclBZMzlTN281emxlNi0yVjFxLVEyR19ZMHhKeTJmSkw1T2FESlNKU3o0RjBTaWJJd0NkbXRKSnVIOEpBTzFMSWc?oc=5)
-
----
-
-### [血壓正常卻腸中風！130公分小腸全壞死病因很多人中- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xYW9VQXdyYXl4OERnWm5wZWlHZE56N19LTjBDVzBkcjQ1T0taLS1GbzlXYlNmeGlUV3BkdTZGLUkyUlpiS3VsRThZQjQyRExrQlZxR3h6Smk4RDFIN2gwbFI5TUdHTV80VDJkeTRn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xYW9VQXdyYXl4OERnWm5wZWlHZE56N19LTjBDVzBkcjQ1T0taLS1GbzlXYlNmeGlUV3BkdTZGLUkyUlpiS3VsRThZQjQyRExrQlZxR3h6Smk4RDFIN2gwbFI5TUdHTV80VDJkeTRn?oc=5)
-
----
-
-### [沒症狀也可能腦中風 AI用3分鐘篩出622例異常](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hekJfVmxsVUFQMzBMa2ZtUVV6ZlozQWhMbk5rV3JHMW9XUHhiSzNwenNNREhTOXNzS0ZnR3VnY0pBb0Rvc2RaajNWYVRBcnR6VWctRzN5c2RlV1RiMmtMbw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hekJfVmxsVUFQMzBMa2ZtUVV6ZlozQWhMbk5rV3JHMW9XUHhiSzNwenNNREhTOXNzS0ZnR3VnY0pBb0Rvc2RaajNWYVRBcnR6VWctRzN5c2RlV1RiMmtMbw?oc=5)
-
----
-
-### [中風前恐有2大隱形殺手AI篩檢3分鐘揪風險專家籲納入例行健檢- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wQW1VeHBaTXMzdjJteFlBSW9TSUZObnMybGxQcThZRF9JVkNHekhyUi14WjE5cDRYX0JZd3JoNE1WOEZ1TU5STWNJWTVUQllSdUU4X0ROTS0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wQW1VeHBaTXMzdjJteFlBSW9TSUZObnMybGxQcThZRF9JVkNHekhyUi14WjE5cDRYX0JZd3JoNE1WOEZ1TU5STWNJWTVUQllSdUU4X0ROTS0?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aUDUtbUZZUDktclR0R2piZlhjaGxSUGdIbHJHVVgtc0ppdTRjQkRjVnBiblJXSXlSdGRhYzVHM3VBU2EtYlVDTWxtbFVhR3dyV2ctUzlR0gFWQVVfeXFMTWZ2a1lHTWkxMlBqeUJYeHgyNkhfeW1OYjJCV0k4bFI2QTZoWjNrZDVhLVZ3UUU1dHFZZnE0R2JKeDV6RE5TdU1GUlNLbzhtUGZIWWFxdUE?oc=5)
 
 ---
 

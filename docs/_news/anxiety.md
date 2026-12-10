@@ -3,9 +3,9 @@ layout: default
 title: "焦慮 (anxiety) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮 (anxiety) 的相關健康新聞報導。27 則新聞、3 個相關藥物。"
+description: "焦慮 (anxiety) 的相關健康新聞報導。28 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="焦慮 (anxiety) 有什麼相關新聞？">
-<strong>焦慮 (anxiety)</strong> 目前有 <strong>27 則</strong>相關新聞報導，3 個相關藥物。
+<strong>焦慮 (anxiety)</strong> 目前有 <strong>28 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（28 則）
+
+### [聖誕聚會恐引爆毛孩焦慮 獸醫盤點犬貓壓力警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnZUU1ljaVluNFM5Ry1USnYwVmVPa2RfMVd4emtaUm5mNEc2ZHlUZmtWS3c4a3ZBWk96WHYwOHZpSHVLaUlMSXZ1VGctd3dGQnc?oc=5)
+
+2026-12-05
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnZUU1ljaVluNFM5Ry1USnYwVmVPa2RfMVd4emtaUm5mNEc2ZHlUZmtWS3c4a3ZBWk96WHYwOHZpSHVLaUlMSXZ1VGctd3dGQnc?oc=5)
+
+---
 
 ### [「選舉症候群」焦慮、失眠！醫分享3招調整情緒　恢復生活步調](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRFI2aGYtbHlydVJKQllobGVKa3k5TTNKUTRnUWFkcW5QR0lQeTFzbTR2LWR5SG1ack1VODI4RU1mTGd1dkM4elh6c0JxOV9YR2FwOHUtVDdwb1h4c3fSAUtBVV95cUxQU1c3aWM0SExoQmNldWtvTlZuZkdqNlFacFMzR2VRUnc5MWVBTi1MQ1lsLWx0bUYtZmhjdFVBUUF2cUFraWd1cnpYSUk?oc=5)
 

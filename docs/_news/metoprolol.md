@@ -41,6 +41,26 @@ last_modified_at: 2026-12-10
 
 ## 相關新聞（50 則）
 
+### [健康時間 - 食品色素與污染物：或導致高血壓和心血管疾病](https://news.google.com/rss/articles/CBMimgNBVV95cUxOVWpiMTNHZjJHd3BfVHNjQVh0bkFydm95QWh4NXp5dnM1SmlLT0pTc1VQSWl2TWRCUUlYU29GVHlFWDRvbVNQczV2WDJDX1FkWEN1WEtydTYwOHhpcHJ1dHFOR01rYTVBeWFVUWFpdWg1bFJZSXJMWnV3c2xzdVV4ME5JWFpqV1RVOVE0THQ1QWp3Z09qZGhkSldSTjF6RF84MU9UR2MwRUEzbWJhcW5JbjZHUUE5X29Oa0N2WDhnY2t6dmlsV3FzNjZRM2M1eXM2SkZyVVZTMVZvTWxGbjlTZ0JINzItcTlGOGwxVk4yeElER1IxQzcxdnp6LVdGVmNJcWYybHdHWldsSUJVdC0zT2dMS29oOTJiTkpXVVAyVVgyMWRHZVlRb0FsUW05VzdPNlZvbG5Cai1PdEd1RHhTNTRfbm1zUmZFNFRkMUN1Y3RHampFSGNmMEREOTE3aVFTdnp2eGRDSlJtSGNzV1FELV9JcUVXM3BvYXkweGpNZ0VnejVlVTNwOHNWRWZ6SnZLWXJJM1Uta2tmZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [RFI](https://news.google.com/rss/articles/CBMimgNBVV95cUxOVWpiMTNHZjJHd3BfVHNjQVh0bkFydm95QWh4NXp5dnM1SmlLT0pTc1VQSWl2TWRCUUlYU29GVHlFWDRvbVNQczV2WDJDX1FkWEN1WEtydTYwOHhpcHJ1dHFOR01rYTVBeWFVUWFpdWg1bFJZSXJMWnV3c2xzdVV4ME5JWFpqV1RVOVE0THQ1QWp3Z09qZGhkSldSTjF6RF84MU9UR2MwRUEzbWJhcW5JbjZHUUE5X29Oa0N2WDhnY2t6dmlsV3FzNjZRM2M1eXM2SkZyVVZTMVZvTWxGbjlTZ0JINzItcTlGOGwxVk4yeElER1IxQzcxdnp6LVdGVmNJcWYybHdHWldsSUJVdC0zT2dMS29oOTJiTkpXVVAyVVgyMWRHZVlRb0FsUW05VzdPNlZvbG5Cai1PdEd1RHhTNTRfbm1zUmZFNFRkMUN1Y3RHampFSGNmMEREOTE3aVFTdnp2eGRDSlJtSGNzV1FELV9JcUVXM3BvYXkweGpNZ0VnejVlVTNwOHNWRWZ6SnZLWXJJM1Uta2tmZw?oc=5)
+
+---
+
+### [入冬「翻倍溫差」頻頻，三高、心房顫動注意！醫揭歲末 10 大中風地雷](https://heho.com.tw/archives/390366)
+
+2026-12-10 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390366)
+
+---
+
 ### [46歲女狂喝冰飲 30小時內連續心臟病發兩次 醫揭一類人好發這種急症](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5N1ZBX1p6S1EyblpHek8wWVNNWEtoWXNZZXYtMUtJT1BvSl90bHRGellHSHZBNjlMbUVzNFg1LUZoWUxlcFF6dXhpOWdWYzZwcmNqbVBMN0NuUjdsSjY1UWRR0gFnQVVfeXFMTS1ITmx4UnNxbVBhcjBBUGViSWNlVEYyR3MwQ3JOSXJYWG9nM09EYUdfREdlSlJzNWc4U2l3ZDlCWXpyV08yek5Ydkl5a2RCSTU4WWtFZmVvOS1Ec1VrSXJ3YnBFTDE0dw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">心臟病發</span>
@@ -98,6 +118,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMi0AVBVV95cUxQNkc2M1B2aVVNcldDbTdnaHItTUt3MExFX3pXSW1jT2dqSkRoMmM1blRpanVTZ3I4MloyZVJpQjJXQmVSaGFRdDN2SlJpd3pHUzFXT1pfaGNnQ3Rnd2RzR1hIM0dFT1ZhWmhMZ0hYWW53dklRdkNGYXVNX1ROblpMQlhuREVVZC1IWkhrcEJrTUFmc1FzS0pxc3I4RmpPa1htbTg4cXNFU3BOcEpYNHNCNXRaQWsxbUZ6VkpfazVxaHYxM2pLVnVmRTlZaG1qWXJHTlFzb1ZzOWhiQjY3Sko5TjZwbWJ3MDVhaHBEdDZuRlRLNVdEbUc2a3gxMVZhTlhPOE5SYnFNUjNYYmxXeXRYZmlmWEU5ZnU2cTJzMWVOckVwYkpYZjQxWkFoWlBlM3VMNWhDc0hXa0VnTFBLWldPdXl2dDV6SzZsdjlTRXh1U0JVRmVNc1RieWlNRV9oWWYteFJjWEswaTcwZ2FTUGRyN1VhYTlnR2hDUGFoSHFIMTVfVjhBVU5TLXc4RlFtR21BaUVkRGgyaHdEbmo5d3dMdGlOcUdodFFXN29GbGloaFlkbWNZWU9obXgyNGo3ZVJEWVY1dWR6c2lya1lDUThJc3llNGZKTmZVUTUwNXMwSFUyaG04UkxHOThwSENIRzlESWh2UUtlaEdiVmpsQWl4bmdCR0ZDNjJXYktQNVpTMnctYm42NGJhX2JnNk9ndFBSNnh4WGFMWVNPWUpDRUFudGxRT2RpVnZPMU5Kbl9oSm5FOTBKZmk4U011MUJzYnRPMEVuWTMybEZKcFBvNTIwZy1QREVNUlZWSkNodWNULWVCVW01enlVQUl3LXJBWjdIQU5ZYy1CYktpdDhReDJIRTN5VFRQMHFuN29Fa3lzb3I0c0psRDY2ak52Qm1pLUlPSHVNZ0h4N1Nub1NuUXhfek81Ymk5N3p5Sm9aNThOZ0M?oc=5)
+
+---
+
+### [高血壓正常就自行停藥！40多歲男2個月後中風，醫揭血壓這個數字也要看 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE83MVdTT1FlSjdlRGg4SFIyRnRtenJPMk9ZTWZ4RTI1bHdaM3pvcGhJekdSVVNMVjZsd2FQb2Fhckd6VHItbENRemxCaENRRXJubWdCMENsWE8yXzBLTk1IcnhVdVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE83MVdTT1FlSjdlRGg4SFIyRnRtenJPMk9ZTWZ4RTI1bHdaM3pvcGhJekdSVVNMVjZsd2FQb2Fhckd6VHItbENRemxCaENRRXJubWdCMENsWE8yXzBLTk1IcnhVdVE?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OWG5WSWF6UHFOSU1zaTBYcXYxcXBKV05aSHlmQlV3V3hWX2xQNFZwUlI2b0drWUFkdVNGV1JnWExoVkxVVzFEdTdKeTAyQUpNYXZzQnA1SXFmODN2V2swc3MzRG8?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMicEFVX3lxTE9DTk1tUnl2anZEdXY4U0JJMzlySUx0SjdPc1otRWhVbDJWbkhGOVNBTjZfTHF1N2RXYXhYYUY3M1Z4d3VzRTFBOW44eFhoenp3UHVkbGI5dllJNC16cThsdWFLdG9vNlBQeVNlRFY4QTg?oc=5)
-
----
-
-### [每天「這時間」心梗風險狂飆3倍！研究證實：1族群更危險](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YSHphZFN5MmFLRjlHTTIzcW0wZHI0YVhOSWttU3Z2NTZWS00yWkNBTkRuQVNsaEpXYzJBb2ZpZUpzMVpzU2dycS1FQXY5RkJt?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YSHphZFN5MmFLRjlHTTIzcW0wZHI0YVhOSWttU3Z2NTZWS00yWkNBTkRuQVNsaEpXYzJBb2ZpZUpzMVpzU2dycS1FQXY5RkJt?oc=5)
-
----
-
-### [年奪5萬命！研究曝「這時間」最易心梗：血栓風險飆3倍](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vX2VyYUxoTzRSNFExc3FHOGRDeWJKNnVrbkJ6SWRBQVpfRFBPMHpFeHpaSU5nRHJwc2hPV1M5cWtYM3J2RldFZHBDOUI?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vX2VyYUxoTzRSNFExc3FHOGRDeWJKNnVrbkJ6SWRBQVpfRFBPMHpFeHpaSU5nRHJwc2hPV1M5cWtYM3J2RldFZHBDOUI?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE85MmFiMFZCMndwbXdEcEw1eHFQOXFjcmZEcFJpR0lGbjlvbU1xTXctSmtlckdiZ0RZNlQwa0ItYjFSUU94SW9hcHFpWFfSAUxBVV95cUxPOTJhYjBWQjJ3cG13RHBMNXhxUDlxY3JmRHBSaUdJRm45b21NcU13LUprZXJHYmdEWTZUMGtCLWIxUlFPeElvYXBxaVhX?oc=5)
-
----
-
-### [手肘長肉瘤是警訊！21歲士兵心肌梗塞險死](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GOV9zNWViam9ZNzhvWUM2d0dkWEdzRnZnWUVBdW1uSHdtaGRtbUFERTBfMVlzV3lHSkdieC1ZdnV5QnA1SThF0gFLQVVfeXFMTUw4eEJlVDhNeXNOdWk4TksxQmZackJ4WFdFR2pUNnlfWEstMEo3WFNmZmU0WDJBMEtJNGk2T3lMaWxzajg5a0s5SWxR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GOV9zNWViam9ZNzhvWUM2d0dkWEdzRnZnWUVBdW1uSHdtaGRtbUFERTBfMVlzV3lHSkdieC1ZdnV5QnA1SThF0gFLQVVfeXFMTUw4eEJlVDhNeXNOdWk4TksxQmZackJ4WFdFR2pUNnlfWEstMEo3WFNmZmU0WDJBMEtJNGk2T3lMaWxzajg5a0s5SWxR?oc=5)
 
 ---
 

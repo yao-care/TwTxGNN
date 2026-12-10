@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "癌症 相關新聞"
+title: "腫瘤 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "癌症 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
+description: "腫瘤 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-10
 ---
 
-# 癌症 相關新聞
+# 腫瘤 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="癌症 有什麼相關新聞？">
-<strong>癌症</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
+<p class="key-answer" data-question="腫瘤 有什麼相關新聞？">
+<strong>腫瘤</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「癌症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腫瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -48,6 +48,30 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [高鈉｜15歲少女長期以杯麵薯片代正餐 驚揭患拳頭大腫瘤 醫生揭一壞習慣最出事！](https://news.google.com/rss/articles/CBMihgRBVV95cUxQWGgzZnVvU005bDZPc0VwWFN3b2stZTNBNVhoZUM2UElxWktGcS1MTUNDcFlUcnQtVGRvUXVhenZ4WDhZa1ZlNDZYcFllNzFUdEdzMHBZTGZXVmtOdm1qdXZaX18zRThTTFUyYXlPaTBFM3lYa0lMMjNWdm5RbWJuYWNLb3dXQ21FeTZfQzhuZGd2MHBjeHZlcmlTRE01RUtOUXhNdk9Jb0pXcV9aQl94ZWhCRXdqczhYSnFRY19oNDZVQzlGRWJzaHVpb3ZheFo1RG05NzIxVm1xSkNjc3RyWkJpUE9aQVFTc09LOTJzczgwd2wwSGhCT1FMWlJIb19pMXA3MzdjX2ZVMmx5VlJ4Z0NpZmFTUktGMUNsQkV0bmE1RG1YelVldm5XaFE4cVh4cU9VbDJNQTRqclpCRHR1NjVjUEFUTHdlYnY1cFp4WllVYUdpLW5XWjBmbnRuUTlMNU13M3VMMU1maU5sQmRIUURBVjRiY3lrVVMzSHF2Z2QybUhVS3NsU3BUVFoyelEzNVY2clJudFk2OFJqMll4dE9xSUIzX0hqN09fdHloUHRrVWJla3lmc09ydU80MkdET0tDbkpnNlJ0ajFWSUduTEJYZi1YNzFjTEVDZXhzYkZsYWJOcUJJeFhvYjBlVmFGSVBHVWJIM1RiaEhzOC1NUTltZXJwZ9IBjwFBVV95cUxOcmltc0FaY0FWNTVZUGZkekZidlZoTDBzcmhlejdlb2ZJYVhKckphUXlCWnZscU9QU3MzQkNMZXJ5ZndBUFAxeWxpYS1WZXhiTW94WUVFQmxzZS1IMEJ5VlNuSEE4Mzd3eWV5ckpIcUxMdnVxTFc5eXQ4dDFMb01hVnN1dkFYaU4yRUtjU3YyQQ?oc=5)
+
+2026-12-10
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMihgRBVV95cUxQWGgzZnVvU005bDZPc0VwWFN3b2stZTNBNVhoZUM2UElxWktGcS1MTUNDcFlUcnQtVGRvUXVhenZ4WDhZa1ZlNDZYcFllNzFUdEdzMHBZTGZXVmtOdm1qdXZaX18zRThTTFUyYXlPaTBFM3lYa0lMMjNWdm5RbWJuYWNLb3dXQ21FeTZfQzhuZGd2MHBjeHZlcmlTRE01RUtOUXhNdk9Jb0pXcV9aQl94ZWhCRXdqczhYSnFRY19oNDZVQzlGRWJzaHVpb3ZheFo1RG05NzIxVm1xSkNjc3RyWkJpUE9aQVFTc09LOTJzczgwd2wwSGhCT1FMWlJIb19pMXA3MzdjX2ZVMmx5VlJ4Z0NpZmFTUktGMUNsQkV0bmE1RG1YelVldm5XaFE4cVh4cU9VbDJNQTRqclpCRHR1NjVjUEFUTHdlYnY1cFp4WllVYUdpLW5XWjBmbnRuUTlMNU13M3VMMU1maU5sQmRIUURBVjRiY3lrVVMzSHF2Z2QybUhVS3NsU3BUVFoyelEzNVY2clJudFk2OFJqMll4dE9xSUIzX0hqN09fdHloUHRrVWJla3lmc09ydU80MkdET0tDbkpnNlJ0ajFWSUduTEJYZi1YNzFjTEVDZXhzYkZsYWJOcUJJeFhvYjBlVmFGSVBHVWJIM1RiaEhzOC1NUTltZXJwZ9IBjwFBVV95cUxOcmltc0FaY0FWNTVZUGZkekZidlZoTDBzcmhlejdlb2ZJYVhKckphUXlCWnZscU9QU3MzQkNMZXJ5ZndBUFAxeWxpYS1WZXhiTW94WUVFQmxzZS1IMEJ5VlNuSEE4Mzd3eWV5ckpIcUxMdnVxTFc5eXQ4dDFMb01hVnN1dkFYaU4yRUtjU3YyQQ?oc=5)
+
+---
+
+### [癌症病人吃不下，只能斷食善終？專家建議「舒適進食」3招吃到最後- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWmVmb2YzN0ljenU4NmFiTnJhaUFWT0tYQzRZZmVUZElWR1EyV0FnZUFvSU9aWVBmdlBrSXhPczJxY0pfdTUzNTBIbUVvaVRBcjZWd3pVZWRXSTVtNVRFOGU1Ry1xM1dzam1BRkMxNUhhcDJUdktuR3cxeGY1cGxhS3RRdk9QLXRqRmc?oc=5)
+
+2026-12-10
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWmVmb2YzN0ljenU4NmFiTnJhaUFWT0tYQzRZZmVUZElWR1EyV0FnZUFvSU9aWVBmdlBrSXhPczJxY0pfdTUzNTBIbUVvaVRBcjZWd3pVZWRXSTVtNVRFOGU1Ry1xM1dzam1BRkMxNUhhcDJUdktuR3cxeGY1cGxhS3RRdk9QLXRqRmc?oc=5)
+
+---
+
+### [別把異常出血當成亂經！醫師解析子宮內膜癌的警訊、篩檢與預防](https://heho.com.tw/archives/390360)
+
+2026-12-10
+
+來源: [Heho健康](https://heho.com.tw/archives/390360)
+
+---
 
 ### [癌症新藥專款加速新藥納入健保給付 完善癌症用藥照護](https://www.mohw.gov.tw/cp-16-88728-1.html)
 
@@ -94,6 +118,14 @@ last_modified_at: 2026-12-10
 2026-12-09
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE5NcEdKdkE4RGJheU1xc1Q0ZlhuRnpXNFJIZnVZdl92LVRHVkNZRE1sYTVLWlpCdENRc0pjSTVoQWl2bXIyWDUzSzJLLS0zeE1TOWM1UW5rZ0JnSnRiTU5ON281OWhOS0NQMm9UQXV1S1pVZkhx?oc=5)
+
+---
+
+### [攝護腺癌荷爾蒙治療恐增心血管負擔 研究倡導入腫瘤心臟學評估 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPQ2lOM1VEUkxYREIxSnVQb0JCMmYxb1gzODdDQlRpVGF4eVVZRkVreGFDVVl0Z05RdzdvQTJrSVExVk93RE5tR3N5eExPS3lZT2hHMGhDaml0S18wTjZhOFllSG90STM4NXFHUGJncEFmVzNVNW4wdDg0SXJBLUYzdThYSjJuWXI1bDZhczB6UTVsS0d3UFpXazlYZjNzQnpRc3RaTDdhZGk3QmdtMWluUXZBTlNSQ3RONmFTa2JKZHJwN0VyM2JnR3JhNDdtVHp1VE9TYWRlZUZNWmtqSEN6ZFZwMFdnMzlzTHMxcU9DY0Q2N1p6eHluaHMtVGRXT1d6V2ZmaHdwakpDclNYX2FEMlp5LVhzTGx3M2JSZ2daNzlnUTU2cUpCU3V3R2hhOVdSQjFScWVRWGt3RFlLT3FodWJIeVFBQkJ6dHd1TlA1a2FsYS1BZWV0RTFhYzNoYW1oRkx3cTBGNDhjSlgtaXk3TGdnQW1jNldHYUU3NlI0NkZ5NDNZRjlpeXJXUUhvR1ZpSFlnZzlNV2U?oc=5)
+
+2026-12-09
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPQ2lOM1VEUkxYREIxSnVQb0JCMmYxb1gzODdDQlRpVGF4eVVZRkVreGFDVVl0Z05RdzdvQTJrSVExVk93RE5tR3N5eExPS3lZT2hHMGhDaml0S18wTjZhOFllSG90STM4NXFHUGJncEFmVzNVNW4wdDg0SXJBLUYzdThYSjJuWXI1bDZhczB6UTVsS0d3UFpXazlYZjNzQnpRc3RaTDdhZGk3QmdtMWluUXZBTlNSQ3RONmFTa2JKZHJwN0VyM2JnR3JhNDdtVHp1VE9TYWRlZUZNWmtqSEN6ZFZwMFdnMzlzTHMxcU9DY0Q2N1p6eHluaHMtVGRXT1d6V2ZmaHdwakpDclNYX2FEMlp5LVhzTGx3M2JSZ2daNzlnUTU2cUpCU3V3R2hhOVdSQjFScWVRWGt3RFlLT3FodWJIeVFBQkJ6dHd1TlA1a2FsYS1BZWV0RTFhYzNoYW1oRkx3cTBGNDhjSlgtaXk3TGdnQW1jNldHYUU3NlI0NkZ5NDNZRjlpeXJXUUhvR1ZpSFlnZzlNV2U?oc=5)
 
 ---
 
@@ -414,38 +446,6 @@ last_modified_at: 2026-12-10
 2026-12-04
 
 來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ta1JFbF9WU243Tk9VMXROS0FydUlGRldCYlJUejZTZUZnTjg1eVhxMThtblJrMDloVy03R1JHLWJrR2MzX00yXzhCVjRqYXVtamNnODY4WjM?oc=5)
-
----
-
-### [2026 台灣醫療科技展 / 台中榮總聚焦質子與 AI 輔助精準醫療](https://heho.com.tw/archives/390055)
-
-2026-12-04
-
-來源: [Heho健康](https://heho.com.tw/archives/390055)
-
----
-
-### [健保癌症用藥12月擴大給付，誰適用？2027年預算案編列60億元 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxPeUx5YzNwR1k2SFRwZXJFbEVTVk9Qc25zVEw5RldOcFFEZGdPRE4xUGdvcDlSV3hjbUh3T1FrVWNnbUlWYzJqR0ROclBNUzlCRkNjRElKWW9CWkx3U2FaWklkaER1VkxxRV9idEl0d0lJcUhpOVczU2ZTUXFibGhHd1FoMmRrNzFaeTlqbUpNU0RRSFdnTEpzWE5pVDhkMEw2NzQyU3RkYk00dW9KT0xFWHNTUnhod0tsVmp3LU82QXh3ejBhZ245dHJGbHhzaVVsS2xkcE1lY3g5amxpWW1wRGozY1FJbFJDcDhZVVl5Sm1tbFRZWXcxbEFVUHpyVlR3cVdubFFVaEgtazkwWVJoUURNWEZ3aHFrbFpHRmE5Q3p6LVRLT3pjR21sRUFBenRTQ2wtX1ZTY1A4cjdCWTN1Ynd5Wmg?oc=5)
-
-2026-12-04
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxPeUx5YzNwR1k2SFRwZXJFbEVTVk9Qc25zVEw5RldOcFFEZGdPRE4xUGdvcDlSV3hjbUh3T1FrVWNnbUlWYzJqR0ROclBNUzlCRkNjRElKWW9CWkx3U2FaWklkaER1VkxxRV9idEl0d0lJcUhpOVczU2ZTUXFibGhHd1FoMmRrNzFaeTlqbUpNU0RRSFdnTEpzWE5pVDhkMEw2NzQyU3RkYk00dW9KT0xFWHNTUnhod0tsVmp3LU82QXh3ejBhZ245dHJGbHhzaVVsS2xkcE1lY3g5amxpWW1wRGozY1FJbFJDcDhZVVl5Sm1tbFRZWXcxbEFVUHpyVlR3cVdubFFVaEgtazkwWVJoUURNWEZ3aHFrbFpHRmE5Q3p6LVRLT3pjR21sRUFBenRTQ2wtX1ZTY1A4cjdCWTN1Ynd5Wmg?oc=5)
-
----
-
-### [Faeth Therapeutics出席花旗年度全球醫療健康會議：口服癌症療法備受關注 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE45NDRjSkZKTzlEaVFaQS1kejJ5M215MkFEbThDeWhIVWRDbHVVdVZkTmJCNDZRS19KSEtmZ3Bka2FlRjJmVmdwc3NvR0l1RUlWZ0FsSWZ3Rkp6djVmWFlxelFxTDlBMjNpMHNrOHYwbw?oc=5)
-
-2026-12-03
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE45NDRjSkZKTzlEaVFaQS1kejJ5M215MkFEbThDeWhIVWRDbHVVdVZkTmJCNDZRS19KSEtmZ3Bka2FlRjJmVmdwc3NvR0l1RUlWZ0FsSWZ3Rkp6djVmWFlxelFxTDlBMjNpMHNrOHYwbw?oc=5)
-
----
-
-### [Moderna Inc 腫瘤學突破推動業務進入全新階段 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE00TkgzbjN0bjFRbGc0VXhaOUpRNDNpQTEwUURzQmkyVDhPdjV2a1REYUV1anpOMTU5SmY0ME1pZl9BMWdIdW10dkhtZ0hQM2VJT25pMDNaUXNKalhxb3otUjRZSFEzRGZ3ZnhwVmFEdw?oc=5)
-
-2026-12-03
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE00TkgzbjN0bjFRbGc0VXhaOUpRNDNpQTEwUURzQmkyVDhPdjV2a1REYUV1anpOMTU5SmY0ME1pZl9BMWdIdW10dkhtZ0hQM2VJT25pMDNaUXNKalhxb3otUjRZSFEzRGZ3ZnhwVmFEdw?oc=5)
 
 ---
 

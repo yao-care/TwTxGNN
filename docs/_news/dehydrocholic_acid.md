@@ -45,6 +45,36 @@ last_modified_at: 2026-12-10
 
 ## 相關新聞（50 則）
 
+### [高鈉｜15歲少女長期以杯麵薯片代正餐 驚揭患拳頭大腫瘤 醫生揭一壞習慣最出事！](https://news.google.com/rss/articles/CBMihgRBVV95cUxQWGgzZnVvU005bDZPc0VwWFN3b2stZTNBNVhoZUM2UElxWktGcS1MTUNDcFlUcnQtVGRvUXVhenZ4WDhZa1ZlNDZYcFllNzFUdEdzMHBZTGZXVmtOdm1qdXZaX18zRThTTFUyYXlPaTBFM3lYa0lMMjNWdm5RbWJuYWNLb3dXQ21FeTZfQzhuZGd2MHBjeHZlcmlTRE01RUtOUXhNdk9Jb0pXcV9aQl94ZWhCRXdqczhYSnFRY19oNDZVQzlGRWJzaHVpb3ZheFo1RG05NzIxVm1xSkNjc3RyWkJpUE9aQVFTc09LOTJzczgwd2wwSGhCT1FMWlJIb19pMXA3MzdjX2ZVMmx5VlJ4Z0NpZmFTUktGMUNsQkV0bmE1RG1YelVldm5XaFE4cVh4cU9VbDJNQTRqclpCRHR1NjVjUEFUTHdlYnY1cFp4WllVYUdpLW5XWjBmbnRuUTlMNU13M3VMMU1maU5sQmRIUURBVjRiY3lrVVMzSHF2Z2QybUhVS3NsU3BUVFoyelEzNVY2clJudFk2OFJqMll4dE9xSUIzX0hqN09fdHloUHRrVWJla3lmc09ydU80MkdET0tDbkpnNlJ0ajFWSUduTEJYZi1YNzFjTEVDZXhzYkZsYWJOcUJJeFhvYjBlVmFGSVBHVWJIM1RiaEhzOC1NUTltZXJwZ9IBjwFBVV95cUxOcmltc0FaY0FWNTVZUGZkekZidlZoTDBzcmhlejdlb2ZJYVhKckphUXlCWnZscU9QU3MzQkNMZXJ5ZndBUFAxeWxpYS1WZXhiTW94WUVFQmxzZS1IMEJ5VlNuSEE4Mzd3eWV5ckpIcUxMdnVxTFc5eXQ4dDFMb01hVnN1dkFYaU4yRUtjU3YyQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMihgRBVV95cUxQWGgzZnVvU005bDZPc0VwWFN3b2stZTNBNVhoZUM2UElxWktGcS1MTUNDcFlUcnQtVGRvUXVhenZ4WDhZa1ZlNDZYcFllNzFUdEdzMHBZTGZXVmtOdm1qdXZaX18zRThTTFUyYXlPaTBFM3lYa0lMMjNWdm5RbWJuYWNLb3dXQ21FeTZfQzhuZGd2MHBjeHZlcmlTRE01RUtOUXhNdk9Jb0pXcV9aQl94ZWhCRXdqczhYSnFRY19oNDZVQzlGRWJzaHVpb3ZheFo1RG05NzIxVm1xSkNjc3RyWkJpUE9aQVFTc09LOTJzczgwd2wwSGhCT1FMWlJIb19pMXA3MzdjX2ZVMmx5VlJ4Z0NpZmFTUktGMUNsQkV0bmE1RG1YelVldm5XaFE4cVh4cU9VbDJNQTRqclpCRHR1NjVjUEFUTHdlYnY1cFp4WllVYUdpLW5XWjBmbnRuUTlMNU13M3VMMU1maU5sQmRIUURBVjRiY3lrVVMzSHF2Z2QybUhVS3NsU3BUVFoyelEzNVY2clJudFk2OFJqMll4dE9xSUIzX0hqN09fdHloUHRrVWJla3lmc09ydU80MkdET0tDbkpnNlJ0ajFWSUduTEJYZi1YNzFjTEVDZXhzYkZsYWJOcUJJeFhvYjBlVmFGSVBHVWJIM1RiaEhzOC1NUTltZXJwZ9IBjwFBVV95cUxOcmltc0FaY0FWNTVZUGZkekZidlZoTDBzcmhlejdlb2ZJYVhKckphUXlCWnZscU9QU3MzQkNMZXJ5ZndBUFAxeWxpYS1WZXhiTW94WUVFQmxzZS1IMEJ5VlNuSEE4Mzd3eWV5ckpIcUxMdnVxTFc5eXQ4dDFMb01hVnN1dkFYaU4yRUtjU3YyQQ?oc=5)
+
+---
+
+### [癌症病人吃不下，只能斷食善終？專家建議「舒適進食」3招吃到最後- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWmVmb2YzN0ljenU4NmFiTnJhaUFWT0tYQzRZZmVUZElWR1EyV0FnZUFvSU9aWVBmdlBrSXhPczJxY0pfdTUzNTBIbUVvaVRBcjZWd3pVZWRXSTVtNVRFOGU1Ry1xM1dzam1BRkMxNUhhcDJUdktuR3cxeGY1cGxhS3RRdk9QLXRqRmc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWmVmb2YzN0ljenU4NmFiTnJhaUFWT0tYQzRZZmVUZElWR1EyV0FnZUFvSU9aWVBmdlBrSXhPczJxY0pfdTUzNTBIbUVvaVRBcjZWd3pVZWRXSTVtNVRFOGU1Ry1xM1dzam1BRkMxNUhhcDJUdktuR3cxeGY1cGxhS3RRdk9QLXRqRmc?oc=5)
+
+---
+
+### [別把異常出血當成亂經！醫師解析子宮內膜癌的警訊、篩檢與預防](https://heho.com.tw/archives/390360)
+
+2026-12-10 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">子宮內膜癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390360)
+
+---
+
 ### [癌症新藥專款加速新藥納入健保給付 完善癌症用藥照護](https://www.mohw.gov.tw/cp-16-88728-1.html)
 
 2026-12-10 <span class="news-indication-tag">癌症</span>
@@ -122,6 +152,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「腎結石」→ 預測適應症「nephrolithiasis」（L4）</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUVk0S2JaWVMwVHRTdms2cjV2ZmttRWRIeGVXSDFFU1hySFdiLThYbmJFRzQ0UkVGbWxDZG53YkN4Uk1FNEdYa3hoZWxkdmFRdzlr?oc=5)
+
+---
+
+### [攝護腺癌荷爾蒙治療恐增心血管負擔 研究倡導入腫瘤心臟學評估 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPQ2lOM1VEUkxYREIxSnVQb0JCMmYxb1gzODdDQlRpVGF4eVVZRkVreGFDVVl0Z05RdzdvQTJrSVExVk93RE5tR3N5eExPS3lZT2hHMGhDaml0S18wTjZhOFllSG90STM4NXFHUGJncEFmVzNVNW4wdDg0SXJBLUYzdThYSjJuWXI1bDZhczB6UTVsS0d3UFpXazlYZjNzQnpRc3RaTDdhZGk3QmdtMWluUXZBTlNSQ3RONmFTa2JKZHJwN0VyM2JnR3JhNDdtVHp1VE9TYWRlZUZNWmtqSEN6ZFZwMFdnMzlzTHMxcU9DY0Q2N1p6eHluaHMtVGRXT1d6V2ZmaHdwakpDclNYX2FEMlp5LVhzTGx3M2JSZ2daNzlnUTU2cUpCU3V3R2hhOVdSQjFScWVRWGt3RFlLT3FodWJIeVFBQkJ6dHd1TlA1a2FsYS1BZWV0RTFhYzNoYW1oRkx3cTBGNDhjSlgtaXk3TGdnQW1jNldHYUU3NlI0NkZ5NDNZRjlpeXJXUUhvR1ZpSFlnZzlNV2U?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPQ2lOM1VEUkxYREIxSnVQb0JCMmYxb1gzODdDQlRpVGF4eVVZRkVreGFDVVl0Z05RdzdvQTJrSVExVk93RE5tR3N5eExPS3lZT2hHMGhDaml0S18wTjZhOFllSG90STM4NXFHUGJncEFmVzNVNW4wdDg0SXJBLUYzdThYSjJuWXI1bDZhczB6UTVsS0d3UFpXazlYZjNzQnpRc3RaTDdhZGk3QmdtMWluUXZBTlNSQ3RONmFTa2JKZHJwN0VyM2JnR3JhNDdtVHp1VE9TYWRlZUZNWmtqSEN6ZFZwMFdnMzlzTHMxcU9DY0Q2N1p6eHluaHMtVGRXT1d6V2ZmaHdwakpDclNYX2FEMlp5LVhzTGx3M2JSZ2daNzlnUTU2cUpCU3V3R2hhOVdSQjFScWVRWGt3RFlLT3FodWJIeVFBQkJ6dHd1TlA1a2FsYS1BZWV0RTFhYzNoYW1oRkx3cTBGNDhjSlgtaXk3TGdnQW1jNldHYUU3NlI0NkZ5NDNZRjlpeXJXUUhvR1ZpSFlnZzlNV2U?oc=5)
 
 ---
 
@@ -502,46 +542,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「腎結石」→ 預測適應症「nephrolithiasis」（L4）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CSFJOOGZWQlJYc1VMd1Bqd1o1U29HTU5OYXBxWnNUUnd1SldQdzVfYXRwV0lqNHpOUUVwRUNnN2xOR2NGWHRFaDA2YVNFaVJWb09SQVYtbmVKSE9zSDY0UDdiTEw?oc=5)
-
----
-
-### [每年做抹片就安全？停經後內褲出現「一點血絲」恐是癌症警訊 醫曝3症狀中了快就醫](https://news.google.com/rss/articles/CBMi5gNBVV95cUxQMWtWc0ZXTVIwalpTdTFkOUU1X0cxcEJQazF5Zm5RZThJdlBRdzZ6eGFqUTdRSmhfdWM3Rm1lOGEzUEJqYUthaEJmVGJucDdrYmhabXJBRS1fYW5JQWZmQUxsZ3lDeS1zaEN5aE5nMlZxcEk5TTZMYS01RDdfa3ZuVzRIaXR0LXVnMHB0dDhSMTkybVpqcDlnQnJGekdlQjFmT1JTR21yZ0t4WTJsbktPbW56UGdmaU90RUg3bVNrbnk1LURwUWtHdTh5bmE2N3JldGpYQk1rNFZnbkYySDNjOHk4ZFgyVFYzbFFFVEt0eF9fMmd1YjkyeDZpVzBoNnc4a0g1djhrVGZSZGtBbVlockFocHBQM0xPNEFGUFJScFR5UDZwNGtVWWxjRUVfM3lOS3FhWThfMWRzZHoxdFJfTmJ5WVZJOUNQclBINDN3X0dHY2dBMUdFMG5mVFFKZVdXODlKQWxsMnEzY2hhbW51bjBDWDJENUFmN1pMTVRleDZWOHVLOXN0S1ZfYU9EMjdldHE1d016RkxYU0k4Ym1kU29CSWRCdDh1Ul8xM2o1UlAxZElyeFphbUpaZVk3X2t3bFViazVMY3dhV0p1bXdnWXhqUUFJM3lxREJJRGo1aUtkeU1hRUE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi5gNBVV95cUxQMWtWc0ZXTVIwalpTdTFkOUU1X0cxcEJQazF5Zm5RZThJdlBRdzZ6eGFqUTdRSmhfdWM3Rm1lOGEzUEJqYUthaEJmVGJucDdrYmhabXJBRS1fYW5JQWZmQUxsZ3lDeS1zaEN5aE5nMlZxcEk5TTZMYS01RDdfa3ZuVzRIaXR0LXVnMHB0dDhSMTkybVpqcDlnQnJGekdlQjFmT1JTR21yZ0t4WTJsbktPbW56UGdmaU90RUg3bVNrbnk1LURwUWtHdTh5bmE2N3JldGpYQk1rNFZnbkYySDNjOHk4ZFgyVFYzbFFFVEt0eF9fMmd1YjkyeDZpVzBoNnc4a0g1djhrVGZSZGtBbVlockFocHBQM0xPNEFGUFJScFR5UDZwNGtVWWxjRUVfM3lOS3FhWThfMWRzZHoxdFJfTmJ5WVZJOUNQclBINDN3X0dHY2dBMUdFMG5mVFFKZVdXODlKQWxsMnEzY2hhbW51bjBDWDJENUFmN1pMTVRleDZWOHVLOXN0S1ZfYU9EMjdldHE1d016RkxYU0k4Ym1kU29CSWRCdDh1Ul8xM2o1UlAxZElyeFphbUpaZVk3X2t3bFViazVMY3dhV0p1bXdnWXhqUUFJM3lxREJJRGo1aUtkeU1hRUE?oc=5)
-
----
-
-### [社區癌症診所擴大生物標記檢測 轉移性乳癌存活期大幅延長 8 個月 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPQjhnYjZMVm50NHlGc3R5OWwyWGtUbVpid0pGbVpKZWdudC1jb1hWUG5zUGEteGhlMHBHODVCZk5zS2lWT1gxZ0dQblpqdW1Fcy14dlo0QnFfVjdGcFJPZ1N1NzFaNHRISXY2U3d6UDRZLVU2VUxyb1JVSHlUM2Q2SURPaGtNSC1lS09NWlFGMVV0alpfeE42cGVhR0M5bC1Jc1VqSjBKRFpHVnA2OHcyU0RIazFrRzBhVnFURnFJMFhCazEtbnk3Rk0xd21oYkJkMHVNbVZFM1AtbXNZankyUERpa2Z1ZGF3ZmJEelBVNUhPMmlzQjZDcm8wb0EtZVJDVEJnZUtBbk1QbDJfektFRWdyLU5zc3pMUHdjMnFiMDZTQTYzRGJ4R2NtbFRnZGJYejF3cFJhcjJpbm91akZkeXI1WG1QNkhTOUprczlHalJfa2NKUW9xM2xsMkkxU1pCNW9jbk9rVnVXbGdCT1BGSW5LS0F1a0pvNzVVZ1A1aFJ2cFE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">轉移性乳癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPQjhnYjZMVm50NHlGc3R5OWwyWGtUbVpid0pGbVpKZWdudC1jb1hWUG5zUGEteGhlMHBHODVCZk5zS2lWT1gxZ0dQblpqdW1Fcy14dlo0QnFfVjdGcFJPZ1N1NzFaNHRISXY2U3d6UDRZLVU2VUxyb1JVSHlUM2Q2SURPaGtNSC1lS09NWlFGMVV0alpfeE42cGVhR0M5bC1Jc1VqSjBKRFpHVnA2OHcyU0RIazFrRzBhVnFURnFJMFhCazEtbnk3Rk0xd21oYkJkMHVNbVZFM1AtbXNZankyUERpa2Z1ZGF3ZmJEelBVNUhPMmlzQjZDcm8wb0EtZVJDVEJnZUtBbk1QbDJfektFRWdyLU5zc3pMUHdjMnFiMDZTQTYzRGJ4R2NtbFRnZGJYejF3cFJhcjJpbm91akZkeXI1WG1QNkhTOUprczlHalJfa2NKUW9xM2xsMkkxU1pCNW9jbk9rVnVXbGdCT1BGSW5LS0F1a0pvNzVVZ1A1aFJ2cFE?oc=5)
-
----
-
-### [英學界啟動新研究 防範血癌 CAR-T 療法誘發次發性癌症](https://news.google.com/rss/articles/CBMirwJBVV95cUxPQTRtd1ZuOGVCd2NOYVRnYWo1cVJuMnduSE5DRmtfODV5MEt2ZF9Ka1dJNDYwNTJSbEFJdWl0S2NfR0x2U2lMOVp5R1FhbjJYS0FVbDVQVmVEOFhQWGZBbFhIUEZ4ZDJnWm9WanlJN0c1aGVySm1nU21BRm54d1d6UURNN1RMaHJKcXlmRmlUNklnY0Z5RER0RTQzcjM5a2luMnZmRzFfd2FYRmltNEtKZHptSkJhcVNxaXUzcHpDbnZZOTAtcTNrX00tTW53ZU5rQkN3SzNjUGZvV0lySlprc1V1Q1dhVkhoX2N2Vy1zbl84UHJjcVRtVzh6S01PLVVsbGFrTlA2dWZJN09yUlpmaWZHOUdxZUxnS0ZMNjJNY1Zmd3lWcHZCUHdJWFpCbW8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMirwJBVV95cUxPQTRtd1ZuOGVCd2NOYVRnYWo1cVJuMnduSE5DRmtfODV5MEt2ZF9Ka1dJNDYwNTJSbEFJdWl0S2NfR0x2U2lMOVp5R1FhbjJYS0FVbDVQVmVEOFhQWGZBbFhIUEZ4ZDJnWm9WanlJN0c1aGVySm1nU21BRm54d1d6UURNN1RMaHJKcXlmRmlUNklnY0Z5RER0RTQzcjM5a2luMnZmRzFfd2FYRmltNEtKZHptSkJhcVNxaXUzcHpDbnZZOTAtcTNrX00tTW53ZU5rQkN3SzNjUGZvV0lySlprc1V1Q1dhVkhoX2N2Vy1zbl84UHJjcVRtVzh6S01PLVVsbGFrTlA2dWZJN09yUlpmaWZHOUdxZUxnS0ZMNjJNY1Zmd3lWcHZCUHdJWFpCbW8?oc=5)
-
----
-
-### [第四代肺癌標靶藥 neladalkib 獲美 FDA 核准 腫瘤縮小率達 86% - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU3MtOHVmQmhKaC1ZQmR6RHZUaVlGM19MaXp1dXFGMk9BSDRVYVhOUkFqN2dtT1RhX1hmZ3NlVURMX1MxSmNrcEpQODd4MDJnbzhEdmlUV2k4cUFLRm83WnJxdXZQanhhdkNPaFNiUnc4OURXbndJYlI3WGFqeEhRMDBFRUpaRjFjYWNRZmpDdFFTWWhXZS1KUmh1UFYwSERDVVhZNnMwQUV0a25VdVNqeDR1bUwzMHJqVENIZGt3WWhPb0xZc3lGQnhuYlM4Wm1iYVp3a0lpMTdHSEhkdWlVbWs4eTBaYUNtTDE3VHd3?oc=5)
-
-2026-12-05 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU3MtOHVmQmhKaC1ZQmR6RHZUaVlGM19MaXp1dXFGMk9BSDRVYVhOUkFqN2dtT1RhX1hmZ3NlVURMX1MxSmNrcEpQODd4MDJnbzhEdmlUV2k4cUFLRm83WnJxdXZQanhhdkNPaFNiUnc4OURXbndJYlI3WGFqeEhRMDBFRUpaRjFjYWNRZmpDdFFTWWhXZS1KUmh1UFYwSERDVVhZNnMwQUV0a25VdVNqeDR1bUwzMHJqVENIZGt3WWhPb0xZc3lGQnhuYlM4Wm1iYVp3a0lpMTdHSEhkdWlVbWs4eTBaYUNtTDE3VHd3?oc=5)
 
 ---
 

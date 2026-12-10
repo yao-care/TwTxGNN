@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Flunitrazepam 的相關健康新聞報導。原適應症：失眠; 失眠。; 寧神藥; 寧神藥。; 鎮靜、安眠; 安眠、鎮靜; 失眠症。預測適應症 8 個。"
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Flunitrazepam 相關新聞
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFByTHlvU3dEblJlamk5M0R3M2FRVDNzaU9EVDYxNy1mWnpiU0VxU0MxeDMxUkF3SlFBWUJhS1pRNEYzWmtsVDJxU0NyLW4?oc=5)
+
+---
+
+### [聖誕聚會恐引爆毛孩焦慮 獸醫盤點犬貓壓力警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnZUU1ljaVluNFM5Ry1USnYwVmVPa2RfMVd4emtaUm5mNEc2ZHlUZmtWS3c4a3ZBWk96WHYwOHZpSHVLaUlMSXZ1VGctd3dGQnc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnZUU1ljaVluNFM5Ry1USnYwVmVPa2RfMVd4emtaUm5mNEc2ZHlUZmtWS3c4a3ZBWk96WHYwOHZpSHVLaUlMSXZ1VGctd3dGQnc?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
-
----
-
-### [選後失眠、易怒小心了！醫揭「選舉症候群」13症狀　7招破解](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBka1I0Y2hCUWl1ZVpIQ0NnWmtyUmhaU2ZxNzVGTWU1VHcwc3lyYXpjQTNpZGJMN1VfVWF2czF6aW4xRnBzbDN6dVBvWjNHWjRs0gFPQVVfeXFMT2VfbTR4QnJCSk5KVnpPMHNWeFZOaXFPMVJxckZVbjhCMzA5VTVJTHY4eXhlMlpRT1pnSjZJTDJOTTdJSjhwaXhTTmo5Mktzaw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBka1I0Y2hCUWl1ZVpIQ0NnWmtyUmhaU2ZxNzVGTWU1VHcwc3lyYXpjQTNpZGJMN1VfVWF2czF6aW4xRnBzbDN6dVBvWjNHWjRs0gFPQVVfeXFMT2VfbTR4QnJCSk5KVnpPMHNWeFZOaXFPMVJxckZVbjhCMzA5VTVJTHY4eXhlMlpRT1pnSjZJTDJOTTdJSjhwaXhTTmo5Mktzaw?oc=5)
 
 ---
 

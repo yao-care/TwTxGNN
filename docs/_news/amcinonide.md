@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Amcinonide 有什麼相關新聞？">
-<strong>Amcinonide</strong> 目前有 <strong>43 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Amcinonide</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/amcinonide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（43 則）
+## 相關新聞（44 則）
+
+### [濕疹為何總在同一處復發 皮脂腺裡藏著記憶免疫細胞 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLTBhYlhCbDMtTDNXeUV4TTRlNHI4UlJUZE5KS0JldDU1RWRwN3FXbkV1X1RacDZIUXFSSWthdE83eVRxZDBOZEdEckJYa2hrWjdwVHY4VFJ1QnZ1Y2lMM2JNblRwZDFrejFBd1RPbHFjdy1GVk00TXRaLWpXMnNKUTdmMEhqeElBTDhuTl9mSkFNNGx0WEF6SDhhMGRUZTdzbWRySlM4OW9JQkpqRzlxNE12WUswUzRDSXRIV0FHbENYbGtEbnkyb29HUjdGY0tuM0xqNURuSEFCc2VNRWJr?oc=5)
+
+2026-12-10 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLTBhYlhCbDMtTDNXeUV4TTRlNHI4UlJUZE5KS0JldDU1RWRwN3FXbkV1X1RacDZIUXFSSWthdE83eVRxZDBOZEdEckJYa2hrWjdwVHY4VFJ1QnZ1Y2lMM2JNblRwZDFrejFBd1RPbHFjdy1GVk00TXRaLWpXMnNKUTdmMEhqeElBTDhuTl9mSkFNNGx0WEF6SDhhMGRUZTdzbWRySlM4OW9JQkpqRzlxNE12WUswUzRDSXRIV0FHbENYbGtEbnkyb29HUjdGY0tuM0xqNURuSEFCc2VNRWJr?oc=5)
+
+---
 
 ### [乾癬治療大幅進展 日本醫學專家籲病友勿放棄生活樂趣 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNUVF5QWJIanppLUw2NUlxVHhQdHlJN0hQSmZ1MnFYd1RYOGdVaUFOVEI4OENaVmZwcHZKSXNwSUZlREs5UV82dDRYU25UOVVIckhtdExDWk1xQW4wQXdjZVpkX1BDdndtalFRMXhEdXBLT1lIb1dRUEZJQlViRjN4Z0NkaHVEZmxNVXFvS2NwRkh1dmFKS212bUZ0U0hNN3ZFUHQtOFF4U201MFAyN0hvQUcxMzRTZlNYNUZPbnNfa1A0bkZNeGx2Z0NfOTNjNkRuX0gtcmxnSHVSZTFNU0hWVXphOGlkdXdNT0Jjb294bjJmRmp5R29wRmZjWkdld2xnbHJoNlNsRjh0UXJDUlkyaEwtblNzWVE3RmtnSEJRSF9KMk1SRVBsbVhCUV9pREZfanVOb2NQamsxYXZlNm5VZ05BQVFneEJwZDVNQUNocFA1aUxaTEhnVzZGNld6amNudFJQQVJqZ1M?oc=5)
 

@@ -40,6 +40,38 @@ last_modified_at: 2026-12-10
 
 ## 相關新聞（50 則）
 
+### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84aWN0bUhHSVVLZTNhXzR0RFFvMl9GdnFBc0pQVUg0RVJrNTZFWXRwQ3g1U2RqZUNtWEhXNkpBdm0wc0NNU0JQMks1Y2R3cEprT3ZrTm16aEx2TmdJVXl5UnJR?oc=5)
+
+2026-12-10
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84aWN0bUhHSVVLZTNhXzR0RFFvMl9GdnFBc0pQVUg0RVJrNTZFWXRwQ3g1U2RqZUNtWEhXNkpBdm0wc0NNU0JQMks1Y2R3cEprT3ZrTm16aEx2TmdJVXl5UnJR?oc=5)
+
+---
+
+### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41YTA4N0FzQzlMVG03dkY1YnFGSVJOOHpTVHREQkExQUx0Tk1PcnE3OUZKcmVjMEFxZWJneEJPRUZqcW1kVVpIMThmZjlua0hvWHpDd3h3?oc=5)
+
+2026-12-10
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41YTA4N0FzQzlMVG03dkY1YnFGSVJOOHpTVHREQkExQUx0Tk1PcnE3OUZKcmVjMEFxZWJneEJPRUZqcW1kVVpIMThmZjlua0hvWHpDd3h3?oc=5)
+
+---
+
+### [網傳「感染新病毒」 疾管署澄清未偵測到新病毒 目前為多種呼吸道病原體同時流行 請民眾勿過度恐慌](https://www.mohw.gov.tw/cp-16-88734-1.html)
+
+2026-12-10
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88734-1.html)
+
+---
+
+### [雲林斗南肉雞場確診禽流感 籲禽消毒落實生物安全](https://news.google.com/rss/articles/CBMid0FVX3lxTE9WSzFkUkVxQW5hUzB3cVB5bllWbGFHd2hoZkNqTXR5dHhzRU8zTVRyQV9DMFRocTN3SlFXUzdRTkNlWERFQ2RJSE5nWXhDWGswMHdUTmlLdFYwdzh0RDJhN1lJV0RwWVlndks1aUpaSHhQZmVYUXBn?oc=5)
+
+2026-12-10
+
+來源: [雲林縣政府全球資訊網](https://news.google.com/rss/articles/CBMid0FVX3lxTE9WSzFkUkVxQW5hUzB3cVB5bllWbGFHd2hoZkNqTXR5dHhzRU8zTVRyQV9DMFRocTN3SlFXUzdRTkNlWERFQ2RJSE5nWXhDWGswMHdUTmlLdFYwdzh0RDJhN1lJV0RwWVlndks1aUpaSHhQZmVYUXBn?oc=5)
+
+---
+
 ### [假期前流感疫情升溫：喬州居民應注意哪些事項？](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pSW82cU1rMGNPTnUzZU9TV09EZjc1QmpUVlVKblhMYlh1MHY3Nm9sTGtPdnM3Y2J3eGtYWjBfVWNhYXBiTFp4UXNHZGRsNUpVdkQ2RFVJYk90dHllYXViQWNR0gFnQVVfeXFMTmlzQ0E0Z0REWjJMVm9fbGtPTzc1bFN3OEpYOWtXLS1OTS1ZUTNMOHRvd0hjX2VwYmRhYzJ6TXRXMVUyX3plZnhPdHVFMEdJV2E4cVRhZzRKV1g5Nm5CMmhIM1F6YVhKaw?oc=5)
 
 2026-12-10
@@ -48,19 +80,19 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [沒確診新冠、流感卻全身不適？醫師揭「神祕病毒」真相 - Taiwan News](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lOUY4Qk9oNndyRWxZOVpDdnlGcl9uQVVuUW9zV3VwUzdHUFBjSkEzb2tEbHRVc3NGZDhRdWV0eldJV1dfc0p6RGg1TGZsNE9DSWxWanNrVmI?oc=5)
+
+2026-12-10
+
+來源: [Taiwan News](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lOUY4Qk9oNndyRWxZOVpDdnlGcl9uQVVuUW9zV3VwUzdHUFBjSkEzb2tEbHRVc3NGZDhRdWV0eldJV1dfc0p6RGg1TGZsNE9DSWxWanNrVmI?oc=5)
+
+---
+
 ### [慢性病、癌友更要打流感疫苗！醫指益處及影響，各族群疫苗打法一次看](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ReWV1a0dhVTZhaDVfY1hMQUIxQTF4bUdXdGI5SWNrbktJVFpUcURUeFVRek9ERGt4Ykhfc291emtvbC1TVW1LM2VMUnQwcGdHUHc?oc=5)
 
 2026-12-09
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ReWV1a0dhVTZhaDVfY1hMQUIxQTF4bUdXdGI5SWNrbktJVFpUcURUeFVRek9ERGt4Ykhfc291emtvbC1TVW1LM2VMUnQwcGdHUHc?oc=5)
-
----
-
-### [北上注意｜內地流感進入高發期 醫生提醒留意「一繞二痛三乏力」 - Now 新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9XdDNRZWZzNzZ4aXY3YUN6Z19fVEduYy1VbDB2ODF5RFd1U3RwcFoxc0JXa2FwbHFaYzBjTDQ4S0RUUEMtcEF4N3pZU3M0b3hjbjRqSDVLSkgyZUh3bHB4emUzUEIxaXVURE1rTg?oc=5)
-
-2026-12-09
-
-來源: [Now 新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9XdDNRZWZzNzZ4aXY3YUN6Z19fVEduYy1VbDB2ODF5RFd1U3RwcFoxc0JXa2FwbHFaYzBjTDQ4S0RUUEMtcEF4N3pZU3M0b3hjbjRqSDVLSkgyZUh3bHB4emUzUEIxaXVURE1rTg?oc=5)
 
 ---
 
@@ -77,6 +109,14 @@ last_modified_at: 2026-12-10
 2026-12-09
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MUVhSU1RoWVk2WWdGNW5QdUN2cHF5dkN3NDNMc1lEYzJ0ckZjaUM2cE5HSjJ5R05GdkZ6ZXBNU0FtMEhqVFd4TkpYSzNmMEQzV0J3eHh0Q29GQjNjYTFheFpB0gFnQVVfeXFMTWhCbEtGTUh0c2hLYkxKZnQySnpfNmtsblUzUEVXRHRpcXpZenVoMlI5UzJLNjJCeTNGMmNEN0xsVVdEcEVQSUQxS1o0RFNhVVdmWU9YYi12WndfYjJyX2phSE1sMmdUNA?oc=5)
+
+---
+
+### [北上注意｜內地流感進入高發期 醫生提醒留意「一繞二痛三乏力」 - Now 新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9XdDNRZWZzNzZ4aXY3YUN6Z19fVEduYy1VbDB2ODF5RFd1U3RwcFoxc0JXa2FwbHFaYzBjTDQ4S0RUUEMtcEF4N3pZU3M0b3hjbjRqSDVLSkgyZUh3bHB4emUzUEIxaXVURE1rTg?oc=5)
+
+2026-12-09
+
+來源: [Now 新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9XdDNRZWZzNzZ4aXY3YUN6Z19fVEduYy1VbDB2ODF5RFd1U3RwcFoxc0JXa2FwbHFaYzBjTDQ4S0RUUEMtcEF4N3pZU3M0b3hjbjRqSDVLSkgyZUh3bHB4emUzUEIxaXVURE1rTg?oc=5)
 
 ---
 
@@ -397,46 +437,6 @@ last_modified_at: 2026-12-10
 2026-12-02
 
 來源: [AAstocks](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdWtCMl9RaHd1Ulc0aWhwemlRT0pvZkc2X0l3Ynl5NTRlc05ZOGxDWmM0US01RGhVZ0otajkyMlpNZ1Fvcl80djh4MDFHTjUwdXBtQXl1aXFZeVhmTks4U2o1d1pxdHBfZEowMi1NS016ZE12ZDhpbzd1bVdrRTZpNDFWc004QmpsVUE?oc=5)
-
----
-
-### [流感單週增24死！ 近8.9萬人次就醫疾管署籲快打疫苗| EBC 東森新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYzdnSGZIaUhNbGgwcWhQOV9vc3pINnFoTjhubWEwdndfR18ydjd0dkZuUHVBbG5YQjBoUjg1YXJkUm9YRU15NERCRnhaeUU3dEtZN21RbWh1b1hFTk5qb0FFY3FTNHNTcmgxZ3lQUFlyMmRfNVZZTFpkZktwZW1kSlNVU2t4bGM?oc=5)
-
-2026-12-02
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYzdnSGZIaUhNbGgwcWhQOV9vc3pINnFoTjhubWEwdndfR18ydjd0dkZuUHVBbG5YQjBoUjg1YXJkUm9YRU15NERCRnhaeUU3dEtZN21RbWh1b1hFTk5qb0FFY3FTNHNTcmgxZ3lQUFlyMmRfNVZZTFpkZktwZW1kSlNVU2t4bGM?oc=5)
-
----
-
-### [健康網》50歲後沒變胖突罹糖尿病 網紅醫揭胰臟癌隱藏7警訊](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZZFVXUjlkN3NJNk80bnM2dU1WZ3ltVjFmZ0FrME43ZlhOaUFpMjhoNUZwR2ZfVVR0dXVGWk5WZWFUSUhaajBOWXBCakNub0tmQVUxOVVYNzJjMFZqaFY0aEE4bmI?oc=5)
-
-2026-12-02
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZZFVXUjlkN3NJNk80bnM2dU1WZ3ltVjFmZ0FrME43ZlhOaUFpMjhoNUZwR2ZfVVR0dXVGWk5WZWFUSUhaajBOWXBCakNub0tmQVUxOVVYNzJjMFZqaFY0aEE4bmI?oc=5)
-
----
-
-### [流感退燒、腸病毒卻冒重症！幼童出現7種警訊快送醫](https://news.google.com/rss/articles/CBMiRkFVX3lxTE44cGlISWM2WXNCZ21TcUtMQWlmcXpFYTZLSEFEenlMODZYa0FDQWlXeDJZd1AtQ194VERrVDk0a0xxdktLanc?oc=5)
-
-2026-12-02
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE44cGlISWM2WXNCZ21TcUtMQWlmcXpFYTZLSEFEenlMODZYa0FDQWlXeDJZd1AtQ194VERrVDk0a0xxdktLanc?oc=5)
-
----
-
-### [疾管署：流感脫離流行期仍有866例重症 年末聚會前籲速打流感新冠疫苗](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SRGNBZ1VaZnNUd0ZxMndNbmhMZk4zRzVfT2lkMklUTkswUVlKX3g5WEhmd0VHcGxWYTRqNVBfakIyWXBzaWw0U2xMbWFIZlQza2c?oc=5)
-
-2026-12-02
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SRGNBZ1VaZnNUd0ZxMndNbmhMZk4zRzVfT2lkMklUTkswUVlKX3g5WEhmd0VHcGxWYTRqNVBfakIyWXBzaWw0U2xMbWFIZlQza2c?oc=5)
-
----
-
-### [流感疫情重症風險仍在 南市籲高風險族群儘早接種疫苗](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zcnN1WVBsM2lwX18wRGtOVDVjU2tpanE4OV8wVFJkekxPS0tDRFZsR0Z1RGJ5dm9IeFFobTluWkU0QXQzYnlGdUVBWU1OcUZBMTZBRktTdHY4bzcta0ctbHpHZUdrVjBrdElIeXlB?oc=5)
-
-2026-12-02
-
-來源: [臺南市政府全球資訊網](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zcnN1WVBsM2lwX18wRGtOVDVjU2tpanE4OV8wVFJkekxPS0tDRFZsR0Z1RGJ5dm9IeFFobTluWkU0QXQzYnlGdUVBWU1OcUZBMTZBRktTdHY4bzcta0ctbHpHZUdrVjBrdElIeXlB?oc=5)
 
 ---
 

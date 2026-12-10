@@ -3,7 +3,7 @@ layout: default
 title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。17 則新聞、1 個相關藥物。"
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。18 則新聞、1 個相關藥物。"
 permalink: /news/anogenital-human-papillomavirus-infection/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
-<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>17 則</strong>相關新聞報導，1 個相關藥物。
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>18 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
+
+### [肛門、嘴唇是同一種皮膚？醫驚揭「1真相」：2者都會長菜花](https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUpYZXRGd0FLSng2TGg4TjFIV1RlbnBBUUFlOTdIWkpKeENOZlN2WlVFd2ExVkVrcFpwWDVMRHBtZ3VZVlktR3VzOThiMlNBTmFqM0FBeENHWkE5bmcxM0hTakZJWWFVekxHME54LV9RQjNpY3hsbFVzb3dQR0gyRUl0d3B1ZlVMNFRtSWhkZU9wSHhNbnQ4SkJSNGFlTjlaMUF3Q3hqTU8xcjgtRkNJMm1Hb01pRjF0MVNmR3JuTFg2MjktNzZpTnBQYms0ektZd1UtMUZ0amh6OGkyS2tVUXVWbndkN2p2YlNkbVMzbVlUY1FhN2IwU0w4azJ4M3U2b0E?oc=5)
+
+2026-12-10
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUpYZXRGd0FLSng2TGg4TjFIV1RlbnBBUUFlOTdIWkpKeENOZlN2WlVFd2ExVkVrcFpwWDVMRHBtZ3VZVlktR3VzOThiMlNBTmFqM0FBeENHWkE5bmcxM0hTakZJWWFVekxHME54LV9RQjNpY3hsbFVzb3dQR0gyRUl0d3B1ZlVMNFRtSWhkZU9wSHhNbnQ4SkJSNGFlTjlaMUF3Q3hqTU8xcjgtRkNJMm1Hb01pRjF0MVNmR3JuTFg2MjktNzZpTnBQYms0ektZd1UtMUZ0amh6OGkyS2tVUXVWbndkN2p2YlNkbVMzbVlUY1FhN2IwU0w4azJ4M3U2b0E?oc=5)
+
+---
 
 ### [【醫驚揭「肛門跟嘴巴蠻像」！難怪都長菜花 2病恐同時找上門】
 小心喔  （#嘴邊肉）](https://news.google.com/rss/articles/CBMiygNBVV95cUxQTUdzNFhlRFpNMGJvWVVxU1FrQWtrV3NLZUg5Sy1jeDZsRUR3VjR6N1o3OGdXX2h2N1AxT2lYSGV6cUdYWDVSeG01ZHNQS0ZLU0l3UHlhU3p2eWo2MWlUeUJVaGhDeGlZbzR6TjBEbEJVR2pkWi1kWnNsQkkzbVhrYm1ZX2djTkJRZzhDWVBPZlo3UlVEVkhDWUl2YXVybzFDSERBeXFZc2tQSzAtejRVc2FfZjFTVHcwQjZjSVNVSEc0b2w2cnJzazJsdlhDTF9YUndaaUl6LTAtbWZxazFLcXpGSXZ1Q2h0T0lpQ1RMZ2JEZEdOVk9feDlycWFWczJWYlhsSmthdEpraml5V3gxUklrUXpKNV8wYmVyNFhtbU9GZEJQMG9JZG1rMlBEQnVnQzAwM1hWYlI1dzRMbEZtNmJhWlVJMkRvb0xHQ1pFbWdxLWs1dnNaUzBOaFVYSEZxd0lSWVFuZzdRLUl0OFZSem5pOURsODYzc0s1cXlkRDlxdFVZbFdnNWZWUURxOEpFYUdDMFR3cnVzZm5rdlBEM0w0RDhjaThzNVJ1UlFoVTd2OHpHMFdPTUhrWkFCTm0tY3BpRE82QTVHUQ?oc=5)

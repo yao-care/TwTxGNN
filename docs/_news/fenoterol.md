@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Fenoterol 的相關健康新聞報導。原適應症：下列支氣管痙攣疾患之治療與預防：支氣管氣喘、阻塞性支氣管炎、肺氣腫和伴有支氣管痙攣之肺支氣管障害。預測適應症 8 個。"
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Fenoterol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Fenoterol 有什麼相關新聞？">
-<strong>Fenoterol</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Fenoterol</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
 
 ### [RSV無特效藥 醫揭重症警訊！專家詳解RSV是什麼、常見症狀與影響](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UQ1JFdzdUZ0NNWU5CZFNfcTdCMGJUaGNnakZMWjRvTlRpOEZkbTRXVjIyXzR6aTNmTU9hekVNMUctNU4ta2VUSDlBTDF0cmZhOEE?oc=5)
 
@@ -60,6 +60,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [Far Eastern Group](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpVlBpYXQtVXAwRk1BUElJVTZFM2RzaG5hM3JCaEJvNDREelZDRWV6OW0zdkttX0g3ZkR4MmxTQ1RXNGNqekRZVm9WNEpaTDdNcnVvY2dUc0o1Y0F0QmRNQ1JHQ3VGVFk?oc=5)
+
+---
+
+### [氣喘不喘別停藥 慢性發炎恐奪命](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVWVZ5VjBaUjdab254Qjd6Z1FGbmxtMUdRNTJLV2NIdmZscTRxRWlfRzYtd0g0V2JaUDFPQy1rMTJKSmF4a3ZfYjJkTlZYdi1QTm03U21ZOVpDZjNLTzBMX0Nn0gFnQVVfeXFMUFZJTzlFSTJzcHVFNE5udmxyazJIY0p5emMwVnZRZTNwclBsS2M2SFBBRDlRSjdzdVoxT2lldHZiTnFOd1hJSUFRQ3BRd3pCQjM0bjJSejl5X3M5dk9lNEpacHE2UGw3dw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVWVZ5VjBaUjdab254Qjd6Z1FGbmxtMUdRNTJLV2NIdmZscTRxRWlfRzYtd0g0V2JaUDFPQy1rMTJKSmF4a3ZfYjJkTlZYdi1QTm03U21ZOVpDZjNLTzBMX0Nn0gFnQVVfeXFMUFZJTzlFSTJzcHVFNE5udmxyazJIY0p5emMwVnZRZTNwclBsS2M2SFBBRDlRSjdzdVoxT2lldHZiTnFOd1hJSUFRQ3BRd3pCQjM0bjJSejl5X3M5dk9lNEpacHE2UGw3dw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Benzylpenicillin 的相關健康新聞報導。原適應症：急慢性感染症（由葡萄球菌、鏈球菌、肺炎球菌、髓膜炎菌、放線菌、紡錘狀菌等引起的化膿性疾患）、髓膜炎、...。預測適應症 7 個。"
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-10
 ---
 
 # Benzylpenicillin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Benzylpenicillin 有什麼相關新聞？">
-<strong>Benzylpenicillin</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Benzylpenicillin</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
+
+### [免疫系統失控不只關節痛！嘴破、紅疹都可能是全身性警訊](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRlM3cmRXRXg0QkdzamJtZmhGeUVxOUM0bWhJeVdqX0FQemJHNnQ0djhNTEdiQ2kyY3hIRWk3REFRZ19kRXNKNkcwZnl1X1h2eVEzbWxxenJ6VjA4cWs4bXpwRGRmSXpWa0ROV1ZnSmVkUUx4UHQ0ZHd1S2ZCTnVrckNrWjEycngwM0dqa2lNenV0YmxzRUwtclYxT3RaU25sY0xUU0NOWGNFdnV0cGY1aFl5dVVOTzZuRG1LZFJCV05zZ0dxbUFzRThrTWpPMjEyLVJaU1RUMEs2WU5nY0h2QUREZzNqbC1TZVk5Yk0zeG9OaTA2Zkx1dU9CUlFCMng1NXJYNzhrZURfNDlXQk9zN2I5OFFGckY2TllNTlVUdzM3WF9aTS1FbU5WYWVrMk9HOFdBTHBmUHZybk9GVGVyVFFweW0zR0FyVFBWdjl5R2I2UmtJT1VFMXlDNU52UXYwVElIX2ZaUHE4UnBwOUEyN0dsRE51dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">嘴破</span>
+
+<span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRlM3cmRXRXg0QkdzamJtZmhGeUVxOUM0bWhJeVdqX0FQemJHNnQ0djhNTEdiQ2kyY3hIRWk3REFRZ19kRXNKNkcwZnl1X1h2eVEzbWxxenJ6VjA4cWs4bXpwRGRmSXpWa0ROV1ZnSmVkUUx4UHQ0ZHd1S2ZCTnVrckNrWjEycngwM0dqa2lNenV0YmxzRUwtclYxT3RaU25sY0xUU0NOWGNFdnV0cGY1aFl5dVVOTzZuRG1LZFJCV05zZ0dxbUFzRThrTWpPMjEyLVJaU1RUMEs2WU5nY0h2QUREZzNqbC1TZVk5Yk0zeG9OaTA2Zkx1dU9CUlFCMng1NXJYNzhrZURfNDlXQk9zN2I5OFFGckY2TllNTlVUdzM3WF9aTS1FbU5WYWVrMk9HOFdBTHBmUHZybk9GVGVyVFFweW0zR0FyVFBWdjl5R2I2UmtJT1VFMXlDNU52UXYwVElIX2ZaUHE4UnBwOUEyN0dsRE51dw?oc=5)
+
+---
+
+### [討論牆 | 嘴破拖太久！29歲男罹口腔癌逼近腦部 差點面臨毀容人生 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EbnJiWTlQbHR1VklOSk56VjFURHctTzJsMmdNU1A3b1E1Q1BacG1ZeV84QlFwMFN5MDVtZEN2d1hfN3d6aUV3RWxRVXg1REN2STNtZzhpaVAtRlZiQ2lsOWhCN00?oc=5)
+
+2026-12-04 <span class="news-indication-tag">嘴破</span>
+
+<span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EbnJiWTlQbHR1VklOSk56VjFURHctTzJsMmdNU1A3b1E1Q1BacG1ZeV84QlFwMFN5MDVtZEN2d1hfN3d6aUV3RWxRVXg1REN2STNtZzhpaVAtRlZiQ2lsOWhCN00?oc=5)
+
+---
 
 ### [討論牆 | 冬天進補過頭，當心嘴破上火！中醫提倡「冬天涼補」吃豆花速降火 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHX3p5TVp3US1YY2lHQ3FVaTFyenc5X2lDdU10T2tjTm44OTNOaWg4SW5hNkMyR0hwZUxBYVg2TThpZU51OWRnWXhReUNELWZfcTEwN2c2M2xzb3dPQjZXX0tmTm0?oc=5)
 

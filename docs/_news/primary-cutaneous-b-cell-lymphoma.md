@@ -3,9 +3,9 @@ layout: default
 title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。13 則新聞、8 個相關藥物。"
+description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。14 則新聞、8 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>13 則</strong>相關新聞報導，8 個相關藥物。
+<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>14 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
+
+### [罕見腦淋巴瘤迎首款標靶藥 小野藥品子公司新藥獲美FDA加速核准](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rUk5FRjZhaldkYThrQ1JkRmJlTjF4dmRxeGozRUhWYlBRNWpoWlFjWnJCZDFMSjdEY2k5S2l6UFg2cXE3N1B6N3p0U1EtUDg3clE?oc=5)
+
+2026-12-05
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rUk5FRjZhaldkYThrQ1JkRmJlTjF4dmRxeGozRUhWYlBRNWpoWlFjWnJCZDFMSjdEY2k5S2l6UFg2cXE3N1B6N3p0U1EtUDg3clE?oc=5)
+
+---
 
 ### [阿斯利康：康可期聯合免疫化療在中國獲批用於套細胞淋巴瘤一線治療](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWlnRTY1dTctdXVEekdPTUx4UkxON2NCM28tTmh6ZXEzdXZhbWt4N0NuMGZUUS0zSTRKRVpoOGxRdkVROUpSWFp2QW9JOTl6QVRjWVBiQW1LZXpFbVQwMjNoYWg4Z2VlT2RmUTZPWmpTWVR2UUlSYmNWRjhJaFdTc0xrbzNaaGh5cFE?oc=5)
 
