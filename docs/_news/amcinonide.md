@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Amcinonide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Amcinonide 有什麼相關新聞？">
-<strong>Amcinonide</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Amcinonide</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/amcinonide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（44 則）
+## 相關新聞（50 則）
+
+### [兩度呼吸衰竭 健保免疫新藥助78歲淋巴癌婦重返居家](https://news.google.com/rss/articles/CBMiUkFVX3lxTE05cUpxeEY3YnlmelVvbXJ6QW5ReHpqMHB0RlBBdGpkN2o5VlFIRWFmWFpJY0R4dURBejdTZ3BOUTlMa1Z3eGZSUkFXTnp4cmlOTEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE05cUpxeEY3YnlmelVvbXJ6QW5ReHpqMHB0RlBBdGpkN2o5VlFIRWFmWFpJY0R4dURBejdTZ3BOUTlMa1Z3eGZSUkFXTnp4cmlOTEE?oc=5)
+
+---
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+---
+
+### [乾癬恐增心血管疾病風險 醫：50歲以下患者出現心臟問題 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQaTREWWFDbTQ0YWVQelZvRkl2NEYtUTlNOVpYVENlU29hS1Nlb19lRmxfMmxoVU8zLW5FSklpRklEdFZubUlnUjJFNnhFWUx5X05ldU5zdm9TckdFQ3FISHdqd1JWNUNvc1hKNzVzVFBZMTd5SUstQU9xUXY3Y2NsdTdoQUxmZWpDQnVITmxzWGp4aVdEN1hyZVFDQ0kxU2ZsWWwzaUdTSlFUeFpkZ2tZWUVCOEFBN095SnFOTzJyNFlZSnExN3ZvOXZzTFViMFZTZ3V5MEhQR3NRME02YmcxRFZxMm9OLU9IQVh4T2lvSWpuaVdtY3AyU0l5NFBOamE1T3ZpdU9nRFdsMU80MDlLQ0tLbThjNTVaUjRJVFhRVlRQVnZQcWlvLWtCTjcwcUlTWjA1QXBfcnNPaHRScXVUa2RzTTNPcnFlRk42Z1VzMFQyTDBWc013UHZLc2tPRm03?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQaTREWWFDbTQ0YWVQelZvRkl2NEYtUTlNOVpYVENlU29hS1Nlb19lRmxfMmxoVU8zLW5FSklpRklEdFZubUlnUjJFNnhFWUx5X05ldU5zdm9TckdFQ3FISHdqd1JWNUNvc1hKNzVzVFBZMTd5SUstQU9xUXY3Y2NsdTdoQUxmZWpDQnVITmxzWGp4aVdEN1hyZVFDQ0kxU2ZsWWwzaUdTSlFUeFpkZ2tZWUVCOEFBN095SnFOTzJyNFlZSnExN3ZvOXZzTFViMFZTZ3V5MEhQR3NRME02YmcxRFZxMm9OLU9IQVh4T2lvSWpuaVdtY3AyU0l5NFBOamE1T3ZpdU9nRFdsMU80MDlLQ0tLbThjNTVaUjRJVFhRVlRQVnZQcWlvLWtCTjcwcUlTWjA1QXBfcnNPaHRScXVUa2RzTTNPcnFlRk42Z1VzMFQyTDBWc013UHZLc2tPRm03?oc=5)
+
+---
+
+### [兩度呼吸衰竭仍挺過淋巴癌 78歲婦接受健保免疫新藥治療重返居家](https://news.google.com/rss/articles/CBMipwNBVV95cUxOeXNyd29jQjRFeHo2dU1SOHRBZWJ2OEpDVXh1NDYyTHRPZ1QzM0ozQmE0VDcxcFBlWVhKdHFFUVRBU1FnVnpiVEY3SnU0S0lXY0ZqVkpucHZuWHJoWE56NzcyRl9uQ2lVR2c1QUFuSzR3alFINzNSU1NBMFZNV2hhTnhCRDh5SEdLM0hBc0tTVFRzVkJNT2ZVM01hc2hTcTEwWXhhNTlkcTI3STNpcDRNdHluU2FRRkxUVG5QZkZQWHIxcWc2RVFsLWdXLXZhLTlZWUJENmt1ZG5yS2dNYk56Zk1FcGI5d2gzdmMySHF5bDlMb1c3YWNoRVpyWDVlTU9yd2hyblhURERhUnd3TmNEblgyTHdWUlNTcklpeVJCeXpKLWhuNjBNNGhQZ1hENUd1RWM5QlllaERhNmVfTW9CaTM5ZUNtWXpmNU5kZ1NZTjhINF95aFU3c1hJTDlwMjdNTlBMTzVVc0RrRlpJeThWUi1wY3FFU2NfY2xVMlN1QzYzdWJqcFNsZk4xNEN4X2RYY2dmOUVjd2cwT0p3RDZKNmdSSGd5NXM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMipwNBVV95cUxOeXNyd29jQjRFeHo2dU1SOHRBZWJ2OEpDVXh1NDYyTHRPZ1QzM0ozQmE0VDcxcFBlWVhKdHFFUVRBU1FnVnpiVEY3SnU0S0lXY0ZqVkpucHZuWHJoWE56NzcyRl9uQ2lVR2c1QUFuSzR3alFINzNSU1NBMFZNV2hhTnhCRDh5SEdLM0hBc0tTVFRzVkJNT2ZVM01hc2hTcTEwWXhhNTlkcTI3STNpcDRNdHluU2FRRkxUVG5QZkZQWHIxcWc2RVFsLWdXLXZhLTlZWUJENmt1ZG5yS2dNYk56Zk1FcGI5d2gzdmMySHF5bDlMb1c3YWNoRVpyWDVlTU9yd2hyblhURERhUnd3TmNEblgyTHdWUlNTcklpeVJCeXpKLWhuNjBNNGhQZ1hENUd1RWM5QlllaERhNmVfTW9CaTM5ZUNtWXpmNU5kZ1NZTjhINF95aFU3c1hJTDlwMjdNTlBMTzVVc0RrRlpJeThWUi1wY3FFU2NfY2xVMlN1QzYzdWJqcFNsZk4xNEN4X2RYY2dmOUVjd2cwT0p3RDZKNmdSSGd5NXM?oc=5) · [台灣好新聞](https://news.google.com/rss/articles/CBMiygNBVV95cUxQLVpPSVJ2Z0RUa0JTWXVpSFdFckppYnI5MFlrMUZ6aUFJSnpsdWN4ZUNxUHNFZ2xsb0xuYkdOVkF1N0QzRG9UTXJCTEpqQi1ycU9PSERyaWQ5OFVkcm96S041UU1ianpmOTByeDlXaDR1NkhITTZ1bFBMTmo1RTAtNkVlckZfYmJsM0FpMlpYZ2tyb0FDTFRIWnREUFlQWllCd190VkV6aUJHdDRSM3JLM093TWFlZ2FvR2JhR3RNaE51OE0yLUJVZlZfekZKa09PRGVUWUtLRllHbnhxTE53MUMxTm9ObVptM0dmME1mR283QjU0d1J0eUZidmhNSFh4TE9ULTdaeVFXakJJZjBBMXVMd1VpOEF4bmxNUGpUQmx1aGp4RVpjN1NNcllaQXBmMlpVdnNreFlJM0RTS2V6b05LcWRTRVZ0d2FJamFSLVh6U0tuRWd4WmlFSG1Dbl9JVWNQejdrZm9FVzZEN1JlNFV5c3QyTXdGYVhKdEhKcnQyVkF0SGlpWFlqelRvU3UxN1haRnNvUDN1b1FFbTR3ejRvUUYxRkFlNmMyc0xWRXdkS1VXX0dmWUNWc25vN0RxNnI2N3JjRU5VZw?oc=5)
+
+---
+
+### [兩度呼吸衰竭竟能重返居家 彰基健保免疫新藥助78歲淋巴癌婦](https://news.google.com/rss/articles/CBMijwNBVV95cUxQb2FEMmZ0QXhGNndtRW9UZVpKcDVzVDZlLVJkdjVnVmpmaEFiV0RkakZOUWItSFRKQk14cVhsVUpPQVBIMzJ5bnhPNHhiTFZQQjRxX0dnLWp3S2ZlNEVybkxaY1psNWhxOTdkbVoyMzRscDhTbnlYYnJWQkxfZ1hyTFo2X0FnMU1TQmFZZDRqN2ZCVWV4QzNDTHFxNE16bFhPZkRMTHU2RmdkLThycVdpcmhiNUJrczFSOGZ1UXJwTXlrdEQ5VHZiaVlLQzcwWVVvTTdia2Y4Q0FZS085b2lrOUtOeWVQU0FBMW9UenA1R3N0b1ZvazdicTA1NTZ2RHVBdnBHYS1fa01rY1VwYUxLV0JOTWxVNzR6cmRGM3Q5d19KZUZYV3VpUlFMc3V3WEY5MFVRVnZFNjhMa0pTWE5LQm1iZEtIcjd3bC1MMUx2c0o5emFITTZfUGRVWXZ2VEJmSUJ2ckx3dmhoZzFydXVoemQzQzBROGtjdDM2WjByM255WkFTQ0tjcHN4NXctMlE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMijwNBVV95cUxQb2FEMmZ0QXhGNndtRW9UZVpKcDVzVDZlLVJkdjVnVmpmaEFiV0RkakZOUWItSFRKQk14cVhsVUpPQVBIMzJ5bnhPNHhiTFZQQjRxX0dnLWp3S2ZlNEVybkxaY1psNWhxOTdkbVoyMzRscDhTbnlYYnJWQkxfZ1hyTFo2X0FnMU1TQmFZZDRqN2ZCVWV4QzNDTHFxNE16bFhPZkRMTHU2RmdkLThycVdpcmhiNUJrczFSOGZ1UXJwTXlrdEQ5VHZiaVlLQzcwWVVvTTdia2Y4Q0FZS085b2lrOUtOeWVQU0FBMW9UenA1R3N0b1ZvazdicTA1NTZ2RHVBdnBHYS1fa01rY1VwYUxLV0JOTWxVNzR6cmRGM3Q5d19KZUZYV3VpUlFMc3V3WEY5MFVRVnZFNjhMa0pTWE5LQm1iZEtIcjd3bC1MMUx2c0o5emFITTZfUGRVWXZ2VEJmSUJ2ckx3dmhoZzFydXVoemQzQzBROGtjdDM2WjByM255WkFTQ0tjcHN4NXctMlE?oc=5)
+
+---
+
+### [78歲淋巴癌婦兩度呼吸衰竭！健保新藥助腫瘤完全代謝](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Ymw3Z0N4cmlMcWltYlN0T0I4a081TFFVaW9rMnF0NFpqT2NRYUZDVHRxeWdwSWZXeVFtUHNUQk5vWGNKU2pnZFA3WW9DN3pHdkNZ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Ymw3Z0N4cmlMcWltYlN0T0I4a081TFFVaW9rMnF0NFpqT2NRYUZDVHRxeWdwSWZXeVFtUHNUQk5vWGNKU2pnZFA3WW9DN3pHdkNZ?oc=5)
+
+---
+
+### [濕疹總是復發？研究發現皮膚內藏「祕密基地」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
+
+---
 
 ### [濕疹為何總在同一處復發 皮脂腺裡藏著記憶免疫細胞 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLTBhYlhCbDMtTDNXeUV4TTRlNHI4UlJUZE5KS0JldDU1RWRwN3FXbkV1X1RacDZIUXFSSWthdE83eVRxZDBOZEdEckJYa2hrWjdwVHY4VFJ1QnZ1Y2lMM2JNblRwZDFrejFBd1RPbHFjdy1GVk00TXRaLWpXMnNKUTdmMEhqeElBTDhuTl9mSkFNNGx0WEF6SDhhMGRUZTdzbWRySlM4OW9JQkpqRzlxNE12WUswUzRDSXRIV0FHbENYbGtEbnkyb29HUjdGY0tuM0xqNURuSEFCc2VNRWJr?oc=5)
 
@@ -469,16 +539,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYmZGcDh3U2ZRT0YwR1ZmaElLcWd4eFVaT3l0MXQtLU5MMC1ORUVTaUVpOVpZQjFXa0tBTDBjR2x2akhKQkZ3cnBpVmNCRjItUVdr?oc=5)
-
----
-
-### [異位性皮膚炎不只是皮膚癢！及早尋求適當治療、穩定控制發炎- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOU19kd1pXU2lCejhJYVBqTHhiSWpudEM5Z3VuemoxUmQxcDMyNUtvNVdvdXVjUXhGbTlJVVU4SEhXeWxuWlpXNVRwc0prTTVDOTdSb3dQYnVBNkJ2MjJ0YkFrVWVzTDZMOWxzWkR0Sy1XRVBoZ18zRVo2WjFYUWxSc3JyMFNJQzJ2RzJTdXh5TUFrdw?oc=5)
-
-2026-11-26 <span class="news-indication-tag">異位性皮膚炎</span>
-
-<span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
-
-來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOU19kd1pXU2lCejhJYVBqTHhiSWpudEM5Z3VuemoxUmQxcDMyNUtvNVdvdXVjUXhGbTlJVVU4SEhXeWxuWlpXNVRwc0prTTVDOTdSb3dQYnVBNkJ2MjJ0YkFrVWVzTDZMOWxzWkR0Sy1XRVBoZ18zRVo2WjFYUWxSc3JyMFNJQzJ2RzJTdXh5TUFrdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ouabain 的相關健康新聞報導。原適應症：心臟衰竭、心房撲動、心房纖維顫動、陣發性上室性心博過速。預測適應症 10 個。"
 permalink: /news/ouabain/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Ouabain 相關新聞
@@ -30,9 +30,9 @@ last_modified_at: 2026-12-10
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
-<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心臟病發</span></li>
+<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心肌梗塞</span></li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 血栓症</span></li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 甲狀腺亢進</span></li>
 <li>homozygous familial hypercholesterolemia</li>
 <li>partial deletion of the short arm of chromosome 16</li>
 <li>beta-thalassemia with other manifestations</li>
@@ -45,6 +45,36 @@ last_modified_at: 2026-12-10
 
 ## 相關新聞（50 則）
 
+### [7種「天然」降血糖食材一次看！怎麼吃最穩糖、食用禁忌全整理](https://heho.com.tw/archives/8468)
+
+2026-12-11 <span class="news-indication-tag">甲狀腺亢進</span> <span class="news-indication-tag">腎結石</span>
+
+<span class="news-basis">對應：「甲狀腺亢進」→ 預測適應症「hyperthyroidism」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/8468)
+
+---
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+---
+
+### [七旬婦「幾個小症狀」就醫 沒胸痛竟診斷出心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+---
+
 ### [46歲女狂喝冰飲 30小時內連續心臟病發兩次 醫揭一類人好發這種急症](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5N1ZBX1p6S1EyblpHek8wWVNNWEtoWXNZZXYtMUtJT1BvSl90bHRGellHSHZBNjlMbUVzNFg1LUZoWUxlcFF6dXhpOWdWYzZwcmNqbVBMN0NuUjdsSjY1UWRR0gFnQVVfeXFMTS1ITmx4UnNxbVBhcjBBUGViSWNlVEYyR3MwQ3JOSXJYWG9nM09EYUdfREdlSlJzNWc4U2l3ZDlCWXpyV08yek5Ydkl5a2RCSTU4WWtFZmVvOS1Ec1VrSXJ3YnBFTDE0dw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">心臟病發</span>
@@ -52,6 +82,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「心臟病發」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5N1ZBX1p6S1EyblpHek8wWVNNWEtoWXNZZXYtMUtJT1BvSl90bHRGellHSHZBNjlMbUVzNFg1LUZoWUxlcFF6dXhpOWdWYzZwcmNqbVBMN0NuUjdsSjY1UWRR0gFnQVVfeXFMTS1ITmx4UnNxbVBhcjBBUGViSWNlVEYyR3MwQ3JOSXJYWG9nM09EYUdfREdlSlJzNWc4U2l3ZDlCWXpyV08yek5Ydkl5a2RCSTU4WWtFZmVvOS1Ec1VrSXJ3YnBFTDE0dw?oc=5) · [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tSE5seFJzcW1QYXIwQVBlYkljZVRGMkdzMENyTklyWFhvZzNPRGFHX0RHZUpSczVnOFNpd2Q5Qll6cldPMnpOWHZJeWtkQkk1OFlrRWZlbzktRHNVa0lyd2JwRUwxNHfSAWdBVV95cUxNLUhObHhSc3FtUGFyMEFQZWJJY2VURjJHczBDck5JclhYb2czT0RhR19ER2VKUnM1ZzhTaXdkOUJZenJXTzJ6Tlh2SXlrZEJJNThZa0VmZW85LURzVWtJcndicEVMMTR3?oc=5)
+
+---
+
+### [心臟衰竭與癌症有何關聯？回診別漏問篩檢，抗癌治療也要顧心臟](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZenJtajBXN2FzWnNxak85U1l2TkZ3OUJ3d0JiOVh6b0J5MVloVWp5SGNOU0YwZFhHMUNEeDFvR3k1dkx6bWp3OEd3dmhvUGxyT2c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心臟衰竭</span>
+
+<span class="news-basis">對應：「心臟衰竭」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZenJtajBXN2FzWnNxak85U1l2TkZ3OUJ3d0JiOVh6b0J5MVloVWp5SGNOU0YwZFhHMUNEeDFvR3k1dkx6bWp3OEd3dmhvUGxyT2c?oc=5)
 
 ---
 
@@ -502,46 +542,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMWsxTXBKY2NsTXh4bHpxbEVIY0s3V1h0Y0doYzhLdk9jZnNWMnVjT1BheGxURTEwSzJEejJpWlRDaTRQN3FuQVJkekY?oc=5)
-
----
-
-### [流感一週內添6倍心肌梗塞風險 把握黃金降血脂時機免復發！](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjcGprYkc1OFA4OFRaTDdVeGpYTWtzT3U0cFBRc0hIVlZURlJaWGpUdUlBV0hGZllYU1pHRS15SlFOdURKaDdFMC1jZ29ETTB2TEE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjcGprYkc1OFA4OFRaTDdVeGpYTWtzT3U0cFBRc0hIVlZURlJaWGpUdUlBV0hGZllYU1pHRS15SlFOdURKaDdFMC1jZ29ETTB2TEE?oc=5) · [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xMzU3UDFLb25PTHprQ01neVlFZkZsMFJjTFlsV05xWnBLTDl1clVlc1I4OHdNSWdicEtlVFNIemVxSmYtRDZLUDhINmx0UkFlT3dV?oc=5)
-
----
-
-### [連休息都會喘！末期心臟衰竭，心室輔助器治療解析，心臟外科醫師圖文懶人包](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPX25zZXp2VFNkOTJWaHlDdFFnTnJaM01ReFc3dVJRUWlyYVdRdG5NODlJWFRHdzhhemRlcWc3bEFScGZ5RWFSbm5fb2dqeEdDWTZ0V3Q3RUo1Z0lZck53aHA0QkJTUF9fQnoxTkdLUVM4bFd1SUM3d1dybDNHczhtdFZJUlpGYmVpdDhFOVBmOXFCNzVfRWR2RFpNSTJfTTZDT0VtQ0ZJSlpNVElycTV0OWJ6VmhhYlNUU081eVFyaGlXX2ZweGg3RzJac3ROQ1MxT1RxeE5iOEdrdzRPVDZRM2N3dlZqRFUzNUdlVVZnb05GdnYxMFVpQ01oVUY0Y3hMbW83Uk5MaTVTSjVmMmc2OHhQUG9JSWk5VjlRQzZRM1g1MzVxenZsRjF1Wi1vVDRRbk5tWVFubnd6TWxDYnQ2a2tCc0owcV8zbjNIQVYzY2FSM3ZJdWl0ckpmd21TMW5PUEtBSG43NGZyNGRQWDJCeEItc2UzVWNRR0Ezd2lkeW1uQjN0V29IYXBHUVFXTmNnNXpCbGxqRUhfcjljS3hVdFhYSzZfaWNDMmkyQ2NKb3g4cXN2WVY3Tk9nUHVGaG04Qm5TZ1FNbGJOUEpvS25oNGQtVzRKZ1k?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心臟衰竭</span>
-
-<span class="news-basis">對應：「心臟衰竭」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPX25zZXp2VFNkOTJWaHlDdFFnTnJaM01ReFc3dVJRUWlyYVdRdG5NODlJWFRHdzhhemRlcWc3bEFScGZ5RWFSbm5fb2dqeEdDWTZ0V3Q3RUo1Z0lZck53aHA0QkJTUF9fQnoxTkdLUVM4bFd1SUM3d1dybDNHczhtdFZJUlpGYmVpdDhFOVBmOXFCNzVfRWR2RFpNSTJfTTZDT0VtQ0ZJSlpNVElycTV0OWJ6VmhhYlNUU081eVFyaGlXX2ZweGg3RzJac3ROQ1MxT1RxeE5iOEdrdzRPVDZRM2N3dlZqRFUzNUdlVVZnb05GdnYxMFVpQ01oVUY0Y3hMbW83Uk5MaTVTSjVmMmc2OHhQUG9JSWk5VjlRQzZRM1g1MzVxenZsRjF1Wi1vVDRRbk5tWVFubnd6TWxDYnQ2a2tCc0owcV8zbjNIQVYzY2FSM3ZJdWl0ckpmd21TMW5PUEtBSG43NGZyNGRQWDJCeEItc2UzVWNRR0Ezd2lkeW1uQjN0V29IYXBHUVFXTmNnNXpCbGxqRUhfcjljS3hVdFhYSzZfaWNDMmkyQ2NKb3g4cXN2WVY3Tk9nUHVGaG04Qm5TZ1FNbGJOUEpvS25oNGQtVzRKZ1k?oc=5)
-
----
-
-### [討論牆 | 被警告五年內一定心臟病發 這位奶奶游泳找回健康還愛玩滑水道 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE8wbTIwZkJ0b3NUOVdtaWtkNE41bXMxSlliMm44bFc1V0V0cVBTempZaXJ6X2VwUEc5SFNSdkFVUG9CdFItRDZJX0RvTmJVeDRaOHdVSC1nZzN5MTNvMmNZcmtvQzVhbjdTNGFBWTg1OVk3RXE2RTdvUA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE8wbTIwZkJ0b3NUOVdtaWtkNE41bXMxSlliMm44bFc1V0V0cVBTempZaXJ6X2VwUEc5SFNSdkFVUG9CdFItRDZJX0RvTmJVeDRaOHdVSC1nZzN5MTNvMmNZcmtvQzVhbjdTNGFBWTg1OVk3RXE2RTdvUA?oc=5)
-
----
-
-### [吉林女救命藥遭鄰居偷走 癲癇心臟病發獲民警孭落樓送院保命](https://news.google.com/rss/articles/CBMiuwNBVV95cUxOYkU5REZzcU1sQUZLeTJSdEMyOGl6LXJWWlBhenl1Zi13TlZFX2hlbU1CRkV6d29EMEZOZ2RwZ3NsSlVQWjRxX1ZpU0hvbEE1Y2JBMGc5ZDRnLVg5UDA0Z0JjdHlBc0lSMFhrWkJTX041YnQ1N1M2NzNuUE9DLUJvTDZOY1dHc1lvMGlpaXRhSzFNOU9DVWhsYjVvQ2hRaENpdENWYzVSVzZYdlBwQnFWamtwdnVwWEp5MUJzQ214QkhYazB2UkRfWHNZWGJ4NEl3NkFHd1FHd0k3ZC1jWHkwZEVsaFA5alhhbk1xb0MzSERNZktrcEpzX3RkRzJVNG0xYVMtNE9OeUxraTZjS2o3SWdEOVg4NWd4SmRoWWl5Q2JUeFp0S0dQakx4Z2YwZjhhQVptOGctUGMtUzRtb2llc3hCUjItYnc1QmdFa3JKZ3kzdUpYbE1NQnRQZm1GLU95VXhWWFVhcEN1UXlydDduVDd0dnhmVFlIOUp5cmc4R2FJVnNUVUxpUnp4b1M1YXR0dm4yS1ZmR1RsdFZ2elFVWUlqbmExbHNRZEg2R2F6R2ppZHpjNVhwWUFNcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心臟病發</span> <span class="news-indication-tag">癲癇</span>
-
-<span class="news-basis">對應：「心臟病發」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiuwNBVV95cUxOYkU5REZzcU1sQUZLeTJSdEMyOGl6LXJWWlBhenl1Zi13TlZFX2hlbU1CRkV6d29EMEZOZ2RwZ3NsSlVQWjRxX1ZpU0hvbEE1Y2JBMGc5ZDRnLVg5UDA0Z0JjdHlBc0lSMFhrWkJTX041YnQ1N1M2NzNuUE9DLUJvTDZOY1dHc1lvMGlpaXRhSzFNOU9DVWhsYjVvQ2hRaENpdENWYzVSVzZYdlBwQnFWamtwdnVwWEp5MUJzQ214QkhYazB2UkRfWHNZWGJ4NEl3NkFHd1FHd0k3ZC1jWHkwZEVsaFA5alhhbk1xb0MzSERNZktrcEpzX3RkRzJVNG0xYVMtNE9OeUxraTZjS2o3SWdEOVg4NWd4SmRoWWl5Q2JUeFp0S0dQakx4Z2YwZjhhQVptOGctUGMtUzRtb2llc3hCUjItYnc1QmdFa3JKZ3kzdUpYbE1NQnRQZm1GLU95VXhWWFVhcEN1UXlydDduVDd0dnhmVFlIOUp5cmc4R2FJVnNUVUxpUnp4b1M1YXR0dm4yS1ZmR1RsdFZ2elFVWUlqbmExbHNRZEg2R2F6R2ppZHpjNVhwWUFNcw?oc=5)
 
 ---
 

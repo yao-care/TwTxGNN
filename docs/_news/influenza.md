@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # 流感 (influenza) 相關新聞
@@ -39,6 +39,22 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [內地流感病毒感染率低於去年同期 未發現新發傳染病](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTWxRR3dnZDU0bUExSFBIcldKc2hFZmI0OHNRLXQ4SWpMdUNVdlJkakh6S29PTTRPYnIyTFF3YmwzWDhBMVlkYmlET0k2a1lETnJiUTFrMEI2WkpFSm1RT1ZPWlVGdzE0T2x2VmdjVzhQcWxIaVFuZVBweVZOLTBrU0NCTXZzRmQ5Q25B?oc=5)
+
+2026-12-11
+
+來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTWxRR3dnZDU0bUExSFBIcldKc2hFZmI0OHNRLXQ4SWpMdUNVdlJkakh6S29PTTRPYnIyTFF3YmwzWDhBMVlkYmlET0k2a1lETnJiUTFrMEI2WkpFSm1RT1ZPWlVGdzE0T2x2VmdjVzhQcWxIaVFuZVBweVZOLTBrU0NCTXZzRmQ5Q25B?oc=5)
+
+---
+
+### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqbWN1dEpnVlllekVGQVhxWnY0RG9zQVFZQmtlYlB4M0JGNFN1OGNmV0FMWmJSb1Q2dlZNZkFrdnNyX2RVd29uakE3UTZkbDB3UHk1emhXdG9CcXFKY3Fwd0tTZDdTWTUwTjdGN0dLOV9VNVVSQWZmOXdB?oc=5)
+
+2026-12-11
+
+來源: [美麗島電子報](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqbWN1dEpnVlllekVGQVhxWnY0RG9zQVFZQmtlYlB4M0JGNFN1OGNmV0FMWmJSb1Q2dlZNZkFrdnNyX2RVd29uakE3UTZkbDB3UHk1emhXdG9CcXFKY3Fwd0tTZDdTWTUwTjdGN0dLOV9VNVVSQWZmOXdB?oc=5)
+
+---
 
 ### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84aWN0bUhHSVVLZTNhXzR0RFFvMl9GdnFBc0pQVUg0RVJrNTZFWXRwQ3g1U2RqZUNtWEhXNkpBdm0wc0NNU0JQMks1Y2R3cEprT3ZrTm16aEx2TmdJVXl5UnJR?oc=5)
 
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-10
 2026-12-03
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpRnhkSEZPdmNzekpmWFR4Q2l6a2VoNmVDV2hQYjZCWE5wT1JMNGFqVGhFajV1cXhIb0hpVHlHZWtRbndjY19oai1nY3I1V1I2Uld5bVdzUF9NLUFXOHZTaFJn0gFnQVVfeXFMTUdpc3EtWmhnVlpwbGhweXVMNk5VRU5BbWVPcHV2akMtX2FScTJrQnZLYmJZYWZlcjNmSmRXZTM5ZjIwbWdzZ1J2NGRyQXBSdHAyNm5PUFEwcm5GZW13eUN1aTRrZlFSbw?oc=5)
-
----
-
-### [美國本流感季感染病例已超460萬例- 國際](https://news.google.com/rss/articles/CBMiekFVX3lxTE1wUHk5MVZod3FLWDlKZXVsOTZ1Z3M3QTVfaS1XMUZOQ3Z2SWFJSXJkMGxSN2M4UnM0QXFiWm5ibjgxXzRPV1VUWXRTRkNySmVFcDcyVWx3Z1U1TkpCSk9MZ0NzZUd5bXJDR1ZpcnRyNUdVSVBxdzNQYTV3?oc=5)
-
-2026-12-02
-
-來源: [點新聞](https://news.google.com/rss/articles/CBMiekFVX3lxTE1wUHk5MVZod3FLWDlKZXVsOTZ1Z3M3QTVfaS1XMUZOQ3Z2SWFJSXJkMGxSN2M4UnM0QXFiWm5ibjgxXzRPV1VUWXRTRkNySmVFcDcyVWx3Z1U1TkpCSk9MZ0NzZUd5bXJDR1ZpcnRyNUdVSVBxdzNQYTV3?oc=5)
-
----
-
-### [美國本流感季感染病例已超460萬例美股US Stocks Quote - 外圍新聞內容Golbal News Content](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdWtCMl9RaHd1Ulc0aWhwemlRT0pvZkc2X0l3Ynl5NTRlc05ZOGxDWmM0US01RGhVZ0otajkyMlpNZ1Fvcl80djh4MDFHTjUwdXBtQXl1aXFZeVhmTks4U2o1d1pxdHBfZEowMi1NS016ZE12ZDhpbzd1bVdrRTZpNDFWc004QmpsVUE?oc=5)
-
-2026-12-02
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdWtCMl9RaHd1Ulc0aWhwemlRT0pvZkc2X0l3Ynl5NTRlc05ZOGxDWmM0US01RGhVZ0otajkyMlpNZ1Fvcl80djh4MDFHTjUwdXBtQXl1aXFZeVhmTks4U2o1d1pxdHBfZEowMi1NS016ZE12ZDhpbzd1bVdrRTZpNDFWc004QmpsVUE?oc=5)
 
 ---
 

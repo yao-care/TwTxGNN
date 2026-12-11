@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Metoprolol 的相關健康新聞報導。原適應症：高血壓、狹心症; 高血壓、狹心症。; 降血壓劑。; 降壓劑; 降血壓劑; 高血壓; 心室上部心律不整...。預測適應症 6 個。"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Metoprolol 相關新聞
@@ -40,6 +40,36 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+---
+
+### [迦納慢性病死因逼近五成 高血壓患者僅兩成妥善控制](https://news.google.com/rss/articles/CBMirgJBVV95cUxNaXUtVm5jRnpOYV8yWVUxM2ZwSDRuNzJTaFY1ZGVzLVV5QnZhTUo4N3ZJN0wwSC1pWkUxU3d1MzAtSU1CRDJZaHR0QW9ucWQzeWZJZlJiMElzWHRoWnZpYmRFUFRPdHZxRzNtbF9CT1pqV2NZVnNENV9EbEh1elhOblJxWjZZNjlEOVhqcmIwLW10dTU4dXR1LVhiMGZCaW45ajEtWEY1ajZSVWRZeFhPQ1ZBZENVblJjeWt0TDVqc1puUzY5cHAydVVBaFltZ2NTcC03V0N6d05rVDl3ZFRXYl9IOHM3ajhvd2RWdFE3U256S2RjcG1GcTRCQU5kU3JVa21yREwtY3JzanFHR1FLajNxSm16Y21ubFdmTlJ3Rkowd0ktNXhFYnRSRTcxQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMirgJBVV95cUxNaXUtVm5jRnpOYV8yWVUxM2ZwSDRuNzJTaFY1ZGVzLVV5QnZhTUo4N3ZJN0wwSC1pWkUxU3d1MzAtSU1CRDJZaHR0QW9ucWQzeWZJZlJiMElzWHRoWnZpYmRFUFRPdHZxRzNtbF9CT1pqV2NZVnNENV9EbEh1elhOblJxWjZZNjlEOVhqcmIwLW10dTU4dXR1LVhiMGZCaW45ajEtWEY1ajZSVWRZeFhPQ1ZBZENVblJjeWt0TDVqc1puUzY5cHAydVVBaFltZ2NTcC03V0N6d05rVDl3ZFRXYl9IOHM3ajhvd2RWdFE3U256S2RjcG1GcTRCQU5kU3JVa21yREwtY3JzanFHR1FLajNxSm16Y21ubFdmTlJ3Rkowd0ktNXhFYnRSRTcxQQ?oc=5)
+
+---
+
+### [七旬婦「幾個小症狀」就醫 沒胸痛竟診斷出心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+---
 
 ### [健康時間 - 食品色素與污染物：或導致高血壓和心血管疾病](https://news.google.com/rss/articles/CBMimgNBVV95cUxOVWpiMTNHZjJHd3BfVHNjQVh0bkFydm95QWh4NXp5dnM1SmlLT0pTc1VQSWl2TWRCUUlYU29GVHlFWDRvbVNQczV2WDJDX1FkWEN1WEtydTYwOHhpcHJ1dHFOR01rYTVBeWFVUWFpdWg1bFJZSXJMWnV3c2xzdVV4ME5JWFpqV1RVOVE0THQ1QWp3Z09qZGhkSldSTjF6RF84MU9UR2MwRUEzbWJhcW5JbjZHUUE5X29Oa0N2WDhnY2t6dmlsV3FzNjZRM2M1eXM2SkZyVVZTMVZvTWxGbjlTZ0JINzItcTlGOGwxVk4yeElER1IxQzcxdnp6LVdGVmNJcWYybHdHWldsSUJVdC0zT2dMS29oOTJiTkpXVVAyVVgyMWRHZVlRb0FsUW05VzdPNlZvbG5Cai1PdEd1RHhTNTRfbm1zUmZFNFRkMUN1Y3RHampFSGNmMEREOTE3aVFTdnp2eGRDSlJtSGNzV1FELV9JcUVXM3BvYXkweGpNZ0VnejVlVTNwOHNWRWZ6SnZLWXJJM1Uta2tmZw?oc=5)
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「高血壓」→ 原適應症；「心肌梗塞」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkRpRmJQUU9BOUdZbUlfVm51T19IUDhuMW5LX3ZqeldLZnhLcldockVONFVZVjJEdUxMSTVEenhNaGNvZ2VDXzZUTmxNT1VhZjdaMmFnbkFCSmw4SnRnUXJqUHVIajkzXzRlN0hpT1NSaFM1eV9IMzM4bldGYXhBUm5NSkhIZDFHMzA1M3gwdXVsUzl0Q2xOSmxZTFlxRE4yajZPbndsQXR5UXBOYWFZQTB6SVYxRFhKWHJCMi11bHU2aGY1bnNKZ052azU4NDE5QlZpUVRyNmI2MlVqOEw1Q25BY29rYzV3NjZrbnFlLTB4OURxTW0teWcwc0Q1dFllR01BVENWcWt0ZURrU1ZkSDJhdlFOYVd0OTVJWU55Yl9fQlFUZXNOXzhzMHRzSm44bEEtT3M5dWlpQnc4R0xiT2k4S2RUX1VjakVKcjNGT2x5SWdZNWU0VnhNMV9QamdhNlNWaF9SbEVDYWpB?oc=5)
-
----
-
-### [40歲女高血壓吃藥6年卻沒用 原因竟然是腫瘤！醫揭5大病因及警訊 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
-
----
-
-### [中風人數恐在2050年翻倍！1族群風險增 高血壓.肥胖.糖尿病別輕忽](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5)
-
----
-
-### [討論牆 | 每天「這時間」心梗風險狂飆3倍！研究證實：1族群更危險 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OWG5WSWF6UHFOSU1zaTBYcXYxcXBKV05aSHlmQlV3V3hWX2xQNFZwUlI2b0drWUFkdVNGV1JnWExoVkxVVzFEdTdKeTAyQUpNYXZzQnA1SXFmODN2V2swc3MzRG8?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OWG5WSWF6UHFOSU1zaTBYcXYxcXBKV05aSHlmQlV3V3hWX2xQNFZwUlI2b0drWUFkdVNGV1JnWExoVkxVVzFEdTdKeTAyQUpNYXZzQnA1SXFmODN2V2swc3MzRG8?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMicEFVX3lxTE9DTk1tUnl2anZEdXY4U0JJMzlySUx0SjdPc1otRWhVbDJWbkhGOVNBTjZfTHF1N2RXYXhYYUY3M1Z4d3VzRTFBOW44eFhoenp3UHVkbGI5dllJNC16cThsdWFLdG9vNlBQeVNlRFY4QTg?oc=5)
 
 ---
 

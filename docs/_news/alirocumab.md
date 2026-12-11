@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Alirocumab 的相關健康新聞報導。原適應症：預防心血管事件：已確診心血管疾病的成年病人，降低心肌梗塞、中風及需住院治療的不穩定心絞痛之風險（另含...。預測適應症 10 個。"
 permalink: /news/alirocumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Alirocumab 相關新聞
@@ -44,6 +44,26 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+---
+
+### [七旬婦「幾個小症狀」就醫 沒胸痛竟診斷出心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+---
 
 ### [46歲女狂喝冰飲 30小時內連續心臟病發兩次 醫揭一類人好發這種急症](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5N1ZBX1p6S1EyblpHek8wWVNNWEtoWXNZZXYtMUtJT1BvSl90bHRGellHSHZBNjlMbUVzNFg1LUZoWUxlcFF6dXhpOWdWYzZwcmNqbVBMN0NuUjdsSjY1UWRR0gFnQVVfeXFMTS1ITmx4UnNxbVBhcjBBUGViSWNlVEYyR3MwQ3JOSXJYWG9nM09EYUdfREdlSlJzNWc4U2l3ZDlCWXpyV08yek5Ydkl5a2RCSTU4WWtFZmVvOS1Ec1VrSXJ3YnBFTDE0dw?oc=5)
 
@@ -523,26 +543,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「心臟病發」→ 原適應症</span>
 
 來源: [Facebook](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPWWFKRUJ5WXhKUDJlMUFabFNWTGRZelZMRlBtRW84NC0wM2I4enYzd0UtOUJzUExVNVZPLW1YRFo1NlRqYTVTemhOcFlUaXVmRUF3QW5mOVhKVFl0WENESVZxMlQ1aDhnaUZORk92VEVxWXdVQmRmTTZoRDJiZEpWYTRRWWJfMnlrWklJOC1vSHNkY3ZqTzJsaDJMd1FYT1Nrak5GMFlmS1F4VWZDYlpmbnV2YTRWcXp3Z1dtSVU4enE0dm9RMHppTXdrRC1ueDlkdEtIN0pZak1TQnE1bWVKcmZyRXJ1dHZham4xaHdQNVpESk5VamstUlpEdE5PdFZ0OW1WQUZUSGtPZHBMbkg4djhpYUR4eFVZVjN2Vl8zRTJRNS1ZQ2lXTV9NVGM2aGRUNzlaRzQwWXZ3Y2lzY2gtdWRvTXJuN2RJOHVRU1NmbmtnSFVVSGlURUpPNGJUWWVZNjlCaXRWMXd5ZWtPdTNtTmdIQV91c1N3QUxoNGVnTWY0akgwbzYxWDNsTVNza01qRXZxMDVzMmp1bGFoQUlwRlA2cmhYWThjLWNkSmlYbnV1djJSM0pyT2Jlak1uNHYtd1JYUjVkVC1WZFQxR0pQcDNjeDJ5XzQ?oc=5)
-
----
-
-### [選前之夜太亢奮恐釀心梗 三高患者需謹慎](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdHdGbkY5RkdjWFBLMzdFT1ZJYzJkTjQ0RjhEZ1UzTE5tc2hpWDFJNWdXXzNwcjhYTFcteDVaZ2hRcnEyRUdURHBaM0djMUExVkc0?oc=5)
-
-2026-11-27 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdHdGbkY5RkdjWFBLMzdFT1ZJYzJkTjQ0RjhEZ1UzTE5tc2hpWDFJNWdXXzNwcjhYTFcteDVaZ2hRcnEyRUdURHBaM0djMUExVkc0?oc=5)
-
----
-
-### [選前之夜恐傷心血管！醫：三高控制不佳慎防心梗、中風](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
-
-2026-11-27 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
 
 ---
 

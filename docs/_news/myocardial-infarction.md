@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心臟病發 (myocardial infarction) 相關新聞"
+title: "心梗 (myocardial infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心臟病發 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
+description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# 心臟病發 (myocardial infarction) 相關新聞
+# 心梗 (myocardial infarction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心臟病發 (myocardial infarction) 有什麼相關新聞？">
-<strong>心臟病發 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
+<p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
+<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心臟病發」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心梗」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,22 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+2026-12-11
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+---
+
+### [七旬婦「幾個小症狀」就醫 沒胸痛竟診斷出心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+2026-12-11
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+---
 
 ### [46歲女狂喝冰飲 30小時內連續心臟病發兩次 醫揭一類人好發這種急症](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5N1ZBX1p6S1EyblpHek8wWVNNWEtoWXNZZXYtMUtJT1BvSl90bHRGellHSHZBNjlMbUVzNFg1LUZoWUxlcFF6dXhpOWdWYzZwcmNqbVBMN0NuUjdsSjY1UWRR0gFnQVVfeXFMTS1ITmx4UnNxbVBhcjBBUGViSWNlVEYyR3MwQ3JOSXJYWG9nM09EYUdfREdlSlJzNWc4U2l3ZDlCWXpyV08yek5Ydkl5a2RCSTU4WWtFZmVvOS1Ec1VrSXJ3YnBFTDE0dw?oc=5)
 
@@ -427,22 +443,6 @@ last_modified_at: 2026-12-10
 2026-11-27
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdHdGbkY5RkdjWFBLMzdFT1ZJYzJkTjQ0RjhEZ1UzTE5tc2hpWDFJNWdXXzNwcjhYTFcteDVaZ2hRcnEyRUdURHBaM0djMUExVkc0?oc=5)
-
----
-
-### [選前之夜恐傷心血管！醫：三高控制不佳慎防心梗、中風](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
-
-2026-11-27
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
-
----
-
-### [選前之夜非人人適合！ 醫曝「三狀態」恐爆腦中風、心肌梗塞- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDExdGJadzFMYWNqeWNCQ3JDVzZhcEVpbjhJRHZxWlNIWXpmVzItSFBFZmRLS0g4M0hzTGZodlZoTUV6dDQ1U2Q3V0poSFNFNk5CS2JJa2dqYWIxTmRRMUhSZTVBRVZNVlZ2b2N4eTJqR0M0bjl2RnEySlJuVFhCb3owaWdabXpwakZRTw?oc=5)
-
-2026-11-27
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDExdGJadzFMYWNqeWNCQ3JDVzZhcEVpbjhJRHZxWlNIWXpmVzItSFBFZmRLS0g4M0hzTGZodlZoTUV6dDQ1U2Q3V0poSFNFNk5CS2JJa2dqYWIxTmRRMUhSZTVBRVZNVlZ2b2N4eTJqR0M0bjl2RnEySlJuVFhCb3owaWdabXpwakZRTw?oc=5)
 
 ---
 

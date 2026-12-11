@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "aspirin 的相關健康新聞報導。原適應症：退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）; 退燒、止痛(緩解頭痛、牙痛...。預測適應症 7 個。"
 permalink: /news/aspirin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # aspirin 相關新聞
@@ -41,6 +41,26 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+---
+
+### [七旬婦「幾個小症狀」就醫 沒胸痛竟診斷出心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+---
 
 ### [46歲女狂喝冰飲 30小時內連續心臟病發兩次 醫揭一類人好發這種急症](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5N1ZBX1p6S1EyblpHek8wWVNNWEtoWXNZZXYtMUtJT1BvSl90bHRGellHSHZBNjlMbUVzNFg1LUZoWUxlcFF6dXhpOWdWYzZwcmNqbVBMN0NuUjdsSjY1UWRR0gFnQVVfeXFMTS1ITmx4UnNxbVBhcjBBUGViSWNlVEYyR3MwQ3JOSXJYWG9nM09EYUdfREdlSlJzNWc4U2l3ZDlCWXpyV08yek5Ydkl5a2RCSTU4WWtFZmVvOS1Ec1VrSXJ3YnBFTDE0dw?oc=5)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「心臟病發」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE8wbTIwZkJ0b3NUOVdtaWtkNE41bXMxSlliMm44bFc1V0V0cVBTempZaXJ6X2VwUEc5SFNSdkFVUG9CdFItRDZJX0RvTmJVeDRaOHdVSC1nZzN5MTNvMmNZcmtvQzVhbjdTNGFBWTg1OVk3RXE2RTdvUA?oc=5)
-
----
-
-### [吉林女救命藥遭鄰居偷走 癲癇心臟病發獲民警孭落樓送院保命](https://news.google.com/rss/articles/CBMiuwNBVV95cUxOYkU5REZzcU1sQUZLeTJSdEMyOGl6LXJWWlBhenl1Zi13TlZFX2hlbU1CRkV6d29EMEZOZ2RwZ3NsSlVQWjRxX1ZpU0hvbEE1Y2JBMGc5ZDRnLVg5UDA0Z0JjdHlBc0lSMFhrWkJTX041YnQ1N1M2NzNuUE9DLUJvTDZOY1dHc1lvMGlpaXRhSzFNOU9DVWhsYjVvQ2hRaENpdENWYzVSVzZYdlBwQnFWamtwdnVwWEp5MUJzQ214QkhYazB2UkRfWHNZWGJ4NEl3NkFHd1FHd0k3ZC1jWHkwZEVsaFA5alhhbk1xb0MzSERNZktrcEpzX3RkRzJVNG0xYVMtNE9OeUxraTZjS2o3SWdEOVg4NWd4SmRoWWl5Q2JUeFp0S0dQakx4Z2YwZjhhQVptOGctUGMtUzRtb2llc3hCUjItYnc1QmdFa3JKZ3kzdUpYbE1NQnRQZm1GLU95VXhWWFVhcEN1UXlydDduVDd0dnhmVFlIOUp5cmc4R2FJVnNUVUxpUnp4b1M1YXR0dm4yS1ZmR1RsdFZ2elFVWUlqbmExbHNRZEg2R2F6R2ppZHpjNVhwWUFNcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心臟病發</span> <span class="news-indication-tag">癲癇</span>
-
-<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiuwNBVV95cUxOYkU5REZzcU1sQUZLeTJSdEMyOGl6LXJWWlBhenl1Zi13TlZFX2hlbU1CRkV6d29EMEZOZ2RwZ3NsSlVQWjRxX1ZpU0hvbEE1Y2JBMGc5ZDRnLVg5UDA0Z0JjdHlBc0lSMFhrWkJTX041YnQ1N1M2NzNuUE9DLUJvTDZOY1dHc1lvMGlpaXRhSzFNOU9DVWhsYjVvQ2hRaENpdENWYzVSVzZYdlBwQnFWamtwdnVwWEp5MUJzQ214QkhYazB2UkRfWHNZWGJ4NEl3NkFHd1FHd0k3ZC1jWHkwZEVsaFA5alhhbk1xb0MzSERNZktrcEpzX3RkRzJVNG0xYVMtNE9OeUxraTZjS2o3SWdEOVg4NWd4SmRoWWl5Q2JUeFp0S0dQakx4Z2YwZjhhQVptOGctUGMtUzRtb2llc3hCUjItYnc1QmdFa3JKZ3kzdUpYbE1NQnRQZm1GLU95VXhWWFVhcEN1UXlydDduVDd0dnhmVFlIOUp5cmc4R2FJVnNUVUxpUnp4b1M1YXR0dm4yS1ZmR1RsdFZ2elFVWUlqbmExbHNRZEg2R2F6R2ppZHpjNVhwWUFNcw?oc=5)
-
----
-
-### [醫療室｜心肌梗塞往往毫無預兆 及時急救可救命](https://news.google.com/rss/articles/CBMitwJBVV95cUxObFNqUXpDRjJ1ZmJtYU5PRGhTUkk5SjA0d3pzOU5nMjdtTzd5WGF3dHBQajAyLTk5MGx2TUtzV0h5b0IyN05HdFFfbzNQaDBMdHUxcDNVOFJvbl9vRlVzTnp1WTJnMTk0eHZBUUNub19BZWd3ZHd6MkRnOGVjRmJpVTAxTzctU1Y0Sm9YVjJfc09VaTg4VV9JZEUySUdadjdvVE1KRzE1ZE9pNllfbUFaSEg0NUx2aVBJZGdxZkJYRlpmRmZ2bGhiRUtyR0VWN0M1T3dKTVN2dTBaYXAwOUFtNUhndmZzUW93VnIwMTI4dWM1bFpsZlBELVdBSmVvTnhBV3l0MGhUckNXUXhkd3RQRzFBc2RrOXd6YXVsNGdKWUR2d2VLNlowaWY1SXJwYmdDZkxTNGlLbw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [TVB](https://news.google.com/rss/articles/CBMitwJBVV95cUxObFNqUXpDRjJ1ZmJtYU5PRGhTUkk5SjA0d3pzOU5nMjdtTzd5WGF3dHBQajAyLTk5MGx2TUtzV0h5b0IyN05HdFFfbzNQaDBMdHUxcDNVOFJvbl9vRlVzTnp1WTJnMTk0eHZBUUNub19BZWd3ZHd6MkRnOGVjRmJpVTAxTzctU1Y0Sm9YVjJfc09VaTg4VV9JZEUySUdadjdvVE1KRzE1ZE9pNllfbUFaSEg0NUx2aVBJZGdxZkJYRlpmRmZ2bGhiRUtyR0VWN0M1T3dKTVN2dTBaYXAwOUFtNUhndmZzUW93VnIwMTI4dWM1bFpsZlBELVdBSmVvTnhBV3l0MGhUckNXUXhkd3RQRzFBc2RrOXd6YXVsNGdKWUR2d2VLNlowaWY1SXJwYmdDZkxTNGlLbw?oc=5)
 
 ---
 

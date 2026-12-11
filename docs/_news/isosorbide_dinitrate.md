@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-10
 <li class="indication-matched">alopecia<span class="indication-tag">📰 掉髮</span></li>
 <li>congenital hypotrichosis milia</li>
 <li>hypotrichosis simplex of the scalp</li>
-<li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 肺高壓</span></li>
+<li>pulmonary hypertension</li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">vascular disease<span class="indication-tag">📰 血管疾病</span></li>
 <li>hypertrichosis (disease)</li>
@@ -44,6 +44,46 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [乾癬恐增心血管疾病風險 醫：50歲以下患者出現心臟問題 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQaTREWWFDbTQ0YWVQelZvRkl2NEYtUTlNOVpYVENlU29hS1Nlb19lRmxfMmxoVU8zLW5FSklpRklEdFZubUlnUjJFNnhFWUx5X05ldU5zdm9TckdFQ3FISHdqd1JWNUNvc1hKNzVzVFBZMTd5SUstQU9xUXY3Y2NsdTdoQUxmZWpDQnVITmxzWGp4aVdEN1hyZVFDQ0kxU2ZsWWwzaUdTSlFUeFpkZ2tZWUVCOEFBN095SnFOTzJyNFlZSnExN3ZvOXZzTFViMFZTZ3V5MEhQR3NRME02YmcxRFZxMm9OLU9IQVh4T2lvSWpuaVdtY3AyU0l5NFBOamE1T3ZpdU9nRFdsMU80MDlLQ0tLbThjNTVaUjRJVFhRVlRQVnZQcWlvLWtCTjcwcUlTWjA1QXBfcnNPaHRScXVUa2RzTTNPcnFlRk42Z1VzMFQyTDBWc013UHZLc2tPRm03?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQaTREWWFDbTQ0YWVQelZvRkl2NEYtUTlNOVpYVENlU29hS1Nlb19lRmxfMmxoVU8zLW5FSklpRklEdFZubUlnUjJFNnhFWUx5X05ldU5zdm9TckdFQ3FISHdqd1JWNUNvc1hKNzVzVFBZMTd5SUstQU9xUXY3Y2NsdTdoQUxmZWpDQnVITmxzWGp4aVdEN1hyZVFDQ0kxU2ZsWWwzaUdTSlFUeFpkZ2tZWUVCOEFBN095SnFOTzJyNFlZSnExN3ZvOXZzTFViMFZTZ3V5MEhQR3NRME02YmcxRFZxMm9OLU9IQVh4T2lvSWpuaVdtY3AyU0l5NFBOamE1T3ZpdU9nRFdsMU80MDlLQ0tLbThjNTVaUjRJVFhRVlRQVnZQcWlvLWtCTjcwcUlTWjA1QXBfcnNPaHRScXVUa2RzTTNPcnFlRk42Z1VzMFQyTDBWc013UHZLc2tPRm03?oc=5)
+
+---
+
+### [冬季易便秘！用力排便恐誘發心血管危機 醫生推5大「通便神菇」](https://news.google.com/rss/articles/CBMilANBVV95cUxNb2FHMWRpdmdQSVJLay00WGVFeVFvdzdGdUJHSjkycmY3MnZyZEhYSFpBX0dTcnZtMUdNcHcyaFRqLWF2WmktVjRjZ1QxMVhvek93WE9aYVd5V3UwQmVRYllCVXpadFZ5WlFCclJyc3U1ZmlTeFBVdE14QlRjeDdCTDNCSEtfYTV0Q2taeS1iTFVJRVVNR21lLTBXNGozUms2QV92RDhFVl9ZcllYQlBoblU0Sk1wa0pTekc5NWVGZkR5TnBpSFotNFR1YkV5a3dRWDh5Mllqc1FUTmM4WXZrMS1xVFdHMUpDaVpsRjJzQWRERFBTVm5obkh6X2Fzc055SzRmOXQydVVuQUJTd0RYcDhPc3Z1UV9VRXBfcE1Dbl8zbzBtSkcyNHRUM29YVlhoUm1HSlFlOHZIdVVuNnp0d2E5LXZnZmhLQkdGVHltekdtRVFWMzBCWVAyT0NScXRpdDE0TGJEMmpMV1o3bEkxQ05uQkxzMzVUeW13QzRFRmIyZDV6dWl4aUJ6NHUtdzRmZklRQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMilANBVV95cUxNb2FHMWRpdmdQSVJLay00WGVFeVFvdzdGdUJHSjkycmY3MnZyZEhYSFpBX0dTcnZtMUdNcHcyaFRqLWF2WmktVjRjZ1QxMVhvek93WE9aYVd5V3UwQmVRYllCVXpadFZ5WlFCclJyc3U1ZmlTeFBVdE14QlRjeDdCTDNCSEtfYTV0Q2taeS1iTFVJRVVNR21lLTBXNGozUms2QV92RDhFVl9ZcllYQlBoblU0Sk1wa0pTekc5NWVGZkR5TnBpSFotNFR1YkV5a3dRWDh5Mllqc1FUTmM4WXZrMS1xVFdHMUpDaVpsRjJzQWRERFBTVm5obkh6X2Fzc055SzRmOXQydVVuQUJTd0RYcDhPc3Z1UV9VRXBfcE1Dbl8zbzBtSkcyNHRUM29YVlhoUm1HSlFlOHZIdVVuNnp0d2E5LXZnZmhLQkdGVHltekdtRVFWMzBCWVAyT0NScXRpdDE0TGJEMmpMV1o3bEkxQ05uQkxzMzVUeW13QzRFRmIyZDV6dWl4aUJ6NHUtdzRmZklRQQ?oc=5)
+
+---
+
+### [量腰圍抓出心血管警訊 研究指胰島素阻抗增1.5倍心臟病風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUJMTGZpNmtZN1R0MmY3YUZpc21SRFctQWtQY09MeXVJc0FwUFNmS0lkYXg0S3JPTWx3YmRrRGNWeEFiS3c4UnZzMmdJVVVTZkYtVmZOTmotdEN3WTZYMTYtOVFWcmQyY1VWSUZhZE5mcFFWN3JselFkbnE3WmQzWVR5azZoQ3ZJRktRR1JCUkQxTVlyci0tZ25QNlRyeUJKV0c2aUUxZjl6TTNIUWRNeWEwQjVySS1RWk4wcndpUXExZUpRcmhmQTVRLTBiMGtlMWg5dndwZ1V2eGVwNTY4V0lyYW85Y0hCWnpRc0JSSzhMdk42UGFOZXBISkhvUjhQX2N3UzUtYzk2YXNLMkRXdFV6WjhIZjNmQktaekpTQS1GMndMMVFPZmtMendYOEhSY3czNVQ4VzRSUzlFRjRxYThqeVBrZTJ4bUR5V0hIMkhGbHZqcm9XclJKQTVrTUpycXl2LUw5aVB0YlZLaGs4RkIydThQRFk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUJMTGZpNmtZN1R0MmY3YUZpc21SRFctQWtQY09MeXVJc0FwUFNmS0lkYXg0S3JPTWx3YmRrRGNWeEFiS3c4UnZzMmdJVVVTZkYtVmZOTmotdEN3WTZYMTYtOVFWcmQyY1VWSUZhZE5mcFFWN3JselFkbnE3WmQzWVR5azZoQ3ZJRktRR1JCUkQxTVlyci0tZ25QNlRyeUJKV0c2aUUxZjl6TTNIUWRNeWEwQjVySS1RWk4wcndpUXExZUpRcmhmQTVRLTBiMGtlMWg5dndwZ1V2eGVwNTY4V0lyYW85Y0hCWnpRc0JSSzhMdk42UGFOZXBISkhvUjhQX2N3UzUtYzk2YXNLMkRXdFV6WjhIZjNmQktaekpTQS1GMndMMVFPZmtMendYOEhSY3czNVQ4VzRSUzlFRjRxYThqeVBrZTJ4bUR5V0hIMkhGbHZqcm9XclJKQTVrTUpycXl2LUw5aVB0YlZLaGs4RkIydThQRFk?oc=5) · [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxQMWphOEJPNG1rTFVfVklYSDc4cWNFcW5CR29KdzRrZDhIekZXMS1WNEt6VExtT3RmV1N0SThfT3JVcUVUc2dhNTF4a2F4c29HV1pIUzZUNEt3M0h5Y3ZPanp5OE1VVGZFVmlaZE9kczJMUFR5em5wTE1KVkxQTURGTy1Mb0JwMkZOaU1IVy0zcTVLWmZhem0xdUEyOFFHcEF2YmVseEl2enNYNFhUNmc3T01sQUJrd2luQzNnQTF6VHlYUkRYeUZ4Vlg4MHhBMzU4Zk5QMnpUR3FuZ3o4bTlwZG55bURUMFNVcjBSN29HUnV3YWdHTl9nYTMtMlNaTXdlUWFDNEdNLXV0UGlGWTlOSTZWTVNMTlRLODdncmQyaFpwR1I2SWExZ0RUSzNfeW1qdjFISGU3R2VIN0tCaWc?oc=5)
+
+---
+
+### [生殖健康成心血管警訊 美國心臟協會示警子宮內膜異位與勃起障礙恐增中風風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONzBKTDJxUHkwNFpacnE0Yi1rRHNuLXBTLTRWbEFmcm5TODd6cmdOT2JreklaUXJKSFlmT0RqVE1YS3VOeHViTndzYXZVSnNxTmd4VktpNGhlYjVpcVFlcWEwYjFkT0N4VEk1Rk1BT2lQeUhObW9Ua3N4Rk1SUUM1UXpralJwb1prNW04NHk4THB1UUl0RG1tc09EbDMtUmtFckxZT0gxeU52NmpaWWpCR2RWOUg4ZnFfblMxbXRic3l1MGlWemllN25OcUNSbmpsWWtMSi1sMWhPT3RrU2FDWXZYSjJ4d3o2NE5odWJJOXRILUNqcjBMOVVXYXM4ZjRZNzEtT0I3QWhIbzExRXlNMnczMzdIZElwTkkwWHFidDFsZ0tJQ0c2YVpaUVYtQlZWbEUyU2dYQ2JzUGpUX3pJVldQdGN0ZXJ3dUkzbHlIbTZoRXJHMmVlbXY3eGQ4enEzb1llc1R1UHRlaEFYdG9neU1Sa2RCdUZwVWJGNGpaa3ZsVnBhYm1ndEZ0Qy1mdXNmTVN5VENuR2FKWTFFbkc0NVhENU4?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONzBKTDJxUHkwNFpacnE0Yi1rRHNuLXBTLTRWbEFmcm5TODd6cmdOT2JreklaUXJKSFlmT0RqVE1YS3VOeHViTndzYXZVSnNxTmd4VktpNGhlYjVpcVFlcWEwYjFkT0N4VEk1Rk1BT2lQeUhObW9Ua3N4Rk1SUUM1UXpralJwb1prNW04NHk4THB1UUl0RG1tc09EbDMtUmtFckxZT0gxeU52NmpaWWpCR2RWOUg4ZnFfblMxbXRic3l1MGlWemllN25OcUNSbmpsWWtMSi1sMWhPT3RrU2FDWXZYSjJ4d3o2NE5odWJJOXRILUNqcjBMOVVXYXM4ZjRZNzEtT0I3QWhIbzExRXlNMnczMzdIZElwTkkwWHFidDFsZ0tJQ0c2YVpaUVYtQlZWbEUyU2dYQ2JzUGpUX3pJVldQdGN0ZXJ3dUkzbHlIbTZoRXJHMmVlbXY3eGQ4enEzb1llc1R1UHRlaEFYdG9neU1Sa2RCdUZwVWJGNGpaa3ZsVnBhYm1ndEZ0Qy1mdXNmTVN5VENuR2FKWTFFbkc0NVhENU4?oc=5)
+
+---
 
 ### [健康時間 - 食品色素與污染物：或導致高血壓和心血管疾病](https://news.google.com/rss/articles/CBMimgNBVV95cUxOVWpiMTNHZjJHd3BfVHNjQVh0bkFydm95QWh4NXp5dnM1SmlLT0pTc1VQSWl2TWRCUUlYU29GVHlFWDRvbVNQczV2WDJDX1FkWEN1WEtydTYwOHhpcHJ1dHFOR01rYTVBeWFVUWFpdWg1bFJZSXJMWnV3c2xzdVV4ME5JWFpqV1RVOVE0THQ1QWp3Z09qZGhkSldSTjF6RF84MU9UR2MwRUEzbWJhcW5JbjZHUUE5X29Oa0N2WDhnY2t6dmlsV3FzNjZRM2M1eXM2SkZyVVZTMVZvTWxGbjlTZ0JINzItcTlGOGwxVk4yeElER1IxQzcxdnp6LVdGVmNJcWYybHdHWldsSUJVdC0zT2dMS29oOTJiTkpXVVAyVVgyMWRHZVlRb0FsUW05VzdPNlZvbG5Cai1PdEd1RHhTNTRfbm1zUmZFNFRkMUN1Y3RHampFSGNmMEREOTE3aVFTdnp2eGRDSlJtSGNzV1FELV9JcUVXM3BvYXkweGpNZ0VnejVlVTNwOHNWRWZ6SnZLWXJJM1Uta2tmZw?oc=5)
 
@@ -222,6 +262,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
+
+---
+
+### [12／7「大雪」至！四生肖慎防心血管出狀況　六大開運法一次看 | 生活 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Sd3V2WUZ5UGJZRWtXR2lpWTE4TGVlaEdVd05QamJMQ25nMmlrSlBYU01WMHY4am1zSXlPNnZ4azRtMElpQ2stT2JKSHRxYW_SAVRBVV95cUxQdk9NdGRhd2tVQjNzN2k4MGhGWE1VOFFvU2JHOW9BMWkxdzdVSHBWNjhTMUo4MVUwdnF1OEFaUnVGTnFmQXdLWmVJUHBlSUoxYkRaM04?oc=5)
+
+2026-12-06 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Sd3V2WUZ5UGJZRWtXR2lpWTE4TGVlaEdVd05QamJMQ25nMmlrSlBYU01WMHY4am1zSXlPNnZ4azRtMElpQ2stT2JKSHRxYW_SAVRBVV95cUxQdk9NdGRhd2tVQjNzN2k4MGhGWE1VOFFvU2JHOW9BMWkxdzdVSHBWNjhTMUo4MVUwdnF1OEFaUnVGTnFmQXdLWmVJUHBlSUoxYkRaM04?oc=5)
 
 ---
 
@@ -492,56 +542,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [女人迷Womany](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IYUlfdTQ2anpyRGRLVWlYM21aX1BfU3F5NGVfbWlmZklGY2RHOGRVZHNXQzhONUVFZG9iYkxyc2RRYkRMZ0p1eTdVZkJWZ9IBTkFVX3lxTE9LczhoeHNxcmZERFltVHhXWjZFa1dHbEc4TzIwSTNGWThsNmtuaW0weTU1Y2FnUHY2QjVyUVZ0VlBMRzdUem9MRHhtZENGQQ?oc=5)
-
----
-
-### [掉髮臉色差？小心是身體在缺鐵！](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ERXhPdG1kY0RVVkVZVVliUDdFQ2tBbWM4TC0tMGJLRDlfSDBKM2o2MEQyUVk3YzM4cy1NbWI5RTYwQXlXNmpMN1NSZFUzMHI0UFl0SA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ERXhPdG1kY0RVVkVZVVliUDdFQ2tBbWM4TC0tMGJLRDlfSDBKM2o2MEQyUVk3YzM4cy1NbWI5RTYwQXlXNmpMN1NSZFUzMHI0UFl0SA?oc=5)
-
----
-
-### [國際大型研究顛覆傳統指引 硬化症併發肺高壓口服抗凝血劑無助改善存活](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOQ3hPZlZ5RFJKdEZuaW0xNG80X1drWFllcFktX2s0NUFPb0RSS0ZvLVdGWF9xWDluZUgyNm12Z0cxakxuMWFiNGI1Q3RiajZ3YmdnRS04aDYybHhpcWNmSThIZi1VdlJvcUVMLWVOeVFURE5RaEJ2YU10UW5yaS1tQkd2R0lEVlB1VGxLbTRXSURYT0x4SmlSYlZoVVVqX2tLalo1VDN6OFJrNWQ5R1ZyZk5PUlhXVzV1elpzV3NpYWxIMWtDUFZxUVMzeER0ek5COEw0c0FJaTQ3ZjFwM2FqTzV3aldMZ1A4OXktazNISVkzM3RmTUhKVURSVEF6SWdlQ0NxTy1JMWZmaFdlaEE0MU9yVnhYT05yZktmVzRCVThQc3ZZVUFPaFlUeWtJcWV0a1ZXOGtaTXpkQ1kyN28za1ZUX2dzblZyclozOTJhY0k3aXR6ZC10SmRMZHFCQQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">肺高壓</span>
-
-<span class="news-basis">對應：「肺高壓」→ 預測適應症「pulmonary hypertension」（L4）</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOQ3hPZlZ5RFJKdEZuaW0xNG80X1drWFllcFktX2s0NUFPb0RSS0ZvLVdGWF9xWDluZUgyNm12Z0cxakxuMWFiNGI1Q3RiajZ3YmdnRS04aDYybHhpcWNmSThIZi1VdlJvcUVMLWVOeVFURE5RaEJ2YU10UW5yaS1tQkd2R0lEVlB1VGxLbTRXSURYT0x4SmlSYlZoVVVqX2tLalo1VDN6OFJrNWQ5R1ZyZk5PUlhXVzV1elpzV3NpYWxIMWtDUFZxUVMzeER0ek5COEw0c0FJaTQ3ZjFwM2FqTzV3aldMZ1A4OXktazNISVkzM3RmTUhKVURSVEF6SWdlQ0NxTy1JMWZmaFdlaEE0MU9yVnhYT05yZktmVzRCVThQc3ZZVUFPaFlUeWtJcWV0a1ZXOGtaTXpkQ1kyN28za1ZUX2dzblZyclozOTJhY0k3aXR6ZC10SmRMZHFCQQ?oc=5)
-
----
-
-### [討論牆 | 狂掉髮找不出原因！醫示警「缺鐵4徵兆」 易累、臉色蒼白都中 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WGtmUHpkNjF5R0Ewd1EydS1VbTcwV25rQ3dLS2VYbG1Ddmtmb0VaN1FKeGZxMHU4T19HckluMmlURjZjT3VRVzg3LWNjOWo2ZG9HcTg5ZTRYMkFZWXpiYk1obWM?oc=5)
-
-2026-11-29 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WGtmUHpkNjF5R0Ewd1EydS1VbTcwV25rQ3dLS2VYbG1Ddmtmb0VaN1FKeGZxMHU4T19HckluMmlURjZjT3VRVzg3LWNjOWo2ZG9HcTg5ZTRYMkFZWXpiYk1obWM?oc=5)
-
----
-
-### [討論牆 | 沒遺傳禿頭卻一直掉髮？伴隨疲倦、臉色蒼白恐是缺鐵警訊 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XU2Vja2NLN0xLVzZNV0s5Ri1HQm9JclBoQy15WTh2blVWSU0zeUlHTkU5SUx4dWpBVWlrbXhUMG45NklTRG85UXRoQ2R3dzdFampLT2RlVGI0OVlWTjZTLXZUc2M?oc=5)
-
-2026-11-29 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XU2Vja2NLN0xLVzZNV0s5Ri1HQm9JclBoQy15WTh2blVWSU0zeUlHTkU5SUx4dWpBVWlrbXhUMG45NklTRG85UXRoQ2R3dzdFampLT2RlVGI0OVlWTjZTLXZUc2M?oc=5)
-
----
-
-### [狂掉髮找不出原因！醫示警「缺鐵4徵兆」 易累、臉色蒼白都中](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwdjZBYXNNczZxMHRIY0UwcDRCcjRwT2ZsVFU3LUF0TGVYYk5zR2JPTXBLZ3VocHZ5N0pVbHFSS0VlVUJFRDhNN0c2Z3dKRXJ2?oc=5)
-
-2026-11-29 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwdjZBYXNNczZxMHRIY0UwcDRCcjRwT2ZsVFU3LUF0TGVYYk5zR2JPTXBLZ3VocHZ5N0pVbHFSS0VlVUJFRDhNN0c2Z3dKRXJ2?oc=5)
 
 ---
 

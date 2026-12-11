@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pravastatin 的相關健康新聞報導。原適應症：高脂血症、家族性高膽固醇血症。; 1.高血脂症：對於原發性高膽固醇血症及合併高膽固醇血症與高三酸甘油...。預測適應症 6 個。"
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Pravastatin 相關新聞
@@ -40,6 +40,26 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
+
+---
+
+### [七旬婦「幾個小症狀」就醫 沒胸痛竟診斷出心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+---
 
 ### [46歲女狂喝冰飲 30小時內連續心臟病發兩次 醫揭一類人好發這種急症](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5N1ZBX1p6S1EyblpHek8wWVNNWEtoWXNZZXYtMUtJT1BvSl90bHRGellHSHZBNjlMbUVzNFg1LUZoWUxlcFF6dXhpOWdWYzZwcmNqbVBMN0NuUjdsSjY1UWRR0gFnQVVfeXFMTS1ITmx4UnNxbVBhcjBBUGViSWNlVEYyR3MwQ3JOSXJYWG9nM09EYUdfREdlSlJzNWc4U2l3ZDlCWXpyV08yek5Ydkl5a2RCSTU4WWtFZmVvOS1Ec1VrSXJ3YnBFTDE0dw?oc=5)
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YSHphZFN5MmFLRjlHTTIzcW0wZHI0YVhOSWttU3Z2NTZWS00yWkNBTkRuQVNsaEpXYzJBb2ZpZUpzMVpzU2dycS1FQXY5RkJt?oc=5)
-
----
-
-### [年奪5萬命！研究曝「這時間」最易心梗：血栓風險飆3倍](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vX2VyYUxoTzRSNFExc3FHOGRDeWJKNnVrbkJ6SWRBQVpfRFBPMHpFeHpaSU5nRHJwc2hPV1M5cWtYM3J2RldFZHBDOUI?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vX2VyYUxoTzRSNFExc3FHOGRDeWJKNnVrbkJ6SWRBQVpfRFBPMHpFeHpaSU5nRHJwc2hPV1M5cWtYM3J2RldFZHBDOUI?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE85MmFiMFZCMndwbXdEcEw1eHFQOXFjcmZEcFJpR0lGbjlvbU1xTXctSmtlckdiZ0RZNlQwa0ItYjFSUU94SW9hcHFpWFfSAUxBVV95cUxPOTJhYjBWQjJ3cG13RHBMNXhxUDlxY3JmRHBSaUdJRm45b21NcU13LUprZXJHYmdEWTZUMGtCLWIxUlFPeElvYXBxaVhX?oc=5)
-
----
-
-### [曾遭橡皮筋緊勒脖子、腋下！「旺來」染貓愛滋康復 苦等新家](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PT2gzWHB6SXlIZEs2VDFJcG9QbHBkT0kwWDRWeXYyN3NhaGhKd29GZXE2WEZIYzBPeUJOYUF0SGxtRlVKVXN2RG13WEluODJ0U2ZDQ3U4c285bFRZakZlMmJDTVdFYVZvVmY0bFp3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PT2gzWHB6SXlIZEs2VDFJcG9QbHBkT0kwWDRWeXYyN3NhaGhKd29GZXE2WEZIYzBPeUJOYUF0SGxtRlVKVXN2RG13WEluODJ0U2ZDQ3U4c285bFRZakZlMmJDTVdFYVZvVmY0bFp3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。原適應症：血管擴張劑。（另一張許可證：最近 6 個月內有陣發性或持續性 AF/AFL，且目前處於竇性節律者，降...。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Dronedarone 相關新聞
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [生殖健康成心血管警訊 美國心臟協會示警子宮內膜異位與勃起障礙恐增中風風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONzBKTDJxUHkwNFpacnE0Yi1rRHNuLXBTLTRWbEFmcm5TODd6cmdOT2JreklaUXJKSFlmT0RqVE1YS3VOeHViTndzYXZVSnNxTmd4VktpNGhlYjVpcVFlcWEwYjFkT0N4VEk1Rk1BT2lQeUhObW9Ua3N4Rk1SUUM1UXpralJwb1prNW04NHk4THB1UUl0RG1tc09EbDMtUmtFckxZT0gxeU52NmpaWWpCR2RWOUg4ZnFfblMxbXRic3l1MGlWemllN25OcUNSbmpsWWtMSi1sMWhPT3RrU2FDWXZYSjJ4d3o2NE5odWJJOXRILUNqcjBMOVVXYXM4ZjRZNzEtT0I3QWhIbzExRXlNMnczMzdIZElwTkkwWHFidDFsZ0tJQ0c2YVpaUVYtQlZWbEUyU2dYQ2JzUGpUX3pJVldQdGN0ZXJ3dUkzbHlIbTZoRXJHMmVlbXY3eGQ4enEzb1llc1R1UHRlaEFYdG9neU1Sa2RCdUZwVWJGNGpaa3ZsVnBhYm1ndEZ0Qy1mdXNmTVN5VENuR2FKWTFFbkc0NVhENU4?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONzBKTDJxUHkwNFpacnE0Yi1rRHNuLXBTLTRWbEFmcm5TODd6cmdOT2JreklaUXJKSFlmT0RqVE1YS3VOeHViTndzYXZVSnNxTmd4VktpNGhlYjVpcVFlcWEwYjFkT0N4VEk1Rk1BT2lQeUhObW9Ua3N4Rk1SUUM1UXpralJwb1prNW04NHk4THB1UUl0RG1tc09EbDMtUmtFckxZT0gxeU52NmpaWWpCR2RWOUg4ZnFfblMxbXRic3l1MGlWemllN25OcUNSbmpsWWtMSi1sMWhPT3RrU2FDWXZYSjJ4d3o2NE5odWJJOXRILUNqcjBMOVVXYXM4ZjRZNzEtT0I3QWhIbzExRXlNMnczMzdIZElwTkkwWHFidDFsZ0tJQ0c2YVpaUVYtQlZWbEUyU2dYQ2JzUGpUX3pJVldQdGN0ZXJ3dUkzbHlIbTZoRXJHMmVlbXY3eGQ4enEzb1llc1R1UHRlaEFYdG9neU1Sa2RCdUZwVWJGNGpaa3ZsVnBhYm1ndEZ0Qy1mdXNmTVN5VENuR2FKWTFFbkc0NVhENU4?oc=5)
+
+---
+
+### [肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQTmZzRjl6LTZRRWIxZTFxdWxlXy1LWmtYVHdNbHIwV1VIZ0wwa1BvSkF3TkpLTTMtODA3a1pQU1pCUEpKX0VDRmMxWDNzZmZ4VjZIZ29wSlFibFBLMm1DSlFmSlhrY24zTHZuWmhZUWJxUC1SNTVzVVEzTlpqT01fczlEZGFid3R5Uk0td1pJcFdVaWtWNkxJdEVubndqR0xwaGlUTnFUeEpvVmc4WkpuU3piS2FZS2Vab2xINFBiRG9jRVNkM016dFBvZVpueUJNXzBqUmhhVTFsOFVvdnVpZ1p1cFNGMGdZREhIeXhGWVNVZVdxTW1rNEFULWJ4bzQyVmYxSGlBcHBzVks0VFVTVTl6dXdobTU1YkxZWExkczk1ajB5X3drbFZtamFzSmdTY3hPMzVabUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQTmZzRjl6LTZRRWIxZTFxdWxlXy1LWmtYVHdNbHIwV1VIZ0wwa1BvSkF3TkpLTTMtODA3a1pQU1pCUEpKX0VDRmMxWDNzZmZ4VjZIZ29wSlFibFBLMm1DSlFmSlhrY24zTHZuWmhZUWJxUC1SNTVzVVEzTlpqT01fczlEZGFid3R5Uk0td1pJcFdVaWtWNkxJdEVubndqR0xwaGlUTnFUeEpvVmc4WkpuU3piS2FZS2Vab2xINFBiRG9jRVNkM016dFBvZVpueUJNXzBqUmhhVTFsOFVvdnVpZ1p1cFNGMGdZREhIeXhGWVNVZVdxTW1rNEFULWJ4bzQyVmYxSGlBcHBzVks0VFVTVTl6dXdobTU1YkxZWExkczk1ajB5X3drbFZtamFzSmdTY3hPMzVabUQ?oc=5)
+
+---
 
 ### [中風失能拖垮全家！醫提醒：別讓 3 個直覺小偷偷走黃金治療時間](https://heho.com.tw/archives/390374)
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「腦幹中風」→ 預測適應症「brain stem infarction」（L5）</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE12SUNTQkpkQUhBTUViLVJKc2VMVXN2UFFCSmxJcExvN2YwdjZ6NFgtclR6RS01Q2ZVSUIxWjlZOWYzeTIwN0FjZGF5cE9pSVRu0gFWQVVfeXFMT1JVd0RST3dNUlVoMkI2NHJONnNYQVBtSXZJYnNGck1MVEhZWnZucndQREpmbjFrU3JqbHo4VUF0ZmZWQzFHeFZyYXItSmt1WnpxYnY3SHc?oc=5)
-
----
-
-### [30歲工程師半身無力拖2天　就醫竟已「腦中風合併心肌梗塞」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KM0Z5RzdfaW0wazZVSkFJTTN4cVprc180cnhSVDZjYVdyS2dvQjIzVTNtVXF4MkZhTHpzaTRGdTJBSk5sb05UNjJZeXR3Wndm0gFPQVVfeXFMTkdTemhaQXRwaEFMNm9ad1dZNWVuTWxKOHNfbk1CQUh3bHJBcHZQTUx0LXR2STVCdkxTc3dlaG5uT0JuSnZtS0ljYmNINU0xMA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KM0Z5RzdfaW0wazZVSkFJTTN4cVprc180cnhSVDZjYVdyS2dvQjIzVTNtVXF4MkZhTHpzaTRGdTJBSk5sb05UNjJZeXR3Wndm0gFPQVVfeXFMTkdTemhaQXRwaEFMNm9ad1dZNWVuTWxKOHNfbk1CQUh3bHJBcHZQTUx0LXR2STVCdkxTc3dlaG5uT0JuSnZtS0ljYmNINU0xMA?oc=5)
-
----
-
-### [獨/印尼看護深夜落跑！顧85歲中風嬤僅1月 領完薪2天消失 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94QmFBbGdVSHNBMm9IZ1lDaGkyRDdLMzV4TzZmSmpURFNHM1U1N2p1aVFSVmFkeDZ5OXlJdHBCTFdZaDZhOGgwTjI5VG0tZUJZYVhrYndR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94QmFBbGdVSHNBMm9IZ1lDaGkyRDdLMzV4TzZmSmpURFNHM1U1N2p1aVFSVmFkeDZ5OXlJdHBCTFdZaDZhOGgwTjI5VG0tZUJZYVhrYndR?oc=5)
 
 ---
 

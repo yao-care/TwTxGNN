@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "勃起功能障礙 (erectile dysfunction) 相關新聞"
+title: "陽痿 (erectile dysfunction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "勃起功能障礙 (erectile dysfunction) 的相關健康新聞報導。10 則新聞、2 個相關藥物。"
+description: "陽痿 (erectile dysfunction) 的相關健康新聞報導。16 則新聞、2 個相關藥物。"
 permalink: /news/erectile-dysfunction/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# 勃起功能障礙 (erectile dysfunction) 相關新聞
+# 陽痿 (erectile dysfunction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="勃起功能障礙 (erectile dysfunction) 有什麼相關新聞？">
-<strong>勃起功能障礙 (erectile dysfunction)</strong> 目前有 <strong>10 則</strong>相關新聞報導，2 個相關藥物。
+<p class="key-answer" data-question="陽痿 (erectile dysfunction) 有什麼相關新聞？">
+<strong>陽痿 (erectile dysfunction)</strong> 目前有 <strong>16 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「勃起功能障礙」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「陽痿」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,55 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（16 則）
+
+### [男人45歲開始走下坡？研究追蹤50萬人揭「最不快樂年紀」 醫曝3大中年危機：比陽痿更難解](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5acUxWaWVHRHI2RENid0o2Uld5bWdjV0tNRWlETjVDMzVZbVVOZ21DVWdsc2pIcHQyRWdOVzIwNXkwTXgtdTEydld4bFFpV2FkNVN3?oc=5)
+
+2026-12-11
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5acUxWaWVHRHI2RENid0o2Uld5bWdjV0tNRWlETjVDMzVZbVVOZ21DVWdsc2pIcHQyRWdOVzIwNXkwTXgtdTEydld4bFFpV2FkNVN3?oc=5)
+
+---
+
+### [低能量震波：慢性攝護腺炎與勃起障礙的非藥物治療](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwMmhISmdRZ2lPSXNtTjI3R08yV3ZKYVBVN3lYV0ROTHkwd3I5S0llWDJOaXg4N0p4UjVDbWtJMjd5LWNZM2Y3bmFiZmxqd3RLNHlIRHF0cUZiNnh4cjBITg?oc=5)
+
+2026-12-11
+
+來源: [www.tynews.com.tw](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwMmhISmdRZ2lPSXNtTjI3R08yV3ZKYVBVN3lYV0ROTHkwd3I5S0llWDJOaXg4N0p4UjVDbWtJMjd5LWNZM2Y3bmFiZmxqd3RLNHlIRHF0cUZiNnh4cjBITg?oc=5)
+
+---
+
+### [50萬人研究證實！男性「這年齡」最不幸福：陽痿又寂寞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qTTVyeVRjelU5c0JLdkZmYk5RM3Q2cl8zX0VoYk45clYyVERYT1dndERMRlVza0tYcEh0dF9RQkVaUDJ4Rk5DS0VSQk0?oc=5)
+
+2026-12-11
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qTTVyeVRjelU5c0JLdkZmYk5RM3Q2cl8zX0VoYk45clYyVERYT1dndERMRlVza0tYcEh0dF9RQkVaUDJ4Rk5DS0VSQk0?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxenVWMnVraEEzX1g1ZjZzMlFFUmx6dXdqNHc0OFU0M3Jnc2h1Z1NFdFczS3pVX0xTMDNWc0EtSG5fUi0yMkFJM9IBTEFVX3lxTE5makduTVAydm85NHdRZWExY18zN09RUC15aEZ4M2FPRGJlNWZFVmpKMXpLS2VRLXpkYXAwd1BNdmQxcnBIdGZuZ01RZ2k?oc=5)
+
+---
+
+### [男性「這年紀」最不幸福：陽痿又寂寞 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nQUpLUFRVV3JOeWt3Z0tva2RfalEtZC1acEJWQ2Z4T2RQT3l0VFhFdmkxa2RDeWZQcTFRV2gwVHBDREpGbmZPcHlJaGxYcHh5cElnVVpTbFlSMkV4?oc=5)
+
+2026-12-11
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nQUpLUFRVV3JOeWt3Z0tva2RfalEtZC1acEJWQ2Z4T2RQT3l0VFhFdmkxa2RDeWZQcTFRV2gwVHBDREpGbmZPcHlJaGxYcHh5cElnVVpTbFlSMkV4?oc=5)
+
+---
+
+### [男性勃起功能障礙別輕忽 新營醫院推雷射針灸輔助治療](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yd0xhb1ZGN3ZRQlh0di1ldkJfcTk4SGNjMkdNYVNTTEJucHA1TjUzcmpWNjJkbWp4RjIxQ0s0YUdLMXJteV9EeUJWejhMRHc4VUE?oc=5)
+
+2026-12-11
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yd0xhb1ZGN3ZRQlh0di1ldkJfcTk4SGNjMkdNYVNTTEJucHA1TjUzcmpWNjJkbWp4RjIxQ0s0YUdLMXJteV9EeUJWejhMRHc4VUE?oc=5)
+
+---
+
+### [生殖健康成心血管警訊 美國心臟協會示警子宮內膜異位與勃起障礙恐增中風風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONzBKTDJxUHkwNFpacnE0Yi1rRHNuLXBTLTRWbEFmcm5TODd6cmdOT2JreklaUXJKSFlmT0RqVE1YS3VOeHViTndzYXZVSnNxTmd4VktpNGhlYjVpcVFlcWEwYjFkT0N4VEk1Rk1BT2lQeUhObW9Ua3N4Rk1SUUM1UXpralJwb1prNW04NHk4THB1UUl0RG1tc09EbDMtUmtFckxZT0gxeU52NmpaWWpCR2RWOUg4ZnFfblMxbXRic3l1MGlWemllN25OcUNSbmpsWWtMSi1sMWhPT3RrU2FDWXZYSjJ4d3o2NE5odWJJOXRILUNqcjBMOVVXYXM4ZjRZNzEtT0I3QWhIbzExRXlNMnczMzdIZElwTkkwWHFidDFsZ0tJQ0c2YVpaUVYtQlZWbEUyU2dYQ2JzUGpUX3pJVldQdGN0ZXJ3dUkzbHlIbTZoRXJHMmVlbXY3eGQ4enEzb1llc1R1UHRlaEFYdG9neU1Sa2RCdUZwVWJGNGpaa3ZsVnBhYm1ndEZ0Qy1mdXNmTVN5VENuR2FKWTFFbkc0NVhENU4?oc=5)
+
+2026-12-11
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONzBKTDJxUHkwNFpacnE0Yi1rRHNuLXBTLTRWbEFmcm5TODd6cmdOT2JreklaUXJKSFlmT0RqVE1YS3VOeHViTndzYXZVSnNxTmd4VktpNGhlYjVpcVFlcWEwYjFkT0N4VEk1Rk1BT2lQeUhObW9Ua3N4Rk1SUUM1UXpralJwb1prNW04NHk4THB1UUl0RG1tc09EbDMtUmtFckxZT0gxeU52NmpaWWpCR2RWOUg4ZnFfblMxbXRic3l1MGlWemllN25OcUNSbmpsWWtMSi1sMWhPT3RrU2FDWXZYSjJ4d3o2NE5odWJJOXRILUNqcjBMOVVXYXM4ZjRZNzEtT0I3QWhIbzExRXlNMnczMzdIZElwTkkwWHFidDFsZ0tJQ0c2YVpaUVYtQlZWbEUyU2dYQ2JzUGpUX3pJVldQdGN0ZXJ3dUkzbHlIbTZoRXJHMmVlbXY3eGQ4enEzb1llc1R1UHRlaEFYdG9neU1Sa2RCdUZwVWJGNGpaa3ZsVnBhYm1ndEZ0Qy1mdXNmTVN5VENuR2FKWTFFbkc0NVhENU4?oc=5)
+
+---
 
 ### [討論牆 | 在家突倒下…勃起功能障礙治療權威簡邦平驚傳離世 泌尿醫學界不捨 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iTmZDSjJvTGR4RjYyUlRob0hVMk80YmpNdTA0d1NJSzF0cU9HRThCbmFnRDRZekRhdFlHMlltSHltUEw4STF3Y2Z5cU9PNS13SXlqaVhPVk9VU29GcUcxX1huUGg?oc=5)
 

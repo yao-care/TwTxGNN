@@ -3,12 +3,12 @@
     {
       "url": "/news/acebutolol/",
       "title": "Acebutolol 相關新聞",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/心律不整/",
@@ -25,7 +25,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 37
+      "count": 40
     },
     {
       "url": "/news/癲癇/",
@@ -57,19 +57,19 @@
     {
       "url": "/news/acitretin/",
       "title": "Acitretin 相關新聞",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 24
+      "count": 26
     }
   ],
   "/drugs/acyclovir/": [
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -85,7 +85,7 @@
     },
     {
       "url": "/news/myocardial-infarction/",
-      "title": "心臟病發 (myocardial infarction) 相關新聞",
+      "title": "心梗 (myocardial infarction) 相關新聞",
       "count": 50
     },
     {
@@ -98,7 +98,7 @@
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/cerebrovascular-disorder/",
@@ -130,14 +130,14 @@
       "count": 50
     },
     {
-      "url": "/news/轉移性乳癌/",
-      "title": "轉移性乳癌 相關新聞",
+      "url": "/news/estrogen-receptor-negative-breast-cancer/",
+      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
       "count": 3
     },
     {
-      "url": "/news/estrogen-receptor-negative-breast-cancer/",
-      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "url": "/news/轉移性乳癌/",
+      "title": "轉移性乳癌 相關新聞",
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -210,17 +210,17 @@
     {
       "url": "/news/amcinonide/",
       "title": "Amcinonide 相關新聞",
-      "count": 44
+      "count": 50
     },
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 14
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 18
     },
     {
       "url": "/news/異位性皮膚炎/",
@@ -230,7 +230,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/dermatitis/",
@@ -280,13 +280,13 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
       "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -298,7 +298,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/alopecia-areata/",
@@ -336,7 +336,7 @@
     },
     {
       "url": "/news/myocardial-infarction/",
-      "title": "心臟病發 (myocardial infarction) 相關新聞",
+      "title": "心梗 (myocardial infarction) 相關新聞",
       "count": 50
     },
     {
@@ -459,6 +459,11 @@
     {
       "url": "/news/bempedoic_acid/",
       "title": "Bempedoic acid 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
       "count": 1
     },
     {
@@ -471,12 +476,12 @@
     {
       "url": "/news/benazepril/",
       "title": "Benazepril 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/benzylpenicillin/": [
@@ -504,13 +509,13 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/腹瀉/",
       "title": "腹瀉 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/腫瘤/",
@@ -532,7 +537,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/dermatitis/",
@@ -553,7 +558,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "直腸癌 (colonic neoplasm) 相關新聞",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     }
   ],
@@ -583,7 +588,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -594,13 +599,13 @@
   "/drugs/busulfan/": [
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 14
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 18
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -654,12 +659,17 @@
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
       "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "人類免疫缺乏病毒感染 (HIV infectious disease) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/風濕/",
@@ -675,8 +685,8 @@
   "/drugs/camphor/": [
     {
       "url": "/news/erectile-dysfunction/",
-      "title": "勃起功能障礙 (erectile dysfunction) 相關新聞",
-      "count": 10
+      "title": "陽痿 (erectile dysfunction) 相關新聞",
+      "count": 16
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -709,7 +719,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "直腸癌 (colonic neoplasm) 相關新聞",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -795,7 +805,7 @@
   "/drugs/cetuximab/": [
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "直腸癌 (colonic neoplasm) 相關新聞",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -812,8 +822,8 @@
   "/drugs/chlorobutanol/": [
     {
       "url": "/news/erectile-dysfunction/",
-      "title": "勃起功能障礙 (erectile dysfunction) 相關新聞",
-      "count": 10
+      "title": "陽痿 (erectile dysfunction) 相關新聞",
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -861,24 +871,24 @@
     {
       "url": "/news/cladribine/",
       "title": "Cladribine 相關新聞",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/clobetasone/": [
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 14
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 18
     },
     {
       "url": "/news/clobetasone/",
       "title": "Clobetasone 相關新聞",
-      "count": 5
+      "count": 9
     }
   ],
   "/drugs/clomipramine/": [
@@ -981,12 +991,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Cytarabine 相關新聞",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/肺癌/",
@@ -1030,7 +1040,7 @@
     {
       "url": "/news/nephrolithiasis/",
       "title": "腎結石 (nephrolithiasis) 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/腫瘤/",
@@ -1160,6 +1170,11 @@
       "count": 4
     },
     {
+      "url": "/news/estrogen-receptor-negative-breast-cancer/",
+      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
+      "count": 3
+    },
+    {
       "url": "/news/轉移性乳癌/",
       "title": "轉移性乳癌 相關新聞",
       "count": 3
@@ -1168,11 +1183,6 @@
       "url": "/news/非小細胞肺癌/",
       "title": "非小細胞肺癌 相關新聞",
       "count": 3
-    },
-    {
-      "url": "/news/estrogen-receptor-negative-breast-cancer/",
-      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
     },
     {
       "url": "/news/頭頸癌/",
@@ -1184,7 +1194,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide 相關新聞",
-      "count": 25
+      "count": 30
     },
     {
       "url": "/news/alopecia/",
@@ -1194,7 +1204,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "呼吸衰竭 (respiratory failure) 相關新聞",
-      "count": 5
+      "count": 10
     },
     {
       "url": "/news/青光眼/",
@@ -1220,13 +1230,13 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 14
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 18
     },
     {
       "url": "/news/卵巢癌/",
@@ -1402,7 +1412,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -1436,12 +1446,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/fenoprofen/": [
@@ -1477,7 +1487,7 @@
     {
       "url": "/news/腹瀉/",
       "title": "腹瀉 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hordeolum/",
@@ -1515,13 +1525,13 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 14
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 18
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -1532,6 +1542,11 @@
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
       "count": 7
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -1568,6 +1583,11 @@
       "count": 28
     },
     {
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
+      "count": 1
+    },
+    {
       "url": "/news/風濕/",
       "title": "風濕 相關新聞",
       "count": 1
@@ -1575,13 +1595,13 @@
   ],
   "/drugs/fluorouracil/": [
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "直腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1592,7 +1612,7 @@
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/胃癌/",
@@ -1602,7 +1622,7 @@
     {
       "url": "/news/食道癌/",
       "title": "食道癌 相關新聞",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/肺癌/",
@@ -1612,7 +1632,7 @@
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
       "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -1654,14 +1674,14 @@
       "count": 9
     },
     {
-      "url": "/news/轉移性乳癌/",
-      "title": "轉移性乳癌 相關新聞",
+      "url": "/news/estrogen-receptor-negative-breast-cancer/",
+      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
       "count": 3
     },
     {
-      "url": "/news/estrogen-receptor-negative-breast-cancer/",
-      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "url": "/news/轉移性乳癌/",
+      "title": "轉移性乳癌 相關新聞",
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1680,6 +1700,11 @@
     }
   ],
   "/drugs/gadoxetic-acid/": [
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
+      "count": 1
+    },
     {
       "url": "/news/thrombotic-disease/",
       "title": "血栓症 (thrombotic disease) 相關新聞",
@@ -1715,13 +1740,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "直腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1745,14 +1770,14 @@
       "count": 4
     },
     {
-      "url": "/news/非小細胞肺癌/",
-      "title": "非小細胞肺癌 相關新聞",
+      "url": "/news/estrogen-receptor-negative-breast-cancer/",
+      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
       "count": 3
     },
     {
-      "url": "/news/estrogen-receptor-negative-breast-cancer/",
-      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "url": "/news/非小細胞肺癌/",
+      "title": "非小細胞肺癌 相關新聞",
+      "count": 3
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -1798,19 +1823,19 @@
   ],
   "/drugs/hesperidin/": [
     {
-      "url": "/news/common-cold/",
-      "title": "感冒 (common cold) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/influenza/",
       "title": "流感 (influenza) 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/common-cold/",
+      "title": "感冒 (common cold) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/氣喘/",
@@ -1856,7 +1881,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 24
+      "count": 26
     }
   ],
   "/drugs/hydrocortisone/": [
@@ -1868,7 +1893,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/dermatitis/",
@@ -1895,19 +1920,19 @@
       "count": 50
     },
     {
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "直腸癌 (colonic neoplasm) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/卵巢癌/",
@@ -1917,7 +1942,7 @@
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
       "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/慢性骨髓性白血病/",
@@ -1992,8 +2017,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/腫瘤/",
@@ -2048,8 +2073,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/腫瘤/",
@@ -2143,7 +2168,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "直腸癌 (colonic neoplasm) 相關新聞",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -2213,12 +2238,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Irbesartan 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/isosorbide-dinitrate/": [
@@ -2240,7 +2265,7 @@
     {
       "url": "/news/心血管疾病/",
       "title": "心血管疾病 相關新聞",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2347,14 +2372,14 @@
       "count": 50
     },
     {
-      "url": "/news/轉移性乳癌/",
-      "title": "轉移性乳癌 相關新聞",
+      "url": "/news/estrogen-receptor-negative-breast-cancer/",
+      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
       "count": 3
     },
     {
-      "url": "/news/estrogen-receptor-negative-breast-cancer/",
-      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "url": "/news/轉移性乳癌/",
+      "title": "轉移性乳癌 相關新聞",
+      "count": 3
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -2378,7 +2403,7 @@
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/lutetium-lu-177-dotatate/": [
@@ -2413,8 +2438,8 @@
   "/drugs/maraviroc/": [
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 14
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 18
     }
   ],
   "/drugs/methocarbamol/": [
@@ -2459,13 +2484,13 @@
     },
     {
       "url": "/news/myocardial-infarction/",
-      "title": "心臟病發 (myocardial infarction) 相關新聞",
+      "title": "心梗 (myocardial infarction) 相關新聞",
       "count": 50
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/心律不整/",
@@ -2489,12 +2514,12 @@
     {
       "url": "/news/minoxidil/",
       "title": "minoxidil 相關新聞",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/alopecia/",
@@ -2515,8 +2540,8 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/膀胱癌/",
@@ -2594,12 +2619,12 @@
     {
       "url": "/news/nebivolol/",
       "title": "Nebivolol 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/nefopam/": [
@@ -2705,22 +2730,22 @@
     },
     {
       "url": "/news/myocardial-infarction/",
-      "title": "心臟病發 (myocardial infarction) 相關新聞",
+      "title": "心梗 (myocardial infarction) 相關新聞",
       "count": 50
     },
     {
       "url": "/news/心臟衰竭/",
       "title": "心臟衰竭 相關新聞",
-      "count": 7
+      "count": 8
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "血栓症 (thrombotic disease) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/心梗/",
-      "title": "心梗 相關新聞",
       "count": 1
     },
     {
@@ -2790,14 +2815,14 @@
       "count": 4
     },
     {
-      "url": "/news/非小細胞肺癌/",
-      "title": "非小細胞肺癌 相關新聞",
+      "url": "/news/estrogen-receptor-negative-breast-cancer/",
+      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
       "count": 3
     },
     {
-      "url": "/news/estrogen-receptor-negative-breast-cancer/",
-      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "url": "/news/非小細胞肺癌/",
+      "title": "非小細胞肺癌 相關新聞",
+      "count": 3
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -2817,14 +2842,19 @@
       "count": 28
     },
     {
+      "url": "/news/estrogen-receptor-negative-breast-cancer/",
+      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
+      "count": 3
+    },
+    {
       "url": "/news/轉移性乳癌/",
       "title": "轉移性乳癌 相關新聞",
       "count": 3
     },
     {
-      "url": "/news/estrogen-receptor-negative-breast-cancer/",
-      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -2900,18 +2930,18 @@
   "/drugs/perindopril/": [
     {
       "url": "/news/myocardial-infarction/",
-      "title": "心臟病發 (myocardial infarction) 相關新聞",
+      "title": "心梗 (myocardial infarction) 相關新聞",
       "count": 50
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/心臟衰竭/",
       "title": "心臟衰竭 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/pexidartinib/": [
@@ -3016,8 +3046,8 @@
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 14
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 18
     },
     {
       "url": "/news/腫瘤/",
@@ -3028,7 +3058,7 @@
   "/drugs/prasugrel/": [
     {
       "url": "/news/myocardial-infarction/",
-      "title": "心臟病發 (myocardial infarction) 相關新聞",
+      "title": "心梗 (myocardial infarction) 相關新聞",
       "count": 50
     },
     {
@@ -3055,7 +3085,7 @@
     },
     {
       "url": "/news/myocardial-infarction/",
-      "title": "心臟病發 (myocardial infarction) 相關新聞",
+      "title": "心梗 (myocardial infarction) 相關新聞",
       "count": 50
     },
     {
@@ -3142,7 +3172,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/alopecia-areata/",
@@ -3152,7 +3182,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/dermatitis/",
@@ -3236,6 +3266,11 @@
       "count": 2
     },
     {
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
+      "count": 1
+    },
+    {
       "url": "/news/bronchitis/",
       "title": "支氣管炎 (bronchitis) 相關新聞",
       "count": 1
@@ -3297,7 +3332,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "直腸癌 (colonic neoplasm) 相關新聞",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -3432,14 +3467,14 @@
       "count": 50
     },
     {
-      "url": "/news/轉移性乳癌/",
-      "title": "轉移性乳癌 相關新聞",
+      "url": "/news/estrogen-receptor-negative-breast-cancer/",
+      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
       "count": 3
     },
     {
-      "url": "/news/estrogen-receptor-negative-breast-cancer/",
-      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "url": "/news/轉移性乳癌/",
+      "title": "轉移性乳癌 相關新聞",
+      "count": 3
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -3456,7 +3491,7 @@
     {
       "url": "/news/心臟衰竭/",
       "title": "心臟衰竭 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -3579,7 +3614,7 @@
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
       "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -3632,12 +3667,12 @@
     {
       "url": "/news/tazarotene/",
       "title": "Tazarotene 相關新聞",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/acne-disease/",
@@ -3685,6 +3720,11 @@
     }
   ],
   "/drugs/thyrotropin-alfa/": [
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
+      "count": 1
+    },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "肺高壓 (pulmonary hypertension) 相關新聞",
@@ -3773,7 +3813,7 @@
     {
       "url": "/news/心臟衰竭/",
       "title": "心臟衰竭 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/trabectedin/": [
@@ -3800,7 +3840,7 @@
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
       "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -3835,6 +3875,11 @@
       "count": 4
     },
     {
+      "url": "/news/estrogen-receptor-negative-breast-cancer/",
+      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
+      "count": 3
+    },
+    {
       "url": "/news/轉移性乳癌/",
       "title": "轉移性乳癌 相關新聞",
       "count": 3
@@ -3843,11 +3888,6 @@
       "url": "/news/非小細胞肺癌/",
       "title": "非小細胞肺癌 相關新聞",
       "count": 3
-    },
-    {
-      "url": "/news/estrogen-receptor-negative-breast-cancer/",
-      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -3906,6 +3946,18 @@
       "count": 1
     }
   ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Tyrosine 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/urofollitropin/": [
     {
       "url": "/news/restless-legs-syndrome/",
@@ -3945,6 +3997,11 @@
       "count": 4
     },
     {
+      "url": "/news/estrogen-receptor-negative-breast-cancer/",
+      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
+      "count": 3
+    },
+    {
       "url": "/news/轉移性乳癌/",
       "title": "轉移性乳癌 相關新聞",
       "count": 3
@@ -3953,11 +4010,6 @@
       "url": "/news/非小細胞肺癌/",
       "title": "非小細胞肺癌 相關新聞",
       "count": 3
-    },
-    {
-      "url": "/news/estrogen-receptor-negative-breast-cancer/",
-      "title": "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞",
-      "count": 2
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -4017,13 +4069,13 @@
     },
     {
       "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 42
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 43
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 14
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 18
     },
     {
       "url": "/news/腫瘤/",
