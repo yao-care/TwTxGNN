@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "小細胞肺癌 (small cell lung carcinoma) 相關新聞"
+title: "肺癌 (small cell lung carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "小細胞肺癌 (small cell lung carcinoma) 的相關健康新聞報導。50 則新聞、14 個相關藥物。"
+description: "肺癌 (small cell lung carcinoma) 的相關健康新聞報導。50 則新聞、14 個相關藥物。"
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
-# 小細胞肺癌 (small cell lung carcinoma) 相關新聞
+# 肺癌 (small cell lung carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="小細胞肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
-<strong>小細胞肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，14 個相關藥物。
+<p class="key-answer" data-question="肺癌 (small cell lung carcinoma) 有什麼相關新聞？">
+<strong>肺癌 (small cell lung carcinoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，14 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「小細胞肺癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「肺癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -51,6 +51,14 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感疫苗、肺癌藥、心臟噴劑齊過關，三家美國上市藥廠獲歐盟小組支持 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
+
+2026-12-11
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
+
+---
 
 ### [小細胞肺癌臨床試驗受挫 四藥合併療法未能延長總存活期](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNa2hwTFBlVk05WmhQc3doV0dlbElUMklmYVJIOEFSLWxvUEs5UnJJQ25uTXljZ2RfRFhKSzdiWWhrNm1mRWdpMG4tSzA0TGFDam1PWWpwSWJFQVpmNGtEYUdGUzVTY1d1XzQ0UTc0Vkx5aGlaMEY1ck5rUERQWEdSWHJMaW1tczNJU1pPa3c0QlNMVGJwYkRnQ3B6Z3FfZ0JKQ090LUgtVEtLR01CeXdXYmY3VG5BVTRZNkhQZ25WM1NHMExaWnhDMW94a3NnUGs5N2VkZUxUYl9wN0QySzZ6dzhGSGRyWTYzYk1nMWVuN3Y2SUFKTEpHaV92aHQyWTBNcFJYSmxFenZWRnF3N1FYQ3h5VHRYSUY3RXhrUF9peVI1OUlqS1NtLWZKQnM2VC1DLWZzVW9Xck4?oc=5)
 
@@ -451,14 +459,6 @@ last_modified_at: 2026-12-10
 2026-11-27
 
 來源: [明報健康網](https://news.google.com/rss/articles/CBMixAJBVV95cUxQV0cxSUFCdlIxUzZ1STQ5MWM2SDZyLUo3SW5wNDNtR1VOcWZadHFFMXlCTXp0R2wtWDZiWXRrUEJUWGFvUFpuSVJtQ1JuX2pWTV81ZC05SGxWZ2o0cURWblhoOHhiMWRndkw1RVR1Tjk0S05EZjJHaDd2bHVNRGkwTmtJVzJEYnk4OUJQS1FGTGx3VGRMNlE3QlZaMkdkQUVzbUFTRVBpckRKUktkdU9rMmgyREpKNm1Ob0QwT1U4M3F1QjVOSzV6OTNuNXhHaXN0b3JXTTNUUnJyQ2tGbXJsRGxGOE8wNXNFOV9ZQlN5ajgyWFJVVldpaUlWUi0zNVFxTnR4SVBmTE5pX1lLWDVaSTQ0TTQxazEzTjdRU181bVJXeG5xZUxsY2Y5SGVLMGhhNUFYc2s2NURSSU40MmpWdE9Heno?oc=5)
-
----
-
-### [癌症疫苗大突破！打一針可預防乳癌、肺癌？科學家揭「癌前攔截」關鍵力 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMid0FVX3lxTFBENlBad3VEa0lycUlRSVdIU19RU1pVQXVCa1JwRk9FSERQUWctcjB0MmNVRWZEZnM2Z0k0LWstUVdmVURlSHBKNXVFdEpFcGlTbEE4UGVXcEt5cDR6dXRHTnVDSDRNU01Yb2lzMlZJdUtXUVB5TUU4?oc=5)
-
-2026-11-26
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMid0FVX3lxTFBENlBad3VEa0lycUlRSVdIU19RU1pVQXVCa1JwRk9FSERQUWctcjB0MmNVRWZEZnM2Z0k0LWstUVdmVURlSHBKNXVFdEpFcGlTbEE4UGVXcEt5cDR6dXRHTnVDSDRNU01Yb2lzMlZJdUtXUVB5TUU4?oc=5)
 
 ---
 

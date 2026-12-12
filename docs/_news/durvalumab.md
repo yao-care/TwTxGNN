@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Durvalumab 的相關健康新聞報導。原適應症：非小細胞肺癌（可切除之前導性／輔助治療，及局部晚期無法切除且放化療後未惡化者）、小細胞肺癌、膽道癌、...。預測適應症 6 個。"
 permalink: /news/durvalumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Durvalumab 相關新聞
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感疫苗、肺癌藥、心臟噴劑齊過關，三家美國上市藥廠獲歐盟小組支持 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
+
+---
 
 ### [別把異常出血當成亂經！醫師解析子宮內膜癌的警訊、篩檢與預防](https://heho.com.tw/archives/390360)
 
@@ -538,16 +548,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [元丰傳媒](https://news.google.com/rss/articles/CBMid0FVX3lxTE45VmRiVlVjcGhyenBHaG10X3JwZGN0RjZrRVdsZ2wwbUctTUcweFFXMnJmRC1HTDZuTUc0Y2Mzb2ZQbmFmYkVBSlU5NjMyQ1NNdU0yYjFPNE9HeHp5ZmFxUy1ZMjgzY0QtV29JZTk4TjNzcjVBZHp3?oc=5)
-
----
-
-### [Summit肺癌新藥三期擊敗默沙東！惡化或死亡風險降30%](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IeTdFUDVQenpqUlppcUQwc1ptVEt0YmN4RGZWSkFNTmhESFZVbHYyU3R6N3FxN2dmaUVseTkwdlRoVUoxSXR2VllJelVOalkxU1lMUVdDM3UzTnZVcUszQ2FzM3UtUGM2?oc=5)
-
-2026-12-02 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IeTdFUDVQenpqUlppcUQwc1ptVEt0YmN4RGZWSkFNTmhESFZVbHYyU3R6N3FxN2dmaUVseTkwdlRoVUoxSXR2VllJelVOalkxU1lMUVdDM3UzTnZVcUszQ2FzM3UtUGM2?oc=5)
 
 ---
 

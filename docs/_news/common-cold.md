@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -34,6 +34,14 @@ last_modified_at: 2026-12-11
 
 ## 相關新聞（50 則）
 
+### [今年流感疫苗是否會擴大全民接種？](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NeUdFTHR3R3pvQkY5ekNYUjZITXhvcUFnSW9LUkI0R29hVF9XczhaYTl3N1JnWURveS1ZU3pPZlZSY3JfMnIzNUZINy1Xc3ZlNDNldmh6a1ZySk4xN1hwZmo1WWF5MzQ?oc=5)
+
+2026-12-11
+
+來源: [桃園市政府](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NeUdFTHR3R3pvQkY5ekNYUjZITXhvcUFnSW9LUkI0R29hVF9XczhaYTl3N1JnWURveS1ZU3pPZlZSY3JfMnIzNUZINy1Xc3ZlNDNldmh6a1ZySk4xN1hwZmo1WWF5MzQ?oc=5)
+
+---
+
 ### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqbWN1dEpnVlllekVGQVhxWnY0RG9zQVFZQmtlYlB4M0JGNFN1OGNmV0FMWmJSb1Q2dlZNZkFrdnNyX2RVd29uakE3UTZkbDB3UHk1emhXdG9CcXFKY3Fwd0tTZDdTWTUwTjdGN0dLOV9VNVVSQWZmOXdB?oc=5)
 
 2026-12-11
@@ -42,19 +50,11 @@ last_modified_at: 2026-12-11
 
 ---
 
-### [照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tekFXM0NJck5EZzdrbFFxMFdEUENtMmJrY2FzeHoya1h4WkppWFYxOWEwMmRTZENNei1PbkFXTmVZTVhGdmlMZDF0dDNQVFBMakhyWm91NHEtNXM4amNSb1BwMTNjZGvSAWdBVV95cUxObXpBVzNDSXJORGc3a2xRcTBXRFBDbTJia2Nhc3h6MmtYeFpKaVhWMTlhMDJkU2RDTXotT25BV05lWU1YRnZpTGQxdHQzUFRQTGpIclpvdTRxLTVzOGpjUm9QcDEzY2Rr?oc=5)
+### [照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5)
 
 2026-12-11
 
-來源: [自由評論網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tekFXM0NJck5EZzdrbFFxMFdEUENtMmJrY2FzeHoya1h4WkppWFYxOWEwMmRTZENNei1PbkFXTmVZTVhGdmlMZDF0dDNQVFBMakhyWm91NHEtNXM4amNSb1BwMTNjZGvSAWdBVV95cUxObXpBVzNDSXJORGc3a2xRcTBXRFBDbTJia2Nhc3h6MmtYeFpKaVhWMTlhMDJkU2RDTXotT25BV05lWU1YRnZpTGQxdHQzUFRQTGpIclpvdTRxLTVzOGpjUm9QcDEzY2Rr?oc=5) · [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5)
-
----
-
-### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84aWN0bUhHSVVLZTNhXzR0RFFvMl9GdnFBc0pQVUg0RVJrNTZFWXRwQ3g1U2RqZUNtWEhXNkpBdm0wc0NNU0JQMks1Y2R3cEprT3ZrTm16aEx2TmdJVXl5UnJR?oc=5)
-
-2026-12-10
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84aWN0bUhHSVVLZTNhXzR0RFFvMl9GdnFBc0pQVUg0RVJrNTZFWXRwQ3g1U2RqZUNtWEhXNkpBdm0wc0NNU0JQMks1Y2R3cEprT3ZrTm16aEx2TmdJVXl5UnJR?oc=5)
+來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5)
 
 ---
 
@@ -63,6 +63,14 @@ last_modified_at: 2026-12-11
 2026-12-10
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41YTA4N0FzQzlMVG03dkY1YnFGSVJOOHpTVHREQkExQUx0Tk1PcnE3OUZKcmVjMEFxZWJneEJPRUZqcW1kVVpIMThmZjlua0hvWHpDd3h3?oc=5)
+
+---
+
+### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84aWN0bUhHSVVLZTNhXzR0RFFvMl9GdnFBc0pQVUg0RVJrNTZFWXRwQ3g1U2RqZUNtWEhXNkpBdm0wc0NNU0JQMks1Y2R3cEprT3ZrTm16aEx2TmdJVXl5UnJR?oc=5)
+
+2026-12-10
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE84aWN0bUhHSVVLZTNhXzR0RFFvMl9GdnFBc0pQVUg0RVJrNTZFWXRwQ3g1U2RqZUNtWEhXNkpBdm0wc0NNU0JQMks1Y2R3cEprT3ZrTm16aEx2TmdJVXl5UnJR?oc=5)
 
 ---
 
@@ -103,6 +111,14 @@ last_modified_at: 2026-12-11
 2026-12-07
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5)
+
+---
+
+### [感冒和流感怎麼分？症狀差別、傳染期與什麼時候該就醫- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5)
+
+2026-12-06
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5)
 
 ---
 
@@ -425,22 +441,6 @@ last_modified_at: 2026-12-11
 2026-11-14
 
 來源: [The Weather Channel](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTbmo4Y3RxbDZrVTIxUjZxbmRNUlE2eGFlMFZqZjk0dnZLSzREUXA5WldzSW5yZ1JBT1JidWF0TDBCaEFyZFR5amNDbXF4bTNieWZOTjh6SXRvdkhVeTIySHlwdHdlR3pv?oc=5)
-
----
-
-### [感冒越早看醫生好越快？醫揭殘酷真相：3關鍵才是康復主因](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEbURPNkEwWGQ0R2FTSmZkLTlhcU94dlJJNGJ2MnZLMWhSZ1RwMzVJQXVWNmJwUmZaV3VIM244eldDN1hQYS1Wb09Zbm8?oc=5)
-
-2026-11-13
-
-來源: [三立新聞網SETN.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEbURPNkEwWGQ0R2FTSmZkLTlhcU94dlJJNGJ2MnZLMWhSZ1RwMzVJQXVWNmJwUmZaV3VIM244eldDN1hQYS1Wb09Zbm8?oc=5)
-
----
-
-### [感冒一有症狀就看醫生會好更快？醫揭真相 出現2症狀才急就醫 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Umg1T1IzQ1JYSVlKWVM4bUY4ZVBvNHJTMkVLVHVfZHF6SEtyOUh2d0dkRE82Qm5kTFZ0cnBxVkFjTzlLV3RtNHNwOS14Wk1jblJCX2xB?oc=5)
-
-2026-11-13
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Umg1T1IzQ1JYSVlKWVM4bUY4ZVBvNHJTMkVLVHVfZHF6SEtyOUh2d0dkRE82Qm5kTFZ0cnBxVkFjTzlLV3RtNHNwOS14Wk1jblJCX2xB?oc=5)
 
 ---
 

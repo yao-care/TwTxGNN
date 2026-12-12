@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Gemcitabine 的相關健康新聞報導。原適應症：1.非小細胞肺癌2.胰臟癌3.膀胱癌4.Gemcitabine與paclitaxel併用，可使用於曾...。預測適應症 8 個。"
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Gemcitabine 相關新聞
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-11
 </div>
 
 ## 相關新聞（50 則）
+
+### [海帶｜抗發炎緩便秘遠離高血壓大腸癌點解要打結？4大用途曝光：不是為了好睇- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMitgRBVV95cUxPSGEwSTRVM2pZX214QWs4cU9uME9IQ1J5UDFITWV3bFowTkpPSnk2SDhSX1hqdmY0UXYtRVpJRmppWnBrb19IWnAxYXU5Ykp6R2t0TThxM3pLNTNLSDZpNVRLdEREaUxhZXQycG1sSzRPem50Rk5nTHVmNTlyY01teUY2dVhMWFM4bGhpNlphdFh3cWNsZ0ZPUHNIclVPcEhqMTlFM2txcnA3WEtMN0Rmb3Z2ZTdocGhiOVlVZ3dQRG9lZUtBV2d6Z1BhOHN6S0M0WFBBTzVPRGFmdWltM1BvWGZHWmE2N1g2NlRRZmRFTzJ3LUItSXA1UFh1cnd3Nlo1UGtMT2l5eGxJeERSdHJYcDJNU2Y0SjFNbThQeTNvbHh2QmgtNlZwQ29SUG9YU0czTW5nX0lrZVAzT3RKT2VTbWUxNTBiYjlzVXR5dHk3akxmWFNCaHpnZ0U1TWpsZHVxdzZYYjlISENBOXFSbmFrQW1BNl9SSl9WMDFDc2lzQVNJUWY4QkVwT0hjWUFRdFd3ejZYWmRjUFJKUS12b2IzeDdHdkJuT1FKYUhlaHpKWnUyVGMtOEUyWDk1djRTdTMzUTg2Vk9IX3VNVmlGTl9MSWFRMGlMbmJWZ3Rpemo2bUJFa0hXNnVHWW55aFlVVFZTeFhsd2xKNFlrbVR2VGFPOWlacWx0UjFrWXlvLVVncGE4Q21haWRYQkxXUW8yTGljc1pjU3JzZ0RqYUF5c3huVjFJdHJTQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMitgRBVV95cUxPSGEwSTRVM2pZX214QWs4cU9uME9IQ1J5UDFITWV3bFowTkpPSnk2SDhSX1hqdmY0UXYtRVpJRmppWnBrb19IWnAxYXU5Ykp6R2t0TThxM3pLNTNLSDZpNVRLdEREaUxhZXQycG1sSzRPem50Rk5nTHVmNTlyY01teUY2dVhMWFM4bGhpNlphdFh3cWNsZ0ZPUHNIclVPcEhqMTlFM2txcnA3WEtMN0Rmb3Z2ZTdocGhiOVlVZ3dQRG9lZUtBV2d6Z1BhOHN6S0M0WFBBTzVPRGFmdWltM1BvWGZHWmE2N1g2NlRRZmRFTzJ3LUItSXA1UFh1cnd3Nlo1UGtMT2l5eGxJeERSdHJYcDJNU2Y0SjFNbThQeTNvbHh2QmgtNlZwQ29SUG9YU0czTW5nX0lrZVAzT3RKT2VTbWUxNTBiYjlzVXR5dHk3akxmWFNCaHpnZ0U1TWpsZHVxdzZYYjlISENBOXFSbmFrQW1BNl9SSl9WMDFDc2lzQVNJUWY4QkVwT0hjWUFRdFd3ejZYWmRjUFJKUS12b2IzeDdHdkJuT1FKYUhlaHpKWnUyVGMtOEUyWDk1djRTdTMzUTg2Vk9IX3VNVmlGTl9MSWFRMGlMbmJWZ3Rpemo2bUJFa0hXNnVHWW55aFlVVFZTeFhsd2xKNFlrbVR2VGFPOWlacWx0UjFrWXlvLVVncGE4Q21haWRYQkxXUW8yTGljc1pjU3JzZ0RqYUF5c3huVjFJdHJTQQ?oc=5)
+
+---
+
+### [流感疫苗、肺癌藥、心臟噴劑齊過關，三家美國上市藥廠獲歐盟小組支持 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
+
+---
 
 ### [早期三陰性乳癌新試驗啟動 鎖定高免疫指標評估縮短療程](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQSlRaekM2NU9MUXRUcGJxbmdKX0RaV0RuOG1MakdEa19oZFJvSGQ3MlYwd0o3QjdjaGpnZkdZM2ZnNHh3ckRNUER6a3RTZmZsTnBJN0NVX09hb295WUtsZ1M0NDhpS1dfMFVIbHc3STFHMjI0dGdGRElXc05icjJoaGNvTEpyZGNXeXhZOFZzZW9fUG9nRXBCMGw1c0EtNFhJbzNNTnpCNmplajZUc0RsNVFJLVJvY2dHbFo5d0Y4ZjlsUExybzZyR2xGZ2xuWVdTRmtFekhXUG5xSlNGcWVWTUExblpWQ1NET2pMNzU4V2tuR0dwRTdWeVlxUU11d3dNYmloWDh5Vi1rNmp0cnhDV2Q2QklFZ0ZFMWdfdXNlNUJQZ2NhbDNyTnJUQzV0QUFtMW9CLVl1UTI?oc=5)
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zSmVQbmtrYmRkbk05eU5TQ1NBMWZmTmloQkk2NWt5TjJSLTVUTXB3bXVYbXhGTXlaRkxPY2lQbWZWMWhiMjZFWnBjbGg0NFMwbkZn?oc=5)
-
----
-
-### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCbnZKNE5wQW5xSDFmTGNPczRPTE9MZ3ZJU3ZfUW5NODRhNVJRZFdvSXR6V19aVTJRdWJLUVNiSjZUN0pSYU5BeldmMWlJREVULXZvalZqRVJWTnZoZ0R3d0NfX21hdHRIc0E?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [Now 新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCbnZKNE5wQW5xSDFmTGNPczRPTE9MZ3ZJU3ZfUW5NODRhNVJRZFdvSXR6V19aVTJRdWJLUVNiSjZUN0pSYU5BeldmMWlJREVULXZvalZqRVJWTnZoZ0R3d0NfX21hdHRIc0E?oc=5)
-
----
-
-### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5)
 
 ---
 

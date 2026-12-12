@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cytarabine 的相關健康新聞報導。原適應症：急性顆粒白血病及其他急性白血病（衛署藥輸字第001879號）；抗腫瘤劑（衛署藥輸字第025603號、...。預測適應症 9 個。"
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Cytarabine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Cytarabine 有什麼相關新聞？">
-<strong>Cytarabine</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Cytarabine</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（49 則）
+## 相關新聞（50 則）
+
+### [洛加大研究：洛杉磯富裕社區血癌激增 或與這設施有關](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
+
+---
 
 ### [家長壓力大恐致抗癌藥漏吃 美研究：三成白血病童漏服化療藥](https://news.google.com/rss/articles/CBMivwJBVV95cUxQYkpCdEJYOUQ4UmdVeU1seEdtcWV5aXlxMS1SQV80SEQ0WVNOak8xendsRGp0NzB5eWQ1MTFJdzM0Y1hyUjVBb09jWTVnQWpfMGpxLTg1NnYtRVNCNjlxTnk4SzlwYVNFQjR5VFR3WEJtUnNtamJQNVhwNWdmUk9hWGNweTNhLVc3WTUwWmxQeWFKUFJKd3hFM0RZR0p6WUNLYWp2SWxGZE9aRENjSFp3eDFGd0s5cTdLQ1dWaEloTUxrM2J1Wmc3aTFQZ0tqMmhyaHR4clFIbFNxODNxQl9ua0FuV3U3Y3FNTGxWamZ4eElWcWJzbmg5ajhCRGN6WVUyWnhoa0hhYjZFV3RTV3N4d3RyRWE3MzJ1LTV4M1VoRUdXVlNMbDlMekl6c2pZMnpMTFBnZm1iVHhVakVmYlJB?oc=5)
 
@@ -151,6 +161,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXcW5EZEMyUmRVX1NGcVVKcl9BdDM3ejBHYUlCUWN3MTRveXdMemJqc3dweE5uSWZNUHhIQWFWZG44NjJGcVp0Y3djejJxeGlybEhr?oc=5)
+
+---
+
+### [迪哲醫藥(688192.SH)：比瑞替尼治療慢性淋巴細胞白血病/小淋巴細胞淋巴瘤最新研究成果獲國際期刊《信號轉導與靶向治療》發表](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2kyY0FqOHNTaHFZWGwxRF9wX0pxY0R6TWFvNkRhNEp6MHJxNnpSdC1nSlZqbThKaW9EMk1OYUtHLThabDBKM0kxYm5ndURRNDhqdExnWDZCbG9ZRzZJTzNFUExtUngwWUZPRk5XZEpyOWtRbFRtczVhc1IxakF3ZmYxak52SlotdVVIUFdnWWdYb2Z3RXByVllzSjd5X0tnZjlhQ21nTVA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2kyY0FqOHNTaHFZWGwxRF9wX0pxY0R6TWFvNkRhNEp6MHJxNnpSdC1nSlZqbThKaW9EMk1OYUtHLThabDBKM0kxYm5ndURRNDhqdExnWDZCbG9ZRzZJTzNFUExtUngwWUZPRk5XZEpyOWtRbFRtczVhc1IxakF3ZmYxak52SlotdVVIUFdnWWdYb2Z3RXByVllzSjd5X0tnZjlhQ21nTVA?oc=5)
 
 ---
 
@@ -531,16 +551,6 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「小細胞肺癌」→ 預測適應症「small cell lung carcinoma」（L5）</span>
 
 來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZExqWDlQNnJyTEN6REppUWZEaFdmX19MTmpjOWozdFNNWUFlcXVpTDJycDdVdjFHcWUxLXZlbUNEVElYamNibW84TXBVeHE0WXU4UEZVaElkQlNZ0gFiQVVfeXFMTTZfbUYwLTlrazVyRGF6aEt5UXNqWnBmYjhMUEFaRzJFYzRfU1VjcHJFOEplMGs0UlFPeEdWSVNCOFdHeUh0NjZTY2NIR29LZGFtc3JJbmtMVGh1R1lvNmdBLUE?oc=5)
-
----
-
-### [皇馬與華倫西亞分獲白血病淋巴瘤基金會錦標賽冠軍_籃球新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GVVQ0Zk9LWTFCMFpRcG1CSy1YQVBoV3lSZ296MzNPX1BvNWFLMEJqYjZIV05mMm5MZ2xOSEJYdjRCV0RqR2ZlVEhRTWlBaUVERkE?oc=5)
-
-2026-11-27 <span class="news-indication-tag">白血病</span> <span class="news-indication-tag">淋巴瘤</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [懂球帝](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GVVQ0Zk9LWTFCMFpRcG1CSy1YQVBoV3lSZ296MzNPX1BvNWFLMEJqYjZIV05mMm5MZ2xOSEJYdjRCV0RqR2ZlVEhRTWlBaUVERkE?oc=5)
 
 ---
 

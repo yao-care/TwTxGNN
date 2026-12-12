@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ouabain 的相關健康新聞報導。原適應症：心臟衰竭、心房撲動、心房纖維顫動、陣發性上室性心博過速。預測適應症 10 個。"
 permalink: /news/ouabain/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Ouabain 相關新聞
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-11
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
-<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心肌梗塞</span></li>
+<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心梗</span></li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 血栓症</span></li>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 甲狀腺亢進</span></li>
 <li>homozygous familial hypercholesterolemia</li>
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-11
 </div>
 
 ## 相關新聞（50 則）
+
+### [心臟病發後不敢動？醫療監督運動復健可顯著改善憂鬱與體能](https://news.google.com/rss/articles/CBMivgJBVV95cUxOeF95VmN3SlRHZkdCbEQ4SUdxZkxNNXAzRnE4QzB5VFlkQVZMYzFBY3JBSDAxaVd3TWJXX2RIT1JXTXZrQ0JGbzNDSzQtbDl4TUQ2algtbVd0MnViVUk5UFc4WmtfU3VLN2ttWk5vVVBsSVREcGZrYkxMSVN6elgyQi1XOG5wbEt1VlNLUk0xQkV0cUhoenJQMlJSbll4T3Zma1VCZm5vTDNPZzNmU0JFWWpDVnJZLTYzUWFLVHdNT3docVlUanQyeFZXY05oM3ZPbzRSZjI1cHc1ZEIyQlc1eWVWNG1LX0I3ekhzWTdiVnFLTXAtSkliRElhYzlManJ3TndZaUNXVlFMT1N0dHF2dXhMT1U4eXU5cDZXeGFrT05FRHZPQkNBUEtUbUpTUDhzMWxWT0g4WTU4MmdZdnc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">心臟病發</span>
+
+<span class="news-basis">對應：「心臟病發」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxOeF95VmN3SlRHZkdCbEQ4SUdxZkxNNXAzRnE4QzB5VFlkQVZMYzFBY3JBSDAxaVd3TWJXX2RIT1JXTXZrQ0JGbzNDSzQtbDl4TUQ2algtbVd0MnViVUk5UFc4WmtfU3VLN2ttWk5vVVBsSVREcGZrYkxMSVN6elgyQi1XOG5wbEt1VlNLUk0xQkV0cUhoenJQMlJSbll4T3Zma1VCZm5vTDNPZzNmU0JFWWpDVnJZLTYzUWFLVHdNT3docVlUanQyeFZXY05oM3ZPbzRSZjI1cHc1ZEIyQlc1eWVWNG1LX0I3ekhzWTdiVnFLTXAtSkliRElhYzlManJ3TndZaUNXVlFMT1N0dHF2dXhMT1U4eXU5cDZXeGFrT05FRHZPQkNBUEtUbUpTUDhzMWxWT0g4WTU4MmdZdnc?oc=5)
+
+---
 
 ### [7種「天然」降血糖食材一次看！怎麼吃最穩糖、食用禁忌全整理](https://heho.com.tw/archives/8468)
 
@@ -72,6 +82,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+---
+
+### [聖誕節、尾牙聚餐小心心肌梗塞！胸悶、冒冷汗別當成吃太飽，醫教急救與自保關鍵- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ25wdGROLTNIQXB1aThCck51UzczUEIyTERWNTByLUZVYWJzUmtoX2tsNzlKQkJ2Z0Z5RnQtVDFLT3FxZl94RHEzOW53NmV5MlNTMXhuTTEzSnBCQkc4RkRCMEFFN3otc3h2cGwzQ0dQU0FnYm56ZmlFZlFZYTllbUlDOFI2ZzlqWFlvREYtNXF0Zw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ25wdGROLTNIQXB1aThCck51UzczUEIyTERWNTByLUZVYWJzUmtoX2tsNzlKQkJ2Z0Z5RnQtVDFLT3FxZl94RHEzOW53NmV5MlNTMXhuTTEzSnBCQkc4RkRCMEFFN3otc3h2cGwzQ0dQU0FnYm56ZmlFZlFZYTllbUlDOFI2ZzlqWFlvREYtNXF0Zw?oc=5)
 
 ---
 
@@ -162,6 +182,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「心臟病發」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
+
+---
+
+### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
 
 ---
 
@@ -375,16 +405,6 @@ last_modified_at: 2026-12-11
 
 ---
 
-### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
-
----
-
 ### [台商剛入境突發心梗 搶回一命大嘆：還好回台灣了!](https://news.google.com/rss/articles/CBMixwJBVV95cUxPV0loSTRpZ1lwdERoczEyWjZZeE4zM3MzNUQ4b2M5SWZGN21GTzlxQ0FKRW00S1JUSnhpcXBYN2U4RHpiakhhYXdVa1FwS2ludXdCWVc4WUo1UjRjTjV2WV82em90MVZyNGJ1cHNWT0xpb0MwTGJmS011RlU2UXZuQ19UYlNCQzU4eFR0UW15TmxvTGNfQmtUOXN6QVN6U0t5V0RleEFoVG1TdGJnQlY1dWxYSU5oWmJtYjJmOWVpS1FsbGtVblZwcFVTa2k2QjJEb1RqMk40MDBEMDlJZm1MLXJFcHh2TUtDU2lDUGZNa1ppemdqdm01dGdfN1dMQzV1UUhndTJ6QVB2dnV1SFF2UUwtZFpxVW05WXFNQ2VwUGx2WDdLdUJCZVRYTU5DUFNVOHhtcDRyaDRubGpSLS1SLXk5Zm5KXzQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">心梗</span>
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vX2VyYUxoTzRSNFExc3FHOGRDeWJKNnVrbkJ6SWRBQVpfRFBPMHpFeHpaSU5nRHJwc2hPV1M5cWtYM3J2RldFZHBDOUI?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE85MmFiMFZCMndwbXdEcEw1eHFQOXFjcmZEcFJpR0lGbjlvbU1xTXctSmtlckdiZ0RZNlQwa0ItYjFSUU94SW9hcHFpWFfSAUxBVV95cUxPOTJhYjBWQjJ3cG13RHBMNXhxUDlxY3JmRHBSaUdJRm45b21NcU13LUprZXJHYmdEWTZUMGtCLWIxUlFPeElvYXBxaVhX?oc=5)
-
----
-
-### [手肘長肉瘤是警訊！21歲士兵心肌梗塞險死](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GOV9zNWViam9ZNzhvWUM2d0dkWEdzRnZnWUVBdW1uSHdtaGRtbUFERTBfMVlzV3lHSkdieC1ZdnV5QnA1SThF0gFLQVVfeXFMTUw4eEJlVDhNeXNOdWk4TksxQmZackJ4WFdFR2pUNnlfWEstMEo3WFNmZmU0WDJBMEtJNGk2T3lMaWxzajg5a0s5SWxR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GOV9zNWViam9ZNzhvWUM2d0dkWEdzRnZnWUVBdW1uSHdtaGRtbUFERTBfMVlzV3lHSkdieC1ZdnV5QnA1SThF0gFLQVVfeXFMTUw4eEJlVDhNeXNOdWk4TksxQmZackJ4WFdFR2pUNnlfWEstMEo3WFNmZmU0WDJBMEtJNGk2T3lMaWxzajg5a0s5SWxR?oc=5)
-
----
-
-### [4族群最好發！他乾癬「病況惡化如燒燙傷」醫：嚴重恐併發心肌梗塞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMWsxTXBKY2NsTXh4bHpxbEVIY0s3V1h0Y0doYzhLdk9jZnNWMnVjT1BheGxURTEwSzJEejJpWlRDaTRQN3FuQVJkekY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMWsxTXBKY2NsTXh4bHpxbEVIY0s3V1h0Y0doYzhLdk9jZnNWMnVjT1BheGxURTEwSzJEejJpWlRDaTRQN3FuQVJkekY?oc=5)
 
 ---
 

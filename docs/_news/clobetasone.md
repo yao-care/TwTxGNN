@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Clobetasone 的相關健康新聞報導。原適應症：輕度溼疹、脂漏性皮炎、其他對類固醇有反應的皮膚疾患。預測適應症 10 個。"
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Clobetasone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Clobetasone 有什麼相關新聞？">
-<strong>Clobetasone</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Clobetasone</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,37 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（13 則）
+
+### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
+
+---
+
+### [高齡抗淋巴癌重拾日常 彰基助婦安心在家生活](https://news.google.com/rss/articles/CBMiS0FVX3lxTE82Ym9ZR2x5OXJhV0JuNkVhbFZ3NXZGUEVHQTE1U3dYMnpsbTJTanBJQzNqZHVGWVhVazYxdk9TaEg0cS1sWXU3SHdoMA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [台灣教會公報新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE82Ym9ZR2x5OXJhV0JuNkVhbFZ3NXZGUEVHQTE1U3dYMnpsbTJTanBJQzNqZHVGWVhVazYxdk9TaEg0cS1sWXU3SHdoMA?oc=5)
+
+---
+
+### [兩度呼吸衰竭 健保免疫新藥助78歲淋巴癌婦重返居家](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMR0RQa3NyRzJpbEtJMktNVS10VmJtalZybzZ2WXJBdWlmS1JsWjQ5U21iUGIxbEtfNHdVY05NMFA0OTJNem4zeUpYek9Pc0NMU3NwZGJrNmM0TzV2NlFqYUt3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [三星傳媒](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMR0RQa3NyRzJpbEtJMktNVS10VmJtalZybzZ2WXJBdWlmS1JsWjQ5U21iUGIxbEtfNHdVY05NMFA0OTJNem4zeUpYek9Pc0NMU3NwZGJrNmM0TzV2NlFqYUt3?oc=5)
+
+---
 
 ### [兩度呼吸衰竭 健保免疫新藥助78歲淋巴癌婦重返居家](https://news.google.com/rss/articles/CBMiUkFVX3lxTE05cUpxeEY3YnlmelVvbXJ6QW5ReHpqMHB0RlBBdGpkN2o5VlFIRWFmWFpJY0R4dURBejdTZ3BOUTlMa1Z3eGZSUkFXTnp4cmlOTEE?oc=5)
 
@@ -61,7 +91,7 @@ last_modified_at: 2026-12-11
 
 <span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
 
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMipwNBVV95cUxOeXNyd29jQjRFeHo2dU1SOHRBZWJ2OEpDVXh1NDYyTHRPZ1QzM0ozQmE0VDcxcFBlWVhKdHFFUVRBU1FnVnpiVEY3SnU0S0lXY0ZqVkpucHZuWHJoWE56NzcyRl9uQ2lVR2c1QUFuSzR3alFINzNSU1NBMFZNV2hhTnhCRDh5SEdLM0hBc0tTVFRzVkJNT2ZVM01hc2hTcTEwWXhhNTlkcTI3STNpcDRNdHluU2FRRkxUVG5QZkZQWHIxcWc2RVFsLWdXLXZhLTlZWUJENmt1ZG5yS2dNYk56Zk1FcGI5d2gzdmMySHF5bDlMb1c3YWNoRVpyWDVlTU9yd2hyblhURERhUnd3TmNEblgyTHdWUlNTcklpeVJCeXpKLWhuNjBNNGhQZ1hENUd1RWM5QlllaERhNmVfTW9CaTM5ZUNtWXpmNU5kZ1NZTjhINF95aFU3c1hJTDlwMjdNTlBMTzVVc0RrRlpJeThWUi1wY3FFU2NfY2xVMlN1QzYzdWJqcFNsZk4xNEN4X2RYY2dmOUVjd2cwT0p3RDZKNmdSSGd5NXM?oc=5) · [台灣好新聞](https://news.google.com/rss/articles/CBMiygNBVV95cUxQLVpPSVJ2Z0RUa0JTWXVpSFdFckppYnI5MFlrMUZ6aUFJSnpsdWN4ZUNxUHNFZ2xsb0xuYkdOVkF1N0QzRG9UTXJCTEpqQi1ycU9PSERyaWQ5OFVkcm96S041UU1ianpmOTByeDlXaDR1NkhITTZ1bFBMTmo1RTAtNkVlckZfYmJsM0FpMlpYZ2tyb0FDTFRIWnREUFlQWllCd190VkV6aUJHdDRSM3JLM093TWFlZ2FvR2JhR3RNaE51OE0yLUJVZlZfekZKa09PRGVUWUtLRllHbnhxTE53MUMxTm9ObVptM0dmME1mR283QjU0d1J0eUZidmhNSFh4TE9ULTdaeVFXakJJZjBBMXVMd1VpOEF4bmxNUGpUQmx1aGp4RVpjN1NNcllaQXBmMlpVdnNreFlJM0RTS2V6b05LcWRTRVZ0d2FJamFSLVh6U0tuRWd4WmlFSG1Dbl9JVWNQejdrZm9FVzZEN1JlNFV5c3QyTXdGYVhKdEhKcnQyVkF0SGlpWFlqelRvU3UxN1haRnNvUDN1b1FFbTR3ejRvUUYxRkFlNmMyc0xWRXdkS1VXX0dmWUNWc25vN0RxNnI2N3JjRU5VZw?oc=5)
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMipwNBVV95cUxOeXNyd29jQjRFeHo2dU1SOHRBZWJ2OEpDVXh1NDYyTHRPZ1QzM0ozQmE0VDcxcFBlWVhKdHFFUVRBU1FnVnpiVEY3SnU0S0lXY0ZqVkpucHZuWHJoWE56NzcyRl9uQ2lVR2c1QUFuSzR3alFINzNSU1NBMFZNV2hhTnhCRDh5SEdLM0hBc0tTVFRzVkJNT2ZVM01hc2hTcTEwWXhhNTlkcTI3STNpcDRNdHluU2FRRkxUVG5QZkZQWHIxcWc2RVFsLWdXLXZhLTlZWUJENmt1ZG5yS2dNYk56Zk1FcGI5d2gzdmMySHF5bDlMb1c3YWNoRVpyWDVlTU9yd2hyblhURERhUnd3TmNEblgyTHdWUlNTcklpeVJCeXpKLWhuNjBNNGhQZ1hENUd1RWM5QlllaERhNmVfTW9CaTM5ZUNtWXpmNU5kZ1NZTjhINF95aFU3c1hJTDlwMjdNTlBMTzVVc0RrRlpJeThWUi1wY3FFU2NfY2xVMlN1QzYzdWJqcFNsZk4xNEN4X2RYY2dmOUVjd2cwT0p3RDZKNmdSSGd5NXM?oc=5) · [台灣好新聞](https://news.google.com/rss/articles/CBMiygNBVV95cUxObjVBbnYyY3pxZzM1T05IU05ubGpHRGRCTl9RQnZlOGRtdnFwQVJ5dlVVRTVhaDgtZUViMFR6blVwcDhucEVxOWQwaG5ScDl6OW4xZ1VsR1o4Ni1Kbnk4S280UTRvX00yTWtnSmU1UXR4ZVZMMUxLQkN5YkduZjVFUWVLZHk3WnQtSWhXMjR5ZVMzQ2gxQjFtOHgzREU1TFg5aHFqZWdrd0dhN1hpbVBGdE9rSFRzbVR4YUFMdHJJYlhMQUlqQUswYmktekhKVlUyOG90bGRXRjlnaXRlR20tckZlTElQZXB2STE4NEphZktYWXZVREZfSkFoV3NYMTZiVE53elVqRlpzQ2RBOFBiUGNmeHRmLXU3UjdGcktRdG9RTVNibW9fMEFfMWVaV0dyQ0ZuQU0wRzUtaS05UXhoYXJvSXhlZ29kdlUteFhCSm56WFduVEwtMVR5bm9BVVIwV1pBTEFIbmNFZ2I3QVVkNDBLMnQ5dWpuTzM5Vm1pdkk5Yk9HVFo4QzNYRmZoeU9EeklVZ19NUWZWLXI3UU9UVVRwRmlmdXNxamVEaEp4SHFBUlB2S2w5Qmd3WVl5VUd5RjRNVVM4QmUyZw?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kd25mZUtWN1FQeUFqTG9xaEpMRUNWQ0JTLXlHXzVtUFd5TmN4T0NQVXRaRmFNd3EybG0tejFKU1A0Q0YyUFVXenM0NHBJb3F4Z3c?oc=5)
 
 ---
 
@@ -72,6 +102,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMijwNBVV95cUxQb2FEMmZ0QXhGNndtRW9UZVpKcDVzVDZlLVJkdjVnVmpmaEFiV0RkakZOUWItSFRKQk14cVhsVUpPQVBIMzJ5bnhPNHhiTFZQQjRxX0dnLWp3S2ZlNEVybkxaY1psNWhxOTdkbVoyMzRscDhTbnlYYnJWQkxfZ1hyTFo2X0FnMU1TQmFZZDRqN2ZCVWV4QzNDTHFxNE16bFhPZkRMTHU2RmdkLThycVdpcmhiNUJrczFSOGZ1UXJwTXlrdEQ5VHZiaVlLQzcwWVVvTTdia2Y4Q0FZS085b2lrOUtOeWVQU0FBMW9UenA1R3N0b1ZvazdicTA1NTZ2RHVBdnBHYS1fa01rY1VwYUxLV0JOTWxVNzR6cmRGM3Q5d19KZUZYV3VpUlFMc3V3WEY5MFVRVnZFNjhMa0pTWE5LQm1iZEtIcjd3bC1MMUx2c0o5emFITTZfUGRVWXZ2VEJmSUJ2ckx3dmhoZzFydXVoemQzQzBROGtjdDM2WjByM255WkFTQ0tjcHN4NXctMlE?oc=5)
+
+---
+
+### [兩度呼吸衰竭竟能重返居家 彰基健保免疫新藥助78歲淋巴癌婦](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ST21WblBlWHM0REdVM3htTjNrQ25XTTVTT1A0d3pFNzFDSWdZLTB1SjItTzNRaUUzRElMR09JOU1fRWFITi03SkNkcm5JMGNlOVotc1pTcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [焦點時報](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ST21WblBlWHM0REdVM3htTjNrQ25XTTVTT1A0d3pFNzFDSWdZLTB1SjItTzNRaUUzRElMR09JOU1fRWFITi03SkNkcm5JMGNlOVotc1pTcw?oc=5) · [彰化人彰化事新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uYlZTdUlKUTVEUGVYTm9VdW1KSkN1OXc0SXc1Z2drRkJQS3R2enh4bHpNTmV4c3haRXN4VnNkOWYyeG1uZ2dRNm5udFZfS2RhUk0tQWNsNGEzbjRoZkZaTA?oc=5)
 
 ---
 

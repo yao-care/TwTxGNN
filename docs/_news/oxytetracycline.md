@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Oxytetracycline 的相關健康新聞報導。原適應症：支氣管炎、Q 熱、細菌性痢疾、扁桃腺炎、軟性下疳、耳炎、胃腸炎。預測適應症 10 個。"
 permalink: /news/oxytetracycline/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Oxytetracycline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Oxytetracycline 有什麼相關新聞？">
-<strong>Oxytetracycline</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Oxytetracycline</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,13 +37,23 @@ last_modified_at: 2026-12-04
 <li>post-infectious syndrome</li>
 <li>infective urethral stricture</li>
 <li>Chagas cardiomyopathy</li>
-<li>otitis externa</li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 游泳耳</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/oxytetracycline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [游泳耳藥水市場2035年展望：預防照護與戲水活動推升需求 - 新聞與統計](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORktPRHFRMXpBWUhveS1nQ25wZE5pSURFdDRhcElBMjEtTFhibjd3cnQ3VzlqWFlyMVJVTjVsTDRveFFHRnY3QWV5eWR3Zkw2RzZtUGxFOE43b1BPOXZoNkRuTkVNLUc5d3NUcm5aN2lrbmljUTdQaERvblVCNGE5Rzgtb1A2VG5Vd29WOGRTdEhWY1J0NDNYRG03Z2NaSjhkYjdhUFQ0ZlVleEliejVHMTdOLVJDT0I4SUJDVGtUWGtCeF8zZDd1RF9JZGlaNHJ3R3Jtd0NuZkM0X2dGUGFCOFdJT2d2S09CUGZLbHZZcUJQcWc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">游泳耳</span>
+
+<span class="news-basis">對應：「游泳耳」→ 預測適應症「otitis externa」（L5）</span>
+
+來源: [IndexBox](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORktPRHFRMXpBWUhveS1nQ25wZE5pSURFdDRhcElBMjEtTFhibjd3cnQ3VzlqWFlyMVJVTjVsTDRveFFHRnY3QWV5eWR3Zkw2RzZtUGxFOE43b1BPOXZoNkRuTkVNLUc5d3NUcm5aN2lrbmljUTdQaERvblVCNGE5Rzgtb1A2VG5Vd29WOGRTdEhWY1J0NDNYRG03Z2NaSjhkYjdhUFQ0ZlVleEliejVHMTdOLVJDT0I4SUJDVGtUWGtCeF8zZDd1RF9JZGlaNHJ3R3Jtd0NuZkM0X2dGUGFCOFdJT2d2S09CUGZLbHZZcUJQcWc?oc=5)
+
+---
 
 ### [32歲女染髮後狂嘔兼支氣管炎 腎功能急跌 醫生揭兩大中毒途徑](https://news.google.com/rss/articles/CBMioANBVV95cUxQSnAxYUVPcFFJQzFNNzB4TlpSektCZE95RU5JZUJDUk9qbm9GWm1GOTYxWi1HLXlPanN2ZU5aUXB3T0pIeGpDWENVaXhqUFJ0QlJKZHpHOHdKNTNqbXkxV1BSa0JmeDZMT2ZIb2FBS1I2VXp5VEdCcDNnMnJxRmY4WmxXalExaVJDNll2Nmd4eHpPRTI4SnRXcGlGQ0VydC1tcEREbHVHZm02U04wdm9sS0hfUTVkeWhmWm9uMGRqeFlNNlFHNjNQWUhGdnJnQ2pwdXoyT0FIVmNHeEV3WkJaLS0zRG5id2dxXzY5SVhOZ1lDNFVkTEFXVnlvejN0Qldsc09TVWdueGx1U3pFTkZjbWpteG9yQ0htSmZ4MGZBbGFQazFzeGhZQ1BFQV90Wjl6TlNfeFRIZVVpR0VGdng3SjI0NGc4TkwtcW1SdFBuYWtmQnJRZ2szc1J4cEg4a3M0TE5OOG83X3NZYUp1VWJNamg2RkwtMmZ2cUxQSmtrcmdfWlJtU1VZLWpKTmlmTW5QekU0MWROY2tKYVFSRHpvYw?oc=5)
 

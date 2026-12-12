@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Theophylline 的相關健康新聞報導。原適應症：氣喘及支氣管痙攣。預測適應症 6 個。"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Theophylline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Theophylline 有什麼相關新聞？">
-<strong>Theophylline</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Theophylline</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5)
+
+---
 
 ### [RSV無特效藥 醫揭重症警訊！專家詳解RSV是什麼、常見症狀與影響](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UQ1JFdzdUZ0NNWU5CZFNfcTdCMGJUaGNnakZMWjRvTlRpOEZkbTRXVjIyXzR6aTNmTU9hekVNMUctNU4ta2VUSDlBTDF0cmZhOEE?oc=5)
 

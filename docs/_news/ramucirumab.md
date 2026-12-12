@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ramucirumab 的相關健康新聞報導。原適應症：胃癌：與 paclitaxel 併用，或單一藥物用於接受過 fluoropyrimidine 和 p...。預測適應症 10 個。"
 permalink: /news/ramucirumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Ramucirumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Ramucirumab 有什麼相關新聞？">
-<strong>Ramucirumab</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ramucirumab</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/ramucirumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [胃癌｜「食極唔飽」竟是胃癌警號 男子以為食滯確診胃癌 醫生：8成早期患者零症狀 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMi0wNBVV95cUxONS1YZGhueUR3OUpmUTV6VHlQd0huLW9YUzlFeXdoVXMxWkJPdlJkUXBxeEx0cDJRTTAyOVprVmROQW1vT2ZRQTZJc3FmZm5DYnRUS1lVVk1QbmhpZ2hhdlo5WnRKUFhRaW5INXFYSEJaWjFndnNUQW5Eb3ZkX1hFSXJVVW5vZ2o2TWJxQ19EVkxSY1NXWkZlcHZONFNVMzdMdnpUajFMdFNIbjRIYnlfbFRPTFpVY0tnaDdYYUhfaVBaUFJONk5LQlVoQXJxSmxQQVE4akpHN1hsUGUzdENJLXVKWlhEQmJiT1pNa1BGUVprT0tydEFhYnd3emdaTl83UnlyY1Zqd2pSc19QR0tGd0VkTUR2RG9DS3dYRHJhcDFOaDlOMFBjcGpRSllmaTVuQUx0ME1EZmJoUTNFcFdBNWxFSXk2SHZ0a2hlSFNpZnBhVXFqZnVjZXdxdUljZ0V4QTdURTBTZ01VVUlKcDM2Y19UeEcwakdkYmpmZEpJR3dWX0txT01aNmp5V3BhYWFqWnV6NjY3a1RaWDhHV0dLdlhYNUlIMV9iNUJFcWx2V2xHWHF6Vm1NUXItbW1XQko0NHhyemRuaURQOW1HSElVZk5tNA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">胃癌</span>
+
+<span class="news-basis">對應：「胃癌」→ 原適應症</span>
+
+來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMi0wNBVV95cUxONS1YZGhueUR3OUpmUTV6VHlQd0huLW9YUzlFeXdoVXMxWkJPdlJkUXBxeEx0cDJRTTAyOVprVmROQW1vT2ZRQTZJc3FmZm5DYnRUS1lVVk1QbmhpZ2hhdlo5WnRKUFhRaW5INXFYSEJaWjFndnNUQW5Eb3ZkX1hFSXJVVW5vZ2o2TWJxQ19EVkxSY1NXWkZlcHZONFNVMzdMdnpUajFMdFNIbjRIYnlfbFRPTFpVY0tnaDdYYUhfaVBaUFJONk5LQlVoQXJxSmxQQVE4akpHN1hsUGUzdENJLXVKWlhEQmJiT1pNa1BGUVprT0tydEFhYnd3emdaTl83UnlyY1Zqd2pSc19QR0tGd0VkTUR2RG9DS3dYRHJhcDFOaDlOMFBjcGpRSllmaTVuQUx0ME1EZmJoUTNFcFdBNWxFSXk2SHZ0a2hlSFNpZnBhVXFqZnVjZXdxdUljZ0V4QTdURTBTZ01VVUlKcDM2Y19UeEcwakdkYmpmZEpJR3dWX0txT01aNmp5V3BhYWFqWnV6NjY3a1RaWDhHV0dLdlhYNUlIMV9iNUJFcWx2V2xHWHF6Vm1NUXItbW1XQko0NHhyemRuaURQOW1HSElVZk5tNA?oc=5)
+
+---
 
 ### [26歲女患胃癌晚期剃光頭抗癌 拖病軀帶7旬爺爺遊北京 天安門前拍全家福圓一生心願](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN3dzcVB1WV9zeTJnV2tSZy01UGdubU5xSG4tQmVCNkJLOVFaeEdXRVY4UVBxZHZhRmxkakRTVEVacFdfcHBDSjUzTnZBdEJZYU1tRzBQZS0yQnZUNW8zSnNUTVYwTUNRX0twM0Q4d0lvcVFFYzRycnlrUkdEcW5WTTdRSFlVcThWUlFZQlFpdkx5OG1IZmxaTUV0LUh1NlJoRmhGU2pheFdCbkUzOTBjZ0huci1iVG0xVmh1SjJnRTBiWlkyNE9lMlB4YUQzZ1VSVlBBamNBekF4S2Z4Q05mZWpDOHRzM0pkM3VZYm5B0gGPAUFVX3lxTE9aTTVBYkNkS1NpYnhqaFBkS0RiN2pzRy1lWnNyc3FVZUlaREk5MzhiV2YzS3FyY2Z2QkViSTdUNFBta1RCaXNIWHJyVWNNc3lNQ3FDMFkzYVY5Tkd5LU1UVkh2U3QyODFydUJ3OEJwQlpQMDk3VEhEaEdtLTQzSkl4QUNyeS0ySFBwNTFhSFI4?oc=5)
 

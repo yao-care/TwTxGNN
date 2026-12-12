@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心梗 (myocardial infarction) 相關新聞"
+title: "心臟病發 (myocardial infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
+description: "心臟病發 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
-# 心梗 (myocardial infarction) 相關新聞
+# 心臟病發 (myocardial infarction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
-<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
+<p class="key-answer" data-question="心臟病發 (myocardial infarction) 有什麼相關新聞？">
+<strong>心臟病發 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心梗」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心臟病發」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,6 +45,14 @@ last_modified_at: 2026-12-11
 
 ## 相關新聞（50 則）
 
+### [心臟病發後不敢動？醫療監督運動復健可顯著改善憂鬱與體能](https://news.google.com/rss/articles/CBMivgJBVV95cUxOeF95VmN3SlRHZkdCbEQ4SUdxZkxNNXAzRnE4QzB5VFlkQVZMYzFBY3JBSDAxaVd3TWJXX2RIT1JXTXZrQ0JGbzNDSzQtbDl4TUQ2algtbVd0MnViVUk5UFc4WmtfU3VLN2ttWk5vVVBsSVREcGZrYkxMSVN6elgyQi1XOG5wbEt1VlNLUk0xQkV0cUhoenJQMlJSbll4T3Zma1VCZm5vTDNPZzNmU0JFWWpDVnJZLTYzUWFLVHdNT3docVlUanQyeFZXY05oM3ZPbzRSZjI1cHc1ZEIyQlc1eWVWNG1LX0I3ekhzWTdiVnFLTXAtSkliRElhYzlManJ3TndZaUNXVlFMT1N0dHF2dXhMT1U4eXU5cDZXeGFrT05FRHZPQkNBUEtUbUpTUDhzMWxWT0g4WTU4MmdZdnc?oc=5)
+
+2026-12-12
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxOeF95VmN3SlRHZkdCbEQ4SUdxZkxNNXAzRnE4QzB5VFlkQVZMYzFBY3JBSDAxaVd3TWJXX2RIT1JXTXZrQ0JGbzNDSzQtbDl4TUQ2algtbVd0MnViVUk5UFc4WmtfU3VLN2ttWk5vVVBsSVREcGZrYkxMSVN6elgyQi1XOG5wbEt1VlNLUk0xQkV0cUhoenJQMlJSbll4T3Zma1VCZm5vTDNPZzNmU0JFWWpDVnJZLTYzUWFLVHdNT3docVlUanQyeFZXY05oM3ZPbzRSZjI1cHc1ZEIyQlc1eWVWNG1LX0I3ekhzWTdiVnFLTXAtSkliRElhYzlManJ3TndZaUNXVlFMT1N0dHF2dXhMT1U4eXU5cDZXeGFrT05FRHZPQkNBUEtUbUpTUDhzMWxWT0g4WTU4MmdZdnc?oc=5)
+
+---
+
 ### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
 
 2026-12-11
@@ -58,6 +66,14 @@ last_modified_at: 2026-12-11
 2026-12-11
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5)
+
+---
+
+### [聖誕節、尾牙聚餐小心心肌梗塞！胸悶、冒冷汗別當成吃太飽，醫教急救與自保關鍵- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ25wdGROLTNIQXB1aThCck51UzczUEIyTERWNTByLUZVYWJzUmtoX2tsNzlKQkJ2Z0Z5RnQtVDFLT3FxZl94RHEzOW53NmV5MlNTMXhuTTEzSnBCQkc4RkRCMEFFN3otc3h2cGwzQ0dQU0FnYm56ZmlFZlFZYTllbUlDOFI2ZzlqWFlvREYtNXF0Zw?oc=5)
+
+2026-12-10
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ25wdGROLTNIQXB1aThCck51UzczUEIyTERWNTByLUZVYWJzUmtoX2tsNzlKQkJ2Z0Z5RnQtVDFLT3FxZl94RHEzOW53NmV5MlNTMXhuTTEzSnBCQkc4RkRCMEFFN3otc3h2cGwzQ0dQU0FnYm56ZmlFZlFZYTllbUlDOFI2ZzlqWFlvREYtNXF0Zw?oc=5)
 
 ---
 
@@ -122,6 +138,14 @@ last_modified_at: 2026-12-11
 2026-12-05
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
+
+---
+
+### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
+
+2026-12-05
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
 
 ---
 
@@ -266,14 +290,6 @@ last_modified_at: 2026-12-11
 2026-12-02
 
 來源: [今周刊](https://news.google.com/rss/articles/CBMigAFBVV95cUxPcVpieHVYLWhxX3ZkLXJJUm5JNHF4N0w5cklDaW9Ka0JEYWliZk8zYUN0M0pKSm1VLV93QWgzVG05ckpuYkp6ZWxKUU1scVEzQnZ4bDQ3WThrb1dFUWdKYkFkUG9IWlVDSXp3NEZFeWRTd19iZmZKLUwwNEFnVGJSMw?oc=5)
-
----
-
-### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
-
-2026-12-02
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5)
 
 ---
 
@@ -426,23 +442,6 @@ last_modified_at: 2026-12-11
 2026-11-30
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHktUm1xbkR5TzVGUGRxNkM1OF80dmx0YzNjbk9JMHgwSVpuUkZZRGxBQXl3UVJzMTJldG1BdDNaTW5PejFoLUE1RWhGMjd5YVg1Mk1lY1U3aHBQQks1eVE5eWpsenE3RWhPRk1ta1lFWi1qMHJOa1U3XzQ5UzU2WUx6Q0Y0b1JzNmd1anktOHJtZw?oc=5)
-
----
-
-### [【花蓮開票／雙破4萬票僅差699票！花蓮人喊快心臟病發：有史以來最緊張】
-（#大表哥）](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPWWFKRUJ5WXhKUDJlMUFabFNWTGRZelZMRlBtRW84NC0wM2I4enYzd0UtOUJzUExVNVZPLW1YRFo1NlRqYTVTemhOcFlUaXVmRUF3QW5mOVhKVFl0WENESVZxMlQ1aDhnaUZORk92VEVxWXdVQmRmTTZoRDJiZEpWYTRRWWJfMnlrWklJOC1vSHNkY3ZqTzJsaDJMd1FYT1Nrak5GMFlmS1F4VWZDYlpmbnV2YTRWcXp3Z1dtSVU4enE0dm9RMHppTXdrRC1ueDlkdEtIN0pZak1TQnE1bWVKcmZyRXJ1dHZham4xaHdQNVpESk5VamstUlpEdE5PdFZ0OW1WQUZUSGtPZHBMbkg4djhpYUR4eFVZVjN2Vl8zRTJRNS1ZQ2lXTV9NVGM2aGRUNzlaRzQwWXZ3Y2lzY2gtdWRvTXJuN2RJOHVRU1NmbmtnSFVVSGlURUpPNGJUWWVZNjlCaXRWMXd5ZWtPdTNtTmdIQV91c1N3QUxoNGVnTWY0akgwbzYxWDNsTVNza01qRXZxMDVzMmp1bGFoQUlwRlA2cmhYWThjLWNkSmlYbnV1djJSM0pyT2Jlak1uNHYtd1JYUjVkVC1WZFQxR0pQcDNjeDJ5XzQ?oc=5)
-
-2026-11-28
-
-來源: [Facebook](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPWWFKRUJ5WXhKUDJlMUFabFNWTGRZelZMRlBtRW84NC0wM2I4enYzd0UtOUJzUExVNVZPLW1YRFo1NlRqYTVTemhOcFlUaXVmRUF3QW5mOVhKVFl0WENESVZxMlQ1aDhnaUZORk92VEVxWXdVQmRmTTZoRDJiZEpWYTRRWWJfMnlrWklJOC1vSHNkY3ZqTzJsaDJMd1FYT1Nrak5GMFlmS1F4VWZDYlpmbnV2YTRWcXp3Z1dtSVU4enE0dm9RMHppTXdrRC1ueDlkdEtIN0pZak1TQnE1bWVKcmZyRXJ1dHZham4xaHdQNVpESk5VamstUlpEdE5PdFZ0OW1WQUZUSGtPZHBMbkg4djhpYUR4eFVZVjN2Vl8zRTJRNS1ZQ2lXTV9NVGM2aGRUNzlaRzQwWXZ3Y2lzY2gtdWRvTXJuN2RJOHVRU1NmbmtnSFVVSGlURUpPNGJUWWVZNjlCaXRWMXd5ZWtPdTNtTmdIQV91c1N3QUxoNGVnTWY0akgwbzYxWDNsTVNza01qRXZxMDVzMmp1bGFoQUlwRlA2cmhYWThjLWNkSmlYbnV1djJSM0pyT2Jlak1uNHYtd1JYUjVkVC1WZFQxR0pQcDNjeDJ5XzQ?oc=5)
-
----
-
-### [選前之夜太亢奮恐釀心梗 三高患者需謹慎](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdHdGbkY5RkdjWFBLMzdFT1ZJYzJkTjQ0RjhEZ1UzTE5tc2hpWDFJNWdXXzNwcjhYTFcteDVaZ2hRcnEyRUdURHBaM0djMUExVkc0?oc=5)
-
-2026-11-27
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YdHdGbkY5RkdjWFBLMzdFT1ZJYzJkTjQ0RjhEZ1UzTE5tc2hpWDFJNWdXXzNwcjhYTFcteDVaZ2hRcnEyRUdURHBaM0djMUExVkc0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tizanidine 的相關健康新聞報導。原適應症：神經疾患所引起之痙攣症狀、疼痛性肌肉痙攣。預測適應症 5 個。"
 permalink: /news/tizanidine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Tizanidine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Tizanidine 有什麼相關新聞？">
-<strong>Tizanidine</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Tizanidine</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/tizanidine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
 
 ### [眨眼、清喉嚨停不下來？竟是妥瑞氏症惹禍](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5SZGpqNk9vaFIzcGhPYmIwTVU4bVVNby1vWVRPWnNOWTdsU2VESnh0ZWZFZWVhaWhmdEZ5MHIwWmJRVHgzOHc?oc=5)
 
@@ -67,6 +67,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">對應：「妥瑞氏症」→ 預測適應症「妥瑞氏症 (Tourette syndrome)」（L5）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpQ2VnSHNUVUhQUVFGNFBHaTRjQWpLei1FcUpNdU9FZVdKaEVzTldPcWRlWWNFMWJzVG9BZzd4a294X1NEckFYZXF5ZXIwQ3pTZEwxTDNOdWowMVIwMGVSU1RwQzY?oc=5)
+
+---
+
+### [眨眼、清喉嚨停不下來？竟是妥瑞氏症惹禍- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGpINkhMZHFrVEZ2bERub2dlcDZCLVVyaXY5MGptWU5EclJxYkUybFNhYmhBYlBPOUtUbE1CUGZ6cnh1ZGNSQXBLcWNKdUZXb3h2eXlCYm5iVHBRdlNTdHdSRGh4c3VKejlDcy1vOGl3TTdLRVRWWVJoUnlOV1FodFNkU1RjcXpvUnI0V3c4SXo?oc=5)
+
+2026-12-08 <span class="news-indication-tag">妥瑞氏症</span>
+
+<span class="news-basis">對應：「妥瑞氏症」→ 預測適應症「妥瑞氏症 (Tourette syndrome)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGpINkhMZHFrVEZ2bERub2dlcDZCLVVyaXY5MGptWU5EclJxYkUybFNhYmhBYlBPOUtUbE1CUGZ6cnh1ZGNSQXBLcWNKdUZXb3h2eXlCYm5iVHBRdlNTdHdSRGh4c3VKejlDcy1vOGl3TTdLRVRWWVJoUnlOV1FodFNkU1RjcXpvUnI0V3c4SXo?oc=5)
 
 ---
 
