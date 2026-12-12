@@ -3,9 +3,9 @@ layout: default
 title: "腎結石 (nephrolithiasis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。13 則新聞、1 個相關藥物。"
+description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。15 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # 腎結石 (nephrolithiasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>13 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>15 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（15 則）
+
+### [SonoMotion免麻醉超音波碎腎結石募資7600萬美元 首批系統進美國醫院](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2T2Nwa3VlblZIeWJ2VFpWa0wxVkh1MHEwdnRJWG1ac3E1VE4wVDBmNmY0ZkRyN1lULW9pSkxvbDZiaDJ5eHp6VHFiMUFMS00?oc=5)
+
+2026-12-12
+
+來源: [品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2T2Nwa3VlblZIeWJ2VFpWa0wxVkh1MHEwdnRJWG1ac3E1VE4wVDBmNmY0ZkRyN1lULW9pSkxvbDZiaDJ5eHp6VHFiMUFMS00?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wa0otcVhYR25PdF9hdk5wNVVXTHNKU25pUWFQVUJjTnBYOWY2VWlWY185bXBtUGxSU1NiNDI4dU9MNGF4LXRJS19pRFRqbzhnWWc?oc=5)
+
+---
 
 ### [7種「天然」降血糖食材一次看！怎麼吃最穩糖、食用禁忌全整理](https://heho.com.tw/archives/8468)
 
 2026-12-11
 
 來源: [Heho健康](https://heho.com.tw/archives/8468)
+
+---
+
+### [健康網》防骨鬆別只靠補鈣！ 醫：少做1事腎結石風險恐增加](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92VzFyMzIxQWpCcVhKVWdITlVjQmtPMUZiYlZSN2Z3QkJNSkJhVldmODF0bkctSGFGQ25GME5CdFliWUhQNUdkRWpvU2IwdjVFbkxZWi00RmtiWF9IVVgzQmpmN0M?oc=5)
+
+2026-12-11
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE92VzFyMzIxQWpCcVhKVWdITlVjQmtPMUZiYlZSN2Z3QkJNSkJhVldmODF0bkctSGFGQ25GME5CdFliWUhQNUdkRWpvU2IwdjVFbkxZWi00RmtiWF9IVVgzQmpmN0M?oc=5) · [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rMGdxR0VSdkFaRGdzRGpTRzFJNkpjVlY0Y1VjVjZucHdlaHVsRnI5SGZLNzlhQk1HRDNqRFNSM0xyMk5uX3F5UjJRci1HY3hNWnExcjQ0ejZQdw?oc=5)
 
 ---
 

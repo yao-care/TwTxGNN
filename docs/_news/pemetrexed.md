@@ -38,6 +38,16 @@ last_modified_at: 2026-12-12
 
 ## 相關新聞（50 則）
 
+### [7旬婦全身痠痛半年 頸椎斷層驚見「肺癌骨轉移」](https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cXl1cDRuRFZ3bTIwYU9SaTFubERxV0x5TmhPbk9OaHZ1c1kxVWRXQ2JicW8xZjdQV05kVzJ0VXJiWjhlUWJoVXFiNHN6amZscEE3ZEw2dVJ3NlU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cXl1cDRuRFZ3bTIwYU9SaTFubERxV0x5TmhPbk9OaHZ1c1kxVWRXQ2JicW8xZjdQV05kVzJ0VXJiWjhlUWJoVXFiNHN6amZscEE3ZEw2dVJ3NlU?oc=5)
+
+---
+
 ### [流感疫苗、肺癌藥、心臟噴劑齊過關，三家美國上市藥廠獲歐盟小組支持 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdmZQbHRxMWxwS2NzMnptaXFyOXotdXhUekIxRGFrQk05UDdLZ2FmOUx5ODFSZ3JyM0NzZkJ1cEVVZ09XMml0LWY4aHo5dmlRNkw5UjZsMGMzbE14QkFNRmh1TkRDVEpNM21JN1g4RFprdm45QTFET1ln?oc=5)
 
 2026-12-11 <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">流感</span>
@@ -195,6 +205,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5)
+
+---
+
+### [英國常規篩檢揪出無症狀肺癌 早期發現率衝破七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNRDg3eHMyeWplbDdyQWtOblVHUkJ4aGlaWHRodS1NcGJKeUJmeG1xNUlzUnM1RG0wVG80N3VnT3Z5X3RweEF2UjZtck1hdU5oaWtGR2pDcHBqX0I1U0dUWVRUUU9zYmlBN0E5MWJWeUcwdWdqVzB3eTluQ1dGckdyRzlieVIyb0N4UmJFVmRtSVR0dHlEbExyWmZNSWRrOUx3OTM4N0hRa3hmcktVbHItaHkwYnEtZnNYMVZxb1JxUmtnRFFldDVHb3NoU2o5QkRUdzdBN2k1My1iZS1NUjUyN3NlRml2aFZSU2xyYXBHN3hyeU9SMGpzeldWUUhGaFFmaHNRVlp1WENVeEw1Sm14RU9VWUY5WEJLVC0ydnRJV2hWNU54Ukt5djJrSTFER2RDYkZsVEZQS29fQ3N5YkVBLVh2VnBnM2pxdHhvc0xVWlM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNRDg3eHMyeWplbDdyQWtOblVHUkJ4aGlaWHRodS1NcGJKeUJmeG1xNUlzUnM1RG0wVG80N3VnT3Z5X3RweEF2UjZtck1hdU5oaWtGR2pDcHBqX0I1U0dUWVRUUU9zYmlBN0E5MWJWeUcwdWdqVzB3eTluQ1dGckdyRzlieVIyb0N4UmJFVmRtSVR0dHlEbExyWmZNSWRrOUx3OTM4N0hRa3hmcktVbHItaHkwYnEtZnNYMVZxb1JxUmtnRFFldDVHb3NoU2o5QkRUdzdBN2k1My1iZS1NUjUyN3NlRml2aFZSU2xyYXBHN3hyeU9SMGpzeldWUUhGaFFmaHNRVlp1WENVeEw1Sm14RU9VWUY5WEJLVC0ydnRJV2hWNU54Ukt5djJrSTFER2RDYkZsVEZQS29fQ3N5YkVBLVh2VnBnM2pxdHhvc0xVWlM?oc=5)
 
 ---
 
@@ -525,26 +545,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjMyQjVJU0dPYXpqaWZRR0F0N1FWT0dxeGtwVWJOb2pwWHlPZ05XVzdvcHRRUDB3NENWYkRCUWVvd1BYWWdNU2ZqdUVZb1Z5LU0ydzg2THRRS3lXcDJGaFVnRkF5Rnp2b0ZTcThDR05LeHdvcy1sV0ZxNGZkLUNNNFE1R0NrbVFGYzlYS29n?oc=5)
-
----
-
-### [【23:39 即時新聞】Summit Therapeutics(SMMT) 股價飆漲逾10% 受肺癌新藥三期試驗優於Keytruda激勵](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnFTWm1vbE40UVlXLVNyVWNjT1JDTTRzNFZ1c2pGNE5QOTQ5Vm8wOWJTU29LeGEtcDNmejZPM2dURW1pQ2JPYS1zTHRHMFJmVU1rMFJmLS1QQnMzMm03R0pMbjA1d2czR3drSDJKcm1aelVXVC1LY0N1bk1WU0hjRG9iVnI5MDZhUC1qMVV3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnFTWm1vbE40UVlXLVNyVWNjT1JDTTRzNFZ1c2pGNE5QOTQ5Vm8wOWJTU29LeGEtcDNmejZPM2dURW1pQ2JPYS1zTHRHMFJmVU1rMFJmLS1QQnMzMm03R0pMbjA1d2czR3drSDJKcm1aelVXVC1LY0N1bk1WU0hjRG9iVnI5MDZhUC1qMVV3?oc=5)
-
----
-
-### [大行評級｜瑞銀：康方生物HARMONi-3鱗狀非小細胞肺癌PFS數據正面，維持“買入”評級](https://news.google.com/rss/articles/CBMiakFVX3lxTE1YLUFxX1dITHB0c0RNTGpfWUg4VHNORGUtcjFNajBFb2Y0M1d4U1l0YUFEMWFKakc4YmpwaFY0NXJORGRwRy1MVGQ0bDZnNTBmNDcwUVMxdklNLWRRWkJZVVlkUWp4SFFzOGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">非小細胞肺癌</span>
-
-<span class="news-basis">對應：「非小細胞肺癌」→ 原適應症</span>
-
-來源: [TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE1YLUFxX1dITHB0c0RNTGpfWUg4VHNORGUtcjFNajBFb2Y0M1d4U1l0YUFEMWFKakc4YmpwaFY0NXJORGRwRy1MVGQ0bDZnNTBmNDcwUVMxdklNLWRRWkJZVVlkUWp4SFFzOGc?oc=5)
 
 ---
 

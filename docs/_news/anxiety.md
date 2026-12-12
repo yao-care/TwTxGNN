@@ -3,9 +3,9 @@ layout: default
 title: "焦慮 (anxiety) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮 (anxiety) 的相關健康新聞報導。28 則新聞、3 個相關藥物。"
+description: "焦慮 (anxiety) 的相關健康新聞報導。29 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="焦慮 (anxiety) 有什麼相關新聞？">
-<strong>焦慮 (anxiety)</strong> 目前有 <strong>28 則</strong>相關新聞報導，3 個相關藥物。
+<strong>焦慮 (anxiety)</strong> 目前有 <strong>29 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（29 則）
+
+### [近半男性生殖器驗出 HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好](https://heho.com.tw/archives/390396)
+
+2026-12-11
+
+來源: [Heho健康](https://heho.com.tw/archives/390396)
+
+---
 
 ### [聖誕聚會恐引爆毛孩焦慮 獸醫盤點犬貓壓力警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnZUU1ljaVluNFM5Ry1USnYwVmVPa2RfMVd4emtaUm5mNEc2ZHlUZmtWS3c4a3ZBWk96WHYwOHZpSHVLaUlMSXZ1VGctd3dGQnc?oc=5)
 

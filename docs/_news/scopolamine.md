@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Scopolamine 的相關健康新聞報導。原適應症：胃、十二指腸潰瘍、胃炎、十二指腸炎、腸疝痛、膽管尿路痙攣。預測適應症 6 個。"
 permalink: /news/scopolamine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Scopolamine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Scopolamine 有什麼相關新聞？">
-<strong>Scopolamine</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Scopolamine</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/scopolamine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（6 則）
 
 ### [腹痛、發燒別只當腸胃炎！ 醫提醒當心腸穿孔](https://news.google.com/rss/articles/CBMi2wJBVV95cUxNakhpaGNTSUl2bWFlbTBTUjBydm1KdXZ0S2pELThCckVMTTBLNzQwejBjOG9JQlZZT29tNlZsSGR1Tm5jMWYwNkNPdmRvRXdEY1JPZHJTVU5qb2NJVW5oZjJIRHY3UjNaWHl3akpaNndnRU5vM2c4REdXLXA5UHI3UVRrY2VXa3djUnZyVnR0X0F5Y1BMV0RRRWRJUW16MkUtMFB5eF9xLXlRLXJIc0pFTTJXVlV1aXpkTFNycWRLNTdWZjV1S0czd1ZKcXh2SFNuZjRHTVM3RU53UWtjRi1PRWpPQUNaUXJ3X1pKN2pJd012Tm16eVp4NzNWV0dKLXc4S1BFVWV5RDVvWTAyVGR6ZDBiMHlsMDZrVlVhdkxXQzc3U1JMWWUxcjZzYmVodlhUOUFNRlR1ZmFNQ3RhdldxY2NGNXkzOXVDWEduSk5CY3lKLW9tMUdmQk9hOA?oc=5)
 
@@ -48,6 +48,26 @@ last_modified_at: 2026-12-09
 <span class="news-basis">對應：「胃炎」→ 原適應症</span>
 
 來源: [行銷人](https://news.google.com/rss/articles/CBMi2wJBVV95cUxNakhpaGNTSUl2bWFlbTBTUjBydm1KdXZ0S2pELThCckVMTTBLNzQwejBjOG9JQlZZT29tNlZsSGR1Tm5jMWYwNkNPdmRvRXdEY1JPZHJTVU5qb2NJVW5oZjJIRHY3UjNaWHl3akpaNndnRU5vM2c4REdXLXA5UHI3UVRrY2VXa3djUnZyVnR0X0F5Y1BMV0RRRWRJUW16MkUtMFB5eF9xLXlRLXJIc0pFTTJXVlV1aXpkTFNycWRLNTdWZjV1S0czd1ZKcXh2SFNuZjRHTVM3RU53UWtjRi1PRWpPQUNaUXJ3X1pKN2pJd012Tm16eVp4NzNWV0dKLXc4S1BFVWV5RDVvWTAyVGR6ZDBiMHlsMDZrVlVhdkxXQzc3U1JMWWUxcjZzYmVodlhUOUFNRlR1ZmFNQ3RhdldxY2NGNXkzOXVDWEduSk5CY3lKLW9tMUdmQk9hOA?oc=5)
+
+---
+
+### [大腸癌｜12歲男童驚患晚期大腸癌揭三餐飲食肇禍 家屬極後悔：以為腸胃炎](https://news.google.com/rss/articles/CBMi4ANBVV95cUxPdXVwamthTXVMMUIxMkt6NUZhd0ZfVFFZQnBQT3A3U2VIMWYtLUpXRlJNN3MzMWhlOEhlQUFVeHNRekM0emE1SENRc0xpWFJQNC1USl9pUU5meTdJZzJ1MFQ4Ui12Z3p6RXNRUkpGcWRMV3hRLV9OemtmU3NNdlZwdlpGbnY2MmJ1Z1YtT25EZ1V1dUJ4U2dWS3h5SWJnem5YS3FxQmlMN1Q3b2ZkYS1rWFZHWnczZ0dUYkVDZ3NaWkI2MENfZ2l3OHI4SGdhcnhsNTlad0xBNEZhdUZUWlUtTXdTZ09YUkw4d1ZneFVCTmdvbG9oVWdSbUtYR2R2bDltNzFFMkNRX3dPT3JsN2VHbldla2gtay12RTctM2pfSFRLbTFSRXFyNVdQd0VDZ3RLZFJXTnlCUUJEMUFJUWhad2NGNzdYSkYyRm1jM2E0QUtqMEE2ZWJpXzlmbnpGdVM2X3VWVGg3ektjOFRxMjVCMklwaElFVHg2eUVtdGt5dTRMNWdKbThHUWc5eTQwQU1tZl9Lc054U0pmaE9pdnd5bzhNN0VkSmd6Tm41N2lGZGMzeXRGTmZfSWJmQi1nNUR4U1RGeGQwNFNPWjByTkt2UldXc0pWM1BGenpnb3pFa3Q?oc=5)
+
+2026-12-07 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">對應：「胃炎」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi4ANBVV95cUxPdXVwamthTXVMMUIxMkt6NUZhd0ZfVFFZQnBQT3A3U2VIMWYtLUpXRlJNN3MzMWhlOEhlQUFVeHNRekM0emE1SENRc0xpWFJQNC1USl9pUU5meTdJZzJ1MFQ4Ui12Z3p6RXNRUkpGcWRMV3hRLV9OemtmU3NNdlZwdlpGbnY2MmJ1Z1YtT25EZ1V1dUJ4U2dWS3h5SWJnem5YS3FxQmlMN1Q3b2ZkYS1rWFZHWnczZ0dUYkVDZ3NaWkI2MENfZ2l3OHI4SGdhcnhsNTlad0xBNEZhdUZUWlUtTXdTZ09YUkw4d1ZneFVCTmdvbG9oVWdSbUtYR2R2bDltNzFFMkNRX3dPT3JsN2VHbldla2gtay12RTctM2pfSFRLbTFSRXFyNVdQd0VDZ3RLZFJXTnlCUUJEMUFJUWhad2NGNzdYSkYyRm1jM2E0QUtqMEE2ZWJpXzlmbnpGdVM2X3VWVGg3ektjOFRxMjVCMklwaElFVHg2eUVtdGt5dTRMNWdKbThHUWc5eTQwQU1tZl9Lc054U0pmaE9pdnd5bzhNN0VkSmd6Tm41N2lGZGMzeXRGTmZfSWJmQi1nNUR4U1RGeGQwNFNPWjByTkt2UldXc0pWM1BGenpnb3pFa3Q?oc=5)
+
+---
+
+### [腹痛、發燒別只當腸胃炎！ 醫提醒當心腸穿孔](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oVi1oNkQ3WG03OXlfek1nZUJ4UnlSbU9NdV9mZ0o0YXBEVkRTekFIWjZiS21rRHUtZUF1T0JiYXZ0TDdaQmJPSG9tM3FnUk45Wnc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">胃炎</span>
+
+<span class="news-basis">對應：「胃炎」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oVi1oNkQ3WG03OXlfek1nZUJ4UnlSbU9NdV9mZ0o0YXBEVkRTekFIWjZiS21rRHUtZUF1T0JiYXZ0TDdaQmJPSG9tM3FnUk45Wnc?oc=5)
 
 ---
 

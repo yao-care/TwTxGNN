@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Flunitrazepam 的相關健康新聞報導。原適應症：失眠; 失眠。; 寧神藥; 寧神藥。; 鎮靜、安眠; 安眠、鎮靜; 失眠症。預測適應症 8 個。"
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Flunitrazepam 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-10
 </div>
 
 ## 相關新聞（50 則）
+
+### [近半男性生殖器驗出 HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好](https://heho.com.tw/archives/390396)
+
+2026-12-11 <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">焦慮</span> <span class="news-indication-tag">癌前病變</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390396)
+
+---
 
 ### [褪黑激素軟糖有用嗎？台灣買得到嗎？身心科醫師解析功效、副作用與攜帶規定](https://heho.com.tw/archives/232168)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
-
----
-
-### [大學排名的集體焦慮症](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
-
-2026-11-30 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
 
 ---
 

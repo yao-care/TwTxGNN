@@ -81,6 +81,16 @@ last_modified_at: 2026-12-12
 
 ---
 
+### [迦納慢性病死因逼近五成 高血壓患者僅兩成妥善控制 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNdUxqbWVscWt5MFhPbFlWaVMzUm1DRk42RG1HbTBMM1M0ejczOTZMLUM4R0FwVGE0VkVYcm0tN2dQWHh5N2pmZF9RTFZPS3BFXzg2TFZkY21ONlM5Z2k2Q3Btc2xqT2gzbjNzVWZBR2Z5SF9ZRDdmeDBNbGZOejI3MktURjAtNVNSTy1aNS1TQVBJank4VmJkMDdMamdXOGNJdjVKVEg0VnBhLVJRQ3phenktWkd2WHoyRXdOY2c0SnZ5ZW9teG53R0dCYWw3cmtKUE14cTB3RGhEcnVFN2hyWnV6cnBDbWFJQTVRUjBSYldJTVhLcmprSGFrQjN6MVJIQWhGZXR0cE4tVzdBXzhsaTQzOHNKWXRQMTN1dWEzWVRLYUlVZEFVNGFWSjI2bE5yeFFQcHlxY1hHaEk3Ty1pOV9QSXJGNkZuOWpWWE8yMVdPWHN4c2ltTENxSTE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNdUxqbWVscWt5MFhPbFlWaVMzUm1DRk42RG1HbTBMM1M0ejczOTZMLUM4R0FwVGE0VkVYcm0tN2dQWHh5N2pmZF9RTFZPS3BFXzg2TFZkY21ONlM5Z2k2Q3Btc2xqT2gzbjNzVWZBR2Z5SF9ZRDdmeDBNbGZOejI3MktURjAtNVNSTy1aNS1TQVBJank4VmJkMDdMamdXOGNJdjVKVEg0VnBhLVJRQ3phenktWkd2WHoyRXdOY2c0SnZ5ZW9teG53R0dCYWw3cmtKUE14cTB3RGhEcnVFN2hyWnV6cnBDbWFJQTVRUjBSYldJTVhLcmprSGFrQjN6MVJIQWhGZXR0cE4tVzdBXzhsaTQzOHNKWXRQMTN1dWEzWVRLYUlVZEFVNGFWSjI2bE5yeFFQcHlxY1hHaEk3Ty1pOV9QSXJGNkZuOWpWWE8yMVdPWHN4c2ltTENxSTE?oc=5)
+
+---
+
 ### [迦納慢性病死因逼近五成 高血壓患者僅兩成妥善控制](https://news.google.com/rss/articles/CBMirgJBVV95cUxNaXUtVm5jRnpOYV8yWVUxM2ZwSDRuNzJTaFY1ZGVzLVV5QnZhTUo4N3ZJN0wwSC1pWkUxU3d1MzAtSU1CRDJZaHR0QW9ucWQzeWZJZlJiMElzWHRoWnZpYmRFUFRPdHZxRzNtbF9CT1pqV2NZVnNENV9EbEh1elhOblJxWjZZNjlEOVhqcmIwLW10dTU4dXR1LVhiMGZCaW45ajEtWEY1ajZSVWRZeFhPQ1ZBZENVblJjeWt0TDVqc1puUzY5cHAydVVBaFltZ2NTcC03V0N6d05rVDl3ZFRXYl9IOHM3ajhvd2RWdFE3U256S2RjcG1GcTRCQU5kU3JVa21yREwtY3JzanFHR1FLajNxSm16Y21ubFdmTlJ3Rkowd0ktNXhFYnRSRTcxQQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">高血壓</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ILVVRMzdKVFFpakhieXJTTDFKeS1yZFFlZWhtNnBCejVpeXpLaS1jNmVVWjNLYkU0eWQtSUg1ek5oTlRiUk5zc1pCaGxEd0NBYTRvTlhFbTROQldRSGxnZFZDalJObjlSRXluVC1B?oc=5)
-
----
-
-### [心臟病發後覺得冇事？新加坡專家警告：低密度脂蛋白膽固醇需更早、更強處理以防二次發作](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQWpGaE5LVzNKOFJkTjNfTDJ6b1A5NFU4YUZ3VHVoYnhZckluOUpQRFRJLXNDZlVEZzNSTVFobEhDdkgtYmhoOXpzbGxhRUt1OVkxLWpodmRBWUJ5TkQyRGpfRkltc19pd3RoSnlxR0RkWm93RjBXN2FoY2M3RzB6WnB5enlVZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
-
-來源: [www.5news.com.hk](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQWpGaE5LVzNKOFJkTjNfTDJ6b1A5NFU4YUZ3VHVoYnhZckluOUpQRFRJLXNDZlVEZzNSTVFobEhDdkgtYmhoOXpzbGxhRUt1OVkxLWpodmRBWUJ5TkQyRGpfRkltc19pd3RoSnlxR0RkWm93RjBXN2FoY2M3RzB6WnB5enlVZw?oc=5)
 
 ---
 

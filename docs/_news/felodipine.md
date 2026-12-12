@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Felodipine 有什麼相關新聞？">
-<strong>Felodipine</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Felodipine</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/felodipine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（21 則）
 
 ### [海帶｜抗發炎緩便秘遠離高血壓大腸癌點解要打結？4大用途曝光：不是為了好睇- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMitgRBVV95cUxPSGEwSTRVM2pZX214QWs4cU9uME9IQ1J5UDFITWV3bFowTkpPSnk2SDhSX1hqdmY0UXYtRVpJRmppWnBrb19IWnAxYXU5Ykp6R2t0TThxM3pLNTNLSDZpNVRLdEREaUxhZXQycG1sSzRPem50Rk5nTHVmNTlyY01teUY2dVhMWFM4bGhpNlphdFh3cWNsZ0ZPUHNIclVPcEhqMTlFM2txcnA3WEtMN0Rmb3Z2ZTdocGhiOVlVZ3dQRG9lZUtBV2d6Z1BhOHN6S0M0WFBBTzVPRGFmdWltM1BvWGZHWmE2N1g2NlRRZmRFTzJ3LUItSXA1UFh1cnd3Nlo1UGtMT2l5eGxJeERSdHJYcDJNU2Y0SjFNbThQeTNvbHh2QmgtNlZwQ29SUG9YU0czTW5nX0lrZVAzT3RKT2VTbWUxNTBiYjlzVXR5dHk3akxmWFNCaHpnZ0U1TWpsZHVxdzZYYjlISENBOXFSbmFrQW1BNl9SSl9WMDFDc2lzQVNJUWY4QkVwT0hjWUFRdFd3ejZYWmRjUFJKUS12b2IzeDdHdkJuT1FKYUhlaHpKWnUyVGMtOEUyWDk1djRTdTMzUTg2Vk9IX3VNVmlGTl9MSWFRMGlMbmJWZ3Rpemo2bUJFa0hXNnVHWW55aFlVVFZTeFhsd2xKNFlrbVR2VGFPOWlacWx0UjFrWXlvLVVncGE4Q21haWRYQkxXUW8yTGljc1pjU3JzZ0RqYUF5c3huVjFJdHJTQQ?oc=5)
 
@@ -57,6 +57,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
+
+---
+
+### [迦納慢性病死因逼近五成 高血壓患者僅兩成妥善控制 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNdUxqbWVscWt5MFhPbFlWaVMzUm1DRk42RG1HbTBMM1M0ejczOTZMLUM4R0FwVGE0VkVYcm0tN2dQWHh5N2pmZF9RTFZPS3BFXzg2TFZkY21ONlM5Z2k2Q3Btc2xqT2gzbjNzVWZBR2Z5SF9ZRDdmeDBNbGZOejI3MktURjAtNVNSTy1aNS1TQVBJank4VmJkMDdMamdXOGNJdjVKVEg0VnBhLVJRQ3phenktWkd2WHoyRXdOY2c0SnZ5ZW9teG53R0dCYWw3cmtKUE14cTB3RGhEcnVFN2hyWnV6cnBDbWFJQTVRUjBSYldJTVhLcmprSGFrQjN6MVJIQWhGZXR0cE4tVzdBXzhsaTQzOHNKWXRQMTN1dWEzWVRLYUlVZEFVNGFWSjI2bE5yeFFQcHlxY1hHaEk3Ty1pOV9QSXJGNkZuOWpWWE8yMVdPWHN4c2ltTENxSTE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNdUxqbWVscWt5MFhPbFlWaVMzUm1DRk42RG1HbTBMM1M0ejczOTZMLUM4R0FwVGE0VkVYcm0tN2dQWHh5N2pmZF9RTFZPS3BFXzg2TFZkY21ONlM5Z2k2Q3Btc2xqT2gzbjNzVWZBR2Z5SF9ZRDdmeDBNbGZOejI3MktURjAtNVNSTy1aNS1TQVBJank4VmJkMDdMamdXOGNJdjVKVEg0VnBhLVJRQ3phenktWkd2WHoyRXdOY2c0SnZ5ZW9teG53R0dCYWw3cmtKUE14cTB3RGhEcnVFN2hyWnV6cnBDbWFJQTVRUjBSYldJTVhLcmprSGFrQjN6MVJIQWhGZXR0cE4tVzdBXzhsaTQzOHNKWXRQMTN1dWEzWVRLYUlVZEFVNGFWSjI2bE5yeFFQcHlxY1hHaEk3Ty1pOV9QSXJGNkZuOWpWWE8yMVdPWHN4c2ltTENxSTE?oc=5)
 
 ---
 

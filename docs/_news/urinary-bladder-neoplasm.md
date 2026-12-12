@@ -3,9 +3,9 @@ layout: default
 title: "膀胱腫瘤 (urinary bladder neoplasm) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "膀胱腫瘤 (urinary bladder neoplasm) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
+description: "膀胱腫瘤 (urinary bladder neoplasm) 的相關健康新聞報導。3 則新聞、1 個相關藥物。"
 permalink: /news/urinary-bladder-neoplasm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # 膀胱腫瘤 (urinary bladder neoplasm) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="膀胱腫瘤 (urinary bladder neoplasm) 有什麼相關新聞？">
-<strong>膀胱腫瘤 (urinary bladder neoplasm)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
+<strong>膀胱腫瘤 (urinary bladder neoplasm)</strong> 目前有 <strong>3 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
 
 ### [膀胱腫瘤怕開刀 血尿拖成重度貧血](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pcTZWQmRHbWJVWmExeUtjS3EwZ3V1WGNTQ293OXR5dkRLeGlVZEM3SjlfQjIxcENoU0tjMkliWkdXcXlzRlVwOXJRVXV1Z2tZdTFtWjEzSThHbWc?oc=5)
 
 2026-12-07
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pcTZWQmRHbWJVWmExeUtjS3EwZ3V1WGNTQ293OXR5dkRLeGlVZEM3SjlfQjIxcENoU0tjMkliWkdXcXlzRlVwOXJRVXV1Z2tZdTFtWjEzSThHbWc?oc=5)
+
+---
+
+### [77歲翁膀胱腫瘤怕開刀延誤治療民生醫院結合雷射與電漿內視鏡手術跨團隊助患者改善病況- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFY5VUVTVjJrTGxnUE5mblo5MWZhTjRmQkJoZU1POVN3bVpZQmRvY3J3TjJRVDlrUUdCUDhRMlVLSDdVenRTc2x2ci1HQ2ZWbEZhSFJ6Q3RSWjQwQU9nTjRESTMxMUhmdGV4bWpoOHh3OFh2UF9MbU1zSXJvcElLQmVDWWo5SVg2OURZLQ?oc=5)
+
+2026-12-07
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFY5VUVTVjJrTGxnUE5mblo5MWZhTjRmQkJoZU1POVN3bVpZQmRvY3J3TjJRVDlrUUdCUDhRMlVLSDdVenRTc2x2ci1HQ2ZWbEZhSFJ6Q3RSWjQwQU9nTjRESTMxMUhmdGV4bWpoOHh3OFh2UF9MbU1zSXJvcElLQmVDWWo5SVg2OURZLQ?oc=5)
 
 ---
 
