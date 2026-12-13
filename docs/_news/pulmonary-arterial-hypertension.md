@@ -3,9 +3,9 @@ layout: default
 title: "肺動脈高壓 (pulmonary arterial hypertension) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肺動脈高壓 (pulmonary arterial hypertension) 的相關健康新聞報導。2 則新聞、4 個相關藥物。"
+description: "肺動脈高壓 (pulmonary arterial hypertension) 的相關健康新聞報導。3 則新聞、4 個相關藥物。"
 permalink: /news/pulmonary-arterial-hypertension/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-13
 ---
 
 # 肺動脈高壓 (pulmonary arterial hypertension) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="肺動脈高壓 (pulmonary arterial hypertension) 有什麼相關新聞？">
-<strong>肺動脈高壓 (pulmonary arterial hypertension)</strong> 目前有 <strong>2 則</strong>相關新聞報導，4 個相關藥物。
+<strong>肺動脈高壓 (pulmonary arterial hypertension)</strong> 目前有 <strong>3 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [肺動脈高壓新藥ALG-801獲歐盟孤兒藥資格認定](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdGxOdFFvc29DUUhnTFh4T2QyaDNFZ0tvU0RWYW1Yclc5djduZjRsdlllekFfdGVGVUlNUkZuZ1IwMjdJZVd2NHBTejN3NzF1alJTWjdmOHZsRWpsLUdoRg?oc=5)
+
+2026-12-10
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdGxOdFFvc29DUUhnTFh4T2QyaDNFZ0tvU0RWYW1Yclc5djduZjRsdlllekFfdGVGVUlNUkZuZ1IwMjdJZVd2NHBTejN3NzF1alJTWjdmOHZsRWpsLUdoRg?oc=5)
+
+---
 
 ### [Stifel看好Alaunos Therapeutics Inc肺動脈高壓管線潛力，給予買入評級 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTFBER1c5ZDZaMWdiT0VDa3dvOWFBd2Y1cTE4V0VwOFU4ZF9JWDBLWnBJVklTdUJaSjVaWDZDTHAtY3czRlB1SVF0Nl94d2pQTWpNZkY4bkpVV1RtblV4UnVCemt0Mk1FOXdPQlI1ZlVRc3Y1Mk1N?oc=5)
 

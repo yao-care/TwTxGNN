@@ -25,7 +25,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/癲癇/",
@@ -57,12 +57,12 @@
     {
       "url": "/news/acitretin/",
       "title": "Acitretin 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/acyclovir/": [
@@ -215,7 +215,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
@@ -230,7 +230,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
@@ -298,7 +298,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/alopecia-areata/",
@@ -420,7 +420,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/腎細胞癌/",
@@ -520,7 +520,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/betamethasone/": [
@@ -537,7 +537,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
@@ -598,7 +598,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -664,7 +664,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -735,7 +735,7 @@
     {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/子宮頸癌/",
@@ -777,7 +777,7 @@
     {
       "url": "/news/肌炎/",
       "title": "肌炎 相關新聞",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/神經痛/",
@@ -829,13 +829,13 @@
       "count": 50
     },
     {
-      "url": "/news/腸癌/",
-      "title": "腸癌 相關新聞",
+      "url": "/news/pre-malignant-neoplasm/",
+      "title": "癌前病變 (pre-malignant neoplasm) 相關新聞",
       "count": 2
     },
     {
-      "url": "/news/pre-malignant-neoplasm/",
-      "title": "癌前病變 (pre-malignant neoplasm) 相關新聞",
+      "url": "/news/腸癌/",
+      "title": "腸癌 相關新聞",
       "count": 2
     },
     {
@@ -1070,7 +1070,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/urolithiasis/",
@@ -1170,13 +1170,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -1187,7 +1187,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/肺癌/",
@@ -1239,13 +1239,13 @@
   ],
   "/drugs/doxorubicin/": [
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -1266,7 +1266,7 @@
     {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -1276,7 +1276,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/aids/",
@@ -1447,7 +1447,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -1581,7 +1581,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -1802,7 +1802,7 @@
     {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/肺癌/",
@@ -1921,7 +1921,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/hydrocortisone/": [
@@ -1933,7 +1933,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
@@ -1977,7 +1977,7 @@
     {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -2068,7 +2068,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/慢性骨髓性白血病/",
@@ -2097,7 +2097,7 @@
     {
       "url": "/news/肌炎/",
       "title": "肌炎 相關新聞",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2124,7 +2124,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/iodixanol/": [
@@ -2320,7 +2320,7 @@
     {
       "url": "/news/心血管疾病/",
       "title": "心血管疾病 相關新聞",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2342,14 +2342,14 @@
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "肺動脈高壓 (pulmonary arterial hypertension) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ivermectin/": [
     {
       "url": "/news/anogenital-human-papillomavirus-infection/",
       "title": "菜花 (anogenital human papillomavirus infection) 相關新聞",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/lacosamide/": [
@@ -2407,7 +2407,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/子宮內膜癌/",
@@ -2482,7 +2482,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/squamous-cell-lung-carcinoma/",
@@ -2586,7 +2586,7 @@
     {
       "url": "/news/minoxidil/",
       "title": "minoxidil 相關新聞",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/高血壓/",
@@ -2601,7 +2601,7 @@
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "肺動脈高壓 (pulmonary arterial hypertension) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/mitomycin/": [
@@ -2720,12 +2720,12 @@
     {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/pre-malignant-neoplasm/",
@@ -2879,7 +2879,7 @@
     {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/肺癌/",
@@ -3030,7 +3030,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/pimozide/": [
@@ -3129,7 +3129,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/prasugrel/": [
@@ -3254,7 +3254,7 @@
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/alopecia-areata/",
@@ -3264,7 +3264,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
@@ -3398,7 +3398,7 @@
     {
       "url": "/news/myelitis/",
       "title": "脊髓炎 (myelitis) 相關新聞",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/regorafenib/": [
@@ -3408,13 +3408,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -3425,7 +3425,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/腸癌/",
@@ -3600,7 +3600,7 @@
     {
       "url": "/news/myelitis/",
       "title": "脊髓炎 (myelitis) 相關新聞",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/salicylic-acid/": [
@@ -3723,7 +3723,7 @@
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "肺動脈高壓 (pulmonary arterial hypertension) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/sulfamerazine/": [
@@ -3759,12 +3759,12 @@
     {
       "url": "/news/tazarotene/",
       "title": "Tazarotene 相關新聞",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/牛皮癬/",
       "title": "乾癬 (牛皮癬) 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/acne-disease/",
@@ -3927,7 +3927,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -4008,12 +4008,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Treprostinil 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "肺動脈高壓 (pulmonary arterial hypertension) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -4025,7 +4025,7 @@
     {
       "url": "/news/trihexyphenidyl/",
       "title": "Trihexyphenidyl 相關新聞",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -4035,7 +4035,7 @@
     {
       "url": "/news/myelitis/",
       "title": "脊髓炎 (myelitis) 相關新聞",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/tyrosine/": [
@@ -4064,13 +4064,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -4081,7 +4081,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/肺癌/",
@@ -4172,7 +4172,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/zonisamide/": [

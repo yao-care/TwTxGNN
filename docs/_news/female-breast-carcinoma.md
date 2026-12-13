@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。50 則新聞、17 個相關藥物。"
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # 乳癌 (female breast carcinoma) 相關新聞
@@ -191,19 +191,19 @@ last_modified_at: 2026-12-10
 
 ---
 
-### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCbnZKNE5wQW5xSDFmTGNPczRPTE9MZ3ZJU3ZfUW5NODRhNVJRZFdvSXR6V19aVTJRdWJLUVNiSjZUN0pSYU5BeldmMWlJREVULXZvalZqRVJWTnZoZ0R3d0NfX21hdHRIc0E?oc=5)
-
-2026-12-07
-
-來源: [Now 新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCbnZKNE5wQW5xSDFmTGNPczRPTE9MZ3ZJU3ZfUW5NODRhNVJRZFdvSXR6V19aVTJRdWJLUVNiSjZUN0pSYU5BeldmMWlJREVULXZvalZqRVJWTnZoZ0R3d0NfX21hdHRIc0E?oc=5)
-
----
-
 ### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5)
 
 2026-12-07
 
 來源: [Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5)
+
+---
+
+### [肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCbnZKNE5wQW5xSDFmTGNPczRPTE9MZ3ZJU3ZfUW5NODRhNVJRZFdvSXR6V19aVTJRdWJLUVNiSjZUN0pSYU5BeldmMWlJREVULXZvalZqRVJWTnZoZ0R3d0NfX21hdHRIc0E?oc=5)
+
+2026-12-07
+
+來源: [Now 新聞](https://news.google.com/rss/articles/CBMiakFVX3lxTFBCbnZKNE5wQW5xSDFmTGNPczRPTE9MZ3ZJU3ZfUW5NODRhNVJRZFdvSXR6V19aVTJRdWJLUVNiSjZUN0pSYU5BeldmMWlJREVULXZvalZqRVJWTnZoZ0R3d0NfX21hdHRIc0E?oc=5)
 
 ---
 

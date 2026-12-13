@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Trihexyphenidyl 的相關健康新聞報導。原適應症：帕金森氏症候群。預測適應症 10 個。"
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Trihexyphenidyl 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 有什麼相關新聞？">
-<strong>Trihexyphenidyl</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Trihexyphenidyl</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,27 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（8 則）
+
+### [兒科醫籲泛視神經脊髓炎健保給付降低復發門檻- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlBtT014cF9GVm5mVnlCWC1qcHJRcXpKLTMyV28tWktQRzQ5UmdVRXh1WGRMM3ZhTmpyNFZWTHlvbTlrV2lSeHI4dGxTMGlDZk1zNVN4MUpxRnBrOGZ5ZTZTQWlRbVJObUJWMllhajIxVkhxb0Nyc2JPX2xMMWx3V2J3c0kwQWs5dW9N?oc=5)
+
+2026-12-12 <span class="news-indication-tag">脊髓炎</span>
+
+<span class="news-basis">對應：「脊髓炎」→ 預測適應症「myelitis」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlBtT014cF9GVm5mVnlCWC1qcHJRcXpKLTMyV28tWktQRzQ5UmdVRXh1WGRMM3ZhTmpyNFZWTHlvbTlrV2lSeHI4dGxTMGlDZk1zNVN4MUpxRnBrOGZ5ZTZTQWlRbVJObUJWMllhajIxVkhxb0Nyc2JPX2xMMWx3V2J3c0kwQWs5dW9N?oc=5)
+
+---
+
+### [一次復發重創未來！陳錫洲醫師籲罕病泛視神經脊髓炎重新思考給付制度](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xX3EyTEtaVDFPQTRwYV9jWlhrRGRKeTFwc2JqR0haWEUzYUZCc0NRaFIzVlFpQ1V0eHRkSG4zNFg2SHdrWmkzMHVFeEhicGZ6bEln?oc=5)
+
+2026-12-12 <span class="news-indication-tag">脊髓炎</span>
+
+<span class="news-basis">對應：「脊髓炎」→ 預測適應症「myelitis」（L5）</span>
+
+來源: [台灣好報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xX3EyTEtaVDFPQTRwYV9jWlhrRGRKeTFwc2JqR0haWEUzYUZCc0NRaFIzVlFpQ1V0eHRkSG4zNFg2SHdrWmkzMHVFeEhicGZ6bEln?oc=5)
+
+---
 
 ### [過動症可能不吵鬧！ 「分心型ADHD」淪安靜的隱形患者- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWl4Nl9fM3gzSjg3amxEWWFyMF9BN0tfeWI1S0Y2TnhIOHFHM1Q5OVloQzYxWHV1UWRzeTRKSFkxN2xSZDVPWjk5M0hNLVVuUGtYWXo1cE1GX0xQS1E4VWJCbFRYd25uZnFTRTkyTUlpbVBscXRqQlRkbXd5OVZHRU56a3ZtUDNVQWVTbw?oc=5)
 

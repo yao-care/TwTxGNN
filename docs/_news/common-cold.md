@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -55,6 +55,14 @@ last_modified_at: 2026-12-12
 2026-12-11
 
 來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5)
+
+---
+
+### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQR2E2NkQ2UzByVEc3TTZMUFk4Vmxwc2wtSks2NTQ2cHlpc1I5b0M5cjFWaWhla3ZNVDBJZmFzX2hGbGV4UUpBNVFkRHNGdlROaV9KMlZiMEIwYy0xYWt1RmM2aF9qWmtOZ2ZpekZEbmFUb1NNaEoxcGN3QWY4dGRyQ2Z6VmFEME94dVl0Si1kZWU1SmJCeHJYWWxqWHFMZ0pObURLS3V2RUhJWTV6UGpoVnRieURyeGJBdjFhQmhGM083RlB3Y216YzRKWnJSV3VnT2dfcDE2NjFZVXFsVVhpX016NHh1N0stSUV4aTNrOXhZVy1rUUxvMjY0Q2ZuMjRQcFRhOVJJTUM1WDluTEdDSGJaUFhxYXlTSHN2aXRabnAtUVlRc2t5TWp0aWV4cmdlQzN5QWV2MzdCT3F4NHZxLTdBRjFNaDFheVBsOHE2Rl8yek9i?oc=5)
+
+2026-12-10
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQR2E2NkQ2UzByVEc3TTZMUFk4Vmxwc2wtSks2NTQ2cHlpc1I5b0M5cjFWaWhla3ZNVDBJZmFzX2hGbGV4UUpBNVFkRHNGdlROaV9KMlZiMEIwYy0xYWt1RmM2aF9qWmtOZ2ZpekZEbmFUb1NNaEoxcGN3QWY4dGRyQ2Z6VmFEME94dVl0Si1kZWU1SmJCeHJYWWxqWHFMZ0pObURLS3V2RUhJWTV6UGpoVnRieURyeGJBdjFhQmhGM083RlB3Y216YzRKWnJSV3VnT2dfcDE2NjFZVXFsVVhpX016NHh1N0stSUV4aTNrOXhZVy1rUUxvMjY0Q2ZuMjRQcFRhOVJJTUM1WDluTEdDSGJaUFhxYXlTSHN2aXRabnAtUVlRc2t5TWp0aWV4cmdlQzN5QWV2MzdCT3F4NHZxLTdBRjFNaDFheVBsOHE2Rl8yek9i?oc=5)
 
 ---
 
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-12
 2026-11-15
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IMV9xRU02OUJ6ZGZyRnJBSlZjSTliOUl5dUhWaDVlUjIwSDJzend5dmJmZmcwV3dDSEdiSkJ2N09oRFZPQnUydk9zZlcwMGJ6ZmNRREdWZjFWT0RQd2M0OVRR0gFnQVVfeXFMTzgyWXFocl9XWWFfODdtczQyTTBqMEV5MURnYTQwaUR2Tkl2QVVCLWRRWWRfdy0wZy1GMi0tUmhhZ1kwVjIweGxzdVgxUF9LSm1SektKV3A0blM4aFlQcElaamNnOU9WQQ?oc=5)
-
----
-
-### [Custóias 感冒與流感預報 - The Weather Channel](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTbmo4Y3RxbDZrVTIxUjZxbmRNUlE2eGFlMFZqZjk0dnZLSzREUXA5WldzSW5yZ1JBT1JidWF0TDBCaEFyZFR5amNDbXF4bTNieWZOTjh6SXRvdkhVeTIySHlwdHdlR3pv?oc=5)
-
-2026-11-14
-
-來源: [The Weather Channel](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTbmo4Y3RxbDZrVTIxUjZxbmRNUlE2eGFlMFZqZjk0dnZLSzREUXA5WldzSW5yZ1JBT1JidWF0TDBCaEFyZFR5amNDbXF4bTNieWZOTjh6SXRvdkhVeTIySHlwdHdlR3pv?oc=5)
 
 ---
 

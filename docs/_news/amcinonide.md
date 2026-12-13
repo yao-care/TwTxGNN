@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Amcinonide 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-12
 </div>
 
 ## 相關新聞（50 則）
+
+### [濕疹、乾癬為何總是復發？科學家揭開皮膚腺體的「祕密防空洞」](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5haFRnTXdRUUxTVXVZcHN0c3JvQ2pkSl9zVUZCanBXTHJYbS14dlU3UjByb3pSbEtyTGl6Tm9ranhNX0V0dl9ENkVNX1J5bWMxeG4zTG5QVUxMTl94bllv?oc=5)
+
+2026-12-13 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症；「濕疹」→ 原適應症</span>
+
+來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5haFRnTXdRUUxTVXVZcHN0c3JvQ2pkSl9zVUZCanBXTHJYbS14dlU3UjByb3pSbEtyTGl6Tm9ranhNX0V0dl9ENkVNX1J5bWMxeG4zTG5QVUxMTl94bllv?oc=5)
+
+---
 
 ### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMikANBVV95cUxNSHBqb3N4cy1nTHZxWGYwU2dBU3Jwd2w4dUNXbFV3S3k1OGdZTlN5T1pxUWlzal93WWlSYUpWaVY0RmltTWN0QzY4ZWQxWGd2SHJvamxUaTFCVU9uTVRFUFhNSDNuTWxubUlEaVB5elpPRVVRWjhoOEdBRU1tbEZDTU5fR2VNT0dXWVQzN1BwbmJTYmJ5dlI3YmxabzU1dmo0R09fcnplUGljenZ1blZrd3B6dlM2S2lYSTJsLVNRb0piY25keXRpU1dWc1hXNmpqazVqQ3dzQUdCdlFZRTZPYjNzY0xpUmFaOVBqaG9aRlJzSnJxcjh4eDRmQ0wwczlPbTUyeXdaRWM4aWRGZWFFTVctQVJWTlEwc2UyV3k0N3Q4ajhyQ0R6VmpUZlA4eHhmOHdpeVJJa2pLWk9CVDloYVE1VHhYT041SFB5Zm9hdzRma2t5bU9YTnpXaE9sMFlGcDVBa2tvZzFaOUZ5aFpFeUNmN2dYa2drRDBVQWtweE9EOGo0aGpDMm9Nc2N2TXFh?oc=5)
-
----
-
-### [淋巴癌治療選擇增加 三總導入新型抗體療法拓展治療契機](https://news.google.com/rss/articles/CBMiUkFVX3lxTE91MkZfWGlPOWtKMzdzb29RUUg0MWRFYnZEd0dVbEswaFV3UWxFUVkwQkFNRDdXalN4NERjRE4wX3V5cVFlMHhtMGloRUxCTW1rU1E?oc=5)
-
-2026-11-26 <span class="news-indication-tag">淋巴癌</span>
-
-<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE91MkZfWGlPOWtKMzdzb29RUUg0MWRFYnZEd0dVbEswaFV3UWxFUVkwQkFNRDdXalN4NERjRE4wX3V5cVFlMHhtMGloRUxCTW1rU1E?oc=5)
 
 ---
 

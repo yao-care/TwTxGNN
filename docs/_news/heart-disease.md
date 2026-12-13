@@ -3,9 +3,9 @@ layout: default
 title: "心臟病 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心臟病 的相關健康新聞報導。40 則新聞、1 個相關藥物。"
+description: "心臟病 的相關健康新聞報導。41 則新聞、1 個相關藥物。"
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # 心臟病 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="心臟病 有什麼相關新聞？">
-<strong>心臟病</strong> 目前有 <strong>40 則</strong>相關新聞報導，1 個相關藥物。
+<strong>心臟病</strong> 目前有 <strong>41 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（40 則）
+## 相關新聞（41 則）
+
+### [一吸氣胸口就刺痛，以為是心臟病？醫教「深呼吸＋輕壓」分辨肋軟骨炎](https://heho.com.tw/archives/149773)
+
+2026-12-13
+
+來源: [Heho健康](https://heho.com.tw/archives/149773)
+
+---
 
 ### [量腰圍抓出心血管警訊 研究指胰島素阻抗增1.5倍心臟病風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUJMTGZpNmtZN1R0MmY3YUZpc21SRFctQWtQY09MeXVJc0FwUFNmS0lkYXg0S3JPTWx3YmRrRGNWeEFiS3c4UnZzMmdJVVVTZkYtVmZOTmotdEN3WTZYMTYtOVFWcmQyY1VWSUZhZE5mcFFWN3JselFkbnE3WmQzWVR5azZoQ3ZJRktRR1JCUkQxTVlyci0tZ25QNlRyeUJKV0c2aUUxZjl6TTNIUWRNeWEwQjVySS1RWk4wcndpUXExZUpRcmhmQTVRLTBiMGtlMWg5dndwZ1V2eGVwNTY4V0lyYW85Y0hCWnpRc0JSSzhMdk42UGFOZXBISkhvUjhQX2N3UzUtYzk2YXNLMkRXdFV6WjhIZjNmQktaekpTQS1GMndMMVFPZmtMendYOEhSY3czNVQ4VzRSUzlFRjRxYThqeVBrZTJ4bUR5V0hIMkhGbHZqcm9XclJKQTVrTUpycXl2LUw5aVB0YlZLaGs4RkIydThQRFk?oc=5)
 

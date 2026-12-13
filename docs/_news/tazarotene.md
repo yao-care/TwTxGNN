@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tazarotene 的相關健康新聞報導。原適應症：乾癬及尋常性痤瘡。預測適應症 3 個。"
 permalink: /news/tazarotene/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Tazarotene 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Tazarotene 有什麼相關新聞？">
-<strong>Tazarotene</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Tazarotene</strong> 目前有 <strong>30 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/tazarotene/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（30 則）
+
+### [濕疹、乾癬為何總是復發？科學家揭開皮膚腺體的「祕密防空洞」](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5haFRnTXdRUUxTVXVZcHN0c3JvQ2pkSl9zVUZCanBXTHJYbS14dlU3UjByb3pSbEtyTGl6Tm9ranhNX0V0dl9ENkVNX1J5bWMxeG4zTG5QVUxMTl94bllv?oc=5)
+
+2026-12-13 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5haFRnTXdRUUxTVXVZcHN0c3JvQ2pkSl9zVUZCanBXTHJYbS14dlU3UjByb3pSbEtyTGl6Tm9ranhNX0V0dl9ENkVNX1J5bWMxeG4zTG5QVUxMTl94bllv?oc=5)
+
+---
 
 ### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
 

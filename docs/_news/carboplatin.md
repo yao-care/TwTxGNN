@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carboplatin 的相關健康新聞報導。原適應症：卵巢癌。; 卵巢癌; 上皮性卵巢癌、肺部小細胞癌及頭頸部麟狀細胞癌、子宮頸癌。; 卯巢癌; 抗腫瘤藥。預測適應症 9 個。"
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Carboplatin 相關新聞
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMitgRBVV95cUxPSGEwSTRVM2pZX214QWs4cU9uME9IQ1J5UDFITWV3bFowTkpPSnk2SDhSX1hqdmY0UXYtRVpJRmppWnBrb19IWnAxYXU5Ykp6R2t0TThxM3pLNTNLSDZpNVRLdEREaUxhZXQycG1sSzRPem50Rk5nTHVmNTlyY01teUY2dVhMWFM4bGhpNlphdFh3cWNsZ0ZPUHNIclVPcEhqMTlFM2txcnA3WEtMN0Rmb3Z2ZTdocGhiOVlVZ3dQRG9lZUtBV2d6Z1BhOHN6S0M0WFBBTzVPRGFmdWltM1BvWGZHWmE2N1g2NlRRZmRFTzJ3LUItSXA1UFh1cnd3Nlo1UGtMT2l5eGxJeERSdHJYcDJNU2Y0SjFNbThQeTNvbHh2QmgtNlZwQ29SUG9YU0czTW5nX0lrZVAzT3RKT2VTbWUxNTBiYjlzVXR5dHk3akxmWFNCaHpnZ0U1TWpsZHVxdzZYYjlISENBOXFSbmFrQW1BNl9SSl9WMDFDc2lzQVNJUWY4QkVwT0hjWUFRdFd3ejZYWmRjUFJKUS12b2IzeDdHdkJuT1FKYUhlaHpKWnUyVGMtOEUyWDk1djRTdTMzUTg2Vk9IX3VNVmlGTl9MSWFRMGlMbmJWZ3Rpemo2bUJFa0hXNnVHWW55aFlVVFZTeFhsd2xKNFlrbVR2VGFPOWlacWx0UjFrWXlvLVVncGE4Q21haWRYQkxXUW8yTGljc1pjU3JzZ0RqYUF5c3huVjFJdHJTQQ?oc=5)
+
+---
+
+### [日本最新醫學研究示警 半數大腸癌恐源自腸道細菌毒素](https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTRiME1NZXVkdlhNR0kxSGY2WEt1U180VGktT0VvV3RlQ09Fa0N1N1lBb3hUZU5RcUIzUGpBelBjdkg0UzhCdHdscEZTNHRwM3lBbzh5Skx1clRGSVpIOGRmT1BwZkNRY1FkWUtmWXd0ZlZiRm1OWDk5UENDd3JzZW5Wb3F5WTJQcXRLLUMyOXZISmVwaUh4SzF0eldYTDVVclRsRF9wZl9KUS1SLUpCNERWeTZhZzNLekhzZmc1UmtsTkJ3V2M3dEpZZEVpWW1OX05vR09rclBzenRNM2xDWTlBMzVFMDdfWHlCUV9YYV9CNHlJdjBmQkplZTVObDBfY2dwRUgwb2xVMWpsM2JqSkdzVERrMTVILVpjZjdxeWlPLXJET2sxd1p0M2JxcHZtejVn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTRiME1NZXVkdlhNR0kxSGY2WEt1U180VGktT0VvV3RlQ09Fa0N1N1lBb3hUZU5RcUIzUGpBelBjdkg0UzhCdHdscEZTNHRwM3lBbzh5Skx1clRGSVpIOGRmT1BwZkNRY1FkWUtmWXd0ZlZiRm1OWDk5UENDd3JzZW5Wb3F5WTJQcXRLLUMyOXZISmVwaUh4SzF0eldYTDVVclRsRF9wZl9KUS1SLUpCNERWeTZhZzNLekhzZmc1UmtsTkJ3V2M3dEpZZEVpWW1OX05vR09rclBzenRNM2xDWTlBMzVFMDdfWHlCUV9YYV9CNHlJdjBmQkplZTVObDBfY2dwRUgwb2xVMWpsM2JqSkdzVERrMTVILVpjZjdxeWlPLXJET2sxd1p0M2JxcHZtejVn?oc=5)
 
 ---
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE54aWNCT21idHBJazZESVFRb3FRbWJFZ3JvMjllSThWVmJDOUFpdVpyWk1XZms2Sm5MZHcwUmpJZVNDbVZmVncwNndn0gFfQVVfeXFMUHhZRTBpUnlKSEZBSEY1WmdvTTE5TmJtZHVjQ3hMNkdTVHM4V2F6UXhDa2NGeVJTX2FfUzhILWxaLVRvX2tvVUxSY2lzTml5eFlfbVk3WUdyNzlkU0NlRXc?oc=5)
-
----
-
-### [直腸癌精準給藥新突破 阿布達比展開植入晶片人體臨床試驗 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQQUZtcjB4cVRJdm1OVzU2QkJwUmFpZVNaQ2dqd0xIVXZ5X0NlZkFwNDFYUXRZeFJBU3RyeHN5WjNBbUJwdVgyNkZNUHlGejBJRVhxUk5nNUFVeVdFeC1DSW9WcVMxdjhkdUFkaEExdlpoQnFXb2NnaGlrQWFuSXU2cHV1UWU3RWQ2SHhMd05VOW1mb2JXb0R5NWpTYUZLT3R0Q1Q0cGdqSWFSOUhYcGY1ZVl0QlVqUllURmxtbVNINmh4VmtuMnEtanBEMFZrSU55SEhDV2lUdUdId2hrdThYZU5RcG5reTBrM3lxSGtWU0F0VTRESDBkU3FVdE5NTjdKYTFJbFFYZXdTakZFY0V3elhZYzN6djVGeEcwU0tMdTRZUEdQV1RjT1liRmZMeDEzV2w2aUMzSFpPMTBKNzNBNXZkNERMeWxYM3UtMjNqdWxCUGFDTXR0RUtQZ2JmVkw0d2QtYTN1eGZzX0lBWm1BcFUtQkU5aU4xVVp3S0drMWg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">直腸癌</span>
-
-<span class="news-basis">對應：「直腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQQUZtcjB4cVRJdm1OVzU2QkJwUmFpZVNaQ2dqd0xIVXZ5X0NlZkFwNDFYUXRZeFJBU3RyeHN5WjNBbUJwdVgyNkZNUHlGejBJRVhxUk5nNUFVeVdFeC1DSW9WcVMxdjhkdUFkaEExdlpoQnFXb2NnaGlrQWFuSXU2cHV1UWU3RWQ2SHhMd05VOW1mb2JXb0R5NWpTYUZLT3R0Q1Q0cGdqSWFSOUhYcGY1ZVl0QlVqUllURmxtbVNINmh4VmtuMnEtanBEMFZrSU55SEhDV2lUdUdId2hrdThYZU5RcG5reTBrM3lxSGtWU0F0VTRESDBkU3FVdE5NTjdKYTFJbFFYZXdTakZFY0V3elhZYzN6djVGeEcwU0tMdTRZUEdQV1RjT1liRmZMeDEzV2w2aUMzSFpPMTBKNzNBNXZkNERMeWxYM3UtMjNqdWxCUGFDTXR0RUtQZ2JmVkw0d2QtYTN1eGZzX0lBWm1BcFUtQkU5aU4xVVp3S0drMWg?oc=5)
 
 ---
 

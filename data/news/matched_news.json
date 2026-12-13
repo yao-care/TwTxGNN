@@ -1,13 +1,152 @@
 {
-  "last_updated": "2026-12-12T22:32:24.787656+00:00",
-  "total_count": 1365,
-  "matched_count": 1255,
+  "last_updated": "2026-12-13T10:07:51.534660+00:00",
+  "total_count": 1361,
+  "matched_count": 1263,
   "news": [
+    {
+      "id": "9e1740315706",
+      "title": "醫藥／Omega-3脂肪酸 保護女性大腦",
+      "published": "2026-12-13T06:09:00+00:00",
+      "summary": "醫藥／Omega-3脂肪酸 保護女性大腦&nbsp;&nbsp;世界新聞網",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NRU1HbTAwOG04eF9ERDhUbWg5LWpZX0ZGWjFUNER4Yy1XT2VDbUpoUUg2TTQ5SEtGRTl6dnRUbVQtY0stckNRQmNBaF93VU4wVXZ6UDNsWVNya3BuaUdGandn0gFnQVVfeXFMTzduTEo2ZzZ2VGdjYm5lUzZHMktNSWhVNDcyNEFkeTYwU3NyMXdGaVB6VFBkTHFoR3NHUU90d0Y5Z3ZKc2l5Ni1oX1Z6VWFsNTVOTFpnUjJfNlgweXdFaFVZUVZiNXc5TQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "38745b0249d1",
+      "title": "運動／新研究：只工作不玩樂 失智風險增2成",
+      "published": "2026-12-13T06:07:00+00:00",
+      "summary": "運動／新研究：只工作不玩樂 失智風險增2成&nbsp;&nbsp;世界新聞網沒時間運動也能防失智！研究：每天5分鐘也有效 風險大降50％&nbsp;&nbsp;元氣網日常活動也能護腦專家：每天5分鐘失智風險減半- 國際&nbsp;&nbsp;中時新聞網每天快走爬梯兩分鐘 英美研究：失智風險降近三成&nbsp;&nbsp;商傳媒跑步不是跑越多越好！研究揭「運動強度」是長壽關鍵，每天5分鐘高強度運動更健康&nbsp;&nbsp;ELLE",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rT3ZIWmt3UnNZeGwtenA4QWx0dW42SnZQVnB1ZmVsRTVZTm8zc0U2bnNwR2Z4TXQ4MlEwRWsxVWdQd25kZHBMWFREOWctZ2FVTGExcG5hMG5Lb3lKWUVoNW1R0gFnQVVfeXFMTXQ4cThJMElXQkFtMFQzQW53YlJ4Zm5MTzBEQXVrXy1zRTQtU3lxSVY2QzVqTzZnSDdsTG0ycjByTEREZVpjMkVmeUxPS3FLYlVXc2NxbHpoSVRZYkRlZUExRndaQjF1Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "64d89359541d",
+      "title": "討論牆 | 肺癌基因檢測不用等3周！新技術最快4天出報告 - LINE TODAY",
+      "published": "2026-12-13T05:19:48+00:00",
+      "summary": "討論牆 | 肺癌基因檢測不用等3周！新技術最快4天出報告&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xNk1GU0VvRmtyWGNCV3pUUnY0WGhnbHJ2UnBTN1hyc3lnZW01ZkFqMGE2Y1FvX0ZpNGNCVU5WYkVXU19QY0FSQzBBcXY5U2JBN1FJc190bV85Y3pINHQ1bmdnN0U?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌"
+        }
+      ]
+    },
+    {
+      "id": "a303f7a732ba",
+      "title": "肺癌基因檢測不用等3周！新技術最快4天出報告",
+      "published": "2026-12-13T02:59:53+00:00",
+      "summary": "肺癌基因檢測不用等3周！新技術最快4天出報告&nbsp;&nbsp;中天新聞網",
+      "sources": [
+        {
+          "name": "中天新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IZXBjSnVWeTlEMUNXYW1wRFpOYTgzUUVlSHFaMk81OUpCSENQZ0FOMTljb1lzaURLdGhYUEpZNmN3Yk1qdngwaHlIOFNpd2RRZzhz?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌"
+        }
+      ]
+    },
+    {
+      "id": "fcaac53a4f81",
+      "title": "一吸氣胸口就刺痛，以為是心臟病？醫教「深呼吸＋輕壓」分辨肋軟骨炎",
+      "published": "2026-12-13T02:00:00+00:00",
+      "summary": "天氣一冷，或是剛經歷一陣劇烈咳嗽，突然大口吸氣時，胸口卻像被針扎到一樣猛地刺痛——當下心裡一定會漏跳一拍，忍不住想：「該不會是心臟出問題了吧？」先別慌，其實深呼吸時胸口刺痛，臨床上很常見的原因只是胸壁的「肋軟骨炎」；只要先學會分辨它和心臟急症的差別，就能幫自己穩住陣腳。 臺大醫院新竹分院內科部醫師張家豪說明，胸痛主要和 肌肉骨骼、肺部、心臟、消化器官這四大系統有關；而在肌肉骨骼問題中，最常見的就是肋軟骨發炎，特色是會感到尖銳刺痛，而且深呼吸或用手按壓痛點時，痛感會更明顯。 先掌握這 4 個重點 先看有沒有急症警訊 ：如果胸口像被大石頭壓住、痛感延伸到左肩或下巴，或合併喘不過氣、冒冷汗、頭暈，請",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/149773"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病"
+        }
+      ]
+    },
+    {
+      "id": "5973e8662d86",
+      "title": "重訓不只增加身體機能大型統合分析證實明顯緩解憂鬱症狀| 雜誌",
+      "published": "2026-12-13T01:51:15+00:00",
+      "summary": "重訓不只增加身體機能大型統合分析證實明顯緩解憂鬱症狀| 雜誌&nbsp;&nbsp;UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vTWZKNWZfVUhNRlNiOWZrUUkxbnE5NVFua051bVg3TGRmdXExNzhMRW9VeVVLTlBra3hRYktaa0VNZEI0dGVvUWMwdkJ5dm45?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cc13e4c64507",
+      "title": "濕疹、乾癬為何總是復發？科學家揭開皮膚腺體的「祕密防空洞」",
+      "published": "2026-12-13T01:11:00+00:00",
+      "summary": "濕疹、乾癬為何總是復發？科學家揭開皮膚腺體的「祕密防空洞」&nbsp;&nbsp;工商時報",
+      "sources": [
+        {
+          "name": "工商時報",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5haFRnTXdRUUxTVXVZcHN0c3JvQ2pkSl9zVUZCanBXTHJYbS14dlU3UjByb3pSbEtyTGl6Tm9ranhNX0V0dl9ENkVNX1J5bWMxeG4zTG5QVUxMTl94bllv?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "牛皮癬",
+          "keyword": "乾癬"
+        },
+        {
+          "type": "indication",
+          "name": "濕疹",
+          "keyword": "濕疹"
+        }
+      ]
+    },
+    {
+      "id": "53515c758ae3",
+      "title": "獨家》肺癌基因檢測不用等3周！北醫推「多基因快篩」最快4天出報告",
+      "published": "2026-12-13T00:10:40+00:00",
+      "summary": "獨家》肺癌基因檢測不用等3周！北醫推「多基因快篩」最快4天出報告&nbsp;&nbsp;中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sbkJiWUx6d0ZBR1Z4dkl0dWF5UG9BYVotZjZzVldmU21icW9QSG1yeE8tMXA5YnU4QjZtUllSa0RhWDBrOVE0bWgxNUY4OS13ZzNzRllRYnFJbGt2SkhRVzVFRWdMeWQtdHF6UTVB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌"
+        }
+      ]
+    },
     {
       "id": "42406ab395ae",
       "title": "加州流感死亡升至393人 住院人數超越新冠",
       "published": "2026-12-12T21:44:10+00:00",
-      "summary": "加州流感死亡升至393人 住院人數超越新冠&nbsp;&nbsp;Singtaousa冬季呼吸道病毒升溫 英國中威爾斯醫院重啟口罩令&nbsp;&nbsp;蕃新聞假期前流感疫情升溫：喬州居民應注意哪些事項？&nbsp;&nbsp;大紀元紐約市單周流感病例增17% 兒童急診逾8%&nbsp;&nbsp;世界新聞網加州流感肆虐奪近200命 洛杉磯發布公衛警報&nbsp;&nbsp;商傳媒",
+      "summary": "加州流感死亡升至393人 住院人數超越新冠&nbsp;&nbsp;Singtaousa美加州流感疫情升溫！393人死亡、逾1.5萬人住院 醫師示警重症增加&nbsp;&nbsp;TVBS新聞新冠及流感病例增加 美國部分醫院恢復口罩令&nbsp;&nbsp;大紀元冬季呼吸道病毒升溫 英國中威爾斯醫院重啟口罩令&nbsp;&nbsp;https://www.yesmedia.com.tw/全美流感提早爆發！「非常高」地區一周倍增至8個&nbsp;&nbsp;Singtaousa",
       "sources": [
         {
           "name": "Singtaousa",
@@ -36,6 +175,25 @@
       "matched_keywords": []
     },
     {
+      "id": "7c62508c4ec6",
+      "title": "肺癌利器 組套式基因檢測 精準擬定治療方向",
+      "published": "2026-12-12T19:34:37+00:00",
+      "summary": "肺癌利器 組套式基因檢測 精準擬定治療方向&nbsp;&nbsp;中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fSzYzZVRDSXNfMTB1THpwWXl4bFNuUnRTdGh3V3d4NDBIQkRlNHdjeXR0SVJXazRKbTdvS19rRUxvUUotS1pXazJvNEZBNnNscUNrWXpCNDR5QjhLT0ZIU3VSUFcteXpZRHg5cmFn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌"
+        }
+      ]
+    },
+    {
       "id": "a33aa2978906",
       "title": "安省流感季節提早來襲　專家料或已達高峰",
       "published": "2026-12-12T18:38:21+00:00",
@@ -53,6 +211,19 @@
           "keyword": "流感"
         }
       ]
+    },
+    {
+      "id": "0c24a7ad1751",
+      "title": "犬貓驗出超級細菌抗藥性 最後一線抗生素面臨失效威脅",
+      "published": "2026-12-12T17:15:09+00:00",
+      "summary": "犬貓驗出超級細菌抗藥性 最後一線抗生素面臨失效威脅&nbsp;&nbsp;樂聯網",
+      "sources": [
+        {
+          "name": "樂聯網",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GTHYyOXVBcVhXa0sxcDF0Y1JvVEt5S3Z6eHQ1VnpmX20walpmN0tLaHEzT0lLM01kcTdDa2dNVUxDcnZncGEzVHFsdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "b37fecae5393",
@@ -81,79 +252,1920 @@
       "matched_keywords": []
     },
     {
-      "id": "f98f3fa769dc",
-      "title": "澳門與內地共研微創手術器械",
-      "published": "2026-12-12T12:41:23+00:00",
-      "summary": "澳門與內地共研微創手術器械&nbsp;&nbsp;TDM",
+      "id": "8c5bcd489030",
+      "title": "全身酸痛，7旬婦人經員榮神內科電腦斷層，查出肺癌已轉移到骨頭。（照片員榮提供）",
+      "published": "2026-12-12T15:36:04+00:00",
+      "summary": "全身酸痛，7旬婦人經員榮神內科電腦斷層，查出肺癌已轉移到骨頭。（照片員榮提供）&nbsp;&nbsp;台灣華報",
       "sources": [
         {
-          "name": "TDM",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOFI5cldFa25oY0o4Z1pfZ3N4NV9iVHFLU2ZzU1ViMFdsYmVJZmZxWDBXMzNxR0hSZXJXeUcwMWVLZUFDNl9ydklIQ2tmS0toZVdHaVQ3RVBKRXcwSDlsVFZNSXI1cEFGYWt1RkhzdFFnczJtVFN4UDhTMi1PTTNTcWhNZ053TG9uUjZEdGFkeXpFUQ?oc=5"
+          "name": "台灣華報",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50ODVtcjBwUUZ1WmthZVVEekF1NzRzLVB6OHkzczU1SkF4N054S0pHZWlOWHdjbm1GTHlHakZ3b0tvNnF1YjRMWTB3Sm1KV29oT2hoN2JhYXZQc1ZyVFhXRWs3WHNpXzZjSklwTEkyalFGZms0aWRmc21lR0pxdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌"
+        }
+      ]
+    },
+    {
+      "id": "0c468087df16",
+      "title": "兒科醫籲泛視神經脊髓炎健保給付降低復發門檻- 生活新聞 - PChome Online 新聞",
+      "published": "2026-12-12T13:23:26+00:00",
+      "summary": "兒科醫籲泛視神經脊髓炎健保給付降低復發門檻- 生活新聞&nbsp;&nbsp;PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlBtT014cF9GVm5mVnlCWC1qcHJRcXpKLTMyV28tWktQRzQ5UmdVRXh1WGRMM3ZhTmpyNFZWTHlvbTlrV2lSeHI4dGxTMGlDZk1zNVN4MUpxRnBrOGZ5ZTZTQWlRbVJObUJWMllhajIxVkhxb0Nyc2JPX2xMMWx3V2J3c0kwQWs5dW9N?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myelitis",
+          "keyword": "脊髓炎"
+        }
+      ]
+    },
+    {
+      "id": "c199afa3f956",
+      "title": "臉腫2個月只靠成藥！52歲男拖成口腔癌 下顎骨遭破壞且淋巴轉移 - LIFE 生活網",
+      "published": "2026-12-12T07:00:00+00:00",
+      "summary": "臉腫2個月只靠成藥！52歲男拖成口腔癌 下顎骨遭破壞且淋巴轉移&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPU2FFNG5hRTVXY1RwNW1xZEJLYU16X25sN00wMWhtQ0h6ZTRSM1BuUmc1bTExUjRaazllNVRTWTFVSmFucVhTMjIzQXcwV1kxNlRjLVFsZWJ0VmNTOVNVNDFtN3V1RDZxdW9OWEVQbzF2ek81d2hhbHB4QVdGOWlVUGhSTjFaaXNFZjVzbFh2MUNVNXE4UkdScE1GOWNHeHhEZHBQSTlPMnJseUtBa00zTThxUWZTZE01NnhQUkxwS2RFVmhsWXhEc1V1ZjQ3aVFtM1VBQk5Ga216ZkI4RzFfSGJtdXhHYUItbUNZME5QLVZtWUFkd21oeUtFeEJGdndHMzAtQ1VGVUhVYVFvSmVyNzFlY3phZ2V2S3NEY0Q4VmZ0V1p3eHZZYTdJQXRZRXdRQWoyb0RBOHZMMkpJbWlVUVdMQVo1NDUtcndXdVZycnExNDc4ZmNfdXlqZUVrMGppdUk3TXNYUDFxU1RMNUMwU3BBQkhtQzIwVWc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d834bb176656",
-      "title": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因 | 科技新報 - LINE TODAY",
-      "published": "2026-12-12T10:53:37+00:00",
-      "summary": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因 | 科技新報&nbsp;&nbsp;LINE TODAY",
+      "id": "093234d9ac09",
+      "title": "諾斯韋爾攜手富康 推廣肺癌篩檢 免費講座聚焦早期發現與治療新進展",
+      "published": "2026-12-12T05:59:00+00:00",
+      "summary": "諾斯韋爾攜手富康 推廣肺癌篩檢 免費講座聚焦早期發現與治療新進展&nbsp;&nbsp;世界新聞網",
       "sources": [
         {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RUo2aDhXeDVzTUJPOGdpUHNoUlJSeUd6U1BaUDl0dDhzc05JbTJfNUdkYTV3THB5dFJnS2ZWb05idWppdkx6Yjd2emZSa1lORXp6T3RB?oc=5"
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5obS01MHdMUHZOc05yYXBWS1JsaUFRVFo4ZThLUThyaXliM2JfMk1lTkczMnpHQmpENUxiUjczQnhNNVlmOW5wOUpVdTAtQnJKbkFhTncxUDFWeTVJcTFOVW4yXzMycVnSAWdBVV95cUxOaG0tNTB3TFB2TnNOcmFwVktSbGlBUVRaOGU4S1E4cml5YjNiXzJNZU5HMzJ6R0JqRDVMYlI3M0J4TTVZZjlucDlKVXUwLUJySm5BYU53MVAxVnk1SXExTlVuMl8zMnFZ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌"
+        }
+      ]
+    },
+    {
+      "id": "6c8b78bf749e",
+      "title": "癌後人生提前規劃！生育保存補助首年僅196例 醫：有需求者把握1時機",
+      "published": "2026-12-12T05:24:29+00:00",
+      "summary": "癌後人生提前規劃！生育保存補助首年僅196例 醫：有需求者把握1時機&nbsp;&nbsp;四季線上4gTV",
+      "sources": [
+        {
+          "name": "四季線上4gTV",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BSFpyVUdpM2NXbVNmWkJvMFVRb1ktOGgzQXNTdVdrZ2dkdFRoZzdTaU1XaTNZckRSMzE4S0xRd1IwMzlhdHNhMlYyRy1icVJTRHM1UTdJRQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "bb8a3fd95467",
-      "title": "8大「確定致癌」飲食習慣曝光！淡水魚這樣吃也上榜",
-      "published": "2026-12-12T10:19:00+00:00",
-      "summary": "8大「確定致癌」飲食習慣曝光！淡水魚這樣吃也上榜&nbsp;&nbsp;TVBS新聞",
+      "id": "4c3b2924586e",
+      "title": "一次復發重創未來！陳錫洲醫師籲罕病泛視神經脊髓炎重新思考給付制度",
+      "published": "2026-12-12T04:52:19+00:00",
+      "summary": "一次復發重創未來！陳錫洲醫師籲罕病泛視神經脊髓炎重新思考給付制度&nbsp;&nbsp;台灣好報",
       "sources": [
         {
-          "name": "TVBS新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QMlhsc2F1UWtWX2JrcENxWDU3OGtSYlBoOFBaRG1UZmRlRWxsTTJNOVVGMElobW5kRlAwMVE3TkFWWEg0cC1iRUZ5NmhkZDFw?oc=5"
+          "name": "台灣好報",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xX3EyTEtaVDFPQTRwYV9jWlhrRGRKeTFwc2JqR0haWEUzYUZCc0NRaFIzVlFpQ1V0eHRkSG4zNFg2SHdrWmkzMHVFeEhicGZ6bEln?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myelitis",
+          "keyword": "脊髓炎"
+        }
+      ]
+    },
+    {
+      "id": "5e0c397a9c0a",
+      "title": "一杯融化切達熱量近千卡 美醫師專欄揭起司健康隱憂",
+      "published": "2026-12-12T04:37:08+00:00",
+      "summary": "一杯融化切達熱量近千卡 美醫師專欄揭起司健康隱憂&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOUnFHZlNCcFNBajI1cUJubUkzNzNWYW4yYnRPRUh2MEl2NXlIUWhJNmFKb1NDRkFMbVlOclQ0YXFjNXNkUTJUOTZkUW5pdVJlcEh5Z0VSVjMwa2wxY3NUbk9haGlFdU1MV241dER4ZDI2YjlZUmYyUjluM0U2Q1g4bGJ6NDRFa1VfSEJtSTl4V0lsdGVEUzMtVFoxdlZhTlN5eW9ZSlFmQmVRZVdOUml6eGJLNC13OFVqcGJjTFdTZmxaVnVvbVFMU196VHd0WFczUF9Mb21PZVh4cDh1UmxvV1BTbVd5YlprM2pQS0ZfODlKRElFQ2Qzb0FuUW4wZHRacWdDNlhaa0tNMzNwYTJuTnM0T3lzNnE5NVF3MEc5NXg3UFY1M2E4RENyUF9fdw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "683bf7e38bad",
-      "title": "日飲果汁過量運動反傷身！腫瘤科醫生揭4大偽健康習慣增患癌風險",
-      "published": "2026-12-12T09:00:12+00:00",
-      "summary": "日飲果汁過量運動反傷身！腫瘤科醫生揭4大偽健康習慣增患癌風險&nbsp;&nbsp;香港01",
+      "id": "aec8ef7183a8",
+      "title": "澳洲人均醫療支出稱冠亞太 成人肥胖率卻突破三成",
+      "published": "2026-12-12T04:34:06+00:00",
+      "summary": "澳洲人均醫療支出稱冠亞太 成人肥胖率卻突破三成&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQM0g0T1Bub3U2a3Q4REdBZnBlM2JSakd3aDVVSkRTY1dSLTZYMDdpbHlmajRSRWQ4cl9FX0c3bzFYbVM5S2IteHpqbXluOWwtQlF6aHpGUDY4aThWeVVqeTI3MmJVOUFQaTlUZEZuMm4xV25iX096MTVDQ3JLYXNmVXdRZU8zMm9FQnVRYmtIZlFUUFFxUy1WRlY3c3JFTS03c09XSFNIRHBkVFNRdTRaeXZLS19UXzdwVS1UQUxycmVjX2pYNHRKdkdNVzdiaHN3dl9kSGxEa0RQYlhXZjFaVUhuejI4RHlmLVgyY0FNd2lkbWdub3RIZXlIV0h4b05FWDFyQmpBTmM1emZtaTh4dG4tblFrdHdVNHZnb01aYUVXUFpqbDB5cw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "adb76dc5f6c4",
+      "title": "谷歌AI眼底篩檢破百萬人次 十年研究走入診間",
+      "published": "2026-12-12T04:29:19+00:00",
+      "summary": "谷歌AI眼底篩檢破百萬人次 十年研究走入診間&nbsp;&nbsp;住展雜誌",
+      "sources": [
+        {
+          "name": "住展雜誌",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UT2pBS3k2T2JhZGYySFl6dXVTNklTTkZPZ0tLcXR3azFTamxqVXM3MHVxTzhPc0J6LTdDNVh1V2tQMUdvZEtLSDFTck1fa2FNT3kwTg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "272fd736db8a",
+      "title": "美國人工靜脈瓣膜人體試驗啟動 首例病患完成手術 - LIFE 生活網",
+      "published": "2026-12-12T04:23:28+00:00",
+      "summary": "美國人工靜脈瓣膜人體試驗啟動 首例病患完成手術&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQVFFvTEliZGNNcUFCZmRUcThmQ2tTUEtxZzZyaGhfektfZXlkZUlhVVJya0ZDd0VlV0RyOGRIUF81MlpqU1JBVno2VVhraE54WlpBbG9tYmRoNWJRcjIwemxiRFJJYnRqUjBZdjFtZUVfNDE0YVRTTmc0TE5xdWluajlHYm5MQU1Td0pjcjJpdXB4MHFqYnU3Tk9pV0ZxWkNVckFjb2tuc0R6TjEzVXQ5bkNDdXhuYzFkT2NyWTBOTGFRTGRpcTZOQXRTRGl6VWdRZnF2c0VGaGE1Z0NxdTNhdFRINFBLWnZwSlJzN19UdTJwdFRoVHNxVU1yOE9Za2ZhQ1lZckM1RHAzR0U1dHYwLUthZWdSN3dHVGZNNHdZSnJ6V0tjZHBGb0czTUpTalJyMUJnT2lkVFI2RDJxdndpY21fNTh4WC1kVmU4SU9xaVY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f9e4270d00b7",
+      "title": "日本最新醫學研究示警 半數大腸癌恐源自腸道細菌毒素",
+      "published": "2026-12-12T03:26:47+00:00",
+      "summary": "日本最新醫學研究示警 半數大腸癌恐源自腸道細菌毒素&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTRiME1NZXVkdlhNR0kxSGY2WEt1U180VGktT0VvV3RlQ09Fa0N1N1lBb3hUZU5RcUIzUGpBelBjdkg0UzhCdHdscEZTNHRwM3lBbzh5Skx1clRGSVpIOGRmT1BwZkNRY1FkWUtmWXd0ZlZiRm1OWDk5UENDd3JzZW5Wb3F5WTJQcXRLLUMyOXZISmVwaUh4SzF0eldYTDVVclRsRF9wZl9KUS1SLUpCNERWeTZhZzNLekhzZmc1UmtsTkJ3V2M3dEpZZEVpWW1OX05vR09rclBzenRNM2xDWTlBMzVFMDdfWHlCUV9YYV9CNHlJdjBmQkplZTVObDBfY2dwRUgwb2xVMWpsM2JqSkdzVERrMTVILVpjZjdxeWlPLXJET2sxd1p0M2JxcHZtejVn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸癌"
+        }
+      ]
+    },
+    {
+      "id": "bdf920d66d23",
+      "title": "聖誕送好禮！健康幣加碼抽2萬1,000份大禮包 新會員把握12月23日前完成註冊綁定",
+      "published": "2026-12-12T03:09:00+00:00",
+      "summary": "聖誕好康再加碼，健康大禮包等你拿！衛生福利部國民健康署繼10月至11月「健康幣週週抽」及12月7日年終Apple Watch抽獎活動後，再度推出「健康幣聖誕大禮包」抽獎活動，攜手7-ELEVEN及全家便利商店合作，準備2萬1,000份、每份價值約200元的健康大禮包，涵蓋健康餐盒、嫩雞胸肉、無糖茶飲等，並於12月24日抽出幸運得主！只要在12月1日至23日期間，完成Health GO App註冊綁定，即可取得抽獎資格，免消費、免集點，也不必累積健康幣就能參加抽獎。邀請還沒加入健康幣綁定的民眾，把握聖誕節前的好康機會，顧健康、賺健康幣，把健康好禮帶回家！ 健康幣好康一波接一波 聖誕再加碼送2萬1",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88752-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "55be3a4b9ac5",
+      "title": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因 - TechNews 科技新報",
+      "published": "2026-12-12T02:31:57+00:00",
+      "summary": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因&nbsp;&nbsp;TechNews 科技新報",
+      "sources": [
+        {
+          "name": "TechNews 科技新報",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZElOMm9ma0FZZzNfWnRTdWNscExBRmhtb2ZhMmdNNXVyeEdJM01LcGx6RllpRGk5a1hHdDkxbklBRVkwcjBPdDBSS1lsYUxpejFHVVZXVUlEVUswTFl5WG1JZzRLbG51cGoyT3hiWGNIU0VETlVmYkRFT2VPU3BKSlVWeFdONWpkTzNpZXdHaWlaWUVhVWQwSkZn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c2250edae848",
+      "title": "衛福部修正《醫療機構設置標準》 三班護病比正式入法公告",
+      "published": "2026-12-12T02:16:00+00:00",
+      "summary": "為了提升護理人員執業環境及維護醫療品質，政府推動「護理人力政策整備12項策略」，包含透過夜班護理人員直接獎勵、三班護病比達標醫院獎勵等政策引導及資源投入，鼓勵醫院充實護理人力，以逐步推進落實「三班護病比」。衛生福利部12月11日發布修正《醫療機構設置標準》第12條之1及第23條，正式將三班護病比納入法規，提供更明確且制度化的保障，更象徵我國護理人力政策邁入重要新里程碑。 衛生福利部11日發布修正《醫療機構設置標準》第12條之1及第23條，將113年3月1日起實施的各層級醫院急性一般病床三班護病比標準正式納入法規，包含醫學中心為白班1:6、小夜1:9、大夜1:11；區域醫院為白班1:7、小夜1:",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88751-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "113fa079bff1",
+      "title": "選對麵包不一定變胖！澳研究：「高碳水混合飲食」細胞年齡年輕3.5歲",
+      "published": "2026-12-12T01:51:59+00:00",
+      "summary": "選對麵包不一定變胖！澳研究：「高碳水混合飲食」細胞年齡年輕3.5歲&nbsp;&nbsp;元氣網",
+      "sources": [
+        {
+          "name": "元氣網",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRWM0OFY1T0VsT0M3aUR4MmtQTnc0X09wd0hFRmNMVTd3TlNwM24wbWVDRzRLSHRtWGZQeDdnM1JudC1wM1o5UzdYYlR6LVduNjdaTHJURjNza2RZc0k3aDZUbzQ1N2ZFUHFhQnVWN01JeWVjOVFrVDNSd0RpeG9BUnhB0gFiQVVfeXFMTkdONm83SWl6c0VyVXU1S3lFYk1kUXZrOEFQc2VyWm84TDR2T3JhWHNnT0RMb04xNUR5TmhxOENjR2JmTnZRUEpIbTd1dkRaUjlRWUd0RW8wR0FfQTVrbUdiVmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d9616b015907",
+      "title": "美大學獲310萬美元補助 攜手原住民部落推居家癌症篩檢",
+      "published": "2026-12-12T01:42:45+00:00",
+      "summary": "美大學獲310萬美元補助 攜手原住民部落推居家癌症篩檢&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNeDhTNy1iRDF0eDBwaDlReHduZEx3R21jRW9HWEZUcWRVYm9rUVBJXzc5R2NtbG0yX1BFX1YyTEtIWWVvMjFPMzZLOUQxSEx2RFJvRDZtZVM0S2p5RnB5VkdQUERIWTBWY0dlUm9oZnNXajB6U1Rvcjc0OE9tWGpHaGE1TGd4Q3A1WEJydXlpeFdoR3htM0tFb2Y3OWFtcHNnVkpCOXlCMWJHYW9Tcnhlc1VJbmRMX2t5OWkwa3h2OXk2cGMxcmdCelBhN0k1ZnlNbXJCYkExeHJZXzRMSEREYjAwalBqamNDVkRTdzV0RHAzamxWUWV2NWozZ200V2NHbHp0S1NGaWdxeDhiTFVaOC1xM19ScDdtQkd6SnJ3ck4ycWhqYmlxZFFWZ0ozMmQ2dG4w?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        }
+      ]
+    },
+    {
+      "id": "e0f9319fe23a",
+      "title": "醣類 既必需也帶來危害",
+      "published": "2026-12-12T01:21:54+00:00",
+      "summary": "醣類 既必需也帶來危害&nbsp;&nbsp;人間福報電子報",
+      "sources": [
+        {
+          "name": "人間福報電子報",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TTmRTQk02aWozdmt4TVkwWlRRVDVYNEplWnFRNm1DOUdoOGh5TnF0cGhWUFRUbzR4UExtQlpEbm9JUVRUc202bjVRczBtT1ZuRGFqV0ZpVWtrUlhsU2lEdUdpV3pOUzQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e1a4b966cc78",
+      "title": "天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成",
+      "published": "2026-12-12T00:17:12+00:00",
+      "summary": "天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成&nbsp;&nbsp;商傳媒前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular",
+          "keyword": "心血管"
+        },
+        {
+          "type": "indication",
+          "name": "高血壓",
+          "keyword": "高血壓"
+        }
+      ]
+    },
+    {
+      "id": "e0c32ba52b62",
+      "title": "加彭首都爆發麻疹疫情累計3死 疫苗覆蓋率僅56%恐加速擴散",
+      "published": "2026-12-11T22:52:57+00:00",
+      "summary": "加彭首都爆發麻疹疫情累計3死 疫苗覆蓋率僅56%恐加速擴散&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOZ1JsVElGZ0RnZm9xVkF6czZTTWQxbURpN2VWV2lSTVE3dUY1NG9YTUxmRnFmUDE0RmxIZ0d0YkZwUGxCemJEc0FvV1M0RGtTdlZoWlpsWnd5ZGo3Qk5qQTJ3ZXI3R3drLVFpSlVJcS0tZElyTFFrd3BDVl90bFkza01fUHplbHZuVmhCOS0yOVhiNVp6b3dZN1VYWWxMWHo0UjRtVVBXY0phM21raEU5ZlM3MHQyODFCeVFEMFczWW1MQlJENkpmZHNzMi1CR2xBaTdiWmZIUG81WTR3aFVTVVBrQUpPMlgtVDVGUW9WX0p6T3FUY2x4SERVTi1yUUhoWEpWVWJ3Rjd2VUgtWXR3NnhkWXVJa2NncDZWd1RwZ2M2QVhTWFA1NXpMLU5zTFoxZ3V1RVZleE1udw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0f1cf313eb07",
+      "title": "英國核准新型肺癌標靶藥 初治患者腫瘤縮小率達九成 - LIFE 生活網",
+      "published": "2026-12-11T22:41:08+00:00",
+      "summary": "英國核准新型肺癌標靶藥 初治患者腫瘤縮小率達九成&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "腫瘤"
+        },
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌"
+        }
+      ]
+    },
+    {
+      "id": "d3e8c52278e9",
+      "title": "7旬婦全身痠痛半年 頸椎斷層驚見「肺癌骨轉移」",
+      "published": "2026-12-11T21:30:00+00:00",
+      "summary": "7旬婦全身痠痛半年 頸椎斷層驚見「肺癌骨轉移」&nbsp;&nbsp;自由健康網",
+      "sources": [
+        {
+          "name": "自由健康網",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cXl1cDRuRFZ3bTIwYU9SaTFubERxV0x5TmhPbk9OaHZ1c1kxVWRXQ2JicW8xZjdQV05kVzJ0VXJiWjhlUWJoVXFiNHN6amZscEE3ZEw2dVJ3NlU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌"
+        }
+      ]
+    },
+    {
+      "id": "814e09599109",
+      "title": "近半男性生殖器驗出HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好- 健康新聞 - PChome Online 新聞",
+      "published": "2026-12-11T21:05:00+00:00",
+      "summary": "近半男性生殖器驗出HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好- 健康新聞&nbsp;&nbsp;PChome Online 新聞近半男性生殖器驗出 HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好&nbsp;&nbsp;Yahoo新聞子宮頸癌能有效預防！醫：有3次機會越早做越好&nbsp;&nbsp;造咖不只是女性的事！一半男性都有HPV 醫：增口咽癌風險&nbsp;&nbsp;TVBS新聞日本專家籲不分性別公費打HPV疫苗 防範男性口咽癌&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmxHRTQ4TjB5bzNqczRDMG5aVW1rU3p2czVQSFl6RzRxb3JLVmJfUDh5NmxVbFl1bVZUeDVnWThLLU9zdzRLdnVCYm8wVU85UDRTbTdrR29lYV9WbkN0b05sVENlX1hPbDU4Z19QQ3ZCZTNoRzhiOE5fQU5DX2d5YW9tVzdXX0VSUHhJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "子宮頸癌",
+          "keyword": "子宮頸癌"
+        }
+      ]
+    },
+    {
+      "id": "34ba732eaef4",
+      "title": "熱門股－北極星 避險資金進駐",
+      "published": "2026-12-11T20:10:00+00:00",
+      "summary": "熱門股－北極星 避險資金進駐&nbsp;&nbsp;中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LUlFHTUJvc1Vid0pHb1JGOFdqMjZNSnIxWm1UbUg0WFVoS2ZvMC1wa3lRc2UxemdfZVVxWWhWR2xGbnltRGttekhqcjh2TmZZOFh6Y3c0NGtUSVVKTmdMbW5JNUNOa05YbDFB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f861ae719410",
+      "title": "哥倫比亞大學醫師格里芬談PIT STOP試驗：到院前敗血癥抗生素雖降低培養陽性率，卻未改善死亡率 - BigGo 財經",
+      "published": "2026-12-11T19:08:00+00:00",
+      "summary": "哥倫比亞大學醫師格里芬談PIT STOP試驗：到院前敗血癥抗生素雖降低培養陽性率，卻未改善死亡率&nbsp;&nbsp;BigGo 財經",
+      "sources": [
+        {
+          "name": "BigGo 財經",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2RVVfR0JoOWJFeFFwZENPUklMLTRPcUxOaG5JSGk1ZFNEdjJYMnFXcWNpTWVUOFhQNTByWnBoRXlGUkpZUmNKX21kQllpZ1M3XzYxMXpGaElXMHVIOHBj?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d626288c8607",
+      "title": "從幾分鐘到數年 運動如何改變你的大腦",
+      "published": "2026-12-11T19:00:00+00:00",
+      "summary": "從幾分鐘到數年 運動如何改變你的大腦&nbsp;&nbsp;大紀元運動強度影響大腦健康 研究：乳酸活化特殊神經&nbsp;&nbsp;自由健康網運動有助對抗阿茲海默症？研究揭新線索&nbsp;&nbsp;大紀元時報香港研究揭示運動有益健康的潛在機制- 健康&nbsp;&nbsp;香港文匯報",
+      "sources": [
+        {
+          "name": "大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nNXhwYThLZFQ3elRZSkoyNkhYVFRueTBPZk1CVEhOcS1UaWlhT25WN1I5QmY0clVpWWlWa01CRDZUSklBbkRBaHJmU1Qya1dNSEQ3djNqWFBhMDE3Ry1mM9IBZkFVX3lxTFBBTUJaNDY4WnNVNmIwYW5uTGNBUFQ0TzBPZVprSm1uSnhjdHBGWjE3UjlXUzZHNW1tRFBTVGo3TTdVN1RLR3lSd2dLZ21TX1JMZG1SZUZSQTFUSURqdEZLYUI4d3ZfQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "54a71cca75a6",
+      "title": "Cytokinetics Inc股價觸及52週低點50.24美元 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "published": "2026-12-11T16:19:51+00:00",
+      "summary": "Cytokinetics Inc股價觸及52週低點50.24美元 作者 Investing.com&nbsp;&nbsp;Investing.com 香港 - 股市報價& 財經新聞",
+      "sources": [
+        {
+          "name": "Investing.com 香港 - 股市報價& 財經新聞",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tcUdVVVVwSHVJbV8ycTg0WE82cU12OURzVnFGMU9MQUZoQ01PeFJwSy1QdDZIaTBzWXlxZjdLaWFnRE4yY1FFOWdhQm9CZ2VmQlVudmhxWUE5WEtVNmxqWlVnQkJJSFUzVHhZVE5VdnA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ec710ff07b23",
+      "title": "健康日曆｜用最寬的心，裝最多的福",
+      "published": "2026-12-11T16:12:00+00:00",
+      "summary": "用最寬的心，裝最多的福。願日子安靜，抬頭皆是溫柔，望可望之事，待可待之人。 走到歲末年終，我們常忙著盤點這一年還缺了什麼，卻忘了心若塞滿了計較與遺憾，好運反而進不來。其實，成熟後最棒的 減法智慧 ，就藏在這三個境界裡： 把心放寬、不為瑣事 情緒內耗 ，才有空間裝下 福氣 ； 「望可望之事」，是懂得放下強求，把力氣留給真正能掌握的目標； 「待可待之人」，則是不再委屈討好所有人，只把時間留給值得珍惜的親友。 當我們學會為生活做減法，日子自然就安靜了，抬頭所見也都是溫柔。",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390119"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4dd5fe4016be",
+      "title": "逼癌細胞多吃糖就能殺死它？德州大學的小鼠與細胞實驗",
+      "published": "2026-12-11T16:09:01+00:00",
+      "summary": "逼癌細胞多吃糖就能殺死它？德州大學的小鼠與細胞實驗&nbsp;&nbsp;明日科學",
+      "sources": [
+        {
+          "name": "明日科學",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xc2FESW54VFluNzc5RVJ5ZkNEVUUzdF9kelBDMFB5NEh0di03Zl9lVTlpTVBWQlRNS3hVaENmU2R1bkZTWF9XeERjbFdoVlA0VHpfcF9zcEZ3a041RFRr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "db5123830bb6",
+      "title": "7種「天然」降血糖食材一次看！怎麼吃最穩糖、食用禁忌全整理",
+      "published": "2026-12-11T10:21:00+00:00",
+      "summary": "本文重點整理 沒有食物能直接取代藥物 ：日常所稱的「降血糖食物」，核心作用是透過高膳食纖維、植化素延緩糖分吸收、幫助 穩定餐後血糖 。 人體實證較明確的 4 種食材 ： 秋葵、苦瓜、海帶（褐藻）、洋蔥 已有國際人體臨床試驗或統合分析支持其輔助穩糖效益。 山藥是澱粉，要取代白飯 ：山藥屬於全穀雜糧類，吃山藥時應減少白飯份量，切勿當作一般蔬菜配飯吃。 特定族群須留意禁忌 ：腎結石體質者秋葵勿過量、甲狀腺亢進者海帶須限碘、服藥中的糖友吃苦瓜萃取物須防低血糖。 現代人飲食精緻、外食比例高，若缺乏運動，血糖容易大幅波動，長期下來便可能增加糖尿病風險。除了規律作息與醫療追蹤，在日常三餐中挑對原型食材，能幫",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/8468"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "甲狀腺亢進"
+        },
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "腎結石"
+        }
+      ]
+    },
+    {
+      "id": "26fa4b80fbe7",
+      "title": "近半男性生殖器驗出 HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好",
+      "published": "2026-12-11T09:05:00+00:00",
+      "summary": "人類乳突病毒（HPV）感染初期多半無聲無息。美國一項全國性調查就曾發現，18 至 59 歲男性中，平均每 2 人就有 1 人測得 HPV。但因為男性常毫無症狀，連預防都不願多談，反而損傷另一半健康！ 許多女性常有經驗，在打完 HPV 疫苗後，卻仍一次次收到 HPV 陽性報告，焦慮下一次檢查會不會發現癌前病變時，另一半卻常無感，甚至表現出不耐煩。專家建議，這時，另一半最該問的一句話是：「我能做些什麼？」 高致癌 HPV 持續陽性，最怕子宮頸癌前病變 璟馨婦幼醫院婦產科主治醫師陳冠廷指出，過去感染的 HPV 可能在多年後再次被檢出，單憑一張陽性報告，很難追溯何時感染、由誰傳給誰。真正需要密切追蹤的",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390396"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "子宮頸癌",
+          "keyword": "子宮頸癌"
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "焦慮"
+        },
+        {
+          "type": "indication",
+          "name": "pre-malignant neoplasm",
+          "keyword": "癌前病變"
+        }
+      ]
+    },
+    {
+      "id": "a2b889d62335",
+      "title": "睡不好可能是缺維生素D？研究發現：維生素D濃度高的人，每晚多睡近20分鐘",
+      "published": "2026-12-11T08:54:26+00:00",
+      "summary": "睡不好可能是缺維生素D？研究發現：維生素D濃度高的人，每晚多睡近20分鐘&nbsp;&nbsp;Cosmopolitan",
+      "sources": [
+        {
+          "name": "Cosmopolitan",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkpFb01XN2lPVGg3UHFEX1lSRzNjRUtZbW1yYnpmc3l2SS1NYnZfTlFrOTRvb250LW5WSXhLT2lhMnlVSFlpcW9sMkd2V2J0Z29ZeWg4MmdBXzMwRlZrUVllenM5a0wwOWdBQ1NLNVBMTExqbU94aEk1SUlLeEtyRFlzTmJ4WVdGZGlr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2a8e79d37bac",
+      "title": "別只認識橄欖油！營養師揭「苦茶油」的 5 大營養亮點",
+      "published": "2026-12-11T08:10:37+00:00",
+      "summary": "談到健康油品，不少人會想到地中海飲食中的橄欖油，其實台灣傳統飲食中也有好油——苦茶油。兩者同樣富含單元不飽和脂肪酸，卻有著不同的飲食文化背景。 橄欖油廣泛融入地中海居民的日常餐食，為料理增添風味與營養；苦茶油關鍵在「食補」，承載滋補養生的飲食智慧，尤其在傳統照顧消化道的飲食中扮演重要角色。 油脂是人體所需三大營養素之一，除了提供能量，也有助於維生素 A、D、E、K 等脂溶性維生素的吸收。比起一味追求少油，更重要的是選對油脂種類、掌握適當攝取量。 營養師林俐岑指出，苦茶油除了富含 Omega-9 單元不飽和脂肪酸，還有山茶苷、植物茶多酚、角鯊烯、維生素 E，以及植物固醇等天然微量元素，也值得進一",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390386"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "72d449d263e7",
+      "title": "XR 醫療是什麼？VR、AR、MR 差別與用途：復健、手術規劃、護理訓練一次看",
+      "published": "2026-12-11T06:32:24+00:00",
+      "summary": "XR 醫療是什麼？VR、AR、MR 差別與用途：復健、手術規劃、護理訓練一次看&nbsp;&nbsp;明日科學",
+      "sources": [
+        {
+          "name": "明日科學",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmlzNnZzRjJoNG9oWU41QWQzYmlVTTVsSHNvekRJVm9JWUx2cl9FOFVGRE5ueWVSeVlMUHNzWlBtOHBiRUhrZkhXb0JWRW9CNWtJT090LUdrVXRpUGdUYktzT3VnaDIwT2w4ZFc0SG5Bb0R1QmU3TWl6VEVoVEg3YkZrRFU2aHhv?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "06ebdb683ef0",
+      "title": "長輩老是拉肚子別當老化！營養師揪5大隱形原因，這種便祕更要小心 - TVBS 健康2.0",
+      "published": "2026-12-11T05:32:57+00:00",
+      "summary": "長輩老是拉肚子別當老化！營養師揪5大隱形原因，這種便祕更要小心&nbsp;&nbsp;TVBS 健康2.0",
+      "sources": [
+        {
+          "name": "TVBS 健康2.0",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54bHBYWVJoU2xmRkFMejVQUmJFdHltU0Z6enVCNnhzNUhpM01JSHlWYkJSS2xTcEtDdlFYZ2FCaU9wQVF0bTFHTllfVk5IVDlVdlUw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cc53abe0b89e",
+      "title": "看到標榜低卡會更容易餓？看懂耶魯大學奶昔實驗，原來心態會直接改寫飢餓感",
+      "published": "2026-12-11T04:22:35+00:00",
+      "summary": "看到標榜低卡會更容易餓？看懂耶魯大學奶昔實驗，原來心態會直接改寫飢餓感&nbsp;&nbsp;Popbee",
+      "sources": [
+        {
+          "name": "Popbee",
+          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOTXNucjFDYUMyRzdpUDdpXzJpQ1ZrNk9WWF8wZ01DelZYS0JsSDV0WjA3YVpOVG1jaV9GNTlGMkF4TlBtNFdlS09KemJNYmNwVWsxQzlxTkFFTEFIc252cWEzdHBVczBYVXFESlVBX2tKSlh5YUNwaFRzUDNlMUctTV9KTGNvX0RtOGd1N1FwQkZTbk9EYlNwR0pxRUlQTmx1WUFPMFZsQ0hQRnFLc184ZUh3Rm9fV2htUEplaTFGQmNkRmJEaUc2NlpVaUQ5ZW50Mm9yc1FOYmRmZlNuSkI4VlV3dUhQODRRWkJuWmg0ejUyTE5tdF9CQVJhRW1jSVJpSjFiQ1ZFTU0ySEQyTmZ3SGExakYzVHpWWTlSWkY0ZHJZTjF4UnNMVjdxUFFRNkFyVzQtY2toUGhPQmI1SU91Z21lTXIxZmlGTEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2e741101ab21",
+      "title": "day 3早上泡湯晚上夜景之旅",
+      "published": "2026-12-11T04:01:10+00:00",
+      "summary": "day 3早上泡湯晚上夜景之旅&nbsp;&nbsp;Mobile01",
+      "sources": [
+        {
+          "name": "Mobile01",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2VHZXT2dRU0w5WTFRREhwd0lLelRPU1VJa2pycGk5VGV2UnhjUUVZZ2FoTU43dzBpNWtEZnZFYTdfTlRqQXEzMzhJTTZIYU9NamtBODVDeDJNWHlaZVZqMFZ4WUY0cGs?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3584a6c982c9",
+      "title": "4成求助者是家人！ 借鏡國際建構「臺灣酒癮防治模式」",
+      "published": "2026-12-11T04:00:00+00:00",
+      "summary": "問題性飲酒影響個人健康，也可能衝擊家庭關係及生活功能。衛生福利部委託馬偕紀念醫院設置「台灣戒酒暨酒癮防治中心」，從114年1月至115年11月累計服務2,147人，43%為飲酒者家屬，顯示家人在酒癮防治過程的重要性；今（11日）進一步舉行國際研討會邀集國外專家進行專題演講，並討論國際實證到在地實踐，建構臺灣酒癮防治服務模式。 衛福部表示，酒癮防治需整合早期辨識、治療轉介、家庭參與及跨網絡合作，建立持續且完整的服務體系，協助有需要的民眾及家屬獲得適切支持。 連結個案需求與家庭參與 串聯國際經驗精進服務 今（11日）舉行的「2026酒精使用障礙防治國際研討會暨115年度深耕計畫成果發表會」，美國C",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88736-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "adaede3d7a29",
+      "title": "4770 上品 - 膳食纖維一天吃多少？國健署建議25克＋AI排「高纖三餐」菜單 - 股市爆料同學會",
+      "published": "2026-12-11T03:38:09+00:00",
+      "summary": "4770 上品 - 膳食纖維一天吃多少？國健署建議25克＋AI排「高纖三餐」菜單 - 股市爆料同學會&nbsp;&nbsp;CMoney青壯年每天吃足5份蔬果不到1成！成人腰圍過大逾5成&nbsp;&nbsp;Yahoo新聞台男逾6成過重或肥胖！台女逾8成竟缺1營養 國健署最新營養健康調查曝&nbsp;&nbsp;三立新聞最新國民營養健康調查出爐！肥胖、三高創30年新高，台灣人最缺哪些營養？&nbsp;&nbsp;康健雜誌膳食纖維一天吃多少？國健署建議25克＋AI排「高纖三餐」菜單&nbsp;&nbsp;TEEPR 亮新聞",
+      "sources": [
+        {
+          "name": "CMoney",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QZnpHMmxTNkwzUlMxYmhyQk02YkRjWlIxSnlKT0dnOTJZSXBtMVJ4NkxtaDFwblNuNTdnNFJqSXFpeHdiZzZSMFZkZ1ZBQ1E5dE1VYTFXTW0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c39110960508",
+      "title": "七旬婦「幾個小症狀」就醫 沒胸痛竟診斷出心肌梗塞",
+      "published": "2026-12-11T02:25:38+00:00",
+      "summary": "七旬婦「幾個小症狀」就醫 沒胸痛竟診斷出心肌梗塞&nbsp;&nbsp;世界新聞網",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心肌梗塞"
+        }
+      ]
+    },
+    {
+      "id": "8039761e4e31",
+      "title": "照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問",
+      "published": "2026-12-11T00:00:00+00:00",
+      "summary": "照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問&nbsp;&nbsp;自由評論網RSV無特效藥 醫揭重症警訊！專家詳解RSV是什麼、常見症狀與影響&nbsp;&nbsp;理財周刊RSV全年流行！慢性病患慎防急性惡化 研究揭近2成住院患者發生心臟事件&nbsp;&nbsp;康健雜誌糖友感染 RSV 恐影響血糖控制！醫提醒留意住院風險&nbsp;&nbsp;優活健康網全球首個固定劑量長效RSV 單抗落地浙江專家呼籲儘早為嬰兒建立保護｜長橋證券&nbsp;&nbsp;Longbridge",
+      "sources": [
+        {
+          "name": "自由評論網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒"
+        }
+      ]
+    },
+    {
+      "id": "f3a18f958e48",
+      "title": "青山醫院推VR社交認知訓練 助精神病患者「讀心」",
+      "published": "2026-12-10T23:59:33+00:00",
+      "summary": "青山醫院推VR社交認知訓練 助精神病患者「讀心」&nbsp;&nbsp;東方新地",
+      "sources": [
+        {
+          "name": "東方新地",
+          "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNWUh5MkN5UGJ1LVh1Y3ZwNDhFUXltelN4X2t6SUEtWl9taXM1RmItc3NIczc3bUJROWJnRXJsYk5zZmRHc0lfMUNiQUJIWkNTbE44X1Eza19CNnFsODRwSXZ1UFpqU3hnUXpTb25wRG84NkpSVUNseFg4U2o0TGlWZmlERXItWGFfRVFiVGJObjEtUGxGeThvNGMzSzZodF9FeGhZRkZXeWZIanN3b0tFYTg5NmxGS0w5VWFLN3M5enNZTVRBMklEeG9Fc0J1Si1NXzg1dWVlNGZuNVZYcE5QcDJmanNKZnlnYzZ6bEJEMV83WkhRRklHZV9FRW9YejBsak5OdE9LQnc0NUJIbVVxdEZTOXdqdnJONlFTNFU4WmE2YURaaGQzS2ZjZ0VHMlJFNHJHQ0pQNk1lV1hRMWwyQ1c0NFJXZWozYl81YVNLZ1h6RDRaX0lDbjVYWHhtZkhSSENBYkVNOUVxSHdJbm9wNkhXTUtrMnZ6OGJyNDROcHYwMVJkbmpua21fNzR5Q0dtYUsyU2FYWU1UcFZYM2RTNVpNaXZoUmV4VzRMTnB5YTdYQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1f5890a84b5d",
+      "title": "腹瀉一周揭晚期大腸癌 40歲女直腸現8厘米腫瘤 醫揭5大早期症狀",
+      "published": "2026-12-10T23:20:31+00:00",
+      "summary": "腹瀉一周揭晚期大腸癌 40歲女直腸現8厘米腫瘤 醫揭5大早期症狀&nbsp;&nbsp;香港01",
       "sources": [
         {
           "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxNVHlTeUd6eEM2YzR3Vk56NXcyZEtIdmRMUXFFQVRteHJuemowQkk5VXlJS3BFWDd6enFkUm1iQ3c4MFkxMEFfMkxlZ2VpR01Gd2pIWDFTQUFraE1EbWRJbVNfbGpOYTVQRFRkTkdCeHluRDhTRklCVjlBX0M0YUl5RDU3dUdwUnl5Zll0RTgwT3ZWT3JNeVZ5N1ZNWHh6QUNIdk5FOWg3VE1aUnpPZHJtRkRGdGduTWJlanpkeUdpcV9DLTJjZml2Y1A3TFhWdWVRQ21SODVnQk9oLUNRVWpHX2g1dGEya3RLOHpvZmZaWDkyeE1CMkUtWFE1U3BBM2hVSk14ZVpPQnVpMWVPMGFZczFzVkltZ3BaODUxWGRUbUJ1bVotRHRaR0g0N1FFM0p1OUR5eXZSWWM0UlZKMzRqNlEyNzN5OVl3S3VfQWY2WkdHZmlVTUVrTXBFeEt5R1Y3dzQ1VkxwNDhobGw1aTlGQWszbnR1bkl1eXNOR1NtaE5wd2ZkclQ4LVJlSFJKd0c2SkpUMk1wV2FyUVMxS2xVanNJNHh4N3kzVTJhRW1vUjY?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQd1J1ejVfbDZ1OTE1OE1JdFc4TVRxbzhiRzA0bmRRMWFYNWVSODdxZHdBTUlhRUoyeERhR0JwNGVjRy1yQnZvamp5VENjQ3lhNEhjaHNrQjhuWGl5SXZ4ZlZKdWZkLTREN0Z1MzN5b0RCN2N3QmdtVHp0RHVYZGZmVGx6S0dEMkZDTWhVNlJCWXRXeURjbnpkVmdpRHdSMTUzV0Z6VVVFNFZLVW9uTDU1c1Jna3RwU3dJMHRIc0xqaHZXbkVtZ044TncxemJETzBZcmtFcEljSGlKUEtSaWdEbks0SUVpc0pBVmJ4bzktRkt6ektpWV9PazF0SVJIUzJEenNCcDFQeWtlMlRST29yYldfQXhMUl9OQzR4clBZXzFDMDZBRTJpS3dKa09JX1d2eUd4VjlHcWpJSEJQckhTV2ZpMG5WcGw4MGV5UHNyVlMtU0xRNERyYm1vQlNtaWpISjlhTkJMRHNVa2I0cEJ1a1BENTBISkRjSXBRMzY2TDdjT21qajBqV01XVXVxTFV3Y2pQWWFST0NXZGNIWmY4Um5LSQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "腫瘤"
+        },
+        {
+          "type": "indication",
+          "name": "colonic neoplasm",
+          "keyword": "大腸癌"
+        },
+        {
+          "type": "indication",
+          "name": "腹瀉",
+          "keyword": "腹瀉"
+        }
+      ]
+    },
+    {
+      "id": "630861b51027",
+      "title": "健康日曆｜物來順應，事過心空（國際山岳日）",
+      "published": "2026-12-10T16:11:00+00:00",
+      "summary": "把事扛在心上 ：明明已經下班、事情也告一段落，腦中卻還在反覆重播白天的對話，越想越心累。 把事處理完就放下 ：事情來了就專心應對，處理完就果斷關機，不讓過去的情緒佔據此刻的平靜。 古人說「 物來順應 ， 事過心空 」，其實就是最輕盈的生活智慧。今天剛好是週五，也是聯合國的 國際山岳日 ，看著高山與流水的開闊，我們也該替心裡清出空間。 下班前，不妨給自己一個簡單的 心理關機儀式 ：把還沒做完的事寫在紙上、闔上筆記本，深呼吸三次，告訴自己「今天已經夠努力了」。把心清空，週末才能真正好好休息。",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390116"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "26347be0e013",
-      "title": "臉腫2個月只靠成藥！52歲男拖成口腔癌 下顎骨遭破壞且淋巴轉移",
-      "published": "2026-12-12T07:00:00+00:00",
-      "summary": "臉腫2個月只靠成藥！52歲男拖成口腔癌 下顎骨遭破壞且淋巴轉移&nbsp;&nbsp;健康醫療網",
+      "id": "5a214f3422de",
+      "title": "蕭淑慎親揭「為何現在才提離婚」鐵了心出走 放不下家中",
+      "published": "2026-12-10T15:34:59+00:00",
+      "summary": "蕭淑慎親揭「為何現在才提離婚」鐵了心出走 放不下家中&nbsp;&nbsp;世界新聞網",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yWURLQlUzR1pHdi00c3pmTm5ESWdrTTdkQWMwOWNxdFozY3lXUDhTbTNWTkptVnRRWl9OUGk4Ti1ZMjdvc21sSG1wZVAxbnlsVXkwTWZoQlRZeTZ6cW9SQjNn0gFnQVVfeXFMTmVwQmk1cnU2U1UtOTVVcXV0NnR3OHc4SUFVX1IxeDVPb280aWdxUVJYN05JRWRKYy0yZXZXTWUtNi1XNUtldUpPMWEyNmF4YXlxQWFuWEFfX2JtYy1uSFlxUi1YTWkyMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "69180a64d558",
+      "title": "發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症",
+      "published": "2026-12-10T13:00:00+00:00",
+      "summary": "發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症&nbsp;&nbsp;Yahoo新聞抵禦流感盡早接種季節性流感疫苗減整體感染風險40%以上&nbsp;&nbsp;明報健康網慢性病、癌友更要打流感疫苗！醫指益處及影響，各族群疫苗打法一次看&nbsp;&nbsp;蕃新聞流感疫苗哪裡打？公費資格一次看＋AI做「全家接種」提醒表- 股市爆料同學會&nbsp;&nbsp;CMoney流感疫苗不是打過就一勞永逸！醫揭「每年接種2大原因」有助降低感染及重症風險&nbsp;&nbsp;良醫健康網",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQR2E2NkQ2UzByVEc3TTZMUFk4Vmxwc2wtSks2NTQ2cHlpc1I5b0M5cjFWaWhla3ZNVDBJZmFzX2hGbGV4UUpBNVFkRHNGdlROaV9KMlZiMEIwYy0xYWt1RmM2aF9qWmtOZ2ZpekZEbmFUb1NNaEoxcGN3QWY4dGRyQ2Z6VmFEME94dVl0Si1kZWU1SmJCeHJYWWxqWHFMZ0pObURLS3V2RUhJWTV6UGpoVnRieURyeGJBdjFhQmhGM083RlB3Y216YzRKWnJSV3VnT2dfcDE2NjFZVXFsVVhpX016NHh1N0stSUV4aTNrOXhZVy1rUUxvMjY0Q2ZuMjRQcFRhOVJJTUM1WDluTEdDSGJaUFhxYXlTSHN2aXRabnAtUVlRc2t5TWp0aWV4cmdlQzN5QWV2MzdCT3F4NHZxLTdBRjFNaDFheVBsOHE2Rl8yek9i?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒"
+        },
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感"
+        }
+      ]
+    },
+    {
+      "id": "1af32b504fbb",
+      "title": "肺動脈高壓新藥ALG-801獲歐盟孤兒藥資格認定",
+      "published": "2026-12-10T12:04:17+00:00",
+      "summary": "肺動脈高壓新藥ALG-801獲歐盟孤兒藥資格認定&nbsp;&nbsp;民視新聞網",
+      "sources": [
+        {
+          "name": "民視新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdGxOdFFvc29DUUhnTFh4T2QyaDNFZ0tvU0RWYW1Yclc5djduZjRsdlllekFfdGVGVUlNUkZuZ1IwMjdJZVd2NHBTejN3NzF1alJTWjdmOHZsRWpsLUdoRg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pulmonary arterial hypertension",
+          "keyword": "肺動脈高壓"
+        }
+      ]
+    },
+    {
+      "id": "c993f0bccab5",
+      "title": "中風失能拖垮全家！醫提醒：別讓 3 個直覺小偷偷走黃金治療時間",
+      "published": "2026-12-10T10:14:37+00:00",
+      "summary": "中風可怕的不只是奪命，更是拖垮全家的失能風暴。台灣每年新增約 4 萬名中風失能者，半年後每 2 人仍有 1 人無法自理生活。本土病友調查揭露，每 10 戶就有 8 戶家庭月收入縮水、逾半數月減 3 萬元以上，近 9 戶經濟負擔加重，其中逾 6 成直指看護照顧費最沉重，更有約四成病友被迫離開職場、四分之一家庭有親人離職照顧。 直覺反應竟成偷走黃金治療時間的小偷 明明近八成腦中風具備黃金 4.5 小時搶救機會，台灣卻有 76% 患者到院已超時，全台接受溶栓治療率僅 8.5%，不到歐美兩成標竿的一半。雙和醫院神經內科顧問醫師陳龍點破，關鍵就在 3 個最常見的「直覺小偷」偷走珍貴時間： 觀望：總覺得「",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390374"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        },
+        {
+          "type": "indication",
+          "name": "腦中風",
+          "keyword": "腦中風"
+        }
+      ]
+    },
+    {
+      "id": "384913b484d9",
+      "title": "入冬「翻倍溫差」頻頻，三高、心房顫動注意！醫揭歲末 10 大中風地雷",
+      "published": "2026-12-10T09:55:14+00:00",
+      "summary": "台灣入冬天氣起伏不定，讓急診室悄悄拉起腦中風警報！台灣腦中風學會公布「歲末 10 大腦中風急性誘發因子」，點出高危險族群不只怕寒流，更怕「劇烈溫差」、「選後情緒過度亢奮」、「熬夜睡不到 5 小時」與「過年斷藥」。 台大醫院腦中風加護病房主任湯頌君指出，心房顫動患者中風風險高出一般人 3 至 5 倍，糖尿病與高血壓近 3 倍、高血脂逾 2 倍，同樣是脆弱血管底子，但三高族群中每 10 人就有 3 人發病前渾然不覺。 醫揭歲末 10 大中風地雷 湯頌君表示，很多人在倒下前，根本不知道自己早就排在中風的危險名單上。但，一旦走進歲末的四大節點、踩中以下 10 大急性誘發因子，中風瞬間就可能引爆： 入冬",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390366"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "高血壓",
+          "keyword": "高血壓"
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        },
+        {
+          "type": "indication",
+          "name": "腦中風",
+          "keyword": "腦中風"
+        }
+      ]
+    },
+    {
+      "id": "10d225f0460d",
+      "title": "肛門、嘴唇是同一種皮膚？醫驚揭「1真相」：2者都會長菜花 - 鏡週刊Mirror Media",
+      "published": "2026-12-10T09:44:00+00:00",
+      "summary": "肛門、嘴唇是同一種皮膚？醫驚揭「1真相」：2者都會長菜花&nbsp;&nbsp;鏡週刊Mirror Media前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nUm1KclQ5N3FSLV96UW0ySGFJU1kwQ0N2S2FNcWV4R2oxZ2pFYl9ETkZkSTBjclRDN0dWTV9BTGJ0UWZaVmdfRXYybFlXcVBKaXV3d3hhWkFEU2xVZDFOX2Y1MGM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anogenital human papillomavirus infection",
+          "keyword": "菜花"
+        }
+      ]
+    },
+    {
+      "id": "3c7b2252226d",
+      "title": "網傳「感染新病毒」 疾管署澄清未偵測到新病毒 目前為多種呼吸道病原體同時流行 請民眾勿過度恐慌",
+      "published": "2026-12-10T09:20:00+00:00",
+      "summary": "疾病管制署(下稱疾管署)今(2026)年12月10日表示，有關今日媒體報導及社群平臺有民眾討論「感染新病毒」一事，疾管署強調，依據實驗室監測資料顯示，目前國內並未發現新病毒，實為多種呼吸道病原體同時流行所致，籲請民眾落實衛生好習慣及做好自我防護措施，勿過度恐慌。 疾管署說明，冬季為呼吸道傳染病好發季節，目前流行之呼吸道病原體以流感病毒為多，其中又以A型H1N1為主，其次為腺病毒、呼吸道細胞融合病毒、副流感病毒、鼻病毒、新冠病毒、人類間質肺炎病毒及黴漿菌；另新冠病毒部分，依國內SARS-CoV-2變異株監測資料顯示，迄今維持檢出1例感染PJ.2.1境外移入病例，疾管署並已於今年12月4日發布新聞",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88734-1.html"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感"
+        }
+      ]
+    },
+    {
+      "id": "e6f51b681423",
+      "title": "中研院院士何大一獲頒聯合國愛滋病規劃署人道主義獎| 文教新訊| 文教",
+      "published": "2026-12-10T08:18:00+00:00",
+      "summary": "中研院院士何大一獲頒聯合國愛滋病規劃署人道主義獎| 文教新訊| 文教&nbsp;&nbsp;UDN中研院院士何大一獲頒聯合國愛滋病規劃署人道主義獎| 生活&nbsp;&nbsp;中央社 CNA「雞尾酒療法」助全球愛滋病防治 何大一獲聯合國人道主義獎&nbsp;&nbsp;自由時報抗愛滋貢獻卓著 中研院院士何大一獲聯合國人道主義獎&nbsp;&nbsp;Yahoo新聞中央研究院-院士要聞 | 中研院何大一院士獲頒聯合國愛滋病規劃署2026年人道主義獎&nbsp;&nbsp;中央研究院",
+      "sources": [
+        {
+          "name": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZQl9yTXUwUnh6dC00dmhtS1l2LXdacWlCaXprYkMtbXphRE5BbzZVSVg4QU82dlNSdkt4Y2lYZkFSYXVEd0JRbEQ1UTlNYXpJ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "743a91fa2fe7",
+      "title": "別把異常出血當成亂經！醫師解析子宮內膜癌的警訊、篩檢與預防",
+      "published": "2026-12-10T08:07:21+00:00",
+      "summary": "子宮內膜癌在台灣女性的發生率持續攀升，已躍居國民健康署 112 年癌症登記統計女性癌症第 5 名、婦科癌症第 1 名，且有逐漸年輕化的趨勢。 許多女性都以為每年都有做「子宮頸抹片檢查」就萬無一失，但事實不然，北市聯醫婦幼院區婦產科主任林世基指出，子宮頸抹片主要用於篩檢子宮頸癌，並無法有效偵測位於子宮體內部的子宮內膜癌。 目前醫學界尚未針對一般無症狀女性建立如子宮頸抹片般的常規普篩制度，但子宮內膜癌最大的特點在於「早期就會出現明顯警訊」。只要懂得觀察身體發出的求救訊號並及時就醫，一期五年存活率可高達 80 至 90% 以上，治癒率極高。 認識子宮內膜癌 出現這些症狀應儘速就醫 子宮內膜癌的高風險",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390360"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        },
+        {
+          "type": "indication",
+          "name": "子宮頸癌",
+          "keyword": "子宮頸癌"
+        },
+        {
+          "type": "indication",
+          "name": "子宮內膜癌",
+          "keyword": "子宮內膜癌"
+        }
+      ]
+    },
+    {
+      "id": "abaac691c01a",
+      "title": "超加工食品都會加速老化？研究揭3類食物風險較高、優格卻不同",
+      "published": "2026-12-10T06:18:42+00:00",
+      "summary": "超加工食品都會加速老化？研究揭3類食物風險較高、優格卻不同&nbsp;&nbsp;元氣網前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "sources": [
+        {
+          "name": "元氣網",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSzZDRm1Hamd0dkUxbW0zYTdRbVZvd1lyWm1hVUs2OGI4YkhBM0x5eUVRT0hvbkJGbXd1aG5BdkdoeEJubTN2Tk1DOUlraGl0cnpZenZyMDBFVVRub3VOUy12MnRVbWF4VDFQVW9rcDVkVHdXT2Jab0NZNHVya2d3WGpn0gFiQVVfeXFMTkVRMU8xaWlfeVdCcTVEU3kyQmRjaUtYcERKMy1wVjRyRVFGQ1FYZzNHbFIxUVFmTEthMWQ3MjNMVnFGQW4tMFdYNjRzOEtiYlgxMFFlWFhxR3NhLTBpeHJRZnc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3b32b5deb401",
+      "title": "越喘越不敢動？恐讓肺阻塞惡化 醫師：選對吸入器很重要",
+      "published": "2026-12-10T05:00:00+00:00",
+      "summary": "越喘越不敢動？恐讓肺阻塞惡化 醫師：選對吸入器很重要&nbsp;&nbsp;健康醫療網",
       "sources": [
         {
           "name": "健康醫療網",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SUkpWdXppZ3g5Wjk0Q2hPczgwOGZxbndvU3BBWjJBZWxhbGpRdGNwelItbE1Ca3dtTHo5NF9DR2ZtZS1QVzVzVjY5NzJtcFZlYTRwNjJR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MckNQejNGVVd4VFZ4TVQ4OEl3NExZc3QzQXNaZEpLbUY0SDlsV2t2NVRWVURfUXpMYXYyR1hGTXBQekkwWkowS2RIdkc2TWM0WnNNSm5n?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "43af0bd9d527",
-      "title": "新加坡單週新增14宗猴痘個案 2026年總數達76宗創新高",
-      "published": "2026-12-12T06:54:08+00:00",
-      "summary": "新加坡單週新增14宗猴痘個案 2026年總數達76宗創新高&nbsp;&nbsp;www.5news.com.hk",
+      "id": "3817c3943004",
+      "title": "癌症新藥專款加速新藥納入健保給付 完善癌症用藥照護",
+      "published": "2026-12-10T02:40:00+00:00",
+      "summary": "中央健康保險署（下稱健保署）為加速接軌國際癌症治療指引，在癌症新藥暫時性支付專款(下稱癌藥專款)挹注下大幅提升癌症新藥可近性，截至115年12月，額外增加收載癌症新藥或擴增給付範圍共計20項，嘉惠約15,000名病人，其中7項新藥、8項適應症之給付時程甚至先於三大HTA國家。 截至115年12月，癌藥專款已收載之癌症新藥，依醫療科技評估推估藥費約70億元。同時有多項癌症新藥正辦理相關收載程序，預計於年底前陸續生效，整體經費執行率預估最高可達90%。 健保署強調，新藥給付生效後，醫療院所尚須辦理藥品採購作業，且院所於提供醫療服務後，仍有6個月之申報期限，實際藥品使用情形與費用申報間存有時間落差，",
       "sources": [
         {
-          "name": "www.5news.com.hk",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TcVlOZFRSdHVZOHJZR2RQWHlCZnNwTDRkN09wcU12YlFWQmhudXFHN1BrTkhZMlRzbEhoYTFiYTR1TEFXQ1BlaEZ0WmFnZXhDXzFpZ0pQSXdsUjhoaHd6Y2tIR0Znc1lnRTA0RQ?oc=5"
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88728-1.html"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        }
+      ]
+    },
+    {
+      "id": "c39978952200",
+      "title": "國邑*11月營收4626萬元創今年高 已取得授權夥伴明年臨床用藥訂單",
+      "published": "2026-12-09T10:18:57+00:00",
+      "summary": "國邑*11月營收4626萬元創今年高 已取得授權夥伴明年臨床用藥訂單&nbsp;&nbsp;鉅亨網",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOd3BQanVTSEExUHFmTXVYQkdaT2dzRmRHMG5vYnRKd1Y5OENubG9FRXBqMVZBdEVfMkhSUDlnaF9ZNkZyRVBQMTM5cmo1czQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c2618386ad2a",
+      "title": "健喬11月營收歷史次高 國邑創今年新高",
+      "published": "2026-12-09T08:51:43+00:00",
+      "summary": "健喬11月營收歷史次高 國邑創今年新高&nbsp;&nbsp;信吉衛視+",
+      "sources": [
+        {
+          "name": "信吉衛視+",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wVjM2ZlJTWWRPOUlDdk00U19rTDF4TGduTWl2SWF5TUt6U1FKREhvQUNmS1hFLTNjYkt1OWp3SmU2TXhLdnloeDVBdGlyZG5w?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b57c839d856f",
+      "title": "糖尿病婦頻尿不適沒就醫！數日後竟併發敗血症",
+      "published": "2026-12-09T08:26:40+00:00",
+      "summary": "糖尿病婦頻尿不適沒就醫！數日後竟併發敗血症&nbsp;&nbsp;Yahoo新聞",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNNkF0TERjckFtZk90NnhLUlFRdVhUbXlVdTMxQUlBc21vbXFBZk5oSEZGNkZaWDlnbGdWNUNXZjdpT0V4dkNBV0NQdDhXWnZKRndrU1Q4RkxYclBKNnF1SDY5QVJlX2RZcFJRUzYzNXUyaXItdzNZbVhES00wajk5TEdtVkxpTTdVa29aaUVBZE16YVVGRDBCX2dxbUc3SFVYVXdnNVJnWWt0ZzljbnJLWnVDWlc0TjY2SGRQWFJTdjRic1dVRjVLQ3Fycmp3TTlTU1hHaUtDRUphNlV6d3hERjJFMnozX3Zpcm93cU1SM1dfNTBZWENSMFpOOFBPVTUxWm9BNXg5MVlGZ0dFdFF5VDcwS3ZWSW1TX1Q3bGhodzBXVXJpcHNJaFhPeDQ0RUVfampLazhPOE9kUFZSQlhsYlZDRDA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c3ba3cf64d70",
+      "title": "健保臺北區醫療貢獻感恩表揚大會 致敬醫界專業付出 攜手守護全民健康",
+      "published": "2026-12-09T08:08:00+00:00",
+      "summary": "衛生福利部中央健康保險署今（9）日於張榮發基金會國際會議中心舉辦「健保臺北區醫療貢獻感恩表揚大會」，向143位受表揚者致上誠摯謝意，肯定其長期投入健保制度推動、精進醫療服務及守護民眾健康的貢獻。 健保署署長陳亮妤表示，全民健保的價值，不僅在於提供民眾就醫保障，更在於透過公平、可近且可負擔的制度，讓民眾在需要醫療照護時，獲得應有的健康保障。這份保障有賴完善的制度設計與行政管理，更需要醫療專業人員的投入，以及政府與醫界共同參與、持續合作，才能讓健保制度穩健運作，持續回應民眾的健康需求。 本次表揚涵蓋臺北業務組轄區醫院總額、西醫基層、牙醫總額、中醫總額、審查醫師及矯正機關等領域，展現醫界夥伴在健保制",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88725-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "eaf232c8ce56",
+      "title": "血清素代謝異常與反應性關節炎關聯性研究取得新進展",
+      "published": "2026-12-09T07:42:51+00:00",
+      "summary": "血清素代謝異常與反應性關節炎關聯性研究取得新進展&nbsp;&nbsp;GeneOnline",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "關節炎"
+        }
+      ]
+    },
+    {
+      "id": "eb81a898bfed",
+      "title": "國邑*11月營收創今年新高 L606臨床用藥出貨挹注成長",
+      "published": "2026-12-09T06:27:04+00:00",
+      "summary": "國邑*11月營收創今年新高 L606臨床用藥出貨挹注成長&nbsp;&nbsp;自由財經",
+      "sources": [
+        {
+          "name": "自由財經",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKN1RuZ2N6Z0xVelZZTllYNDlGZVZfaWR5bU9FcGFFYzJNR01RNHcwTHZmQ3Q0S2RfZDJGNE5Wb19kakpxZ3JybTNybGxjOW1DbzlYOUVWLUxRY1M0OXln0gFkQVVfeXFMT2gzeTNFUGxfRXRRQXpDc0NkVDdOajBUVHhYclR4YTRPYTdxclBWUVBGMGRJTVdrQ0tvdktLT2FCY1JWaC1oaVliRGhtVFdFc2ZZak5FenROU29Hc3hzdlN5dTJNTg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "28e4f0abed6d",
+      "title": "換季肌膚暗沉、泛紅又脫皮？護理師揭秋冬保養3原則 避免過度刷酸傷肌膚",
+      "published": "2026-12-09T04:56:03+00:00",
+      "summary": "換季肌膚暗沉、泛紅又脫皮？護理師揭秋冬保養3原則 避免過度刷酸傷肌膚&nbsp;&nbsp;GEOS大世界英日韓&遊學",
+      "sources": [
+        {
+          "name": "GEOS大世界英日韓&遊學",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGcW4xUGFIaUVVSU5OdnZqRjY4ejljT2ZPYWhMYjZJaWxqcDNzcWpLTjBrTnliVDJDaW5VQUFDM3ZyS01xU0tKenhWVjZuV2swR1ZQMjBBVnVEQnB6bm1ENlhYQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4baa1ca08250",
+      "title": "國邑*(6875)",
+      "published": "2026-12-09T02:56:42+00:00",
+      "summary": "國邑*(6875)&nbsp;&nbsp;富聯網",
+      "sources": [
+        {
+          "name": "富聯網",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3VXYkZGVEh5T3plU3dmeUxrSGFiYWd1ZjVJQ2ZtM0l4UGRSME1HNk82d2QzQmJubGFrV015dW1QYXZEQXNTa0VfVlVRNjBid2lnanFMV1JiQ0lMZG5nbm16Qi05YjFDS1VoS3V5cmd3VnN6ME5qSDRmMW03OTV4bHpEUWt4Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "066037e71aec",
+      "title": "LQDA近2月股價大漲逾倍，國邑L606明年收入在握| MoneyDJ理財網 - LINE TODAY",
+      "published": "2026-12-09T01:50:19+00:00",
+      "summary": "LQDA近2月股價大漲逾倍，國邑L606明年收入在握| MoneyDJ理財網&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbFg5TzFCREUyakdhbXU1b083c1A0MVFmcnZ3U21neWhJeElyTlg2RVctbGhwRjJVRVZHbDNwNTFLbEpyMldLSkY5c2JSSDAwSmM1eGRXRjA3Z3ZPZElmMVpBb2p4aUl4dHBKVGUzcTdza0gwTlFLR1BfUVpkTVE1cjFiMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d57a6f0db7d",
+      "title": "每週吃1顆以上雞蛋，阿茲海默症風險降低？研究揭關鍵營養素助大腦健康",
+      "published": "2026-12-09T01:44:40+00:00",
+      "summary": "每週吃1顆以上雞蛋，阿茲海默症風險降低？研究揭關鍵營養素助大腦健康&nbsp;&nbsp;元氣網",
+      "sources": [
+        {
+          "name": "元氣網",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93YzVlT1hTeWN3MXIyZ2JYUXpWeXl5NE5memRjS1JpVmRwWmhhYlBTQTl0SzNJS0lJQWc0aU1UZzRWNlZ4T25RUGNHZ1lGc0lQYnV6SWpoS1lZOEkt0gFiQVVfeXFMTjJ1Y2pjYUdDdVVwMEtLSUk3RXh0UGJOOG1oNWhqUDRueGp3WmNpdzFocWUtemFza2gxcDJnSHh1dlpPSEhoNTV0Vl9xNEs1eHl2SjdVNk96U1AxV2k5WEJTNHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "40520b50f929",
+      "title": "LQDA近2月股價大漲逾倍，國邑L606明年收入在握 - 台股 - 新聞",
+      "published": "2026-12-09T01:42:00+00:00",
+      "summary": "LQDA近2月股價大漲逾倍，國邑L606明年收入在握 - 台股 - 新聞&nbsp;&nbsp;MoneyDJ",
+      "sources": [
+        {
+          "name": "MoneyDJ",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNF9LckRReld6ZHdGYjhEX0FGeHAzbVMtTmpQUEhVaUd1enRJSUlubXlpbVVRTXE5Z3RzdW5VWVlkNUk2TGxORzNLXzdFbWE0Ui14UUdXaHlnaUgta19nVzAxcHpBbXQ1Y0tIRE5CUUViYjc1RzViMmt0V3ljQ28wMUt3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "847a844c9eee",
+      "title": "跨部會攜手推動健康職場 共創健康永續典範 80家健康職場及6位優良推動人員獲表揚",
+      "published": "2026-12-09T01:21:00+00:00",
+      "summary": "為實踐「健康台灣」願景，衛生福利部國民健康署攜手勞動部職業安全衛生署，並結合運動部全民運動署資源，共同推動職場健康促進。今年「115年績優健康職場與優良推動人員表揚大會」以「智慧健康，永續共榮」為主題，表揚80家健康職場及6位優良推動人員，鼓勵企業從員工健康需求出發，善用智慧科技與多元健康促進措施，強化健康管理、慢性病預防照護及運動促進，營造健康友善的職場環境。 今年共有257家職場及22位推動人員參與角逐，最終評選出61家績優健康職場、19家優良健康職場及6位優良推動人員。獲獎職場涵蓋半導體、電信、石化等不同產業與規模，展現各產業推動職場健康促進的多元作法。 &nbsp; 深化慢性病預防照護",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88724-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "87793087d60a",
+      "title": "日常護心新選項：「接地」自然保健法",
+      "published": "2026-12-09T01:00:00+00:00",
+      "summary": "日常護心新選項：「接地」自然保健法&nbsp;&nbsp;大紀元",
+      "sources": [
+        {
+          "name": "大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzeVB4TnN6UHJoRzJxMjVjMUpOVVJsRUN0ZnpCRXVLaDIxQmIwSDhzY3dYX1JVTEtGWEIxeGpoWGl0QmVqWHZOQldneXRMc19nWjRDRHNQRG5TZ3Nsamx3YtIBZkFVX3lxTFBKNjhHMUNJNFRVemtUQ3huaXFYa1R0MUR3Wjk4WkRIa1VQNFEzcnlEMkpOY2tRdEw4SFNaYkN1NG5JSnE2enZQMGRCNFh3a2FKUnVKRkpFTFBFNmN6Uml0THAwd3Jxdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7c4775d23f94",
+      "title": "豬哥亮《醫學大聯盟》信偏方錯失抗癌先機！營養師揭「全素飲食」癌風險",
+      "published": "2026-12-09T00:48:44+00:00",
+      "summary": "豬哥亮《醫學大聯盟》信偏方錯失抗癌先機！營養師揭「全素飲食」癌風險&nbsp;&nbsp;四季線上4gTV",
+      "sources": [
+        {
+          "name": "四季線上4gTV",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VMW9CS2t2dkJ1cnBPQkhxY0RDT2doaWtpTGlxdXBPellFZmc1R3AzblB1LUxMc0Y1bkY4SlF4MDZrS3NzVlpuaVhjRnJQQ1VldFBrc0Rtdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "320cc1f805aa",
+      "title": "規律的生活作息，可能有助減輕疼痛與憂鬱症狀 - TechNews 科技新報",
+      "published": "2026-12-08T23:32:49+00:00",
+      "summary": "規律的生活作息，可能有助減輕疼痛與憂鬱症狀&nbsp;&nbsp;TechNews 科技新報",
+      "sources": [
+        {
+          "name": "TechNews 科技新報",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmtkc2RRT0ZvVHNDRzZrZXF2Z1ViWDNiT3Y0bS1Md1pqbXBuSnhyd0F0MFlaOTNsdlc5S2piWlR1NGFEMjRYSVZIclR2NkhPaUd4U3Z4cV9nSGNYd2ZLcVpwV1puN1EzS2VFYWlqV3FSWkk2QXVyZUN6S1lLVVZlbkR0M1VZN056cG9IR01GbzNXdVRkLTE0Y20ySkpGNjRPZVpzUGtLMW8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7399c1ffdf47",
+      "title": "【即時新聞】Arcutis Biotherapeutics(ARQT)白斑症新藥二期數據報捷，近43%患者見效將進軍三期試驗！",
+      "published": "2026-12-08T20:23:36+00:00",
+      "summary": "【即時新聞】Arcutis Biotherapeutics(ARQT)白斑症新藥二期數據報捷，近43%患者見效將進軍三期試驗！&nbsp;&nbsp;CMoney投資網誌",
+      "sources": [
+        {
+          "name": "CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWtNU3A1a1NQcFlNc3J5TV94Z1B3RkxwZVN6Z21mcFRmMW1WdFF2eEd2THpPQkNBLWN2SmY1LWRyc0VXXzFLRjRLbVZLa1RSNHBScm5uVjdhNzdRUzR6VmU1cDBONVloallkN0otYVJGSmRxbnEtenNzMEhqLVdub0tlRFJFdEg5LTJsYWdXWFM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e73305ae219",
+      "title": "阿庫蒂斯宣佈Zoryve推進第3期白斑臨床試驗：期2資料顯示臉部復色率驚豔",
+      "published": "2026-12-08T19:48:21+00:00",
+      "summary": "阿庫蒂斯宣佈Zoryve推進第3期白斑臨床試驗：期2資料顯示臉部復色率驚豔&nbsp;&nbsp;CMoney投資網誌",
+      "sources": [
+        {
+          "name": "CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVjg0VDJ0enFFSnMteW5IN0lYeWNNSEFGd3Vxa1YtU3p4dkVSelNWeldnWTVnejBHNlVBV2xYSmQwaUNNaWhVOEVMWVVJQWlrYXpxTDN5a0ptLUtHZTlmZ1UxbEEwUy0wS3JvS0d4d0VfTkJzWUlvbmp2Wlo2YmdvSkdWV1NWTGdKVmdiS1NR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7583461013eb",
+      "title": "《跌勢美股特報》CYTK,THO,AVTR,NXT等10檔",
+      "published": "2026-12-08T18:02:11+00:00",
+      "summary": "《跌勢美股特報》CYTK,THO,AVTR,NXT等10檔&nbsp;&nbsp;台視全球資訊網",
+      "sources": [
+        {
+          "name": "台視全球資訊網",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3ZRTk5Vd2ctTngwR0c3Q3dqSVhqT2swakp0SDJHLXJBV3phVFJQZXh1M2syZDZxMUttYlJsWWFGZXFOMXZHNXRpak9RaklVeHU4d2ZiTjNtTml5M3luSGhybkM1M0lXRjVpeTFwUUFveGFDS3hpWGYtWVZ6QVhzZmkxQXhzRk5neGJjaU11THRJZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f772ac8914ae",
+      "title": "肺阻塞別拖到喘才就醫義大醫院整合肺復健、營養與戒菸跨團隊照護守護肺部健康- 健康新聞 - PChome Online 新聞",
+      "published": "2026-12-08T18:00:00+00:00",
+      "summary": "肺阻塞別拖到喘才就醫義大醫院整合肺復健、營養與戒菸跨團隊照護守護肺部健康- 健康新聞&nbsp;&nbsp;PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHVWTWZnYTM4ODFnNVh6V0xVMU5Qa2Q5NEpOTmRyWVhYS3hDZXJCRUwwYTVZYXdNM3E2TEFfRUR2Y1hlalAyMkk2Y3p2YTZaczhPM0JJbkJsM1lxdU84eWJhS0YyMFVQYU5XQzlGMzM3aGlLX3F4Q0d6ZkcwX0ZuMnVNYklYMVBhMklN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0df161da9c77",
+      "title": "被當成缺陷的裂縫拿來殺菌：9 伏特電池通電1 分鐘，三小時內實驗室受測細菌逾80% 死亡（含 MRSA）",
+      "published": "2026-12-08T13:46:04+00:00",
+      "summary": "被當成缺陷的裂縫拿來殺菌：9 伏特電池通電1 分鐘，三小時內實驗室受測細菌逾80% 死亡（含 MRSA）&nbsp;&nbsp;明日科學",
+      "sources": [
+        {
+          "name": "明日科學",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tRE42eTl6blYyMHhOVEdlcW8zSDUtWThtNjdFeWU2NEFvekRVNlV5SkVfTmFPanZacVZSQ3RPWWUwYWRUblRRNTdzbGg5eFBVdnRhZlZ4SzN1Z1E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "291473035615",
+      "title": "天冷臉油又乾別急刷酸！護理師示警「三酸乾油脂」 保養3原則",
+      "published": "2026-12-08T13:17:00+00:00",
+      "summary": "天冷臉油又乾別急刷酸！護理師示警「三酸乾油脂」 保養3原則&nbsp;&nbsp;TVBS新聞",
+      "sources": [
+        {
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVdjJzVmEwRHlsX0F0N2NUYzg5cjFNVk1FSUlGa0ZucFRCZXlTMDh6MTlRQ3RxbnY5TV8yUG5qX0FINGRXN1dKd0Y5Y0VwVVdf?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "55fee1b3b47f",
+      "title": "Cytokinetics Inc與Medison Pharma就MYQORZO達成商業化協議 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "published": "2026-12-08T12:34:18+00:00",
+      "summary": "Cytokinetics Inc與Medison Pharma就MYQORZO達成商業化協議 作者 Investing.com&nbsp;&nbsp;Investing.com 香港 - 股市報價& 財經新聞",
+      "sources": [
+        {
+          "name": "Investing.com 香港 - 股市報價& 財經新聞",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CcVpjelBjeFRPWV9USEtnd0hqeWdadC1ydkxGdk5iOEdDakEta0FTdmtNWE83TXhTdlpvR1hIcG5xdUdTZXdsZFFFdDNHS1FuZ0JmY28xMDFmYXRSRC00TnVYcm11SWtobnR4SFVCcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a0fedc385d23",
+      "title": "健康新視界》兩種永久化學物質 增加乳癌罹患風險（潘懷宗）",
+      "published": "2026-12-08T11:59:05+00:00",
+      "summary": "健康新視界》兩種永久化學物質 增加乳癌罹患風險（潘懷宗）&nbsp;&nbsp;中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsTUZwcVVkek9hQkZIX29hV2Q3ZEl5V0tkdDREamdMeUctcVpnZDBGSXpuUlJ2Q3pWaUFMb2tXVlE4ZWc2S21CcDRpamlEZk9nQ0ZzWGxNSUgtNndVY21KaVVOenFsMmc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌"
+        }
+      ]
+    },
+    {
+      "id": "f9a845241937",
+      "title": "EMBL 發表 HMFF 方法，把靜態電子顯微鏡影像變成會動的細胞膜模擬 | 科技新報 - LINE TODAY",
+      "published": "2026-12-08T09:09:41+00:00",
+      "summary": "EMBL 發表 HMFF 方法，把靜態電子顯微鏡影像變成會動的細胞膜模擬 | 科技新報&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YUHdIN2s5OEJwUjhWbUMwSGRuZENOUllUSk5PMzMyV2lUTy1MOTd1M3lESXY0Y0FPX3lCbm9uQXhnRkxad2pnQkNuZzdwV3JwVXZhbDVn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e450d410cc0a",
+      "title": "你的愛犬也會罹患失智症 有幾個跡象要注意",
+      "published": "2026-12-08T08:27:00+00:00",
+      "summary": "你的愛犬也會罹患失智症 有幾個跡象要注意&nbsp;&nbsp;大紀元",
+      "sources": [
+        {
+          "name": "大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TaEswUmJ6M053Tk9EUzZPV3lHNjljelhwaGpqZXk5U3U0UzJ1M3p3QVhfb0FzNHZFY21nU2dZa0prY1BveFFMSEJOYm1USzg0amg4WVlZVzh1cE8yc3BaN9IBZkFVX3lxTE9xQXRiei1LVkFTVnB6X0pzZ3gtNW16R2toMHlNdUVKRHNEeDZOeUV4MVFUQlRYQ3g1Z2tFR2RqTDRQRXNWYmhHNVRFODZkLV83dGo4NE9MWnMzMGJHalJxZGVmaFJUQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2ba2d147736f",
+      "title": "衛福部持續布建花蓮地區公共化長照資源 玉里溪口院區、花蓮豐濱分院拓展住宿式機構服務",
+      "published": "2026-12-08T08:19:00+00:00",
+      "summary": "為完善東部長期照顧服務資源，衛生福利部今（8）日上、下午分別於花蓮縣玉里醫院舉行「溪口二期住宿式長照機構新建工程動土典禮」、花蓮醫院舉行「豐濱原住民分院附設住宿式長照機構竣工典禮」，透過「獎助布建住宿式長照機構公共化資源計畫」投入超過6億元，持續普及住宿式長照機構服務，縮小城鄉資源差距，並因地制宜打造在地化服務，讓民眾在熟悉的生活環境中獲得適切照顧。 花蓮縣幅員狹長、人口分布分散，長照資源主要集中於北區，但其他如壽豐、光復、鳳林及豐濱等鄉鎮 ，65歲以上人口占比均已超過25%，在地長照服務需求持續增加。為使民眾就近獲得長照資源，部立醫院肩負公醫責任，率先投入布建行列，於長照資源相對缺乏地區規劃",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88722-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cfb973a22e25",
+      "title": "「普栓達」可穩定供應 尚無缺藥疑慮",
+      "published": "2026-12-08T08:01:00+00:00",
+      "summary": "有關近日媒體報導「普栓達」因專利期滿價格調降近七成，恐於明年初引發缺藥一事，中央健康保險署（下稱健保署）重申，目前「普栓達」三種規格之藥品庫存均可穩定供應，無缺藥疑慮。 健保藥價調整主要依據《全民健康保險法》第46條與第62條，藥品專利到期後的前5年依十國藥價或市場交易價調整價格。本案藥品屬逾專利期第一年藥品，故依法辦理。健保署已主動聯繫廠商，如有不敷成本之情形，得依上開標準第34條及35條申請調高藥價，114年已調升128項藥品價格。 考量藥價調整涉及醫療院所及藥局之實務運作，健保署近期將邀集藥師公會全國聯合會，就相關議題進行討論。",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88720-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9808641de8e8",
+      "title": "女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心肌梗塞"
+        }
+      ]
+    },
+    {
+      "id": "ed8bdde73425",
+      "title": "喝紫菜湯能補維生素B12？營養師揭真相：超多人都吃錯- 營養好食 - TVBS 健康2.0",
+      "published": "2026-12-08T07:08:00+00:00",
+      "summary": "喝紫菜湯能補維生素B12？營養師揭真相：超多人都吃錯- 營養好食&nbsp;&nbsp;TVBS 健康2.0",
+      "sources": [
+        {
+          "name": "TVBS 健康2.0",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ENjFkdDNrREVNd3pVaDU4SjRJY0xfM0lPT1NfbnVWZU1uWkVSY1Z3eXZQNmJidkJsZFVhamRKTk5McnFlZVBXZmdkYTY3UEJfSTNpenR3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dacdb167410c",
+      "title": "「同心共守護 防疫罩得住」疾病管制署感謝76個全國防疫績優個人及團體，匯聚力量共築防疫守護網",
+      "published": "2026-12-08T07:00:00+00:00",
+      "summary": "疾病管制署（下稱疾管署）今（2026）年12月8日舉行「115年度防疫績優獎頒獎典禮」，以「同心共守護 防疫罩得住」為主題，表揚全國76個對傳染病防治貢獻卓著的個人與團體。典禮由衛福部莊人祥次長及疾管署羅一鈞署長共同頒獎，並與得獎者代表共同完成別具意義的「禮物盒開箱」儀式。隨著典禮主題布條與氣球緩緩升空，象徵著集結跨領域的專業與付出，匯聚成守護全民健康的堅實力量。 莊人祥次長致詞時，感謝所有得獎者與團體在過去一年的堅守與投入，並代表衛福部及全體國人，向每一位防疫夥伴致上誠摯的敬意，並表示無論是深耕地方的衛生單位同仁、第一線的醫療照護、環保、司法與公衛人員，以及企業、民間團體等，都在各自領域將防",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88721-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cfb2e706ac44",
+      "title": "日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞",
+      "published": "2026-12-08T06:20:29+00:00",
+      "summary": "日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOV0JrWEx6dEd0VmZPbE8tbmNfZTgwazV3OEhoeVN3X2ZHNTJKdXl2QnVWMHF5ZjJ4ek1LVHJMUGo4U3BSUm5WSUpLb1JqX3NOYmppZHBiLWVYX0ZnUENkUU5YRlhsWHA2ajVsc3VLeDZGVUxZVjdFM2NkX0ZqeGVqZE4tQ2F2bHNaM0hLT25iNjN2NGNoQWE1R1NXaFRkUHdVVnRlRnJpR19UYjVPd1IyQXV0S3hYMUw1emNOUVp3QkRjWVFGXzhRem9lVXh1MXZQZWZYUTAwUmJ4M281djN1VHU1ZU4xT0htSDFaQ1Q5SUgtV1gySEZueE9GODNpbjlLcVlsRUFLMzc2ay1Lci1sd2poMHN1STRCc3hmMUxxbHhOUmZvcjJCMC1meWRDWVl3bXd6TG1qUFR0Tk1NTDg1c1pR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        }
+      ]
+    },
+    {
+      "id": "40ca618aca93",
+      "title": "回應網傳人類免疫缺乏病毒感染者捐血貼文 疾病管制署表示相關訊息將依法移送法辦 並澄清我國捐血已具多重安全把關機制",
+      "published": "2026-12-08T06:07:00+00:00",
+      "summary": "疾病管制署(下稱疾管署)今(2026)年12月8日表示，有關近日網友於Dcard發文自稱被別人傳染人類免疫缺乏病毒(HIV)後仍進行捐血一事，疾病管制署將依法移送刑事警察局進行後續查處，如訊息內容屬不實謠言，涉及違反社會秩序維護法第63條第1項第5款「散佈謠言，足以影響公共之安寧者」。如明知自己為感染者而供血，致傳染於人者，亦將涉「人類免疫缺乏病毒傳染防治及感染者權益保障條例」第21條規定，呼籲民眾應注意勿涉不法行為。 &nbsp; 疾管署說明，捐血血品本具有多重安全把關機制，依據「捐血者健康標準」規定，捐血前須經過健康問卷填寫、健康情形詢問及醫護人員評估，以確認捐血者是否符合捐血資格，故感染",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88718-1.html"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infectious disease",
+          "keyword": "人類免疫缺乏病毒感染"
+        }
+      ]
+    },
+    {
+      "id": "7a40c358feea",
+      "title": "GLP-1與失智症早篩掀產業變革 台灣搶攻全球新商機 - 中央社 CNA",
+      "published": "2026-12-08T04:18:25+00:00",
+      "summary": "GLP-1與失智症早篩掀產業變革 台灣搶攻全球新商機&nbsp;&nbsp;中央社 CNA前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "sources": [
+        {
+          "name": "中央社 CNA",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRMXhuQjdDOTJoT1hUaVJIR0VmZ2tmaE5OYzIxMU9VU0RiV1c4VGlRZG4xb0UxVm9GejZ4THR6bDlCbFBRdjV2TzJVa0ZDdjh2dFVXQVNfcGpPdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7eb8a128f577",
+      "title": "國內新增1例越南麻疹境外移入確定病例 請民眾出國若前往流行地區注意加強防護",
+      "published": "2026-12-08T03:59:00+00:00",
+      "summary": "疾病管制署(下稱疾管署)今(2026)年12月8日公布國內新增1例境外移入麻疹確定病例，為中部30多歲本國籍男性，今年11月中旬前往越南，返國8天後出現腹瀉、發燒及咳嗽並多次就醫，11月27日因發燒及出疹再次就醫，經通報採檢確診。衛生單位已匡列相關接觸者共120名，預計監測至12月19日。 疾管署說明，我國今年累計12例麻疹病例，年齡介於未滿1歲至50多歲，其中3例為國內感染病例，另9例為境外移入病例，感染國家為越南2例，馬來西亞、美國、印度、印尼、吉爾吉斯、日本及泰國各1例。全球麻疹疫情持續，鄰近之日本近期疫情趨緩，亞洲區近6個月病例數以孟加拉、印尼、印度等國為多；美洲區多個國家亦持續出現疫",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88714-1.html"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "腹瀉",
+          "keyword": "腹瀉"
+        }
+      ]
+    },
+    {
+      "id": "b58c943e25a2",
+      "title": "今年為聖嬰年 暖冬有利病媒蚊孳生 國內尚有2起本土登革熱群聚事件於監測期 呼籲民眾落實清除孳生源 降低蚊媒病傳播風險",
+      "published": "2026-12-08T03:57:00+00:00",
+      "summary": "疾病管制署(下稱疾管署)今(2026)年12月8日表示，世界氣象組織已警告今年為聖嬰年，暖冬及雨量可能增加，將有利病媒蚊孳生。目前國內尚有2起本土登革熱群聚事件於監測期間，分別為高雄市鼓山區及小港區社區群聚，其中小港區群聚案已近2週無新增個案；此外，另有1例11月中旬前鎮區的散發病例，亦還在監測期。呼籲民眾仍要持續配合相關防治工作，落實孳生源清除並提高警覺，如出現疑似登革熱症狀請儘速就醫，以利及早控制疫情。 &nbsp; 疾管署說明，時序雖已入冬，惟依據中央氣象署資料顯示，今年為聖嬰年且強度為超強聖嬰等級，預估易出現暖冬，雨量正常至偏多，高溫將增加病媒蚊繁殖速度及病毒傳播機會，雨後環境中如有積",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88713-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a467de0b9269",
+      "title": "身上長出「拿鐵拉花」咖啡色斑塊！皮膚科醫揪元凶：黴菌在開趴",
+      "published": "2026-12-08T02:51:00+00:00",
+      "summary": "身上長出「拿鐵拉花」咖啡色斑塊！皮膚科醫揪元凶：黴菌在開趴&nbsp;&nbsp;TVBS新聞",
+      "sources": [
+        {
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGbm4zYTJxMGx0Z2VGaDhlUUZYYzltblpaX3RXM2dZNFd1NW9qYVpibXY5ZlJESEh2UGwyUHFKbmt5TDdBWWh1VFJTeWNCRTRY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "805a7c83c4fd",
+      "title": "4旬男皮膚變「拿鐵拉花」 醫：黴菌在開趴 - 鏡週刊Mirror Media",
+      "published": "2026-12-08T02:50:00+00:00",
+      "summary": "4旬男皮膚變「拿鐵拉花」 醫：黴菌在開趴&nbsp;&nbsp;鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LejdYTG41LW9xbVduZkJQN3lUMnUySGhXNE1DWURhS0wyMDQxbGpjYnJ4OTQ1VXFmeWZBRWQtNEFBQnRDNWx4bm10RTJpdXYtSUZ0dVJOV25OVFJJ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a46d620e3ac0",
+      "title": "國民健康署不孕症試管嬰兒補助3.0 把握生育機會圓夢再圓夢",
+      "published": "2026-12-08T02:46:00+00:00",
+      "summary": "根據內政部114年人口統計資料顯示，全國男性平均初婚年齡為33.4歲、女性為31.4歲，女性生育第一胎的平均年齡也已達31.8歲；另依國民健康署112年人工生殖施行結果分析報告，不孕原因中以多種因素占36.1%最高，其次為女性卵巢因素占33.9%，男性因素則占8.3%。國民健康署沈靜芬署長表示，年齡是影響男女生育力的重要因素，且不孕成因多元，夫妻雙方都應重視生育健康。有生育意願的民眾宜及早將生育納入人生規劃，在兼顧學業、職涯、家庭規劃的同時，把握25歲至35歲生育力較佳的階段；若有受孕困難，應及早就醫，了解原因並尋求適當協助。 &nbsp; 為協助有生育期待的不孕夫妻，政府持續提高試管嬰兒補助",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88708-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5e8880f37a43",
+      "title": "年節食安不打烊 食藥署啟動「116年度春節複合式專案」 從邊境到餐桌全面把關",
+      "published": "2026-12-08T02:30:00+00:00",
+      "summary": "農曆春節將至，年節食品及團圓年菜需求逐漸增加，為維護民眾飲食衛生安全，讓民眾安心採買、歡喜過年，衛生福利部食品藥物管理署（下稱食藥署）攜手地方政府衛生局，啟動「116年度春節複合式專案」，採輸入食品邊境查驗與國內稽查雙軌並進策略，針對春節應景食品製造業、販售業及餐飲業加強查核與抽驗，從食品輸入源頭、國內製造販售到餐桌，全面把關食品安全衛生。 食藥署表示，因應春節期間應景食品及食材需求增加，針對瓜子及香菇等年節常見食品，持續落實輸入食品邊境查驗，並密切掌握國內外食品安全資訊，依風險滾動式調整查驗方式及強度，嚴格把關輸入食品安全，將不符合規定之產品阻絕於境外，讓民眾安心採買、安心過節。 在國內稽查",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88707-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0619026c019a",
+      "title": "14歲女孩跑步總落後　體檢血壓平均200多...主動脈縮窄如定時炸彈",
+      "published": "2026-12-08T01:45:00+00:00",
+      "summary": "14歲女孩跑步總落後 體檢血壓平均200多...主動脈縮窄如定時炸彈&nbsp;&nbsp;ETtoday新聞雲",
+      "sources": [
+        {
+          "name": "ETtoday新聞雲",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55eU1zZE1MXzhTVGF2bURPM2ZheHFRbUJUdFluZEJlcUctaWx4amIycWE3Y0c2MjB1R2pqOTN3Z3NWSUtyUUx5OEdyLS1pYnN6d0N0OUI5UGR2UVRTTEHSAUtBVV95cUxNUkRfVHJPUWVXT21lX3d3cUNqNlJqYWZ5ckVFcXYxVm1PbmZmTlpvbGJpX0gyUkVnMUdQazZ4QXdOOWZVWHZSU1YtZVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1bc6c047b9d1",
+      "title": "身上冒「大片咖啡色斑」像拿鐵拉花！醫揭元凶：黴菌在開趴",
+      "published": "2026-12-08T01:24:00+00:00",
+      "summary": "身上冒「大片咖啡色斑」像拿鐵拉花！醫揭元凶：黴菌在開趴&nbsp;&nbsp;ETtoday健康雲",
+      "sources": [
+        {
+          "name": "ETtoday健康雲",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqZFE0WVNWMG9WbUZtcEtVUGRNNkJ0ZTdiVjRvYkRtWVJFZ3BMRHFmbTRFNWowTlVWMklEci1mRkJCSGhsazlnUjU1Z1NIY0Vk0gFPQVVfeXFMUG5TU2RWbmxoNk82dUJ1NkEwdlVBSE52dVJoVDRPSGw1djkzN1dXek53YmZWYTl6dklPNnNvTUtMOVNNNmlNa1o0aW9ZaWJaaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "46dafa78ee1e",
+      "title": "我國發布《兒童權利公約》第三次國家報告 從法規保障到兒少參與 跨部會攜手守護孩子未來",
+      "published": "2026-12-08T01:00:00+00:00",
+      "summary": "我國正式發布《兒童權利公約》（下稱CRC）第三次國家報告，由衛福部、教育部、內政部、法務部等共26個部會共同撰寫，內容除了修法強化保障、提升預算照顧兒少外，也針對第二次國際審查委員提出的72點結論性意見，研擬短、中、長期共371項具體行動，已有339項達成目標，達成率逾9成，展現我國落實兒童權利的具體成果。 第三次國家報告呈現多項重要成果，在制度保障方面，自2021年起重新啟動法規檢視，已完成8部法規檢視作業；同時推動《兒童及少年福利與權益保障法》（下稱兒少權法）修法作業，將CRC的平等不歧視、兒少最佳利益、生命生存及發展權，以及尊重兒少意見等四大原則納入修法草案，並明確定義各種暴力態樣，草案",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88706-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "441db3b8e70b",
+      "title": "加薩爆發腦膜炎疫情 世衛示警通報暴增四倍且七成為嬰幼兒",
+      "published": "2026-12-07T22:45:19+00:00",
+      "summary": "加薩爆發腦膜炎疫情 世衛示警通報暴增四倍且七成為嬰幼兒&nbsp;&nbsp;商傳媒",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPMUpDSHlXdmwwTDBvcmhuOHdhZmdORHhQamJVLThRU05JTF9qZUxaZXBPSzdZSTBIckc2YjNUd3NHSEVsSEN3LWZPNGltc3Fkd2o1d1dHakJCNXQ3OE5VbTBIYmdsRkdVMzNBYU5meWhjTlcxc0w2QmtuWGpFUDdZYVdjRXdFcHZ4V0dIb01OT0VWbjZjamZ6ZEFBV2laVG5LMkk1dFd1T1cwaXE3UzBUclJ5REFKa3g1Tko3Y1RHZHdmeWZkYlZTZXNPVHUydTdxZ3JoTGNzbkdvSWRmY1IybHllX2JLVXRUNk9qN0xMTjR1c0NVNHUxYjdTZkhWTU9qTDVaaWNnaFIxbUREX2R0d1d6ZjdzcWlkWVAtb3dnVGZya2lkYXFsbEpDZC0tMXU2dEtpS0FJeXlNTTFmdnc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5d49a279ac9b",
+      "title": "國中生漏斗胸 微創矯正重拾自信",
+      "published": "2026-12-07T22:15:40+00:00",
+      "summary": "國中生漏斗胸 微創矯正重拾自信&nbsp;&nbsp;中華新聞雲／中華日報",
+      "sources": [
+        {
+          "name": "中華新聞雲／中華日報",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSFJWWXowWTlBczJJZkNVRGxPMTJZWUE5bkI4Z2M4WXJRSkdWWU83aTJiYnpPbVNvMEpqbkJtTmpkZVhTY2ZvWlZXVWUxdXBUd3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "830a6085a221",
+      "title": "十大過敏食物 「蛋」是榜首？ 但是先別怕！",
+      "published": "2026-12-07T15:46:06+00:00",
+      "summary": "十大過敏食物 「蛋」是榜首？ 但是先別怕！&nbsp;&nbsp;Mobile01",
+      "sources": [
+        {
+          "name": "Mobile01",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VQU95ak5KU09McS1vaWFEZU1WTnFCSVNIS2RhU0Zxa3J2VGNKNVNGRDdLaTA2OWl0RDZwclpQM0VxVl9qQXd5a0ZXanVnYWh0NVJNZXo2YzEyNy1YcF9LRmcwZjlqbVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5496f8fa5f5b",
+      "title": "以為健康熱量卻超高！營養師曝7陷阱食物 - 鏡週刊Mirror Media",
+      "published": "2026-12-07T13:03:00+00:00",
+      "summary": "以為健康熱量卻超高！營養師曝7陷阱食物&nbsp;&nbsp;鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CTzFiSG9TT0d0d01iV1JwSzN0SlZlN0RPV0dwdk1XN2I4ZjFmSEl6SGFYaU44UENrd3MxY3R1enI0OF9KS3E2NXBzVkotWndFYW56bTVDVWpyTkhn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2647c6a89c39",
+      "title": "國中男漏斗胸 微創矯正置鋼板抬起凹陷胸骨",
+      "published": "2026-12-07T13:01:05+00:00",
+      "summary": "國中男漏斗胸 微創矯正置鋼板抬起凹陷胸骨&nbsp;&nbsp;大宇宙新聞民時新聞|",
+      "sources": [
+        {
+          "name": "大宇宙新聞民時新聞|",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPajNiR0pzSGVSSUhCYmMxOXBMajQzcXZ5QlhaWXc1M0VvYUlKaGZ1aWw2bVh1VHNuTmpDMDM4YTYzdXowMzdDZlgyR1ZKQ3pLRWRtekZkSlhtUlVqcjlOdTNwOUcyWmhGaWlsUThCeWhYdVNSMmZlMG16Y2dhNWg0cmxnWkxnMkY4eWNsdDJKQUdmbG5wZ0pfWmxjSDlnZ3hGZDNTaHREaWhVeUpVeHpGN0tEWUROOFNKRnlFRzFrUmJPMDZxUHhhY2Nfd3BjVnJDNFdvS1lnRHkyMkZMRHFyS09LcTlQWW42WFNRbi1FcjVGdFBjZkJmUzNsT1cyVTA5Ni0zUXNNbUdIUXQ5dk9EXzJldFRUdWRPa0UwZjJlaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "505e25ffd758",
+      "title": "研究：吃這種肉與憂鬱症風險降低有關",
+      "published": "2026-12-07T11:06:00+00:00",
+      "summary": "研究：吃這種肉與憂鬱症風險降低有關&nbsp;&nbsp;大紀元",
+      "sources": [
+        {
+          "name": "大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZTDhsTUVVbmh1Uk5VaEZpN25nU25uNnlJLWR5OV9vMHZWbVFOMDZMbjNZYzZoM1dvZ1JfU0pHTUF1ZWJmcm5kOVctMk1uQkFpd3puX1BMbVpOWEtsaThFctIBZkFVX3lxTE94aFk4LUo3Z3JQUDVyR1JuenUzcmoycDdzYXdDajlVbnBxaDNZSlF3eWZicmdIRENFMjBCdWhPYk55a0t2cEFmRG1SbDU4MVpSVU9NckdSbzJhMVJoTEh6OTM2dm4tZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a9303d661d82",
+      "title": "14歲國中生「重度漏斗胸」易喘自卑不敢打赤膊 微創手術圓籃球游泳夢",
+      "published": "2026-12-07T09:45:32+00:00",
+      "summary": "14歲國中生「重度漏斗胸」易喘自卑不敢打赤膊 微創手術圓籃球游泳夢&nbsp;&nbsp;三立新聞",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XSUVMeVVmRnRkWGlGYWZ6QnNINGlOMkQyM2s4OGF5OE9XSU16SngzTzJPRHRYeTNuT3I3QWVSMnE5dXhnQjlXLVlmSUI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a506e8ee0b81",
+      "title": "14歲國中生重度漏斗胸凹陷 微創手術圓夢 - 鏡週刊Mirror Media",
+      "published": "2026-12-07T09:26:00+00:00",
+      "summary": "14歲國中生重度漏斗胸凹陷 微創手術圓夢&nbsp;&nbsp;鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QWEdoYi16Vy1QWGRKd3NPZ0ZVR3F0bzc5UVZRZ2NVMHBmdEFPTmZWa1lTbkFhd3FJWWtKYVdTckZhX0FFQXQ4eVBnckhaMXBzRkxLN2RLdXoyTGdt?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "196ea848064d",
+      "title": "2026/12/7【風傳媒】瘦瘦針恐傷視神經 粘曉菁提醒單眼突然看不清要立即就醫",
+      "published": "2026-12-07T09:01:47+00:00",
+      "summary": "2026/12/7【風傳媒】瘦瘦針恐傷視神經 粘曉菁提醒單眼突然看不清要立即就醫&nbsp;&nbsp;肝病防治學術基金會",
+      "sources": [
+        {
+          "name": "肝病防治學術基金會",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93ZmxBRGs0cTBrTi11QnRSY25xYXphR0NMY0s3MXVHU0lKbkdBdFBxc3BIY29UQXk0TGk1VVV0VURFSkxEbmtjU2NjaEIyd0VLRGNDNjYwMkZzSl9jMExLaHRaOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "96daadb42c9f",
+      "title": "國內逾7成藥品完成國際標準編碼提升用藥安全 「RxNorm Taiwan 2026國際研討會」交流實務經驗助應用",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "衛生福利部今（7日）舉行「RxNorm Taiwan 2026國際研討會」，邀集國內外專家交流經驗、展現實務成果，共同推動藥物資料標準化。國內自2025年推動RxNorm藥物編碼標準以來，87,741項藥品已有63,471項完成編碼對應，對應率達72.33%，有助於透過強化檢核機制，降低多重用藥、藥物交互作用風險，進一步保障民眾用藥安全。 衛福部資訊處指出，資料標準化為發展智慧醫療與精準醫療之核心基礎，已引導多家醫療機構導入FHIR國際資料交換標準及RxNorm藥物編碼標準。 其中，RxNorm將藥品資訊拆解為電腦可理解之結構化元素，讓處方資料從「人看得懂」進化為「電腦讀得懂」、可有效率地讓A",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88723-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e7479f28d6d2",
+      "title": "台北高溫創歷史第3高 全台451測站飆30度 - 鏡週刊Mirror Media",
+      "published": "2026-12-07T07:54:00+00:00",
+      "summary": "台北高溫創歷史第3高 全台451測站飆30度&nbsp;&nbsp;鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Vb1RoZlNOSFcyc0hYeGhHNDVEUG84b3R5QnRrenB0ZXJ5S1JzdktUUUNUWlZYbUZTRkNEX3lVa0ZpREd0WEthR3V4Y1hlN3gzdmg0cWZyWlphZEc3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e50d788c680c",
+      "title": "成功市場拆電梯她反酸2點！沈伯洋回應了 - 鏡週刊Mirror Media",
+      "published": "2026-12-07T07:21:00+00:00",
+      "summary": "成功市場拆電梯她反酸2點！沈伯洋回應了&nbsp;&nbsp;鏡週刊Mirror Media",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QMTM3MVdYLTdRQ2YycVlGRnZ4YWNnZ0E2eEo2YnRhdHl2STZrT05OMUhhYnV0X2VUVEFhWThjTm94amtzeFY0ODMxaWpFOUZfREFtZWw4dG9Za3R0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d22273fe365c",
+      "title": "一運動就喘！14歲少年「胸口明顯凹陷」 醫教1招救漏斗胸",
+      "published": "2026-12-07T07:03:00+00:00",
+      "summary": "一運動就喘！14歲少年「胸口明顯凹陷」 醫教1招救漏斗胸&nbsp;&nbsp;TVBS新聞",
+      "sources": [
+        {
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VZnV5RENyZnczZmlSRkdqLWIzeF9NUEY3cGlVUDM3Y2FadG4yMm9QSFpNX2xMMnFNeEdRaWtDVDV4elBxQVZhWVBqYWhERzlY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c49216f6ddc6",
+      "title": "14歲少年「重度漏斗胸」自卑不敢脫衣　微創手術圓籃球夢",
+      "published": "2026-12-07T07:01:00+00:00",
+      "summary": "14歲少年「重度漏斗胸」自卑不敢脫衣 微創手術圓籃球夢&nbsp;&nbsp;ETtoday健康雲",
+      "sources": [
+        {
+          "name": "ETtoday健康雲",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Lak5lSC1WNVRMeU12SlZZaEUxQTlZN05hZjhIQXIzMFNuMWZBc2otVmZwMFJGZTRmWDNYcFp3LURPNU9ITExXRjBxWVVDVm9P0gFPQVVfeXFMUC1ndWtGZENMdk50c0RKVlZ5N2taQmwxUmdLenpKV2tGTTdweDAyS01fel9DTlVjN05GUDc5RUE2OEFGd1VjYjA3M2QzanVFSQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7c56e336e370",
+      "title": "國中男漏斗胸凹陷…運動一下就喘！微創手術抬起胸骨",
+      "published": "2026-12-07T06:48:24+00:00",
+      "summary": "國中男漏斗胸凹陷…運動一下就喘！微創手術抬起胸骨&nbsp;&nbsp;中天新聞網",
+      "sources": [
+        {
+          "name": "中天新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRcHFfZVlfM19Ha3hnZzNiYXNBWTlTRDNoMUdRQXBDNTVuQ3hTRVZRTEVXbk1qa2RfV0pvM0tjYThHSUYwZjlnVjBmSkJOOVdHQ1ln?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b2d2b4fbbcae",
+      "title": "肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞",
+      "published": "2026-12-07T06:36:11+00:00",
+      "summary": "肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知&nbsp;&nbsp;Now 新聞",
+      "sources": [
+        {
+          "name": "Now 新聞",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        },
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌"
+        },
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "肺癌"
+        }
+      ]
+    },
+    {
+      "id": "e847a80b0da5",
+      "title": "200支Apple Watch，您中獎了沒！ 「健康幣」年終加碼獎名單揭曉",
+      "published": "2026-12-07T06:10:00+00:00",
+      "summary": "國民健康署今（7）日公布「健康幣年終加碼抽獎」中獎名單，抽出200名幸運得主，每人可獲得Apple Watch Series 11。健康幣自12月1日起已開放兌換，全臺串聯超過1.5萬處合作通路，從超商、大賣場到社區藥局與運動場館等，民眾累積滿1,000健康幣，即可兌換健康商品或折抵相關服務。國民健康署提醒，民眾須完成「全民健保行動快易通｜健康存摺」及「Health GO」App雙平 台註冊與綁定，才能順利累積及使用健康幣。 完成成人健檢、癌症篩檢及疫苗接種 健康任務累積健康幣 國民健康署指出，民眾完成符合資格的預防保健項目就能得健康幣。目前納入的「健康任務」包含：公費成人預防保健、B、C型肝",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88702-1.html"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        }
+      ]
+    },
+    {
+      "id": "d96b9cbb3e8d",
+      "title": "癌細胞為何鮮少在心臟生長？研究揭關鍵 可能與心臟承受的負荷有關",
+      "published": "2026-12-07T04:00:00+00:00",
+      "summary": "癌細胞為何鮮少在心臟生長？研究揭關鍵 可能與心臟承受的負荷有關&nbsp;&nbsp;健康醫療網",
+      "sources": [
+        {
+          "name": "健康醫療網",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qQ3ZBUDZsSVRld0RWRnRaNmZ6Um5RMjBfbVM0ZHY1c0FVMjc0VXhXbzFRZ1p6a3dOWHFYYmxqQlpleTAxc0NVNnFleHFqV29lQTlyaDFR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1e0579563c41",
+      "title": "月經超過35天才來？ 醫示警：恐多囊性卵巢、排卵異常",
+      "published": "2026-12-07T03:00:00+00:00",
+      "summary": "月經超過35天才來？ 醫示警：恐多囊性卵巢、排卵異常&nbsp;&nbsp;蕃新聞",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mS0dvSWhod1RWRzMtZDczbjhRRHQxYVNXN01fcGlKbDlSNUVjRDNERkU0MVk3WElzakRoTHVDdXc0WDM3V2NrM1E3eUVYQUxrcWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "60450aeec20b",
+      "title": "有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍",
+      "published": "2026-12-07T02:50:30+00:00",
+      "summary": "有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍&nbsp;&nbsp;中時新聞網",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心梗"
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        }
+      ]
+    },
+    {
+      "id": "612186061dac",
+      "title": "國中男先天胸廓凹陷一動就喘 矯正手術改善 | 中廣新聞網 - LINE TODAY",
+      "published": "2026-12-07T02:27:51+00:00",
+      "summary": "國中男先天胸廓凹陷一動就喘 矯正手術改善 | 中廣新聞網&nbsp;&nbsp;LINE TODAY",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Ham9NaFNXc2FUX0Joa2JLQVc1WWdnTE1IMVFrM2x6ZkVtNGt0MG5KZ2Y5Z3FOUWJRc0N6Z0RnaElZYWRqYktEejhkbVFXNVhhbWZPX2VR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "af021697fb30",
+      "title": "高屏澎工農漁會健保數位服務助攻 會員輕鬆辦",
+      "published": "2026-12-07T02:03:00+00:00",
+      "summary": "健保為民服務品質再提升！中央健康保險署（下稱健保署）為持續精進服務品質，積極結合各地區工、農、漁會投保單位攜手推動健保網路數位化服務，健保署高屏業務組特於今（4）日公開表揚高屏澎地區辦理承保、繳費及宣導服務績優之工農漁會透過數位化服務效能，獲得會員高度肯定及滿意度。 &nbsp; 在工會加保的阿成，工作不穩定收入有限，女兒大學畢業1年多，仍尚待就業中，全家陷入經濟困境，無力繳納健保費。工會得知狀況後立即輔導阿成，依規定其女兒已成年且畢業超過1年，不能以眷屬身分加保，並透過健保署「多憑證網路承保作業系統」協助辦理女兒轉出。另外阿成及女兒也下載健保快易通APP，並於「健保櫃檯」線上辦理分期繳納欠費",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88698-1.html"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "efa73f82e1e9",
+      "title": "2026/12/05【聯合報】大不一樣、不大一樣、不一樣大？",
+      "published": "2026-12-07T00:29:47+00:00",
+      "summary": "2026/12/05【聯合報】大不一樣、不大一樣、不一樣大？&nbsp;&nbsp;肝病防治學術基金會",
+      "sources": [
+        {
+          "name": "肝病防治學術基金會",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6MV9jX3dzM21PT2w0U1ItNWdxamJGMlJJSnd2WC1hOU5GeE5FbjhrYWlRVlhmWjdPeTJSYWZvUVdrZUQ4YnlhekRsaTBkTjRIcTl5VDlldkdQLXFtWjRjdHF3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2b7a50f1efcf",
+      "title": "【即時新聞】Agenus(AGEN)公布癌症新藥早期試驗結果，腫瘤縮小率最高達22%！",
+      "published": "2026-12-06T22:51:17+00:00",
+      "summary": "【即時新聞】Agenus(AGEN)公布癌症新藥早期試驗結果，腫瘤縮小率最高達22%！&nbsp;&nbsp;CMoney投資網誌",
+      "sources": [
+        {
+          "name": "CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSEgwWm5acktoVDljNXNpNEdTWFNPclJyZWFRX3F2bU4zcUJOMDdBV2haLVd1Yk91X3J1eHB1OU9DUUR5b3NSZHVTOUMtQ3V0SE9xdWQ3cjBqM2dXUC1UQTdRaXlnUFdHTUtfR0sza2hfS2Eya19Qb19EdGlKbkdyTWlyYmtXeXluNUVUVkVoV2M?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症"
+        },
+        {
+          "type": "indication",
+          "name": "腫瘤",
+          "keyword": "腫瘤"
+        }
+      ]
+    },
+    {
+      "id": "5482daf2d5b6",
+      "title": "全球首款鼻滴治療認知障礙創新藥落地海南博鰲樂城",
+      "published": "2026-12-06T21:27:00+00:00",
+      "summary": "全球首款鼻滴治療認知障礙創新藥落地海南博鰲樂城&nbsp;&nbsp;人民网海南频道",
+      "sources": [
+        {
+          "name": "人民网海南频道",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkOGxLVU1qeWZrRkpTOUNmXzdzV0FRYkNmV1pMakwyazZhbXE4MFBuaDE4N0VmSUJsT2FLVWlNc09IM2xvaUR3S2IySXFqd0o1V3R5clRMX3p0RTFPUTh5NmNTcm54dTRpdmlwdDE3MnA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ce645c451bb6",
+      "title": "糖胖症減重3% 能改善血糖水平",
+      "published": "2026-12-06T19:37:08+00:00",
+      "summary": "糖胖症減重3% 能改善血糖水平&nbsp;&nbsp;東方日報",
+      "sources": [
+        {
+          "name": "東方日報",
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNRVpBNmFKWXduSFU3QTgtSVVLTV9fQjF4ejhhSUtDTVhFX0VVUnc1ZkFvU1hoSXFHZHRpeUpydGV3c2Qwa0V5Tlo0TWRqQ1oxZVJpa2dSWjd3eXJraDEtdWFScmVxTmJIR0Y2MTBhbDR6RVowd0Y1SVIxY3dJZnV5blBkR2ZSaXdmem12aG12Ql9Bek55c0tLOUFxWWFCWWRfXzZsSjhuc1BzZE1nZzBWczd4ODVHVXNUa1hpdE5yMzA2SVc1UDYtekxMWktiVEtTM1ZPeUgtWkphYks4LXc1Rk04ckNjckRqMGpIN3N1bEhLeUM0azlORUdCQlFIXzFjZG00TnA5R0VSa042dWg2dmJ6alRvX0lZeXBSVldqTEoyNHUtcXZxWW91Ul9fTWhvTGdFd0ZQODc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "44fc462eac29",
+      "title": "感冒和流感怎麼分？症狀差別、傳染期與什麼時候該就醫- 健康新聞 - PChome Online 新聞",
+      "published": "2026-12-06T16:01:00+00:00",
+      "summary": "感冒和流感怎麼分？症狀差別、傳染期與什麼時候該就醫- 健康新聞&nbsp;&nbsp;PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒"
+        },
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感"
+        }
+      ]
+    },
+    {
+      "id": "60062c105279",
+      "title": "「健康台灣深耕計畫」展現新動能 以科技減負守護醫事人力、跨院聯防實踐健康平權",
+      "published": "2026-12-05T23:42:00+00:00",
+      "summary": "衛生福利部今（6）日舉辦「健康台灣深耕計畫成果論壇暨智慧醫療國際研討會」，邀集健康台灣推動委員會陳志鴻副召集人、衛生福利部劉玉娟主任秘書、國家衛生研究院司徒惠康院長，以及美國哈佛醫學院余坤興副教授、新加坡國立大學何鼎講座教授、香港中文大學陳君賜協理副校長等國內外專家學者及計畫執行單位代表共同參與，分享計畫推動成果與智慧醫療發展趨勢。 衛生福利部表示，為落實賴清德總統「國家希望工程」健康台灣願景，政府自114年至118年投入5年共489億元推動「健康台灣深耕計畫」，以四大範疇為主軸：「一、優化醫療工作條件」、「二、規劃多元人才培訓」、「三、導入智慧科技醫療」及「四、社會責任醫療永續」四大範疇為主",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88697-1.html"
         }
       ],
       "matched_keywords": []
@@ -201,58 +2213,6 @@
       ]
     },
     {
-      "id": "3bf708d3e642",
-      "title": "日日飲綠色蔬菜湯/綠拿鐵排毒？醫生警告：飲錯隨時生腎石＋關節痛 - U Food",
-      "published": "2026-12-12T05:57:31+00:00",
-      "summary": "日日飲綠色蔬菜湯/綠拿鐵排毒？醫生警告：飲錯隨時生腎石＋關節痛&nbsp;&nbsp;U Food",
-      "sources": [
-        {
-          "name": "U Food",
-          "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQOGJ1alg5WHVhcTVIOURyajFYWGQ2R0RTTlEtQVhaZ1hQaGZkXzhZd2pmc3gxNURycHBsZ1dCcXB4b0hZd1ZYd2c1TnhNdms2d0MyNkVUcWR3WkZubEJNeHRoVGlXbHh1RUdzR2RPUlZjUEFTaVFwMUZPbENsbG9ib3N5MVJhWHVCdG5ONjZ6UlliNDZBZkdTSHZoRmkxNi1nUHJkZURwMnJlOXdtRU9tUk5xWVJ1clFHaXNQbWZON1BpRE5obXZtUGlTYXRSUmx4c0dhRDJxVU00RGZfWndPd3FjRUtUdFpUZUlqQU92X1AwcHUzM0RqenlBQ2N4dmk5Wk5mWDdRVFpta2FQSG9LX1BWQ2lSNHJUWldoaXRmZUdvVXJkR0VnY1ZvaS0zbWlQVk9IcXBPU1otWG43QUN0Rm9QN1pyU2FJUVZQdmstU3dqbHh6ZTJQXzNaN3MzTWx2Y3ByN05tVm43M2JKOWFZZFVjLWlxb2ZrclZZWWJwYV81Y1UxU0xaMmw4bG5ubEFFLTF2SXFlR2RPZmxHMEtfQS1ONTJ3V2ZWYV9nZA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8cbe4d3bd590",
-      "title": "一杯融化切達熱量近千卡 美醫師專欄揭起司健康隱憂 - LIFE 生活網",
-      "published": "2026-12-12T04:37:08+00:00",
-      "summary": "一杯融化切達熱量近千卡 美醫師專欄揭起司健康隱憂&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQSmtKNmRSa2RDOWhvcUZZM1ZLYmtvRWhKRWxuRlZ2QlpFWFBjcUtFSG51UFNHa2ZzbnRzVUxsMjM2Vmc2VDNWNUNTWGpNQkZud202Y185d3JnU2xjd0ZicVVJRHhGYTk5ODFPbXNkbU84dFRfVjE0eEFDOFAzdFJLamU1VU9fOUFMY0xpcnQ2dnZ6QS01RG9NT09remw0NTc0UTlhb1o0d1NkUGZlRElZUGlGajFOWGF2OFk4dERqRjQwa1BCQ3k5T2xxMnB2SXJmOVNBRVdoZlVlZ3BlOG5hYnZwQng1aC1EX3FmeGIyR1dUNndxMi1Va1RJNHFOdF8tdFp0Ykp1eVRqYkNJLXJFbXpsRGIxMExGWFIwa1AxU05ONzdxUkthb05mRDhHV09Sc05HNGE0UDB5WWZRM0FtbnpUd0VIWFRnWHkzN3pSMDJmM2RVNlRYZFlmUGU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "aec8ef7183a8",
-      "title": "澳洲人均醫療支出稱冠亞太 成人肥胖率卻突破三成",
-      "published": "2026-12-12T04:34:06+00:00",
-      "summary": "澳洲人均醫療支出稱冠亞太 成人肥胖率卻突破三成&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQM0g0T1Bub3U2a3Q4REdBZnBlM2JSakd3aDVVSkRTY1dSLTZYMDdpbHlmajRSRWQ4cl9FX0c3bzFYbVM5S2IteHpqbXluOWwtQlF6aHpGUDY4aThWeVVqeTI3MmJVOUFQaTlUZEZuMm4xV25iX096MTVDQ3JLYXNmVXdRZU8zMm9FQnVRYmtIZlFUUFFxUy1WRlY3c3JFTS03c09XSFNIRHBkVFNRdTRaeXZLS19UXzdwVS1UQUxycmVjX2pYNHRKdkdNVzdiaHN3dl9kSGxEa0RQYlhXZjFaVUhuejI4RHlmLVgyY0FNd2lkbWdub3RIZXlIV0h4b05FWDFyQmpBTmM1emZtaTh4dG4tblFrdHdVNHZnb01aYUVXUFpqbDB5cw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "adb76dc5f6c4",
-      "title": "谷歌AI眼底篩檢破百萬人次 十年研究走入診間",
-      "published": "2026-12-12T04:29:19+00:00",
-      "summary": "谷歌AI眼底篩檢破百萬人次 十年研究走入診間&nbsp;&nbsp;住展雜誌",
-      "sources": [
-        {
-          "name": "住展雜誌",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UT2pBS3k2T2JhZGYySFl6dXVTNklTTkZPZ0tLcXR3azFTamxqVXM3MHVxTzhPc0J6LTdDNVh1V2tQMUdvZEtLSDFTck1fa2FNT3kwTg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "ac83ba315138",
       "title": "7784 安邦生技* - 大藥廠為何布局冷腫瘤？兩位醫師談臨床缺口與藥物開發- 股市爆料同學會",
       "published": "2026-12-12T04:23:27+00:00",
@@ -291,32 +2251,6 @@
       ]
     },
     {
-      "id": "bdf920d66d23",
-      "title": "聖誕送好禮！健康幣加碼抽2萬1,000份大禮包 新會員把握12月23日前完成註冊綁定",
-      "published": "2026-12-12T03:09:00+00:00",
-      "summary": "聖誕好康再加碼，健康大禮包等你拿！衛生福利部國民健康署繼10月至11月「健康幣週週抽」及12月7日年終Apple Watch抽獎活動後，再度推出「健康幣聖誕大禮包」抽獎活動，攜手7-ELEVEN及全家便利商店合作，準備2萬1,000份、每份價值約200元的健康大禮包，涵蓋健康餐盒、嫩雞胸肉、無糖茶飲等，並於12月24日抽出幸運得主！只要在12月1日至23日期間，完成Health GO App註冊綁定，即可取得抽獎資格，免消費、免集點，也不必累積健康幣就能參加抽獎。邀請還沒加入健康幣綁定的民眾，把握聖誕節前的好康機會，顧健康、賺健康幣，把健康好禮帶回家！ 健康幣好康一波接一波 聖誕再加碼送2萬1",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88752-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "55be3a4b9ac5",
-      "title": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因 - TechNews 科技新報",
-      "published": "2026-12-12T02:31:57+00:00",
-      "summary": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因&nbsp;&nbsp;TechNews 科技新報",
-      "sources": [
-        {
-          "name": "TechNews 科技新報",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZElOMm9ma0FZZzNfWnRTdWNscExBRmhtb2ZhMmdNNXVyeEdJM01LcGx6RllpRGk5a1hHdDkxbklBRVkwcjBPdDBSS1lsYUxpejFHVVZXVUlEVUswTFl5WG1JZzRLbG51cGoyT3hiWGNIU0VETlVmYkRFT2VPU3BKSlVWeFdONWpkTzNpZXdHaWlaWUVhVWQwSkZn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "337ad22cafc1",
       "title": "6旬翁排尿不順「PSA值略高」誤認攝護腺腫大！就醫檢查竟是癌症",
       "published": "2026-12-12T02:28:05+00:00",
@@ -336,45 +2270,6 @@
       ]
     },
     {
-      "id": "c2250edae848",
-      "title": "衛福部修正《醫療機構設置標準》 三班護病比正式入法公告",
-      "published": "2026-12-12T02:16:00+00:00",
-      "summary": "為了提升護理人員執業環境及維護醫療品質，政府推動「護理人力政策整備12項策略」，包含透過夜班護理人員直接獎勵、三班護病比達標醫院獎勵等政策引導及資源投入，鼓勵醫院充實護理人力，以逐步推進落實「三班護病比」。衛生福利部12月11日發布修正《醫療機構設置標準》第12條之1及第23條，正式將三班護病比納入法規，提供更明確且制度化的保障，更象徵我國護理人力政策邁入重要新里程碑。 衛生福利部11日發布修正《醫療機構設置標準》第12條之1及第23條，將113年3月1日起實施的各層級醫院急性一般病床三班護病比標準正式納入法規，包含醫學中心為白班1:6、小夜1:9、大夜1:11；區域醫院為白班1:7、小夜1:",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88751-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b01daa31c5d6",
-      "title": "愛吃生牛肉出事！內地女排出4米牛帶絛蟲 醫生筷子夾出「頭節」",
-      "published": "2026-12-12T02:02:16+00:00",
-      "summary": "愛吃生牛肉出事！內地女排出4米牛帶絛蟲 醫生筷子夾出「頭節」&nbsp;&nbsp;香港01",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YMDNRblpZeVQ0S0htWE0xYjhGakVLV05jSEo3T1dXS3IzSF9ONWg1X0xvSHBoeEo0STBvU0dfU2tJVm14ZXdlMXczM0I0dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "06fc549a39a2",
-      "title": "北京醫療機構明年普遍落地人工智慧產品 百年老院為機房配上“AI管家”",
-      "published": "2026-12-12T01:44:00+00:00",
-      "summary": "北京醫療機構明年普遍落地人工智慧產品 百年老院為機房配上“AI管家”&nbsp;&nbsp;北京市人民政府门户网站",
-      "sources": [
-        {
-          "name": "北京市人民政府门户网站",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObFE1cmJxVzdzd09jQ3cxSXNtbGNSVHdVb1E3U2FvMkZHelZjTWx2SjNaazhDS2tRZkdOLWNDa3ZoWUZ1MVBDa3VmQ29ZY1FzT053V1gwakIyNjBWYWF4b0puZ2h4ZGZ6YUlsdjZQNWMwVGNXbWVIY29qWnRlLVlRSzhBSEdSM3ZhcDNoQ0RjWFNKRTNhWnQ1WU1wNHREaXUwUUpNV05R?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f38a090c7d8f",
       "title": "美大學獲310萬美元補助 攜手原住民部落推居家癌症篩檢 - LIFE 生活網",
       "published": "2026-12-12T01:42:45+00:00",
@@ -390,69 +2285,6 @@
           "type": "indication",
           "name": "generic_cancer",
           "keyword": "癌症"
-        }
-      ]
-    },
-    {
-      "id": "e0f9319fe23a",
-      "title": "醣類 既必需也帶來危害",
-      "published": "2026-12-12T01:21:54+00:00",
-      "summary": "醣類 既必需也帶來危害&nbsp;&nbsp;人間福報電子報",
-      "sources": [
-        {
-          "name": "人間福報電子報",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TTmRTQk02aWozdmt4TVkwWlRRVDVYNEplWnFRNm1DOUdoOGh5TnF0cGhWUFRUbzR4UExtQlpEbm9JUVRUc202bjVRczBtT1ZuRGFqV0ZpVWtrUlhsU2lEdUdpV3pOUzQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d59ba60b112f",
-      "title": "40歲男避吃2類食物 2個月激減15kg 逆轉糖尿病前期兼降膽固醇",
-      "published": "2026-12-12T01:18:45+00:00",
-      "summary": "40歲男避吃2類食物 2個月激減15kg 逆轉糖尿病前期兼降膽固醇&nbsp;&nbsp;singtao.ca",
-      "sources": [
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQRHR6SXFVV04zM3dPS0Nra0UxSFgzZ2R6ZGFVNHZfbWpuRWRtNzFhM05iWUQ0TU1jV0pNeFg3TktIV0g3dGR6Uy15a1FnSDlmX2VKSHBINmRBLXlZUkRGOEg1WXFXUzVDYlZMX1kzU01SWTV6RDVtT2hkTG5mSGIxMW5Ec0JuaC1ZV2JadU5ia2tFMmFrZDZVU2w2NkJIQ1lOaUJXZExndmtrOG1OOWJMNkI2MHZ3STZTcDh2MXBxUU1rQXlmWERfSEdoSGJkeEJ0Qnk2NFVKdjhMWkNkRTZ6LThWdVJ0WjBILXpnV2drOGZrc1NmanZZWjc0OXVXTnFsMEhDYkp5d2JfaTVKTzlVTnFxeHgxb3B3czFkdGlsV1Z4SWl3QkFpc0lKcV9UZ1g5c0Nidl9vS1JHZWk2Sm1sdkRlakxOQklhUUJLcjdHaWgyakgzeVUwQTdKZk5mUHZtb0xIbXRQb0g4dVQxYVlmOWJXTTlsWkZpaHh5aFp30gGSAUFVX3lxTE5sT1pnbDMxVjlZQ3BnbXNaOW96aEVTczhlYURhQ3hocTVuemhiRlMwOEQ4OS1sX21sdndFNmo1X1NqTDFqR1VhbmRPNThxdGw1RlN1b01xX1BIRllEMkhIeHFkZHBFVW4xZUVMVDVsRlFRWVhrQ3k4X2dfeG9LZzV6eEZfRG01Zmk5R1JNUVkxRGdn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2ff42fecc8d7",
-      "title": "餐餐外賣驚揭患「隱形癌王」！醫生警告7大早期徵兆：確診已中晚期 5年存活率不足5% - UHK 港生活",
-      "published": "2026-12-12T00:44:52+00:00",
-      "summary": "餐餐外賣驚揭患「隱形癌王」！醫生警告7大早期徵兆：確診已中晚期 5年存活率不足5%&nbsp;&nbsp;UHK 港生活",
-      "sources": [
-        {
-          "name": "UHK 港生活",
-          "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOTFhxQ0JKaXZ4blZmNW1vMkhqZVJFTGV0LVVENFNzb2JGOHdJWWpxRWN2Tnp4S1pTREVqRzJPUVBicDFpa0VFNVF0ZndscEhKZXVFWW1tM0J4bHlTc0huLUxQQXJqdmtpb0F2OVF0UVdjemg5QmNEYk1iemFyc3h6bkdnS3N2LVVpLXFaTHc1dTlOek5Zb2pSc09ncjNGT291bXl0cFlMUXF3bGpla3hZc1hXMzBPRzVfTlZKQlQ1NmhWU1Jha2VqNWkzdzVVUlE4emVSbHFrUUJqSlg4UlRUQ2ZhNjB5dXFHZjVzWDFEc2tCTkVaeHNkaHM1ekJtMGVLOWZxZG9hd1VHaE1NRTlUSFh4ODMtODNFcDFlSUUwTExnMmtfM1JLWERzRTJIQkpqVUVSSXZaM2tvU3NRVS00U2syTWNaZ0ZUcTBrbk0wVzZnbk9OS1ozVXhKNzhiSUFzN1FWWkdremhlbjBoSEs5ZFotMXJ1cGZORmdtTXF1LWNTVXBCQ04tZjlHTEQ0dWkxYTN1M28zTUg4THRnQzNOTlhhakpzZzRvcTBCSmtWZmg3YUlGRDN0Um93?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e1a4b966cc78",
-      "title": "天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成",
-      "published": "2026-12-12T00:17:12+00:00",
-      "summary": "天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成&nbsp;&nbsp;商傳媒前往 Google 新聞瀏覽更多頭條新聞和觀點",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular",
-          "keyword": "心血管"
-        },
-        {
-          "type": "indication",
-          "name": "高血壓",
-          "keyword": "高血壓"
         }
       ]
     },
@@ -495,32 +2327,6 @@
       ]
     },
     {
-      "id": "e0c32ba52b62",
-      "title": "加彭首都爆發麻疹疫情累計3死 疫苗覆蓋率僅56%恐加速擴散",
-      "published": "2026-12-11T22:52:57+00:00",
-      "summary": "加彭首都爆發麻疹疫情累計3死 疫苗覆蓋率僅56%恐加速擴散&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOZ1JsVElGZ0RnZm9xVkF6czZTTWQxbURpN2VWV2lSTVE3dUY1NG9YTUxmRnFmUDE0RmxIZ0d0YkZwUGxCemJEc0FvV1M0RGtTdlZoWlpsWnd5ZGo3Qk5qQTJ3ZXI3R3drLVFpSlVJcS0tZElyTFFrd3BDVl90bFkza01fUHplbHZuVmhCOS0yOVhiNVp6b3dZN1VYWWxMWHo0UjRtVVBXY0phM21raEU5ZlM3MHQyODFCeVFEMFczWW1MQlJENkpmZHNzMi1CR2xBaTdiWmZIUG81WTR3aFVTVVBrQUpPMlgtVDVGUW9WX0p6T3FUY2x4SERVTi1yUUhoWEpWVWJ3Rjd2VUgtWXR3NnhkWXVJa2NncDZWd1RwZ2M2QVhTWFA1NXpMLU5zTFoxZ3V1RVZleE1udw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3d40677ba8f6",
-      "title": "年紀越大瞓得越少？醫生拆解健康長壽6 大迷思保健食品並非吃得越多越好",
-      "published": "2026-12-11T22:40:04+00:00",
-      "summary": "年紀越大瞓得越少？醫生拆解健康長壽6 大迷思保健食品並非吃得越多越好&nbsp;&nbsp;巴士的報老得快不只因年紀！「9大習慣」延緩老化 每天多走千步也有用&nbsp;&nbsp;Yahoo新聞長壽的人不一定愛吃保健食品？哈佛研究揭「健康飲食」關鍵，這3類食物別漏吃&nbsp;&nbsp;Cosmopolitan診間問問》老了不一定會衰保健怎麼開始？醫給最佳起手式- 健康&nbsp;&nbsp;中時新聞網青春沒有後悔藥！50＋過來人最想告訴妳的10件事：防曬、運動、戒糖都要趁早！&nbsp;&nbsp;Yahoo",
-      "sources": [
-        {
-          "name": "巴士的報",
-          "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQZ0VteU5JZFI4dVRPUGV2a0JLaDFQdDV2LWtPMkpERGluUHFGbVJJelY2WGxkNnZhV0JUSDlMTGFzOHZqSjFhdnltbkliOUdEbzNialB0NjFVbTUxRWpIY1YtcTlsLUdtUXQtemtUZEpNMkJ3TUgyUjU5NHdrbW5xZWRjNWF3TVgyNjBJckFFLW5EN0d1Zkk3d1BYcVYweXdxNWo4bjRFaWp3NWtXTEp2SGYwXzV3WldJQ2lFdnpDZFhGWldtc3JuVkd4Y0RnZU5YM0NTX2VKTjJDVmpKWUpNNXFVbXJjWE1FRVV5SFJxWWRwQW16STh6bzBFZzJSV3NYNXNYZDNrbE56Yl91MWpSS2d1cFJlT05FSnRnelFEeTQxNHJha180WVptUFZoQUtrQVJrM1lyZjRRcnZWb1NZSFY0M000X3h3U1N5OXJsY0F5bGptNkpQSjduZmhGM05lbGFGWDBIcDVkd2hRQlBvVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a6d4c6f43da4",
       "title": "今年流感疫苗是否會擴大全民接種？",
       "published": "2026-12-11T22:21:59+00:00",
@@ -541,57 +2347,6 @@
           "type": "indication",
           "name": "influenza",
           "keyword": "流感"
-        }
-      ]
-    },
-    {
-      "id": "5bc96d123160",
-      "title": "切除攝護腺怕漏尿 達文西神救援",
-      "published": "2026-12-11T22:04:13+00:00",
-      "summary": "切除攝護腺怕漏尿 達文西神救援&nbsp;&nbsp;中華新聞雲／中華日報",
-      "sources": [
-        {
-          "name": "中華新聞雲／中華日報",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RN0VyTExteUhpNEQyYjJRNXdRYng2Q016RVpvdHNjc2t3WVBzTFZKdFo5OVBqV2hTdms2MjktdmFWNjNMb1lQWjcxU0lid0FVVkE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d3e8c52278e9",
-      "title": "7旬婦全身痠痛半年 頸椎斷層驚見「肺癌骨轉移」",
-      "published": "2026-12-11T21:30:00+00:00",
-      "summary": "7旬婦全身痠痛半年 頸椎斷層驚見「肺癌骨轉移」&nbsp;&nbsp;自由健康網",
-      "sources": [
-        {
-          "name": "自由健康網",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cXl1cDRuRFZ3bTIwYU9SaTFubERxV0x5TmhPbk9OaHZ1c1kxVWRXQ2JicW8xZjdQV05kVzJ0VXJiWjhlUWJoVXFiNHN6amZscEE3ZEw2dVJ3NlU?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "肺癌"
-        }
-      ]
-    },
-    {
-      "id": "814e09599109",
-      "title": "近半男性生殖器驗出HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好- 健康新聞 - PChome Online 新聞",
-      "published": "2026-12-11T21:05:00+00:00",
-      "summary": "近半男性生殖器驗出HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好- 健康新聞&nbsp;&nbsp;PChome Online 新聞近半男性生殖器驗出 HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好&nbsp;&nbsp;Yahoo新聞子宮頸癌能有效預防！醫：有3次機會越早做越好&nbsp;&nbsp;造咖不只是女性的事！一半男性都有HPV 醫：增口咽癌風險&nbsp;&nbsp;TVBS新聞日本專家籲不分性別公費打HPV疫苗 防範男性口咽癌&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmxHRTQ4TjB5bzNqczRDMG5aVW1rU3p2czVQSFl6RzRxb3JLVmJfUDh5NmxVbFl1bVZUeDVnWThLLU9zdzRLdnVCYm8wVU85UDRTbTdrR29lYV9WbkN0b05sVENlX1hPbDU4Z19QQ3ZCZTNoRzhiOE5fQU5DX2d5YW9tVzdXX0VSUHhJ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "子宮頸癌",
-          "keyword": "子宮頸癌"
         }
       ]
     },
@@ -624,32 +2379,6 @@
       ]
     },
     {
-      "id": "f861ae719410",
-      "title": "哥倫比亞大學醫師格里芬談PIT STOP試驗：到院前敗血癥抗生素雖降低培養陽性率，卻未改善死亡率 - BigGo 財經",
-      "published": "2026-12-11T19:08:00+00:00",
-      "summary": "哥倫比亞大學醫師格里芬談PIT STOP試驗：到院前敗血癥抗生素雖降低培養陽性率，卻未改善死亡率&nbsp;&nbsp;BigGo 財經",
-      "sources": [
-        {
-          "name": "BigGo 財經",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2RVVfR0JoOWJFeFFwZENPUklMLTRPcUxOaG5JSGk1ZFNEdjJYMnFXcWNpTWVUOFhQNTByWnBoRXlGUkpZUmNKX21kQllpZ1M3XzYxMXpGaElXMHVIOHBj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d626288c8607",
-      "title": "從幾分鐘到數年 運動如何改變你的大腦",
-      "published": "2026-12-11T19:00:00+00:00",
-      "summary": "從幾分鐘到數年 運動如何改變你的大腦&nbsp;&nbsp;大紀元運動強度影響大腦健康 研究：乳酸活化特殊神經&nbsp;&nbsp;自由健康網運動有助對抗阿茲海默症？研究揭新線索&nbsp;&nbsp;大紀元時報香港研究揭示運動有益健康的潛在機制- 健康&nbsp;&nbsp;香港文匯報運動完1小時大腦還在忙！研究揭這群細胞活躍度 竟能放大訓練效果&nbsp;&nbsp;自由健康網",
-      "sources": [
-        {
-          "name": "大紀元",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nNXhwYThLZFQ3elRZSkoyNkhYVFRueTBPZk1CVEhOcS1UaWlhT25WN1I5QmY0clVpWWlWa01CRDZUSklBbkRBaHJmU1Qya1dNSEQ3djNqWFBhMDE3Ry1mM9IBZkFVX3lxTFBBTUJaNDY4WnNVNmIwYW5uTGNBUFQ0TzBPZVprSm1uSnhjdHBGWjE3UjlXUzZHNW1tRFBTVGo3TTdVN1RLR3lSd2dLZ21TX1JMZG1SZUZSQTFUSURqdEZLYUI4d3ZfQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "2a7ab911ebcb",
       "title": "兩度呼吸衰竭竟能重返居家 彰基健保免疫新藥助78歲淋巴癌婦",
       "published": "2026-12-11T13:34:56+00:00",
@@ -676,45 +2405,6 @@
           "keyword": "呼吸衰竭"
         }
       ]
-    },
-    {
-      "id": "ec710ff07b23",
-      "title": "健康日曆｜用最寬的心，裝最多的福",
-      "published": "2026-12-11T16:12:00+00:00",
-      "summary": "用最寬的心，裝最多的福。願日子安靜，抬頭皆是溫柔，望可望之事，待可待之人。 走到歲末年終，我們常忙著盤點這一年還缺了什麼，卻忘了心若塞滿了計較與遺憾，好運反而進不來。其實，成熟後最棒的 減法智慧 ，就藏在這三個境界裡： 把心放寬、不為瑣事 情緒內耗 ，才有空間裝下 福氣 ； 「望可望之事」，是懂得放下強求，把力氣留給真正能掌握的目標； 「待可待之人」，則是不再委屈討好所有人，只把時間留給值得珍惜的親友。 當我們學會為生活做減法，日子自然就安靜了，抬頭所見也都是溫柔。",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390119"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4dd5fe4016be",
-      "title": "逼癌細胞多吃糖就能殺死它？德州大學的小鼠與細胞實驗",
-      "published": "2026-12-11T16:09:01+00:00",
-      "summary": "逼癌細胞多吃糖就能殺死它？德州大學的小鼠與細胞實驗&nbsp;&nbsp;明日科學",
-      "sources": [
-        {
-          "name": "明日科學",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xc2FESW54VFluNzc5RVJ5ZkNEVUUzdF9kelBDMFB5NEh0di03Zl9lVTlpTVBWQlRNS3hVaENmU2R1bkZTWF9XeERjbFdoVlA0VHpfcF9zcEZ3a041RFRr?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "924c6fec6037",
-      "title": "灣區骨科論壇冀促脊柱醫學交流互鑒",
-      "published": "2026-12-11T14:34:24+00:00",
-      "summary": "灣區骨科論壇冀促脊柱醫學交流互鑒&nbsp;&nbsp;TDM",
-      "sources": [
-        {
-          "name": "TDM",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2JDRUwwV0dmLTlNY2JzT1Q1SUtiV0xvWHc0dzBZZ081OVl3WXVsMHpYMnkxd09QT2pWdmRWbjFYRWwyVW9YX2NuZTRGcGhQUnd0blVDUmNyVWRQbkRQaFBjeHNkclpIZFlreFhocUg3VVh3SnFGdG1nbGl0V2paLXJ4aWZpcUtIMzBJdFFFZzRyaTlKYWt1VQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "ba71170feec5",
@@ -761,43 +2451,6 @@
           "type": "indication",
           "name": "腸癌",
           "keyword": "腸癌"
-        }
-      ]
-    },
-    {
-      "id": "5d040820acdc",
-      "title": "每天運動不到5分鐘就能防失智？ 研究：風險最多降低50%",
-      "published": "2026-12-11T11:27:43+00:00",
-      "summary": "每天運動不到5分鐘就能防失智？ 研究：風險最多降低50%&nbsp;&nbsp;UDN沒時間運動也能防失智！研究：每天5分鐘也有效 風險大降50％&nbsp;&nbsp;元氣網日常活動也能護腦專家：每天5分鐘失智風險減半- 國際&nbsp;&nbsp;中時新聞網每天高強度活動 4.5 分鐘 最新研究：失智風險降低 50%&nbsp;&nbsp;LIFE 生活網每天快走爬梯兩分鐘 英美研究：失智風險降近三成&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "UDN",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kMjBBZ3liWHN1MFF4X2U2QjN6OTRnb3hHclFkanMzbU44MzdTWTEtdTNVR0t2bDR6enFYVjBQbXVTazFJRFlGM2U5SWx2WUNX?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "db5123830bb6",
-      "title": "7種「天然」降血糖食材一次看！怎麼吃最穩糖、食用禁忌全整理",
-      "published": "2026-12-11T10:21:00+00:00",
-      "summary": "本文重點整理 沒有食物能直接取代藥物 ：日常所稱的「降血糖食物」，核心作用是透過高膳食纖維、植化素延緩糖分吸收、幫助 穩定餐後血糖 。 人體實證較明確的 4 種食材 ： 秋葵、苦瓜、海帶（褐藻）、洋蔥 已有國際人體臨床試驗或統合分析支持其輔助穩糖效益。 山藥是澱粉，要取代白飯 ：山藥屬於全穀雜糧類，吃山藥時應減少白飯份量，切勿當作一般蔬菜配飯吃。 特定族群須留意禁忌 ：腎結石體質者秋葵勿過量、甲狀腺亢進者海帶須限碘、服藥中的糖友吃苦瓜萃取物須防低血糖。 現代人飲食精緻、外食比例高，若缺乏運動，血糖容易大幅波動，長期下來便可能增加糖尿病風險。除了規律作息與醫療追蹤，在日常三餐中挑對原型食材，能幫",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/8468"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hyperthyroidism",
-          "keyword": "甲狀腺亢進"
-        },
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "腎結石"
         }
       ]
     },
@@ -861,61 +2514,6 @@
           "keyword": "腦中風"
         }
       ]
-    },
-    {
-      "id": "26fa4b80fbe7",
-      "title": "近半男性生殖器驗出 HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好",
-      "published": "2026-12-11T09:05:00+00:00",
-      "summary": "人類乳突病毒（HPV）感染初期多半無聲無息。美國一項全國性調查就曾發現，18 至 59 歲男性中，平均每 2 人就有 1 人測得 HPV。但因為男性常毫無症狀，連預防都不願多談，反而損傷另一半健康！ 許多女性常有經驗，在打完 HPV 疫苗後，卻仍一次次收到 HPV 陽性報告，焦慮下一次檢查會不會發現癌前病變時，另一半卻常無感，甚至表現出不耐煩。專家建議，這時，另一半最該問的一句話是：「我能做些什麼？」 高致癌 HPV 持續陽性，最怕子宮頸癌前病變 璟馨婦幼醫院婦產科主治醫師陳冠廷指出，過去感染的 HPV 可能在多年後再次被檢出，單憑一張陽性報告，很難追溯何時感染、由誰傳給誰。真正需要密切追蹤的",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390396"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "子宮頸癌",
-          "keyword": "子宮頸癌"
-        },
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "焦慮"
-        },
-        {
-          "type": "indication",
-          "name": "pre-malignant neoplasm",
-          "keyword": "癌前病變"
-        }
-      ]
-    },
-    {
-      "id": "a2b889d62335",
-      "title": "睡不好可能是缺維生素D？研究發現：維生素D濃度高的人，每晚多睡近20分鐘",
-      "published": "2026-12-11T08:54:26+00:00",
-      "summary": "睡不好可能是缺維生素D？研究發現：維生素D濃度高的人，每晚多睡近20分鐘&nbsp;&nbsp;Cosmopolitan",
-      "sources": [
-        {
-          "name": "Cosmopolitan",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkpFb01XN2lPVGg3UHFEX1lSRzNjRUtZbW1yYnpmc3l2SS1NYnZfTlFrOTRvb250LW5WSXhLT2lhMnlVSFlpcW9sMkd2V2J0Z29ZeWg4MmdBXzMwRlZrUVllenM5a0wwOWdBQ1NLNVBMTExqbU94aEk1SUlLeEtyRFlzTmJ4WVdGZGlr?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2a8e79d37bac",
-      "title": "別只認識橄欖油！營養師揭「苦茶油」的 5 大營養亮點",
-      "published": "2026-12-11T08:10:37+00:00",
-      "summary": "談到健康油品，不少人會想到地中海飲食中的橄欖油，其實台灣傳統飲食中也有好油——苦茶油。兩者同樣富含單元不飽和脂肪酸，卻有著不同的飲食文化背景。 橄欖油廣泛融入地中海居民的日常餐食，為料理增添風味與營養；苦茶油關鍵在「食補」，承載滋補養生的飲食智慧，尤其在傳統照顧消化道的飲食中扮演重要角色。 油脂是人體所需三大營養素之一，除了提供能量，也有助於維生素 A、D、E、K 等脂溶性維生素的吸收。比起一味追求少油，更重要的是選對油脂種類、掌握適當攝取量。 營養師林俐岑指出，苦茶油除了富含 Omega-9 單元不飽和脂肪酸，還有山茶苷、植物茶多酚、角鯊烯、維生素 E，以及植物固醇等天然微量元素，也值得進一",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390386"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "57dae414bd20",
@@ -1022,32 +2620,6 @@
       ]
     },
     {
-      "id": "edeaf0b38b41",
-      "title": "丈夫退休、妻子崩潰！小心得到「老公退休症候群」 醫師揭身心警訊",
-      "published": "2026-12-11T06:55:38+00:00",
-      "summary": "丈夫退休、妻子崩潰！小心得到「老公退休症候群」 醫師揭身心警訊&nbsp;&nbsp;自由時報",
-      "sources": [
-        {
-          "name": "自由時報",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLX1dBM3BFREdYb2h1VWk3ZUItN2Nsb0dtOC1nMUVwZnRQbGRIQlByWk9iWEZrdnhjbjcxemVsUllydkY3U1JraUN3TnFPVkxiX21LY2ZHWkU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "72d449d263e7",
-      "title": "XR 醫療是什麼？VR、AR、MR 差別與用途：復健、手術規劃、護理訓練一次看",
-      "published": "2026-12-11T06:32:24+00:00",
-      "summary": "XR 醫療是什麼？VR、AR、MR 差別與用途：復健、手術規劃、護理訓練一次看&nbsp;&nbsp;明日科學",
-      "sources": [
-        {
-          "name": "明日科學",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmlzNnZzRjJoNG9oWU41QWQzYmlVTTVsSHNvekRJVm9JWUx2cl9FOFVGRE5ueWVSeVlMUHNzWlBtOHBiRUhrZkhXb0JWRW9CNWtJT090LUdrVXRpUGdUYktzT3VnaDIwT2w4ZFc0SG5Bb0R1QmU3TWl6VEVoVEg3YkZrRFU2aHhv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "0aa5ed95edb2",
       "title": "肌肉量成抗病盾牌 研究：多11公斤中風與糖尿病風險降兩成",
       "published": "2026-12-11T05:04:30+00:00",
@@ -1124,45 +2696,6 @@
       ]
     },
     {
-      "id": "cc53abe0b89e",
-      "title": "看到標榜低卡會更容易餓？看懂耶魯大學奶昔實驗，原來心態會直接改寫飢餓感",
-      "published": "2026-12-11T04:22:35+00:00",
-      "summary": "看到標榜低卡會更容易餓？看懂耶魯大學奶昔實驗，原來心態會直接改寫飢餓感&nbsp;&nbsp;Popbee",
-      "sources": [
-        {
-          "name": "Popbee",
-          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOTXNucjFDYUMyRzdpUDdpXzJpQ1ZrNk9WWF8wZ01DelZYS0JsSDV0WjA3YVpOVG1jaV9GNTlGMkF4TlBtNFdlS09KemJNYmNwVWsxQzlxTkFFTEFIc252cWEzdHBVczBYVXFESlVBX2tKSlh5YUNwaFRzUDNlMUctTV9KTGNvX0RtOGd1N1FwQkZTbk9EYlNwR0pxRUlQTmx1WUFPMFZsQ0hQRnFLc184ZUh3Rm9fV2htUEplaTFGQmNkRmJEaUc2NlpVaUQ5ZW50Mm9yc1FOYmRmZlNuSkI4VlV3dUhQODRRWkJuWmg0ejUyTE5tdF9CQVJhRW1jSVJpSjFiQ1ZFTU0ySEQyTmZ3SGExakYzVHpWWTlSWkY0ZHJZTjF4UnNMVjdxUFFRNkFyVzQtY2toUGhPQmI1SU91Z21lTXIxZmlGTEE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2e741101ab21",
-      "title": "day 3早上泡湯晚上夜景之旅",
-      "published": "2026-12-11T04:01:10+00:00",
-      "summary": "day 3早上泡湯晚上夜景之旅&nbsp;&nbsp;Mobile01",
-      "sources": [
-        {
-          "name": "Mobile01",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2VHZXT2dRU0w5WTFRREhwd0lLelRPU1VJa2pycGk5VGV2UnhjUUVZZ2FoTU43dzBpNWtEZnZFYTdfTlRqQXEzMzhJTTZIYU9NamtBODVDeDJNWHlaZVZqMFZ4WUY0cGs?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3584a6c982c9",
-      "title": "4成求助者是家人！ 借鏡國際建構「臺灣酒癮防治模式」",
-      "published": "2026-12-11T04:00:00+00:00",
-      "summary": "問題性飲酒影響個人健康，也可能衝擊家庭關係及生活功能。衛生福利部委託馬偕紀念醫院設置「台灣戒酒暨酒癮防治中心」，從114年1月至115年11月累計服務2,147人，43%為飲酒者家屬，顯示家人在酒癮防治過程的重要性；今（11日）進一步舉行國際研討會邀集國外專家進行專題演講，並討論國際實證到在地實踐，建構臺灣酒癮防治服務模式。 衛福部表示，酒癮防治需整合早期辨識、治療轉介、家庭參與及跨網絡合作，建立持續且完整的服務體系，協助有需要的民眾及家屬獲得適切支持。 連結個案需求與家庭參與 串聯國際經驗精進服務 今（11日）舉行的「2026酒精使用障礙防治國際研討會暨115年度深耕計畫成果發表會」，美國C",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88736-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "d754ad9fe020",
       "title": "健康網》防骨鬆別只靠補鈣！ 醫：少做1事腎結石風險恐增加",
       "published": "2026-12-11T03:51:00+00:00",
@@ -1222,19 +2755,6 @@
           "keyword": "中風"
         }
       ]
-    },
-    {
-      "id": "adaede3d7a29",
-      "title": "4770 上品 - 膳食纖維一天吃多少？國健署建議25克＋AI排「高纖三餐」菜單 - 股市爆料同學會",
-      "published": "2026-12-11T03:38:09+00:00",
-      "summary": "4770 上品 - 膳食纖維一天吃多少？國健署建議25克＋AI排「高纖三餐」菜單 - 股市爆料同學會&nbsp;&nbsp;CMoney青壯年每天吃足5份蔬果不到1成！成人腰圍過大逾5成&nbsp;&nbsp;Yahoo新聞台男逾6成過重或肥胖！台女逾8成竟缺1營養 國健署最新營養健康調查曝&nbsp;&nbsp;三立新聞最新國民營養健康調查出爐！肥胖、三高創30年新高，台灣人最缺哪些營養？&nbsp;&nbsp;康健雜誌膳食纖維一天吃多少？國健署建議25克＋AI排「高纖三餐」菜單&nbsp;&nbsp;TEEPR 亮新聞",
-      "sources": [
-        {
-          "name": "CMoney",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QZnpHMmxTNkwzUlMxYmhyQk02YkRjWlIxSnlKT0dnOTJZSXBtMVJ4NkxtaDFwblNuNTdnNFJqSXFpeHdiZzZSMFZkZ1ZBQ1E5dE1VYTFXTW0?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "a317da9d907d",
@@ -1332,25 +2852,6 @@
       ]
     },
     {
-      "id": "c39110960508",
-      "title": "七旬婦「幾個小症狀」就醫 沒胸痛竟診斷出心肌梗塞",
-      "published": "2026-12-11T02:25:38+00:00",
-      "summary": "七旬婦「幾個小症狀」就醫 沒胸痛竟診斷出心肌梗塞&nbsp;&nbsp;世界新聞網",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRTRlUmNpRTdSZUZxeWUtdEx6NU1JTDJTQ2tCYW9FS1ZlamtTY0o2ZjVlZ2ZDRklFTzR0RVFKN2Z3Sk9iaWZwT0NqemxEeXR1aU4tOF9IUF80cU9qSU5HQVF30gFnQVVfeXFMUGZaZlZNeHFPeDBaTE0yYnNiU1FZMmd5VWNlWE1vc2ZTV1ozMXlHM2huVWY5WUhEOWtkSWR5M3lwdHQ5LXc0aGlJeVBkZ2lGSjc2TGpuX2g1TmY4anYzY203VUpScnJzRQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "心肌梗塞"
-        }
-      ]
-    },
-    {
       "id": "af27474a325c",
       "title": "男子找ChatGPT修電腦竟被緊急送醫！AI從錯亂文字察覺「小中風徵兆」 - ETtoday AI科技",
       "published": "2026-12-11T01:41:12+00:00",
@@ -1370,32 +2871,6 @@
       ]
     },
     {
-      "id": "66bc9bc83717",
-      "title": "胰臟癌指標 CA19-9 竟是轉移幫兇 美團隊破解擴散關鍵",
-      "published": "2026-12-11T01:37:04+00:00",
-      "summary": "胰臟癌指標 CA19-9 竟是轉移幫兇 美團隊破解擴散關鍵&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNV1BwSnFxLVhUdTJwRUJHbGUwaXA4YnVJMzU4VzZBN3JzTThRbmxZcU1SeHBIYUlHUDZTaVF1QmpWeVZ6TlpWRXJacHdRV1JpRE92MHY1RGdiNkZZZk9UcmZOUzFQREFQUElmbi1reVBOeHIyM1JyTlN4MjNWVjUzTXplYU4tc3RVODBoUlhTUGJHa2RKcDVWdkdzcTFTTmhCRUg2REJRTTJsdzRYQV80QXVBU19FbllYX1k4WlBxNnJrOUU5VnIxLVFpZkRNaW5NUi1icWplenlfR2hYMmI5Z1FGMDZnc0ozdURDdHkyS3NOUVNEd0pBQ213TWJnendSQ3pndXF4Qm1sTnlndnJNT09Tb2ZOOFN6dGkwcjV4bGRGRUlZZ25tUDloWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2b5fd56fea8b",
-      "title": "攝護腺癌長期使用ARPI存活期大增 醫界籲追蹤認知與體能風險",
-      "published": "2026-12-11T01:17:53+00:00",
-      "summary": "攝護腺癌長期使用ARPI存活期大增 醫界籲追蹤認知與體能風險&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPVVRSZ3A0R3JMc3hWeDBKWHB6dzJmZkFjT2xZRm5zdlMtckllcS1ZLWFxUk9SN3JZR29UcWNHTk1ybk9lU3B5d2tkX2F6UEhsMW5jN29uNHlyZXphWnhmcmExaE42MkVrdThkNDdPT1hDMmQ3TEtBUko2WmZDTVBSb2t2c0hWWWtnNWFhZGNvNjlxWC05YXJ5Vk9kdGV3RnA1ZnV0RVk5TkVFYmpJams3eVlPVGFKWUN0MEthS0FzSmRaSWk3OC1jMUZ0b09UT0VWTTBCai1zR2JsdTg4bWdtWkJWZHZtNUdwWE94UlFrVnJUM0JRZkVRck83SW1RUUh2Y09jMWEzdkNtbDA4V09EVEtfa1pUaW5Vd0NiLXQ5S0FUZi15T2pncGR1VnB6WVdxdy1nRTNGUnFUWWNkRTVj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "7d91a21a3415",
       "title": "濕疹總是復發？研究發現皮膚內藏「祕密基地」",
       "published": "2026-12-11T00:38:00+00:00",
@@ -1411,272 +2886,6 @@
           "type": "indication",
           "name": "濕疹",
           "keyword": "濕疹"
-        }
-      ]
-    },
-    {
-      "id": "8039761e4e31",
-      "title": "照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問",
-      "published": "2026-12-11T00:00:00+00:00",
-      "summary": "照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問&nbsp;&nbsp;自由評論網RSV無特效藥 醫揭重症警訊！專家詳解RSV是什麼、常見症狀與影響&nbsp;&nbsp;理財周刊RSV全年流行！慢性病患慎防急性惡化 研究揭近2成住院患者發生心臟事件&nbsp;&nbsp;康健雜誌糖友感染 RSV 恐影響血糖控制！醫提醒留意住院風險&nbsp;&nbsp;優活健康網全球首個固定劑量長效RSV 單抗落地浙江專家呼籲儘早為嬰兒建立保護｜長橋證券&nbsp;&nbsp;Longbridge",
-      "sources": [
-        {
-          "name": "自由評論網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒"
-        }
-      ]
-    },
-    {
-      "id": "f3a18f958e48",
-      "title": "青山醫院推VR社交認知訓練 助精神病患者「讀心」",
-      "published": "2026-12-10T23:59:33+00:00",
-      "summary": "青山醫院推VR社交認知訓練 助精神病患者「讀心」&nbsp;&nbsp;東方新地",
-      "sources": [
-        {
-          "name": "東方新地",
-          "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNWUh5MkN5UGJ1LVh1Y3ZwNDhFUXltelN4X2t6SUEtWl9taXM1RmItc3NIczc3bUJROWJnRXJsYk5zZmRHc0lfMUNiQUJIWkNTbE44X1Eza19CNnFsODRwSXZ1UFpqU3hnUXpTb25wRG84NkpSVUNseFg4U2o0TGlWZmlERXItWGFfRVFiVGJObjEtUGxGeThvNGMzSzZodF9FeGhZRkZXeWZIanN3b0tFYTg5NmxGS0w5VWFLN3M5enNZTVRBMklEeG9Fc0J1Si1NXzg1dWVlNGZuNVZYcE5QcDJmanNKZnlnYzZ6bEJEMV83WkhRRklHZV9FRW9YejBsak5OdE9LQnc0NUJIbVVxdEZTOXdqdnJONlFTNFU4WmE2YURaaGQzS2ZjZ0VHMlJFNHJHQ0pQNk1lV1hRMWwyQ1c0NFJXZWozYl81YVNLZ1h6RDRaX0lDbjVYWHhtZkhSSENBYkVNOUVxSHdJbm9wNkhXTUtrMnZ6OGJyNDROcHYwMVJkbmpua21fNzR5Q0dtYUsyU2FYWU1UcFZYM2RTNVpNaXZoUmV4VzRMTnB5YTdYQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "581a1c19c021",
-      "title": "鹽野義RS病毒新藥獲日本AMED補助 二期臨床鎖定高齡族群",
-      "published": "2026-12-10T23:25:25+00:00",
-      "summary": "鹽野義RS病毒新藥獲日本AMED補助 二期臨床鎖定高齡族群&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNeEZRdmN2YkFJV2E5SlBZTUJjUmRwazlQa0J5bEoxTzlIV19IbmZ5WWVmN1BPSTlHTzBnQzA2TXUxa3ZXTnBPenZicGw0anAxUE5IT1luZHVaOU5VY1RhN3RWei1BaHQzamVtMmVlLTF6clVwR05odXVCdG0xYVpKbmJEZnctdFhTOEhyTXF1aGdvb1FYMzgwUFZsa3hXb0NpazRxZFI0R1VCUjNrQkdKQkZLLWNHT0lQaGc5VEs5T1hyZEVubHVNSUlRYXJHWjBHX2I5Y2Q4Z21XRVhMdGtFM2pyUjRvR201Z3F2WkxpVkpfbTRDRWtQRS13M2J4S1V2b2J6VUswZVVycGhXUTBxSXRXM2NiRVRWcUdDbktDbHVvXzYySDE3My1LMEI0N3ZsUVBr?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1f5890a84b5d",
-      "title": "腹瀉一周揭晚期大腸癌 40歲女直腸現8厘米腫瘤 醫揭5大早期症狀",
-      "published": "2026-12-10T23:20:31+00:00",
-      "summary": "腹瀉一周揭晚期大腸癌 40歲女直腸現8厘米腫瘤 醫揭5大早期症狀&nbsp;&nbsp;香港01",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQd1J1ejVfbDZ1OTE1OE1JdFc4TVRxbzhiRzA0bmRRMWFYNWVSODdxZHdBTUlhRUoyeERhR0JwNGVjRy1yQnZvamp5VENjQ3lhNEhjaHNrQjhuWGl5SXZ4ZlZKdWZkLTREN0Z1MzN5b0RCN2N3QmdtVHp0RHVYZGZmVGx6S0dEMkZDTWhVNlJCWXRXeURjbnpkVmdpRHdSMTUzV0Z6VVVFNFZLVW9uTDU1c1Jna3RwU3dJMHRIc0xqaHZXbkVtZ044TncxemJETzBZcmtFcEljSGlKUEtSaWdEbks0SUVpc0pBVmJ4bzktRkt6ektpWV9PazF0SVJIUzJEenNCcDFQeWtlMlRST29yYldfQXhMUl9OQzR4clBZXzFDMDZBRTJpS3dKa09JX1d2eUd4VjlHcWpJSEJQckhTV2ZpMG5WcGw4MGV5UHNyVlMtU0xRNERyYm1vQlNtaWpISjlhTkJMRHNVa2I0cEJ1a1BENTBISkRjSXBRMzY2TDdjT21qajBqV01XVXVxTFV3Y2pQWWFST0NXZGNIWmY4Um5LSQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "腫瘤"
-        },
-        {
-          "type": "indication",
-          "name": "colonic neoplasm",
-          "keyword": "大腸癌"
-        },
-        {
-          "type": "indication",
-          "name": "腹瀉",
-          "keyword": "腹瀉"
-        }
-      ]
-    },
-    {
-      "id": "bc002f2cada1",
-      "title": "「金魚眼」合併過熟白內障險失明！中榮跨院精準手術 69歲翁術後視力恢復0.9 - LIFE 生活網",
-      "published": "2026-12-10T16:51:11+00:00",
-      "summary": "「金魚眼」合併過熟白內障險失明！中榮跨院精準手術 69歲翁術後視力恢復0.9&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNRDA0ZkhtdnIzb2N2ckQ3ZDdvbGdCRlB6V3czaERiUVZFZ0h0M2RFSDMyME5lTE9DSG9IZVBJMmw4cnZVVEFyMUpDdjhhYXowclo0U2lQTFhJT0l6YVhuYmtzRHRDTE5BeGk1TlJvVzhNS2dId1hOdlhocVpSZFlSakFlXzN0QW5fOW16eVZTbEhyMjA2R3pBaHpBbHRGdFFiM0dPTXQ1eHR2V25EWnI2aFF6UmM5WGp1cHVQb014c200b1NfQ0NTWDFFXzBic09XOS1lZ2pjTXNzUmtzQ0xmNndfb1RIZzNzM29ZX3FSQ3RKYmdldWFvalBEOTlTSnMyWWt4NHJSWG40U3RJM1lIZlVJUGlOZE5zUk9wdXNOaUExbnByVmgzUkpTOUMxcmgzYXZEQV9iZWd0a0hXV2FlZTMzcUxKZVM5MFpXN3dienVVbWtpazFsMWdWYUc2YnE1Qy1VY2FKQ2tiUWRhaUktRnVENi11YmtYU0E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "630861b51027",
-      "title": "健康日曆｜物來順應，事過心空（國際山岳日）",
-      "published": "2026-12-10T16:11:00+00:00",
-      "summary": "把事扛在心上 ：明明已經下班、事情也告一段落，腦中卻還在反覆重播白天的對話，越想越心累。 把事處理完就放下 ：事情來了就專心應對，處理完就果斷關機，不讓過去的情緒佔據此刻的平靜。 古人說「 物來順應 ， 事過心空 」，其實就是最輕盈的生活智慧。今天剛好是週五，也是聯合國的 國際山岳日 ，看著高山與流水的開闊，我們也該替心裡清出空間。 下班前，不妨給自己一個簡單的 心理關機儀式 ：把還沒做完的事寫在紙上、闔上筆記本，深呼吸三次，告訴自己「今天已經夠努力了」。把心清空，週末才能真正好好休息。",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390116"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "84e22f3d6bb2",
-      "title": "腦機接口收腦中電信號工作 那它能讀心取記憶嗎？專家揭技術實質",
-      "published": "2026-12-10T12:30:46+00:00",
-      "summary": "腦機接口收腦中電信號工作 那它能讀心取記憶嗎？專家揭技術實質&nbsp;&nbsp;香港01",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPOWxON19qVnNkQUxqNENka2pCUDJwZzlsRFZLakItTEFYYmlCNDFPX1hKZzNJYnNuSHlNdk9SbkNBRU1aMFZfbjNqWTNTWFFSb2lJVXctY0paYmN0ZVAzV1ZnczFseERzMDlBdVcwSHlPLTFjOHdJU09EZGJkNVJBZXZLN29yTmdPdkI5Y0xrY2FRQjBVRXFlTFZwaG9kd2w1THRBempFQVQ1dUMtVkJ5ZTJBdlBMRTdWbkRfUWxLeEdRMGNMUllvWllpMUtGaWdoM0g0aG9XbDhYZVMxaThOOXdFQzhUbjgxc09vcjR1a3gwWHZBWlFQVUkxSlBiLWRIbkMwSGc2TmZLejBJRjRMNFFyREVEb3E4dVp3cXNLWHR1a25jRWNSeGo0RHg5MW9MUEVSNk90VXgzbC1MWWoyWGp4blBKeF9LS0N0T1dGcFdOYjR1V3NyOE1WeE5Xb2ZrT1BZLWhZdVBKWGRnNVI3RmFkTTRiLUFEcVBrVGRFM1BiRU96MFozNGZZRHZQb2NBMzJyQ2dPYm9OMzl6Tjh5RDR1cWpuRHhtWnFMTXJCWWZwOXN0R3ZpeDNYYlRfSE1iVEsta2RPNXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fac4b35d9de8",
-      "title": "43歲男子突發腦梗，醫生從他脖子裏揪出“真兇”，壹天前已有征兆！提醒：這個檢查，35歲後建議每年做壹次",
-      "published": "2026-12-10T12:22:32+00:00",
-      "summary": "43歲男子突發腦梗，醫生從他脖子裏揪出“真兇”，壹天前已有征兆！提醒：這個檢查，35歲後建議每年做壹次&nbsp;&nbsp;風火輪傳媒有限公司",
-      "sources": [
-        {
-          "name": "風火輪傳媒有限公司",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ReERvV3JWR09uSTNXOEV2SG1qa05lb1owdDhYY0FmTVJwaGdTaGR4cGdpaHlpaGxHTExJRm5KcnhoanZHUWtJaUJGVktvVThhRWMwTk53eXhSSDNZZU5QWEk1dFc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "143b460dd22e",
-      "title": "高雄長庚微創手術整合精準評估與技術降低病人手術風險",
-      "published": "2026-12-10T11:57:47+00:00",
-      "summary": "高雄長庚微創手術整合精準評估與技術降低病人手術風險&nbsp;&nbsp;臺灣導報",
-      "sources": [
-        {
-          "name": "臺灣導報",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tUzZYQTlWUGRDMnItQ2lpWTlRd19MbjVxMU9nVDVEcGN1ay1mWWRqcjVsYWdIRkZPUjhrNmlRMzJJbFE4enhsanJmbTE0OGJBZ2E0TA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bfea51263eb9",
-      "title": "卓越睿新(02687.HK)擬收購與\"Journal of Kidney Cancer\"相關若干知識產權及其他相關權利",
-      "published": "2026-12-10T10:55:28+00:00",
-      "summary": "卓越睿新(02687.HK)擬收購與\"Journal of Kidney Cancer\"相關若干知識產權及其他相關權利&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TWEtpcThiallkSXI5VjlsRHVOMV9vQl9hTy1vN21wM0l5Z1NSeENwR1pjcVVJMHNSSmFXRzQyRmF6MXhjQnhRdThTMWFXT3hzcHk1bnhKampLTWFhVHUzTXZMa0FsUzk1b1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c993f0bccab5",
-      "title": "中風失能拖垮全家！醫提醒：別讓 3 個直覺小偷偷走黃金治療時間",
-      "published": "2026-12-10T10:14:37+00:00",
-      "summary": "中風可怕的不只是奪命，更是拖垮全家的失能風暴。台灣每年新增約 4 萬名中風失能者，半年後每 2 人仍有 1 人無法自理生活。本土病友調查揭露，每 10 戶就有 8 戶家庭月收入縮水、逾半數月減 3 萬元以上，近 9 戶經濟負擔加重，其中逾 6 成直指看護照顧費最沉重，更有約四成病友被迫離開職場、四分之一家庭有親人離職照顧。 直覺反應竟成偷走黃金治療時間的小偷 明明近八成腦中風具備黃金 4.5 小時搶救機會，台灣卻有 76% 患者到院已超時，全台接受溶栓治療率僅 8.5%，不到歐美兩成標竿的一半。雙和醫院神經內科顧問醫師陳龍點破，關鍵就在 3 個最常見的「直覺小偷」偷走珍貴時間： 觀望：總覺得「",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390374"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風"
-        },
-        {
-          "type": "indication",
-          "name": "腦中風",
-          "keyword": "腦中風"
-        }
-      ]
-    },
-    {
-      "id": "384913b484d9",
-      "title": "入冬「翻倍溫差」頻頻，三高、心房顫動注意！醫揭歲末 10 大中風地雷",
-      "published": "2026-12-10T09:55:14+00:00",
-      "summary": "台灣入冬天氣起伏不定，讓急診室悄悄拉起腦中風警報！台灣腦中風學會公布「歲末 10 大腦中風急性誘發因子」，點出高危險族群不只怕寒流，更怕「劇烈溫差」、「選後情緒過度亢奮」、「熬夜睡不到 5 小時」與「過年斷藥」。 台大醫院腦中風加護病房主任湯頌君指出，心房顫動患者中風風險高出一般人 3 至 5 倍，糖尿病與高血壓近 3 倍、高血脂逾 2 倍，同樣是脆弱血管底子，但三高族群中每 10 人就有 3 人發病前渾然不覺。 醫揭歲末 10 大中風地雷 湯頌君表示，很多人在倒下前，根本不知道自己早就排在中風的危險名單上。但，一旦走進歲末的四大節點、踩中以下 10 大急性誘發因子，中風瞬間就可能引爆： 入冬",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390366"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "高血壓",
-          "keyword": "高血壓"
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風"
-        },
-        {
-          "type": "indication",
-          "name": "腦中風",
-          "keyword": "腦中風"
-        }
-      ]
-    },
-    {
-      "id": "3c7b2252226d",
-      "title": "網傳「感染新病毒」 疾管署澄清未偵測到新病毒 目前為多種呼吸道病原體同時流行 請民眾勿過度恐慌",
-      "published": "2026-12-10T09:20:00+00:00",
-      "summary": "疾病管制署(下稱疾管署)今(2026)年12月10日表示，有關今日媒體報導及社群平臺有民眾討論「感染新病毒」一事，疾管署強調，依據實驗室監測資料顯示，目前國內並未發現新病毒，實為多種呼吸道病原體同時流行所致，籲請民眾落實衛生好習慣及做好自我防護措施，勿過度恐慌。 疾管署說明，冬季為呼吸道傳染病好發季節，目前流行之呼吸道病原體以流感病毒為多，其中又以A型H1N1為主，其次為腺病毒、呼吸道細胞融合病毒、副流感病毒、鼻病毒、新冠病毒、人類間質肺炎病毒及黴漿菌；另新冠病毒部分，依國內SARS-CoV-2變異株監測資料顯示，迄今維持檢出1例感染PJ.2.1境外移入病例，疾管署並已於今年12月4日發布新聞",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88734-1.html"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感"
-        }
-      ]
-    },
-    {
-      "id": "e6f51b681423",
-      "title": "中研院院士何大一獲頒聯合國愛滋病規劃署人道主義獎| 文教新訊| 文教",
-      "published": "2026-12-10T08:18:00+00:00",
-      "summary": "中研院院士何大一獲頒聯合國愛滋病規劃署人道主義獎| 文教新訊| 文教&nbsp;&nbsp;UDN中研院院士何大一獲頒聯合國愛滋病規劃署人道主義獎| 生活&nbsp;&nbsp;中央社 CNA「雞尾酒療法」助全球愛滋病防治 何大一獲聯合國人道主義獎&nbsp;&nbsp;自由時報抗愛滋貢獻卓著 中研院院士何大一獲聯合國人道主義獎&nbsp;&nbsp;Yahoo新聞中央研究院-院士要聞 | 中研院何大一院士獲頒聯合國愛滋病規劃署2026年人道主義獎&nbsp;&nbsp;中央研究院",
-      "sources": [
-        {
-          "name": "UDN",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZQl9yTXUwUnh6dC00dmhtS1l2LXdacWlCaXprYkMtbXphRE5BbzZVSVg4QU82dlNSdkt4Y2lYZkFSYXVEd0JRbEQ1UTlNYXpJ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "743a91fa2fe7",
-      "title": "別把異常出血當成亂經！醫師解析子宮內膜癌的警訊、篩檢與預防",
-      "published": "2026-12-10T08:07:21+00:00",
-      "summary": "子宮內膜癌在台灣女性的發生率持續攀升，已躍居國民健康署 112 年癌症登記統計女性癌症第 5 名、婦科癌症第 1 名，且有逐漸年輕化的趨勢。 許多女性都以為每年都有做「子宮頸抹片檢查」就萬無一失，但事實不然，北市聯醫婦幼院區婦產科主任林世基指出，子宮頸抹片主要用於篩檢子宮頸癌，並無法有效偵測位於子宮體內部的子宮內膜癌。 目前醫學界尚未針對一般無症狀女性建立如子宮頸抹片般的常規普篩制度，但子宮內膜癌最大的特點在於「早期就會出現明顯警訊」。只要懂得觀察身體發出的求救訊號並及時就醫，一期五年存活率可高達 80 至 90% 以上，治癒率極高。 認識子宮內膜癌 出現這些症狀應儘速就醫 子宮內膜癌的高風險",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390360"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症"
-        },
-        {
-          "type": "indication",
-          "name": "子宮頸癌",
-          "keyword": "子宮頸癌"
-        },
-        {
-          "type": "indication",
-          "name": "子宮內膜癌",
-          "keyword": "子宮內膜癌"
         }
       ]
     },
@@ -1700,32 +2909,6 @@
       ]
     },
     {
-      "id": "8e3dbe745250",
-      "title": "19歲女洗頭未吹乾就睡 隔天嘴歪眼斜 確診冬天高發之病",
-      "published": "2026-12-10T06:16:57+00:00",
-      "summary": "19歲女洗頭未吹乾就睡 隔天嘴歪眼斜 確診冬天高發之病&nbsp;&nbsp;世界新聞網",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiTGtkemhqSXVvZDZXRkg2S3B3VjVRNFBIbUVuNkF5d3EwNTAxdmNvWFVicGRCSEZsZFVtMEdtV0pZeHI1S0NiYUY5QVBzLXZQZjhUc0FKV0ppUXhzUVhRQ3pn0gFnQVVfeXFMT0wxRjNfTURadm1rSmRvam9QQ3l5TTN5SERwbTVHWkNBTzhGckpnbUVHV0ZoQXlINEh5WVZaVkN3Z21qbS0xOVVLSHItNFM4aU1SLWRiME9vZmlfbk1uQTE5NEhaTUdJaw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d1d8026a404f",
-      "title": "港大研究發現孕期服抗抑鬱藥對胎兒神經發展近乎零影響 - Now 新聞",
-      "published": "2026-12-10T05:21:27+00:00",
-      "summary": "港大研究發現孕期服抗抑鬱藥對胎兒神經發展近乎零影響&nbsp;&nbsp;Now 新聞",
-      "sources": [
-        {
-          "name": "Now 新聞",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSNUVYMWRzTWUxWVcxRmdsUHduTHBYMWVNTjFySDdPR2ZxYzlnOWVBWHZaSTg3SmlWdlBnNmJNZDluR2ZzZWM1SlJnYmllUzJYS2VwUDN1SXRTcEM2VTJObDlB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a5934d07331a",
       "title": "微生物菌叢解開膀胱癌謎團 有望成非侵入檢測新工具 - LIFE 生活網",
       "published": "2026-12-10T05:20:26+00:00",
@@ -1743,19 +2926,6 @@
           "keyword": "膀胱癌"
         }
       ]
-    },
-    {
-      "id": "18d463212d34",
-      "title": "一日餐費僅百元！國中生吃薯條充飢 嘔吐送醫猝死",
-      "published": "2026-12-10T03:58:00+00:00",
-      "summary": "一日餐費僅百元！國中生吃薯條充飢 嘔吐送醫猝死&nbsp;&nbsp;東森新聞",
-      "sources": [
-        {
-          "name": "東森新聞",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GZ0drcURnVk91bUZnT2hvendNTVZhbC1VX084RmhlTzVLQ05jT0ZzenI2bUhWbC1fSUVveWY0Nld1TWpFTUJjZ29yZVM3YWo5UmxZ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "6aa46f23b4c2",
@@ -1777,51 +2947,6 @@
       ]
     },
     {
-      "id": "e382c31b7b3f",
-      "title": "【百強透視】董事會主席增持，麥科醫藥-B（02335.HK）或迎佈局良機",
-      "published": "2026-12-10T03:01:00+00:00",
-      "summary": "【百強透視】董事會主席增持，麥科醫藥-B（02335.HK）或迎佈局良機&nbsp;&nbsp;財華網",
-      "sources": [
-        {
-          "name": "財華網",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXeWtUc0xfUGxzV0VibFk3NENhSENnM2tLaUVrdmg0R3kwaTRrUnlERko5VVN6VFFQR1JVbmZMVndQcTUwODltbzIteUIwdFVPTG5WMTBiRG1wVmkwV1d1VXk4VlplNkU0N21KVkJqRk1xdWZ0Rzljcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3817c3943004",
-      "title": "癌症新藥專款加速新藥納入健保給付 完善癌症用藥照護",
-      "published": "2026-12-10T02:40:00+00:00",
-      "summary": "中央健康保險署（下稱健保署）為加速接軌國際癌症治療指引，在癌症新藥暫時性支付專款(下稱癌藥專款)挹注下大幅提升癌症新藥可近性，截至115年12月，額外增加收載癌症新藥或擴增給付範圍共計20項，嘉惠約15,000名病人，其中7項新藥、8項適應症之給付時程甚至先於三大HTA國家。 截至115年12月，癌藥專款已收載之癌症新藥，依醫療科技評估推估藥費約70億元。同時有多項癌症新藥正辦理相關收載程序，預計於年底前陸續生效，整體經費執行率預估最高可達90%。 健保署強調，新藥給付生效後，醫療院所尚須辦理藥品採購作業，且院所於提供醫療服務後，仍有6個月之申報期限，實際藥品使用情形與費用申報間存有時間落差，",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88728-1.html"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症"
-        }
-      ]
-    },
-    {
-      "id": "72a5b21037ef",
-      "title": "一睡醒就落枕！4個落枕穴道圖解與按法，先按同側手緩解疼痛",
-      "published": "2026-12-10T02:24:00+00:00",
-      "summary": "一覺醒來，脖子突然緊繃僵硬、稍微一轉就卡住刺痛，這種猝不及防的「落枕」（中醫稱「失枕」，西醫多歸類為急性頸椎關節周圍炎或頸部肌肉扭傷）常讓人動彈不得。 其實，落枕當下不一定要直接去揉發炎的脖子！找到 4 個對應穴位，搭配中醫「遠端取穴」與「邊按邊動」的正確按法，就能安全輔助放鬆緊繃肌群、改善活動角度。 重點摘要 先按手、別猛揉脖子： 急性落枕時，優先按壓手部的遠端穴位（ 外勞宮／落枕穴、後溪穴、外關穴 ），避免直接大力推拿發炎腫痛的頸部痛點。 關鍵操作心法： 遵循「 先按同側、邊按邊動 」原則——右邊落枕先按右手，按壓至有微痠脹感時，同步 極緩慢 地微幅轉動脖子。 冷熱敷與保暖： 剛發作若有明",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/89593"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f36f3f8c4655",
       "title": "肛門嘴唇皮膚一樣？醫驚揭「超像」：都會長菜花",
       "published": "2026-12-10T02:22:33+00:00",
@@ -1839,19 +2964,6 @@
           "keyword": "菜花"
         }
       ]
-    },
-    {
-      "id": "1848f5a6eecc",
-      "title": "維生素C竟是奇異果2倍以上！白肉芭樂和紅心芭樂怎麼挑？心臟醫曝「護心首選」 - TVBS 健康2.0",
-      "published": "2026-12-10T02:00:00+00:00",
-      "summary": "維生素C竟是奇異果2倍以上！白肉芭樂和紅心芭樂怎麼挑？心臟醫曝「護心首選」&nbsp;&nbsp;TVBS 健康2.0",
-      "sources": [
-        {
-          "name": "TVBS 健康2.0",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ESER2TG9paUJqRFlhQlNHRmFKQm81M3lKNms5VFc0clZ6QkhjQjlGTkJqMXpTcF8tX1pzdnpVY2R1cGFxSWZuWkxZcVliVGVReGFCYVd3?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "e3270537055e",
@@ -1930,127 +3042,6 @@
       ]
     },
     {
-      "id": "9452ed730711",
-      "title": "北陸藥業(300016.SZ)：公司對芝友醫療的持股比例為24.25%",
-      "published": "2026-12-09T14:28:18+00:00",
-      "summary": "北陸藥業(300016.SZ)：公司對芝友醫療的持股比例為24.25%&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GMkRWT1pZZmlXRFJGWjBnX2Z6S0JsMmxNcGE4SWJLNlo3MGJMMEJqMTMwcXhzWTFxOHVaRHd3QzBBMTk3MFE5NVVFZmtXaUhNc21KcnpUZ2YxYU5maWFXWTlOMVlGdnU3S0E?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NYWwyeVdJTTE4cHRZNnRMUkEtcE9ZZkxOTW5PTTdfTnlyN0o5ZnQwVmJ1b3NPUC1GRGxEdUxVTEN5X2VxS1c2ZVR6NFNGbk9SdkpUMjF5Qk9KZmdWWWcwdmhUWDVKYm5kVUxB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e25d118f2c83",
-      "title": "男子三酸甘油酯飆破1000！飯後肚子痛到背部…竟是「急性胰臟炎」",
-      "published": "2026-12-09T09:01:13+00:00",
-      "summary": "男子三酸甘油酯飆破1000！飯後肚子痛到背部…竟是「急性胰臟炎」&nbsp;&nbsp;主流傳媒",
-      "sources": [
-        {
-          "name": "主流傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBXeEpZYW5SNVp0anN3NnRrdjN1aGFmcnhhaGF3NmxZanE3UVNQOXFXaE9QZzR3WTI0Q3Y5eQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "12a8905e06ed",
-      "title": "【才9歲就要洗腎！男童「天天喝手搖」 醫揭腎臟病6大隱藏警訊】\n奶奶每天都寵著弟弟，讓他喝1至2杯手搖...  （#豬頭皮）",
-      "published": "2026-12-09T08:48:01+00:00",
-      "summary": "【才9歲就要洗腎！男童「天天喝手搖」 醫揭腎臟病6大隱藏警訊】 奶奶每天都寵著弟弟，讓他喝1至2杯手搖... （#豬頭皮）&nbsp;&nbsp;Facebook",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxQSmJ0Rnpwa3g2SWZKRlA0US1RdVFNRUpaOUd1YklOOXFnQjA3b1RjczRsZnZxNjNvejNfeWE2cW5wcGdtRHdOTUF3NEtHam9UejE0dVRRejFwWE94aWpLZFl3bGhhUXJvUEN2U04zdXp2VndWSmlMMEkzbGtNLVFlQW1QbEdPWGhjeHlOaVJoQUU3d0tVcWRkNHhXaUQxX0lsWU5mMkhpOEFkRFBNaENpeElaLXV0X1dTY28zRUdjempvd3VfNUVMNWFvTUVwWlEzWTdpOTNnY3FrTXQtdFRCVWp6QkRFdEw0dDdUNTRIRkVQYzJna0pBU3FxTHV0TG1tMlgzbFJpUUp6NFFuUGVWUDVYUVZ6ZUJXbGhIQnVmbS1OYWhDNEM0Ql94U2h1V1p0VFhZZnBPMWVvcW82M25ITnQ5RUtfdVdpNDIwOTBuREFWbWlOV0hINEpPRjAwcjdQSDFTc3IyR3QyZmg5ZXZBMnpWRm5sWlBCMnowWlloVHFETFRfVmdUeUVUT2s4bEtYRTJpYnU2SjR2alY4NE1YRmJtbW85Q1BsTnJjUWdJNndKYVl4UVQtNzBtRVR5Ti11NHdYc0NtcU9VUmZpNF8zMUFQdmQzVnZRZUp1M2ZUbzU4ZEZraUtoODhsZlAteGxKbU40YnhtSzVZRFZzV2NlZUx4RWtuUDgzWEVxWHgxWXhuaTVFeUhhd0JBbzFYUjBIRDBBVzAtbks4eTBCWjNoRldTbG9wQkpJcDM4OUlpeGFBdmRvMXVZc1J1MXdSYkY2aDU5NmtpemNYTUgtN3NCYktNY3lSM0w3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fdd2846bfa62",
-      "title": "男子急性胰臟炎 醫師：高血脂與飲酒都是急性胰臟炎危險因子",
-      "published": "2026-12-09T08:31:10+00:00",
-      "summary": "男子急性胰臟炎 醫師：高血脂與飲酒都是急性胰臟炎危險因子&nbsp;&nbsp;蕃新聞",
-      "sources": [
-        {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRM0U4TEZUbEhfVWI5aXFKMnRVUV90c3ZjUnNJRElQcGxnaGJ5YXIzSW9sX2xIeFRaWVcyOG5VNkdXN29jZlpWZlhLNXF3djQ3WXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c3ba3cf64d70",
-      "title": "健保臺北區醫療貢獻感恩表揚大會 致敬醫界專業付出 攜手守護全民健康",
-      "published": "2026-12-09T08:08:00+00:00",
-      "summary": "衛生福利部中央健康保險署今（9）日於張榮發基金會國際會議中心舉辦「健保臺北區醫療貢獻感恩表揚大會」，向143位受表揚者致上誠摯謝意，肯定其長期投入健保制度推動、精進醫療服務及守護民眾健康的貢獻。 健保署署長陳亮妤表示，全民健保的價值，不僅在於提供民眾就醫保障，更在於透過公平、可近且可負擔的制度，讓民眾在需要醫療照護時，獲得應有的健康保障。這份保障有賴完善的制度設計與行政管理，更需要醫療專業人員的投入，以及政府與醫界共同參與、持續合作，才能讓健保制度穩健運作，持續回應民眾的健康需求。 本次表揚涵蓋臺北業務組轄區醫院總額、西醫基層、牙醫總額、中醫總額、審查醫師及矯正機關等領域，展現醫界夥伴在健保制",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88725-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9461c7de3d83",
-      "title": "你每天喝的「黑咖啡、無糖茶」竟讓腎過勞？這種喝法讓尿液變濃湯 - TVBS 健康2.0",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "你每天喝的「黑咖啡、無糖茶」竟讓腎過勞？這種喝法讓尿液變濃湯&nbsp;&nbsp;TVBS 健康2.0",
-      "sources": [
-        {
-          "name": "TVBS 健康2.0",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtSkphX2V4VXlCaXRLWUU3MkJ6a0FhMWhIQnpUWHpSb0h2R2JpaFZqd1BJYTR0VFRFVXd1ZGNtbkYzc1JXdWpkWFg3ektOUDcyVVNn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "98be1ca9d5b7",
-      "title": "番茄醬放冰箱「瓶蓋朝上or朝下」？專家揭正確答案 一堆人都放錯了",
-      "published": "2026-12-09T07:00:04+00:00",
-      "summary": "番茄醬放冰箱「瓶蓋朝上or朝下」？專家揭正確答案 一堆人都放錯了&nbsp;&nbsp;台視新聞網",
-      "sources": [
-        {
-          "name": "台視新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CcTNzSHBGVUxIVHgzRDNQTld3aDdMZ1dCbGRZUVJsN1I0TUpnQ1VOOHl4ckxuOF9xdkRCb1c0bHkzUGNOZzZsRWU2OUFrVmF3Sjl3NjhUbw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c5903c1ecbfb",
-      "title": "糖尿病前期吃哪種麵包好？研究：這種有助減少餐後血糖波動27％",
-      "published": "2026-12-09T07:00:03+00:00",
-      "summary": "糖尿病前期吃哪種麵包好？研究：這種有助減少餐後血糖波動27％&nbsp;&nbsp;台視新聞網",
-      "sources": [
-        {
-          "name": "台視新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wZTM5Wm8tbGQwYnJGbHRkUHE4NndIUUlHVG1pQ1ViaEExNlR6WFk2Tmd6REhMWGdTeDF5SS1sWElWMG9LRWZLMnFoQzVvc2ZzWnZ5TkxKMA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8c892d8ae365",
-      "title": "上腹痛延伸至背部 醫提醒：高血脂與飲酒都是急性胰臟炎危險因子",
-      "published": "2026-12-09T06:43:08+00:00",
-      "summary": "上腹痛延伸至背部 醫提醒：高血脂與飲酒都是急性胰臟炎危險因子&nbsp;&nbsp;台灣好新聞",
-      "sources": [
-        {
-          "name": "台灣好新聞",
-          "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNYm9PX3lUS254ODlITjJNUG90S2FTdEhWejE1T3lLQXZ3SC1tRDBKbmVTeEhad0hwYUhwblV6T2UzcHJ5LXZVYkVLWkUyVXh1Mk81aF95T1BfMlAxVWhERXdYaG5GOVBzazlTcTYwelRKNlVtcGhORUZzdE1nRXRhR1dvazV3MW9VQ044ajNDMGtPLTh6dTFTUnkzRVRmU1ZZTjhwSE5HOWZOeEJUdGZTZDVuTHFSM3V6Nk4td3NWUUMzajdHV2E4VUJPcndGNU9qVDhwVVgzV24tVUlvYnJFb19PM1N5X0xoUEdNRmFrWFlVZmdkenl1ZjRKSGRKTFJhUV9IUjRCNlNZS0pZeWJieGR2ajdiOEtETGRSUUdHZFBXOURmOG9ORmZveEg4bVpFUS02VndrRTZMUW5RWFk0OVVjYy1wb0xORG02VGpHY2xid3RZY250X09QY1FMNnZkNGxULUt0RGp0a2x5bno3SkJDMFI3aGEtVG1DOTlzTHhjNVBIRGxvbFFSZWxfa3JRclB1bzZ1azJDQU9KRVNtQmlfUXIxcmVUNDZjaFJwVXRETG1Va3diYWJoUEVVZXlhOWZ5TmNEZER6dm1RN1VodGI3SQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "0dc8f4b9319e",
       "title": "補鈣少做這件事恐變腎結石",
       "published": "2026-12-09T06:19:00+00:00",
@@ -2127,58 +3118,6 @@
       ]
     },
     {
-      "id": "847a844c9eee",
-      "title": "跨部會攜手推動健康職場 共創健康永續典範 80家健康職場及6位優良推動人員獲表揚",
-      "published": "2026-12-09T01:21:00+00:00",
-      "summary": "為實踐「健康台灣」願景，衛生福利部國民健康署攜手勞動部職業安全衛生署，並結合運動部全民運動署資源，共同推動職場健康促進。今年「115年績優健康職場與優良推動人員表揚大會」以「智慧健康，永續共榮」為主題，表揚80家健康職場及6位優良推動人員，鼓勵企業從員工健康需求出發，善用智慧科技與多元健康促進措施，強化健康管理、慢性病預防照護及運動促進，營造健康友善的職場環境。 今年共有257家職場及22位推動人員參與角逐，最終評選出61家績優健康職場、19家優良健康職場及6位優良推動人員。獲獎職場涵蓋半導體、電信、石化等不同產業與規模，展現各產業推動職場健康促進的多元作法。 &nbsp; 深化慢性病預防照護",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88724-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7c4775d23f94",
-      "title": "豬哥亮《醫學大聯盟》信偏方錯失抗癌先機！營養師揭「全素飲食」癌風險",
-      "published": "2026-12-09T00:48:44+00:00",
-      "summary": "豬哥亮《醫學大聯盟》信偏方錯失抗癌先機！營養師揭「全素飲食」癌風險&nbsp;&nbsp;四季線上4gTV",
-      "sources": [
-        {
-          "name": "四季線上4gTV",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VMW9CS2t2dkJ1cnBPQkhxY0RDT2doaWtpTGlxdXBPellFZmc1R3AzblB1LUxMc0Y1bkY4SlF4MDZrS3NzVlpuaVhjRnJQQ1VldFBrc0Rtdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c6c307e9b45d",
-      "title": "上腹劇痛穿背「平躺也無效」！43歲男三酸甘油酯飆破千 確診急性胰臟炎",
-      "published": "2026-12-09T00:00:00+00:00",
-      "summary": "上腹劇痛穿背「平躺也無效」！43歲男三酸甘油酯飆破千 確診急性胰臟炎&nbsp;&nbsp;蕃新聞",
-      "sources": [
-        {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vcGlHdkVsb1FFZDdmMUd3YnlpS2Z5cndmcnFSZFpVeTNoTHJmVWMzUUlxOGViN0swVjFIczJUOHJjZGNHMGVEaS1iV2hDZlNla1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "320cc1f805aa",
-      "title": "規律的生活作息，可能有助減輕疼痛與憂鬱症狀 - TechNews 科技新報",
-      "published": "2026-12-08T23:32:49+00:00",
-      "summary": "規律的生活作息，可能有助減輕疼痛與憂鬱症狀&nbsp;&nbsp;TechNews 科技新報",
-      "sources": [
-        {
-          "name": "TechNews 科技新報",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmtkc2RRT0ZvVHNDRzZrZXF2Z1ViWDNiT3Y0bS1Md1pqbXBuSnhyd0F0MFlaOTNsdlc5S2piWlR1NGFEMjRYSVZIclR2NkhPaUd4U3Z4cV9nSGNYd2ZLcVpwV1puN1EzS2VFYWlqV3FSWkk2QXVyZUN6S1lLVVZlbkR0M1VZN056cG9IR01GbzNXdVRkLTE0Y20ySkpGNjRPZVpzUGtLMW8?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "7d439b3ac84d",
       "title": "RADAR 腎癌篩查於英國研究中找出全部 13 宗確診個案",
       "published": "2026-12-08T18:55:55+00:00",
@@ -2196,90 +3135,6 @@
           "keyword": "腎癌"
         }
       ]
-    },
-    {
-      "id": "3813d6c1ff15",
-      "title": "瀧下信英《高度發達的醫學與魔法難以區分》最新一卷 第12卷 12月22日發售! – Collabo Cafe",
-      "published": "2026-12-08T13:55:08+00:00",
-      "summary": "瀧下信英《高度發達的醫學與魔法難以區分》最新一卷 第12卷 12月22日發售! – Collabo Cafe&nbsp;&nbsp;コラボカフェ",
-      "sources": [
-        {
-          "name": "コラボカフェ",
-          "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxORVJvbFpFczI4cS1EYU5pYi1reTlFLTlkZTdPUVliMVdnWU9hQUNhY2tWNjBkUk5GZ09TbzN0c2dONFBlNXA5ZlhEaFgyWkUyckU4Q21wS1Ryc3NuUlpJSWItcmZuYmJiRU9oNllwZUpYWmZfbWItMVNncEJHUGpvdUdjc3Y2dmYxZDlOT2VjWFBKWFdjaW5UUzA2V1I1ZG9qVXMxeFVuWXFSYVhEalJ5MHptYnRYS0Z3ZXNMSTJtV0pKbFVhZkhuQUxuYWJOZl9QNXFBOEszVldGWWVaR2FsUWNpWXhsbXJEX2tJVGs1SjRlODFNMlA1RXdWR3JlOVQ3dHZiNVgtaFlRTDJPZXU2cVJ2U2NVV00yR1ZyeGxsRzJpd1lHTzRPZm90cUljaE9BazMwWUc2RHBtSkFwTjlyaFhzdjA1UnV5Szg5aThzRThXamVLV05aOXpjc1E1VUVyTzh0QzhB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0df161da9c77",
-      "title": "被當成缺陷的裂縫拿來殺菌：9 伏特電池通電1 分鐘，三小時內實驗室受測細菌逾80% 死亡（含 MRSA）",
-      "published": "2026-12-08T13:46:04+00:00",
-      "summary": "被當成缺陷的裂縫拿來殺菌：9 伏特電池通電1 分鐘，三小時內實驗室受測細菌逾80% 死亡（含 MRSA）&nbsp;&nbsp;明日科學",
-      "sources": [
-        {
-          "name": "明日科學",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tRE42eTl6blYyMHhOVEdlcW8zSDUtWThtNjdFeWU2NEFvekRVNlV5SkVfTmFPanZacVZSQ3RPWWUwYWRUblRRNTdzbGg5eFBVdnRhZlZ4SzN1Z1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a0fedc385d23",
-      "title": "健康新視界》兩種永久化學物質 增加乳癌罹患風險（潘懷宗）",
-      "published": "2026-12-08T11:59:05+00:00",
-      "summary": "健康新視界》兩種永久化學物質 增加乳癌罹患風險（潘懷宗）&nbsp;&nbsp;中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsTUZwcVVkek9hQkZIX29hV2Q3ZEl5V0tkdDREamdMeUctcVpnZDBGSXpuUlJ2Q3pWaUFMb2tXVlE4ZWc2S21CcDRpamlEZk9nQ0ZzWGxNSUgtNndVY21KaVVOenFsMmc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌"
-        }
-      ]
-    },
-    {
-      "id": "2ba2d147736f",
-      "title": "衛福部持續布建花蓮地區公共化長照資源 玉里溪口院區、花蓮豐濱分院拓展住宿式機構服務",
-      "published": "2026-12-08T08:19:00+00:00",
-      "summary": "為完善東部長期照顧服務資源，衛生福利部今（8）日上、下午分別於花蓮縣玉里醫院舉行「溪口二期住宿式長照機構新建工程動土典禮」、花蓮醫院舉行「豐濱原住民分院附設住宿式長照機構竣工典禮」，透過「獎助布建住宿式長照機構公共化資源計畫」投入超過6億元，持續普及住宿式長照機構服務，縮小城鄉資源差距，並因地制宜打造在地化服務，讓民眾在熟悉的生活環境中獲得適切照顧。 花蓮縣幅員狹長、人口分布分散，長照資源主要集中於北區，但其他如壽豐、光復、鳳林及豐濱等鄉鎮 ，65歲以上人口占比均已超過25%，在地長照服務需求持續增加。為使民眾就近獲得長照資源，部立醫院肩負公醫責任，率先投入布建行列，於長照資源相對缺乏地區規劃",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88722-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cfb973a22e25",
-      "title": "「普栓達」可穩定供應 尚無缺藥疑慮",
-      "published": "2026-12-08T08:01:00+00:00",
-      "summary": "有關近日媒體報導「普栓達」因專利期滿價格調降近七成，恐於明年初引發缺藥一事，中央健康保險署（下稱健保署）重申，目前「普栓達」三種規格之藥品庫存均可穩定供應，無缺藥疑慮。 健保藥價調整主要依據《全民健康保險法》第46條與第62條，藥品專利到期後的前5年依十國藥價或市場交易價調整價格。本案藥品屬逾專利期第一年藥品，故依法辦理。健保署已主動聯繫廠商，如有不敷成本之情形，得依上開標準第34條及35條申請調高藥價，114年已調升128項藥品價格。 考量藥價調整涉及醫療院所及藥局之實務運作，健保署近期將邀集藥師公會全國聯合會，就相關議題進行討論。",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88720-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "721d1496badd",
-      "title": "身上狂冒「拿鐵拉花」 色斑醫曝元凶：黴菌在開趴- 健康",
-      "published": "2026-12-08T08:00:58+00:00",
-      "summary": "身上狂冒「拿鐵拉花」 色斑醫曝元凶：黴菌在開趴- 健康&nbsp;&nbsp;中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HekdOTVRlSDM5OUdOTlIzTklnUU8tQk5rLUpTTHZIc2pLczF2dnNJWFJoVU9hNGFRdlJxcnB6UjFJYy1hZExpZFlKVUVfMHZyTUQ0aEE3Q2tuckx4bHpBa29LX3U0SU9FclFfdkt3?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "d4948d8bb776",
@@ -2325,32 +3180,6 @@
       ]
     },
     {
-      "id": "a2f40392e58b",
-      "title": "40歲男身上長滿「拿鐵拉花」！醫一看揭「黴菌狂歡元凶」猛提醒1點 | 民視新聞網 - LINE TODAY",
-      "published": "2026-12-08T07:34:38+00:00",
-      "summary": "40歲男身上長滿「拿鐵拉花」！醫一看揭「黴菌狂歡元凶」猛提醒1點 | 民視新聞網&nbsp;&nbsp;LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40TndSc09nNWhvRG8xR0lGZUZEa3FIQlB4SmlYR181R1EwZmJmdkkwdFB0QkhZVXZVMWc1TGlzM1VwWmNGT0lmVGk1Zk5ndkl2cnZXVktXcGNaYlJqSndQV0RyblQwOEdjN0JWTVByV2I?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ed8bdde73425",
-      "title": "喝紫菜湯能補維生素B12？營養師揭真相：超多人都吃錯- 營養好食 - TVBS 健康2.0",
-      "published": "2026-12-08T07:08:00+00:00",
-      "summary": "喝紫菜湯能補維生素B12？營養師揭真相：超多人都吃錯- 營養好食&nbsp;&nbsp;TVBS 健康2.0",
-      "sources": [
-        {
-          "name": "TVBS 健康2.0",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ENjFkdDNrREVNd3pVaDU4SjRJY0xfM0lPT1NfbnVWZU1uWkVSY1Z3eXZQNmJidkJsZFVhamRKTk5McnFlZVBXZmdkYTY3UEJfSTNpenR3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "b5d52f4c28ca",
       "title": "資深乳癌權威走進超市 絕不放進推車的「兩大類致癌地雷」曝光 - LIFE 生活網",
       "published": "2026-12-08T07:02:46+00:00",
@@ -2368,200 +3197,6 @@
           "keyword": "乳癌"
         }
       ]
-    },
-    {
-      "id": "60459e4e196f",
-      "title": "30歲女乳腺炎反覆治不好！抽血竟揪出糖尿病 醫示警身體5異常別輕忽",
-      "published": "2026-12-08T07:00:03+00:00",
-      "summary": "30歲女乳腺炎反覆治不好！抽血竟揪出糖尿病 醫示警身體5異常別輕忽&nbsp;&nbsp;台視新聞網",
-      "sources": [
-        {
-          "name": "台視新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52SHgySGVVSkxJTlJzTG5ackxaZ095dnEwWTdmUERfeGhNNTlKXzRmTUJla1I5OGJ0akllTGVHUllpbnRjVzR3cnk1R3JIVnUyZGs5X2M5Yw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dacdb167410c",
-      "title": "「同心共守護 防疫罩得住」疾病管制署感謝76個全國防疫績優個人及團體，匯聚力量共築防疫守護網",
-      "published": "2026-12-08T07:00:00+00:00",
-      "summary": "疾病管制署（下稱疾管署）今（2026）年12月8日舉行「115年度防疫績優獎頒獎典禮」，以「同心共守護 防疫罩得住」為主題，表揚全國76個對傳染病防治貢獻卓著的個人與團體。典禮由衛福部莊人祥次長及疾管署羅一鈞署長共同頒獎，並與得獎者代表共同完成別具意義的「禮物盒開箱」儀式。隨著典禮主題布條與氣球緩緩升空，象徵著集結跨領域的專業與付出，匯聚成守護全民健康的堅實力量。 莊人祥次長致詞時，感謝所有得獎者與團體在過去一年的堅守與投入，並代表衛福部及全體國人，向每一位防疫夥伴致上誠摯的敬意，並表示無論是深耕地方的衛生單位同仁、第一線的醫療照護、環保、司法與公衛人員，以及企業、民間團體等，都在各自領域將防",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88721-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "40ca618aca93",
-      "title": "回應網傳人類免疫缺乏病毒感染者捐血貼文 疾病管制署表示相關訊息將依法移送法辦 並澄清我國捐血已具多重安全把關機制",
-      "published": "2026-12-08T06:07:00+00:00",
-      "summary": "疾病管制署(下稱疾管署)今(2026)年12月8日表示，有關近日網友於Dcard發文自稱被別人傳染人類免疫缺乏病毒(HIV)後仍進行捐血一事，疾病管制署將依法移送刑事警察局進行後續查處，如訊息內容屬不實謠言，涉及違反社會秩序維護法第63條第1項第5款「散佈謠言，足以影響公共之安寧者」。如明知自己為感染者而供血，致傳染於人者，亦將涉「人類免疫缺乏病毒傳染防治及感染者權益保障條例」第21條規定，呼籲民眾應注意勿涉不法行為。 &nbsp; 疾管署說明，捐血血品本具有多重安全把關機制，依據「捐血者健康標準」規定，捐血前須經過健康問卷填寫、健康情形詢問及醫護人員評估，以確認捐血者是否符合捐血資格，故感染",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88718-1.html"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infectious disease",
-          "keyword": "人類免疫缺乏病毒感染"
-        }
-      ]
-    },
-    {
-      "id": "c690a6a3f00d",
-      "title": "40歲男身上長滿「拿鐵拉花」！醫一看揭「黴菌狂歡元凶」提醒1點：五星級度假村",
-      "published": "2026-12-08T05:50:33+00:00",
-      "summary": "40歲男身上長滿「拿鐵拉花」！醫一看揭「黴菌狂歡元凶」提醒1點：五星級度假村&nbsp;&nbsp;民視新聞網",
-      "sources": [
-        {
-          "name": "民視新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qUWp3X3NzSEZaNDhUZGRueVlXT2ViSzdYQlZyNG5MZGdEOWZsbWhDN3JCbElINVFnLWxTOTlRTFVCVzc4OVZuNnJ4T2pWS1ZPZ1BsMnBIVkZacHJsWlJfdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7a40c358feea",
-      "title": "GLP-1與失智症早篩掀產業變革 台灣搶攻全球新商機 - 中央社 CNA",
-      "published": "2026-12-08T04:18:25+00:00",
-      "summary": "GLP-1與失智症早篩掀產業變革 台灣搶攻全球新商機&nbsp;&nbsp;中央社 CNA前往 Google 新聞瀏覽更多頭條新聞和觀點",
-      "sources": [
-        {
-          "name": "中央社 CNA",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRMXhuQjdDOTJoT1hUaVJIR0VmZ2tmaE5OYzIxMU9VU0RiV1c4VGlRZG4xb0UxVm9GejZ4THR6bDlCbFBRdjV2TzJVa0ZDdjh2dFVXQVNfcGpPdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7eb8a128f577",
-      "title": "國內新增1例越南麻疹境外移入確定病例 請民眾出國若前往流行地區注意加強防護",
-      "published": "2026-12-08T03:59:00+00:00",
-      "summary": "疾病管制署(下稱疾管署)今(2026)年12月8日公布國內新增1例境外移入麻疹確定病例，為中部30多歲本國籍男性，今年11月中旬前往越南，返國8天後出現腹瀉、發燒及咳嗽並多次就醫，11月27日因發燒及出疹再次就醫，經通報採檢確診。衛生單位已匡列相關接觸者共120名，預計監測至12月19日。 疾管署說明，我國今年累計12例麻疹病例，年齡介於未滿1歲至50多歲，其中3例為國內感染病例，另9例為境外移入病例，感染國家為越南2例，馬來西亞、美國、印度、印尼、吉爾吉斯、日本及泰國各1例。全球麻疹疫情持續，鄰近之日本近期疫情趨緩，亞洲區近6個月病例數以孟加拉、印尼、印度等國為多；美洲區多個國家亦持續出現疫",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88714-1.html"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "腹瀉",
-          "keyword": "腹瀉"
-        }
-      ]
-    },
-    {
-      "id": "b58c943e25a2",
-      "title": "今年為聖嬰年 暖冬有利病媒蚊孳生 國內尚有2起本土登革熱群聚事件於監測期 呼籲民眾落實清除孳生源 降低蚊媒病傳播風險",
-      "published": "2026-12-08T03:57:00+00:00",
-      "summary": "疾病管制署(下稱疾管署)今(2026)年12月8日表示，世界氣象組織已警告今年為聖嬰年，暖冬及雨量可能增加，將有利病媒蚊孳生。目前國內尚有2起本土登革熱群聚事件於監測期間，分別為高雄市鼓山區及小港區社區群聚，其中小港區群聚案已近2週無新增個案；此外，另有1例11月中旬前鎮區的散發病例，亦還在監測期。呼籲民眾仍要持續配合相關防治工作，落實孳生源清除並提高警覺，如出現疑似登革熱症狀請儘速就醫，以利及早控制疫情。 &nbsp; 疾管署說明，時序雖已入冬，惟依據中央氣象署資料顯示，今年為聖嬰年且強度為超強聖嬰等級，預估易出現暖冬，雨量正常至偏多，高溫將增加病媒蚊繁殖速度及病毒傳播機會，雨後環境中如有積",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88713-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d2c67601f59c",
-      "title": "他身上突冒咖啡色斑！身體變「拿鐵拉花」醫揭元凶：黴菌在開趴",
-      "published": "2026-12-08T02:50:34+00:00",
-      "summary": "他身上突冒咖啡色斑！身體變「拿鐵拉花」醫揭元凶：黴菌在開趴&nbsp;&nbsp;三立新聞",
-      "sources": [
-        {
-          "name": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVWjVGY2UwY3lDLTFmbVA4TlJXR3hMa1FWMUxLS0R4MS1GUXpIR2JVNXZFZHRMUWlPdWltbTNfc0dRY2FZNWk4ZFJZYkw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a46d620e3ac0",
-      "title": "國民健康署不孕症試管嬰兒補助3.0 把握生育機會圓夢再圓夢",
-      "published": "2026-12-08T02:46:00+00:00",
-      "summary": "根據內政部114年人口統計資料顯示，全國男性平均初婚年齡為33.4歲、女性為31.4歲，女性生育第一胎的平均年齡也已達31.8歲；另依國民健康署112年人工生殖施行結果分析報告，不孕原因中以多種因素占36.1%最高，其次為女性卵巢因素占33.9%，男性因素則占8.3%。國民健康署沈靜芬署長表示，年齡是影響男女生育力的重要因素，且不孕成因多元，夫妻雙方都應重視生育健康。有生育意願的民眾宜及早將生育納入人生規劃，在兼顧學業、職涯、家庭規劃的同時，把握25歲至35歲生育力較佳的階段；若有受孕困難，應及早就醫，了解原因並尋求適當協助。 &nbsp; 為協助有生育期待的不孕夫妻，政府持續提高試管嬰兒補助",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88708-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5e8880f37a43",
-      "title": "年節食安不打烊 食藥署啟動「116年度春節複合式專案」 從邊境到餐桌全面把關",
-      "published": "2026-12-08T02:30:00+00:00",
-      "summary": "農曆春節將至，年節食品及團圓年菜需求逐漸增加，為維護民眾飲食衛生安全，讓民眾安心採買、歡喜過年，衛生福利部食品藥物管理署（下稱食藥署）攜手地方政府衛生局，啟動「116年度春節複合式專案」，採輸入食品邊境查驗與國內稽查雙軌並進策略，針對春節應景食品製造業、販售業及餐飲業加強查核與抽驗，從食品輸入源頭、國內製造販售到餐桌，全面把關食品安全衛生。 食藥署表示，因應春節期間應景食品及食材需求增加，針對瓜子及香菇等年節常見食品，持續落實輸入食品邊境查驗，並密切掌握國內外食品安全資訊，依風險滾動式調整查驗方式及強度，嚴格把關輸入食品安全，將不符合規定之產品阻絕於境外，讓民眾安心採買、安心過節。 在國內稽查",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88707-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1bc6c047b9d1",
-      "title": "身上冒「大片咖啡色斑」像拿鐵拉花！醫揭元凶：黴菌在開趴",
-      "published": "2026-12-08T01:24:00+00:00",
-      "summary": "身上冒「大片咖啡色斑」像拿鐵拉花！醫揭元凶：黴菌在開趴&nbsp;&nbsp;ETtoday健康雲",
-      "sources": [
-        {
-          "name": "ETtoday健康雲",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqZFE0WVNWMG9WbUZtcEtVUGRNNkJ0ZTdiVjRvYkRtWVJFZ3BMRHFmbTRFNWowTlVWMklEci1mRkJCSGhsazlnUjU1Z1NIY0Vk0gFPQVVfeXFMUG5TU2RWbmxoNk82dUJ1NkEwdlVBSE52dVJoVDRPSGw1djkzN1dXek53YmZWYTl6dklPNnNvTUtMOVNNNmlNa1o0aW9ZaWJaaw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "46dafa78ee1e",
-      "title": "我國發布《兒童權利公約》第三次國家報告 從法規保障到兒少參與 跨部會攜手守護孩子未來",
-      "published": "2026-12-08T01:00:00+00:00",
-      "summary": "我國正式發布《兒童權利公約》（下稱CRC）第三次國家報告，由衛福部、教育部、內政部、法務部等共26個部會共同撰寫，內容除了修法強化保障、提升預算照顧兒少外，也針對第二次國際審查委員提出的72點結論性意見，研擬短、中、長期共371項具體行動，已有339項達成目標，達成率逾9成，展現我國落實兒童權利的具體成果。 第三次國家報告呈現多項重要成果，在制度保障方面，自2021年起重新啟動法規檢視，已完成8部法規檢視作業；同時推動《兒童及少年福利與權益保障法》（下稱兒少權法）修法作業，將CRC的平等不歧視、兒少最佳利益、生命生存及發展權，以及尊重兒少意見等四大原則納入修法草案，並明確定義各種暴力態樣，草案",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88706-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9c9dd6e7214b",
-      "title": "EMBL 發表 HMFF 方法，把靜態電子顯微鏡影像變成會動的細胞膜模擬- 股市爆料同學會",
-      "published": "2026-12-07T23:48:40+00:00",
-      "summary": "EMBL 發表 HMFF 方法，把靜態電子顯微鏡影像變成會動的細胞膜模擬- 股市爆料同學會&nbsp;&nbsp;CMoney",
-      "sources": [
-        {
-          "name": "CMoney",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wOGwyekxSTzFFRUFCQkE1c0wxT0hwSHZUYk1JRjhObGhkaVo0RFVXX1l3U05rUk1lQm8zRUtoalRnakdLR0haYzBpdzFBQmw1dGNianp0Tkk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "441db3b8e70b",
-      "title": "加薩爆發腦膜炎疫情 世衛示警通報暴增四倍且七成為嬰幼兒",
-      "published": "2026-12-07T22:45:19+00:00",
-      "summary": "加薩爆發腦膜炎疫情 世衛示警通報暴增四倍且七成為嬰幼兒&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPMUpDSHlXdmwwTDBvcmhuOHdhZmdORHhQamJVLThRU05JTF9qZUxaZXBPSzdZSTBIckc2YjNUd3NHSEVsSEN3LWZPNGltc3Fkd2o1d1dHakJCNXQ3OE5VbTBIYmdsRkdVMzNBYU5meWhjTlcxc0w2QmtuWGpFUDdZYVdjRXdFcHZ4V0dIb01OT0VWbjZjamZ6ZEFBV2laVG5LMkk1dFd1T1cwaXE3UzBUclJ5REFKa3g1Tko3Y1RHZHdmeWZkYlZTZXNPVHUydTdxZ3JoTGNzbkdvSWRmY1IybHllX2JLVXRUNk9qN0xMTjR1c0NVNHUxYjdTZkhWTU9qTDVaaWNnaFIxbUREX2R0d1d6ZjdzcWlkWVAtb3dnVGZya2lkYXFsbEpDZC0tMXU2dEtpS0FJeXlNTTFmdnc?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "685a68fcda84",
@@ -2583,19 +3218,6 @@
       ]
     },
     {
-      "id": "830a6085a221",
-      "title": "十大過敏食物 「蛋」是榜首？ 但是先別怕！",
-      "published": "2026-12-07T15:46:06+00:00",
-      "summary": "十大過敏食物 「蛋」是榜首？ 但是先別怕！&nbsp;&nbsp;Mobile01",
-      "sources": [
-        {
-          "name": "Mobile01",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VQU95ak5KU09McS1vaWFEZU1WTnFCSVNIS2RhU0Zxa3J2VGNKNVNGRDdLaTA2OWl0RDZwclpQM0VxVl9qQXd5a0ZXanVnYWh0NVJNZXo2YzEyNy1YcF9LRmcwZjlqbVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "bea5d7c6248e",
       "title": "77歲翁膀胱腫瘤怕開刀延誤治療民生醫院結合雷射與電漿內視鏡手術跨團隊助患者改善病況- 生活新聞 - PChome Online 新聞",
       "published": "2026-12-07T14:15:48+00:00",
@@ -2613,19 +3235,6 @@
           "keyword": "膀胱腫瘤"
         }
       ]
-    },
-    {
-      "id": "f797ca74cec5",
-      "title": "腹痛合併發燒、心跳加快、腹脹症狀 恐是腸穿孔",
-      "published": "2026-12-07T13:16:12+00:00",
-      "summary": "腹痛合併發燒、心跳加快、腹脹症狀 恐是腸穿孔&nbsp;&nbsp;Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPVnBmRWowdTJHX2RLT3pMaEFYcHNFc2M3RkNxQ2xUVE1JaklyWk1sY1pKQVB2SGZOaEQ1Q3VmRGt5ejlqQm5oWldTMTBtX2dkOW1hcG1tTU9ZdTd0dTMtRWVCeHY1aWZrTTF3ejNfLU9TS0NzZmpGY0VFZFNHRnRIRk1tem5TR19EcVNSbmphZDNNZ0I1WjBVZ3R1UjBLQ09jS1FjUTk0RVl5bUVKVElLQXo4QkNSRTdVd0wzbHlTVVdGeTJDV0NTSTluU3I3NEpPWDI1TjY2bF8zMnJEUWxfVE0xTlFaTWlnTW1iOUFtV1N6NzdZZlNDN1pJS3dBdUhMZTN6WTJGaFYyYWZNd2N6bW1qVDlkRVRvalhfMGM2T0ZiLW1zdmNacWVNemlzaklBemJRd1BNWEFfN0U?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "cef00c7cca71",
@@ -2671,19 +3280,6 @@
       ]
     },
     {
-      "id": "505e25ffd758",
-      "title": "研究：吃這種肉與憂鬱症風險降低有關",
-      "published": "2026-12-07T11:06:00+00:00",
-      "summary": "研究：吃這種肉與憂鬱症風險降低有關&nbsp;&nbsp;大紀元",
-      "sources": [
-        {
-          "name": "大紀元",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZTDhsTUVVbmh1Uk5VaEZpN25nU25uNnlJLWR5OV9vMHZWbVFOMDZMbjNZYzZoM1dvZ1JfU0pHTUF1ZWJmcm5kOVctMk1uQkFpd3puX1BMbVpOWEtsaThFctIBZkFVX3lxTE94aFk4LUo3Z3JQUDVyR1JuenUzcmoycDdzYXdDajlVbnBxaDNZSlF3eWZicmdIRENFMjBCdWhPYk55a0t2cEFmRG1SbDU4MVpSVU9NckdSbzJhMVJoTEh6OTM2dm4tZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "eda3d77da31e",
       "title": "少年搶劫涉斬傷老翁 老翁入院中風術後併發症亡 否認誤殺開審",
       "published": "2026-12-07T09:27:59+00:00",
@@ -2722,120 +3318,6 @@
       ]
     },
     {
-      "id": "414d6ea05919",
-      "title": "七旬翁遊戲機中心遭打劫斬傷留醫3個月後亡 青年否認誤殺",
-      "published": "2026-12-07T06:23:47+00:00",
-      "summary": "七旬翁遊戲機中心遭打劫斬傷留醫3個月後亡 青年否認誤殺&nbsp;&nbsp;am730",
-      "sources": [
-        {
-          "name": "am730",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OOEFKd2Rxa3NOSVFoWGFhRVk4OHVoanR2QnhEMVVPWVZkbTVEZk5LVmotekZVTDBna3k5MkZMallyXzg3b1JJU09MSFR6V0otUlE?oc=5"
-        },
-        {
-          "name": "singtao.ca",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2N4dGdJX0tPTlJQWXlnVmhBejl6ZmZvRk1QbWRfVkc2YVJ6QjFJUURsTWx6UHdHd1hwUjlSSzJnakRZRnF1ZVdtRDNkck9iNUdzNmctLWdKc2FSQW4wRHE4T3g2T09UY1dhVHRzMnFnYllKTmJBUFR5aERJeTZ4aDFLVnNYVHBKWTduWtIBjAFBVV95cUxNS2N4dGdJX0tPTlJQWXlnVmhBejl6ZmZvRk1QbWRfVkc2YVJ6QjFJUURsTWx6UHdHd1hwUjlSSzJnakRZRnF1ZVdtRDNkck9iNUdzNmctLWdKc2FSQW4wRHE4T3g2T09UY1dhVHRzMnFnYllKTmJBUFR5aERJeTZ4aDFLVnNYVHBKWTduWg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "998329da6162",
-      "title": "老翁遇劫遭斬傷終不治 22歲男否認誤殺受審",
-      "published": "2026-12-07T08:39:57+00:00",
-      "summary": "老翁遇劫遭斬傷終不治 22歲男否認誤殺受審&nbsp;&nbsp;on.cc東網",
-      "sources": [
-        {
-          "name": "on.cc東網",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVnBrbGdCaU8zbFFGWEpJanpKSi1teWdfdDNycDlmSTZzUzJjSk9JSzZkM1c0eFBMVlVKMTBCLTNwTWdWUFNzeUVjeVlYRjBtVVNsS1NUSFVXZzlyajhuNm5uRTJqdmN2M011UlJVWFBaSl9zY0lvMmFIWGJkeUNFQkUyU0JWOUtrV1VF?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "80e4fbeeb1b3",
-      "title": "腦退化｜食魚油堅果仍不足夠？腦血管受損恐加速認知衰退4大護腦習慣要留意| 健康解「迷」 - 醫學通識- 健康好人生 - etnet 經濟通",
-      "published": "2026-12-07T08:30:13+00:00",
-      "summary": "腦退化｜食魚油堅果仍不足夠？腦血管受損恐加速認知衰退4大護腦習慣要留意| 健康解「迷」 - 醫學通識- 健康好人生&nbsp;&nbsp;etnet 經濟通",
-      "sources": [
-        {
-          "name": "etnet 經濟通",
-          "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQZEJkS2ZPVTJqZVpsTVBfTzhHR1VweDFKNVVRc3RMRHhGdHBCUkZvMFNNX05GREduanJkMDhnd19nd2dKWmZIRHFsQXdZTWpIbThoa3VTNjBtdC01TmhrWjVDZ0U5QUFHYmFqWkxuMjRZdEF1c2I4eWpOcVFIV092NW1hQUpweVhQQ0pJRGFVLW5fQXh3T0xSYWU0M0VIM1k1aURocWhFWjJxMExCRHBJYlUycUI4T3I4MnFhVUVRQXRYdDlnSHFZaXRhX29yaGZhSnhWU0VRd1hXZzVDNEp5d3N2S21VSUtTUXB6RmtEa2ZzV0VGZ0hlN25ZVFpObTY5eU52NzZHcmtBdk9IT19NbFQ3S1ZhYk1OcndHbmUxN2JwRlRCVGx1a2JnUUs1WU5lT1FSZVV4WVMyT1dzUTQyMDQ1ZDViREd5YkJEekRHaWd2TEFkZnhMVkk2YmJ6NjBCdkY0VWlFNXRFQnZPeThLV3psb2FacFpOTWFfUnRoV20ycW1YOFBPQzFJLTNIZVMyN25xUjJqRi0wYk1OOUVvYUlWNDhvMmFmWWx4aWd1eHhyQTdka3pfUHpIck0yRERUMFhTWlBfcU9pUG9qTWdoTTkwNUg3VWJUc1FtSEt2RWFsTUgzc1U0RkJobHpYXzROd29jNmZn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "96daadb42c9f",
-      "title": "國內逾7成藥品完成國際標準編碼提升用藥安全 「RxNorm Taiwan 2026國際研討會」交流實務經驗助應用",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "衛生福利部今（7日）舉行「RxNorm Taiwan 2026國際研討會」，邀集國內外專家交流經驗、展現實務成果，共同推動藥物資料標準化。國內自2025年推動RxNorm藥物編碼標準以來，87,741項藥品已有63,471項完成編碼對應，對應率達72.33%，有助於透過強化檢核機制，降低多重用藥、藥物交互作用風險，進一步保障民眾用藥安全。 衛福部資訊處指出，資料標準化為發展智慧醫療與精準醫療之核心基礎，已引導多家醫療機構導入FHIR國際資料交換標準及RxNorm藥物編碼標準。 其中，RxNorm將藥品資訊拆解為電腦可理解之結構化元素，讓處方資料從「人看得懂」進化為「電腦讀得懂」、可有效率地讓A",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88723-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7c384ca1892a",
-      "title": "老翁遇劫受刀傷併發腦梗及膽管感染身亡 青年刀匪否認誤殺罪",
-      "published": "2026-12-07T07:26:00+00:00",
-      "summary": "老翁遇劫受刀傷併發腦梗及膽管感染身亡 青年刀匪否認誤殺罪&nbsp;&nbsp;堅料網",
-      "sources": [
-        {
-          "name": "堅料網",
-          "link": "https://news.google.com/rss/articles/CBMi1wVBVV95cUxPMFJmSHlCOFlQeERudzk5am44RHE5ekgyTWQyMHFWY3o3TXZaZUtkOHlsdlRlYjEzVkgyRENtUnZKWGlaamFvZzRaSlJwUGRNX0p5cW5YcERMUjZCcTRVVnBFNm5WdDk1SjdhY0Q0Z3B2V25LOG9DcWZwdlZOQ2N1U05XWkRLSUxNaFY3b3hURnhFX05mdDkxUndBR2t5WVJzUExlVENrd2xOVkdFWnBWR2xIXzE1N1hFYzEwOEdJeVgzUHZqN2d5bk5lSUFlbFJueUhoV1pkM0hZTHRGaXJLRzA2SFloOFJYMHJHX055c1lVZFBFNnlzYktBMkJ5SThiWi1yWEFTd1lVUEpFakNwa3JfNWxnamJEVmU3d0V0TEg3cHpmbHVad0VuVUR2dk9rVGRQaE9yWTF5elVtMHpldzMtelRMUFFOUlRSNUZxVm8wRzZidkw3bXA4bXRFZEthTlZRaFRUaC00MVpjVTJtZlJIT1kyS2Zsd19fU013bHNTeWV6eGZOUUxVREdMY3RLOHR0OWc1NmpRRkhtWTd3bnludm1uUmFZdzdkRldwTk9iQ2llYXBSS1ZoX2E5OVFxRkI0bTRkaTNSaHdKUXlKVENwZks0SjR0N3FheFlTY2R5bjJxUnJMRDhURWJ0bUxqcmdXMzl4X1d2SW1mTlhYNVZtczRnbUNYNjBGN05wUHRNdkFwdER2VENTYUhrdDRJcEU5TnJ5cnZlOEhmRG9QdWVua3lMcmNKbDJtR3YzbVBJaVZkamZSNXduLTVQOExkRUtDSDlPZS11TGlCVnc0cEN3RjdtQWkxdHNxWGV1SU53WGwwYm5sMDRZV3ZOb0NmM2RpbUFhQUdySUdHa2NzbWtoYW9jR2VhYXVvQnc5MDdoaGpGb0IxMk83aFZQVVFVX29GRWdwMFgzUVVWb1RqMlNNTUNTbm1yT19keHFzN1p6ZE5FTW5Z?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dfdc553112d7",
-      "title": "來論｜職業健康保障要向前一步- 來論",
-      "published": "2026-12-07T06:45:28+00:00",
-      "summary": "來論｜職業健康保障要向前一步- 來論&nbsp;&nbsp;點新聞",
-      "sources": [
-        {
-          "name": "點新聞",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mMFNhZGJod1ZIRTE5dWV6eGxrYlItYzVpZ3lITHpkZEk5azZyNjRIcW9CdE45S1lsbkxVcFZ4NVBGN05wSTJCZVpHckt4OUw5OGdtRjZCWkZQZ2FJV0wydERNX3dWNFJjRkYwOFhpV2FCVHJXVGlCbDNB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bb9a9ac2a8d2",
-      "title": "麻疹疫情升溫 全州累計352確診 今年2童病歿",
-      "published": "2026-12-07T06:28:00+00:00",
-      "summary": "麻疹疫情升溫 全州累計352確診 今年2童病歿&nbsp;&nbsp;世界新聞網自由開講》防線被拆：美國26年「麻疹消除地位」遭撤銷&nbsp;&nbsp;自由評論網美國麻疹病例破6000例，單劑疫苗會先看到誰跟進？-許明哲的產業筆記本&nbsp;&nbsp;CMoney投資網誌",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeWx3Wkhzc2thTzc1M3ZxbHR3bVl4cVh2VU9FWHhWNmNSOVFrY3JqVE9hQ3RMZWw2b0oxR01JUVlIcGFuM3FvUFoxdDVNY2NFNFBXUHBLUEV2VnRfVXlhZUswd2drVTFPQjRWMUtONDlsc1lVeGc5aGVmdGJDemQ4TDRNcEs0UdIBZ0FVX3lxTE9QMW5xLVNGMjNtNGlVVWdPdkkzc3JYbnBKRTFrbGthODBOYmJNRHFfOF95YmtyMVU3Z1hKMzVobVBuRXk0MHZNbnh2cXcyZ01vbmRlZk5LNXlsbzJzZmJONWdMeFBYdmc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e847a80b0da5",
-      "title": "200支Apple Watch，您中獎了沒！ 「健康幣」年終加碼獎名單揭曉",
-      "published": "2026-12-07T06:10:00+00:00",
-      "summary": "國民健康署今（7）日公布「健康幣年終加碼抽獎」中獎名單，抽出200名幸運得主，每人可獲得Apple Watch Series 11。健康幣自12月1日起已開放兌換，全臺串聯超過1.5萬處合作通路，從超商、大賣場到社區藥局與運動場館等，民眾累積滿1,000健康幣，即可兌換健康商品或折抵相關服務。國民健康署提醒，民眾須完成「全民健保行動快易通｜健康存摺」及「Health GO」App雙平 台註冊與綁定，才能順利累積及使用健康幣。 完成成人健檢、癌症篩檢及疫苗接種 健康任務累積健康幣 國民健康署指出，民眾完成符合資格的預防保健項目就能得健康幣。目前納入的「健康任務」包含：公費成人預防保健、B、C型肝",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88702-1.html"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症"
-        }
-      ]
-    },
-    {
       "id": "cb8efc2e8bbf",
       "title": "沒有血尿、沒有腰痛，竟已罹患腎臟癌！健康檢查揪出3.8公分腫瘤！",
       "published": "2026-12-07T04:02:44+00:00",
@@ -2858,19 +3340,6 @@
           "keyword": "腎臟癌"
         }
       ]
-    },
-    {
-      "id": "d96b9cbb3e8d",
-      "title": "癌細胞為何鮮少在心臟生長？研究揭關鍵 可能與心臟承受的負荷有關",
-      "published": "2026-12-07T04:00:00+00:00",
-      "summary": "癌細胞為何鮮少在心臟生長？研究揭關鍵 可能與心臟承受的負荷有關&nbsp;&nbsp;健康醫療網",
-      "sources": [
-        {
-          "name": "健康醫療網",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qQ3ZBUDZsSVRld0RWRnRaNmZ6Um5RMjBfbVM0ZHY1c0FVMjc0VXhXbzFRZ1p6a3dOWHFYYmxqQlpleTAxc0NVNnFleHFqV29lQTlyaDFR?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "c10d189c7cb0",
@@ -2949,58 +3418,6 @@
       ]
     },
     {
-      "id": "af021697fb30",
-      "title": "高屏澎工農漁會健保數位服務助攻 會員輕鬆辦",
-      "published": "2026-12-07T02:03:00+00:00",
-      "summary": "健保為民服務品質再提升！中央健康保險署（下稱健保署）為持續精進服務品質，積極結合各地區工、農、漁會投保單位攜手推動健保網路數位化服務，健保署高屏業務組特於今（4）日公開表揚高屏澎地區辦理承保、繳費及宣導服務績優之工農漁會透過數位化服務效能，獲得會員高度肯定及滿意度。 &nbsp; 在工會加保的阿成，工作不穩定收入有限，女兒大學畢業1年多，仍尚待就業中，全家陷入經濟困境，無力繳納健保費。工會得知狀況後立即輔導阿成，依規定其女兒已成年且畢業超過1年，不能以眷屬身分加保，並透過健保署「多憑證網路承保作業系統」協助辦理女兒轉出。另外阿成及女兒也下載健保快易通APP，並於「健保櫃檯」線上辦理分期繳納欠費",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88698-1.html"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "430d2e79e471",
-      "title": "每週吃1顆以上的雞蛋，阿茲海默症風險降低？研究揭關鍵營養素：膽鹼有助大腦健康",
-      "published": "2026-12-07T00:40:55+00:00",
-      "summary": "每週吃1顆以上的雞蛋，阿茲海默症風險降低？研究揭關鍵營養素：膽鹼有助大腦健康&nbsp;&nbsp;Yahoo新聞",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOcG1MdmhQcm5LQU1UZW91ckppZ3JZZk83SGM0U3VOa01QZmc3N1hoUkhRdzlVZXVqYzdBakVOXzJoNGNHWnBrTGRuY29kbmZHV3h3My1tajJtZ0lmS3Q2UUMxUTVpQk9hMmlIdnhtdU9FblFlVHUxNlIyeml3V0xHTTRDRFVkS3pldUt4QllTZks2MnlOMmFGUlJjQmk3ZE5jNWlDdUR5MGtMSVNNbjRsUzlWX3c4UUsxOU5jc3FFaXBaRGQ3NjlncEsxR3BPdHZjNXpvbzJvOUk2RVdYdFp1MWRaVy1nUUxDMmwzZF8xWnN3RGlucXhKQnZVR3hhZXJvWmk5Y1pjSVdkVVVhMkp5ODE1UHVDeFJ1NFE3akZia09GNzlhTHNsdGZCUGp2Zkpxb19Fek5OZUVZanF5R3JVS09iYTV1T09QY1p0ZUdkM1pWaUdsOFl0ZnZRbUoxSmswZ25Qb3FBNlpVdlBHekVSYjR0QW9xeHhRdUN0eHNzTEJveTlvRXNCSG5zcTA0aTB3YzJBQTMza25JTWdtbDFYbUplaU1oMEZqalc4a1RtcGt1el9qLW84cmdrNS1McUpSM0FPOVF0ZHBPZHpZM29OSEdqRWQ5b3dkZjB6T2lGT3Q3Z2JPUHFvMWM1LUpRLU9K?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3600295c19ba",
-      "title": "研報掘金丨華安證券：達仁堂混改落地，百年中藥企業煥發新生態，首予“買入”評級",
-      "published": "2026-12-06T23:01:25+00:00",
-      "summary": "研報掘金丨華安證券：達仁堂混改落地，百年中藥企業煥發新生態，首予“買入”評級&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tM3BqNkJKNG9UTVFIUjN0eUVxaHdaUnNwSTBFODNDUlgzcDNRZzVGYnI0UE5yWjgxT200QjJONEgxQXRSdldXV2w5cnRSdVVjSWRXTklmVXFEUnNaMmRXSjR6ZWN0UnNUeVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5482daf2d5b6",
-      "title": "全球首款鼻滴治療認知障礙創新藥落地海南博鰲樂城",
-      "published": "2026-12-06T21:27:00+00:00",
-      "summary": "全球首款鼻滴治療認知障礙創新藥落地海南博鰲樂城&nbsp;&nbsp;人民网海南频道",
-      "sources": [
-        {
-          "name": "人民网海南频道",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkOGxLVU1qeWZrRkpTOUNmXzdzV0FRYkNmV1pMakwyazZhbXE4MFBuaDE4N0VmSUJsT2FLVWlNc09IM2xvaUR3S2IySXFqd0o1V3R5clRMX3p0RTFPUTh5NmNTcm54dTRpdmlwdDE3MnA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "dfb90e16a007",
       "title": "伊達腦梗塞後復工！森公美子一句話促成回歸！ - JUKSY 街星",
       "published": "2026-12-06T20:24:49+00:00",
@@ -3016,30 +3433,6 @@
           "type": "indication",
           "name": "cerebral infarction",
           "keyword": "腦梗塞"
-        }
-      ]
-    },
-    {
-      "id": "44fc462eac29",
-      "title": "感冒和流感怎麼分？症狀差別、傳染期與什麼時候該就醫- 健康新聞 - PChome Online 新聞",
-      "published": "2026-12-06T16:01:00+00:00",
-      "summary": "感冒和流感怎麼分？症狀差別、傳染期與什麼時候該就醫- 健康新聞&nbsp;&nbsp;PChome Online 新聞",
-      "sources": [
-        {
-          "name": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒"
-        },
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感"
         }
       ]
     },
@@ -3068,32 +3461,6 @@
       ]
     },
     {
-      "id": "e830a3a415b9",
-      "title": "奶酥麵包不是最肥！營養師揭「12款麵包」熱量排行 冠軍很常見",
-      "published": "2026-12-06T06:39:00+00:00",
-      "summary": "奶酥麵包不是最肥！營養師揭「12款麵包」熱量排行 冠軍很常見&nbsp;&nbsp;TVBS新聞",
-      "sources": [
-        {
-          "name": "TVBS新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZV3A5Umg2N0xVNkhEbEVVU0lsSGRtblJUX0xMNnVmMlZodGQ4bWhvN0Z0T2hXRUQtSW9TWk05Qy0zb2ZJVnVYTHZfYl9HUnpN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "795bd10bf0e0",
-      "title": "深圳27天嬰腸扭轉720°亡 家屬：醫院排隊2小時拍X光片求插隊遭拒",
-      "published": "2026-12-06T06:06:11+00:00",
-      "summary": "深圳27天嬰腸扭轉720°亡 家屬：醫院排隊2小時拍X光片求插隊遭拒&nbsp;&nbsp;香港01",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNeEljYVpHN01Nd01qWmdRMVdfN3lCNEMtOTA4cUhUWEVMSHZRcy1WZHg4MF9ZdE5DWVU4am8zcUlOODNKSEY5ODdjc3Fyc2Q0dHcxRFM0MUFVb2hXSWVtTVhobW1UMGhhakhVb2JkcVA3NXpqaExkTmVyOWFrd3lvT0s5ekd0OHlPSUlzZElqbVhDTG9qS2QwdTU1dk9OSVp1YWRRc1ZDN1FGRzJtZ0Y4dlQ4WlV1dkVTMElMU3BtUlZYQjZEOW5Zak4tN2lJOWJZY3pLNENtWGtKdDZuVGFCbDRweEhYMWhwMXJMdmdfNTNfYUtfLTlGVF9HRTJLN1JCY1JMZEg2Z3QzeGEwdWFXZFdqSmMyRzJhWW5DSHl1NGNkdlpRcFJqc1pVNnRYbFBrbEVRZk15MVFZZl90dXE4WkM3YVV1eWloV1k0Zm41a2VkRjBuR2M4ZHF0ellJYnkxLS1EX1lGMGdHUEZYczVwc0NPbl9qVkE2bTR1TW56LWdNQU85NE1NQndCS2k4WXJVNHRhaDl4QlJvUWFlT0ViVTdkWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a85dd40c2c4e",
       "title": "從「間諜氣球」到「晶片獵巫」：華盛頓患上「唐老鴨腸躁症」",
       "published": "2026-12-06T04:00:30+00:00",
@@ -3111,84 +3478,6 @@
           "keyword": "腸躁症"
         }
       ]
-    },
-    {
-      "id": "e3ed817a6489",
-      "title": "老公狂嗑1蔬果「夜晚更有力」！人妻霸氣再掃4台斤：多吃點",
-      "published": "2026-12-06T03:43:00+00:00",
-      "summary": "老公狂嗑1蔬果「夜晚更有力」！人妻霸氣再掃4台斤：多吃點&nbsp;&nbsp;TVBS新聞",
-      "sources": [
-        {
-          "name": "TVBS新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yYklHenVielItb0NoWGswTUVuZFVRZ09PNV9pbTBaS0ZVU0paUGo4NUM1bzI2YmtKZGtxdXFMMEx1dG1qZXpkSHltNzJrS1Iw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1afd981ecf44",
-      "title": "傳染性紅斑症無藥物疫苗，預防之道為何？",
-      "published": "2026-12-06T02:25:24+00:00",
-      "summary": "傳染性紅斑症無藥物疫苗，預防之道為何？&nbsp;&nbsp;遠見雜誌",
-      "sources": [
-        {
-          "name": "遠見雜誌",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHU2Vm5SaWxGTlhzZFUxaU9XSTdKS2t5NERqVXdJYVdoS04zbzVJd0ZOc3VHUmJhcXJvTGl3Qnh3b29tRzU5U3pUdUpBcHdMVUZybFMtbENaNl9CeG45VDdQWHFLYnRnNEpLa2t2aWJBWTZ0NENzQVotN2R1b3d5ck9qcmRUWlJLNFp1SnJSOUhBTXlHcHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "146179edbc3c",
-      "title": "冬天反而更容易瘦？研究曝1招「每天多消耗188大卡」",
-      "published": "2026-12-06T01:26:00+00:00",
-      "summary": "冬天反而更容易瘦？研究曝1招「每天多消耗188大卡」&nbsp;&nbsp;TVBS新聞",
-      "sources": [
-        {
-          "name": "TVBS新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wRl9YbHFsSzNWTE9PbFc2WFgzNkRnVFB5Y3hJS0VVa3BHOExfQlpFSzI5NmV4aHpsX2hBVWxvVW1MTmdpd2c5Ml9hQ0M2MWlx?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d8779d887227",
-      "title": "巴西前總統Jair Bolsonaro出院 返家繼續人道軟禁 | 民視新聞網 - LINE TODAY",
-      "published": "2026-12-06T00:51:45+00:00",
-      "summary": "巴西前總統Jair Bolsonaro出院 返家繼續人道軟禁 | 民視新聞網&nbsp;&nbsp;LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yTVZkQndJRG5IRmRpekhvR0d5M24wczBvNnUyX1FIVWJjNkNHUXVCQTlnT1p5WjRMSEZPbWtwNlZobHd1cDdXV3BnZlBlOTVMOXZIME9n?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a3e21dec9569",
-      "title": "不是香蕉！研究曝「這水果」每天2顆可解便秘、超護腸道",
-      "published": "2026-12-06T00:07:22+00:00",
-      "summary": "不是香蕉！研究曝「這水果」每天2顆可解便秘、超護腸道&nbsp;&nbsp;三立新聞",
-      "sources": [
-        {
-          "name": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8ycUJWbzF5bkw4Q2doNjBQUnhEY0VBc2Y5SWh2VktBcDg2SUNvNmVNNXEyZnZjaktmLUdDR1E0OTgydUxwN0FmVXhKSVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "60062c105279",
-      "title": "「健康台灣深耕計畫」展現新動能 以科技減負守護醫事人力、跨院聯防實踐健康平權",
-      "published": "2026-12-05T23:42:00+00:00",
-      "summary": "衛生福利部今（6）日舉辦「健康台灣深耕計畫成果論壇暨智慧醫療國際研討會」，邀集健康台灣推動委員會陳志鴻副召集人、衛生福利部劉玉娟主任秘書、國家衛生研究院司徒惠康院長，以及美國哈佛醫學院余坤興副教授、新加坡國立大學何鼎講座教授、香港中文大學陳君賜協理副校長等國內外專家學者及計畫執行單位代表共同參與，分享計畫推動成果與智慧醫療發展趨勢。 衛生福利部表示，為落實賴清德總統「國家希望工程」健康台灣願景，政府自114年至118年投入5年共489億元推動「健康台灣深耕計畫」，以四大範疇為主軸：「一、優化醫療工作條件」、「二、規劃多元人才培訓」、「三、導入智慧科技醫療」及「四、社會責任醫療永續」四大範疇為主",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88697-1.html"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "716852767ff4",
@@ -3268,25 +3557,6 @@
           "type": "indication",
           "name": "influenza",
           "keyword": "流感"
-        }
-      ]
-    },
-    {
-      "id": "d9616b015907",
-      "title": "美大學獲310萬美元補助 攜手原住民部落推居家癌症篩檢",
-      "published": "2026-12-12T01:42:45+00:00",
-      "summary": "美大學獲310萬美元補助 攜手原住民部落推居家癌症篩檢&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNeDhTNy1iRDF0eDBwaDlReHduZEx3R21jRW9HWEZUcWRVYm9rUVBJXzc5R2NtbG0yX1BFX1YyTEtIWWVvMjFPMzZLOUQxSEx2RFJvRDZtZVM0S2p5RnB5VkdQUERIWTBWY0dlUm9oZnNXajB6U1Rvcjc0OE9tWGpHaGE1TGd4Q3A1WEJydXlpeFdoR3htM0tFb2Y3OWFtcHNnVkpCOXlCMWJHYW9Tcnhlc1VJbmRMX2t5OWkwa3h2OXk2cGMxcmdCelBhN0k1ZnlNbXJCYkExeHJZXzRMSEREYjAwalBqamNDVkRTdzV0RHAzamxWUWV2NWozZ200V2NHbHp0S1NGaWdxeDhiTFVaOC1xM19ScDdtQkd6SnJ3ck4ycWhqYmlxZFFWZ0ozMmQ2dG4w?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症"
         }
       ]
     },
@@ -4148,25 +4418,6 @@
           "type": "indication",
           "name": "influenza",
           "keyword": "流感"
-        }
-      ]
-    },
-    {
-      "id": "9808641de8e8",
-      "title": "女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘 - LINE TODAY",
-      "published": "2026-12-05T19:12:32+00:00",
-      "summary": "女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略| 姊妹淘&nbsp;&nbsp;LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iUGpiVDlSd1dwblJPckxkOWRxbk5aaV8wMERLNUVBNTZad3JVWFB6MXFXSWM0QTNYcWZUUnBLLXQ2b1lVcGlueFZIV0UzR2hjMHROU3Fn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "心肌梗塞"
         }
       ]
     },
@@ -6320,25 +6571,6 @@
       ]
     },
     {
-      "id": "cfb2e706ac44",
-      "title": "日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞",
-      "published": "2026-12-08T06:20:29+00:00",
-      "summary": "日本研發合成糖導航奈米顆粒 mRNA 癌症疫苗精準直擊免疫細胞&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOV0JrWEx6dEd0VmZPbE8tbmNfZTgwazV3OEhoeVN3X2ZHNTJKdXl2QnVWMHF5ZjJ4ek1LVHJMUGo4U3BSUm5WSUpLb1JqX3NOYmppZHBiLWVYX0ZnUENkUU5YRlhsWHA2ajVsc3VLeDZGVUxZVjdFM2NkX0ZqeGVqZE4tQ2F2bHNaM0hLT25iNjN2NGNoQWE1R1NXaFRkUHdVVnRlRnJpR19UYjVPd1IyQXV0S3hYMUw1emNOUVp3QkRjWVFGXzhRem9lVXh1MXZQZWZYUTAwUmJ4M281djN1VHU1ZU4xT0htSDFaQ1Q5SUgtV1gySEZueE9GODNpbjlLcVlsRUFLMzc2ay1Lci1sd2poMHN1STRCc3hmMUxxbHhOUmZvcjJCMC1meWRDWVl3bXd6TG1qUFR0Tk1NTDg1c1pR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症"
-        }
-      ]
-    },
-    {
       "id": "0ab63cb6e4a7",
       "title": "菜花朵朵開！小鮮肉破處一夜戰三回全程戴套竟中鏢| 生活",
       "published": "2026-12-07T16:11:51+00:00",
@@ -6933,25 +7165,6 @@
           "type": "indication",
           "name": "stroke",
           "keyword": "中風"
-        }
-      ]
-    },
-    {
-      "id": "eaf232c8ce56",
-      "title": "血清素代謝異常與反應性關節炎關聯性研究取得新進展",
-      "published": "2026-12-09T07:42:51+00:00",
-      "summary": "血清素代謝異常與反應性關節炎關聯性研究取得新進展&nbsp;&nbsp;GeneOnline",
-      "sources": [
-        {
-          "name": "GeneOnline",
-          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQWU1sTkUwOE1TTFFDTmYwWV9UcWhpSlF1cjN3QlNRRFI4RHQ3Z2cxbjZoQjdZMWplOHZvU05PTllUWmxfemhvSHdfQVJuRkwxUk1tZjZtOURPVTVnSjlRQTVXVFN5MDlJX3RpRzhfZ18tdGV0OFNtS3BPLTZMTjVUU0tZeEV2dEtKSGFpbTk5RllyY0RJb0lfSVlMQnhmeVFZTm81SW9SMFp2eFdabXdnN0M4VFlMOWdlUkVYbkFpbW9KSWZTRE1RdlJlWGt4WGdMRnRLenBhSkhoVW96cEZQU2NCTlhFaW81bGxQZExqSlFMaXI5a0ZobzFQZ2JWNGxiUHQ2cjVkanVERUIyUW5ueUYtQVFjSHRfNVRBZFVqLWg1aEo3TV9jeTNlaHpiSzNmVXhYWVlibExjN3NteGFMZ3pkTEZyUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "rheumatoid arthritis",
-          "keyword": "關節炎"
         }
       ]
     },
@@ -8176,30 +8389,6 @@
           "type": "indication",
           "name": "heart_disease",
           "keyword": "心臟病"
-        }
-      ]
-    },
-    {
-      "id": "60450aeec20b",
-      "title": "有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍",
-      "published": "2026-12-07T02:50:30+00:00",
-      "summary": "有月經≠護心 研究曝3壞習慣 中風、心梗風險飆2.14倍&nbsp;&nbsp;中時新聞網",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQktQZWUySWRYTVhqR1lSd1NZYzdyaF9laVZ4LU5hT1R1TGpTZURDME50Q0dtRFhxY3ZuZVhUNklOVFNYdmRjLVQxUUNic3Bvd3pWdV9La21fLU51TFV3d0ktcnlRTW9HTzljdFl3?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "心梗"
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風"
         }
       ]
     },
@@ -9561,35 +9750,6 @@
           "type": "indication",
           "name": "sequela of covid-19",
           "keyword": "長新冠"
-        }
-      ]
-    },
-    {
-      "id": "b2d2b4fbbcae",
-      "title": "肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知 - Now 新聞",
-      "published": "2026-12-07T06:36:11+00:00",
-      "summary": "肺癌及乳癌佔本港逾三成癌症新症癌症資訊網夥拍安康醫療推動早期檢測教育提升公眾對乳癌及肺癌早期檢測認知&nbsp;&nbsp;Now 新聞",
-      "sources": [
-        {
-          "name": "Now 新聞",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNHR4SFUzQl9iTVJRRGVubDhEUXpjODFKdjVpbGQ5bEJlUFVEMVE5MHVscmUwRnNqczVxMWpmLTdjc2FCT3prYlY5dlg0c3R1c1YxYVpJMHoybE1jVmpTUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症"
-        },
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌"
-        },
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "肺癌"
         }
       ]
     },
@@ -26227,63 +26387,6 @@
       ]
     },
     {
-      "id": "7462fe05cb62",
-      "title": "40幾歲確診卵巢癌二期！卡姐：不逼自己樂觀，我只專注讓每次化療過關",
-      "published": "2026-11-13T08:00:00+00:00",
-      "summary": "40幾歲確診卵巢癌二期！卡姐：不逼自己樂觀，我只專注讓每次化療過關&nbsp;&nbsp;早安健康",
-      "sources": [
-        {
-          "name": "早安健康",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNVFpKQktVZ082WTA2NHpxQVJMYjI2NXJkU25FLXVXNTZoUzY2V2I5b0ptbjdvOVFoRDU3cFAzVWNBQThCZEE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "卵巢癌",
-          "keyword": "卵巢癌"
-        }
-      ]
-    },
-    {
-      "id": "cf88858af0ad",
-      "title": "癌症免疫治療有副作用 研究：穩定特殊細胞或減輕發炎反應",
-      "published": "2026-11-13T05:44:00+00:00",
-      "summary": "癌症免疫治療有副作用 研究：穩定特殊細胞或減輕發炎反應&nbsp;&nbsp;自由健康網",
-      "sources": [
-        {
-          "name": "自由健康網",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55QXFtek0wZGdGRGMteDROME1KTmJqbHVPbUdxSG81LTF1Nko0UlhzYlEzdjJiZmVYYWgtYl9sLVIySnRyZk5yTWxpb1N3Rm1oeU0xTkxWT1V2V3YwUWx5MGRKdGs?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症"
-        }
-      ]
-    },
-    {
-      "id": "76fefe519968",
-      "title": "感冒一有症狀就看醫生會好更快？醫揭真相 出現2症狀才急就醫",
-      "published": "2026-11-13T02:58:00+00:00",
-      "summary": "感冒一有症狀就看醫生會好更快？醫揭真相 出現2症狀才急就醫&nbsp;&nbsp;TVBS新聞網",
-      "sources": [
-        {
-          "name": "TVBS新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tRXM0eGhPcnc2Zjk3SHhZaWgxaXFTLWJEUHR4SklCdHpzclQ0OV9TT3ZxOTh1WkFKb2JyM0lyME9SSGxLbDFCMlZxWm9QNzZ2?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒"
-        }
-      ]
-    },
-    {
       "id": "00864c299f95",
       "title": "阿姨乳癌、爺爺心臟病…家族病史真的問對了嗎？醫揭關鍵：「確診年齡」比病名更重要| 幸福熟齡X 今周刊 - LINE TODAY",
       "published": "2026-11-16T02:19:36+00:00",
@@ -26404,25 +26507,6 @@
       ]
     },
     {
-      "id": "c71ca21f1a96",
-      "title": "新冠變異株症狀像感冒？喉嚨痛像吞刀片 醫師提醒要快篩",
-      "published": "2026-11-13T04:00:26+00:00",
-      "summary": "新冠變異株症狀像感冒？喉嚨痛像吞刀片 醫師提醒要快篩&nbsp;&nbsp;世界新聞網",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeGVrVXZQckVOcXBIOFN1VEVHN3VNM3ZERWhEYnFXdWNlSXJFWndfQ094ZXdoMDRTcGpSX0xtN0NvQXNLV01sbERhdUFpejlRWnp4cE82eEd3TUlCMV9nQlJn0gFnQVVfeXFMUDQ3OHFLb3otWVNTUWdDMVZLWEV2UmFQRTUzd212VDJ0b3AyZDBndUp5NE1VQzhMNmt3ajhvZWRiSVBCUFNyYm5Gb0JBQWtpUEN5NDd6bkE5alIzbkJ0NnpWNEotTjRscw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒"
-        }
-      ]
-    },
-    {
       "id": "ac8b88612301",
       "title": "Al Qoubaiyat 感冒與流感預報 - The Weather Channel",
       "published": "2026-11-18T22:36:22+00:00",
@@ -26510,30 +26594,6 @@
       ]
     },
     {
-      "id": "d1cbf8660a98",
-      "title": "心臟科醫攜手名廚 倡導健康飲食預防心血管疾病",
-      "published": "2026-11-13T05:21:20+00:00",
-      "summary": "心臟科醫攜手名廚 倡導健康飲食預防心血管疾病&nbsp;&nbsp;商傳媒",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNNFRoX1ptU0J1d0NYdFBOQ2VqR280Y3NvUTJjOG8xRnNlMl9ZRERGWjZLNXpRd0xBVEJhRUF4bGZ4aHFDN0JuREdMMEFYWjB4ajJSWTZUOTU3d2djdklWYXZkOHhldzdTQUFDbGZQSDJkRTU2Wk14bm0tUHVhX2d6WkJoMnBkSlJKRGF0d1VwQ3YzdTRuOVMweVNvT1kyZklFRjBtQUE3T0lxTld0TUtUdndWeXJVLWs3UGQ1bXJjRmJpVkpxY3NaTGx0aklORklaMUFEdlJsZlhYMXVPYWZTVXdOZDZ4aW9uOVBrRmVIdXd5bHBERnc5UnhyWklSX1B3NWRjVWw4bU1VNUh6aXhFN241TVV6X0E0VG0xc3QyaVpGOHM?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular",
-          "keyword": "心血管疾病"
-        },
-        {
-          "type": "indication",
-          "name": "心血管疾病",
-          "keyword": "心血管疾病"
-        }
-      ]
-    },
-    {
       "id": "e53896ce2e71",
       "title": "麻省男子濫用牛用合成睪酮，隱瞞11年致心臟衰竭險喪命",
       "published": "2026-11-17T06:00:00+00:00",
@@ -26568,45 +26628,6 @@
           "type": "indication",
           "name": "female breast carcinoma",
           "keyword": "乳癌"
-        }
-      ]
-    },
-    {
-      "id": "30ab8cba5a95",
-      "title": "A、B流都有重症風險 醫：接種疫苗預防",
-      "published": "2026-11-13T01:20:55+00:00",
-      "summary": "A、B流都有重症風險 醫：接種疫苗預防&nbsp;&nbsp;人間福報電子報以為B流只是小感冒？醫急喊「恐爆心肌炎肺炎」 5類人最危險&nbsp;&nbsp;TVBS新聞網感染A流、B流哪個比較嚴重？ 醫揭4大差異：B流也可能引發重症 | 聯合新聞網&nbsp;&nbsp;LINE TODAY天氣轉涼流感殺到！專家揭長者中招未必咳 先現「極度疲倦」等6大警號 恐誘心梗中風&nbsp;&nbsp;星島頭條流感預防毋須徬徨&nbsp;&nbsp;澳門日報",
-      "sources": [
-        {
-          "name": "人間福報電子報",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94a3lIaXlreFhrLVFkeThiSlFRTk1GMS1udkF6Qk1GbXphUGpZTVJKUHZOZWRlM010Uk1JTmM1TDBidVRRdGFXM0NPRnJuZjh0NHBRdkctZUZrV2NYRVNXVmlYT2lKTVU?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "心梗"
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風"
-        },
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒"
-        },
-        {
-          "type": "indication",
-          "name": "肌炎",
-          "keyword": "肌炎"
-        },
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感"
         }
       ]
     },
@@ -26650,44 +26671,6 @@
           "type": "indication",
           "name": "colonic neoplasm",
           "keyword": "大腸癌"
-        }
-      ]
-    },
-    {
-      "id": "c00e1a07d4d1",
-      "title": "感冒一有症狀就看醫生會好更快？醫揭真相 出現2症狀才急就醫 | TVBS - LINE TODAY",
-      "published": "2026-11-13T07:51:28+00:00",
-      "summary": "感冒一有症狀就看醫生會好更快？醫揭真相 出現2症狀才急就醫 | TVBS&nbsp;&nbsp;LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Umg1T1IzQ1JYSVlKWVM4bUY4ZVBvNHJTMkVLVHVfZHF6SEtyOUh2d0dkRE82Qm5kTFZ0cnBxVkFjTzlLV3RtNHNwOS14Wk1jblJCX2xB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒"
-        }
-      ]
-    },
-    {
-      "id": "b3c7f2ffe2ca",
-      "title": "柑橘、洋葱 含天然化合物 或有助抵抗肺癌細胞",
-      "published": "2026-11-13T03:30:00+00:00",
-      "summary": "柑橘、洋葱 含天然化合物 或有助抵抗肺癌細胞&nbsp;&nbsp;AM730",
-      "sources": [
-        {
-          "name": "AM730",
-          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPak12OVBsVUZIUl9oNkU0RWtxbXZpZ3B5NmdadEFGcmhvY3lnVTd4RVA0VDB5VGtxb2tQb2JDcU9rcVEwc3EyLXpLQlhPWFlHamp0WXc5bUhHekdUc1IzSlNpZE5DanRFSG5YbWNmMnpNcm5zaWdvSlFSVERFOHJENFZKRGdpam1CVmMwVDNWcDl6aEphVmN0bkQ1TEdOU0RQaDdFd3J0YldpdmxONWc2TEFiUEd2SHhWU2ZhUHcxak14c0hyNDJ0el9wUzZLd3ZJSm5fVXl2bmd2a3FMbjd2X01lcjhIX0ZKTHdsVU41SWhZOXRLTDl1UkhWcDNjSFZBSWpGV3AxUExfaU0xU2pBQ2YwcGV0dlNya010eXB1SWNEWXNaemw1MWRKWkpVN0VaS3FENmE4LWxqUjJWcnJYRTlxbng5ZlByc2c?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "small cell lung carcinoma",
-          "keyword": "肺癌"
         }
       ]
     },

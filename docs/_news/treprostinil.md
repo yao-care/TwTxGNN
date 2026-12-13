@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Treprostinil 的相關健康新聞報導。原適應症：特發性或遺傳性肺動脈高壓(WHO functional class III 及IV); 治療特發性或...。預測適應症 5 個。"
 permalink: /news/treprostinil/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Treprostinil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Treprostinil 有什麼相關新聞？">
-<strong>Treprostinil</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Treprostinil</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/treprostinil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [肺動脈高壓新藥ALG-801獲歐盟孤兒藥資格認定](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdGxOdFFvc29DUUhnTFh4T2QyaDNFZ0tvU0RWYW1Yclc5djduZjRsdlllekFfdGVGVUlNUkZuZ1IwMjdJZVd2NHBTejN3NzF1alJTWjdmOHZsRWpsLUdoRg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">肺動脈高壓</span>
+
+<span class="news-basis">對應：「肺動脈高壓」→ 原適應症</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdGxOdFFvc29DUUhnTFh4T2QyaDNFZ0tvU0RWYW1Yclc5djduZjRsdlllekFfdGVGVUlNUkZuZ1IwMjdJZVd2NHBTejN3NzF1alJTWjdmOHZsRWpsLUdoRg?oc=5)
+
+---
 
 ### [Stifel看好Alaunos Therapeutics Inc肺動脈高壓管線潛力，給予買入評級 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTFBER1c5ZDZaMWdiT0VDa3dvOWFBd2Y1cTE4V0VwOFU4ZF9JWDBLWnBJVklTdUJaSjVaWDZDTHAtY3czRlB1SVF0Nl94d2pQTWpNZkY4bkpVV1RtblV4UnVCemt0Mk1FOXdPQlI1ZlVRc3Y1Mk1N?oc=5)
 
