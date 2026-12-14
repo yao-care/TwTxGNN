@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。原適應症：慢性阻塞性支氣管炎、支氣管氣喘。; 慢性阻塞性支氣管炎、支氣管氣喘; 慢性阻塞性肺疾、支氣管氣喘; ...。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Ipratropium 相關新聞
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 相關新聞（50 則）
+
+### [3個月大嬰兒染RSV住院祖孫都要留意重症警訊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症；「感冒」→ 原適應症</span>
+
+來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
+
+---
+
+### [新冠當感冒？這些風險別忽略](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mWEtPTWt2YlIzQTVmeVJtdWoxYVJJQTJ3Zko4NWZTdWU1c1Vpb2hTaVZxaXJId1A2QTl6NElrNTJWOFNHdUFPOGF3cXF1dlBpZkZUUjZyNnFPSks4Z05XdkNLbG4yanPSAWdBVV95cUxPZlhLT01rdmJSM0E1ZnlSbXVqMWFSSUEyd2ZKODVmU3VlNXNVaW9oU2lWcWlySHdQNkE5ejRJazUyVjhTR3VBTzhhd3FxdXZQaWZGVFI2cjZxT0pLOGdOV3ZDS2xuMmpz?oc=5)
+
+2026-12-12 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mWEtPTWt2YlIzQTVmeVJtdWoxYVJJQTJ3Zko4NWZTdWU1c1Vpb2hTaVZxaXJId1A2QTl6NElrNTJWOFNHdUFPOGF3cXF1dlBpZkZUUjZyNnFPSks4Z05XdkNLbG4yanPSAWdBVV95cUxPZlhLT01rdmJSM0E1ZnlSbXVqMWFSSUEyd2ZKODVmU3VlNXNVaW9oU2lWcWlySHdQNkE5ejRJazUyVjhTR3VBTzhhd3FxdXZQaWZGVFI2cjZxT0pLOGdOV3ZDS2xuMmpz?oc=5)
+
+---
 
 ### [今年流感疫苗是否會擴大全民接種？](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NeUdFTHR3R3pvQkY5ekNYUjZITXhvcUFnSW9LUkI0R29hVF9XczhaYTl3N1JnWURveS1ZU3pPZlZSY3JfMnIzNUZINy1Xc3ZlNDNldmh6a1ZySk4xN1hwZmo1WWF5MzQ?oc=5)
 
@@ -164,13 +184,13 @@ last_modified_at: 2026-12-13
 
 ---
 
-### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMidkFVX3lxTE44bmlyWmR1ajg1TDdPc2ItMVpCV1plclFGQkV1b3Bva3RiWmlQSFpCeVdTWlBpemxYTnRGeW81VU9BWk1xTzk3ekYwSWZIdjhnTWxKRm9BSmc4QkhuWVQwWFJoVGJ2WThGa3VmcWlYS19YQXZFd1E?oc=5)
+### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMijgNBVV95cUxOcUo5SHRLWDZRalFCbURqY0RFOTFzNUJtLVIzbjdPYzB5bDhmTFdONVBicWs5WkgzWlJTNy02R0VmVjlDZFVITjYtOVdIZXhjRERSYWh3OUJldHdtSnpOc0t2aWRBdnVueTNJYV9zZFBORDBtdlNRTkRybTVGdnd2NHRMczRSTFc2MlFzUndxeUJ5eHZOSWQ2a1pyQjZxWmNQZFBRR3h4TlJXdEFrN09EbDQ1Q1pZSjFvaktJN1VicE1iMkpqOFRzZXpYWVpyVzV2U0pMbDhKWXBDSmZ2WlJCRC1vbEFyV1NLei1JU0wzNTM2cTMzYkR0a1NIMUFVRnVBZW1aZC1hNXVyMFRSb2x1emF5UUdNOXdqaDI1NVg2eVJobkhVekNMRkhYWWtlMjNaczY1UllZZDNUWFZ5TDF0Q29CVWVGNFZTcWRRV2oxU1BnYmZzWUFOX3lIaXRJMDBER0JXRTRLcVQzVnZTTTZWYXMydk1tTE5EckdhaUJyTC01YTJ5T1FxOFVoNnB5Zw?oc=5)
 
 2026-12-07 <span class="news-indication-tag">過敏性休克</span>
 
 <span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
 
-來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE44bmlyWmR1ajg1TDdPc2ItMVpCV1plclFGQkV1b3Bva3RiWmlQSFpCeVdTWlBpemxYTnRGeW81VU9BWk1xTzk3ekYwSWZIdjhnTWxKRm9BSmc4QkhuWVQwWFJoVGJ2WThGa3VmcWlYS19YQXZFd1E?oc=5) · [Yahoo新聞](https://news.google.com/rss/articles/CBMijgNBVV95cUxOcUo5SHRLWDZRalFCbURqY0RFOTFzNUJtLVIzbjdPYzB5bDhmTFdONVBicWs5WkgzWlJTNy02R0VmVjlDZFVITjYtOVdIZXhjRERSYWh3OUJldHdtSnpOc0t2aWRBdnVueTNJYV9zZFBORDBtdlNRTkRybTVGdnd2NHRMczRSTFc2MlFzUndxeUJ5eHZOSWQ2a1pyQjZxWmNQZFBRR3h4TlJXdEFrN09EbDQ1Q1pZSjFvaktJN1VicE1iMkpqOFRzZXpYWVpyVzV2U0pMbDhKWXBDSmZ2WlJCRC1vbEFyV1NLei1JU0wzNTM2cTMzYkR0a1NIMUFVRnVBZW1aZC1hNXVyMFRSb2x1emF5UUdNOXdqaDI1NVg2eVJobkhVekNMRkhYWWtlMjNaczY1UllZZDNUWFZ5TDF0Q29CVWVGNFZTcWRRV2oxU1BnYmZzWUFOX3lIaXRJMDBER0JXRTRLcVQzVnZTTTZWYXMydk1tTE5EckdhaUJyTC01YTJ5T1FxOFVoNnB5Zw?oc=5)
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMijgNBVV95cUxOcUo5SHRLWDZRalFCbURqY0RFOTFzNUJtLVIzbjdPYzB5bDhmTFdONVBicWs5WkgzWlJTNy02R0VmVjlDZFVITjYtOVdIZXhjRERSYWh3OUJldHdtSnpOc0t2aWRBdnVueTNJYV9zZFBORDBtdlNRTkRybTVGdnd2NHRMczRSTFc2MlFzUndxeUJ5eHZOSWQ2a1pyQjZxWmNQZFBRR3h4TlJXdEFrN09EbDQ1Q1pZSjFvaktJN1VicE1iMkpqOFRzZXpYWVpyVzV2U0pMbDhKWXBDSmZ2WlJCRC1vbEFyV1NLei1JU0wzNTM2cTMzYkR0a1NIMUFVRnVBZW1aZC1hNXVyMFRSb2x1emF5UUdNOXdqaDI1NVg2eVJobkhVekNMRkhYWWtlMjNaczY1UllZZDNUWFZ5TDF0Q29CVWVGNFZTcWRRV2oxU1BnYmZzWUFOX3lIaXRJMDBER0JXRTRLcVQzVnZTTTZWYXMydk1tTE5EckdhaUJyTC01YTJ5T1FxOFVoNnB5Zw?oc=5)
 
 ---
 
@@ -531,26 +551,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1od0tnZ3V4blgteVJFeEZIT2hpZEE3dDRxcHk4WmFEU1E5cXFsd0RBQjRWRFYtZzRPTTNPM3UyMGVHdlF5Uzg4THBTcmJTVWNaYnFYZFRIV3ZOYXpCUjFQQU1n0gFnQVVfeXFMUEhIS2hIRGI2YS1KN05xNEZ5dnhVTjMzcndManNKb3Y4Tkh5b0dGVENRS3lrcHN3ZzFiSktQeHBQUl8tY1pLOXlWZmItblVLTlBIN3VwQUw5LXRQZ3RhNVJEdVFHcFdqdw?oc=5)
-
----
-
-### [感冒沙啞用氣音 恐更傷聲帶](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsQlQ2NFdGT3dudUxXcnplNkZVVXpyakRHRGdJSE1qdUJlZGtDQ0xmMGVPQnFsT2UyZlM1dGlnWldFaXhVUm0wSnRydDlLeEc4Mnc?oc=5)
-
-2026-11-26 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsQlQ2NFdGT3dudUxXcnplNkZVVXpyakRHRGdJSE1qdUJlZGtDQ0xmMGVPQnFsT2UyZlM1dGlnWldFaXhVUm0wSnRydDlLeEc4Mnc?oc=5)
-
----
-
-### [不喘不代表痊癒…40歲女氣喘未治療 急性發作險喪命](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbFRvOTlLSENnempnRDJIOUdHMmYzX1p1UUhqeGVnV1lqQ0pyNzZsMGgzQlA3MFJfZkhfRE9qT1NXRW0taWwxNUJEMEpVTGxM0gFWQVVfeXFMT3pkSkhyQ3dmY0JLdVUySnRXbjI5Um5SSGtaVjhKM2JIenRzZjRrTUxiRXptUTFoV0NXS1NLekdjYW9ucnZGbVhvanVKeW1VTlpPVUpZdXc?oc=5)
-
-2026-11-26 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbFRvOTlLSENnempnRDJIOUdHMmYzX1p1UUhqeGVnV1lqQ0pyNzZsMGgzQlA3MFJfZkhfRE9qT1NXRW0taWwxNUJEMEpVTGxM0gFWQVVfeXFMT3pkSkhyQ3dmY0JLdVUySnRXbjI5Um5SSGtaVjhKM2JIenRzZjRrTUxiRXptUTFoV0NXS1NLekdjYW9ucnZGbVhvanVKeW1VTlpPVUpZdXc?oc=5)
 
 ---
 

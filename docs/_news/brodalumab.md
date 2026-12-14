@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Brodalumab 的相關健康新聞報導。原適應症：斑塊性乾癬：治療適合接受全身性治療的中至重度斑塊性乾癬成人病人（另含膿疱性乾癬、乾癬性關節炎、僵直性...。預測適應症 10 個。"
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Brodalumab 相關新聞
@@ -55,6 +55,26 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [Sick問識答｜骨科醫生拆解 退化性膝關節炎4大常見症狀 非老人獨有！1類人退化特別快 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
+
+---
+
+### [GLP-1 藥物治乾癬性關節炎現矛盾 關節痛降17%皮膚病灶反增 - LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxNRHA0bGJmMV9IRlQ2VXowb2Z1U0VKeHBRYmtMZ0VqTFBEYS11bjNBMFRhWjRUakdWanFueGFVSTA5MWlBXzNPeG9HZER1WmZUMGhmMFJoZ0xPRmViQmV5QUhGSV9Kc1hLb1RweXhFQzF0akJ0cC1QUnJDWXFrb1N0LVFXejJHV2lJVFhaMjhBaVFtdzdHeGI3OXhZbTdQOUJxcXJXNzlrYi1LRFFwb0E4T2VpcnJULVFZcjExbEc1SEtxRG5iTzlYa08yVEk5Tkk4LVVCZW5fbG0zR1QyMU9KRGR4Y3Y4MU9LRWRleG5zbnhDeU54UklFeUFvM3lCbC0taGdIUDU0UkF5M1o2ZllXUjBYT0ZPSVVKb1NsXzRub29GZ0xZUjV1RU9wU0JFdTctR2xiYXZSN2VpRDI3UHJhbWFBZDBDLVRNbTY1cDVZYw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">乾癬性關節炎</span>
+
+<span class="news-basis">對應：「乾癬性關節炎」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxNRHA0bGJmMV9IRlQ2VXowb2Z1U0VKeHBRYmtMZ0VqTFBEYS11bjNBMFRhWjRUakdWanFueGFVSTA5MWlBXzNPeG9HZER1WmZUMGhmMFJoZ0xPRmViQmV5QUhGSV9Kc1hLb1RweXhFQzF0akJ0cC1QUnJDWXFrb1N0LVFXejJHV2lJVFhaMjhBaVFtdzdHeGI3OXhZbTdQOUJxcXJXNzlrYi1LRFFwb0E4T2VpcnJULVFZcjExbEc1SEtxRG5iTzlYa08yVEk5Tkk4LVVCZW5fbG0zR1QyMU9KRGR4Y3Y4MU9LRWRleG5zbnhDeU54UklFeUFvM3lCbC0taGdIUDU0UkF5M1o2ZllXUjBYT0ZPSVVKb1NsXzRub29GZ0xZUjV1RU9wU0JFdTctR2xiYXZSN2VpRDI3UHJhbWFBZDBDLVRNbTY1cDVZYw?oc=5)
+
+---
+
 ### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
 
 2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
@@ -72,6 +92,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQaTREWWFDbTQ0YWVQelZvRkl2NEYtUTlNOVpYVENlU29hS1Nlb19lRmxfMmxoVU8zLW5FSklpRklEdFZubUlnUjJFNnhFWUx5X05ldU5zdm9TckdFQ3FISHdqd1JWNUNvc1hKNzVzVFBZMTd5SUstQU9xUXY3Y2NsdTdoQUxmZWpDQnVITmxzWGp4aVdEN1hyZVFDQ0kxU2ZsWWwzaUdTSlFUeFpkZ2tZWUVCOEFBN095SnFOTzJyNFlZSnExN3ZvOXZzTFViMFZTZ3V5MEhQR3NRME02YmcxRFZxMm9OLU9IQVh4T2lvSWpuaVdtY3AyU0l5NFBOamE1T3ZpdU9nRFdsMU80MDlLQ0tLbThjNTVaUjRJVFhRVlRQVnZQcWlvLWtCTjcwcUlTWjA1QXBfcnNPaHRScXVUa2RzTTNPcnFlRk42Z1VzMFQyTDBWc013UHZLc2tPRm03?oc=5)
+
+---
+
+### [興業證券：類風溼性關節炎現有療法相對成熟新一代靶向療法有望突破現有療效天花板作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
 
 ---
 
@@ -512,36 +542,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「風濕」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMitANBVV95cUxNTmhzc0xJU3lzRWE0RDdvX1NrZzVHcnVfYUpSOGtEVDFHSk1QckYwcHowdV9TNkVqenphcWxVTVQ2dnV6MloxQUw0b3NVd05zdWhqYmhiRDdjRkhqbFBYSHV6VVVoVlNKUTd3dTZOVWh4TWxMdlloUVpEQjRUWHhJRmdjak5rYTBxLS13bExrZmtpUTRzb1RTRzBJbGRXdkl4bDdrN2RWTFRWb1c1VkJpRVI0MnlTOUtWRWc3eGY5a1RpSDR1XzZMWm1GOEU2QUh0X0Q3U3BIUWJIUHNnZ0JFS1pVRk1ZbllKLWVVdWh1TmNwTTd2WlFPZFhLQ1JBcHlpMjFROG9WclBEZUVJcE1lTC1lNnl4TF9mcFFrcWhBN1YxOEI1UzNOUWZkTkR2V0swMEZvTEJiNTBuaWk5R01KcVNBbFNRTDYteEtKLXhLbGJHbXZHd2dvc0dQb0JCT0FSRzNGZEhTa3JfWVQ0XzJDZmRxd3NMUm4tQ3dTQkxCU3pKbzVQVTJVRGRyRjg4YWZLQUlUMnpMWjk0aWtPNjBVRV83UjNHUWtzRXBUSDlxTll0eGhz?oc=5)
-
----
-
-### [嘴破、紅疹、關節痛是警訊！風濕免疫失調恐傷全身器官 醫籲及早揪病因 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SamNRU2NZSVZvQVpQaGN2VS1iVmo2SnJxcEZMbExaZDVuQ0l0bTNDYktIZE95UHZoX0ZHNEVKZlF0SDJwZERfS0hyMTB4QmxOa3VlNFBybUdKSkduR2dHcE1B?oc=5)
-
-2026-11-30 <span class="news-indication-tag">風濕</span> <span class="news-indication-tag">嘴破</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SamNRU2NZSVZvQVpQaGN2VS1iVmo2SnJxcEZMbExaZDVuQ0l0bTNDYktIZE95UHZoX0ZHNEVKZlF0SDJwZERfS0hyMTB4QmxOa3VlNFBybUdKSkduR2dHcE1B?oc=5)
-
----
-
-### [12/1起健保擴大7疾病用藥給付！僵直性脊椎炎放寬門檻、乾癬取消半年換藥限制 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMF8yZnFoZkVrZDVFRElqbHRBbXRzWmRqNUgycnZfNE10Smh4dE9VWlVVVjNQb3Atd3UwYlc3UllZbEhoX0ZDTnFvZHBuLW1OWHAw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">僵直性脊椎炎</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症；「僵直性脊椎炎」→ 原適應症</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMF8yZnFoZkVrZDVFRElqbHRBbXRzWmRqNUgycnZfNE10Smh4dE9VWlVVVjNQb3Atd3UwYlc3UllZbEhoX0ZDTnFvZHBuLW1OWHAw?oc=5)
-
----
-
-### [乾癬、類風濕性關節炎等7大免疫疾病患者福音 健保明起擴大用藥給付](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTDh3Ykw1c20tdXVZdmJWWkhXU2lpUkh0eERheGRaOEtiNmtnS1JHZVI0SUVPSjVPUmRoYTVzS3lvMG5WQi01bHZRY0N5Q0tuczhPQVVEc0VoZ9IBX0FVX3lxTE95bnNfV0xpbzAxVXQybEM2YTFqZlBMcWRWVEM1X1B1Q2tmcWlzcVNLM1dkREtyRkpDSUNUb0VNYkNvc3U5VjBkclY5ZWFDejAtZXl3c1k5OVFjWEZDQmhj?oc=5)
-
-2026-11-30 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症；「乾癬」→ 原適應症</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTDh3Ykw1c20tdXVZdmJWWkhXU2lpUkh0eERheGRaOEtiNmtnS1JHZVI0SUVPSjVPUmRoYTVzS3lvMG5WQi01bHZRY0N5Q0tuczhPQVVEc0VoZ9IBX0FVX3lxTE95bnNfV0xpbzAxVXQybEM2YTFqZlBMcWRWVEM1X1B1Q2tmcWlzcVNLM1dkREtyRkpDSUNUb0VNYkNvc3U5VjBkclY5ZWFDejAtZXl3c1k5OVFjWEZDQmhj?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE9USmtESW9FdWNrNjJ6NUFJc2tYTS1hZHFrOExJSnZ2QzM3OVM2X2c2V3B6cExVcG9lOEtpeE0zMTRXMFlxUVJ3UEM5SUpxVVZkRGYwUGE2WmxjSWtkQV9XSlREc3hFWDBEd2Ytb3VHNHAxZ9IBVkFVX3lxTE1RRGhMWFUxOUYwYWdjQVZDU1ZjVWlSblVUOTlhMW45eTBmb3BnM1Fjam44Tjd5eFBpelZZbF84bG0ycUloM1Y4QVI0RGNtY3NFNm1jQXRn?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "大腸癌 (colonic neoplasm) 相關新聞"
+title: "腸癌 (colonic neoplasm) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。50 則新聞、8 個相關藥物。"
+description: "腸癌 (colonic neoplasm) 的相關健康新聞報導。50 則新聞、8 個相關藥物。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# 大腸癌 (colonic neoplasm) 相關新聞
+# 腸癌 (colonic neoplasm) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="大腸癌 (colonic neoplasm) 有什麼相關新聞？">
-<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>50 則</strong>相關新聞報導，8 個相關藥物。
+<p class="key-answer" data-question="腸癌 (colonic neoplasm) 有什麼相關新聞？">
+<strong>腸癌 (colonic neoplasm)</strong> 目前有 <strong>50 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「大腸癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腸癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,6 +45,14 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 相關新聞（50 則）
+
+### [德國夏裡特醫院揭新進展 標靶療法助腸癌存活期翻倍 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVmxud0h4UjBhNDRXeVk2SFU5YUhUOG5YVFVpUHh6dlZKbk1ZeEZQeDM4Y1JsNDBscW9NN2lKMU1JcEpwX182YmZWQ2laV2JlTGgzaE1FU1AwRXdMTGN5Ujdhek92TGhhTERlb3loWktpNjRWRm1qSlBObjNoVi1YSzVPaVAtSWx5RVJmUmN5NjJUQWNOYkVhQXZwMlpTZ29LZVVDajBkTmxiTDI3bVpSaUcxUTVfcExhdkVOVEYwcXVhVzQ5WkdxUDdLMkNzZ1BTbExManBKbXNhcWtpNWRydFl1Qzk2a0tueUtsV1BaS3UtODdGdjU5UFdidTRYSF9kYkJHdDRxTXdLamJPUG92VUlTQkJtaGNpazN2WWg1bkNUZ0xBZm15UWp1T0J6UQ?oc=5)
+
+2026-12-14
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPVmxud0h4UjBhNDRXeVk2SFU5YUhUOG5YVFVpUHh6dlZKbk1ZeEZQeDM4Y1JsNDBscW9NN2lKMU1JcEpwX182YmZWQ2laV2JlTGgzaE1FU1AwRXdMTGN5Ujdhek92TGhhTERlb3loWktpNjRWRm1qSlBObjNoVi1YSzVPaVAtSWx5RVJmUmN5NjJUQWNOYkVhQXZwMlpTZ29LZVVDajBkTmxiTDI3bVpSaUcxUTVfcExhdkVOVEYwcXVhVzQ5WkdxUDdLMkNzZ1BTbExManBKbXNhcWtpNWRydFl1Qzk2a0tueUtsV1BaS3UtODdGdjU5UFdidTRYSF9kYkJHdDRxTXdLamJPUG92VUlTQkJtaGNpazN2WWg1bkNUZ0xBZm15UWp1T0J6UQ?oc=5)
+
+---
 
 ### [海帶｜抗發炎緩便秘遠離高血壓大腸癌點解要打結？4大用途曝光：不是為了好睇- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMitgRBVV95cUxPSGEwSTRVM2pZX214QWs4cU9uME9IQ1J5UDFITWV3bFowTkpPSnk2SDhSX1hqdmY0UXYtRVpJRmppWnBrb19IWnAxYXU5Ykp6R2t0TThxM3pLNTNLSDZpNVRLdEREaUxhZXQycG1sSzRPem50Rk5nTHVmNTlyY01teUY2dVhMWFM4bGhpNlphdFh3cWNsZ0ZPUHNIclVPcEhqMTlFM2txcnA3WEtMN0Rmb3Z2ZTdocGhiOVlVZ3dQRG9lZUtBV2d6Z1BhOHN6S0M0WFBBTzVPRGFmdWltM1BvWGZHWmE2N1g2NlRRZmRFTzJ3LUItSXA1UFh1cnd3Nlo1UGtMT2l5eGxJeERSdHJYcDJNU2Y0SjFNbThQeTNvbHh2QmgtNlZwQ29SUG9YU0czTW5nX0lrZVAzT3RKT2VTbWUxNTBiYjlzVXR5dHk3akxmWFNCaHpnZ0U1TWpsZHVxdzZYYjlISENBOXFSbmFrQW1BNl9SSl9WMDFDc2lzQVNJUWY4QkVwT0hjWUFRdFd3ejZYWmRjUFJKUS12b2IzeDdHdkJuT1FKYUhlaHpKWnUyVGMtOEUyWDk1djRTdTMzUTg2Vk9IX3VNVmlGTl9MSWFRMGlMbmJWZ3Rpemo2bUJFa0hXNnVHWW55aFlVVFZTeFhsd2xKNFlrbVR2VGFPOWlacWx0UjFrWXlvLVVncGE4Q21haWRYQkxXUW8yTGljc1pjU3JzZ0RqYUF5c3huVjFJdHJTQQ?oc=5)
 
@@ -436,14 +444,6 @@ last_modified_at: 2026-12-13
 2026-12-01
 
 來源: [中視全球資訊網](https://news.google.com/rss/articles/CBMi_AJBVV95cUxPTGVUYVF6SDNTUFBDRkdVRGRxUnJJMFlteWVweEdZb3diU2FuX1oyS0RzVVBTb2Zfb2paVFpWSU1PNkEzc2NwT3dpcEJGQ1lURjVQUEl5SndBNkpOOGV4SVJZVkdSa2tWb0xXMVB0aW5XanNVTGcwVVBKaEwwWDgwOWdTNUVYMWZ1NmEzUEx0cVBBMkhnel9WMV9LSVB6S2dKZDNjRkpuSWFQWmRSSDJVOXJFVmdLRGpmalRLZThLeFJKU3IwdlY3UzFPNGhjd0xFWXQzU210b2UzLXRYQ2FHSVRCMU1uVUdhRFNLSnVfOUJudkZxeXhtSzZsYkNIMElGVW5yNUZ2MVZCN1IzZEpubEMxUEt5Z0dvZlpvdzJCR1AyUTluSEFMZk0tY2JJZTFGbk1xQ3BsZ3VBRms2bWFwRkdmY0o4RW1GenRJTWI1RFNvUnA0Mzl5bDVObUM2bkx1NFNYN0Z3WVVudUNiSlFnd2VxbmVjTTNTY0tMUA?oc=5)
-
----
-
-### [討論牆 | 綜藝天王罹患大腸癌！抗病半年終回歸 宣布12月5日直播重返螢光幕 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95UmhSQjFFMlpPYWVjUjlYeWJ0dEdmNmhKcE42T0VLamNjRXFWQzFFeGxtZUdhOXFtX3pRZ1NOdHh4bGNVdTh6bXRQd0VkVVdaWVFwcUZTYW5oWlpWYzMyOGhjQzE?oc=5)
-
-2026-12-01
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95UmhSQjFFMlpPYWVjUjlYeWJ0dEdmNmhKcE42T0VLamNjRXFWQzFFeGxtZUdhOXFtX3pRZ1NOdHh4bGNVdTh6bXRQd0VkVVdaWVFwcUZTYW5oWlpWYzMyOGhjQzE?oc=5)
 
 ---
 

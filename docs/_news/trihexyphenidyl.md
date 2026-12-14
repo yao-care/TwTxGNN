@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Trihexyphenidyl 的相關健康新聞報導。原適應症：帕金森氏症候群。預測適應症 10 個。"
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Trihexyphenidyl 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 有什麼相關新聞？">
-<strong>Trihexyphenidyl</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Trihexyphenidyl</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
 
 ### [兒科醫籲泛視神經脊髓炎健保給付降低復發門檻- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlBtT014cF9GVm5mVnlCWC1qcHJRcXpKLTMyV28tWktQRzQ5UmdVRXh1WGRMM3ZhTmpyNFZWTHlvbTlrV2lSeHI4dGxTMGlDZk1zNVN4MUpxRnBrOGZ5ZTZTQWlRbVJObUJWMllhajIxVkhxb0Nyc2JPX2xMMWx3V2J3c0kwQWs5dW9N?oc=5)
 
@@ -62,6 +62,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「脊髓炎」→ 預測適應症「myelitis」（L5）</span>
 
 來源: [台灣好報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xX3EyTEtaVDFPQTRwYV9jWlhrRGRKeTFwc2JqR0haWEUzYUZCc0NRaFIzVlFpQ1V0eHRkSG4zNFg2SHdrWmkzMHVFeEhicGZ6bEln?oc=5)
+
+---
+
+### [過動症可能不吵鬧！ 「分心型ADHD」 淪安靜的隱形患者](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWDgtZm9KMGZ4N25maDBUOTJoMzF2NXdJWjhSQndTamFrTlVsX3AxMmliRVpmWmM3RDNYbzBpc0M3NXZRNmMyR013?oc=5)
+
+2026-12-12 <span class="news-indication-tag">過動症</span>
+
+<span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L4）</span>
+
+來源: [匯流新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWDgtZm9KMGZ4N25maDBUOTJoMzF2NXdJWjhSQndTamFrTlVsX3AxMmliRVpmWmM3RDNYbzBpc0M3NXZRNmMyR013?oc=5)
 
 ---
 

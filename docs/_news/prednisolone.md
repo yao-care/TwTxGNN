@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone 的相關健康新聞報導。原適應症：風濕性疾患、支氣管氣喘、腎炎症候群、過敏性皮膚疾患。預測適應症 9 個。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Prednisolone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Prednisolone 有什麼相關新聞？">
-<strong>Prednisolone</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Prednisolone</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/prednisolone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（45 則）
+## 相關新聞（48 則）
+
+### [3個月大嬰兒染RSV住院祖孫都要留意重症警訊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
+
+---
+
+### [Sick問識答｜骨科醫生拆解 退化性膝關節炎4大常見症狀 非老人獨有！1類人退化特別快 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
+
+---
+
+### [興業證券：類風溼性關節炎現有療法相對成熟新一代靶向療法有望突破現有療效天花板作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
+
+---
 
 ### [掉髮原因不單純！雄性禿、圓形禿大不同，中醫師解析火針治療- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWN2U1VYUlJlbHRscFptWWJZdXViRnBpYW9KT3BHOTZ3Uy1jUFhwQllSUi1QU0hLcUp6M0ZMazJNUTQwWVRxUjJqMGVNSXM0NWFDS2syUWhEN0dhdWxUcndQeEZXRS1Ba0JFbFZJMmJhRkFQdmd3WGtXeWRkcHNLVlY0bUNuaWw0ZEpUczFJeVdmUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -33,6 +33,22 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 相關新聞（50 則）
+
+### [3個月大嬰兒染RSV住院祖孫都要留意重症警訊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
+
+2026-12-13
+
+來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
+
+---
+
+### [新冠當感冒？這些風險別忽略](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mWEtPTWt2YlIzQTVmeVJtdWoxYVJJQTJ3Zko4NWZTdWU1c1Vpb2hTaVZxaXJId1A2QTl6NElrNTJWOFNHdUFPOGF3cXF1dlBpZkZUUjZyNnFPSks4Z05XdkNLbG4yanPSAWdBVV95cUxPZlhLT01rdmJSM0E1ZnlSbXVqMWFSSUEyd2ZKODVmU3VlNXNVaW9oU2lWcWlySHdQNkE5ejRJazUyVjhTR3VBTzhhd3FxdXZQaWZGVFI2cjZxT0pLOGdOV3ZDS2xuMmpz?oc=5)
+
+2026-12-12
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mWEtPTWt2YlIzQTVmeVJtdWoxYVJJQTJ3Zko4NWZTdWU1c1Vpb2hTaVZxaXJId1A2QTl6NElrNTJWOFNHdUFPOGF3cXF1dlBpZkZUUjZyNnFPSks4Z05XdkNLbG4yanPSAWdBVV95cUxPZlhLT01rdmJSM0E1ZnlSbXVqMWFSSUEyd2ZKODVmU3VlNXNVaW9oU2lWcWlySHdQNkE5ejRJazUyVjhTR3VBTzhhd3FxdXZQaWZGVFI2cjZxT0pLOGdOV3ZDS2xuMmpz?oc=5)
+
+---
 
 ### [今年流感疫苗是否會擴大全民接種？](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NeUdFTHR3R3pvQkY5ekNYUjZITXhvcUFnSW9LUkI0R29hVF9XczhaYTl3N1JnWURveS1ZU3pPZlZSY3JfMnIzNUZINy1Xc3ZlNDNldmh6a1ZySk4xN1hwZmo1WWF5MzQ?oc=5)
 
@@ -425,22 +441,6 @@ last_modified_at: 2026-12-13
 2026-11-18
 
 來源: [The Weather Channel](https://news.google.com/rss/articles/CBMihgFBVV95cUxONjREa0tvcWtia1JYVGR0ZTFRcTcxTE9XWEM0R0kyT0tSQ25JN2xYZmppa0NvNThFNGRPT0NXRXo1bmFwbGhqemJMWC1zcVBsTzlwVk9VbmY0eXNOZ0tvS0FpOWJzaWQ5R1cxd3ROQ2dzaTVRUHVDZk1jYjlxRzJKbW5ZdWY4dw?oc=5)
-
----
-
-### [盧肯 感冒與流感預報 - The Weather Channel](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqQzZuLWVsczVxSFIzcXVra2FRaFNpN0duODctLXpaQUt4ZHI0ZGt2YUpZOS1lTWlUQlA3aFNMSHRPNGVrYWpaLXRXdE94YkFQLWlqNzEybEFmWjdBTVg4U2dNZVhUTmMtbExSR0VoMEpadG1zbm4yUHd3?oc=5)
-
-2026-11-17
-
-來源: [The Weather Channel](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqQzZuLWVsczVxSFIzcXVra2FRaFNpN0duODctLXpaQUt4ZHI0ZGt2YUpZOS1lTWlUQlA3aFNMSHRPNGVrYWpaLXRXdE94YkFQLWlqNzEybEFmWjdBTVg4U2dNZVhUTmMtbExSR0VoMEpadG1zbm4yUHd3?oc=5)
-
----
-
-### [醫生教你三招 避免冬天罹患感冒或流感](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IMV9xRU02OUJ6ZGZyRnJBSlZjSTliOUl5dUhWaDVlUjIwSDJzend5dmJmZmcwV3dDSEdiSkJ2N09oRFZPQnUydk9zZlcwMGJ6ZmNRREdWZjFWT0RQd2M0OVRR0gFnQVVfeXFMTzgyWXFocl9XWWFfODdtczQyTTBqMEV5MURnYTQwaUR2Tkl2QVVCLWRRWWRfdy0wZy1GMi0tUmhhZ1kwVjIweGxzdVgxUF9LSm1SektKV3A0blM4aFlQcElaamNnOU9WQQ?oc=5)
-
-2026-11-15
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IMV9xRU02OUJ6ZGZyRnJBSlZjSTliOUl5dUhWaDVlUjIwSDJzend5dmJmZmcwV3dDSEdiSkJ2N09oRFZPQnUydk9zZlcwMGJ6ZmNRREdWZjFWT0RQd2M0OVRR0gFnQVVfeXFMTzgyWXFocl9XWWFfODdtczQyTTBqMEV5MURnYTQwaUR2Tkl2QVVCLWRRWWRfdy0wZy1GMi0tUmhhZ1kwVjIweGxzdVgxUF9LSm1SektKV3A0blM4aFlQcElaamNnOU9WQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cytarabine 的相關健康新聞報導。原適應症：急性顆粒白血病及其他急性白血病（衛署藥輸字第001879號）；抗腫瘤劑（衛署藥輸字第025603號、...。預測適應症 9 個。"
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Cytarabine 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-12
 </div>
 
 ## 相關新聞（50 則）
+
+### [血癌移植併發症風險砍半 美臨床試驗糞便微生物膠囊見效 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPOW1fck5oRmpqVElmTlpnSmkzSDhaV0Z3SThnaEVoRjU0Z3QxdHRhWXpBWVhnUUpCb0JrZnZ0TWF1VVdGbjBvcmNWV0JyME1EOGR3YnNrRmxncllMcnZmakRoNDY3SWItNHc1RlVkbEgyMlFyd3NFZlZRNG1ZN3R6TTlpS3Y0cmhGbDlmaVRQM1E3d3owOS10TUpCTE8zek9QTlgtbl9LUjBMcmVLdmpUUVB0c25Bc3dpVDBGMWNkbEdhWEdZM0VCaGZVaEx6UUpxX2N0RU5hbnUxbmtEN3NoT0ZOc0syWk1DNkk0U0tQNVhRR1RRUkt3b1NZTHJGZTQydm9wTkFhYlBGY1RzcmNyRTdoQi1ReWg4Z190VEptZnZyLTdpUHVBR3R2U0YzM0VGdnVNMXFjX3I?oc=5)
+
+2026-12-14 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPOW1fck5oRmpqVElmTlpnSmkzSDhaV0Z3SThnaEVoRjU0Z3QxdHRhWXpBWVhnUUpCb0JrZnZ0TWF1VVdGbjBvcmNWV0JyME1EOGR3YnNrRmxncllMcnZmakRoNDY3SWItNHc1RlVkbEgyMlFyd3NFZlZRNG1ZN3R6TTlpS3Y0cmhGbDlmaVRQM1E3d3owOS10TUpCTE8zek9QTlgtbl9LUjBMcmVLdmpUUVB0c25Bc3dpVDBGMWNkbEdhWEdZM0VCaGZVaEx6UUpxX2N0RU5hbnUxbmtEN3NoT0ZOc0syWk1DNkk0U0tQNVhRR1RRUkt3b1NZTHJGZTQydm9wTkFhYlBGY1RzcmNyRTdoQi1ReWg4Z190VEptZnZyLTdpUHVBR3R2U0YzM0VGdnVNMXFjX3I?oc=5)
+
+---
 
 ### [洛加大研究：洛杉磯富裕社區血癌激增 或與這設施有關](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
 
@@ -541,16 +551,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NdWszWkYzT2VkN1lYUExRLUpaRWF0OFRtSk5MdlJJaWhQQzhkODhidFNjbFEzb1hGaWI2bWtqaWtVMm5JYkd3Mnh4UjJfQTNISm5aYXhDRF9meTl6MHVmU1pCRUc?oc=5)
-
----
-
-### [小細胞肺癌約75%「確診即擴散」！ 肺癌確診後看診可問這三題 - udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZExqWDlQNnJyTEN6REppUWZEaFdmX19MTmpjOWozdFNNWUFlcXVpTDJycDdVdjFHcWUxLXZlbUNEVElYamNibW84TXBVeHE0WXU4UEZVaElkQlNZ0gFiQVVfeXFMTTZfbUYwLTlrazVyRGF6aEt5UXNqWnBmYjhMUEFaRzJFYzRfU1VjcHJFOEplMGs0UlFPeEdWSVNCOFdHeUh0NjZTY2NIR29LZGFtc3JJbmtMVGh1R1lvNmdBLUE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「小細胞肺癌」→ 預測適應症「small cell lung carcinoma」（L5）</span>
-
-來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ZExqWDlQNnJyTEN6REppUWZEaFdmX19MTmpjOWozdFNNWUFlcXVpTDJycDdVdjFHcWUxLXZlbUNEVElYamNibW84TXBVeHE0WXU4UEZVaElkQlNZ0gFiQVVfeXFMTTZfbUYwLTlrazVyRGF6aEt5UXNqWnBmYjhMUEFaRzJFYzRfU1VjcHJFOEplMGs0UlFPeEdWSVNCOFdHeUh0NjZTY2NIR29LZGFtc3JJbmtMVGh1R1lvNmdBLUE?oc=5)
 
 ---
 

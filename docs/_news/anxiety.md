@@ -3,9 +3,9 @@ layout: default
 title: "焦慮 (anxiety) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮 (anxiety) 的相關健康新聞報導。29 則新聞、3 個相關藥物。"
+description: "焦慮 (anxiety) 的相關健康新聞報導。31 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="焦慮 (anxiety) 有什麼相關新聞？">
-<strong>焦慮 (anxiety)</strong> 目前有 <strong>29 則</strong>相關新聞報導，3 個相關藥物。
+<strong>焦慮 (anxiety)</strong> 目前有 <strong>31 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（31 則）
+
+### [12/14 擁抱情人節｜年底焦慮睡不好？每天一個 20 秒擁抱，是最溫暖的天然紓壓藥](https://heho.com.tw/archives/390411)
+
+2026-12-13
+
+來源: [Heho健康](https://heho.com.tw/archives/390411)
+
+---
+
+### [擁抱不只暖心！《Nature》萬人研究揭抗壓黃金秒數，自己抱也有效](https://heho.com.tw/archives/390405)
+
+2026-12-13
+
+來源: [Heho健康](https://heho.com.tw/archives/390405)
+
+---
 
 ### [近半男性生殖器驗出 HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好](https://heho.com.tw/archives/390396)
 

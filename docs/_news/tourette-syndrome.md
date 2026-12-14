@@ -3,9 +3,9 @@ layout: default
 title: "妥瑞氏症 (Tourette syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "妥瑞氏症 (Tourette syndrome) 的相關健康新聞報導。4 則新聞、7 個相關藥物。"
+description: "妥瑞氏症 (Tourette syndrome) 的相關健康新聞報導。5 則新聞、7 個相關藥物。"
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # 妥瑞氏症 (Tourette syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="妥瑞氏症 (Tourette syndrome) 有什麼相關新聞？">
-<strong>妥瑞氏症 (Tourette syndrome)</strong> 目前有 <strong>4 則</strong>相關新聞報導，7 個相關藥物。
+<strong>妥瑞氏症 (Tourette syndrome)</strong> 目前有 <strong>5 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [孩童頻繁眨眼、清喉嚨 竟是妥瑞氏症 | 中華日報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91YXZpV0ZJQ0Uyd2lMcVVmR3FzSkxZY1hlZTVTV195TnRZbUxKVUVxUGZXTVVndHd6OE5XSXZYNjVKdkZzZ2czQ1loZmp0X1J2N05FVkhn?oc=5)
+
+2026-12-08
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91YXZpV0ZJQ0Uyd2lMcVVmR3FzSkxZY1hlZTVTV195TnRZbUxKVUVxUGZXTVVndHd6OE5XSXZYNjVKdkZzZ2czQ1loZmp0X1J2N05FVkhn?oc=5)
+
+---
 
 ### [眨眼、清喉嚨停不下來？竟是妥瑞氏症惹禍](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5SZGpqNk9vaFIzcGhPYmIwTVU4bVVNby1vWVRPWnNOWTdsU2VESnh0ZWZFZWVhaWhmdEZ5MHIwWmJRVHgzOHc?oc=5)
 

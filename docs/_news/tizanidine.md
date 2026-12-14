@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tizanidine 的相關健康新聞報導。原適應症：神經疾患所引起之痙攣症狀、疼痛性肌肉痙攣。預測適應症 5 個。"
 permalink: /news/tizanidine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Tizanidine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Tizanidine 有什麼相關新聞？">
-<strong>Tizanidine</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Tizanidine</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/tizanidine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [孩童頻繁眨眼、清喉嚨 竟是妥瑞氏症 | 中華日報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91YXZpV0ZJQ0Uyd2lMcVVmR3FzSkxZY1hlZTVTV195TnRZbUxKVUVxUGZXTVVndHd6OE5XSXZYNjVKdkZzZ2czQ1loZmp0X1J2N05FVkhn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">妥瑞氏症</span>
+
+<span class="news-basis">對應：「妥瑞氏症」→ 預測適應症「妥瑞氏症 (Tourette syndrome)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91YXZpV0ZJQ0Uyd2lMcVVmR3FzSkxZY1hlZTVTV195TnRZbUxKVUVxUGZXTVVndHd6OE5XSXZYNjVKdkZzZ2czQ1loZmp0X1J2N05FVkhn?oc=5)
+
+---
 
 ### [眨眼、清喉嚨停不下來？竟是妥瑞氏症惹禍](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5SZGpqNk9vaFIzcGhPYmIwTVU4bVVNby1vWVRPWnNOWTdsU2VESnh0ZWZFZWVhaWhmdEZ5MHIwWmJRVHgzOHc?oc=5)
 

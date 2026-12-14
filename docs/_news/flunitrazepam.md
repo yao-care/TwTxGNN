@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Flunitrazepam 的相關健康新聞報導。原適應症：失眠; 失眠。; 寧神藥; 寧神藥。; 鎮靜、安眠; 安眠、鎮靜; 失眠症。預測適應症 8 個。"
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Flunitrazepam 相關新聞
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-12
 </div>
 
 ## 相關新聞（50 則）
+
+### [12/14 擁抱情人節｜年底焦慮睡不好？每天一個 20 秒擁抱，是最溫暖的天然紓壓藥](https://heho.com.tw/archives/390411)
+
+2026-12-13 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390411)
+
+---
+
+### [擁抱不只暖心！《Nature》萬人研究揭抗壓黃金秒數，自己抱也有效](https://heho.com.tw/archives/390405)
+
+2026-12-13 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390405)
+
+---
 
 ### [近半男性生殖器驗出 HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好](https://heho.com.tw/archives/390396)
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
-
----
-
-### [躺下腿痠麻像蟲爬別當失眠！冬天易誘發「不寧腿症候群」 醫教改善法](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTA1UUhwWTRqXy01bEFXY0xmd1lrU2JMVzB6QVdwR0M0OXE5eFFOS2I3X2FQWm5XT1ROWm9kdm1INl9qV1h2VWhhVUZIczRnRW9uZk83cGVyWERhcEswQURQcmZSd2tUVDkyNlNSRzVqd3hhOXdjZGItLUJnR0pQRDRDbHQtbmo2UWowOFJkVQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">不寧腿症候群</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTA1UUhwWTRqXy01bEFXY0xmd1lrU2JMVzB6QVdwR0M0OXE5eFFOS2I3X2FQWm5XT1ROWm9kdm1INl9qV1h2VWhhVUZIczRnRW9uZk83cGVyWERhcEswQURQcmZSd2tUVDkyNlNSRzVqd3hhOXdjZGItLUJnR0pQRDRDbHQtbmo2UWowOFJkVQ?oc=5)
-
----
-
-### [討論牆 | MLB／投球計時器太逼人？運動家投手患焦慮症進傷病名單 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
 
 ---
 

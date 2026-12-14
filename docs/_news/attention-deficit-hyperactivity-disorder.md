@@ -3,9 +3,9 @@ layout: default
 title: "過動症 (attention deficit-hyperactivity disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。5 則新聞、9 個相關藥物。"
+description: "過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。6 則新聞、9 個相關藥物。"
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # 過動症 (attention deficit-hyperactivity disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="過動症 (attention deficit-hyperactivity disorder) 有什麼相關新聞？">
-<strong>過動症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>5 則</strong>相關新聞報導，9 個相關藥物。
+<strong>過動症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>6 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [過動症可能不吵鬧！ 「分心型ADHD」 淪安靜的隱形患者](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWDgtZm9KMGZ4N25maDBUOTJoMzF2NXdJWjhSQndTamFrTlVsX3AxMmliRVpmWmM3RDNYbzBpc0M3NXZRNmMyR013?oc=5)
+
+2026-12-12
+
+來源: [匯流新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWDgtZm9KMGZ4N25maDBUOTJoMzF2NXdJWjhSQndTamFrTlVsX3AxMmliRVpmWmM3RDNYbzBpc0M3NXZRNmMyR013?oc=5)
+
+---
 
 ### [過動症可能不吵鬧！ 「分心型ADHD」淪安靜的隱形患者- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWl4Nl9fM3gzSjg3amxEWWFyMF9BN0tfeWI1S0Y2TnhIOHFHM1Q5OVloQzYxWHV1UWRzeTRKSFkxN2xSZDVPWjk5M0hNLVVuUGtYWXo1cE1GX0xQS1E4VWJCbFRYd25uZnFTRTkyTUlpbVBscXRqQlRkbXd5OVZHRU56a3ZtUDNVQWVTbw?oc=5)
 

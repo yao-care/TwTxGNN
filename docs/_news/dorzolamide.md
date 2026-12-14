@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dorzolamide 的相關健康新聞報導。原適應症：碳酸酐脢抑制劑，用於高眼壓和開角型青光眼患者，以降低眼內壓; 高眼壓症，廣角性青光眼。; 高眼壓症、...。預測適應症 7 個。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Dorzolamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Dorzolamide 有什麼相關新聞？">
-<strong>Dorzolamide</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Dorzolamide</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（33 則）
+## 相關新聞（34 則）
 
 ### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 
@@ -139,6 +139,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「呼吸衰竭」→ 預測適應症「respiratory failure」（L5）</span>
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UQ1JFdzdUZ0NNWU5CZFNfcTdCMGJUaGNnakZMWjRvTlRpOEZkbTRXVjIyXzR6aTNmTU9hekVNMUctNU4ta2VUSDlBTDF0cmZhOEE?oc=5)
+
+---
+
+### [青光眼不可逆 9成患者點藥控制](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jeVloOU9jMEl3OFVuSjVucU9MejNNc2FOLUdqd000X0tmUVJadEQ2OUJRR0hBSWZrY0VHWkM2RlYxV3U5dWpzaTBWX3BRQ0xkYk1sSlB1S1F3VmVDel9SU2h30gFnQVVfeXFMTURvSlJEc1Z6NEVUZWdoMmtJZkRnLUN2b1RyY3BzRFFFY0kyemZKQ1JPdGdlWldOLWZ0cWszcDdoUlUxemVmVS1IVmVoYlBEMl9KT2hieVNVZ3RtX19XNnNxMDdVUGNfdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jeVloOU9jMEl3OFVuSjVucU9MejNNc2FOLUdqd000X0tmUVJadEQ2OUJRR0hBSWZrY0VHWkM2RlYxV3U5dWpzaTBWX3BRQ0xkYk1sSlB1S1F3VmVDel9SU2h30gFnQVVfeXFMTURvSlJEc1Z6NEVUZWdoMmtJZkRnLUN2b1RyY3BzRFFFY0kyemZKQ1JPdGdlWldOLWZ0cWszcDdoUlUxemVmVS1IVmVoYlBEMl9KT2hieVNVZ3RtX19XNnNxMDdVUGNfdw?oc=5)
 
 ---
 

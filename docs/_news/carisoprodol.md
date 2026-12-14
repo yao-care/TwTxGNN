@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carisoprodol 的相關健康新聞報導。原適應症：焦慮緊張症、經常緊張、肌炎、椎間神經痛、坐骨神經痛、頸痛、風濕性關節炎、骨關節炎、肌肉僵硬、肌肉痛。預測適應症 1 個。"
 permalink: /news/carisoprodol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Carisoprodol 相關新聞
@@ -36,6 +36,36 @@ last_modified_at: 2026-12-12
 
 ## 相關新聞（50 則）
 
+### [12/14 擁抱情人節｜年底焦慮睡不好？每天一個 20 秒擁抱，是最溫暖的天然紓壓藥](https://heho.com.tw/archives/390411)
+
+2026-12-13 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390411)
+
+---
+
+### [擁抱不只暖心！《Nature》萬人研究揭抗壓黃金秒數，自己抱也有效](https://heho.com.tw/archives/390405)
+
+2026-12-13 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390405)
+
+---
+
+### [Sick問識答｜骨科醫生拆解 退化性膝關節炎4大常見症狀 非老人獨有！1類人退化特別快 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
+
+---
+
 ### [近半男性生殖器驗出 HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好](https://heho.com.tw/archives/390396)
 
 2026-12-11 <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">焦慮</span> <span class="news-indication-tag">癌前病變</span>
@@ -43,6 +73,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/390396)
+
+---
+
+### [興業證券：類風溼性關節炎現有療法相對成熟新一代靶向療法有望突破現有療效天花板作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
 
 ---
 
@@ -493,46 +533,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [經理人](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yb0c2RXdBRzNwYzBXc1p0Mlp3RzczeUhtR0VDRVlEYS1DT0NZNzdOaFdRVmV5OXM2Q19mSzdTYTRldFJsR1JEV0xRT0Rta1BjQnc5MGNCUWRFTlRjekMtSg?oc=5)
-
----
-
-### [第一台|精靈一點|(主持：鄭萃雯、 何雅莉醫生) 類風濕關節炎與機械臂手術治療/ 皮膚癌的預防和治療](https://news.google.com/rss/articles/CBMiekFVX3lxTE13NXBZZWEyTkZnaGIwMWttZlJCSkFjekhGWkt3bFRZdWJOckw3cU5GaFlwWTBtTTJ3M214VE1IbjZQS3VxSmZkc0c4U1JfUnVhVVJlZkFRNkZPZWVTUERBaFlCRFp0Q1dHS01UMFhoYUtQeFNtM2phRDVn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">皮膚癌</span> <span class="news-indication-tag">類風濕關節炎</span>
-
-<span class="news-basis">對應：「類風濕關節炎」→ 原適應症</span>
-
-來源: [香港電台](https://news.google.com/rss/articles/CBMiekFVX3lxTE13NXBZZWEyTkZnaGIwMWttZlJCSkFjekhGWkt3bFRZdWJOckw3cU5GaFlwWTBtTTJ3M214VE1IbjZQS3VxSmZkc0c4U1JfUnVhVVJlZkFRNkZPZWVTUERBaFlCRFp0Q1dHS01UMFhoYUtQeFNtM2phRDVn?oc=5)
-
----
-
-### [淨寵機體驗「毛小孩焦慮猛抓」！ 準議員王妃轟：如虐待動物｜#鏡新聞](https://news.google.com/rss/articles/CBMikANBVV95cUxQOExBUU9fV0pXMEtvejlSUm50T3F1aGZWT3hTVnpSTG9aRUtKeEV2N0x5NFVHeV9Sc2d6V3NVN1RIc3dkcEFReGdPWGk3SXJwUkVwSFFqVzkyQWNGX2ZvYjJ2NFNhZ2FZTHhfYWh0RDBRV094UTU5YjZKZTJqSEpKYm5mdTRLOXlkVUgxeElweDUtWWdfRHNMaG5oeWw1b1dUbXpPTUF5dEo3V2ZfWE4yRWhTV0xMTGhOSk5ZcU5QRzZydUpaeWdfOFhteTBJeWQzQWRmaVVlcDdvZkVMTk9weExUQWI0Zjl4bmNxTnJnNUhEYk83STdaaTdMSllhRzZPRF96Qm80emh4RVV2LVE2TGd6bzZDT2RKTzhJdEs4cmo1ZGpULWlhbWVFZFZqVDJ1dTdMU1YxMFp0WGxxUjkyaUdZdDNfRXJhUm9KNUpBOWhjU0FqdUJ2bVN6STBLMmxuZ005YW5rYXNWZjM4RjNEVVVWNzVJNUNHdHJ3UWo1MmpXdmhETEtOaVJCXzZCZ0lN?oc=5)
-
-2026-12-02 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMikANBVV95cUxQOExBUU9fV0pXMEtvejlSUm50T3F1aGZWT3hTVnpSTG9aRUtKeEV2N0x5NFVHeV9Sc2d6V3NVN1RIc3dkcEFReGdPWGk3SXJwUkVwSFFqVzkyQWNGX2ZvYjJ2NFNhZ2FZTHhfYWh0RDBRV094UTU5YjZKZTJqSEpKYm5mdTRLOXlkVUgxeElweDUtWWdfRHNMaG5oeWw1b1dUbXpPTUF5dEo3V2ZfWE4yRWhTV0xMTGhOSk5ZcU5QRzZydUpaeWdfOFhteTBJeWQzQWRmaVVlcDdvZkVMTk9weExUQWI0Zjl4bmNxTnJnNUhEYk83STdaaTdMSllhRzZPRF96Qm80emh4RVV2LVE2TGd6bzZDT2RKTzhJdEs4cmo1ZGpULWlhbWVFZFZqVDJ1dTdMU1YxMFp0WGxxUjkyaUdZdDNfRXJhUm9KNUpBOWhjU0FqdUJ2bVN6STBLMmxuZ005YW5rYXNWZjM4RjNEVVVWNzVJNUNHdHJ3UWo1MmpXdmhETEtOaVJCXzZCZ0lN?oc=5)
-
----
-
-### [守住雙北卻笑不出來？專家揭國民黨「3焦慮」](https://news.google.com/rss/articles/CBMiowJBVV95cUxNS0laOE1SQ1RsaVdKUHJwNXlYR00zdXo2M2twc0FRLW85VXg2V2VzcUstQmwxUEZ1dDh6MktpZEpCSFlpS3lKVnZtSndKRGJqSkRqeEQ2VUE0YVJfR0ZYSTd3ci1xSEk5U2Vfb2ZCd0s3ZkljVXhBdVVuaTAyVXg0b2wwajA2bjB3WFQ4RjNqaVctTG8zX0I0dGthN1ViZGNtREhfYWlBNEx3VUNUeDFqTXJKd1AySUJCekE4dlpsTEg4RVQtNkZlSXRVblZCRmNZSTlUNTdtT3RDdWN6aXF0c05YeE1wWEtTWEQ2WFV6RXhncktqWVNmdWRWZVR2VkkwSE9XTmo3RGlFV1N1aVNDa1NjQzI0QkhxUk8xcTQwSHF5cDQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiowJBVV95cUxNS0laOE1SQ1RsaVdKUHJwNXlYR00zdXo2M2twc0FRLW85VXg2V2VzcUstQmwxUEZ1dDh6MktpZEpCSFlpS3lKVnZtSndKRGJqSkRqeEQ2VUE0YVJfR0ZYSTd3ci1xSEk5U2Vfb2ZCd0s3ZkljVXhBdVVuaTAyVXg0b2wwajA2bjB3WFQ4RjNqaVctTG8zX0I0dGthN1ViZGNtREhfYWlBNEx3VUNUeDFqTXJKd1AySUJCekE4dlpsTEg4RVQtNkZlSXRVblZCRmNZSTlUNTdtT3RDdWN6aXF0c05YeE1wWEtTWEQ2WFV6RXhncktqWVNmdWRWZVR2VkkwSE9XTmo3RGlFV1N1aVNDa1NjQzI0QkhxUk8xcTQwSHF5cDQ?oc=5) · [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ba1o2YUtBUDNXR1I3SnNFOWtFWVl0MWtieEhvSVZIN1VadFVhUW80UGgwdW5EempXQ2tBRFYwSWRtVnAwRVdGdWVrOWhhNTd4eVhtOW0wUm5sbXg1UmdDUw?oc=5)
-
----
-
-### [冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXk1cHVjdDdYbnhqRE4yZnVjd0lWOUFsY3VzT2puaWduQVlXaDBQejkySzhIRmhSVUVJckFiNElsZkFoS3BSMjFoS0ZURnQtWkNhYTVYY1ZoZVVMLS1kWlJmNDRWOFNLbTVya2kxbmRMTC1weVREMk1MT3JBNEFJLVVneVl2WENiLWc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">神經痛</span>
-
-<span class="news-basis">對應：「神經痛」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXk1cHVjdDdYbnhqRE4yZnVjd0lWOUFsY3VzT2puaWduQVlXaDBQejkySzhIRmhSVUVJckFiNElsZkFoS3BSMjFoS0ZURnQtWkNhYTVYY1ZoZVVMLS1kWlJmNDRWOFNLbTVya2kxbmRMTC1weVREMk1MT3JBNEFJLVVneVl2WENiLWc?oc=5)
 
 ---
 

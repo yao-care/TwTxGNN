@@ -3,9 +3,9 @@ layout: default
 title: "陽痿 (erectile dysfunction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "陽痿 (erectile dysfunction) 的相關健康新聞報導。16 則新聞、2 個相關藥物。"
+description: "陽痿 (erectile dysfunction) 的相關健康新聞報導。17 則新聞、2 個相關藥物。"
 permalink: /news/erectile-dysfunction/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # 陽痿 (erectile dysfunction) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="陽痿 (erectile dysfunction) 有什麼相關新聞？">
-<strong>陽痿 (erectile dysfunction)</strong> 目前有 <strong>16 則</strong>相關新聞報導，2 個相關藥物。
+<strong>陽痿 (erectile dysfunction)</strong> 目前有 <strong>17 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（17 則）
 
 ### [男人45歲開始走下坡？研究追蹤50萬人揭「最不快樂年紀」 醫曝3大中年危機：比陽痿更難解](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5acUxWaWVHRHI2RENid0o2Uld5bWdjV0tNRWlETjVDMzVZbVVOZ21DVWdsc2pIcHQyRWdOVzIwNXkwTXgtdTEydld4bFFpV2FkNVN3?oc=5)
 
@@ -53,7 +53,7 @@ last_modified_at: 2026-12-11
 
 2026-12-11
 
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qTTVyeVRjelU5c0JLdkZmYk5RM3Q2cl8zX0VoYk45clYyVERYT1dndERMRlVza0tYcEh0dF9RQkVaUDJ4Rk5DS0VSQk0?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxenVWMnVraEEzX1g1ZjZzMlFFUmx6dXdqNHc0OFU0M3Jnc2h1Z1NFdFczS3pVX0xTMDNWc0EtSG5fUi0yMkFJM9IBTEFVX3lxTE5makduTVAydm85NHdRZWExY18zN09RUC15aEZ4M2FPRGJlNWZFVmpKMXpLS2VRLXpkYXAwd1BNdmQxcnBIdGZuZ01RZ2k?oc=5)
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qTTVyeVRjelU5c0JLdkZmYk5RM3Q2cl8zX0VoYk45clYyVERYT1dndERMRlVza0tYcEh0dF9RQkVaUDJ4Rk5DS0VSQk0?oc=5)
 
 ---
 
@@ -94,6 +94,14 @@ last_modified_at: 2026-12-11
 2026-12-10
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HVE5nYWZpd2M5TnNjUXRFSUdGQlV6dUhZbkRrQWtLWW1lYnB3RWNCTzZZWFl6ajhUQU9oUlJkeVFsWENuYXdWc1pWS21hWS1O0gFWQVVfeXFMT3A1MTJERUJKd3o2MHl1TUdpbU5ES0pZUUdYZkpEMHVxWUg1SHBwNDN1T3R3SF93Q3lKY3dpLXQ0bDRtaVpOUEU4RUU2Vk13NDM3VXk0Qnc?oc=5)
+
+---
+
+### [2376 技嘉 - 倒是感覺柳陽痿的機會比較高。剩下他陽痿不敢澄清.... - 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VY3JpMXhYcUxZRDV5QXpzYjdHVDhkeGVPTUVqeWRyTzRleUo2NWp2cW9IY00wSU5JeW9YQXdDdWZUQXFRMC1WTDlfSk9kVkV3cG9TQ0lROWU?oc=5)
+
+2026-12-09
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VY3JpMXhYcUxZRDV5QXpzYjdHVDhkeGVPTUVqeWRyTzRleUo2NWp2cW9IY00wSU5JeW9YQXdDdWZUQXFRMC1WTDlfSk9kVkV3cG9TQ0lROWU?oc=5)
 
 ---
 

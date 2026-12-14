@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # 流感 (influenza) 相關新聞
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-13
 </div>
 
 ## 相關新聞（50 則）
+
+### [加州流感提早 已奪393命、逾1.5萬人住院](https://news.google.com/rss/articles/CBMifkFVX3lxTE43UnpGX2NOR1pvSVIwaG9XbFBYMGNsZm1IMEpydnEyOV83VWhfN3VyanBZLWIwN09vOWRkeG9sRk03UmlEMG1DWWg0YVNzcDBiZm93ZTV4VmstRjBQbVRWU25XSXZEU1hha3FlaklXSXBvYXNQQXRyRXYyWk5UZ9IBZ0FVX3lxTE9RZmFtOWVPb0tTNHFFLWg3QmtxdGNpcWZuZlVSVG5yRDBSQ0NCRHhZVmJqNXFFbUViQXhRUFltaVo4eS1XWk1FdF9DREZncThhQTYxZU94RDZCLUY3cTQ4dXU1WEUxLUU?oc=5)
+
+2026-12-13
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE43UnpGX2NOR1pvSVIwaG9XbFBYMGNsZm1IMEpydnEyOV83VWhfN3VyanBZLWIwN09vOWRkeG9sRk03UmlEMG1DWWg0YVNzcDBiZm93ZTV4VmstRjBQbVRWU25XSXZEU1hha3FlaklXSXBvYXNQQXRyRXYyWk5UZ9IBZ0FVX3lxTE9RZmFtOWVPb0tTNHFFLWg3QmtxdGNpcWZuZlVSVG5yRDBSQ0NCRHhZVmJqNXFFbUViQXhRUFltaVo4eS1XWk1FdF9DREZncThhQTYxZU94RDZCLUY3cTQ4dXU1WEUxLUU?oc=5)
+
+---
 
 ### [加州流感死亡升至393人 住院人數超越新冠](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWG9KRVgwa2h2M1VjcFRPTFJGVS1ZcnlSN2xxc3RWX1pycWYwbU5ZY0ZIRmRyZFQ3bThRb1NJMkxLUFVkTzZhT19iak5SOHBkRTAtTnBhWkkybURVTFVXTlUwYkhyYnBRYTB4cFFwdHhUMHl1eFRDZ25SMFMyM3JzSUdGbWFMU3dRN1BEZnNFQTRPVy1vVzJuRXRUQy1XZVEtQ0JEUFZIaFg?oc=5)
 
@@ -400,6 +408,14 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [【影音】流感週增75重症、24死 脫離流行期](https://news.google.com/rss/articles/CBMiS0FVX3lxTE02QUhseC1tcnFqTlgxUDJXZUsxU3JvRHl4eVlrNGVZWUdteDlicWRLdmdhUVdIdU5aS0RESGFnYnFvajR0MUtXd2dXbw?oc=5)
+
+2026-12-07
+
+來源: [樂聯網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE02QUhseC1tcnFqTlgxUDJXZUsxU3JvRHl4eVlrNGVZWUdteDlicWRLdmdhUVdIdU5aS0RESGFnYnFvajR0MUtXd2dXbw?oc=5)
+
+---
+
 ### [感冒和流感怎麼分？症狀差別、傳染期與什麼時候該就醫- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5)
 
 2026-12-06
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-13
 2026-12-05
 
 來源: [on.cc東網](https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2dwX0VUSDRwUFFLeTNmX2J3VGFxY3NVR2xSTTVndDdLeWVpckNsbUJkUGdPamFKM1lBLXc5UDIxVTBCOVFqQW84YWI5cTUzeDNBWFlra0p0aTQtM3hNVmlEVE5WdmFrWGxDNEllNEdWZk9SZzNHNFpxODdqbGRadlVEeXRfa1hoZUxURV9Pbw?oc=5)
-
----
-
-### [去年打過流感疫苗今年還要打！醫師點出兩大原因：保護力會逐漸減弱](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZXBpenctRXFyQkRvSDM4c0hFRFZaZ005eVdTTGpyaVNhbGhvWWZsQ0NvZmpNbFBOMHpIQzYxTFgycEdLU2VIVHU4TW1vRDhEM1RhUGFqNVF0aWREcXNiMDN6aFU5Zw?oc=5)
-
-2026-12-05
-
-來源: [民視財經網](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZXBpenctRXFyQkRvSDM4c0hFRFZaZ005eVdTTGpyaVNhbGhvWWZsQ0NvZmpNbFBOMHpIQzYxTFgycEdLU2VIVHU4TW1vRDhEM1RhUGFqNVF0aWREcXNiMDN6aFU5Zw?oc=5)
-
----
-
-### [去年打過流感疫苗今年還要打！醫師點出兩大原因：保護力會逐漸減弱](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jOGh3V2RRLTlJMi0yblNUaTkxWUp1bm9lcjdsd1pSX1ZhSWhQaUFZRkNWcXR4eGROQjlwZ1JxNUlQb2Zfb1Nwc1JDcndsdFVWY1MtR1h3?oc=5)
-
-2026-12-05
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jOGh3V2RRLTlJMi0yblNUaTkxWUp1bm9lcjdsd1pSX1ZhSWhQaUFZRkNWcXR4eGROQjlwZ1JxNUlQb2Zfb1Nwc1JDcndsdFVWY1MtR1h3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Acetazolamide 相關新聞
@@ -112,6 +112,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WdkxVdk44VGxCb0NrZEZJaFJsZFdMRU5PU2pmbDIyMXZWUXhCR2w0TG9ycWpwU0tYOWpVZUtLSVhQRE4xOWFoMUJxMVhrOXQwU2xOVVc2ZzQ4YjNqYl9tMC1mMnJHS2_SAWdBVV95cUxOVnZMVXZOOFRsQm9Da2RGSWhSbGRXTEVOT1NqZmwyMjF2VlF4QkdsNExvcnFqcFNLWDlqVWVLS0lYUEROMTlhaDFCcTFYazl0MFNsTlVXNmc0OGIzamJfbTAtZjJyR0tv?oc=5)
+
+---
+
+### [青光眼不可逆 9成患者點藥控制](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jeVloOU9jMEl3OFVuSjVucU9MejNNc2FOLUdqd000X0tmUVJadEQ2OUJRR0hBSWZrY0VHWkM2RlYxV3U5dWpzaTBWX3BRQ0xkYk1sSlB1S1F3VmVDel9SU2h30gFnQVVfeXFMTURvSlJEc1Z6NEVUZWdoMmtJZkRnLUN2b1RyY3BzRFFFY0kyemZKQ1JPdGdlWldOLWZ0cWszcDdoUlUxemVmVS1IVmVoYlBEMl9KT2hieVNVZ3RtX19XNnNxMDdVUGNfdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jeVloOU9jMEl3OFVuSjVucU9MejNNc2FOLUdqd000X0tmUVJadEQ2OUJRR0hBSWZrY0VHWkM2RlYxV3U5dWpzaTBWX3BRQ0xkYk1sSlB1S1F3VmVDel9SU2h30gFnQVVfeXFMTURvSlJEc1Z6NEVUZWdoMmtJZkRnLUN2b1RyY3BzRFFFY0kyemZKQ1JPdGdlWldOLWZ0cWszcDdoUlUxemVmVS1IVmVoYlBEMl9KT2hieVNVZ3RtX19XNnNxMDdVUGNfdw?oc=5)
 
 ---
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMixwRBVV95cUxNbjkwb1dQbkJHZTNZSVRMV1FsRDRCVXM5X29NaVZsQ3hwOU9hM20zN1VHUXptUE9KdHJJVTlscUVuRmQ4WGlyQy1hamFxTlBPd2d4dVdFdTczcEdBM3F3ekhCbkV0NnBLanZXajhzSmN0YnFQand6TWhtTVh0SW9sbmszd2xjZ1laYU1xdjl3TmNaNUpBTEQyd1FyQl9DWnoxSEJFTHViRmt4YnFlMDFGS05BUnVXNFVCVHFEb1otbjdJRXZiMldpaGdPLXVBRWs5NGpoaWhvM19uTnd1dUVRS3pnMkxHbmVyVFFfeVB5NmZvUlhza1JDWmhyaHNzNGhLYXM5NkF2VU1kZDJXSjFtWEJhRERaTk02NXNaTHctUWR2NEEwX2t3ZUJTS0dCejZOWkNoY0VnQURDNVJnSkRYc1hiMWZZVVBraEllbnNqZW9Cb0VRMUZDNEpTSWRTWndoUzhrT3VlWmc2aVo4TzdmMkNMTTZ5eHB1cWJxTGJ4cF94aFNEdnliLW9sZHc0QzVHZVNqUEhBT05EQ2N0dHRfaTBZVG45NnBwN0ZUQjVoNHd2di1iWF96OWVxdElpdXZBeXc5RmFSbmJzT3RsRV9QOG1aeG9LT2paaHUyVkN4T3Z2dzlyYWlQLXd1bmU1TDJYX3lPSGx4NGlMUjRfSWEweGd2dGhWb2NXVWNzUGxNZEJ0UEJNQUk4eTNJLVplSHNRQUlLQzAyTzFmZzc5S2pvTVB1U0pQLXVwOU1MTWZTWDV3RzVQTWhF?oc=5)
-
----
-
-### [你睡對了嗎？ 睡滿「這幾小時」防癡呆、抗衰老效果佳- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dTdqdGlHR1UteDVBOTF2VzFNM3JlUmFWLUhCU1NnN3hBWGwxUXdMel81N2pWMFJINEJlSHhyRHF1TTlDSjdLb0Uwa215akdjMjFYZVhtYTY?oc=5)
-
-2026-11-26 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dTdqdGlHR1UteDVBOTF2VzFNM3JlUmFWLUhCU1NnN3hBWGwxUXdMel81N2pWMFJINEJlSHhyRHF1TTlDSjdLb0Uwa215akdjMjFYZVhtYTY?oc=5)
 
 ---
 
