@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pravastatin 的相關健康新聞報導。原適應症：高脂血症、家族性高膽固醇血症。; 1.高血脂症：對於原發性高膽固醇血症及合併高膽固醇血症與高三酸甘油...。預測適應症 6 個。"
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Pravastatin 相關新聞
@@ -48,6 +48,46 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「心臟病發」→ 原適應症</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxOeF95VmN3SlRHZkdCbEQ4SUdxZkxNNXAzRnE4QzB5VFlkQVZMYzFBY3JBSDAxaVd3TWJXX2RIT1JXTXZrQ0JGbzNDSzQtbDl4TUQ2algtbVd0MnViVUk5UFc4WmtfU3VLN2ttWk5vVVBsSVREcGZrYkxMSVN6elgyQi1XOG5wbEt1VlNLUk0xQkV0cUhoenJQMlJSbll4T3Zma1VCZm5vTDNPZzNmU0JFWWpDVnJZLTYzUWFLVHdNT3docVlUanQyeFZXY05oM3ZPbzRSZjI1cHc1ZEIyQlc1eWVWNG1LX0I3ekhzWTdiVnFLTXAtSkliRElhYzlManJ3TndZaUNXVlFMT1N0dHF2dXhMT1U4eXU5cDZXeGFrT05FRHZPQkNBUEtUbUpTUDhzMWxWT0g4WTU4MmdZdnc?oc=5)
+
+---
+
+### [乾癬多年未治 4旬男心梗上身](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iS2twTnladWxXRlhYdER3b2FLRFU5Y1l6OVZPZ1F5YTRkQ09XUzdoUzQtTFZJdU9NbUlDSGlsVW1ZTDlxcnZuUGlKMktOUUZseEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iS2twTnladWxXRlhYdER3b2FLRFU5Y1l6OVZPZ1F5YTRkQ09XUzdoUzQtTFZJdU9NbUlDSGlsVW1ZTDlxcnZuUGlKMktOUUZseEE?oc=5)
+
+---
+
+### [乾癬不只傷皮膚！恩主公：中重度患者心肌梗塞風險增](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oNFFUR2dkeVZsMWhvRTJ1Si1FVUZ5QzExWFNnTm56UXl3SGNCMVdFd1pFWG45ME1rLXBZMGR5Z0tEOTZ4UHpMSlktMA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oNFFUR2dkeVZsMWhvRTJ1Si1FVUZ5QzExWFNnTm56UXl3SGNCMVdFd1pFWG45ME1rLXBZMGR5Z0tEOTZ4UHpMSlktMA?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxaXVXUUNvTEJ5Q3lMM0VLckRBSDFXY0FDblFzYm9abHJCbW53bVF3Z1czeTZ4UkRKVU1fXzJDWDRrYkV4SW03ZXNxblhuNWxvS2c?oc=5)
+
+---
+
+### [討論牆 | 以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HNnI3SU1JajJHRm54SGdORy1mQm9zckN5Y19lOTluek1IMzc0SldRTDJSVW1TUGNkUldSUi1aMmVNa2tQYmRoc2dEQzVRSHpPRGZ0b1Y0ck5mdGhoRWJJY19TeGw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HNnI3SU1JajJHRm54SGdORy1mQm9zckN5Y19lOTluek1IMzc0SldRTDJSVW1TUGNkUldSUi1aMmVNa2tQYmRoc2dEQzVRSHpPRGZ0b1Y0ck5mdGhoRWJJY19TeGw?oc=5)
+
+---
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
 
 ---
 
@@ -98,6 +138,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「心臟病發」→ 原適應症</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMiiwVBVV95cUxPOWtFdGZxRmVlY1E4Mm9SQ3BrQWFVaUZwSU5MZU04V3NBZkVkTjV2YXNKUlVWQWlPeU1hbzlGcF9Hb1Y5N0VIZGRjeGZzcHM3aUE3VmxHX21IMkpMUVA3SEdiUHRES3NlZDc3UFBUUmZuWWVLdUxIdGpNdjFiQU5UVTB4VEs4ODNtSl9zUTJXcGV5RXNUSS1iMjY1NGtJWTE2WTl4YzFEVVVfVW9BOEFRMDNpZC0xNTd6RGVSWnZ4WnFURzEyUFdkSDlVTGx6Zm1HUHZOVDR4LTNQdUxPdnhqSW1qRzBhUTR0TzFBTmpJaGVQUGpQbU5rRUlxSV9sREpMNDVFcTM0YTN1Y1BnNEttQ1QwTTRXbmxNam1NWFoydTRrR1EtdXVEeXB4Q2pxSHVwZEU3QXFjMGgwZEJCOUY4Z2FpMzdYOHFPYW1JUE1iRVI0S0xoNEZRRERvTE1fM1FTMUM5WW96V1NiSFREWVZNZWRlLXBXT1NIVk03VUJGT0tYckNtaWl5LTJiYjhhbWRVSktKbFJ6dkh3WHpDUzRQWWdjd3ZkLW9saE1pMHRwTjhxbzlQN3JKc0xnZ1hESlRuaXFNQ04wMEVQaEtuNWxGWG4ycnFMbU5tMzVxTnJIOEhpQlZnTHV0NHVsdzZVT2FVTTAtZ2dvN2EyMkRpbjZHS3RtLVFUWWNjdTJnLTZkeUhpS1I1aUtjWnUyTzNER0Y0bGNvZHFkS1hkT3Jra2phOUlsb2hBeDVjV0JGVzlWRlE3Q2JHeHlZTUpCb011U054dFNQR1RIYV8wMWxGSlhpanZYNDdFMDRBZE10Z2JkMU03VXBNZDBTb19oQXNENHFpZzRndFB5WHZBY1U?oc=5)
+
+---
+
+### [討論牆 | 我國捐血具多重安全把關機制 網傳人類免疫缺乏病毒感染者捐血貼文 疾管署將依法送辦 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bENGWW50T1NrTmJsZE5YQm1VdjJmVGozQUZmLWJXcktUS3czWmx6WktieDdLREtVa0pENjNBSncycmlrZk92VzFGVTdYVnoxYW1sbVI4Uy1UMlZGRDlLSS1VU2Y?oc=5)
+
+2026-12-08 <span class="news-indication-tag">人類免疫缺乏病毒感染</span>
+
+<span class="news-basis">對應：「人類免疫缺乏病毒感染」→ 預測適應症「HIV 感染 (HIV infectious disease)」（L2）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bENGWW50T1NrTmJsZE5YQm1VdjJmVGozQUZmLWJXcktUS3czWmx6WktieDdLREtVa0pENjNBSncycmlrZk92VzFGVTdYVnoxYW1sbVI4Uy1UMlZGRDlLSS1VU2Y?oc=5)
 
 ---
 
@@ -488,56 +538,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBZQ0t3eFpsOER0d0s2Rm1UYjBfQ2pTWFdpVGFZT2xnRXpjaEE5NGkwdmozbWlpT0N5THdRYmMtUjVWbF9hRktYT3ZaVlZXY3FwcXdDdExmRms4eVhqMWRndDhTV0NfakhQb0lpVmh2bDFFYkVNdWZHT3d6UjE4Zw?oc=5)
-
----
-
-### [貓愛滋不是絕症！新北八里動物之家「旺來」重獲健康 盼有心人給牠第二個家](https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ejJmUWtYZXRhdTdyS19FMnFkNHh4d0p0MHVhVl9MeENYQjNlSmR2RU16RVJtTU5jOVRmX0Y0QmpWZmNLQnlmbGpqYkczV2dzZlE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ejJmUWtYZXRhdTdyS19FMnFkNHh4d0p0MHVhVl9MeENYQjNlSmR2RU16RVJtTU5jOVRmX0Y0QmpWZmNLQnlmbGpqYkczV2dzZlE?oc=5)
-
----
-
-### [新北八里貓咪旺來感染貓愛滋 盼單貓家庭認養 - LIFE 生活網](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOMTY1ay1CSGh3cGNxdTJHUXI2S0lRSmRvSTQ4VFpvUTVicC0yZzVKSmRycDN3YkdKU01ZN25Cb3Q1VlUxZjlpRVY4amtHNExKeTBFZUxSN015UnVTVW93SF9kNjJUOEw5X013UExNLV8xOHdadVltZGpqcHZrTUF0cDZub3RDX2x2d1BPLTNpTVVPaXpJXzdra1BBZUxkS0Q3eHFoUkM1TDdQczVPY01KTGF1c3QzWkhBQUVRUWZ1YmNoUm9oSS1RSkVfOFJkR1R1cW5OZU5PcXdfbVZjejlsV1B4MktyQkQwTWFTa0dydVgtTWRlZy11WG5fYnRZUVdTOWgtaTNJZmNvUXJUYWpsNjZQMEN2RTRhVWFWTy1WWWNvdEE4MG12d2U0Q1VkOG1fanpDNExmemw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOMTY1ay1CSGh3cGNxdTJHUXI2S0lRSmRvSTQ4VFpvUTVicC0yZzVKSmRycDN3YkdKU01ZN25Cb3Q1VlUxZjlpRVY4amtHNExKeTBFZUxSN015UnVTVW93SF9kNjJUOEw5X013UExNLV8xOHdadVltZGpqcHZrTUF0cDZub3RDX2x2d1BPLTNpTVVPaXpJXzdra1BBZUxkS0Q3eHFoUkM1TDdQczVPY01KTGF1c3QzWkhBQUVRUWZ1YmNoUm9oSS1RSkVfOFJkR1R1cW5OZU5PcXdfbVZjejlsV1B4MktyQkQwTWFTa0dydVgtTWRlZy11WG5fYnRZUVdTOWgtaTNJZmNvUXJUYWpsNjZQMEN2RTRhVWFWTy1WWWNvdEE4MG12d2U0Q1VkOG1fanpDNExmemw?oc=5)
-
----
-
-### [他沒高血壓、糖尿病「突心肌梗塞」 醫揪出元凶竟是「這習慣」](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkRpRmJQUU9BOUdZbUlfVm51T19IUDhuMW5LX3ZqeldLZnhLcldockVONFVZVjJEdUxMSTVEenhNaGNvZ2VDXzZUTmxNT1VhZjdaMmFnbkFCSmw4SnRnUXJqUHVIajkzXzRlN0hpT1NSaFM1eV9IMzM4bldGYXhBUm5NSkhIZDFHMzA1M3gwdXVsUzl0Q2xOSmxZTFlxRE4yajZPbndsQXR5UXBOYWFZQTB6SVYxRFhKWHJCMi11bHU2aGY1bnNKZ052azU4NDE5QlZpUVRyNmI2MlVqOEw1Q25BY29rYzV3NjZrbnFlLTB4OURxTW0teWcwc0Q1dFllR01BVENWcWt0ZURrU1ZkSDJhdlFOYVd0OTVJWU55Yl9fQlFUZXNOXzhzMHRzSm44bEEtT3M5dWlpQnc4R0xiT2k4S2RUX1VjakVKcjNGT2x5SWdZNWU0VnhNMV9QamdhNlNWaF9SbEVDYWpB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkRpRmJQUU9BOUdZbUlfVm51T19IUDhuMW5LX3ZqeldLZnhLcldockVONFVZVjJEdUxMSTVEenhNaGNvZ2VDXzZUTmxNT1VhZjdaMmFnbkFCSmw4SnRnUXJqUHVIajkzXzRlN0hpT1NSaFM1eV9IMzM4bldGYXhBUm5NSkhIZDFHMzA1M3gwdXVsUzl0Q2xOSmxZTFlxRE4yajZPbndsQXR5UXBOYWFZQTB6SVYxRFhKWHJCMi11bHU2aGY1bnNKZ052azU4NDE5QlZpUVRyNmI2MlVqOEw1Q25BY29rYzV3NjZrbnFlLTB4OURxTW0teWcwc0Q1dFllR01BVENWcWt0ZURrU1ZkSDJhdlFOYVd0OTVJWU55Yl9fQlFUZXNOXzhzMHRzSm44bEEtT3M5dWlpQnc4R0xiT2k4S2RUX1VjakVKcjNGT2x5SWdZNWU0VnhNMV9QamdhNlNWaF9SbEVDYWpB?oc=5)
-
----
-
-### [Heartflow在兩項冠狀動脈疾病預防試驗中完成首批患者入組 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sbEU5OUJ0eTV1SHZWUVJ6TldoTHpQN2hta2xpQjllRF9tamRMUFBpQ1FsOHpqbDhLNEV4TW8yMG4wZUJVb29NS01ya2VSRzN2cVJIXzBqejNEcjMwR1Y2ODNEQzg5SWFqeVZ1MW1xdVc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">冠狀動脈疾病</span>
-
-<span class="news-basis">對應：「冠狀動脈疾病」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9sbEU5OUJ0eTV1SHZWUVJ6TldoTHpQN2hta2xpQjllRF9tamRMUFBpQ1FsOHpqbDhLNEV4TW8yMG4wZUJVb29NS01ya2VSRzN2cVJIXzBqejNEcjMwR1Y2ODNEQzg5SWFqeVZ1MW1xdVc?oc=5)
-
----
-
-### [染貓愛滋卻超溫馴親人！傷癒貓「旺來」等兩年盼有緣人](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVSGwtbmhoUTF5SFl6SWJMNUpJN3N5Mm5Bb0FsbG9uNWNTWVZPR1N2VUV1bGJKTG5LT1haOFZkVlNaZDFqVXllN0xGZ1lNejdKYm9z?oc=5)
-
-2026-12-01 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVSGwtbmhoUTF5SFl6SWJMNUpJN3N5Mm5Bb0FsbG9uNWNTWVZPR1N2VUV1bGJKTG5LT1haOFZkVlNaZDFqVXllN0xGZ1lNejdKYm9z?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Fosfomycin 的相關健康新聞報導。原適應症：抗菌劑（台灣單方有效許可證之核准文字；另有單方許可證載明成年女性及青少女急性非複雜性膀胱炎，及成年男...。預測適應症 8 個。"
 permalink: /news/fosfomycin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Fosfomycin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Fosfomycin 有什麼相關新聞？">
-<strong>Fosfomycin</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Fosfomycin</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,17 +41,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/fosfomycin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（2 則）
-
-### [感冒流鼻水是排毒？醫示警4大就醫警訊：不是快好了](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YX0JMcWZYMXk2bXVKSElXNk1YeXVpTW96V2ZzdTh3bnNBNTBYVXhRNk5uTmZDX2ExODhvUGxDekc2d3hOTXc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">會厭炎</span>
-
-<span class="news-basis">對應：「會厭炎」→ 預測適應症「epiglottitis」（L5）</span>
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YX0JMcWZYMXk2bXVKSElXNk1YeXVpTW96V2ZzdTh3bnNBNTBYVXhRNk5uTmZDX2ExODhvUGxDekc2d3hOTXc?oc=5)
-
----
+## 相關新聞（1 則）
 
 ### [喉嚨痛狂流口水？小心會厭炎奪命](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wZjU3QUlZV29KVFBlNXRDQW9hUWdaeDVkNXhCYjdOMnNEZFduM1NlVzdVWkNRSko3ZkphMjliVDlsSThHWnpob3JiWXlFZzVWU2dHYw?oc=5)
 

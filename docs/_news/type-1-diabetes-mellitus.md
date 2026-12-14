@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "第一型糖尿病 (type 1 diabetes mellitus) 相關新聞"
+title: "第1型糖尿病 (type 1 diabetes mellitus) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。7 則新聞、1 個相關藥物。"
+description: "第1型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。9 則新聞、1 個相關藥物。"
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
-# 第一型糖尿病 (type 1 diabetes mellitus) 相關新聞
+# 第1型糖尿病 (type 1 diabetes mellitus) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="第一型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
-<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>7 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="第1型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
+<strong>第1型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>9 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「第一型糖尿病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「第1型糖尿病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
+
+### [抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48% - LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5)
+
+2026-12-14
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5)
+
+---
+
+### [抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48% - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxNQzFla0hiOVRJUVg2b2JHM3J1eEdjbS1pTjdYWU9ZQzNHX3hNVU9pSUJtVmlqTTFWVVB2d0oyRGpMcWs4THhJbFdQcXRyQmpEYy1CYnkwSV9qakFmNmlmTnB0YWFqMXdIbVFfWDUxbm9Eb1A1akxIWWg0RV9xMThrMDNvQ1JzcGROaEs4WndUN2VoT1p3TkoyWHFONWRKWEp3aG5MNzB4aXVBRW1yY05WRUlFaXZtdjJkR2t0Rlg1Qm9rbUtRYnJNNEk4NnpYQmdoc1dFVzhzaVFZaWJOXzJsaTBwa0poa3ZUcU42aDU1RlFrT012dXdYTjBNZjMzbFc5R0dZejNLWlhONXJLWFVqVC1JcGhwc3daLVFzY29jWU55Y3VmTC1JVU5wTm1YUXB4c0ttWXlZY3VfMF9xa3c?oc=5)
+
+2026-12-14
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxNQzFla0hiOVRJUVg2b2JHM3J1eEdjbS1pTjdYWU9ZQzNHX3hNVU9pSUJtVmlqTTFWVVB2d0oyRGpMcWs4THhJbFdQcXRyQmpEYy1CYnkwSV9qakFmNmlmTnB0YWFqMXdIbVFfWDUxbm9Eb1A1akxIWWg0RV9xMThrMDNvQ1JzcGROaEs4WndUN2VoT1p3TkoyWHFONWRKWEp3aG5MNzB4aXVBRW1yY05WRUlFaXZtdjJkR2t0Rlg1Qm9rbUtRYnJNNEk4NnpYQmdoc1dFVzhzaVFZaWJOXzJsaTBwa0poa3ZUcU42aDU1RlFrT012dXdYTjBNZjMzbFc5R0dZejNLWlhONXJLWFVqVC1JcGhwc3daLVFzY29jWU55Y3VmTC1JVU5wTm1YUXB4c0ttWXlZY3VfMF9xa3c?oc=5)
+
+---
 
 ### [美知名主持人辭職照護病童 吐露第一型糖尿病家庭煎熬 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQLVoyOFRCM3hjT3p3VF81dENSZjE4YmVaM0JSSXdDTzdNREk5Undvbkh6NXFxUUNmRzltcWZsZDhPX3ZnRmMxZjhGS29xbFJFWmpBVUhqV29CSWt6QmpkSFVTdzRjNFVCQ2hZcHhSZkpRSUFrVzl3S3RMWE1zaHFxaUdQSzRldEtTbS16VDlpR1ZVY25tXzBVWUZ1NmhMMmxTVUpUeHdyVHkwQ2RGWTJrNms4Qy05RnBVSnVLV21FTC1VNTBtV3RtQUJpNE9INGhFajJNWG9CckF4QUdEeDBManJVeERJS2xDd09mQ2JCWmItdVE0RGstSjFWbGY0ajFqaS05dFMxUTBEY01WOWx2RHRDekp6cmRVUE94V0tjRUxaQ2RwNXdZTmEwUXVWVGFwMXcxM0RHYXRFT09HYlNsZkZ2TnEyblN3LXV2UlZMbHQ1Wm01N3BNdEpiN3J1OTRiRWx0cnhITUg?oc=5)
 

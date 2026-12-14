@@ -3,9 +3,9 @@ layout: default
 title: "失眠 (insomnia (disease)) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia (disease)) 的相關健康新聞報導。22 則新聞、2 個相關藥物。"
+description: "失眠 (insomnia (disease)) 的相關健康新聞報導。24 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia (disease)) 有什麼相關新聞？">
-<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>22 則</strong>相關新聞報導，2 個相關藥物。
+<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>24 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（24 則）
+
+### [半夜一直醒、太早醒都是失眠？醫揭「判斷關鍵」 白天3種變化要注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtb2pYYTVQZGppNmlTWGZRdThNUm1sc0xxM0Myd21Wb3NtR3ZxbFp6VlRsUElweHpMWC1HSS01Ry1mNDdONHJxMU9pdzBYcFFvVnpRZTAxaw?oc=5)
+
+2026-12-11
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtb2pYYTVQZGppNmlTWGZRdThNUm1sc0xxM0Myd21Wb3NtR3ZxbFp6VlRsUElweHpMWC1HSS01Ry1mNDdONHJxMU9pdzBYcFFvVnpRZTAxaw?oc=5)
+
+---
+
+### [天冷不寧腿更難受！半夜痠麻難眠，別誤當失眠- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
+
+2026-12-09
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
+
+---
 
 ### [褪黑激素軟糖有用嗎？台灣買得到嗎？身心科醫師解析功效、副作用與攜帶規定](https://heho.com.tw/archives/232168)
 

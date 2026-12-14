@@ -41,6 +41,36 @@ last_modified_at: 2026-12-14
 
 ## 相關新聞（50 則）
 
+### [癌症新藥健保給付》12/1正式啟用！乳癌擊癌利、肺癌泰格莎與卵巢癌艾樂延一次看 - Women's Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjJwUk9nVWY1ME01eHdMSTdGWGtJUXNaUUNRRGl5SWRyOUU4eVp3OUVWb3B5QUtEN2xxVV9pLXplaFc4amJjNExhVHpYRFA1QTdCbG9ObTVmSHRaRDE4NkRZUU9UQUhmMzFTLU5hVDQ1R2dDZUQtR0pEY3FGT3lseU12T0kyQ1dyQ0JsaEQ5S291djRuWVByTkdwRWxOQTBIMzRNN3JrYV9FNzFEaXJVYWJMN0dZeXN6Wk1Kb25Hcmp2ZlJ3S3dR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [Women's Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjJwUk9nVWY1ME01eHdMSTdGWGtJUXNaUUNRRGl5SWRyOUU4eVp3OUVWb3B5QUtEN2xxVV9pLXplaFc4amJjNExhVHpYRFA1QTdCbG9ObTVmSHRaRDE4NkRZUU9UQUhmMzFTLU5hVDQ1R2dDZUQtR0pEY3FGT3lseU12T0kyQ1dyQ0JsaEQ5S291djRuWVByTkdwRWxOQTBIMzRNN3JrYV9FNzFEaXJVYWJMN0dZeXN6Wk1Kb25Hcmp2ZlJ3S3dR?oc=5)
+
+---
+
+### [肺癌、乳癌、大腸癌研究新突破 中山大學AI破解小蛋白之謎](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MUk05enY0b3dydXJ2THU1V0I0UFltcllhTXVPdEJIemgzWDZhY08xWC1HeFkyOEpVREFUd1RPSjZaSnBCSE1zWUl4ZFJmb1JJOXJLNi1YVGd1cnZMWmRkbzVhblZZWGdJQmxIR1FDMmh4MkM1U3Y00gFiQVVfeXFMTjNrVjdTNjNxT3I5bFlvdllraGcxVTNhX2JOX2MwUjRkakVwQi03S2VoZkxLWUVidnZHOTFka3VxX0JzSU1KYnozMzJ3WnNOQWt5MmRPNy1rWDgyeFRuOFU0OFE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MUk05enY0b3dydXJ2THU1V0I0UFltcllhTXVPdEJIemgzWDZhY08xWC1HeFkyOEpVREFUd1RPSjZaSnBCSE1zWUl4ZFJmb1JJOXJLNi1YVGd1cnZMWmRkbzVhblZZWGdJQmxIR1FDMmh4MkM1U3Y00gFiQVVfeXFMTjNrVjdTNjNxT3I5bFlvdllraGcxVTNhX2JOX2MwUjRkakVwQi03S2VoZkxLWUVidnZHOTFka3VxX0JzSU1KYnozMzJ3WnNOQWt5MmRPNy1rWDgyeFRuOFU0OFE?oc=5)
+
+---
+
+### [癌症早篩大突破！中山大AI辨識模型 鎖定肺癌、大腸癌與乳癌](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
+
+---
+
 ### [英國公立醫院推動社區肺癌篩檢 兩地區成功揪出近兩百例早期病患 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxOekFFNVY3T2tKVVgxazY1WjhFVm5TR3YtNEM4b1B6NXJqb2dTNkVFOUVrdVVlWHhMYV9NZGJRZzYwekFMQVJmZWtrdEJZZmlvNmVyeV9ndnhxYlVqUndlczhubmdzTk9FREtvY0l3NWs1clduZWV3b1ZfNnhVZ2xNQnlEcUFtS1pRS21YWTZrcXhOTGxEd19NU3VkeUQyQUk5SjAxV2J3X0o2SDAxM09iX0NJZE41TFdnR3lwaUxGd1FRNnFmU2x3WXhFdDdDTnVrVTVDd1lpdzdmX3hLMWJUZW42Z3VUdEM5QzN5bmw5TW1wMzYxcmtfX3haejlSOUVKS1ZfR3lqaWxJaTN5RFhXNXktUGFkT19qUjZhMzRTQjk0NHVLbk1nSEdZUkUyWWdjR1l3aWNiX2VqMHlNc2RaNzdrU3gxRnYzRHI2VlhR?oc=5)
 
 2026-12-13 <span class="news-indication-tag">肺癌</span>
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「非小細胞肺癌」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9kTm0xYW5lY0Y1X1dTV3FERFNwM0FPSGJrMjVsQ3Z0WnZRSkoyblFfM04tMVNvbko5OWk3TzRQR3kwYzh5akZpT0ZvcGNXZ1RiMW9CZV8yOERQQ0RhTEFZNWp6YVByX1BPbkFkcm9qZkQ?oc=5)
-
----
-
-### [中生製藥(01177.HK)：肺癌一線聯合療法臨床數據於ESMO Asia公布 PFS顯著改善](https://news.google.com/rss/articles/CBMicEFVX3lxTE04QUVDUGEyNHEyMEEyOGZPbGpUcjB4QzA3cTNiemJnaXpyNlR6MGVaZ0o4V19VcmlUN0Z6N3ozcGVEc3pqY0F6YnNoZTBucTRUemt1bXlRUHZxdEE2UnZ2VUdZLWlmQllqdk1NY0VXVHM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMicEFVX3lxTE04QUVDUGEyNHEyMEEyOGZPbGpUcjB4QzA3cTNiemJnaXpyNlR6MGVaZ0o4V19VcmlUN0Z6N3ozcGVEc3pqY0F6YnNoZTBucTRUemt1bXlRUHZxdEE2UnZ2VUdZLWlmQllqdk1NY0VXVHM?oc=5)
-
----
-
-### [中國生物製藥：貝莫蘇拜單抗聯合安羅替尼和化療一線治療鱗狀非小細胞肺癌於2026 ESMO Asia公佈III期臨床數據](https://news.google.com/rss/articles/CBMib0FVX3lxTE9pS19LcWViNF9HbHFFZFkyRzZaei1LY1NVN2JRTjNzbzhqZlNoRnBQX1d2WUZQS1BybkFxTjFGZHNQTXlMM2JudVZsZms2bW84QWJxSk8tVThRWUhQQktaSzZfblk1VzRJbWcyUG0yQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">非小細胞肺癌</span>
-
-<span class="news-basis">對應：「非小細胞肺癌」→ 原適應症</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMib0FVX3lxTE9pS19LcWViNF9HbHFFZFkyRzZaei1LY1NVN2JRTjNzbzhqZlNoRnBQX1d2WUZQS1BybkFxTjFGZHNQTXlMM2JudVZsZms2bW84QWJxSk8tVThRWUhQQktaSzZfblk1VzRJbWcyUG0yQQ?oc=5)
-
----
-
-### [肺癌不只關乎吸煙？一文拆解日常生活風險 雙標靶組合治療為晚期患者帶來新選擇](https://news.google.com/rss/articles/CBMihgRBVV95cUxNdm9kSzBSYmNsYVg2TkJCbzk4VWdLTElEX0hmZkRyaDBOOE01a2JZdl9jdnBjcGliSXhMcUpxWjBUblRlNkJfTWJvNUduZlU1QjJOTWVud1RXVzMyX1E1UlRjaGJTY3NyMm03NXphd1BxTmw4MGoyRHJaemh6OFpKV0lNYjVpb3A4dktPbnBhMURsM2JVTkw5c3BXck9iUHJIQzFjVTVuYTQ2YkdwdTc5cjY1dzVxc3l0azN2Y096eGdTU1czWGphV3diVE1EY0FESUx5SkRNYWQ4Y0dxejBNMVZZd3dRMUNyYXl2SFBFZEtlSnY2VUtWZHBiWEZBaE1MN3FOX3NNNUdUcjRiS1pTeW1UZjRxTnRrRHdfQzdqcXZUNFBzYVctLWN6Nk02QW92eEdpMFpJQTlzLUxxVVlodmFiMTJtQmVMTUttUXdqdFJwMzdXLXlNdm5Uc2pxR3pWaEM2S1pCbWt0Q1A2ZXFNaC1XMmtPd3BmQkZXTFNnN2R1WDdEdlA2SE5SaU1VaE11bThmYkxOMGlEa2tUdUlXMC1DN0tKZlg2M3BKeGM5WGdjQnlwRGU4NFdxTDJMaW5BRFMxTnJhYWhFSnpXUm9sX1Q4NThhZVctdXAtRVJSb1ZLN0lNWUEyVUhEbDJjX3A0cjJiZ0NKR2hoSVNUU0VaUVhUM0dNdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMihgRBVV95cUxNdm9kSzBSYmNsYVg2TkJCbzk4VWdLTElEX0hmZkRyaDBOOE01a2JZdl9jdnBjcGliSXhMcUpxWjBUblRlNkJfTWJvNUduZlU1QjJOTWVud1RXVzMyX1E1UlRjaGJTY3NyMm03NXphd1BxTmw4MGoyRHJaemh6OFpKV0lNYjVpb3A4dktPbnBhMURsM2JVTkw5c3BXck9iUHJIQzFjVTVuYTQ2YkdwdTc5cjY1dzVxc3l0azN2Y096eGdTU1czWGphV3diVE1EY0FESUx5SkRNYWQ4Y0dxejBNMVZZd3dRMUNyYXl2SFBFZEtlSnY2VUtWZHBiWEZBaE1MN3FOX3NNNUdUcjRiS1pTeW1UZjRxTnRrRHdfQzdqcXZUNFBzYVctLWN6Nk02QW92eEdpMFpJQTlzLUxxVVlodmFiMTJtQmVMTUttUXdqdFJwMzdXLXlNdm5Uc2pxR3pWaEM2S1pCbWt0Q1A2ZXFNaC1XMmtPd3BmQkZXTFNnN2R1WDdEdlA2SE5SaU1VaE11bThmYkxOMGlEa2tUdUlXMC1DN0tKZlg2M3BKeGM5WGdjQnlwRGU4NFdxTDJMaW5BRFMxTnJhYWhFSnpXUm9sX1Q4NThhZVctdXAtRVJSb1ZLN0lNWUEyVUhEbDJjX3A0cjJiZ0NKR2hoSVNUU0VaUVhUM0dNdw?oc=5)
 
 ---
 

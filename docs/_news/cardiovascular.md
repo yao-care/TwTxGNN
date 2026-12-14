@@ -32,6 +32,22 @@ last_modified_at: 2026-12-14
 
 ## 相關新聞（50 則）
 
+### [每天喝茶有益心血管？48.6萬人研究揭關聯 「這1喝法」風險反高16%](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNREc5aTlpbDRhR1M1X1VDSWE4SkFoSjRGYnFMWFpMNXFYVVR4ZEJRNUZfd2ZjTnRUSWppTFdQaF93TlhDMmdNMERJVFpleXB3d3ByMWRlRQ?oc=5)
+
+2026-12-14
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNREc5aTlpbDRhR1M1X1VDSWE4SkFoSjRGYnFMWFpMNXFYVVR4ZEJRNUZfd2ZjTnRUSWppTFdQaF93TlhDMmdNMERJVFpleXB3d3ByMWRlRQ?oc=5)
+
+---
+
+### [阿斯匹靈護心神話破滅？2026最新心血管指引警告：這年紀吃，出血風險反飆高 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wX0o1NWVYelZiSnhnYWtkVThIWWN2RWhGdUpCYXE3WkY5SEplYks4Nk1vZlhid1FHakg1MXZOeERMd2ZIY3FhdExheDViMXRCSlhr?oc=5)
+
+2026-12-14
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wX0o1NWVYelZiSnhnYWtkVThIWWN2RWhGdUpCYXE3WkY5SEplYks4Nk1vZlhid1FHakg1MXZOeERMd2ZIY3FhdExheDViMXRCSlhr?oc=5)
+
+---
+
 ### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
 
 2026-12-12
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-14
 2026-11-26
 
 來源: [經濟日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OTTRuQWhqZHBET3NveGJUOGdXbEhuR2dxX1I1OENZLXJfN2hQbWVSeDdXdWFSZDJqV2oxVGY3c2Y3THM1SUdxVWx1NmtjWVBnZmF0YmJFZjMwbjhr0gFiQVVfeXFMTmZ4SlROVllDOWs2VzNKM0t0dXNiUnhIVE4wVzMxVGJURE9GaFJqWDFvdkVKaXlrd0pUS2s2NTFFa2RQajRpYTRpdkxsemtRbF9sUGRCTEhWOHI5OF9PZXRtdGc?oc=5)
-
----
-
-### [你睡對了嗎？ 睡滿「這幾小時」防癡呆、抗衰老效果佳- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dTdqdGlHR1UteDVBOTF2VzFNM3JlUmFWLUhCU1NnN3hBWGwxUXdMel81N2pWMFJINEJlSHhyRHF1TTlDSjdLb0Uwa215akdjMjFYZVhtYTY?oc=5)
-
-2026-11-26
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dTdqdGlHR1UteDVBOTF2VzFNM3JlUmFWLUhCU1NnN3hBWGwxUXdMel81N2pWMFJINEJlSHhyRHF1TTlDSjdLb0Uwa215akdjMjFYZVhtYTY?oc=5)
-
----
-
-### [健康網》心血管病友該少碳水？醫：吃進什麼更重要](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oUUVfcHRzc0VjeFdVMjV1QkFDV05NdnpvTC1VNksxT01FTjFPQ19fU2FBaG5TUnhaWW5ydjZHTEZEUFJvVXNFSC1JaWk1QTFTNXJOSW5nWWFoTE1EU2NoWXhsd3U?oc=5)
-
-2026-11-25
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oUUVfcHRzc0VjeFdVMjV1QkFDV05NdnpvTC1VNksxT01FTjFPQ19fU2FBaG5TUnhaWW5ydjZHTEZEUFJvVXNFSC1JaWk1QTFTNXJOSW5nWWFoTE1EU2NoWXhsd3U?oc=5)
 
 ---
 

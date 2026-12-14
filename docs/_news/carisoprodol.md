@@ -36,6 +36,16 @@ last_modified_at: 2026-12-14
 
 ## 相關新聞（50 則）
 
+### [新手爸性格大變「一點就炸」！醫：恐是焦慮作祟 腹式呼吸幫大腦降溫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
+
+---
+
 ### [12/14 擁抱情人節｜年底焦慮睡不好？每天一個 20 秒擁抱，是最溫暖的天然紓壓藥](https://heho.com.tw/archives/390411)
 
 2026-12-13 <span class="news-indication-tag">焦慮</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「神經痛」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWlEZVZwdFhlQVYxZ3dNcy1PazBUNVF5bkg5TGZjZ1JnUVdyUDBBdm1FVWlkaENQZS10bmlhV0ZfVm5iQTFmWUtZTzMtb21jcDlLQ1lLX2NYeEJqdWRaRFNSNDI?oc=5)
-
----
-
-### [身價上億，卻有金錢焦慮？「最窮的富人」多尷尬：工作不划算、退休不夠花](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yb0c2RXdBRzNwYzBXc1p0Mlp3RzczeUhtR0VDRVlEYS1DT0NZNzdOaFdRVmV5OXM2Q19mSzdTYTRldFJsR1JEV0xRT0Rta1BjQnc5MGNCUWRFTlRjekMtSg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [經理人](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yb0c2RXdBRzNwYzBXc1p0Mlp3RzczeUhtR0VDRVlEYS1DT0NZNzdOaFdRVmV5OXM2Q19mSzdTYTRldFJsR1JEV0xRT0Rta1BjQnc5MGNCUWRFTlRjekMtSg?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "肝癌 (liver sarcoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肝癌 (liver sarcoma) 的相關健康新聞報導。28 則新聞、2 個相關藥物。"
+description: "肝癌 (liver sarcoma) 的相關健康新聞報導。29 則新聞、2 個相關藥物。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # 肝癌 (liver sarcoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="肝癌 (liver sarcoma) 有什麼相關新聞？">
-<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>28 則</strong>相關新聞報導，2 個相關藥物。
+<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>29 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（29 則）
+
+### [中期肝癌也能爭取手術機會！免疫合併標靶成治療選項之一臨床策略一次看](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QQzNremJBZG9RNzJNRGNFSF9SbVdITXZydUh6TDFHZHdVZzdSN0pMdEFMOWpxZGVXUFl4SlktREVlUUZPSjZEbGdNbllhcUhhSlk0ZmdlTHNGRVlpOWNSRzhkYWJ1RWc?oc=5)
+
+2026-12-14
+
+來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QQzNremJBZG9RNzJNRGNFSF9SbVdITXZydUh6TDFHZHdVZzdSN0pMdEFMOWpxZGVXUFl4SlktREVlUUZPSjZEbGdNbllhcUhhSlk0ZmdlTHNGRVlpOWNSRzhkYWJ1RWc?oc=5)
+
+---
 
 ### [肝癌：本港第五大常見癌症 乙肝帶菌者患癌機率高？｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
 

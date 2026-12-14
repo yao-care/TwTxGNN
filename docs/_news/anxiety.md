@@ -3,7 +3,7 @@ layout: default
 title: "焦慮 (anxiety) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮 (anxiety) 的相關健康新聞報導。31 則新聞、3 個相關藥物。"
+description: "焦慮 (anxiety) 的相關健康新聞報導。32 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
 last_modified_at: 2026-12-14
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="焦慮 (anxiety) 有什麼相關新聞？">
-<strong>焦慮 (anxiety)</strong> 目前有 <strong>31 則</strong>相關新聞報導，3 個相關藥物。
+<strong>焦慮 (anxiety)</strong> 目前有 <strong>32 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 相關新聞（31 則）
+## 相關新聞（32 則）
+
+### [新手爸性格大變「一點就炸」！醫：恐是焦慮作祟 腹式呼吸幫大腦降溫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
+
+2026-12-14
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
+
+---
 
 ### [12/14 擁抱情人節｜年底焦慮睡不好？每天一個 20 秒擁抱，是最溫暖的天然紓壓藥](https://heho.com.tw/archives/390411)
 

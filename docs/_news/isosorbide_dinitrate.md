@@ -45,6 +45,26 @@ last_modified_at: 2026-12-14
 
 ## 相關新聞（50 則）
 
+### [每天喝茶有益心血管？48.6萬人研究揭關聯 「這1喝法」風險反高16%](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNREc5aTlpbDRhR1M1X1VDSWE4SkFoSjRGYnFMWFpMNXFYVVR4ZEJRNUZfd2ZjTnRUSWppTFdQaF93TlhDMmdNMERJVFpleXB3d3ByMWRlRQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNREc5aTlpbDRhR1M1X1VDSWE4SkFoSjRGYnFMWFpMNXFYVVR4ZEJRNUZfd2ZjTnRUSWppTFdQaF93TlhDMmdNMERJVFpleXB3d3ByMWRlRQ?oc=5)
+
+---
+
+### [阿斯匹靈護心神話破滅？2026最新心血管指引警告：這年紀吃，出血風險反飆高 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wX0o1NWVYelZiSnhnYWtkVThIWWN2RWhGdUpCYXE3WkY5SEplYks4Nk1vZlhid1FHakg1MXZOeERMd2ZIY3FhdExheDViMXRCSlhr?oc=5)
+
+2026-12-14 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wX0o1NWVYelZiSnhnYWtkVThIWWN2RWhGdUpCYXE3WkY5SEplYks4Nk1vZlhid1FHakg1MXZOeERMd2ZIY3FhdExheDViMXRCSlhr?oc=5)
+
+---
+
 ### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
 
 2026-12-12 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span>
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [天下雜誌](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aaHBkX0Yxb0RpYWtFdUtOLUZOR0kxTWtSaTdxSWxXVWVoWjNqbkR2TW9aX05qWnIwUm9adThBQnZTU0FDM0Rrd05NWHgzcjg0aXA5WDhB?oc=5)
-
----
-
-### [握力訓練為什麼是心臟科醫師暗自追蹤的「全身健康指標」？從這個最容易被忽略的部位開始，才能提早發現代謝與心血管的真實狀態 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GaG1va3pPSXdlQnhObEh0UEE2MUx6SEZfS3Y2V1UzUDBnSTQwUjJzcXN1U19lTzQxc1FHV3RHMXpBQQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GaG1va3pPSXdlQnhObEh0UEE2MUx6SEZfS3Y2V1UzUDBnSTQwUjJzcXN1U19lTzQxc1FHV3RHMXpBQQ?oc=5)
-
----
-
-### [醫卓所公布兩項臨床指引 涵蓋心血管風險評估及「通波仔」準則](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRlQwam5TREozMXNMVVhmc1BkM3ZvRlNhc01LSXdZRHFycDlJcGY5R0c4ak1BcndMNTlXU0ZCS2lOcEc0ZnQzOS1WWGVDWUExa2xhTmg3c1ZGVmRUX1NlbFM5Z0FhcEI2dXdEMjhzaVB5ZVBySHdSeGJB?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRlQwam5TREozMXNMVVhmc1BkM3ZvRlNhc01LSXdZRHFycDlJcGY5R0c4ak1BcndMNTlXU0ZCS2lOcEc0ZnQzOS1WWGVDWUExa2xhTmg3c1ZGVmRUX1NlbFM5Z0FhcEI2dXdEMjhzaVB5ZVBySHdSeGJB?oc=5) · [東方日報](https://news.google.com/rss/articles/CBMilwNBVV95cUxQOE5NYm80eVN5Q3I4ekdQY2JfUmstU2NuMGZsZXEzNENXRi1DU1ktNkV1YzRhNkRVdkxaS3MtLWQ5ZmpqaWh2ZV9CLWp6MFhKTEtCTFAzWGp6cmVQNG1qQkRBVXp6bERJeXdyeWlZaGhpdHJUdGxrOHBnaXE0VnZFdmpsbzdXa0RLTzZCMXplMnVYclJOelI5WlkxRTR6YWxvRFg5bGthNHRWUFltZUQ0LXpXNVF4bkxqNDFZUTVhZTVkQ1dZT29ZV0pqTi1FN0RNazUtZ3pMRTZQa3RYU2hBcVFvRFdKZGtGQXFXallLUDB2NXo1S2RSMUw2LXRaTTYwSzlmUld1U0hBRXZ0ZVJfdEFGQi1oWW1sWVIwT2w4bHNxVE1YT2pjYUNxUUh2V0liX1I5YjJxYVB0RFFsVk56V21waWVBbkdJUHRSUy1VZzNIZ1B1cW9GajVWc00ybzNUOGZ6VVNKQWo2TnhSdXJZRWxTOW1uUldqczJCRnEyV1NBeEtXbmxHZnViTlZEU2JLRDN4X1lLaw?oc=5)
 
 ---
 

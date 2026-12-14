@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pitavastatin 的相關健康新聞報導。原適應症：原發性高膽固醇血症及混合型血脂異常與10歲以上兒童家族性高膽固醇血症。; 原發性高膽固醇血症及混合型...。預測適應症 4 個。"
 permalink: /news/pitavastatin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # Pitavastatin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Pitavastatin 有什麼相關新聞？">
-<strong>Pitavastatin</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Pitavastatin</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/pitavastatin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [討論牆 | 我國捐血具多重安全把關機制 網傳人類免疫缺乏病毒感染者捐血貼文 疾管署將依法送辦 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bENGWW50T1NrTmJsZE5YQm1VdjJmVGozQUZmLWJXcktUS3czWmx6WktieDdLREtVa0pENjNBSncycmlrZk92VzFGVTdYVnoxYW1sbVI4Uy1UMlZGRDlLSS1VU2Y?oc=5)
+
+2026-12-08 <span class="news-indication-tag">人類免疫缺乏病毒感染</span>
+
+<span class="news-basis">對應：「人類免疫缺乏病毒感染」→ 預測適應症「HIV 感染 (HIV infectious disease)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bENGWW50T1NrTmJsZE5YQm1VdjJmVGozQUZmLWJXcktUS3czWmx6WktieDdLREtVa0pENjNBSncycmlrZk92VzFGVTdYVnoxYW1sbVI4Uy1UMlZGRDlLSS1VU2Y?oc=5)
+
+---
 
 ### [回應網傳人類免疫缺乏病毒感染者捐血貼文 疾病管制署表示相關訊息將依法移送法辦 並澄清我國捐血已具多重安全把關機制](https://www.mohw.gov.tw/cp-16-88718-1.html)
 

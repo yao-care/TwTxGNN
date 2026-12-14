@@ -43,6 +43,16 @@ last_modified_at: 2026-12-14
 
 ## 相關新聞（50 則）
 
+### [新手爸性格大變「一點就炸」！醫：恐是焦慮作祟 腹式呼吸幫大腦降溫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
+
+---
+
 ### [12/14 擁抱情人節｜年底焦慮睡不好？每天一個 20 秒擁抱，是最溫暖的天然紓壓藥](https://heho.com.tw/archives/390411)
 
 2026-12-13 <span class="news-indication-tag">焦慮</span>
@@ -70,6 +80,26 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/390396)
+
+---
+
+### [半夜一直醒、太早醒都是失眠？醫揭「判斷關鍵」 白天3種變化要注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtb2pYYTVQZGppNmlTWGZRdThNUm1sc0xxM0Myd21Wb3NtR3ZxbFp6VlRsUElweHpMWC1HSS01Ry1mNDdONHJxMU9pdzBYcFFvVnpRZTAxaw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtb2pYYTVQZGppNmlTWGZRdThNUm1sc0xxM0Myd21Wb3NtR3ZxbFp6VlRsUElweHpMWC1HSS01Ry1mNDdONHJxMU9pdzBYcFFvVnpRZTAxaw?oc=5)
+
+---
+
+### [天冷不寧腿更難受！半夜痠麻難眠，別誤當失眠- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [TVB](https://news.google.com/rss/articles/CBMi0ANBVV95cUxQcFo2V1BocUlHbU92aXBCeWotSVlIa25EcHRLS1pjQl9RWFpyM09FOU1OQ3BNYzVkZ3hNLU80U21ZQUdKeHBEblBPOGpUSU80NGVOUmNBSmF1ODdYMzYtZ2g1Ui13LVFBS2wwNi1RYmFEdWlTa3hoSUZrZG56WVJIejV6anR6MFU1ek5hMHVwYkxWUnFIOFFVQk1FRWYtaWxDdjJubWR6clFFaWliZGhJN3NOLXVqWFZCTGV0Wjkwdkh4TG1sREU0S21Wd0NCS2h0ZXVHNG9RZ3R6WHMtS2tEUm1wZWFFV2E5bm5zSWVtai1xYUdwX0JFNm81SHpmaTNYOHJ6eUNuTTk1dHlya3EyNlpHanRWV2FiSEU1V3NkMFdwbXZGZHRfeUVCRGJXcWpGOHdXU003SEJiTzZWVGtlWHRqZVBOVFZneVFyd01NRl91R0xxUGlYZHVvd05FLVdZdlFES0YxX0ZZVzN3ZTNieWtFQTR5YzE2VldJQUs5RlM1ODdtZ2FlcVFVQ0NOQlMxck5NeWV2ZUVrUzdsaTJoc1g3aS05UHo4XzB6VG5JWDFoNWtrMDJmdUdzdWk4U2ZFTEJHYjR5Z0E0Mi1OU3M3Zw?oc=5)
-
----
-
-### [譚詠麟因一事憂心失眠冒痘！醫揭「診斷紅線」特定原因失眠恐是適應障礙 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
-
-2026-12-01 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
-
----
-
-### [看起來乖巧又安靜，竟也可能是ADHD？醫揭分心型3大特徵，長期挫折恐引發憂鬱、焦慮](https://news.google.com/rss/articles/CBMiakFVX3lxTFBVekhGcUJOcHRORC1JQkdIVGp1SEl6bFJNbEdqLWpGWi03QTZkeFBTbXliekpEMm1QWkdsZkhqZFdheEhtd2VsbzFOV09yYUFLdm1CbjdjbXZ2RmJtN0J0a3gtZ2VGcEN0ZEE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBVekhGcUJOcHRORC1JQkdIVGp1SEl6bFJNbEdqLWpGWi03QTZkeFBTbXliekpEMm1QWkdsZkhqZFdheEhtd2VsbzFOV09yYUFLdm1CbjdjbXZ2RmJtN0J0a3gtZ2VGcEN0ZEE?oc=5)
-
----
-
-### [躺下腿痠麻像蟲爬別當失眠！冬天易誘發「不寧腿症候群」 醫教改善法](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
-
-2026-12-01 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">不寧腿症候群</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
 
 ---
 

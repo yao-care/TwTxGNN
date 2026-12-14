@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "aspirin 的相關健康新聞報導。原適應症：退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）; 退燒、止痛(緩解頭痛、牙痛...。預測適應症 7 個。"
 permalink: /news/aspirin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # aspirin 相關新聞
@@ -49,6 +49,46 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「心臟病發」→ 原適應症</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxOeF95VmN3SlRHZkdCbEQ4SUdxZkxNNXAzRnE4QzB5VFlkQVZMYzFBY3JBSDAxaVd3TWJXX2RIT1JXTXZrQ0JGbzNDSzQtbDl4TUQ2algtbVd0MnViVUk5UFc4WmtfU3VLN2ttWk5vVVBsSVREcGZrYkxMSVN6elgyQi1XOG5wbEt1VlNLUk0xQkV0cUhoenJQMlJSbll4T3Zma1VCZm5vTDNPZzNmU0JFWWpDVnJZLTYzUWFLVHdNT3docVlUanQyeFZXY05oM3ZPbzRSZjI1cHc1ZEIyQlc1eWVWNG1LX0I3ekhzWTdiVnFLTXAtSkliRElhYzlManJ3TndZaUNXVlFMT1N0dHF2dXhMT1U4eXU5cDZXeGFrT05FRHZPQkNBUEtUbUpTUDhzMWxWT0g4WTU4MmdZdnc?oc=5)
+
+---
+
+### [乾癬多年未治 4旬男心梗上身](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iS2twTnladWxXRlhYdER3b2FLRFU5Y1l6OVZPZ1F5YTRkQ09XUzdoUzQtTFZJdU9NbUlDSGlsVW1ZTDlxcnZuUGlKMktOUUZseEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iS2twTnladWxXRlhYdER3b2FLRFU5Y1l6OVZPZ1F5YTRkQ09XUzdoUzQtTFZJdU9NbUlDSGlsVW1ZTDlxcnZuUGlKMktOUUZseEE?oc=5)
+
+---
+
+### [乾癬不只傷皮膚！恩主公：中重度患者心肌梗塞風險增](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oNFFUR2dkeVZsMWhvRTJ1Si1FVUZ5QzExWFNnTm56UXl3SGNCMVdFd1pFWG45ME1rLXBZMGR5Z0tEOTZ4UHpMSlktMA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oNFFUR2dkeVZsMWhvRTJ1Si1FVUZ5QzExWFNnTm56UXl3SGNCMVdFd1pFWG45ME1rLXBZMGR5Z0tEOTZ4UHpMSlktMA?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxaXVXUUNvTEJ5Q3lMM0VLckRBSDFXY0FDblFzYm9abHJCbW53bVF3Z1czeTZ4UkRKVU1fXzJDWDRrYkV4SW03ZXNxblhuNWxvS2c?oc=5)
+
+---
+
+### [討論牆 | 以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HNnI3SU1JajJHRm54SGdORy1mQm9zckN5Y19lOTluek1IMzc0SldRTDJSVW1TUGNkUldSUi1aMmVNa2tQYmRoc2dEQzVRSHpPRGZ0b1Y0ck5mdGhoRWJJY19TeGw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HNnI3SU1JajJHRm54SGdORy1mQm9zckN5Y19lOTluek1IMzc0SldRTDJSVW1TUGNkUldSUi1aMmVNa2tQYmRoc2dEQzVRSHpPRGZ0b1Y0ck5mdGhoRWJJY19TeGw?oc=5)
+
+---
+
+### [以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
+
+2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yTGNRdHZHSEdRdDRqN0VWRzM3YThuWDB0RnM1RnVjbldBWTBBREpRbzVEVVM1dGw4VDF2czNnbjVTVWk0VHVJUUl0VXVFSHB3d2QtMVJ2cUtvYV9tQlVsYWJ1T28?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OWG5WSWF6UHFOSU1zaTBYcXYxcXBKV05aSHlmQlV3V3hWX2xQNFZwUlI2b0drWUFkdVNGV1JnWExoVkxVVzFEdTdKeTAyQUpNYXZzQnA1SXFmODN2V2swc3MzRG8?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMicEFVX3lxTE9DTk1tUnl2anZEdXY4U0JJMzlySUx0SjdPc1otRWhVbDJWbkhGOVNBTjZfTHF1N2RXYXhYYUY3M1Z4d3VzRTFBOW44eFhoenp3UHVkbGI5dllJNC16cThsdWFLdG9vNlBQeVNlRFY4QTg?oc=5)
-
----
-
-### [每天「這時間」心梗風險狂飆3倍！研究證實：1族群更危險](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YSHphZFN5MmFLRjlHTTIzcW0wZHI0YVhOSWttU3Z2NTZWS00yWkNBTkRuQVNsaEpXYzJBb2ZpZUpzMVpzU2dycS1FQXY5RkJt?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YSHphZFN5MmFLRjlHTTIzcW0wZHI0YVhOSWttU3Z2NTZWS00yWkNBTkRuQVNsaEpXYzJBb2ZpZUpzMVpzU2dycS1FQXY5RkJt?oc=5)
-
----
-
-### [年奪5萬命！研究曝「這時間」最易心梗：血栓風險飆3倍](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vX2VyYUxoTzRSNFExc3FHOGRDeWJKNnVrbkJ6SWRBQVpfRFBPMHpFeHpaSU5nRHJwc2hPV1M5cWtYM3J2RldFZHBDOUI?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vX2VyYUxoTzRSNFExc3FHOGRDeWJKNnVrbkJ6SWRBQVpfRFBPMHpFeHpaSU5nRHJwc2hPV1M5cWtYM3J2RldFZHBDOUI?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE85MmFiMFZCMndwbXdEcEw1eHFQOXFjcmZEcFJpR0lGbjlvbU1xTXctSmtlckdiZ0RZNlQwa0ItYjFSUU94SW9hcHFpWFfSAUxBVV95cUxPOTJhYjBWQjJ3cG13RHBMNXhxUDlxY3JmRHBSaUdJRm45b21NcU13LUprZXJHYmdEWTZUMGtCLWIxUlFPeElvYXBxaVhX?oc=5)
-
----
-
-### [手肘長肉瘤是警訊！21歲士兵心肌梗塞險死](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GOV9zNWViam9ZNzhvWUM2d0dkWEdzRnZnWUVBdW1uSHdtaGRtbUFERTBfMVlzV3lHSkdieC1ZdnV5QnA1SThF0gFLQVVfeXFMTUw4eEJlVDhNeXNOdWk4TksxQmZackJ4WFdFR2pUNnlfWEstMEo3WFNmZmU0WDJBMEtJNGk2T3lMaWxzajg5a0s5SWxR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GOV9zNWViam9ZNzhvWUM2d0dkWEdzRnZnWUVBdW1uSHdtaGRtbUFERTBfMVlzV3lHSkdieC1ZdnV5QnA1SThF0gFLQVVfeXFMTUw4eEJlVDhNeXNOdWk4TksxQmZackJ4WFdFR2pUNnlfWEstMEo3WFNmZmU0WDJBMEtJNGk2T3lMaWxzajg5a0s5SWxR?oc=5)
-
----
-
-### [4族群最好發！他乾癬「病況惡化如燒燙傷」醫：嚴重恐併發心肌梗塞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMWsxTXBKY2NsTXh4bHpxbEVIY0s3V1h0Y0doYzhLdk9jZnNWMnVjT1BheGxURTEwSzJEejJpWlRDaTRQN3FuQVJkekY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMWsxTXBKY2NsTXh4bHpxbEVIY0s3V1h0Y0doYzhLdk9jZnNWMnVjT1BheGxURTEwSzJEejJpWlRDaTRQN3FuQVJkekY?oc=5)
 
 ---
 
