@@ -478,8 +478,8 @@
   "by_level": {
    "L5": 236
   },
-  "with_current": 226,
-  "none_current": 10,
+  "with_current": 225,
+  "none_current": 11,
   "without_data": 0,
   "with_reviews": 223,
   "rows": [
@@ -489,7 +489,7 @@
     "l": "L5",
     "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
     "lt": 2282,
-    "lv": 388,
+    "lv": 389,
     "r": 0,
     "rs": "",
     "x": 0
@@ -500,7 +500,7 @@
     "l": "L5",
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 421,
-    "lv": 188,
+    "lv": 187,
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
     "x": 0
@@ -1716,17 +1716,6 @@
     "x": 0
    },
    {
-    "t": "Isosorbide Dinitrate",
-    "u": "/drugs/isosorbide-dinitrate/",
-    "l": "L5",
-    "i": "alopecia",
-    "lt": 71,
-    "lv": 5,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
-    "x": 0
-   },
-   {
     "t": "Nebivolol",
     "u": "/drugs/nebivolol/",
     "l": "L5",
@@ -1798,6 +1787,17 @@
     "l": "L5",
     "i": "insomnia (disease)",
     "lt": 18,
+    "lv": 4,
+    "r": 1,
+    "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+    "x": 0
+   },
+   {
+    "t": "Isosorbide Dinitrate",
+    "u": "/drugs/isosorbide-dinitrate/",
+    "l": "L5",
+    "i": "alopecia",
+    "lt": 71,
     "lv": 4,
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
@@ -2000,17 +2000,6 @@
     "r": 9,
     "rs": "標題以 trastuzumab 許可證的適應症為原用途",
     "x": 0
-   },
-   {
-    "t": "Hydroxyprogesterone Caproate",
-    "u": "/drugs/hydroxyprogesterone-caproate/",
-    "l": "L5",
-    "i": "endometriosis of uterus",
-    "lt": 23,
-    "lv": 3,
-    "r": 4,
-    "rs": "頁面描述（description）的證據等級",
-    "x": 2
    },
    {
     "t": "Insulin Lispro",
@@ -3003,6 +2992,17 @@
     "x": 0
    },
    {
+    "t": "Hydroxyprogesterone Caproate",
+    "u": "/drugs/hydroxyprogesterone-caproate/",
+    "l": "L5",
+    "i": "endometriosis of uterus",
+    "lt": 23,
+    "lv": 0,
+    "r": 4,
+    "rs": "頁面描述（description）的證據等級",
+    "x": 2
+   },
+   {
     "t": "Interferon Beta-1B",
     "u": "/drugs/interferon-beta-1b/",
     "l": "L5",
@@ -3092,6 +3092,10 @@
    {
     "t": "Guaiacol",
     "u": "/drugs/guaiacol/"
+   },
+   {
+    "t": "Hydroxyprogesterone Caproate",
+    "u": "/drugs/hydroxyprogesterone-caproate/"
    },
    {
     "t": "Interferon Beta-1B",
