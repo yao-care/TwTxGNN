@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Amcinonide 相關新聞
@@ -222,13 +222,23 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [眼皮紅以為濕疹？皮膚醫警告「變紫紅色是癌變警訊」：高達25%罹癌 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GWlU4c1ZYcjFURkpEck15dTVmZWhaWE9TOEltSjVjM0c3WFM0R3lSdkhaUlNOWS12SUE3SXc1b2hpZWVleDNYQTN3Tm9UdkJtcmc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GWlU4c1ZYcjFURkpEck15dTVmZWhaWE9TOEltSjVjM0c3WFM0R3lSdkhaUlNOWS12SUE3SXc1b2hpZWVleDNYQTN3Tm9UdkJtcmc?oc=5)
+
+---
+
 ### [濕疹總是復發？研究發現皮膚內藏「祕密基地」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">濕疹</span>
 
 <span class="news-basis">對應：「濕疹」→ 原適應症</span>
 
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
+來源: [大紀元新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFAzbmMtSHBVTy1NWFRtbVhYLUwwbWVIRDZoaFNrQ3VIWkNIWDBiMmFFQ0k3ZWNUeGJaV0tTLVBhSUQ4THhYX0xWNlhTUmVSUDM5SzRxN2t5eG5GMlRIUW9ldF9LYlRvaFMtVHNTOVN0WXM?oc=5)
-
----
-
-### [12/1起健保擴大7疾病用藥給付！僵直性脊椎炎放寬門檻、乾癬取消半年換藥限制 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMF8yZnFoZkVrZDVFRElqbHRBbXRzWmRqNUgycnZfNE10Smh4dE9VWlVVVjNQb3Atd3UwYlc3UllZbEhoX0ZDTnFvZHBuLW1OWHAw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">僵直性脊椎炎</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMF8yZnFoZkVrZDVFRElqbHRBbXRzWmRqNUgycnZfNE10Smh4dE9VWlVVVjNQb3Atd3UwYlc3UllZbEhoX0ZDTnFvZHBuLW1OWHAw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisone 的相關健康新聞報導。原適應症：濕疹或皮膚炎; 急慢性濕疹、皮膚炎、嬰兒苔癬、蕁麻疹、中毒疹、凍傷、乾癬; 濕疹、感染性皮膚炎、過敏...。預測適應症 9 個。"
 permalink: /news/prednisone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Prednisone 相關新聞
@@ -164,13 +164,23 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [眼皮紅以為濕疹？皮膚醫警告「變紫紅色是癌變警訊」：高達25%罹癌 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GWlU4c1ZYcjFURkpEck15dTVmZWhaWE9TOEltSjVjM0c3WFM0R3lSdkhaUlNOWS12SUE3SXc1b2hpZWVleDNYQTN3Tm9UdkJtcmc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GWlU4c1ZYcjFURkpEck15dTVmZWhaWE9TOEltSjVjM0c3WFM0R3lSdkhaUlNOWS12SUE3SXc1b2hpZWVleDNYQTN3Tm9UdkJtcmc?oc=5)
+
+---
+
 ### [濕疹總是復發？研究發現皮膚內藏「祕密基地」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">濕疹</span>
 
 <span class="news-basis">對應：「濕疹」→ 原適應症</span>
 
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
+來源: [大紀元新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「類風濕關節炎」→ 原適應症</span>
 
 來源: [香港電台](https://news.google.com/rss/articles/CBMiekFVX3lxTE13NXBZZWEyTkZnaGIwMWttZlJCSkFjekhGWkt3bFRZdWJOckw3cU5GaFlwWTBtTTJ3M214VE1IbjZQS3VxSmZkc0c4U1JfUnVhVVJlZkFRNkZPZWVTUERBaFlCRFp0Q1dHS01UMFhoYUtQeFNtM2phRDVn?oc=5)
-
----
-
-### [風濕病患免疫系統紊亂 生蛇風險高宜早接種疫苗](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQWFRKY2RhNWJHVXcwTDVTTGloMml2YVQ4UnhDdlhiWkNSRFQ0OHRBN3d6WENwREZMcmhwd2ViV1FlcDl0a0VEX2ZudVRBVnRVR1FNX2doRUlQUTNFNGZ1eVJFb0JyZW1MNENYVHB2UEI1WEpwT0l1RU1vamtIMm9Xejc5VnFFeUNpZ0ZSY21SQk84cWN4aklIcGFiaGFGM2haNVU3X3FTMV9LRHJQWEMzVk5SRnVfNEMzdzMtckJlX24wYnRkLVhpYzQ3SDRkVkZsUUJ4R1hYZ3hsOTFsbHNaMW9mcm1hY0dURUVWbnRqMGZhTDZWRnFWNnhDQTZCTm96WlFaeHE4M0VweV9rVTU4b0Ywa0dNc08xV3JQRWhzbEN1R293ZE5hN2h2VFUtdHdZMDYyMzNHZTdTeGRVYUc2MFRES1pZbUkwZG01dHMwSlJraXN2X3lhbW9R?oc=5)
-
-2026-12-02 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQWFRKY2RhNWJHVXcwTDVTTGloMml2YVQ4UnhDdlhiWkNSRFQ0OHRBN3d6WENwREZMcmhwd2ViV1FlcDl0a0VEX2ZudVRBVnRVR1FNX2doRUlQUTNFNGZ1eVJFb0JyZW1MNENYVHB2UEI1WEpwT0l1RU1vamtIMm9Xejc5VnFFeUNpZ0ZSY21SQk84cWN4aklIcGFiaGFGM2haNVU3X3FTMV9LRHJQWEMzVk5SRnVfNEMzdzMtckJlX24wYnRkLVhpYzQ3SDRkVkZsUUJ4R1hYZ3hsOTFsbHNaMW9mcm1hY0dURUVWbnRqMGZhTDZWRnFWNnhDQTZCTm96WlFaeHE4M0VweV9rVTU4b0Ywa0dNc08xV3JQRWhzbEN1R293ZE5hN2h2VFUtdHdZMDYyMzNHZTdTeGRVYUc2MFRES1pZbUkwZG01dHMwSlJraXN2X3lhbW9R?oc=5)
 
 ---
 

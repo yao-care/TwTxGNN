@@ -45,6 +45,16 @@ last_modified_at: 2026-12-15
 
 ## 相關新聞（50 則）
 
+### [食品化學污染物增心血管風險大型研究揭日常飲食隱形危害- LIFE 生活網- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
+
+---
+
 ### [每天喝茶有益心血管？48.6萬人研究揭關聯 「這1喝法」風險反高16%](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNREc5aTlpbDRhR1M1X1VDSWE4SkFoSjRGYnFMWFpMNXFYVVR4ZEJRNUZfd2ZjTnRUSWppTFdQaF93TlhDMmdNMERJVFpleXB3d3ByMWRlRQ?oc=5)
 
 2026-12-14 <span class="news-indication-tag">心血管</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2bVlicy1yRG1haEMwMUdpNEtBaENpYVU2NzVXWXN1MFFHa1pWNTFuM1BzamFxS2d3Y1ZnOXlXWF90LVZOaUN0QXRXUWdjX2tv?oc=5)
-
----
-
-### [【心血管疾病】醫卓所推臨牀指引：慢性冠心病先用藥改生活習慣 忌直接「通波仔」](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">冠心病</span>
-
-<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [明報健康網](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
 
 ---
 

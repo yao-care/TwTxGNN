@@ -3,9 +3,9 @@ layout: default
 title: "呼吸衰竭 (respiratory failure) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "呼吸衰竭 (respiratory failure) 的相關健康新聞報導。13 則新聞、1 個相關藥物。"
+description: "呼吸衰竭 (respiratory failure) 的相關健康新聞報導。14 則新聞、1 個相關藥物。"
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # 呼吸衰竭 (respiratory failure) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="呼吸衰竭 (respiratory failure) 有什麼相關新聞？">
-<strong>呼吸衰竭 (respiratory failure)</strong> 目前有 <strong>13 則</strong>相關新聞報導，1 個相關藥物。
+<strong>呼吸衰竭 (respiratory failure)</strong> 目前有 <strong>14 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
+
+### [流感疫情緩降仍增16死 40多歲男肺炎住院 敗血性休克、呼吸衰竭亡](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
+
+2026-12-15
+
+來源: [udn](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
+
+---
 
 ### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cytarabine 的相關健康新聞報導。原適應症：急性顆粒白血病及其他急性白血病（衛署藥輸字第001879號）；抗腫瘤劑（衛署藥輸字第025603號、...。預測適應症 9 個。"
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Cytarabine 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-14
 </div>
 
 ## 相關新聞（50 則）
+
+### [血癌移植併發症風險砍半 美臨床試驗糞便微生物膠囊見效 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPNHZuRFZ3T2EyRUU1NmRwMzc4QkRLWlR5OE5nTjNZbnl1ckVteENKX2NaTVZPM3BNdExsZmRvNkhVa1p6c3JrdXdDTEJILTNIazdzOFg2V19pZy1tbjJTdkR5RzAtTGZHeDhaRjJESkNoTzMwTGJrQWJSYU9PcEtjdmNnYWhiMnNvbzFzR1NXU0lpUC1rSGN2eU92WGRkWE1XcHVucDNBXzJaWnZsaDVKSEFhQW9tTXlpbnN5XzViTUYxaE5hZHV2SHVmakFEaWNEYnR5cmRfN1pOYWZ6QXdvMVVUbUZ1aGVYMU03MGZ1di1rNnYtVlFqOEtCSkoxM1dOeE1xbkZkYmR1M2pOblM4d2RKbE9lckJJVElTLUJnc2czdHZONW9CWEdFWUFoTXJJZDI5RGlqNllvQ2VpU080bFpjcUxoZDdMUFNtQ0tCZ1E5QUlSV1Y5czlxMzZrcTZoeHowMUV5eEhDcWtaeGxOX3dpSVg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPNHZuRFZ3T2EyRUU1NmRwMzc4QkRLWlR5OE5nTjNZbnl1ckVteENKX2NaTVZPM3BNdExsZmRvNkhVa1p6c3JrdXdDTEJILTNIazdzOFg2V19pZy1tbjJTdkR5RzAtTGZHeDhaRjJESkNoTzMwTGJrQWJSYU9PcEtjdmNnYWhiMnNvbzFzR1NXU0lpUC1rSGN2eU92WGRkWE1XcHVucDNBXzJaWnZsaDVKSEFhQW9tTXlpbnN5XzViTUYxaE5hZHV2SHVmakFEaWNEYnR5cmRfN1pOYWZ6QXdvMVVUbUZ1aGVYMU03MGZ1di1rNnYtVlFqOEtCSkoxM1dOeE1xbkZkYmR1M2pOblM4d2RKbE9lckJJVElTLUJnc2czdHZONW9CWEdFWUFoTXJJZDI5RGlqNllvQ2VpU080bFpjcUxoZDdMUFNtQ0tCZ1E5QUlSV1Y5czlxMzZrcTZoeHowMUV5eEhDcWtaeGxOX3dpSVg?oc=5)
+
+---
 
 ### [血癌移植併發症風險砍半 美臨床試驗糞便微生物膠囊見效 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPOW1fck5oRmpqVElmTlpnSmkzSDhaV0Z3SThnaEVoRjU0Z3QxdHRhWXpBWVhnUUpCb0JrZnZ0TWF1VVdGbjBvcmNWV0JyME1EOGR3YnNrRmxncllMcnZmakRoNDY3SWItNHc1RlVkbEgyMlFyd3NFZlZRNG1ZN3R6TTlpS3Y0cmhGbDlmaVRQM1E3d3owOS10TUpCTE8zek9QTlgtbl9LUjBMcmVLdmpUUVB0c25Bc3dpVDBGMWNkbEdhWEdZM0VCaGZVaEx6UUpxX2N0RU5hbnUxbmtEN3NoT0ZOc0syWk1DNkk0U0tQNVhRR1RRUkt3b1NZTHJGZTQydm9wTkFhYlBGY1RzcmNyRTdoQi1ReWg4Z190VEptZnZyLTdpUHVBR3R2U0YzM0VGdnVNMXFjX3I?oc=5)
 
@@ -541,16 +551,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zcEdYU1NsTDYtUllzb1ctblJNUTd2SVFJX0hPcEFEd1V1VDcwZEp3cUhwcGR5VUpuQmZiamtzLVRBQURpUjIwaTllbHlSNHdHSHRpc3pBc0pwdkVVNUl3TEhyOEc?oc=5)
-
----
-
-### [討論牆| 8旬嬤白血球飆八萬好驚慌！醫揪慢性淋巴性白血病「這基因」惹禍，精準標靶助穩定病情 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NdWszWkYzT2VkN1lYUExRLUpaRWF0OFRtSk5MdlJJaWhQQzhkODhidFNjbFEzb1hGaWI2bWtqaWtVMm5JYkd3Mnh4UjJfQTNISm5aYXhDRF9meTl6MHVmU1pCRUc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NdWszWkYzT2VkN1lYUExRLUpaRWF0OFRtSk5MdlJJaWhQQzhkODhidFNjbFEzb1hGaWI2bWtqaWtVMm5JYkd3Mnh4UjJfQTNISm5aYXhDRF9meTl6MHVmU1pCRUc?oc=5)
 
 ---
 

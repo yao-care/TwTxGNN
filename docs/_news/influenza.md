@@ -40,6 +40,22 @@ last_modified_at: 2026-12-15
 
 ## 相關新聞（50 則）
 
+### [2027年1月5日起擴大加強型流感疫苗公費對象至全國 65 歲以上尚未接種本季流感疫苗之長者](https://www.mohw.gov.tw/cp-16-88772-1.html)
+
+2026-12-15
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88772-1.html)
+
+---
+
+### [流感疫情緩降仍增16死 40多歲男肺炎住院 敗血性休克、呼吸衰竭亡](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
+
+2026-12-15
+
+來源: [udn](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
+
+---
+
 ### [加州流感提早 已奪393命、逾1.5萬人住院](https://news.google.com/rss/articles/CBMifkFVX3lxTE43UnpGX2NOR1pvSVIwaG9XbFBYMGNsZm1IMEpydnEyOV83VWhfN3VyanBZLWIwN09vOWRkeG9sRk03UmlEMG1DWWg0YVNzcDBiZm93ZTV4VmstRjBQbVRWU25XSXZEU1hha3FlaklXSXBvYXNQQXRyRXYyWk5UZ9IBZ0FVX3lxTE9RZmFtOWVPb0tTNHFFLWg3QmtxdGNpcWZuZlVSVG5yRDBSQ0NCRHhZVmJqNXFFbUViQXhRUFltaVo4eS1XWk1FdF9DREZncThhQTYxZU94RDZCLUY3cTQ4dXU1WEUxLUU?oc=5)
 
 2026-12-13
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-15
 2026-12-06
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5)
-
----
-
-### [美國疫苗接種率停滯，Griffin：心臟病發後打流感疫苗可降47%一年內死亡風險 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
-
-2026-12-05
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
-
----
-
-### [流感疫情持續蔓延 30州逾640萬人患病](https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2dwX0VUSDRwUFFLeTNmX2J3VGFxY3NVR2xSTTVndDdLeWVpckNsbUJkUGdPamFKM1lBLXc5UDIxVTBCOVFqQW84YWI5cTUzeDNBWFlra0p0aTQtM3hNVmlEVE5WdmFrWGxDNEllNEdWZk9SZzNHNFpxODdqbGRadlVEeXRfa1hoZUxURV9Pbw?oc=5)
-
-2026-12-05
-
-來源: [on.cc東網](https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2dwX0VUSDRwUFFLeTNmX2J3VGFxY3NVR2xSTTVndDdLeWVpckNsbUJkUGdPamFKM1lBLXc5UDIxVTBCOVFqQW84YWI5cTUzeDNBWFlra0p0aTQtM3hNVmlEVE5WdmFrWGxDNEllNEdWZk9SZzNHNFpxODdqbGRadlVEeXRfa1hoZUxURV9Pbw?oc=5)
 
 ---
 

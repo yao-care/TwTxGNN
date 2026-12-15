@@ -41,6 +41,26 @@ last_modified_at: 2026-12-15
 
 ## 相關新聞（50 則）
 
+### [不抽菸也中！癌症死因之首「肺癌年增2萬人」醫：2年還遇抗藥性](https://news.google.com/rss/articles/CBMi-wJBVV95cUxPNkFaanVzSmlqdTlsUm5RN19YcEQ1ZzA3d1hrN2FKUzhiNnN4NTFRbEItZmtfT09fbmY3QTRzZTJEeU43UjJfUXBVOWMtNkRzMWtoUl81U2k2bEZ6X3lyQzlvRXo5OW9KSmo4eDlFd2pvcm5iZVRwT3YtSDhiLXlqcFVKYzdfVzFKLUNvbUFVWTlJTVg2d0k0ZWhZU3NwVjI3YzAtdTlGRjZoeXVKbXJHalp5UkhXM1E1ZFgwdVhPSHNmXzN3SDE3MWNyaXBVdHJRSy1NeVpqMXhYWjBkYklLZmxsbzVwQkkxb0FmTFluMEc5cDYxN3kydE85THdWRGx1NlkzZzdwQXBwUTVkVC1wRGhLUTJTNDl3TXZXM29pTDd3b0FBRGNqM0laTHBuVUQzTXBWTndmY255LVgtS0N3RGo4YUZxWTkxcjlVTldmLTF0TmctVEFQY3B6NHJ4XzdFcHdGZU9nbU4tTVM1QXVvY0szdUdvVVhfeV8w?oc=5)
+
+2026-12-15 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi-wJBVV95cUxPNkFaanVzSmlqdTlsUm5RN19YcEQ1ZzA3d1hrN2FKUzhiNnN4NTFRbEItZmtfT09fbmY3QTRzZTJEeU43UjJfUXBVOWMtNkRzMWtoUl81U2k2bEZ6X3lyQzlvRXo5OW9KSmo4eDlFd2pvcm5iZVRwT3YtSDhiLXlqcFVKYzdfVzFKLUNvbUFVWTlJTVg2d0k0ZWhZU3NwVjI3YzAtdTlGRjZoeXVKbXJHalp5UkhXM1E1ZFgwdVhPSHNmXzN3SDE3MWNyaXBVdHJRSy1NeVpqMXhYWjBkYklLZmxsbzVwQkkxb0FmTFluMEc5cDYxN3kydE85THdWRGx1NlkzZzdwQXBwUTVkVC1wRGhLUTJTNDl3TXZXM29pTDd3b0FBRGNqM0laTHBuVUQzTXBWTndmY255LVgtS0N3RGo4YUZxWTkxcjlVTldmLTF0TmctVEFQY3B6NHJ4XzdFcHdGZU9nbU4tTVM1QXVvY0szdUdvVVhfeV8w?oc=5)
+
+---
+
+### [大多數癌症非遺傳 醫學專家解析基因檢測評估防癌關鍵 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxOck5BNF9BRmxMVmNLUWs3LUg1Wlhacmx0WVBVSWRoNVhVc3NVdDhYaEtSLTMyclhrb0VNODdQaUNPLTFOLTRDb2g2SmJfdTRhLXhIVXNHZ0YyLWV3TnJTM1RhN2VWRzF2VDR2ODJzY1BzeHpFSGJQbXdZbUtoX3JKZ2RvUzVPR0U1ZGd4RnQySl9zNERZVmhBdHVGbTdFRldyNGRuX2k2X2tFYWJoU0wtb1Z0eUl6QWN4RW9MOUl3VS04OTcyeF9BTDUxNVlQcjJyZ2VocEloREZIVzRLdHV4Y0dVSDg5a29heGljWEFsUzUtLWEzckZpWTg3ZDQ2YVRrd2JqSjhIeEduZUdZWnloRzIzQnJmTU43MmxjeHBDQm43bWZZbDIyZjZQQUlFMmN2RUpN?oc=5)
+
+2026-12-15 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxOck5BNF9BRmxMVmNLUWs3LUg1Wlhacmx0WVBVSWRoNVhVc3NVdDhYaEtSLTMyclhrb0VNODdQaUNPLTFOLTRDb2g2SmJfdTRhLXhIVXNHZ0YyLWV3TnJTM1RhN2VWRzF2VDR2ODJzY1BzeHpFSGJQbXdZbUtoX3JKZ2RvUzVPR0U1ZGd4RnQySl9zNERZVmhBdHVGbTdFRldyNGRuX2k2X2tFYWJoU0wtb1Z0eUl6QWN4RW9MOUl3VS04OTcyeF9BTDUxNVlQcjJyZ2VocEloREZIVzRLdHV4Y0dVSDg5a29heGljWEFsUzUtLWEzckZpWTg3ZDQ2YVRrd2JqSjhIeEduZUdZWnloRzIzQnJmTU43MmxjeHBDQm43bWZZbDIyZjZQQUlFMmN2RUpN?oc=5)
+
+---
+
 ### [10.5億美元重磅合作！羅氏旗下中外製藥攜手Frontier，引進CovalentAI平台，搶進精準腫瘤學](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWpWZmxsN2NEMjZPWGx0MW9xMHpld0I2WDh2cGUzLV84RW5xaDZMMldNNVBqX3g2Z3Bxd1VTVmJrNmVMU0ZMc0V5Q2I5WF93RlUtQ2ZoQTFGMmx0eDZhcVVsTzVzM0hvN2Ftb0pTR1B1X05aZnJQbUtUSjV3bE1nT1ZhZVV3NTEzRDZfQzhyZFdVNU5pSWw0OVIycHV1N1JSdVRVeGd4UHREalRX?oc=5)
 
 2026-12-15 <span class="news-indication-tag">腫瘤</span>
@@ -148,6 +168,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
+
+---
+
+### [血癌移植併發症風險砍半 美臨床試驗糞便微生物膠囊見效 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPNHZuRFZ3T2EyRUU1NmRwMzc4QkRLWlR5OE5nTjNZbnl1ckVteENKX2NaTVZPM3BNdExsZmRvNkhVa1p6c3JrdXdDTEJILTNIazdzOFg2V19pZy1tbjJTdkR5RzAtTGZHeDhaRjJESkNoTzMwTGJrQWJSYU9PcEtjdmNnYWhiMnNvbzFzR1NXU0lpUC1rSGN2eU92WGRkWE1XcHVucDNBXzJaWnZsaDVKSEFhQW9tTXlpbnN5XzViTUYxaE5hZHV2SHVmakFEaWNEYnR5cmRfN1pOYWZ6QXdvMVVUbUZ1aGVYMU03MGZ1di1rNnYtVlFqOEtCSkoxM1dOeE1xbkZkYmR1M2pOblM4d2RKbE9lckJJVElTLUJnc2czdHZONW9CWEdFWUFoTXJJZDI5RGlqNllvQ2VpU080bFpjcUxoZDdMUFNtQ0tCZ1E5QUlSV1Y5czlxMzZrcTZoeHowMUV5eEhDcWtaeGxOX3dpSVg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「myeloid leukemia」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPNHZuRFZ3T2EyRUU1NmRwMzc4QkRLWlR5OE5nTjNZbnl1ckVteENKX2NaTVZPM3BNdExsZmRvNkhVa1p6c3JrdXdDTEJILTNIazdzOFg2V19pZy1tbjJTdkR5RzAtTGZHeDhaRjJESkNoTzMwTGJrQWJSYU9PcEtjdmNnYWhiMnNvbzFzR1NXU0lpUC1rSGN2eU92WGRkWE1XcHVucDNBXzJaWnZsaDVKSEFhQW9tTXlpbnN5XzViTUYxaE5hZHV2SHVmakFEaWNEYnR5cmRfN1pOYWZ6QXdvMVVUbUZ1aGVYMU03MGZ1di1rNnYtVlFqOEtCSkoxM1dOeE1xbkZkYmR1M2pOblM4d2RKbE9lckJJVElTLUJnc2czdHZONW9CWEdFWUFoTXJJZDI5RGlqNllvQ2VpU080bFpjcUxoZDdMUFNtQ0tCZ1E5QUlSV1Y5czlxMzZrcTZoeHowMUV5eEhDcWtaeGxOX3dpSVg?oc=5)
 
 ---
 
@@ -461,6 +491,16 @@ last_modified_at: 2026-12-15
 
 ---
 
+### [癌症細胞帶獨特電訊號 美學界探索腫瘤檢測與電場治療新途徑](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNR3JnZGVCQUhGLWZvYkV2eWh4R0t6RWVqaTNiV2NFeno4WjJUemgzd1VpYm1VQjRtaWpaZ2tGLUZkSWNMeWgyM2pEMXZ5NEhkVkQtLUFweUhhYWpzSGlzdzVOQUxYbVFUOXhodU44Q0N2djlGaWJGNE5FcU5CUmlGRnp2eUcwc3dFMGVEU3AxeVY1UFlYeURMREpudkdrVjBxdHRleDR0a3hWWTBNMm8yaFNOWXA5N093R1UxRjRTb3d2aUNhbUk0NWNiMm9CZlZVcWphWmh0UDhibk9TN2JtcnQ3dUxlTFJBUkVwZVBIeExzVFZjNm03SDZNM2FpUDNJRS1rTDdPRzE0TWp5S1ZQOFdfNHVUTkhNNGVxRk84U24zZzRWbzhFNlZ1YURSVllMUU82S1RMakozLXJnOEFGcjllVQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）；「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNR3JnZGVCQUhGLWZvYkV2eWh4R0t6RWVqaTNiV2NFeno4WjJUemgzd1VpYm1VQjRtaWpaZ2tGLUZkSWNMeWgyM2pEMXZ5NEhkVkQtLUFweUhhYWpzSGlzdzVOQUxYbVFUOXhodU44Q0N2djlGaWJGNE5FcU5CUmlGRnp2eUcwc3dFMGVEU3AxeVY1UFlYeURMREpudkdrVjBxdHRleDR0a3hWWTBNMm8yaFNOWXA5N093R1UxRjRTb3d2aUNhbUk0NWNiMm9CZlZVcWphWmh0UDhibk9TN2JtcnQ3dUxlTFJBUkVwZVBIeExzVFZjNm03SDZNM2FpUDNJRS1rTDdPRzE0TWp5S1ZQOFdfNHVUTkhNNGVxRk84U24zZzRWbzhFNlZ1YURSVllMUU82S1RMakozLXJnOEFGcjllVQ?oc=5)
+
+---
+
 ### [癌症新藥專款加速新藥納入健保給付 完善癌症用藥照護](https://www.mohw.gov.tw/cp-16-88728-1.html)
 
 2026-12-10 <span class="news-indication-tag">癌症</span>
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「血癌」→ 預測適應症「myeloid leukemia」（L3）</span>
 
 來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wZVRsclUtVS1SdjNaYzFNUVd3OXZYVjUyYkdPSmpGZF90ZXhHemx1TlZwSXRuRHJ6WjVRbFU2eTdLUjg4anBwVXRqVEFOX1VSb2FJ?oc=5)
-
----
-
-### [癌症指數全部正常就沒事？醫曝：早期癌照樣正常，改做這5項才準 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xbERhSE9VZExUY1B0ZGE1QlVsbDhfSlo5Vnl4aFloX25uaW1OWGJ6SXhDYzNmRHRWTU9jLWx3US1wbHNiRE5xR2ZfTmhzakh4WHc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xbERhSE9VZExUY1B0ZGE1QlVsbDhfSlo5Vnl4aFloX25uaW1OWGJ6SXhDYzNmRHRWTU9jLWx3US1wbHNiRE5xR2ZfTmhzakh4WHc?oc=5)
-
----
-
-### [潔哥曝父開刀化療後「恐再藏腫瘤」　PO文求工作：我真的好無力](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMZEFDT050MDloMk1pQ3RqajNBcXl3aTRRR0hYdDZOYTd5WFVvbl9UYUJ0TVl6NHlEZ044ZlJKRkctRGVSSS1tU1JVTTVKUdIBTEFVX3lxTE5ZaFV2cW03Xy1qR0FaRVdvSUJBcXN5VzJjMUNtMUJWTUNHcFo5MVZ5dGN1SEFVTWkxTlhrVHIyU19Ha3hTUlRpeVhaMXI?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
-
-來源: [ETtoday星光雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMZEFDT050MDloMk1pQ3RqajNBcXl3aTRRR0hYdDZOYTd5WFVvbl9UYUJ0TVl6NHlEZ044ZlJKRkctRGVSSS1tU1JVTTVKUdIBTEFVX3lxTE5ZaFV2cW03Xy1qR0FaRVdvSUJBcXN5VzJjMUNtMUJWTUNHcFo5MVZ5dGN1SEFVTWkxTlhrVHIyU19Ha3hTUlRpeVhaMXI?oc=5)
-
----
-
-### [港大研發 | 通過工程化成纖維細胞囊泡，實現腫瘤多模態靶向](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
-
-來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MeURIOUhhMVRuWUhWV1Y4eHEweWoyR0RsQnl2c0FlMFh4elJiNVN5Szh5TkRzbG9uRng2SUZLYUlmaE10NFBUZ1NRVTJzTmM?oc=5)
-
----
-
-### [傑富瑞上調阿爾克斯腫瘤學控股目標價至5美元，看好ADC試驗數據 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE5NcEdKdkE4RGJheU1xc1Q0ZlhuRnpXNFJIZnVZdl92LVRHVkNZRE1sYTVLWlpCdENRc0pjSTVoQWl2bXIyWDUzSzJLLS0zeE1TOWM1UW5rZ0JnSnRiTU5ON281OWhOS0NQMm9UQXV1S1pVZkhx?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTE5NcEdKdkE4RGJheU1xc1Q0ZlhuRnpXNFJIZnVZdl92LVRHVkNZRE1sYTVLWlpCdENRc0pjSTVoQWl2bXIyWDUzSzJLLS0zeE1TOWM1UW5rZ0JnSnRiTU5ON281OWhOS0NQMm9UQXV1S1pVZkhx?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "漸凍人症 (amyotrophic lateral sclerosis) 相關新聞"
+title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍人症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。17 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。18 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
-# 漸凍人症 (amyotrophic lateral sclerosis) 相關新聞
+# 漸凍症 (amyotrophic lateral sclerosis) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="漸凍人症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍人症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>17 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>18 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「漸凍人症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「漸凍症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
+
+### [AI重建漸凍症病友聲音 慈善團體募款助溝通](https://news.google.com/rss/articles/CBMiUEFVX3lxTE02ODNCUlFManhZV1BNeEM3dXNCXzJ6cVExZzBpUlAyeU13WG1hWmZMbnAxOE5pZEVERXZjeU1seFFiYTR6MkotU2FtZ2pPOVAy?oc=5)
+
+2026-12-14
+
+來源: [https://bravo-idea.com.tw/](https://news.google.com/rss/articles/CBMiUEFVX3lxTE02ODNCUlFManhZV1BNeEM3dXNCXzJ6cVExZzBpUlAyeU13WG1hWmZMbnAxOE5pZEVERXZjeU1seFFiYTR6MkotU2FtZ2pPOVAy?oc=5)
+
+---
 
 ### [鍾麗淇近況丨9月傳患漸凍人症入ICU 梁靖琪每周探望鍾麗淇揭近況：一直給予陪伴與支持](https://news.google.com/rss/articles/CBMinwRBVV95cUxObzlvNTJNSTA0VFJ4eFo5cFRveEs5SDR5a3VGNlpsMFF3SEdjMXVYUWdfTlZiQ1lmUjBwUmNQWE10UzN2VGxfWGl4WFRkMkJqUUs1QXMtaHNsZ18wNnRvdFpENkhrMGwyMEQ4QUNXclp2dGM4MzZBQnJFeUk0dklianRFczgyTlExSTI2NmFmMkN1TENIMU9MbjdWa3Y3V253V29CLW9NY1U1TW5XMi11dXcyeE1vNXVwdkozV29odGV4U1lYd09rbl81MUZKSUFyaTZQSHh3T0JLdHFOT2JBVVdSS1V3N0lDLU4tRVZCTkVQTmZwR25EcUxfS2xvTHI5UExickRPOTIxcGFoZ3JyVzRCTGRpZEpQSVg3WEpYaGZXZWpVMU5XcFpTTGMyVWI5X0R4Z0JWR1hjTENwVko5akY4TF9sa0ZTZi1QbmdvNjJOeXMtdXNTbXlwRVVkaF90RkRXOWFoeUFycW5oanhlaVlTUk1maFlmM29ETV90R3dzUWpZcDZmU3VyQk9sLWxTaWlTQ0UwU1dGUmRZUHg0Z2dPYk5nQU8xdnRUc25mVjhlYXRCSWxmajhVWVcxWUl2SEJQVGszOTctRlBfVHkzYU51bVphR1RqVUNXdXd3RW0xTk8tNFN5YWJWckx3TzJaQTROd3hLajhJQ0hCNnlUMEVsNExuNFBJenQ4YXBmc2RXWExtY285VFpLQWVFOGs?oc=5)
 

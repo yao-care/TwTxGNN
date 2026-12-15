@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Irbesartan 有什麼相關新聞？">
-<strong>Irbesartan</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Irbesartan</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/irbesartan/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（23 則）
+
+### [食品化學污染物增心血管風險大型研究揭日常飲食隱形危害- LIFE 生活網- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
+
+---
+
+### [日本推估高血壓患者達4,300萬人 專家破解多重降壓藥迷思 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxQYmgwcXBxbGJHU3FrTWpKTjNfM1h4QV9Bd2dTUGFhX0dqMkdMYl8tWDZCbVpTejlIcWFLc3gwMks0MDAzbm1xYTU5S1RNeXNZaDI3cXFod0oyRDhkRmN3d3JNeWNFVE9PR1NOTG9YVGtMN2pfd3JHNFRVZjlWYjV6RWhTdHBYOTVIN0h0RENYVHI4NkF3U1lrNHRoVWdTS2JXdVFTMnc1Qm42VjkySzdMNWRyN24xTGdjQVlfX2FNdGlucTJ2T1E1Y0hkN2pJR2sxWGVQVG1aSWlSUXRrOE9iTnFiMy1CZG5wTlMwNmVMcmEyM21KaHpJejNYc19mMmUzRnVCbTdESWpRUHJEZ0cxbU9icTVDWXRPcGlDang2dlEtYUxQakF5WkVaOVpkdElhYTE1cGtlQ2h3QlY1Vzl2Vy05aVM5SWx0cUVTaVBFNzRKclNtRE4yU0hLbVFLX2N6amc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxQYmgwcXBxbGJHU3FrTWpKTjNfM1h4QV9Bd2dTUGFhX0dqMkdMYl8tWDZCbVpTejlIcWFLc3gwMks0MDAzbm1xYTU5S1RNeXNZaDI3cXFod0oyRDhkRmN3d3JNeWNFVE9PR1NOTG9YVGtMN2pfd3JHNFRVZjlWYjV6RWhTdHBYOTVIN0h0RENYVHI4NkF3U1lrNHRoVWdTS2JXdVFTMnc1Qm42VjkySzdMNWRyN24xTGdjQVlfX2FNdGlucTJ2T1E1Y0hkN2pJR2sxWGVQVG1aSWlSUXRrOE9iTnFiMy1CZG5wTlMwNmVMcmEyM21KaHpJejNYc19mMmUzRnVCbTdESWpRUHJEZ0cxbU9icTVDWXRPcGlDang2dlEtYUxQakF5WkVaOVpkdElhYTE1cGtlQ2h3QlY1Vzl2Vy05aVM5SWx0cUVTaVBFNzRKclNtRE4yU0hLbVFLX2N6amc?oc=5)
+
+---
 
 ### [研究：日食「這份量」豆製品 高血壓風險降近3成 獲封平民級護血管神器！附日常最佳食法](https://news.google.com/rss/articles/CBMitARBVV95cUxQTjAxQ3dsUFluVzUxSW9nR3BMNnlxUkY1eFZqcXJaWjFWVGhUNGZjUkx1Y29oQTJTVEUxVXRtdmdyMk9XREJTRDR0R1F5dTNURzF6RnNNYWtvYzZNUk94NDhNRXpHNmJiOE04dE9wSGx5T3MzaTFOLVI3RzhUdGNvUURiUWVOVVl2YWQ0Slg2eGJ3VGNOaTM5OF92RkpWeTFoeHVyQWRyNmRuN0VSRzJqWDV1MFNNckNtNlFaOWpIN0VkNW1JQlpBS0RBVWxrNnVNWG1ZbnRYYWRZc19WVVlKZXVTNDNXbTlUS3RuRjcyY1B2X3VyUE9ScWRLUFZKMXBXWm5zRGNwZHB3WHlCMnNrbnY3eWh6S3FMVlBsbWtsbmdFRUhjVWNITWtxZjhNQ21mdkdoemRDdWhsanoxcUtxWkJleVJXbzFIaUNuUjhNblpDb1lwcDNMUjduZkdNUjdxOWJPeXd2TTZpY1c0aThlQ193bG9fdFZzYktBQzhQS0tydlFGNEZkbGRHOUhzVWRBRzlLV19rRkY3X1Zib19qRmVZNmEydTc0dk1mYk9SU3JEQjRFN0d1ZHpFM1NEdWxrNm9JY2FtbURHR05zU2twNHowZ1Jib29CS1BPcGVYOUtpSWh1bUM3OFFwUkpuT2FMSFhMRUpBNUZYU0MzaWRSSHJnOE5NSkNVY1RxaE84Nnlld1FDZHNJWTZQUUUyeDJvaUhRTFRtZHlWOWdEQ2tXVWRkanTSAZIBQVVfeXFMUHNqNUpPRmh5LXJnWml5RjV2XzJGXy03SklyMVdaWDFlZVpHRVF5TFFPSGVMaGpSMDZKOTZ6bFJWc3ZTb1N3Skd3OU1BaG04eGJ3b0JqQk13aDRjbEdwNERiQ0Qtc2c5dDNucUFydVZZeWRMSzEzVzNyTHRHdWRnZkpwUktHdzhZbjlQcFZOSGpPdHc?oc=5)
 
@@ -245,16 +265,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tSmFPbEZEa1NvenU3OG5vTFF4dURzSGF4REZrVllWdHFsaW9xRVZ5V0ZuVXkzYTFhTXUwWjdwYzdBelRseFIxN01qRExtaUFMUGttOF9IcjZUQ2tydHpLNGlB0gFnQVVfeXFMUE5SSXoxOEFrUGM2dW82M1BwdWdMajBCSFBXWnkyM21tV3NfS1lKcFhORHhsTFNmTEtET2JkUzBWNUZmYnhUcHVvaE9uejZPM1FZMFpSOGRfVzZWMkVoZmR1dFBtblVEVQ?oc=5)
-
----
-
-### [高血壓吃藥仍控制不好？研究揭簡化用藥、居家量血壓的好處](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96MWpfVmNWRHdMU1lRTEFiZWlJVGFpcmc2RXV4RW5QanRkVHJ6dFEtNUU2a0stS2J0cVhTNTVCbGJIdGNXbld2VmJ4ZVV6eURHbzY5cEt0TEdOSkFS0gFiQVVfeXFMUGpUanhHQTFkU3gyU0NfR1ZjdUZybmFNa3l3M1VsTkt0cnR3NHpRRktMcWI3NktRdlc5X092SjRLQ2poSXAxa2toY05kbXoyb1V5VmpqX1RZNTNXUnRXN05CS1E?oc=5)
-
-2026-11-15 <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96MWpfVmNWRHdMU1lRTEFiZWlJVGFpcmc2RXV4RW5QanRkVHJ6dFEtNUU2a0stS2J0cVhTNTVCbGJIdGNXbld2VmJ4ZVV6eURHbzY5cEt0TEdOSkFS0gFiQVVfeXFMUGpUanhHQTFkU3gyU0NfR1ZjdUZybmFNa3l3M1VsTkt0cnR3NHpRRktMcWI3NktRdlc5X092SjRLQ2poSXAxa2toY05kbXoyb1V5VmpqX1RZNTNXUnRXN05CS1E?oc=5)
 
 ---
 

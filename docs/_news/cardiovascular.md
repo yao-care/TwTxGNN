@@ -32,6 +32,14 @@ last_modified_at: 2026-12-15
 
 ## 相關新聞（50 則）
 
+### [食品化學污染物增心血管風險大型研究揭日常飲食隱形危害- LIFE 生活網- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
+
+2026-12-15
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
+
+---
+
 ### [每天喝茶有益心血管？48.6萬人研究揭關聯 「這1喝法」風險反高16%](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNREc5aTlpbDRhR1M1X1VDSWE4SkFoSjRGYnFMWFpMNXFYVVR4ZEJRNUZfd2ZjTnRUSWppTFdQaF93TlhDMmdNMERJVFpleXB3d3ByMWRlRQ?oc=5)
 
 2026-12-14
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-15
 2026-11-29
 
 來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMingFBVV95cUxQc2tYZU45VDU5ZXVQdFJPZ2Z1UXVOQnJRalZiWlQxeVQ2ZURSMVBvSGtGemZZTHFlaUJkdnJlVnVZZUpjdGlZRTBzc1J4emNJNTFWSG13Qnd5dWpjMDNNb1cyVldYU190ZnJjY0tfU3NoWVJSYjJjcUg3ZVVaMU5sbW1vQXc1NFZXTmwwekI4cEFFTXpBZTRmcGlYY0ZXdw?oc=5)
-
----
-
-### [選前之夜恐傷心血管！醫：三高控制不佳慎防心梗、中風](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
-
-2026-11-27
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFE5VlpBdEFFNkRKS0NQOWEwSUlEWVlvMDB6aWNWSHFyc3NJd29nemYtMGxGNlU3blc0eXVpUDZMbGd3N0NVbW9YN1FHaFoxR0dLQXdtOGt0ODVoSEEybnEtc1dVLWlfODQxZFRn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Scopolamine 的相關健康新聞報導。原適應症：胃、十二指腸潰瘍、胃炎、十二指腸炎、腸疝痛、膽管尿路痙攣。預測適應症 6 個。"
 permalink: /news/scopolamine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Scopolamine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Scopolamine 有什麼相關新聞？">
-<strong>Scopolamine</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Scopolamine</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/scopolamine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [突然嘔吐、水瀉，是諾羅還是腸胃炎？醫談 6 種腸胃炎病原症狀比較、照護](https://heho.com.tw/archives/390462)
+
+2026-12-15 <span class="news-indication-tag">胃炎</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「胃炎」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390462)
+
+---
 
 ### [腹痛、發燒別只當腸胃炎！ 醫提醒當心腸穿孔](https://news.google.com/rss/articles/CBMi2wJBVV95cUxNakhpaGNTSUl2bWFlbTBTUjBydm1KdXZ0S2pELThCckVMTTBLNzQwejBjOG9JQlZZT29tNlZsSGR1Tm5jMWYwNkNPdmRvRXdEY1JPZHJTVU5qb2NJVW5oZjJIRHY3UjNaWHl3akpaNndnRU5vM2c4REdXLXA5UHI3UVRrY2VXa3djUnZyVnR0X0F5Y1BMV0RRRWRJUW16MkUtMFB5eF9xLXlRLXJIc0pFTTJXVlV1aXpkTFNycWRLNTdWZjV1S0czd1ZKcXh2SFNuZjRHTVM3RU53UWtjRi1PRWpPQUNaUXJ3X1pKN2pJd012Tm16eVp4NzNWV0dKLXc4S1BFVWV5RDVvWTAyVGR6ZDBiMHlsMDZrVlVhdkxXQzc3U1JMWWUxcjZzYmVodlhUOUFNRlR1ZmFNQ3RhdldxY2NGNXkzOXVDWEduSk5CY3lKLW9tMUdmQk9hOA?oc=5)
 
