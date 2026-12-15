@@ -32,6 +32,14 @@ last_modified_at: 2026-12-15
 
 ## 相關新聞（50 則）
 
+### [薑黃素、花青素也上榜！11萬人研究：「天然色素」恐威脅心血管- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5)
+
+2026-12-15
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5)
+
+---
+
 ### [食品化學污染物增心血管風險大型研究揭日常飲食隱形危害- LIFE 生活網- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
 
 2026-12-15
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-15
 2026-11-29
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWSF9GZllkVVZnMzhlWEZDd2pub0dlNkJGdmJrV3Z3Wi1ISDNtcXpZVHJPZ1JVMmVyTVIzSXk5MXl6UlJwbzZQT3VSeU8?oc=5)
-
----
-
-### [壓力荷爾蒙長期過高恐增心血管風險，專家揭六大 NG 習慣與三招降皮質醇關鍵 - TechNews 科技新報](https://news.google.com/rss/articles/CBMingFBVV95cUxQc2tYZU45VDU5ZXVQdFJPZ2Z1UXVOQnJRalZiWlQxeVQ2ZURSMVBvSGtGemZZTHFlaUJkdnJlVnVZZUpjdGlZRTBzc1J4emNJNTFWSG13Qnd5dWpjMDNNb1cyVldYU190ZnJjY0tfU3NoWVJSYjJjcUg3ZVVaMU5sbW1vQXc1NFZXTmwwekI4cEFFTXpBZTRmcGlYY0ZXdw?oc=5)
-
-2026-11-29
-
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMingFBVV95cUxQc2tYZU45VDU5ZXVQdFJPZ2Z1UXVOQnJRalZiWlQxeVQ2ZURSMVBvSGtGemZZTHFlaUJkdnJlVnVZZUpjdGlZRTBzc1J4emNJNTFWSG13Qnd5dWpjMDNNb1cyVldYU190ZnJjY0tfU3NoWVJSYjJjcUg3ZVVaMU5sbW1vQXc1NFZXTmwwekI4cEFFTXpBZTRmcGlYY0ZXdw?oc=5)
 
 ---
 

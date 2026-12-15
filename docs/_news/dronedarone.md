@@ -204,6 +204,16 @@ last_modified_at: 2026-12-15
 
 ---
 
+### [中風後失智發生率降兩成 但罹患風險仍是一般人兩倍 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPaDNXdkpQQjdKYlVNVXlLMTlxenkyekc2aTF5QXdGcHlwczRPMERRS3JGRmxBM0g1cHYxVTFLRk5HMHkyRDhXR3NZWFRLOW8weHcyTms5ZEJYLVJFRFNON0NmMnFnUmtMcGpqWVNCdFdidWxzSTk1Z2swUVdrOHI2T0ZzLXRLaTBJT1dUbUZJeUd6T0dPajN5UU00eklnelZNRmpudnBweHdpcW1EcWR4OTBScWtiVFJrVEVoOUp2ZHd6VW9VYVp5TXljUGJadC1HSVBDZk1JV05BSHVwYUJHUTUyODVUa3lKcVNMUWE1MGJwSkFTaVAxMUZ6Z25GaFJJSFJ6Uzg3OXpNbzNyZFU3NzVYTHVxeEZJN1ZaZGlfZGdmN09JenM2Q1ZhU0ZGQQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPaDNXdkpQQjdKYlVNVXlLMTlxenkyekc2aTF5QXdGcHlwczRPMERRS3JGRmxBM0g1cHYxVTFLRk5HMHkyRDhXR3NZWFRLOW8weHcyTms5ZEJYLVJFRFNON0NmMnFnUmtMcGpqWVNCdFdidWxzSTk1Z2swUVdrOHI2T0ZzLXRLaTBJT1dUbUZJeUd6T0dPajN5UU00eklnelZNRmpudnBweHdpcW1EcWR4OTBScWtiVFJrVEVoOUp2ZHd6VW9VYVp5TXljUGJadC1HSVBDZk1JV05BSHVwYUJHUTUyODVUa3lKcVNMUWE1MGJwSkFTaVAxMUZ6Z25GaFJJSFJ6Uzg3OXpNbzNyZFU3NzVYTHVxeEZJN1ZaZGlfZGdmN09JenM2Q1ZhU0ZGQQ?oc=5)
+
+---
+
 ### [5旬男吃飯筷子掉地 竟是腦中風](https://news.google.com/rss/articles/CBMiggFBVV95cUxNck53NFFJeGIxVkRVaGU3S1VtLURuNlVkTlVfRy0xX2tmUFNFUlhEeWRRYXBwd2VlUXBqSzducGpVTEJ4ZHJ4TVZSX3JrbEtpV1hNVlgyOWQ0OEpMeW50bmlwNzVxcmxVeU9iRVBFRTdJX09fV3FETnR5Q1JaUFY4dmdR0gFiQVVfeXFMTWNPakZRUFRLR2JiX2NNdTQyMmsxTHkweTBYNGt4b1FfSmptbWVIYlp5WndXWDlZZjdJUFAtbHZHaTlYT2ZuNTd3TmFTbjE5dTZHalhPRkUtc1pOUHpJbjY3X0E?oc=5)
 
 2026-12-14 <span class="news-indication-tag">腦中風</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUpySkF1d1pGcjNLX2tUc1lPcmJMbTBQeGxrb05DMjdOOF9RZVdMdy1KcVVRdVlWR0h5MlN2Q0RfU1VyTmJvaTdZTm9VSXpBeEo0MURMbE1leV9ibVc0NjdZSGx4SVVZUG43aEhSd2hmMXM4c1pzcFlTZjFMTEF4NXhNSG5ub2JmdzMzU3ZvYw?oc=5)
-
----
-
-### [氣溫驟降「腦中風患者增」　醫示警歲末10地雷：睡不到5小時危險](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZREEtaVhlaW9zU3lTV2tuWGc1eVFaWER2MV9sLUNwdXQ5SHdjT3BqQl9URER4bUtDMlZyUmN6dzl2OHhDc2gyMkF0T1piOHU5OWfSAVJBVV95cUxQWURBLWlYZWlvc1N5U1drblhnNXlRWlhEdjFfbC1DcHV0OUh3Y09wakJfVEREeG1LQzJWclJjenc5djh4Q3NoMjJBdE9aYjh1OTln?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZREEtaVhlaW9zU3lTV2tuWGc1eVFaWER2MV9sLUNwdXQ5SHdjT3BqQl9URER4bUtDMlZyUmN6dzl2OHhDc2gyMkF0T1piOHU5OWfSAVJBVV95cUxQWURBLWlYZWlvc1N5U1drblhnNXlRWlhEdjFfbC1DcHV0OUh3Y09wakJfVEREeG1LQzJWclJjenc5djh4Q3NoMjJBdE9aYjh1OTln?oc=5)
 
 ---
 

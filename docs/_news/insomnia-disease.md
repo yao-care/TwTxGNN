@@ -3,9 +3,9 @@ layout: default
 title: "失眠 (insomnia (disease)) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia (disease)) 的相關健康新聞報導。24 則新聞、2 個相關藥物。"
+description: "失眠 (insomnia (disease)) 的相關健康新聞報導。34 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia (disease)) 有什麼相關新聞？">
-<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>24 則</strong>相關新聞報導，2 個相關藥物。
+<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>34 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,87 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（34 則）
+
+### [男子失眠求醫驚揭三期大腸癌！醫揭耳朵現「1種黑斑」早已成警號：附4種患癌異常面相 - UHK 港生活](https://news.google.com/rss/articles/CBMiggRBVV95cUxPdWhtNG9Uc1VpUU1lb25rX2RTanBKNFFYcnJnZG42Zk1DbURsU2RmbExwRUpIZ3dKT3I5YzZjTXJvRi1QcmhrMGNSbTFJS3hzVkd0cnJCSXhGV3BaVjFKSnkzNi1IMXZnZ25MY0VsMk1iSW85RDIxM3A5M3otZlBseUVBWVI5V3ZzcjBaZEd2dDRHWkVxOThaazFEbHJvTzVpSnc2M0JTVnUxTHM1QjhmUVI0dnRQYTRBUFR3R1V5SmotNUxNOXJuZnVlN3RnRi1zMVk0NkNrdFhNTzRMNkpQV3F5cmZSWlk1Ri1zaEhvZVFXTXFRVnpRS2NvWXBGV2U4Si1uR3BRNTNNVHN1V2hqYWo4ZkNaU212SlFickdYV0p5c0JHQlBLTGc3WnNqekJlNTlVRVVaa1NsNjZudHpJZG9xc3ZUVUI3by1QN0Fva1pObERHd2t3RS04eEw2S1ZncURWNEU0aWNzWTRnVURVUzhJX25oZUZxa3RHQkU5Z2pRRWdYZUY0OHRxVVRrSkRWTWN3WG5JVVI3UlRlamFxRUNhV0Q1eWVFck1Ra3ZzVHVYTnBOcXJoUWk5ZC0zR2ZsOC0zT09XOFJTVjdoNXk0UHhaU1pnelVOUHVuNjVMZEJHUFkzb2RPVF8yWHAtOW9fMnMtdzN1c3JIRVhlcG5DLTln?oc=5)
+
+2026-12-15
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMiggRBVV95cUxPdWhtNG9Uc1VpUU1lb25rX2RTanBKNFFYcnJnZG42Zk1DbURsU2RmbExwRUpIZ3dKT3I5YzZjTXJvRi1QcmhrMGNSbTFJS3hzVkd0cnJCSXhGV3BaVjFKSnkzNi1IMXZnZ25MY0VsMk1iSW85RDIxM3A5M3otZlBseUVBWVI5V3ZzcjBaZEd2dDRHWkVxOThaazFEbHJvTzVpSnc2M0JTVnUxTHM1QjhmUVI0dnRQYTRBUFR3R1V5SmotNUxNOXJuZnVlN3RnRi1zMVk0NkNrdFhNTzRMNkpQV3F5cmZSWlk1Ri1zaEhvZVFXTXFRVnpRS2NvWXBGV2U4Si1uR3BRNTNNVHN1V2hqYWo4ZkNaU212SlFickdYV0p5c0JHQlBLTGc3WnNqekJlNTlVRVVaa1NsNjZudHpJZG9xc3ZUVUI3by1QN0Fva1pObERHd2t3RS04eEw2S1ZncURWNEU0aWNzWTRnVURVUzhJX25oZUZxa3RHQkU5Z2pRRWdYZUY0OHRxVVRrSkRWTWN3WG5JVVI3UlRlamFxRUNhV0Q1eWVFck1Ra3ZzVHVYTnBOcXJoUWk5ZC0zR2ZsOC0zT09XOFJTVjdoNXk0UHhaU1pnelVOUHVuNjVMZEJHUFkzb2RPVF8yWHAtOW9fMnMtdzN1c3JIRVhlcG5DLTln?oc=5)
+
+---
+
+### [當華爾街爲AI失眠，英國股市卻悄悄領跑：低科技權重+高股息，成動盪期對沖利器 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oZFVEWFFTbmppOVJoa3h2bDlxYkt2TEVUZ2ctdzFPcjdfNndTNWNXSjBxWjdRNkRabjV1dEI5NEk5SDQxNklvRnNReXlBMjdlaHV0VXVCVWxDTlY4MnNBNmtLdFRabGFER0dtOVpvY3A?oc=5)
+
+2026-12-15
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oZFVEWFFTbmppOVJoa3h2bDlxYkt2TEVUZ2ctdzFPcjdfNndTNWNXSjBxWjdRNkRabjV1dEI5NEk5SDQxNklvRnNReXlBMjdlaHV0VXVCVWxDTlY4MnNBNmtLdFRabGFER0dtOVpvY3A?oc=5)
+
+---
+
+### [失眠門診擬五間衛生中心試點推行](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ00zR3RKYzZ5bENPdmpKbjhSdE5SdkxqRktGMExaakQ1aHBVRVVqaURvNTh3MnlBeWZJQ1BFR3pCYzFwN0RZTXl6MWIyZFVZUkgxUVBnRGQxVFhDdnFKa2g2dTRHR0tfSVB4YmFGT1lja0dCemtuN01INXVQdlZwV2NwTm9rbk8yNXV3cVdJZkkyWnV4cWRn?oc=5)
+
+2026-12-15
+
+來源: [TDM](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ00zR3RKYzZ5bENPdmpKbjhSdE5SdkxqRktGMExaakQ1aHBVRVVqaURvNTh3MnlBeWZJQ1BFR3pCYzFwN0RZTXl6MWIyZFVZUkgxUVBnRGQxVFhDdnFKa2g2dTRHR0tfSVB4YmFGT1lja0dCemtuN01INXVQdlZwV2NwTm9rbk8yNXV3cVdJZkkyWnV4cWRn?oc=5)
+
+---
+
+### [揀被子都大有學問？研究證「重被子」助改善失眠 一文揭最佳重量](https://news.google.com/rss/articles/CBMioANBVV95cUxObFRPNlFQZ2U3R0tjQUpqMXBCWk9YMjlDYnYxT25qODltT0RNdzJtY1l2cnFiWWdSSUhsTE0xVDVEZXpQR3pkZ2paLTJaWnNha0hsTkdDQk5mNWVaN0tRWllwcWplb0dyNEpqWWZGMXh3N3EzR1g3ZUJkYzhGY2ZVTThzTXdTekVSWEJSdlVEMkpMSDZ0R0Fjbm5qV01qU0s0b0dUTDRncWdsRjMzbGpYMjkyZERJU2Y4M0s3VndjVkozWUJLZ19QSW1kSkJPTl9pc2hPdGJfTUtoM0FNYndnalpuRzRkc3lWM2FEdWtHOTdTQnR3WmItclQ5QVJIVzVza1hlei0xWUlsWDRVMTVfTjZKcW15VDdLOExyQ1NkbGtwWXZCTmhiMUQtaWJLSFB3OUFQNGNMZENVcTAzVzY5bnFyS3pOVUNsUWVwZFFCekVSanVsUjBkOVJOeFBWNF9ZdHFFcFA4NTkwSWsybDQyaTI1UmgwUUVkUUFodWFEc25CUXFteVdjQUhxbzc5ZUQxeS1RNzFsaTRmTjByNjhxaA?oc=5)
+
+2026-12-15
+
+來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxObFRPNlFQZ2U3R0tjQUpqMXBCWk9YMjlDYnYxT25qODltT0RNdzJtY1l2cnFiWWdSSUhsTE0xVDVEZXpQR3pkZ2paLTJaWnNha0hsTkdDQk5mNWVaN0tRWllwcWplb0dyNEpqWWZGMXh3N3EzR1g3ZUJkYzhGY2ZVTThzTXdTekVSWEJSdlVEMkpMSDZ0R0Fjbm5qV01qU0s0b0dUTDRncWdsRjMzbGpYMjkyZERJU2Y4M0s3VndjVkozWUJLZ19QSW1kSkJPTl9pc2hPdGJfTUtoM0FNYndnalpuRzRkc3lWM2FEdWtHOTdTQnR3WmItclQ5QVJIVzVza1hlei0xWUlsWDRVMTVfTjZKcW15VDdLOExyQ1NkbGtwWXZCTmhiMUQtaWJLSFB3OUFQNGNMZENVcTAzVzY5bnFyS3pOVUNsUWVwZFFCekVSanVsUjBkOVJOeFBWNF9ZdHFFcFA4NTkwSWsybDQyaTI1UmgwUUVkUUFodWFEc25CUXFteVdjQUhxbzc5ZUQxeS1RNzFsaTRmTjByNjhxaA?oc=5)
+
+---
+
+### [王彩樺曾靠減肥藥2週狂瘦10公斤！副作用嚴重整夜心悸失眠，揭極端減重血淚史](https://news.google.com/rss/articles/CBMiT0FVX3lxTE00LUhKdy1hc2pKaEJjSkFtTlZ1VkQ1dGptTktseUpzYUliT204WS0tTkJVb0dEY0ltcURaV3pkWnU4SmtJTWR5S1hyTlIwbHM?oc=5)
+
+2026-12-15
+
+來源: [女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE00LUhKdy1hc2pKaEJjSkFtTlZ1VkQ1dGptTktseUpzYUliT204WS0tTkJVb0dEY0ltcURaV3pkWnU4SmtJTWR5S1hyTlIwbHM?oc=5)
+
+---
+
+### [輕按翳風穴自療 緩解頭痛.耳鳴.失眠](https://news.google.com/rss/articles/CBMihAJBVV95cUxPZmJXcjRRRENwYjU0YzdfZnEyeUJrQUZRbWFZcVFMcFF6QndpTk5LbDd4c1duOEFYaG1HbWhLdWpielJsMXZJN1Zxb3o0VlliWVFSUl9JTGVmYXFnSXRPZ1hJd0tlR1VCVjF6ZkRsdy1qZkNkYm5UMWVqODJIZnFUeGRFak1ZdWlEczhycG5JN2FfcWFuc1ZBUmxDaFdLWHVpYU9UR0pyem1pTnh6VFlqSngzbnBaamZIM0NwR0NmeENMdFczMmhlbEcwRFEwVUx6WTkwS3lWcnM2U0t2SzhqQ1lGTGwzYm50V195X0U0dFN2M3Zpc1ZSMkZaLV9OSTk0V0lndw?oc=5)
+
+2026-12-15
+
+來源: [Yahoo](https://news.google.com/rss/articles/CBMihAJBVV95cUxPZmJXcjRRRENwYjU0YzdfZnEyeUJrQUZRbWFZcVFMcFF6QndpTk5LbDd4c1duOEFYaG1HbWhLdWpielJsMXZJN1Zxb3o0VlliWVFSUl9JTGVmYXFnSXRPZ1hJd0tlR1VCVjF6ZkRsdy1qZkNkYm5UMWVqODJIZnFUeGRFak1ZdWlEczhycG5JN2FfcWFuc1ZBUmxDaFdLWHVpYU9UR0pyem1pTnh6VFlqSngzbnBaamZIM0NwR0NmeENMdFczMmhlbEcwRFEwVUx6WTkwS3lWcnM2U0t2SzhqQ1lGTGwzYm50V195X0U0dFN2M3Zpc1ZSMkZaLV9OSTk0V0lndw?oc=5)
+
+---
+
+### [阿嬌鍾欣潼實測「3大治失眠法」睡超好 醫揭「這招」恐有健康風險](https://news.google.com/rss/articles/CBMieEFVX3lxTE5ab2NldHBYODRRZnNiS1Iyd0dEVEVvM2JnUkRDcHdFbE8yMXJELWpiNXlHaV9mNlA1MFdORjExMVg1RTEzb29QNTBSR1FrN21SUlAxbzI5SjBycWNxb0pRMW92VXVScXZHOFIwNGZCYmhVMmx4NFZWbw?oc=5)
+
+2026-12-15
+
+來源: [TVBS](https://news.google.com/rss/articles/CBMieEFVX3lxTE5ab2NldHBYODRRZnNiS1Iyd0dEVEVvM2JnUkRDcHdFbE8yMXJELWpiNXlHaV9mNlA1MFdORjExMVg1RTEzb29QNTBSR1FrN21SUlAxbzI5SjBycWNxb0pRMW92VXVScXZHOFIwNGZCYmhVMmx4NFZWbw?oc=5)
+
+---
+
+### [安眠藥吃久了就戒不掉？精神科醫揭「2階段減藥法」，降低戒斷症狀、反彈性失眠風險有3大關鍵](https://news.google.com/rss/articles/CBMiakFVX3lxTE1zLVNHbDlSSDlWVTFjazhoeWhSU3NDclJGSmVrUEdzazZXT2hLSlMzVDBZb2lpX1FLNndWTWxLSl9vdDAwUkxubkRieTZybDlWYzJRY1pWSWNZWEJhakFiMENMOWJUOUJFc2c?oc=5)
+
+2026-12-15
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1zLVNHbDlSSDlWVTFjazhoeWhSU3NDclJGSmVrUEdzazZXT2hLSlMzVDBZb2lpX1FLNndWTWxLSl9vdDAwUkxubkRieTZybDlWYzJRY1pWSWNZWEJhakFiMENMOWJUOUJFc2c?oc=5)
+
+---
+
+### [冬天失眠不一定是壓力大　醫揭「3大地雷」飲食也有差](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oRXQ1Q1ZrU3NMVjl0ajJ3STV4MGNTMG5sZ0Z5QTViTWF2NHNJdk80WkhiTGtmWGVybksweTU0VDhPRnRqNE1VTHdLd1NQSW9rUF82ajJtT0lMV2JraWfSAU9BVV95cUxNY0VTbzZNNTlheTRRdVNYTGwzNkUya3VDNDMwMDFOSm9keXVKdHZmX3hrUnhteV9FVDlSLWg0cU83YWJIbmxkOXI4bHUtTGxF?oc=5)
+
+2026-12-13
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oRXQ1Q1ZrU3NMVjl0ajJ3STV4MGNTMG5sZ0Z5QTViTWF2NHNJdk80WkhiTGtmWGVybksweTU0VDhPRnRqNE1VTHdLd1NQSW9rUF82ajJtT0lMV2JraWfSAU9BVV95cUxNY0VTbzZNNTlheTRRdVNYTGwzNkUya3VDNDMwMDFOSm9keXVKdHZmX3hrUnhteV9FVDlSLWg0cU83YWJIbmxkOXI4bHUtTGxF?oc=5)
+
+---
+
+### [憂鬱症初期不是想哭而是睡不好 逾75%失眠者藏共病](https://news.google.com/rss/articles/CBMib0FVX3lxTE41Z3dhbnp6dnpiMVZQc0oyeWdTczc4dDBjQzN2YlVhTlZ1TUVMTUcxaEVFeDE5MXA4c29BR25EWG44QXJnMExEdHo1UC1NRUk1bmpnd2JVOVJwcHB6YTJaQlZudEdjMGZCXzZtT1IwZw?oc=5)
+
+2026-12-12
+
+來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE41Z3dhbnp6dnpiMVZQc0oyeWdTczc4dDBjQzN2YlVhTlZ1TUVMTUcxaEVFeDE5MXA4c29BR25EWG44QXJnMExEdHo1UC1NRUk1bmpnd2JVOVJwcHB6YTJaQlZudEdjMGZCXzZtT1IwZw?oc=5)
+
+---
 
 ### [半夜一直醒、太早醒都是失眠？醫揭「判斷關鍵」 白天3種變化要注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtb2pYYTVQZGppNmlTWGZRdThNUm1sc0xxM0Myd21Wb3NtR3ZxbFp6VlRsUElweHpMWC1HSS01Ry1mNDdONHJxMU9pdzBYcFFvVnpRZTAxaw?oc=5)
 

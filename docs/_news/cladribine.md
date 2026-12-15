@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Cladribine 有什麼相關新聞？">
-<strong>Cladribine</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cladribine</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（44 則）
+## 相關新聞（50 則）
 
 ### [信為演《藍調時光》開口借錢破千萬！朋友全答應原因曝光 被評「像肝癌末期」親吐心聲](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wTXUyVkxuYkR1dGd0UFV2R2V5VzltRFNURW1EeDYtcFRoX1M1emFpM0RtQ3EyakY4VXh0bExKSnpGdHlkUGY3SHgyaEJodnc1alE?oc=5)
 
@@ -69,6 +69,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [太報 TaiSounds](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wNjZkak1OZlVjSEpKZ2VLOEY3TDVpd0t6RGVKaktHSmI2bTRSa29oXzhNX1FJd3ZxVTRiVWhoYTZqSEk5VWtSTDBIU2tpMXhHRnVVTjVCVHhvcjhBNVE?oc=5)
+
+---
+
+### [沒復發就代表病情穩定？「多發性硬化症」恐如悶燒般持續進展，早期3大徵兆要留意](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PalJZOGZRcnJ1OW9leEFHcHVoLVIwZktsbzJoTzg2NWlJRlhrQmpZSW00N0JTTFNlRnNObkVHN3pXZGt4TGk3c1J5alRBREVhWkM5dkE5clc5cXNxdEU3N3B0STd6a2FRX3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">多發性硬化症</span>
+
+<span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PalJZOGZRcnJ1OW9leEFHcHVoLVIwZktsbzJoTzg2NWlJRlhrQmpZSW00N0JTTFNlRnNObkVHN3pXZGt4TGk3c1J5alRBREVhWkM5dkE5clc5cXNxdEU3N3B0STd6a2FRX3c?oc=5)
 
 ---
 
@@ -142,6 +152,16 @@ last_modified_at: 2026-12-15
 
 ---
 
+### [以前走得到，現在卻得停下來休息？醫談「多發性硬化症」可記錄、與醫師討論的3個觀察方向](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENlFQamV5V3dtMm40RmFER0xaZ1ZXa3B3YUE2QmNGZVVobXRsY2hUYkdwbzhoVmFWTm1KOWZJS01SSU9LLUt1cEFLbG1Hc3dQMmhjOVNMeTNWZW5wX3lzRDlRUDNZWUJZaFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">多發性硬化症</span>
+
+<span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENlFQamV5V3dtMm40RmFER0xaZ1ZXa3B3YUE2QmNGZVVobXRsY2hUYkdwbzhoVmFWTm1KOWZJS01SSU9LLUt1cEFLbG1Hc3dQMmhjOVNMeTNWZW5wX3lzRDlRUDNZWUJZaFE?oc=5)
+
+---
+
 ### [中期肝癌也能爭取手術機會！免疫合併標靶成治療選項之一 臨床策略一次看](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnMmVBeVFUb25vNi1IYU9PaEdEVkMyRHlydkdjZHlSekdEVTdHUWcwemZxT2s0WnVXSUI2cUlObGFjNmw1LVJHUmVkcUkzYmJ6OGc?oc=5)
 
 2026-12-15 <span class="news-indication-tag">肝癌</span>
@@ -202,6 +222,16 @@ last_modified_at: 2026-12-15
 
 ---
 
+### [血癌CAR-T療法跨界試驗 澳洲力求單劑逆轉多發性硬化症 - LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPVjNFdWg0cndVRWFEZmxGZlkteERrQ09BQnM4b1pwZzR3SnpnYm5paHdCOWlUcXBvSUdmOEZSWThxa3c0TFI0ZUV1RnhhOHR0LUs5T2pJaFppSlRHYlFOVHY0RS1Tb0UzN0ZWQzB2NzE1dUhIczJEa0M4bVlTRzJVZmxtbVg1RlB2b2lHVlNwQms5Y0V6VlJBLU9rQlJHa2liNHhxZC03UjdDWm13dEprT0ZaM3FzME5yZV8wRm5sMkFMZURPVWVEdkQ1V0kyYWpiZGtsLUNDZGczQnpabTI3TWVfeFBlMW5DZW1CUDVMVW1LTlhIYlBGYjdhbWt2Q184MExZNE9HcS1XLWlzTFdWdmhfTnllcWJhaTFUNVBxQjh6QmF3MURYenFBakJmZkhCUWZsbjYtenRWUUJZUXpyUmtPWXJieDJDSkpJQVh3cUI0eEx0QTln?oc=5)
+
+2026-12-14 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">多發性硬化症</span>
+
+<span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPVjNFdWg0cndVRWFEZmxGZlkteERrQ09BQnM4b1pwZzR3SnpnYm5paHdCOWlUcXBvSUdmOEZSWThxa3c0TFI0ZUV1RnhhOHR0LUs5T2pJaFppSlRHYlFOVHY0RS1Tb0UzN0ZWQzB2NzE1dUhIczJEa0M4bVlTRzJVZmxtbVg1RlB2b2lHVlNwQms5Y0V6VlJBLU9rQlJHa2liNHhxZC03UjdDWm13dEprT0ZaM3FzME5yZV8wRm5sMkFMZURPVWVEdkQ1V0kyYWpiZGtsLUNDZGczQnpabTI3TWVfeFBlMW5DZW1CUDVMVW1LTlhIYlBGYjdhbWt2Q184MExZNE9HcS1XLWlzTFdWdmhfTnllcWJhaTFUNVBxQjh6QmF3MURYenFBakJmZkhCUWZsbjYtenRWUUJZUXpyUmtPWXJieDJDSkpJQVh3cUI0eEx0QTln?oc=5)
+
+---
+
 ### [肝癌：本港第五大常見癌症 乙肝帶菌者患癌機率高？｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
 
 2026-12-11 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
@@ -222,6 +252,26 @@ last_modified_at: 2026-12-15
 
 ---
 
+### [多發性硬化症藥物壓住發炎 逾3成病患10年後仍惡化 - LIFE 生活網](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRm50UjlJWEY0bnVuTEV5a1BZX1JCYXNpamdCUW5ya3g3c2NaTU41NEZrc0RfY2hPRklXQTBqZC1JQTVPOFhsQm9lRFRubzdXaVd1OWlWZzVxNW9jRGRXbXRDbGJXbDdrNENfdDRGZEtpTzR4akFwcnZTOWM4QXNZci1Wc25qTnhKejZZZlJ0ZUU0Ni1qbjE3UUx4VXh3anl0cDJyeFMyMHJ6VmNDaFFUR2dpNnVEaXZUdHUwUmdLLUZpUmdySXNYb0hzSjlSQjdTcTY1X2JBVVBEUjBzSWdzQzVvOTBiekZ4TVQydnpwenRHTVZXaWNyZWVOeWNOVURpaXF4em4yd0FpbW9BNk9HeHg3Z2dBWXBjYkV2Sjd2QTE4emZWRHo4eTZBREJCZTBRdUFjTHRtT2xONl9MVERubzQwMFFieEpB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">多發性硬化症</span>
+
+<span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRm50UjlJWEY0bnVuTEV5a1BZX1JCYXNpamdCUW5ya3g3c2NaTU41NEZrc0RfY2hPRklXQTBqZC1JQTVPOFhsQm9lRFRubzdXaVd1OWlWZzVxNW9jRGRXbXRDbGJXbDdrNENfdDRGZEtpTzR4akFwcnZTOWM4QXNZci1Wc25qTnhKejZZZlJ0ZUU0Ni1qbjE3UUx4VXh3anl0cDJyeFMyMHJ6VmNDaFFUR2dpNnVEaXZUdHUwUmdLLUZpUmdySXNYb0hzSjlSQjdTcTY1X2JBVVBEUjBzSWdzQzVvOTBiekZ4TVQydnpwenRHTVZXaWNyZWVOeWNOVURpaXF4em4yd0FpbW9BNk9HeHg3Z2dBWXBjYkV2Sjd2QTE4emZWRHo4eTZBREJCZTBRdUFjTHRtT2xONl9MVERubzQwMFFieEpB?oc=5)
+
+---
+
+### [羅氏續攻多發性硬化症再生！上看14.5億美元收購Progentos取同類首見新藥](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pOE5OLXgycm53ckdMd1BZZ3piMkVEV3FPQWQ3RTBQZ1hzSHdiX2loQXdUQ2xrbno5bjFqVGpCNzI0aHk1T1AzXzQyNnNlc0d5RXp6REJzWlNLb2czUWlMS2ZFZ3dacnZj?oc=5)
+
+2026-12-10 <span class="news-indication-tag">多發性硬化症</span>
+
+<span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pOE5OLXgycm53ckdMd1BZZ3piMkVEV3FPQWQ3RTBQZ1hzSHdiX2loQXdUQ2xrbno5bjFqVGpCNzI0aHk1T1AzXzQyNnNlc0d5RXp6REJzWlNLb2czUWlMS2ZFZ3dacnZj?oc=5)
+
+---
+
 ### [肝癌：雙免疫治療效果因人而異 有何常見副作用？｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMiowNBVV95cUxNZmpMODRqQk14UHNiLVE3Z1lnVmdCMHh4QnZYSGVKQWI4QzBfeHlwMFVMM2E0Sm9Jb3ZSVk5SRTJzV3RLX00taENFZkpOYXo0QW8yYUNrR3hNWkJvdC1OZlN2ZEpoeF9sQmNZbjlpYndtQW1PeXg3UExyQUV0VTIxazluUkV2N21lSkNfRi0yVFoxUkJlSzYwY0ZLZTNTVHg4YmcyUGl6cTU0T19kMWxiZnFvNU5sLTJlNEhUeTYyWHZ0MU92ZUxGX0RYN1hkUTk5VWpKUUR5MzVuODktNEo0c2hFWW9JazBuTER6TnBic3dsd1RNbDY4LU9jWEhaREVSR20wbE0wU0g5N18yZ05mN0RlN3JBdWVYUmxsSmI0WmxnaXB2b2NRZXlLQjdCV3puaWxkenlUd1Rjc2NmVlo2dFI3VktXanVMQ2R2NzFCTGhpTlZoVXM3bkwyemJCbTBESFhyT2JZYUVjd0N1UmlEUHMzYmVDLTlYMkFEdWpoN3NUenA1VFNZTlFWREI3SjF4cXVxb1dYRXhTVE9NaUh6NFozaw?oc=5)
 
 2026-12-10 <span class="news-indication-tag">肝癌</span>
@@ -229,6 +279,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [TVB](https://news.google.com/rss/articles/CBMiowNBVV95cUxNZmpMODRqQk14UHNiLVE3Z1lnVmdCMHh4QnZYSGVKQWI4QzBfeHlwMFVMM2E0Sm9Jb3ZSVk5SRTJzV3RLX00taENFZkpOYXo0QW8yYUNrR3hNWkJvdC1OZlN2ZEpoeF9sQmNZbjlpYndtQW1PeXg3UExyQUV0VTIxazluUkV2N21lSkNfRi0yVFoxUkJlSzYwY0ZLZTNTVHg4YmcyUGl6cTU0T19kMWxiZnFvNU5sLTJlNEhUeTYyWHZ0MU92ZUxGX0RYN1hkUTk5VWpKUUR5MzVuODktNEo0c2hFWW9JazBuTER6TnBic3dsd1RNbDY4LU9jWEhaREVSR20wbE0wU0g5N18yZ05mN0RlN3JBdWVYUmxsSmI0WmxnaXB2b2NRZXlLQjdCV3puaWxkenlUd1Rjc2NmVlo2dFI3VktXanVMQ2R2NzFCTGhpTlZoVXM3bkwyemJCbTBESFhyT2JZYUVjd0N1UmlEUHMzYmVDLTlYMkFEdWpoN3NUenA1VFNZTlFWREI3SjF4cXVxb1dYRXhTVE9NaUh6NFozaw?oc=5)
+
+---
+
+### [羅氏以最高14.5億美元收購Progentos，以擴大多發性硬化症研發管線](https://news.google.com/rss/articles/CBMieEFVX3lxTE9Jd3pxRVRsb0FlV1phOU41dGFEQUJTc19FVzBuLW9XeGl1djhscUNHa1VrLUFLTW1RM0c2Z3V2Zm9jR3ZDekw5NzltS3dUczA0R3BEU3J1TFM3N19GSUQ2TUN0TUF0YXMwRTBKQnRXUE5NbXk0MnpLeQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">多發性硬化症</span>
+
+<span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE9Jd3pxRVRsb0FlV1phOU41dGFEQUJTc19FVzBuLW9XeGl1djhscUNHa1VrLUFLTW1RM0c2Z3V2Zm9jR3ZDekw5NzltS3dUczA0R3BEU3J1TFM3N19GSUQ2TUN0TUF0YXMwRTBKQnRXUE5NbXk0MnpLeQ?oc=5)
 
 ---
 

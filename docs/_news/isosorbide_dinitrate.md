@@ -45,6 +45,16 @@ last_modified_at: 2026-12-15
 
 ## 相關新聞（50 則）
 
+### [薑黃素、花青素也上榜！11萬人研究：「天然色素」恐威脅心血管- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）；「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5)
+
+---
+
 ### [食品化學污染物增心血管風險大型研究揭日常飲食隱形危害- LIFE 生活網- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
 
 2026-12-15 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkxPNEJyM0VveGxLbTFac0tfc1Jhb19TbmdaaHZZR0JJTnMwMng5RWNTb1otMUxpSDdUeTNiMmdkTzN2VUpQdTRCSmhxTGhUTkVseS1tM1BtQl94TDlN?oc=5)
-
----
-
-### [即溶咖啡也能護心！研究揭每日喝2至3杯有益心血管 醫曝1關鍵](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2bVlicy1yRG1haEMwMUdpNEtBaENpYVU2NzVXWXN1MFFHa1pWNTFuM1BzamFxS2d3Y1ZnOXlXWF90LVZOaUN0QXRXUWdjX2tv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2bVlicy1yRG1haEMwMUdpNEtBaENpYVU2NzVXWXN1MFFHa1pWNTFuM1BzamFxS2d3Y1ZnOXlXWF90LVZOaUN0QXRXUWdjX2tv?oc=5)
 
 ---
 

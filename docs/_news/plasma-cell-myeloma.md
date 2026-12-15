@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "骨髓瘤 (plasma cell myeloma) 相關新聞"
+title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。10 則新聞、4 個相關藥物。"
+description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。20 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
-# 骨髓瘤 (plasma cell myeloma) 相關新聞
+# 多發性骨髓瘤 (plasma cell myeloma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>10 則</strong>相關新聞報導，4 個相關藥物。
+<p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
+<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>20 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「骨髓瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「多發性骨髓瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,87 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（20 則）
+
+### [億騰嘉和(06998)：EDP004(靶向CD3/BCMA/GPRC5D的三特異性T細胞銜接器)多發性骨髓瘤I/II期臨牀試驗IND獲國家藥監局批准 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFB2M1lFbUVQc1U5SThUWGQycHZVelJvQ1huWW1fYTZEWHJmZnliVWFHZjFJY1BFNnM1SWZVNnVMZ3hIejhWQXhBUC1uLWM1dlpHN2pHbXQ1S1RQRi1ZMmV3SGNyYVMyTklLa1pkM3VuelI?oc=5)
+
+2026-12-15
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFB2M1lFbUVQc1U5SThUWGQycHZVelJvQ1huWW1fYTZEWHJmZnliVWFHZjFJY1BFNnM1SWZVNnVMZ3hIejhWQXhBUC1uLWM1dlpHN2pHbXQ1S1RQRi1ZMmV3SGNyYVMyTklLa1pkM3VuelI?oc=5)
+
+---
+
+### [《骨髓瘤》FDA 核准嬌生兩款雙特異性抗體藥物Tecvayli 與 Talvey 用於早期多發性骨髓瘤治療，嬌生同步佈局預估年銷150 億美元的三特異性抗體- 生技投資第一站](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ReTJ6US15bDA5c09Rb0VibmpwbUtfMGFySVZDWGpWdTAtang5QlU4S2lIblFfSVRJQU14X2Nlb3lkazNYLURDMlF4SDMtYmxqcGFkd0dKbWpVeFBTcjNJRWhBLWRWU0hKRHNjbg?oc=5)
+
+2026-12-15
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE9ReTJ6US15bDA5c09Rb0VibmpwbUtfMGFySVZDWGpWdTAtang5QlU4S2lIblFfSVRJQU14X2Nlb3lkazNYLURDMlF4SDMtYmxqcGFkd0dKbWpVeFBTcjNJRWhBLWRWU0hKRHNjbg?oc=5)
+
+---
+
+### [雙特異性抗體獲FDA擴大核准 多發性骨髓瘤患者復發一次即可使用 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOU1Y0OG9tdTlzb3FuNVJkS21lWm1nenpmaWduOHVVUk9rM2w1ZWgwQ0ZfR3B1bUt4R1pUNmMzQUhwRW9faVprMWoxQWFPV2d4dk95b3lMNzB5V19LRk9ySHk4ODU1WDFQV2R0ZTJ0Tlh4MkdIWWhhR2xLelFBSVlIMG9oWXVGdXZ1YmJQeUhqM00xNDBXRTFGSEx6YkxkdkpXYnU4em1XT2RuM1ZnbXI2R184YVFzcmVqNjNPdGY4azlzZWtpVEJOXzIxa05CSklvTlFkQTRlbTlBZk5Sa1czUk52WHZrUXQwUkFBVzFVLXdXNENfZHpfU1FpQjZkWU5sNWdWZ29DWWVKR3FPNDBHcHhjSjlOR21mMFlhei1jX09EUjdWMWg1SnA4Y3h0VnJLZ2c4SndxTmlfR2RVYnItcWNrQUxFNVhnUmxqdmlmRkpkeU1NM01McVdOMFgxblZ6Z3RCY3ZnOU5nQm15NkV6VEx2ZmRRNHVodG9LNFR0NmNxZkpl?oc=5)
+
+2026-12-15
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOU1Y0OG9tdTlzb3FuNVJkS21lWm1nenpmaWduOHVVUk9rM2w1ZWgwQ0ZfR3B1bUt4R1pUNmMzQUhwRW9faVprMWoxQWFPV2d4dk95b3lMNzB5V19LRk9ySHk4ODU1WDFQV2R0ZTJ0Tlh4MkdIWWhhR2xLelFBSVlIMG9oWXVGdXZ1YmJQeUhqM00xNDBXRTFGSEx6YkxkdkpXYnU4em1XT2RuM1ZnbXI2R184YVFzcmVqNjNPdGY4azlzZWtpVEJOXzIxa05CSklvTlFkQTRlbTlBZk5Sa1czUk52WHZrUXQwUkFBVzFVLXdXNENfZHpfU1FpQjZkWU5sNWdWZ29DWWVKR3FPNDBHcHhjSjlOR21mMFlhei1jX09EUjdWMWg1SnA4Y3h0VnJLZ2c4SndxTmlfR2RVYnItcWNrQUxFNVhnUmxqdmlmRkpkeU1NM01McVdOMFgxblZ6Z3RCY3ZnOU5nQm15NkV6VEx2ZmRRNHVodG9LNFR0NmNxZkpl?oc=5)
+
+---
+
+### [多發性骨髓瘤短程免疫療法傳捷報 逾九成病患微量殘存病灶清零 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxOZ3oyLXV3V0h0YWhCQkNUa3BER1pZOV9ubHI4Q3hDcE5SNkx5Z2Z1b2Jkb0xJLVRtYVdBZzZocWFXSjY3bTFTUDI0TUowZWdnM21aNzZpZFZ4ajJyLXhlX3dnWFVxa0NvSzdPRTMwNkhVcUN0NVVTTVRNLXB6MzlpOE9naFZ1bFdENWFfQ04wbXBlczdWeWZ3OVNYb0plNVFVMDVtYnBMWkszTWtlS2RfUER3QWJzTXJLTTFaaWJNdTM3dDdNQjUxT2J2SHRKMGpXRGFmUmhnTUZsQkhWOVJWWUt1OTcyTXZJQkxsQ1Uzd1dfVFdDN3NjblRYemJXV2dhdVlzSkprbUlna0VMVDhocWZTNFNpR09BUmRMNkozLWVOUDJtVXR1dkpQUzJSSmVjajRvdEpBakRYVEtVNEdLcldqZWQ4Z1FzMnBKc2pMUmR0cXdienp1STh5TVIxWmhqVEx2RFVkZzd1QzYzTDNjR19rNjFuVkw2LWc5LUp6WmJtOG9TWXVNMVR4aFdnOFBGNkhnWXpsbV8?oc=5)
+
+2026-12-15
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxOZ3oyLXV3V0h0YWhCQkNUa3BER1pZOV9ubHI4Q3hDcE5SNkx5Z2Z1b2Jkb0xJLVRtYVdBZzZocWFXSjY3bTFTUDI0TUowZWdnM21aNzZpZFZ4ajJyLXhlX3dnWFVxa0NvSzdPRTMwNkhVcUN0NVVTTVRNLXB6MzlpOE9naFZ1bFdENWFfQ04wbXBlczdWeWZ3OVNYb0plNVFVMDVtYnBMWkszTWtlS2RfUER3QWJzTXJLTTFaaWJNdTM3dDdNQjUxT2J2SHRKMGpXRGFmUmhnTUZsQkhWOVJWWUt1OTcyTXZJQkxsQ1Uzd1dfVFdDN3NjblRYemJXV2dhdVlzSkprbUlna0VMVDhocWZTNFNpR09BUmRMNkozLWVOUDJtVXR1dkpQUzJSSmVjajRvdEpBakRYVEtVNEdLcldqZWQ4Z1FzMnBKc2pMUmR0cXdienp1STh5TVIxWmhqVEx2RFVkZzd1QzYzTDNjR19rNjFuVkw2LWc5LUp6WmJtOG9TWXVNMVR4aFdnOFBGNkhnWXpsbV8?oc=5)
+
+---
+
+### [雙抗組合降低近九成惡化風險 骨髓瘤免疫治療迎新進展 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNZ0R1UVNZZzJRU3ByOTRtZ1pMdUhUMEFORjJIZGkya2gtQnNRZ3g3UnB3aHNKTm5iWjliaFJKemZGemR2dDVNTnFqR3NUbVNYYmJkUkhuWVh6Q0hfeWZaNDhHdUtVeV9kWkJTUE9pTkxNRDl0b3hOWHh4bjBKa0xsUDVlTE5jUktGTTAwdWN6TVZUYmJnTGI2RWVISnRGbjF5aFRBeEFEUmJLSHI4SDhyWlpUS0JUb21JR0NJRms1RmR6LTMwOHVQUkVYMjBUVjRSRVp0STZfVlNjaE5iY3p0UW91Z1ZnbEJZTm9FbEtnUUpoSFBmaXFqUnQ4VHR2RXF3LUQxeFVCU1o3d3p2OVdmWlJsR29wVVRlNVZaSS1mZWJhLW9EUml2Vzl3OWZHdzV1a3FXZUVwWDFaWldaZk5zdi04UFgwLWlHZDV0Rm8xNFo2MlpBRUUwV2tnWHU1T0hXUElBZDRWRVM?oc=5)
+
+2026-12-15
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNZ0R1UVNZZzJRU3ByOTRtZ1pMdUhUMEFORjJIZGkya2gtQnNRZ3g3UnB3aHNKTm5iWjliaFJKemZGemR2dDVNTnFqR3NUbVNYYmJkUkhuWVh6Q0hfeWZaNDhHdUtVeV9kWkJTUE9pTkxNRDl0b3hOWHh4bjBKa0xsUDVlTE5jUktGTTAwdWN6TVZUYmJnTGI2RWVISnRGbjF5aFRBeEFEUmJLSHI4SDhyWlpUS0JUb21JR0NJRms1RmR6LTMwOHVQUkVYMjBUVjRSRVp0STZfVlNjaE5iY3p0UW91Z1ZnbEJZTm9FbEtnUUpoSFBmaXFqUnQ4VHR2RXF3LUQxeFVCU1o3d3p2OVdmWlJsR29wVVRlNVZaSS1mZWJhLW9EUml2Vzl3OWZHdzV1a3FXZUVwWDFaWldaZk5zdi04UFgwLWlHZDV0Rm8xNFo2MlpBRUUwV2tnWHU1T0hXUElBZDRWRVM?oc=5)
+
+---
+
+### [輝瑞公司在多發性骨髓瘤的Elrexfio後期研究中達到主要終點](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmdkR2JWUDh0LTlKelE2cUtnY01JMFM2T2UyZDNtQW9pQkhpTC1KZjVrZzQ5ZTMtQV9GOTk3Y05hdGtIRGREbnB6bEdlbm5CeDJxa29UMldzWXliblhKekxHTklmV3BGVFpKS0Y0Y2g4TzZNc3BjcE5ObUNhZzVNVG5lVDhNLURuYWt4VW91YjV6NUlLa09nU19keTlGQkN2NW9ubTRqMmhfSl9SOUFLRA?oc=5)
+
+2026-12-14
+
+來源: [Moomoo](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmdkR2JWUDh0LTlKelE2cUtnY01JMFM2T2UyZDNtQW9pQkhpTC1KZjVrZzQ5ZTMtQV9GOTk3Y05hdGtIRGREbnB6bEdlbm5CeDJxa29UMldzWXliblhKekxHTklmV3BGVFpKS0Y0Y2g4TzZNc3BjcE5ObUNhZzVNVG5lVDhNLURuYWt4VW91YjV6NUlLa09nU19keTlGQkN2NW9ubTRqMmhfSl9SOUFLRA?oc=5)
+
+---
+
+### [【即時新聞】嬌生(JNJ)骨髓瘤療法降死亡風險65%，長期存活率破八成鞏固市場地位](https://news.google.com/rss/articles/CBMikAFBVV95cUxQT1R3d3lzem1sRGsyLXhLOTBwYWxoVVlfaTg3eDZNaGtTTjZ0MHhDZ2d2U2prRnFBbHU1ZW9vaDRfZFVXeElNRlcwNExjTkI0NTlEV2NCeDJYYUtmUUhTMGpSWjlneUh5dm5Edk5FR0xVVVFHZHQzQWJvU1c2VXRndUF3TFRDSGIwbkhTVUpMUS0?oc=5)
+
+2026-12-14
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxQT1R3d3lzem1sRGsyLXhLOTBwYWxoVVlfaTg3eDZNaGtTTjZ0MHhDZ2d2U2prRnFBbHU1ZW9vaDRfZFVXeElNRlcwNExjTkI0NTlEV2NCeDJYYUtmUUhTMGpSWjlneUh5dm5Edk5FR0xVVVFHZHQzQWJvU1c2VXRndUF3TFRDSGIwbkhTVUpMUS0?oc=5)
+
+---
+
+### [多發性骨髓瘤一線治療推進 CD38四合一療法顯著拉長無惡化存活期 - LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxQVkJ6ZWtXNS1uWGtrWW5IVzRnSUhiRFpzbGlRLUR0eXB5VlZEWVEtZEVxTjFVY2VzSzJGcGNIZk9fNnZOX1BRZzZseHVSR2cxTlkyLTRHWHNDRk95VGFpdXg5UUNNblBETUlUcHNUV1JKRUN0a2Z6Q2NiNzZ3MUFYN2pQd2hERXA2b3J0bzNkUGprMDlRRHRHdnE3MmxaMW9HX0JCT2xhdUY1Q2Q2MkxWR0dDQ19RMHJ2alhOVHBYZms3d3B0ZnUxUzdHeHlYdXhNd0VCZDBONk5QendKU09NZTViNDY1bnI3b0xnekVvZ3FxMl8xLWwySjN1UEhjeDVIbGhXUUpfMUI4RmNNV1FnS1FfbHd1SGpIYkFMOUhURUNyVUJoRUNFNDJSSjVmX1UzaVVPU29jcktlTGxMR1I1OENiTmNlanlPWjhDM1NMeUtUVDlTV0xfaEpzdUJ0bGNBSkhfUTF4Rl8xR2pEUEZSTldtZFJpdXA5c2c?oc=5)
+
+2026-12-13
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxQVkJ6ZWtXNS1uWGtrWW5IVzRnSUhiRFpzbGlRLUR0eXB5VlZEWVEtZEVxTjFVY2VzSzJGcGNIZk9fNnZOX1BRZzZseHVSR2cxTlkyLTRHWHNDRk95VGFpdXg5UUNNblBETUlUcHNUV1JKRUN0a2Z6Q2NiNzZ3MUFYN2pQd2hERXA2b3J0bzNkUGprMDlRRHRHdnE3MmxaMW9HX0JCT2xhdUY1Q2Q2MkxWR0dDQ19RMHJ2alhOVHBYZms3d3B0ZnUxUzdHeHlYdXhNd0VCZDBONk5QendKU09NZTViNDY1bnI3b0xnekVvZ3FxMl8xLWwySjN1UEhjeDVIbGhXUUpfMUI4RmNNV1FnS1FfbHd1SGpIYkFMOUhURUNyVUJoRUNFNDJSSjVmX1UzaVVPU29jcktlTGxMR1I1OENiTmNlanlPWjhDM1NMeUtUVDlTV0xfaEpzdUJ0bGNBSkhfUTF4Rl8xR2pEUEZSTldtZFJpdXA5c2c?oc=5)
+
+---
+
+### [半年前坐輪椅演出！宮川花子骨髓瘤惡化病逝 享壽72歲](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCUnFpcllydklNaUVneWo1em14aVdyVkpqQmlSSjcydkJfaV9BVFp1aXF6TTUtYk1Za1hLNm1BelllcXdmNkNScmk1VmtPNnNmZE1V?oc=5)
+
+2026-12-12
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCUnFpcllydklNaUVneWo1em14aVdyVkpqQmlSSjcydkJfaV9BVFp1aXF6TTUtYk1Za1hLNm1BelllcXdmNkNScmk1VmtPNnNmZE1V?oc=5)
+
+---
+
+### [72歲日本女笑匠「骨髓瘤」癌逝！後輩憶「最後探病」她睜眼回握曾被宣告只剩半年…6月還曾登台](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFYTNNdmR3M0tBZU8xS3pyanlrbnV1ZnlQdE5QMzlBN2I1Vmo5ajBBNmcxUFU3aXYxakpOX2NCX0JoazFVUG9XNWgzaWE4Rzc3OV9z?oc=5)
+
+2026-12-12
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFYTNNdmR3M0tBZU8xS3pyanlrbnV1ZnlQdE5QMzlBN2I1Vmo5ajBBNmcxUFU3aXYxakpOX2NCX0JoazFVUG9XNWgzaWE4Rzc3OV9z?oc=5)
+
+---
 
 ### [賽默飛世爾質譜儀獲美FDA核准 骨髓瘤微量殘存偵測率增36% - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxOVmtEOXY4VzJQbjZHMlcwX2Q3Q040YUsxY29ialNtT1BSY1dxazl1YUNzVG04QTY2QTF4cm1aaXhXSkpaTUMzQXhaWFk1b3pYc1ROWUwwbFNpblNVeVNFTnlUbTVHb0dTUENXTzlscFRPSVp3OWM5MXd5UDh1OTRUU1prQkUyWUhFelFIOURPOU1ZbVVDcHpvVVdKcm9iT29Ra1F1MkVYWlJ0N2dVQllJM3dnQ21BSnR4NlA1bktfQ0l2RDFYWjlGempiMkR1VGx5dVhNNVZuYVIyTktfWGtId0J6a29LWVpRT05GMWlxUU9BS2VMNFdsamY4c21CNEFXT1hQWjhiYnNRUEpjOFg0OE43MlJiZnZQb094amRvM05RWUtuY3loY3lfZ1VQN1Q2MVRWN1NFWkh2WWtVNGcxd0Nld29CNHRIU3ZfRm9RUVFwZGtSajR0NnhjOTFJX1NwOUdv?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "妥瑞氏症 (Tourette syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "妥瑞氏症 (Tourette syndrome) 的相關健康新聞報導。5 則新聞、7 個相關藥物。"
+description: "妥瑞氏症 (Tourette syndrome) 的相關健康新聞報導。9 則新聞、7 個相關藥物。"
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # 妥瑞氏症 (Tourette syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="妥瑞氏症 (Tourette syndrome) 有什麼相關新聞？">
-<strong>妥瑞氏症 (Tourette syndrome)</strong> 目前有 <strong>5 則</strong>相關新聞報導，7 個相關藥物。
+<strong>妥瑞氏症 (Tourette syndrome)</strong> 目前有 <strong>9 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,45 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（9 則）
 
-### [孩童頻繁眨眼、清喉嚨 竟是妥瑞氏症 | 中華日報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91YXZpV0ZJQ0Uyd2lMcVVmR3FzSkxZY1hlZTVTV195TnRZbUxKVUVxUGZXTVVndHd6OE5XSXZYNjVKdkZzZ2czQ1loZmp0X1J2N05FVkhn?oc=5)
+### [討論牆 | 獨家專訪／小潘曾是台灣第1名！患妥瑞氏症學會與自己和解 2度踏金鐘紅毯許下宏願 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE02bFgtdmYyLWNQekZKTFcxMnFEYWhuTGowbGFKUDBaX3d5VkFLellWNExsYXplNEE2RFJMdnp2TUM5V1VmUHBZakM2ek1WUnpXRm1nUWhNak5rZW84MnNROTF4Q20?oc=5)
+
+2026-12-10
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE02bFgtdmYyLWNQekZKTFcxMnFEYWhuTGowbGFKUDBaX3d5VkFLellWNExsYXplNEE2RFJMdnp2TUM5V1VmUHBZakM2ek1WUnpXRm1nUWhNak5rZW84MnNROTF4Q20?oc=5) · [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nQ3lxd1ZPcE5KeU9nblJkR1hZc1N0b3ZFUXRaUVRyY3QtWGg4bVVvTlp1X185SG9ldGFNLWFPT0ZNY1k3c2JxaDU3SldpVlZ6eXg0?oc=5)
+
+---
+
+### [獨家專訪／小潘曾是台灣第1名！患妥瑞氏症學會與自己和解 2度踏金鐘紅毯許下宏願 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE15UVFxYnNEeldCUXEwS0ktSHVDSHF0UzIzcVcteDR2RWJ1dW9pSWJBWlNhLVpIMXpTTVRrVDBadDd1NGxVQjlOSHh1bHZwWjlPXzgxM2g0cXBrZVk5WnhLYkQzSmQ?oc=5)
+
+2026-12-10
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE15UVFxYnNEeldCUXEwS0ktSHVDSHF0UzIzcVcteDR2RWJ1dW9pSWJBWlNhLVpIMXpTTVRrVDBadDd1NGxVQjlOSHh1bHZwWjlPXzgxM2g0cXBrZVk5WnhLYkQzSmQ?oc=5)
+
+---
+
+### [孩子總是不自覺眨眼、清喉嚨？醫示警：恐是妥瑞氏症](https://news.google.com/rss/articles/CBMiVEFVX3lxTE03N0p4ZGhzTXJsdkdHcVVZQkY1cWdfWTdObUVSWXNFVGZiQkpyM29JWnlYek80Y2ZyX2thRzRqQ3ZRdlVDREJWZERBOTB5R3dhdGVqbw?oc=5)
+
+2026-12-09
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE03N0p4ZGhzTXJsdkdHcVVZQkY1cWdfWTdObUVSWXNFVGZiQkpyM29JWnlYek80Y2ZyX2thRzRqQ3ZRdlVDREJWZERBOTB5R3dhdGVqbw?oc=5)
+
+---
+
+### [眨眼、清喉嚨停不下來？竟是妥瑞氏症惹禍](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCM3U1UDN2eGM2N0pMcEdCbHlib240aEI4bElrWUFZNVphd2hOMThUSTlucnBXWE9NNlRvV2d2ZDVEVnRoSDRkbTdMRGlrdGtobVZHMmwybzViaTF5?oc=5)
+
+2026-12-09
+
+來源: [新媒體經紀人](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCM3U1UDN2eGM2N0pMcEdCbHlib240aEI4bElrWUFZNVphd2hOMThUSTlucnBXWE9NNlRvV2d2ZDVEVnRoSDRkbTdMRGlrdGtobVZHMmwybzViaTF5?oc=5)
+
+---
+
+### [討論牆 | 孩童頻繁眨眼、清喉嚨 竟是妥瑞氏症 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55cmpfUmJTdkRhRzlvRFpWUC04SFF4RXQ1clFBdmZiSUJTWFNxTTVIbWhnRXN2eTQ5Tm93ZkRTbXdtaVYwS1FLeWNVMEZWZ285QUxMWXdYSFdiWGtkLUpPZDhhbEs?oc=5)
 
 2026-12-08
 
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91YXZpV0ZJQ0Uyd2lMcVVmR3FzSkxZY1hlZTVTV195TnRZbUxKVUVxUGZXTVVndHd6OE5XSXZYNjVKdkZzZ2czQ1loZmp0X1J2N05FVkhn?oc=5)
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55cmpfUmJTdkRhRzlvRFpWUC04SFF4RXQ1clFBdmZiSUJTWFNxTTVIbWhnRXN2eTQ5Tm93ZkRTbXdtaVYwS1FLeWNVMEZWZ285QUxMWXdYSFdiWGtkLUpPZDhhbEs?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE91YXZpV0ZJQ0Uyd2lMcVVmR3FzSkxZY1hlZTVTV195TnRZbUxKVUVxUGZXTVVndHd6OE5XSXZYNjVKdkZzZ2czQ1loZmp0X1J2N05FVkhn?oc=5)
 
 ---
 
