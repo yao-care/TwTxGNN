@@ -3,9 +3,9 @@ layout: default
 title: "心臟病 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心臟病 的相關健康新聞報導。42 則新聞、1 個相關藥物。"
+description: "心臟病 的相關健康新聞報導。44 則新聞、1 個相關藥物。"
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # 心臟病 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="心臟病 有什麼相關新聞？">
-<strong>心臟病</strong> 目前有 <strong>42 則</strong>相關新聞報導，1 個相關藥物。
+<strong>心臟病</strong> 目前有 <strong>44 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 相關新聞（42 則）
+## 相關新聞（44 則）
+
+### [倫敦研究利用人工智能和運動捕捉技術揭示心臟運動與心臟病風險的關聯｜AI 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13VVBqZTFSQS1EWVZnQ0VEUkFTUXZHWHBpc2czZmlCMFNSNjF0Y1JsdUlkZWVNaGJBZGFqc3Jnb1IzdW1LYm9qM1dDUHR0UDhOcW9ydldaVmMwaXA5eFNlQUNiWQ?oc=5)
+
+2026-12-14
+
+來源: [Techritual](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13VVBqZTFSQS1EWVZnQ0VEUkFTUXZHWHBpc2czZmlCMFNSNjF0Y1JsdUlkZWVNaGJBZGFqc3Jnb1IzdW1LYm9qM1dDUHR0UDhOcW9ydldaVmMwaXA5eFNlQUNiWQ?oc=5)
+
+---
+
+### [知名糖尿病減重藥傳新療效 心臟病與中風風險估降三分之一 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdjROSUJxbUFnY3FQdDByZlJWbDJLTWd4SFE0NzhYcVVVZ2dJWmYwbWdsVWs4NUVldjZvV1hRanBEaWdFdTZCUFY4Y1NsSmQ4cXlOclJDS2FTbDZfU2I1Q19ka21Xbzgxdndub3pKYlN2aFVFQThWVVFhMHVab3BreVV1c1NIMGRzQS1ZREFmU01WQzlkVldPWkk5NkhOaUcwYTFoWllzdl9wc1FhQ0pSZWZRQ2FIbEpqM2FhVnhPWGc2VUloR3FvRjRUMlUyZ2EzQWFjRHU3MkZVTGRCYk9kdVo5S0NVS21zS1pwVl8xVy1SR3RwM3JPMWVoZ1Z2ZzVHV2NYR1NGM2VJWjVCS2U0a0RPcVJEOEV2WFZzN1ZmamNEVVdYOXU2YS1vR053TDRsaWdfbE43aGJZaUhVUWFuRVV5TjNSbE1yOE1lRVVqRktueXlpcVRFTmo4bzExMmFDeEVvMGptOXdEWkIyZHpGYVZlNnNIa0xVeUdGa2V5anA?oc=5)
+
+2026-12-13
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdjROSUJxbUFnY3FQdDByZlJWbDJLTWd4SFE0NzhYcVVVZ2dJWmYwbWdsVWs4NUVldjZvV1hRanBEaWdFdTZCUFY4Y1NsSmQ4cXlOclJDS2FTbDZfU2I1Q19ka21Xbzgxdndub3pKYlN2aFVFQThWVVFhMHVab3BreVV1c1NIMGRzQS1ZREFmU01WQzlkVldPWkk5NkhOaUcwYTFoWllzdl9wc1FhQ0pSZWZRQ2FIbEpqM2FhVnhPWGc2VUloR3FvRjRUMlUyZ2EzQWFjRHU3MkZVTGRCYk9kdVo5S0NVS21zS1pwVl8xVy1SR3RwM3JPMWVoZ1Z2ZzVHV2NYR1NGM2VJWjVCS2U0a0RPcVJEOEV2WFZzN1ZmamNEVVdYOXU2YS1vR053TDRsaWdfbE43aGJZaUhVUWFuRVV5TjNSbE1yOE1lRVVqRktueXlpcVRFTmo4bzExMmFDeEVvMGptOXdEWkIyZHpGYVZlNnNIa0xVeUdGa2V5anA?oc=5)
+
+---
 
 ### [一吸氣胸口就刺痛，以為是心臟病？醫教「深呼吸＋輕壓」分辨肋軟骨炎](https://heho.com.tw/archives/149773)
 

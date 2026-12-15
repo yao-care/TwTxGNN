@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pipemidic acid 的相關健康新聞報導。原適應症：抗菌劑（細菌感染所致之腎盂腎炎、膀胱炎、尿道炎、前列腺炎、中耳炎等）。預測適應症 10 個。"
 permalink: /news/pipemidic_acid/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Pipemidic acid 相關新聞
@@ -57,7 +57,7 @@ last_modified_at: 2026-12-14
 
 ### [鼻竇炎、中耳炎多是「肺炎鏈球菌」惹禍 醫示警染「侵襲性血清型」恐奪命](https://news.google.com/rss/articles/CBMi4ANBVV95cUxQN3lMOXJaVGRza2lfWTdsZWxndkt5dUZGaFNiemt0eWJFQ1lTTmZwbmNyVzBGR3ZiYXV3cW9zNHZHM3pmTFhQNGVXYlZ1QkptUWlraE5vMzhxeUEtNzdMX3hzcElhUVZwYVEza1NtRWM1dzZsbWU5cjRRTDd5TGFtVXJNV09DbVc4d3J5NnlJemFWT2lYajdTalVOZHh4SFJJbXh6bTRwRTJKRU1lbmFobkE5S2wzWF9ZRXR5RnVpS3F5VVl3SURmczR5SEVNZlJqckpZUV9aUDhWcVQ4V3ZMeDRDR1V6UGh0Y1RqQ0FkdnMyT0JDaXFSekFoQ2M2UmtpSXZlS1pmVERBZjF3eG5KVTdqUG9qZ2JVT1JWRi1YRXdlZk4yOHNNRGFjQ2x4WVJVcVc4Ty1PcDB0UUFHbjZwMmh0bWV0OC01LWVMaDhnbl9jMFhLLXQzcXI3dkpwMXJ2Qy12YktPOVBOellvNXdGd1pXR2hkdUNvdHpwMFhWbjRycmJuWFIwRmhaSWxqNEgxMHoyLUVmVHVYQjNLZExpVnRUYm9DOFhDNjk3a1JqOFJ4RDBsakkzUC1HZzdyOC1IX0ZMZ1RlcXZ0RTdzVi1KNmtlQjluRnhGaGQ1bVJYY0w?oc=5)
 
-2026-12-09 <span class="news-indication-tag">中耳炎</span> <span class="news-indication-tag">流感</span>
+2026-12-09 <span class="news-indication-tag">中耳炎</span>
 
 <span class="news-basis">對應：「中耳炎」→ 原適應症</span>
 

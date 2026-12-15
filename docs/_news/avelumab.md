@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Avelumab 的相關健康新聞報導。原適應症：轉移性默克細胞癌 (Merkel Cell Carcinoma)；併用 axitinib 用於晚期腎...。預測適應症 9 個。"
 permalink: /news/avelumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Avelumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Avelumab 有什麼相關新聞？">
-<strong>Avelumab</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Avelumab</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/avelumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（24 則）
+
+### [無顯影電腦斷層揪出腎臟癌 英國研究推AI模型靈敏度勝放射醫師](https://news.google.com/rss/articles/CBMixwJBVV95cUxPS0xQanlKVnBITS1qS2xfaGhWTVhjVy01U0hJTVN6UUZBV2xPNEtfbXNBcGN2LWE4SHBzWjFuZlE4M2V3WGxvcENRTXo3MVVTT0c3VzNTZlBvTEJLN01MSG45UkJzQjYtOUxFWHFRR1VvemU1MFhabU50em05cUF6MUhZOTMyZG03aUp2T3JkSnRkSFpOcnZBVlRDYS1XeUlJOWU3dmRacTE3NGJyalN1T3AxLU1IT1hPUjBXNVBTX2EzOXlvemQ4cXdxQVllOVhNYkpSeWljelpOVGpnUFd1ZjRpSXQ5d3JiUENfczJRcmp2UkJMb3ZKcFZ3M19acHBqanU2TlB5OEpVUGFXcGJkUDZYR3F3U3NsQTFhVk9RUkFBU3pHb3FHTkh4SEVjNHdOdzRlTmdSU2o3TDV2VWdNbGtiUHcxbmM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">腎臟癌</span>
+
+<span class="news-basis">對應：「腎臟癌」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMixwJBVV95cUxPS0xQanlKVnBITS1qS2xfaGhWTVhjVy01U0hJTVN6UUZBV2xPNEtfbXNBcGN2LWE4SHBzWjFuZlE4M2V3WGxvcENRTXo3MVVTT0c3VzNTZlBvTEJLN01MSG45UkJzQjYtOUxFWHFRR1VvemU1MFhabU50em05cUF6MUhZOTMyZG03aUp2T3JkSnRkSFpOcnZBVlRDYS1XeUlJOWU3dmRacTE3NGJyalN1T3AxLU1IT1hPUjBXNVBTX2EzOXlvemQ4cXdxQVllOVhNYkpSeWljelpOVGpnUFd1ZjRpSXQ5d3JiUENfczJRcmp2UkJMb3ZKcFZ3M19acHBqanU2TlB5OEpVUGFXcGJkUDZYR3F3U3NsQTFhVk9RUkFBU3pHb3FHTkh4SEVjNHdOdzRlTmdSU2o3TDV2VWdNbGtiUHcxbmM?oc=5)
+
+---
 
 ### [無顯影電腦斷層揪出腎臟癌 英國研究推AI模型靈敏度勝放射醫師 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNTTI5TnNET0dRT25FX2JIMFVFVFRIbm8wQ2xvcGZaRTBqUDRlYklhUzNoODFLVjdLUEpSeWFuYU05ZktYLTBJMENsS0xjWHV5MkZKR1lBdklWNER4QTJBelF1bDlNakItOFFrdUhYazFMRlctaElEdTJ1MFNqZEIwOTlvNlptT2trT1dpd0pQcGFoMmVFdE9QRWIwVDRpbWJUeUdvdGxhQ0lwZU9lZUFtNVdZZ0lwUkFxR2thbkhKMm1ZM2lDTlpZbFQwaVZXMEtKX2VFdEd6ZVYwQnRqWFVULUxVSDBpcXBwNHRGTDBsV1YtTUJoTlhYZWhqZXhGYXBYbF9uT2tOT01fdzhMNXI1aDJNWjZkSjc2aUxwLWg3SGZMWGhwdm4wM1M2R1NuS0E2Z3VfeEZMUWtLa0NCX0loMkdydXVrdE5LMGwtQkJTQ1dLVWQ1b29JdnpnU0FXRE5USGhYUThjYzVNVk5aNU53SXBMUVlMZm9pc2pKNFRVM0Vfb1h5TW5rdTBIeEEycW8?oc=5)
 
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「腎細胞癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOWmdSNkZoc3ZEME5ySElqdkhqcGk4MmYteTd0Y2ZMalNSZExjUWRfdDBkUTIyUTFHQzNld2hoQlZSWGxJSzE0bzlTN0hSNUJmOFFxd3RIQ3V1Z3hiUnNyYV9uc3FoWTRqeGRSbnQ3SUlSLXZRZVF0Qm0xUlFTRmQ5WUJKaHlVejZGSlFKbm05UzNNdHdzSDdtLTM3U0VhQlFfczVvRElnaGJsNGhMVTBmWVZ2ajBtNFhVVGFWOGFNUjZuU1dQVHRKaDFzUXgwb0lFdzQ4MmZJajltaDRkZWJuLWI0bzBfaHVxZExwUHotNkFLNmFiNEp3dldoSEpFUl9ua3BaWEZscWtJeVR3dG15UUlWTTRFM1lkTzJaMW12RHdPb1ExRHlVZExHRUY0MHlwVXUwUTNBMXVsb3FKeTN3NF9MaWRidVpJUHRHVUJpRzl1QXNvLU95VEF3?oc=5)
+
+---
+
+### [英國劍橋研發AI篩檢腎癌 無顯影劑電腦斷層揪出全部病例](https://news.google.com/rss/articles/CBMitgJBVV95cUxNMF9BS1BmUHpkdF82N0F3RmNRc1cwODJLQkhjRkladl95TXNSNFd4SVlIUTFjWVYwOWNWd1djbzB6RkNnZ0hpaE9rQ24tQnVSZWpSSnJXeUluSkhZeXhMYnBkU092ZzB3cGFNRUdjeU9rUVlyLTZkX1pxVXFRajZONkIxSmFZOWdRaVRNbzhXT0pBU3JaOU1QWmJHbXQzSTF2V2U4YVpNNDFSemhYYWxEbkZxR0FFc1RfeUR4ellJaTNncEtZeGp2U0xBNXd1UU55dmMzLXcxa3JWZk5zNDc1R0xONHpFZ2FXeVNYVGNQS3ZqQnJIYkdoZHFSb3gtYVlmc1hYaWFCVTdYUGZIRTJ4N2xZWXNTd29IOEM2NllQdjFvZnhSZWxicDJseFp5Q0IwMjh1MGVn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">腎癌</span>
+
+<span class="news-basis">對應：「腎癌」→ 原適應症</span>
+
+來源: [商傳媒](https://news.google.com/rss/articles/CBMitgJBVV95cUxNMF9BS1BmUHpkdF82N0F3RmNRc1cwODJLQkhjRkladl95TXNSNFd4SVlIUTFjWVYwOWNWd1djbzB6RkNnZ0hpaE9rQ24tQnVSZWpSSnJXeUluSkhZeXhMYnBkU092ZzB3cGFNRUdjeU9rUVlyLTZkX1pxVXFRajZONkIxSmFZOWdRaVRNbzhXT0pBU3JaOU1QWmJHbXQzSTF2V2U4YVpNNDFSemhYYWxEbkZxR0FFc1RfeUR4ellJaTNncEtZeGp2U0xBNXd1UU55dmMzLXcxa3JWZk5zNDc1R0xONHpFZ2FXeVNYVGNQS3ZqQnJIYkdoZHFSb3gtYVlmc1hYaWFCVTdYUGZIRTJ4N2xZWXNTd29IOEM2NllQdjFvZnhSZWxicDJseFp5Q0IwMjh1MGVn?oc=5)
 
 ---
 

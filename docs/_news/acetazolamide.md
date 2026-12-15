@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Acetazolamide 相關新聞
@@ -44,6 +44,56 @@ last_modified_at: 2026-12-14
 </div>
 
 ## 相關新聞（50 則）
+
+### [倫敦研究利用人工智能和運動捕捉技術揭示心臟運動與心臟病風險的關聯｜AI 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13VVBqZTFSQS1EWVZnQ0VEUkFTUXZHWHBpc2czZmlCMFNSNjF0Y1JsdUlkZWVNaGJBZGFqc3Jnb1IzdW1LYm9qM1dDUHR0UDhOcW9ydldaVmMwaXA5eFNlQUNiWQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [Techritual](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13VVBqZTFSQS1EWVZnQ0VEUkFTUXZHWHBpc2czZmlCMFNSNjF0Y1JsdUlkZWVNaGJBZGFqc3Jnb1IzdW1LYm9qM1dDUHR0UDhOcW9ydldaVmMwaXA5eFNlQUNiWQ?oc=5)
+
+---
+
+### [知名糖尿病減重藥傳新療效 心臟病與中風風險估降三分之一 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdjROSUJxbUFnY3FQdDByZlJWbDJLTWd4SFE0NzhYcVVVZ2dJWmYwbWdsVWs4NUVldjZvV1hRanBEaWdFdTZCUFY4Y1NsSmQ4cXlOclJDS2FTbDZfU2I1Q19ka21Xbzgxdndub3pKYlN2aFVFQThWVVFhMHVab3BreVV1c1NIMGRzQS1ZREFmU01WQzlkVldPWkk5NkhOaUcwYTFoWllzdl9wc1FhQ0pSZWZRQ2FIbEpqM2FhVnhPWGc2VUloR3FvRjRUMlUyZ2EzQWFjRHU3MkZVTGRCYk9kdVo5S0NVS21zS1pwVl8xVy1SR3RwM3JPMWVoZ1Z2ZzVHV2NYR1NGM2VJWjVCS2U0a0RPcVJEOEV2WFZzN1ZmamNEVVdYOXU2YS1vR053TDRsaWdfbE43aGJZaUhVUWFuRVV5TjNSbE1yOE1lRVVqRktueXlpcVRFTmo4bzExMmFDeEVvMGptOXdEWkIyZHpGYVZlNnNIa0xVeUdGa2V5anA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdjROSUJxbUFnY3FQdDByZlJWbDJLTWd4SFE0NzhYcVVVZ2dJWmYwbWdsVWs4NUVldjZvV1hRanBEaWdFdTZCUFY4Y1NsSmQ4cXlOclJDS2FTbDZfU2I1Q19ka21Xbzgxdndub3pKYlN2aFVFQThWVVFhMHVab3BreVV1c1NIMGRzQS1ZREFmU01WQzlkVldPWkk5NkhOaUcwYTFoWllzdl9wc1FhQ0pSZWZRQ2FIbEpqM2FhVnhPWGc2VUloR3FvRjRUMlUyZ2EzQWFjRHU3MkZVTGRCYk9kdVo5S0NVS21zS1pwVl8xVy1SR3RwM3JPMWVoZ1Z2ZzVHV2NYR1NGM2VJWjVCS2U0a0RPcVJEOEV2WFZzN1ZmamNEVVdYOXU2YS1vR053TDRsaWdfbE43aGJZaUhVUWFuRVV5TjNSbE1yOE1lRVVqRktueXlpcVRFTmo4bzExMmFDeEVvMGptOXdEWkIyZHpGYVZlNnNIa0xVeUdGa2V5anA?oc=5)
+
+---
+
+### [討論牆 | 腹瀉數月又暴瘦！男大腸癌拖到腸阻塞 老婆聽到要手術竟嗆：讓他去死一死 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdXU2YlY0Rzd1YzRFWGxXRC1hSDIwUjlGTUtQRkdlMEhYRGJMWjJ6SVM1bkdqRi1hd2FJYnNpNGlINDc2Tl9HLUlkMHBrU1k5ZTZtSjZpVnNjRzhHdHJkS2ltTXQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸阻塞</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdXU2YlY0Rzd1YzRFWGxXRC1hSDIwUjlGTUtQRkdlMEhYRGJMWjJ6SVM1bkdqRi1hd2FJYnNpNGlINDc2Tl9HLUlkMHBrU1k5ZTZtSjZpVnNjRzhHdHJkS2ltTXQ?oc=5)
+
+---
+
+### [腹瀉數月又暴瘦！男大腸癌拖到腸阻塞 老婆聽到要手術竟嗆：讓他去死一死 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZnJmYkoza0pFZHlrcjFDVGZ4dzFVcEU4TE1MVGo1V3p2dTFXMzhvMUpTaExjdXRLdXlYQzUxUTJzM0pQWVpubFdFZWZEWjl1NUZjajBkLWZUNnBYSElDZmdVbUE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸阻塞</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZnJmYkoza0pFZHlrcjFDVGZ4dzFVcEU4TE1MVGo1V3p2dTFXMzhvMUpTaExjdXRLdXlYQzUxUTJzM0pQWVpubFdFZWZEWjl1NUZjajBkLWZUNnBYSElDZmdVbUE?oc=5)
+
+---
+
+### [腹瀉數月又暴瘦！男大腸癌拖到腸阻塞 老婆聽到要手術竟嗆：讓他去死一死](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uLVFxN3NHV05zR2Njek1GTGtFYnAyUERJT28tQkxibE9PRDFDQkFkWWlncXRMNTdTMGV6S3RuVDNGYUJNOVNudmJreHZUOFdnR0hn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸阻塞</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uLVFxN3NHV05zR2Njek1GTGtFYnAyUERJT28tQkxibE9PRDFDQkFkWWlncXRMNTdTMGV6S3RuVDNGYUJNOVNudmJreHZUOFdnR0hn?oc=5)
+
+---
 
 ### [一吸氣胸口就刺痛，以為是心臟病？醫教「深呼吸＋輕壓」分辨肋軟骨炎](https://heho.com.tw/archives/149773)
 
@@ -492,56 +542,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [巴士的報](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPakZEdE5kOHNYNnBhSXBUMUVSc0l1NkRCZnVRNUd0QlZJRUtDa0dOU1ZRQUdWVHZ4Y1BLSVA5TDY2NXM2dXQybTJiMjFlLWlKZUdITEppU1RsWEwxeFRrTVkxQUJwYnUtTUFhanFWemwzQXYyckFGTnZQNVVqWFd1YV9HTlE2Y09tNk5mMUpkVmtndnItNVRyWkFtT0hRdDRCRzNuS1JldU83cHVranBxa3dJbWF0TVhienhCclBOZGs1cGNfUVZuYVZIS3h6bUg2aUk3NmtkbEtoVXpEcE0zVkptZVdxOFh1QVdGbXNDM3JYVzRiNGJGc0xkQ0xBUXdKMWtrSEZuWHlVRjlzU0tpTEtQSVBobDVnODI3VzRJQTU2UFJJZnpfRktXc0FaYllkMERPaEw1Ykhwa2IyYUxjMlN6YkNONUQzamVZTWFzbHMwdEFwZy1jbmRB?oc=5)
-
----
-
-### [健保大數據／青光眼治療特色院所](https://news.google.com/rss/articles/CBMiYkFVX3lxTE10UHExTzdqSnlXN0VHY2FPRW9QMXAyQVA2VUNXMTltR0k4dmhIMHkxdGFmRGlDcTUtY0ZtNHZ2azUtYjF2ZVRmc2FWenp5cU9USW53TFVIMGFFblUyWTJLX2tB0gFiQVVfeXFMTXRQcTFPN2pKeVc3RUdjYU9Fb1AxcDJBUDZVQ1cxOW1HSTh2aEgweTF0YWZEaUNxNS1jRm00dnZrNS1iMXZlVGZzYVZ6enlxT1RJbndMVUgwYUVuVTJZMktfa0E?oc=5)
-
-2026-11-29 <span class="news-indication-tag">青光眼</span>
-
-<span class="news-basis">對應：「青光眼」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE10UHExTzdqSnlXN0VHY2FPRW9QMXAyQVA2VUNXMTltR0k4dmhIMHkxdGFmRGlDcTUtY0ZtNHZ2azUtYjF2ZVRmc2FWenp5cU9USW53TFVIMGFFblUyWTJLX2tB0gFiQVVfeXFMTXRQcTFPN2pKeVc3RUdjYU9Fb1AxcDJBUDZVQ1cxOW1HSTh2aEgweTF0YWZEaUNxNS1jRm00dnZrNS1iMXZlVGZzYVZ6enlxT1RJbndMVUgwYUVuVTJZMktfa0E?oc=5)
-
----
-
-### [研究：80%的20歲人群已現心臟病早期跡象](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PVmZvRE12VFhEOVFhTWVhYWxyTDNuS1V5Z2NDc1YxM24zS2trTk03V2ZxRlVRSTJJN1QwTGhOVEZ5S3ZkVDJic2Nxd3Q1MWt5QVRXd1FZSUdZUEkydkVvTUd30gFnQVVfeXFMT1hST2phd29Xd0t2Y25ubjNicFVMbjRSVF9rSnRybUFXZTI1TnRuUDdyNnNENUZCNmZsajVtNG03cF9PLUZRMnpJTDBtYlNJbERJd1RkSWczTEZHR0ZaT05uSFpRUUNDZw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PVmZvRE12VFhEOVFhTWVhYWxyTDNuS1V5Z2NDc1YxM24zS2trTk03V2ZxRlVRSTJJN1QwTGhOVEZ5S3ZkVDJic2Nxd3Q1MWt5QVRXd1FZSUdZUEkydkVvTUd30gFnQVVfeXFMT1hST2phd29Xd0t2Y25ubjNicFVMbjRSVF9rSnRybUFXZTI1TnRuUDdyNnNENUZCNmZsajVtNG03cF9PLUZRMnpJTDBtYlNJbERJd1RkSWczTEZHR0ZaT05uSFpRUUNDZw?oc=5)
-
----
-
-### [爬樓梯易喘、胸悶，甚至暈倒？ 小心「肥厚性心肌病變」](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNMDRyS2xMd1Rza1F2UG1EUC1EcnYwbHNPcFd1aWt3aXlZNjhVRmNIRXh1ekx5MXJsd0hjZkN6ekJuZHkwbkN0TzlSam41OUNsYU1lMllHY09zd0ZxWnctdE4wY1k2VVB4WWhmb1pRQlh6QmJ2d0o2UjRwYTZkeENqckdHdzZLU3AyRlBfLVJZQWFBMmlvRG1TUml4NjFKaUk3WF9ZQlc1OWxSbTNzSzZTN1B2MEhLRW1mUWUtWEEzejZZUmZyVDRVdkF4cDQzUlRyUjg0QjVINldnUWlSdFluczdCNlJCdmhjOWxhMEZWX2JLRFJVcGw1bnluZFYxUENtWnI0bUNuZm1iZHNnRmRxYmZkUXAwcEFIOEJTTUVWZ2lnRmh1YnhlMXVYNkd4eXJNMDgtWnZhRjBkbmE5RWJKQklkNDRwOTY1bktVNFlBa0N0VEhNUFE?oc=5)
-
-2026-11-28 <span class="news-indication-tag">肥厚性心肌病變</span>
-
-<span class="news-basis">對應：「肥厚性心肌病變」→ 預測適應症「hypertrophic cardiomyopathy」（L4）</span>
-
-來源: [台灣大紀元](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNMDRyS2xMd1Rza1F2UG1EUC1EcnYwbHNPcFd1aWt3aXlZNjhVRmNIRXh1ekx5MXJsd0hjZkN6ekJuZHkwbkN0TzlSam41OUNsYU1lMllHY09zd0ZxWnctdE4wY1k2VVB4WWhmb1pRQlh6QmJ2d0o2UjRwYTZkeENqckdHdzZLU3AyRlBfLVJZQWFBMmlvRG1TUml4NjFKaUk3WF9ZQlc1OWxSbTNzSzZTN1B2MEhLRW1mUWUtWEEzejZZUmZyVDRVdkF4cDQzUlRyUjg0QjVINldnUWlSdFluczdCNlJCdmhjOWxhMEZWX2JLRFJVcGw1bnluZFYxUENtWnI0bUNuZm1iZHNnRmRxYmZkUXAwcEFIOEJTTUVWZ2lnRmh1YnhlMXVYNkd4eXJNMDgtWnZhRjBkbmE5RWJKQklkNDRwOTY1bktVNFlBa0N0VEhNUFE?oc=5)
-
----
-
-### [創業失利又罹心臟病流落板橋車站 阿德重返職場、租屋安身](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qMy1vQU1BeFA4R3F5WWE2clU1U1gwZ2R2aVNfbXJZZ09yc3pidk1SR0tjSVBSN3BfdTRnY05SV241NmJMRXd6YWF3TFBkb2lB0gFWQVVfeXFMTXZKRE9mUGR5QVVqM0xjcG1rSnlQWlBCcG1vYkxFOXFkdk16a2hkYlNCanZwQjI3Z09qTXowendQV0VJaE8wbnRXZ2tTXzNjb2IxZkY0M1E?oc=5)
-
-2026-11-27 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qMy1vQU1BeFA4R3F5WWE2clU1U1gwZ2R2aVNfbXJZZ09yc3pidk1SR0tjSVBSN3BfdTRnY05SV241NmJMRXd6YWF3TFBkb2lB0gFWQVVfeXFMTXZKRE9mUGR5QVVqM0xjcG1rSnlQWlBCcG1vYkxFOXFkdk16a2hkYlNCanZwQjI3Z09qTXowendQV0VJaE8wbnRXZ2tTXzNjb2IxZkY0M1E?oc=5)
-
----
-
-### [菜吃再多還便祕？藥師揭密「這食物」是纖維之王，缺這物反變腸阻塞](https://news.google.com/rss/articles/CBMinANBVV95cUxQdERxZ3E1LVg2MFpoZjdQdkE4aHQ5REhySUgxRFNEc0N1ZExpUjZpREpoYWhsUVE4ZGYxLXNJZzhDZXN4TFpoeVEwSy10ZWktRzFGelRsVlNTUnhJdHo4ZHc5NHJzcXZGU1Y0N1NRU1FfWlhQaTFtaHBMV0JwSVJQaF81VzVBZEc4VjVWZEE4ZnhGc2UxR09mSEZjU2xMQ21GUHlFNWNER2s4YnlseGV4ZXBUMEVyZlo4Sl9ORW1FVWtfUlVRRzZySXYtUXZDc1l1NkNkOHJ1VXJiOTA4OUZQTkJTMWp4RUoydmctUTZxWFdpbDd5NndXTU1hRl9xcWRyeUV2akpHR3dyVWJ3NEliTFpYRkFmZEFSWkdjYVl4RklmNHBaMHdFZm5tQ0VNVVFwYUJacFJfb3NTSS1KLXVYSWdLWDIwTktUOHZZTGtoVk5Cd3lEdUZ5MklmMkVIQ2VvUHhyVDBUYlpNM083czh1b3hNTzVkRzY5ZzJtS0FiSlN2OVVvMklhRDF3c01JSVJNVUs3THdlU0syYm5U?oc=5)
-
-2026-11-26 <span class="news-indication-tag">腸阻塞</span>
-
-<span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinANBVV95cUxQdERxZ3E1LVg2MFpoZjdQdkE4aHQ5REhySUgxRFNEc0N1ZExpUjZpREpoYWhsUVE4ZGYxLXNJZzhDZXN4TFpoeVEwSy10ZWktRzFGelRsVlNTUnhJdHo4ZHc5NHJzcXZGU1Y0N1NRU1FfWlhQaTFtaHBMV0JwSVJQaF81VzVBZEc4VjVWZEE4ZnhGc2UxR09mSEZjU2xMQ21GUHlFNWNER2s4YnlseGV4ZXBUMEVyZlo4Sl9ORW1FVWtfUlVRRzZySXYtUXZDc1l1NkNkOHJ1VXJiOTA4OUZQTkJTMWp4RUoydmctUTZxWFdpbDd5NndXTU1hRl9xcWRyeUV2akpHR3dyVWJ3NEliTFpYRkFmZEFSWkdjYVl4RklmNHBaMHdFZm5tQ0VNVVFwYUJacFJfb3NTSS1KLXVYSWdLWDIwTktUOHZZTGtoVk5Cd3lEdUZ5MklmMkVIQ2VvUHhyVDBUYlpNM083czh1b3hNTzVkRzY5ZzJtS0FiSlN2OVVvMklhRDF3c01JSVJNVUs3THdlU0syYm5U?oc=5)
 
 ---
 

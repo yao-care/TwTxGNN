@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。15 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # 腎結石 (nephrolithiasis) 相關新聞
@@ -56,7 +56,7 @@ last_modified_at: 2026-12-12
 
 ---
 
-### [補鈣少做這件事恐變腎結石](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uTURaT2NXYTlwLVFTUlhSa0M4WWcwLXUxREVSVm9McG85bVBpSDAwUWotcnBKR3ZtYnFJNEhXWDJlNXhrWVMxekNIM0RpX2JJc1V6NQ?oc=5)
+### [鈣片吃錯更傷身？醫：少做這件事，補鈣變腎結石！](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uTURaT2NXYTlwLVFTUlhSa0M4WWcwLXUxREVSVm9McG85bVBpSDAwUWotcnBKR3ZtYnFJNEhXWDJlNXhrWVMxekNIM0RpX2JJc1V6NQ?oc=5)
 
 2026-12-09
 

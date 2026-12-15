@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cladribine 的相關健康新聞報導。原適應症：復發型多發性硬化症（臨床上有發作，且前二年有二次復發者）。預測適應症 7 個。"
 permalink: /news/cladribine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Cladribine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Cladribine 有什麼相關新聞？">
-<strong>Cladribine</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Cladribine</strong> 目前有 <strong>30 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（30 則）
+
+### [中期肝癌也能爭取手術機會！免疫合併標靶成治療選項之一 臨床策略一次看](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SHBhWFoxYVN6RTJwZkhfNTNmUHZydUxYUHBLWS1hWEd6eHIxOHcwUm9oVkVTaVUzSi1SbzEtQXZpazZxOGd5QUdsM21qc29YYXhjWmFR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SHBhWFoxYVN6RTJwZkhfNTNmUHZydUxYUHBLWS1hWEd6eHIxOHcwUm9oVkVTaVUzSi1SbzEtQXZpazZxOGd5QUdsM21qc29YYXhjWmFR?oc=5)
+
+---
 
 ### [中期肝癌也能爭取手術機會！免疫合併標靶成治療選項之一臨床策略一次看](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QQzNremJBZG9RNzJNRGNFSF9SbVdITXZydUh6TDFHZHdVZzdSN0pMdEFMOWpxZGVXUFl4SlktREVlUUZPSjZEbGdNbllhcUhhSlk0ZmdlTHNGRVlpOWNSRzhkYWJ1RWc?oc=5)
 

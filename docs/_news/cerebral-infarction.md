@@ -3,9 +3,9 @@ layout: default
 title: "腦梗塞 (cerebral infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
+description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。7 則新聞、1 個相關藥物。"
 permalink: /news/cerebral-infarction/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # 腦梗塞 (cerebral infarction) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="腦梗塞 (cerebral infarction) 有什麼相關新聞？">
-<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>7 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
+
+### [日本上皇明仁 弟患腦梗塞住院](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOTHl5dXBTVFYzR2xIVG5fYk5WSFF6VWp0Ym5TNm8tWXdpWU5SdDhjYWd4WVZDaDNINmY4akV3cF9LdHIxTFJkMEo3b2xpYWExN0h1VG82LS0xcmNmQnMycHlGWnZ1SWpjSWJHZTVVaWNUaUpwWnF6UjRwNXVXY1NKMHk0ZVpiUmRqSGJYVl9TbGhfOFp6S2R1VGhIU2I3LTZJTmVVNU1PNWtJSFFQdlc1eC1STGNEU2Y2bjVnRmltSWFSSzg4aHF3WENMdzdMcl9qRGRCMHVCVEVSU0JUR0F1UjM0cGV1WG9tY29uaVBWMnVGQkdHRDV3V1hSX1VGeFpoRDZ5NUpjT0ZfVnQ5TDNiV1NTSU5LVnlRdUI0czZuRlAwUl93dElYTzZHUHZuTjVHZEpMaGVPcmk2d1lXaUFCOG53?oc=5)
+
+2026-12-14
+
+來源: [東方日報](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOTHl5dXBTVFYzR2xIVG5fYk5WSFF6VWp0Ym5TNm8tWXdpWU5SdDhjYWd4WVZDaDNINmY4akV3cF9LdHIxTFJkMEo3b2xpYWExN0h1VG82LS0xcmNmQnMycHlGWnZ1SWpjSWJHZTVVaWNUaUpwWnF6UjRwNXVXY1NKMHk0ZVpiUmRqSGJYVl9TbGhfOFp6S2R1VGhIU2I3LTZJTmVVNU1PNWtJSFFQdlc1eC1STGNEU2Y2bjVnRmltSWFSSzg4aHF3WENMdzdMcl9qRGRCMHVCVEVSU0JUR0F1UjM0cGV1WG9tY29uaVBWMnVGQkdHRDV3V1hSX1VGeFpoRDZ5NUpjT0ZfVnQ5TDNiV1NTSU5LVnlRdUI0czZuRlAwUl93dElYTzZHUHZuTjVHZEpMaGVPcmk2d1lXaUFCOG53?oc=5)
+
+---
+
+### [日皇91歲叔叔健檢查出腦梗塞 14日緊急住院](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wMGlXeHgtaS04Rklwci11RWlEa1hzX3Q5Tk9wNGIyXzcxN2tvQTRMRFBjQVFxaTVvRGRYeGV6WDU3T3Z5OVNzeUdEVy05RGZhd29zSHpLNk9PclpRM0pxclJR0gFnQVVfeXFMT0xRRi1zeTFzVS1xNzNCMm1PT1doclNMZS1VMV9CbGxvNmNNM0VKdzJnWnRYUEJMeGxjZnF6dGkxSGZiSmpGck1LWWlVcmlQUkE1Y1RRTE1mVE5kM3FEbmZHRE9vVWF3Yw?oc=5)
+
+2026-12-14
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wMGlXeHgtaS04Rklwci11RWlEa1hzX3Q5Tk9wNGIyXzcxN2tvQTRMRFBjQVFxaTVvRGRYeGV6WDU3T3Z5OVNzeUdEVy05RGZhd29zSHpLNk9PclpRM0pxclJR0gFnQVVfeXFMT0xRRi1zeTFzVS1xNzNCMm1PT1doclNMZS1VMV9CbGxvNmNNM0VKdzJnWnRYUEJMeGxjZnF6dGkxSGZiSmpGck1LWWlVcmlQUkE1Y1RRTE1mVE5kM3FEbmZHRE9vVWF3Yw?oc=5)
+
+---
 
 ### [伊達腦梗塞後復工！森公美子一句話促成回歸！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlZzVmLVl3ejkxRnV1Q0ZSMkRra2ZKdzBzdnBEdUVfMTRhYnFJODJoOV9lQ0UwWllHOUdERlB0eDlTdlJHbnFGSGNOcm8?oc=5)
 

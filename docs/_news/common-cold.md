@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -33,6 +33,22 @@ last_modified_at: 2026-12-14
 </div>
 
 ## 相關新聞（50 則）
+
+### [感冒吃薑母鴨暖身反失聲！男大生隔天「說不出話」 醫揭喉嚨痛進補與用藥禁忌](https://heho.com.tw/archives/348279)
+
+2026-12-15
+
+來源: [Heho健康](https://heho.com.tw/archives/348279)
+
+---
+
+### [女師感冒咳嗽兩週未癒 意外檢查出非典型腺瘤性增生](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vVHRwdDVzZVduQmd3R1hEd2VTdGJ6cXBOUHE1Nnp2MlR6ZV9JQ2Q0TmhxSGlXeVd5RGtldW5zdEdXX3hvTXQyazVVYWthX0dkaUZVcFZXUXg5em52dXR1SEljcm4?oc=5)
+
+2026-12-15
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vVHRwdDVzZVduQmd3R1hEd2VTdGJ6cXBOUHE1Nnp2MlR6ZV9JQ2Q0TmhxSGlXeVd5RGtldW5zdEdXX3hvTXQyazVVYWthX0dkaUZVcFZXUXg5em52dXR1SEljcm4?oc=5)
+
+---
 
 ### [3個月大嬰兒染RSV住院祖孫都要留意重症警訊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
 
@@ -71,6 +87,14 @@ last_modified_at: 2026-12-14
 2026-12-11
 
 來源: [美麗島電子報](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqbWN1dEpnVlllekVGQVhxWnY0RG9zQVFZQmtlYlB4M0JGNFN1OGNmV0FMWmJSb1Q2dlZNZkFrdnNyX2RVd29uakE3UTZkbDB3UHk1emhXdG9CcXFKY3Fwd0tTZDdTWTUwTjdGN0dLOV9VNVVSQWZmOXdB?oc=5)
+
+---
+
+### [感冒好了卻仍咳嗽？醫警告：這些食物是誘咳劑 維生素Ｃ發泡錠也NG - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiTkFVX3lxTE83T2pQX3ZtVzAzMUlFSzR3N0MwaXZVMU9hMktwSVQ1U3FpczZGYmx4dGlLZ0drZl9EaDBfTFVNamRWaG9LODB4V3ZmS3V1UQ?oc=5)
+
+2026-12-11
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiTkFVX3lxTE83T2pQX3ZtVzAzMUlFSzR3N0MwaXZVMU9hMktwSVQ1U3FpczZGYmx4dGlLZ0drZl9EaDBfTFVNamRWaG9LODB4V3ZmS3V1UQ?oc=5)
 
 ---
 
@@ -417,30 +441,6 @@ last_modified_at: 2026-12-14
 2026-11-20
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi1gJBVV95cUxPNHJRX3lhTWFGWUVrVzNSenk3cG1MQ2pISDROSnoxVExDQmp4cEZMVUZmczVzX0FNYXJZUDZOaUNTdE1sc3E2UnQ3ekNUcUhnSnhvRUhnMURpSkJtQ3VlSnlXb2pZakRtZjdfUVlJVWFBWU5INjVsQm5XY2VwMEEzME9nSkJwZmZsRmUwUjg3Ql9RYlUxaFNnNTdKREp3WHgtd3RESkFOSExoWGlIcXFNc2wxOTB0b3NPb3Z3enl5ZVFHdTFCZkRPTzdFZWUyTWVyR21pU0VBOWZTWUpXRy1wZURDR09wY3cwRDlFS0d4M0lvUjNZUWFfdHFEUVA5QkR3My1Gc0FsVjZJYkJTYTlOZGtZVW9OeDAzTHJUMmdCR3gxYUJnVUFIR05fRUFoazgyYzg2bHNWWmlFZWZldVBydm5RV3BZYzN3VkhKN2JCNDY1c1RCeEE?oc=5)
-
----
-
-### [別把新冠當感冒！2025新冠高峰重症/死亡數是年底流感季3倍？醫點名高風險族群必做一件事保命](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWU2FNWXRzQ3d4al9wLTk1ZDF0WXZYbzFLQm1QZ0IyOVhEYXk4NHQ2dkpuTC00VW9VaXNSalZnSVUzZDFqQWc?oc=5)
-
-2026-11-19
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWU2FNWXRzQ3d4al9wLTk1ZDF0WXZYbzFLQm1QZ0IyOVhEYXk4NHQ2dkpuTC00VW9VaXNSalZnSVUzZDFqQWc?oc=5)
-
----
-
-### [過敏人秒懂！醫揭「過敏vs感冒」3大差異](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaQUJmQk8zal9qZlU2VExhcUhfbWF5eXd4MWRxS3lycHFPN1dwU0VMRFF5eFA2aGJtMmVLemU4SU5YTnBFaFJNY1lzSENxT1c2cUhV?oc=5)
-
-2026-11-19
-
-來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaQUJmQk8zal9qZlU2VExhcUhfbWF5eXd4MWRxS3lycHFPN1dwU0VMRFF5eFA2aGJtMmVLemU4SU5YTnBFaFJNY1lzSENxT1c2cUhV?oc=5)
-
----
-
-### [秋冬流感威脅不容輕忽！ 高齡長者慎防肺炎、失能風險 醫師籲主動升級疫苗](https://news.google.com/rss/articles/CBMiywNBVV95cUxNTDhORDQzcmVmMW1RSVZjLUYtc2lCWVVnRUhtYUxnX3A2TzFUQmxCUnN2YUxHLTl6NVI2MWdxRUNxS1Q2cEs1emxzUC1EUXgtYTlmTXprSUlLaVdlNHdDQXRxcU9XRzNRY1htMmdRc0k0Zk5XbHFKa1pTSDI2Z1BfWmloOU9CQU91X0NZM2VMQXRQTXhNOHRDUWlWYUxqQUl1dHk5dmFPRV9Xa0ZZTGtrYkNlVXhLRWF3VnM0dmpiYnlkU3NjR3RNc08wSmx1dkQyUFlVanpJdXBCZ1N3YzUwX1REX0JaQURKNC16MklnUmFwNklfTUF6SktRRlhobFdkZ1p0bW42R0dOVGo4bFRnRkRtTktkRHh2a21DNi1ITnoxZEEtOVpQNkU5bk4zakZXUTJOenc1WFVNVUtPdGFFeGZLb3o3M0U4My10OUs2MkFDVTAwSTFyYUE2Y3A2LU5lT1ZaXzlaTFl2YkFkakZva182OGJFQ3J5bk1uaUd4amJDTnQwMHU3YlJ6OFhDM1pDREt1NXVRMlRzbkVjaXpoUHloeTFOWVhiUnhxTHlEcHZyN0Z2NXdFRGFoNUNZZDZVSUQxSTVXLUo2elk?oc=5)
-
-2026-11-19
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiywNBVV95cUxNTDhORDQzcmVmMW1RSVZjLUYtc2lCWVVnRUhtYUxnX3A2TzFUQmxCUnN2YUxHLTl6NVI2MWdxRUNxS1Q2cEs1emxzUC1EUXgtYTlmTXprSUlLaVdlNHdDQXRxcU9XRzNRY1htMmdRc0k0Zk5XbHFKa1pTSDI2Z1BfWmloOU9CQU91X0NZM2VMQXRQTXhNOHRDUWlWYUxqQUl1dHk5dmFPRV9Xa0ZZTGtrYkNlVXhLRWF3VnM0dmpiYnlkU3NjR3RNc08wSmx1dkQyUFlVanpJdXBCZ1N3YzUwX1REX0JaQURKNC16MklnUmFwNklfTUF6SktRRlhobFdkZ1p0bW42R0dOVGo4bFRnRkRtTktkRHh2a21DNi1ITnoxZEEtOVpQNkU5bk4zakZXUTJOenc1WFVNVUtPdGFFeGZLb3o3M0U4My10OUs2MkFDVTAwSTFyYUE2Y3A2LU5lT1ZaXzlaTFl2YkFkakZva182OGJFQ3J5bk1uaUd4amJDTnQwMHU3YlJ6OFhDM1pDREt1NXVRMlRzbkVjaXpoUHloeTFOWVhiUnhxTHlEcHZyN0Z2NXdFRGFoNUNZZDZVSUQxSTVXLUo2elk?oc=5)
 
 ---
 

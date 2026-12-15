@@ -3,9 +3,9 @@ layout: default
 title: "肝癌 (liver sarcoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肝癌 (liver sarcoma) 的相關健康新聞報導。29 則新聞、2 個相關藥物。"
+description: "肝癌 (liver sarcoma) 的相關健康新聞報導。30 則新聞、2 個相關藥物。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # 肝癌 (liver sarcoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="肝癌 (liver sarcoma) 有什麼相關新聞？">
-<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>29 則</strong>相關新聞報導，2 個相關藥物。
+<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>30 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（30 則）
+
+### [中期肝癌也能爭取手術機會！免疫合併標靶成治療選項之一 臨床策略一次看](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SHBhWFoxYVN6RTJwZkhfNTNmUHZydUxYUHBLWS1hWEd6eHIxOHcwUm9oVkVTaVUzSi1SbzEtQXZpazZxOGd5QUdsM21qc29YYXhjWmFR?oc=5)
+
+2026-12-15
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SHBhWFoxYVN6RTJwZkhfNTNmUHZydUxYUHBLWS1hWEd6eHIxOHcwUm9oVkVTaVUzSi1SbzEtQXZpazZxOGd5QUdsM21qc29YYXhjWmFR?oc=5)
+
+---
 
 ### [中期肝癌也能爭取手術機會！免疫合併標靶成治療選項之一臨床策略一次看](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QQzNremJBZG9RNzJNRGNFSF9SbVdITXZydUh6TDFHZHdVZzdSN0pMdEFMOWpxZGVXUFl4SlktREVlUUZPSjZEbGdNbllhcUhhSlk0ZmdlTHNGRVlpOWNSRzhkYWJ1RWc?oc=5)
 

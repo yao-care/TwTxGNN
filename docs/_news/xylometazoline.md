@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。原適應症：暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水症狀。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Xylometazoline 相關新聞
@@ -35,6 +35,26 @@ last_modified_at: 2026-12-14
 </div>
 
 ## 相關新聞（50 則）
+
+### [感冒吃薑母鴨暖身反失聲！男大生隔天「說不出話」 醫揭喉嚨痛進補與用藥禁忌](https://heho.com.tw/archives/348279)
+
+2026-12-15 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/348279)
+
+---
+
+### [女師感冒咳嗽兩週未癒 意外檢查出非典型腺瘤性增生](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vVHRwdDVzZVduQmd3R1hEd2VTdGJ6cXBOUHE1Nnp2MlR6ZV9JQ2Q0TmhxSGlXeVd5RGtldW5zdEdXX3hvTXQyazVVYWthX0dkaUZVcFZXUXg5em52dXR1SEljcm4?oc=5)
+
+2026-12-15 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vVHRwdDVzZVduQmd3R1hEd2VTdGJ6cXBOUHE1Nnp2MlR6ZV9JQ2Q0TmhxSGlXeVd5RGtldW5zdEdXX3hvTXQyazVVYWthX0dkaUZVcFZXUXg5em52dXR1SEljcm4?oc=5)
+
+---
 
 ### [3個月大嬰兒染RSV住院祖孫都要留意重症警訊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
 
@@ -83,6 +103,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [美麗島電子報](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqbWN1dEpnVlllekVGQVhxWnY0RG9zQVFZQmtlYlB4M0JGNFN1OGNmV0FMWmJSb1Q2dlZNZkFrdnNyX2RVd29uakE3UTZkbDB3UHk1emhXdG9CcXFKY3Fwd0tTZDdTWTUwTjdGN0dLOV9VNVVSQWZmOXdB?oc=5)
+
+---
+
+### [感冒好了卻仍咳嗽？醫警告：這些食物是誘咳劑 維生素Ｃ發泡錠也NG - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiTkFVX3lxTE83T2pQX3ZtVzAzMUlFSzR3N0MwaXZVMU9hMktwSVQ1U3FpczZGYmx4dGlLZ0drZl9EaDBfTFVNamRWaG9LODB4V3ZmS3V1UQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiTkFVX3lxTE83T2pQX3ZtVzAzMUlFSzR3N0MwaXZVMU9hMktwSVQ1U3FpczZGYmx4dGlLZ0drZl9EaDBfTFVNamRWaG9LODB4V3ZmS3V1UQ?oc=5)
 
 ---
 
@@ -513,36 +543,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVW0xdE5kRUlHSjJlREVtaV85T25tMVZDWkRXdC1POFFab1JkYU9zQWFNTzJCMThyYVc3dWotbmJ1REhJZHEtcmtDbHhycUhoUVB0TXlpU2ZIR1hZV3V3QUM0TS1iV2s0OWlFc1JXREVYX2h3aUJtQ3RhbWpDbmxhc2doMHR0WkN2cVU4dTBSVTBoZw?oc=5)
-
----
-
-### [維他命C一天吃多少最好？營養師解析高C蔬果與最佳吃法 - PeoPo 公民新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHdFU5SzdVNkZ2RGZ4UjRlQ29UMjNvYmUzYzdybnMtZ21RVnIwdUhBZ3dkWkluN0h5MnFPT1hMVnQyLUF0YnNDbg?oc=5)
-
-2026-11-26 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [PeoPo 公民新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHdFU5SzdVNkZ2RGZ4UjRlQ29UMjNvYmUzYzdybnMtZ21RVnIwdUhBZ3dkWkluN0h5MnFPT1hMVnQyLUF0YnNDbg?oc=5)
-
----
-
-### [感冒只用鹽水漱口就能好？醫破除迷思 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd2NnSzY4dld5cmpYLWM0b0ROUnlHQ3ROZnplZFluMmFYYlFIdnMyWVdDdzhCVmM0bTNHWjRVZFhJcG10bzhhSWEzcV9JQ2VZOFNraktoYVF4WDcx?oc=5)
-
-2026-11-26 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd2NnSzY4dld5cmpYLWM0b0ROUnlHQ3ROZnplZFluMmFYYlFIdnMyWVdDdzhCVmM0bTNHWjRVZFhJcG10bzhhSWEzcV9JQ2VZOFNraktoYVF4WDcx?oc=5)
-
----
-
-### [🎙️感冒可能傷及心臟 病毒感染不能大意](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVNVZ0RGpXU3BjelNzZk1QYXlkZU9JZkVwM216a3MxRmxKT3RTTTRxU0wyTnlsVi1rVFZBdTlqek5ZVU9tQ1d4Z0ZzVDk1eThYRHpYdFV5eS1mSDUtSDlhSnZ30gFnQVVfeXFMT1N5aHQ0MThUcjBaVFhOMGhHa2RoanlVWW5DazZCNFpUajNkNmoybS1ZenJtRC1MeHhxUEw3U3p2RXVmQVlUcm5JSmp6RzRGWV9SMzFhak9jWGhfYWxWc1I3bEdqcklRdw?oc=5)
-
-2026-11-24 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVNVZ0RGpXU3BjelNzZk1QYXlkZU9JZkVwM216a3MxRmxKT3RTTTRxU0wyTnlsVi1rVFZBdTlqek5ZVU9tQ1d4Z0ZzVDk1eThYRHpYdFV5eS1mSDUtSDlhSnZ30gFnQVVfeXFMT1N5aHQ0MThUcjBaVFhOMGhHa2RoanlVWW5DazZCNFpUajNkNmoybS1ZenJtRC1MeHhxUEw3U3p2RXVmQVlUcm5JSmp6RzRGWV9SMzFhak9jWGhfYWxWc1I3bEdqcklRdw?oc=5)
 
 ---
 

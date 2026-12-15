@@ -3,9 +3,9 @@ layout: default
 title: "嘴破 (canker sore) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "嘴破 (canker sore) 的相關健康新聞報導。7 則新聞、1 個相關藥物。"
+description: "嘴破 (canker sore) 的相關健康新聞報導。8 則新聞、1 個相關藥物。"
 permalink: /news/canker-sore/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # 嘴破 (canker sore) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="嘴破 (canker sore) 有什麼相關新聞？">
-<strong>嘴破 (canker sore)</strong> 目前有 <strong>7 則</strong>相關新聞報導，1 個相關藥物。
+<strong>嘴破 (canker sore)</strong> 目前有 <strong>8 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [免疫系統失控不只關節痛！嘴破、紅疹都可能是全身性警訊](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iWmVwQWZHTE1PSE95Sl9iQ2lqRE9OSExVUmVIaUF0WUprOG9jTzhaRTJtVGlKN3BOQ0wwYmcwd0w0OTMwRm9WVGNITEMzS0FXTWhFVnh0OA?oc=5)
+
+2026-12-09
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iWmVwQWZHTE1PSE95Sl9iQ2lqRE9OSExVUmVIaUF0WUprOG9jTzhaRTJtVGlKN3BOQ0wwYmcwd0w0OTMwRm9WVGNITEMzS0FXTWhFVnh0OA?oc=5)
+
+---
 
 ### [免疫系統失控不只關節痛！嘴破、紅疹都可能是全身性警訊](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRlM3cmRXRXg0QkdzamJtZmhGeUVxOUM0bWhJeVdqX0FQemJHNnQ0djhNTEdiQ2kyY3hIRWk3REFRZ19kRXNKNkcwZnl1X1h2eVEzbWxxenJ6VjA4cWs4bXpwRGRmSXpWa0ROV1ZnSmVkUUx4UHQ0ZHd1S2ZCTnVrckNrWjEycngwM0dqa2lNenV0YmxzRUwtclYxT3RaU25sY0xUU0NOWGNFdnV0cGY1aFl5dVVOTzZuRG1LZFJCV05zZ0dxbUFzRThrTWpPMjEyLVJaU1RUMEs2WU5nY0h2QUREZzNqbC1TZVk5Yk0zeG9OaTA2Zkx1dU9CUlFCMng1NXJYNzhrZURfNDlXQk9zN2I5OFFGckY2TllNTlVUdzM3WF9aTS1FbU5WYWVrMk9HOFdBTHBmUHZybk9GVGVyVFFweW0zR0FyVFBWdjl5R2I2UmtJT1VFMXlDNU52UXYwVElIX2ZaUHE4UnBwOUEyN0dsRE51dw?oc=5)
 
