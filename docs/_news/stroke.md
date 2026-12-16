@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "中風 (stroke) 相關新聞"
+title: "腦中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "腦中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
 last_modified_at: 2026-12-16
 ---
 
-# 中風 (stroke) 相關新聞
+# 腦中風 (stroke) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="腦中風 (stroke) 有什麼相關新聞？">
+<strong>腦中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腦中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,35 @@ last_modified_at: 2026-12-16
 
 ## 相關新聞（50 則）
 
+### [腦中風被引爆8習慣別碰專家：多加把地瓜葉顧血管- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE9XZmFIbjhUSXk0NjQ5M0lFUmRGQ1J2UmswRVBPVXgyZC1NR1k0WndqcXprUUNrLWZsYnFWd2h6VjluQzJYUHl1UEhUYnpHcFZxcHZPb0lxOTczTHNZTFJXbUczeFFyS0hlR01nQUl3?oc=5)
+
+2026-12-16
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9XZmFIbjhUSXk0NjQ5M0lFUmRGQ1J2UmswRVBPVXgyZC1NR1k0WndqcXprUUNrLWZsYnFWd2h6VjluQzJYUHl1UEhUYnpHcFZxcHZPb0lxOTczTHNZTFJXbUczeFFyS0hlR01nQUl3?oc=5)
+
+---
+
 ### [加拿大研究追蹤15萬人 中風首年失智風險翻倍且威脅長達5年 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxQSHJHeGM2ZnNnODhpSTZpcWJDcnh6U193c2hHNDFmeVpaZnZQcHFVV3lsQy1sSjNka2xHX3JYN0JDeGlTcW1WZ1dnb3N5ZWktemF4Y010cWhpemtobWozUEhOWnUyTGtNbjl5NkVUWXVsZTJ6aFVZTF9HdEZJbmxJOVVtT3VJazZxeFZHRGZNX3BqOFd3cjM1a2VZQThKNktYSWJweURod0VjVWFPQktfS0dHYVFBOFhQOHkwVkdDZUxfS0YzOVZoMXNNQTJsUFJEcWt0UWZCb1BuTnRjeGNpWWdnODRCSjlZNnVkbFlTV2VEWlBPTS1KU3h6dnA2RFZYb21tYTRRemtuZWFuRkJtUlZNQ3ZhWk0yUHJIaHpzbkV3b1psMmF0UWRMdWFRbXE3VTJMZF9Lb0Jhem1manc?oc=5)
 
 2026-12-16
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxQSHJHeGM2ZnNnODhpSTZpcWJDcnh6U193c2hHNDFmeVpaZnZQcHFVV3lsQy1sSjNka2xHX3JYN0JDeGlTcW1WZ1dnb3N5ZWktemF4Y010cWhpemtobWozUEhOWnUyTGtNbjl5NkVUWXVsZTJ6aFVZTF9HdEZJbmxJOVVtT3VJazZxeFZHRGZNX3BqOFd3cjM1a2VZQThKNktYSWJweURod0VjVWFPQktfS0dHYVFBOFhQOHkwVkdDZUxfS0YzOVZoMXNNQTJsUFJEcWt0UWZCb1BuTnRjeGNpWWdnODRCSjlZNnVkbFlTV2VEWlBPTS1KU3h6dnA2RFZYb21tYTRRemtuZWFuRkJtUlZNQ3ZhWk0yUHJIaHpzbkV3b1psMmF0UWRMdWFRbXE3VTJMZF9Lb0Jhem1manc?oc=5)
+
+---
+
+### [37歲女「每天1杯奶茶」竟中風 體重還升至近200磅 醫教救命口訣](https://news.google.com/rss/articles/CBMilwNBVV95cUxQQnFLaUVRRWxGdGc3Slo1TDNsbzhLeEpacXZ2cHZVSGNOMDhQMXlEblFWLS1aUDJyNllNYWQ0RjBVQWFZMlI0QjNPbHRkMUhTeW1uVTlQZW1YdUJTaG9jNTI4ZEVMa2RRQWUtX0xaWkt4RDhuMExKcy1rbmU3enZMZFR1Y0pKWDA3dHlSVndmakVJek9hbnpvQ3NZbUVGVUJMUzEwaDJnQVhhUTFKSlhUVTNnYnlNR1R6VGtsOXA4ejNDbXBZRWdjbElwemFVVmxvdXk3dUtkZzl2SlJzeEpGd1NRYkJ4Xy04bjh5Z2dRdGlia3FjWTJxRW0zZjVTMUk4ZVNVZUJfS2xrTGNEaDJqMmtBNHB1SGkyNi1JRlEzMnZ3cENUeXVwRmx6MGJ3eUdfUDIwUl9aTTFrbU1BRmZLRWFTSnFFcGpzU0FnWkw2UEx3NXM4U1haWWswQUVoU3Y5RGlKZDJ6X0V5Rzd5WlpPbFRJWGtYWVZDaXpudWRWWklRTjBnZWhBNl9kQnhvLUw0WWJUbldhZw?oc=5)
+
+2026-12-15
+
+來源: [香港01](https://news.google.com/rss/articles/CBMilwNBVV95cUxQQnFLaUVRRWxGdGc3Slo1TDNsbzhLeEpacXZ2cHZVSGNOMDhQMXlEblFWLS1aUDJyNllNYWQ0RjBVQWFZMlI0QjNPbHRkMUhTeW1uVTlQZW1YdUJTaG9jNTI4ZEVMa2RRQWUtX0xaWkt4RDhuMExKcy1rbmU3enZMZFR1Y0pKWDA3dHlSVndmakVJek9hbnpvQ3NZbUVGVUJMUzEwaDJnQVhhUTFKSlhUVTNnYnlNR1R6VGtsOXA4ejNDbXBZRWdjbElwemFVVmxvdXk3dUtkZzl2SlJzeEpGd1NRYkJ4Xy04bjh5Z2dRdGlia3FjWTJxRW0zZjVTMUk4ZVNVZUJfS2xrTGNEaDJqMmtBNHB1SGkyNi1JRlEzMnZ3cENUeXVwRmx6MGJ3eUdfUDIwUl9aTTFrbU1BRmZLRWFTSnFFcGpzU0FnWkw2UEx3NXM4U1haWWswQUVoU3Y5RGlKZDJ6X0V5Rzd5WlpPbFRJWGtYWVZDaXpudWRWWklRTjBnZWhBNl9kQnhvLUw0WWJUbldhZw?oc=5)
+
+---
+
+### [寒冷天胸悶、說話含糊？留意心肌梗塞與中風徵兆，立即求助- DiaryPoint](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGFCUzlRRDNTRzBUalpReV9QYThheC1yWV9Na2ppSUVXMWJ3cUNNbVBaXy1OOUZqZWJ5N0pOVTRWUE1Nb1pVSFRJRkhZNHlLanhzbWlwZ1dFSndjQ3IzMXFSQVBVaVJDMWVjbEhaY1BiWGR3ajJ3dVJacmgybC1QNC1MOXU3bXo0Rmc2cnFqVThzTVlOUGlMaDhjZ2RzTHlYcWNFOVRobTdVSm0tYXoyY2FFY1VEZw?oc=5)
+
+2026-12-15
+
+來源: [www.diarypoint.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGFCUzlRRDNTRzBUalpReV9QYThheC1yWV9Na2ppSUVXMWJ3cUNNbVBaXy1OOUZqZWJ5N0pOVTRWUE1Nb1pVSFRJRkhZNHlLanhzbWlwZ1dFSndjQ3IzMXFSQVBVaVJDMWVjbEhaY1BiWGR3ajJ3dVJacmgybC1QNC1MOXU3bXo0Rmc2cnFqVThzTVlOUGlMaDhjZ2RzTHlYcWNFOVRobTdVSm0tYXoyY2FFY1VEZw?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-16
 2026-12-09
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSjVzZlhxY1RYb3NDbjRqbkxBTjBzZHVsaDNaLVdBSXg0S1hUNDdZandKU2Fick5JRk1xVmNMNzA0QWt2LW9IOU05NXhIMFRsaXd3NWxkbW9udDlZb0NzSjU0a0ZVWEpfV0FTN3g2RWZrdmpKcktMZ2lpcmdQSm1nM2tUNURMU2VEVWZLZkQ2SENacDFRNl9STHV5Yjk5akhTMzB4WmZQYUMxOHNUbWwyYTdRRXF4TVRsLS1NTE9PcUFzdG5lTXp5b2NMVG5aMlN6MDcyYWRVNk9HS2gtNktGSV9CWk5Ic3luYXhXTkpTS192cWh0dnJmV3RtNGtGUjhNN3pQaERqay1XM3JrSzVmOFhhZWFiX0F6Nl9rVnR3SFVEV2sxbjNYNmdUODJKUzVOYy1DWWVZb091V1NaQkZVVTFwVG54LUhp?oc=5)
-
----
-
-### [腦中風每分鐘死190萬個腦細胞！ 醫揭3大「時間小偷」、示警歲末10大地雷](https://news.google.com/rss/articles/CBMilwNBVV95cUxPQlZ4QldQdTlQbHNORTktdExINldRdHlSODNRaDU3anF4ay1MTUdlX1pmM2JSbHVwLVQ4cy05bDZrTnA0RU5Wa2puaklLNHNpdXhfSk9xZDFJRGV3bGNXY1lVN1RsNy03bGozQzBBRWJfRm1yMF9CQTVHUmZOSWhRQUVQaS10ZXBxSlU0SngzQzc5cExoWkZhMV90elRTZW9rMnh1WFl0SVF0bW9LcTNDTGxMaDRMM0RUcmdVRUkzQWQ2RFBMb1Q2ZUx3TGlhMGdkTk5Ib2ZRTHZ5Wnd6ZmRmdG90eFhMa2FVQUdXUTczTEx0YUxsWHJOYmRIbUVvQVBCc3ZiNkUzeUpibmFIeWdoOWlqdElSWkRLMlQ1VVFnZUN3ekU1bWZsMzZpcjUyZWlBSFhkQ2hIVEtCa2Z4dWVGV21ybDhlakcxd1A1X2MxbTBhSURtNGQwbTQ3UkRpMnRUYUhBWFdBREVTeDVkc2JCckM0NnR2c1ExeXJKZG5COVpwUUNJdDdKN2hyZXNRcDdGY2wtYjA2Zw?oc=5)
-
-2026-12-09
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMilwNBVV95cUxPQlZ4QldQdTlQbHNORTktdExINldRdHlSODNRaDU3anF4ay1MTUdlX1pmM2JSbHVwLVQ4cy05bDZrTnA0RU5Wa2puaklLNHNpdXhfSk9xZDFJRGV3bGNXY1lVN1RsNy03bGozQzBBRWJfRm1yMF9CQTVHUmZOSWhRQUVQaS10ZXBxSlU0SngzQzc5cExoWkZhMV90elRTZW9rMnh1WFl0SVF0bW9LcTNDTGxMaDRMM0RUcmdVRUkzQWQ2RFBMb1Q2ZUx3TGlhMGdkTk5Ib2ZRTHZ5Wnd6ZmRmdG90eFhMa2FVQUdXUTczTEx0YUxsWHJOYmRIbUVvQVBCc3ZiNkUzeUpibmFIeWdoOWlqdElSWkRLMlQ1VVFnZUN3ekU1bWZsMzZpcjUyZWlBSFhkQ2hIVEtCa2Z4dWVGV21ybDhlakcxd1A1X2MxbTBhSURtNGQwbTQ3UkRpMnRUYUhBWFdBREVTeDVkc2JCckM0NnR2c1ExeXJKZG5COVpwUUNJdDdKN2hyZXNRcDdGY2wtYjA2Zw?oc=5)
-
----
-
-### [舌頭別只注意舌苔！舌頭歪一邊、伸不直？ 醫示警可能是「腦中風」警訊- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUpySkF1d1pGcjNLX2tUc1lPcmJMbTBQeGxrb05DMjdOOF9RZVdMdy1KcVVRdVlWR0h5MlN2Q0RfU1VyTmJvaTdZTm9VSXpBeEo0MURMbE1leV9ibVc0NjdZSGx4SVVZUG43aEhSd2hmMXM4c1pzcFlTZjFMTEF4NXhNSG5ub2JmdzMzU3ZvYw?oc=5)
-
-2026-12-09
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUpySkF1d1pGcjNLX2tUc1lPcmJMbTBQeGxrb05DMjdOOF9RZVdMdy1KcVVRdVlWR0h5MlN2Q0RfU1VyTmJvaTdZTm9VSXpBeEo0MURMbE1leV9ibVc0NjdZSGx4SVVZUG43aEhSd2hmMXM4c1pzcFlTZjFMTEF4NXhNSG5ub2JmdzMzU3ZvYw?oc=5)
-
----
-
-### [氣溫驟降「腦中風患者增」　醫示警歲末10地雷：睡不到5小時危險](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZREEtaVhlaW9zU3lTV2tuWGc1eVFaWER2MV9sLUNwdXQ5SHdjT3BqQl9URER4bUtDMlZyUmN6dzl2OHhDc2gyMkF0T1piOHU5OWfSAVJBVV95cUxQWURBLWlYZWlvc1N5U1drblhnNXlRWlhEdjFfbC1DcHV0OUh3Y09wakJfVEREeG1LQzJWclJjenc5djh4Q3NoMjJBdE9aYjh1OTln?oc=5)
-
-2026-12-09
-
-來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZREEtaVhlaW9zU3lTV2tuWGc1eVFaWER2MV9sLUNwdXQ5SHdjT3BqQl9URER4bUtDMlZyUmN6dzl2OHhDc2gyMkF0T1piOHU5OWfSAVJBVV95cUxQWURBLWlYZWlvc1N5U1drblhnNXlRWlhEdjFfbC1DcHV0OUh3Y09wakJfVEREeG1LQzJWclJjenc5djh4Q3NoMjJBdE9aYjh1OTln?oc=5)
 
 ---
 

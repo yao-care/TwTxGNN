@@ -115,6 +115,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [冬天浸腳養生暗藏心血管風險？醫生揭2類人泡腳恐致截肢/肺栓塞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE11N1cwYWxGbGJFLWV3a0VGbnFXaGxtS3RtZTduTThpbW5qTlRkQUpqT3ROa3RLRnBSV3VsMlNVVXlBbFQ3Q0R0dW92S3pCUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE11N1cwYWxGbGJFLWV3a0VGbnFXaGxtS3RtZTduTThpbW5qTlRkQUpqT3ROa3RLRnBSV3VsMlNVVXlBbFQ3Q0R0dW92S3pCUQ?oc=5)
+
+---
+
 ### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
 
 2026-12-12 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93alRPbzc1RHJoYW56c3dTbFdVZ2NJX094UExiWjdfZkhaR0Z4M1V3R3gzVS1LQ1A1cHVYdGUzbzJFUQ?oc=5)
-
----
-
-### [脫髮不只因遺傳！專家揭3食物恐加速掉髮 要少吃烏冬麵+薑助改善](https://news.google.com/rss/articles/CBMipwNBVV95cUxPR0NoMnhhVXNZMUduaE5naDZydW1zQUQzUmtkejdHeDdwMlk5aXIyU05YU2kzRnFmMXVSaXFpWWNHcjBxWU54NnNnR1FuSGdEemJzeUVkZDNvckVtVmhZU0RUVVNCWkc0MUQzV3AzR2pQc3ZoazY0N29tdk9CZ3p4RDR5TkNkQmpiMmRnaTNFUjJ5MkJCZnI4ZFdYbThnYk5XMEFsdTlkanFsUmZ0TTU1Z21sNTN5OHhiNjltdkoyUzB0R3JOWU5HN0QySWVsNENSN0xPdk92dUNJSlhZOUlnY0w0SkJCbVJScmw2VnhnWmdfMzNFcTZCcHprWjNJZVZ5aXUzWllYb0Y2dlN4VFVQajZCZE9UNzZZdUxhTGFRbEtUbFVXWW5yNHM0LUFDMFc2SzJKX0diWXc4X29fN3pmbXRLTGFUTDI4aXVOZGRodlZ3dkY3V19CN2ZGWG12QVRBclFOT1QtQkRQQnlndTNjV2lKYnpNLVpGallpcmw3SHVKM3AteldxcTE3Mk43Snk0blRQWXJWZHBBMHY4OWpwLUlaSVlPLTg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMipwNBVV95cUxPR0NoMnhhVXNZMUduaE5naDZydW1zQUQzUmtkejdHeDdwMlk5aXIyU05YU2kzRnFmMXVSaXFpWWNHcjBxWU54NnNnR1FuSGdEemJzeUVkZDNvckVtVmhZU0RUVVNCWkc0MUQzV3AzR2pQc3ZoazY0N29tdk9CZ3p4RDR5TkNkQmpiMmRnaTNFUjJ5MkJCZnI4ZFdYbThnYk5XMEFsdTlkanFsUmZ0TTU1Z21sNTN5OHhiNjltdkoyUzB0R3JOWU5HN0QySWVsNENSN0xPdk92dUNJSlhZOUlnY0w0SkJCbVJScmw2VnhnWmdfMzNFcTZCcHprWjNJZVZ5aXUzWllYb0Y2dlN4VFVQajZCZE9UNzZZdUxhTGFRbEtUbFVXWW5yNHM0LUFDMFc2SzJKX0diWXc4X29fN3pmbXRLTGFUTDI4aXVOZGRodlZ3dkY3V19CN2ZGWG12QVRBclFOT1QtQkRQQnlndTNjV2lKYnpNLVpGallpcmw3SHVKM3AteldxcTE3Mk43Snk0blRQWXJWZHBBMHY4OWpwLUlaSVlPLTg?oc=5)
 
 ---
 
