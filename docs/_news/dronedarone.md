@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。原適應症：血管擴張劑。（另一張許可證：最近 6 個月內有陣發性或持續性 AF/AFL，且目前處於竇性節律者，降...。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Dronedarone 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 相關新聞（50 則）
+
+### [加拿大研究追蹤15萬人 中風首年失智風險翻倍且威脅長達5年 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxQSHJHeGM2ZnNnODhpSTZpcWJDcnh6U193c2hHNDFmeVpaZnZQcHFVV3lsQy1sSjNka2xHX3JYN0JDeGlTcW1WZ1dnb3N5ZWktemF4Y010cWhpemtobWozUEhOWnUyTGtNbjl5NkVUWXVsZTJ6aFVZTF9HdEZJbmxJOVVtT3VJazZxeFZHRGZNX3BqOFd3cjM1a2VZQThKNktYSWJweURod0VjVWFPQktfS0dHYVFBOFhQOHkwVkdDZUxfS0YzOVZoMXNNQTJsUFJEcWt0UWZCb1BuTnRjeGNpWWdnODRCSjlZNnVkbFlTV2VEWlBPTS1KU3h6dnA2RFZYb21tYTRRemtuZWFuRkJtUlZNQ3ZhWk0yUHJIaHpzbkV3b1psMmF0UWRMdWFRbXE3VTJMZF9Lb0Jhem1manc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxQSHJHeGM2ZnNnODhpSTZpcWJDcnh6U193c2hHNDFmeVpaZnZQcHFVV3lsQy1sSjNka2xHX3JYN0JDeGlTcW1WZ1dnb3N5ZWktemF4Y010cWhpemtobWozUEhOWnUyTGtNbjl5NkVUWXVsZTJ6aFVZTF9HdEZJbmxJOVVtT3VJazZxeFZHRGZNX3BqOFd3cjM1a2VZQThKNktYSWJweURod0VjVWFPQktfS0dHYVFBOFhQOHkwVkdDZUxfS0YzOVZoMXNNQTJsUFJEcWt0UWZCb1BuTnRjeGNpWWdnODRCSjlZNnVkbFlTV2VEWlBPTS1KU3h6dnA2RFZYb21tYTRRemtuZWFuRkJtUlZNQ3ZhWk0yUHJIaHpzbkV3b1psMmF0UWRMdWFRbXE3VTJMZF9Lb0Jhem1manc?oc=5)
+
+---
 
 ### [魏綺清腦腫瘤手術後中風險盲 養病八個月死裏逃生 學勸人勿輕視頭痛 胡楓行路養生神速康復](https://news.google.com/rss/articles/CBMitwRBVV95cUxQdjVWR0hSWmNvNXpwVmpXMFFHeFJfblZVQ3FlMWpXQ3V1bHZvd0lRaU1mYXVkU1ZXZy0xd1R5SklObV90NnFBNTVyV3VxbkZfVGQyY04xS0Ywd2pCN1pZb0dRQlQ4YTFZblJJeVJpVm52cFBTemFScnVvbmktOVdXZFE4YUw2ZjFMdk1NUl9UMVhCWS1GNFFLcUsxdGZFN2wtSnNYT3hhcEFKNU9haFk3b3VuSFZSZ3pCSWZWS3JfTHdEaVVCU0dnR19WNHJ6Zlh1NF9KSjlNbXZqeG9ydWxleU9SUHF2SnFVdFlKdEJOWWZpdS1SNUtPckVpUTVic2tqajV5eldCbENGa0pSeVdMSnV5RnVlSzRjLVlsamdNa0dCczBFVXZJZnBoNWdPNFVLWjY4djdRUmRMbHZUenNpR21mUHVwRV9EYkcyOEh1N0RJc21RZVgzTGFnN1hMeXVWeVF4S0VyYkg4dkNiS3M5clVYOTRpbXEzUVFsT2w2NFFIZTU0bGFWeVVlRzEwLWZCU0E0SXRHMFRucEJTUE9mbzltVTNmQTE1a2hwdFN6RXg1dkZJWWJiNzM0Ylh4aHM5LWhVWElPTFB6QlIySG83clFjRTM2OWhTU2dyXzVIS0ZBSU14cFNCSXBMaEVNWUVTNXhYeWpFX2dTNHhqMnZHX002WWpoWlFQaS1PbWRrU0FieEtqeFJVandmUFpNWDJRaTJ4N2hsZXZhWVUwRkx0OTVJVG1PWVU?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMilwNBVV95cUxPQlZ4QldQdTlQbHNORTktdExINldRdHlSODNRaDU3anF4ay1MTUdlX1pmM2JSbHVwLVQ4cy05bDZrTnA0RU5Wa2puaklLNHNpdXhfSk9xZDFJRGV3bGNXY1lVN1RsNy03bGozQzBBRWJfRm1yMF9CQTVHUmZOSWhRQUVQaS10ZXBxSlU0SngzQzc5cExoWkZhMV90elRTZW9rMnh1WFl0SVF0bW9LcTNDTGxMaDRMM0RUcmdVRUkzQWQ2RFBMb1Q2ZUx3TGlhMGdkTk5Ib2ZRTHZ5Wnd6ZmRmdG90eFhMa2FVQUdXUTczTEx0YUxsWHJOYmRIbUVvQVBCc3ZiNkUzeUpibmFIeWdoOWlqdElSWkRLMlQ1VVFnZUN3ekU1bWZsMzZpcjUyZWlBSFhkQ2hIVEtCa2Z4dWVGV21ybDhlakcxd1A1X2MxbTBhSURtNGQwbTQ3UkRpMnRUYUhBWFdBREVTeDVkc2JCckM0NnR2c1ExeXJKZG5COVpwUUNJdDdKN2hyZXNRcDdGY2wtYjA2Zw?oc=5)
-
----
-
-### [舌頭別只注意舌苔！舌頭歪一邊、伸不直？ 醫示警可能是「腦中風」警訊- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUpySkF1d1pGcjNLX2tUc1lPcmJMbTBQeGxrb05DMjdOOF9RZVdMdy1KcVVRdVlWR0h5MlN2Q0RfU1VyTmJvaTdZTm9VSXpBeEo0MURMbE1leV9ibVc0NjdZSGx4SVVZUG43aEhSd2hmMXM4c1pzcFlTZjFMTEF4NXhNSG5ub2JmdzMzU3ZvYw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUpySkF1d1pGcjNLX2tUc1lPcmJMbTBQeGxrb05DMjdOOF9RZVdMdy1KcVVRdVlWR0h5MlN2Q0RfU1VyTmJvaTdZTm9VSXpBeEo0MURMbE1leV9ibVc0NjdZSGx4SVVZUG43aEhSd2hmMXM4c1pzcFlTZjFMTEF4NXhNSG5ub2JmdzMzU3ZvYw?oc=5)
 
 ---
 

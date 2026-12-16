@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。50 則新聞、17 個相關藥物。"
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # 乳癌 (female breast carcinoma) 相關新聞
@@ -212,6 +212,14 @@ last_modified_at: 2026-12-15
 2026-12-12
 
 來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE9menNoREZvZ1NMdThtYnJzOS1NbGxsLTNaNkV5R3JnYm5TMlpENm1pSlpvM1N6QlFJNFhpX2ZhR0tDRzRRMVNjbHJZT1BMcTIzcWZMY2FYckFCV3NDb3poVllSMTlLRmpNMzFWanY1aw?oc=5)
+
+---
+
+### [乳癌患者用 GLP-1 死亡率降 42% 醫界提醒僅具相關性未證實療效](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9INVNFejc0OXJTTnVVMEVXaW5sZDZ0XzdDaDUtVzJDQmVHTENUZS1PUXZiVng2X3I5d0puY0RIelV6ZnpjNjh2QzhtbzlRZzR5blE?oc=5)
+
+2026-12-12
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9INVNFejc0OXJTTnVVMEVXaW5sZDZ0XzdDaDUtVzJDQmVHTENUZS1PUXZiVng2X3I5d0puY0RIelV6ZnpjNjh2QzhtbzlRZzR5blE?oc=5)
 
 ---
 
@@ -444,14 +452,6 @@ last_modified_at: 2026-12-15
 2026-12-05
 
 來源: [民視健康長照網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoYllKNl81elVhWGQ2QW1XTElRUmFXWmdfamoyTkRWUWpaZEVaMlBlaTB1YjE1eGZpbmtYTHNPbEFXNHAyclZPanczSXl4MHZwV0FZcjluMzdKRWh3R09Qb1RPcms?oc=5)
-
----
-
-### [討論牆 | 英國醫療體系擴大導入AI 乳癌篩檢檢出率增近一成四 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XdHFuUDZLekhaQ0dDWWU3OXhXWUZPS3dubVFUei1nZVNPbWFqOWZBRkNIaUVfS29tdFA4MldaX0wzemVJVFJLc2FHd1ZWX29pRDlfd1BBR0FsMWYtSk9nXzVnWTQ?oc=5)
-
-2026-12-05
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XdHFuUDZLekhaQ0dDWWU3OXhXWUZPS3dubVFUei1nZVNPbWFqOWZBRkNIaUVfS29tdFA4MldaX0wzemVJVFJLc2FHd1ZWX29pRDlfd1BBR0FsMWYtSk9nXzVnWTQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Etanercept 的相關健康新聞報導。原適應症：1、適用於對疾病緩解型抗風濕性藥物(即DMARDs，例如methotrexate)無適當療效之成人活...。預測適應症 3 個。"
 permalink: /news/etanercept/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Etanercept 相關新聞
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-14
 </div>
 
 ## 相關新聞（50 則）
+
+### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+---
 
 ### [美國Oruka乾癬新藥一年無需追加給藥仍維持皮膚淨空，股價大漲13% - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5QdEZINDFQcEFjbDlFTFdpdUJMbXBLZDRmNlVwcUVjcFpIa0MwOW1kLUVLNTdLeUk5QWRNU2xvUkQ0NDlSOFNNNDFsdHdNVlRocmlUQnM0STR4dC01SFpERmV3ZUhzdFJIbUFVaEpVM3gwRm5DbVVnWEx3?oc=5)
 
@@ -158,6 +168,16 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [韓國Hyundai Bioscience子公司Penitrium Bio放棄類風濕事業，全力投入抗癌藥…向CnPharm支付30億韓元技術授權金 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
+
+---
+
 ### [興業證券：類風溼性關節炎現有療法相對成熟新一代靶向療法有望突破現有療效天花板作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
 
 2026-12-11 <span class="news-indication-tag">關節炎</span>
@@ -165,6 +185,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
+
+---
+
+### [【即時新聞】Zenas BioPharma(ZBIO)獲摩根士丹利調升評等，看好風濕病新藥潛力目標價上看44美元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdUNUNUZuY25sSEFFdi16TFkweC1FUDdJdzk0STM0VWdwMEF2TjlrUmNPenc3NW9UQU1kZzhpQ3h0QkNETFA0MlhSLW5UWjk3OTNYNEN4dEJBVUZaNkVSVzZkYjZkeVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdUNUNUZuY25sSEFFdi16TFkweC1FUDdJdzk0STM0VWdwMEF2TjlrUmNPenc3NW9UQU1kZzhpQ3h0QkNETFA0MlhSLW5UWjk3OTNYNEN4dEJBVUZaNkVSVzZkYjZkeVE?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cmMzVXRlODU2Rzd3TS16RjctSjlBT3M3eFBiaVM2WllyMTRmRVNlaVhDV09xbjZqbjdaUHNOaGtFalFhRWhLRkJscEI1SEk0VFE?oc=5)
-
----
-
-### [乾癬](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NeFhGUGZUMFFtMElGYVRSMW1xUF9TQ0FpUWozbnB6ZEItaWtHVTZOa2dFaExxRkdHc2JQZ1J5X3ZwWDF4dmZpTHM2TmVlUTRKR0gtelBrUDlJdTdNbFI0?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NeFhGUGZUMFFtMElGYVRSMW1xUF9TQ0FpUWozbnB6ZEItaWtHVTZOa2dFaExxRkdHc2JQZ1J5X3ZwWDF4dmZpTHM2TmVlUTRKR0gtelBrUDlJdTdNbFI0?oc=5)
-
----
-
-### [討論牆 | 壯年男嚴重乾癬像燒燙傷需輪椅代步 生物製劑有效控制病情 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QbDlVeVN3QlRCelVRUU80Rjk1OW5LelNyMENPMm83SUdMYkN0VHBDYnl3V2NKRC1hSkNFRFFFWUNpbTltZXI3UF9jc2d6bF9zYnEwZ2RsZzFWaUNCRFFQWEFsWEE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QbDlVeVN3QlRCelVRUU80Rjk1OW5LelNyMENPMm83SUdMYkN0VHBDYnl3V2NKRC1hSkNFRFFFWUNpbTltZXI3UF9jc2d6bF9zYnEwZ2RsZzFWaUNCRFFQWEFsWEE?oc=5)
-
----
-
-### [壯年男嚴重乾癬像燒燙傷需輪椅代步 生物製劑有效控制病情](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ncC1CWHFBREp5c3Jpa3J6YTFSWVExckVhbmN3Y2J5S1gwd0E3ZnlwLWZBMlFMZ3JiUHhHQ1gzbGlhbmlEel91QmRFVHpHUGttMldhVEtyZnFOd1JucnpUOFUzcXM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ncC1CWHFBREp5c3Jpa3J6YTFSWVExckVhbmN3Y2J5S1gwd0E3ZnlwLWZBMlFMZ3JiUHhHQ1gzbGlhbmlEel91QmRFVHpHUGttMldhVEtyZnFOd1JucnpUOFUzcXM?oc=5)
 
 ---
 

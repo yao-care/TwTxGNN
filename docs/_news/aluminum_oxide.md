@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Aluminum oxide 的相關健康新聞報導。原適應症：緩解胃部不適或灼熱感、或經診斷為胃及十二指腸潰瘍、胃炎、食道炎所伴隨之胃酸過多。。預測適應症 10 個。"
 permalink: /news/aluminum_oxide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Aluminum oxide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Aluminum oxide 有什麼相關新聞？">
-<strong>Aluminum oxide</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aluminum oxide</strong> 目前有 <strong>42 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/aluminum-oxide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（39 則）
+## 相關新聞（42 則）
+
+### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 預測適應症「rheumatoid arthritis」（L3）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+---
 
 ### [沙門氏菌不只引發腸胃炎！70歲翁吃半熟蛋險釀血管破裂 醫示警3類人別碰](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yenFMRVVNM1dvYlYteGxwQ0gxZ0VEdDE3YkdBcFBNQWdhbldiaHA1ZElqT09La2NnbEVRcWZXVjJ6dHFuSWE3dTFQUHp2QlE2bUkxVERsSQ?oc=5)
 
@@ -75,6 +85,16 @@ last_modified_at: 2026-12-15
 
 ---
 
+### [韓國Hyundai Bioscience子公司Penitrium Bio放棄類風濕事業，全力投入抗癌藥…向CnPharm支付30億韓元技術授權金 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 預測適應症「rheumatoid arthritis」（L3）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
+
+---
+
 ### [興業證券：類風溼性關節炎現有療法相對成熟新一代靶向療法有望突破現有療效天花板作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
 
 2026-12-11 <span class="news-indication-tag">關節炎</span>
@@ -82,6 +102,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L3）</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
+
+---
+
+### [【即時新聞】Zenas BioPharma(ZBIO)獲摩根士丹利調升評等，看好風濕病新藥潛力目標價上看44美元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdUNUNUZuY25sSEFFdi16TFkweC1FUDdJdzk0STM0VWdwMEF2TjlrUmNPenc3NW9UQU1kZzhpQ3h0QkNETFA0MlhSLW5UWjk3OTNYNEN4dEJBVUZaNkVSVzZkYjZkeVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 預測適應症「rheumatoid arthritis」（L3）</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdUNUNUZuY25sSEFFdi16TFkweC1FUDdJdzk0STM0VWdwMEF2TjlrUmNPenc3NW9UQU1kZzhpQ3h0QkNETFA0MlhSLW5UWjk3OTNYNEN4dEJBVUZaNkVSVzZkYjZkeVE?oc=5)
 
 ---
 

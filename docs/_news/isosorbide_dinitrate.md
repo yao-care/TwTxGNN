@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -44,6 +44,26 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 相關新聞（50 則）
+
+### [影音／慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1VRRG9aYURfMUJsMUdNck45N0lTSHpUV2lFMTJZNDdxNWdPeTl6ZmJ4M3d5UUc1QkpMU1BUbW1qZTVvNWdVa0xBYWFRUTBwQTlFRXFXTk1XQXFzSUc5UFdSUzJ3VExvLVp0QVZkSGRGZ2w3UFlsS0dwR3EtcUt2anBNNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1VRRG9aYURfMUJsMUdNck45N0lTSHpUV2lFMTJZNDdxNWdPeTl6ZmJ4M3d5UUc1QkpMU1BUbW1qZTVvNWdVa0xBYWFRUTBwQTlFRXFXTk1XQXFzSUc5UFdSUzJ3VExvLVp0QVZkSGRGZ2w3UFlsS0dwR3EtcUt2anBNNA?oc=5)
+
+---
+
+### [影音／慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yT1lxdU51alFuWVI5QXRIdWlSRFJoMXd3WVplY29vXzJKUnJicVBzR0hkM1liY2dGWWVzbHoyNXFQMzNYVm4wc3NKeUJIUGN6?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yT1lxdU51alFuWVI5QXRIdWlSRFJoMXd3WVplY29vXzJKUnJicVBzR0hkM1liY2dGWWVzbHoyNXFQMzNYVm4wc3NKeUJIUGN6?oc=5)
+
+---
 
 ### [薑黃素、花青素也上榜！11萬人研究：「天然色素」恐威脅心血管- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5)
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMipwNBVV95cUxPR0NoMnhhVXNZMUduaE5naDZydW1zQUQzUmtkejdHeDdwMlk5aXIyU05YU2kzRnFmMXVSaXFpWWNHcjBxWU54NnNnR1FuSGdEemJzeUVkZDNvckVtVmhZU0RUVVNCWkc0MUQzV3AzR2pQc3ZoazY0N29tdk9CZ3p4RDR5TkNkQmpiMmRnaTNFUjJ5MkJCZnI4ZFdYbThnYk5XMEFsdTlkanFsUmZ0TTU1Z21sNTN5OHhiNjltdkoyUzB0R3JOWU5HN0QySWVsNENSN0xPdk92dUNJSlhZOUlnY0w0SkJCbVJScmw2VnhnWmdfMzNFcTZCcHprWjNJZVZ5aXUzWllYb0Y2dlN4VFVQajZCZE9UNzZZdUxhTGFRbEtUbFVXWW5yNHM0LUFDMFc2SzJKX0diWXc4X29fN3pmbXRLTGFUTDI4aXVOZGRodlZ3dkY3V19CN2ZGWG12QVRBclFOT1QtQkRQQnlndTNjV2lKYnpNLVpGallpcmw3SHVKM3AteldxcTE3Mk43Snk0blRQWXJWZHBBMHY4OWpwLUlaSVlPLTg?oc=5)
-
----
-
-### [脫髮不只因遺傳！專家揭3食物恐加速掉髮 要少吃烏冬麵+薑助改善](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Da1FtTF84ZERvLThYSE9jelkxdzJ3QlFWemdib016OVhyWGlXUXRKNjhybENTVVUyRHQ0LW1oNVY5djRXbVUtZmNlaTlFQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Da1FtTF84ZERvLThYSE9jelkxdzJ3QlFWemdib016OVhyWGlXUXRKNjhybENTVVUyRHQ0LW1oNVY5djRXbVUtZmNlaTlFQQ?oc=5)
-
----
-
-### [亞馬生醫攜手史丹佛大學粒線體新品搶心血管保健商機- 商情](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkxPNEJyM0VveGxLbTFac0tfc1Jhb19TbmdaaHZZR0JJTnMwMng5RWNTb1otMUxpSDdUeTNiMmdkTzN2VUpQdTRCSmhxTGhUTkVseS1tM1BtQl94TDlN?oc=5)
-
-2026-12-02 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkxPNEJyM0VveGxLbTFac0tfc1Jhb19TbmdaaHZZR0JJTnMwMng5RWNTb1otMUxpSDdUeTNiMmdkTzN2VUpQdTRCSmhxTGhUTkVseS1tM1BtQl94TDlN?oc=5)
 
 ---
 

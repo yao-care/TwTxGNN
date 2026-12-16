@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # 流感 (influenza) 相關新聞
@@ -53,6 +53,22 @@ last_modified_at: 2026-12-15
 2026-12-15
 
 來源: [udn](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
+
+---
+
+### [第一台|精靈一點|(主持：葉韻怡、虞逸峯) 慢性腎病/ 兒童及青少年接種季節性流感疫苗/ 冬季常見的濕疹與凍瘡](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ETlViZ1pXekJmd20weEFxTFVhLWR2TXNjeVc5d3pQOUtIQVRHb1k4R3c1S29MTzNmMmxZNHh2czdZZWJyZzNERkFSSUdlS3NmTmgtT0k0SXlTOEtxbTBUaTZIWnQwaVBCZDdEZFM4b2NQNHZPVnNHcV93?oc=5)
+
+2026-12-14
+
+來源: [香港電台](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ETlViZ1pXekJmd20weEFxTFVhLWR2TXNjeVc5d3pQOUtIQVRHb1k4R3c1S29MTzNmMmxZNHh2czdZZWJyZzNERkFSSUdlS3NmTmgtT0k0SXlTOEtxbTBUaTZIWnQwaVBCZDdEZFM4b2NQNHZPVnNHcV93?oc=5)
+
+---
+
+### [出國「病毒跟你回家？」快做這事 流感水痘全防得住](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yZk43dkp3bk10NlM2SHdyTXo1a01LS0FXcDNLbUN3QzdhUnR6STZEQkdMMUpCdXl1VmJXcnR5UnBZQlhiWmktOUozd2xaSkxmWFVqMQ?oc=5)
+
+2026-12-14
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yZk43dkp3bk10NlM2SHdyTXo1a01LS0FXcDNLbUN3QzdhUnR6STZEQkdMMUpCdXl1VmJXcnR5UnBZQlhiWmktOUozd2xaSkxmWFVqMQ?oc=5)
 
 ---
 
@@ -421,22 +437,6 @@ last_modified_at: 2026-12-15
 2026-12-07
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94UThKNTE4VEQ5U3ZraWtKMTNpRWNTRm1UTTIxVWNoRXNOeExkdXhXTVJkaTRCU2YtMHpKZm5JRjB6Y3NvRFJHQVNNZXhIRUtwcXRXWDVOUnB2N3FidFYwV1RR0gFnQVVfeXFMTThyOTVDbEs3N0NVU0M4X09xNmUzVzRNdWtURGpsdjJqWFZ2RHdEMXhpS1Q2MGhFaFJZQzhTdlFVN3lMR0s4SG90NlpHN1dKTjBrcElpZWZTUzcyNzhHM0RHbUJSNFFkYw?oc=5)
-
----
-
-### [【影音】流感週增75重症、24死 脫離流行期](https://news.google.com/rss/articles/CBMiS0FVX3lxTE02QUhseC1tcnFqTlgxUDJXZUsxU3JvRHl4eVlrNGVZWUdteDlicWRLdmdhUVdIdU5aS0RESGFnYnFvajR0MUtXd2dXbw?oc=5)
-
-2026-12-07
-
-來源: [樂聯網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE02QUhseC1tcnFqTlgxUDJXZUsxU3JvRHl4eVlrNGVZWUdteDlicWRLdmdhUVdIdU5aS0RESGFnYnFvajR0MUtXd2dXbw?oc=5)
-
----
-
-### [感冒和流感怎麼分？症狀差別、傳染期與什麼時候該就醫- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5)
-
-2026-12-06
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5)
 
 ---
 

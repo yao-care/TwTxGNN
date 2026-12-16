@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心血管 (cardiovascular) 相關新聞"
+title: "心血管疾病 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "心血管疾病 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
-# 心血管 (cardiovascular) 相關新聞
+# 心血管疾病 (cardiovascular) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="心血管疾病 (cardiovascular) 有什麼相關新聞？">
+<strong>心血管疾病 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心血管」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心血管疾病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,22 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 相關新聞（50 則）
+
+### [影音／慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1VRRG9aYURfMUJsMUdNck45N0lTSHpUV2lFMTJZNDdxNWdPeTl6ZmJ4M3d5UUc1QkpMU1BUbW1qZTVvNWdVa0xBYWFRUTBwQTlFRXFXTk1XQXFzSUc5UFdSUzJ3VExvLVp0QVZkSGRGZ2w3UFlsS0dwR3EtcUt2anBNNA?oc=5)
+
+2026-12-15
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1VRRG9aYURfMUJsMUdNck45N0lTSHpUV2lFMTJZNDdxNWdPeTl6ZmJ4M3d5UUc1QkpMU1BUbW1qZTVvNWdVa0xBYWFRUTBwQTlFRXFXTk1XQXFzSUc5UFdSUzJ3VExvLVp0QVZkSGRGZ2w3UFlsS0dwR3EtcUt2anBNNA?oc=5)
+
+---
+
+### [影音／慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yT1lxdU51alFuWVI5QXRIdWlSRFJoMXd3WVplY29vXzJKUnJicVBzR0hkM1liY2dGWWVzbHoyNXFQMzNYVm4wc3NKeUJIUGN6?oc=5)
+
+2026-12-15
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yT1lxdU51alFuWVI5QXRIdWlSRFJoMXd3WVplY29vXzJKUnJicVBzR0hkM1liY2dGWWVzbHoyNXFQMzNYVm4wc3NKeUJIUGN6?oc=5)
+
+---
 
 ### [薑黃素、花青素也上榜！11萬人研究：「天然色素」恐威脅心血管- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5)
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-15
 2026-11-30
 
 來源: [healthyD](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdWtUal9vSC0taVFzaWVGN1h4ZW5icWE2UHZfWTNyMHluaGYxRGpaT1AtUHFWLUhkMGY1ZEdkSmQwa1VJajBUTWJidDlOdVJiNUJGck1IZVExanAtRHRLMVZDSmwtdlpMczRiNWFfZnhDMnVKM2tJQ3BxcVVuQVF4SGFWVVN1clJpa0VDMVV1eU9mSkRWZVlmR1BZQUhfYkhqUzY2dkw1eTd3SjFTOU5IcWJnNS0tUnpZa0VDbVc0a3NqWV82TW9YazRZR0FJRmhHODUwaTRqSXJydVhXY2Z5MjAxNWQ2XzhmblIyMkFZWllqRzB2WjlPTXZzQ2xNSjZvcFFPX2tKVzRBcHdFTURBOTJiTnZzNzVmV2xLcFl2YXlXazNVeDdQOFk4RmFBdlVZNDdIcGJUVnM2ZHpwUzQ0Q3MwYk9uNEpoaWx4Q2djSUw?oc=5)
-
----
-
-### [醫卓所｜醫卓所發布心血管疾病風險評估指引 慢性冠心病藥物治療應為首選治療方案](https://news.google.com/rss/articles/CBMilwRBVV95cUxOaTloTnVYRUkwby1STU9CSW1fa09IZ0JsSVQ5RlpISklXc0s3LXdLZnVYSWlfVjNZd1k4bDMwb19feU9RdXNxMHNEV3R5OXNNaDZoQ0hJOXhnaHN4OEJRVHBtbmJYMUkydnNnZm9xTlVCQWdmRmhndWpqSmZ4SDduc2RXYjV5UWxpWW9EbnBnSkZJay1FdlRVTmV2R2tJMjUwbEZNMVJtem9zQUZaQnBPVk1aX1JTWm9FeHVfTnRuQ25mNzRDOXlmMjlGQUo1eE56YTFxNzFFQzZiOUg4QmVxT1JmTExkbTRkMHlYbF9STDBCY2kwaEUtTDBYWUl1REhKdHBuS2F2N2ZXaWFHTWVfeVJabUltcXJTc0VzNk53ODIzWWJWOEs1amRmakhmLXd2eHhHeU92c2lwWnBtQjVlQXV3Q0o0MDRqZWkzbHAwUklnV1VQTnExS3VrcE5PZEJDU0hBTzZoVUh1MEtOVXBpQkJQWUI2clk1TFZSbHl2b2NpNjcxbU02Zms0TDAwZE43SHQwRlBTZEhScHBjanNwZHgxWjV3cDFvdjFSMnBKZk9hUWV0WTh5Y2VOamdUVTVCZ01uNWVWTWZFeXVDZGZJcnoycUJaUVpPNEtxYUpHWExoMU1ZV1NlWmVjVG9FdFZ4ZGZzamcyTlhXZUR1M1pGemctTTBlZExtX29mZE5GdFFZWGE0QVJn?oc=5)
-
-2026-11-30
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMilwRBVV95cUxOaTloTnVYRUkwby1STU9CSW1fa09IZ0JsSVQ5RlpISklXc0s3LXdLZnVYSWlfVjNZd1k4bDMwb19feU9RdXNxMHNEV3R5OXNNaDZoQ0hJOXhnaHN4OEJRVHBtbmJYMUkydnNnZm9xTlVCQWdmRmhndWpqSmZ4SDduc2RXYjV5UWxpWW9EbnBnSkZJay1FdlRVTmV2R2tJMjUwbEZNMVJtem9zQUZaQnBPVk1aX1JTWm9FeHVfTnRuQ25mNzRDOXlmMjlGQUo1eE56YTFxNzFFQzZiOUg4QmVxT1JmTExkbTRkMHlYbF9STDBCY2kwaEUtTDBYWUl1REhKdHBuS2F2N2ZXaWFHTWVfeVJabUltcXJTc0VzNk53ODIzWWJWOEs1amRmakhmLXd2eHhHeU92c2lwWnBtQjVlQXV3Q0o0MDRqZWkzbHAwUklnV1VQTnExS3VrcE5PZEJDU0hBTzZoVUh1MEtOVXBpQkJQWUI2clk1TFZSbHl2b2NpNjcxbU02Zms0TDAwZE43SHQwRlBTZEhScHBjanNwZHgxWjV3cDFvdjFSMnBKZk9hUWV0WTh5Y2VOamdUVTVCZ01uNWVWTWZFeXVDZGZJcnoycUJaUVpPNEtxYUpHWExoMU1ZV1NlWmVjVG9FdFZ4ZGZzamcyTlhXZUR1M1pGemctTTBlZExtX29mZE5GdFFZWGE0QVJn?oc=5)
-
----
-
-### [每天喝茶降11%心血管風險！研究曝「這款」尤其有效](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWSF9GZllkVVZnMzhlWEZDd2pub0dlNkJGdmJrV3Z3Wi1ISDNtcXpZVHJPZ1JVMmVyTVIzSXk5MXl6UlJwbzZQT3VSeU8?oc=5)
-
-2026-11-29
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWSF9GZllkVVZnMzhlWEZDd2pub0dlNkJGdmJrV3Z3Wi1ISDNtcXpZVHJPZ1JVMmVyTVIzSXk5MXl6UlJwbzZQT3VSeU8?oc=5)
 
 ---
 

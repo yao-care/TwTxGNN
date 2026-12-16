@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
+title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。24 則新聞、8 個相關藥物。"
+description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。25 則新聞、8 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
-# 淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞
+# 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>24 則</strong>相關新聞報導，8 個相關藥物。
+<p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
+<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>25 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「淋巴癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「淋巴瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（25 則）
+
+### [惡性淋巴瘤二線治療新突破 新型ADC組合顯著延長無惡化存活期 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOVUctV2VhVVJkdzd5aTR5NmtKY0xETnNnQ0lza1BPYlN3R3NnUFVvNUNNbzRwX0c0WlU5eHFxZjJHR2lzc0FDWnNXMDNsZUhRYlpRY2dyVjdqM1hxY2hJeHdmT0Z0OE9VSTVFUUZ5ZmFVZ3ptNlZzTmF2ZUR4SkpHZWFvc1I2SERtZkhFT3R1VTNHTGNaemFxNF8xU1JrMl9pM3hGU092aC02dTAzQ0hacjRmaE5QUFFiaDgxa085ZGdYak12MHpSZDlaN3RFZ0pvWFRKQTdCUTZFeEUyU09aV3dHekxFd2JGNF9JMDdfbTYwTVhOanhBanBlaG02RlFCeTJGLWwtMXJIanZVaFZOb3hHbXBtUTkxYVBFeGM4UGFIYTdHN0JhRUhlRE5lVjJxSlNxOGRLUnFTTm1TNVpyNXlzWkU2OVZXQmtod0dLZExyOXpDOVc0bmlURG9vMXNwaFBBSFp2b1p5dVVGcXd2Skw3SExoMk9rTkNDaDFqWnA0NnZj?oc=5)
+
+2026-12-15
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOVUctV2VhVVJkdzd5aTR5NmtKY0xETnNnQ0lza1BPYlN3R3NnUFVvNUNNbzRwX0c0WlU5eHFxZjJHR2lzc0FDWnNXMDNsZUhRYlpRY2dyVjdqM1hxY2hJeHdmT0Z0OE9VSTVFUUZ5ZmFVZ3ptNlZzTmF2ZUR4SkpHZWFvc1I2SERtZkhFT3R1VTNHTGNaemFxNF8xU1JrMl9pM3hGU092aC02dTAzQ0hacjRmaE5QUFFiaDgxa085ZGdYak12MHpSZDlaN3RFZ0pvWFRKQTdCUTZFeEUyU09aV3dHekxFd2JGNF9JMDdfbTYwTVhOanhBanBlaG02RlFCeTJGLWwtMXJIanZVaFZOb3hHbXBtUTkxYVBFeGM4UGFIYTdHN0JhRUhlRE5lVjJxSlNxOGRLUnFTTm1TNVpyNXlzWkU2OVZXQmtod0dLZExyOXpDOVc0bmlURG9vMXNwaFBBSFp2b1p5dVVGcXd2Skw3SExoMk9rTkNDaDFqWnA0NnZj?oc=5)
+
+---
 
 ### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 

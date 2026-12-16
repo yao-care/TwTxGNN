@@ -25,7 +25,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/癲癇/",
@@ -69,7 +69,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -110,12 +110,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol 相關新聞",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/gout/",
@@ -183,12 +183,12 @@
     {
       "url": "/news/aluminum_oxide/",
       "title": "Aluminum oxide 相關新聞",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/胃炎/",
@@ -219,8 +219,8 @@
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 24
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 25
     },
     {
       "url": "/news/異位性皮膚炎/",
@@ -230,7 +230,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/dermatitis/",
@@ -274,14 +274,14 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "count": 50
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -409,7 +409,7 @@
   "/drugs/axitinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -431,8 +431,8 @@
   "/drugs/balsalazide/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/gout/",
@@ -504,13 +504,13 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/腹瀉/",
@@ -526,8 +526,8 @@
   "/drugs/betamethasone/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/氣喘/",
@@ -537,7 +537,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/dermatitis/",
@@ -597,8 +597,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -615,17 +615,17 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 24
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 25
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 20
+      "count": 23
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -653,7 +653,7 @@
   "/drugs/cabazitaxel/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -663,8 +663,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/腫瘤/",
@@ -718,12 +718,12 @@
     {
       "url": "/news/caplacizumab/",
       "title": "Caplacizumab 相關新聞",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hemophilia/",
       "title": "血友病 (hemophilia) 相關新聞",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/carboplatin/": [
@@ -745,7 +745,7 @@
     {
       "url": "/news/子宮頸癌/",
       "title": "子宮頸癌 相關新聞",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/腸癌/",
@@ -765,24 +765,24 @@
       "count": 50
     },
     {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
+    },
+    {
       "url": "/news/anxiety/",
       "title": "焦慮 (anxiety) 相關新聞",
       "count": 32
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "url": "/news/osteoarthritis/",
+      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "count": 13
     },
     {
       "url": "/news/肌炎/",
       "title": "肌炎 相關新聞",
       "count": 12
-    },
-    {
-      "url": "/news/osteoarthritis/",
-      "title": "退化性關節炎 (osteoarthritis) 相關新聞",
-      "count": 11
     },
     {
       "url": "/news/神經痛/",
@@ -813,8 +813,8 @@
   "/drugs/cefoperazone/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/gout/",
@@ -927,8 +927,8 @@
   "/drugs/clobetasone/": [
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 24
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 25
     },
     {
       "url": "/news/clobetasone/",
@@ -980,8 +980,8 @@
   "/drugs/conjugated-estrogens/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/風濕/",
@@ -999,8 +999,8 @@
   "/drugs/cromoglicic-acid/": [
     {
       "url": "/news/osteoarthritis/",
-      "title": "退化性關節炎 (osteoarthritis) 相關新聞",
-      "count": 11
+      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "count": 13
     }
   ],
   "/drugs/cyclandelate/": [
@@ -1034,14 +1034,14 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "count": 50
     },
     {
       "url": "/news/肺癌/",
@@ -1052,13 +1052,13 @@
   "/drugs/daptomycin/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "退化性關節炎 (osteoarthritis) 相關新聞",
-      "count": 11
+      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "count": 13
     },
     {
       "url": "/news/gout/",
@@ -1079,7 +1079,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -1117,12 +1117,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Denosumab 相關新聞",
-      "count": 20
+      "count": 23
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 20
+      "count": 23
     }
   ],
   "/drugs/deoxycholic-acid/": [
@@ -1140,8 +1140,8 @@
   "/drugs/dexamethasone/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/風濕/",
@@ -1152,8 +1152,8 @@
   "/drugs/dexketoprofen/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/fibromyalgia/",
@@ -1203,7 +1203,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -1272,7 +1272,12 @@
   "/drugs/doxorubicin/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
+      "count": 50
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -1286,19 +1291,14 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
-    },
-    {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 24
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 25
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 20
+      "count": 23
     },
     {
       "url": "/news/卵巢癌/",
@@ -1434,8 +1434,8 @@
   "/drugs/erdafitinib/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -1478,8 +1478,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -1570,8 +1570,8 @@
   "/drugs/flucloxacillin/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -1597,23 +1597,23 @@
   "/drugs/fludarabine/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 24
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 25
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 20
+      "count": 23
     },
     {
       "url": "/news/腫瘤/",
@@ -1640,7 +1640,7 @@
     {
       "url": "/news/insomnia-disease/",
       "title": "失眠 (insomnia (disease)) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/anxiety/",
@@ -1656,8 +1656,8 @@
   "/drugs/fluorescein/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -1742,8 +1742,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/feline-acquired-immunodeficiency-syndrome/",
@@ -1865,8 +1865,8 @@
   "/drugs/gemfibrozil/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1907,6 +1907,11 @@
   ],
   "/drugs/hesperidin/": [
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/influenza/",
       "title": "流感 (influenza) 相關新聞",
       "count": 50
@@ -1915,11 +1920,6 @@
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
       "count": 50
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
     },
     {
       "url": "/news/氣喘/",
@@ -1982,7 +1982,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/dermatitis/",
@@ -2021,6 +2021,11 @@
       "count": 50
     },
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
@@ -2029,11 +2034,6 @@
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
     },
     {
       "url": "/news/卵巢癌/",
@@ -2097,12 +2097,12 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Ibuprofen 相關新聞",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/神經痛/",
@@ -2118,13 +2118,13 @@
   "/drugs/imatinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/腫瘤/",
@@ -2141,7 +2141,7 @@
     {
       "url": "/news/inclisiran/",
       "title": "Inclisiran 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/potassium-deficiency-disease/",
@@ -2151,7 +2151,7 @@
     {
       "url": "/news/esophageal-ulcer/",
       "title": "食道潰瘍 (esophageal ulcer) 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/indacaterol/": [
@@ -2174,13 +2174,13 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/腫瘤/",
@@ -2196,18 +2196,18 @@
   "/drugs/iodixanol/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/iodixanol/",
       "title": "Iodixanol 相關新聞",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "退化性關節炎 (osteoarthritis) 相關新聞",
-      "count": 11
+      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "count": 13
     },
     {
       "url": "/news/風濕/",
@@ -2219,7 +2219,7 @@
     {
       "url": "/news/insomnia-disease/",
       "title": "失眠 (insomnia (disease)) 相關新聞",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/anxiety/",
@@ -2230,8 +2230,8 @@
   "/drugs/iopromide/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/alopecia/",
@@ -2240,8 +2240,8 @@
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "退化性關節炎 (osteoarthritis) 相關新聞",
-      "count": 11
+      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "count": 13
     },
     {
       "url": "/news/風濕/",
@@ -2252,8 +2252,8 @@
   "/drugs/ioversol/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/alopecia/",
@@ -2262,8 +2262,8 @@
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "退化性關節炎 (osteoarthritis) 相關新聞",
-      "count": 11
+      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "count": 13
     },
     {
       "url": "/news/風濕/",
@@ -2375,7 +2375,7 @@
     },
     {
       "url": "/news/cardiovascular/",
-      "title": "心血管 (cardiovascular) 相關新聞",
+      "title": "心血管疾病 (cardiovascular) 相關新聞",
       "count": 50
     },
     {
@@ -2453,12 +2453,12 @@
     {
       "url": "/news/leflunomide/",
       "title": "Leflunomide 相關新聞",
-      "count": 30
+      "count": 33
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/風濕/",
@@ -2469,7 +2469,7 @@
   "/drugs/lenvatinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -2549,7 +2549,7 @@
   "/drugs/lutetium-lu-177-dotatate/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -2578,8 +2578,8 @@
   "/drugs/maraviroc/": [
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 24
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 25
     },
     {
       "url": "/news/her2-positive-breast-carcinoma/",
@@ -2684,14 +2684,14 @@
   ],
   "/drugs/mitomycin/": [
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "count": 50
     },
     {
       "url": "/news/膀胱癌/",
@@ -2746,13 +2746,13 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "退化性關節炎 (osteoarthritis) 相關新聞",
-      "count": 11
+      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "count": 13
     },
     {
       "url": "/news/gout/",
@@ -2797,7 +2797,7 @@
   "/drugs/niraparib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -2820,12 +2820,12 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin 相關新聞",
-      "count": 40
+      "count": 43
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/gout/",
@@ -3000,8 +3000,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -3119,7 +3119,7 @@
   "/drugs/pexidartinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -3218,13 +3218,13 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 24
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 25
     },
     {
       "url": "/news/腫瘤/",
@@ -3240,8 +3240,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/leprosy/",
@@ -3294,13 +3294,13 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "退化性關節炎 (osteoarthritis) 相關新聞",
-      "count": 11
+      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "count": 13
     },
     {
       "url": "/news/gout/",
@@ -3317,12 +3317,12 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone 相關新聞",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/氣喘/",
@@ -3353,8 +3353,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/alopecia-areata/",
@@ -3364,7 +3364,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/dermatitis/",
@@ -3398,12 +3398,12 @@
     {
       "url": "/news/probenecid/",
       "title": "Probenecid 相關新聞",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/gout/",
@@ -3509,7 +3509,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -3575,8 +3575,8 @@
   "/drugs/rifampicin/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/feline-acquired-immunodeficiency-syndrome/",
@@ -3677,8 +3677,8 @@
   "/drugs/sacubitril/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/心臟衰竭/",
@@ -3707,12 +3707,12 @@
     {
       "url": "/news/salicylic_acid/",
       "title": "Salicylic acid 相關新聞",
-      "count": 30
+      "count": 33
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/風濕/",
@@ -3743,12 +3743,12 @@
     {
       "url": "/news/simoctocog_alfa/",
       "title": "Simoctocog alfa 相關新聞",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hemophilia/",
       "title": "血友病 (hemophilia) 相關新聞",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/sodium-acetate/": [
@@ -3982,13 +3982,13 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "退化性關節炎 (osteoarthritis) 相關新聞",
-      "count": 11
+      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "count": 13
     },
     {
       "url": "/news/gout/",
@@ -4026,7 +4026,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -4175,7 +4175,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -4222,8 +4222,8 @@
   "/drugs/warfarin/": [
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "關節炎 (rheumatoid arthritis) 相關新聞",
-      "count": 30
+      "title": "風濕 (rheumatoid arthritis) 相關新聞",
+      "count": 33
     },
     {
       "url": "/news/warfarin/",
@@ -4266,18 +4266,18 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 24
+      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 25
     },
     {
       "url": "/news/腫瘤/",

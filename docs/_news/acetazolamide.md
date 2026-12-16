@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Acetazolamide 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-15
 </div>
 
 ## 相關新聞（50 則）
+
+### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+---
 
 ### [倫敦研究利用人工智能和運動捕捉技術揭示心臟運動與心臟病風險的關聯｜AI 新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13VVBqZTFSQS1EWVZnQ0VEUkFTUXZHWHBpc2czZmlCMFNSNjF0Y1JsdUlkZWVNaGJBZGFqc3Jnb1IzdW1LYm9qM1dDUHR0UDhOcW9ydldaVmMwaXA5eFNlQUNiWQ?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [IndexBox](https://news.google.com/rss/articles/CBMimwJBVV95cUxOZVRodzZoWW8wdjB1STlRSWZnYWI2S1JJZS05LXVBUE5zMlllSGRULV9JbXFtU0xqSmp3TDJjTnM1SXJWLUkwUS1UV1NLeE1Cb2tUaUQybWc1ZUQ3OHpxX1RxdWdBTVUweFltM3NJV3c2b2JCZGpJRmY5djVvb2pVY0xLZVJKLUdCY1pTakVlSjVLbUx4ZHF4Q2lTVFFfcUhJZ1h4ZDZZMDY1aTV1bEFzeW5XN0pWeVJ0OC10aVhBYnFYYzd6aDJOMEYxbzJ5cTJCVVREdHRvNHJJVXEwWmFqMmVyVkVEdWtLUTNRMHBMSGdwS3VRN1N4V0dReU9md2FYX1pDSmRmX1dmbU1zcHZrVmxrdUltZ2dqclA4?oc=5)
-
----
-
-### [每天排便多過一次，心臟病風險飆升——48 萬人十年追蹤的驚人發現](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPakZEdE5kOHNYNnBhSXBUMUVSc0l1NkRCZnVRNUd0QlZJRUtDa0dOU1ZRQUdWVHZ4Y1BLSVA5TDY2NXM2dXQybTJiMjFlLWlKZUdITEppU1RsWEwxeFRrTVkxQUJwYnUtTUFhanFWemwzQXYyckFGTnZQNVVqWFd1YV9HTlE2Y09tNk5mMUpkVmtndnItNVRyWkFtT0hRdDRCRzNuS1JldU83cHVranBxa3dJbWF0TVhienhCclBOZGs1cGNfUVZuYVZIS3h6bUg2aUk3NmtkbEtoVXpEcE0zVkptZVdxOFh1QVdGbXNDM3JYVzRiNGJGc0xkQ0xBUXdKMWtrSEZuWHlVRjlzU0tpTEtQSVBobDVnODI3VzRJQTU2UFJJZnpfRktXc0FaYllkMERPaEw1Ykhwa2IyYUxjMlN6YkNONUQzamVZTWFzbHMwdEFwZy1jbmRB?oc=5)
-
-2026-11-29 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [巴士的報](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPakZEdE5kOHNYNnBhSXBUMUVSc0l1NkRCZnVRNUd0QlZJRUtDa0dOU1ZRQUdWVHZ4Y1BLSVA5TDY2NXM2dXQybTJiMjFlLWlKZUdITEppU1RsWEwxeFRrTVkxQUJwYnUtTUFhanFWemwzQXYyckFGTnZQNVVqWFd1YV9HTlE2Y09tNk5mMUpkVmtndnItNVRyWkFtT0hRdDRCRzNuS1JldU83cHVranBxa3dJbWF0TVhienhCclBOZGs1cGNfUVZuYVZIS3h6bUg2aUk3NmtkbEtoVXpEcE0zVkptZVdxOFh1QVdGbXNDM3JYVzRiNGJGc0xkQ0xBUXdKMWtrSEZuWHlVRjlzU0tpTEtQSVBobDVnODI3VzRJQTU2UFJJZnpfRktXc0FaYllkMERPaEw1Ykhwa2IyYUxjMlN6YkNONUQzamVZTWFzbHMwdEFwZy1jbmRB?oc=5)
 
 ---
 

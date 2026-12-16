@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Flunitrazepam 的相關健康新聞報導。原適應症：失眠; 失眠。; 寧神藥; 寧神藥。; 鎮靜、安眠; 安眠、鎮靜; 失眠症。預測適應症 8 個。"
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Flunitrazepam 相關新聞
@@ -200,6 +200,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
+
+---
+
+### [失眠治療不只是吃安眠藥桃療腦醫學中心協助找回自然入睡能力- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQME5ONHJIdk1mZHlUNDFpRWs3THBxNlktY1FWT0xyek9CSVQ0MkxVSVdNYU5TR2F5ZXljWVVsUUw0cW4xdmJMM3FadFJsXzJTUjgyb0xuOGZ1cVNCSE1KQUxfazUxeDU5TDlaOE9TT2QzWW90SmlfSzZJZWlnNGNlaEFDQ3dqRHJYcmVuS2hPRE1Jdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQME5ONHJIdk1mZHlUNDFpRWs3THBxNlktY1FWT0xyek9CSVQ0MkxVSVdNYU5TR2F5ZXljWVVsUUw0cW4xdmJMM3FadFJsXzJTUjgyb0xuOGZ1cVNCSE1KQUxfazUxeDU5TDlaOE9TT2QzWW90SmlfSzZJZWlnNGNlaEFDQ3dqRHJYcmVuS2hPRE1Jdw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE51bDZ4Q3lJSHBMOFl4cEJGd3JJeEhfdWc5TW41VHBNZ1hsTTU4ZThlaUxiMDVTTS0tMDc1a3dtdGI5X1VGeWdPZnV1ci1STW5YaVI1RzFwUWRCMjB50gFiQVVfeXFMTW16OVJkcjZ4dlI5OEdLYlI4SUEzNDkta29ZRXVyVjJnY003by1WbHdZQXV2ZXVhRlMwR0RnNnRwX2NwdDFveWthMEFRTjZSV3NpNlFlZ2w2U0JRYWJBcjh2T3c?oc=5)
-
----
-
-### [守住雙北卻笑不出來？專家揭國民黨「3焦慮」](https://news.google.com/rss/articles/CBMiowJBVV95cUxNS0laOE1SQ1RsaVdKUHJwNXlYR00zdXo2M2twc0FRLW85VXg2V2VzcUstQmwxUEZ1dDh6MktpZEpCSFlpS3lKVnZtSndKRGJqSkRqeEQ2VUE0YVJfR0ZYSTd3ci1xSEk5U2Vfb2ZCd0s3ZkljVXhBdVVuaTAyVXg0b2wwajA2bjB3WFQ4RjNqaVctTG8zX0I0dGthN1ViZGNtREhfYWlBNEx3VUNUeDFqTXJKd1AySUJCekE4dlpsTEg4RVQtNkZlSXRVblZCRmNZSTlUNTdtT3RDdWN6aXF0c05YeE1wWEtTWEQ2WFV6RXhncktqWVNmdWRWZVR2VkkwSE9XTmo3RGlFV1N1aVNDa1NjQzI0QkhxUk8xcTQwSHF5cDQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiowJBVV95cUxNS0laOE1SQ1RsaVdKUHJwNXlYR00zdXo2M2twc0FRLW85VXg2V2VzcUstQmwxUEZ1dDh6MktpZEpCSFlpS3lKVnZtSndKRGJqSkRqeEQ2VUE0YVJfR0ZYSTd3ci1xSEk5U2Vfb2ZCd0s3ZkljVXhBdVVuaTAyVXg0b2wwajA2bjB3WFQ4RjNqaVctTG8zX0I0dGthN1ViZGNtREhfYWlBNEx3VUNUeDFqTXJKd1AySUJCekE4dlpsTEg4RVQtNkZlSXRVblZCRmNZSTlUNTdtT3RDdWN6aXF0c05YeE1wWEtTWEQ2WFV6RXhncktqWVNmdWRWZVR2VkkwSE9XTmo3RGlFV1N1aVNDa1NjQzI0QkhxUk8xcTQwSHF5cDQ?oc=5) · [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ba1o2YUtBUDNXR1I3SnNFOWtFWVl0MWtieEhvSVZIN1VadFVhUW80UGgwdW5EempXQ2tBRFYwSWRtVnAwRVdGdWVrOWhhNTd4eVhtOW0wUm5sbXg1UmdDUw?oc=5)
 
 ---
 

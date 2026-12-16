@@ -3,9 +3,9 @@ layout: default
 title: "食道潰瘍 (esophageal ulcer) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "食道潰瘍 (esophageal ulcer) 的相關健康新聞報導。1 則新聞、1 個相關藥物。"
+description: "食道潰瘍 (esophageal ulcer) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
 permalink: /news/esophageal-ulcer/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-16
 ---
 
 # 食道潰瘍 (esophageal ulcer) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="食道潰瘍 (esophageal ulcer) 有什麼相關新聞？">
-<strong>食道潰瘍 (esophageal ulcer)</strong> 目前有 <strong>1 則</strong>相關新聞報導，1 個相關藥物。
+<strong>食道潰瘍 (esophageal ulcer)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [吞藥只喝一口水？藥師警告：這動作超危險 嚴重恐導致食道潰瘍](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81VV9RWTYxR1dNNk5aVVh3X2hmemFIcEVLeVZBTzlheVJDV0VHZkI4UzJqOXA4SXVVOURtVVdfZklNZWFHczlZYXNaTnFFSHdzQWxyag?oc=5)
+
+2026-12-12
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81VV9RWTYxR1dNNk5aVVh3X2hmemFIcEVLeVZBTzlheVJDV0VHZkI4UzJqOXA4SXVVOURtVVdfZklNZWFHczlZYXNaTnFFSHdzQWxyag?oc=5)
+
+---
 
 ### [健康網》吃藥只喝一口水不夠！ 藥師：2地雷恐釀食道潰瘍](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Tb0Q4SzF5bGFoVUtBMkdDR1V3S1paNlhmUGpqeGpDV3J2YklMSlcwMzJsbEVwNHBjNHhGcER4QW4wZFd2YmxXcktiRjk5V3RxVWJmVTRhVmI0a052MGV5UzRYR2o?oc=5)
 

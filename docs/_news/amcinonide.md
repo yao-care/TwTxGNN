@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Amcinonide 相關新聞
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5QdEZINDFQcEFjbDlFTFdpdUJMbXBLZDRmNlVwcUVjcFpIa0MwOW1kLUVLNTdLeUk5QWRNU2xvUkQ0NDlSOFNNNDFsdHdNVlRocmlUQnM0STR4dC01SFpERmV3ZUhzdFJIbUFVaEpVM3gwRm5DbVVnWEx3?oc=5)
+
+---
+
+### [第一台|精靈一點|(主持：葉韻怡、虞逸峯) 慢性腎病/ 兒童及青少年接種季節性流感疫苗/ 冬季常見的濕疹與凍瘡](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ETlViZ1pXekJmd20weEFxTFVhLWR2TXNjeVc5d3pQOUtIQVRHb1k4R3c1S29MTzNmMmxZNHh2czdZZWJyZzNERkFSSUdlS3NmTmgtT0k0SXlTOEtxbTBUaTZIWnQwaVBCZDdEZFM4b2NQNHZPVnNHcV93?oc=5)
+
+2026-12-14 <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [香港電台](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ETlViZ1pXekJmd20weEFxTFVhLWR2TXNjeVc5d3pQOUtIQVRHb1k4R3c1S29MTzNmMmxZNHh2czdZZWJyZzNERkFSSUdlS3NmTmgtT0k0SXlTOEtxbTBUaTZIWnQwaVBCZDdEZFM4b2NQNHZPVnNHcV93?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wQVJPRm5OdG1USTJiWFI1b1haMDQxQWZ2bkNpUUo0elROcGtaMHlxalo3ZmJ5R1gxY2t1RFhoNHdpTVZPM0dHOHZ1d2c0cDlNdzVCTG5RaE0?oc=5)
-
----
-
-### [嬌生旗下JNJ-7528在異位性皮膚炎試驗中達到主要終點 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFAzbmMtSHBVTy1NWFRtbVhYLUwwbWVIRDZoaFNrQ3VIWkNIWDBiMmFFQ0k3ZWNUeGJaV0tTLVBhSUQ4THhYX0xWNlhTUmVSUDM5SzRxN2t5eG5GMlRIUW9ldF9LYlRvaFMtVHNTOVN0WXM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">異位性皮膚炎</span>
-
-<span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFAzbmMtSHBVTy1NWFRtbVhYLUwwbWVIRDZoaFNrQ3VIWkNIWDBiMmFFQ0k3ZWNUeGJaV0tTLVBhSUQ4THhYX0xWNlhTUmVSUDM5SzRxN2t5eG5GMlRIUW9ldF9LYlRvaFMtVHNTOVN0WXM?oc=5)
 
 ---
 
