@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-16T05:36:58.563065",
+  "last_check": "2026-12-16T20:48:35.686834",
   "seen_pmids": {
     "Acetazolamide": [
       "42852772",
@@ -2852,6 +2852,9 @@
     ],
     "Pitolisant": [
       "43137682"
+    ],
+    "Mycophenolate Mofetil": [
+      "43194531"
     ]
   }
 }
