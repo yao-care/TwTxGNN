@@ -1,6 +1,6 @@
 {
-  "last_check": "2026-12-14T03:14:09.795972",
-  "data_hash": "d06e5dda761f78fa3d2149641255f6e3fd5e7849035368277a17fe35c4459e38",
+  "last_check": "2026-12-16T05:39:11.925687",
+  "data_hash": "85349c096d7bcc9d4be7114df00b5e590dc070c857415e8c38858122c473361d",
   "drug_licenses": {
     "Acebutolol": [
       {
@@ -4064,7 +4064,7 @@
           "LION CORPORATION",
           "NITTO MEDIC CO., LTD."
         ],
-        "status": "有效（有效日期 2027/03/07）"
+        "status": "有效（有效日期 2032/03/07）"
       },
       {
         "license_no": "衛署藥輸字第025767號",
@@ -30608,7 +30608,7 @@
         "manufacturers": [
           "應元化學製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2027/05/06）"
+        "status": "有效（有效日期 2032/05/06）"
       },
       {
         "license_no": "衛署藥製字第036165號",
@@ -81882,8 +81882,8 @@
       },
       {
         "license_no": "衛署藥製字第043686號",
-        "cn_name": "芙蓉美白凝膠20公絲/公克（氫醌）",
-        "eng_name": "FURON WHITE GEL 20MG/GM (HYDROQUINONE)",
+        "cn_name": "聖卡禔亞除斑凝膠",
+        "eng_name": "CENCATIA DEPIGMENT GEL",
         "form": "外用凝膠劑",
         "indication": "減輕黑斑、雀斑、或其他色素沉著。",
         "manufacturers": [
@@ -92491,7 +92491,7 @@
           "GE HEALTHCARE AS",
           "GE HEALTHCARE IRELAND LIMITED"
         ],
-        "status": "有效（有效日期 2027/01/24）"
+        "status": "有效（有效日期 2032/01/24）"
       },
       {
         "license_no": "衛署藥輸字第023367號",
@@ -92503,7 +92503,7 @@
           "GE HEALTHCARE AS",
           "GE HEALTHCARE IRELAND LIMITED"
         ],
-        "status": "有效（有效日期 2027/01/28）"
+        "status": "有效（有效日期 2032/01/28）"
       }
     ],
     "Iohexol": [
@@ -98009,7 +98009,7 @@
         "manufacturers": [
           "健亞生物科技股份有限公司"
         ],
-        "status": "有效（有效日期 2027/05/13）"
+        "status": "有效（有效日期 2032/05/13）"
       },
       {
         "license_no": "衛署藥製字第048445號",
@@ -98042,7 +98042,7 @@
         "manufacturers": [
           "濟生醫藥生技股份有限公司"
         ],
-        "status": "有效（有效日期 2026/12/02）"
+        "status": "有效（有效日期 2031/12/02）"
       },
       {
         "license_no": "衛署藥輸字第000631號",
@@ -122893,7 +122893,7 @@
           "NITTO MEDIC CO., LTD.",
           "TOA PHARMACEUTICALS CO., LTD."
         ],
-        "status": "有效（有效日期 2027/02/19）"
+        "status": "有效（有效日期 2032/02/19）"
       },
       {
         "license_no": "衛署藥輸字第023466號",
@@ -127261,7 +127261,7 @@
         "manufacturers": [
           "衛達化學製藥股份有限公司"
         ],
-        "status": "有效（有效日期 2026/11/19）"
+        "status": "有效（有效日期 2031/11/19）"
       },
       {
         "license_no": "衛署藥製字第034746號",
@@ -127525,7 +127525,7 @@
         "manufacturers": [
           "仙台藥品工業股份有限公司"
         ],
-        "status": "有效（有效日期 2027/02/24）"
+        "status": "有效（有效日期 2032/02/24）"
       },
       {
         "license_no": "衛署藥製字第057924號",
@@ -128223,7 +128223,7 @@
           "NOVARTIS PHARMA STEIN AG",
           "裕利股份有限公司"
         ],
-        "status": "有效（有效日期 2027/04/09）"
+        "status": "有效（有效日期 2032/04/09）"
       },
       {
         "license_no": "衛部菌疫輸字第001062號",
@@ -163015,6 +163015,17 @@
           "QILU ANTIBIOTICS PHARMACEUTICAL CO., LTD."
         ],
         "status": "有效（有效日期 2029/11/29）"
+      },
+      {
+        "license_no": "衛部藥陸輸字第001323號",
+        "cn_name": "頭孢他汀及碳酸鈉",
+        "eng_name": "Sterile Ceftazidime and Sodium Carbonate",
+        "form": "（粉）",
+        "indication": "抗生素",
+        "manufacturers": [
+          "QILU ANTIBIOTICS PHARMACEUTICAL CO., LTD."
+        ],
+        "status": "有效（有效日期 2031/11/20）"
       }
     ],
     "Sodium Citrate": [
@@ -191044,7 +191055,7 @@
         "manufacturers": [
           "永勝藥品工業股份有限公司"
         ],
-        "status": "有效（有效日期 2026/09/18）"
+        "status": "有效（有效日期 2031/09/18）"
       },
       {
         "license_no": "衛署藥製字第040337號",
@@ -212042,7 +212053,7 @@
         "manufacturers": [
           "仙台藥品工業股份有限公司"
         ],
-        "status": "有效（有效日期 2027/02/24）"
+        "status": "有效（有效日期 2032/02/24）"
       },
       {
         "license_no": "衛署藥製字第057919號",
@@ -213054,7 +213065,7 @@
         "manufacturers": [
           "FARMABIOS S.P.A."
         ],
-        "status": "有效（有效日期 2027/04/18）"
+        "status": "有效（有效日期 2032/04/18）"
       },
       {
         "license_no": "衛署藥輸字第021811號",
