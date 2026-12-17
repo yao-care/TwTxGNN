@@ -43,6 +43,16 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+---
+
 ### [聯邦制藥(03933)：UBT251注射液(肥胖合併膝骨關節炎) 獲中國新藥臨牀試驗默示許可作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
 
 2026-12-15 <span class="news-indication-tag">骨關節炎</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「類風濕關節炎」→ 原適應症</span>
 
 來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fVlJFR2Z5ZW5XNDhqd3U5SHNLN3VNNWRKNWJ6QmxvdTVGN1dWRFl1dVozQVFUWV9wa0dfTS04blFRRDRnU3RXSjFNcW1jSVE?oc=5)
-
----
-
-### [討論牆 | 膝蓋早上僵硬上下樓痛？退化性關節炎症狀與運動保養 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4WlVkYnVobVkwODZmUU1YWDNNOGJaS2oyRnpUWWJLRnEwYVExankyMkFqc09aZlJZWEh1cWxLN1M3eGU2TlE5U1R5U0V2T19Ya0JrcVVEbUJiY3dJLTVJUHc2cXM?oc=5)
-
-2026-11-28 <span class="news-indication-tag">退化性關節炎</span>
-
-<span class="news-basis">對應：「退化性關節炎」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4WlVkYnVobVkwODZmUU1YWDNNOGJaS2oyRnpUWWJLRnEwYVExankyMkFqc09aZlJZWEh1cWxLN1M3eGU2TlE5U1R5U0V2T19Ya0JrcVVEbUJiY3dJLTVJUHc2cXM?oc=5)
 
 ---
 

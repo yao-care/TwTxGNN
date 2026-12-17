@@ -305,6 +305,14 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [動不動瘀青、發燒是白血病前兆？4 大急性血癌症狀與自測指南](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
+
+2026-12-14
+
+來源: [Heho健康](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
+
+---
+
 ### [肺癌居癌症死因之首！不抽菸也中標比例攀升　醫：2年還遇抗藥性](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYX1dYSWVZMGRJNnB6ejcyeEZXbE5WUVowYjNOLWZ5Y1JQY0kxS2l4V0Jqem04XzdpT1BKY284TDVNdmcyQnlhbk1XSFdwOFFH0gFPQVVfeXFMTWRJRUtpNEkwYUlpMmxUdkE4T005S1BKaHVQOXIweVBJYXNNVW8tZldXVnNyQVpJUkd2Z2VweC03d3NBUTBXajlzT2sxSk9YNA?oc=5)
 
 2026-12-14
@@ -438,14 +446,6 @@ last_modified_at: 2026-12-17
 2026-12-11
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiigJBVV95cUxQelM0ajNUVmF1SXNjXzlHd2VOMG95U3ZLVlk0dUNXbmVxcmFmVW92RUc1X2FPeVNKS3FIelh0VUwzUzBZOTRQalR3RTc0V0dSMkw4TG9NSGhOTmhVRWlDampiM0NjRmR3TFl0bi1KU240MHdFUUdXWWpDdEZYeHd4bE03TFc2bm84MTloREdlbnBYOHZQR0hhOThkX1I3SkZJWUJWLVp2Y1BLOGNEOU84V3NmY1FSR2RWWGZoRXVPck4tdTJSUXJnN1QtZWM4MC0yaHZJc1V4dVhZX2JWenhOZmdkVTh5SUVIdkxxQVpOV0FuLUVqZVNzSEo4Tm5UNWRfUXRScDJoLTBfUQ?oc=5)
-
----
-
-### [柳營奇美醫院引進第四代達文西手術系統 提供泌尿癌症病人高畫質、微創且精準的手術選擇](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RTVBteFFNRGMxdm5tZzRvc09qbHE4M2l1ZXRocEZDX0Z1TU8zU3d4MXMtT3hzdTA0T1owdW9rM0hYV0hIeFhXUGd5Q3ZydDVFWVR6NEVSdmVyNnZ4aFh4ZVJB?oc=5)
-
-2026-12-11
-
-來源: [新媒體經紀人](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RTVBteFFNRGMxdm5tZzRvc09qbHE4M2l1ZXRocEZDX0Z1TU8zU3d4MXMtT3hzdTA0T1owdW9rM0hYV0hIeFhXUGd5Q3ZydDVFWVR6NEVSdmVyNnZ4aFh4ZVJB?oc=5)
 
 ---
 

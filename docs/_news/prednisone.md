@@ -44,6 +44,16 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+---
+
 ### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
 
 2026-12-15 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMisgJBVV95cUxNQXZSMFBNeHYtOTB4Tk8tc3hOWnhmOGJVbGE5MDR6eDZGd213a1lvLWJwSHRiZHZ0VUlIcF9xV1Q4V1NxZjlaazhzb2xQU3F5VGluQXQ2U2tRNl9KODIwSGNabXVLR0RQbjNEc3R0aEJJX1JoZFBWeWJ6NkNELWtQMHl1aFQzYmVNQWptOUU4QVAxTWF0bU9VTmYwT1BEcjB0SGI4cnhjdlg1Z0NJQXROZkVna0pXajVQYy1ZMDFfejBXM1lsNk1oWnluUFZ1NEZ3em4wSjBuWkVzN1J3cGJZYlVwWnRRVjkzT1Q2SFJRSmx2QUQ1R2xmX2Y3ejdRS2pOX1FpQnNjX19zd1ZVQVVBcW9oZ2hjYWxGSk1XWGhUN2cwaTdYMEpTWl9Tc25zaGtRVmc?oc=5)
-
----
-
-### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jLXU4VHlGUUFwLXhOaTZydTFmQVJQakJJb3hJRjJiclVUMkd2VGxWcUZrZzY2cGlxemRuckJETDFDX24yTElkN1N1QlJOc2V4R3c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jLXU4VHlGUUFwLXhOaTZydTFmQVJQakJJb3hJRjJiclVUMkd2VGxWcUZrZzY2cGlxemRuckJETDFDX24yTElkN1N1QlJOc2V4R3c?oc=5)
 
 ---
 

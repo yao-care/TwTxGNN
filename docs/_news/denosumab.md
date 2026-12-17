@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Denosumab 有什麼相關新聞？">
-<strong>Denosumab</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Denosumab</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（26 則）
+
+### [《骨髓瘤》 免疫療法藥物 elranatamab 顯著延長多發性骨髓瘤患者無惡化存活期，三期臨床試驗成果發表於《新英格蘭醫學雜誌》](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UR3FhM3c0TTRlX0JRdUM0U05JcE1NSnN1NHFfaEJlUmJCQlpQNTlBaXJtVnExR25jSXVzZ3pZdjRCVXJxWmMxMGlkQ24zSUtkekJNcGN4cEZQQlpBNHZvWUxTTWtpbUVMaE5lMUN3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">多發性骨髓瘤</span>
+
+<span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTE5UR3FhM3c0TTRlX0JRdUM0U05JcE1NSnN1NHFfaEJlUmJCQlpQNTlBaXJtVnExR25jSXVzZ3pZdjRCVXJxWmMxMGlkQ24zSUtkekJNcGN4cEZQQlpBNHZvWUxTTWtpbUVMaE5lMUN3?oc=5)
+
+---
 
 ### [四藥聯合療法治骨髓瘤 臨床試驗降65%惡化與死亡風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOR3ZWaEtWNDVjVjI4OC1qSlVWTXoyaDc2cF9PUUxPMmxuemt4a1ZpbXRnc2VVaXIxUjcwTUtvSnd2NDZGWVFvLVQ4eDJaNWlTRUt5SG5kQy0ycE53OW8tbVJKMUJEOERsVXFPdHVNaEg0TmpuUkp2eHR4U2FiZUltaEZpYXUtcHRlTE50aG9Id2hSb3NZbDlqcXhOX24yODdIN3JDTzBVdC1UM2ZPVkVfWjl0Z1p2OEFmTVh5Z09iMkdhRzlUcFFaWFBoU2c1VEp6RWlxRUktZFFQZnJ5YUprTTdSVks3OFUyRFhMamFKWGtTZ2d4NWJrSEg4Z2JjeklvZzNudGh3bXdVNUVTdFIyTVF0X2xDQ1FURnNDRV9ObU5HdWNuenQ0MUEwSkNFRWsyR09acjg1YnlTY19saExyUkRuaGdvZ3ZlaDlOeGtOcjIzQVE?oc=5)
 
@@ -84,6 +94,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFB2M1lFbUVQc1U5SThUWGQycHZVelJvQ1huWW1fYTZEWHJmZnliVWFHZjFJY1BFNnM1SWZVNnVMZ3hIejhWQXhBUC1uLWM1dlpHN2pHbXQ1S1RQRi1ZMmV3SGNyYVMyTklLa1pkM3VuelI?oc=5)
+
+---
+
+### [輝瑞藥物elranatamab在試驗中將骨髓瘤病情惡化風險降低59% 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE41T2FtOXU0MFNDSFV1WDZlenBGZXE1ZHhxMmNrTE4wWjdQQTZiajB6Nm9kX0lZSmprOHJMMlRyNDJIYzRJMUc5eWJoQTlmOFNaTkRQdHZjTGRBS18tRkxPU29meTltUzVUUU5FMFZoeU8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">骨髓瘤</span>
+
+<span class="news-basis">對應：「骨髓瘤」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE41T2FtOXU0MFNDSFV1WDZlenBGZXE1ZHhxMmNrTE4wWjdQQTZiajB6Nm9kX0lZSmprOHJMMlRyNDJIYzRJMUc5eWJoQTlmOFNaTkRQdHZjTGRBS18tRkxPU29meTltUzVUUU5FMFZoeU8?oc=5)
 
 ---
 

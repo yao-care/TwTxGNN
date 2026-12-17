@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carisoprodol 的相關健康新聞報導。原適應症：焦慮緊張症、經常緊張、肌炎、椎間神經痛、坐骨神經痛、頸痛、風濕性關節炎、骨關節炎、肌肉僵硬、肌肉痛。預測適應症 1 個。"
 permalink: /news/carisoprodol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Carisoprodol 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 相關新聞（50 則）
+
+### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+---
 
 ### [聯邦制藥(03933)：UBT251注射液(肥胖合併膝骨關節炎) 獲中國新藥臨牀試驗默示許可作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
-
----
-
-### [科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - TechNews 科技新報](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc053VXVqa1UtY19vZ2szbk9TRHBFQzdDOEdST0NWX1lDOE1tZzZOd1M4TmpycUpvakVzakxRenZGNzhhUmNaV2M3TTNrMFI0VV81Q3loOExnNnhJMnBZMUh2S1Y3VDhOZFdueTFJeTJyMERrVGhKSHcwOWR4dDhvd1RXVTZBUlVnYzUtSFk3Z3A5eWdXRTJSRQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">類風濕性關節炎</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
-
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc053VXVqa1UtY19vZ2szbk9TRHBFQzdDOEdST0NWX1lDOE1tZzZOd1M4TmpycUpvakVzakxRenZGNzhhUmNaV2M3TTNrMFI0VV81Q3loOExnNnhJMnBZMUh2S1Y3VDhOZFdueTFJeTJyMERrVGhKSHcwOWR4dDhvd1RXVTZBUlVnYzUtSFk3Z3A5eWdXRTJSRQ?oc=5)
 
 ---
 

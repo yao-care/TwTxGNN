@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "風濕 (rheumatoid arthritis) 相關新聞"
+title: "關節炎 (rheumatoid arthritis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "風濕 (rheumatoid arthritis) 的相關健康新聞報導。33 則新聞、36 個相關藥物。"
+description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。34 則新聞、36 個相關藥物。"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# 風濕 (rheumatoid arthritis) 相關新聞
+# 關節炎 (rheumatoid arthritis) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="風濕 (rheumatoid arthritis) 有什麼相關新聞？">
-<strong>風濕 (rheumatoid arthritis)</strong> 目前有 <strong>33 則</strong>相關新聞報導，36 個相關藥物。
+<p class="key-answer" data-question="關節炎 (rheumatoid arthritis) 有什麼相關新聞？">
+<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>34 則</strong>相關新聞報導，36 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「風濕」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「關節炎」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -72,7 +72,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 相關新聞（33 則）
+## 相關新聞（34 則）
+
+### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+2026-12-17
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+---
 
 ### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
 
