@@ -28,7 +28,7 @@ last_modified_at: 2026-12-17
 <li><strong>原適應症</strong>: 先前曾接受至少一種治療的被套細胞淋巴瘤 (MCL) 成人病人（另含 WM、MZL、CLL/SLL、FL 等適應症）</li>
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（6 個）</strong>:<ul>
-<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 白血病</span></li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 血癌</span></li>
 <li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
 <li>ganglioneuroblastoma (disease)</li>
 <li>retroperitoneal neoplasm</li>
@@ -58,6 +58,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMRVduQWVsNmpwLVpZbWNUaU9YUXRkbUtnN2c5Z1lvZHpneEFJd2dLWnlWLTdkc2Nqbl93Z0lhb09lTGRPbXpBVl9abFFOZGFLV0E?oc=5)
+
+---
+
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNcF9iQkMzX3dRQ2o0cjlDZXd4eXpnOGZlOHA2bTZhY1A3VVgtTENrbXk1czN5MmVlNTFOa2VBRXd2ODllM2RranVDMEV1dkJSTWdGd2tQRktWLTl1U1JKd2I0aTFUcHI0b3hndzltTk5SWVZCRFUxYnB4Z2dPNEg0UE96bUR5VXQzQ2pUajJBTlQweE1tTXFRV1lYRlo1RTRidFNUMmh5ODQ3WEUzdVF3NlVDZUQ2Vkg5T0RXRm9rTGVWa0d0Yk02V3lzQmNSeHRkcDhaV1NxVW1HZFJuMTlxYzVjZzc2a25fVnZvM2FWSjRISV9FMml2bWZCWFZPTkl4eVlyMDdLSGw4ZWR4cnczRDhjZVd4NXNXSEdFdWVrVkJ5WG0yUW5KQWdRZWVsc2xfYTZmWEJBR1IzZTJNRkpRVjNUdTFRVmh3LW4xbXI2N1ZUX25JUUdhUnNsVDc2Wm1lb1doTnU1OTl4Y3NRUGEtMzJmSHl4V3dmdGlsTEJNM1hGVEJs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNcF9iQkMzX3dRQ2o0cjlDZXd4eXpnOGZlOHA2bTZhY1A3VVgtTENrbXk1czN5MmVlNTFOa2VBRXd2ODllM2RranVDMEV1dkJSTWdGd2tQRktWLTl1U1JKd2I0aTFUcHI0b3hndzltTk5SWVZCRFUxYnB4Z2dPNEg0UE96bUR5VXQzQ2pUajJBTlQweE1tTXFRV1lYRlo1RTRidFNUMmh5ODQ3WEUzdVF3NlVDZUQ2Vkg5T0RXRm9rTGVWa0d0Yk02V3lzQmNSeHRkcDhaV1NxVW1HZFJuMTlxYzVjZzc2a25fVnZvM2FWSjRISV9FMml2bWZCWFZPTkl4eVlyMDdLSGw4ZWR4cnczRDhjZVd4NXNXSEdFdWVrVkJ5WG0yUW5KQWdRZWVsc2xfYTZmWEJBR1IzZTJNRkpRVjNUdTFRVmh3LW4xbXI2N1ZUX25JUUdhUnNsVDc2Wm1lb1doTnU1OTl4Y3NRUGEtMzJmSHl4V3dmdGlsTEJNM1hGVEJs?oc=5)
 
 ---
 
@@ -111,6 +121,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [74 歲翁肛門癢痛多年！以為只是瘻管發炎 切片竟驗出癌症 - 奧丁丁新聞 OwlNews](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MOUVPRnpEcmNqQkt5TGlrQ0xIUXkzdExfdldKenV6dmJhcnV4Y1BtT1BvbUR3OGNwVWhzeGZRSERFTkQwY19NdDNHR0doNVlzNTZn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [奧丁丁新聞 OwlNews](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MOUVPRnpEcmNqQkt5TGlrQ0xIUXkzdExfdldKenV6dmJhcnV4Y1BtT1BvbUR3OGNwVWhzeGZRSERFTkQwY19NdDNHR0doNVlzNTZn?oc=5)
+
+---
+
 ### [以為沒事卻變大病！網民揭6大最易忽略身體訊號：頭暈當低血糖竟白血病四期 - UHK 港生活](https://news.google.com/rss/articles/CBMigwVBVV95cUxPNEFZazJBc2lWTEdoRG9keUNkMGFUN0h3Uk5GTFRlbi1SZXZTNlM2NnI5WVF0S0tRcmM0NjRiNmlUX3JTY0E5cFphdTVRRnJKOWNtM0EwMGhkdDRSR1NteDE3X3BhS0o3dGxUZU1LbkFLNVI5aFRTQVBlMUMxTUFtNHE4cFBXTnNZN0t4eV8xSHhJamp1Z1d1OUpRaUFCWHE0dzVsYWNyckhfQ1BQckY0QWY3QkRoUGJjc190NUxiLTV3M1MyM2hVRGxfVktjaU5ZVS1IdnNxTFAwUVUwNTZobHdNLS1jQzRZVjF6Y25McU9yLW95V0hZaS1Na0FzcENLUkZiSnFGR1BCdFlPOWQxMEthUUFndHhQd3VsOERjZjJCQS1OSnIwV3FGdHBZQjB1LThzM1ZwWnZzWTlIelhQaGxWLUVRSGNKNFNNOERmNUhncW9CRzFoTjRPdm1BVzNjMmttTHVlcDExY3dQRVhJQUJ0RW9saGF5eVZlTzFUMkdtWVZGbU0yYVF6RVlqcXNTRjgyZHVuNGp6U2hjM1NYTzZzUDM4MjgtNnd1ZDdhSjhva0R0ZTZ1MUxFTXdJOFN0eFJTUFlLQUtQNTgtWGR5bEk3XzYxUVZDYVo2dUtaMUZDQk1hVzRZTFVPM0o4Ukg1SUljVFNVOVhtcUhuRmNtVDAteFpBNk9McmZ2amZuUDNQV1JSV0lQWTBSSk1KRHJGQ3Zwd3g3bDNuV0JNMm91ZGdhQXJkcmpGNGE0X1cxdE1fUWZzZjBQY1FXc1BpaXVlUW8wbjhlSnU3MFdkV294V0RSaUdncUdFUjdHaUxzb0N3SVRCSGd6ZGlhSHNianVQcGY4?oc=5)
 
 2026-12-16 <span class="news-indication-tag">白血病</span>
@@ -158,16 +178,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88775-1.html)
-
----
-
-### [Atila BioSystems憑藉ScreenFire® HPV RS檢測推進全球子宮頸癌篩查，相關成果發表於《刺胳針》針對逾4.9萬名女性的研究論文](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBdnRENGRxbXRjTkd3MGYyVU52Ni0ySTVSQkRvS1hDUzBEdVMwX2lkcXlMYjFXeWtPb2Q3RjlRcnI0NG1XdUZLRGFmRGlKcm9JcW1KTjVkZVA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBdnRENGRxbXRjTkd3MGYyVU52Ni0ySTVSQkRvS1hDUzBEdVMwX2lkcXlMYjFXeWtPb2Q3RjlRcnI0NG1XdUZLRGFmRGlKcm9JcW1KTjVkZVA?oc=5)
 
 ---
 
@@ -401,6 +411,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [近4成癌症與可預防風險因子有關！研究揭吸菸、飲酒是重要危險因素 | EBC 東森新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZUkzbXVsTDBOUmNoRWpLYjVZbzJPRHdqSzg0S2NrY2J5RE9kM3VvdHJRNkcteV9iUzlQSFY1c2g0TXBZZ0Q5NnBxbjNXSWU1Q1Z5Y3BR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZUkzbXVsTDBOUmNoRWpLYjVZbzJPRHdqSzg0S2NrY2J5RE9kM3VvdHJRNkcteV9iUzlQSFY1c2g0TXBZZ0Q5NnBxbjNXSWU1Q1Z5Y3BR?oc=5)
+
+---
+
 ### [肺癌居癌症死因之首！不抽菸也中標比例攀升　醫：2年還遇抗藥性](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYX1dYSWVZMGRJNnB6ejcyeEZXbE5WUVowYjNOLWZ5Y1JQY0kxS2l4V0Jqem04XzdpT1BKY284TDVNdmcyQnlhbk1XSFdwOFFH0gFPQVVfeXFMTWRJRUtpNEkwYUlpMmxUdkE4T005S1BKaHVQOXIweVBJYXNNVW8tZldXVnNyQVpJUkd2Z2VweC03d3NBUTBXajlzT2sxSk9YNA?oc=5)
 
 2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
 
 來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSm9Xdk9PajB3VWlnWkZpTm10cDY3SHVPaGIzYUtwSGpQVWpzV3B1WGlTTmNnS2tJU2xYY2ZfRUF6OFBMeUFhaXhJT1hwR0ZCdHJQQTNjSUdIcHVGS0FZOVkxTVpwWmtOQnJnTA?oc=5)
-
----
-
-### [美國頂尖癌症中心盤點年度突破 CAR-T擴大攻向大腸癌 - LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOTnRSY19qME85OExCek1lby1VQ1NHa0xSTlMwUXBxdlV6cU9TN1kxVFpLaFF3TFVic0thUFliUlNyUUZQMXp6RVRZLXpYSnNyQUVNYnptOV9EUDBHWWdpRlhmMmhoVnNPMG40Q0cydzBGZDhHV2V0bDgtOEp2cGw4eEV0TU1EMkRFeEQtTGlzV0dLUllpY3kyY0VjcDcxSlVoazBnRXNwcV9xZW5vajhGSkdxaEJNV1RndnFRbEdrYzVYR3V5TndSWktYVk4wYy1oTGZ2WENiOG1DWUJQLUJqalExVUFPc0dQVmVSbXltY3gzSlpkZkY5QXZwX2JvYWNOeU1PTVZRcEk5WklGOUxxeDRnQ1pCVVhsbzQ5c2U0bmsxZ2JFb2FGUWJJMmVJRTdrR0R2alk2Y0RWV3V2d2t4MEN2bkRXdGlNRklz?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOTnRSY19qME85OExCek1lby1VQ1NHa0xSTlMwUXBxdlV6cU9TN1kxVFpLaFF3TFVic0thUFliUlNyUUZQMXp6RVRZLXpYSnNyQUVNYnptOV9EUDBHWWdpRlhmMmhoVnNPMG40Q0cydzBGZDhHV2V0bDgtOEp2cGw4eEV0TU1EMkRFeEQtTGlzV0dLUllpY3kyY0VjcDcxSlVoazBnRXNwcV9xZW5vajhGSkdxaEJNV1RndnFRbEdrYzVYR3V5TndSWktYVk4wYy1oTGZ2WENiOG1DWUJQLUJqalExVUFPc0dQVmVSbXltY3gzSlpkZkY5QXZwX2JvYWNOeU1PTVZRcEk5WklGOUxxeDRnQ1pCVVhsbzQ5c2U0bmsxZ2JFb2FGUWJJMmVJRTdrR0R2alk2Y0RWV3V2d2t4MEN2bkRXdGlNRklz?oc=5)
-
----
-
-### [白血病三合一標靶療法報捷 無法化療患者兩年存活率逼近七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxQak15dUlLb05kSGVEd1NidHZleHZSRkJhTXRJU3dqUnJWaTdSZk9QRGVCR2Q1Qm14WXY2dkFMdk1DODAzb0FMaG9tb2V5SWtDT1dNdFFiT0stWF8tRktTemVtWmEwSWpwM1pIVlBhbGQ4aVRyUjBmZldkRXhiMTVLMGh1TmF2YnBleVlJZVhfekx6bDJzUm5JZmx2blNISXhDV0tZZDZfMkx6WDFJS0xFQUp5Y2syYzVZUGRGWXE4akVHUlFVeU1lbm1OM2x6LWMwazFIOTk0bmY0aWtEbEpZaVJNSGxUcU8yWjRUdGVmRkx1azBlXzBGRTdPUVE5RjJraUFKMUY5ZlNSbHZjUXdOa0U5ZE5hSml5a19xNVdsMnNYZVA5U1Y3Wno4UEdKRkF5RFpjYnBWblUxSEt3Y3M5VG1SRUV0czZyV3MwRnQxdFEyTEpmUGs1X2VNSGpPdmY0cWRScF9hblkzc3ZxZE9qVWFKUHhDdkloWkI5TkFNSnNmd2o0MmNoSm52RTk?oc=5)
-
-2026-12-14 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「myeloid leukemia」（L3）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxQak15dUlLb05kSGVEd1NidHZleHZSRkJhTXRJU3dqUnJWaTdSZk9QRGVCR2Q1Qm14WXY2dkFMdk1DODAzb0FMaG9tb2V5SWtDT1dNdFFiT0stWF8tRktTemVtWmEwSWpwM1pIVlBhbGQ4aVRyUjBmZldkRXhiMTVLMGh1TmF2YnBleVlJZVhfekx6bDJzUm5JZmx2blNISXhDV0tZZDZfMkx6WDFJS0xFQUp5Y2syYzVZUGRGWXE4akVHUlFVeU1lbm1OM2x6LWMwazFIOTk0bmY0aWtEbEpZaVJNSGxUcU8yWjRUdGVmRkx1azBlXzBGRTdPUVE5RjJraUFKMUY5ZlNSbHZjUXdOa0U5ZE5hSml5a19xNVdsMnNYZVA5U1Y3Wno4UEdKRkF5RFpjYnBWblUxSEt3Y3M5VG1SRUV0czZyV3MwRnQxdFEyTEpmUGs1X2VNSGpPdmY0cWRScF9hblkzc3ZxZE9qVWFKUHhDdkloWkI5TkFNSnNmd2o0MmNoSm52RTk?oc=5)
 
 ---
 

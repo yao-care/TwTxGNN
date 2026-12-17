@@ -44,6 +44,16 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [父子吃素仍得大腸癌 專家曝3缺口：不吃紅肉不等於0風險](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVGN1d25Yc0o1VWFHNzBmNncyV1M5dUIyQ3RXYVBMRDJCTzdQSlc0aUZscVZxQVJ0LWtpaTI4MmJHeTlJLU9YMmF3aGx3N2oyUk1sTGlFTG91LWUtNHdweU85bVNBSUdCZjFyRURn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVGN1d25Yc0o1VWFHNzBmNncyV1M5dUIyQ3RXYVBMRDJCTzdQSlc0aUZscVZxQVJ0LWtpaTI4MmJHeTlJLU9YMmF3aGx3N2oyUk1sTGlFTG91LWUtNHdweU85bVNBSUdCZjFyRURn?oc=5)
+
+---
+
 ### [每年近2萬人罹大腸癌，3成確診已第4期…別慌！EGFR標靶健保擴大給付，有效治療不再受限| 幸福熟齡X 今周刊 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uMFpSTENaVzN6RExHdG1yZmgyWllFQl8wMUVCVHVKbFdhTThsUzZvTEVDc2tDdUxwOTRMWkF0YWw1X1dJankzQmpDOFMtaXVOUGNnM0d3?oc=5)
 
 2026-12-17 <span class="news-indication-tag">大腸癌</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「大腸癌」→ 原適應症</span>
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xR0ppZTFqX2pSYmZZVVo0YW1DcEE5UlZOT0ZvUFNzT3hITFYxRGd1cmk5MTRwcF9IYUtWY2dkX2lmTWp5RjVtcy1GUmtWVTI3S2d6MWYzaDhMdEE5R0dmbFY1am5YTHJSWGc?oc=5)
-
----
-
-### [大腸癌｜12歲男童驚患晚期大腸癌揭三餐飲食肇禍 家屬極後悔：以為腸胃炎](https://news.google.com/rss/articles/CBMi4ANBVV95cUxPdXVwamthTXVMMUIxMkt6NUZhd0ZfVFFZQnBQT3A3U2VIMWYtLUpXRlJNN3MzMWhlOEhlQUFVeHNRekM0emE1SENRc0xpWFJQNC1USl9pUU5meTdJZzJ1MFQ4Ui12Z3p6RXNRUkpGcWRMV3hRLV9OemtmU3NNdlZwdlpGbnY2MmJ1Z1YtT25EZ1V1dUJ4U2dWS3h5SWJnem5YS3FxQmlMN1Q3b2ZkYS1rWFZHWnczZ0dUYkVDZ3NaWkI2MENfZ2l3OHI4SGdhcnhsNTlad0xBNEZhdUZUWlUtTXdTZ09YUkw4d1ZneFVCTmdvbG9oVWdSbUtYR2R2bDltNzFFMkNRX3dPT3JsN2VHbldla2gtay12RTctM2pfSFRLbTFSRXFyNVdQd0VDZ3RLZFJXTnlCUUJEMUFJUWhad2NGNzdYSkYyRm1jM2E0QUtqMEE2ZWJpXzlmbnpGdVM2X3VWVGg3ektjOFRxMjVCMklwaElFVHg2eUVtdGt5dTRMNWdKbThHUWc5eTQwQU1tZl9Lc054U0pmaE9pdnd5bzhNN0VkSmd6Tm41N2lGZGMzeXRGTmZfSWJmQi1nNUR4U1RGeGQwNFNPWjByTkt2UldXc0pWM1BGenpnb3pFa3Q?oc=5)
-
-2026-12-07 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">胃炎</span>
-
-<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi4ANBVV95cUxPdXVwamthTXVMMUIxMkt6NUZhd0ZfVFFZQnBQT3A3U2VIMWYtLUpXRlJNN3MzMWhlOEhlQUFVeHNRekM0emE1SENRc0xpWFJQNC1USl9pUU5meTdJZzJ1MFQ4Ui12Z3p6RXNRUkpGcWRMV3hRLV9OemtmU3NNdlZwdlpGbnY2MmJ1Z1YtT25EZ1V1dUJ4U2dWS3h5SWJnem5YS3FxQmlMN1Q3b2ZkYS1rWFZHWnczZ0dUYkVDZ3NaWkI2MENfZ2l3OHI4SGdhcnhsNTlad0xBNEZhdUZUWlUtTXdTZ09YUkw4d1ZneFVCTmdvbG9oVWdSbUtYR2R2bDltNzFFMkNRX3dPT3JsN2VHbldla2gtay12RTctM2pfSFRLbTFSRXFyNVdQd0VDZ3RLZFJXTnlCUUJEMUFJUWhad2NGNzdYSkYyRm1jM2E0QUtqMEE2ZWJpXzlmbnpGdVM2X3VWVGg3ektjOFRxMjVCMklwaElFVHg2eUVtdGt5dTRMNWdKbThHUWc5eTQwQU1tZl9Lc054U0pmaE9pdnd5bzhNN0VkSmd6Tm41N2lGZGMzeXRGTmZfSWJmQi1nNUR4U1RGeGQwNFNPWjByTkt2UldXc0pWM1BGenpnb3pFa3Q?oc=5)
 
 ---
 

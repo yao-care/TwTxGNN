@@ -74,7 +74,7 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "長新冠 (sequela of covid-19) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/alirocumab/": [
@@ -161,12 +161,12 @@
     {
       "url": "/news/aluminum_chloride/",
       "title": "Aluminum chloride 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "乾眼症 (dry eye syndrome) 相關新聞",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/seborrheic-dermatitis/",
@@ -274,13 +274,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -302,8 +302,8 @@
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "圓形禿 (alopecia areata) 相關新聞",
-      "count": 9
+      "title": "斑禿 (alopecia areata) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/tinea-corporis/",
@@ -916,7 +916,7 @@
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -992,8 +992,8 @@
   "/drugs/cortisone-acetate/": [
     {
       "url": "/news/alopecia-areata/",
-      "title": "圓形禿 (alopecia areata) 相關新聞",
-      "count": 9
+      "title": "斑禿 (alopecia areata) 相關新聞",
+      "count": 10
     }
   ],
   "/drugs/cromoglicic-acid/": [
@@ -1095,7 +1095,7 @@
     {
       "url": "/news/肝硬化/",
       "title": "肝硬化 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/urolithiasis/",
@@ -1276,13 +1276,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -1384,7 +1384,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/肺癌/",
@@ -1413,7 +1413,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/cerebral-infarction/",
@@ -1689,7 +1689,7 @@
     {
       "url": "/news/liver-sarcoma/",
       "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/食道癌/",
@@ -1834,7 +1834,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/卵巢癌/",
@@ -1976,8 +1976,8 @@
   "/drugs/hydrocortisone/": [
     {
       "url": "/news/alopecia-areata/",
-      "title": "圓形禿 (alopecia areata) 相關新聞",
-      "count": 9
+      "title": "斑禿 (alopecia areata) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/濕疹/",
@@ -2026,13 +2026,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2439,7 +2439,7 @@
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "乾眼症 (dry eye syndrome) 相關新聞",
-      "count": 16
+      "count": 17
     }
   ],
   "/drugs/larotrectinib/": [
@@ -2696,7 +2696,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/胃癌/",
@@ -3326,8 +3326,8 @@
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "圓形禿 (alopecia areata) 相關新聞",
-      "count": 9
+      "title": "斑禿 (alopecia areata) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/氣喘/",
@@ -3358,8 +3358,8 @@
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "圓形禿 (alopecia areata) 相關新聞",
-      "count": 9
+      "title": "斑禿 (alopecia areata) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/濕疹/",
@@ -3508,13 +3508,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -3617,12 +3617,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Ropinirole 相關新聞",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調症 (schizophrenia) 相關新聞",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3634,12 +3634,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine 相關新聞",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調症 (schizophrenia) 相關新聞",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3767,12 +3767,12 @@
     {
       "url": "/news/sodium_carbonate/",
       "title": "Sodium carbonate 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "乾眼症 (dry eye syndrome) 相關新聞",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/anaphylaxis/",

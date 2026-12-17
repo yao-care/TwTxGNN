@@ -40,6 +40,36 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [30歲網紅證實罹乳癌二期！化療第5次剃光長髮「摘假髮露光頭笑了」](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ycXlhZlp5ZnMyNWZPckVPbmZXZ3Z4T201bThEVVFjYkxWREhydVh6d1VHTGNvSXh5ekpnYkctcFdYRWV0UFN3V09QY0tmQUtsRHZhUGRZclVmUkRT0gFiQVVfeXFMTXlUOXBqZVRfTXQxSlhLdGIwbi1TdDh5ZzU1UDRFZDJaa19vUkFUczk0QnJlUzdiMHUzWGFvTWloa1FhcHVfcEdNSGxRT2RCMjVnQXNYSnp3MUhVVGN2alNjbnc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ycXlhZlp5ZnMyNWZPckVPbmZXZ3Z4T201bThEVVFjYkxWREhydVh6d1VHTGNvSXh5ekpnYkctcFdYRWV0UFN3V09QY0tmQUtsRHZhUGRZclVmUkRT0gFiQVVfeXFMTXlUOXBqZVRfTXQxSlhLdGIwbi1TdDh5ZzU1UDRFZDJaa19vUkFUczk0QnJlUzdiMHUzWGFvTWloa1FhcHVfcEdNSGxRT2RCMjVnQXNYSnp3MUhVVGN2alNjbnc?oc=5)
+
+---
+
+### [語謙罹乳癌挺過5次化療　大方摘假髮笑喊：今日限定景點是我的頭 | 娛樂 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iV0pKY2kxTU5NSGlqMV9BTFNSalE3bGFMLVFTUUtZSzNmZkd2LU8zSk00eEhxZm0tV3pKWGdDQTNxeGxpT0lXWm5zNy1xX1HSAVRBVV95cUxQR3FzWEpENHBXT2NlOTVIcjgxeEtlWU5JUE1ibW5aRV9OWU13a2pzZWhNa0pnaU9Nd0daR2tydHFvd3RTZlZVUTVSX2lXQ29mbU9LWjI?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iV0pKY2kxTU5NSGlqMV9BTFNSalE3bGFMLVFTUUtZSzNmZkd2LU8zSk00eEhxZm0tV3pKWGdDQTNxeGxpT0lXWm5zNy1xX1HSAVRBVV95cUxQR3FzWEpENHBXT2NlOTVIcjgxeEtlWU5JUE1ibW5aRV9OWU13a2pzZWhNa0pnaU9Nd0daR2tydHFvd3RTZlZVUTVSX2lXQ29mbU9LWjI?oc=5)
+
+---
+
+### [本土網紅證實罹乳癌二期！化療「剃光長髮」　最新抗癌進度曝光](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pRnlXVGF0cW5ELXRBVGl2TEs5Q3BPa0hMbk4tMXVtS0hSb1ZEMmR6czBQMnlrQTF4TDJxQWZFYjNod1djdnZvUHRn0gFfQVVfeXFMUFhlSWc0d1lOaTh2S3dfWE8wR283TmMyN3kzZDNoQzVuOVlQai1UbVVIZGlTOWNUdG1HZHBtZHFINU9YLWhKTnZGbkFiNE9zNXVWcUJVQ3N1bFVhenhhNWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pRnlXVGF0cW5ELXRBVGl2TEs5Q3BPa0hMbk4tMXVtS0hSb1ZEMmR6czBQMnlrQTF4TDJxQWZFYjNod1djdnZvUHRn0gFfQVVfeXFMUFhlSWc0d1lOaTh2S3dfWE8wR283TmMyN3kzZDNoQzVuOVlQai1UbVVIZGlTOWNUdG1HZHBtZHFINU9YLWhKTnZGbkFiNE9zNXVWcUJVQ3N1bFVhenhhNWc?oc=5)
+
+---
+
 ### [良性乳癌小傷口解決 奇美醫近3年完成193例微創切除術](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jdlZobUc1d2N0OUM4TW1RMDhBWEpDTHI4QlpjdW03WU5naEVzWlN2NDJBcGhLXzlHSjFseXUxZzA2NUNZeV9fd3NhMlgzTFF2WUE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">乳癌</span>
@@ -47,6 +77,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jdlZobUc1d2N0OUM4TW1RMDhBWEpDTHI4QlpjdW03WU5naEVzWlN2NDJBcGhLXzlHSjFseXUxZzA2NUNZeV9fd3NhMlgzTFF2WUE?oc=5)
+
+---
+
+### [台網紅罹乳癌化療「剃光長髮」最新病況曝 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE04QnVPcmJWX1RXWUZPRnozX3NsTHlraVM0VHZrTVd6LXk0eDBHRElfZExxSTlZc3pfME9WQ3lUQ3A1cVZxOVVMWE5KZEkxbXlZajY0MTh0UEF2WXlF?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE04QnVPcmJWX1RXWUZPRnozX3NsTHlraVM0VHZrTVd6LXk0eDBHRElfZExxSTlZc3pfME9WQ3lUQ3A1cVZxOVVMWE5KZEkxbXlZajY0MTh0UEF2WXlF?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [巴士的報](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMnZIQnppamlNWXRqbzVlSHo2eUdSbUlkREpkUURpeS1FUkZvZHllaThNSHNNZ183bXVZQkFhb2xDWnl1d3pJUi0wRTF5RUR5bm56RnluNUpJaU9zRkYxSW02LTBEdHhPWkgwd3ZkVTZtamNsMklONGxhQ0N3SGQ4TDYyUnB5Y29NaVJvR1liRXVMZ3NwZFc0b0tvRVNVaHpwSDNjZWFnV3I2UW0tYWI4MUFnLUhlRkhFS0wzZG9SM3QzMEhYVVd5OHF5RWFDWWh1dTdXVDJaT21QNU9kc0lJYnRncVNUR1o4TzQzUWN6TXBQU2xKYzdlNzJuT1JuUGJkRXpVSGpjN09lWVRwVWZfSWdzS1pKSEhUdVlwcFlnd285TndxM0xpamNhWTZybER3d0hEUm15cWNlUzRoVU5iTE5BQmZrVzh2NWw0T2xWVWE4dThLSTJWU0c2clFOUHdxbU9ya3l3?oc=5)
-
----
-
-### [達文西微創搭配乳房重建　乳癌患者抗癌路多一份安心與希望](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CRVo3a0hrT2R0eXBtMnRTYndjNXlTZ2hEMmNJSVJLWmRGMTU2ZDdlTllFcFpoemdZOVo5eE1ZR2NvalZDb0VkTDZQaUF6OFhk0gFPQVVfeXFMUFptdUJ2c0xWU09jS016WjlEZmUtbjk2NWpXWm9ZOTBHeVdEcU51Sk1sZlBUWV85bnltZDFOaEFxYl8xdTBrNmNWeXNTQ2xFOA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CRVo3a0hrT2R0eXBtMnRTYndjNXlTZ2hEMmNJSVJLWmRGMTU2ZDdlTllFcFpoemdZOVo5eE1ZR2NvalZDb0VkTDZQaUF6OFhk0gFPQVVfeXFMUFptdUJ2c0xWU09jS016WjlEZmUtbjk2NWpXWm9ZOTBHeVdEcU51Sk1sZlBUWV85bnltZDFOaEFxYl8xdTBrNmNWeXNTQ2xFOA?oc=5)
-
----
-
-### [乳癌全切也能顧外觀 達文西微創切除可搭配乳房重建](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMT0xpU29YRUxxNVFSRTNWY3p3Y3N2cnR2NjlsS085eTJzLU43R1hGakJCellvMEVUV052VlE0dHBRUHlld05jRzJqcXhyTjdieGhQeVkwY0FodmtsTjVrUHpn0gFiQVVfeXFMUExPTGlTb1hFTHE1UVJFM1Zjendjc3ZydHY2OWxLTzl5MnMtTjdHWEZqQkJ6WW8wRVRXTnZWUTR0cFFQeWV3TmNHMmpxeHJON2J4aFB5WTBjQWh2a2xONWtQemc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMT0xpU29YRUxxNVFSRTNWY3p3Y3N2cnR2NjlsS085eTJzLU43R1hGakJCellvMEVUV052VlE0dHBRUHlld05jRzJqcXhyTjdieGhQeVkwY0FodmtsTjVrUHpn0gFiQVVfeXFMUExPTGlTb1hFTHE1UVJFM1Zjendjc3ZydHY2OWxLTzl5MnMtTjdHWEZqQkJ6WW8wRVRXTnZWUTR0cFFQeWV3TmNHMmpxeHJON2J4aFB5WTBjQWh2a2xONWtQemc?oc=5)
-
----
-
-### [【即時新聞】傳必治妥施貴寶(BMY)擬斥資20億美元，併購血癌生技公司！](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZnBMZVRlcndJQUpBZ0ctajVRanRtcGpybDdObl81a3YzeVVhbTNHdEtuc0F6OVV1cVAzSU5WQ3U5ejNleUF4U3FZUktzQUdubnE0SGlicl9lUmQyY1N2S1d0Z04yTzVXdWUxczdRbXNRUllzWlN6V3Q2LTh5MjMtMFJKaTV6U0hybnkxU29PcUs?oc=5)
-
-2026-12-09 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOZnBMZVRlcndJQUpBZ0ctajVRanRtcGpybDdObl81a3YzeVVhbTNHdEtuc0F6OVV1cVAzSU5WQ3U5ejNleUF4U3FZUktzQUdubnE0SGlicl9lUmQyY1N2S1d0Z04yTzVXdWUxczdRbXNRUllzWlN6V3Q2LTh5MjMtMFJKaTV6U0hybnkxU29PcUs?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LT0RnSzJ5eUkzY1NxN1FaQ0dIRXJVVUttcVdWV1czZERzbnpiZkptZXhIV05UcnFJMWQ1bFRyTFl0eU5tNmF4dDJqRTN3TVRNM0RmeVIzNDA?oc=5)
-
----
-
-### [英國展開全球最大AI乳癌篩檢臨床試驗 近70萬名女性參與 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxQWmF1QkxmbW1BeGlqN3lVV3BvdzM0NThlSFpBcDFyZkVmSUVvcTdXMTRWMHBPLU5aWGJFeXA4RU53anFyenRNLWJESW1MTFF0TjljSldHSC02OXRTVFVFaDBkWVNMOWJqRFo5bS1JcmljVHlLVEJXSVFwbHJsRFBLZmo4Qmo0NTV2V2NYRDIwdjdOQ1o0NkJkT25GaW15QS1xQjhwVVg1ZWoyemlrWEZoYUNIYjdRSnFmLUdwdWQ0N1padUFGN3lMdi1HOGMyZnBkS01iRXRMb0FmTXNvNGNCQjVzVktZRFFrcDNQV1ZITzBqaHlwNlViMEJadDF2TUdRRGpHTXRra3lIb1Nsa0JYZzhJSGlRUVVtdmF0ZmR6MjdGZGk1MWE2cXp2SjY2eUNXNmxBcDJwajhMZFJ3U3pIZ0wtZldOb29TRjNHQmtMNlBCVm9OUURtYWNJWXlORVZPdkE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxQWmF1QkxmbW1BeGlqN3lVV3BvdzM0NThlSFpBcDFyZkVmSUVvcTdXMTRWMHBPLU5aWGJFeXA4RU53anFyenRNLWJESW1MTFF0TjljSldHSC02OXRTVFVFaDBkWVNMOWJqRFo5bS1JcmljVHlLVEJXSVFwbHJsRFBLZmo4Qmo0NTV2V2NYRDIwdjdOQ1o0NkJkT25GaW15QS1xQjhwVVg1ZWoyemlrWEZoYUNIYjdRSnFmLUdwdWQ0N1padUFGN3lMdi1HOGMyZnBkS01iRXRMb0FmTXNvNGNCQjVzVktZRFFrcDNQV1ZITzBqaHlwNlViMEJadDF2TUdRRGpHTXRra3lIb1Nsa0JYZzhJSGlRUVVtdmF0ZmR6MjdGZGk1MWE2cXp2SjY2eUNXNmxBcDJwajhMZFJ3U3pIZ0wtZldOb29TRjNHQmtMNlBCVm9OUURtYWNJWXlORVZPdkE?oc=5)
 
 ---
 

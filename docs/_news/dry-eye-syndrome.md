@@ -3,9 +3,9 @@ layout: default
 title: "乾眼症 (dry eye syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乾眼症 (dry eye syndrome) 的相關健康新聞報導。16 則新聞、3 個相關藥物。"
+description: "乾眼症 (dry eye syndrome) 的相關健康新聞報導。17 則新聞、3 個相關藥物。"
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # 乾眼症 (dry eye syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="乾眼症 (dry eye syndrome) 有什麼相關新聞？">
-<strong>乾眼症 (dry eye syndrome)</strong> 目前有 <strong>16 則</strong>相關新聞報導，3 個相關藥物。
+<strong>乾眼症 (dry eye syndrome)</strong> 目前有 <strong>17 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（17 則）
+
+### [眼壓太高怎麼辦？教你自我檢測及按對 5 個穴道降壓又明目](https://heho.com.tw/archives/19138)
+
+2026-12-17
+
+來源: [Heho健康](https://heho.com.tw/archives/19138)
+
+---
 
 ### [近視、老花不會互相抵銷！ 醫揭雷射術前3大評估重點、乾眼症須先治療](https://news.google.com/rss/articles/CBMib0FVX3lxTE42eExHb1p4LWY2QUphc0prSXNTeGcwaTFiREp0UW5zMkxqNVZwSW05UHFjSHhoWVpsd09lWjdwT0E4X3JES21ydnRzdm41emQ0RUd4R19Lam5hY3ZRYlZVU0tkOERVaVdoNk1BVElCbw?oc=5)
 

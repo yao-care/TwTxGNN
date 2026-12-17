@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Durvalumab 的相關健康新聞報導。原適應症：非小細胞肺癌（可切除之前導性／輔助治療，及局部晚期無法切除且放化療後未惡化者）、小細胞肺癌、膽道癌、...。預測適應症 6 個。"
 permalink: /news/durvalumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Durvalumab 相關新聞
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 相關新聞（50 則）
+
+### [膀胱癌治療新突破！「圍手術期免疫合併化療」提升療效　醫盼健保減輕病人治療負擔](https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SWE0Wk1LakVfYU1hNUVBVS00YUN3R2VhTXhNaGFZRm5rN1JGNV81Ym5OVDh2Yk5kYW9KcVBmUDVwUUVYU0FTRXNTLWk0UGFyWnV6UzJXVUUyUzhQR0lMTmhFbHrSAWRBVV95cUxPdElhNFpNS2pFX2FNYTVFQVUtNGFDd0dlYU14TWhhWUZuazdSRjVfNWJuTlQ4dmJOZGFvSnFQZlA1cFFFWFNBU0VzUy1pNFBhclp1elMyV1VFMlM4UEdJTE5oRWx6?oc=5)
+
+2026-12-16 <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SWE0Wk1LakVfYU1hNUVBVS00YUN3R2VhTXhNaGFZRm5rN1JGNV81Ym5OVDh2Yk5kYW9KcVBmUDVwUUVYU0FTRXNTLWk0UGFyWnV6UzJXVUUyUzhQR0lMTmhFbHrSAWRBVV95cUxPdElhNFpNS2pFX2FNYTVFQVUtNGFDd0dlYU14TWhhWUZuazdSRjVfNWJuTlQ4dmJOZGFvSnFQZlA1cFFFWFNBU0VzUy1pNFBhclp1elMyV1VFMlM4UEdJTE5oRWx6?oc=5)
+
+---
 
 ### [尿液變紅別只當成火氣大！膀胱癌的隱形徵兆 一次教你看懂](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMU040Mko0TVpWdXZIUEZTdTYweHJ5eHlmaWRNQk9PT21CWFJfNnZ0NmIwWW9waDNmWEQ5V1JkejU4NVBFUmdiX2JYUG5TRmZRekRBbg?oc=5)
 
@@ -118,6 +128,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vM0s1OXRHbjBKRDVxaWZOclJVbFFTeGM5aWNIcDhFbjBELVBCcW4xczdQV3dmVGZpZld1dmUzQkZNSHV1VmRTZTVRUTg?oc=5)
+
+---
+
+### [不抽菸也中！肺癌年增2萬人 抗藥性成擔憂 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSRTZoelY3aTZFVFRXZHJHVDZud0RZa0JtRFlNV29fYnhsTDVnclg5UXBCSk9fbDkya0NpSFBfSjd1Z05IOElrTmFvT01ZVzdEMlBWWi01YXUzbGRk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSRTZoelY3aTZFVFRXZHJHVDZud0RZa0JtRFlNV29fYnhsTDVnclg5UXBCSk9fbDkya0NpSFBfSjd1Z05IOElrTmFvT01ZVzdEMlBWWi01YXUzbGRk?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wNklSSFZWVUNnbmRRYzlLdWFVZFNORmJqYmEzNW9Ua2E2WVdsQ3JZWDIwMlZhV185aThpQ3U2UnRiZ1Z5STcxVE1GazE1RDhhSkhMQjhlRkZTX2Mzc3J6U3dR0gFnQVVfeXFMTWZ1MXVCRS1SMzkxb1ZvUkdqN2s2VDlTWEFTOXplTzhHXzJ3dW9YSXBoNF9QSUpKWW5tYUc4cjhZVHVpdk1DM2lCRVZUSWlkZTdndXlRLWdyTW5rMTRHTTFOUnlUb1ZSbw?oc=5)
-
----
-
-### [打新冠mRNA疫苗助攻肺癌免疫治療 研究：死亡風險降18% - LIFE 生活網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQX3dtZm1CY05PeEJUR0tIU2V6MVpncVFEdGJXWG80b0xKNHB5ZWVVS25TTnBvZVl0dzdLcWJKM2pXVDh1UFJFMTkzR2dvLWlRZlNXOEEwaExHWXZheUFtTzlYdmkzQlZ4R0x2cnNvX00yYTE3aU5tX1ZzUk9CNmV4U2hrUEFub01laExFMHZCZ21pWDZFeWdoaXUyZE12Mzlfd0RNU0hwd0hxZHNvVThyX0dzZDB2TUJ0dHdPRV9ZNWlXRGJ0M2RlbFRfWlp1bTdsSFFHR0JwMjJSNmM0eG1WY21IbTlYN0pyWmUxbG5fMVVLVU9HalJTMkd6bnJYM2NocjlqM3FWZndscEE3YWdZTld2QXR3RkUwSjg5eWgwc0pFTHhTRnVsbTNFTldqcWRCQjU1SWpWSkxabzY3WE1xYTNB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQX3dtZm1CY05PeEJUR0tIU2V6MVpncVFEdGJXWG80b0xKNHB5ZWVVS25TTnBvZVl0dzdLcWJKM2pXVDh1UFJFMTkzR2dvLWlRZlNXOEEwaExHWXZheUFtTzlYdmkzQlZ4R0x2cnNvX00yYTE3aU5tX1ZzUk9CNmV4U2hrUEFub01laExFMHZCZ21pWDZFeWdoaXUyZE12Mzlfd0RNU0hwd0hxZHNvVThyX0dzZDB2TUJ0dHdPRV9ZNWlXRGJ0M2RlbFRfWlp1bTdsSFFHR0JwMjJSNmM0eG1WY21IbTlYN0pyWmUxbG5fMVVLVU9HalJTMkd6bnJYM2NocjlqM3FWZndscEE3YWdZTld2QXR3RkUwSjg5eWgwc0pFTHhTRnVsbTNFTldqcWRCQjU1SWpWSkxabzY3WE1xYTNB?oc=5)
-
----
-
-### [膀胱癌個人化 mRNA 免疫療法露曙光 臨床試驗入選權威期刊觀察名單 - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNbVRwcUlWeUswcjVKRGczTFd1WUpWUUl5WUF1a3dkTWh5UkZiZl9JM1prazljQnV0Z1FyQmstMDltT2Q1VGZBU2lwQU9YdW5RYWt2cEdSVmotSWllOFlBQUVOVm85U1VnT2JCaV9JdEdSU0NQVDgyTWFyYS1OZzJ6cnRHSHZJVHNBcm01YXFvZzJLOVVoWGRteXhoTkpBR1VRdHNPTlVhUVZoeE1IRGx6Y21sWjZCLWVJTjRJRmNPbjBiT002d0d1N2dTVGM0QzNDblJvcGE2RFZXTFNVblpQVVhWcEExdGdrR09FX3RLc1JQb0hjMnd1Z0RYdDFLLUhjZGVOa1FIZFdtUzF6cTlld1JJdUhJTUdaMDZyX0tLcTZsUnYyTjVCd1ZKUG9iOGpTSkNSTmdyNUY3bUtiRnJ2dUcyY3VNUFRPZ2gyQkh0bXNYMVZNckpva1pocFRyU2t2aVhZRQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNbVRwcUlWeUswcjVKRGczTFd1WUpWUUl5WUF1a3dkTWh5UkZiZl9JM1prazljQnV0Z1FyQmstMDltT2Q1VGZBU2lwQU9YdW5RYWt2cEdSVmotSWllOFlBQUVOVm85U1VnT2JCaV9JdEdSU0NQVDgyTWFyYS1OZzJ6cnRHSHZJVHNBcm01YXFvZzJLOVVoWGRteXhoTkpBR1VRdHNPTlVhUVZoeE1IRGx6Y21sWjZCLWVJTjRJRmNPbjBiT002d0d1N2dTVGM0QzNDblJvcGE2RFZXTFNVblpQVVhWcEExdGdrR09FX3RLc1JQb0hjMnd1Z0RYdDFLLUhjZGVOa1FIZFdtUzF6cTlld1JJdUhJTUdaMDZyX0tLcTZsUnYyTjVCd1ZKUG9iOGpTSkNSTmdyNUY3bUtiRnJ2dUcyY3VNUFRPZ2gyQkh0bXNYMVZNckpva1pocFRyU2t2aVhZRQ?oc=5)
 
 ---
 

@@ -65,6 +65,14 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNcF9iQkMzX3dRQ2o0cjlDZXd4eXpnOGZlOHA2bTZhY1A3VVgtTENrbXk1czN5MmVlNTFOa2VBRXd2ODllM2RranVDMEV1dkJSTWdGd2tQRktWLTl1U1JKd2I0aTFUcHI0b3hndzltTk5SWVZCRFUxYnB4Z2dPNEg0UE96bUR5VXQzQ2pUajJBTlQweE1tTXFRV1lYRlo1RTRidFNUMmh5ODQ3WEUzdVF3NlVDZUQ2Vkg5T0RXRm9rTGVWa0d0Yk02V3lzQmNSeHRkcDhaV1NxVW1HZFJuMTlxYzVjZzc2a25fVnZvM2FWSjRISV9FMml2bWZCWFZPTkl4eVlyMDdLSGw4ZWR4cnczRDhjZVd4NXNXSEdFdWVrVkJ5WG0yUW5KQWdRZWVsc2xfYTZmWEJBR1IzZTJNRkpRVjNUdTFRVmh3LW4xbXI2N1ZUX25JUUdhUnNsVDc2Wm1lb1doTnU1OTl4Y3NRUGEtMzJmSHl4V3dmdGlsTEJNM1hGVEJs?oc=5)
+
+2026-12-17
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNcF9iQkMzX3dRQ2o0cjlDZXd4eXpnOGZlOHA2bTZhY1A3VVgtTENrbXk1czN5MmVlNTFOa2VBRXd2ODllM2RranVDMEV1dkJSTWdGd2tQRktWLTl1U1JKd2I0aTFUcHI0b3hndzltTk5SWVZCRFUxYnB4Z2dPNEg0UE96bUR5VXQzQ2pUajJBTlQweE1tTXFRV1lYRlo1RTRidFNUMmh5ODQ3WEUzdVF3NlVDZUQ2Vkg5T0RXRm9rTGVWa0d0Yk02V3lzQmNSeHRkcDhaV1NxVW1HZFJuMTlxYzVjZzc2a25fVnZvM2FWSjRISV9FMml2bWZCWFZPTkl4eVlyMDdLSGw4ZWR4cnczRDhjZVd4NXNXSEdFdWVrVkJ5WG0yUW5KQWdRZWVsc2xfYTZmWEJBR1IzZTJNRkpRVjNUdTFRVmh3LW4xbXI2N1ZUX25JUUdhUnNsVDc2Wm1lb1doTnU1OTl4Y3NRUGEtMzJmSHl4V3dmdGlsTEJNM1hGVEJs?oc=5)
+
+---
+
 ### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
 
 2026-12-17
@@ -105,6 +113,14 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [74 歲翁肛門癢痛多年！以為只是瘻管發炎 切片竟驗出癌症 - 奧丁丁新聞 OwlNews](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MOUVPRnpEcmNqQkt5TGlrQ0xIUXkzdExfdldKenV6dmJhcnV4Y1BtT1BvbUR3OGNwVWhzeGZRSERFTkQwY19NdDNHR0doNVlzNTZn?oc=5)
+
+2026-12-16
+
+來源: [奧丁丁新聞 OwlNews](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MOUVPRnpEcmNqQkt5TGlrQ0xIUXkzdExfdldKenV6dmJhcnV4Y1BtT1BvbUR3OGNwVWhzeGZRSERFTkQwY19NdDNHR0doNVlzNTZn?oc=5)
+
+---
+
 ### [2026 台灣醫療科技展回顧／從血糖監測到 AI 助聽器，9 大照護亮點一次看](https://heho.com.tw/archives/390510)
 
 2026-12-16
@@ -134,14 +150,6 @@ last_modified_at: 2026-12-17
 2026-12-16
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88775-1.html)
-
----
-
-### [Atila BioSystems憑藉ScreenFire® HPV RS檢測推進全球子宮頸癌篩查，相關成果發表於《刺胳針》針對逾4.9萬名女性的研究論文](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBdnRENGRxbXRjTkd3MGYyVU52Ni0ySTVSQkRvS1hDUzBEdVMwX2lkcXlMYjFXeWtPb2Q3RjlRcnI0NG1XdUZLRGFmRGlKcm9JcW1KTjVkZVA?oc=5)
-
-2026-12-16
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBdnRENGRxbXRjTkd3MGYyVU52Ni0ySTVSQkRvS1hDUzBEdVMwX2lkcXlMYjFXeWtPb2Q3RjlRcnI0NG1XdUZLRGFmRGlKcm9JcW1KTjVkZVA?oc=5)
 
 ---
 
@@ -262,6 +270,14 @@ last_modified_at: 2026-12-17
 2026-12-15
 
 來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWDlkY3NiRUZIYklKTjlmWnRUY3Zqc0pfcW1oS2xhOGxfSUk0dVAyaFNMeUdXdERpQnE5c1NNcTJMUm0xaEd2RDhJa3pqU3NNTl9HajB5ZmRZTThrVVNERS1CYTZFN2xfTUE4M192TndCR1k?oc=5)
+
+---
+
+### [近4成癌症與可預防風險因子有關！研究揭吸菸、飲酒是重要危險因素 | EBC 東森新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZUkzbXVsTDBOUmNoRWpLYjVZbzJPRHdqSzg0S2NrY2J5RE9kM3VvdHJRNkcteV9iUzlQSFY1c2g0TXBZZ0Q5NnBxbjNXSWU1Q1Z5Y3BR?oc=5)
+
+2026-12-14
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZUkzbXVsTDBOUmNoRWpLYjVZbzJPRHdqSzg0S2NrY2J5RE9kM3VvdHJRNkcteV9iUzlQSFY1c2g0TXBZZ0Q5NnBxbjNXSWU1Q1Z5Y3BR?oc=5)
 
 ---
 
@@ -430,22 +446,6 @@ last_modified_at: 2026-12-17
 2026-12-11
 
 來源: [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jUmxDdHlUbm9nWnFvaUZlVUFuN3IybTFLbERwVWJEX3NVSHk4RWNZc1ZYQnpkdXNWMUF2ZlNueE03V05PNHNJbjIxQ2hpdzBMS0FRX3draWFRdw?oc=5) · [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xc0ZxMFhKS1JWem0za01acnh3ZUdScjY3OWJHTFhYTXFGX1NmeTg1WUJmN0hUcTI3SGR4N2FsTm5jNHpLcDVLZVA2UDhjbmRPUWNEUUhlbGY5d1VITk5MSHNhVVg?oc=5)
-
----
-
-### [腫瘤在體內越久越有效？癌症免疫治療迎全新生物標記 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNa3FqbFFkWlY0amdGS2xJN0xTQlVJbEhLS01rSlJYdU9vRVlURVgwVk1MZWQyNno3cld3blJ3UXhoM1ZZYkdISl9kVW5EaEhCN2FVZGs2VG02Y0hqYXMxRmFadWlFTnVtUG52MnAtU2k1X1hjWFNockR0c21QeldwSGJubFhLamlKUXNnaDBlMDlmcmhCdVItdTJWcVZTYzE4bUpJM2NON1diQ0s5dDIwX0VKYlJWSjJGWVlaSTVEb1FuVHNUS0l0UnZZOXRzYkZFZ1dUR0gxX2l6aWxJVUJMMllyeERxbll4dFZWdlgxUnBpTnNOSDVlMWxxNzRrWWJMMDdfaWROdjlHVlVjZWZtTUVSdVBhUy1HLXk4MnpjOW4tX2lyOWVjY3RBQm5LTjY5cjFEQnZJM2lra1F1U3BVWVNuMnk0UEhVamt2Vi1mYWFEOFBXWTBRUzcxVDQ?oc=5)
-
-2026-12-11
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNa3FqbFFkWlY0amdGS2xJN0xTQlVJbEhLS01rSlJYdU9vRVlURVgwVk1MZWQyNno3cld3blJ3UXhoM1ZZYkdISl9kVW5EaEhCN2FVZGs2VG02Y0hqYXMxRmFadWlFTnVtUG52MnAtU2k1X1hjWFNockR0c21QeldwSGJubFhLamlKUXNnaDBlMDlmcmhCdVItdTJWcVZTYzE4bUpJM2NON1diQ0s5dDIwX0VKYlJWSjJGWVlaSTVEb1FuVHNUS0l0UnZZOXRzYkZFZ1dUR0gxX2l6aWxJVUJMMllyeERxbll4dFZWdlgxUnBpTnNOSDVlMWxxNzRrWWJMMDdfaWROdjlHVlVjZWZtTUVSdVBhUy1HLXk4MnpjOW4tX2lyOWVjY3RBQm5LTjY5cjFEQnZJM2lra1F1U3BVWVNuMnk0UEhVamt2Vi1mYWFEOFBXWTBRUzcxVDQ?oc=5)
-
----
-
-### [78歲淋巴癌婦兩度呼吸衰竭！健保新藥助腫瘤完全代謝](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Ymw3Z0N4cmlMcWltYlN0T0I4a081TFFVaW9rMnF0NFpqT2NRYUZDVHRxeWdwSWZXeVFtUHNUQk5vWGNKU2pnZFA3WW9DN3pHdkNZ?oc=5)
-
-2026-12-11
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Ymw3Z0N4cmlMcWltYlN0T0I4a081TFFVaW9rMnF0NFpqT2NRYUZDVHRxeWdwSWZXeVFtUHNUQk5vWGNKU2pnZFA3WW9DN3pHdkNZ?oc=5)
 
 ---
 

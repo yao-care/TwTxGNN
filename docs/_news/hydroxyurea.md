@@ -41,6 +41,16 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [父子吃素仍得大腸癌 專家曝3缺口：不吃紅肉不等於0風險](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVGN1d25Yc0o1VWFHNzBmNncyV1M5dUIyQ3RXYVBMRDJCTzdQSlc0aUZscVZxQVJ0LWtpaTI4MmJHeTlJLU9YMmF3aGx3N2oyUk1sTGlFTG91LWUtNHdweU85bVNBSUdCZjFyRURn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVGN1d25Yc0o1VWFHNzBmNncyV1M5dUIyQ3RXYVBMRDJCTzdQSlc0aUZscVZxQVJ0LWtpaTI4MmJHeTlJLU9YMmF3aGx3N2oyUk1sTGlFTG91LWUtNHdweU85bVNBSUdCZjFyRURn?oc=5)
+
+---
+
 ### [每年近2萬人罹大腸癌，3成確診已第4期…別慌！EGFR標靶健保擴大給付，有效治療不再受限| 幸福熟齡X 今周刊 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uMFpSTENaVzN6RExHdG1yZmgyWllFQl8wMUVCVHVKbFdhTThsUzZvTEVDc2tDdUxwOTRMWkF0YWw1X1dJankzQmpDOFMtaXVOUGNnM0d3?oc=5)
 
 2026-12-17 <span class="news-indication-tag">大腸癌</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DWk1JYks5a3pJNjQweU40NFkyMFBhLTN0NlgyQ19UblRZWVBFU2I4VjNfUm4xTnN0NVRwbW1OWW1GYWlMbjh5RVJvdlZpdzV3?oc=5)
-
----
-
-### [抗癌協探乳腺癌精準診療](https://news.google.com/rss/articles/CBMiaEFVX3lxTE43Wko2dHlUTzJQaW1uVEh6SGpzeVJrTlZiQlZPNkY3Z3RIemNnZ195aGp0RUxtU1pzNjJZSjFmR2t5TGxGUDRRWE5DRmRmb29xejA3eXN3UXgtYXZCWjRndk1fNk5NMy1r?oc=5)
-
-2026-12-12 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [澳門日報](https://news.google.com/rss/articles/CBMiaEFVX3lxTE43Wko2dHlUTzJQaW1uVEh6SGpzeVJrTlZiQlZPNkY3Z3RIemNnZ195aGp0RUxtU1pzNjJZSjFmR2t5TGxGUDRRWE5DRmRmb29xejA3eXN3UXgtYXZCWjRndk1fNk5NMy1r?oc=5)
 
 ---
 

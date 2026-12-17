@@ -39,6 +39,36 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [30歲網紅證實罹乳癌二期！化療第5次剃光長髮「摘假髮露光頭笑了」](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ycXlhZlp5ZnMyNWZPckVPbmZXZ3Z4T201bThEVVFjYkxWREhydVh6d1VHTGNvSXh5ekpnYkctcFdYRWV0UFN3V09QY0tmQUtsRHZhUGRZclVmUkRT0gFiQVVfeXFMTXlUOXBqZVRfTXQxSlhLdGIwbi1TdDh5ZzU1UDRFZDJaa19vUkFUczk0QnJlUzdiMHUzWGFvTWloa1FhcHVfcEdNSGxRT2RCMjVnQXNYSnp3MUhVVGN2alNjbnc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ycXlhZlp5ZnMyNWZPckVPbmZXZ3Z4T201bThEVVFjYkxWREhydVh6d1VHTGNvSXh5ekpnYkctcFdYRWV0UFN3V09QY0tmQUtsRHZhUGRZclVmUkRT0gFiQVVfeXFMTXlUOXBqZVRfTXQxSlhLdGIwbi1TdDh5ZzU1UDRFZDJaa19vUkFUczk0QnJlUzdiMHUzWGFvTWloa1FhcHVfcEdNSGxRT2RCMjVnQXNYSnp3MUhVVGN2alNjbnc?oc=5)
+
+---
+
+### [語謙罹乳癌挺過5次化療　大方摘假髮笑喊：今日限定景點是我的頭 | 娛樂 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iV0pKY2kxTU5NSGlqMV9BTFNSalE3bGFMLVFTUUtZSzNmZkd2LU8zSk00eEhxZm0tV3pKWGdDQTNxeGxpT0lXWm5zNy1xX1HSAVRBVV95cUxQR3FzWEpENHBXT2NlOTVIcjgxeEtlWU5JUE1ibW5aRV9OWU13a2pzZWhNa0pnaU9Nd0daR2tydHFvd3RTZlZVUTVSX2lXQ29mbU9LWjI?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iV0pKY2kxTU5NSGlqMV9BTFNSalE3bGFMLVFTUUtZSzNmZkd2LU8zSk00eEhxZm0tV3pKWGdDQTNxeGxpT0lXWm5zNy1xX1HSAVRBVV95cUxQR3FzWEpENHBXT2NlOTVIcjgxeEtlWU5JUE1ibW5aRV9OWU13a2pzZWhNa0pnaU9Nd0daR2tydHFvd3RTZlZVUTVSX2lXQ29mbU9LWjI?oc=5)
+
+---
+
+### [本土網紅證實罹乳癌二期！化療「剃光長髮」　最新抗癌進度曝光](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pRnlXVGF0cW5ELXRBVGl2TEs5Q3BPa0hMbk4tMXVtS0hSb1ZEMmR6czBQMnlrQTF4TDJxQWZFYjNod1djdnZvUHRn0gFfQVVfeXFMUFhlSWc0d1lOaTh2S3dfWE8wR283TmMyN3kzZDNoQzVuOVlQai1UbVVIZGlTOWNUdG1HZHBtZHFINU9YLWhKTnZGbkFiNE9zNXVWcUJVQ3N1bFVhenhhNWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pRnlXVGF0cW5ELXRBVGl2TEs5Q3BPa0hMbk4tMXVtS0hSb1ZEMmR6czBQMnlrQTF4TDJxQWZFYjNod1djdnZvUHRn0gFfQVVfeXFMUFhlSWc0d1lOaTh2S3dfWE8wR283TmMyN3kzZDNoQzVuOVlQai1UbVVIZGlTOWNUdG1HZHBtZHFINU9YLWhKTnZGbkFiNE9zNXVWcUJVQ3N1bFVhenhhNWc?oc=5)
+
+---
+
 ### [良性乳癌小傷口解決 奇美醫近3年完成193例微創切除術](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jdlZobUc1d2N0OUM4TW1RMDhBWEpDTHI4QlpjdW03WU5naEVzWlN2NDJBcGhLXzlHSjFseXUxZzA2NUNZeV9fd3NhMlgzTFF2WUE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">乳癌</span>
@@ -46,6 +76,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jdlZobUc1d2N0OUM4TW1RMDhBWEpDTHI4QlpjdW03WU5naEVzWlN2NDJBcGhLXzlHSjFseXUxZzA2NUNZeV9fd3NhMlgzTFF2WUE?oc=5)
+
+---
+
+### [台網紅罹乳癌化療「剃光長髮」最新病況曝 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE04QnVPcmJWX1RXWUZPRnozX3NsTHlraVM0VHZrTVd6LXk0eDBHRElfZExxSTlZc3pfME9WQ3lUQ3A1cVZxOVVMWE5KZEkxbXlZajY0MTh0UEF2WXlF?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE04QnVPcmJWX1RXWUZPRnozX3NsTHlraVM0VHZrTVd6LXk0eDBHRElfZExxSTlZc3pfME9WQ3lUQ3A1cVZxOVVMWE5KZEkxbXlZajY0MTh0UEF2WXlF?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1wXzdQakZ4ZXN6bllEZk9fSzdEQWpHTjJmQUtkTGhrMVNKWkVGaTQ0M21WRTN4ZV9WNmxwb09XRVA2Vk1HYVhLSkdOaGlFMU1tYTc1Rlp5aUJybUh5MVZXU3REUlo5OXJZamZiLS1MbEgzY1U2QnZuWDlQelFPRFpQMjZINEI4?oc=5)
-
----
-
-### [資深乳癌權威走進超市 絕不放進推車的「兩大類致癌地雷」曝光 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxNekpMNTRuNmZuejhFZ0otdUNTQ2VqMUZiazJYd09yOU9QeHJydjhsR2ZtWFlWRmJwdFRNZnFWenJ3dVhMbWJEUXdoNmJDNmZTZVhhNzFObHBxNV9HNG9QdGpFbXFGbm9xSl9uUjZSSUhBbHo3WUNTNllzMUFzRlYwenpUTWlZZFRCamdmMTlPNlZ0OUpER0luVUc2WHh3VFJrWWJ6aVdudmZzMk9IY1c1Y3FYYzg1aGpZclRTSVhjaklGUjNvTHJtZXFUNlA4cUpzRUs4UWY4LUVMU1R1ODhXX1RGc0NfN3h3eHlUNjhvaHZNc1Btek9MMnVBZlBOYzJJNVRtN09LQldadWU4eC1hOGtIRHZqQm1nWWx4YjF6TkVhLVRXUzFRaFoyblRPU2hKRXJXcHJJdmYwT2c3b2NEVS1VNUFyR3FfTHdkekl4dUo4U0Rma25INFE2SlJYRlFHelBSTldLOTdzd1N2LVowZjgwcTJscHNxZ25aMkdjbnZTZmc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxNekpMNTRuNmZuejhFZ0otdUNTQ2VqMUZiazJYd09yOU9QeHJydjhsR2ZtWFlWRmJwdFRNZnFWenJ3dVhMbWJEUXdoNmJDNmZTZVhhNzFObHBxNV9HNG9QdGpFbXFGbm9xSl9uUjZSSUhBbHo3WUNTNllzMUFzRlYwenpUTWlZZFRCamdmMTlPNlZ0OUpER0luVUc2WHh3VFJrWWJ6aVdudmZzMk9IY1c1Y3FYYzg1aGpZclRTSVhjaklGUjNvTHJtZXFUNlA4cUpzRUs4UWY4LUVMU1R1ODhXX1RGc0NfN3h3eHlUNjhvaHZNc1Btek9MMnVBZlBOYzJJNVRtN09LQldadWU4eC1hOGtIRHZqQm1nWWx4YjF6TkVhLVRXUzFRaFoyblRPU2hKRXJXcHJJdmYwT2c3b2NEVS1VNUFyR3FfTHdkekl4dUo4U0Rma25INFE2SlJYRlFHelBSTldLOTdzd1N2LVowZjgwcTJscHNxZ25aMkdjbnZTZmc?oc=5)
-
----
-
-### [愛爾蘭研究揪出乳癌擴散幫凶 阻斷凝血蛋白讓腫瘤轉移大降近八成](https://news.google.com/rss/articles/CBMizgJBVV95cUxQalA3WGNqbFpSTEFPMFRXR1VZNTEtNTEtamNvMzAybUVacVk0UVV2RzE5eUszZVJGdUZhdmIzNVROSGdIZ1ROZlVHYnhxOEFBemhuYWRURnNFU1Z4WS1tOE9YaUFFWWU5RVllN0JfT2F1YlZoX0lueS1SRGlZZV93NTRRQ0RfOVpSRXBpZ1dGYjJjaVZSeDdBa0FfSWYxSFpWMkQ3VGp1ZjlDY0Q4WlNZZUpGY3hGSVVwcnowNHhFTWtuUU13eVY4YXVhbFE3SDFJWllSUHdHaFpybU15TmpEb2IzMkVBOHhwckh5bXpVOGl1UWR0TFRNc3N4YXpnRm5OR3MwLWVOVjlSRWVua2NxMzF0VGNEa1VxckFzV2Y1UmdGcW55UHhLTnF3RzBBQU56WU8tNDZ6STVrSm8waWpBMWFEU0p1bnlvLW5IQWl3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMizgJBVV95cUxQalA3WGNqbFpSTEFPMFRXR1VZNTEtNTEtamNvMzAybUVacVk0UVV2RzE5eUszZVJGdUZhdmIzNVROSGdIZ1ROZlVHYnhxOEFBemhuYWRURnNFU1Z4WS1tOE9YaUFFWWU5RVllN0JfT2F1YlZoX0lueS1SRGlZZV93NTRRQ0RfOVpSRXBpZ1dGYjJjaVZSeDdBa0FfSWYxSFpWMkQ3VGp1ZjlDY0Q4WlNZZUpGY3hGSVVwcnowNHhFTWtuUU13eVY4YXVhbFE3SDFJWllSUHdHaFpybU15TmpEb2IzMkVBOHhwckh5bXpVOGl1UWR0TFRNc3N4YXpnRm5OR3MwLWVOVjlSRWVua2NxMzF0VGNEa1VxckFzV2Y1UmdGcW55UHhLTnF3RzBBQU56WU8tNDZ6STVrSm8waWpBMWFEU0p1bnlvLW5IQWl3?oc=5)
-
----
-
-### [聖安東尼奧乳癌研討會登場 破紀錄2400篇論文聚焦臨床突破 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPNDlvSkZkZDVadmh1UE5PaXlCUXdiOXNQbWYtV00wVGstUFVIbkVyWUNqdWgyUXpDcmROMTVJSTg1VTJmT0c4aEVHczYtZV9TZHlyN1pQRWptVm05dmVQZVNyM1paNDhnQmxfWDFoV0pycm9ldWtRU0EwdmMzeG5aanB4STA3SkYwdmVGUmk1LS15S1NDTEI1ZU9EbGZyZ3h2TjM0ejd2RmlxajA1M1E3clhoc2ZVTGVMX2pHNkM5MFc0UTZWWGJrd2pyaWJCenk1U2F0cHlmQjF1ak4ydnpxV3NnNEFQZThCUlhlLUVWNlFhNnNXUFRaZFhxd3owMkFvRFd3SWNpYVpWZVM3U0VtakE0dUdDeEUtRXFqWjlVdUQwOFZIdjZjMm92T0lqQ2dPd2ZETGs1SF94cUNPTFJFejRzRTJmLTI3eWk4aXoxNzNTVk56MTVOeFB1c2xZTEFWT2ZrUXJneFY5dklnRVE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPNDlvSkZkZDVadmh1UE5PaXlCUXdiOXNQbWYtV00wVGstUFVIbkVyWUNqdWgyUXpDcmROMTVJSTg1VTJmT0c4aEVHczYtZV9TZHlyN1pQRWptVm05dmVQZVNyM1paNDhnQmxfWDFoV0pycm9ldWtRU0EwdmMzeG5aanB4STA3SkYwdmVGUmk1LS15S1NDTEI1ZU9EbGZyZ3h2TjM0ejd2RmlxajA1M1E3clhoc2ZVTGVMX2pHNkM5MFc0UTZWWGJrd2pyaWJCenk1U2F0cHlmQjF1ak4ydnpxV3NnNEFQZThCUlhlLUVWNlFhNnNXUFRaZFhxd3owMkFvRFd3SWNpYVpWZVM3U0VtakE0dUdDeEUtRXFqWjlVdUQwOFZIdjZjMm92T0lqQ2dPd2ZETGs1SF94cUNPTFJFejRzRTJmLTI3eWk4aXoxNzNTVk56MTVOeFB1c2xZTEFWT2ZrUXJneFY5dklnRVE?oc=5)
-
----
-
-### [乳癌轉移腦膜新療法突破 中位存活期從4個月大幅拉長至3年](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOYWI3VUtRaE9qR0I3RVZQeUg3OFpZZnpGQ0lpZ2M1bk5LQ010NTJRaFp1M0tsOEx0TWRQR3hoMXlYMUhCV0psTzlsV1AzSWdxcExhajJBZEtxQTVPbEdrNFNEaFFGS09mUk5TT2djZF9LNUVlZ05fU2pCeVk3QlRGZVhFMUxFellLeTluREgtS21WVDk2RzEzYUhnb3JleFlpN3djaXFvOXZuVnNkNm0zaHR3RG9iUUFUclg1UUJYbjVjNnA4R2t0NHFKWmNvaHQxTWtPQVBWT0g2eVF1ZnpBUzYyS2dhTWZ5UklCXzNPNWM2c2lNN0hlVHZKelNOcWE4R2FTNWhnYkZrejZxTG1yek0xR0RvVmxsSkIxd0UtRmZVTHVOWWtmbElrWXFWR0N5R29OMXl6alpaVUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOYWI3VUtRaE9qR0I3RVZQeUg3OFpZZnpGQ0lpZ2M1bk5LQ010NTJRaFp1M0tsOEx0TWRQR3hoMXlYMUhCV0psTzlsV1AzSWdxcExhajJBZEtxQTVPbEdrNFNEaFFGS09mUk5TT2djZF9LNUVlZ05fU2pCeVk3QlRGZVhFMUxFellLeTluREgtS21WVDk2RzEzYUhnb3JleFlpN3djaXFvOXZuVnNkNm0zaHR3RG9iUUFUclg1UUJYbjVjNnA4R2t0NHFKWmNvaHQxTWtPQVBWT0g2eVF1ZnpBUzYyS2dhTWZ5UklCXzNPNWM2c2lNN0hlVHZKelNOcWE4R2FTNWhnYkZrejZxTG1yek0xR0RvVmxsSkIxd0UtRmZVTHVOWWtmbElrWXFWR0N5R29OMXl6alpaVUE?oc=5)
 
 ---
 

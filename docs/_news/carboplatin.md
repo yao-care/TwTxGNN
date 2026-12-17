@@ -44,6 +44,16 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [父子吃素仍得大腸癌 專家曝3缺口：不吃紅肉不等於0風險](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVGN1d25Yc0o1VWFHNzBmNncyV1M5dUIyQ3RXYVBMRDJCTzdQSlc0aUZscVZxQVJ0LWtpaTI4MmJHeTlJLU9YMmF3aGx3N2oyUk1sTGlFTG91LWUtNHdweU85bVNBSUdCZjFyRURn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVGN1d25Yc0o1VWFHNzBmNncyV1M5dUIyQ3RXYVBMRDJCTzdQSlc0aUZscVZxQVJ0LWtpaTI4MmJHeTlJLU9YMmF3aGx3N2oyUk1sTGlFTG91LWUtNHdweU85bVNBSUdCZjFyRURn?oc=5)
+
+---
+
 ### [每年近2萬人罹大腸癌，3成確診已第4期…別慌！EGFR標靶健保擴大給付，有效治療不再受限| 幸福熟齡X 今周刊 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uMFpSTENaVzN6RExHdG1yZmgyWllFQl8wMUVCVHVKbFdhTThsUzZvTEVDc2tDdUxwOTRMWkF0YWw1X1dJankzQmpDOFMtaXVOUGNnM0d3?oc=5)
 
 2026-12-17 <span class="news-indication-tag">大腸癌</span>
@@ -166,7 +176,7 @@ last_modified_at: 2026-12-17
 
 ### [Atila BioSystems憑藉ScreenFire® HPV RS檢測推進全球子宮頸癌篩查，相關成果發表於《刺胳針》針對逾4.9萬名女性的研究論文](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBdnRENGRxbXRjTkd3MGYyVU52Ni0ySTVSQkRvS1hDUzBEdVMwX2lkcXlMYjFXeWtPb2Q3RjlRcnI0NG1XdUZLRGFmRGlKcm9JcW1KTjVkZVA?oc=5)
 
-2026-12-16 <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">癌症</span>
+2026-12-16 <span class="news-indication-tag">子宮頸癌</span>
 
 <span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
 
@@ -184,16 +194,6 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [英格蘭年輕女性子宮頸癌死亡率歸零 HPV疫苗防護成效顯著 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeVdNMGQ1bHdpNlVSb3dnTHJLS3poTnpZVTFKSTNSXzhUcENGV28waGNhM3RBbVpoekZqRDdfM0lQNExzNHdRTmtBZVFjRWtiOFkySXM2Y2RzbEVNWVVRbkgxc0ZvQnhWVlZsMC1zczl2NENNVkNlam9JWmE5ZHExQlpzV3hxcFdqYUFkM3ljSlVrb1JMSWluR0xsUkl2Zl9sUTNrSkItT2ZYY2Rua3JZZkEtN2hmdVpRZVJabXZyb25LWUpnOXdMX1doc1g3QTEySFQyQ0tCMkNpeHJ2cXljR1c4SE5wbDBzOWpnY19pZHVoRWczQndYalV5TnZCXzRtcEQ3bzl3dDNzMzRJUE9BLU9VWEVkbUFIbE40bERBVTJzVFVScU85SzNOTE9XdE5jbFhOUVdVM3k?oc=5)
-
-2026-12-16 <span class="news-indication-tag">子宮頸癌</span>
-
-<span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeVdNMGQ1bHdpNlVSb3dnTHJLS3poTnpZVTFKSTNSXzhUcENGV28waGNhM3RBbVpoekZqRDdfM0lQNExzNHdRTmtBZVFjRWtiOFkySXM2Y2RzbEVNWVVRbkgxc0ZvQnhWVlZsMC1zczl2NENNVkNlam9JWmE5ZHExQlpzV3hxcFdqYUFkM3ljSlVrb1JMSWluR0xsUkl2Zl9sUTNrSkItT2ZYY2Rua3JZZkEtN2hmdVpRZVJabXZyb25LWUpnOXdMX1doc1g3QTEySFQyQ0tCMkNpeHJ2cXljR1c4SE5wbDBzOWpnY19pZHVoRWczQndYalV5TnZCXzRtcEQ3bzl3dDNzMzRJUE9BLU9VWEVkbUFIbE40bERBVTJzVFVScU85SzNOTE9XdE5jbFhOUVdVM3k?oc=5)
-
----
-
 ### [英格蘭年輕女性子宮頸癌死亡率歸零 HPV疫苗防護成效顯著 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPYlNabzduZlYzWU1YcFRueUtXSTJCWVNEOG5ETDZneFMtVllMMmItRFBJWWhKbGRWODE5eXc4QmZPT3o0QnctNFM4NVZzc2JEMmUxb0ZXbkF4MlZhVXZJQ2pWYVZaN1U3NTF2Y1RrWjcyODhCNGI4djlsSnYyanBrSFd4dk43eVJvN3d6RGdIckVibzdLZjhUNS11d1dXYjZhb1cxMXlCQjM2YlY5OFBTc01RQldQR1Jma3NmRjBRTUg3dV9MTDVsQjZheTBrOXlGaVV3aXZrdmpUemdCMFQ0bkhRTmlLUGJQOEhRSE5MOXFfUVBmWVJMRmM2WGtKOENwNHl3ajNRR1V1aW9TSU53UGNBQ3NGWTVpOWZqY2g3ODJqR2xnejIzMGtHUG0tb3o4bUxrNHVueWpmNkRwcDBCUExXUTRZSWFFeHBYZEtEVVh5WUZEeWQxQ1lhZEtZeEdQSUxfYk4zSTBaemll?oc=5)
 
 2026-12-16 <span class="news-indication-tag">子宮頸癌</span>
@@ -201,6 +201,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPYlNabzduZlYzWU1YcFRueUtXSTJCWVNEOG5ETDZneFMtVllMMmItRFBJWWhKbGRWODE5eXc4QmZPT3o0QnctNFM4NVZzc2JEMmUxb0ZXbkF4MlZhVXZJQ2pWYVZaN1U3NTF2Y1RrWjcyODhCNGI4djlsSnYyanBrSFd4dk43eVJvN3d6RGdIckVibzdLZjhUNS11d1dXYjZhb1cxMXlCQjM2YlY5OFBTc01RQldQR1Jma3NmRjBRTUg3dV9MTDVsQjZheTBrOXlGaVV3aXZrdmpUemdCMFQ0bkhRTmlLUGJQOEhRSE5MOXFfUVBmWVJMRmM2WGtKOENwNHl3ajNRR1V1aW9TSU53UGNBQ3NGWTVpOWZqY2g3ODJqR2xnejIzMGtHUG0tb3o4bUxrNHVueWpmNkRwcDBCUExXUTRZSWFFeHBYZEtEVVh5WUZEeWQxQ1lhZEtZeEdQSUxfYk4zSTBaemll?oc=5)
+
+---
+
+### [英格蘭年輕女性子宮頸癌死亡率歸零 HPV疫苗防護成效顯著 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeVdNMGQ1bHdpNlVSb3dnTHJLS3poTnpZVTFKSTNSXzhUcENGV28waGNhM3RBbVpoekZqRDdfM0lQNExzNHdRTmtBZVFjRWtiOFkySXM2Y2RzbEVNWVVRbkgxc0ZvQnhWVlZsMC1zczl2NENNVkNlam9JWmE5ZHExQlpzV3hxcFdqYUFkM3ljSlVrb1JMSWluR0xsUkl2Zl9sUTNrSkItT2ZYY2Rua3JZZkEtN2hmdVpRZVJabXZyb25LWUpnOXdMX1doc1g3QTEySFQyQ0tCMkNpeHJ2cXljR1c4SE5wbDBzOWpnY19pZHVoRWczQndYalV5TnZCXzRtcEQ3bzl3dDNzMzRJUE9BLU9VWEVkbUFIbE40bERBVTJzVFVScU85SzNOTE9XdE5jbFhOUVdVM3k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">子宮頸癌</span>
+
+<span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeVdNMGQ1bHdpNlVSb3dnTHJLS3poTnpZVTFKSTNSXzhUcENGV28waGNhM3RBbVpoekZqRDdfM0lQNExzNHdRTmtBZVFjRWtiOFkySXM2Y2RzbEVNWVVRbkgxc0ZvQnhWVlZsMC1zczl2NENNVkNlam9JWmE5ZHExQlpzV3hxcFdqYUFkM3ljSlVrb1JMSWluR0xsUkl2Zl9sUTNrSkItT2ZYY2Rua3JZZkEtN2hmdVpRZVJabXZyb25LWUpnOXdMX1doc1g3QTEySFQyQ0tCMkNpeHJ2cXljR1c4SE5wbDBzOWpnY19pZHVoRWczQndYalV5TnZCXzRtcEQ3bzl3dDNzMzRJUE9BLU9VWEVkbUFIbE40bERBVTJzVFVScU85SzNOTE9XdE5jbFhOUVdVM3k?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aWUdvUUlWd0VrN1lIQUNPTWJoUTBLT2U2VjhiR0JZcS1YM0VXZ0pBbDhLMzF6b3BsZ2pHQ0pyaHNJQWg5cEE?oc=5)
-
----
-
-### [大腸癌風險不只看基因 研究揭不良生活習慣可能加重罹癌風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xQmRzNHNheGhNQ2Juel93am4tX0puOTFBNl93WW5ZS3F1aEpESFFKaGRjS3p6Z25iM0ttUnlMTGFhRnZmSFB5Q2JuUk9UWmQ1QVMtUXJHVnZfWU1jWXE0bmhB0gFiQVVfeXFMTjFCZHM0c2F4aE1DYm56X3dqbi1fSm45MUE2X3dZbllLcXVoSkRIUUpoZGNLenpnbmIzS21SeUxMYWFGdmZIUHlDYm5ST1RaZDVBUy1RckdWdl9ZTWNZcTRuaEE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xQmRzNHNheGhNQ2Juel93am4tX0puOTFBNl93WW5ZS3F1aEpESFFKaGRjS3p6Z25iM0ttUnlMTGFhRnZmSFB5Q2JuUk9UWmQ1QVMtUXJHVnZfWU1jWXE0bmhB0gFiQVVfeXFMTjFCZHM0c2F4aE1DYm56X3dqbi1fSm45MUE2X3dZbllLcXVoSkRIUUpoZGNLenpnbmIzS21SeUxMYWFGdmZIUHlDYm5ST1RaZDVBUy1RckdWdl9ZTWNZcTRuaEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Aluminum chloride 的相關健康新聞報導。原適應症：抗多汗。預測適應症 10 個。"
 permalink: /news/aluminum_chloride/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Aluminum chloride 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Aluminum chloride 有什麼相關新聞？">
-<strong>Aluminum chloride</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aluminum chloride</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/aluminum-chloride/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
+
+### [眼壓太高怎麼辦？教你自我檢測及按對 5 個穴道降壓又明目](https://heho.com.tw/archives/19138)
+
+2026-12-17 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/19138)
+
+---
 
 ### [近視、老花不會互相抵銷！ 醫揭雷射術前3大評估重點、乾眼症須先治療](https://news.google.com/rss/articles/CBMib0FVX3lxTE42eExHb1p4LWY2QUphc0prSXNTeGcwaTFiREp0UW5zMkxqNVZwSW05UHFjSHhoWVpsd09lWjdwT0E4X3JES21ydnRzdm41emQ0RUd4R19Lam5hY3ZRYlZVU0tkOERVaVdoNk1BVElCbw?oc=5)
 

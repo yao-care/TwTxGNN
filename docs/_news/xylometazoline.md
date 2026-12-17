@@ -46,6 +46,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [維生素C到底能不能預防感冒？醫曝真相 「這樣補充」恐反增身體負擔](https://news.google.com/rss/articles/CBMinANBVV95cUxPV3lVNWQ5b2t1UjVEU2JpVi03bmhoZTRCX3lwMzNCeFE4ZUlxbGYwS2YxWFV4X2lNQzJtMzRmRUZLcHctc0NMb0pvS3JQUi00NFF5aEdLbHJHQzBHbE81OHRSRG9IRU1Lbm9jalU4cHlzNS1HV3l1WFhleGIxeVZQU3owRDJRZWh0akxkemh5anZjc25uZ3NHSkFVblFGekM0QmxQNHBudU9ZN0hqTVJ6X0txUEgyeHpOeDJrbUNjVVVBaFh2dnlZeHNSTEdoZVMwSWZVNlo0cHp1UG9ucmcxSjVUaXNzZU5sM29OaXN6djZpbFoydzNsZVhFUnM0TmpnZ0NRbUtGbHUwa1Uzcmd1b0lwbHcwZktkekFMOEZHUXk0XzVJZEswRFluQy0xaTA0VEhnSjJ2VnM0SFlieFhfRGptNTRzMUNleU83UlpUZ3Y2WUktUkxwS05KZXNkOFV0azF5MFlJeUxJWkJhYzVsUXUwUnNMOEFVNlFreC1jUFprM1VKMUl2QzYycmxjOVdtUURFRjg2ZS1hVndE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinANBVV95cUxPV3lVNWQ5b2t1UjVEU2JpVi03bmhoZTRCX3lwMzNCeFE4ZUlxbGYwS2YxWFV4X2lNQzJtMzRmRUZLcHctc0NMb0pvS3JQUi00NFF5aEdLbHJHQzBHbE81OHRSRG9IRU1Lbm9jalU4cHlzNS1HV3l1WFhleGIxeVZQU3owRDJRZWh0akxkemh5anZjc25uZ3NHSkFVblFGekM0QmxQNHBudU9ZN0hqTVJ6X0txUEgyeHpOeDJrbUNjVVVBaFh2dnlZeHNSTEdoZVMwSWZVNlo0cHp1UG9ucmcxSjVUaXNzZU5sM29OaXN6djZpbFoydzNsZVhFUnM0TmpnZ0NRbUtGbHUwa1Uzcmd1b0lwbHcwZktkekFMOEZHUXk0XzVJZEswRFluQy0xaTA0VEhnSjJ2VnM0SFlieFhfRGptNTRzMUNleU83UlpUZ3Y2WUktUkxwS05KZXNkOFV0azF5MFlJeUxJWkJhYzVsUXUwUnNMOEFVNlFreC1jUFprM1VKMUl2QzYycmxjOVdtUURFRjg2ZS1hVndE?oc=5)
+
+---
+
 ### [維生素C到底能不能預防感冒？醫曝真相 「這樣補充」恐反增身體負擔 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxONktQTTFubElZaWVWOVFqaUVuV21qOGt5aDNraW9KQ2tvLWhzcnBhZ3FDT192VHhpdk5zcFotZ0lvMnMzdDJHR0NtZnl6TWJId2xWUW03OVBTS2RWMzhSZS1WQVMyRHl0bGVYQTFKbWlIYUZ4Ri1XQkhYbHNVaFFOQXJCZk5nbjRxWTBZYlgwQWVUZw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">感冒</span>
@@ -533,16 +543,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「鼻炎」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9CSXdZY0YxU2o2WDYtSEV6dUJzcGJtV3VNTG44ZWtXanJKU0tGU3ZTUm8wcEtyUFA5S1h2QkNVN2NZUWJxOVFjd290djVmQzZJN05MNE13azY0T2duTmlPOVkyLWszTXV0RTZ2Sk9n?oc=5)
-
----
-
-### [感冒沙啞用氣音 恐更傷聲帶](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsQlQ2NFdGT3dudUxXcnplNkZVVXpyakRHRGdJSE1qdUJlZGtDQ0xmMGVPQnFsT2UyZlM1dGlnWldFaXhVUm0wSnRydDlLeEc4Mnc?oc=5)
-
-2026-11-26 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsQlQ2NFdGT3dudUxXcnplNkZVVXpyakRHRGdJSE1qdUJlZGtDQ0xmMGVPQnFsT2UyZlM1dGlnWldFaXhVUm0wSnRydDlLeEc4Mnc?oc=5)
 
 ---
 

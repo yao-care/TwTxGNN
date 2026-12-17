@@ -34,7 +34,7 @@ last_modified_at: 2026-12-17
 <li>prostate embryonal rhabdomyosarcoma</li>
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
 <li>rhabdomyosarcoma (disease)</li>
-<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝腫瘤</span></li>
+<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝癌</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMRVduQWVsNmpwLVpZbWNUaU9YUXRkbUtnN2c5Z1lvZHpneEFJd2dLWnlWLTdkc2Nqbl93Z0lhb09lTGRPbXpBVl9abFFOZGFLV0E?oc=5)
+
+---
+
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNcF9iQkMzX3dRQ2o0cjlDZXd4eXpnOGZlOHA2bTZhY1A3VVgtTENrbXk1czN5MmVlNTFOa2VBRXd2ODllM2RranVDMEV1dkJSTWdGd2tQRktWLTl1U1JKd2I0aTFUcHI0b3hndzltTk5SWVZCRFUxYnB4Z2dPNEg0UE96bUR5VXQzQ2pUajJBTlQweE1tTXFRV1lYRlo1RTRidFNUMmh5ODQ3WEUzdVF3NlVDZUQ2Vkg5T0RXRm9rTGVWa0d0Yk02V3lzQmNSeHRkcDhaV1NxVW1HZFJuMTlxYzVjZzc2a25fVnZvM2FWSjRISV9FMml2bWZCWFZPTkl4eVlyMDdLSGw4ZWR4cnczRDhjZVd4NXNXSEdFdWVrVkJ5WG0yUW5KQWdRZWVsc2xfYTZmWEJBR1IzZTJNRkpRVjNUdTFRVmh3LW4xbXI2N1ZUX25JUUdhUnNsVDc2Wm1lb1doTnU1OTl4Y3NRUGEtMzJmSHl4V3dmdGlsTEJNM1hGVEJs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNcF9iQkMzX3dRQ2o0cjlDZXd4eXpnOGZlOHA2bTZhY1A3VVgtTENrbXk1czN5MmVlNTFOa2VBRXd2ODllM2RranVDMEV1dkJSTWdGd2tQRktWLTl1U1JKd2I0aTFUcHI0b3hndzltTk5SWVZCRFUxYnB4Z2dPNEg0UE96bUR5VXQzQ2pUajJBTlQweE1tTXFRV1lYRlo1RTRidFNUMmh5ODQ3WEUzdVF3NlVDZUQ2Vkg5T0RXRm9rTGVWa0d0Yk02V3lzQmNSeHRkcDhaV1NxVW1HZFJuMTlxYzVjZzc2a25fVnZvM2FWSjRISV9FMml2bWZCWFZPTkl4eVlyMDdLSGw4ZWR4cnczRDhjZVd4NXNXSEdFdWVrVkJ5WG0yUW5KQWdRZWVsc2xfYTZmWEJBR1IzZTJNRkpRVjNUdTFRVmh3LW4xbXI2N1ZUX25JUUdhUnNsVDc2Wm1lb1doTnU1OTl4Y3NRUGEtMzJmSHl4V3dmdGlsTEJNM1hGVEJs?oc=5)
 
 ---
 
@@ -259,6 +269,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPVjNFdWg0cndVRWFEZmxGZlkteERrQ09BQnM4b1pwZzR3SnpnYm5paHdCOWlUcXBvSUdmOEZSWThxa3c0TFI0ZUV1RnhhOHR0LUs5T2pJaFppSlRHYlFOVHY0RS1Tb0UzN0ZWQzB2NzE1dUhIczJEa0M4bVlTRzJVZmxtbVg1RlB2b2lHVlNwQms5Y0V6VlJBLU9rQlJHa2liNHhxZC03UjdDWm13dEprT0ZaM3FzME5yZV8wRm5sMkFMZURPVWVEdkQ1V0kyYWpiZGtsLUNDZGczQnpabTI3TWVfeFBlMW5DZW1CUDVMVW1LTlhIYlBGYjdhbWt2Q184MExZNE9HcS1XLWlzTFdWdmhfTnllcWJhaTFUNVBxQjh6QmF3MURYenFBakJmZkhCUWZsbjYtenRWUUJZUXpyUmtPWXJieDJDSkpJQVh3cUI0eEx0QTln?oc=5)
+
+---
+
+### [B肝多無症狀！醫：肝炎、肝硬化、肝癌未必是「3部曲」 籲做這事](https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WU5kaWVFcDlsdExaMWlTM2hWZmxrMkJuZmZOVlJfTWFhcVAyTnBpX3F4bVBmQXgtWUVIeWhKOGZDbWJjNHlSLVZZV2tqcWc3d1pDaDRn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">肝硬化</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WU5kaWVFcDlsdExaMWlTM2hWZmxrMkJuZmZOVlJfTWFhcVAyTnBpX3F4bVBmQXgtWUVIeWhKOGZDbWJjNHlSLVZZV2tqcWc3d1pDaDRn?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiowNBVV95cUxNOFRUX095aWFRalZDc2piYVVJckNuS3p3RVFKZVRBRFpPMEV0dlprT2hDeHFZaVd4djV5TENZY21xZ3JJb0I4RkdmZk5sT3Q4S2ptZzc3UTBGZ0N5QjJDM3k5VFl6QzNXdGw5QmtxQmlWYklXRkpEbHZYSnlPSlhxQnkxRW5FTzhsNGN4V1ZFem9fdGtfZ0ZFSjc3eHdLQ05GT3gxZ0NwbzNpQkw5dkpHRHFMaEZPWld2UVNFU0Y3SmpwdGJpNFdoenBROGExY2ZXQXBXNG5RZjFXVG1fZ0p5ZDBZNl9Td2pYajlkbGdBM2hyci1HaEVMTkp5OHJ0ZTRnV1JiX1VRa3ZXUU1TVmtzcEdtdk9MQWJyektIa2pnd3dJbEE0WXhIeDhMQ3pwWnpaRzBRakdRMGlJM2JMb3BVSC10dFVUXzdicUFRNXBWa1JQMDk4MmFOaWVxaHRsTmt2TmhUUHRFQ3E3bUM2ellCTDRqVHlCOGNuSUhfb3lOYjVlQnpWT1BIazF1dVpRd0czaTRQb25GM1hCbExGbVEtOVJSdw?oc=5)
-
----
-
-### [路迦生醫肝癌新藥報捷！期中分析優於預期 增添美、日授權談判籌碼](https://news.google.com/rss/articles/CBMib0FVX3lxTE9fNGxlSkh0b2dSU2xKNmVKUGFtMlg0bjl5UjRYa0NCZ2hvN2xfQ3plemdTRnNSLUJsQ2J4bEMwaTAxcTdBemhuRW0yWkNkZjFLWFh6TUtfMVVBM2tISEZsXzBlWGhsWHhSRHRhQmtKVQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE9fNGxlSkh0b2dSU2xKNmVKUGFtMlg0bjl5UjRYa0NCZ2hvN2xfQ3plemdTRnNSLUJsQ2J4bEMwaTAxcTdBemhuRW0yWkNkZjFLWFh6TUtfMVVBM2tISEZsXzBlWGhsWHhSRHRhQmtKVQ?oc=5)
-
----
-
-### [2026/11/27【新觀點】報告出現『肝腫瘤』?!粘曉菁醫師：看懂這幾點，多數是虛驚](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8weGNfN2o2RUN3Sm80MDNMN0ltOGJBUlFZLTVfV2ZudGRZUHR3UnhrOVh1NWw4NmNwdTRoX0s5N3JDVHQwY3M4Tlg2THAxd1R2Mkt6MDhoeldZUUpyX0IybnR1WQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">肝腫瘤</span>
-
-<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [財團法人肝病防治學術基金會](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8weGNfN2o2RUN3Sm80MDNMN0ltOGJBUlFZLTVfV2ZudGRZUHR3UnhrOVh1NWw4NmNwdTRoX0s5N3JDVHQwY3M4Tlg2THAxd1R2Mkt6MDhoeldZUUpyX0IybnR1WQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone 的相關健康新聞報導。原適應症：風濕性疾患、支氣管氣喘、腎炎症候群、過敏性皮膚疾患。預測適應症 9 個。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Prednisolone 相關新聞
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
+
+---
+
+### [朱珠拆下髮片、露出斑禿畫面太震撼 針對角色回應了](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">斑禿</span>
+
+<span class="news-basis">對應：「斑禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbFRvOTlLSENnempnRDJIOUdHMmYzX1p1UUhqeGVnV1lqQ0pyNzZsMGgzQlA3MFJfZkhfRE9qT1NXRW0taWwxNUJEMEpVTGxM0gFWQVVfeXFMT3pkSkhyQ3dmY0JLdVUySnRXbjI5Um5SSGtaVjhKM2JIenRzZjRrTUxiRXptUTFoV0NXS1NLekdjYW9ucnZGbVhvanVKeW1VTlpPVUpZdXc?oc=5)
-
----
-
-### [韓菲《媽祖在人間》親吐與媽祖奇妙緣分 喬湲媛為戲真剃「鬼剃頭」拚了](https://news.google.com/rss/articles/CBMikANBVV95cUxPYTVuRDl3SzFjVm9DLWRWVk9rWUxUbHh0STRvaFVaTHRiQVZidU1YM0otbmdDdWpRY2xoMFRMS2xfbHJFYjhrVTRTTnBZZTRpZGpKMXlYUFR5OHVZamFnWDUwcTdZc1dUV2IxUkZRWERITmpyRXVDX3QzWW1obWpyWldLbC1mbi0wcm9OTzhhbHpObUVXbzdraG93SUlDS0Z1cEdQcDVIUElUQ3hqNDFwQVNpbzNPbnE3VGFDZmxGUk1EamdUS3NSd183NmkydEh1elVtRGVZX3B1RTdmRlQtWWd1RWkyOHhMTjh0eXQ4VWRESUlJUnM3ZklYSHk2NHM2R0Y2Y1lPbmctTGZjQ1hSek5Id0RMSEN1aFRVMDc5eld6MlhjYkR6VVJBUTlLYW04a1IyaUotSzBSajFXLWhmbmNWQXpSNlBLMUdnbzB5ZVFnWWZmVndMUGFCNVZPYUpEcmRFUlRoQnc0S0ZRYUJPQy1kQ1VUOUhKdWk2Slp6N2tPSDhwWEJudkFQM25HV2Yw?oc=5)
-
-2026-11-26 <span class="news-indication-tag">鬼剃頭</span>
-
-<span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMikANBVV95cUxPYTVuRDl3SzFjVm9DLWRWVk9rWUxUbHh0STRvaFVaTHRiQVZidU1YM0otbmdDdWpRY2xoMFRMS2xfbHJFYjhrVTRTTnBZZTRpZGpKMXlYUFR5OHVZamFnWDUwcTdZc1dUV2IxUkZRWERITmpyRXVDX3QzWW1obWpyWldLbC1mbi0wcm9OTzhhbHpObUVXbzdraG93SUlDS0Z1cEdQcDVIUElUQ3hqNDFwQVNpbzNPbnE3VGFDZmxGUk1EamdUS3NSd183NmkydEh1elVtRGVZX3B1RTdmRlQtWWd1RWkyOHhMTjh0eXQ4VWRESUlJUnM3ZklYSHk2NHM2R0Y2Y1lPbmctTGZjQ1hSek5Id0RMSEN1aFRVMDc5eld6MlhjYkR6VVJBUTlLYW04a1IyaUotSzBSajFXLWhmbmNWQXpSNlBLMUdnbzB5ZVFnWWZmVndMUGFCNVZPYUpEcmRFUlRoQnc0S0ZRYUJPQy1kQ1VUOUhKdWk2Slp6N2tPSDhwWEJudkFQM25HV2Yw?oc=5)
 
 ---
 
