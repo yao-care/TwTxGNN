@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腫瘤 相關新聞"
+title: "癌症 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腫瘤 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
+description: "癌症 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-17
 ---
 
-# 腫瘤 相關新聞
+# 癌症 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腫瘤 有什麼相關新聞？">
-<strong>腫瘤</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
+<p class="key-answer" data-question="癌症 有什麼相關新聞？">
+<strong>癌症</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腫瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「癌症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -49,11 +49,35 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
+
+2026-12-17
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
+
+---
+
+### [癌症新藥健保給付攻健康台灣接軌國際從晚期到早期完善肺癌精準治療拼圖| 特別企劃](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwSVVicC1FNGkxaGxSVWxPdGJiYzJWVFd4aW9wSkdNOGZjTXNQMTVhTm53VG5EazFtWC16MnZVYlU4VlMybDBFRw?oc=5)
+
+2026-12-17
+
+來源: [Newtalk新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwSVVicC1FNGkxaGxSVWxPdGJiYzJWVFd4aW9wSkdNOGZjTXNQMTVhTm53VG5EazFtWC16MnZVYlU4VlMybDBFRw?oc=5)
+
+---
+
 ### [【即時新聞】禮來(LLY)終止腫瘤藥物開發合作協議，Foghorn Therapeutics(FHTX)盤後重挫逾17%-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUU5GaEZUbTdqZUJGY3llUEdFdVB0eVNRdGhfOVBzQmZyRmlGN1VnSFV2S1VTOURsMUlRSWZ4c1Y4akxacjJ6czhGeTN6elFvXzZabWhmWm5Td0ZpLWJjSW1CcDFuLXZ5VDN5bzZGSXZXazY1OG5CdmJ4NTJFVk9QLWFSMA?oc=5)
 
 2026-12-17
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUU5GaEZUbTdqZUJGY3llUEdFdVB0eVNRdGhfOVBzQmZyRmlGN1VnSFV2S1VTOURsMUlRSWZ4c1Y4akxacjJ6czhGeTN6elFvXzZabWhmWm5Td0ZpLWJjSW1CcDFuLXZ5VDN5bzZGSXZXazY1OG5CdmJ4NTJFVk9QLWFSMA?oc=5)
+
+---
+
+### [肺癌居美癌症死因之首 愛荷華州符合資格者篩檢率僅18% - LIFE 生活網](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQa01ZUHNteXVhZnJiZ1oyVjF4S2VuaFNCTzlvdDZ3dzFwUm1DMVNaSGc2S243RDVaRVdCYXpkcHBuMmw2dmNKRC1YWm95dXdkLXQzbVJNMHRNVzNyd1FOM1lCTTVrTXlNMWhlSkhKVVl3THpBWUIxcUVaRHFpdnF1SXhpd1FBYW5WUGl5QVR0MThaaDRLWWJYVkFhLW9rZHlEOHdlX0VJQjV1ZllNNi1LRG9sQ2JqSWYtV2txRmw2bXd1RVB6Q1U5NFpZVGdwVXFERkxGaTBicVRqbzg5dEV2WV9UWE1hS1BtajhGQW9iX0p5b3JFbTZNaGVzVFZhRXBUOWJIcGVmUl9lVkNRZ3JzWDJhZnBSYm42RDQtNm9abXBNWmRtSTZEV2d2Ylg5LUFFWnRkbXprcU14YnNUUHYzRDZ5cTFWdDdEYmRyR040b0tzSkhMUC1sUHE5MG5qeVk?oc=5)
+
+2026-12-17
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQa01ZUHNteXVhZnJiZ1oyVjF4S2VuaFNCTzlvdDZ3dzFwUm1DMVNaSGc2S243RDVaRVdCYXpkcHBuMmw2dmNKRC1YWm95dXdkLXQzbVJNMHRNVzNyd1FOM1lCTTVrTXlNMWhlSkhKVVl3THpBWUIxcUVaRHFpdnF1SXhpd1FBYW5WUGl5QVR0MThaaDRLWWJYVkFhLW9rZHlEOHdlX0VJQjV1ZllNNi1LRG9sQ2JqSWYtV2txRmw2bXd1RVB6Q1U5NFpZVGdwVXFERkxGaTBicVRqbzg5dEV2WV9UWE1hS1BtajhGQW9iX0p5b3JFbTZNaGVzVFZhRXBUOWJIcGVmUl9lVkNRZ3JzWDJhZnBSYm42RDQtNm9abXBNWmRtSTZEV2d2Ylg5LUFFWnRkbXprcU14YnNUUHYzRDZ5cTFWdDdEYmRyR040b0tzSkhMUC1sUHE5MG5qeVk?oc=5)
 
 ---
 
@@ -193,19 +217,19 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [大多數癌症非遺傳 醫學專家解析基因檢測評估防癌關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPUHdTVXByanV0YXFqU3I3S2swam9UZGYxckFXY25nbFRVdDRfTEpEZ2lmS2F6OU5aY01TWmpmTVFRb3pOdmNsdUd4b3RMbGxzMXR4RXRGR2VmeFBhckxOd1pFN0hFckNWSUQxX2NpVTluWEtjLW9nNDNUVWFKMzN3czQtTGNFUDMtUE50bUpRTFc1bFFRN1FUTlBkMmhCYmNTWmFQTHphZ3lnQndzdFV6SVc3Vi1VRnNMaU9xLXlRS3gwODd0RnZ6eWtwd3hnWlVfcmgyUUVSODI0TXlDMHFRMEtqVDJSbFB3eW9qWWhncTdGOHNHQzh5b1BqX2FrUi1lRW42ZFdwQWk4ZVhVbm42YkNxcVFISFp5S2hEZWRPSnFpZXJFSUZhdmFyemZwUG9oalo5LTdNcmMwZGkyYkpDQUlveExWTFBabURIa1pXc2ZrOUlGeHVxdUFZM1dOazJBamJVRGg5aS0?oc=5)
-
-2026-12-15
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPUHdTVXByanV0YXFqU3I3S2swam9UZGYxckFXY25nbFRVdDRfTEpEZ2lmS2F6OU5aY01TWmpmTVFRb3pOdmNsdUd4b3RMbGxzMXR4RXRGR2VmeFBhckxOd1pFN0hFckNWSUQxX2NpVTluWEtjLW9nNDNUVWFKMzN3czQtTGNFUDMtUE50bUpRTFc1bFFRN1FUTlBkMmhCYmNTWmFQTHphZ3lnQndzdFV6SVc3Vi1VRnNMaU9xLXlRS3gwODd0RnZ6eWtwd3hnWlVfcmgyUUVSODI0TXlDMHFRMEtqVDJSbFB3eW9qWWhncTdGOHNHQzh5b1BqX2FrUi1lRW42ZFdwQWk4ZVhVbm42YkNxcVFISFp5S2hEZWRPSnFpZXJFSUZhdmFyemZwUG9oalo5LTdNcmMwZGkyYkpDQUlveExWTFBabURIa1pXc2ZrOUlGeHVxdUFZM1dOazJBamJVRGg5aS0?oc=5)
-
----
-
 ### [大多數癌症非遺傳 醫學專家解析基因檢測評估防癌關鍵 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxOck5BNF9BRmxMVmNLUWs3LUg1Wlhacmx0WVBVSWRoNVhVc3NVdDhYaEtSLTMyclhrb0VNODdQaUNPLTFOLTRDb2g2SmJfdTRhLXhIVXNHZ0YyLWV3TnJTM1RhN2VWRzF2VDR2ODJzY1BzeHpFSGJQbXdZbUtoX3JKZ2RvUzVPR0U1ZGd4RnQySl9zNERZVmhBdHVGbTdFRldyNGRuX2k2X2tFYWJoU0wtb1Z0eUl6QWN4RW9MOUl3VS04OTcyeF9BTDUxNVlQcjJyZ2VocEloREZIVzRLdHV4Y0dVSDg5a29heGljWEFsUzUtLWEzckZpWTg3ZDQ2YVRrd2JqSjhIeEduZUdZWnloRzIzQnJmTU43MmxjeHBDQm43bWZZbDIyZjZQQUlFMmN2RUpN?oc=5)
 
 2026-12-15
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxOck5BNF9BRmxMVmNLUWs3LUg1Wlhacmx0WVBVSWRoNVhVc3NVdDhYaEtSLTMyclhrb0VNODdQaUNPLTFOLTRDb2g2SmJfdTRhLXhIVXNHZ0YyLWV3TnJTM1RhN2VWRzF2VDR2ODJzY1BzeHpFSGJQbXdZbUtoX3JKZ2RvUzVPR0U1ZGd4RnQySl9zNERZVmhBdHVGbTdFRldyNGRuX2k2X2tFYWJoU0wtb1Z0eUl6QWN4RW9MOUl3VS04OTcyeF9BTDUxNVlQcjJyZ2VocEloREZIVzRLdHV4Y0dVSDg5a29heGljWEFsUzUtLWEzckZpWTg3ZDQ2YVRrd2JqSjhIeEduZUdZWnloRzIzQnJmTU43MmxjeHBDQm43bWZZbDIyZjZQQUlFMmN2RUpN?oc=5)
+
+---
+
+### [大多數癌症非遺傳 醫學專家解析基因檢測評估防癌關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPUHdTVXByanV0YXFqU3I3S2swam9UZGYxckFXY25nbFRVdDRfTEpEZ2lmS2F6OU5aY01TWmpmTVFRb3pOdmNsdUd4b3RMbGxzMXR4RXRGR2VmeFBhckxOd1pFN0hFckNWSUQxX2NpVTluWEtjLW9nNDNUVWFKMzN3czQtTGNFUDMtUE50bUpRTFc1bFFRN1FUTlBkMmhCYmNTWmFQTHphZ3lnQndzdFV6SVc3Vi1VRnNMaU9xLXlRS3gwODd0RnZ6eWtwd3hnWlVfcmgyUUVSODI0TXlDMHFRMEtqVDJSbFB3eW9qWWhncTdGOHNHQzh5b1BqX2FrUi1lRW42ZFdwQWk4ZVhVbm42YkNxcVFISFp5S2hEZWRPSnFpZXJFSUZhdmFyemZwUG9oalo5LTdNcmMwZGkyYkpDQUlveExWTFBabURIa1pXc2ZrOUlGeHVxdUFZM1dOazJBamJVRGg5aS0?oc=5)
+
+2026-12-15
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPUHdTVXByanV0YXFqU3I3S2swam9UZGYxckFXY25nbFRVdDRfTEpEZ2lmS2F6OU5aY01TWmpmTVFRb3pOdmNsdUd4b3RMbGxzMXR4RXRGR2VmeFBhckxOd1pFN0hFckNWSUQxX2NpVTluWEtjLW9nNDNUVWFKMzN3czQtTGNFUDMtUE50bUpRTFc1bFFRN1FUTlBkMmhCYmNTWmFQTHphZ3lnQndzdFV6SVc3Vi1VRnNMaU9xLXlRS3gwODd0RnZ6eWtwd3hnWlVfcmgyUUVSODI0TXlDMHFRMEtqVDJSbFB3eW9qWWhncTdGOHNHQzh5b1BqX2FrUi1lRW42ZFdwQWk4ZVhVbm42YkNxcVFISFp5S2hEZWRPSnFpZXJFSUZhdmFyemZwUG9oalo5LTdNcmMwZGkyYkpDQUlveExWTFBabURIa1pXc2ZrOUlGeHVxdUFZM1dOazJBamJVRGg5aS0?oc=5)
 
 ---
 
@@ -422,30 +446,6 @@ last_modified_at: 2026-12-17
 2026-12-11
 
 來源: [新媒體經紀人](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RTVBteFFNRGMxdm5tZzRvc09qbHE4M2l1ZXRocEZDX0Z1TU8zU3d4MXMtT3hzdTA0T1owdW9rM0hYV0hIeFhXUGd5Q3ZydDVFWVR6NEVSdmVyNnZ4aFh4ZVJB?oc=5)
-
----
-
-### [柳營奇美醫院引進第四代達文西手術系統提升泌尿癌症病人安全與術後復原品質](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZMC1sdkFnTElWTjVJcHZBMkxvb240dkNJemEyUXZ4QUVnREpnUmw4djhHZkwxaElGRE5MbE9Tcy1hWW1Nc2dkcg?oc=5)
-
-2026-12-11
-
-來源: [台灣民眾電子報](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZMC1sdkFnTElWTjVJcHZBMkxvb240dkNJemEyUXZ4QUVnREpnUmw4djhHZkwxaElGRE5MbE9Tcy1hWW1Nc2dkcg?oc=5)
-
----
-
-### [柳營奇美醫院引進第四代達文西手術系統 提供泌尿癌症病人高畫質、微創且精準的手術選擇](https://news.google.com/rss/articles/CBMiaEFVX3lxTE91QUktcjhYY2FPRkR5Mk9OZjF3LUliMnJhSVliMVpfS3JpVGNuVWhIcWF5N0xybFQtd2hFN0RNVW5pZEx5a0hxeHNZbThwT3BYSU9TSEhTMEUyQkhVeTYyRzhCZ0Ztak9L?oc=5)
-
-2026-12-11
-
-來源: [博識高科技](https://news.google.com/rss/articles/CBMiaEFVX3lxTE91QUktcjhYY2FPRkR5Mk9OZjF3LUliMnJhSVliMVpfS3JpVGNuVWhIcWF5N0xybFQtd2hFN0RNVW5pZEx5a0hxeHNZbThwT3BYSU9TSEhTMEUyQkhVeTYyRzhCZ0Ztak9L?oc=5)
-
----
-
-### [兩度呼吸衰竭險喪命！78歲癌婦靠「健保免疫新藥」消滅腫瘤- 尋夢新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jUmxDdHlUbm9nWnFvaUZlVUFuN3IybTFLbERwVWJEX3NVSHk4RWNZc1ZYQnpkdXNWMUF2ZlNueE03V05PNHNJbjIxQ2hpdzBMS0FRX3draWFRdw?oc=5)
-
-2026-12-11
-
-來源: [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jUmxDdHlUbm9nWnFvaUZlVUFuN3IybTFLbERwVWJEX3NVSHk4RWNZc1ZYQnpkdXNWMUF2ZlNueE03V05PNHNJbjIxQ2hpdzBMS0FRX3draWFRdw?oc=5) · [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xc0ZxMFhKS1JWem0za01acnh3ZUdScjY3OWJHTFhYTXFGX1NmeTg1WUJmN0hUcTI3SGR4N2FsTm5jNHpLcDVLZVA2UDhjbmRPUWNEUUhlbGY5d1VITk5MSHNhVVg?oc=5)
 
 ---
 

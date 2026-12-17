@@ -36,6 +36,106 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [東張西望｜肺癌男花逾百萬經中介赴日打免疫針 回港留醫兩周離世](https://news.google.com/rss/articles/CBMiyANBVV95cUxOUVBDejBLcDdYV2ZJaFdlVG04N2VpY3NwOF9BNjNfY19oYWxvWVdYQ2wwSXVUY1pNTThqaGdBbVJCT0Z0VzhTR2FoT0ZBOVVxc0ZZLUI3Nmtxc3lWUWl2WHc0UlJsN0J6YTM2aVkwYXY1TW1pWUdON0RkTmtTY3JmRDJXT0lJcU1iald5R3RVSldmODFEWXlhZWZCcnpGUmhNWGowOWlYLWxia1NfX29nZHdyZ3FreXlLVGU3NGxyYlFIZkxDeERjNmE3d2NHd1lqc01PTk96OHNOQnZUdE42VkJxR0NfNDN4VVpuTGlfMGI4enVxaEFDMEVkQ2FyWFNKUnVMN3BiTGJXRHZrNjgwX1UtLWdPc0N4bTZUc2UtVzFfdmJjTGRHUkhTQXdlZG9rUmV5ZEdjdHR5bHJmVFh0eElhaS1ZRU5nVWJacDUxelE0ZVJMQzNwV1M4V1lCbVRscWd0WTNYczloelRJRWluNzRSUkg0OGY0a21mVGFuVmluVjYxRmtDUS1aa2kwdDNVaHRWb2dwU0I1QlRhVmpLQnVXWnBINzZxNk5UcE1wLUVMeVFXWFJkanFoQ2dobkpMRUx4U3gwTjE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxOUVBDejBLcDdYV2ZJaFdlVG04N2VpY3NwOF9BNjNfY19oYWxvWVdYQ2wwSXVUY1pNTThqaGdBbVJCT0Z0VzhTR2FoT0ZBOVVxc0ZZLUI3Nmtxc3lWUWl2WHc0UlJsN0J6YTM2aVkwYXY1TW1pWUdON0RkTmtTY3JmRDJXT0lJcU1iald5R3RVSldmODFEWXlhZWZCcnpGUmhNWGowOWlYLWxia1NfX29nZHdyZ3FreXlLVGU3NGxyYlFIZkxDeERjNmE3d2NHd1lqc01PTk96OHNOQnZUdE42VkJxR0NfNDN4VVpuTGlfMGI4enVxaEFDMEVkQ2FyWFNKUnVMN3BiTGJXRHZrNjgwX1UtLWdPc0N4bTZUc2UtVzFfdmJjTGRHUkhTQXdlZG9rUmV5ZEdjdHR5bHJmVFh0eElhaS1ZRU5nVWJacDUxelE0ZVJMQzNwV1M4V1lCbVRscWd0WTNYczloelRJRWluNzRSUkg0OGY0a21mVGFuVmluVjYxRmtDUS1aa2kwdDNVaHRWb2dwU0I1QlRhVmpLQnVXWnBINzZxNk5UcE1wLUVMeVFXWFJkanFoQ2dobkpMRUx4U3gwTjE?oc=5)
+
+---
+
+### [東張西望｜中介推赴日治癌再爆爭議 肺癌漢花百萬做免疫細胞治療 嚴重惡化返港後離世](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQOFRiaE15YnhmbUF2NV9ISGdsYTFpRXlxWTNJODVMYkhvSmVUa2tGNEM1aXdrN010SkJpc2Fad3FCeElnbUtoWGI4M0oxaUtCanJ1MktqWC1mWmpDbVB3VlU4bDJwb2lOeFRIYUx3S0p4V3lXTjFmUFdmMG9zSzJ2RlFaZ2IyOHh0WTBfbTlDRjA2bDJLTHV1czZCLUlIbktUNFRJeXFscWdTNXBpRDB0ZjBJbnJHOUtrWHBHekE5akFudnRUMGtqRERMbUNiOGY0WHZqaFlkam1TZWhzUkJWNUhmbGtqQXp6cmlna1hPVDQ1SDJVVjEtWVVEZ2JXcER0cXdYUUpyWHgzU1FJcjBzVW9LY2tkZFRyWDYzSmNycFUtN0dLTHFoSTB5UEF4M1Y0d0xIRGYySmFyc0hCTzM4RFVIZzlfaEwxeG9sUFVuUUR0QmhOMThmZGtiam00YXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQOFRiaE15YnhmbUF2NV9ISGdsYTFpRXlxWTNJODVMYkhvSmVUa2tGNEM1aXdrN010SkJpc2Fad3FCeElnbUtoWGI4M0oxaUtCanJ1MktqWC1mWmpDbVB3VlU4bDJwb2lOeFRIYUx3S0p4V3lXTjFmUFdmMG9zSzJ2RlFaZ2IyOHh0WTBfbTlDRjA2bDJLTHV1czZCLUlIbktUNFRJeXFscWdTNXBpRDB0ZjBJbnJHOUtrWHBHekE5akFudnRUMGtqRERMbUNiOGY0WHZqaFlkam1TZWhzUkJWNUhmbGtqQXp6cmlna1hPVDQ1SDJVVjEtWVVEZ2JXcER0cXdYUUpyWHgzU1FJcjBzVW9LY2tkZFRyWDYzSmNycFUtN0dLTHFoSTB5UEF4M1Y0d0xIRGYySmFyc0hCTzM4RFVIZzlfaEwxeG9sUFVuUUR0QmhOMThmZGtiam00YXc?oc=5)
+
+---
+
+### [年省百萬！早期肺癌術後標靶納給付，降近８成復發風險](https://news.google.com/rss/articles/CBMiUkFVX3lxTE16ZlFRMWp4bm55NWR5b2JZMzhlUXQtZVVuY3VfQjVxODdDdFpfTExNR1hWUU1BRDJRMWdwU2U4WlZfcGkyQWtLNk9iQzh6V2NQcXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE16ZlFRMWp4bm55NWR5b2JZMzhlUXQtZVVuY3VfQjVxODdDdFpfTExNR1hWUU1BRDJRMWdwU2U4WlZfcGkyQWtLNk9iQzh6V2NQcXc?oc=5)
+
+---
+
+### [早期肺癌開刀後仍可能復發！術後標靶健保給付，誰符合年省115萬元](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVRkIxVV9CX3VEOE96THVfc2plSmhhQllPc0lrRF9GN3NIcFlpYzNTRnhDYWxYaUVPbkl0aXZLOUxUVGIxQ1E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVRkIxVV9CX3VEOE96THVfc2plSmhhQllPc0lrRF9GN3NIcFlpYzNTRnhDYWxYaUVPbkl0aXZLOUxUVGIxQ1E?oc=5)
+
+---
+
+### [健康網》LDCT揭微小肺結節 長庚建構肺癌機械手臂診療計畫](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PZUtnbmdXbXZzazlzU3BoVFF1NzY5WS16STVLdjd6TElWN1BkQzJwZmF0d3FlNlI3YjdWZ0RBS2hXOHgyWHlRanBNZ1VJQ0VQRGh1dnNvOFFrakJseFIxUmFjUlc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PZUtnbmdXbXZzazlzU3BoVFF1NzY5WS16STVLdjd6TElWN1BkQzJwZmF0d3FlNlI3YjdWZ0RBS2hXOHgyWHlRanBNZ1VJQ0VQRGh1dnNvOFFrakJseFIxUmFjUlc?oc=5)
+
+---
+
+### [癌症新藥健保給付攻健康台灣接軌國際從晚期到早期完善肺癌精準治療拼圖| 特別企劃](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwSVVicC1FNGkxaGxSVWxPdGJiYzJWVFd4aW9wSkdNOGZjTXNQMTVhTm53VG5EazFtWC16MnZVYlU4VlMybDBFRw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [Newtalk新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwSVVicC1FNGkxaGxSVWxPdGJiYzJWVFd4aW9wSkdNOGZjTXNQMTVhTm53VG5EazFtWC16MnZVYlU4VlMybDBFRw?oc=5)
+
+---
+
+### [長庚醫療體系與直覺公司簽署合作備忘錄整合機器人精準診療技術打造肺癌全方位照護新模式- 商情](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HLXVTZHBTUXdSUmllOHJhXzROOHlmRGItdm05N1dpOXYzclVYUVhUY3EwbmZUTFk1UDdFZjF2RVFXWWI3SWVHaUtxNTNjTHdWMDl2VEw2UTVrMno2YnI4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HLXVTZHBTUXdSUmllOHJhXzROOHlmRGItdm05N1dpOXYzclVYUVhUY3EwbmZUTFk1UDdFZjF2RVFXWWI3SWVHaUtxNTNjTHdWMDl2VEw2UTVrMno2YnI4?oc=5)
+
+---
+
+### [肺癌居台癌死因首位！長庚支氣管鏡機器人突破盲點 氣胸風險降1成以下](https://news.google.com/rss/articles/CBMivwNBVV95cUxNTXBWZGpvTFdhaVcwaUdURlV0ZF9QR3V3RVIxQkR4RVhzOVowM3pfdkJweWRmU1M5czJaZldESXhoTnNydWpCbVhScTJUa2ZoMUF5a3IyNlZ6a0ZlS3A0ZUlZUllZTkxzUXhyNmdXaHZGLTV6OFF2S2JDUWMxZ0pEN0pKMlhLQW40R2JyRXpRV2FmMzdrb0kwZnF6b2c4OUdZNEJ1WDJCUDVfOEdsYnZGR1VGdjhuaHp0Y1RIcGM0OUVMZ0dvNGFfSUxZYkZYbGJISjFlb0FBQ3BhWG9laXVCelExdFFfQXZIZmxwM1VsdzEtTzFtNG9SMHQ2a3hUSjJNczRpWF9ocUhNNEJSaFJEV1daZjI0NjdFM1dJLTNkSFFxNzMwVVVJeTIzcnNqT2ZjRkVfcGNLRC1rOTVfbTdBQkM1b09TQmlxU0RmcDVYT3JETTNHYXZjMFJyWllnbjNLS1FFQS1uaE9vYmxSZXhLc2NXc1pYcVBSdkNLOEsxeGdydk9iYW9NcVU3YnczcXFqWUFnYnFZYXRWYTFidVdNZXQ4bUxNSFkyQjZmcjhxRHV3VkdzQlF1NWlEbFo2Szg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivwNBVV95cUxNTXBWZGpvTFdhaVcwaUdURlV0ZF9QR3V3RVIxQkR4RVhzOVowM3pfdkJweWRmU1M5czJaZldESXhoTnNydWpCbVhScTJUa2ZoMUF5a3IyNlZ6a0ZlS3A0ZUlZUllZTkxzUXhyNmdXaHZGLTV6OFF2S2JDUWMxZ0pEN0pKMlhLQW40R2JyRXpRV2FmMzdrb0kwZnF6b2c4OUdZNEJ1WDJCUDVfOEdsYnZGR1VGdjhuaHp0Y1RIcGM0OUVMZ0dvNGFfSUxZYkZYbGJISjFlb0FBQ3BhWG9laXVCelExdFFfQXZIZmxwM1VsdzEtTzFtNG9SMHQ2a3hUSjJNczRpWF9ocUhNNEJSaFJEV1daZjI0NjdFM1dJLTNkSFFxNzMwVVVJeTIzcnNqT2ZjRkVfcGNLRC1rOTVfbTdBQkM1b09TQmlxU0RmcDVYT3JETTNHYXZjMFJyWllnbjNLS1FFQS1uaE9vYmxSZXhLc2NXc1pYcVBSdkNLOEsxeGdydk9iYW9NcVU3YnczcXFqWUFnYnFZYXRWYTFidVdNZXQ4bUxNSFkyQjZmcjhxRHV3VkdzQlF1NWlEbFo2Szg?oc=5)
+
+---
+
+### [肺癌居美癌症死因之首 愛荷華州符合資格者篩檢率僅18% - LIFE 生活網](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQa01ZUHNteXVhZnJiZ1oyVjF4S2VuaFNCTzlvdDZ3dzFwUm1DMVNaSGc2S243RDVaRVdCYXpkcHBuMmw2dmNKRC1YWm95dXdkLXQzbVJNMHRNVzNyd1FOM1lCTTVrTXlNMWhlSkhKVVl3THpBWUIxcUVaRHFpdnF1SXhpd1FBYW5WUGl5QVR0MThaaDRLWWJYVkFhLW9rZHlEOHdlX0VJQjV1ZllNNi1LRG9sQ2JqSWYtV2txRmw2bXd1RVB6Q1U5NFpZVGdwVXFERkxGaTBicVRqbzg5dEV2WV9UWE1hS1BtajhGQW9iX0p5b3JFbTZNaGVzVFZhRXBUOWJIcGVmUl9lVkNRZ3JzWDJhZnBSYm42RDQtNm9abXBNWmRtSTZEV2d2Ylg5LUFFWnRkbXprcU14YnNUUHYzRDZ5cTFWdDdEYmRyR040b0tzSkhMUC1sUHE5MG5qeVk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQa01ZUHNteXVhZnJiZ1oyVjF4S2VuaFNCTzlvdDZ3dzFwUm1DMVNaSGc2S243RDVaRVdCYXpkcHBuMmw2dmNKRC1YWm95dXdkLXQzbVJNMHRNVzNyd1FOM1lCTTVrTXlNMWhlSkhKVVl3THpBWUIxcUVaRHFpdnF1SXhpd1FBYW5WUGl5QVR0MThaaDRLWWJYVkFhLW9rZHlEOHdlX0VJQjV1ZllNNi1LRG9sQ2JqSWYtV2txRmw2bXd1RVB6Q1U5NFpZVGdwVXFERkxGaTBicVRqbzg5dEV2WV9UWE1hS1BtajhGQW9iX0p5b3JFbTZNaGVzVFZhRXBUOWJIcGVmUl9lVkNRZ3JzWDJhZnBSYm42RDQtNm9abXBNWmRtSTZEV2d2Ylg5LUFFWnRkbXprcU14YnNUUHYzRDZ5cTFWdDdEYmRyR040b0tzSkhMUC1sUHE5MG5qeVk?oc=5)
+
+---
+
+### [機器人精準診療跨大步 長庚提升肺癌照護新模式](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUk1oTzhnU3VHTWdUZEh1WTlfSksxbWdpU3JoU3hNQXRzMVJaTFltY2phSEF3eFBGOFhDc0MtV0hmc2NpVlNwaDM5bk5vLS02Mjg4Rno3b1l2T3VIdG1MdUptZXN4aDl0R0dFSTd2SjdkRGtmZV9lNzNtNUJ4ak80Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [今周刊](https://news.google.com/rss/articles/CBMigAFBVV95cUxQUk1oTzhnU3VHTWdUZEh1WTlfSksxbWdpU3JoU3hNQXRzMVJaTFltY2phSEF3eFBGOFhDc0MtV0hmc2NpVlNwaDM5bk5vLS02Mjg4Rno3b1l2T3VIdG1MdUptZXN4aDl0R0dFSTd2SjdkRGtmZV9lNzNtNUJ4ak80Zw?oc=5)
+
+---
+
 ### [30歲網紅證實罹乳癌二期！化療第5次剃光長髮「摘假髮露光頭笑了」](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ycXlhZlp5ZnMyNWZPckVPbmZXZ3Z4T201bThEVVFjYkxWREhydVh6d1VHTGNvSXh5ekpnYkctcFdYRWV0UFN3V09QY0tmQUtsRHZhUGRZclVmUkRT0gFiQVVfeXFMTXlUOXBqZVRfTXQxSlhLdGIwbi1TdDh5ZzU1UDRFZDJaa19vUkFUczk0QnJlUzdiMHUzWGFvTWloa1FhcHVfcEdNSGxRT2RCMjVnQXNYSnp3MUhVVGN2alNjbnc?oc=5)
 
 2026-12-16 <span class="news-indication-tag">乳癌</span>
@@ -433,106 +533,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
-
----
-
-### [中生製藥(01177.HK)發布TQB2102及庫莫西利乳腺癌臨床研究數據財經新聞Financial News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRnc0OTk3dzdhdWI3NzN5STk5amNDejl5VU5OZjRPSjN2dDlTMklqeWRYbTVERGx1cWM2cHdTSGl1UTJJcXc1eTBGN0V0UnQyZGstVVhHQ3Jxak9jVDFSSTRzekxHV0pMdExFQVNYSDRIV0JZeVdqUTdqSktaMkFDeGZVZTlRUWlwMDdQU2R1SUFydlU3SVE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRnc0OTk3dzdhdWI3NzN5STk5amNDejl5VU5OZjRPSjN2dDlTMklqeWRYbTVERGx1cWM2cHdTSGl1UTJJcXc1eTBGN0V0UnQyZGstVVhHQ3Jxak9jVDFSSTRzekxHV0pMdExFQVNYSDRIV0JZeVdqUTdqSktaMkFDeGZVZTlRUWlwMDdQU2R1SUFydlU3SVE?oc=5)
-
----
-
-### [來凱醫藥(02105)於SABCS公布乳腺癌新藥III期臨床試驗結果財經新聞Financial News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3RlSTR4eGNUOXh0bHVJMll0YXNxbC00SVc1WThSWE1DWlVpZE02VmFJRzVzemFPN25RazBfT0JvWlFnTWFxMS11Z3RBR2o3c2ZRVEswbnM3NHgtOXQxSDNNN08zOXRJbFQ3N0d6d1ljVzZnQUtIMVFfbS11cE54SDZhUXRDVmdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3RlSTR4eGNUOXh0bHVJMll0YXNxbC00SVc1WThSWE1DWlVpZE02VmFJRzVzemFPN25RazBfT0JvWlFnTWFxMS11Z3RBR2o3c2ZRVEswbnM3NHgtOXQxSDNNN08zOXRJbFQ3N0d6d1ljVzZnQUtIMVFfbS11cE54SDZhUXRDVmdw?oc=5)
-
----
-
-### [乳癌精準治療邁大步 專家指生物標記檢測成量身投藥關鍵 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOazlDd0xfdTBwVV9mVUxBU2dxMXpoMzVnNFVJVy1OU20xX3RvRmFsMFdMSXZyUVVKam9rYVpwSnJhS3ZhUEFfSTBvVEhyZ2ZiX1ZMa0NOM3MwOWVGbTc3UzVBRHlPLThrcWNjOHNoVWY4eUNjTEFsUzZPQ1luU1hma3NjYV9IZE1haWtzdnR5dERmX2wtZzE0d3RKNWROdHptdW5QTW54YWw4UGthRGFxQlB6dkRuX2lnS1JvalJzVEI3eWZvNGg0V09weUxXNUU0WlB2X19UY2RDV1VtSER2U0VXV3lrMjJMdGtLd1FFX0VDOWRGNFZnd21EUk5UZmZYYVRHV1FRbDhfWk4xN1dua2ZxSVkyM0dlUElxSU5Sd2xaWVI3MkIwa0RTQXk0d3ZKN3RsalVob285V1dBOTQzV0RuYm5Mc2h6WFZnUVBwVVJKR215MnVINUtjWlAybjVIVy1HMEtyV19Ua21ZbTNxZDd6cGY?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOazlDd0xfdTBwVV9mVUxBU2dxMXpoMzVnNFVJVy1OU20xX3RvRmFsMFdMSXZyUVVKam9rYVpwSnJhS3ZhUEFfSTBvVEhyZ2ZiX1ZMa0NOM3MwOWVGbTc3UzVBRHlPLThrcWNjOHNoVWY4eUNjTEFsUzZPQ1luU1hma3NjYV9IZE1haWtzdnR5dERmX2wtZzE0d3RKNWROdHptdW5QTW54YWw4UGthRGFxQlB6dkRuX2lnS1JvalJzVEI3eWZvNGg0V09weUxXNUU0WlB2X19UY2RDV1VtSER2U0VXV3lrMjJMdGtLd1FFX0VDOWRGNFZnd21EUk5UZmZYYVRHV1FRbDhfWk4xN1dua2ZxSVkyM0dlUElxSU5Sd2xaWVI3MkIwa0RTQXk0d3ZKN3RsalVob285V1dBOTQzV0RuYm5Mc2h6WFZnUVBwVVJKR215MnVINUtjWlAybjVIVy1HMEtyV19Ua21ZbTNxZDd6cGY?oc=5)
-
----
-
-### [澳洲臨床追蹤十年證實 早期乳癌靠術前MRI可免除放療 - LIFE 生活網](https://news.google.com/rss/articles/CBMi1AJBVV95cUxNSW5kSXZJVDJDdDhfV1VBUHN6RmNNUl9qeHUtMzFmdjdmNXRyM3pER1pCdzBOdmkyclFXVDZMN3JoVzlaTlkwYXQ5TjJkcDVQSjg2ZXZUdzUxUTA5Mm14eVlxUUx4YUpMUk9lanVIazBMVmpiU3pIZ2gtV05hQmw5MkJMRm5jeWNtZFdRUGpNRnUyVlNMeGV2dTFCY0Fsdkc1QWpHT2FDZzg0TmFYUVdYRXllZEJhNjh6dWwySG5ZVmNZS2Z6UDI2NHRtd0JUSGxZVXZ5QTFQdlVOVV9GQWx3TllYVWN5ejJ2THJZV0ttVnBlNFB4NGtPbzZYdTRYMFU5QnZQa0J1NlpJQW5XRERPYkNKN2c2emNFd1hBTTBXT0JWNHlzRTdGcUp3MUdPNmR0QjFQdXVmRjNLT1FnUEhWVWdBSVlhRy1FVEZiSG5Yb1prM1hC?oc=5)
-
-2026-12-13 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi1AJBVV95cUxNSW5kSXZJVDJDdDhfV1VBUHN6RmNNUl9qeHUtMzFmdjdmNXRyM3pER1pCdzBOdmkyclFXVDZMN3JoVzlaTlkwYXQ5TjJkcDVQSjg2ZXZUdzUxUTA5Mm14eVlxUUx4YUpMUk9lanVIazBMVmpiU3pIZ2gtV05hQmw5MkJMRm5jeWNtZFdRUGpNRnUyVlNMeGV2dTFCY0Fsdkc1QWpHT2FDZzg0TmFYUVdYRXllZEJhNjh6dWwySG5ZVmNZS2Z6UDI2NHRtd0JUSGxZVXZ5QTFQdlVOVV9GQWx3TllYVWN5ejJ2THJZV0ttVnBlNFB4NGtPbzZYdTRYMFU5QnZQa0J1NlpJQW5XRERPYkNKN2c2emNFd1hBTTBXT0JWNHlzRTdGcUp3MUdPNmR0QjFQdXVmRjNLT1FnUEhWVWdBSVlhRy1FVEZiSG5Yb1prM1hC?oc=5)
-
----
-
-### [澳洲臨床追蹤十年證實 早期乳癌靠術前MRI可免除放療 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxOWU9uekFDb3ZmdllZTW1MSGd3dlI4dXFZWkQ1R0dMeDNLOFpzRTZubXhfYVlIdDN5QUJPWGNzTjNyZ2xHVTUyanZpck5nUnFnS1hNVXoxXy1ra2FueTJ4OUNWenRMNkdTV2xFemI3OG1oRlF2TDcwOEZNdk9XT2hSSkxDYUhNZEdWenZTQjFJMU8wQXAzZF83NHJqT1JKbzg4ZGdlQzRGLWd4UmoyQ1ZDTU5yTm1PM0ZpQlU3WkUtNzl4cXJPbGhZd3hBQ2JFemJha1gtZXRXakN6QkZWRFlJa2dXZUhBUlpwRTByU1FmOVdfWC1xbFVvZkwxUEdWT0dfYlF2RGwwWjl1Snc1VEQxcXVNcllDVjZfODhUTjdJR21Ua0VBS0JfbnRkQXdjQQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxOWU9uekFDb3ZmdllZTW1MSGd3dlI4dXFZWkQ1R0dMeDNLOFpzRTZubXhfYVlIdDN5QUJPWGNzTjNyZ2xHVTUyanZpck5nUnFnS1hNVXoxXy1ra2FueTJ4OUNWenRMNkdTV2xFemI3OG1oRlF2TDcwOEZNdk9XT2hSSkxDYUhNZEdWenZTQjFJMU8wQXAzZF83NHJqT1JKbzg4ZGdlQzRGLWd4UmoyQ1ZDTU5yTm1PM0ZpQlU3WkUtNzl4cXJPbGhZd3hBQ2JFemJha1gtZXRXakN6QkZWRFlJa2dXZUhBUlpwRTByU1FmOVdfWC1xbFVvZkwxUEdWT0dfYlF2RGwwWjl1Snc1VEQxcXVNcllDVjZfODhUTjdJR21Ua0VBS0JfbnRkQXdjQQ?oc=5)
-
----
-
-### [英國公立醫院推動社區肺癌篩檢 兩地區成功揪出近兩百例早期病患 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxOekFFNVY3T2tKVVgxazY1WjhFVm5TR3YtNEM4b1B6NXJqb2dTNkVFOUVrdVVlWHhMYV9NZGJRZzYwekFMQVJmZWtrdEJZZmlvNmVyeV9ndnhxYlVqUndlczhubmdzTk9FREtvY0l3NWs1clduZWV3b1ZfNnhVZ2xNQnlEcUFtS1pRS21YWTZrcXhOTGxEd19NU3VkeUQyQUk5SjAxV2J3X0o2SDAxM09iX0NJZE41TFdnR3lwaUxGd1FRNnFmU2x3WXhFdDdDTnVrVTVDd1lpdzdmX3hLMWJUZW42Z3VUdEM5QzN5bmw5TW1wMzYxcmtfX3haejlSOUVKS1ZfR3lqaWxJaTN5RFhXNXktUGFkT19qUjZhMzRTQjk0NHVLbk1nSEdZUkUyWWdjR1l3aWNiX2VqMHlNc2RaNzdrU3gxRnYzRHI2VlhR?oc=5)
-
-2026-12-13 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxOekFFNVY3T2tKVVgxazY1WjhFVm5TR3YtNEM4b1B6NXJqb2dTNkVFOUVrdVVlWHhMYV9NZGJRZzYwekFMQVJmZWtrdEJZZmlvNmVyeV9ndnhxYlVqUndlczhubmdzTk9FREtvY0l3NWs1clduZWV3b1ZfNnhVZ2xNQnlEcUFtS1pRS21YWTZrcXhOTGxEd19NU3VkeUQyQUk5SjAxV2J3X0o2SDAxM09iX0NJZE41TFdnR3lwaUxGd1FRNnFmU2x3WXhFdDdDTnVrVTVDd1lpdzdmX3hLMWJUZW42Z3VUdEM5QzN5bmw5TW1wMzYxcmtfX3haejlSOUVKS1ZfR3lqaWxJaTN5RFhXNXktUGFkT19qUjZhMzRTQjk0NHVLbk1nSEdZUkUyWWdjR1l3aWNiX2VqMHlNc2RaNzdrU3gxRnYzRHI2VlhR?oc=5)
-
----
-
-### [英國公立醫院推動社區肺癌篩檢 兩地區成功揪出近兩百例早期病患 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWElFVlRoY0RYVmRYSHVZNV94UHAwU3hyTjBqdWY1VVMzUlprVEVJbnYwU01GZ0VGZHY4SWNYMFJqbklXY3Q0RWtRb0VpMkhGODRPTm9LdWpxclJVdUxjRlJrSWM3bWtHdk5GVkY4cUhZamFZYTV4d1RkMlROM210NnRrU2c2S09WRWExOF9OTDR4N24xNnB4ZHdxbS11Nk5IclZTNXBwaldYVEFSRmt0UkM4djNQREE3MGROODNVb3RZbEl1M01EcElYTUNEd1AtQlZzTEtGeFhId0ktOF9zUnBFQVRxOFUwT0VncF9EYWpfTExfZ2g3c3o2UUJLX1BzRkJzZVV5SmpYeERyc1I5X09abmwzcF9PWkJDVkpQb09zc1A2MGlZek56UENfd2kySUpkMUphN1JJV0NVSy1VUTVmQWIxQ0o5N195TEZtaXZEWGNVLWVGZFJZS0ROZlRCV2JSa2V5ekVsM0R4QjV2N28ybXFlVzAtS0lkSGlnZm51aUJfQVF0VEtuLVotVHg2Q004NDg1bWJQWnU0OUMtR1hIXzQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWElFVlRoY0RYVmRYSHVZNV94UHAwU3hyTjBqdWY1VVMzUlprVEVJbnYwU01GZ0VGZHY4SWNYMFJqbklXY3Q0RWtRb0VpMkhGODRPTm9LdWpxclJVdUxjRlJrSWM3bWtHdk5GVkY4cUhZamFZYTV4d1RkMlROM210NnRrU2c2S09WRWExOF9OTDR4N24xNnB4ZHdxbS11Nk5IclZTNXBwaldYVEFSRmt0UkM4djNQREE3MGROODNVb3RZbEl1M01EcElYTUNEd1AtQlZzTEtGeFhId0ktOF9zUnBFQVRxOFUwT0VncF9EYWpfTExfZ2g3c3o2UUJLX1BzRkJzZVV5SmpYeERyc1I5X09abmwzcF9PWkJDVkpQb09zc1A2MGlZek56UENfd2kySUpkMUphN1JJV0NVSy1VUTVmQWIxQ0o5N195TEZtaXZEWGNVLWVGZFJZS0ROZlRCV2JSa2V5ekVsM0R4QjV2N28ybXFlVzAtS0lkSGlnZm51aUJfQVF0VEtuLVotVHg2Q004NDg1bWJQWnU0OUMtR1hIXzQ?oc=5)
-
----
-
-### [紐約立法免除肺癌追蹤篩檢自負額 2027年起保險全額給付 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitAJBVV95cUxNY1BVd2dkS29pZG5LeHZPRHhqampKdWdoU3ZRZG52SEZONjZJOXJGM0FBZURqcjhERHZ2Slp4YmVMMXVSZnM0TDg2M2hIXzRZX1VrbUZhNnVMVmtUYW9uS1c3N3JOZk9MQXJiN3lmaVdnNlJRUk5rMWpyODR5TUNpQ3BHa1lyNm15TF9fWmRabVZpVHdhRmdLanFoRTdHcnZjUVNKNUExaWxSRjNlSlcyX3BYbVZkODl5WEZqSEdkR0x2VEJxMU9IRGROQ0dGWHBPcGZ1dHdVQWFfeTJBdWludHhLOTBOa29weFpEWThMUE9UTTFSQ19MTm9RQmFaWjMwVVRrczFUOVB6bzdXMi1Zc2xNRmlock5JaXM0VlM3N0hXYjc5amNVbzhNa2F2Tjlqc3VZSg?oc=5)
-
-2026-12-13 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitAJBVV95cUxNY1BVd2dkS29pZG5LeHZPRHhqampKdWdoU3ZRZG52SEZONjZJOXJGM0FBZURqcjhERHZ2Slp4YmVMMXVSZnM0TDg2M2hIXzRZX1VrbUZhNnVMVmtUYW9uS1c3N3JOZk9MQXJiN3lmaVdnNlJRUk5rMWpyODR5TUNpQ3BHa1lyNm15TF9fWmRabVZpVHdhRmdLanFoRTdHcnZjUVNKNUExaWxSRjNlSlcyX3BYbVZkODl5WEZqSEdkR0x2VEJxMU9IRGROQ0dGWHBPcGZ1dHdVQWFfeTJBdWludHhLOTBOa29weFpEWThMUE9UTTFSQ19MTm9RQmFaWjMwVVRrczFUOVB6bzdXMi1Zc2xNRmlock5JaXM0VlM3N0hXYjc5amNVbzhNa2F2Tjlqc3VZSg?oc=5)
-
----
-
-### [討論牆 | 肺癌基因檢測不用等3周！新技術最快4天出報告 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xNk1GU0VvRmtyWGNCV3pUUnY0WGhnbHJ2UnBTN1hyc3lnZW01ZkFqMGE2Y1FvX0ZpNGNCVU5WYkVXU19QY0FSQzBBcXY5U2JBN1FJc190bV85Y3pINHQ1bmdnN0U?oc=5)
-
-2026-12-13 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xNk1GU0VvRmtyWGNCV3pUUnY0WGhnbHJ2UnBTN1hyc3lnZW01ZkFqMGE2Y1FvX0ZpNGNCVU5WYkVXU19QY0FSQzBBcXY5U2JBN1FJc190bV85Y3pINHQ1bmdnN0U?oc=5)
-
----
-
-### [肺癌基因檢測不用等3周！新技術最快4天出報告](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IZXBjSnVWeTlEMUNXYW1wRFpOYTgzUUVlSHFaMk81OUpCSENQZ0FOMTljb1lzaURLdGhYUEpZNmN3Yk1qdngwaHlIOFNpd2RRZzhz?oc=5)
-
-2026-12-13 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IZXBjSnVWeTlEMUNXYW1wRFpOYTgzUUVlSHFaMk81OUpCSENQZ0FOMTljb1lzaURLdGhYUEpZNmN3Yk1qdngwaHlIOFNpd2RRZzhz?oc=5)
 
 ---
 

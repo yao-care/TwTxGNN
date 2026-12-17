@@ -40,6 +40,14 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [小孩得流感、爸媽接著倒！醫揭家庭防疫最大盲點50歲後肺炎鏈球菌風險增！20、21價怎麼選？關鍵在「這」](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLW9ORHNhTll0QmJ2WkVMNE5adENXQzY1QVF0OUg0QzJ3TF9KLVJ2NlFfWTk2YVF6UGozUkFQdURLNmUzczZJTVl1S2xXaU1nSmMxVG8ySm5JcUl0OEZnUVczVlJJcWFjVWc?oc=5)
+
+2026-12-17
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qLW9ORHNhTll0QmJ2WkVMNE5adENXQzY1QVF0OUg0QzJ3TF9KLVJ2NlFfWTk2YVF6UGozUkFQdURLNmUzczZJTVl1S2xXaU1nSmMxVG8ySm5JcUl0OEZnUVczVlJJcWFjVWc?oc=5)
+
+---
+
 ### [2027年1月5日起擴大加強型流感疫苗公費對象至全國 65 歲以上尚未接種本季流感疫苗之長者](https://www.mohw.gov.tw/cp-16-88772-1.html)
 
 2026-12-15
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-17
 2026-12-08
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QVm5VejBpQ3JUYVh3VDBrdmlHejNqU3l6SlV0SXh3bWpTYzBmX3QtcFFRcUYzX2RjRGU3MVVfR1RrZ25wdm0wX2d1aWIweUNSaXcxNk9Pa1FhVGp2Smpseg?oc=5)
-
----
-
-### [美國流感住院者95%患慢性病 四大公衛組織急籲打疫苗](https://news.google.com/rss/articles/CBMirgJBVV95cUxPUzI0aFY1OE55UDBEVzJQbFpWbi14aHFMODBaVDYyTTlieTBfOVlOQzVuZFdqN3cxUHBsMlQ4b1M0V3N1b01Kc0lQNDhQN1BuZkVYWFR0TjNMTDhlZGY2Q05WandlZFVzcUxqdC1YZUg2aXk0MkpadF93cFdvMVNXVS1pTU5pcXNmaWlwdEhQam9KdGRyUmg2VERwOWppSndMR0EzbmR3Z04xdmlmcDRxNElMVU1lNEx3bGl4WFF1M0xmdG93aHprMFdicUJLcUwzUTFpY2pUSHNyZ0hRNi14ZUlRcEZKdWlIdDlnaWV0dUxlbFozVGZ5elVJWk9PQjdsZjFza21jQW1oV3JldFltbGQ4R1JkQzRFeTlXUnpxOXRHZFc0enRRZm53UmRYdw?oc=5)
-
-2026-12-07
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMirgJBVV95cUxPUzI0aFY1OE55UDBEVzJQbFpWbi14aHFMODBaVDYyTTlieTBfOVlOQzVuZFdqN3cxUHBsMlQ4b1M0V3N1b01Kc0lQNDhQN1BuZkVYWFR0TjNMTDhlZGY2Q05WandlZFVzcUxqdC1YZUg2aXk0MkpadF93cFdvMVNXVS1pTU5pcXNmaWlwdEhQam9KdGRyUmg2VERwOWppSndMR0EzbmR3Z04xdmlmcDRxNElMVU1lNEx3bGl4WFF1M0xmdG93aHprMFdicUJLcUwzUTFpY2pUSHNyZ0hRNi14ZUlRcEZKdWlIdDlnaWV0dUxlbFozVGZ5elVJWk9PQjdsZjFza21jQW1oV3JldFltbGQ4R1JkQzRFeTlXUnpxOXRHZFc0enRRZm53UmRYdw?oc=5)
 
 ---
 

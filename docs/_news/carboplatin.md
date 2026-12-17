@@ -44,6 +44,16 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [30次化療也救不回 女星抗子宮、卵巢癌離世！抹片「多做1事」揪無聲癌王 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xbG9tUzJnd3BiZVBaSDU4ZXA3d25SVU5oRndPV29nSUMyWWY0NW1HNWpMa0k1M3daZFpSd3FKQTFUcFhYbGVtV3dmbGlydHRZY1E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xbG9tUzJnd3BiZVBaSDU4ZXA3d25SVU5oRndPV29nSUMyWWY0NW1HNWpMa0k1M3daZFpSd3FKQTFUcFhYbGVtV3dmbGlydHRZY1E?oc=5)
+
+---
+
 ### [父子吃素仍得大腸癌 專家曝3缺口：不吃紅肉不等於0風險](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVGN1d25Yc0o1VWFHNzBmNncyV1M5dUIyQ3RXYVBMRDJCTzdQSlc0aUZscVZxQVJ0LWtpaTI4MmJHeTlJLU9YMmF3aGx3N2oyUk1sTGlFTG91LWUtNHdweU85bVNBSUdCZjFyRURn?oc=5)
 
 2026-12-17 <span class="news-indication-tag">大腸癌</span>
@@ -194,16 +204,6 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [英格蘭年輕女性子宮頸癌死亡率歸零 HPV疫苗防護成效顯著 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPYlNabzduZlYzWU1YcFRueUtXSTJCWVNEOG5ETDZneFMtVllMMmItRFBJWWhKbGRWODE5eXc4QmZPT3o0QnctNFM4NVZzc2JEMmUxb0ZXbkF4MlZhVXZJQ2pWYVZaN1U3NTF2Y1RrWjcyODhCNGI4djlsSnYyanBrSFd4dk43eVJvN3d6RGdIckVibzdLZjhUNS11d1dXYjZhb1cxMXlCQjM2YlY5OFBTc01RQldQR1Jma3NmRjBRTUg3dV9MTDVsQjZheTBrOXlGaVV3aXZrdmpUemdCMFQ0bkhRTmlLUGJQOEhRSE5MOXFfUVBmWVJMRmM2WGtKOENwNHl3ajNRR1V1aW9TSU53UGNBQ3NGWTVpOWZqY2g3ODJqR2xnejIzMGtHUG0tb3o4bUxrNHVueWpmNkRwcDBCUExXUTRZSWFFeHBYZEtEVVh5WUZEeWQxQ1lhZEtZeEdQSUxfYk4zSTBaemll?oc=5)
-
-2026-12-16 <span class="news-indication-tag">子宮頸癌</span>
-
-<span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPYlNabzduZlYzWU1YcFRueUtXSTJCWVNEOG5ETDZneFMtVllMMmItRFBJWWhKbGRWODE5eXc4QmZPT3o0QnctNFM4NVZzc2JEMmUxb0ZXbkF4MlZhVXZJQ2pWYVZaN1U3NTF2Y1RrWjcyODhCNGI4djlsSnYyanBrSFd4dk43eVJvN3d6RGdIckVibzdLZjhUNS11d1dXYjZhb1cxMXlCQjM2YlY5OFBTc01RQldQR1Jma3NmRjBRTUg3dV9MTDVsQjZheTBrOXlGaVV3aXZrdmpUemdCMFQ0bkhRTmlLUGJQOEhRSE5MOXFfUVBmWVJMRmM2WGtKOENwNHl3ajNRR1V1aW9TSU53UGNBQ3NGWTVpOWZqY2g3ODJqR2xnejIzMGtHUG0tb3o4bUxrNHVueWpmNkRwcDBCUExXUTRZSWFFeHBYZEtEVVh5WUZEeWQxQ1lhZEtZeEdQSUxfYk4zSTBaemll?oc=5)
-
----
-
 ### [英格蘭年輕女性子宮頸癌死亡率歸零 HPV疫苗防護成效顯著 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeVdNMGQ1bHdpNlVSb3dnTHJLS3poTnpZVTFKSTNSXzhUcENGV28waGNhM3RBbVpoekZqRDdfM0lQNExzNHdRTmtBZVFjRWtiOFkySXM2Y2RzbEVNWVVRbkgxc0ZvQnhWVlZsMC1zczl2NENNVkNlam9JWmE5ZHExQlpzV3hxcFdqYUFkM3ljSlVrb1JMSWluR0xsUkl2Zl9sUTNrSkItT2ZYY2Rua3JZZkEtN2hmdVpRZVJabXZyb25LWUpnOXdMX1doc1g3QTEySFQyQ0tCMkNpeHJ2cXljR1c4SE5wbDBzOWpnY19pZHVoRWczQndYalV5TnZCXzRtcEQ3bzl3dDNzMzRJUE9BLU9VWEVkbUFIbE40bERBVTJzVFVScU85SzNOTE9XdE5jbFhOUVdVM3k?oc=5)
 
 2026-12-16 <span class="news-indication-tag">子宮頸癌</span>
@@ -211,6 +211,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeVdNMGQ1bHdpNlVSb3dnTHJLS3poTnpZVTFKSTNSXzhUcENGV28waGNhM3RBbVpoekZqRDdfM0lQNExzNHdRTmtBZVFjRWtiOFkySXM2Y2RzbEVNWVVRbkgxc0ZvQnhWVlZsMC1zczl2NENNVkNlam9JWmE5ZHExQlpzV3hxcFdqYUFkM3ljSlVrb1JMSWluR0xsUkl2Zl9sUTNrSkItT2ZYY2Rua3JZZkEtN2hmdVpRZVJabXZyb25LWUpnOXdMX1doc1g3QTEySFQyQ0tCMkNpeHJ2cXljR1c4SE5wbDBzOWpnY19pZHVoRWczQndYalV5TnZCXzRtcEQ3bzl3dDNzMzRJUE9BLU9VWEVkbUFIbE40bERBVTJzVFVScU85SzNOTE9XdE5jbFhOUVdVM3k?oc=5)
+
+---
+
+### [英格蘭年輕女性子宮頸癌死亡率歸零 HPV疫苗防護成效顯著 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPYlNabzduZlYzWU1YcFRueUtXSTJCWVNEOG5ETDZneFMtVllMMmItRFBJWWhKbGRWODE5eXc4QmZPT3o0QnctNFM4NVZzc2JEMmUxb0ZXbkF4MlZhVXZJQ2pWYVZaN1U3NTF2Y1RrWjcyODhCNGI4djlsSnYyanBrSFd4dk43eVJvN3d6RGdIckVibzdLZjhUNS11d1dXYjZhb1cxMXlCQjM2YlY5OFBTc01RQldQR1Jma3NmRjBRTUg3dV9MTDVsQjZheTBrOXlGaVV3aXZrdmpUemdCMFQ0bkhRTmlLUGJQOEhRSE5MOXFfUVBmWVJMRmM2WGtKOENwNHl3ajNRR1V1aW9TSU53UGNBQ3NGWTVpOWZqY2g3ODJqR2xnejIzMGtHUG0tb3o4bUxrNHVueWpmNkRwcDBCUExXUTRZSWFFeHBYZEtEVVh5WUZEeWQxQ1lhZEtZeEdQSUxfYk4zSTBaemll?oc=5)
+
+2026-12-16 <span class="news-indication-tag">子宮頸癌</span>
+
+<span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPYlNabzduZlYzWU1YcFRueUtXSTJCWVNEOG5ETDZneFMtVllMMmItRFBJWWhKbGRWODE5eXc4QmZPT3o0QnctNFM4NVZzc2JEMmUxb0ZXbkF4MlZhVXZJQ2pWYVZaN1U3NTF2Y1RrWjcyODhCNGI4djlsSnYyanBrSFd4dk43eVJvN3d6RGdIckVibzdLZjhUNS11d1dXYjZhb1cxMXlCQjM2YlY5OFBTc01RQldQR1Jma3NmRjBRTUg3dV9MTDVsQjZheTBrOXlGaVV3aXZrdmpUemdCMFQ0bkhRTmlLUGJQOEhRSE5MOXFfUVBmWVJMRmM2WGtKOENwNHl3ajNRR1V1aW9TSU53UGNBQ3NGWTVpOWZqY2g3ODJqR2xnejIzMGtHUG0tb3o4bUxrNHVueWpmNkRwcDBCUExXUTRZSWFFeHBYZEtEVVh5WUZEeWQxQ1lhZEtZeEdQSUxfYk4zSTBaemll?oc=5)
 
 ---
 
@@ -434,13 +444,13 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [日本最新醫學研究示警 半數大腸癌恐源自腸道細菌毒素](https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTRiME1NZXVkdlhNR0kxSGY2WEt1U180VGktT0VvV3RlQ09Fa0N1N1lBb3hUZU5RcUIzUGpBelBjdkg0UzhCdHdscEZTNHRwM3lBbzh5Skx1clRGSVpIOGRmT1BwZkNRY1FkWUtmWXd0ZlZiRm1OWDk5UENDd3JzZW5Wb3F5WTJQcXRLLUMyOXZISmVwaUh4SzF0eldYTDVVclRsRF9wZl9KUS1SLUpCNERWeTZhZzNLekhzZmc1UmtsTkJ3V2M3dEpZZEVpWW1OX05vR09rclBzenRNM2xDWTlBMzVFMDdfWHlCUV9YYV9CNHlJdjBmQkplZTVObDBfY2dwRUgwb2xVMWpsM2JqSkdzVERrMTVILVpjZjdxeWlPLXJET2sxd1p0M2JxcHZtejVn?oc=5)
+### [日本最新醫學研究示警 半數大腸癌恐源自腸道細菌毒素 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTRiME1NZXVkdlhNR0kxSGY2WEt1U180VGktT0VvV3RlQ09Fa0N1N1lBb3hUZU5RcUIzUGpBelBjdkg0UzhCdHdscEZTNHRwM3lBbzh5Skx1clRGSVpIOGRmT1BwZkNRY1FkWUtmWXd0ZlZiRm1OWDk5UENDd3JzZW5Wb3F5WTJQcXRLLUMyOXZISmVwaUh4SzF0eldYTDVVclRsRF9wZl9KUS1SLUpCNERWeTZhZzNLekhzZmc1UmtsTkJ3V2M3dEpZZEVpWW1OX05vR09rclBzenRNM2xDWTlBMzVFMDdfWHlCUV9YYV9CNHlJdjBmQkplZTVObDBfY2dwRUgwb2xVMWpsM2JqSkdzVERrMTVILVpjZjdxeWlPLXJET2sxd1p0M2JxcHZtejVn?oc=5)
 
 2026-12-12 <span class="news-indication-tag">大腸癌</span>
 
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTRiME1NZXVkdlhNR0kxSGY2WEt1U180VGktT0VvV3RlQ09Fa0N1N1lBb3hUZU5RcUIzUGpBelBjdkg0UzhCdHdscEZTNHRwM3lBbzh5Skx1clRGSVpIOGRmT1BwZkNRY1FkWUtmWXd0ZlZiRm1OWDk5UENDd3JzZW5Wb3F5WTJQcXRLLUMyOXZISmVwaUh4SzF0eldYTDVVclRsRF9wZl9KUS1SLUpCNERWeTZhZzNLekhzZmc1UmtsTkJ3V2M3dEpZZEVpWW1OX05vR09rclBzenRNM2xDWTlBMzVFMDdfWHlCUV9YYV9CNHlJdjBmQkplZTVObDBfY2dwRUgwb2xVMWpsM2JqSkdzVERrMTVILVpjZjdxeWlPLXJET2sxd1p0M2JxcHZtejVn?oc=5)
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTRiME1NZXVkdlhNR0kxSGY2WEt1U180VGktT0VvV3RlQ09Fa0N1N1lBb3hUZU5RcUIzUGpBelBjdkg0UzhCdHdscEZTNHRwM3lBbzh5Skx1clRGSVpIOGRmT1BwZkNRY1FkWUtmWXd0ZlZiRm1OWDk5UENDd3JzZW5Wb3F5WTJQcXRLLUMyOXZISmVwaUh4SzF0eldYTDVVclRsRF9wZl9KUS1SLUpCNERWeTZhZzNLekhzZmc1UmtsTkJ3V2M3dEpZZEVpWW1OX05vR09rclBzenRNM2xDWTlBMzVFMDdfWHlCUV9YYV9CNHlJdjBmQkplZTVObDBfY2dwRUgwb2xVMWpsM2JqSkdzVERrMTVILVpjZjdxeWlPLXJET2sxd1p0M2JxcHZtejVn?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「直腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPekFiamYwQmRRRnZhWnNMajRDemZfOXpOTW42YTgxSW9FOWJyekprMzlhRmZ0R2ZQR2RuREZUSzNGVTFRSktuLWZRSXJiTlZRajc0b2NOcVhSSVhZY28yUExuM2VGVFJUdkswRzFIeTRXTkZWZU9rOWdtWG5FbEhPNC1MS3JGaEVNT2dhWWdRUWh2VjZmSlB1QnU1Nk53Zk1fdkJiaE5nYlZLZUgtQXNsQTk3ZlB4dHlZNzJyaXYtcFVwNXpZSVUxZ3o2bDk4amM0U21sY2lwZm5JRV8xdEVPZ2RjTFhiUGxjbFp0Z1FVLXhIYnQ0ZmRFUW12eHBKOGdQLVpTb3oyTlY2SC1seHFYWDFTeFhJLUlVRFN1cGdaMzdqU3B4TE5BS2Q2YTlPVnZGWTk1VU9hZi0?oc=5)
-
----
-
-### [大腸癌患者居家化療 注射化療、口服化療該注意…](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aWUdvUUlWd0VrN1lIQUNPTWJoUTBLT2U2VjhiR0JZcS1YM0VXZ0pBbDhLMzF6b3BsZ2pHQ0pyaHNJQWg5cEE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aWUdvUUlWd0VrN1lIQUNPTWJoUTBLT2U2VjhiR0JZcS1YM0VXZ0pBbDhLMzF6b3BsZ2pHQ0pyaHNJQWg5cEE?oc=5)
 
 ---
 

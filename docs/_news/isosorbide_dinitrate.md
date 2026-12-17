@@ -45,6 +45,16 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [心臟專科學院：高危人士應盡早接種疫苗防止併發症](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）；「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [Yahoo](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
+
+---
+
 ### [勃起障礙恐是心臟病警訊 研究指心血管急症恐在2至5年內發生 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
@@ -77,9 +87,9 @@ last_modified_at: 2026-12-17
 
 ### [薑黃素、花青素也上榜！11萬人研究：「天然色素」恐威脅心血管- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5)
 
-2026-12-15 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心血管疾病</span>
+2026-12-15 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span>
 
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）；「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「動脈硬化」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hbTlKM19iMWNQZHNOTVZYV1JmaEdmQnNWWDBnZ1psdGg5R3YwRTVHaVhnZHhpTUtETzhEaXFTZDV2TGJCYTBGT2djenpqbkNuUzMzdnYwNkZkNWJSWnZ4WU9uZ1A?oc=5)
-
----
-
-### [全球880萬人研究示警 超加工食品多吃百克心血管風險增14% - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxQcllpRUpNMnd3dDdvZ1VRRl95Y0Nzc1NNSVdtdkt2OGljbGNwLUE3M241TV8xQ2NLVmZFZDI4TlB3Sl9zRDNkX1NPd1htN2JadTdESFpFbXNiLVlKblQ5WFdqZm51OTZuM3lES3E4QXFRNEZENlZmNm9aM0JTekJxSmNtUjBqcENHck5pMzdqYUhYS25Kdnk5UlVqRjVWcGUtZHR5US1lWU16RlBzTW9vb2hqVF9sUXZkRlBsSFByRzVPeUJ0QnVFMFNzWS1KTzVldEItTFgxY0VTNUZmLTdMZGVvZnVkNmo0TFB3WnYtUDJTaThuM2tYTS0wMTQ4Q1N6cHlWNmh0MmJKbHJnUHZYZ015dkF2Tmh6ZXVkckxzbGJiSWlpZGgzRWJhNVFEMnEzZWF4RWhkcFhoa0RKVGZIS29iQ1pqX0ZzUTcxb0ZlT1FxbUQza2lid1ZSZ3RSVnFYbC1B?oc=5)
-
-2026-12-04 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxQcllpRUpNMnd3dDdvZ1VRRl95Y0Nzc1NNSVdtdkt2OGljbGNwLUE3M241TV8xQ2NLVmZFZDI4TlB3Sl9zRDNkX1NPd1htN2JadTdESFpFbXNiLVlKblQ5WFdqZm51OTZuM3lES3E4QXFRNEZENlZmNm9aM0JTekJxSmNtUjBqcENHck5pMzdqYUhYS25Kdnk5UlVqRjVWcGUtZHR5US1lWU16RlBzTW9vb2hqVF9sUXZkRlBsSFByRzVPeUJ0QnVFMFNzWS1KTzVldEItTFgxY0VTNUZmLTdMZGVvZnVkNmo0TFB3WnYtUDJTaThuM2tYTS0wMTQ4Q1N6cHlWNmh0MmJKbHJnUHZYZ015dkF2Tmh6ZXVkckxzbGJiSWlpZGgzRWJhNVFEMnEzZWF4RWhkcFhoa0RKVGZIS29iQ1pqX0ZzUTcxb0ZlT1FxbUQza2lid1ZSZ3RSVnFYbC1B?oc=5)
 
 ---
 
