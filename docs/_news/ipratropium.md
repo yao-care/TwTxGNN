@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。原適應症：慢性阻塞性支氣管炎、支氣管氣喘。; 慢性阻塞性支氣管炎、支氣管氣喘; 慢性阻塞性肺疾、支氣管氣喘; ...。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Ipratropium 相關新聞
@@ -44,6 +44,26 @@ last_modified_at: 2026-12-15
 
 ## 相關新聞（50 則）
 
+### [失眠不只是睡不好，恐是心理健康發警訊！精神科醫籲：別忽略快就醫診治](https://heho.com.tw/archives/390538)
+
+2026-12-17 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390538)
+
+---
+
+### [維生素C到底能不能預防感冒？醫曝真相 「這樣補充」恐反增身體負擔 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxONktQTTFubElZaWVWOVFqaUVuV21qOGt5aDNraW9KQ2tvLWhzcnBhZ3FDT192VHhpdk5zcFotZ0lvMnMzdDJHR0NtZnl6TWJId2xWUW03OVBTS2RWMzhSZS1WQVMyRHl0bGVYQTFKbWlIYUZ4Ri1XQkhYbHNVaFFOQXJCZk5nbjRxWTBZYlgwQWVUZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxONktQTTFubElZaWVWOVFqaUVuV21qOGt5aDNraW9KQ2tvLWhzcnBhZ3FDT192VHhpdk5zcFotZ0lvMnMzdDJHR0NtZnl6TWJId2xWUW03OVBTS2RWMzhSZS1WQVMyRHl0bGVYQTFKbWlIYUZ4Ri1XQkhYbHNVaFFOQXJCZk5nbjRxWTBZYlgwQWVUZw?oc=5)
+
+---
+
 ### [感冒吃薑母鴨暖身反失聲！男大生隔天「說不出話」 醫揭喉嚨痛進補與用藥禁忌](https://heho.com.tw/archives/348279)
 
 2026-12-15 <span class="news-indication-tag">感冒</span>
@@ -61,6 +81,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vVHRwdDVzZVduQmd3R1hEd2VTdGJ6cXBOUHE1Nnp2MlR6ZV9JQ2Q0TmhxSGlXeVd5RGtldW5zdEdXX3hvTXQyazVVYWthX0dkaUZVcFZXUXg5em52dXR1SEljcm4?oc=5)
+
+---
+
+### [普通感冒和流感分不清？ 醫生揭示主要差異](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWX2gxb1BVSm5hcl9aQ0dhSV96ejRxS3Z3ZW5nbkNOY1BYZ05DbmI4Y1hmRng1NXlHbHBUaXdoVkllR29iNENLSE80TXc5aVRzMng1aHk5SzJGUTlIeDR3YXZn0gFnQVVfeXFMT0lXdlUzVDVPUlBZbk1YY09tLUUxYnhiLUQzYXoyMVNkN3hDaHlxWDFlZWhxT0YwZ0lsdHVnMVA1blFvVHFDVUJ2eGFmcmRIa19CNWprOVNubG9QRmZkb2N0OVdqMkZzNA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [大紀元新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWX2gxb1BVSm5hcl9aQ0dhSV96ejRxS3Z3ZW5nbkNOY1BYZ05DbmI4Y1hmRng1NXlHbHBUaXdoVkllR29iNENLSE80TXc5aVRzMng1aHk5SzJGUTlIeDR3YXZn0gFnQVVfeXFMT0lXdlUzVDVPUlBZbk1YY09tLUUxYnhiLUQzYXoyMVNkN3hDaHlxWDFlZWhxT0YwZ0lsdHVnMVA1blFvVHFDVUJ2eGFmcmRIa19CNWprOVNubG9QRmZkb2N0OVdqMkZzNA?oc=5)
 
 ---
 
@@ -134,16 +164,6 @@ last_modified_at: 2026-12-15
 
 ---
 
-### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQR2E2NkQ2UzByVEc3TTZMUFk4Vmxwc2wtSks2NTQ2cHlpc1I5b0M5cjFWaWhla3ZNVDBJZmFzX2hGbGV4UUpBNVFkRHNGdlROaV9KMlZiMEIwYy0xYWt1RmM2aF9qWmtOZ2ZpekZEbmFUb1NNaEoxcGN3QWY4dGRyQ2Z6VmFEME94dVl0Si1kZWU1SmJCeHJYWWxqWHFMZ0pObURLS3V2RUhJWTV6UGpoVnRieURyeGJBdjFhQmhGM083RlB3Y216YzRKWnJSV3VnT2dfcDE2NjFZVXFsVVhpX016NHh1N0stSUV4aTNrOXhZVy1rUUxvMjY0Q2ZuMjRQcFRhOVJJTUM1WDluTEdDSGJaUFhxYXlTSHN2aXRabnAtUVlRc2t5TWp0aWV4cmdlQzN5QWV2MzdCT3F4NHZxLTdBRjFNaDFheVBsOHE2Rl8yek9i?oc=5)
-
-2026-12-10 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQR2E2NkQ2UzByVEc3TTZMUFk4Vmxwc2wtSks2NTQ2cHlpc1I5b0M5cjFWaWhla3ZNVDBJZmFzX2hGbGV4UUpBNVFkRHNGdlROaV9KMlZiMEIwYy0xYWt1RmM2aF9qWmtOZ2ZpekZEbmFUb1NNaEoxcGN3QWY4dGRyQ2Z6VmFEME94dVl0Si1kZWU1SmJCeHJYWWxqWHFMZ0pObURLS3V2RUhJWTV6UGpoVnRieURyeGJBdjFhQmhGM083RlB3Y216YzRKWnJSV3VnT2dfcDE2NjFZVXFsVVhpX016NHh1N0stSUV4aTNrOXhZVy1rUUxvMjY0Q2ZuMjRQcFRhOVJJTUM1WDluTEdDSGJaUFhxYXlTSHN2aXRabnAtUVlRc2t5TWp0aWV4cmdlQzN5QWV2MzdCT3F4NHZxLTdBRjFNaDFheVBsOHE2Rl8yek9i?oc=5)
-
----
-
 ### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41YTA4N0FzQzlMVG03dkY1YnFGSVJOOHpTVHREQkExQUx0Tk1PcnE3OUZKcmVjMEFxZWJneEJPRUZqcW1kVVpIMThmZjlua0hvWHpDd3h3?oc=5)
 
 2026-12-10 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
@@ -151,6 +171,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41YTA4N0FzQzlMVG03dkY1YnFGSVJOOHpTVHREQkExQUx0Tk1PcnE3OUZKcmVjMEFxZWJneEJPRUZqcW1kVVpIMThmZjlua0hvWHpDd3h3?oc=5)
+
+---
+
+### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQR2E2NkQ2UzByVEc3TTZMUFk4Vmxwc2wtSks2NTQ2cHlpc1I5b0M5cjFWaWhla3ZNVDBJZmFzX2hGbGV4UUpBNVFkRHNGdlROaV9KMlZiMEIwYy0xYWt1RmM2aF9qWmtOZ2ZpekZEbmFUb1NNaEoxcGN3QWY4dGRyQ2Z6VmFEME94dVl0Si1kZWU1SmJCeHJYWWxqWHFMZ0pObURLS3V2RUhJWTV6UGpoVnRieURyeGJBdjFhQmhGM083RlB3Y216YzRKWnJSV3VnT2dfcDE2NjFZVXFsVVhpX016NHh1N0stSUV4aTNrOXhZVy1rUUxvMjY0Q2ZuMjRQcFRhOVJJTUM1WDluTEdDSGJaUFhxYXlTSHN2aXRabnAtUVlRc2t5TWp0aWV4cmdlQzN5QWV2MzdCT3F4NHZxLTdBRjFNaDFheVBsOHE2Rl8yek9i?oc=5)
+
+2026-12-10 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQR2E2NkQ2UzByVEc3TTZMUFk4Vmxwc2wtSks2NTQ2cHlpc1I5b0M5cjFWaWhla3ZNVDBJZmFzX2hGbGV4UUpBNVFkRHNGdlROaV9KMlZiMEIwYy0xYWt1RmM2aF9qWmtOZ2ZpekZEbmFUb1NNaEoxcGN3QWY4dGRyQ2Z6VmFEME94dVl0Si1kZWU1SmJCeHJYWWxqWHFMZ0pObURLS3V2RUhJWTV6UGpoVnRieURyeGJBdjFhQmhGM083RlB3Y216YzRKWnJSV3VnT2dfcDE2NjFZVXFsVVhpX016NHh1N0stSUV4aTNrOXhZVy1rUUxvMjY0Q2ZuMjRQcFRhOVJJTUM1WDluTEdDSGJaUFhxYXlTSHN2aXRabnAtUVlRc2t5TWp0aWV4cmdlQzN5QWV2MzdCT3F4NHZxLTdBRjFNaDFheVBsOHE2Rl8yek9i?oc=5)
 
 ---
 
@@ -521,36 +551,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPOFQ3REJQTHRKN2dfN0N6Z2V0WTljR2M3SWpNMmQ4azlMRnpLR1hKSVJxdFdEQmlCTGlXTkZlamlTMGFIQlU2SWVJQzRZVUdXWXBnMHNSUkJlMU1abFRzSlJrU3BvYTBES25pODZWUmpnZFhVSXR4QncwYWNYX3NPcG9KaWF6MlRXM3BlZWN6Sk1yOWdJb3ZPN2NKUTdBSW1SbGNDSkl6VExzdkx0Mm1QR1QwLWJkS3NkRFBlSjRWektxczdLM18yLXRMbks5dml0X2Z3Y3FZdndqd2RYa2l0TEtsRjJGZUo3N3hqemYtLWVNVzdwRkZaanRUemRnWHBsTE5zczZoMmJoLU5HOEtfZW5zM3M4Um9scldjY3ZoMDBTaC1qMEJTNnpqU2tXUnhFMU1fQWhsUHVUYWlub2REbWN5elRlWGIwWUF0V1BYM1lsMlVPM2QwSTE4V0hIZw?oc=5)
-
----
-
-### [感冒後出現聽覺模糊？恐屬耳咽管障礙！醫生解構成因症狀 長期忽視易誘發中耳炎](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
-
-2026-12-01 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">中耳炎</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
-
----
-
-### [天冷夜間頻咳醒 輕熟女確診氣喘](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGdjNfWnItWk5JeS1WdkNPLUFOWVgyQ1c1Qy1LakpQYUN2dkh3WXFvZ3F3Ujdfa0pSNTEtUDJDdDJIUXl0a21LNzJWTnJKZEYwNHc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGdjNfWnItWk5JeS1WdkNPLUFOWVgyQ1c1Qy1LakpQYUN2dkh3WXFvZ3F3Ujdfa0pSNTEtUDJDdDJIUXl0a21LNzJWTnJKZEYwNHc?oc=5)
-
----
-
-### [咳嗽超3週是「感冒沒斷根」？醫揭可能3原因：光吃止咳藥恐難改善](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40bTFJbGJWT19fbWdDaVRHRlhLYktlLXFNS0NUSEd2aFU3elFIQmFLY2p4UnVlNTlvb3ZvY3BXenZoOEhxR1ZMV1NIeldNR1dVVVh1RDhn?oc=5)
-
-2026-11-30 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40bTFJbGJWT19fbWdDaVRHRlhLYktlLXFNS0NUSEd2aFU3elFIQmFLY2p4UnVlNTlvb3ZvY3BXenZoOEhxR1ZMV1NIeldNR1dVVVh1RDhn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Metoprolol 的相關健康新聞報導。原適應症：高血壓、狹心症; 高血壓、狹心症。; 降血壓劑。; 降壓劑; 降血壓劑; 高血壓; 心室上部心律不整...。預測適應症 6 個。"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Metoprolol 相關新聞
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 相關新聞（50 則）
+
+### [失眠、淺眠怎麼辦？睡前 6 招溫和伸展幫身體關機，避開 2 類地雷動作更好睡](https://heho.com.tw/archives/66567)
+
+2026-12-17 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/66567)
+
+---
 
 ### [運動完別急灌冰茶！醫揭「背後真相」 大口猛喝恐引心律不整](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pbDN4aEdEY0diZ3hKZlBsTEctZ194OTdYMGdXQnZXS2FMRFBaOG10SGtNczFSQnZVLTc4LXBUeVpFcHNXTXd1U2lDdDBFX2lx?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3TXJhT1UyeUpCMGZta2liOC1YbDN0bDFFVGdlWndnNk53M1hBSEZNamNTMzIzNm1RSUx2ZDM5UnlTVmJGUXlRN0k0VHdhQjNKcnk4Q2d3TDZJQ25HaFk4MG1YZVg?oc=5)
-
----
-
-### [「瘦瘦針」只能自費？健保給付方案曝光：曾中風、心肌梗塞者皆可申請| 專欄](https://news.google.com/rss/articles/CBMiSEFVX3lxTE16dHVEVUphRE95MVZPNXdXUzJvVGxuQXR5Z1p5T2VTcXFoSFBSak9KS0g3OVpTeC0xUkplbGpGQVZVNlRzejZZcw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE16dHVEVUphRE95MVZPNXdXUzJvVGxuQXR5Z1p5T2VTcXFoSFBSak9KS0g3OVpTeC0xUkplbGpGQVZVNlRzejZZcw?oc=5)
 
 ---
 

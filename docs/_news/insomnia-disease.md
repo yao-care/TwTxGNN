@@ -3,7 +3,7 @@ layout: default
 title: "失眠 (insomnia (disease)) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia (disease)) 的相關健康新聞報導。41 則新聞、2 個相關藥物。"
+description: "失眠 (insomnia (disease)) 的相關健康新聞報導。43 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia (disease)) 有什麼相關新聞？">
-<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>41 則</strong>相關新聞報導，2 個相關藥物。
+<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>43 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（41 則）
+## 相關新聞（43 則）
+
+### [失眠不只是睡不好，恐是心理健康發警訊！精神科醫籲：別忽略快就醫診治](https://heho.com.tw/archives/390538)
+
+2026-12-17
+
+來源: [Heho健康](https://heho.com.tw/archives/390538)
+
+---
+
+### [失眠、淺眠怎麼辦？睡前 6 招溫和伸展幫身體關機，避開 2 類地雷動作更好睡](https://heho.com.tw/archives/66567)
+
+2026-12-17
+
+來源: [Heho健康](https://heho.com.tw/archives/66567)
+
+---
 
 ### [月經正常也可能進入更年期！醫師揭台灣女性最常見症狀　關節痛、失眠都上榜](https://news.google.com/rss/articles/CBMiWkFVX3lxTE04V2ZocklzY21RZ0s0S2R4LWVvVHNYWGVNa0s5R1NmUm13cW01Vk1DUWcyal9GWXczQU9TRWpzNFZ0ZXo5YWJWVWNZakZfcTJZUURUNzBYX1Bwd9IBX0FVX3lxTE5DYTkwZGZTWnNnOUFXU3k2Y3k2cnVuZ0ZtV0JGRUJyQkNHRGVTM2VldG5fNHlpaEhyN0tLVnJMVnh2NW15ejZEUWFvNFJsOUNrTUdYMkRla1VfR1FpaTVr?oc=5)
 

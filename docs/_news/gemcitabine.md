@@ -43,6 +43,46 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [每年近2萬人罹大腸癌，3成確診已第4期…別慌！EGFR標靶健保擴大給付，有效治療不再受限| 幸福熟齡X 今周刊 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uMFpSTENaVzN6RExHdG1yZmgyWllFQl8wMUVCVHVKbFdhTThsUzZvTEVDc2tDdUxwOTRMWkF0YWw1X1dJankzQmpDOFMtaXVOUGNnM0d3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uMFpSTENaVzN6RExHdG1yZmgyWllFQl8wMUVCVHVKbFdhTThsUzZvTEVDc2tDdUxwOTRMWkF0YWw1X1dJankzQmpDOFMtaXVOUGNnM0d3?oc=5)
+
+---
+
+### [血便別只當痔瘡！ 謝孟哲醫師：確診大腸直腸癌別慌，先看懂基因檢測與標靶治療新機會](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbE5xcDlRU2xpSTJRS1M4akh3TXpHbEtSQktXNEkwU1NiTjRZSUxWOVlHVnYzT1NGdXY2N2Jqb2l5U1B1RWdKRFgxWURmWG5zV0VrLUdn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">直腸癌</span> <span class="news-indication-tag">痔瘡</span>
+
+<span class="news-basis">對應：「直腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [50+全國最大熟齡媒體](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbE5xcDlRU2xpSTJRS1M4akh3TXpHbEtSQktXNEkwU1NiTjRZSUxWOVlHVnYzT1NGdXY2N2Jqb2l5U1B1RWdKRFgxWURmWG5zV0VrLUdn?oc=5)
+
+---
+
+### [連續3天排不出便、連屁都放不出來！45歲男急診驚見5公分大腸癌腫瘤 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hY0FiaFJBbnZERkVfVmRYTnhjcTRwR0dfVDBWMzBUZWY0WVVjNXpQVFZ4TURYRG9rWFI4V01URFloZllxU2dtWTdaR2VnSlpQZkZqYXprRUtOV3U1eGd5X2loSTM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hY0FiaFJBbnZERkVfVmRYTnhjcTRwR0dfVDBWMzBUZWY0WVVjNXpQVFZ4TURYRG9rWFI4V01URFloZllxU2dtWTdaR2VnSlpQZkZqYXprRUtOV3U1eGd5X2loSTM?oc=5)
+
+---
+
+### [連續3天排不出便、連屁都放不出來！45歲男急診驚見5公分大腸癌腫瘤](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FbDhpMm5EcmtCVFlqQnJvMVllalBHOXZZNGFCS1F3SnA1WnJCOHlBRTI1bUtNMVJUNDdfYzZneHI2cC1WQTRuclpDTWoxS0JtVmU0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FbDhpMm5EcmtCVFlqQnJvMVllalBHOXZZNGFCS1F3SnA1WnJCOHlBRTI1bUtNMVJUNDdfYzZneHI2cC1WQTRuclpDTWoxS0JtVmU0?oc=5)
+
+---
+
 ### [日本營養師推薦5種長壽水果！蘋果1吃法降大腸癌風險50％](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTU5mZ1FNVDJGX3ZISlFISzFUS3JBQUUzWVR2Z3hJeE1DZHh6YUtKNFI1WHJRZEZURUVGal9UUlVPR0MxbWpTWGJfUUgtMVl2NlQxNzhSQWJYS2ItZmo0TFQ4NmJ1amRuZWV4WVVrQXh6NkY0Zm5VZEcwWnRtdkp4MWpyX3dYNzY4aVZuWi1HTzZmQWlORmpndHhzbElmVmZnQURLLWtPb1E5NWZjMkd4UXNFNFBGYm1WMlNkbnNsc2hSTkxnRXVWaWprcUJJaVdRSXljT2ZmVDMzNGxXUDJVWVhfakxoYWZKSDYzSkd1SUJQaVQ3Vl9DdzUxQ2lVZVA5N0lWLTh6RU8tLXJDLVZKdGdtNjhibk5reTM4VFBXZFZyQV9FVk93bWZWazM0R0g3eG1XOER0Q1VGQ215dV9wOFJKTFJERnlocjhSaWtwZktvdWVlWGV1UDZpamZlYnlMU1E?oc=5)
 
 2026-12-16 <span class="news-indication-tag">大腸癌</span>
@@ -500,46 +540,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [TEEPR 亮新聞](https://news.google.com/rss/articles/CBMizgJBVV95cUxNMWs5UXVmTG0zVUZ2RUtxaWNsYkpCbUU1TEFDTFoybWdHd2hSOFFSOVRrRXJ1WUtuaHNZMll0SGFFT2FxTGlLSHZDYjd0TTl5U0JjX3JOZHJkb0pyY2RwUG5GaVhHTHdIN0NOQTFpWG5LQ0pzcHI3ZURtTmFWdmFzQXdpVEJGQU5oa0RsVnh2eFZCUzVjYVVlRlRUZzRJbV9feWdtZFJkT29WaFBWdU01WDZUMUNyOVhyMFBESzlQWEZYUUlHNU96N3JaMFZDbERsekVRbFBhWjlPa0J6WG5nTkhTMGhTamxQbHNvZnVRRFo5Ukt4SE9qc3l6cng3ak8tMkFiWjNXRkhpby12cWlVVXBoVFlCYjFuZk1MTkllTzNMSTlVaXZfU0tXMlRrWGhvVzNBQzVvcmtCX0Qzc2wyU1kxVW1HVHR5aDE1cHRR?oc=5)
-
----
-
-### [癌症新藥健保給付》12/1正式啟用！乳癌擊癌利、肺癌泰格莎與卵巢癌艾樂延一次看 - Women's Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjJwUk9nVWY1ME01eHdMSTdGWGtJUXNaUUNRRGl5SWRyOUU4eVp3OUVWb3B5QUtEN2xxVV9pLXplaFc4amJjNExhVHpYRFA1QTdCbG9ObTVmSHRaRDE4NkRZUU9UQUhmMzFTLU5hVDQ1R2dDZUQtR0pEY3FGT3lseU12T0kyQ1dyQ0JsaEQ5S291djRuWVByTkdwRWxOQTBIMzRNN3JrYV9FNzFEaXJVYWJMN0dZeXN6Wk1Kb25Hcmp2ZlJ3S3dR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">卵巢癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症；「肺癌」→ 原適應症；「卵巢癌」→ 原適應症</span>
-
-來源: [Women's Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjJwUk9nVWY1ME01eHdMSTdGWGtJUXNaUUNRRGl5SWRyOUU4eVp3OUVWb3B5QUtEN2xxVV9pLXplaFc4amJjNExhVHpYRFA1QTdCbG9ObTVmSHRaRDE4NkRZUU9UQUhmMzFTLU5hVDQ1R2dDZUQtR0pEY3FGT3lseU12T0kyQ1dyQ0JsaEQ5S291djRuWVByTkdwRWxOQTBIMzRNN3JrYV9FNzFEaXJVYWJMN0dZeXN6Wk1Kb25Hcmp2ZlJ3S3dR?oc=5)
-
----
-
-### [中年婦摸到硬塊…卻診乳癌！「1作法」維持5個月 2.7公分腫瘤消失了](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FS1czdzZMQVBtM0RfTzZDRWpNVVR5RnpFbWZDOXZ1YzdneGpxNlo2SHhUeXBFeXlyNGlKY1Fhb1dheXpDY3pSMFJJSlE?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE54WDJoMTB5Z1BrYkhtZUptV3dXQ3gyNHdJSE1ya2Rfa2R0eGVCc21UaHVwTG9vX0dVSFFicVZ1RGlmWVBwdUtVUtIBTEFVX3lxTE1JcWF3azZHUG1Bd3RaNDBzbkVQY25IS3JXLTlVSEpPdmpfSnJXSEdwdW9ldUl3enJyRnNYV2RwVHRwUzVLS0xnbk5TYVg?oc=5)
-
----
-
-### [尿液變紅以為火氣大！62歲女不痛不癢沒理會 就醫確診膀胱癌](https://news.google.com/rss/articles/CBMiVkFVX3lxTE01N2VENzBiV3M2TWdhaGxWRmhuOTN3b0R4cDVRYkxxVnNVZUxoVHA5V2V1VTRkNzZWZGVXdDl5ekoyb1kzWmthVW81bDRZY0Z2NE9USUhn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE01N2VENzBiV3M2TWdhaGxWRmhuOTN3b0R4cDVRYkxxVnNVZUxoVHA5V2V1VTRkNzZWZGVXdDl5ekoyb1kzWmthVW81bDRZY0Z2NE9USUhn?oc=5)
-
----
-
-### [41歲女摸到2.7公分硬塊確診乳癌！雙標靶治療5個月腫瘤全消](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjTTVWOGhTVGhzaGVBNjhSZzkwMHlFa1RUTVFyRVRLNFdhbnpjR0JrYTVIa2pvTzUxVWEtM0t5RlowNzNPZ3E2ZXptTzZDWWxnNmJ0UFVPU1UzcW5vbUxFcEhKU2tkMk8wTGlTcXlB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjTTVWOGhTVGhzaGVBNjhSZzkwMHlFa1RUTVFyRVRLNFdhbnpjR0JrYTVIa2pvTzUxVWEtM0t5RlowNzNPZ3E2ZXptTzZDWWxnNmJ0UFVPU1UzcW5vbUxFcEhKU2tkMk8wTGlTcXlB?oc=5)
 
 ---
 

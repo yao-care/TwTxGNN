@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心血管疾病 (cardiovascular) 相關新聞"
+title: "心血管 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管疾病 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "心血管 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# 心血管疾病 (cardiovascular) 相關新聞
+# 心血管 (cardiovascular) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心血管疾病 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管疾病 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
+<strong>心血管 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心血管疾病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心血管」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 相關新聞（50 則）
+
+### [勃起障礙恐是心臟病警訊 研究指心血管急症恐在2至5年內發生 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
+
+2026-12-17
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
+
+---
 
 ### [影音／慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1VRRG9aYURfMUJsMUdNck45N0lTSHpUV2lFMTJZNDdxNWdPeTl6ZmJ4M3d5UUc1QkpMU1BUbW1qZTVvNWdVa0xBYWFRUTBwQTlFRXFXTk1XQXFzSUc5UFdSUzJ3VExvLVp0QVZkSGRGZ2w3UFlsS0dwR3EtcUt2anBNNA?oc=5)
 
@@ -85,6 +93,14 @@ last_modified_at: 2026-12-16
 2026-12-14
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDJibTI1QUNuQmtxMnlIYllEZVBxbVpabzFYemxNZzRqNmdsbWIwNzRjVTBDY05FVzlKVWpzLUdsblFMZGdoT1ZEUE1RWTdaVnpZNTNwelVicWlXZlBLdVRDNWxYYnlVUU84NWc5RFVPYTFNN0xqUDEzLWU1X2kzbF9ndVdhR1hPZ2lGQWxkVmdXUQ?oc=5)
+
+---
+
+### [冬天浸腳養生暗藏心血管風險？醫生揭2類人泡腳恐致截肢/肺栓塞](https://news.google.com/rss/articles/CBMiqwNBVV95cUxPRkd6TEsyWGhBSU1IVURLcXB0Yy1GZUdrb0xJZEpVUk1DcGFQUXdaNkNEV3lhNk5XTWltTTBiSVVWdTE1eEhob2ppbllPdUVaMlo1NTgyRmxiUENSTTZUajJ3NFd1cndYYjRwVUZGeDhKTDI3WEVELVdrS0tMc3pnbjdPRWdiLVh0el9XZzJFTE9JaGtaeVNvYnNJUVV6TXg1Y2RidzhlQ21tWW1Dd0V2ZlZKYl9SVnpvck9XcWpXMGNRUmY2LTJGWk1PQ2xmU2V0RFI5eHFIYWZUbzc1Q216RFNoTktPMlhPcGVNRW56LUJxcFhsYlgxODV6WXFuS2pxakFmdFJjR2RGLTh4LTRNdmlrTzdFNlRuRk5Pa09CNjM1N25HcDdIcHRzTC13Z1huYVhJenh5SGJVRW56TVFMUlhQUXh1WHc0NFNPdEd1T3Z5OTd4eWhzajMwdUx2OXdMYXhtTjF1NVB4Y2l5WWNHSEF3bUxtanJHa0ZFeU53M2hGNzktWnUzUEVtQzcya0x5YkpuRmNLSERmOHNjLWdoSWgwblZzampWLUpr?oc=5)
+
+2026-12-13
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiqwNBVV95cUxPRkd6TEsyWGhBSU1IVURLcXB0Yy1GZUdrb0xJZEpVUk1DcGFQUXdaNkNEV3lhNk5XTWltTTBiSVVWdTE1eEhob2ppbllPdUVaMlo1NTgyRmxiUENSTTZUajJ3NFd1cndYYjRwVUZGeDhKTDI3WEVELVdrS0tMc3pnbjdPRWdiLVh0el9XZzJFTE9JaGtaeVNvYnNJUVV6TXg1Y2RidzhlQ21tWW1Dd0V2ZlZKYl9SVnpvck9XcWpXMGNRUmY2LTJGWk1PQ2xmU2V0RFI5eHFIYWZUbzc1Q216RFNoTktPMlhPcGVNRW56LUJxcFhsYlgxODV6WXFuS2pxakFmdFJjR2RGLTh4LTRNdmlrTzdFNlRuRk5Pa09CNjM1N25HcDdIcHRzTC13Z1huYVhJenh5SGJVRW56TVFMUlhQUXh1WHc0NFNPdEd1T3Z5OTd4eWhzajMwdUx2OXdMYXhtTjF1NVB4Y2l5WWNHSEF3bUxtanJHa0ZFeU53M2hGNzktWnUzUEVtQzcya0x5YkpuRmNLSERmOHNjLWdoSWgwblZzampWLUpr?oc=5)
 
 ---
 
@@ -157,6 +173,14 @@ last_modified_at: 2026-12-16
 2026-12-10
 
 來源: [RFI](https://news.google.com/rss/articles/CBMimgNBVV95cUxOVWpiMTNHZjJHd3BfVHNjQVh0bkFydm95QWh4NXp5dnM1SmlLT0pTc1VQSWl2TWRCUUlYU29GVHlFWDRvbVNQczV2WDJDX1FkWEN1WEtydTYwOHhpcHJ1dHFOR01rYTVBeWFVUWFpdWg1bFJZSXJMWnV3c2xzdVV4ME5JWFpqV1RVOVE0THQ1QWp3Z09qZGhkSldSTjF6RF84MU9UR2MwRUEzbWJhcW5JbjZHUUE5X29Oa0N2WDhnY2t6dmlsV3FzNjZRM2M1eXM2SkZyVVZTMVZvTWxGbjlTZ0JINzItcTlGOGwxVk4yeElER1IxQzcxdnp6LVdGVmNJcWYybHdHWldsSUJVdC0zT2dMS29oOTJiTkpXVVAyVVgyMWRHZVlRb0FsUW05VzdPNlZvbG5Cai1PdEd1RHhTNTRfbm1zUmZFNFRkMUN1Y3RHampFSGNmMEREOTE3aVFTdnp2eGRDSlJtSGNzV1FELV9JcUVXM3BvYXkweGpNZ0VnejVlVTNwOHNWRWZ6SnZLWXJJM1Uta2tmZw?oc=5)
+
+---
+
+### [英國失智症死亡人數25年暴增1.65倍 心血管疾病反降半 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPMFBfYXZLdFJFU19mN2tHU1A3VGtXT0d2R2Y1SFZvUEFrQ1htaDJRX3dzMWxZaWdKdjVKdi03UHJvdUVBUkc2Rnh0R2REeUdiWEtDMVFiY2NZODhiQTUxTkpfTVNwaHh5VFFaYUNvZVpyMzRua19LTkhsdzFwVmNaUjJuUTBOVTFjMWRPUFZRVl93S3BrSU9GcU1qVEtER2Nnb0pocDlkLXdQdUZQRFBmSDdpQW9lNldSdGx6Z1VaT0FmRTAwb29BNFQwREhvQ1VHd1JsWUp0NUFRQmhlSUljMks3MGR0R3F3M1RtTmJoemhZcF8yUWQyZk12a0VuZmRGWnUxdjVDUDNWbDlIaHZfaUFkTkNab2xJZlNTQnhsVkViWGN1N044V1NQeENMZw?oc=5)
+
+2026-12-10
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxPMFBfYXZLdFJFU19mN2tHU1A3VGtXT0d2R2Y1SFZvUEFrQ1htaDJRX3dzMWxZaWdKdjVKdi03UHJvdUVBUkc2Rnh0R2REeUdiWEtDMVFiY2NZODhiQTUxTkpfTVNwaHh5VFFaYUNvZVpyMzRua19LTkhsdzFwVmNaUjJuUTBOVTFjMWRPUFZRVl93S3BrSU9GcU1qVEtER2Nnb0pocDlkLXdQdUZQRFBmSDdpQW9lNldSdGx6Z1VaT0FmRTAwb29BNFQwREhvQ1VHd1JsWUp0NUFRQmhlSUljMks3MGR0R3F3M1RtTmJoemhZcF8yUWQyZk12a0VuZmRGWnUxdjVDUDNWbDlIaHZfaUFkTkNab2xJZlNTQnhsVkViWGN1N044V1NQeENMZw?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-16
 2026-12-01
 
 來源: [明報健康網](https://news.google.com/rss/articles/CBMizAJBVV95cUxPOEFiQi1wOHpMc0FJZmpsUjZYeGRfWnoyYVc2T1JXQ1pwVjN3SGVJM0Y5SjItbzRsMmh6VHlhYzNQQjdLREFPaUdfY3pRNko3cjZmTEttOVF4cEFvWTFUOEs2NEg5NHd0THU4dzVYeU1OMjd2VExHQlZQV2JRNDBUWm9sRlA0S040SW9FRUNsLUYwTjNHSHBLcUd2a25XcmN2UGJJZkFQTklTRmRxN0pjZG1VQ1drSi1qcmhGUVFGNHNBc0FrWVhpRmpxaTU2c2t6T1gyVnphVWFJUkxrdVA5dVBxb0dYWTZ4SmxfSUxfNUhQb0pjRFYyWEtHTmdSVnJzQzZ1OTVJaE8tWWlzZG1DWkxQWUVCczNLbnFWSDNzWk5PUDMtZ0h5Q3hsNDlLM09jREswWWZtVFkyUjlmUExGYVBnREJhU3RoMjFIUg?oc=5)
-
----
-
-### [熟年腦筆記專欄｜三高沒症狀就不用吃藥？健檢數字藏失智線索，也能估算10年心血管風險](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aaHBkX0Yxb0RpYWtFdUtOLUZOR0kxTWtSaTdxSWxXVWVoWjNqbkR2TW9aX05qWnIwUm9adThBQnZTU0FDM0Rrd05NWHgzcjg0aXA5WDhB?oc=5)
-
-2026-12-01
-
-來源: [天下雜誌](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aaHBkX0Yxb0RpYWtFdUtOLUZOR0kxTWtSaTdxSWxXVWVoWjNqbkR2TW9aX05qWnIwUm9adThBQnZTU0FDM0Rrd05NWHgzcjg0aXA5WDhB?oc=5)
-
----
-
-### [握力訓練為什麼是心臟科醫師暗自追蹤的「全身健康指標」？從這個最容易被忽略的部位開始，才能提早發現代謝與心血管的真實狀態 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GaG1va3pPSXdlQnhObEh0UEE2MUx6SEZfS3Y2V1UzUDBnSTQwUjJzcXN1U19lTzQxc1FHV3RHMXpBQQ?oc=5)
-
-2026-12-01
-
-來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GaG1va3pPSXdlQnhObEh0UEE2MUx6SEZfS3Y2V1UzUDBnSTQwUjJzcXN1U19lTzQxc1FHV3RHMXpBQQ?oc=5)
-
----
-
-### [醫卓所公布兩項臨床指引 涵蓋心血管風險評估及「通波仔」準則](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRlQwam5TREozMXNMVVhmc1BkM3ZvRlNhc01LSXdZRHFycDlJcGY5R0c4ak1BcndMNTlXU0ZCS2lOcEc0ZnQzOS1WWGVDWUExa2xhTmg3c1ZGVmRUX1NlbFM5Z0FhcEI2dXdEMjhzaVB5ZVBySHdSeGJB?oc=5)
-
-2026-11-30
-
-來源: [dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRlQwam5TREozMXNMVVhmc1BkM3ZvRlNhc01LSXdZRHFycDlJcGY5R0c4ak1BcndMNTlXU0ZCS2lOcEc0ZnQzOS1WWGVDWUExa2xhTmg3c1ZGVmRUX1NlbFM5Z0FhcEI2dXdEMjhzaVB5ZVBySHdSeGJB?oc=5) · [東方日報](https://news.google.com/rss/articles/CBMilwNBVV95cUxQOE5NYm80eVN5Q3I4ekdQY2JfUmstU2NuMGZsZXEzNENXRi1DU1ktNkV1YzRhNkRVdkxaS3MtLWQ5ZmpqaWh2ZV9CLWp6MFhKTEtCTFAzWGp6cmVQNG1qQkRBVXp6bERJeXdyeWlZaGhpdHJUdGxrOHBnaXE0VnZFdmpsbzdXa0RLTzZCMXplMnVYclJOelI5WlkxRTR6YWxvRFg5bGthNHRWUFltZUQ0LXpXNVF4bkxqNDFZUTVhZTVkQ1dZT29ZV0pqTi1FN0RNazUtZ3pMRTZQa3RYU2hBcVFvRFdKZGtGQXFXallLUDB2NXo1S2RSMUw2LXRaTTYwSzlmUld1U0hBRXZ0ZVJfdEFGQi1oWW1sWVIwT2w4bHNxVE1YT2pjYUNxUUh2V0liX1I5YjJxYVB0RFFsVk56V21waWVBbkdJUHRSUy1VZzNIZ1B1cW9GajVWc00ybzNUOGZ6VVNKQWo2TnhSdXJZRWxTOW1uUldqczJCRnEyV1NBeEtXbmxHZnViTlZEU2JLRDN4X1lLaw?oc=5)
 
 ---
 

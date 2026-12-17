@@ -43,6 +43,26 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [失眠不只是睡不好，恐是心理健康發警訊！精神科醫籲：別忽略快就醫診治](https://heho.com.tw/archives/390538)
+
+2026-12-17 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390538)
+
+---
+
+### [失眠、淺眠怎麼辦？睡前 6 招溫和伸展幫身體關機，避開 2 類地雷動作更好睡](https://heho.com.tw/archives/66567)
+
+2026-12-17 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/66567)
+
+---
+
 ### [月經正常也可能進入更年期！醫師揭台灣女性最常見症狀　關節痛、失眠都上榜](https://news.google.com/rss/articles/CBMiWkFVX3lxTE04V2ZocklzY21RZ0s0S2R4LWVvVHNYWGVNa0s5R1NmUm13cW01Vk1DUWcyal9GWXczQU9TRWpzNFZ0ZXo5YWJWVWNZakZfcTJZUURUNzBYX1Bwd9IBX0FVX3lxTE5DYTkwZGZTWnNnOUFXU3k2Y3k2cnVuZ0ZtV0JGRUJyQkNHRGVTM2VldG5fNHlpaEhyN0tLVnJMVnh2NW15ejZEUWFvNFJsOUNrTUdYMkRla1VfR1FpaTVr?oc=5)
 
 2026-12-16 <span class="news-indication-tag">失眠</span>
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nMnFDRUdNTk5yUUZ1NXc4VEdQZTBoV1BKUHZ2SGgxalFWUXYtRTUwNmlld1hrVEVEalFadDREMTJNRTh6R3Z30gFLQVVfeXFMUDN2ZXQtTWd1RXI2S3kwUzZlMDlMRkNWTTdNcU8xWFBMTG4yQ1RadVFPb2dyR2VBQzY4S21QdHZaUHpzMkNjOVdfWlJR?oc=5)
-
----
-
-### [手機不只可追劇！國衛院開發應用程式 日常紀錄和練習改善焦慮、憂鬱](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UTEpxWDFvMlA2QzNZZXhzb0Y5VUpMb2xZSU4wY3c0TGtuRldXUHM3ajZBU25XajN6bW5zYzhoSTloa0NUVlNGbjJ5QzhvaGst0gFWQVVfeXFMTXFpT0NBemZUemg4R3Yxc1cyXy00RlJKSEJ2c2w2LTlMQTZ2dUVtSEJ3MVZMbzFDa3lXOXpaQW1Mc2lMY2xGYWFwN0FScjZSamFKd191VFE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UTEpxWDFvMlA2QzNZZXhzb0Y5VUpMb2xZSU4wY3c0TGtuRldXUHM3ajZBU25XajN6bW5zYzhoSTloa0NUVlNGbjJ5QzhvaGst0gFWQVVfeXFMTXFpT0NBemZUemg4R3Yxc1cyXy00RlJKSEJ2c2w2LTlMQTZ2dUVtSEJ3MVZMbzFDa3lXOXpaQW1Mc2lMY2xGYWFwN0FScjZSamFKd191VFE?oc=5)
-
----
-
-### [焦慮、憂鬱有望在家治療！國衛院開發心理治療APP 明年試辦](https://news.google.com/rss/articles/CBMib0FVX3lxTE5iclVXSTZndWdMb3FQakVLRnJxbXY3OU5KRjZlcDN1U2pVSTlLem1QYzF2LWIzZUhTUTF6c2Z1dEk5SFpKOGRfbnBHTEttMl9SbUhTaUhQcjF5MzY4Q2tCOGRLU1QtVnlEUWFrRUV4WQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE5iclVXSTZndWdMb3FQakVLRnJxbXY3OU5KRjZlcDN1U2pVSTlLem1QYzF2LWIzZUhTUTF6c2Z1dEk5SFpKOGRfbnBHTEttMl9SbUhTaUhQcjF5MzY4Q2tCOGRLU1QtVnlEUWFrRUV4WQ?oc=5)
 
 ---
 

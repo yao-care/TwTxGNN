@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Diosmin 的相關健康新聞報導。原適應症：協助改善慢性靜脈功能不全引起之局部腫脹或疼痛、痔瘡症狀之緩解。預測適應症 0 個。"
 permalink: /news/diosmin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Diosmin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Diosmin 有什麼相關新聞？">
-<strong>Diosmin</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 0 個。
+<strong>Diosmin</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 0 個。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/diosmin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [血便別只當痔瘡！ 謝孟哲醫師：確診大腸直腸癌別慌，先看懂基因檢測與標靶治療新機會](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbE5xcDlRU2xpSTJRS1M4akh3TXpHbEtSQktXNEkwU1NiTjRZSUxWOVlHVnYzT1NGdXY2N2Jqb2l5U1B1RWdKRFgxWURmWG5zV0VrLUdn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">直腸癌</span> <span class="news-indication-tag">痔瘡</span>
+
+<span class="news-basis">對應：「痔瘡」→ 原適應症</span>
+
+來源: [50+全國最大熟齡媒體](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbE5xcDlRU2xpSTJRS1M4akh3TXpHbEtSQktXNEkwU1NiTjRZSUxWOVlHVnYzT1NGdXY2N2Jqb2l5U1B1RWdKRFgxWURmWG5zV0VrLUdn?oc=5)
+
+---
 
 ### [喝水吃菜還是排不乾淨？一圖看懂「最佳排便姿勢」，搭不憋氣呼吸法 5 分鐘順暢](https://heho.com.tw/archives/374580)
 

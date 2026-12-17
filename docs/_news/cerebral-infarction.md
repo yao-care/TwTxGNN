@@ -3,9 +3,9 @@ layout: default
 title: "腦梗塞 (cerebral infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。7 則新聞、1 個相關藥物。"
+description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。9 則新聞、1 個相關藥物。"
 permalink: /news/cerebral-infarction/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # 腦梗塞 (cerebral infarction) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="腦梗塞 (cerebral infarction) 有什麼相關新聞？">
-<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>7 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>9 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
+
+### [蘭嶼男腦梗塞 黑鷹直升機馳援送醫 (圖)](https://news.google.com/rss/articles/CBMilgJBVV95cUxQZlZMSE5iMndBMEp4NVpvSXY5d2wyV3hSaWFqdXVyN0Ftd2JrZzZNdVRpNFRQTzlRRy1qV2xndHE2VmRYMWx6TXJYMy1hVzR3LTZvMHVHWjN3MVVPRnczUHN5Tm9RV0RiM3pPWTY0eUdIbzR4LVNwU3BtTEtJRE0tUzMtZWczaUc5RG8tVDQ2N2tLRFVRcXZzVUxZbVA4WFRQXzZ0MVRpY05IU0I3ckZPZ084UGNkeV8zZmhSemY5dUNEZVlvSGxDRlRHemgtWGlLc0tUUXJwRVlLZElYTjRtYS1paDRDMF9CWFczUE9uU3hQWkNWcHJiTVE4VFA0U3NYbzJ2WEZIdk9RWXYxd3FTNUJ6OHRQUQ?oc=5)
+
+2026-12-16
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMilgJBVV95cUxQZlZMSE5iMndBMEp4NVpvSXY5d2wyV3hSaWFqdXVyN0Ftd2JrZzZNdVRpNFRQTzlRRy1qV2xndHE2VmRYMWx6TXJYMy1hVzR3LTZvMHVHWjN3MVVPRnczUHN5Tm9RV0RiM3pPWTY0eUdIbzR4LVNwU3BtTEtJRE0tUzMtZWczaUc5RG8tVDQ2N2tLRFVRcXZzVUxZbVA4WFRQXzZ0MVRpY05IU0I3ckZPZ084UGNkeV8zZmhSemY5dUNEZVlvSGxDRlRHemgtWGlLc0tUUXJwRVlLZElYTjRtYS1paDRDMF9CWFczUE9uU3hQWkNWcHJiTVE4VFA0U3NYbzJ2WEZIdk9RWXYxd3FTNUJ6OHRQUQ?oc=5)
+
+---
+
+### [蘭嶼男腦梗塞黑鷹跨海馳援送醫醫：注意天氣變化| 社會 - 中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ROU85b3NNWHBYNk9sSUY4aDBTalVybmJQS0VnbUZpWEg3d1FlU01OLW5sQWxteXA2bGZIRTdQRnhMM0FKYWYzWG1iNzFrcEllaGxxTGpmYkk3cm0yUnJv?oc=5)
+
+2026-12-16
+
+來源: [中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ROU85b3NNWHBYNk9sSUY4aDBTalVybmJQS0VnbUZpWEg3d1FlU01OLW5sQWxteXA2bGZIRTdQRnhMM0FKYWYzWG1iNzFrcEllaGxxTGpmYkk3cm0yUnJv?oc=5)
+
+---
 
 ### [日本上皇明仁 弟患腦梗塞住院](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOTHl5dXBTVFYzR2xIVG5fYk5WSFF6VWp0Ym5TNm8tWXdpWU5SdDhjYWd4WVZDaDNINmY4akV3cF9LdHIxTFJkMEo3b2xpYWExN0h1VG82LS0xcmNmQnMycHlGWnZ1SWpjSWJHZTVVaWNUaUpwWnF6UjRwNXVXY1NKMHk0ZVpiUmRqSGJYVl9TbGhfOFp6S2R1VGhIU2I3LTZJTmVVNU1PNWtJSFFQdlc1eC1STGNEU2Y2bjVnRmltSWFSSzg4aHF3WENMdzdMcl9qRGRCMHVCVEVSU0JUR0F1UjM0cGV1WG9tY29uaVBWMnVGQkdHRDV3V1hSX1VGeFpoRDZ5NUpjT0ZfVnQ5TDNiV1NTSU5LVnlRdUI0czZuRlAwUl93dElYTzZHUHZuTjVHZEpMaGVPcmk2d1lXaUFCOG53?oc=5)
 

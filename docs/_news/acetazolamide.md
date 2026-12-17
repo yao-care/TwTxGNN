@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Acetazolamide 相關新聞
@@ -44,6 +44,26 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 相關新聞（50 則）
+
+### [失眠、淺眠怎麼辦？睡前 6 招溫和伸展幫身體關機，避開 2 類地雷動作更好睡](https://heho.com.tw/archives/66567)
+
+2026-12-17 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/66567)
+
+---
+
+### [勃起障礙恐是心臟病警訊 研究指心血管急症恐在2至5年內發生 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
+
+---
 
 ### [心臟病成美國女性頭號死因 半數患者不自知面臨隱形風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQ052a0dPQUxjcWNkd0VfREZRY21iRlNFQjhzdENndHRjV183aG5nZDdhU2JlWndma0Z5UFREZHJ1VGpqNmpacV9IM0NTbkJRUlNQZHJNd3pVOHNhSTVjOGdKaHZERUlyXzEzRGVVdWZHQ05sLTV5YnFIaVBMN1B5TldJR1FQUW9PalNpamFCTGNCNV9BY0VEc2M2NmdobG5zRWdmWl9RVkxyVkdzdUtOdzJQc3Z5aV9iNE1mQVlRdVpvUExqLTdSU1JnNFdWZ1F5OW5COHNJYUNxUnV3TTlmUUNoRkEyTWxCeWZGNnRnZTZVWjhtX0VRQlYyZEd2ZWc0SlFRd0N4cnRMZlllVmZTRUN0RUpfNUVyTHpERkRZb19DMkhhZndUaWZ6WEcyNWs1azBpNmN1ZUk?oc=5)
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「冠心病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [明報新聞網](https://news.google.com/rss/articles/CBMiwwRBVV95cUxNQUM5OWxvRGtzYXUxc0FTZUlqeG1tTmlPZ1hIYUQwX21iRkN2LVVSNGg3WnVmVnpxLWx6a2F4SklJczhqQ0lKS1lXcTJUWC16US1hX1BmYUVzeU9iQzlEZVZRTm5MVmFTQ2FzR3lNOUd3NFpGWEtpZnFxNmVSZC1GYmJoSW1sS0YzSWNnSDVLUlIzWnNhQ0hfVzJ1YjRicUJhM1JESzZJQm44RU1fSU9XQmg3dUlHMzM0UDhHUXhNQy1XQ0oydVhuNTYwdGpKT1pSVDdBUDF2ODlyVXlzSlgyRE5sRWN1NS1TaUZfcEZFanEyQmU3VlpJWUNTcU9ZbHlZcjFfMUtaR1BiaEl3MG00bHYwcDE5d1REQy1WVjNBc2h6RHpncXZNRFVYSVI0a3ZsejlkaWFLOVByalMxaUxYT2hXOThEUkk5VENmblVTRDZDelBXaGRpRzMtWGJIWTItUW10bHp3SkswR3BOWUtWazNCbmhfMUM5N2pDWmNPb3lvOElfdDJkemJXN2RVNTNyRHBlOXladC14QS1hZUhyVzE3UEVMemNDay04UDA3a1NacXdaRl9fdUdXM2RCTW5fMTJqVmRocGxjcG12MGhqd2E1d2pSRGhGZ2pabmQ3RGJOdXdHbWxPaVM2LWlucjgydGkweV9ZUjNzdUdONnVRZm9uT3dISFdLdkZxcGRYWEJMVHlaREJPN2MwcG5jb3RPazFNaEhySFZ0NF9pN3Q0cnpTS2J5V2hwRlZ1X25FQVg1dXc?oc=5) · [明報新聞網](https://news.google.com/rss/articles/CBMinwFBVV95cUxPREVuZ09wUGptSUZYdHctQ29SaElHVjZnSGpRaGEzVWtoXy1DcnNhcXhQRjB3SEYwRXBxYzl1YTJzcDVwU2loa1JveVY2ekVEMHZCRVpuTU5xVFA2dFo0ODctbDg1VGRiejZkRzlQZnliTl9BOWlnRkhLaE8wa05tR3J5WjlScU1hNFlOSTJicDlSMm1XamF0bHNIdUlHdWs?oc=5)
-
----
-
-### [醫卓所發指引 首選藥物治慢性冠心病](https://news.google.com/rss/articles/CBMilAJBVV95cUxPSTFvTjFHd3JkamY1TU9LVWkxam5feExKU3Uxb0t4d1hienJEQW1xRU1yNXFyV2w4OG9xZndmSUdaN2Y3Qm5UTkdTRk5GZWlPeVFwN3JzeENRUGd4akt1ckxURDRKQTNDWWNTQUFHUTh2d2NZc3lDeTZsd1VreGRwZU9NeHhCY1dOVFd2Z1RycG9CRFdLdXBGZ1JKVWxKdmRIWXN0ZjNRa3lXd3JlTzFzVjZXMmt5S2R5MVVoZmRzWGVvNTB2ZndlVkFSV2h6d0dOeG1fa0cteHI2M191ZzJ5N3g3TkdON0FtUUxTOGFUMENFSWZzcUlOSGhTVk9oQ0pSNm1FM25nYkhTNWFCdzJQdkJSSVk?oc=5)
-
-2026-11-30 <span class="news-indication-tag">冠心病</span>
-
-<span class="news-basis">對應：「冠心病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMilAJBVV95cUxPSTFvTjFHd3JkamY1TU9LVWkxam5feExKU3Uxb0t4d1hienJEQW1xRU1yNXFyV2w4OG9xZndmSUdaN2Y3Qm5UTkdTRk5GZWlPeVFwN3JzeENRUGd4akt1ckxURDRKQTNDWWNTQUFHUTh2d2NZc3lDeTZsd1VreGRwZU9NeHhCY1dOVFd2Z1RycG9CRFdLdXBGZ1JKVWxKdmRIWXN0ZjNRa3lXd3JlTzFzVjZXMmt5S2R5MVVoZmRzWGVvNTB2ZndlVkFSV2h6d0dOeG1fa0cteHI2M191ZzJ5N3g3TkdON0FtUUxTOGFUMENFSWZzcUlOSGhTVk9oQ0pSNm1FM25nYkhTNWFCdzJQdkJSSVk?oc=5)
-
----
-
-### [醫卓所發布首兩項臨床指引：聚焦心血管疾病風險評估＋慢性冠心病與「通波仔」應用](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdWtUal9vSC0taVFzaWVGN1h4ZW5icWE2UHZfWTNyMHluaGYxRGpaT1AtUHFWLUhkMGY1ZEdkSmQwa1VJajBUTWJidDlOdVJiNUJGck1IZVExanAtRHRLMVZDSmwtdlpMczRiNWFfZnhDMnVKM2tJQ3BxcVVuQVF4SGFWVVN1clJpa0VDMVV1eU9mSkRWZVlmR1BZQUhfYkhqUzY2dkw1eTd3SjFTOU5IcWJnNS0tUnpZa0VDbVc0a3NqWV82TW9YazRZR0FJRmhHODUwaTRqSXJydVhXY2Z5MjAxNWQ2XzhmblIyMkFZWllqRzB2WjlPTXZzQ2xNSjZvcFFPX2tKVzRBcHdFTURBOTJiTnZzNzVmV2xLcFl2YXlXazNVeDdQOFk4RmFBdlVZNDdIcGJUVnM2ZHpwUzQ0Q3MwYk9uNEpoaWx4Q2djSUw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">冠心病</span>
-
-<span class="news-basis">對應：「冠心病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [healthyD](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdWtUal9vSC0taVFzaWVGN1h4ZW5icWE2UHZfWTNyMHluaGYxRGpaT1AtUHFWLUhkMGY1ZEdkSmQwa1VJajBUTWJidDlOdVJiNUJGck1IZVExanAtRHRLMVZDSmwtdlpMczRiNWFfZnhDMnVKM2tJQ3BxcVVuQVF4SGFWVVN1clJpa0VDMVV1eU9mSkRWZVlmR1BZQUhfYkhqUzY2dkw1eTd3SjFTOU5IcWJnNS0tUnpZa0VDbVc0a3NqWV82TW9YazRZR0FJRmhHODUwaTRqSXJydVhXY2Z5MjAxNWQ2XzhmblIyMkFZWllqRzB2WjlPTXZzQ2xNSjZvcFFPX2tKVzRBcHdFTURBOTJiTnZzNzVmV2xLcFl2YXlXazNVeDdQOFk4RmFBdlVZNDdIcGJUVnM2ZHpwUzQ0Q3MwYk9uNEpoaWx4Q2djSUw?oc=5)
 
 ---
 

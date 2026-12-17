@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tolmetin 的相關健康新聞報導。原適應症：類風濕性關節炎、骨關節炎（關節痛、退化性關節炎）、僵直性脊椎炎、急性肌肉骨骼症狀、急性痛風。預測適應症 8 個。"
 permalink: /news/tolmetin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Tolmetin 相關新聞
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxNUjBubWZ0U0pETUZoeTRzbnlONGUwWG5GdHg2ZlZYMmRIcGNIU0o4OHBBbkZFVmNsVmNmTTVaSFdUWlNMRS1XLThPREhud2RGZnlEbjNGS1g2YUtyZHp4RldwV0QtaEIwSFdabE45d3RwRXRSNkkwb21oVHVLVnphZnMzUW1tVkhhd2RKcXJHWUZvUzc1WmhCcU9OcWgyYTdpOVJTcXluWURFUzdQR3laS1dDcXlnRG5ZUEMzSTM3VHRGMUNaQ3F1b0NVVDNQUDhwMjcxWWwxMGViaU1PVllDX0FGUUc0aWdQSWtlWnNJQV9Pano0X29NTW04OHAySVNRam41Ylp4UkNtV3ZQZ1dGTGVjYTNCQWhQMHlnSl9kN05DLUdJWGVLSjRtMUdQNkdaNWxodEZETFFMeFVMYko5UkhyTk4wWFZyWnNxUTBseUVfM054ZWNYZzdsTGxDTE9zTjhQcVltOFVySWkzTWY2a1lRNkV3QXQ5SlhwR21LYzg1ekRJNGlQLWg1T2VOZXhlaWNScU9YZHk?oc=5)
+
+---
+
+### [腰背痛「愈動愈不痛」？醫師解析僵直性脊椎炎警訊與治療新選擇 - Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「僵直性脊椎炎」→ 原適應症</span>
+
+來源: [Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「退化性關節炎」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4WlVkYnVobVkwODZmUU1YWDNNOGJaS2oyRnpUWWJLRnEwYVExankyMkFqc09aZlJZWEh1cWxLN1M3eGU2TlE5U1R5U0V2T19Ya0JrcVVEbUJiY3dJLTVJUHc2cXM?oc=5)
-
----
-
-### [討論牆 | 痛風發作怎麼吃？少碰紅肉內臟海鮮與降尿酸控制重點 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ScV9aX0dhMl9ac0Joc3hJb2VXWC1FWGFpTVM2Z3k2YlFvdERWWlYyVk5TVWFrdTFsRXMycUpHaHFFUzJTVDc0U2RmbmdlVUJMRnVrT0lxcWZTU1J2dnZnLUx3UkM?oc=5)
-
-2026-11-28 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">對應：「痛風」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ScV9aX0dhMl9ac0Joc3hJb2VXWC1FWGFpTVM2Z3k2YlFvdERWWlYyVk5TVWFrdTFsRXMycUpHaHFFUzJTVDc0U2RmbmdlVUJMRnVrT0lxcWZTU1J2dnZnLUx3UkM?oc=5)
 
 ---
 

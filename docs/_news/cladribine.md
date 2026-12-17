@@ -34,13 +34,33 @@ last_modified_at: 2026-12-17
 <li>prostate embryonal rhabdomyosarcoma</li>
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
 <li>rhabdomyosarcoma (disease)</li>
-<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝癌</span></li>
+<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝腫瘤</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
 ## 相關新聞（50 則）
+
+### [沒肝硬化、肝功能正常仍罹肝癌！67歲男靠1檢查揪出腫瘤 精準手術2年未復發 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMRVduQWVsNmpwLVpZbWNUaU9YUXRkbUtnN2c5Z1lvZHpneEFJd2dLWnlWLTdkc2Nqbl93Z0lhb09lTGRPbXpBVl9abFFOZGFLV0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">肝硬化</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMRVduQWVsNmpwLVpZbWNUaU9YUXRkbUtnN2c5Z1lvZHpneEFJd2dLWnlWLTdkc2Nqbl93Z0lhb09lTGRPbXpBVl9abFFOZGFLV0E?oc=5)
+
+---
+
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
+
+---
 
 ### [信為演《藍調時光》開口借錢破千萬！朋友全答應原因曝光 被評「像肝癌末期」親吐心聲](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wTXUyVkxuYkR1dGd0UFV2R2V5VzltRFNURW1EeDYtcFRoX1M1emFpM0RtQ3EyakY4VXh0bExKSnpGdHlkUGY3SHgyaEJodnc1alE?oc=5)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [財團法人肝病防治學術基金會](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8weGNfN2o2RUN3Sm80MDNMN0ltOGJBUlFZLTVfV2ZudGRZUHR3UnhrOVh1NWw4NmNwdTRoX0s5N3JDVHQwY3M4Tlg2THAxd1R2Mkt6MDhoeldZUUpyX0IybnR1WQ?oc=5)
-
----
-
-### [別被一紙『肝腫瘤』嚇壞！粘曉菁醫師親解良性病灶的關鍵密碼 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51M1ZHUDJoTVBQWTRiLTAzT252Z0UxOUoxRXRya2RpNTBsc0hGUlBDTnJ5akpmNnJEdDNhOXdmbnhVdw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">肝腫瘤</span>
-
-<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE51M1ZHUDJoTVBQWTRiLTAzT252Z0UxOUoxRXRya2RpNTBsc0hGUlBDTnJ5akpmNnJEdDNhOXdmbnhVdw?oc=5)
-
----
-
-### [慎防B、C型肝炎無聲威脅 謹記「護肝3步驟」](https://www.mohw.gov.tw/cp-16-88618-1.html)
-
-2026-11-27 <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">肝硬化</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88618-1.html)
 
 ---
 

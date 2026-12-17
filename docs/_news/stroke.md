@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腦中風 (stroke) 相關新聞"
+title: "中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腦中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# 腦中風 (stroke) 相關新聞
+# 中風 (stroke) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腦中風 (stroke) 有什麼相關新聞？">
-<strong>腦中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
+<strong>中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腦中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,51 @@ last_modified_at: 2026-12-16
 
 ## 相關新聞（50 則）
 
+### [失眠、淺眠怎麼辦？睡前 6 招溫和伸展幫身體關機，避開 2 類地雷動作更好睡](https://heho.com.tw/archives/66567)
+
+2026-12-17
+
+來源: [Heho健康](https://heho.com.tw/archives/66567)
+
+---
+
+### [中風復健的rTMS是什麼？神經物理治療師揭3大關鍵與最佳時機](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1IQ3R5djczaGozTHVtTDdHcWNmUEwtYW90SGRHc0t2T0d1X0tTRUpFRzZqVEd5c0VaX3JtZ0JxbEtfeVM5blE?oc=5)
+
+2026-12-17
+
+來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1IQ3R5djczaGozTHVtTDdHcWNmUEwtYW90SGRHc0t2T0d1X0tTRUpFRzZqVEd5c0VaX3JtZ0JxbEtfeVM5blE?oc=5)
+
+---
+
+### [7旬嬤中風手癱 經顱磁刺激助復原](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YMXBxS0lwdkN0al9zWHl1OFhmWGdwcTZjRlVJbHd2bXkwUjFWUVY0Z3VObHZkUzRXUUpSSl9fSHNJd2lwUUVYbkI3S1NOXzBERWc?oc=5)
+
+2026-12-16
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YMXBxS0lwdkN0al9zWHl1OFhmWGdwcTZjRlVJbHd2bXkwUjFWUVY0Z3VObHZkUzRXUUpSSl9fSHNJd2lwUUVYbkI3S1NOXzBERWc?oc=5)
+
+---
+
+### [天冷小心腦中風！營養師揭8大NG習慣 起床、喝火鍋湯都要注意](https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ob25aRDJZeEgwLXl5UmhFMnZlUkRYLVVoYWRBd3djU0l1SV9YdEV6blZKNGVtYUxIMUhTdV9YMy0wWjhnSXhYaWNTNENLa1NGazgwMGhkSk1aMmk0R01pUFZPVnlzekRmV1V4ZlZKcWVBMFVCY05ZTEh2LVAyUQ?oc=5)
+
+2026-12-16
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ob25aRDJZeEgwLXl5UmhFMnZlUkRYLVVoYWRBd3djU0l1SV9YdEV6blZKNGVtYUxIMUhTdV9YMy0wWjhnSXhYaWNTNENLa1NGazgwMGhkSk1aMmk0R01pUFZPVnlzekRmV1V4ZlZKcWVBMFVCY05ZTEh2LVAyUQ?oc=5)
+
+---
+
 ### [腦中風被引爆8習慣別碰專家：多加把地瓜葉顧血管- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE9XZmFIbjhUSXk0NjQ5M0lFUmRGQ1J2UmswRVBPVXgyZC1NR1k0WndqcXprUUNrLWZsYnFWd2h6VjluQzJYUHl1UEhUYnpHcFZxcHZPb0lxOTczTHNZTFJXbUczeFFyS0hlR01nQUl3?oc=5)
 
 2026-12-16
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9XZmFIbjhUSXk0NjQ5M0lFUmRGQ1J2UmswRVBPVXgyZC1NR1k0WndqcXprUUNrLWZsYnFWd2h6VjluQzJYUHl1UEhUYnpHcFZxcHZPb0lxOTczTHNZTFJXbUczeFFyS0hlR01nQUl3?oc=5)
+
+---
+
+### [加拿大研究追蹤15萬人 中風首年失智風險翻倍且威脅長達5年 - LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxPeWxTdG1NejRaMU1uNEpjSzF3eGotN2ExdzZxVUUzOG0wLU1LdnBmUFlrSi05UG9jaEVKcXptVXZYYTU4NHVkLVB5elAxN3RpNDV3NEc1QUdqWlJoNXB5OWNpMkVCQ0xybWZuTGRMZWxOSVA0bmM1THJWT1Z4WXljbUNORkpiek5UZy1MZE5FMGhPbWFPSkhCM2JPZGx4dTNwN0VPRnFHXzV0dUZ1S1R5eUIwelJhbW5PeTFtc0pSSHpfaVhRNnJDZzlOQkRja2k1YVBBR1JIaGNRSGxfTTFPNExNMW1DbGhsQjFtTldQY3V0cUc1YmpEUUN3TjV4THdSNHI2eDJpT1F1TGZiU0hHc0owZkpuTmhTekJKZmQ4MHhXWmhLSWNNYVdsZ2NiUzltaVdVa1ZGX01na2tpYWtnM3VQZ2VTVUU0N2xfazFpQW9JcDFMZ2NUYWJOdmc0T0lremwtQjNYc2lRVmxJYzI0UXRSWXFTcVlz?oc=5)
+
+2026-12-16
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-AJBVV95cUxPeWxTdG1NejRaMU1uNEpjSzF3eGotN2ExdzZxVUUzOG0wLU1LdnBmUFlrSi05UG9jaEVKcXptVXZYYTU4NHVkLVB5elAxN3RpNDV3NEc1QUdqWlJoNXB5OWNpMkVCQ0xybWZuTGRMZWxOSVA0bmM1THJWT1Z4WXljbUNORkpiek5UZy1MZE5FMGhPbWFPSkhCM2JPZGx4dTNwN0VPRnFHXzV0dUZ1S1R5eUIwelJhbW5PeTFtc0pSSHpfaVhRNnJDZzlOQkRja2k1YVBBR1JIaGNRSGxfTTFPNExNMW1DbGhsQjFtTldQY3V0cUc1YmpEUUN3TjV4THdSNHI2eDJpT1F1TGZiU0hHc0owZkpuTmhTekJKZmQ4MHhXWmhLSWNNYVdsZ2NiUzltaVdVa1ZGX01na2tpYWtnM3VQZ2VTVUU0N2xfazFpQW9JcDFMZ2NUYWJOdmc0T0lremwtQjNYc2lRVmxJYzI0UXRSWXFTcVlz?oc=5)
 
 ---
 
@@ -53,6 +93,14 @@ last_modified_at: 2026-12-16
 2026-12-15
 
 來源: [香港01](https://news.google.com/rss/articles/CBMilwNBVV95cUxQQnFLaUVRRWxGdGc3Slo1TDNsbzhLeEpacXZ2cHZVSGNOMDhQMXlEblFWLS1aUDJyNllNYWQ0RjBVQWFZMlI0QjNPbHRkMUhTeW1uVTlQZW1YdUJTaG9jNTI4ZEVMa2RRQWUtX0xaWkt4RDhuMExKcy1rbmU3enZMZFR1Y0pKWDA3dHlSVndmakVJek9hbnpvQ3NZbUVGVUJMUzEwaDJnQVhhUTFKSlhUVTNnYnlNR1R6VGtsOXA4ejNDbXBZRWdjbElwemFVVmxvdXk3dUtkZzl2SlJzeEpGd1NRYkJ4Xy04bjh5Z2dRdGlia3FjWTJxRW0zZjVTMUk4ZVNVZUJfS2xrTGNEaDJqMmtBNHB1SGkyNi1JRlEzMnZ3cENUeXVwRmx6MGJ3eUdfUDIwUl9aTTFrbU1BRmZLRWFTSnFFcGpzU0FnWkw2UEx3NXM4U1haWWswQUVoU3Y5RGlKZDJ6X0V5Rzd5WlpPbFRJWGtYWVZDaXpudWRWWklRTjBnZWhBNl9kQnhvLUw0WWJUbldhZw?oc=5)
+
+---
+
+### [中風左手癱軟 奇美醫院跨院整合治療助阿嬤重燃包粽夢](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOWGtsRlZyQ1NSTjJhNkRGMHo5VWZ6MlJQeHloTS16aFJnenN5b2ZQR183SGNEUU41M0NLOHFEWW41VUZfaGJQZXJBaDdNOWM5Y1VBLVl4OWFQSXlxS2x5MG5B?oc=5)
+
+2026-12-15
+
+來源: [新媒體經紀人](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOWGtsRlZyQ1NSTjJhNkRGMHo5VWZ6MlJQeHloTS16aFJnenN5b2ZQR183SGNEUU41M0NLOHFEWW41VUZfaGJQZXJBaDdNOWM5Y1VBLVl4OWFQSXlxS2x5MG5B?oc=5) · [台灣民眾電子報](https://news.google.com/rss/articles/CBMiSEFVX3lxTE82aHh2UFBBR3NoOUtNOXRld3gwSHlIQlpXcTVrOFcyQjFkVDlYZm5RS2FIcWxMMXcwWHNESWlWN3hZV21KZk9DVQ?oc=5)
 
 ---
 
@@ -381,54 +429,6 @@ last_modified_at: 2026-12-16
 2026-12-09
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE41NHBJckU3RGFHdkVUaXdHQkRVd29SbmU1czZOakgzY0lST0JubkJMalNIVkFGUkVGYzdIOThheU5NbXJSbkFKeldwM3RvQV9rMnc?oc=5)
-
----
-
-### [歲末10大中風地雷 腦中風學會：76%患者到院已超過黃金4.5小時 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPbFl1LUpYeHYwQVZqTWdGdnZwTmNKSlhaNVA3cXJaWHVuX2lFN1NRYzdxM01SYUhFUGxUVFhiVWx0ekxyNVRxc0d5RHN1ck5RMEYwZ25nYXFhVWNJa0s5YXdfWEI5ZUJNbXV6TTEwOGJMOWVubEVfekFCdVR4cXFkendPVFFIWDFUaGZQN1ljOHJaLTRZaUpUQmljUHQ0QmxPQ0lnRkNGZ1JRT2JfSmt5Y2pnb0JHcEVXbjBqWi1HSEFGdHVJb0JMOUMtTk9QRVhhZXZMbGIwOTlVOENSV3RSYW8zWmtEVGtFV1BHbS1mbmpUWjNKaVBpc0ZKRGlNYS1rdFNZaWdKSmRPSFlxSVZyYzNFUVVxMmhKZVE4cDMxajdJZ1lySURQUHhIaDBqSEdMQkY2bFpXdlFZSVpPQzNBeWViNlVmd25Xa1ZKOWhrVjNyYVNHSWhBd1dQcTRweXcx?oc=5)
-
-2026-12-09
-
-來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPbFl1LUpYeHYwQVZqTWdGdnZwTmNKSlhaNVA3cXJaWHVuX2lFN1NRYzdxM01SYUhFUGxUVFhiVWx0ekxyNVRxc0d5RHN1ck5RMEYwZ25nYXFhVWNJa0s5YXdfWEI5ZUJNbXV6TTEwOGJMOWVubEVfekFCdVR4cXFkendPVFFIWDFUaGZQN1ljOHJaLTRZaUpUQmljUHQ0QmxPQ0lnRkNGZ1JRT2JfSmt5Y2pnb0JHcEVXbjBqWi1HSEFGdHVJb0JMOUMtTk9QRVhhZXZMbGIwOTlVOENSV3RSYW8zWmtEVGtFV1BHbS1mbmpUWjNKaVBpc0ZKRGlNYS1rdFNZaWdKSmRPSFlxSVZyYzNFUVVxMmhKZVE4cDMxajdJZ1lySURQUHhIaDBqSEdMQkY2bFpXdlFZSVpPQzNBeWViNlVmd25Xa1ZKOWhrVjNyYVNHSWhBd1dQcTRweXcx?oc=5)
-
----
-
-### [腦中風學會公布10大急性誘發因子，掌握黃金4.5小時搶救關鍵](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xblZWWVB6azhfcnpJclJ3N2NISUZCN0JJSHUzVGdTMTFIZWpsbUl4ZFVCUDVrRnRNYXdkRGNuWTBpMlJfQnB1UQ?oc=5)
-
-2026-12-09
-
-來源: [台灣民眾電子報](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xblZWWVB6azhfcnpJclJ3N2NISUZCN0JJSHUzVGdTMTFIZWpsbUl4ZFVCUDVrRnRNYXdkRGNuWTBpMlJfQnB1UQ?oc=5)
-
----
-
-### [搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為 - 客新聞 HakkaNews](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lNnVaX2FfU1FxczRJQTkwMUNwaUhvNUllWjhacFFuZktpTVNkRXpYUU14a0kxR2hUdjA4SWsyOVo2N2hBWkFaRHQ1dk1MUEFa?oc=5)
-
-2026-12-09
-
-來源: [客新聞 HakkaNews](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lNnVaX2FfU1FxczRJQTkwMUNwaUhvNUllWjhacFFuZktpTVNkRXpYUU14a0kxR2hUdjA4SWsyOVo2N2hBWkFaRHQ1dk1MUEFa?oc=5)
-
----
-
-### [暖冬溫差大！醫揭10大中風地雷 牢記「3不1快」搶救黃金4.5小時](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xOTJfSzJac3FrNWRUUm8yejZqNDBYc3hSYWV4YXNqNFNoc0FZR251YmN6NjcxRlpvQkw2WEd5UzAza0Y2anlLamlfSXF1QVdUTXJ2ODVUMnhYeTZHRm56VkNGOG1HOFJURk1UUklB?oc=5)
-
-2026-12-09
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xOTJfSzJac3FrNWRUUm8yejZqNDBYc3hSYWV4YXNqNFNoc0FZR251YmN6NjcxRlpvQkw2WEd5UzAza0Y2anlLamlfSXF1QVdUTXJ2ODVUMnhYeTZHRm56VkNGOG1HOFJURk1UUklB?oc=5)
-
----
-
-### [氣溫驟降「腦中風患者增」 歲末10大地雷 | NOWNEWS今日新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZFNsVy1ZTF93bG1vcG1uUmktMy10QTkwa092QWxZbWs3VWg4MlFnQkNqN29GZXZNSVZPdWk1UF9lMWRkSmstV1pnN3VPcTFfNmZGcHlB?oc=5)
-
-2026-12-09
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZFNsVy1ZTF93bG1vcG1uUmktMy10QTkwa092QWxZbWs3VWg4MlFnQkNqN29GZXZNSVZPdWk1UF9lMWRkSmstV1pnN3VPcTFfNmZGcHlB?oc=5)
-
----
-
-### [看《藍調時光》氣到血壓飆！高中生懷孕竟「哭求爸養」 網轟：要腦中風](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSjVzZlhxY1RYb3NDbjRqbkxBTjBzZHVsaDNaLVdBSXg0S1hUNDdZandKU2Fick5JRk1xVmNMNzA0QWt2LW9IOU05NXhIMFRsaXd3NWxkbW9udDlZb0NzSjU0a0ZVWEpfV0FTN3g2RWZrdmpKcktMZ2lpcmdQSm1nM2tUNURMU2VEVWZLZkQ2SENacDFRNl9STHV5Yjk5akhTMzB4WmZQYUMxOHNUbWwyYTdRRXF4TVRsLS1NTE9PcUFzdG5lTXp5b2NMVG5aMlN6MDcyYWRVNk9HS2gtNktGSV9CWk5Ic3luYXhXTkpTS192cWh0dnJmV3RtNGtGUjhNN3pQaERqay1XM3JrSzVmOFhhZWFiX0F6Nl9rVnR3SFVEV2sxbjNYNmdUODJKUzVOYy1DWWVZb091V1NaQkZVVTFwVG54LUhp?oc=5)
-
-2026-12-09
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSjVzZlhxY1RYb3NDbjRqbkxBTjBzZHVsaDNaLVdBSXg0S1hUNDdZandKU2Fick5JRk1xVmNMNzA0QWt2LW9IOU05NXhIMFRsaXd3NWxkbW9udDlZb0NzSjU0a0ZVWEpfV0FTN3g2RWZrdmpKcktMZ2lpcmdQSm1nM2tUNURMU2VEVWZLZkQ2SENacDFRNl9STHV5Yjk5akhTMzB4WmZQYUMxOHNUbWwyYTdRRXF4TVRsLS1NTE9PcUFzdG5lTXp5b2NMVG5aMlN6MDcyYWRVNk9HS2gtNktGSV9CWk5Ic3luYXhXTkpTS192cWh0dnJmV3RtNGtGUjhNN3pQaERqay1XM3JrSzVmOFhhZWFiX0F6Nl9rVnR3SFVEV2sxbjNYNmdUODJKUzVOYy1DWWVZb091V1NaQkZVVTFwVG54LUhp?oc=5)
 
 ---
 
