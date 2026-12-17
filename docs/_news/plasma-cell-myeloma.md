@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
+title: "骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。23 則新聞、4 個相關藥物。"
+description: "骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。24 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# 多發性骨髓瘤 (plasma cell myeloma) 相關新聞
+# 骨髓瘤 (plasma cell myeloma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>23 則</strong>相關新聞報導，4 個相關藥物。
+<p class="key-answer" data-question="骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
+<strong>骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>24 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「多發性骨髓瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「骨髓瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（24 則）
+
+### [四藥聯合療法治骨髓瘤 臨床試驗降65%惡化與死亡風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOR3ZWaEtWNDVjVjI4OC1qSlVWTXoyaDc2cF9PUUxPMmxuemt4a1ZpbXRnc2VVaXIxUjcwTUtvSnd2NDZGWVFvLVQ4eDJaNWlTRUt5SG5kQy0ycE53OW8tbVJKMUJEOERsVXFPdHVNaEg0TmpuUkp2eHR4U2FiZUltaEZpYXUtcHRlTE50aG9Id2hSb3NZbDlqcXhOX24yODdIN3JDTzBVdC1UM2ZPVkVfWjl0Z1p2OEFmTVh5Z09iMkdhRzlUcFFaWFBoU2c1VEp6RWlxRUktZFFQZnJ5YUprTTdSVks3OFUyRFhMamFKWGtTZ2d4NWJrSEg4Z2JjeklvZzNudGh3bXdVNUVTdFIyTVF0X2xDQ1FURnNDRV9ObU5HdWNuenQ0MUEwSkNFRWsyR09acjg1YnlTY19saExyUkRuaGdvZ3ZlaDlOeGtOcjIzQVE?oc=5)
+
+2026-12-16
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxOR3ZWaEtWNDVjVjI4OC1qSlVWTXoyaDc2cF9PUUxPMmxuemt4a1ZpbXRnc2VVaXIxUjcwTUtvSnd2NDZGWVFvLVQ4eDJaNWlTRUt5SG5kQy0ycE53OW8tbVJKMUJEOERsVXFPdHVNaEg0TmpuUkp2eHR4U2FiZUltaEZpYXUtcHRlTE50aG9Id2hSb3NZbDlqcXhOX24yODdIN3JDTzBVdC1UM2ZPVkVfWjl0Z1p2OEFmTVh5Z09iMkdhRzlUcFFaWFBoU2c1VEp6RWlxRUktZFFQZnJ5YUprTTdSVks3OFUyRFhMamFKWGtTZ2d4NWJrSEg4Z2JjeklvZzNudGh3bXdVNUVTdFIyTVF0X2xDQ1FURnNDRV9ObU5HdWNuenQ0MUEwSkNFRWsyR09acjg1YnlTY19saExyUkRuaGdvZ3ZlaDlOeGtOcjIzQVE?oc=5)
+
+---
 
 ### [多發性骨髓瘤第三期試驗告捷 新型免疫療法無惡化存活率達74% - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxQeHNPU3NDV0oyUnk4TWM5MFlNamU4VFo4NWhBRnRZT084MHZSa252LWktVkJrc3ZrZzBLdGN5TkwxMXpDN0JVWi13emxhU25ZOC14aDRaODdqUG5CR2gzaldZOGdIcjB4ODRGcmFhd2JZN3lyblpKMERIUlhvU2hZWlgtY1I2blpKZ2xZZkpBNG0zZmljWXBaaW1ERnNrX1RHT29XQzZqREdZN19hU0JqLXhkdzJDaFFmeXlIMnJRWU5NWVdjOEdBbW1KZTRpcnJ3U3FsdkhBSkhXM3FoMFlrUV9OdTY2MHpiUkdSY01MU0ljYnh3RWliSFBGdGlIUGw2ZF9GSW5ibDdBNUNMbTZROFduenVaenZ0N2dRaXdaY0trZ250aEphVGxhcUctaDJoQTU4VGpvbGEyQzZCdzh5SDZnOGF4NjZhX3RTY0F0SV9uQkxXTUJTcEZaOWV1YUFNTGZ2dlJtUmNDUS1GaVpoYXB1dWZiZ3QxT1YwSEpJRzk4RjQ?oc=5)
 
@@ -54,7 +62,7 @@ last_modified_at: 2026-12-16
 
 2026-12-16
 
-來源: [AAstocks](https://news.google.com/rss/articles/CBMicEFVX3lxTE5KcUtycHB2UmhHNkVsa2NjLWw5X3hWbWk1SElJN19LdEJZMENfYlU5ejU3SmF6ZGxKQmpkSzdkY0VpN2xNeGFYRHRxT2tkN2JaUGhoa0Z3NkVUTmNKMi1iVU9yNkJOUVB5ODFyMFUwSUo?oc=5) · [AAstocks](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSFdJaVUxbjVKMnFRM0VvRFZKdVpLN09TcFZ0VjJReEZSSkZNX1JSMXo1WDlkZkdmR0xwSmRQRGZIb3JnRjZYVG1ja3dlRFdIaHhmbEkwaGMtaGRERTB1dkp6YzJrZ1dBVV9HM1N3eFFDZGRBeFF5M0NpVHJiVlNLN0Y0Uzk?oc=5) · [AAstocks](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRnBEdjExVFNJNEkwY01ERlU4SkhzSE5KSmZvdzNxb1B3MEZLbkpnbE12R0NjNU93SE9JLTI1Q20zNnVoWE5JSFRxckhLTDBpUkdyWTRiU0hiRURFS2Z4bVJpNWFPN0dBem1CYjhuSHF0azM2TzhJeDdMNTZPWFhnbkFqRQ?oc=5)
+來源: [AAstocks](https://news.google.com/rss/articles/CBMicEFVX3lxTE5KcUtycHB2UmhHNkVsa2NjLWw5X3hWbWk1SElJN19LdEJZMENfYlU5ejU3SmF6ZGxKQmpkSzdkY0VpN2xNeGFYRHRxT2tkN2JaUGhoa0Z3NkVUTmNKMi1iVU9yNkJOUVB5ODFyMFUwSUo?oc=5) · [AAstocks](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSFdJaVUxbjVKMnFRM0VvRFZKdVpLN09TcFZ0VjJReEZSSkZNX1JSMXo1WDlkZkdmR0xwSmRQRGZIb3JnRjZYVG1ja3dlRFdIaHhmbEkwaGMtaGRERTB1dkp6YzJrZ1dBVV9HM1N3eFFDZGRBeFF5M0NpVHJiVlNLN0Y0Uzk?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "多發性硬化症 (multiple sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "多發性硬化症 (multiple sclerosis) 的相關健康新聞報導。6 則新聞、4 個相關藥物。"
+description: "多發性硬化症 (multiple sclerosis) 的相關健康新聞報導。7 則新聞、4 個相關藥物。"
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # 多發性硬化症 (multiple sclerosis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="多發性硬化症 (multiple sclerosis) 有什麼相關新聞？">
-<strong>多發性硬化症 (multiple sclerosis)</strong> 目前有 <strong>6 則</strong>相關新聞報導，4 個相關藥物。
+<strong>多發性硬化症 (multiple sclerosis)</strong> 目前有 <strong>7 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
 
 ### [沒復發就代表病情穩定？「多發性硬化症」恐如悶燒般持續進展，早期3大徵兆要留意](https://news.google.com/rss/articles/CBMiakFVX3lxTE1PalJZOGZRcnJ1OW9leEFHcHVoLVIwZktsbzJoTzg2NWlJRlhrQmpZSW00N0JTTFNlRnNObkVHN3pXZGt4TGk3c1J5alRBREVhWkM5dkE5clc5cXNxdEU3N3B0STd6a2FRX3c?oc=5)
 
@@ -55,6 +55,14 @@ last_modified_at: 2026-12-15
 2026-12-15
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENlFQamV5V3dtMm40RmFER0xaZ1ZXa3B3YUE2QmNGZVVobXRsY2hUYkdwbzhoVmFWTm1KOWZJS01SSU9LLUt1cEFLbG1Hc3dQMmhjOVNMeTNWZW5wX3lzRDlRUDNZWUJZaFE?oc=5)
+
+---
+
+### [血癌CAR-T療法跨界試驗 澳洲力求單劑逆轉多發性硬化症 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMisAJBVV95cUxOUXRwdjFwS044aElXWXJyVndTZm5tQ0U2TU43eVItZWFIMkVwMWg0TDZpRzllUVVReDRqQzRtaGNsZ2tteXR1OF9YR2U0RHlLZm5lWGRSbVhnbjdWUXZhT19BaGw2cnRtZDkxRWo3Y0R3elh1SE5JQXY4aHpEVUotMXBSSFNSTjluN1lJMURwLVpmQWN3VFN4Ry1YZlV0ZTF1RW1zZ1IxdFBZUnNveXo5OGMzclc2akN1b3N6Qzhmd1haVjZTSjZxUS1rQm5GSDh2UU9uMXJ5S0Z6V3pyRmR5amFRcVd5QWY2MDFoT2RxMW92ajRKdUV4UUJyLUtPMks2ZjZYNnpUMHExM2lmZ3JjeGlxcHhOUXAyWUFWSGdBTmI2OG9zdDhiTUZjRTBNdDht?oc=5)
+
+2026-12-14
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMisAJBVV95cUxOUXRwdjFwS044aElXWXJyVndTZm5tQ0U2TU43eVItZWFIMkVwMWg0TDZpRzllUVVReDRqQzRtaGNsZ2tteXR1OF9YR2U0RHlLZm5lWGRSbVhnbjdWUXZhT19BaGw2cnRtZDkxRWo3Y0R3elh1SE5JQXY4aHpEVUotMXBSSFNSTjluN1lJMURwLVpmQWN3VFN4Ry1YZlV0ZTF1RW1zZ1IxdFBZUnNveXo5OGMzclc2akN1b3N6Qzhmd1haVjZTSjZxUS1rQm5GSDh2UU9uMXJ5S0Z6V3pyRmR5amFRcVd5QWY2MDFoT2RxMW92ajRKdUV4UUJyLUtPMks2ZjZYNnpUMHExM2lmZ3JjeGlxcHhOUXAyWUFWSGdBTmI2OG9zdDhiTUZjRTBNdDht?oc=5)
 
 ---
 

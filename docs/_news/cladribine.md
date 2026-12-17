@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cladribine 的相關健康新聞報導。原適應症：復發型多發性硬化症（臨床上有發作，且前二年有二次復發者）。預測適應症 7 個。"
 permalink: /news/cladribine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Cladribine 相關新聞
@@ -219,6 +219,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdUpidkpIZ2pHOFZjNjRHeWJCMHBaaDNST1FRUjd1WTlvWVloLURqRk9jZ0lIVVJZNGhwRzlja0JvbUUwQjRJUEhJbFNKRXVRdGdjazQyeHRneEFTR3hQRzBCbEMzbFlUaTV4aVR1cHY5MXRXT3o0UmN1VlppdEQyV2lTSHFHUjRkM2w5eUtfdFpxVng5ZldubGZubzlzX2M4QW9Gb0E5SWthblJGa1JMQWcyYzB4NS0xWTRIdkFNa24zZVFBMlhwQU1VRmF6YjVHbmlRQm9mcC02R0FpN1h3U0hKOFBwMlJiaXZ4M3BxUlRNUnc0Unk3QnpHV1JkVTl5Y1NPZG5wcGpXOUM2NzhrUVdfRHBnN2tL?oc=5)
+
+---
+
+### [血癌CAR-T療法跨界試驗 澳洲力求單劑逆轉多發性硬化症 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMisAJBVV95cUxOUXRwdjFwS044aElXWXJyVndTZm5tQ0U2TU43eVItZWFIMkVwMWg0TDZpRzllUVVReDRqQzRtaGNsZ2tteXR1OF9YR2U0RHlLZm5lWGRSbVhnbjdWUXZhT19BaGw2cnRtZDkxRWo3Y0R3elh1SE5JQXY4aHpEVUotMXBSSFNSTjluN1lJMURwLVpmQWN3VFN4Ry1YZlV0ZTF1RW1zZ1IxdFBZUnNveXo5OGMzclc2akN1b3N6Qzhmd1haVjZTSjZxUS1rQm5GSDh2UU9uMXJ5S0Z6V3pyRmR5amFRcVd5QWY2MDFoT2RxMW92ajRKdUV4UUJyLUtPMks2ZjZYNnpUMHExM2lmZ3JjeGlxcHhOUXAyWUFWSGdBTmI2OG9zdDhiTUZjRTBNdDht?oc=5)
+
+2026-12-14 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">多發性硬化症</span>
+
+<span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMisAJBVV95cUxOUXRwdjFwS044aElXWXJyVndTZm5tQ0U2TU43eVItZWFIMkVwMWg0TDZpRzllUVVReDRqQzRtaGNsZ2tteXR1OF9YR2U0RHlLZm5lWGRSbVhnbjdWUXZhT19BaGw2cnRtZDkxRWo3Y0R3elh1SE5JQXY4aHpEVUotMXBSSFNSTjluN1lJMURwLVpmQWN3VFN4Ry1YZlV0ZTF1RW1zZ1IxdFBZUnNveXo5OGMzclc2akN1b3N6Qzhmd1haVjZTSjZxUS1rQm5GSDh2UU9uMXJ5S0Z6V3pyRmR5amFRcVd5QWY2MDFoT2RxMW92ajRKdUV4UUJyLUtPMks2ZjZYNnpUMHExM2lmZ3JjeGlxcHhOUXAyWUFWSGdBTmI2OG9zdDhiTUZjRTBNdDht?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88618-1.html)
-
----
-
-### [B肝病毒量低、肝指數正常就沒事？ 研究揭「表面抗原」也與肝癌風險有關！ - LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOZ2V0WFc0eXAyQ1paQ0lBMjZvOHpkWDhhOFlxX3hvc19wekhiZ1E0U05kbklncHk2OW5oT2o5ZXduLVVna0NQZzM1VjRvQW8tSkkyWU03dGR6cF93bHlyWUhJVmFMMjM4WFZ5eXBTZUJuNWQ4QjVQYlRZb0VWTlBENjUtVjRyRjJGSXo3ZUowZFZWLUp3bFRNbmhOUVA0WkFzM0I4ZXF2SUtBR3dFbXRuYlJUNjIyUGMySVRuYUp5MFBEU25OS3VhSDgyVUpGMXNzZ2FHRS1LN2pPNEdlSjEycVhkYlZ1bWNralJEcm9KQXR1aDhYdzc0QjFsQktVYmxWc19sY0VfVDM5SlcxRVNxSkdlWnA5bmt2SlNjRnhBd3VJMHNpS2RRVy1JVXFWQnJEelh2QmE2MHFfZnRkcjF4d0QtVWJoblRERW1tdzJpUTVaRnJYNlVkMnFnY2Q4NE44MndoVERKakhYUHdESFppUVJQMXA4UmdmMnc?oc=5)
-
-2026-11-26 <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxOZ2V0WFc0eXAyQ1paQ0lBMjZvOHpkWDhhOFlxX3hvc19wekhiZ1E0U05kbklncHk2OW5oT2o5ZXduLVVna0NQZzM1VjRvQW8tSkkyWU03dGR6cF93bHlyWUhJVmFMMjM4WFZ5eXBTZUJuNWQ4QjVQYlRZb0VWTlBENjUtVjRyRjJGSXo3ZUowZFZWLUp3bFRNbmhOUVA0WkFzM0I4ZXF2SUtBR3dFbXRuYlJUNjIyUGMySVRuYUp5MFBEU25OS3VhSDgyVUpGMXNzZ2FHRS1LN2pPNEdlSjEycVhkYlZ1bWNralJEcm9KQXR1aDhYdzc0QjFsQktVYmxWc19sY0VfVDM5SlcxRVNxSkdlWnA5bmt2SlNjRnhBd3VJMHNpS2RRVy1JVXFWQnJEelh2QmE2MHFfZnRkcjF4d0QtVWJoblRERW1tdzJpUTVaRnJYNlVkMnFnY2Q4NE44MndoVERKakhYUHdESFppUVJQMXA4UmdmMnc?oc=5)
 
 ---
 

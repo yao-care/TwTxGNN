@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cytarabine 的相關健康新聞報導。原適應症：急性顆粒白血病及其他急性白血病（衛署藥輸字第001879號）；抗腫瘤劑（衛署藥輸字第025603號、...。預測適應症 9 個。"
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Cytarabine 相關新聞
@@ -131,6 +131,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5)
+
+---
+
+### [血癌CAR-T療法跨界試驗 澳洲力求單劑逆轉多發性硬化症 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMisAJBVV95cUxOUXRwdjFwS044aElXWXJyVndTZm5tQ0U2TU43eVItZWFIMkVwMWg0TDZpRzllUVVReDRqQzRtaGNsZ2tteXR1OF9YR2U0RHlLZm5lWGRSbVhnbjdWUXZhT19BaGw2cnRtZDkxRWo3Y0R3elh1SE5JQXY4aHpEVUotMXBSSFNSTjluN1lJMURwLVpmQWN3VFN4Ry1YZlV0ZTF1RW1zZ1IxdFBZUnNveXo5OGMzclc2akN1b3N6Qzhmd1haVjZTSjZxUS1rQm5GSDh2UU9uMXJ5S0Z6V3pyRmR5amFRcVd5QWY2MDFoT2RxMW92ajRKdUV4UUJyLUtPMks2ZjZYNnpUMHExM2lmZ3JjeGlxcHhOUXAyWUFWSGdBTmI2OG9zdDhiTUZjRTBNdDht?oc=5)
+
+2026-12-14 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">多發性硬化症</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMisAJBVV95cUxOUXRwdjFwS044aElXWXJyVndTZm5tQ0U2TU43eVItZWFIMkVwMWg0TDZpRzllUVVReDRqQzRtaGNsZ2tteXR1OF9YR2U0RHlLZm5lWGRSbVhnbjdWUXZhT19BaGw2cnRtZDkxRWo3Y0R3elh1SE5JQXY4aHpEVUotMXBSSFNSTjluN1lJMURwLVpmQWN3VFN4Ry1YZlV0ZTF1RW1zZ1IxdFBZUnNveXo5OGMzclc2akN1b3N6Qzhmd1haVjZTSjZxUS1rQm5GSDh2UU9uMXJ5S0Z6V3pyRmR5amFRcVd5QWY2MDFoT2RxMW92ajRKdUV4UUJyLUtPMks2ZjZYNnpUMHExM2lmZ3JjeGlxcHhOUXAyWUFWSGdBTmI2OG9zdDhiTUZjRTBNdDht?oc=5)
 
 ---
 
@@ -541,16 +551,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4UktoR2o2M2tlLTNtOU9oMDRWRW81WUlMVjhNUDlmYWg3b0l0Y3B2dWxac0FTelA5VkVQa2JkNnUzRGxSR1BWcHVIbw?oc=5)
-
----
-
-### [Ipsen 的 Roxanne Ferdinand 直言「搶第一還不夠」，ASH 2026 聚焦急性骨髓性白血病與骨髓纖維化 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdExwa0pHQ0xyME5NTTZFdldVaHJ3R3poR0pkdy1NUEQ3MXI3cUVUWXQweS14MktBMDBQZWdEOTMtVGppdHlhS3M2ZXBxX0oxdGhrbDZaRHVZZTMyLS1v?oc=5)
-
-2026-12-02 <span class="news-indication-tag">骨髓性白血病</span>
-
-<span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mdExwa0pHQ0xyME5NTTZFdldVaHJ3R3poR0pkdy1NUEQ3MXI3cUVUWXQweS14MktBMDBQZWdEOTMtVGppdHlhS3M2ZXBxX0oxdGhrbDZaRHVZZTMyLS1v?oc=5)
 
 ---
 

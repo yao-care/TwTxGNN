@@ -420,7 +420,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/腎細胞癌/",
@@ -503,13 +503,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -520,7 +520,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/betamethasone/": [
@@ -624,8 +624,8 @@
     },
     {
       "url": "/news/plasma-cell-myeloma/",
-      "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 23
+      "title": "骨髓瘤 (plasma cell myeloma) 相關新聞",
+      "count": 24
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -669,7 +669,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -921,7 +921,7 @@
     {
       "url": "/news/multiple-sclerosis/",
       "title": "多發性硬化症 (multiple sclerosis) 相關新聞",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/clobetasone/": [
@@ -1090,7 +1090,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/urolithiasis/",
@@ -1117,12 +1117,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Denosumab 相關新聞",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/plasma-cell-myeloma/",
-      "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 23
+      "title": "骨髓瘤 (plasma cell myeloma) 相關新聞",
+      "count": 24
     }
   ],
   "/drugs/deoxycholic-acid/": [
@@ -1219,7 +1219,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -1271,13 +1271,13 @@
   ],
   "/drugs/doxorubicin/": [
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -1297,8 +1297,8 @@
     },
     {
       "url": "/news/plasma-cell-myeloma/",
-      "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 23
+      "title": "骨髓瘤 (plasma cell myeloma) 相關新聞",
+      "count": 24
     },
     {
       "url": "/news/卵巢癌/",
@@ -1308,7 +1308,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -1596,13 +1596,13 @@
   ],
   "/drugs/fludarabine/": [
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -1612,13 +1612,13 @@
     },
     {
       "url": "/news/plasma-cell-myeloma/",
-      "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 23
+      "title": "骨髓瘤 (plasma cell myeloma) 相關新聞",
+      "count": 24
     },
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -1640,7 +1640,7 @@
     {
       "url": "/news/insomnia-disease/",
       "title": "失眠 (insomnia (disease)) 相關新聞",
-      "count": 35
+      "count": 41
     },
     {
       "url": "/news/anxiety/",
@@ -1883,7 +1883,7 @@
     {
       "url": "/news/multiple-sclerosis/",
       "title": "多發性硬化症 (multiple sclerosis) 相關新聞",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/glycerin/": [
@@ -2021,13 +2021,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2117,19 +2117,19 @@
   ],
   "/drugs/imatinib/": [
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/generic-cancer/",
       "title": "癌症 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/慢性骨髓性白血病/",
@@ -2173,24 +2173,24 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/generic-cancer/",
       "title": "癌症 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "多發性硬化症 (multiple sclerosis) 相關新聞",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/iodixanol/": [
@@ -2219,7 +2219,7 @@
     {
       "url": "/news/insomnia-disease/",
       "title": "失眠 (insomnia (disease)) 相關新聞",
-      "count": 35
+      "count": 41
     },
     {
       "url": "/news/anxiety/",
@@ -2480,7 +2480,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/子宮內膜癌/",
@@ -2555,7 +2555,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/squamous-cell-lung-carcinoma/",
@@ -2718,7 +2718,7 @@
     {
       "url": "/news/multiple-sclerosis/",
       "title": "多發性硬化症 (multiple sclerosis) 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2808,7 +2808,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/pre-malignant-neoplasm/",
@@ -3125,7 +3125,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/her2-positive-breast-carcinoma/",
@@ -3229,7 +3229,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/prasugrel/": [
@@ -3325,13 +3325,13 @@
       "count": 33
     },
     {
-      "url": "/news/氣喘/",
-      "title": "氣喘 相關新聞",
+      "url": "/news/alopecia-areata/",
+      "title": "圓形禿 (alopecia areata) 相關新聞",
       "count": 9
     },
     {
-      "url": "/news/alopecia-areata/",
-      "title": "圓形禿 (alopecia areata) 相關新聞",
+      "url": "/news/氣喘/",
+      "title": "氣喘 相關新聞",
       "count": 9
     },
     {
@@ -3508,13 +3508,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -3525,7 +3525,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/腸癌/",
@@ -4037,7 +4037,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -4191,7 +4191,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -4265,13 +4265,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "白血病 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "白血病 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -4282,7 +4282,7 @@
     {
       "url": "/news/腫瘤/",
       "title": "腫瘤 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/zonisamide/": [
