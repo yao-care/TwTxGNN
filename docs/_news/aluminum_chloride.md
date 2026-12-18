@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Aluminum chloride 的相關健康新聞報導。原適應症：抗多汗。預測適應症 10 個。"
 permalink: /news/aluminum_chloride/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Aluminum chloride 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Aluminum chloride 有什麼相關新聞？">
-<strong>Aluminum chloride</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aluminum chloride</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,37 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/aluminum-chloride/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（24 則）
+
+### [冷氣房待太久 眼睛乾？醫揭乾眼症警訊](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rRlJEWnNfZGl6RXQzaG1qMS1FR0ZLNElMSXJKSGwwMmtHSnJidXNhcU5wWm5Kdmw4MnBvcl9ZbDFfQ3F3U3hWV0ZIZW5VX1pIM05wVA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rRlJEWnNfZGl6RXQzaG1qMS1FR0ZLNElMSXJKSGwwMmtHSnJidXNhcU5wWm5Kdmw4MnBvcl9ZbDFfQ3F3U3hWV0ZIZW5VX1pIM05wVA?oc=5)
+
+---
+
+### [別再狂灌橄欖油、苦茶油治乾眼症了！醫搖頭：一堆人吃錯 對眼睛好的是「這種」油](https://news.google.com/rss/articles/CBMiqANBVV95cUxOQ1VvWVhKSU1zaDh0RlYxY0R3OVJHdG1ocV9FVlkwRjVlaEp1YWt3OHRrcDFqQTdxQldXdS1pYi1EaC1TWTlPYmtlTWJKQ0RTUG5raFBWMjBxanBHeHctSnd0UjUzLS0wTy1PLW5ldnFuSGpxREpJTHQ5MjB3OXlkYVd3eTVrTFp3UWZkS2ljdEJ2NkpPMVhBczBFVGx5ci1OZzA4X3RpOVdkS2trZU5nQTBQdUQzZEVsZlFsV3dNUGVhTHU5TE5FZkptS1R1ZHJ6VGxwUTMyNjZSQ3NZbzV3aTc5UWR1ZkdfY0xXTFNKVTQ3VThSWURjeDJwc1lQVXlsUGx6aV9Zc2dwSVlBdXg4UXpsZUtrdS1QVkF4dlMzNkFWZ1N5Q3ItcDcxNFdNOUJKUlI4dWdwdVhuNVNiZUxPYTN5OWUwelZFbjlfRENldDZQc1VCa3gtUEo5bnBqN1BwRFdWNFItSUFhZi1vLVJocDFVTGFRTlM2MDVXMlpyTFA3SEMxaHg3NDF3RFZ5dHRBa1NfUE4zWFBYSjkyUnJaNUd6cnNHa2Ry?oc=5)
+
+2026-12-17 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiqANBVV95cUxOQ1VvWVhKSU1zaDh0RlYxY0R3OVJHdG1ocV9FVlkwRjVlaEp1YWt3OHRrcDFqQTdxQldXdS1pYi1EaC1TWTlPYmtlTWJKQ0RTUG5raFBWMjBxanBHeHctSnd0UjUzLS0wTy1PLW5ldnFuSGpxREpJTHQ5MjB3OXlkYVd3eTVrTFp3UWZkS2ljdEJ2NkpPMVhBczBFVGx5ci1OZzA4X3RpOVdkS2trZU5nQTBQdUQzZEVsZlFsV3dNUGVhTHU5TE5FZkptS1R1ZHJ6VGxwUTMyNjZSQ3NZbzV3aTc5UWR1ZkdfY0xXTFNKVTQ3VThSWURjeDJwc1lQVXlsUGx6aV9Zc2dwSVlBdXg4UXpsZUtrdS1QVkF4dlMzNkFWZ1N5Q3ItcDcxNFdNOUJKUlI4dWdwdVhuNVNiZUxPYTN5OWUwelZFbjlfRENldDZQc1VCa3gtUEo5bnBqN1BwRFdWNFItSUFhZi1vLVJocDFVTGFRTlM2MDVXMlpyTFA3SEMxaHg3NDF3RFZ5dHRBa1NfUE4zWFBYSjkyUnJaNUd6cnNHa2Ry?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpcjhOUmFlUWxSejRVMVZqaDV4cUs1anMwc0ZBaVNsOWxGYk11enFQOHNoWExGOVZrQnB6NldIcV90c3VNcTd3dVBOcjN3dm91Um1wNUN0b1VwNl9QN2NsQXJhU2g?oc=5)
+
+---
+
+### [討論牆 | 乾眼症只是眼睛乾澀？從2026年跨國研究揭開眼睛健康3大迷思 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tdDZrTEpjaGs2TWhMaUh6TjNNZXl6N0RibVlIYm1SVUNlV1NsbU5iZi1MQWpOb3FxY0VvQkJTSFlqZk9jS254MFUyUnpFTUNNNHluVTY2Vkd1WTlrSlI5SktSNkY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tdDZrTEpjaGs2TWhMaUh6TjNNZXl6N0RibVlIYm1SVUNlV1NsbU5iZi1MQWpOb3FxY0VvQkJTSFlqZk9jS254MFUyUnpFTUNNNHluVTY2Vkd1WTlrSlI5SktSNkY?oc=5)
+
+---
 
 ### [眼壓太高怎麼辦？教你自我檢測及按對 5 個穴道降壓又明目](https://heho.com.tw/archives/19138)
 
@@ -52,6 +82,26 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/19138)
+
+---
+
+### [乾眼症只是眼睛乾澀？從2026年跨國研究揭開眼睛健康3大迷思](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZVVzeUtIUWRkMDFtV1RvRFJ4b2lGa1JQMmtfdS0wOWtLdjdsUU1CakVmcWVWUW1aRS0tWVVnZFVNazd5TFU0UkJNT21kTkJSV0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZVVzeUtIUWRkMDFtV1RvRFJ4b2lGa1JQMmtfdS0wOWtLdjdsUU1CakVmcWVWUW1aRS0tWVVnZFVNazd5TFU0UkJNT21kTkJSV0E?oc=5)
+
+---
+
+### [美國FDA要求補充資訊 乾眼症新藥上訴裁決估明年1月出爐](https://news.google.com/rss/articles/CBMiREFVX3lxTE9vRkZ1Zi1Ndi1UM1FsR3cycFFQcWl1WGY3Mnlwc0VhM29wcGwxQzB4MTBtV2Vtc3BGY09FNnJfNGxuUjY2?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [民生電子報](https://news.google.com/rss/articles/CBMiREFVX3lxTE9vRkZ1Zi1Ndi1UM1FsR3cycFFQcWl1WGY3Mnlwc0VhM29wcGwxQzB4MTBtV2Vtc3BGY09FNnJfNGxuUjY2?oc=5)
 
 ---
 

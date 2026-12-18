@@ -41,6 +41,16 @@ last_modified_at: 2026-12-18
 
 ## 相關新聞（50 則）
 
+### [不菸不酒還吃素！父子先後得大腸癌 營養師揭「3大地雷」](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PcU9jeXNLc01JNjJnSWZITklQZW95Ukp6dnZFMjdhcS1YT3VnTDRYRkhnZE95aEl1R0ZhWWF5amROR0M1QmUteko4YTU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PcU9jeXNLc01JNjJnSWZITklQZW95Ukp6dnZFMjdhcS1YT3VnTDRYRkhnZE95aEl1R0ZhWWF5amROR0M1QmUteko4YTU?oc=5)
+
+---
+
 ### [30次化療也救不回 女星抗子宮、卵巢癌離世！抹片「多做1事」揪無聲癌王 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xbG9tUzJnd3BiZVBaSDU4ZXA3d25SVU5oRndPV29nSUMyWWY0NW1HNWpMa0k1M3daZFpSd3FKQTFUcFhYbGVtV3dmbGlydHRZY1E?oc=5)
 
 2026-12-17 <span class="news-indication-tag">卵巢癌</span>
@@ -201,6 +211,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [澳大團隊開發工程化細菌平台破解三陰性乳腺癌耐藥難題| 澳門大學 - University of Macau](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTnc5U2tpSU9FQzB2UmFkQWNwS1VrYTVhSUVUSkJ0bWdEaDJ2Y2J3eFk2MHZUZFExZ3ZrYlFiU2JJcko3WDVDYTYxZzYtSWJYaGVIbkJybDhIVDlJZUN5WDAtX19MMnh0aHZmZXdGQjBQdW82MGgwN2Q4V3hsdEZuSFNhU0c5dw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳腺癌</span>
+
+<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [University of Macau](https://news.google.com/rss/articles/CBMihgFBVV95cUxOTnc5U2tpSU9FQzB2UmFkQWNwS1VrYTVhSUVUSkJ0bWdEaDJ2Y2J3eFk2MHZUZFExZ3ZrYlFiU2JJcko3WDVDYTYxZzYtSWJYaGVIbkJybDhIVDlJZUN5WDAtX19MMnh0aHZmZXdGQjBQdW82MGgwN2Q4V3hsdEZuSFNhU0c5dw?oc=5)
+
+---
+
 ### [大腸直腸癌一線標靶新試驗 11名患者腫瘤全縮小 - LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">直腸癌</span>
@@ -268,6 +288,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMiggRBVV95cUxPdWhtNG9Uc1VpUU1lb25rX2RTanBKNFFYcnJnZG42Zk1DbURsU2RmbExwRUpIZ3dKT3I5YzZjTXJvRi1QcmhrMGNSbTFJS3hzVkd0cnJCSXhGV3BaVjFKSnkzNi1IMXZnZ25MY0VsMk1iSW85RDIxM3A5M3otZlBseUVBWVI5V3ZzcjBaZEd2dDRHWkVxOThaazFEbHJvTzVpSnc2M0JTVnUxTHM1QjhmUVI0dnRQYTRBUFR3R1V5SmotNUxNOXJuZnVlN3RnRi1zMVk0NkNrdFhNTzRMNkpQV3F5cmZSWlk1Ri1zaEhvZVFXTXFRVnpRS2NvWXBGV2U4Si1uR3BRNTNNVHN1V2hqYWo4ZkNaU212SlFickdYV0p5c0JHQlBLTGc3WnNqekJlNTlVRVVaa1NsNjZudHpJZG9xc3ZUVUI3by1QN0Fva1pObERHd2t3RS04eEw2S1ZncURWNEU0aWNzWTRnVURVUzhJX25oZUZxa3RHQkU5Z2pRRWdYZUY0OHRxVVRrSkRWTWN3WG5JVVI3UlRlamFxRUNhV0Q1eWVFck1Ra3ZzVHVYTnBOcXJoUWk5ZC0zR2ZsOC0zT09XOFJTVjdoNXk0UHhaU1pnelVOUHVuNjVMZEJHUFkzb2RPVF8yWHAtOW9fMnMtdzN1c3JIRVhlcG5DLTln?oc=5)
+
+---
+
+### [百利天恆(688506.SH)：“T-Bren”(HER2-ADC)用於HER2表達的鉑耐藥復發上皮性卵巢癌、輸卵管癌或原發性腹膜癌患者納入突破性治療品種名單](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS09OUUwtTmNEMC1xOUhwZXR1TGtSVXlxczdCOWFncTFlWlR5Z0xPMDdXNElzLWFvbVJydUN5cG9MU2s1Vmw2bVhxa0h0QmxnTUN2cU1yZ3NPQ2pDYjE5MFVqa3IwdXZYZWhGdnFOZjRsOFFrY0REZUtoaFRYYko2eUN1R20wVkppRlR5aUIwSGhENGFKVnBuUWlQR0t1X3dmTzZBUmdDSzU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS09OUUwtTmNEMC1xOUhwZXR1TGtSVXlxczdCOWFncTFlWlR5Z0xPMDdXNElzLWFvbVJydUN5cG9MU2s1Vmw2bVhxa0h0QmxnTUN2cU1yZ3NPQ2pDYjE5MFVqa3IwdXZYZWhGdnFOZjRsOFFrY0REZUtoaFRYYko2eUN1R20wVkppRlR5aUIwSGhENGFKVnBuUWlQR0t1X3dmTzZBUmdDSzU?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TTEgzTXdvc1RZb09TTVdKUXFCdGY2UHNPdTlBQ1VNU1JhLWh6WWI0S0R3QmxrM1RHcS1RWG0zbjBKcDJkLWNfNDVGd3JHV3JNcjNjMw?oc=5)
-
----
-
-### [血癌標靶藥併化療 2年無復發存活74%](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SRldQOW93YmFLcUpzNVVOU1RXeldocnVYZHdyamQwc1c1cG5UVnQ1bVNHUi1KZUFqMkt0Q0diTFpTUmM1c2xtdHZYWGRFX2dwYlE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SRldQOW93YmFLcUpzNVVOU1RXeldocnVYZHdyamQwc1c1cG5UVnQ1bVNHUi1KZUFqMkt0Q0diTFpTUmM1c2xtdHZYWGRFX2dwYlE?oc=5)
-
----
-
-### [來凱醫藥(02105)於SABCS公布乳腺癌新藥III期臨床試驗結果財經新聞Financial News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3RlSTR4eGNUOXh0bHVJMll0YXNxbC00SVc1WThSWE1DWlVpZE02VmFJRzVzemFPN25RazBfT0JvWlFnTWFxMS11Z3RBR2o3c2ZRVEswbnM3NHgtOXQxSDNNN08zOXRJbFQ3N0d6d1ljVzZnQUtIMVFfbS11cE54SDZhUXRDVmdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3RlSTR4eGNUOXh0bHVJMll0YXNxbC00SVc1WThSWE1DWlVpZE02VmFJRzVzemFPN25RazBfT0JvWlFnTWFxMS11Z3RBR2o3c2ZRVEswbnM3NHgtOXQxSDNNN08zOXRJbFQ3N0d6d1ljVzZnQUtIMVFfbS11cE54SDZhUXRDVmdw?oc=5)
-
----
-
-### [丹麥研發卵巢癌新血液檢測 可揪出輸卵管早期癌前病變 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOLU95SWdSanJkMzRkdW44MzRSNEpDZHVqQ2hTMjVjM2paTkFOTUZnX2I0b2g0YXRXZkZEMm1YWjJ0VTh6TTQwck5BNzNFdnVTS0JhaGVPYU56NnRfUjF2T2EzZG1fSFJfUmI2OFlNOFJ0bHJmZFY4SmMwSXFlT0w1dWhQR2dpZ2w5UVpDeU5OenBHMGdRd1Y0clZFMmNsTDV6VUcyYWJMNzhFVmFNNlh2TW9NRWN6NnBERVdQNjBmVzZWTGUyX0VpaGg4TmJ5SE5GSlhBdHJjR3FCV2dDR2h3bHduS0pfRUFaaExwZXA0SDNtMXRUNVFwYUJBMVA4THlNN2gwWHZCbG1rekgzbGM4QlBuMFhONzBVZ2VWM1hULTJEbkRPX2ZIc0FmMzk2aVlfTWNLZXA3bUpMd3cxYllqUEx0RE5QT2JoYWF4ekFlT0dMN041NWM4TXBuMkJtdllTMWNJY2hlbEE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">癌前病變</span>
-
-<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOLU95SWdSanJkMzRkdW44MzRSNEpDZHVqQ2hTMjVjM2paTkFOTUZnX2I0b2g0YXRXZkZEMm1YWjJ0VTh6TTQwck5BNzNFdnVTS0JhaGVPYU56NnRfUjF2T2EzZG1fSFJfUmI2OFlNOFJ0bHJmZFY4SmMwSXFlT0w1dWhQR2dpZ2w5UVpDeU5OenBHMGdRd1Y0clZFMmNsTDV6VUcyYWJMNzhFVmFNNlh2TW9NRWN6NnBERVdQNjBmVzZWTGUyX0VpaGg4TmJ5SE5GSlhBdHJjR3FCV2dDR2h3bHduS0pfRUFaaExwZXA0SDNtMXRUNVFwYUJBMVA4THlNN2gwWHZCbG1rekgzbGM4QlBuMFhONzBVZ2VWM1hULTJEbkRPX2ZIc0FmMzk2aVlfTWNLZXA3bUpMd3cxYllqUEx0RE5QT2JoYWF4ekFlT0dMN041NWM4TXBuMkJtdllTMWNJY2hlbEE?oc=5)
 
 ---
 

@@ -52,6 +52,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [健保12月1日放寬7類疾病用藥給付，克隆氏症、乾癬誰適用？](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
+
+---
+
 ### [治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環](https://heho.com.tw/archives/390522)
 
 2026-12-16 <span class="news-indication-tag">異位性皮膚炎</span>
@@ -62,6 +72,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [乾癬不只影響皮膚！心血管疾病風險約為常人2倍，醫提醒這5大危險因子也要管控](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ1Q3dEltV1U1YjljVEF6OERqM0VLR1hCZVg2UEdCOU03end0M19GalU1NFd5MWQ1amp4YzNrLWx1d3BUaXI2d2lXd0VyYks5blNFcGJvSDhvNXZDN09WcEtCOVBGR2hnTWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ1Q3dEltV1U1YjljVEF6OERqM0VLR1hCZVg2UEdCOU03end0M19GalU1NFd5MWQ1amp4YzNrLWx1d3BUaXI2d2lXd0VyYks5blNFcGJvSDhvNXZDN09WcEtCOVBGR2hnTWc?oc=5)
+
+---
+
 ### [ABBV 艾伯維藥品- AbbVie 淋巴癌雙抗搶二線，羅氏去年在美國碰壁- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
 
 2026-12-16 <span class="news-indication-tag">淋巴癌</span>
@@ -69,6 +89,66 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
+
+---
+
+### [濕疹病灶藏在腺體 停藥還會發作 - 台灣醒報 Awakening News Network](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6Z09SLU5jRklmWGQzN1E0bXNrQ08yMnVpQU1VTGd0ejZQRzNmbnJGendaQ3pOd0FReEJYRnAyY1ZPZXdfSHhwdVhoUGVDem5VWnBzLUJZZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [台灣醒報 Awakening News Network](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6Z09SLU5jRklmWGQzN1E0bXNrQ08yMnVpQU1VTGd0ejZQRzNmbnJGendaQ3pOd0FReEJYRnAyY1ZPZXdfSHhwdVhoUGVDem5VWnBzLUJZZw?oc=5)
+
+---
+
+### [討論牆 | 艾爾攜工研院攻乾癬新藥 瞄準365億美元商機 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MLWhpVlRocGdtRUctbWdTb0lWNHJ4VWpnV3BKYTVQbzhaZHNlYVc2QU9SejRPSlRNempIb3VZNXUxbFZwcHQxT0FpTzdSVDg2aUhUS1gxRWp4LVRaMXVqbThuTGk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MLWhpVlRocGdtRUctbWdTb0lWNHJ4VWpnV3BKYTVQbzhaZHNlYVc2QU9SejRPSlRNempIb3VZNXUxbFZwcHQxT0FpTzdSVDg2aUhUS1gxRWp4LVRaMXVqbThuTGk?oc=5)
+
+---
+
+### [艾爾生醫獲工研院乾癬植物新藥專屬授權 估2027年赴澳啟臨床](https://news.google.com/rss/articles/CBMickFVX3lxTE00Wl9oRzJPQkhTV05wa1RSdDcxVUpkOEJlUHR2aGVnZlNvUjhoWjNfamR6OXVQWGVYZlRxRS1pTnNmSXZOdkdHTjdFbXJkcV94aFJsU1RERDZaQThfamF3dGlUQndyWmdPNVAtLWRrSjhYdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMickFVX3lxTE00Wl9oRzJPQkhTV05wa1RSdDcxVUpkOEJlUHR2aGVnZlNvUjhoWjNfamR6OXVQWGVYZlRxRS1pTnNmSXZOdkdHTjdFbXJkcV94aFJsU1RERDZaQThfamF3dGlUQndyWmdPNVAtLWRrSjhYdw?oc=5)
+
+---
+
+### [艾爾攜工研院攻乾癬新藥瞄準365億美元商機- 產業](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8td29selRnTlB2Q0ZwelRFQVEtU19MNHF1NDlFeW9ncUM4WnFqd2VscUxxNTRzalBpaU5WRm9wWXBnTUt4VnUzUy1iSDd2RGZoYzZpOS1OOWdFVFBGUE9N?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8td29selRnTlB2Q0ZwelRFQVEtU19MNHF1NDlFeW9ncUM4WnFqd2VscUxxNTRzalBpaU5WRm9wWXBnTUt4VnUzUy1iSDd2RGZoYzZpOS1OOWdFVFBGUE9N?oc=5)
+
+---
+
+### [艾爾生醫取得工研院乾癬植物新藥技術授權 2027年展開臨床試驗](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qbmJyNnQxMzlTemxOYmlfLUFtTUpBOFZKR1RIU2xZbnozY2tNTTNNU09FQjZMV3VOLTVhaWFJZmFlLUdnMWRUM3F5ZWtyUllBX2RDQlVfajZvZ3VFT0FF0gFkQVVfeXFMT2xFcVlWSFVBWFg4VE5Fdk5uVFpBNVNmSTJkbThlakJ0dGhHRldoZzVad2tEalhTcXNiYjFfYWliVzJJTEc1MEdEUXhvQi10cUNFcUttd2RoeG9HWnZYQWxUUFJIbg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [自由財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qbmJyNnQxMzlTemxOYmlfLUFtTUpBOFZKR1RIU2xZbnozY2tNTTNNU09FQjZMV3VOLTVhaWFJZmFlLUdnMWRUM3F5ZWtyUllBX2RDQlVfajZvZ3VFT0FF0gFkQVVfeXFMT2xFcVlWSFVBWFg4VE5Fdk5uVFpBNVNmSTJkbThlakJ0dGhHRldoZzVad2tEalhTcXNiYjFfYWliVzJJTEc1MEdEUXhvQi10cUNFcUttd2RoeG9HWnZYQWxUUFJIbg?oc=5)
+
+---
+
+### [艾爾生醫取得工研院乾癬新藥授權 明年啟動澳洲臨床](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdU0xYUpnRW1aTFNFblFWWnNxSjNXX2tBbWhIZDhFc0lFQkZsc0xWZWpzN3NaS3hDZ3ByUmlxUXo0bWFRT3NrZXJLWlplNmVOZV92dUFjRDc0Z9IBX0FVX3lxTE9hX3hqU2FvSFhpV0I0MzV1THk4S3M4OXRsblhXTUlmRDFwQjdwbHRjWGdoOXBkRVlLV0xnVG5JcnFoM2VaeDNqcXBFSm5OeDBEektDM3FuWDhEOWVtVEFr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdU0xYUpnRW1aTFNFblFWWnNxSjNXX2tBbWhIZDhFc0lFQkZsc0xWZWpzN3NaS3hDZ3ByUmlxUXo0bWFRT3NrZXJLWlplNmVOZV92dUFjRDc0Z9IBX0FVX3lxTE9hX3hqU2FvSFhpV0I0MzV1THk4S3M4OXRsblhXTUlmRDFwQjdwbHRjWGdoOXBkRVlLV0xnVG5JcnFoM2VaeDNqcXBFSm5OeDBEektDM3FuWDhEOWVtVEFr?oc=5)
 
 ---
 
@@ -459,86 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
 
 來源: [PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wT19PMDRDekZzbDZVSzIzYms4aEMwbU9kOXVybkFXV3NoRFBMN1phU0lXUDk4akVNcUNPODNqVHdHVlhnOWg4Ym5Fdw?oc=5)
-
----
-
-### [健保12月1日放寬7類疾病用藥給付，克隆氏症、乾癬誰適用？](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cmMzVXRlODU2Rzd3TS16RjctSjlBT3M3eFBiaVM2WllyMTRmRVNlaVhDV09xbjZqbjdaUHNOaGtFalFhRWhLRkJscEI1SEk0VFE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cmMzVXRlODU2Rzd3TS16RjctSjlBT3M3eFBiaVM2WllyMTRmRVNlaVhDV09xbjZqbjdaUHNOaGtFalFhRWhLRkJscEI1SEk0VFE?oc=5)
-
----
-
-### [乾癬](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NeFhGUGZUMFFtMElGYVRSMW1xUF9TQ0FpUWozbnB6ZEItaWtHVTZOa2dFaExxRkdHc2JQZ1J5X3ZwWDF4dmZpTHM2TmVlUTRKR0gtelBrUDlJdTdNbFI0?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NeFhGUGZUMFFtMElGYVRSMW1xUF9TQ0FpUWozbnB6ZEItaWtHVTZOa2dFaExxRkdHc2JQZ1J5X3ZwWDF4dmZpTHM2TmVlUTRKR0gtelBrUDlJdTdNbFI0?oc=5)
-
----
-
-### [討論牆 | 壯年男嚴重乾癬像燒燙傷需輪椅代步 生物製劑有效控制病情 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QbDlVeVN3QlRCelVRUU80Rjk1OW5LelNyMENPMm83SUdMYkN0VHBDYnl3V2NKRC1hSkNFRFFFWUNpbTltZXI3UF9jc2d6bF9zYnEwZ2RsZzFWaUNCRFFQWEFsWEE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QbDlVeVN3QlRCelVRUU80Rjk1OW5LelNyMENPMm83SUdMYkN0VHBDYnl3V2NKRC1hSkNFRFFFWUNpbTltZXI3UF9jc2d6bF9zYnEwZ2RsZzFWaUNCRFFQWEFsWEE?oc=5)
-
----
-
-### [嬌生異位性皮膚炎雙特異性抗體二b期達標 8.5億美元收購案開花結果！](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVR0VXSWxvYU9ZQ3E0YkpFdXNmcGRPZF94TUtZWE5vUVdhQzFaOU9QbjBjOU8wUUx2SWRvYmZFcWYzUlhHYU1MQ2dBZk95TnQxYk1kYnpsRGtxaUdUanRLSjBYWFZVczNn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">異位性皮膚炎</span>
-
-<span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
-
-來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVR0VXSWxvYU9ZQ3E0YkpFdXNmcGRPZF94TUtZWE5vUVdhQzFaOU9QbjBjOU8wUUx2SWRvYmZFcWYzUlhHYU1MQ2dBZk95TnQxYk1kYnpsRGtxaUdUanRLSjBYWFZVczNn?oc=5)
-
----
-
-### [壯年男嚴重乾癬像燒燙傷需輪椅代步 生物製劑有效控制病情](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ncC1CWHFBREp5c3Jpa3J6YTFSWVExckVhbmN3Y2J5S1gwd0E3ZnlwLWZBMlFMZ3JiUHhHQ1gzbGlhbmlEel91QmRFVHpHUGttMldhVEtyZnFOd1JucnpUOFUzcXM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ncC1CWHFBREp5c3Jpa3J6YTFSWVExckVhbmN3Y2J5S1gwd0E3ZnlwLWZBMlFMZ3JiUHhHQ1gzbGlhbmlEel91QmRFVHpHUGttMldhVEtyZnFOd1JucnpUOFUzcXM?oc=5)
-
----
-
-### [男子乾癬惡化如全身燒燙傷 只能靠輪椅代步、生物製劑助恢復行動](https://news.google.com/rss/articles/CBMigwFBVV95cUxPczdzYm50Z2lWdC1LU01rbHZYRFhVWE5SOC1EenBHZy1fb1paR2I0WUtVUUFGbUJvSlVCREpPd0Fpb3IzVUNYT1BoMFRsZC0wc0Z3QThJUXFSRURZRXV6c1BEbHBBVGJOMXgxSmpoQlFaSk56b0RjUDVySXZxek5FT0FCVQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMigwFBVV95cUxPczdzYm50Z2lWdC1LU01rbHZYRFhVWE5SOC1EenBHZy1fb1paR2I0WUtVUUFGbUJvSlVCREpPd0Fpb3IzVUNYT1BoMFRsZC0wc0Z3QThJUXFSRURZRXV6c1BEbHBBVGJOMXgxSmpoQlFaSk56b0RjUDVySXZxek5FT0FCVQ?oc=5)
-
----
-
-### [4族群最好發！他乾癬「病況惡化如燒燙傷」醫：嚴重恐併發心肌梗塞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMWsxTXBKY2NsTXh4bHpxbEVIY0s3V1h0Y0doYzhLdk9jZnNWMnVjT1BheGxURTEwSzJEejJpWlRDaTRQN3FuQVJkekY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMWsxTXBKY2NsTXh4bHpxbEVIY0s3V1h0Y0doYzhLdk9jZnNWMnVjT1BheGxURTEwSzJEejJpWlRDaTRQN3FuQVJkekY?oc=5)
-
----
-
-### [嚴重乾癬全身紅腫像燒燙傷免疫疾病用生物製劑有效控制- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWRSaldVR3prM1BtWGVBcDUtd1llalBnYmdDTG5fUzNEeUNjOG5fOVNTdjB4NDVmTFQtcFZCenkycGVlNEFSYVhpX25NcHNMajdlZk80d0pPWmJEaUg4OHFpeXVuMGJObnNWa1lQUzlOZUY0NEhRREFaa0JsZ1A1eHE3THZDU1NZSll1dEhra20?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWRSaldVR3prM1BtWGVBcDUtd1llalBnYmdDTG5fUzNEeUNjOG5fOVNTdjB4NDVmTFQtcFZCenkycGVlNEFSYVhpX25NcHNMajdlZk80d0pPWmJEaUg4OHFpeXVuMGJObnNWa1lQUzlOZUY0NEhRREFaa0JsZ1A1eHE3THZDU1NZSll1dEhra20?oc=5)
 
 ---
 

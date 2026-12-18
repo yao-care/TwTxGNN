@@ -3,7 +3,7 @@ layout: default
 title: "腎結石 (nephrolithiasis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。17 則新聞、1 個相關藥物。"
+description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。18 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>17 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>18 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
 
 ### [打腎結石不用跑台灣！澎湖醫院砸3100萬 引進頂尖碎石機](https://news.google.com/rss/articles/CBMibkFVX3lxTE1WODJvQ0p2aW5PdWlTNm42ZzhLVFVqdjFvUlVNd09uWC00eUdsb0NqZnBPZFZKeGJkNlFBYjMxM2hfVG9oSFhjempTUFFCUk82VU14TFpFaFBFemxVRkh2OEFTb0M1ZTlDVlVVTEVB?oc=5)
 
@@ -45,6 +45,14 @@ last_modified_at: 2026-12-18
 2026-12-18
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi1wJBVV95cUxQT2pNaFV1dnptaHVOTDB2T3JCRU5tVmYtQm9kQWtQWlkyZ3RyVTQ2bjhKbjJGLWk4amk5Q0ZGV2ZiVXg4dmVGQW5JbXV1OFQ4dUhWMlhJeFhFYTZDelR4Q1BxSml4WC1xM3RZamFtQWFkbmJhNEN6RExoeVF0TzF0NnhoVXVYVjdXN2Z6aWY2OUh5ZU9POW1oRWpvdlBxYUlOVW95WVdhdFBfX3Y5OGhoQkVYYkpLdGhtdnUxSllRNFF6bFVCSzBOS01mcFRFRVBuZkZSQjZTRUgyTWMxQl9LTU5sa1ZwcEliV3J4azhQX1hnVVAtbGlBbTR2bkQ1eWtFa3NmMFhCclNaWjItUzR3OWkwdXlrY1Z6MlI5S0FDNThDVlVjVktqQlZoWnBIUGtMYzFEc0UtTTlZYmVZXzk3MDJIYXdaSEVfRXFnUmpKczdfdHJzeFdB?oc=5)
+
+---
+
+### [長輩寵孫釀禍！9歲男童「天天做1事」竟罹腎衰竭末期](https://news.google.com/rss/articles/CBMiU0FVX3lxTE80MWZvOW9uaGppSEt4QXVSSUZXNHQyTWtCdWszNEhlRk00Y096aENWeWViSEc4LTM5bGk1NHVObl9KTy1Call2UmFQdVF2MjVKNXYw?oc=5)
+
+2026-12-14
+
+來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTE80MWZvOW9uaGppSEt4QXVSSUZXNHQyTWtCdWszNEhlRk00Y096aENWeWViSEc4LTM5bGk1NHVObl9KTy1Call2UmFQdVF2MjVKNXYw?oc=5)
 
 ---
 

@@ -58,6 +58,14 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [麻疹「3C症狀」易當感冒　醫：出疹前4天就能傳染](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5)
+
+2026-12-17
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RY25QUHlRV0pJZ1ZWZWxDOFZtSkFJOEFJbi1TaHVFSUJFMk1jeEliVHhTTlpiTDdMaTBZNk9WbGR1NWVyZFh0RFlIVnV5VDdC0gFPQVVfeXFMTlEyNUM4NDRYY0pjNWhtdzZiLXdpaEU5Q0tER3Jla0ptb3M4T1R4QzR1dEVPaEh0bnRhZ3dtOS0zeVJqNlRMc0stMUh4YzdDRQ?oc=5)
+
+---
+
 ### [以為只是小感冒！29歲男鼻塞拖1個月竟變「顱內感染」 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kMl9NMTkzUW42eHV3VlFNdUZxZlFQSDVscnkyUkY3YXZfT0lDZzBBbHctS1g5aDNTX08zSkxTUlZFaG5XM0hzU3l3amZOa3lwTFNsNW5R?oc=5)
 
 2026-12-17
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-18
 2026-11-26
 
 來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVW0xdE5kRUlHSjJlREVtaV85T25tMVZDWkRXdC1POFFab1JkYU9zQWFNTzJCMThyYVc3dWotbmJ1REhJZHEtcmtDbHhycUhoUVB0TXlpU2ZIR1hZV3V3QUM0TS1iV2s0OWlFc1JXREVYX2h3aUJtQ3RhbWpDbmxhc2doMHR0WkN2cVU4dTBSVTBoZw?oc=5)
-
----
-
-### [維他命C一天吃多少最好？營養師解析高C蔬果與最佳吃法 - PeoPo 公民新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHdFU5SzdVNkZ2RGZ4UjRlQ29UMjNvYmUzYzdybnMtZ21RVnIwdUhBZ3dkWkluN0h5MnFPT1hMVnQyLUF0YnNDbg?oc=5)
-
-2026-11-26
-
-來源: [PeoPo 公民新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHdFU5SzdVNkZ2RGZ4UjRlQ29UMjNvYmUzYzdybnMtZ21RVnIwdUhBZ3dkWkluN0h5MnFPT1hMVnQyLUF0YnNDbg?oc=5)
 
 ---
 

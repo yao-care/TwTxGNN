@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Flunitrazepam 的相關健康新聞報導。原適應症：失眠; 失眠。; 寧神藥; 寧神藥。; 鎮靜、安眠; 安眠、鎮靜; 失眠症。預測適應症 8 個。"
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Flunitrazepam 相關新聞
@@ -220,6 +220,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/390411)
+
+---
+
+### [別只靠吞藥！醫揭失眠背後真兇](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wXzJWellPakxIOE5KX3B2LS1RZVNnZEJsa1R3UHJ3OFRBNlBCMGhrMlUyZk8tNk5ScExwQWV2TXBhSUFyTXNFcnlGYlBnYkRFbUhZQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wXzJWellPakxIOE5KX3B2LS1RZVNnZEJsa1R3UHJ3OFRBNlBCMGhrMlUyZk8tNk5ScExwQWV2TXBhSUFyTXNFcnlGYlBnYkRFbUhZQQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [台灣大紀元](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVTVwZVFyc3F3SGY1bHFKbUR4VWItZklhdnFMeXVWdnZ6QWxybldsWmV4V1ZJQ1AyX19Ld0dNaGF2ZjJVRWtBUnNvelg2TTNhYkVkT0l0TWlzUl9TZ0VGLWtPUnMyNU5ZOWdMbWpqOEhzM1UtWF92VjVzNW1wNlYyYlRvN1BJaE1YanI2S0pfMG5MUUI1NGVyRlpZekVSNUlYNzZubFpDa0t2Q29yZEV5YmFEUjV6ZTJVRWlUTVRNNjlhRGdvVjU0a182elhTb2xLYUd1WWE1UzZhVnRFdEdUdnZuN1d0RVJudFVDQnpKSkxiLTdYYVVTb2Y4Q0dYQ0dUajJzR3pKVXUtME10M2ltRmt1cld6SG1IVVE?oc=5)
-
----
-
-### [Mina確診罹患焦慮症！回歸TWICE時間JYP說話了](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nMnFDRUdNTk5yUUZ1NXc4VEdQZTBoV1BKUHZ2SGgxalFWUXYtRTUwNmlld1hrVEVEalFadDREMTJNRTh6R3Z30gFLQVVfeXFMUDN2ZXQtTWd1RXI2S3kwUzZlMDlMRkNWTTdNcU8xWFBMTG4yQ1RadVFPb2dyR2VBQzY4S21QdHZaUHpzMkNjOVdfWlJR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nMnFDRUdNTk5yUUZ1NXc4VEdQZTBoV1BKUHZ2SGgxalFWUXYtRTUwNmlld1hrVEVEalFadDREMTJNRTh6R3Z30gFLQVVfeXFMUDN2ZXQtTWd1RXI2S3kwUzZlMDlMRkNWTTdNcU8xWFBMTG4yQ1RadVFPb2dyR2VBQzY4S21QdHZaUHpzMkNjOVdfWlJR?oc=5)
 
 ---
 
