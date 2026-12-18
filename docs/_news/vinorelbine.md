@@ -53,16 +53,6 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [名醫看診室》乳癌病友逝前託付2隻兔娃娃 謝佩穎哽咽：病人都是我的老師](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00YTlOXzlfWEVXS1ZKd0JXeEwzUzByS3l3dWhNa0RBYUZPaHBpNTRjZmFrVjF5ZnE5QzZKYk9ZdFVEdUVVNXhOMy1iQ2Jqc1d6MXVRLWc2Q1BOazBWdHUzcg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00YTlOXzlfWEVXS1ZKd0JXeEwzUzByS3l3dWhNa0RBYUZPaHBpNTRjZmFrVjF5ZnE5QzZKYk9ZdFVEdUVVNXhOMy1iQ2Jqc1d6MXVRLWc2Q1BOazBWdHUzcg?oc=5)
-
----
-
 ### [名醫看診室》癌症第4期不等於絕症！謝佩穎：仍有治癒個案](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaEhaMWtDQl9oYWRzZ1FqRU9nNTlGbXhUdG4zdzF1Ty1FSlF1Wm5raVVQSTI1d0pYMmRRS2RiWFhwQjhkb1N0S2ZxRzFUYktuUlZjeTRaMXVVeml0elptUQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">癌症</span>
@@ -70,6 +60,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
 
 來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IaEhaMWtDQl9oYWRzZ1FqRU9nNTlGbXhUdG4zdzF1Ty1FSlF1Wm5raVVQSTI1d0pYMmRRS2RiWFhwQjhkb1N0S2ZxRzFUYktuUlZjeTRaMXVVeml0elptUQ?oc=5)
+
+---
+
+### [名醫看診室》乳癌病友逝前託付2隻兔娃娃 謝佩穎哽咽：病人都是我的老師](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00YTlOXzlfWEVXS1ZKd0JXeEwzUzByS3l3dWhNa0RBYUZPaHBpNTRjZmFrVjF5ZnE5QzZKYk9ZdFVEdUVVNXhOMy1iQ2Jqc1d6MXVRLWc2Q1BOazBWdHUzcg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00YTlOXzlfWEVXS1ZKd0JXeEwzUzByS3l3dWhNa0RBYUZPaHBpNTRjZmFrVjF5ZnE5QzZKYk9ZdFVEdUVVNXhOMy1iQ2Jqc1d6MXVRLWc2Q1BOazBWdHUzcg?oc=5)
 
 ---
 

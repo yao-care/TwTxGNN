@@ -44,6 +44,16 @@ last_modified_at: 2026-12-18
 
 ## 相關新聞（50 則）
 
+### [血癌新療法陷財務毒性 四成患者治療前已背沉重負擔 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSHh3WWdqZUd2RXpZYms1Ymd6X1E1X2pCX3Zzb2xsb1VwNU9SQUYwN000cm5KcThldXB6OUJPakRaZFlxS1NkakVCTDB4UTQ5ZHJXdTBjV0lCbkJKM2VRcGIwR19IWDJiZFJlRnJTM1RZbG5zZlJnQ005RUg4UWhVLUt3cnphMTdhUTJkdXFTb2VzOFkyTllaeGtCS2ljNWcyUElwTnpNVHlNSFFULVdfZGV4SDA3MldjU0Y0OERUby1QcWlGUjEwOURNdC1hMXl0bzZfb3NyUWNqbjBiQ2YtR3VtTHdlSWZLY2lHQ2lRclNUMm9ubmVwU3dpUkNMeHhMdkJQQVR4MTlEMEdNT20zMWo3Q0Rsd3dQOXpyRzNla1BXaGtSUUloWk5qVUZmR1VtV2lpUExmY2J0X1NCMHdPcmpxUmJ3blBMRnBqcWh1WEZnZkJ4ZzMxVWZTYXo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSHh3WWdqZUd2RXpZYms1Ymd6X1E1X2pCX3Zzb2xsb1VwNU9SQUYwN000cm5KcThldXB6OUJPakRaZFlxS1NkakVCTDB4UTQ5ZHJXdTBjV0lCbkJKM2VRcGIwR19IWDJiZFJlRnJTM1RZbG5zZlJnQ005RUg4UWhVLUt3cnphMTdhUTJkdXFTb2VzOFkyTllaeGtCS2ljNWcyUElwTnpNVHlNSFFULVdfZGV4SDA3MldjU0Y0OERUby1QcWlGUjEwOURNdC1hMXl0bzZfb3NyUWNqbjBiQ2YtR3VtTHdlSWZLY2lHQ2lRclNUMm9ubmVwU3dpUkNMeHhMdkJQQVR4MTlEMEdNT20zMWo3Q0Rsd3dQOXpyRzNla1BXaGtSUUloWk5qVUZmR1VtV2lpUExmY2J0X1NCMHdPcmpxUmJ3blBMRnBqcWh1WEZnZkJ4ZzMxVWZTYXo?oc=5)
+
+---
+
 ### [穿戴裝置追蹤血癌患者步數 美學會發表居家連續監測成果 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQUG5DajJxMVJJMHNJQUJpNUpBMTV5MU5BTUpEdzZRbTkxTHRlY1lvVm9tSlNFeVlLdF9wZ3M1WE1PWVZnYnVJbGpxVUc3R3RTR0lLVF9jRXJwOHp2Vzc3RHhWV0Q1OTNBcHhsRE5BSjNHa0cxV3RFMW5EdWVmRHVHWUJFNVN3MU5ZREd5NjVFeXFqQ3k3aGRDcDZzbmNUWW5Yc0o4TFI3UDlYRC1oRkN1OE43RmRSQUFEU0ZUaF9qOFpnNUxOTlVia0c1bTVhUUY2R0dzZ05jUUljTGJqT19pMFV0Q0J4YVlOeXNrcE0yVXh4bVYwOEdnMUFyb1ZXSkxDaExGbWhvUG1Ha3NnZTRybVRwbjBfMmxhSURaYmpDbFVSMEJtT2lXSHJ1UFlBdWhDdmFuc2FKOVI0MnNJODBPX21QeG5IRDNxcTNRWDlhQWJhV0dVSGR3RWw0Y1JxUG10bTF5S2VaMHpzMTJzanRsTmJGQTY?oc=5)
 
 2026-12-17 <span class="news-indication-tag">血癌</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
 
 來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCSEVmNXFZT203OVIwVlVvMTFJQzJDc1BiNHR5ekF1YkUtQTRNZkxaSDY1d1RfQnQxdkhVMmZvdU5RbENRZXRweEZ5aFFYLTdhejJLQWQ5WV9VQmo3aVZtT29Iejl1ZHA0?oc=5)
-
----
-
-### [貴州少女勇抗血癌5年離世臨終盼再上英語課母校師生病房圓夢- 兩岸](https://news.google.com/rss/articles/CBMiekFVX3lxTE1vMTd6ekh0RXVMY0hRdnNhVkRKcmJha1o0cVFkUVFTMFYwZFZMQ3lzTnVkZHlJODJuUUVJc2s2Vnk3dVJKRTQzTVdyb210S2s2Z0lhMzBNNjl5QkxHVFhuVGI0TG5lTmlDeXBYMm1oUnhWbjhTRWNJN3NB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTE1vMTd6ekh0RXVMY0hRdnNhVkRKcmJha1o0cVFkUVFTMFYwZFZMQ3lzTnVkZHlJODJuUUVJc2s2Vnk3dVJKRTQzTVdyb210S2s2Z0lhMzBNNjl5QkxHVFhuVGI0TG5lTmlDeXBYMm1oUnhWbjhTRWNJN3NB?oc=5)
 
 ---
 

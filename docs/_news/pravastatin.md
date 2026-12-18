@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pravastatin 的相關健康新聞報導。原適應症：高脂血症、家族性高膽固醇血症。; 1.高血脂症：對於原發性高膽固醇血症及合併高膽固醇血症與高三酸甘油...。預測適應症 6 個。"
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Pravastatin 相關新聞
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 相關新聞（50 則）
+
+### [心臟專科學院：高危人士應盡早接種疫苗防止併發症](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">流感</span> <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [Yahoo](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
+
+---
 
 ### [寒冷天胸悶、說話含糊？留意心肌梗塞與中風徵兆，立即求助- DiaryPoint](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGFCUzlRRDNTRzBUalpReV9QYThheC1yWV9Na2ppSUVXMWJ3cUNNbVBaXy1OOUZqZWJ5N0pOVTRWUE1Nb1pVSFRJRkhZNHlLanhzbWlwZ1dFSndjQ3IzMXFSQVBVaVJDMWVjbEhaY1BiWGR3ajJ3dVJacmgybC1QNC1MOXU3bXo0Rmc2cnFqVThzTVlOUGlMaDhjZ2RzTHlYcWNFOVRobTdVSm0tYXoyY2FFY1VEZw?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ULUNqTjFhNkVzSi1kWGZ0VHZnYlF4SjRCVV9DNHpIOEJtSDF2NTN6ak9td2lCR3J0YzNqMFFWSEY1QTh3UzQwUXc4Ujd3Z3BRRHc?oc=5)
-
----
-
-### [「早上6-12點」最易心肌梗塞　起床做3招保命](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5idmV4dmxOai1HQTRxRjZBclZ5cWdldGY4TzhWY0d5ZV93aWlyZE5qSlNIbmh6STRoMkp2bjdMNkh2WHhrYXY4SWlUNzRPaW9n0gFPQVVfeXFMT1ROZ1otY0xGcVEyNkt1Q3ZkTUlmQkxOdm0yc2tNYWxlNFRneGtLWmJkVnNPN2pBbGRRM0diX2V2X3VrUHdHdUVWSUVzcHU0VQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5idmV4dmxOai1HQTRxRjZBclZ5cWdldGY4TzhWY0d5ZV93aWlyZE5qSlNIbmh6STRoMkp2bjdMNkh2WHhrYXY4SWlUNzRPaW9n0gFPQVVfeXFMT1ROZ1otY0xGcVEyNkt1Q3ZkTUlmQkxOdm0yc2tNYWxlNFRneGtLWmJkVnNPN2pBbGRRM0diX2V2X3VrUHdHdUVWSUVzcHU0VQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心肌梗塞 (myocardial infarction) 相關新聞"
+title: "心梗 (myocardial infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心肌梗塞 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
+description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
-# 心肌梗塞 (myocardial infarction) 相關新聞
+# 心梗 (myocardial infarction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心肌梗塞 (myocardial infarction) 有什麼相關新聞？">
-<strong>心肌梗塞 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
+<p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
+<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心肌梗塞」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心梗」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,14 @@ last_modified_at: 2026-12-16
 </div>
 
 ## 相關新聞（50 則）
+
+### [心臟專科學院：高危人士應盡早接種疫苗防止併發症](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
+
+2026-12-17
+
+來源: [Yahoo](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
+
+---
 
 ### [寒冷天胸悶、說話含糊？留意心肌梗塞與中風徵兆，立即求助- DiaryPoint](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGFCUzlRRDNTRzBUalpReV9QYThheC1yWV9Na2ppSUVXMWJ3cUNNbVBaXy1OOUZqZWJ5N0pOVTRWUE1Nb1pVSFRJRkhZNHlLanhzbWlwZ1dFSndjQ3IzMXFSQVBVaVJDMWVjbEhaY1BiWGR3ajJ3dVJacmgybC1QNC1MOXU3bXo0Rmc2cnFqVThzTVlOUGlMaDhjZ2RzTHlYcWNFOVRobTdVSm0tYXoyY2FFY1VEZw?oc=5)
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-16
 2026-12-01
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GOV9zNWViam9ZNzhvWUM2d0dkWEdzRnZnWUVBdW1uSHdtaGRtbUFERTBfMVlzV3lHSkdieC1ZdnV5QnA1SThF0gFLQVVfeXFMTUw4eEJlVDhNeXNOdWk4TksxQmZackJ4WFdFR2pUNnlfWEstMEo3WFNmZmU0WDJBMEtJNGk2T3lMaWxzajg5a0s5SWxR?oc=5)
-
----
-
-### [4族群最好發！他乾癬「病況惡化如燒燙傷」醫：嚴重恐併發心肌梗塞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMWsxTXBKY2NsTXh4bHpxbEVIY0s3V1h0Y0doYzhLdk9jZnNWMnVjT1BheGxURTEwSzJEejJpWlRDaTRQN3FuQVJkekY?oc=5)
-
-2026-12-01
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMWsxTXBKY2NsTXh4bHpxbEVIY0s3V1h0Y0doYzhLdk9jZnNWMnVjT1BheGxURTEwSzJEejJpWlRDaTRQN3FuQVJkekY?oc=5)
 
 ---
 

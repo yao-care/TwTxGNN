@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ouabain 的相關健康新聞報導。原適應症：心臟衰竭、心房撲動、心房纖維顫動、陣發性上室性心博過速。預測適應症 10 個。"
 permalink: /news/ouabain/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ouabain 相關新聞
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-17
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
-<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心肌梗塞</span></li>
+<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心梗</span></li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 血栓症</span></li>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 甲狀腺亢進</span></li>
 <li>homozygous familial hypercholesterolemia</li>
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [心臟專科學院：高危人士應盡早接種疫苗防止併發症](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">流感</span> <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [Yahoo](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
+
+---
 
 ### [睡覺1習慣小心了！醫揭恐是「心臟衰竭」早期警訊](https://news.google.com/rss/articles/CBMiTEFVX3lxTE16UFU4NFVWUFFaVDV3Tk42SE5xT3Y3amlXb3ZwbEp6VUUxMk1KZ002YVFMMmlIMnVvR0hYdEt3ZzVsZXprYlp4b2NtOXM?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ULUNqTjFhNkVzSi1kWGZ0VHZnYlF4SjRCVV9DNHpIOEJtSDF2NTN6ak9td2lCR3J0YzNqMFFWSEY1QTh3UzQwUXc4Ujd3Z3BRRHc?oc=5)
-
----
-
-### [「早上6-12點」最易心肌梗塞　起床做3招保命](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5idmV4dmxOai1HQTRxRjZBclZ5cWdldGY4TzhWY0d5ZV93aWlyZE5qSlNIbmh6STRoMkp2bjdMNkh2WHhrYXY4SWlUNzRPaW9n0gFPQVVfeXFMT1ROZ1otY0xGcVEyNkt1Q3ZkTUlmQkxOdm0yc2tNYWxlNFRneGtLWmJkVnNPN2pBbGRRM0diX2V2X3VrUHdHdUVWSUVzcHU0VQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5idmV4dmxOai1HQTRxRjZBclZ5cWdldGY4TzhWY0d5ZV93aWlyZE5qSlNIbmh6STRoMkp2bjdMNkh2WHhrYXY4SWlUNzRPaW9n0gFPQVVfeXFMT1ROZ1otY0xGcVEyNkt1Q3ZkTUlmQkxOdm0yc2tNYWxlNFRneGtLWmJkVnNPN2pBbGRRM0diX2V2X3VrUHdHdUVWSUVzcHU0VQ?oc=5)
 
 ---
 
