@@ -44,6 +44,16 @@ last_modified_at: 2026-12-18
 
 ## 相關新聞（50 則）
 
+### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
+
 ### [流感症狀有哪些？發燒、痠痛別當感冒，醫提醒高風險族群慎防重症](https://news.google.com/rss/articles/CBMimwNBVV95cUxNdXFQdTliWERpNlduUjc4SlBubEl1RmRRSWgtSi1jYV9RVDlySWNraFdxMjN5aGFrc1MwNEFlOHVnLVVmSmtMRUt2NzJBOWxmaEhkNTJTdkRGSVpra2t5VHFPcmJqRHZHdEdzVjE3dTVDa2o2UUZmclNpWnNhWGltVDNORXljZ190U0F2SGEtYjdoUmpVeWtGZ2F6aDdGVi1GcEcyd09RUklrNW5lc0V1cDFCY01yY3ZwbFFSbzNIYktZNkpKUHJOU3RGcWZ0bGQyckE5RF9HSWtycG9Bbk9CYVNGcHU2bWlzdVVoaGk5WlZyV0g3NS1mRk1DMlJ3UnRfTjgtWHA1Y1BiU2FUSUJTenRGYlE3MkNkdzlrUkh5WjRQS3lxTW82X2JEaG95TmtYd3pON0ZXazNmX0pkQmNrTXlmbU9DaHJOVnJCNHJBTTlobEJ5cTJmQ1dWVGVFNFJwNWJzaWFER0x4Zm9ISEU5X3VoaFBWWWR2ODFDeG5NWVROXzFqY0FqUFRFUm9BSlRvendzc29pR054ajA?oc=5)
 
 2026-12-18 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
@@ -541,16 +551,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
-
----
-
-### [討論牆 | 優格姐姐蕁麻疹突發過敏性休克 胞弟CPR救命！親揭生死瞬間 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">過敏性休克</span>
-
-<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
 
 ---
 

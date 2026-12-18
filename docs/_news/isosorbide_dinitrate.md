@@ -77,9 +77,9 @@ last_modified_at: 2026-12-18
 
 ### [心臟專科學院：高危人士應盡早接種疫苗防止併發症](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
 
-2026-12-17 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">流感</span> <span class="news-indication-tag">心血管疾病</span>
+2026-12-17 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">流感</span>
 
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）；「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [Yahoo](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。32 則新聞、8 個相關藥物。"
+description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。33 則新聞、8 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>32 則</strong>相關新聞報導，8 個相關藥物。
+<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>33 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（33 則）
 
 ### [淋巴癌反覆復發還有救！78歲婦一度命危 靠健保新療法迎轉機 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51bTRCWXZVV3MtR25WamVkRktwUEg2aGxDVW5XcEl3STlOaEFMcEpPLVBud2NoNFVwNHZ2S2wzXzJvTnJiMDM2aHNPVkJycUJoc1E?oc=5)
 
@@ -59,6 +59,14 @@ last_modified_at: 2026-12-18
 2026-12-17
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMilARBVV95cUxOYTdVaWtYSzJxLTc5UE9USU52aDl0WDhROUFzSnc5QmIwY2dIcy1Ob29ZQXJza01jdWwwQVQwSW5GbDBfdzBzUnB5R011RkZYZTlYUWc2MzhUcVloYTFRMkhJWHRXZTlFWDJoRVZqN0l0RTFOVmFVTV9CbGhXMjRqSGREeUU1aW1GS0V3LUxUUjZTekoxSnBQa19JLXJWSl95Qmh5LUN2OWdQR0JCelpiaEFQVG5XZU1pOUk5WDdxLXdMWVYtQmlMa1lJckFYRFM0bEF4MjVVcjA1WlhYVVVqNzhSVUkzb3dnWV9aMHdyV29sTU1OMWJCUDFFQW54aHhJalFHdFNFVTFHalAyblNtRS1CT1pSRjJSdkpDS3BscDBtNlRLdnJjSy1IdDJQdnJ2WWVNb2kxWlBscC1UYVBiREN4M0tidElod0hTRGNib2ZfckdYTlV2M2txck83aWpTUnloaDVVemFrOVZZQm9yVDBjXzlQcWFVY1pQWGExdXRkeWozbTJONzc0VWhPUHRMU1V4SXdlcDVHR2w4ekExdC1manZqSHk4dXJUY1Q1dWcxbWMxOHcyQ0FZcGM0MjBhaU1qMkpneUVXOFU3ZEFsQlZpeV9MSnZZUm1GdnBvcjhOWXNmM1RrLWktcFJPZzNyVjkxS1I3aWdIdTJFczJVWHdLVUxWdTRibmNOS3JvaEY1RlJE0gGPAUFVX3lxTE4zaEVJdVdsbVRtNHFqM015blIydmhhaXl0YnNleTdHN1RIcXlGYnVfQUFfMkhBSUt2ODkyazZjNDlCUTd0YkJKV2tROThmWjFSbVZRd0V2c29BRXhJS1UyVkZJRlQ2aTdaSFRhTElSZW1rNjVId25iT1Atd1hIZ3V0a05WbTZnbGJBQTk1bWVn?oc=5)
+
+---
+
+### [每周跑48公里仍患癌！31歲健將小腿痕癢紅點誤當敏感終確診淋巴瘤 附7大不可忽視症狀](https://news.google.com/rss/articles/CBMihgRBVV95cUxQSS05bVRwTXRIdlNwVm1yMXZNNmhSQy1oZzFtN0ZEYkhxS0M2dVZZWDZMVzJnQlRXX0Q0TzVLOGZoZmM2RVo4YUU0dHFUU2RGbG01eDNoS0xJakNpQ3JoaThEalNkRU83NEpZUEtnZ0NCdlRjNmJMeGdlX3lVcEUwTVhuRi1RM05taXo0VThqTGpOZzhmQUtkRHJaNGVPeTNQLTlGdzhpMGxwSUZBYzdTLTh1NlBlVFVYZ285bkFXcF9YQVUteFhYMmo2NTE0OGRudFhVS1VrbTA5T0Rld0k3Q2wyTHV1R0x0cXhXNWRoUExOVFAyWnd5RGNBZzR2bGpvbWlibXJqUE9DZDN6cF9lVk5NMVVCdGNpLVEzRVh1YmI2dEIzdmRoTWhKdHZuX3RjZWVSUFBqMWVCVTNKdXhHVDhpdzhYZ2kzRGlxa3A5NXZJbHVSckhBc1RUQmdoN3pteGN2ekZkblBBam9ZZ1kzSUFiNnhFd1Z1VnEwa2pqT0dpQVlhTjMzNHR2MEVUcWNpakFNclNHNk56MWZmOGhaLW5xeTVQUXhjS0djUGIySE5aLXU0eDFQSXdMTnQzUmZGRE5MUFVwdjg4b01VT1p2bkY5T0tDSDBBSFdfR0JqOFJfN1pRYzNYbExCQW92ZUNCTDV1VXg3WkV2T2RQaUY1NzZYTmNaUQ?oc=5)
+
+2026-12-17
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMihgRBVV95cUxQSS05bVRwTXRIdlNwVm1yMXZNNmhSQy1oZzFtN0ZEYkhxS0M2dVZZWDZMVzJnQlRXX0Q0TzVLOGZoZmM2RVo4YUU0dHFUU2RGbG01eDNoS0xJakNpQ3JoaThEalNkRU83NEpZUEtnZ0NCdlRjNmJMeGdlX3lVcEUwTVhuRi1RM05taXo0VThqTGpOZzhmQUtkRHJaNGVPeTNQLTlGdzhpMGxwSUZBYzdTLTh1NlBlVFVYZ285bkFXcF9YQVUteFhYMmo2NTE0OGRudFhVS1VrbTA5T0Rld0k3Q2wyTHV1R0x0cXhXNWRoUExOVFAyWnd5RGNBZzR2bGpvbWlibXJqUE9DZDN6cF9lVk5NMVVCdGNpLVEzRVh1YmI2dEIzdmRoTWhKdHZuX3RjZWVSUFBqMWVCVTNKdXhHVDhpdzhYZ2kzRGlxa3A5NXZJbHVSckhBc1RUQmdoN3pteGN2ekZkblBBam9ZZ1kzSUFiNnhFd1Z1VnEwa2pqT0dpQVlhTjMzNHR2MEVUcWNpakFNclNHNk56MWZmOGhaLW5xeTVQUXhjS0djUGIySE5aLXU0eDFQSXdMTnQzUmZGRE5MUFVwdjg4b01VT1p2bkY5T0tDSDBBSFdfR0JqOFJfN1pRYzNYbExCQW92ZUNCTDV1VXg3WkV2T2RQaUY1NzZYTmNaUQ?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "黑色素瘤 (skin cancer) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "黑色素瘤 (skin cancer) 的相關健康新聞報導。2 則新聞、3 個相關藥物。"
+description: "黑色素瘤 (skin cancer) 的相關健康新聞報導。3 則新聞、3 個相關藥物。"
 permalink: /news/skin-cancer/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="黑色素瘤 (skin cancer) 有什麼相關新聞？">
-<strong>黑色素瘤 (skin cancer)</strong> 目前有 <strong>2 則</strong>相關新聞報導，3 個相關藥物。
+<strong>黑色素瘤 (skin cancer)</strong> 目前有 <strong>3 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
 
 ### [黑色素瘤術後復發預測模型問世 驗證準確率破八成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNb0Y0U21hRXkwZ0lWQWJPQU0yTEYzMDhuV0piU0ptYXRvT3lrRkIxaUxuOTJSSEhXSU15UjJTZ25sckljSTVGNjJYTktZM0pKOHZJMWZrQnNTQ3J0MGp6MGFkNlFKZGNoWURJLW80eFBJWGU1SGdCQ21UZnVVRXp2QUlSblVaeGt2U080VHZjMS1NWFZIN1pnbEhXY3BWYzQ3emZqVHBHR1VZWVVIQldPMWVITGtCZlk5M1g0a0QwcFJhYlNMVjVrWmpRZjVqYzBzaTNSZ3VYdUpHeHpaaGU2ZzE3RGVqRzI2SHR5Nlc0MkFneUNJMW4wRkRvZkUwcUdaMzEtQk8xM3N6eHgzZFBPOUQ2VUtwelM3WFJxSnhJODN1VVpSek1DcTdvUzV1QzZUcjdWejVsYUhHbmI5VnYxQjZPdDExeTlEYWZLSkFYa2c?oc=5)
 
 2026-12-18
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNb0Y0U21hRXkwZ0lWQWJPQU0yTEYzMDhuV0piU0ptYXRvT3lrRkIxaUxuOTJSSEhXSU15UjJTZ25sckljSTVGNjJYTktZM0pKOHZJMWZrQnNTQ3J0MGp6MGFkNlFKZGNoWURJLW80eFBJWGU1SGdCQ21UZnVVRXp2QUlSblVaeGt2U080VHZjMS1NWFZIN1pnbEhXY3BWYzQ3emZqVHBHR1VZWVVIQldPMWVITGtCZlk5M1g0a0QwcFJhYlNMVjVrWmpRZjVqYzBzaTNSZ3VYdUpHeHpaaGU2ZzE3RGVqRzI2SHR5Nlc0MkFneUNJMW4wRkRvZkUwcUdaMzEtQk8xM3N6eHgzZFBPOUQ2VUtwelM3WFJxSnhJODN1VVpSek1DcTdvUzV1QzZUcjdWejVsYUhHbmI5VnYxQjZPdDExeTlEYWZLSkFYa2c?oc=5)
+
+---
+
+### [降皮膚癌風險！專家曝「12種食物」護膚又抗氧化 可可、牛奶上榜](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfU1kwekQ4a0xxWWlnRFdFQlh5NmJILWtUWEtBVWdCbjRDZDBuR2g5X1NfMEoxQXFwbzFzU1ZkWHk4Ym1BXzBaMkNOT2M?oc=5)
+
+2026-12-16
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfU1kwekQ4a0xxWWlnRFdFQlh5NmJILWtUWEtBVWdCbjRDZDBuR2g5X1NfMEoxQXFwbzFzU1ZkWHk4Ym1BXzBaMkNOT2M?oc=5)
 
 ---
 

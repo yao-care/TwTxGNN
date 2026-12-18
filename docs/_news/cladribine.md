@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cladribine 的相關健康新聞報導。原適應症：復發型多發性硬化症（臨床上有發作，且前二年有二次復發者）。預測適應症 7 個。"
 permalink: /news/cladribine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Cladribine 相關新聞
@@ -34,13 +34,23 @@ last_modified_at: 2026-12-17
 <li>prostate embryonal rhabdomyosarcoma</li>
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
 <li>rhabdomyosarcoma (disease)</li>
-<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝癌</span></li>
+<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝腫瘤</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
 ## 相關新聞（50 則）
+
+### [肝癌症狀︱40歲男急性肝衰竭康復肝指數正常卻現1痛症 確診晚期肝癌半年離世](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQMnNBaXVPSmNKcG50QUpUcnUtLVpPSnRaTWdZM0Fpa1p5TEFBVWpSLXFLTXA2UnVuTENZY3pqcWpRTUJTWFEwOTl2N2NXQTdHT1dHLWlWSmVHRkdLQUVYM2dwZkRUR3ppcGVfZlEtd0JULW1fUDVuNlBUbnFsdFhxb0x5dENBcmM4S0FJVWhCUTZLQ0RHb3JQQ2RsWjIzRkRraU8tZWd1YzJKZnV5bkMzal9MZ2JKa0ZzbjhiN25iS0NhWWlrLWUtWVdBcUNXc2tvNXczSlZmSWRLZTNhZzJVbTRTVG51Q2FmeVdLVnpIRHBvbGpkWWowNXBhQTU3a3ZwRHg1ZFhRZ1Uxc2EwN0FsaDRBQ3N4aG92ck12V3FvcDY3eExHWEJaeHBJU0ZOY0o5MVFoeDdqc3JjeU5HcEt6UXBCT1A2cGdqQVE4Z0ROY3g0cndUS2JDaGU5cVU0cF9JZHlFa1BzZGptanZFWGJGZVJKc2lRYUdQWWJQWUhUU1dqZ3U2WWo4UWkzbUlaX3paekhPaTIwWjVTTGxLendHR1hBOWZ2dF8zNUJLbnF2enlseVl6Qm84ZVVDY28ycFdCcjBKZ0lCamZaVTZ6c2hSS0xmeWJzV0Z1M2NrWUw4RkdfekV3Z3RWVzlYdlJwQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQMnNBaXVPSmNKcG50QUpUcnUtLVpPSnRaTWdZM0Fpa1p5TEFBVWpSLXFLTXA2UnVuTENZY3pqcWpRTUJTWFEwOTl2N2NXQTdHT1dHLWlWSmVHRkdLQUVYM2dwZkRUR3ppcGVfZlEtd0JULW1fUDVuNlBUbnFsdFhxb0x5dENBcmM4S0FJVWhCUTZLQ0RHb3JQQ2RsWjIzRkRraU8tZWd1YzJKZnV5bkMzal9MZ2JKa0ZzbjhiN25iS0NhWWlrLWUtWVdBcUNXc2tvNXczSlZmSWRLZTNhZzJVbTRTVG51Q2FmeVdLVnpIRHBvbGpkWWowNXBhQTU3a3ZwRHg1ZFhRZ1Uxc2EwN0FsaDRBQ3N4aG92ck12V3FvcDY3eExHWEJaeHBJU0ZOY0o5MVFoeDdqc3JjeU5HcEt6UXBCT1A2cGdqQVE4Z0ROY3g0cndUS2JDaGU5cVU0cF9JZHlFa1BzZGptanZFWGJGZVJKc2lRYUdQWWJQWUhUU1dqZ3U2WWo4UWkzbUlaX3paekhPaTIwWjVTTGxLendHR1hBOWZ2dF8zNUJLbnF2enlseVl6Qm84ZVVDY28ycFdCcjBKZ0lCamZaVTZ6c2hSS0xmeWJzV0Z1M2NrWUw4RkdfekV3Z3RWVzlYdlJwQQ?oc=5)
+
+---
 
 ### [沒肝硬化、肝功能正常仍罹肝癌！67歲男靠1檢查揪出腫瘤 精準手術2年未復發 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMRVduQWVsNmpwLVpZbWNUaU9YUXRkbUtnN2c5Z1lvZHpneEFJd2dLWnlWLTdkc2Nqbl93Z0lhb09lTGRPbXpBVl9abFFOZGFLV0E?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQOUxFR2NHOXd2TUpSTDQ3VjB4amltNUo4MlJHNjFlZk83UDdXbmdNa2RMRWdjUkZtemRBMWlkM2VWb3JzTVIzOEZzdHdyalFZbnFGYXNiNmNuUDBpSjhoNWNCaE5HMUxRWnJ5LURGc1dTLU13UnlQOGhFd1pNOHVwdnBtRUhNc3pSaVl1eEdWQS1pZE9nVi1VTEZ6OGt1Z0tZTTJmcWhRTE90ZzZWWVMzUzFsSzVUWDdqMmJfRzZ2WlBsVUxpVUZHWlcwVVJTbEQ0T1dsbkJXcFptOFpBWlc1VGItZ1V1bEMxVUxjbzQ2bXFQTkh4VGdxMFd1RXBicXdyYWt3UUc3bjN6VlZMeDlZNmFJNkZQWWw5bzhHOVNhTVhQYVBXN2w3alJrblVERWlVaVpsMUxpMnJMYTVMaDF3UEtSUVR2TF92OFYtNkpaWm85cGVhSk1KeHB5WEcxOGlQSVRRNEFrRQ?oc=5)
-
----
-
-### [7旬教授患肝癌18年狀態勝從前 授6字養生訣 多食用天然原型食物](https://news.google.com/rss/articles/CBMiowNBVV95cUxNOFRUX095aWFRalZDc2piYVVJckNuS3p3RVFKZVRBRFpPMEV0dlprT2hDeHFZaVd4djV5TENZY21xZ3JJb0I4RkdmZk5sT3Q4S2ptZzc3UTBGZ0N5QjJDM3k5VFl6QzNXdGw5QmtxQmlWYklXRkpEbHZYSnlPSlhxQnkxRW5FTzhsNGN4V1ZFem9fdGtfZ0ZFSjc3eHdLQ05GT3gxZ0NwbzNpQkw5dkpHRHFMaEZPWld2UVNFU0Y3SmpwdGJpNFdoenBROGExY2ZXQXBXNG5RZjFXVG1fZ0p5ZDBZNl9Td2pYajlkbGdBM2hyci1HaEVMTkp5OHJ0ZTRnV1JiX1VRa3ZXUU1TVmtzcEdtdk9MQWJyektIa2pnd3dJbEE0WXhIeDhMQ3pwWnpaRzBRakdRMGlJM2JMb3BVSC10dFVUXzdicUFRNXBWa1JQMDk4MmFOaWVxaHRsTmt2TmhUUHRFQ3E3bUM2ellCTDRqVHlCOGNuSUhfb3lOYjVlQnpWT1BIazF1dVpRd0czaTRQb25GM1hCbExGbVEtOVJSdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiowNBVV95cUxNOFRUX095aWFRalZDc2piYVVJckNuS3p3RVFKZVRBRFpPMEV0dlprT2hDeHFZaVd4djV5TENZY21xZ3JJb0I4RkdmZk5sT3Q4S2ptZzc3UTBGZ0N5QjJDM3k5VFl6QzNXdGw5QmtxQmlWYklXRkpEbHZYSnlPSlhxQnkxRW5FTzhsNGN4V1ZFem9fdGtfZ0ZFSjc3eHdLQ05GT3gxZ0NwbzNpQkw5dkpHRHFMaEZPWld2UVNFU0Y3SmpwdGJpNFdoenBROGExY2ZXQXBXNG5RZjFXVG1fZ0p5ZDBZNl9Td2pYajlkbGdBM2hyci1HaEVMTkp5OHJ0ZTRnV1JiX1VRa3ZXUU1TVmtzcEdtdk9MQWJyektIa2pnd3dJbEE0WXhIeDhMQ3pwWnpaRzBRakdRMGlJM2JMb3BVSC10dFVUXzdicUFRNXBWa1JQMDk4MmFOaWVxaHRsTmt2TmhUUHRFQ3E3bUM2ellCTDRqVHlCOGNuSUhfb3lOYjVlQnpWT1BIazF1dVpRd0czaTRQb25GM1hCbExGbVEtOVJSdw?oc=5)
 
 ---
 

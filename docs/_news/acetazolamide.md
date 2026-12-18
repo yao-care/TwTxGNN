@@ -145,23 +145,13 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [腹瀉數月又暴瘦！男大腸癌拖到腸阻塞 老婆聽到要手術竟嗆：讓他去死一死](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uLVFxN3NHV05zR2Njek1GTGtFYnAyUERJT28tQkxibE9PRDFDQkFkWWlncXRMNTdTMGV6S3RuVDNGYUJNOVNudmJreHZUOFdnR0hn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸阻塞</span> <span class="news-indication-tag">腹瀉</span>
-
-<span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
-
-來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uLVFxN3NHV05zR2Njek1GTGtFYnAyUERJT28tQkxibE9PRDFDQkFkWWlncXRMNTdTMGV6S3RuVDNGYUJNOVNudmJreHZUOFdnR0hn?oc=5)
-
----
-
 ### [腹瀉數月又暴瘦！男大腸癌拖到腸阻塞 老婆聽到要手術竟嗆：讓他去死一死 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZnJmYkoza0pFZHlrcjFDVGZ4dzFVcEU4TE1MVGo1V3p2dTFXMzhvMUpTaExjdXRLdXlYQzUxUTJzM0pQWVpubFdFZWZEWjl1NUZjajBkLWZUNnBYSElDZmdVbUE?oc=5)
 
 2026-12-13 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸阻塞</span> <span class="news-indication-tag">腹瀉</span>
 
 <span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
 
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZnJmYkoza0pFZHlrcjFDVGZ4dzFVcEU4TE1MVGo1V3p2dTFXMzhvMUpTaExjdXRLdXlYQzUxUTJzM0pQWVpubFdFZWZEWjl1NUZjajBkLWZUNnBYSElDZmdVbUE?oc=5)
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZnJmYkoza0pFZHlrcjFDVGZ4dzFVcEU4TE1MVGo1V3p2dTFXMzhvMUpTaExjdXRLdXlYQzUxUTJzM0pQWVpubFdFZWZEWjl1NUZjajBkLWZUNnBYSElDZmdVbUE?oc=5) · [mirrordaily.news](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uLVFxN3NHV05zR2Njek1GTGtFYnAyUERJT28tQkxibE9PRDFDQkFkWWlncXRMNTdTMGV6S3RuVDNGYUJNOVNudmJreHZUOFdnR0hn?oc=5)
 
 ---
 
@@ -542,6 +532,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「冠心病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [紫荊雜誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmlwMVJrYzVfYmFWT1hzZU80NnN3LWdyOUFwUEVCbWotVFR6NHlhQjEzd0FCRUhVaW0xUXRrencxOTVOWmtaakZDRXlad1FYdzFGaHZKSkp1UG1DNVZZZi0zQ25hcUtuY3hpNDRQTVVVY0plbGpoek1nMTNMRWw0RWlFOG04cTNNRUFxX0VRQzY?oc=5)
+
+---
+
+### [醫卓所成立年半首推兩臨牀指引 盼助醫患同決策 稱冠心病先用藥 忌直接「通波仔」 - 20261201 - 港聞](https://news.google.com/rss/articles/CBMiwwRBVV95cUxNQUM5OWxvRGtzYXUxc0FTZUlqeG1tTmlPZ1hIYUQwX21iRkN2LVVSNGg3WnVmVnpxLWx6a2F4SklJczhqQ0lKS1lXcTJUWC16US1hX1BmYUVzeU9iQzlEZVZRTm5MVmFTQ2FzR3lNOUd3NFpGWEtpZnFxNmVSZC1GYmJoSW1sS0YzSWNnSDVLUlIzWnNhQ0hfVzJ1YjRicUJhM1JESzZJQm44RU1fSU9XQmg3dUlHMzM0UDhHUXhNQy1XQ0oydVhuNTYwdGpKT1pSVDdBUDF2ODlyVXlzSlgyRE5sRWN1NS1TaUZfcEZFanEyQmU3VlpJWUNTcU9ZbHlZcjFfMUtaR1BiaEl3MG00bHYwcDE5d1REQy1WVjNBc2h6RHpncXZNRFVYSVI0a3ZsejlkaWFLOVByalMxaUxYT2hXOThEUkk5VENmblVTRDZDelBXaGRpRzMtWGJIWTItUW10bHp3SkswR3BOWUtWazNCbmhfMUM5N2pDWmNPb3lvOElfdDJkemJXN2RVNTNyRHBlOXladC14QS1hZUhyVzE3UEVMemNDay04UDA3a1NacXdaRl9fdUdXM2RCTW5fMTJqVmRocGxjcG12MGhqd2E1d2pSRGhGZ2pabmQ3RGJOdXdHbWxPaVM2LWlucjgydGkweV9ZUjNzdUdONnVRZm9uT3dISFdLdkZxcGRYWEJMVHlaREJPN2MwcG5jb3RPazFNaEhySFZ0NF9pN3Q0cnpTS2J5V2hwRlZ1X25FQVg1dXc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">冠心病</span>
+
+<span class="news-basis">對應：「冠心病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [明報新聞網](https://news.google.com/rss/articles/CBMiwwRBVV95cUxNQUM5OWxvRGtzYXUxc0FTZUlqeG1tTmlPZ1hIYUQwX21iRkN2LVVSNGg3WnVmVnpxLWx6a2F4SklJczhqQ0lKS1lXcTJUWC16US1hX1BmYUVzeU9iQzlEZVZRTm5MVmFTQ2FzR3lNOUd3NFpGWEtpZnFxNmVSZC1GYmJoSW1sS0YzSWNnSDVLUlIzWnNhQ0hfVzJ1YjRicUJhM1JESzZJQm44RU1fSU9XQmg3dUlHMzM0UDhHUXhNQy1XQ0oydVhuNTYwdGpKT1pSVDdBUDF2ODlyVXlzSlgyRE5sRWN1NS1TaUZfcEZFanEyQmU3VlpJWUNTcU9ZbHlZcjFfMUtaR1BiaEl3MG00bHYwcDE5d1REQy1WVjNBc2h6RHpncXZNRFVYSVI0a3ZsejlkaWFLOVByalMxaUxYT2hXOThEUkk5VENmblVTRDZDelBXaGRpRzMtWGJIWTItUW10bHp3SkswR3BOWUtWazNCbmhfMUM5N2pDWmNPb3lvOElfdDJkemJXN2RVNTNyRHBlOXladC14QS1hZUhyVzE3UEVMemNDay04UDA3a1NacXdaRl9fdUdXM2RCTW5fMTJqVmRocGxjcG12MGhqd2E1d2pSRGhGZ2pabmQ3RGJOdXdHbWxPaVM2LWlucjgydGkweV9ZUjNzdUdONnVRZm9uT3dISFdLdkZxcGRYWEJMVHlaREJPN2MwcG5jb3RPazFNaEhySFZ0NF9pN3Q0cnpTS2J5V2hwRlZ1X25FQVg1dXc?oc=5) · [明報新聞網](https://news.google.com/rss/articles/CBMinwFBVV95cUxPREVuZ09wUGptSUZYdHctQ29SaElHVjZnSGpRaGEzVWtoXy1DcnNhcXhQRjB3SEYwRXBxYzl1YTJzcDVwU2loa1JveVY2ekVEMHZCRVpuTU5xVFA2dFo0ODctbDg1VGRiejZkRzlQZnliTl9BOWlnRkhLaE8wa05tR3J5WjlScU1hNFlOSTJicDlSMm1XamF0bHNIdUlHdWs?oc=5)
 
 ---
 

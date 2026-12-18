@@ -34,6 +34,14 @@ last_modified_at: 2026-12-18
 
 ## 相關新聞（50 則）
 
+### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+2026-12-18
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
+
 ### [流感症狀有哪些？發燒、痠痛別當感冒，醫提醒高風險族群慎防重症](https://news.google.com/rss/articles/CBMimwNBVV95cUxNdXFQdTliWERpNlduUjc4SlBubEl1RmRRSWgtSi1jYV9RVDlySWNraFdxMjN5aGFrc1MwNEFlOHVnLVVmSmtMRUt2NzJBOWxmaEhkNTJTdkRGSVpra2t5VHFPcmJqRHZHdEdzVjE3dTVDa2o2UUZmclNpWnNhWGltVDNORXljZ190U0F2SGEtYjdoUmpVeWtGZ2F6aDdGVi1GcEcyd09RUklrNW5lc0V1cDFCY01yY3ZwbFFSbzNIYktZNkpKUHJOU3RGcWZ0bGQyckE5RF9HSWtycG9Bbk9CYVNGcHU2bWlzdVVoaGk5WlZyV0g3NS1mRk1DMlJ3UnRfTjgtWHA1Y1BiU2FUSUJTenRGYlE3MkNkdzlrUkh5WjRQS3lxTW82X2JEaG95TmtYd3pON0ZXazNmX0pkQmNrTXlmbU9DaHJOVnJCNHJBTTlobEJ5cTJmQ1dWVGVFNFJwNWJzaWFER0x4Zm9ISEU5X3VoaFBWWWR2ODFDeG5NWVROXzFqY0FqUFRFUm9BSlRvendzc29pR054ajA?oc=5)
 
 2026-12-18
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-18
 2026-11-26
 
 來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1acmY0MGNnNmFqYlA0UTZCNWdhWFVBZkVGMVhwaUhhSV82NzBLWnhJZ05hWVpsNDd6bHdmMGs4QmJBeTJMSkE?oc=5)
-
----
-
-### [「一直咳嗽、有痰」恐不是感冒！醫揭1慢性肺病出現4症狀要注意- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVW0xdE5kRUlHSjJlREVtaV85T25tMVZDWkRXdC1POFFab1JkYU9zQWFNTzJCMThyYVc3dWotbmJ1REhJZHEtcmtDbHhycUhoUVB0TXlpU2ZIR1hZV3V3QUM0TS1iV2s0OWlFc1JXREVYX2h3aUJtQ3RhbWpDbmxhc2doMHR0WkN2cVU4dTBSVTBoZw?oc=5)
-
-2026-11-26
-
-來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVW0xdE5kRUlHSjJlREVtaV85T25tMVZDWkRXdC1POFFab1JkYU9zQWFNTzJCMThyYVc3dWotbmJ1REhJZHEtcmtDbHhycUhoUVB0TXlpU2ZIR1hZV3V3QUM0TS1iV2s0OWlFc1JXREVYX2h3aUJtQ3RhbWpDbmxhc2doMHR0WkN2cVU4dTBSVTBoZw?oc=5)
 
 ---
 

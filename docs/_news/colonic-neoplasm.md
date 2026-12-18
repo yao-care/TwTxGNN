@@ -46,11 +46,27 @@ last_modified_at: 2026-12-18
 
 ## 相關新聞（50 則）
 
+### [40歲女肚瀉1周揭晚期大腸癌！直腸腫瘤近8厘米已擴散肝臟／醫生揭5大警號 - U Food](https://news.google.com/rss/articles/CBMiugNBVV95cUxPOVJZYVJTZGhHNXB1am5FbW42TExrdHJ0LXJ3d3laYWV0M2Q2dnFEaW1QMlF1QVp5TVYybmVaZy05QTNEckpKUDJoaHh6M01nMU9JQ1N1NXdiTWVtTmlLYzhhSjhIWTAyd1NVWUhNd0VLLXpndHpsSnF4eUl1d2xqTTdhSzJxZlpOS2xaakJZTkZ4dEJUWEdUMXhFSzEwRHJaeENtdmN3VFJxYTY4Q2VYV21XWjNzRHlscUNsbGREQVJ5bk4xU2VoOFQ3Mi1Kd0NBakpVMFpqSkxOV2wzN01Kdm9jLU52S2ZsbVRxWHdUQl9zOUhYTDd1Y3c3Uk5hTGNqWWFzQTUwcFI4Zy12TWM1U1lYblBhZVVFa1I4YnYtdFF4U2xIaG9TRVlyWGgtd2lpWW5wODY3UUxHU0JMcTQyRXVaNTM3ZHJha0UwaGdyeXZaM2VzRlpPYzY2S1lHVGxGazdvQ2kwakM5VjZkRkQ4a3czV1BITzYyWXUwbVlTd2psTkhFbWQzTjV4enNGX1dVaVRYenpmMmNvN0lELU5OeTNFLXRDRnpKS0VfQ19OV3Z2TlZncFpEWUpR?oc=5)
+
+2026-12-18
+
+來源: [U Food](https://news.google.com/rss/articles/CBMiugNBVV95cUxPOVJZYVJTZGhHNXB1am5FbW42TExrdHJ0LXJ3d3laYWV0M2Q2dnFEaW1QMlF1QVp5TVYybmVaZy05QTNEckpKUDJoaHh6M01nMU9JQ1N1NXdiTWVtTmlLYzhhSjhIWTAyd1NVWUhNd0VLLXpndHpsSnF4eUl1d2xqTTdhSzJxZlpOS2xaakJZTkZ4dEJUWEdUMXhFSzEwRHJaeENtdmN3VFJxYTY4Q2VYV21XWjNzRHlscUNsbGREQVJ5bk4xU2VoOFQ3Mi1Kd0NBakpVMFpqSkxOV2wzN01Kdm9jLU52S2ZsbVRxWHdUQl9zOUhYTDd1Y3c3Uk5hTGNqWWFzQTUwcFI4Zy12TWM1U1lYblBhZVVFa1I4YnYtdFF4U2xIaG9TRVlyWGgtd2lpWW5wODY3UUxHU0JMcTQyRXVaNTM3ZHJha0UwaGdyeXZaM2VzRlpPYzY2S1lHVGxGazdvQ2kwakM5VjZkRkQ4a3czV1BITzYyWXUwbVlTd2psTkhFbWQzTjV4enNGX1dVaVRYenpmMmNvN0lELU5OeTNFLXRDRnpKS0VfQ19OV3Z2TlZncFpEWUpR?oc=5)
+
+---
+
 ### [不菸不酒還吃素！父子先後得大腸癌 營養師揭「3大地雷」](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PcU9jeXNLc01JNjJnSWZITklQZW95Ukp6dnZFMjdhcS1YT3VnTDRYRkhnZE95aEl1R0ZhWWF5amROR0M1QmUteko4YTU?oc=5)
 
 2026-12-18
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PcU9jeXNLc01JNjJnSWZITklQZW95Ukp6dnZFMjdhcS1YT3VnTDRYRkhnZE95aEl1R0ZhWWF5amROR0M1QmUteko4YTU?oc=5)
+
+---
+
+### [不菸不酒還吃素！父子都得腸癌 3大地雷曝 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTSG1mNks2ejlKOXg0SWlzWGZvNDl1XzZaNVlnX19GREwxWm5kYXRNYXduVGhRdWdnQ0xUc21qQmk2RERmRkJsSVdWeTkyWF9WYUpWVzBhbklYOVFV?oc=5)
+
+2026-12-18
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTSG1mNks2ejlKOXg0SWlzWGZvNDl1XzZaNVlnX19GREwxWm5kYXRNYXduVGhRdWdnQ0xUc21qQmk2RERmRkJsSVdWeTkyWF9WYUpWVzBhbklYOVFV?oc=5)
 
 ---
 
@@ -91,6 +107,14 @@ last_modified_at: 2026-12-18
 2026-12-17
 
 來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FbDhpMm5EcmtCVFlqQnJvMVllalBHOXZZNGFCS1F3SnA1WnJCOHlBRTI1bUtNMVJUNDdfYzZneHI2cC1WQTRuclpDTWoxS0JtVmU0?oc=5)
+
+---
+
+### [別輕忽便秘！醫揭大腸癌「6大警訊」最易被誤診](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zdWdYYW83Vzc1TjlERnRlRW1fMFdad2llZ1VkeWpDRUhBWlQ4SVNzb21CX2d3M2EwNEZUWVpNRWVEaG90aVozamZsOFN3bjJ1Q2tMYw?oc=5)
+
+2026-12-17
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zdWdYYW83Vzc1TjlERnRlRW1fMFdad2llZ1VkeWpDRUhBWlQ4SVNzb21CX2d3M2EwNEZUWVpNRWVEaG90aVozamZsOFN3bjJ1Q2tMYw?oc=5)
 
 ---
 
@@ -278,19 +302,11 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [腹瀉數月又暴瘦！男大腸癌拖到腸阻塞 老婆聽到要手術竟嗆：讓他去死一死](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uLVFxN3NHV05zR2Njek1GTGtFYnAyUERJT28tQkxibE9PRDFDQkFkWWlncXRMNTdTMGV6S3RuVDNGYUJNOVNudmJreHZUOFdnR0hn?oc=5)
-
-2026-12-13
-
-來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uLVFxN3NHV05zR2Njek1GTGtFYnAyUERJT28tQkxibE9PRDFDQkFkWWlncXRMNTdTMGV6S3RuVDNGYUJNOVNudmJreHZUOFdnR0hn?oc=5)
-
----
-
 ### [腹瀉數月又暴瘦！男大腸癌拖到腸阻塞 老婆聽到要手術竟嗆：讓他去死一死 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZnJmYkoza0pFZHlrcjFDVGZ4dzFVcEU4TE1MVGo1V3p2dTFXMzhvMUpTaExjdXRLdXlYQzUxUTJzM0pQWVpubFdFZWZEWjl1NUZjajBkLWZUNnBYSElDZmdVbUE?oc=5)
 
 2026-12-13
 
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZnJmYkoza0pFZHlrcjFDVGZ4dzFVcEU4TE1MVGo1V3p2dTFXMzhvMUpTaExjdXRLdXlYQzUxUTJzM0pQWVpubFdFZWZEWjl1NUZjajBkLWZUNnBYSElDZmdVbUE?oc=5)
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZnJmYkoza0pFZHlrcjFDVGZ4dzFVcEU4TE1MVGo1V3p2dTFXMzhvMUpTaExjdXRLdXlYQzUxUTJzM0pQWVpubFdFZWZEWjl1NUZjajBkLWZUNnBYSElDZmdVbUE?oc=5) · [mirrordaily.news](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uLVFxN3NHV05zR2Njek1GTGtFYnAyUERJT28tQkxibE9PRDFDQkFkWWlncXRMNTdTMGV6S3RuVDNGYUJNOVNudmJreHZUOFdnR0hn?oc=5)
 
 ---
 
@@ -427,22 +443,6 @@ last_modified_at: 2026-12-18
 2026-12-08
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPQjJORG51ejNfdnhWUk5udGJRSTFWZkwyLVB3UEhLZWV1T1pEUEZCcFZuOHlZWFhKQ3BUOVk4ZGdVdHRmSW1ER0VRVWs5R2JJY1dTX2lyMTNxNFcxSXNCZ1daczNpZ1FoQlFIRUxMUm93VXUzRVdELWo3d0EwYnY4dzQ0NHJ2QWM3OHNsQVlLdXAxYW1rc3QzQjg4M3NVZ3p1TDJ3QU1CMi1OYUlKQjhPalBTTFkxZDN1bW5zMzVJbl9hRHlqczhrRzNXQ194cDkxeWR2RlYxS2czdTNPS2EtdUZaNUhIYzJvcXJsVFItX05CNjNOd1EyMEpEMDFEYXVxdnhZWWJsUkFIZXprakFSZjRLc05QNzhBcHg0Tm5tbTllZm1HQW92NFhKaS04ODFGT28wWUJndHpGcVE5VWN1VXdfRFJhTzA0eTcyNFdoWllpZDBsb0VhamY0RmEtellndGxBanUzaUk?oc=5)
-
----
-
-### [罹直腸癌四期2年！顧婕今再入院化療 因「1事」浴室痛哭](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXbUY5RGxGd2hZLXk5UHhneHJvS0llZjAwZ2txQlhiLUZicy1HMGE4bUVVcEE2Zzg1cmUtc1JPMVF6N2RNSURJWmYwbUZNcXZoT1Blaw?oc=5)
-
-2026-12-08
-
-來源: [東森電視](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXbUY5RGxGd2hZLXk5UHhneHJvS0llZjAwZ2txQlhiLUZicy1HMGE4bUVVcEE2Zzg1cmUtc1JPMVF6N2RNSURJWmYwbUZNcXZoT1Blaw?oc=5)
-
----
-
-### [直腸癌術前化療副作用難耐 臨床試驗：葉綠素銅鈉助大幅減輕毒性 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxPd18yai04YnBfZkpYMGpiWktvZDdiTlVac2dLeFdfOUpybEFmUzBMSDYtVkwzS0dOWWlGQVRtak1RTmFxYkxmaWlqS3ZJSndLS2dMWnNEZTVvemY0dWdaNXJEMkxySS10dlY3d3AwMWtkRno1WVV4ZmpXXzR2ZGlyaU5ReGZCcmtObnl5aXpTZlYyUkNhemJSZmJGbWRvdHUwaGhaN2FZbldUOFJzMUc4M2lNZlNSSEctV3FKYnNyN2E4alNJYVpRNlRQYWVac3ZEV0ZZbzFHOVVXZVpWdXllcEgyQXlaTWJGa2VvcjlrQUwweXhJeUVxX004NUwtd2ZBLUNKaXd3dlhrSnFvd0wzbTRUZlB6djB5OXZ0VURLUFZpMFNwMDNodXExNF9CMEZrZjcwM1hNUTFYQWc3NzYxQ09NWFIxc3VRdmlwc0xBM0RvMEE3OHZ0ZzVCWHFtZVN3Ul9xclRUT0s3cWJMZ1BuZ3V6NGtBX0pYRHVlOXhaUU5jTWpwRm9OUXBFbHVnVHJrRldCUk03RU93Zw?oc=5)
-
-2026-12-08
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxPd18yai04YnBfZkpYMGpiWktvZDdiTlVac2dLeFdfOUpybEFmUzBMSDYtVkwzS0dOWWlGQVRtak1RTmFxYkxmaWlqS3ZJSndLS2dMWnNEZTVvemY0dWdaNXJEMkxySS10dlY3d3AwMWtkRno1WVV4ZmpXXzR2ZGlyaU5ReGZCcmtObnl5aXpTZlYyUkNhemJSZmJGbWRvdHUwaGhaN2FZbldUOFJzMUc4M2lNZlNSSEctV3FKYnNyN2E4alNJYVpRNlRQYWVac3ZEV0ZZbzFHOVVXZVpWdXllcEgyQXlaTWJGa2VvcjlrQUwweXhJeUVxX004NUwtd2ZBLUNKaXd3dlhrSnFvd0wzbTRUZlB6djB5OXZ0VURLUFZpMFNwMDNodXExNF9CMEZrZjcwM1hNUTFYQWc3NzYxQ09NWFIxc3VRdmlwc0xBM0RvMEE3OHZ0ZzVCWHFtZVN3Ul9xclRUT0s3cWJMZ1BuZ3V6NGtBX0pYRHVlOXhaUU5jTWpwRm9OUXBFbHVnVHJrRldCUk03RU93Zw?oc=5)
 
 ---
 

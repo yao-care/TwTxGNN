@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Avelumab 的相關健康新聞報導。原適應症：轉移性默克細胞癌 (Merkel Cell Carcinoma)；併用 axitinib 用於晚期腎...。預測適應症 9 個。"
 permalink: /news/avelumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Avelumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Avelumab 有什麼相關新聞？">
-<strong>Avelumab</strong> 目前有 <strong>25 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Avelumab</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/avelumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（27 則）
 
 ### [腎細胞癌早期無症狀 3警訊留意](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCYlN6Q3V2SEVLcTkwYkJyNTBVTkFqMmh0WU9nalFTLW9GRnVFd0RkUHUxUlFGeTVlbm11QXpwQ3MtcjNwR2xaRWk4SldWWTYzTEZMZGFiWHJGcEJQejN5XzN30gFnQVVfeXFMTTM2QnZRdll0UGpna09zS193TmY5MHZZZFFtRWQ1VC16cmszZ0FLc2VWLXVmU0lxNklyVzZpaGJEUG5JRnBmeHI4akd1TnVvMjhtMl9tWmNCUWJSYk1CODEtWTdiaHZ3WQ?oc=5)
 
@@ -51,6 +51,26 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腎細胞癌」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCYlN6Q3V2SEVLcTkwYkJyNTBVTkFqMmh0WU9nalFTLW9GRnVFd0RkUHUxUlFGeTVlbm11QXpwQ3MtcjNwR2xaRWk4SldWWTYzTEZMZGFiWHJGcEJQejN5XzN30gFnQVVfeXFMTTM2QnZRdll0UGpna09zS193TmY5MHZZZFFtRWQ1VC16cmszZ0FLc2VWLXVmU0lxNklyVzZpaGJEUG5JRnBmeHI4akd1TnVvMjhtMl9tWmNCUWJSYk1CODEtWTdiaHZ3WQ?oc=5)
+
+---
+
+### [英國劍橋團隊研發AI篩檢 精準揪出近4千人中全部13例腎臟癌 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOeUQ0MmpxNGhUWUhidHZaUng2WUZCY05OV1k1SDloWS1LbC1JRzdtckdrT09feThjakxqSTNqVmJUemhoR2FpZzFhU09LQlFoZWs3RGg3bHpUdy0yYmhtWEoxcW4tM2VDaTZBQUpKZlBYUGRSSUtVWnF0Z2FyOFFiZEQtSEw2dks4NnpjUGxPaDhTclR2cHlyMmcyRmNCcW9zYUc3czFCRTJWdEJNSFlBVllxTFhqRU51am1haU9kZkp3Ri1tbjBOR185LWRCQmc1eW8tZVNEdU9Kb0JiMU9UMFpjSC1TcThuMlVCQWVBQXByUkc2SHdZem9YcGg2OWRVQV9VcjRCdzVEd3dhM0hHUGZKSnFJc0xMeS1HUkM0Z25nN2NqRHZpQS1mRmZYbDgwRVRGaGZZTTNzU0t4b1NTN0VnSTA4ZW82R0dSaDJfRVU1cmVDLUdWYlAxWDVucVdZZzduZTdCQXJQaWtRUVRr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">腎臟癌</span>
+
+<span class="news-basis">對應：「腎臟癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOeUQ0MmpxNGhUWUhidHZaUng2WUZCY05OV1k1SDloWS1LbC1JRzdtckdrT09feThjakxqSTNqVmJUemhoR2FpZzFhU09LQlFoZWs3RGg3bHpUdy0yYmhtWEoxcW4tM2VDaTZBQUpKZlBYUGRSSUtVWnF0Z2FyOFFiZEQtSEw2dks4NnpjUGxPaDhTclR2cHlyMmcyRmNCcW9zYUc3czFCRTJWdEJNSFlBVllxTFhqRU51am1haU9kZkp3Ri1tbjBOR185LWRCQmc1eW8tZVNEdU9Kb0JiMU9UMFpjSC1TcThuMlVCQWVBQXByUkc2SHdZem9YcGg2OWRVQV9VcjRCdzVEd3dhM0hHUGZKSnFJc0xMeS1HUkM0Z25nN2NqRHZpQS1mRmZYbDgwRVRGaGZZTTNzU0t4b1NTN0VnSTA4ZW82R0dSaDJfRVU1cmVDLUdWYlAxWDVucVdZZzduZTdCQXJQaWtRUVRr?oc=5)
+
+---
+
+### [兒童罕見腎臟癌復發轉移 基因定序找出生路達成長期緩解 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPOTlIZi1sWUpVZFdBeEd1QnNkV21FN1JDOEtCT2pvSVZxZV9YbjZvdHA4YURUT3drZkF1SXQ3RGJKNk9Kb09Cc2FwTnhieDRMVkl4VnZ5YmhPMmtYQm1kWjkwbFJoUVVuR3BGTWlYV0pueklRWDEzanFCa3Vpd2VHTzZjQjBsSHMyRTB3U2dRS1R5cTlKM1NTSV84a0ZxM3RMVFlJYU5aeF9qZ3E0NzFzYmkxZm92MWstR1FHM3E2aTduX1JVdUFtTU4yTjZfb0lENzFUSGFKWWFFeC1GbGlNWVB1SE1fTDZtYTFOcGc2WHJWNVNsVHlraVE0bmNkb1lUT2J5bTVPNWhVYzNNejdjQ2M0Mm9rRFBTNk9VNXpXMmZZZlpLN2hpQnd3bFo2SjU4dm55ZUVHa3lJQVd2TGZob3ZPUWRIdjJxaDZFV1hwU0VYdjQxMU1KSlFLX0Y5a3F6QndlQzd6SlM1dXN1VU14a1NaRVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">腎臟癌</span>
+
+<span class="news-basis">對應：「腎臟癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPOTlIZi1sWUpVZFdBeEd1QnNkV21FN1JDOEtCT2pvSVZxZV9YbjZvdHA4YURUT3drZkF1SXQ3RGJKNk9Kb09Cc2FwTnhieDRMVkl4VnZ5YmhPMmtYQm1kWjkwbFJoUVVuR3BGTWlYV0pueklRWDEzanFCa3Vpd2VHTzZjQjBsSHMyRTB3U2dRS1R5cTlKM1NTSV84a0ZxM3RMVFlJYU5aeF9qZ3E0NzFzYmkxZm92MWstR1FHM3E2aTduX1JVdUFtTU4yTjZfb0lENzFUSGFKWWFFeC1GbGlNWVB1SE1fTDZtYTFOcGc2WHJWNVNsVHlraVE0bmNkb1lUT2J5bTVPNWhVYzNNejdjQ2M0Mm9rRFBTNk9VNXpXMmZZZlpLN2hpQnd3bFo2SjU4dm55ZUVHa3lJQVd2TGZob3ZPUWRIdjJxaDZFV1hwU0VYdjQxMU1KSlFLX0Y5a3F6QndlQzd6SlM1dXN1VU14a1NaRVQ?oc=5)
 
 ---
 
