@@ -28,13 +28,13 @@
       "count": 46
     },
     {
-      "url": "/news/intestinal-obstruction/",
-      "title": "腸阻塞 (intestinal obstruction) 相關新聞",
-      "count": 6
-    },
-    {
       "url": "/news/癲癇/",
       "title": "癲癇 相關新聞",
+      "count": 7
+    },
+    {
+      "url": "/news/intestinal-obstruction/",
+      "title": "腸阻塞 (intestinal obstruction) 相關新聞",
       "count": 6
     },
     {
@@ -74,7 +74,7 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "長新冠 (sequela of covid-19) 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/白血病/",
@@ -224,8 +224,8 @@
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 25
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 32
     },
     {
       "url": "/news/異位性皮膚炎/",
@@ -279,13 +279,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -518,13 +518,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -596,12 +596,12 @@
     {
       "url": "/news/brivaracetam/",
       "title": "Brivaracetam 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/癲癇/",
       "title": "癲癇 相關新聞",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/brodalumab/": [
@@ -638,14 +638,14 @@
       "count": 50
     },
     {
+      "url": "/news/primary-cutaneous-b-cell-lymphoma/",
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 32
+    },
+    {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
       "count": 26
-    },
-    {
-      "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 25
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -677,13 +677,13 @@
   ],
   "/drugs/cabazitaxel/": [
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -730,8 +730,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 9
+      "title": "妥瑞症 (Tourette syndrome) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -765,7 +765,7 @@
     {
       "url": "/news/子宮頸癌/",
       "title": "子宮頸癌 相關新聞",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/卵巢癌/",
@@ -800,14 +800,14 @@
       "count": 32
     },
     {
-      "url": "/news/osteoarthritis/",
-      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "url": "/news/肌炎/",
+      "title": "肌炎 相關新聞",
       "count": 13
     },
     {
-      "url": "/news/肌炎/",
-      "title": "肌炎 相關新聞",
-      "count": 11
+      "url": "/news/osteoarthritis/",
+      "title": "骨關節炎 (osteoarthritis) 相關新聞",
+      "count": 13
     },
     {
       "url": "/news/神經痛/",
@@ -892,8 +892,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 9
+      "title": "妥瑞症 (Tourette syndrome) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -952,13 +952,13 @@
   "/drugs/clobetasone/": [
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 25
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 32
     },
     {
       "url": "/news/clobetasone/",
       "title": "Clobetasone 相關新聞",
-      "count": 13
+      "count": 15
     }
   ],
   "/drugs/clomipramine/": [
@@ -994,7 +994,7 @@
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "漸凍症 (amyotrophic lateral sclerosis) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/skin-cancer/",
@@ -1115,7 +1115,7 @@
     {
       "url": "/news/nephrolithiasis/",
       "title": "腎結石 (nephrolithiasis) 相關新聞",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/腫瘤/",
@@ -1212,12 +1212,12 @@
     {
       "url": "/news/disopyramide/",
       "title": "Disopyramide 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 9
+      "title": "妥瑞症 (Tourette syndrome) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1232,13 +1232,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1301,8 +1301,8 @@
   ],
   "/drugs/doxorubicin/": [
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -1311,8 +1311,8 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1321,14 +1321,14 @@
       "count": 50
     },
     {
+      "url": "/news/primary-cutaneous-b-cell-lymphoma/",
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 32
+    },
+    {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
       "count": 26
-    },
-    {
-      "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 25
     },
     {
       "url": "/news/卵巢癌/",
@@ -1414,7 +1414,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/肺癌/",
@@ -1443,7 +1443,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/cerebral-infarction/",
@@ -1470,7 +1470,7 @@
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "漸凍症 (amyotrophic lateral sclerosis) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1626,24 +1626,24 @@
   ],
   "/drugs/fludarabine/": [
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/generic-cancer/",
       "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/plasma-cell-myeloma/",
-      "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 26
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "count": 50
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 25
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 32
+    },
+    {
+      "url": "/news/plasma-cell-myeloma/",
+      "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
+      "count": 26
     },
     {
       "url": "/news/腫瘤/",
@@ -1869,7 +1869,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/卵巢癌/",
@@ -2071,13 +2071,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -2162,13 +2162,13 @@
   ],
   "/drugs/imatinib/": [
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2208,7 +2208,7 @@
     {
       "url": "/news/肌炎/",
       "title": "肌炎 相關新聞",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2223,13 +2223,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2430,7 +2430,7 @@
     },
     {
       "url": "/news/cardiovascular/",
-      "title": "心血管 (cardiovascular) 相關新聞",
+      "title": "心血管疾病 (cardiovascular) 相關新聞",
       "count": 50
     },
     {
@@ -2441,7 +2441,7 @@
     {
       "url": "/news/心血管疾病/",
       "title": "心血管疾病 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2476,13 +2476,13 @@
   "/drugs/lacosamide/": [
     {
       "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 9
+      "title": "妥瑞症 (Tourette syndrome) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/癲癇/",
       "title": "癲癇 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
@@ -2633,8 +2633,8 @@
   "/drugs/maraviroc/": [
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 25
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 32
     },
     {
       "url": "/news/her2-positive-breast-carcinoma/",
@@ -2751,7 +2751,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/胃癌/",
@@ -2914,7 +2914,7 @@
     {
       "url": "/news/omalizumab/",
       "title": "Omalizumab 相關新聞",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/氣喘/",
@@ -2925,6 +2925,11 @@
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/慢性自發性蕁麻疹/",
+      "title": "慢性自發性蕁麻疹 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/bronchitis/",
@@ -3098,7 +3103,7 @@
     {
       "url": "/news/dyspepsia/",
       "title": "消化不良 (dyspepsia) 相關新聞",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/squamous-cell-lung-carcinoma/",
@@ -3139,7 +3144,7 @@
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "漸凍症 (amyotrophic lateral sclerosis) 相關新聞",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/her2-positive-breast-carcinoma/",
@@ -3283,8 +3288,8 @@
     },
     {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 25
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 32
     },
     {
       "url": "/news/腫瘤/",
@@ -3479,8 +3484,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 9
+      "title": "妥瑞症 (Tourette syndrome) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -3573,13 +3578,13 @@
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -3820,7 +3825,7 @@
     {
       "url": "/news/dyspepsia/",
       "title": "消化不良 (dyspepsia) 相關新聞",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/epiglottitis/",
@@ -4031,12 +4036,12 @@
     {
       "url": "/news/tizanidine/",
       "title": "Tizanidine 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 9
+      "title": "妥瑞症 (Tourette syndrome) 相關新聞",
+      "count": 10
     }
   ],
   "/drugs/tolmetin/": [
@@ -4090,13 +4095,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4239,13 +4244,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4335,19 +4340,19 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/generic-cancer/",
       "title": "癌症 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/primary-cutaneous-b-cell-lymphoma/",
-      "title": "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞",
-      "count": 25
+      "title": "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞",
+      "count": 32
     },
     {
       "url": "/news/腫瘤/",
@@ -4363,13 +4368,13 @@
   "/drugs/zonisamide/": [
     {
       "url": "/news/tourette-syndrome/",
-      "title": "妥瑞氏症 (Tourette syndrome) 相關新聞",
-      "count": 9
+      "title": "妥瑞症 (Tourette syndrome) 相關新聞",
+      "count": 10
     },
     {
       "url": "/news/癲癇/",
       "title": "癲癇 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/fibromyalgia/",

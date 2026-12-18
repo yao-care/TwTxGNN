@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Regorafenib 的相關健康新聞報導。原適應症：大腸直腸癌（轉移性，曾接受含 fluoropyrimidine、oxaliplatin、irinot...。預測適應症 8 個。"
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Regorafenib 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [癌症新藥竟能改善阿茲海默症 南卡醫科大學重啟腦部粒線體代謝 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQYldlYWdRNklkX3RvQWlrcTA0ZVRKYm1hT3RWeXB5Uks2Z0hKQ0ZQb011Q2p4d1JUUVduM2NUTzQ0WEVFUXJ6ZmN6OXR0TmMyUG5oczhFTktTMWJZV2tXTDFMTTVuLW1nUHkxVC1qUFNCT2N4dlBKenZNay1HbDl5aXd2NmkxYVNIQXNMcmxwSWJRRElvN3hmbDZ4c0FjeDZMeEFSTG9fam5Jd3d0aTI2VHpTUVE2RHQ5YXBmZm1DMVM2T183VzY0blV0NzRDYXV4d3RVdW9iTV9IY0VQUWpQY3FWb2tTMWtRX05CYmdrc3pXTG56S3RMNjdYVEk0aVljanJLRVNwXzBoWXc0anNERENhdFp0WGg0SEdMc3p5bE9QaG9jOTJsZkx5c2RwVzlNOW1ZNlhMLTF1NmpLemtIbmRQcUQzcUZ0QlVRNVNlNUpQbFVCeFl0RzVyREViajVleXAtY21PdjNzOVdRa1RmMmpza2E2WFd3cUJfaVg0MDk3VWd2SXhoTlVOX2ZiXzh5dzFEVS1xVVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQYldlYWdRNklkX3RvQWlrcTA0ZVRKYm1hT3RWeXB5Uks2Z0hKQ0ZQb011Q2p4d1JUUVduM2NUTzQ0WEVFUXJ6ZmN6OXR0TmMyUG5oczhFTktTMWJZV2tXTDFMTTVuLW1nUHkxVC1qUFNCT2N4dlBKenZNay1HbDl5aXd2NmkxYVNIQXNMcmxwSWJRRElvN3hmbDZ4c0FjeDZMeEFSTG9fam5Jd3d0aTI2VHpTUVE2RHQ5YXBmZm1DMVM2T183VzY0blV0NzRDYXV4d3RVdW9iTV9IY0VQUWpQY3FWb2tTMWtRX05CYmdrc3pXTG56S3RMNjdYVEk0aVljanJLRVNwXzBoWXc0anNERENhdFp0WGg0SEdMc3p5bE9QaG9jOTJsZkx5c2RwVzlNOW1ZNlhMLTF1NmpLemtIbmRQcUQzcUZ0QlVRNVNlNUpQbFVCeFl0RzVyREViajVleXAtY21PdjNzOVdRa1RmMmpza2E2WFd3cUJfaVg0MDk3VWd2SXhoTlVOX2ZiXzh5dzFEVS1xVVQ?oc=5)
+
+---
 
 ### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
 
@@ -260,6 +270,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）；「大腸癌」→ 原適應症</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTllIbXNmc01iR0t6R09mazhqQVRkS203U3I1TFZQdzdhUGdKVEJWcmt4dUk0Ri1uN0h4UmJ2TFRLZXB4b2QtYzVJMEdXdXgx?oc=5)
+
+---
+
+### [美首款癌症血液檢測獲核准上市 FDA：仍不能取代常規篩檢](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZMTZ5NUpQLUdKLUkzVE9SdmdEN2hzc0ZWeHMzNGN4dktKNF9yLTZEWV9GNmdKNnhmZGxHVXdZVTZjM2hiQWw5bUVEb0lYMUk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZMTZ5NUpQLUdKLUkzVE9SdmdEN2hzc0ZWeHMzNGN4dktKNF9yLTZEWV9GNmdKNnhmZGxHVXdZVTZjM2hiQWw5bUVEb0lYMUk?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
-
----
-
-### [生華科(6492)CX-5461首次聯合AstraZeneca/第一三共上市ADC藥物 Trastuzumab Deruxtecan治療HER2陽性實體腫瘤及乳癌Phase1b臨 床試驗，已啟動收案並收治第一位患者。](https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWDlkY3NiRUZIYklKTjlmWnRUY3Zqc0pfcW1oS2xhOGxfSUk0dVAyaFNMeUdXdERpQnE5c1NNcTJMUm0xaEd2RDhJa3pqU3NNTl9HajB5ZmRZTThrVVNERS1CYTZFN2xfTUE4M192TndCR1k?oc=5)
-
-2026-12-15 <span class="news-drug-tag">Trastuzumab deruxtecan</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWDlkY3NiRUZIYklKTjlmWnRUY3Zqc0pfcW1oS2xhOGxfSUk0dVAyaFNMeUdXdERpQnE5c1NNcTJMUm0xaEd2RDhJa3pqU3NNTl9HajB5ZmRZTThrVVNERS1CYTZFN2xfTUE4M192TndCR1k?oc=5)
-
----
-
-### [近4成癌症與可預防風險因子有關！研究揭吸菸、飲酒是重要危險因素 | EBC 東森新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZUkzbXVsTDBOUmNoRWpLYjVZbzJPRHdqSzg0S2NrY2J5RE9kM3VvdHJRNkcteV9iUzlQSFY1c2g0TXBZZ0Q5NnBxbjNXSWU1Q1Z5Y3BR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZUkzbXVsTDBOUmNoRWpLYjVZbzJPRHdqSzg0S2NrY2J5RE9kM3VvdHJRNkcteV9iUzlQSFY1c2g0TXBZZ0Q5NnBxbjNXSWU1Q1Z5Y3BR?oc=5)
 
 ---
 

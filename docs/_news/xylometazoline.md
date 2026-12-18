@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。原適應症：暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水症狀。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Xylometazoline 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感症狀有哪些？發燒、痠痛別當感冒，醫提醒高風險族群慎防重症](https://news.google.com/rss/articles/CBMimwNBVV95cUxNdXFQdTliWERpNlduUjc4SlBubEl1RmRRSWgtSi1jYV9RVDlySWNraFdxMjN5aGFrc1MwNEFlOHVnLVVmSmtMRUt2NzJBOWxmaEhkNTJTdkRGSVpra2t5VHFPcmJqRHZHdEdzVjE3dTVDa2o2UUZmclNpWnNhWGltVDNORXljZ190U0F2SGEtYjdoUmpVeWtGZ2F6aDdGVi1GcEcyd09RUklrNW5lc0V1cDFCY01yY3ZwbFFSbzNIYktZNkpKUHJOU3RGcWZ0bGQyckE5RF9HSWtycG9Bbk9CYVNGcHU2bWlzdVVoaGk5WlZyV0g3NS1mRk1DMlJ3UnRfTjgtWHA1Y1BiU2FUSUJTenRGYlE3MkNkdzlrUkh5WjRQS3lxTW82X2JEaG95TmtYd3pON0ZXazNmX0pkQmNrTXlmbU9DaHJOVnJCNHJBTTlobEJ5cTJmQ1dWVGVFNFJwNWJzaWFER0x4Zm9ISEU5X3VoaFBWWWR2ODFDeG5NWVROXzFqY0FqUFRFUm9BSlRvendzc29pR054ajA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimwNBVV95cUxNdXFQdTliWERpNlduUjc4SlBubEl1RmRRSWgtSi1jYV9RVDlySWNraFdxMjN5aGFrc1MwNEFlOHVnLVVmSmtMRUt2NzJBOWxmaEhkNTJTdkRGSVpra2t5VHFPcmJqRHZHdEdzVjE3dTVDa2o2UUZmclNpWnNhWGltVDNORXljZ190U0F2SGEtYjdoUmpVeWtGZ2F6aDdGVi1GcEcyd09RUklrNW5lc0V1cDFCY01yY3ZwbFFSbzNIYktZNkpKUHJOU3RGcWZ0bGQyckE5RF9HSWtycG9Bbk9CYVNGcHU2bWlzdVVoaGk5WlZyV0g3NS1mRk1DMlJ3UnRfTjgtWHA1Y1BiU2FUSUJTenRGYlE3MkNkdzlrUkh5WjRQS3lxTW82X2JEaG95TmtYd3pON0ZXazNmX0pkQmNrTXlmbU9DaHJOVnJCNHJBTTlobEJ5cTJmQ1dWVGVFNFJwNWJzaWFER0x4Zm9ISEU5X3VoaFBWWWR2ODFDeG5NWVROXzFqY0FqUFRFUm9BSlRvendzc29pR054ajA?oc=5)
+
+---
 
 ### [醫sick醫識｜換季鼻塞噴嚏 反覆發作恐非感冒](https://news.google.com/rss/articles/CBMitgJBVV95cUxPWjZvc0hwNmMyVW9JaTY4MmcydmFUOF9Cb0VEY21fTEZzam9wSTFjbWVSNG1LQ3ZLalpyeXlHSU8zTGFJUW5EektzakF5VXFkWXYwTDZvejFsSnZHSTZ0bnh5RXF4THpDTVJydmxNajV0T2RTblMtU1JOY3FwdXBUcm9Lck9CYS1TT2ZDcXZfWk9NdjVxZWF5MlpOOGZqMGlzakVvTXJ1YzZSa3hlejZjS2F0V0dvZmlmX09ycS16RGxzT3lZVms1VllkVlBDWHRPSXN4NEU2VnpsYVI2aUFTX001dEhOVGRtNEdleXRuMFNkcGJpa3NBOHYybURMYjJEd2xPYkttTDJHODd2eGMwUGxEMEtBTU50YXlvWmgwX0RsMnZiMm8xM3owOVhUbXV5MW5OamJR?oc=5)
 
@@ -533,16 +543,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40bTFJbGJWT19fbWdDaVRHRlhLYktlLXFNS0NUSEd2aFU3elFIQmFLY2p4UnVlNTlvb3ZvY3BXenZoOEhxR1ZMV1NIeldNR1dVVVh1RDhn?oc=5)
-
----
-
-### [鼻塞反覆流血 上頜竇後鼻孔息肉惹禍 | 中華日報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BYXoxb01ucmsyVmxGckxGYWFtcWVKbzdiMG9WUTFqQ0hnUzJTOTZPZmM0dTBQQlJEdUdySURST3BpYlpiZVNTcmg2aE0yNVotb3U2dy1B?oc=5)
-
-2026-11-27 <span class="news-indication-tag">鼻塞</span>
-
-<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BYXoxb01ucmsyVmxGckxGYWFtcWVKbzdiMG9WUTFqQ0hnUzJTOTZPZmM0dTBQQlJEdUdySURST3BpYlpiZVNTcmg2aE0yNVotb3U2dy1B?oc=5)
 
 ---
 

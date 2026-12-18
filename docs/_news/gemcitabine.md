@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Gemcitabine 的相關健康新聞報導。原適應症：1.非小細胞肺癌2.胰臟癌3.膀胱癌4.Gemcitabine與paclitaxel併用，可使用於曾...。預測適應症 8 個。"
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Gemcitabine 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [莫德納mRNA膀胱癌疫苗傳喜訊 盤中狂飆近28%](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0RXMUJ3UG9aWF9raklUbnNNYlNja09tNkVRaTNfSDRHWUs3TmxITzhTaUhOUUhCVXNud2x0Wl9KaVJZSFRyLUZXblc0dzVDRFZQRDV6a1FRZURSMExmWUdxTGlacG5SNFF3cjRJUF9OX2ZlbzVEMDhFTEdtYUhpT1VtZ195dy1XSG9LWmFDdUVPUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
+
+來源: [MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0RXMUJ3UG9aWF9raklUbnNNYlNja09tNkVRaTNfSDRHWUs3TmxITzhTaUhOUUhCVXNud2x0Wl9KaVJZSFRyLUZXblc0dzVDRFZQRDV6a1FRZURSMExmWUdxTGlacG5SNFF3cjRJUF9OX2ZlbzVEMDhFTEdtYUhpT1VtZ195dy1XSG9LWmFDdUVPUQ?oc=5)
+
+---
 
 ### [莫德納股價飆升27%，膀胱癌疫苗二期臨床取得積極進展 - HK MoneyClub](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPc1B0SHg5ckw4N1pudGN1dHFZcUxFNml6bEctSmxOWEt2QXM0WGFHQ2VBZjhoVkYwUVFvMTRNNjhIN2hydjRsMWRIMGhGOTZRQ0tETTE3NjFpYkZUcUM4cU5UMHJqb2pQSlROd04yUXJzWGtBTktwOTdfbnRmQUprTi1VM1JLNV8wczdRRXBKVkl1SXVqUjRCZU1ucmZ6YlNJV3k4VFV3R21IRTJENDNZT2RRZllGVktndVgxaVVJbGJkSVhYc2VUUnp1aGZOWGVNb3VPM0tFUUtXUDRBMUpMODNvSXpraUppTXV1eXROZU9KZkZyQXBUNUp1MmNFbExwcW96Vm9JbnZ3UmZyOUNmXy1JcGQzR1QtZEpGaDVLYmowcF9yY1ZKYUxRU2R2UWp0STZJY1BkMUdnTXQ4QTg5WUpJQ0prcXdsbkg3WlNQT0xtX0tRcTF1SHJGRGY?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vM0s1OXRHbjBKRDVxaWZOclJVbFFTeGM5aWNIcDhFbjBELVBCcW4xczdQV3dmVGZpZld1dmUzQkZNSHV1VmRTZTVRUTg?oc=5)
-
----
-
-### [不抽菸也中！肺癌年增2萬人 抗藥性成擔憂 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSRTZoelY3aTZFVFRXZHJHVDZud0RZa0JtRFlNV29fYnhsTDVnclg5UXBCSk9fbDkya0NpSFBfSjd1Z05IOElrTmFvT01ZVzdEMlBWWi01YXUzbGRk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSRTZoelY3aTZFVFRXZHJHVDZud0RZa0JtRFlNV29fYnhsTDVnclg5UXBCSk9fbDkya0NpSFBfSjd1Z05IOElrTmFvT01ZVzdEMlBWWi01YXUzbGRk?oc=5)
 
 ---
 

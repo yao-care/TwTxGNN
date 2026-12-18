@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dehydrocholic acid 的相關健康新聞報導。原適應症：膽石症、膽石形成之預防、膽石膽砂之排除、膽囊炎、膽管炎膽汁分泌不全所致之疾患、肝硬化、黃疸。預測適應症 10 個。"
 permalink: /news/dehydrocholic_acid/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Dehydrocholic acid 相關新聞
@@ -44,6 +44,36 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [打腎結石不用跑台灣！澎湖醫院砸3100萬 引進頂尖碎石機](https://news.google.com/rss/articles/CBMibkFVX3lxTE1WODJvQ0p2aW5PdWlTNm42ZzhLVFVqdjFvUlVNd09uWC00eUdsb0NqZnBPZFZKeGJkNlFBYjMxM2hfVG9oSFhjempTUFFCUk82VU14TFpFaFBFemxVRkh2OEFTb0M1ZTlDVlVVTEVB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腎結石</span>
+
+<span class="news-basis">對應：「腎結石」→ 預測適應症「nephrolithiasis」（L4）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1WODJvQ0p2aW5PdWlTNm42ZzhLVFVqdjFvUlVNd09uWC00eUdsb0NqZnBPZFZKeGJkNlFBYjMxM2hfVG9oSFhjempTUFFCUk82VU14TFpFaFBFemxVRkh2OEFTb0M1ZTlDVlVVTEVB?oc=5)
+
+---
+
+### [生腎石現增加趨勢 見字飲水遠離腎結石危機](https://news.google.com/rss/articles/CBMi1wJBVV95cUxQT2pNaFV1dnptaHVOTDB2T3JCRU5tVmYtQm9kQWtQWlkyZ3RyVTQ2bjhKbjJGLWk4amk5Q0ZGV2ZiVXg4dmVGQW5JbXV1OFQ4dUhWMlhJeFhFYTZDelR4Q1BxSml4WC1xM3RZamFtQWFkbmJhNEN6RExoeVF0TzF0NnhoVXVYVjdXN2Z6aWY2OUh5ZU9POW1oRWpvdlBxYUlOVW95WVdhdFBfX3Y5OGhoQkVYYkpLdGhtdnUxSllRNFF6bFVCSzBOS01mcFRFRVBuZkZSQjZTRUgyTWMxQl9LTU5sa1ZwcEliV3J4azhQX1hnVVAtbGlBbTR2bkQ1eWtFa3NmMFhCclNaWjItUzR3OWkwdXlrY1Z6MlI5S0FDNThDVlVjVktqQlZoWnBIUGtMYzFEc0UtTTlZYmVZXzk3MDJIYXdaSEVfRXFnUmpKczdfdHJzeFdB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腎結石</span>
+
+<span class="news-basis">對應：「腎結石」→ 預測適應症「nephrolithiasis」（L4）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi1wJBVV95cUxQT2pNaFV1dnptaHVOTDB2T3JCRU5tVmYtQm9kQWtQWlkyZ3RyVTQ2bjhKbjJGLWk4amk5Q0ZGV2ZiVXg4dmVGQW5JbXV1OFQ4dUhWMlhJeFhFYTZDelR4Q1BxSml4WC1xM3RZamFtQWFkbmJhNEN6RExoeVF0TzF0NnhoVXVYVjdXN2Z6aWY2OUh5ZU9POW1oRWpvdlBxYUlOVW95WVdhdFBfX3Y5OGhoQkVYYkpLdGhtdnUxSllRNFF6bFVCSzBOS01mcFRFRVBuZkZSQjZTRUgyTWMxQl9LTU5sa1ZwcEliV3J4azhQX1hnVVAtbGlBbTR2bkQ1eWtFa3NmMFhCclNaWjItUzR3OWkwdXlrY1Z6MlI5S0FDNThDVlVjVktqQlZoWnBIUGtMYzFEc0UtTTlZYmVZXzk3MDJIYXdaSEVfRXFnUmpKczdfdHJzeFdB?oc=5)
+
+---
+
+### [癌症新藥竟能改善阿茲海默症 南卡醫科大學重啟腦部粒線體代謝 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQYldlYWdRNklkX3RvQWlrcTA0ZVRKYm1hT3RWeXB5Uks2Z0hKQ0ZQb011Q2p4d1JUUVduM2NUTzQ0WEVFUXJ6ZmN6OXR0TmMyUG5oczhFTktTMWJZV2tXTDFMTTVuLW1nUHkxVC1qUFNCT2N4dlBKenZNay1HbDl5aXd2NmkxYVNIQXNMcmxwSWJRRElvN3hmbDZ4c0FjeDZMeEFSTG9fam5Jd3d0aTI2VHpTUVE2RHQ5YXBmZm1DMVM2T183VzY0blV0NzRDYXV4d3RVdW9iTV9IY0VQUWpQY3FWb2tTMWtRX05CYmdrc3pXTG56S3RMNjdYVEk0aVljanJLRVNwXzBoWXc0anNERENhdFp0WGg0SEdMc3p5bE9QaG9jOTJsZkx5c2RwVzlNOW1ZNlhMLTF1NmpLemtIbmRQcUQzcUZ0QlVRNVNlNUpQbFVCeFl0RzVyREViajVleXAtY21PdjNzOVdRa1RmMmpza2E2WFd3cUJfaVg0MDk3VWd2SXhoTlVOX2ZiXzh5dzFEVS1xVVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQYldlYWdRNklkX3RvQWlrcTA0ZVRKYm1hT3RWeXB5Uks2Z0hKQ0ZQb011Q2p4d1JUUVduM2NUTzQ0WEVFUXJ6ZmN6OXR0TmMyUG5oczhFTktTMWJZV2tXTDFMTTVuLW1nUHkxVC1qUFNCT2N4dlBKenZNay1HbDl5aXd2NmkxYVNIQXNMcmxwSWJRRElvN3hmbDZ4c0FjeDZMeEFSTG9fam5Jd3d0aTI2VHpTUVE2RHQ5YXBmZm1DMVM2T183VzY0blV0NzRDYXV4d3RVdW9iTV9IY0VQUWpQY3FWb2tTMWtRX05CYmdrc3pXTG56S3RMNjdYVEk0aVljanJLRVNwXzBoWXc0anNERENhdFp0WGg0SEdMc3p5bE9QaG9jOTJsZkx5c2RwVzlNOW1ZNlhMLTF1NmpLemtIbmRQcUQzcUZ0QlVRNVNlNUpQbFVCeFl0RzVyREViajVleXAtY21PdjNzOVdRa1RmMmpza2E2WFd3cUJfaVg0MDk3VWd2SXhoTlVOX2ZiXzh5dzFEVS1xVVQ?oc=5)
+
+---
 
 ### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
 
@@ -182,6 +212,26 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTllIbXNmc01iR0t6R09mazhqQVRkS203U3I1TFZQdzdhUGdKVEJWcmt4dUk0Ri1uN0h4UmJ2TFRLZXB4b2QtYzVJMEdXdXgx?oc=5)
+
+---
+
+### [美首款癌症血液檢測獲核准上市 FDA：仍不能取代常規篩檢](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZMTZ5NUpQLUdKLUkzVE9SdmdEN2hzc0ZWeHMzNGN4dktKNF9yLTZEWV9GNmdKNnhmZGxHVXdZVTZjM2hiQWw5bUVEb0lYMUk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZMTZ5NUpQLUdKLUkzVE9SdmdEN2hzc0ZWeHMzNGN4dktKNF9yLTZEWV9GNmdKNnhmZGxHVXdZVTZjM2hiQWw5bUVEb0lYMUk?oc=5)
+
+---
+
+### [男性夏日的困擾 泌尿道結石的中西醫治療](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSWRfRzNGNUEwMXhkdDNfRmtwT2pXVUhVb2o1czBCQ3VDMEktc0xreXBrTGlsLUlEdGQzMFBOUGprdmZ6TFlMYVdBdHc2dG1JNDhMem9ZWnM2Ui1hbDd1TW5peHVlUE1hemRjSUZfWkxjMlJ6b0tkZ05XbjFwRGUyOGlfb0V2bTk0cThWRkFGU2d2Zmp0eUhNVFpNeFpDMGdVR1lXUzhXRzdKdUlyZC1LcW9CQjJQS2JlUm5MUlJTenRmX0UwUGxQMDdpYWdQaFVObXd4M1lySzRUaTVOYTBObGdBbFV0bTRYU0Fua0pBY0g4dGttYWdTYQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">泌尿道結石</span>
+
+<span class="news-basis">對應：「泌尿道結石」→ 預測適應症「urolithiasis」（L4）</span>
+
+來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSWRfRzNGNUEwMXhkdDNfRmtwT2pXVUhVb2o1czBCQ3VDMEktc0xreXBrTGlsLUlEdGQzMFBOUGprdmZ6TFlMYVdBdHc2dG1JNDhMem9ZWnM2Ui1hbDd1TW5peHVlUE1hemRjSUZfWkxjMlJ6b0tkZ05XbjFwRGUyOGlfb0V2bTk0cThWRkFGU2d2Zmp0eUhNVFpNeFpDMGdVR1lXUzhXRzdKdUlyZC1LcW9CQjJQS2JlUm5MUlJTenRmX0UwUGxQMDdpYWdQaFVObXd4M1lySzRUaTVOYTBObGdBbFV0bTRYU0Fua0pBY0g4dGttYWdTYQ?oc=5)
 
 ---
 
@@ -492,56 +542,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「泌尿道結石」→ 預測適應症「urolithiasis」（L4）</span>
 
 來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
-
----
-
-### [7784 安邦生技* - 大藥廠為何布局冷腫瘤？兩位醫師談臨床缺口與藥物開發- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGYWE4S1RtLTNXNm1LVmlGaXdHd0hrcmd6WDF2WnZJRmlaaXpfOUJJcGt3cVhJbDZWUEZWUURaX1lzb0xTSlYteFNJVDZ0ZHpBaHRabEw4VGY?oc=5)
-
-2026-12-12 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGYWE4S1RtLTNXNm1LVmlGaXdHd0hrcmd6WDF2WnZJRmlaaXpfOUJJcGt3cVhJbDZWUEZWUURaX1lzb0xTSlYteFNJVDZ0ZHpBaHRabEw4VGY?oc=5)
-
----
-
-### [6旬翁排尿不順「PSA值略高」誤認攝護腺腫大！就醫檢查竟是癌症](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PZDZkNTNEX1g5SnpDNHdQbEtGT2NxSDRxRDdlZENJM29vU0Z6WXlxMVgyQjJoUTg1UFB6aGZuN29XNEpZT0xDNlB0aTM?oc=5)
-
-2026-12-12 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PZDZkNTNEX1g5SnpDNHdQbEtGT2NxSDRxRDdlZENJM29vU0Z6WXlxMVgyQjJoUTg1UFB6aGZuN29XNEpZT0xDNlB0aTM?oc=5)
-
----
-
-### [美大學獲310萬美元補助 攜手原住民部落推居家癌症篩檢](https://news.google.com/rss/articles/CBMiswJBVV95cUxNeDhTNy1iRDF0eDBwaDlReHduZEx3R21jRW9HWEZUcWRVYm9rUVBJXzc5R2NtbG0yX1BFX1YyTEtIWWVvMjFPMzZLOUQxSEx2RFJvRDZtZVM0S2p5RnB5VkdQUERIWTBWY0dlUm9oZnNXajB6U1Rvcjc0OE9tWGpHaGE1TGd4Q3A1WEJydXlpeFdoR3htM0tFb2Y3OWFtcHNnVkpCOXlCMWJHYW9Tcnhlc1VJbmRMX2t5OWkwa3h2OXk2cGMxcmdCelBhN0k1ZnlNbXJCYkExeHJZXzRMSEREYjAwalBqamNDVkRTdzV0RHAzamxWUWV2NWozZ200V2NHbHp0S1NGaWdxeDhiTFVaOC1xM19ScDdtQkd6SnJ3ck4ycWhqYmlxZFFWZ0ozMmQ2dG4w?oc=5)
-
-2026-12-12 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiswJBVV95cUxNeDhTNy1iRDF0eDBwaDlReHduZEx3R21jRW9HWEZUcWRVYm9rUVBJXzc5R2NtbG0yX1BFX1YyTEtIWWVvMjFPMzZLOUQxSEx2RFJvRDZtZVM0S2p5RnB5VkdQUERIWTBWY0dlUm9oZnNXajB6U1Rvcjc0OE9tWGpHaGE1TGd4Q3A1WEJydXlpeFdoR3htM0tFb2Y3OWFtcHNnVkpCOXlCMWJHYW9Tcnhlc1VJbmRMX2t5OWkwa3h2OXk2cGMxcmdCelBhN0k1ZnlNbXJCYkExeHJZXzRMSEREYjAwalBqamNDVkRTdzV0RHAzamxWUWV2NWozZ200V2NHbHp0S1NGaWdxeDhiTFVaOC1xM19ScDdtQkd6SnJ3ck4ycWhqYmlxZFFWZ0ozMmQ2dG4w?oc=5)
-
----
-
-### [美大學獲310萬美元補助 攜手原住民部落推居家癌症篩檢 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNaDR1VXRhM044T2tYV0NoU01yMVUyc1hmb0RtTEZobHF6RjFxeEJBOHU5R3VRbS14bWYtSVFmWTFueG5lLVV4ZkVKaG1iNGpGZm1UNUNLaEJ4RTdQTW9wZ2hoX0N3WE05WGVkOWZVWmItWFJpa1RFUlZCd1JqSkJQY294QXFIdFFXckxvcDVqYXBlRk1QQjlSNXFCd2NPN3lsMnlWT0pIRkZ5UTA4YUtNV0VqQnhiZnJmTEZvLXZsLTZwbDhhYTNzRThSUlpGVkJvSHZpRTh4YlRDcW5lX3dhTFhuVkdIVVdrbHpoMXNnYTFTVzVQcExoQXh6aUN6UzB1UzVzdlhEN19SU1dWaHVPMUNCeHk3UDFKaTY5NXllMTBpQTFvQzUzRkRKMlljVEhCdGdONGtHOTdNUGVjZ2FWaWpLTmktTkNxLXhRU1FfdzlEWV9EbHdzWEpyZWpTRTRx?oc=5)
-
-2026-12-12 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNaDR1VXRhM044T2tYV0NoU01yMVUyc1hmb0RtTEZobHF6RjFxeEJBOHU5R3VRbS14bWYtSVFmWTFueG5lLVV4ZkVKaG1iNGpGZm1UNUNLaEJ4RTdQTW9wZ2hoX0N3WE05WGVkOWZVWmItWFJpa1RFUlZCd1JqSkJQY294QXFIdFFXckxvcDVqYXBlRk1QQjlSNXFCd2NPN3lsMnlWT0pIRkZ5UTA4YUtNV0VqQnhiZnJmTEZvLXZsLTZwbDhhYTNzRThSUlpGVkJvSHZpRTh4YlRDcW5lX3dhTFhuVkdIVVdrbHpoMXNnYTFTVzVQcExoQXh6aUN6UzB1UzVzdlhEN19SU1dWaHVPMUNCeHk3UDFKaTY5NXllMTBpQTFvQzUzRkRKMlljVEhCdGdONGtHOTdNUGVjZ2FWaWpLTmktTkNxLXhRU1FfdzlEWV9EbHdzWEpyZWpTRTRx?oc=5)
-
----
-
-### [英國核准新型肺癌標靶藥 初治患者腫瘤縮小率達九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
 
 ---
 

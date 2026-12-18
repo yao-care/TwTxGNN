@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Durvalumab 的相關健康新聞報導。原適應症：非小細胞肺癌（可切除之前導性／輔助治療，及局部晚期無法切除且放化療後未惡化者）、小細胞肺癌、膽道癌、...。預測適應症 6 個。"
 permalink: /news/durvalumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Durvalumab 相關新聞
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [莫德納mRNA膀胱癌疫苗傳喜訊 盤中狂飆近28%](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0RXMUJ3UG9aWF9raklUbnNNYlNja09tNkVRaTNfSDRHWUs3TmxITzhTaUhOUUhCVXNud2x0Wl9KaVJZSFRyLUZXblc0dzVDRFZQRDV6a1FRZURSMExmWUdxTGlacG5SNFF3cjRJUF9OX2ZlbzVEMDhFTEdtYUhpT1VtZ195dy1XSG9LWmFDdUVPUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
+
+來源: [MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0RXMUJ3UG9aWF9raklUbnNNYlNja09tNkVRaTNfSDRHWUs3TmxITzhTaUhOUUhCVXNud2x0Wl9KaVJZSFRyLUZXblc0dzVDRFZQRDV6a1FRZURSMExmWUdxTGlacG5SNFF3cjRJUF9OX2ZlbzVEMDhFTEdtYUhpT1VtZ195dy1XSG9LWmFDdUVPUQ?oc=5)
+
+---
 
 ### [莫德納股價飆升27%，膀胱癌疫苗二期臨床取得積極進展 - HK MoneyClub](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPc1B0SHg5ckw4N1pudGN1dHFZcUxFNml6bEctSmxOWEt2QXM0WGFHQ2VBZjhoVkYwUVFvMTRNNjhIN2hydjRsMWRIMGhGOTZRQ0tETTE3NjFpYkZUcUM4cU5UMHJqb2pQSlROd04yUXJzWGtBTktwOTdfbnRmQUprTi1VM1JLNV8wczdRRXBKVkl1SXVqUjRCZU1ucmZ6YlNJV3k4VFV3R21IRTJENDNZT2RRZllGVktndVgxaVVJbGJkSVhYc2VUUnp1aGZOWGVNb3VPM0tFUUtXUDRBMUpMODNvSXpraUppTXV1eXROZU9KZkZyQXBUNUp1MmNFbExwcW96Vm9JbnZ3UmZyOUNmXy1JcGQzR1QtZEpGaDVLYmowcF9yY1ZKYUxRU2R2UWp0STZJY1BkMUdnTXQ4QTg5WUpJQ0prcXdsbkg3WlNQT0xtX0tRcTF1SHJGRGY?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5obS01MHdMUHZOc05yYXBWS1JsaUFRVFo4ZThLUThyaXliM2JfMk1lTkczMnpHQmpENUxiUjczQnhNNVlmOW5wOUpVdTAtQnJKbkFhTncxUDFWeTVJcTFOVW4yXzMycVnSAWdBVV95cUxOaG0tNTB3TFB2TnNOcmFwVktSbGlBUVRaOGU4S1E4cml5YjNiXzJNZU5HMzJ6R0JqRDVMYlI3M0J4TTVZZjlucDlKVXUwLUJySm5BYU53MVAxVnk1SXExTlVuMl8zMnFZ?oc=5)
-
----
-
-### [英國核准新型肺癌標靶藥 初治患者腫瘤縮小率達九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
 
 ---
 

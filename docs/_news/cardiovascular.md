@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心血管 (cardiovascular) 相關新聞"
+title: "心血管疾病 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "心血管疾病 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# 心血管 (cardiovascular) 相關新聞
+# 心血管疾病 (cardiovascular) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="心血管疾病 (cardiovascular) 有什麼相關新聞？">
+<strong>心血管疾病 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心血管」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心血管疾病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,30 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [年紀輕、身材瘦，床事卻不靈？可能是心血管疾病警訊，醫教3招改善性功能](https://news.google.com/rss/articles/CBMitgNBVV95cUxPYVNmeTJHU2lDend5amxTSFJDN193TGRxRW9kTzQtaEV2N3VDb2c2R2VPcTZOZ1Vwbm1UOGRHaTlMZEdqcWZNTHVSbzJxcmFOSnVjSG5wcjhnVVdOaXNUTHpCSXNtM1c4ZzBDa3BlSEQwVXlIanNGU01pcXZ1My1YanZqNk12Sk05a0hpQ3FGMU5YZ0drLWhZdHdzSTY5c1dDNEZUQ2tvcFpHaW5vbmhldFhTSlNCRnhnOFpyVE93N2JlNzVuREdmU3ZVaTFSajE4dDJPUHh6d1N2MTUyQ0JkVjJOT2xFOVhjRmhhTU5WSkRNblRpOF92bzlkckItS29QWkxBZUk5TGdLSVJ0aFdteVNsR0lQb0Y5RVhSdGNGQnJCQ1FHbmdVRm9QVV9FLXRFc09QUnFuX3BPdDFmMm1jVkdYTURTWjFjc2swa1g0X0RsdFRpR3JPaElfYkpMNWg4dXdqYjM3X0p3SXZvRHNyQXVyUF90a3pzczdHby0yczRSNUIwLTBsbURkNUJzZXEtQWRlbWVJVzRKdlF1VG52QVR4aEFKTXpPVkJFbElFSGZOTGF1THc?oc=5)
+
+2026-12-18
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMitgNBVV95cUxPYVNmeTJHU2lDend5amxTSFJDN193TGRxRW9kTzQtaEV2N3VDb2c2R2VPcTZOZ1Vwbm1UOGRHaTlMZEdqcWZNTHVSbzJxcmFOSnVjSG5wcjhnVVdOaXNUTHpCSXNtM1c4ZzBDa3BlSEQwVXlIanNGU01pcXZ1My1YanZqNk12Sk05a0hpQ3FGMU5YZ0drLWhZdHdzSTY5c1dDNEZUQ2tvcFpHaW5vbmhldFhTSlNCRnhnOFpyVE93N2JlNzVuREdmU3ZVaTFSajE4dDJPUHh6d1N2MTUyQ0JkVjJOT2xFOVhjRmhhTU5WSkRNblRpOF92bzlkckItS29QWkxBZUk5TGdLSVJ0aFdteVNsR0lQb0Y5RVhSdGNGQnJCQ1FHbmdVRm9QVV9FLXRFc09QUnFuX3BPdDFmMm1jVkdYTURTWjFjc2swa1g0X0RsdFRpR3JPaElfYkpMNWg4dXdqYjM3X0p3SXZvRHNyQXVyUF90a3pzczdHby0yczRSNUIwLTBsbURkNUJzZXEtQWRlbWVJVzRKdlF1VG52QVR4aEFKTXpPVkJFbElFSGZOTGF1THc?oc=5)
+
+---
+
+### [冬季運動、飲食都要顧 啟動健康護心行動](https://www.mohw.gov.tw/cp-16-88803-1.html)
+
+2026-12-18
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88803-1.html)
+
+---
+
+### [調查發現心血管疾病患者疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5)
+
+2026-12-18
+
+來源: [healthyD](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5)
+
+---
 
 ### [心臟專科學院：高危人士應盡早接種疫苗防止併發症](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
 
@@ -120,11 +144,11 @@ last_modified_at: 2026-12-17
 
 ---
 
-### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
+### [天然食用色素非絕對安全 法國研究揭心血管與高血壓風險攀升近2成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
 
 2026-12-12
 
-來源: [商傳媒](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizwJBVV95cUxPcXl6ZS1rSk5XLW5KTHpyQXpGaURUSmtwZEg5aU9KSkl0aEFoeXVJeFY4R0xLUlRjSTYxUUZJU3drVUFuZURBc0JxM21hMmFadlFyakZKQ1ZiTHZBcmhkZ05lTGJXOTkwbXRqYjMtUnJ6UUV6VUtBakxSNkRBYVpKdzRqdndWOGg1bm1oYnZuQk53aDM5eEV5S0phd0kwdXBmMWJITjNVOTlLekJ2V3lqZm5lYjZ3c0VqdlBiVTloSmVxeDZ0MnY2MHhVcHZtX3hUMFJTYkREbFc2UU45NzVlVFNlTzUya19rX1FsT250aHYteC1oOEU3NDRsWHE2WWJzRC1vYWlONXRmQlB0dE1SX0N4YVpQblRtcWhZSTJtUUdlNUxnc0htTC1vWGtNWl9wMDJoMHpwWi1VQmZrOVBPdU9uUGU1M1NkUzNGUEJpOA?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-17
 2026-12-04
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMinAJBVV95cUxPZFM2UHJIdGswclJwMVlJekN3VDgxYjl1YVAwSTRvZEdhR2VJQUJ3X204ajRSZkNTbnh4Qy1jUXJoTUZKSldkWDZvakxXSVZ3WjktTEYtOTQwVkFQZTJLbmc1eDNIcE1GN1FDZ0t5am9FeUl6M2ZzNVhvY1ZSaWFxN2E3MVBkNjZEdEZDYUNNMU1pQVgwQWhnNFI1emF0WVZ6QVFkLWRxbG9NdTNhZ3JxUE1LNkluRjJ6M1ZSeFZRUU1WT2ljSjRiNnlEeXRlYjhHRElrSnd0YUpoeUZJZk1qY2VHTFBxUjFPVTZOeWRDUUl1ZVozLWNuczhoWUxZaXFkaURTbjJpallIM0YwZU1hT1hfQ2g5ZVVidXBKYtIBjwFBVV95cUxNQ1JvSjFmaVZRQzV0TlJuNktXaXpPbDZPV1oxZ1I5SzV6TnNheWVQMEsyWWI5cGxYb2pBLVRwalo0b3I0UmVOZnhQbWlPcmJPSFVfMXVsY1A2OHg0MzBRLVltT2NEWGZJMEpWWDZncC1hbHhqRGVITGFiNlloMEI1dEc4bldfSGxmWlJhSXVaWQ?oc=5)
-
----
-
-### [跳繩重新流行不是沒原因？心肺科醫師說「每分鐘120下的節奏」才是活化心血管又不傷關節的精準燃脂甜蜜點 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93alRPbzc1RHJoYW56c3dTbFdVZ2NJX094UExiWjdfZkhaR0Z4M1V3R3gzVS1LQ1A1cHVYdGUzbzJFUQ?oc=5)
-
-2026-12-02
-
-來源: [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE93alRPbzc1RHJoYW56c3dTbFdVZ2NJX094UExiWjdfZkhaR0Z4M1V3R3gzVS1LQ1A1cHVYdGUzbzJFUQ?oc=5)
-
----
-
-### [亞馬生醫攜手史丹佛大學粒線體新品搶心血管保健商機- 商情](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkxPNEJyM0VveGxLbTFac0tfc1Jhb19TbmdaaHZZR0JJTnMwMng5RWNTb1otMUxpSDdUeTNiMmdkTzN2VUpQdTRCSmhxTGhUTkVseS1tM1BtQl94TDlN?oc=5)
-
-2026-12-02
-
-來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SVkxPNEJyM0VveGxLbTFac0tfc1Jhb19TbmdaaHZZR0JJTnMwMng5RWNTb1otMUxpSDdUeTNiMmdkTzN2VUpQdTRCSmhxTGhUTkVseS1tM1BtQl94TDlN?oc=5)
-
----
-
-### [即溶咖啡也能護心！研究揭每日喝2至3杯有益心血管 醫曝1關鍵](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2bVlicy1yRG1haEMwMUdpNEtBaENpYVU2NzVXWXN1MFFHa1pWNTFuM1BzamFxS2d3Y1ZnOXlXWF90LVZOaUN0QXRXUWdjX2tv?oc=5)
-
-2026-12-01
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2bVlicy1yRG1haEMwMUdpNEtBaENpYVU2NzVXWXN1MFFHa1pWNTFuM1BzamFxS2d3Y1ZnOXlXWF90LVZOaUN0QXRXUWdjX2tv?oc=5)
 
 ---
 

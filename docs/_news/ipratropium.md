@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。原適應症：慢性阻塞性支氣管炎、支氣管氣喘。; 慢性阻塞性支氣管炎、支氣管氣喘; 慢性阻塞性肺疾、支氣管氣喘; ...。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ipratropium 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感症狀有哪些？發燒、痠痛別當感冒，醫提醒高風險族群慎防重症](https://news.google.com/rss/articles/CBMimwNBVV95cUxNdXFQdTliWERpNlduUjc4SlBubEl1RmRRSWgtSi1jYV9RVDlySWNraFdxMjN5aGFrc1MwNEFlOHVnLVVmSmtMRUt2NzJBOWxmaEhkNTJTdkRGSVpra2t5VHFPcmJqRHZHdEdzVjE3dTVDa2o2UUZmclNpWnNhWGltVDNORXljZ190U0F2SGEtYjdoUmpVeWtGZ2F6aDdGVi1GcEcyd09RUklrNW5lc0V1cDFCY01yY3ZwbFFSbzNIYktZNkpKUHJOU3RGcWZ0bGQyckE5RF9HSWtycG9Bbk9CYVNGcHU2bWlzdVVoaGk5WlZyV0g3NS1mRk1DMlJ3UnRfTjgtWHA1Y1BiU2FUSUJTenRGYlE3MkNkdzlrUkh5WjRQS3lxTW82X2JEaG95TmtYd3pON0ZXazNmX0pkQmNrTXlmbU9DaHJOVnJCNHJBTTlobEJ5cTJmQ1dWVGVFNFJwNWJzaWFER0x4Zm9ISEU5X3VoaFBWWWR2ODFDeG5NWVROXzFqY0FqUFRFUm9BSlRvendzc29pR054ajA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimwNBVV95cUxNdXFQdTliWERpNlduUjc4SlBubEl1RmRRSWgtSi1jYV9RVDlySWNraFdxMjN5aGFrc1MwNEFlOHVnLVVmSmtMRUt2NzJBOWxmaEhkNTJTdkRGSVpra2t5VHFPcmJqRHZHdEdzVjE3dTVDa2o2UUZmclNpWnNhWGltVDNORXljZ190U0F2SGEtYjdoUmpVeWtGZ2F6aDdGVi1GcEcyd09RUklrNW5lc0V1cDFCY01yY3ZwbFFSbzNIYktZNkpKUHJOU3RGcWZ0bGQyckE5RF9HSWtycG9Bbk9CYVNGcHU2bWlzdVVoaGk5WlZyV0g3NS1mRk1DMlJ3UnRfTjgtWHA1Y1BiU2FUSUJTenRGYlE3MkNkdzlrUkh5WjRQS3lxTW82X2JEaG95TmtYd3pON0ZXazNmX0pkQmNrTXlmbU9DaHJOVnJCNHJBTTlobEJ5cTJmQ1dWVGVFNFJwNWJzaWFER0x4Zm9ISEU5X3VoaFBWWWR2ODFDeG5NWVROXzFqY0FqUFRFUm9BSlRvendzc29pR054ajA?oc=5)
+
+---
 
 ### [醫sick醫識｜換季鼻塞噴嚏 反覆發作恐非感冒](https://news.google.com/rss/articles/CBMitgJBVV95cUxPWjZvc0hwNmMyVW9JaTY4MmcydmFUOF9Cb0VEY21fTEZzam9wSTFjbWVSNG1LQ3ZLalpyeXlHSU8zTGFJUW5EektzakF5VXFkWXYwTDZvejFsSnZHSTZ0bnh5RXF4THpDTVJydmxNajV0T2RTblMtU1JOY3FwdXBUcm9Lck9CYS1TT2ZDcXZfWk9NdjVxZWF5MlpOOGZqMGlzakVvTXJ1YzZSa3hlejZjS2F0V0dvZmlmX09ycS16RGxzT3lZVms1VllkVlBDWHRPSXN4NEU2VnpsYVI2aUFTX001dEhOVGRtNEdleXRuMFNkcGJpa3NBOHYybURMYjJEd2xPYkttTDJHODd2eGMwUGxEMEtBTU50YXlvWmgwX0RsMnZiMm8xM3owOVhUbXV5MW5OamJR?oc=5)
 
@@ -541,16 +551,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMihgNBVV95cUxNTkFKVldnOWtWUHdaX2NIR3JQcFRSc004UWRaQzZBNDVTSmhBcU4zQWhYdHJDQ1FqcldjaTFHZzRtRTVoRWExa21KQ2k2SVVFekEwamNWdWFSQ0ZZZ29nOERXd0FaY1RkdEJjNFlFaGJmLUNPejBXNTFoUWRocFlNbVF2NEdtWWdaekYzTDktUEgtSEloWWptemlBaEM2TUxmeXp1Q05ZZEFIdV91UDRRMk1VckYzV1A2Q1RJNFR5ZTZWY0FIRW1ZVjV4bnh6aWFJNUdWZHMwZk5jMXZaazdSZmFKRnNucjZxQWhXVVBMaTlhS2Z6VV9sUzVCWGt5YjliRnVmNFdfWEotYkY5cVNjQzNmOXVsdGQ1aFB6TkdfdWZTenVESTJ6SFFHandhazFiSEJJbnVMY2toa2xISTFzS2c1TlZhSUEtWnpYQk1YSndRTDR0MzJOZmZxbl9QNjBHM0JteE51ZnB3Y3pjMFVWQnA0WEtlTDgxaV9rQ2ljdzZqak1iRHc?oc=5)
-
----
-
-### [久咳多痰易喘別當感冒或老化 苗栗醫院提醒恐是肺阻塞警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MdGd5MWRXNkp3ZmRHN2picURMZEhNZWYxZjRpNWhmTXE1RHE5RlBNd3dOMTk2dkFiQnBZODgzenB6OGNCelkydnVMZEtTLTdaTEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MdGd5MWRXNkp3ZmRHN2picURMZEhNZWYxZjRpNWhmTXE1RHE5RlBNd3dOMTk2dkFiQnBZODgzenB6OGNCelkydnVMZEtTLTdaTEE?oc=5)
 
 ---
 

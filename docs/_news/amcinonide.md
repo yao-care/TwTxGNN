@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Amcinonide 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-16
 
 ## 相關新聞（50 則）
 
+### [淋巴癌反覆復發還有救！78歲婦一度命危 靠健保新療法迎轉機 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51bTRCWXZVV3MtR25WamVkRktwUEg2aGxDVW5XcEl3STlOaEFMcEpPLVBud2NoNFVwNHZ2S2wzXzJvTnJiMDM2aHNPVkJycUJoc1E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51bTRCWXZVV3MtR25WamVkRktwUEg2aGxDVW5XcEl3STlOaEFMcEpPLVBud2NoNFVwNHZ2S2wzXzJvTnJiMDM2aHNPVkJycUJoc1E?oc=5)
+
+---
+
 ### [治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環](https://heho.com.tw/archives/390522)
 
 2026-12-16 <span class="news-indication-tag">異位性皮膚炎</span>
@@ -49,6 +59,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/390522)
+
+---
+
+### [ABBV 艾伯維藥品- AbbVie 淋巴癌雙抗搶二線，羅氏去年在美國碰壁- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWRSaldVR3prM1BtWGVBcDUtd1llalBnYmdDTG5fUzNEeUNjOG5fOVNTdjB4NDVmTFQtcFZCenkycGVlNEFSYVhpX25NcHNMajdlZk80d0pPWmJEaUg4OHFpeXVuMGJObnNWa1lQUzlOZUY0NEhRREFaa0JsZ1A1eHE3THZDU1NZSll1dEhra20?oc=5)
-
----
-
-### [壯年男嚴重乾癬像燒燙傷需輪椅代步生物製劑有效控制病情- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclhGRUx6Zks2YkQ4Z3FpQ0J2VURnOXIycERITEtHVUNVRnpFMWR6Y3JYZVJlcjlkZ3BUVHJkZmNjY0dCUlVxR0hRZVZGSlkzZUNiRE4ySGpWQUxFbjVpS3gzSWthTHo5NnFaNzM1c2lmOThkUGh5aVlibUlRU2RLb2lMS3luOGst?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclhGRUx6Zks2YkQ4Z3FpQ0J2VURnOXIycERITEtHVUNVRnpFMWR6Y3JYZVJlcjlkZ3BUVHJkZmNjY0dCUlVxR0hRZVZGSlkzZUNiRE4ySGpWQUxFbjVpS3gzSWthTHo5NnFaNzM1c2lmOThkUGh5aVlibUlRU2RLb2lMS3luOGst?oc=5)
-
----
-
-### [秘密神隱半年抗淋巴癌 葉金川漂亮復出！](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WZ2lrZ1RnS3V2bmpPc3BGSmM2TElrZjgwU0hjMEptYk42ZVpUZUJiOVJMUDM2ZVU5am9KMGZ6T19OY1c1TmZR?oc=5)
-
-2026-11-30 <span class="news-indication-tag">淋巴癌</span>
-
-<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WZ2lrZ1RnS3V2bmpPc3BGSmM2TElrZjgwU0hjMEptYk42ZVpUZUJiOVJMUDM2ZVU5am9KMGZ6T19OY1c1TmZR?oc=5)
 
 ---
 

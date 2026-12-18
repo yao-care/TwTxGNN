@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Brivaracetam 的相關健康新聞報導。原適應症：抗癲癇藥; 適用於1個月大以上局部癲癇發作病人的治療。。預測適應症 1 個。"
 permalink: /news/brivaracetam/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-18
 ---
 
 # Brivaracetam 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Brivaracetam 有什麼相關新聞？">
-<strong>Brivaracetam</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Brivaracetam</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/brivaracetam/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [三總「癲癇跨領域治療暨研究中心」揭牌 精準醫療守護軍民健康](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVjYmJObE9kdF9GR0t6WjgxUkV0dUN3OUVSMkNpYjlSZHVOOHBxZGZiaWl1MEVwYmNYNldHa3ZWNWNUYU5pa3NyaEZDRWpLX3NzcjBoYUtiS1pvNVdEYkRaUUhDQjdRckFUOW04VWZyYjhUeVNZVy1tTk9rZGM5VWtCLTBXY2M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">癲癇</span>
+
+<span class="news-basis">對應：「癲癇」→ 原適應症</span>
+
+來源: [軍事新聞通訊社](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVjYmJObE9kdF9GR0t6WjgxUkV0dUN3OUVSMkNpYjlSZHVOOHBxZGZiaWl1MEVwYmNYNldHa3ZWNWNUYU5pa3NyaEZDRWpLX3NzcjBoYUtiS1pvNVdEYkRaUUhDQjdRckFUOW04VWZyYjhUeVNZVy1tTk9rZGM5VWtCLTBXY2M?oc=5)
+
+---
 
 ### [兒童癲癇基因療法 一年後發作中位降9成](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Tbnc1Z2dESlU4Y0RYYWthbERnNHEyNlc0UHpPZjduX19CNEVzc2UtVFJoemxVR2t2c3Z0bUc4eUp5OFEzWC03U2I1WTZjZk9zS21faA?oc=5)
 

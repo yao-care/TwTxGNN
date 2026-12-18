@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cytarabine 的相關健康新聞報導。原適應症：急性顆粒白血病及其他急性白血病（衛署藥輸字第001879號）；抗腫瘤劑（衛署藥輸字第025603號、...。預測適應症 9 個。"
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Cytarabine 相關新聞
@@ -121,6 +121,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
+
+---
+
+### [慢淋白血病雙標靶試驗出爐 全口服組合兩年緩解率破九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQaXFraUpVZ254MUUtZVd5TTA5MTNtMGpMMnJfUVliZjJEdDlFdk9vOGc0ajBTM0xDeF9YVXh6Q0ZTY1RjQjZWQVY1azFwUFRjWEtOQW1mZmF3X29VVTdaOWRmSk1QMGc3MkUwSmEtb3NRd0pSWkl0cDFRRGwxOUtXREdOMDFkX3hYM1lyYjNDbzhFOXhGZktTdnFmUVpfZnZnejFQbzFQZkZvRlJCQTFEdHRQM3hZM2ZsSFV6WnFPVEp5SDFwOVd1cmduZWlJNnZFblJtVnRmVlk5UjhBTDBBM1dRZjF3Zy1JaTlLVWdjbk8yU2ljRENYckg1aVdUS2luRkxFRTdsN2JkX2lJVV9KN2hFQ2pCWlRMLWtSQ1ctTGdJd29DQ2J6XzJablpGVENiOEYtV1k3NnZaYTdSalU3aVlEcXpqb3lscjdNV0xZMFdpaW1jSURCbDJrbUNScVMwWk1SZlFaUGNjTjh2WUphLTJtdTY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQaXFraUpVZ254MUUtZVd5TTA5MTNtMGpMMnJfUVliZjJEdDlFdk9vOGc0ajBTM0xDeF9YVXh6Q0ZTY1RjQjZWQVY1azFwUFRjWEtOQW1mZmF3X29VVTdaOWRmSk1QMGc3MkUwSmEtb3NRd0pSWkl0cDFRRGwxOUtXREdOMDFkX3hYM1lyYjNDbzhFOXhGZktTdnFmUVpfZnZnejFQbzFQZkZvRlJCQTFEdHRQM3hZM2ZsSFV6WnFPVEp5SDFwOVd1cmduZWlJNnZFblJtVnRmVlk5UjhBTDBBM1dRZjF3Zy1JaTlLVWdjbk8yU2ljRENYckg1aVdUS2luRkxFRTdsN2JkX2lJVV9KN2hFQ2pCWlRMLWtSQ1ctTGdJd29DQ2J6XzJablpGVENiOEYtV1k3NnZaYTdSalU3aVlEcXpqb3lscjdNV0xZMFdpaW1jSURCbDJrbUNScVMwWk1SZlFaUGNjTjh2WUphLTJtdTY?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [dotdotnews](https://news.google.com/rss/articles/CBMiekFVX3lxTE1vMTd6ekh0RXVMY0hRdnNhVkRKcmJha1o0cVFkUVFTMFYwZFZMQ3lzTnVkZHlJODJuUUVJc2s2Vnk3dVJKRTQzTVdyb210S2s2Z0lhMzBNNjl5QkxHVFhuVGI0TG5lTmlDeXBYMm1oUnhWbjhTRWNJN3NB?oc=5)
-
----
-
-### [Moleculin Biotech公佈FLT3突變急性骨髓性白血病完全緩解率達38% 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5rZzJlMkx5eUhhZnpUOUpvQmdPTG1ZV1owUjFWZU9XT3VqT3AwckUwU2lrTklhYjJvSHViNE9ZUll2ZGp2WEJqRTAyMVEzLVJnSnZDdkF6Q3dybDVyLUhTTmp5YTVBN3VHcnhSbTYwTEU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">骨髓性白血病</span>
-
-<span class="news-basis">對應：「骨髓性白血病」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5rZzJlMkx5eUhhZnpUOUpvQmdPTG1ZV1owUjFWZU9XT3VqT3AwckUwU2lrTklhYjJvSHViNE9ZUll2ZGp2WEJqRTAyMVEzLVJnSnZDdkF6Q3dybDVyLUhTTmp5YTVBN3VHcnhSbTYwTEU?oc=5)
 
 ---
 

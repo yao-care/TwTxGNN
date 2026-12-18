@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -33,6 +33,14 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感症狀有哪些？發燒、痠痛別當感冒，醫提醒高風險族群慎防重症](https://news.google.com/rss/articles/CBMimwNBVV95cUxNdXFQdTliWERpNlduUjc4SlBubEl1RmRRSWgtSi1jYV9RVDlySWNraFdxMjN5aGFrc1MwNEFlOHVnLVVmSmtMRUt2NzJBOWxmaEhkNTJTdkRGSVpra2t5VHFPcmJqRHZHdEdzVjE3dTVDa2o2UUZmclNpWnNhWGltVDNORXljZ190U0F2SGEtYjdoUmpVeWtGZ2F6aDdGVi1GcEcyd09RUklrNW5lc0V1cDFCY01yY3ZwbFFSbzNIYktZNkpKUHJOU3RGcWZ0bGQyckE5RF9HSWtycG9Bbk9CYVNGcHU2bWlzdVVoaGk5WlZyV0g3NS1mRk1DMlJ3UnRfTjgtWHA1Y1BiU2FUSUJTenRGYlE3MkNkdzlrUkh5WjRQS3lxTW82X2JEaG95TmtYd3pON0ZXazNmX0pkQmNrTXlmbU9DaHJOVnJCNHJBTTlobEJ5cTJmQ1dWVGVFNFJwNWJzaWFER0x4Zm9ISEU5X3VoaFBWWWR2ODFDeG5NWVROXzFqY0FqUFRFUm9BSlRvendzc29pR054ajA?oc=5)
+
+2026-12-18
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimwNBVV95cUxNdXFQdTliWERpNlduUjc4SlBubEl1RmRRSWgtSi1jYV9RVDlySWNraFdxMjN5aGFrc1MwNEFlOHVnLVVmSmtMRUt2NzJBOWxmaEhkNTJTdkRGSVpra2t5VHFPcmJqRHZHdEdzVjE3dTVDa2o2UUZmclNpWnNhWGltVDNORXljZ190U0F2SGEtYjdoUmpVeWtGZ2F6aDdGVi1GcEcyd09RUklrNW5lc0V1cDFCY01yY3ZwbFFSbzNIYktZNkpKUHJOU3RGcWZ0bGQyckE5RF9HSWtycG9Bbk9CYVNGcHU2bWlzdVVoaGk5WlZyV0g3NS1mRk1DMlJ3UnRfTjgtWHA1Y1BiU2FUSUJTenRGYlE3MkNkdzlrUkh5WjRQS3lxTW82X2JEaG95TmtYd3pON0ZXazNmX0pkQmNrTXlmbU9DaHJOVnJCNHJBTTlobEJ5cTJmQ1dWVGVFNFJwNWJzaWFER0x4Zm9ISEU5X3VoaFBWWWR2ODFDeG5NWVROXzFqY0FqUFRFUm9BSlRvendzc29pR054ajA?oc=5)
+
+---
 
 ### [醫sick醫識｜換季鼻塞噴嚏 反覆發作恐非感冒](https://news.google.com/rss/articles/CBMitgJBVV95cUxPWjZvc0hwNmMyVW9JaTY4MmcydmFUOF9Cb0VEY21fTEZzam9wSTFjbWVSNG1LQ3ZLalpyeXlHSU8zTGFJUW5EektzakF5VXFkWXYwTDZvejFsSnZHSTZ0bnh5RXF4THpDTVJydmxNajV0T2RTblMtU1JOY3FwdXBUcm9Lck9CYS1TT2ZDcXZfWk9NdjVxZWF5MlpOOGZqMGlzakVvTXJ1YzZSa3hlejZjS2F0V0dvZmlmX09ycS16RGxzT3lZVms1VllkVlBDWHRPSXN4NEU2VnpsYVI2aUFTX001dEhOVGRtNEdleXRuMFNkcGJpa3NBOHYybURMYjJEd2xPYkttTDJHODd2eGMwUGxEMEtBTU50YXlvWmgwX0RsMnZiMm8xM3owOVhUbXV5MW5OamJR?oc=5)
 
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-17
 2026-11-26
 
 來源: [PeoPo 公民新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHdFU5SzdVNkZ2RGZ4UjRlQ29UMjNvYmUzYzdybnMtZ21RVnIwdUhBZ3dkWkluN0h5MnFPT1hMVnQyLUF0YnNDbg?oc=5)
-
----
-
-### [感冒只用鹽水漱口就能好？醫破除迷思 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd2NnSzY4dld5cmpYLWM0b0ROUnlHQ3ROZnplZFluMmFYYlFIdnMyWVdDdzhCVmM0bTNHWjRVZFhJcG10bzhhSWEzcV9JQ2VZOFNraktoYVF4WDcx?oc=5)
-
-2026-11-26
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd2NnSzY4dld5cmpYLWM0b0ROUnlHQ3ROZnplZFluMmFYYlFIdnMyWVdDdzhCVmM0bTNHWjRVZFhJcG10bzhhSWEzcV9JQ2VZOFNraktoYVF4WDcx?oc=5)
 
 ---
 

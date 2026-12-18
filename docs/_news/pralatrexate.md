@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pralatrexate 的相關健康新聞報導。原適應症：治療復發或頑固型周邊T細胞淋巴瘤(PTCL)。適應症依據為腫瘤反應率，目前沒有資料證實無惡化存活期或...。預測適應症 10 個。"
 permalink: /news/pralatrexate/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Pralatrexate 相關新聞
@@ -44,6 +44,36 @@ last_modified_at: 2026-12-17
 </div>
 
 ## 相關新聞（50 則）
+
+### [淋巴癌反覆復發還有救！78歲婦一度命危 靠健保新療法迎轉機 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51bTRCWXZVV3MtR25WamVkRktwUEg2aGxDVW5XcEl3STlOaEFMcEpPLVBud2NoNFVwNHZ2S2wzXzJvTnJiMDM2aHNPVkJycUJoc1E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51bTRCWXZVV3MtR25WamVkRktwUEg2aGxDVW5XcEl3STlOaEFMcEpPLVBud2NoNFVwNHZ2S2wzXzJvTnJiMDM2aHNPVkJycUJoc1E?oc=5)
+
+---
+
+### [癌症新藥竟能改善阿茲海默症 南卡醫科大學重啟腦部粒線體代謝 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQYldlYWdRNklkX3RvQWlrcTA0ZVRKYm1hT3RWeXB5Uks2Z0hKQ0ZQb011Q2p4d1JUUVduM2NUTzQ0WEVFUXJ6ZmN6OXR0TmMyUG5oczhFTktTMWJZV2tXTDFMTTVuLW1nUHkxVC1qUFNCT2N4dlBKenZNay1HbDl5aXd2NmkxYVNIQXNMcmxwSWJRRElvN3hmbDZ4c0FjeDZMeEFSTG9fam5Jd3d0aTI2VHpTUVE2RHQ5YXBmZm1DMVM2T183VzY0blV0NzRDYXV4d3RVdW9iTV9IY0VQUWpQY3FWb2tTMWtRX05CYmdrc3pXTG56S3RMNjdYVEk0aVljanJLRVNwXzBoWXc0anNERENhdFp0WGg0SEdMc3p5bE9QaG9jOTJsZkx5c2RwVzlNOW1ZNlhMLTF1NmpLemtIbmRQcUQzcUZ0QlVRNVNlNUpQbFVCeFl0RzVyREViajVleXAtY21PdjNzOVdRa1RmMmpza2E2WFd3cUJfaVg0MDk3VWd2SXhoTlVOX2ZiXzh5dzFEVS1xVVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxQYldlYWdRNklkX3RvQWlrcTA0ZVRKYm1hT3RWeXB5Uks2Z0hKQ0ZQb011Q2p4d1JUUVduM2NUTzQ0WEVFUXJ6ZmN6OXR0TmMyUG5oczhFTktTMWJZV2tXTDFMTTVuLW1nUHkxVC1qUFNCT2N4dlBKenZNay1HbDl5aXd2NmkxYVNIQXNMcmxwSWJRRElvN3hmbDZ4c0FjeDZMeEFSTG9fam5Jd3d0aTI2VHpTUVE2RHQ5YXBmZm1DMVM2T183VzY0blV0NzRDYXV4d3RVdW9iTV9IY0VQUWpQY3FWb2tTMWtRX05CYmdrc3pXTG56S3RMNjdYVEk0aVljanJLRVNwXzBoWXc0anNERENhdFp0WGg0SEdMc3p5bE9QaG9jOTJsZkx5c2RwVzlNOW1ZNlhMLTF1NmpLemtIbmRQcUQzcUZ0QlVRNVNlNUpQbFVCeFl0RzVyREViajVleXAtY21PdjNzOVdRa1RmMmpza2E2WFd3cUJfaVg0MDk3VWd2SXhoTlVOX2ZiXzh5dzFEVS1xVVQ?oc=5)
+
+---
+
+### [每周跑48公里仍患癌！31歲健將小腿痕癢紅點誤當敏感終確診淋巴瘤 附7大不可忽視症狀](https://news.google.com/rss/articles/CBMilARBVV95cUxOYTdVaWtYSzJxLTc5UE9USU52aDl0WDhROUFzSnc5QmIwY2dIcy1Ob29ZQXJza01jdWwwQVQwSW5GbDBfdzBzUnB5R011RkZYZTlYUWc2MzhUcVloYTFRMkhJWHRXZTlFWDJoRVZqN0l0RTFOVmFVTV9CbGhXMjRqSGREeUU1aW1GS0V3LUxUUjZTekoxSnBQa19JLXJWSl95Qmh5LUN2OWdQR0JCelpiaEFQVG5XZU1pOUk5WDdxLXdMWVYtQmlMa1lJckFYRFM0bEF4MjVVcjA1WlhYVVVqNzhSVUkzb3dnWV9aMHdyV29sTU1OMWJCUDFFQW54aHhJalFHdFNFVTFHalAyblNtRS1CT1pSRjJSdkpDS3BscDBtNlRLdnJjSy1IdDJQdnJ2WWVNb2kxWlBscC1UYVBiREN4M0tidElod0hTRGNib2ZfckdYTlV2M2txck83aWpTUnloaDVVemFrOVZZQm9yVDBjXzlQcWFVY1pQWGExdXRkeWozbTJONzc0VWhPUHRMU1V4SXdlcDVHR2w4ekExdC1manZqSHk4dXJUY1Q1dWcxbWMxOHcyQ0FZcGM0MjBhaU1qMkpneUVXOFU3ZEFsQlZpeV9MSnZZUm1GdnBvcjhOWXNmM1RrLWktcFJPZzNyVjkxS1I3aWdIdTJFczJVWHdLVUxWdTRibmNOS3JvaEY1RlJE0gGPAUFVX3lxTE4zaEVJdVdsbVRtNHFqM015blIydmhhaXl0YnNleTdHN1RIcXlGYnVfQUFfMkhBSUt2ODkyazZjNDlCUTd0YkJKV2tROThmWjFSbVZRd0V2c29BRXhJS1UyVkZJRlQ2aTdaSFRhTElSZW1rNjVId25iT1Atd1hIZ3V0a05WbTZnbGJBQTk1bWVn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMilARBVV95cUxOYTdVaWtYSzJxLTc5UE9USU52aDl0WDhROUFzSnc5QmIwY2dIcy1Ob29ZQXJza01jdWwwQVQwSW5GbDBfdzBzUnB5R011RkZYZTlYUWc2MzhUcVloYTFRMkhJWHRXZTlFWDJoRVZqN0l0RTFOVmFVTV9CbGhXMjRqSGREeUU1aW1GS0V3LUxUUjZTekoxSnBQa19JLXJWSl95Qmh5LUN2OWdQR0JCelpiaEFQVG5XZU1pOUk5WDdxLXdMWVYtQmlMa1lJckFYRFM0bEF4MjVVcjA1WlhYVVVqNzhSVUkzb3dnWV9aMHdyV29sTU1OMWJCUDFFQW54aHhJalFHdFNFVTFHalAyblNtRS1CT1pSRjJSdkpDS3BscDBtNlRLdnJjSy1IdDJQdnJ2WWVNb2kxWlBscC1UYVBiREN4M0tidElod0hTRGNib2ZfckdYTlV2M2txck83aWpTUnloaDVVemFrOVZZQm9yVDBjXzlQcWFVY1pQWGExdXRkeWozbTJONzc0VWhPUHRMU1V4SXdlcDVHR2w4ekExdC1manZqSHk4dXJUY1Q1dWcxbWMxOHcyQ0FZcGM0MjBhaU1qMkpneUVXOFU3ZEFsQlZpeV9MSnZZUm1GdnBvcjhOWXNmM1RrLWktcFJPZzNyVjkxS1I3aWdIdTJFczJVWHdLVUxWdTRibmNOS3JvaEY1RlJE0gGPAUFVX3lxTE4zaEVJdVdsbVRtNHFqM015blIydmhhaXl0YnNleTdHN1RIcXlGYnVfQUFfMkhBSUt2ODkyazZjNDlCUTd0YkJKV2tROThmWjFSbVZRd0V2c29BRXhJS1UyVkZJRlQ2aTdaSFRhTElSZW1rNjVId25iT1Atd1hIZ3V0a05WbTZnbGJBQTk1bWVn?oc=5)
+
+---
 
 ### [膀胱癌期中資料包捷 Moderna盤前飆逾四成 個人化mRNA癌症疫苗跨癌種潛力獲驗證 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTG5TTFFaUllwdDVKZHZ2d1Q4MW5nOWxuNGxtMmlsbEw0bTQzWkdiVTVtZlRLTTNUZEpoSkJhUjRfazVHMTdDZDhGMVVNVGZUWTBwa0ZQN2NodEY3d2dsSUNaem1pVnZEQjVKT1Z1TDJ2M0Fzcjk1UmxR?oc=5)
 
@@ -185,6 +215,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [美首款癌症血液檢測獲核准上市 FDA：仍不能取代常規篩檢](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZMTZ5NUpQLUdKLUkzVE9SdmdEN2hzc0ZWeHMzNGN4dktKNF9yLTZEWV9GNmdKNnhmZGxHVXdZVTZjM2hiQWw5bUVEb0lYMUk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZMTZ5NUpQLUdKLUkzVE9SdmdEN2hzc0ZWeHMzNGN4dktKNF9yLTZEWV9GNmdKNnhmZGxHVXdZVTZjM2hiQWw5bUVEb0lYMUk?oc=5)
+
+---
+
 ### [【腦癌】兩大類腦部腫瘤 轉移性常用放射治療 避開海馬體減影響認知](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOVU9ibGZHMGpnUGZNT3kzdzZDVVB4aVJoSS04WG5ocnd6NzFwWUxKd2VILUsyenR4LXVzc3F6MzJ4b3JMV1Q5TkdxQTl6Y2RXSU5qS2lvQjVhWWV1dklmeTY4aUJRcXpmSmVjU1E0MVljN09STno2Tm9YVmJVOWFRZEFhRm5ZT1FtVGlNMFIyTVdNRW1ORENNZGdFSzVGU1pjQm42RV9wNGNrZkhNa1hGcWNiOXM5bWdsNE11SkU2R1pueG03WkdlcHF2Q1NhM1pyUGVDX1lZaGVtb3BwckhtQkMzUmN3bzRJOGJEZHVEOUIwaUV4RWY5b2ZqNjU2a01YR0dEcHZMREZCbWFGazJSNWhyZEllTkUxOXl5am1GY3dYUkJTNHlhcEVyaWRLSjlPMjdaSzgzbVZfM0toc012QUpR?oc=5)
 
 2026-12-16 <span class="news-indication-tag">腫瘤</span>
@@ -205,6 +245,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [高風險被套細胞淋巴瘤新療法 雙特異性抗體組合療法客觀緩解率達九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPOThucnoweW50SlE4TUdMbWtUazIxV3dLc0R2bF96dWFnODl1NVlPMjNlVGF2Nk0tV21Uc0pMV1RxM3pzSWM5azlWbzBZQlp0QkxiUFByc0wxazNXTEhHRjdjZXh6QzBwTm4yLUNxX3RNSU11b2JKelRLODdIbmZ0US14cm5mTmU3TkZWNU1pdVJvaUZMQkZZNVIzaXZ4eFZTaGNYQXJqa1BmcmNnZmxaOGpQNC1XZlZRZ183djM3eGhFSjZYRGpFcG9mRVV5VXJ5OXBHWnVsbVpRMDRKTTNuMUV2RkVFNlE5XzMzOFZsb0UxWDBZT0hFazBNdnZLRFNSQmRldnpIQzRDSUV0VExPS2xkWUZabk1mb0lDR2g2bGVGYWt4WXFkYWE5RFNjeTNGLWNvSHNWc1prNjZSckFnSDNFd29YN0hkeUw4ODRNdFJjYmJOV2k0dGZIMk95WXJiWnplcE9sQ2VJUm1nclpFb0xMX3hRQUpfTm9BRlJsa2xab0VMS0tRTFdGbkhqX2gwSEFFVmM1VlFuS25pR2E2NHZaekU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPOThucnoweW50SlE4TUdMbWtUazIxV3dLc0R2bF96dWFnODl1NVlPMjNlVGF2Nk0tV21Uc0pMV1RxM3pzSWM5azlWbzBZQlp0QkxiUFByc0wxazNXTEhHRjdjZXh6QzBwTm4yLUNxX3RNSU11b2JKelRLODdIbmZ0US14cm5mTmU3TkZWNU1pdVJvaUZMQkZZNVIzaXZ4eFZTaGNYQXJqa1BmcmNnZmxaOGpQNC1XZlZRZ183djM3eGhFSjZYRGpFcG9mRVV5VXJ5OXBHWnVsbVpRMDRKTTNuMUV2RkVFNlE5XzMzOFZsb0UxWDBZT0hFazBNdnZLRFNSQmRldnpIQzRDSUV0VExPS2xkWUZabk1mb0lDR2g2bGVGYWt4WXFkYWE5RFNjeTNGLWNvSHNWc1prNjZSckFnSDNFd29YN0hkeUw4ODRNdFJjYmJOV2k0dGZIMk95WXJiWnplcE9sQ2VJUm1nclpFb0xMX3hRQUpfTm9BRlJsa2xab0VMS0tRTFdGbkhqX2gwSEFFVmM1VlFuS25pR2E2NHZaekU?oc=5)
+
+---
+
 ### [大腸直腸癌一線標靶新試驗 11名患者腫瘤全縮小 - LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">直腸癌</span>
@@ -212,6 +262,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
+
+---
+
+### [ABBV 艾伯維藥品- AbbVie 淋巴癌雙抗搶二線，羅氏去年在美國碰壁- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5X2JhVV9odFdhVzJKZHlQRzNfWTdvU1hZQnRQLVV2VW9YdkhsZTM0MjV3aDlGU0l1dTRheDZIR1kzaVh0MGZqVkVPc2hjd0ZrNEdMa2pmUXo?oc=5)
 
 ---
 
@@ -235,6 +295,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [Menarini 集團與Ryvu Therapeutics 於 2026 年美國血液學會（ASH）年會公佈JASPIS-01 第 II 期研究初步數據，研究對象為曾接受多線治療的復發／難治性侵襲性B 細胞非霍奇金淋巴瘤患者](https://news.google.com/rss/articles/CBMi1AZBVV95cUxPdzgtMkNDUWJwbHJ5ZVdzcTB1Y0l2UWZDUk0ta0xyZGF3QzhaRGxYVF9JY192a0JVNUJkYUNRT21fRVlHcm1XeUI3eWpvbFdsdmRQZXQzQ0VQWm8td3dUTTZHQU9OV2NBSFZ3bVB5a1dCejNybHFIRU9aYUUxVFdqLVZEaHMxeFlIcHBGXzJUc0FGYXhHeTNocFlVM0tBekNTOVBWSUNXQzk2dUNYZFZmQUlZUFVoMGEyQzMzQzVUOHUzVEV5OVZfcHRkblZoNUd4QXdsN3hIaDZLTzlPSXNuXzZXcV9TcFJ0djJ2SlZjUm1PRWxlV3RQeDh0RjM0SG9zN21RTXpnaE0tYnZFcUJveDczTmN0ajNSWDAyRmV5blhuaHEwVFh4Vm9zZk50NEpyYk93b3pEY0o3SWlKZkhjTFJCQVJiVjlzYUhVa2hLa2N3UjdnUE9zUHZ5dk1tU3BEWGF3T21NdHk2UjRkV3J4MUhEWnAzY3o4bWl1UTcxYVhUMXdxemc4YlR6RFJYS3V0MVRCLU5SV0VzWHlyMG1wd1IxTzBXU0VWTmhpc0puT2s0LXMzdEFzWkRDYV9YS0lyRWRtM1VkaDBmWWRfWlVOYXE0clJKd0Y4RDVxajZPWHhtZjNlTVU2dWM0djlXWmxFTUI1d2t1QkpZUmtDWU5ySEQ4SkV2MWpFMFlMUU4wY1pqQS1qcHJVeHZRZmZaSGc5eVQ5UTdGSG9qTXVOSkJpX211SThLV2lZOHg2ZWt5R1JWMkhkMlU1SmhETmV2M0lJWjZGbEc1WkNNbXBOcHp5SGZNLUtDSXdIam5zR3R5Tl9oMEJDcVhGc0p0WWo3ZTFxY2dXVkNlMmxjY1puNjF3RVV0U253eExSWWJSREVTNXFBQklTNVNlTnllbFRhZ3VfOTdTV2V0SWx6a2ZZT2ZMaVYxZC1XWXZrZ29pc0hqTjdhZV9COEtBMGY1VkVHSHB6ZE1vS0tRU2UtSzJ6b0daSW42bW5zdlhyNnZaOUJzWGlGbWtDajVRdU5ST1h3eUw0dmJRdWc5YTd0Z1p1cHQ4SHpWdTBIX0l2TUc5d0o0Z1FLcDZKZUhFb0tJemstQVJ4Q1NWb1JjSy1OLU5EWW45RVY2MVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [BusinessFocus](https://news.google.com/rss/articles/CBMi1AZBVV95cUxPdzgtMkNDUWJwbHJ5ZVdzcTB1Y0l2UWZDUk0ta0xyZGF3QzhaRGxYVF9JY192a0JVNUJkYUNRT21fRVlHcm1XeUI3eWpvbFdsdmRQZXQzQ0VQWm8td3dUTTZHQU9OV2NBSFZ3bVB5a1dCejNybHFIRU9aYUUxVFdqLVZEaHMxeFlIcHBGXzJUc0FGYXhHeTNocFlVM0tBekNTOVBWSUNXQzk2dUNYZFZmQUlZUFVoMGEyQzMzQzVUOHUzVEV5OVZfcHRkblZoNUd4QXdsN3hIaDZLTzlPSXNuXzZXcV9TcFJ0djJ2SlZjUm1PRWxlV3RQeDh0RjM0SG9zN21RTXpnaE0tYnZFcUJveDczTmN0ajNSWDAyRmV5blhuaHEwVFh4Vm9zZk50NEpyYk93b3pEY0o3SWlKZkhjTFJCQVJiVjlzYUhVa2hLa2N3UjdnUE9zUHZ5dk1tU3BEWGF3T21NdHk2UjRkV3J4MUhEWnAzY3o4bWl1UTcxYVhUMXdxemc4YlR6RFJYS3V0MVRCLU5SV0VzWHlyMG1wd1IxTzBXU0VWTmhpc0puT2s0LXMzdEFzWkRDYV9YS0lyRWRtM1VkaDBmWWRfWlVOYXE0clJKd0Y4RDVxajZPWHhtZjNlTVU2dWM0djlXWmxFTUI1d2t1QkpZUmtDWU5ySEQ4SkV2MWpFMFlMUU4wY1pqQS1qcHJVeHZRZmZaSGc5eVQ5UTdGSG9qTXVOSkJpX211SThLV2lZOHg2ZWt5R1JWMkhkMlU1SmhETmV2M0lJWjZGbEc1WkNNbXBOcHp5SGZNLUtDSXdIam5zR3R5Tl9oMEJDcVhGc0p0WWo3ZTFxY2dXVkNlMmxjY1puNjF3RVV0U253eExSWWJSREVTNXFBQklTNVNlTnllbFRhZ3VfOTdTV2V0SWx6a2ZZT2ZMaVYxZC1XWXZrZ29pc0hqTjdhZV9COEtBMGY1VkVHSHB6ZE1vS0tRU2UtSzJ6b0daSW42bW5zdlhyNnZaOUJzWGlGbWtDajVRdU5ST1h3eUw0dmJRdWc5YTd0Z1p1cHQ4SHpWdTBIX0l2TUc5d0o0Z1FLcDZKZUhFb0tJemstQVJ4Q1NWb1JjSy1OLU5EWW45RVY2MVQ?oc=5)
+
+---
+
 ### [Atila BioSystems憑藉ScreenFire® HPV RS檢測推進全球子宮頸癌篩查，相關成果發表於《刺胳針》針對逾4.9萬名女性的研究論文](https://news.google.com/rss/articles/CBMihANBVV95cUxPQjB2WXdzdEhweExBTF92SHZxcjN2UlNVU1NVc0FOeGxtMHk2LUF5VlY1Zk4wbkIzT3JQSHZjUGxwLWtLQTdpZDdCc1pSTHA1TFAyZUtZUjB6SHFCMWplVm0yZWppNW1yNl91b0g5R0xJMVBQdVN2elhHNkxOYWx2akdHbk1Ea2NwVHk2WVUyaDlxRjZvdHRIV0d3Umt5MEp5N0FudGphenBjeU9icEtXTnNDQWVKSUFwZ1VDb2RYOFlnQ1dxQnBnSTlUSU1yelVBd1lub0swZUZTYVNBVkFiX1Y0WG4zSkk1ZGdPSVFPQlZZNnhxUTNaZXRFY2drRlpaQ085TzVMZm5kcVpaTTBDXzJYQ1FDWV9OYnB1T1RMY3pnSG5iTXloYVlvT1dsZW9OZFNMc3lBRnQzdmo2dWZ6WmFhVnl1c1prckpabEpRRW9yVEQ3aGNZYlpmaWk5N29tSmJKbG1GcnNtaHI5NkZpdWJjd2tqZ3hQVGkyQ2xNSzZQMWlC?oc=5)
 
 2026-12-15 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">子宮頸癌</span>
@@ -242,6 +312,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [Yahoo股市](https://news.google.com/rss/articles/CBMihANBVV95cUxPQjB2WXdzdEhweExBTF92SHZxcjN2UlNVU1NVc0FOeGxtMHk2LUF5VlY1Zk4wbkIzT3JQSHZjUGxwLWtLQTdpZDdCc1pSTHA1TFAyZUtZUjB6SHFCMWplVm0yZWppNW1yNl91b0g5R0xJMVBQdVN2elhHNkxOYWx2akdHbk1Ea2NwVHk2WVUyaDlxRjZvdHRIV0d3Umt5MEp5N0FudGphenBjeU9icEtXTnNDQWVKSUFwZ1VDb2RYOFlnQ1dxQnBnSTlUSU1yelVBd1lub0swZUZTYVNBVkFiX1Y0WG4zSkk1ZGdPSVFPQlZZNnhxUTNaZXRFY2drRlpaQ085TzVMZm5kcVpaTTBDXzJYQ1FDWV9OYnB1T1RMY3pnSG5iTXloYVlvT1dsZW9OZFNMc3lBRnQzdmo2dWZ6WmFhVnl1c1prckpabEpRRW9yVEQ3aGNZYlpmaWk5N29tSmJKbG1GcnNtaHI5NkZpdWJjd2tqZ3hQVGkyQ2xNSzZQMWlC?oc=5)
+
+---
+
+### [亞盛醫藥執行長楊大俊：EED抑制劑在T細胞淋巴瘤中位無惡化存活期達19個月，目標2027年遞交新藥申請 - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYzN2ZUR4c19XWktQVmtzTU5sTXJ6LS1uUnBvMWt2NDJYUGFRLTdrNktYczJudVRodGs5cFJ2ZEc1dXE3TlVsZ21YMVh0WFJoSkxENHF2RFdqWkxUZllr?oc=5)
 
 ---
 
@@ -312,6 +392,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [緯來新聞網](https://news.google.com/rss/articles/CBMihgFBVV95cUxOM1k3RXNxY1RKQTFCTWZubDZ1bGlMaGdWLWdZNUI3UkkzOU5qYzdEZkxtSHU4R0dJb3hMV1M4VHplc0syYzBDWkEtOG0tVEhyb0U5VWtCN2VxeWVqQ3ZQdlV0XzlDTHlENGxvc0JWUlRSaDhuRWh0aWlZb1lCVXVGWTRmd1NsZw?oc=5)
+
+---
+
+### [復發被套細胞淋巴瘤迎轉機 CAR-T療法五年存活率達四成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOanZoOHk1dzdVa1lLako0ZVc3bkFRMzlMNDBtamM5TjdySkppeDNZM29oT3JaLTRzcVJRamQxVFVGTlRzYWd4WUthZkVZczRDTFdSQUtBWGNkLU43cEFzanNxNDFCbHBSTUp0eDByeEt6SVg3VTJ3T0hkNnpMejU1WUc4Y1ItRTV5eXoxSHd0M3d4SjZGT3JJRGNTUTlpOWxfNTRwQ0d2SnVtSTZudkxXcnlrTThjcDhURVZOR2lYMlJTaGFCY0c1Y09oeWtPREFTMnoyOVd1Q3dWU0NQU2JHU09GUXBpajJ1a2pxdktRa3ZGUldpNnFYd29qUU9yRG1XN210V09HSEltQmhKc2VRTTZkWjJzS3lkVTIyUHZIYmdrS1B2SFE0SkxtSjg3TmlYRG5CRGxwYU04NmVlVWY3S3pxbWU0UF9XTFM0UjVVVFQzN0UxemJ3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOanZoOHk1dzdVa1lLako0ZVc3bkFRMzlMNDBtamM5TjdySkppeDNZM29oT3JaLTRzcVJRamQxVFVGTlRzYWd4WUthZkVZczRDTFdSQUtBWGNkLU43cEFzanNxNDFCbHBSTUp0eDByeEt6SVg3VTJ3T0hkNnpMejU1WUc4Y1ItRTV5eXoxSHd0M3d4SjZGT3JJRGNTUTlpOWxfNTRwQ0d2SnVtSTZudkxXcnlrTThjcDhURVZOR2lYMlJTaGFCY0c1Y09oeWtPREFTMnoyOVd1Q3dWU0NQU2JHU09GUXBpajJ1a2pxdktRa3ZGUldpNnFYd29qUU9yRG1XN210V09HSEltQmhKc2VRTTZkWjJzS3lkVTIyUHZIYmdrS1B2SFE0SkxtSjg3TmlYRG5CRGxwYU04NmVlVWY3S3pxbWU0UF9XTFM0UjVVVFQzN0UxemJ3?oc=5)
 
 ---
 
@@ -452,96 +542,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxUTNhQmR6S2NqWkFaWjlISTFzekFhMXN0dXk2TWFZa1Q1ZEdKVDZhcUFMYTExaVFRRl9XTmZqZTA0bGpOMEZnengxb0ZRZjFHcm1jRnNoXzVFZnhsRWtDN09ZNVI?oc=5)
-
----
-
-### [癌症早篩大突破！中山大AI辨識模型 鎖定肺癌、大腸癌與乳癌](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
-
----
-
-### [《癌症》Mabwell Nectin-4 ADC 新藥兩項三期試驗達標，挑戰 Astellas 與 Pfizer 共同開發的Padcev 市場地位](https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSm9Xdk9PajB3VWlnWkZpTm10cDY3SHVPaGIzYUtwSGpQVWpzV3B1WGlTTmNnS2tJU2xYY2ZfRUF6OFBMeUFhaXhJT1hwR0ZCdHJQQTNjSUdIcHVGS0FZOVkxTVpwWmtOQnJnTA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSm9Xdk9PajB3VWlnWkZpTm10cDY3SHVPaGIzYUtwSGpQVWpzV3B1WGlTTmNnS2tJU2xYY2ZfRUF6OFBMeUFhaXhJT1hwR0ZCdHJQQTNjSUdIcHVGS0FZOVkxTVpwWmtOQnJnTA?oc=5)
-
----
-
-### [美國頂尖癌症中心盤點年度突破 CAR-T擴大攻向大腸癌 - LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOTnRSY19qME85OExCek1lby1VQ1NHa0xSTlMwUXBxdlV6cU9TN1kxVFpLaFF3TFVic0thUFliUlNyUUZQMXp6RVRZLXpYSnNyQUVNYnptOV9EUDBHWWdpRlhmMmhoVnNPMG40Q0cydzBGZDhHV2V0bDgtOEp2cGw4eEV0TU1EMkRFeEQtTGlzV0dLUllpY3kyY0VjcDcxSlVoazBnRXNwcV9xZW5vajhGSkdxaEJNV1RndnFRbEdrYzVYR3V5TndSWktYVk4wYy1oTGZ2WENiOG1DWUJQLUJqalExVUFPc0dQVmVSbXltY3gzSlpkZkY5QXZwX2JvYWNOeU1PTVZRcEk5WklGOUxxeDRnQ1pCVVhsbzQ5c2U0bmsxZ2JFb2FGUWJJMmVJRTdrR0R2alk2Y0RWV3V2d2t4MEN2bkRXdGlNRklz?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOTnRSY19qME85OExCek1lby1VQ1NHa0xSTlMwUXBxdlV6cU9TN1kxVFpLaFF3TFVic0thUFliUlNyUUZQMXp6RVRZLXpYSnNyQUVNYnptOV9EUDBHWWdpRlhmMmhoVnNPMG40Q0cydzBGZDhHV2V0bDgtOEp2cGw4eEV0TU1EMkRFeEQtTGlzV0dLUllpY3kyY0VjcDcxSlVoazBnRXNwcV9xZW5vajhGSkdxaEJNV1RndnFRbEdrYzVYR3V5TndSWktYVk4wYy1oTGZ2WENiOG1DWUJQLUJqalExVUFPc0dQVmVSbXltY3gzSlpkZkY5QXZwX2JvYWNOeU1PTVZRcEk5WklGOUxxeDRnQ1pCVVhsbzQ5c2U0bmsxZ2JFb2FGUWJJMmVJRTdrR0R2alk2Y0RWV3V2d2t4MEN2bkRXdGlNRklz?oc=5)
-
----
-
-### [7784 安邦生技* - 大藥廠為何布局冷腫瘤？兩位醫師談臨床缺口與藥物開發- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGYWE4S1RtLTNXNm1LVmlGaXdHd0hrcmd6WDF2WnZJRmlaaXpfOUJJcGt3cVhJbDZWUEZWUURaX1lzb0xTSlYteFNJVDZ0ZHpBaHRabEw4VGY?oc=5)
-
-2026-12-12 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGYWE4S1RtLTNXNm1LVmlGaXdHd0hrcmd6WDF2WnZJRmlaaXpfOUJJcGt3cVhJbDZWUEZWUURaX1lzb0xTSlYteFNJVDZ0ZHpBaHRabEw4VGY?oc=5)
-
----
-
-### [6旬翁排尿不順「PSA值略高」誤認攝護腺腫大！就醫檢查竟是癌症](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PZDZkNTNEX1g5SnpDNHdQbEtGT2NxSDRxRDdlZENJM29vU0Z6WXlxMVgyQjJoUTg1UFB6aGZuN29XNEpZT0xDNlB0aTM?oc=5)
-
-2026-12-12 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PZDZkNTNEX1g5SnpDNHdQbEtGT2NxSDRxRDdlZENJM29vU0Z6WXlxMVgyQjJoUTg1UFB6aGZuN29XNEpZT0xDNlB0aTM?oc=5)
-
----
-
-### [美大學獲310萬美元補助 攜手原住民部落推居家癌症篩檢](https://news.google.com/rss/articles/CBMiswJBVV95cUxNeDhTNy1iRDF0eDBwaDlReHduZEx3R21jRW9HWEZUcWRVYm9rUVBJXzc5R2NtbG0yX1BFX1YyTEtIWWVvMjFPMzZLOUQxSEx2RFJvRDZtZVM0S2p5RnB5VkdQUERIWTBWY0dlUm9oZnNXajB6U1Rvcjc0OE9tWGpHaGE1TGd4Q3A1WEJydXlpeFdoR3htM0tFb2Y3OWFtcHNnVkpCOXlCMWJHYW9Tcnhlc1VJbmRMX2t5OWkwa3h2OXk2cGMxcmdCelBhN0k1ZnlNbXJCYkExeHJZXzRMSEREYjAwalBqamNDVkRTdzV0RHAzamxWUWV2NWozZ200V2NHbHp0S1NGaWdxeDhiTFVaOC1xM19ScDdtQkd6SnJ3ck4ycWhqYmlxZFFWZ0ozMmQ2dG4w?oc=5)
-
-2026-12-12 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiswJBVV95cUxNeDhTNy1iRDF0eDBwaDlReHduZEx3R21jRW9HWEZUcWRVYm9rUVBJXzc5R2NtbG0yX1BFX1YyTEtIWWVvMjFPMzZLOUQxSEx2RFJvRDZtZVM0S2p5RnB5VkdQUERIWTBWY0dlUm9oZnNXajB6U1Rvcjc0OE9tWGpHaGE1TGd4Q3A1WEJydXlpeFdoR3htM0tFb2Y3OWFtcHNnVkpCOXlCMWJHYW9Tcnhlc1VJbmRMX2t5OWkwa3h2OXk2cGMxcmdCelBhN0k1ZnlNbXJCYkExeHJZXzRMSEREYjAwalBqamNDVkRTdzV0RHAzamxWUWV2NWozZ200V2NHbHp0S1NGaWdxeDhiTFVaOC1xM19ScDdtQkd6SnJ3ck4ycWhqYmlxZFFWZ0ozMmQ2dG4w?oc=5)
-
----
-
-### [美大學獲310萬美元補助 攜手原住民部落推居家癌症篩檢 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNaDR1VXRhM044T2tYV0NoU01yMVUyc1hmb0RtTEZobHF6RjFxeEJBOHU5R3VRbS14bWYtSVFmWTFueG5lLVV4ZkVKaG1iNGpGZm1UNUNLaEJ4RTdQTW9wZ2hoX0N3WE05WGVkOWZVWmItWFJpa1RFUlZCd1JqSkJQY294QXFIdFFXckxvcDVqYXBlRk1QQjlSNXFCd2NPN3lsMnlWT0pIRkZ5UTA4YUtNV0VqQnhiZnJmTEZvLXZsLTZwbDhhYTNzRThSUlpGVkJvSHZpRTh4YlRDcW5lX3dhTFhuVkdIVVdrbHpoMXNnYTFTVzVQcExoQXh6aUN6UzB1UzVzdlhEN19SU1dWaHVPMUNCeHk3UDFKaTY5NXllMTBpQTFvQzUzRkRKMlljVEhCdGdONGtHOTdNUGVjZ2FWaWpLTmktTkNxLXhRU1FfdzlEWV9EbHdzWEpyZWpTRTRx?oc=5)
-
-2026-12-12 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNaDR1VXRhM044T2tYV0NoU01yMVUyc1hmb0RtTEZobHF6RjFxeEJBOHU5R3VRbS14bWYtSVFmWTFueG5lLVV4ZkVKaG1iNGpGZm1UNUNLaEJ4RTdQTW9wZ2hoX0N3WE05WGVkOWZVWmItWFJpa1RFUlZCd1JqSkJQY294QXFIdFFXckxvcDVqYXBlRk1QQjlSNXFCd2NPN3lsMnlWT0pIRkZ5UTA4YUtNV0VqQnhiZnJmTEZvLXZsLTZwbDhhYTNzRThSUlpGVkJvSHZpRTh4YlRDcW5lX3dhTFhuVkdIVVdrbHpoMXNnYTFTVzVQcExoQXh6aUN6UzB1UzVzdlhEN19SU1dWaHVPMUNCeHk3UDFKaTY5NXllMTBpQTFvQzUzRkRKMlljVEhCdGdONGtHOTdNUGVjZ2FWaWpLTmktTkNxLXhRU1FfdzlEWV9EbHdzWEpyZWpTRTRx?oc=5)
-
----
-
-### [英國核准新型肺癌標靶藥 初治患者腫瘤縮小率達九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUUJseE5xMHBkeDZkVDYzTnlObEVQMzBIcTZtSGJwdFg5RnM5dGJxeUNsZzhsWDN0eFhXalR1Q0ZZOTBBWTBmcWN4ZWF6eklYYVRNOWI4OGd2a0xxWXd4RWdoTnRncFVkSFJfdWtOLVptQnFjNUw1bWxGdVdzX29jdUtWb09DTzZWOGRRdmNTUGFfOVMtNWE2Y1FXZ3JtTTJJRDNkY1pyUldHeElERlY4WGlaQkEwY2dLZXdfeWxLakxmMmVNMlgzNFF5cWtsUVFWSWN4YlBoV1QxaWRMMXVsWGlHOTA5ZG1lYkFVdnZDdHVxTGVUaFhBankxak1kTWRMSEs4eFFCTHVDODZNeFR2UGVINU12M2hMSzhUTl9ZRnhJZXo4OEYxTGFyUTVNd1NGUncxeGtZMm92QmUydkF5VGYtbXlObUZ1ckQyOHFMaWdmYm1qNll1eklDcnE?oc=5)
-
----
-
-### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）；「淋巴癌」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 
 ---
 

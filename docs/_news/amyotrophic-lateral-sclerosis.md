@@ -3,9 +3,9 @@ layout: default
 title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。18 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。17 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # 漸凍症 (amyotrophic lateral sclerosis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>18 則</strong>相關新聞報導，3 個相關藥物。
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>17 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（17 則）
 
 ### [AI重建漸凍症病友聲音 慈善團體募款助溝通](https://news.google.com/rss/articles/CBMiUEFVX3lxTE02ODNCUlFManhZV1BNeEM3dXNCXzJ6cVExZzBpUlAyeU13WG1hWmZMbnAxOE5pZEVERXZjeU1seFFiYTR6MkotU2FtZ2pPOVAy?oc=5)
 
@@ -167,14 +167,6 @@ last_modified_at: 2026-12-15
 2026-11-26
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBiSlh4ZzhteUhINXhlbUdGSzk4OTNfV1dBcVdvcVk2NnVVa3o4ak5DaW5Oc2J6WUdxblEzV1c5MGk1TFRuUHN2aXJjN04zUGtYb25YcnpMT2FFWVJvVFZEUTlCOVQ5M0szV2w2V1VldHM1N2RWbmRXTENB?oc=5)
-
----
-
-### [韓國研究團隊解開漸凍症與失智症神經細胞死亡路徑，抗氧化蛋白成關鍵 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1kMWptNlRlbjlBc2lvRGtYNjRXTlh3V1FrYUlvTGszWDV6cjZqMlE1bWI3YmtQbTJnZXJ4dHZEVy1lcHpOc3BHNEt3T09QcUVUUENRU2NZcktHRGhNLS1QaEZIdDBiYVNsRGNfbVZLc3J1ajlzajhqQ05n?oc=5)
-
-2026-11-18
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1kMWptNlRlbjlBc2lvRGtYNjRXTlh3V1FrYUlvTGszWDV6cjZqMlE1bWI3YmtQbTJnZXJ4dHZEVy1lcHpOc3BHNEt3T09QcUVUUENRU2NZcktHRGhNLS1QaEZIdDBiYVNsRGNfbVZLc3J1ajlzajhqQ05n?oc=5)
 
 ---
 

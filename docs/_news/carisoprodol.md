@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carisoprodol 的相關健康新聞報導。原適應症：焦慮緊張症、經常緊張、肌炎、椎間神經痛、坐骨神經痛、頸痛、風濕性關節炎、骨關節炎、肌肉僵硬、肌肉痛。預測適應症 1 個。"
 permalink: /news/carisoprodol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Carisoprodol 相關新聞
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [流感恐引發肺炎、心肌炎併發症 醫籲及早接種疫苗防範](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOUnhjTkZRQy1DNnhRcnY1Yk4tMmJ2UTlSZVNUOVM0aHVza1YxdnFLYlpSWlBlVUJJRkl4TE95X3NtdFB0QWJSeVY5dW1XOHI2V3dXV1c0WTNWMGc3eVVfUU5GYlNCTEJKcl81Rl9EQnRRR2FKRjBoX292cjY3alJwdVdNUlBBWjVuSXZXbDJRN2c4YnM2ZW1XM2RCVFFvTWlfQVZ1RzN2T1hyN0k3aHdpMHpoZHBudUgxNHVUTWxoamExa0lOR3F0SUNvVkdDLVhTV1RNUjJuQmpWN1hGekZPUmdpYldDVVhZNEIxbUc1MkxFT0t6VzY1aUhCcDJlRmNRN1RXcUFodk5Qb3EydWkxT1BDajhVYjFyWmVtQTdWTi1ZSW4tQl9jbWJZYlpzR2ZGWVRhaEdRTnJ2Rmk4ckxUZTUxS3pGbUlxeUQtbWxwN2VQTk5VeHBNQ2xlNV9kRUhESFowMDdFNTlwdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">肌炎</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「肌炎」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOUnhjTkZRQy1DNnhRcnY1Yk4tMmJ2UTlSZVNUOVM0aHVza1YxdnFLYlpSWlBlVUJJRkl4TE95X3NtdFB0QWJSeVY5dW1XOHI2V3dXV1c0WTNWMGc3eVVfUU5GYlNCTEJKcl81Rl9EQnRRR2FKRjBoX292cjY3alJwdVdNUlBBWjVuSXZXbDJRN2c4YnM2ZW1XM2RCVFFvTWlfQVZ1RzN2T1hyN0k3aHdpMHpoZHBudUgxNHVUTWxoamExa0lOR3F0SUNvVkdDLVhTV1RNUjJuQmpWN1hGekZPUmdpYldDVVhZNEIxbUc1MkxFT0t6VzY1aUhCcDJlRmNRN1RXcUFodk5Qb3EydWkxT1BDajhVYjFyWmVtQTdWTi1ZSW4tQl9jbWJZYlpzR2ZGWVRhaEdRTnJ2Rmk4ckxUZTUxS3pGbUlxeUQtbWxwN2VQTk5VeHBNQ2xlNV9kRUhESFowMDdFNTlwdw?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOd0Rwc2VyN1hxdjlaU24xUkdteVlvcUtxSmhjZkRYYnRJZXZsUGVVZ2V6N2hpXzE3ZkFLbUFMd2lsVDZsR3dBQkxVUGZ1UTIyWm1RYnBYZEFSdUk0NkFfLXRLd1hWVkFub3VxTDV3YW95Tm5OaFd2RVAydm9USTFnZU04WktSZFUyUVprZWlnbGZQeHZLOVdSRUtmbDFLRTE2dzJ3NGN1czJ1U05PbS1RNU5VNl9LWkdCTzY5R09fUU8zTXEtZE5XbGZ5MW9DM2tENDMzamxMSjlFRENjaW55SE5hQVpXY2F3VV9Gc0Y2V0FIVGxvUkowVHF1OXlmR2J3SXdyNnpfSXlxd1BJNnJtdlJLRnpSNnN5UlRxTV9SZW15cFdEYUpOSXJVQWFEZEVTb0dUN3ZhZkhSNkZDTGJrbFFYODRHNmxRLVVtXzZtZE1Zckd2azljdktRX2pvUQ?oc=5)
+
+---
+
 ### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
 
 2026-12-17 <span class="news-indication-tag">關節炎</span>
@@ -43,6 +53,17 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+---
+
+### [【5歲童染流感竟喪命！陸醫揭急性心肌炎7大警訊】
+40歲也要小心。  （#起啵）](https://news.google.com/rss/articles/CBMipwNBVV95cUxNcV95VzgyUzFoVlhLR2tsT2tUYXJMaHMzOWhPVWxJTFRpdHkzcnBsMnc1cTVCbVpsenBqV1FHV2pELTdqQ1NCUGt3eVR4Y3pWd1ZuOTVPLXpDZmFqSFpUOUNZQndLdjdPNk81VXI4VjZ0ME9RN3NSY3o5eWtCYnVmWkoyZjdfSk45b2lwcGk5ZGo2aFdTU2UtaEJ2aEdnUWdHN2dZUjdYR21SQk94M2FKaE0xVjIxOGtPV2xZdVE2eVBQd0RpMGhnYkdUZTRyWktkUkNVelh4YjVzMGxKUTNkeHFweDIxel93SExrRUZaMThNWUhuQnMwODRvLWVBWnhwX0RralpuNlBOWUNCeGE1bUQ2ajNFRlloTkVlOG9WdzNaOE1SS3FXdnpEWEpCNlpwVktqQXFGaGxtVTFvSHZ6clRTSHNvcWpNbE5hTmdxZ29zaTRqTGVBeVJ2REJBX0puTFp1V0hSX1FMREptMmVDdGpTT0R4SVBQdjdwMVJwOExqRHBYNUdoVnBocGxzX3VDSUlQZ1I5UU9vV2EzMXNpTVY2eVp1VFk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肌炎</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「肌炎」→ 原適應症</span>
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMipwNBVV95cUxNcV95VzgyUzFoVlhLR2tsT2tUYXJMaHMzOWhPVWxJTFRpdHkzcnBsMnc1cTVCbVpsenBqV1FHV2pELTdqQ1NCUGt3eVR4Y3pWd1ZuOTVPLXpDZmFqSFpUOUNZQndLdjdPNk81VXI4VjZ0ME9RN3NSY3o5eWtCYnVmWkoyZjdfSk45b2lwcGk5ZGo2aFdTU2UtaEJ2aEdnUWdHN2dZUjdYR21SQk94M2FKaE0xVjIxOGtPV2xZdVE2eVBQd0RpMGhnYkdUZTRyWktkUkNVelh4YjVzMGxKUTNkeHFweDIxel93SExrRUZaMThNWUhuQnMwODRvLWVBWnhwX0RralpuNlBOWUNCeGE1bUQ2ajNFRlloTkVlOG9WdzNaOE1SS3FXdnpEWEpCNlpwVktqQXFGaGxtVTFvSHZ6clRTSHNvcWpNbE5hTmdxZ29zaTRqTGVBeVJ2REJBX0puTFp1V0hSX1FMREptMmVDdGpTT0R4SVBQdjdwMVJwOExqRHBYNUdoVnBocGxzX3VDSUlQZ1I5UU9vV2EzMXNpTVY2eVp1VFk?oc=5)
 
 ---
 
@@ -513,26 +534,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「風濕」→ 原適應症</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HTWZLTUV2czJSTWVmR2ZBNjRPNGZnZWF5ak5hdl9UVlBaODM1OEotQldfb2RhNEpWRnE5c2pzd25IMDdZOUhIdVU0YXJpMjY1NjZZYnlsTVQ?oc=5)
-
----
-
-### [2026 台灣醫療科技展 / 從心理健康到精準治療，經濟部展現創新成果！16 項前瞻醫療科技一次看](https://heho.com.tw/archives/389985)
-
-2026-12-04 <span class="news-indication-tag">食道癌</span> <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/389985)
-
----
-
-### [手指腫脹僵硬是關節炎？醫示警8大潛在疾病 伴隨2大症狀快就醫](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "妥瑞氏症 (Tourette syndrome) 相關新聞"
+title: "妥瑞症 (Tourette syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "妥瑞氏症 (Tourette syndrome) 的相關健康新聞報導。9 則新聞、7 個相關藥物。"
+description: "妥瑞症 (Tourette syndrome) 的相關健康新聞報導。10 則新聞、7 個相關藥物。"
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
-# 妥瑞氏症 (Tourette syndrome) 相關新聞
+# 妥瑞症 (Tourette syndrome) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="妥瑞氏症 (Tourette syndrome) 有什麼相關新聞？">
-<strong>妥瑞氏症 (Tourette syndrome)</strong> 目前有 <strong>9 則</strong>相關新聞報導，7 個相關藥物。
+<p class="key-answer" data-question="妥瑞症 (Tourette syndrome) 有什麼相關新聞？">
+<strong>妥瑞症 (Tourette syndrome)</strong> 目前有 <strong>10 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「妥瑞氏症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「妥瑞症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [棄醫 3 年硬撐，天天起疹如「小鹿斑比」！邵庭重拾規律治療，再現光滑肌](https://heho.com.tw/archives/390587)
+
+2026-12-18
+
+來源: [Heho健康](https://heho.com.tw/archives/390587)
+
+---
 
 ### [討論牆 | 獨家專訪／小潘曾是台灣第1名！患妥瑞氏症學會與自己和解 2度踏金鐘紅毯許下宏願 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE02bFgtdmYyLWNQekZKTFcxMnFEYWhuTGowbGFKUDBaX3d5VkFLellWNExsYXplNEE2RFJMdnp2TUM5V1VmUHBZakM2ek1WUnpXRm1nUWhNak5rZW84MnNROTF4Q20?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Bevacizumab 的相關健康新聞報導。原適應症：轉移性大腸直腸癌（mCRC）：與含 5-fluorouracil 的化學療法併用，作為第一線治療。預測適應症 9 個。"
 permalink: /news/bevacizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Bevacizumab 相關新聞
@@ -364,6 +364,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [日本最新醫學研究示警 半數大腸癌恐源自腸道細菌毒素 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNSHhkR2NuWmFaU3NwTXFZRG9PNzA5Z2RiMkszeHktMk5fVWZaZ252aFA4ekRla21KemFyVUNGRGV2czFwVnk3NUpIeXNzWVEyWWNDajh3c0pkeVBQUjl4X2VTSnlBYWJyRldqeHdNUWpVS0sxV1hkMWxUN3pRWEZ0aXRxbWd1M1FRalE2X2xsaV9VdVJkbi12MUcwQmhydUh1YWVNTEtzZzlReDFPWnhIMGZkRWlTaGVpV1BRS1BJWVNqRDV4OVlsX2p0dmtjTnFEbGNFTklDVzliYl9UYmRnLWRSa0J4Y005aWI0djFJd2hROUlUZVZheHBJeWIycXJKLS1MWWRMRVFoRVBmNVJGOTJaZEM3TEZxTy1oTTRSazBtT1E0aThmVFc5WFZ6S0VfUzV3azZfRGVWbGhhV1c0aFZ0b25WSXZSQ1oyY0hqY3ZXTmdPa2hZRDBoOHZEd1hIdDhfbk8xZVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNSHhkR2NuWmFaU3NwTXFZRG9PNzA5Z2RiMkszeHktMk5fVWZaZ252aFA4ekRla21KemFyVUNGRGV2czFwVnk3NUpIeXNzWVEyWWNDajh3c0pkeVBQUjl4X2VTSnlBYWJyRldqeHdNUWpVS0sxV1hkMWxUN3pRWEZ0aXRxbWd1M1FRalE2X2xsaV9VdVJkbi12MUcwQmhydUh1YWVNTEtzZzlReDFPWnhIMGZkRWlTaGVpV1BRS1BJWVNqRDV4OVlsX2p0dmtjTnFEbGNFTklDVzliYl9UYmRnLWRSa0J4Y005aWI0djFJd2hROUlUZVZheHBJeWIycXJKLS1MWWRMRVFoRVBmNVJGOTJaZEM3TEZxTy1oTTRSazBtT1E0aThmVFc5WFZ6S0VfUzV3azZfRGVWbGhhV1c0aFZ0b25WSXZSQ1oyY0hqY3ZXTmdPa2hZRDBoOHZEd1hIdDhfbk8xZVE?oc=5)
+
+---
+
 ### [日本最新醫學研究示警 半數大腸癌恐源自腸道細菌毒素 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTRiME1NZXVkdlhNR0kxSGY2WEt1U180VGktT0VvV3RlQ09Fa0N1N1lBb3hUZU5RcUIzUGpBelBjdkg0UzhCdHdscEZTNHRwM3lBbzh5Skx1clRGSVpIOGRmT1BwZkNRY1FkWUtmWXd0ZlZiRm1OWDk5UENDd3JzZW5Wb3F5WTJQcXRLLUMyOXZISmVwaUh4SzF0eldYTDVVclRsRF9wZl9KUS1SLUpCNERWeTZhZzNLekhzZmc1UmtsTkJ3V2M3dEpZZEVpWW1OX05vR09rclBzenRNM2xDWTlBMzVFMDdfWHlCUV9YYV9CNHlJdjBmQkplZTVObDBfY2dwRUgwb2xVMWpsM2JqSkdzVERrMTVILVpjZjdxeWlPLXJET2sxd1p0M2JxcHZtejVn?oc=5)
 
 2026-12-12 <span class="news-indication-tag">大腸癌</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「直腸癌」→ 原適應症</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lUW5jbk1KV3NQbXRnVHBkNDhJbUM3VDJjSElLMEpMa2V1eFB5bFgzOWhWUkQyR2hFY1d2Yi1vTllveUg2M1ZSYTlzMGU0RzlDT1pJblNWdHJNZw?oc=5)
-
----
-
-### [便秘、排便出血數週確診大腸癌！達文西「無刀口手術」40歲患者術後第2天出院](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xR0ppZTFqX2pSYmZZVVo0YW1DcEE5UlZOT0ZvUFNzT3hITFYxRGd1cmk5MTRwcF9IYUtWY2dkX2lmTWp5RjVtcy1GUmtWVTI3S2d6MWYzaDhMdEE5R0dmbFY1am5YTHJSWGc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
-
-來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xR0ppZTFqX2pSYmZZVVo0YW1DcEE5UlZOT0ZvUFNzT3hITFYxRGd1cmk5MTRwcF9IYUtWY2dkX2lmTWp5RjVtcy1GUmtWVTI3S2d6MWYzaDhMdEE5R0dmbFY1am5YTHJSWGc?oc=5)
 
 ---
 

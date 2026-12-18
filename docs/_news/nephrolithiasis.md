@@ -3,9 +3,9 @@ layout: default
 title: "腎結石 (nephrolithiasis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。15 則新聞、1 個相關藥物。"
+description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。17 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # 腎結石 (nephrolithiasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>15 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>17 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（17 則）
+
+### [打腎結石不用跑台灣！澎湖醫院砸3100萬 引進頂尖碎石機](https://news.google.com/rss/articles/CBMibkFVX3lxTE1WODJvQ0p2aW5PdWlTNm42ZzhLVFVqdjFvUlVNd09uWC00eUdsb0NqZnBPZFZKeGJkNlFBYjMxM2hfVG9oSFhjempTUFFCUk82VU14TFpFaFBFemxVRkh2OEFTb0M1ZTlDVlVVTEVB?oc=5)
+
+2026-12-18
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1WODJvQ0p2aW5PdWlTNm42ZzhLVFVqdjFvUlVNd09uWC00eUdsb0NqZnBPZFZKeGJkNlFBYjMxM2hfVG9oSFhjempTUFFCUk82VU14TFpFaFBFemxVRkh2OEFTb0M1ZTlDVlVVTEVB?oc=5)
+
+---
+
+### [生腎石現增加趨勢 見字飲水遠離腎結石危機](https://news.google.com/rss/articles/CBMi1wJBVV95cUxQT2pNaFV1dnptaHVOTDB2T3JCRU5tVmYtQm9kQWtQWlkyZ3RyVTQ2bjhKbjJGLWk4amk5Q0ZGV2ZiVXg4dmVGQW5JbXV1OFQ4dUhWMlhJeFhFYTZDelR4Q1BxSml4WC1xM3RZamFtQWFkbmJhNEN6RExoeVF0TzF0NnhoVXVYVjdXN2Z6aWY2OUh5ZU9POW1oRWpvdlBxYUlOVW95WVdhdFBfX3Y5OGhoQkVYYkpLdGhtdnUxSllRNFF6bFVCSzBOS01mcFRFRVBuZkZSQjZTRUgyTWMxQl9LTU5sa1ZwcEliV3J4azhQX1hnVVAtbGlBbTR2bkQ1eWtFa3NmMFhCclNaWjItUzR3OWkwdXlrY1Z6MlI5S0FDNThDVlVjVktqQlZoWnBIUGtMYzFEc0UtTTlZYmVZXzk3MDJIYXdaSEVfRXFnUmpKczdfdHJzeFdB?oc=5)
+
+2026-12-18
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi1wJBVV95cUxQT2pNaFV1dnptaHVOTDB2T3JCRU5tVmYtQm9kQWtQWlkyZ3RyVTQ2bjhKbjJGLWk4amk5Q0ZGV2ZiVXg4dmVGQW5JbXV1OFQ4dUhWMlhJeFhFYTZDelR4Q1BxSml4WC1xM3RZamFtQWFkbmJhNEN6RExoeVF0TzF0NnhoVXVYVjdXN2Z6aWY2OUh5ZU9POW1oRWpvdlBxYUlOVW95WVdhdFBfX3Y5OGhoQkVYYkpLdGhtdnUxSllRNFF6bFVCSzBOS01mcFRFRVBuZkZSQjZTRUgyTWMxQl9LTU5sa1ZwcEliV3J4azhQX1hnVVAtbGlBbTR2bkQ1eWtFa3NmMFhCclNaWjItUzR3OWkwdXlrY1Z6MlI5S0FDNThDVlVjVktqQlZoWnBIUGtMYzFEc0UtTTlZYmVZXzk3MDJIYXdaSEVfRXFnUmpKczdfdHJzeFdB?oc=5)
+
+---
 
 ### [SonoMotion免麻醉超音波碎腎結石募資7600萬美元 首批系統進美國醫院](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wa0otcVhYR25PdF9hdk5wNVVXTHNKU25pUWFQVUJjTnBYOWY2VWlWY185bXBtUGxSU1NiNDI4dU9MNGF4LXRJS19pRFRqbzhnWWc?oc=5)
 

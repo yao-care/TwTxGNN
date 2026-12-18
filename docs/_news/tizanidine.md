@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tizanidine 的相關健康新聞報導。原適應症：神經疾患所引起之痙攣症狀、疼痛性肌肉痙攣。預測適應症 5 個。"
 permalink: /news/tizanidine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Tizanidine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Tizanidine 有什麼相關新聞？">
-<strong>Tizanidine</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Tizanidine</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/tizanidine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [棄醫 3 年硬撐，天天起疹如「小鹿斑比」！邵庭重拾規律治療，再現光滑肌](https://heho.com.tw/archives/390587)
+
+2026-12-18 <span class="news-indication-tag">妥瑞症</span> <span class="news-indication-tag">慢性自發性蕁麻疹</span>
+
+<span class="news-basis">對應：「妥瑞症」→ 預測適應症「妥瑞氏症 (Tourette syndrome)」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390587)
+
+---
 
 ### [討論牆 | 獨家專訪／小潘曾是台灣第1名！患妥瑞氏症學會與自己和解 2度踏金鐘紅毯許下宏願 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE02bFgtdmYyLWNQekZKTFcxMnFEYWhuTGowbGFKUDBaX3d5VkFLellWNExsYXplNEE2RFJMdnp2TUM5V1VmUHBZakM2ek1WUnpXRm1nUWhNak5rZW84MnNROTF4Q20?oc=5)
 
