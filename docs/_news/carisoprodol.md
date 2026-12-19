@@ -177,6 +177,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [糖尿病關懷基金會全台血糖調查：近八成糖友定期回診仍面臨控糖焦慮與挑戰醫師籲建立「平、扁、妥」血糖管理觀念降低兩大控糖困境](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [台灣公益新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
+
+---
+
 ### [聯邦制藥(03933)：UBT251注射液(肥胖合併膝骨關節炎) 獲中國新藥臨牀試驗默示許可作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5)
 
 2026-12-15 <span class="news-indication-tag">骨關節炎</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMikgNBVV95cUxNMzhmSWdkZHNxSEJBLU1sZXVOamMxS2htTUxKTDZNaHZIRC04UWZiQWZKR0xOcG1IWHY5aGpwaUJwNVROTGY2UzIzSEVyWWFqMFFkTlBCNm5fZ2NERXZoeGJsUlpIOGJ2Y0ZJS3VoMHJ5QjByV19wRGFQSGhiZElGa3hxVGN1Y25yNEdsM3h2VVNqWDh5YzJvbkNuNHRzMDdiODV4WnVZN1lDYVZuQU44dDduU1E4a1U0MTVGOVM2RnE5M2d6bnZJbU9nbklZamV2U1pOS2tPWndYOWRyWEg5UHc4RWNfejFMQXFJM01JM1RlU0EybS12N25FY3Npd1pTRHg1WFJPbGNZQU96RW04bmhhSnF5czlpQl9KdTlOZm03M1pZZHRqbFNwcnRXNTAzRUtlckZIQnVMYU5FNkNZMHd3U0xnNFF1Qjk3Q0NMQk45WjAtcUhOZHkzU0hNUWNLNVY5b2lmb0NzdkN5Rjk5ZzhuZ3VGY3FVNW5PbnBjSGRHeUd6eEhYeFAxajF3YTZieXc?oc=5)
-
----
-
-### [吳芳銘觀點：西班牙向右轉：一面照出民意、焦慮與權力重組的鏡子 | 吳芳銘 | 評論](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BZHJPanNKVk4tMTJra21ZT3AtR2JSRnJpSE9UUjRITnZZV0pYRmxHc0ZuOTJVQUZ5ZHhOaUVxVHUzbmM4VFpVdElZaDVxZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BZHJPanNKVk4tMTJra21ZT3AtR2JSRnJpSE9UUjRITnZZV0pYRmxHc0ZuOTJVQUZ5ZHhOaUVxVHUzbmM4VFpVdElZaDVxZw?oc=5)
 
 ---
 

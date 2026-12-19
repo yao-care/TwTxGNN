@@ -3,7 +3,7 @@ layout: default
 title: "焦慮 (anxiety) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮 (anxiety) 的相關健康新聞報導。43 則新聞、3 個相關藥物。"
+description: "焦慮 (anxiety) 的相關健康新聞報導。44 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="焦慮 (anxiety) 有什麼相關新聞？">
-<strong>焦慮 (anxiety)</strong> 目前有 <strong>43 則</strong>相關新聞報導，3 個相關藥物。
+<strong>焦慮 (anxiety)</strong> 目前有 <strong>44 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（43 則）
+## 相關新聞（44 則）
 
 ### [美股恐慌指數自高點回落 投資人年底焦慮降溫](https://news.google.com/rss/articles/CBMizAJBVV95cUxQUkd4V2MyRDFsX2lPWnBlY2h3Wl8wa2hlTWxKRWktR21OSDlkUmxuZmFlOEJBLUhxZkY4aGw0NWU3ZncwTEtOelRaM2R2OUhUR0ZfbEdhb25Kdnlic0hiZEJ3cHBua3ExdzdhdkRIR2tJaUNXNENMS2ExM1doaWtFR2ZYTWo5cExMV3FiTzltcWl0MHotRmZUaDJHTTdmU256WV9YRDA4WHRXYnlhbk1Lay1sVDlmVVFkZkVsY0NIU2w2SUZDZ194UFd5SXR0dWtUUGpkQlZlTFVYa0t2UjV0ZUxDb295ZGZiMlctUTQ0QmMzQjFIQklIdjBoQWQ3cmZWOWVLdEJsWVNHNUFwb3NWMnRIUVoxWTVDQ3dqQmxsUU1RVmRFWjF0NXdnYThnWlM3XzVLOW90UVNrZk1vSTJrM1M5ZGZrQ3ZudG1OVA?oc=5)
 
@@ -118,6 +118,14 @@ last_modified_at: 2026-12-19
 2026-12-18
 
 來源: [台灣華報](https://news.google.com/rss/articles/CBMia0FVX3lxTFBONFp5cWFXZHRRQ1RSUHhSbEtQdlNzZThIN0QwZ1ZFR1ZPSG9wdXlLbEpxSVNPRnA4UFRUUENkN2U2WEdqc3ZqdExIUlJLVlNOUndsSlNrTWp6Qk9zckhySjNxX0hTV2Q5TFpF?oc=5)
+
+---
+
+### [糖尿病關懷基金會全台血糖調查：近八成糖友定期回診仍面臨控糖焦慮與挑戰醫師籲建立「平、扁、妥」血糖管理觀念降低兩大控糖困境](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
+
+2026-12-16
+
+來源: [台灣公益新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
 
 ---
 

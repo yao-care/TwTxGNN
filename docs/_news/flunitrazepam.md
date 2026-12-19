@@ -183,6 +183,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [糖尿病關懷基金會全台血糖調查：近八成糖友定期回診仍面臨控糖焦慮與挑戰醫師籲建立「平、扁、妥」血糖管理觀念降低兩大控糖困境](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [台灣公益新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
+
+---
+
 ### [熟齡女失眠臉凹？醫揭凍齡關鍵](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LZzBoYXFvUEF0enB3N0VVUlBydXl6cUZVeVFMbk9mNzEybEFGUG5RWUtIcVRRa1NvYmhKQ1JzODM3X3lLZUlhck5TTUZvVGd0Y1V3bw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">失眠</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95dkVCM3BDWDlsb290UkZUaXZLamZXUEs1X2h6Q3duR2JTZFN2UXRmVHY5U3NWYmlBWWVTZHl2dUF5NmM5S3dXY0p5aDlxbXNLajJ6alZXVHVZR1BqMVI5LXpHeGQ?oc=5)
-
----
-
-### [為暗戀男孩偷偷弄直頭髮！《自然捲》揭女孩心事 容貌焦慮從小悄悄扎根](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sNEFvZUI3OEZ2TmtCV2U0YVBwOExMMFpXZTJyYjFnU29CbzBfcElKVC1RRjMyMlhKaEtFNzlmZExySGYtWDFvZHZIZ0hTcjhTNDVZ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sNEFvZUI3OEZ2TmtCV2U0YVBwOExMMFpXZTJyYjFnU29CbzBfcElKVC1RRjMyMlhKaEtFNzlmZExySGYtWDFvZHZIZ0hTcjhTNDVZ?oc=5)
 
 ---
 

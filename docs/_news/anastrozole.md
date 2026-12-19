@@ -170,6 +170,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [印度醫學龍頭推動AI醫療 乳癌篩檢與眼科照護納入臨床 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3wJBVV95cUxNSjRneXU0Q1Nna1dRdlBPMmkzU2NabjAyc3F0N1plUkNYLVZUZ29LQjROVlBtc0NYdGpDX0FYMDBFdmFzWTBkemxyb0RLcGNhYUlSS2tLdzRqM2t6Umktbk9rUzVseHVSaVAxSExPcWNTQXNSQUlCS1JUTlFCamhhVWp1dXlPc1p0dGVvcElxbDJ4UE1Ub2VkVFZrdk1oekxOcUxoX0RGdWdOMGJrSHpLNWFORDdSRTFfaERlcWFVclBJU3NlVTdKS1BUNW0wY1FhUWJicGxjTWx1QXk0bmxDWlJ5RE8yb3I1bGFqTTRrZXZseTRkSlRZaF9QOHJ1MGN6QWpVdl9RVW1NSU5DSV9PUEp5bW4yYjZqckpjZnQtZXVVX2xnNlAyV0xseEttX1ZqS1lmc0d4N1hSOE1PdEFLaW5WcEhPaEUwVDNYdGN0a2pHUW10cnRMc2t5RFoxVVU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3wJBVV95cUxNSjRneXU0Q1Nna1dRdlBPMmkzU2NabjAyc3F0N1plUkNYLVZUZ29LQjROVlBtc0NYdGpDX0FYMDBFdmFzWTBkemxyb0RLcGNhYUlSS2tLdzRqM2t6Umktbk9rUzVseHVSaVAxSExPcWNTQXNSQUlCS1JUTlFCamhhVWp1dXlPc1p0dGVvcElxbDJ4UE1Ub2VkVFZrdk1oekxOcUxoX0RGdWdOMGJrSHpLNWFORDdSRTFfaERlcWFVclBJU3NlVTdKS1BUNW0wY1FhUWJicGxjTWx1QXk0bmxDWlJ5RE8yb3I1bGFqTTRrZXZseTRkSlRZaF9QOHJ1MGN6QWpVdl9RVW1NSU5DSV9PUEp5bW4yYjZqckpjZnQtZXVVX2xnNlAyV0xseEttX1ZqS1lmc0d4N1hSOE1PdEFLaW5WcEhPaEUwVDNYdGN0a2pHUW10cnRMc2t5RFoxVVU?oc=5)
+
+---
+
 ### [30歲網紅證實罹乳癌二期！化療第5次剃光長髮「摘假髮露光頭笑了」](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ycXlhZlp5ZnMyNWZPckVPbmZXZ3Z4T201bThEVVFjYkxWREhydVh6d1VHTGNvSXh5ekpnYkctcFdYRWV0UFN3V09QY0tmQUtsRHZhUGRZclVmUkRT0gFiQVVfeXFMTXlUOXBqZVRfTXQxSlhLdGIwbi1TdDh5ZzU1UDRFZDJaa19vUkFUczk0QnJlUzdiMHUzWGFvTWloa1FhcHVfcEdNSGxRT2RCMjVnQXNYSnp3MUhVVGN2alNjbnc?oc=5)
 
 2026-12-16 <span class="news-indication-tag">乳癌</span>
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SRldQOW93YmFLcUpzNVVOU1RXeldocnVYZHdyamQwc1c1cG5UVnQ1bVNHUi1KZUFqMkt0Q0diTFpTUmM1c2xtdHZYWGRFX2dwYlE?oc=5)
-
----
-
-### [來凱醫藥(02105)於SABCS公布乳腺癌新藥III期臨床試驗結果財經新聞Financial News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3RlSTR4eGNUOXh0bHVJMll0YXNxbC00SVc1WThSWE1DWlVpZE02VmFJRzVzemFPN25RazBfT0JvWlFnTWFxMS11Z3RBR2o3c2ZRVEswbnM3NHgtOXQxSDNNN08zOXRJbFQ3N0d6d1ljVzZnQUtIMVFfbS11cE54SDZhUXRDVmdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AAstocks](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3RlSTR4eGNUOXh0bHVJMll0YXNxbC00SVc1WThSWE1DWlVpZE02VmFJRzVzemFPN25RazBfT0JvWlFnTWFxMS11Z3RBR2o3c2ZRVEswbnM3NHgtOXQxSDNNN08zOXRJbFQ3N0d6d1ljVzZnQUtIMVFfbS11cE54SDZhUXRDVmdw?oc=5)
 
 ---
 

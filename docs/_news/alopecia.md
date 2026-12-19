@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "掉髮 (alopecia) 相關新聞"
+title: "禿髮 (alopecia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "掉髮 (alopecia) 的相關健康新聞報導。18 則新聞、9 個相關藥物。"
+description: "禿髮 (alopecia) 的相關健康新聞報導。19 則新聞、9 個相關藥物。"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
-# 掉髮 (alopecia) 相關新聞
+# 禿髮 (alopecia) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="掉髮 (alopecia) 有什麼相關新聞？">
-<strong>掉髮 (alopecia)</strong> 目前有 <strong>18 則</strong>相關新聞報導，9 個相關藥物。
+<p class="key-answer" data-question="禿髮 (alopecia) 有什麼相關新聞？">
+<strong>禿髮 (alopecia)</strong> 目前有 <strong>19 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「掉髮」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「禿髮」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
+
+### [討論牆 | Absci 禿髮藥數據不如預期、股價重挫逾三成，競爭對手 Veradermics 逆勢大漲 14% - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLTG5KVWFFc3kwYWVjcWJBVGJPNWFmTWpnclJSdURSRExNak52aS1HREFXTFdUX05iMWZpOEEzUlVmcFBtZGFWdWYySnZ2ajVFYktxRDBRVjJaOVQ1OC1iemxzbDQ?oc=5)
+
+2026-12-16
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLTG5KVWFFc3kwYWVjcWJBVGJPNWFmTWpnclJSdURSRExNak52aS1HREFXTFdUX05iMWZpOEEzUlVmcFBtZGFWdWYySnZ2ajVFYktxRDBRVjJaOVQ1OC1iemxzbDQ?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHUTgwQkhNT0FPN3hmMC1rbHdGd1NKN1ItX29yejRzTmhITVUyZnc4WERxbzdQSlJQNGNkSnhBdDIxeFk2TFhObjVNTEFpSDkwTVQ5OHJ3?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IX1JKY0ZnLTJNZWI1aXB3OWdCX0xoc2hKWldwSlNsT3BWZlFpZzlXbFNLWUJUQXhsNWp5MkRWZ25LQ3k5NVh5cEdCRXJpTVN5Ukl4ZVZCZTA?oc=5)
+
+---
 
 ### [已有女友父母卻為「一目的」逼娶越妻 男崩潰狂掉髮醫師也傻眼 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocGJWRFBlb2NCZU5kQ0RUNlBaZUpmaHg2RVV5d250aTl1bndrcnNCcm4yWVJaMjU0bVZTeDlOZDJHU1Q4VmZMZ0tEZVY0d21WQmIxRnhMdlBKRGs?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "1型糖尿病 (type 1 diabetes mellitus) 相關新聞"
+title: "第一型糖尿病 (type 1 diabetes mellitus) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "1型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。10 則新聞、1 個相關藥物。"
+description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。14 則新聞、1 個相關藥物。"
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
-# 1型糖尿病 (type 1 diabetes mellitus) 相關新聞
+# 第一型糖尿病 (type 1 diabetes mellitus) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="1型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
-<strong>1型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>10 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="第一型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
+<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>14 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「1型糖尿病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「第一型糖尿病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,45 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（14 則）
+
+### [幹細胞與基因改造胰島齊發 第一型糖尿病臨床試驗傳進展 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPUVI0TENldGdNTFVqdFYyd2I2TDhHU1J6d1hBYUh5WXJnckpIZWxFemxfaVVlY0dVUXhnODJVLUFCcG5ZY2ZrLTEtT3lCVmZLTWs1dE9nZ1FFY0JJVE5OYWZlenV0cFZEd1RicDM3NmxTeGVUeXpzX2RlQUdaclZnUmg3b050N2VEZ2lCUXdlekhUU0V5RkwxNlFTRzZ5U0JidWZESGNyTV9KTVpVcHViN2hHZk1KWmtUcG5jbTBWNzZBNGhuekh4Mm54bnpsUzg4NHJRY3hmeEtBbDhLZ3ZnUTdNckVlVHlucGNQWjhIbVI0THk5YTB0Mno3Tl9qb0hwNUVlZHpGYm5wc3lVWUVGNXZNZEdVSU0wT3ZPQnFyeXBuTE5ZRks4cF9jMlVpNnFoSzhTUGNMTklRNmc1SDVxOWFlUWlRWDBrM0FCRnpkTWZHNDdEMUVBbjAzc3JMQW5paXBQcGZIb1hQOUpaZ2p0a3FGdDU?oc=5)
+
+2026-12-19
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPUVI0TENldGdNTFVqdFYyd2I2TDhHU1J6d1hBYUh5WXJnckpIZWxFemxfaVVlY0dVUXhnODJVLUFCcG5ZY2ZrLTEtT3lCVmZLTWs1dE9nZ1FFY0JJVE5OYWZlenV0cFZEd1RicDM3NmxTeGVUeXpzX2RlQUdaclZnUmg3b050N2VEZ2lCUXdlekhUU0V5RkwxNlFTRzZ5U0JidWZESGNyTV9KTVpVcHViN2hHZk1KWmtUcG5jbTBWNzZBNGhuekh4Mm54bnpsUzg4NHJRY3hmeEtBbDhLZ3ZnUTdNckVlVHlucGNQWjhIbVI0THk5YTB0Mno3Tl9qb0hwNUVlZHpGYm5wc3lVWUVGNXZNZEdVSU0wT3ZPQnFyeXBuTE5ZRks4cF9jMlVpNnFoSzhTUGNMTklRNmc1SDVxOWFlUWlRWDBrM0FCRnpkTWZHNDdEMUVBbjAzc3JMQW5paXBQcGZIb1hQOUpaZ2p0a3FGdDU?oc=5)
+
+---
+
+### [第一型糖尿病護腎迎30年首款新藥 尿蛋白顯著降25% - LIFE 生活網](https://news.google.com/rss/articles/CBMivgJBVV95cUxNOWxIdmVKa3FBa3JnRlRnVWRFaXF4S0VPUU9rRVFMam9jZ3ZaR1hZcXJzR0dpZjZfNVNQSzlXbVNKZU1fbFBPalUzeUtURGJlWmlZbjA2UU9EemtkM0dVaUpqbUNvYmtVdE44VEFjbTN4T2QwcHpETEh5dEk4NVlvYUpvTU9KMndlUW5pSEstdldJcWZSb19pTWU1TnJFamRXekhvWFE2eTh6NjNUc1hwOHpVWkc4OVlJcUQ2ZXBHOFhRUWFPUmRLeExCMWc0MF9YLWZpSEJ0WE5mempSXzNuR3hodUF5eURuV3JyTHdaaUctZnJMbHZIM3Z2cmVRU2g1WXBCRzdTTHN0b1pCX3VLdFQyLW1uSnNrQm84ZnVlV1BiWk93bmM1MXZhLTRRZDBhYlFuaTNXMWF0TWUyN2c?oc=5)
+
+2026-12-18
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMivgJBVV95cUxNOWxIdmVKa3FBa3JnRlRnVWRFaXF4S0VPUU9rRVFMam9jZ3ZaR1hZcXJzR0dpZjZfNVNQSzlXbVNKZU1fbFBPalUzeUtURGJlWmlZbjA2UU9EemtkM0dVaUpqbUNvYmtVdE44VEFjbTN4T2QwcHpETEh5dEk4NVlvYUpvTU9KMndlUW5pSEstdldJcWZSb19pTWU1TnJFamRXekhvWFE2eTh6NjNUc1hwOHpVWkc4OVlJcUQ2ZXBHOFhRUWFPUmRLeExCMWc0MF9YLWZpSEJ0WE5mempSXzNuR3hodUF5eURuV3JyTHdaaUctZnJMbHZIM3Z2cmVRU2g1WXBCRzdTTHN0b1pCX3VLdFQyLW1uSnNrQm84ZnVlV1BiWk93bmM1MXZhLTRRZDBhYlFuaTNXMWF0TWUyN2c?oc=5)
+
+---
 
 ### [Century Therapeutics就iPSC衍生的1型糖尿病療法提交IND申請 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EeDdRcnRYSjQ2X09vTEh6Yy04aENQcllITDhoYXlkcU5EaUN2M3k5aTdSbk8wczRZSlhtQ3dPRVZCZGJjUl9qX3JNQnh4d2hIWGJpTVVIWWhxSFBuV01HS1p4SU5zT3hCMnRQUDJ2Sks?oc=5)
 
 2026-12-17
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9EeDdRcnRYSjQ2X09vTEh6Yy04aENQcllITDhoYXlkcU5EaUN2M3k5aTdSbk8wczRZSlhtQ3dPRVZCZGJjUl9qX3JNQnh4d2hIWGJpTVVIWWhxSFBuV01HS1p4SU5zT3hCMnRQUDJ2Sks?oc=5)
+
+---
+
+### [藥祇(7878)新藥PS1用於第一型糖尿病之中國二期臨床試驗IND申請，今日已完成中國國家藥品監督管理局(NMPA)送件(12/16股價91.5元)](https://news.google.com/rss/articles/CBMidEFVX3lxTE5KUkE3cjJHNXlRM1JOem1uQUttdDN6SkZ0MjU1SjJpYU1XOHVqOGZjNmI4OFd6VnZucWpSRmJrUE9RTk1OSHhYa2twR2dGdF9VS2hqdFlxUGt5MkZXN2J4bnVaSFRCVVRUVy1zLXNVdWFuX3hM?oc=5)
+
+2026-12-16
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMidEFVX3lxTE5KUkE3cjJHNXlRM1JOem1uQUttdDN6SkZ0MjU1SjJpYU1XOHVqOGZjNmI4OFd6VnZucWpSRmJrUE9RTk1OSHhYa2twR2dGdF9VS2hqdFlxUGt5MkZXN2J4bnVaSFRCVVRUVy1zLXNVdWFuX3hM?oc=5)
+
+---
+
+### [第一型糖尿病罕見「床中猝死症」 醫界示警夜間低血糖風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQdkluWmRaUGpYQzh3b2p6d0kwcW9Wd3l2bDlCenR5TjN1Vi1lQkZ4ekRGWW1hTzZLa2J2VzBfdnNEdk5KX3ZOZ21DbnJJRWt5STdGR01MNlBXT2JyRXhPdG52MFhNOFlvZmtwdXpsM2ZzdkJqeVZobko3WDQ0OTgybXhWTHhqWlRlWG0tTFdzT1VJTXlHRGd4a1FuZE5iWmtvekt1a0U3TFVRVldrT0hQa0FCdEpuZ08xZnl5Y0dpeWM0WkZ6cHRlcUhvLXJNLWMyR0lTVkljdm9ibS0wWDhDMnlHS25xYlotZkVnSllkNm5fckpPejhGbHE1UUdDQmhfajZXcFhiZXNFQnZxZHJRYkRwN01jN2dsS2VTY3JVZzhsTGh3MEhuM2NmNzZJekxmYW90RW5fYWp1TGtFWmRqdmZDd1BSWU9LQTdGR3dwcEtwckRoLXVWbjJFOXp3MWliLUNnWE1FanlLdw?oc=5)
+
+2026-12-16
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQdkluWmRaUGpYQzh3b2p6d0kwcW9Wd3l2bDlCenR5TjN1Vi1lQkZ4ekRGWW1hTzZLa2J2VzBfdnNEdk5KX3ZOZ21DbnJJRWt5STdGR01MNlBXT2JyRXhPdG52MFhNOFlvZmtwdXpsM2ZzdkJqeVZobko3WDQ0OTgybXhWTHhqWlRlWG0tTFdzT1VJTXlHRGd4a1FuZE5iWmtvekt1a0U3TFVRVldrT0hQa0FCdEpuZ08xZnl5Y0dpeWM0WkZ6cHRlcUhvLXJNLWMyR0lTVkljdm9ibS0wWDhDMnlHS25xYlotZkVnSllkNm5fckpPejhGbHE1UUdDQmhfajZXcFhiZXNFQnZxZHJRYkRwN01jN2dsS2VTY3JVZzhsTGh3MEhuM2NmNzZJekxmYW90RW5fYWp1TGtFWmRqdmZDd1BSWU9LQTdGR3dwcEtwckRoLXVWbjJFOXp3MWliLUNnWE1FanlLdw?oc=5)
 
 ---
 
