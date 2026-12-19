@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Durvalumab 的相關健康新聞報導。原適應症：非小細胞肺癌（可切除之前導性／輔助治療，及局部晚期無法切除且放化療後未惡化者）、小細胞肺癌、膽道癌、...。預測適應症 6 個。"
 permalink: /news/durvalumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Durvalumab 相關新聞
@@ -497,6 +497,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [72歲婦停經多年連續2個月異常出血 驚見罕見子宮內膜癌](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2TXNGWnh6M3dnTjNKaE5KRTBmUEtIbGhFdFNYWGU2ellWQ1lJak05a285d2xTa2NzTGtiVjZyMGdjUmpmVEM5aWtKVjZQS04xMWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">子宮內膜癌</span>
+
+<span class="news-basis">對應：「子宮內膜癌」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2TXNGWnh6M3dnTjNKaE5KRTBmUEtIbGhFdFNYWGU2ellWQ1lJak05a285d2xTa2NzTGtiVjZyMGdjUmpmVEM5aWtKVjZQS04xMWc?oc=5)
+
+---
+
 ### [癌症早篩大突破！中山大AI辨識模型 鎖定肺癌、大腸癌與乳癌](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
 
 2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
@@ -504,6 +514,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
+
+---
+
+### [肺癌一定要開刀嗎？醫揭4大治療選擇：消融、標靶、免疫治療都能用，精準治療延長存活期- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTdZQkF5d1NJS1RFSDVzZnV2WjZwc05Dc0ZST1pRSE9EUlpPOFYwZElUSzZiYTcwRWhxOGJKSnpheVRfX1FCLWN3V2FmOXFrLWxBZHM5UUNiMl9fdXRWVkowa3RJT3IzbFBtZnpLdDFCWlZuZFY3MjRBUDJFRXFxU25EYjJTTng4aGlwZVJ3SUE1dw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTdZQkF5d1NJS1RFSDVzZnV2WjZwc05Dc0ZST1pRSE9EUlpPOFYwZElUSzZiYTcwRWhxOGJKSnpheVRfX1FCLWN3V2FmOXFrLWxBZHM5UUNiMl9fdXRWVkowa3RJT3IzbFBtZnpLdDFCWlZuZFY3MjRBUDJFRXFxU25EYjJTTng4aGlwZVJ3SUE1dw?oc=5)
 
 ---
 
@@ -524,26 +544,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPWElFVlRoY0RYVmRYSHVZNV94UHAwU3hyTjBqdWY1VVMzUlprVEVJbnYwU01GZ0VGZHY4SWNYMFJqbklXY3Q0RWtRb0VpMkhGODRPTm9LdWpxclJVdUxjRlJrSWM3bWtHdk5GVkY4cUhZamFZYTV4d1RkMlROM210NnRrU2c2S09WRWExOF9OTDR4N24xNnB4ZHdxbS11Nk5IclZTNXBwaldYVEFSRmt0UkM4djNQREE3MGROODNVb3RZbEl1M01EcElYTUNEd1AtQlZzTEtGeFhId0ktOF9zUnBFQVRxOFUwT0VncF9EYWpfTExfZ2g3c3o2UUJLX1BzRkJzZVV5SmpYeERyc1I5X09abmwzcF9PWkJDVkpQb09zc1A2MGlZek56UENfd2kySUpkMUphN1JJV0NVSy1VUTVmQWIxQ0o5N195TEZtaXZEWGNVLWVGZFJZS0ROZlRCV2JSa2V5ekVsM0R4QjV2N28ybXFlVzAtS0lkSGlnZm51aUJfQVF0VEtuLVotVHg2Q004NDg1bWJQWnU0OUMtR1hIXzQ?oc=5)
-
----
-
-### [紐約立法免除肺癌追蹤篩檢自負額 2027年起保險全額給付 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitAJBVV95cUxNY1BVd2dkS29pZG5LeHZPRHhqampKdWdoU3ZRZG52SEZONjZJOXJGM0FBZURqcjhERHZ2Slp4YmVMMXVSZnM0TDg2M2hIXzRZX1VrbUZhNnVMVmtUYW9uS1c3N3JOZk9MQXJiN3lmaVdnNlJRUk5rMWpyODR5TUNpQ3BHa1lyNm15TF9fWmRabVZpVHdhRmdLanFoRTdHcnZjUVNKNUExaWxSRjNlSlcyX3BYbVZkODl5WEZqSEdkR0x2VEJxMU9IRGROQ0dGWHBPcGZ1dHdVQWFfeTJBdWludHhLOTBOa29weFpEWThMUE9UTTFSQ19MTm9RQmFaWjMwVVRrczFUOVB6bzdXMi1Zc2xNRmlock5JaXM0VlM3N0hXYjc5amNVbzhNa2F2Tjlqc3VZSg?oc=5)
-
-2026-12-13 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitAJBVV95cUxNY1BVd2dkS29pZG5LeHZPRHhqampKdWdoU3ZRZG52SEZONjZJOXJGM0FBZURqcjhERHZ2Slp4YmVMMXVSZnM0TDg2M2hIXzRZX1VrbUZhNnVMVmtUYW9uS1c3N3JOZk9MQXJiN3lmaVdnNlJRUk5rMWpyODR5TUNpQ3BHa1lyNm15TF9fWmRabVZpVHdhRmdLanFoRTdHcnZjUVNKNUExaWxSRjNlSlcyX3BYbVZkODl5WEZqSEdkR0x2VEJxMU9IRGROQ0dGWHBPcGZ1dHdVQWFfeTJBdWludHhLOTBOa29weFpEWThMUE9UTTFSQ19MTm9RQmFaWjMwVVRrczFUOVB6bzdXMi1Zc2xNRmlock5JaXM0VlM3N0hXYjc5amNVbzhNa2F2Tjlqc3VZSg?oc=5)
-
----
-
-### [討論牆 | 肺癌基因檢測不用等3周！新技術最快4天出報告 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xNk1GU0VvRmtyWGNCV3pUUnY0WGhnbHJ2UnBTN1hyc3lnZW01ZkFqMGE2Y1FvX0ZpNGNCVU5WYkVXU19QY0FSQzBBcXY5U2JBN1FJc190bV85Y3pINHQ1bmdnN0U?oc=5)
-
-2026-12-13 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xNk1GU0VvRmtyWGNCV3pUUnY0WGhnbHJ2UnBTN1hyc3lnZW01ZkFqMGE2Y1FvX0ZpNGNCVU5WYkVXU19QY0FSQzBBcXY5U2JBN1FJc190bV85Y3pINHQ1bmdnN0U?oc=5)
 
 ---
 

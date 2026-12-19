@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cladribine 的相關健康新聞報導。原適應症：復發型多發性硬化症（臨床上有發作，且前二年有二次復發者）。預測適應症 7 個。"
 permalink: /news/cladribine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Cladribine 相關新聞
@@ -34,13 +34,23 @@ last_modified_at: 2026-12-18
 <li>prostate embryonal rhabdomyosarcoma</li>
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
 <li>rhabdomyosarcoma (disease)</li>
-<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝腫瘤</span></li>
+<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝癌</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
 ## 相關新聞（50 則）
+
+### [🎧｜B肝病毒測不到仍會得肝癌？高階主管2年半沒追蹤　竟長出5公分腫瘤](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zczBDbGxEclJXbVJMSWVjNlZvNGlCSUVwY3UyZHBIUFFTaVVKTzF5VE44THA0R0RJNllLdXE2SlhvcHBEY2k0NHA3Y1RvYlZFeHpPT0VjNW9YOElKVWhRUndERE7SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zczBDbGxEclJXbVJMSWVjNlZvNGlCSUVwY3UyZHBIUFFTaVVKTzF5VE44THA0R0RJNllLdXE2SlhvcHBEY2k0NHA3Y1RvYlZFeHpPT0VjNW9YOElKVWhRUndERE7SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
+
+---
 
 ### [肝癌症狀︱40歲男急性肝衰竭康復肝指數正常卻現1痛症 確診晚期肝癌半年離世](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQMnNBaXVPSmNKcG50QUpUcnUtLVpPSnRaTWdZM0Fpa1p5TEFBVWpSLXFLTXA2UnVuTENZY3pqcWpRTUJTWFEwOTl2N2NXQTdHT1dHLWlWSmVHRkdLQUVYM2dwZkRUR3ppcGVfZlEtd0JULW1fUDVuNlBUbnFsdFhxb0x5dENBcmM4S0FJVWhCUTZLQ0RHb3JQQ2RsWjIzRkRraU8tZWd1YzJKZnV5bkMzal9MZ2JKa0ZzbjhiN25iS0NhWWlrLWUtWVdBcUNXc2tvNXczSlZmSWRLZTNhZzJVbTRTVG51Q2FmeVdLVnpIRHBvbGpkWWowNXBhQTU3a3ZwRHg1ZFhRZ1Uxc2EwN0FsaDRBQ3N4aG92ck12V3FvcDY3eExHWEJaeHBJU0ZOY0o5MVFoeDdqc3JjeU5HcEt6UXBCT1A2cGdqQVE4Z0ROY3g0cndUS2JDaGU5cVU0cF9JZHlFa1BzZGptanZFWGJGZVJKc2lRYUdQWWJQWUhUU1dqZ3U2WWo4UWkzbUlaX3paekhPaTIwWjVTTGxLendHR1hBOWZ2dF8zNUJLbnF2enlseVl6Qm84ZVVDY28ycFdCcjBKZ0lCamZaVTZ6c2hSS0xmeWJzV0Z1M2NrWUw4RkdfekV3Z3RWVzlYdlJwQQ?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbFlqSmNWWE9yUGJHZjRQY2pEX0tTS3dDX2VQZGd3VDJFNVRwcWJ0NU1faG5sdVBTVldZcVMweVNqMnlnazlmaU1DWlVtWUtFYjFMVEhkZXRVVzB6MGtleVVn0gFnQVVfeXFMT2ZQUWVYSmRlTGFRUVNRX3BycTRsNEctTHIxU3RvbjNLQmR4RU51SkVxMmk3RUh5NGlrVHNtOHRHVWxsYTJtNmItMDJnQ1I5YUVFR2I1c3QxRFZIR0N6VWFwbG5lekhzMA?oc=5)
-
----
-
-### [繞著地球看健康故事：八十三歲母親肝腫瘤自然消退 醫生說是第二個奇蹟 With 報新聞 讀健康 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQOUxFR2NHOXd2TUpSTDQ3VjB4amltNUo4MlJHNjFlZk83UDdXbmdNa2RMRWdjUkZtemRBMWlkM2VWb3JzTVIzOEZzdHdyalFZbnFGYXNiNmNuUDBpSjhoNWNCaE5HMUxRWnJ5LURGc1dTLU13UnlQOGhFd1pNOHVwdnBtRUhNc3pSaVl1eEdWQS1pZE9nVi1VTEZ6OGt1Z0tZTTJmcWhRTE90ZzZWWVMzUzFsSzVUWDdqMmJfRzZ2WlBsVUxpVUZHWlcwVVJTbEQ0T1dsbkJXcFptOFpBWlc1VGItZ1V1bEMxVUxjbzQ2bXFQTkh4VGdxMFd1RXBicXdyYWt3UUc3bjN6VlZMeDlZNmFJNkZQWWw5bzhHOVNhTVhQYVBXN2w3alJrblVERWlVaVpsMUxpMnJMYTVMaDF3UEtSUVR2TF92OFYtNkpaWm85cGVhSk1KeHB5WEcxOGlQSVRRNEFrRQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">肝腫瘤</span>
-
-<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQOUxFR2NHOXd2TUpSTDQ3VjB4amltNUo4MlJHNjFlZk83UDdXbmdNa2RMRWdjUkZtemRBMWlkM2VWb3JzTVIzOEZzdHdyalFZbnFGYXNiNmNuUDBpSjhoNWNCaE5HMUxRWnJ5LURGc1dTLU13UnlQOGhFd1pNOHVwdnBtRUhNc3pSaVl1eEdWQS1pZE9nVi1VTEZ6OGt1Z0tZTTJmcWhRTE90ZzZWWVMzUzFsSzVUWDdqMmJfRzZ2WlBsVUxpVUZHWlcwVVJTbEQ0T1dsbkJXcFptOFpBWlc1VGItZ1V1bEMxVUxjbzQ2bXFQTkh4VGdxMFd1RXBicXdyYWt3UUc3bjN6VlZMeDlZNmFJNkZQWWw5bzhHOVNhTVhQYVBXN2w3alJrblVERWlVaVpsMUxpMnJMYTVMaDF3UEtSUVR2TF92OFYtNkpaWm85cGVhSk1KeHB5WEcxOGlQSVRRNEFrRQ?oc=5)
 
 ---
 

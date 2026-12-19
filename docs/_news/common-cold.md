@@ -42,6 +42,14 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [反覆發燒不一定是感冒！心臟瓣膜長「菌塊」恐引發血管栓塞，醫提醒「3類症狀」別輕忽](https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRWhtUTBQTDFJNTYyR3FnMGx0VzRxbVRKN1p6eXp1MXdxQl8wMFd2eThuVlBHR01BTnREMVNNci1yVDdLdkRrZENEMldFS0ZOcVNZRklSZlpGVXpQM2d0RFk1Um0wdmNlWGc?oc=5)
+
+2026-12-18
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRWhtUTBQTDFJNTYyR3FnMGx0VzRxbVRKN1p6eXp1MXdxQl8wMFd2eThuVlBHR01BTnREMVNNci1yVDdLdkRrZENEMldFS0ZOcVNZRklSZlpGVXpQM2d0RFk1Um0wdmNlWGc?oc=5)
+
+---
+
 ### [這波感冒拖3周！一票人崩潰「咳爆、黏痰卡喉嚨」　醫揭4原因](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uZmJZbDVxdGdtYi1LQXdEU3JQMFRGWUNOYmhkNU40N3IwSkJGczhNMlBHQVd5UnFxX0FUeElaeGVIenJkLWJYNVlqRU5tN3Ew0gFPQVVfeXFMTmdGazBVdlM0ZWFxb2lLa196T3JxREYzR1JJbU45Z3dUTmVZWUxWd0pSQTkwUFRmMXZSekVxUGFRVko2cU1FQXlrUUQwcUJOTQ?oc=5)
 
 2026-12-18
@@ -55,6 +63,22 @@ last_modified_at: 2026-12-19
 2026-12-18
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimwNBVV95cUxNdXFQdTliWERpNlduUjc4SlBubEl1RmRRSWgtSi1jYV9RVDlySWNraFdxMjN5aGFrc1MwNEFlOHVnLVVmSmtMRUt2NzJBOWxmaEhkNTJTdkRGSVpra2t5VHFPcmJqRHZHdEdzVjE3dTVDa2o2UUZmclNpWnNhWGltVDNORXljZ190U0F2SGEtYjdoUmpVeWtGZ2F6aDdGVi1GcEcyd09RUklrNW5lc0V1cDFCY01yY3ZwbFFSbzNIYktZNkpKUHJOU3RGcWZ0bGQyckE5RF9HSWtycG9Bbk9CYVNGcHU2bWlzdVVoaGk5WlZyV0g3NS1mRk1DMlJ3UnRfTjgtWHA1Y1BiU2FUSUJTenRGYlE3MkNkdzlrUkh5WjRQS3lxTW82X2JEaG95TmtYd3pON0ZXazNmX0pkQmNrTXlmbU9DaHJOVnJCNHJBTTlobEJ5cTJmQ1dWVGVFNFJwNWJzaWFER0x4Zm9ISEU5X3VoaFBWWWR2ODFDeG5NWVROXzFqY0FqUFRFUm9BSlRvendzc29pR054ajA?oc=5)
+
+---
+
+### [流感症狀有哪些？發燒、痠痛別當感冒，醫提醒高風險族群慎防重症 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQR21zTUFlS3EzNHBHVHpHMERKQVpFVjd1cUVaZW9rWWdhWjROcU9EdXFkM2dDc3FOT3NkT0lWcHV4QkRKdEZDZ1lURXVCWFF4alVDTGQtNGlveC01VjFnTG9jS3dFSW9SX2locEFYU3dzeE1RdnZhR3MydFpUUkZXTFNVN0U1WFdmWWltaU9Fb1U4UQ?oc=5)
+
+2026-12-18
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQR21zTUFlS3EzNHBHVHpHMERKQVpFVjd1cUVaZW9rWWdhWjROcU9EdXFkM2dDc3FOT3NkT0lWcHV4QkRKdEZDZ1lURXVCWFF4alVDTGQtNGlveC01VjFnTG9jS3dFSW9SX2locEFYU3dzeE1RdnZhR3MydFpUUkZXTFNVN0U1WFdmWWltaU9Fb1U4UQ?oc=5)
+
+---
+
+### [醫sick醫識｜換季鼻塞噴嚏 反覆發作恐非感冒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
+
+2026-12-17
+
+來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
 
 ---
 
@@ -417,30 +441,6 @@ last_modified_at: 2026-12-19
 2026-11-27
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3TWRnbWZfaFBPblVRRWlibWJFbDZaeXZ4amFVQTJlM3hIVTBfYmFYdFdfMjlYV0l5c0RUbW54MjdVRDF6M0IxRNIBTEFVX3lxTE1PZHVzSy1mNng2YzY4bURBX2N3OWhsTV93WXZ0S085NzZ3alNocVNhQ2dZNWt0Q0ViWVZvVjVBaTR4anBPbGNDM3RQNi0?oc=5)
-
----
-
-### [維生素C治感冒？吃過量傷腸胃](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1od0tnZ3V4blgteVJFeEZIT2hpZEE3dDRxcHk4WmFEU1E5cXFsd0RBQjRWRFYtZzRPTTNPM3UyMGVHdlF5Uzg4THBTcmJTVWNaYnFYZFRIV3ZOYXpCUjFQQU1n0gFnQVVfeXFMUEhIS2hIRGI2YS1KN05xNEZ5dnhVTjMzcndManNKb3Y4Tkh5b0dGVENRS3lrcHN3ZzFiSktQeHBQUl8tY1pLOXlWZmItblVLTlBIN3VwQUw5LXRQZ3RhNVJEdVFHcFdqdw?oc=5)
-
-2026-11-27
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1od0tnZ3V4blgteVJFeEZIT2hpZEE3dDRxcHk4WmFEU1E5cXFsd0RBQjRWRFYtZzRPTTNPM3UyMGVHdlF5Uzg4THBTcmJTVWNaYnFYZFRIV3ZOYXpCUjFQQU1n0gFnQVVfeXFMUEhIS2hIRGI2YS1KN05xNEZ5dnhVTjMzcndManNKb3Y4Tkh5b0dGVENRS3lrcHN3ZzFiSktQeHBQUl8tY1pLOXlWZmItblVLTlBIN3VwQUw5LXRQZ3RhNVJEdVFHcFdqdw?oc=5)
-
----
-
-### [感冒沙啞用氣音 恐更傷聲帶](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsQlQ2NFdGT3dudUxXcnplNkZVVXpyakRHRGdJSE1qdUJlZGtDQ0xmMGVPQnFsT2UyZlM1dGlnWldFaXhVUm0wSnRydDlLeEc4Mnc?oc=5)
-
-2026-11-26
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsQlQ2NFdGT3dudUxXcnplNkZVVXpyakRHRGdJSE1qdUJlZGtDQ0xmMGVPQnFsT2UyZlM1dGlnWldFaXhVUm0wSnRydDlLeEc4Mnc?oc=5)
-
----
-
-### [破傷風出現 1 例死亡，河內相關高風險地區的防疫重點是什麼?](https://news.google.com/rss/articles/CBMie0FVX3lxTFBKZVYwR3dBSjNFOUJiOGNjRzF4UFRqUVM3UnNaX2twaEVTNTctUU5UYm9VRTJoc1lNQk5MRkthNVlWTG1GVXpsV1pjUXdvZ1NHOXpJS1RPUGNqVGpKbjlHWHJZUHhqN0V2a0E4Z1hwVG9RQzREVkVXZU94dw?oc=5)
-
-2026-11-26
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMie0FVX3lxTFBKZVYwR3dBSjNFOUJiOGNjRzF4UFRqUVM3UnNaX2twaEVTNTctUU5UYm9VRTJoc1lNQk5MRkthNVlWTG1GVXpsV1pjUXdvZ1NHOXpJS1RPUGNqVGpKbjlHWHJZUHhqN0V2a0E4Z1hwVG9RQzREVkVXZU94dw?oc=5)
 
 ---
 

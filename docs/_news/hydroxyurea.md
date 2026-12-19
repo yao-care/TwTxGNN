@@ -51,6 +51,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [日本慶應大學研發卵巢癌AI血檢技術 特異度達99.5% - LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaHJjVEx4N3NZZDhtVVNCZGtKRWJGTm1pVWZ1TGp0VDhLdWlnRGpmaDFXZVRJc3BHVklRcUlqWktWRm5iOVRCUWkzNUJvWVFNMDZQM3A1YzdQU2x1VncxNmw1aXhhOW1TRDRmZ2MzdEpIQ25mNm1ZekdGaUZILUU2VUVEcmxKeVoweDZuUjl1eGhOczItZlFnSGVDSDZDX1hrZGpPT1Z0QjZ2ZmY2TkZZSTJ3cVEtZzJ2bHM2UTg0MG9lZ19qRzM3TXExb1Q2ak1ELUdkWjNsUk5MX0tsbHFneFYzQ083YnNmaUVRaU5EelRfS18xRFJPMjVBU2JIcktpN1NKdkhIYUtSeFp0ajMtUS1nbU1vSzZMVk00UEhzRlBhcTFRN3UwUXRZUjNnWFFPa0JF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaHJjVEx4N3NZZDhtVVNCZGtKRWJGTm1pVWZ1TGp0VDhLdWlnRGpmaDFXZVRJc3BHVklRcUlqWktWRm5iOVRCUWkzNUJvWVFNMDZQM3A1YzdQU2x1VncxNmw1aXhhOW1TRDRmZ2MzdEpIQ25mNm1ZekdGaUZILUU2VUVEcmxKeVoweDZuUjl1eGhOczItZlFnSGVDSDZDX1hrZGpPT1Z0QjZ2ZmY2TkZZSTJ3cVEtZzJ2bHM2UTg0MG9lZ19qRzM3TXExb1Q2ak1ELUdkWjNsUk5MX0tsbHFneFYzQ083YnNmaUVRaU5EelRfS18xRFJPMjVBU2JIcktpN1NKdkhIYUtSeFp0ajMtUS1nbU1vSzZMVk00UEhzRlBhcTFRN3UwUXRZUjNnWFFPa0JF?oc=5)
+
+---
+
 ### [日本慶應大學研發卵巢癌AI血檢技術 特異度達99.5%](https://news.google.com/rss/articles/CBMiowJBVV95cUxQam5pQlNSeEZhN2pxYm00S0hpZWg3ZG9ORzk3Mmc2TlUycVZDbGItV2VfUEQ4QTAyYmNXdndTdC1xa1RMYUhCZUpaS0o3SG1jM1lHUUFETFQyeFN4cjV4OWNaeVRuVHBYdm12M1h1OS1EV0plLUVBTExKaWUyam5OdWxmRVhrNGxvbVJvRk5YSVRyUF9LbjBRR0hzcnRGRldlZE1vZlNXX0hjb2prQUFpSy1FZkQ4eGVGSjZLZDFRLXIzRVYwU2tvYTRablFhQzNqdkVnR2FzNXN3emxsMHkwNi1vNEI4cmtnSXd1dDA3RGRwSTZVQlAtZmZHcndkdDVEWTR5YXlpNkduS0I0OFgxYXFMZTNZOFFiek5wT0dMNXhQWlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">卵巢癌</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUW9RZ1B6UEx5UEtrMnJha2VCWF9ZSm1jRWwzOTVqZnJma3p1RjhfRk5FWnBYd3dEclNxcjJnRjRNS1F0RUJGTVZpcGRGM04wZy1rcHdicmdhci1uSXNVMnhwSnNJdFU2NWFfbVFZazlyamVja2xuYjFsY3pycFFmdWQyVQ?oc=5)
-
----
-
-### [動不動瘀青、發燒是白血病前兆？4 大急性血癌症狀與自測指南](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症；「白血病」→ 原適應症</span>
-
-來源: [Heho健康](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5)
 
 ---
 

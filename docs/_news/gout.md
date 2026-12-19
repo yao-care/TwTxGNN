@@ -3,7 +3,7 @@ layout: default
 title: "痛風 (gout) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "痛風 (gout) 的相關健康新聞報導。12 則新聞、13 個相關藥物。"
+description: "痛風 (gout) 的相關健康新聞報導。10 則新聞、13 個相關藥物。"
 permalink: /news/gout/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="痛風 (gout) 有什麼相關新聞？">
-<strong>痛風 (gout)</strong> 目前有 <strong>12 則</strong>相關新聞報導，13 個相關藥物。
+<strong>痛風 (gout)</strong> 目前有 <strong>10 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（10 則）
 
 ### [尿酸｜戒吃海鮮內臟都高尿酸兼痛風？醫生揭真正元兇 兩種飲品比豆製品更傷身 關節不痛≠痊癒 - myTV SUPER](https://news.google.com/rss/articles/CBMiiAVBVV95cUxOQWpyTF9YQ25aSm1HcFVpdTZhWktwMml4SklZbC1PT01WdDlrNUxUY1pUeVFrSzZWeFZYdjJGc2RrdzM0ODZiRERCaTNFRG9IbFd4Mno3VHdxNVVkUVRjdXZ5a3J2a21XOWMtLTgyRkd6Y3diQjFobUcwRDBFaVJWWm9Dd1ZzckpHZ2pxS2h2YVNub3cyclJUNkJ1RTN2UDdoUlB3V1JTd09vMGIzOHBSdnFCdXIxaFpjTUItUWpGRl9FeXI3bk1Nb214RHNRelotQkpYYndvV0VuUnFjTnRQZmdEelNQSVV4WElTRHU1b09lMlJvOW9pbDRFZ1JfWk9hRjh1QVFWSDhIQkJjNmpKcW4wTjFrTmJlbjBjcFNFMl9uZ3c2dDlmQWwtSUZ1ajdMTjFsa0RRQ0R2RUVlMkR5V3BHRGtvQ0V4MjdxODBLQ3l1SEVEN1BnUTJpZ1RCc0ZyckJmRGFURGNaUWlDRHV2cVJxd0xZN2luaGxXQ1pTNWNzbzhraW1qWkpWQldWSGwyWUR1TWk2cWE3R0U3S3VtUVlMZzR2UlFlTGJmTmtMNzJaeHQ3SWhuenRmeEJtc1JUMTNjMHhxVnQzNklzYmdZeTJfZTJmTkdhZjF0aXU0cU96azJoWXZKbnZ5dnkydXdUSnpzMGJFUEVSZWstY0FpREpVZ2pJZGVkQ0JpTzZyak9QMDNxVFpiN2ZHNGhCRnBSOXJJQ1BwOU5XSkxUc0dQbUU1SzVqVEl3WEgzeHJtZ0U0ZUl0MTZpMmk2MUU3RnNhX1ZNRlVBLS1rME5mTHVESEN2VDAwLUhmYzVzaWpiUFYyU3g5b1Y3YWNVQWlXV2RodzlfbUE4dk0?oc=5)
 
@@ -128,22 +128,6 @@ last_modified_at: 2026-12-19
 2026-11-25
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFVLY3lha0FzYVZuXzVMaVhnQlRvRWFOcFV2SVJsWXdtMllTU2IySFdxTUZkWG5TMFBqYjk2OTBSNDRkbGg0dHFsWXFCODg0blY2bHN3RUt3emlZYmd2alVYb1hoUk5MQ0EwOHpqckZzMVpiVDBxLWZfaEFCMm9XUmx3?oc=5)
-
----
-
-### [痛風病例激增醫師：做這3件事能減低發作風險| 家居大小事| 生活 | 世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZcF9mU3RYelBPR2MwcFJCd2d4T0V2cGJ6djd5TGtNRGpSMzh3cXh0eVFEb2RkSkphRHhiSldad2JNU3lTNTdudDVLQlJ5R3JqVC1SVEJsYWo4VlNuWXN0bEJR?oc=5)
-
-2026-11-19
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZcF9mU3RYelBPR2MwcFJCd2d4T0V2cGJ6djd5TGtNRGpSMzh3cXh0eVFEb2RkSkphRHhiSldad2JNU3lTNTdudDVLQlJ5R3JqVC1SVEJsYWo4VlNuWXN0bEJR?oc=5)
-
----
-
-### [痛風病例激增 醫師：做這3件事能減低發作風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZcF9mU3RYelBPR2MwcFJCd2d4T0V2cGJ6djd5TGtNRGpSMzh3cXh0eVFEb2RkSkphRHhiSldad2JNU3lTNTdudDVLQlJ5R3JqVC1SVEJsYWo4VlNuWXN0bEJR0gFnQVVfeXFMTmVfMzY0MVhtYjBrU3gwcUNuTTdpeVFENHdoMGE1OEJmN3RnZzBianQ2N2lmTDdkM1dmRVZoaGZjTmxTc1l1c2ItWjd3Znd1djUzUkk2REZiaEZpNUxBUnl0cXRURFhycw?oc=5)
-
-2026-11-19
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZcF9mU3RYelBPR2MwcFJCd2d4T0V2cGJ6djd5TGtNRGpSMzh3cXh0eVFEb2RkSkphRHhiSldad2JNU3lTNTdudDVLQlJ5R3JqVC1SVEJsYWo4VlNuWXN0bEJR0gFnQVVfeXFMTmVfMzY0MVhtYjBrU3gwcUNuTTdpeVFENHdoMGE1OEJmN3RnZzBianQ2N2lmTDdkM1dmRVZoaGZjTmxTc1l1c2ItWjd3Znd1djUzUkk2REZiaEZpNUxBUnl0cXRURFhycw?oc=5)
 
 ---
 

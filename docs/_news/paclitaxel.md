@@ -47,6 +47,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [日本慶應大學研發卵巢癌AI血檢技術 特異度達99.5% - LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaHJjVEx4N3NZZDhtVVNCZGtKRWJGTm1pVWZ1TGp0VDhLdWlnRGpmaDFXZVRJc3BHVklRcUlqWktWRm5iOVRCUWkzNUJvWVFNMDZQM3A1YzdQU2x1VncxNmw1aXhhOW1TRDRmZ2MzdEpIQ25mNm1ZekdGaUZILUU2VUVEcmxKeVoweDZuUjl1eGhOczItZlFnSGVDSDZDX1hrZGpPT1Z0QjZ2ZmY2TkZZSTJ3cVEtZzJ2bHM2UTg0MG9lZ19qRzM3TXExb1Q2ak1ELUdkWjNsUk5MX0tsbHFneFYzQ083YnNmaUVRaU5EelRfS18xRFJPMjVBU2JIcktpN1NKdkhIYUtSeFp0ajMtUS1nbU1vSzZMVk00UEhzRlBhcTFRN3UwUXRZUjNnWFFPa0JF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaHJjVEx4N3NZZDhtVVNCZGtKRWJGTm1pVWZ1TGp0VDhLdWlnRGpmaDFXZVRJc3BHVklRcUlqWktWRm5iOVRCUWkzNUJvWVFNMDZQM3A1YzdQU2x1VncxNmw1aXhhOW1TRDRmZ2MzdEpIQ25mNm1ZekdGaUZILUU2VUVEcmxKeVoweDZuUjl1eGhOczItZlFnSGVDSDZDX1hrZGpPT1Z0QjZ2ZmY2TkZZSTJ3cVEtZzJ2bHM2UTg0MG9lZ19qRzM3TXExb1Q2ak1ELUdkWjNsUk5MX0tsbHFneFYzQ083YnNmaUVRaU5EelRfS18xRFJPMjVBU2JIcktpN1NKdkhIYUtSeFp0ajMtUS1nbU1vSzZMVk00UEhzRlBhcTFRN3UwUXRZUjNnWFFPa0JF?oc=5)
+
+---
+
 ### [日本慶應大學研發卵巢癌AI血檢技術 特異度達99.5%](https://news.google.com/rss/articles/CBMiowJBVV95cUxQam5pQlNSeEZhN2pxYm00S0hpZWg3ZG9ORzk3Mmc2TlUycVZDbGItV2VfUEQ4QTAyYmNXdndTdC1xa1RMYUhCZUpaS0o3SG1jM1lHUUFETFQyeFN4cjV4OWNaeVRuVHBYdm12M1h1OS1EV0plLUVBTExKaWUyam5OdWxmRVhrNGxvbVJvRk5YSVRyUF9LbjBRR0hzcnRGRldlZE1vZlNXX0hjb2prQUFpSy1FZkQ4eGVGSjZLZDFRLXIzRVYwU2tvYTRablFhQzNqdkVnR2FzNXN3emxsMHkwNi1vNEI4cmtnSXd1dDA3RGRwSTZVQlAtZmZHcndkdDVEWTR5YXlpNkduS0I0OFgxYXFMZTNZOFFiek5wT0dMNXhQWlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">卵巢癌</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivgNBVV95cUxPQmN6T3hiclV3YVhKXzlaQlVGRmlCVC1uXzFLdW56ZG5iVkNxbndjS1pmc1ZPT3Z2ZXhvUmpqQmFVNGN0Ty1WSUE1WkRoMFRxZm5VZ3ZFQmlYeE04Y1FmcUNEems4Mk83Zzh0bXhyUnRDNjF6VWEwSl9ubVBkdE11UHlNTDl0WGtPcF9FUFdXVlNRRWdONzg4dTZjWDQ1WE5SMldoQkQxNkRUMlBFSldVQ3BqRll0Vm9TaEFyWUNtWWdBM29nNHgxZ0M1dElCQ2dBSGdZMHlRTGxzVkhqWU1FelROMWM5M0NGWi1IS2l0Yk9PcC1OM0c2d3RaUVBJbkdRdExOeVB2QUlnUHhqQU93eDV4VnNhbmw2Z2RKeTAxMEJOM2lIak00SElZTDNRSGpfenZkUUlib210TG1EV0pObHNrX3I3R1Jhd01zbnkzcmpoLTFVU3BCUVhNbm1rakdXRklENzBnRlR5bWhQQkZzUjZwT1B3Q01tTjMtZHp0QVhqRzdxVlRRZDVqOUt6WnJuaTVuR04xaURvekxybUwzN3lPMlM0eGJfaldlVkpyWF9TRVdaY1lMb3VWRWRWUQ?oc=5)
-
----
-
-### [肺癌標靶治療出現抗藥性怎麼辦？重新掌握腫瘤特性，接力治療延續希望- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
 
 ---
 

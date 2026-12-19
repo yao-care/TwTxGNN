@@ -46,6 +46,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [反覆發燒不一定是感冒！心臟瓣膜長「菌塊」恐引發血管栓塞，醫提醒「3類症狀」別輕忽](https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRWhtUTBQTDFJNTYyR3FnMGx0VzRxbVRKN1p6eXp1MXdxQl8wMFd2eThuVlBHR01BTnREMVNNci1yVDdLdkRrZENEMldFS0ZOcVNZRklSZlpGVXpQM2d0RFk1Um0wdmNlWGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRWhtUTBQTDFJNTYyR3FnMGx0VzRxbVRKN1p6eXp1MXdxQl8wMFd2eThuVlBHR01BTnREMVNNci1yVDdLdkRrZENEMldFS0ZOcVNZRklSZlpGVXpQM2d0RFk1Um0wdmNlWGc?oc=5)
+
+---
+
 ### [這波感冒拖3周！一票人崩潰「咳爆、黏痰卡喉嚨」　醫揭4原因](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uZmJZbDVxdGdtYi1LQXdEU3JQMFRGWUNOYmhkNU40N3IwSkJGczhNMlBHQVd5UnFxX0FUeElaeGVIenJkLWJYNVlqRU5tN3Ew0gFPQVVfeXFMTmdGazBVdlM0ZWFxb2lLa196T3JxREYzR1JJbU45Z3dUTmVZWUxWd0pSQTkwUFRmMXZSekVxUGFRVko2cU1FQXlrUUQwcUJOTQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">感冒</span>
@@ -63,6 +73,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimwNBVV95cUxNdXFQdTliWERpNlduUjc4SlBubEl1RmRRSWgtSi1jYV9RVDlySWNraFdxMjN5aGFrc1MwNEFlOHVnLVVmSmtMRUt2NzJBOWxmaEhkNTJTdkRGSVpra2t5VHFPcmJqRHZHdEdzVjE3dTVDa2o2UUZmclNpWnNhWGltVDNORXljZ190U0F2SGEtYjdoUmpVeWtGZ2F6aDdGVi1GcEcyd09RUklrNW5lc0V1cDFCY01yY3ZwbFFSbzNIYktZNkpKUHJOU3RGcWZ0bGQyckE5RF9HSWtycG9Bbk9CYVNGcHU2bWlzdVVoaGk5WlZyV0g3NS1mRk1DMlJ3UnRfTjgtWHA1Y1BiU2FUSUJTenRGYlE3MkNkdzlrUkh5WjRQS3lxTW82X2JEaG95TmtYd3pON0ZXazNmX0pkQmNrTXlmbU9DaHJOVnJCNHJBTTlobEJ5cTJmQ1dWVGVFNFJwNWJzaWFER0x4Zm9ISEU5X3VoaFBWWWR2ODFDeG5NWVROXzFqY0FqUFRFUm9BSlRvendzc29pR054ajA?oc=5)
+
+---
+
+### [流感症狀有哪些？發燒、痠痛別當感冒，醫提醒高風險族群慎防重症 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQR21zTUFlS3EzNHBHVHpHMERKQVpFVjd1cUVaZW9rWWdhWjROcU9EdXFkM2dDc3FOT3NkT0lWcHV4QkRKdEZDZ1lURXVCWFF4alVDTGQtNGlveC01VjFnTG9jS3dFSW9SX2locEFYU3dzeE1RdnZhR3MydFpUUkZXTFNVN0U1WFdmWWltaU9Fb1U4UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQR21zTUFlS3EzNHBHVHpHMERKQVpFVjd1cUVaZW9rWWdhWjROcU9EdXFkM2dDc3FOT3NkT0lWcHV4QkRKdEZDZ1lURXVCWFF4alVDTGQtNGlveC01VjFnTG9jS3dFSW9SX2locEFYU3dzeE1RdnZhR3MydFpUUkZXTFNVN0U1WFdmWWltaU9Fb1U4UQ?oc=5)
+
+---
+
+### [醫sick醫識｜換季鼻塞噴嚏 反覆發作恐非感冒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症；「鼻塞」→ 原適應症</span>
+
+來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
 
 ---
 
@@ -513,36 +543,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MdGd5MWRXNkp3ZmRHN2picURMZEhNZWYxZjRpNWhmTXE1RHE5RlBNd3dOMTk2dkFiQnBZODgzenB6OGNCelkydnVMZEtTLTdaTEE?oc=5)
-
----
-
-### [喝酒不只傷肝！英25萬人大型研究 揭2類酒與急性腎損傷風險有關](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NQzJTVFJhejgyZnZqWENVaVhURTl6bW9fWUtwd0tUQWx2Q3FtY0hGSFZac19DMTNSaGZSLUljTmdVU1hGV29DZ1psa3dRa0NHeUNHMnpONA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">傷風</span>
-
-<span class="news-basis">對應：「傷風」→ 原適應症</span>
-
-來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NQzJTVFJhejgyZnZqWENVaVhURTl6bW9fWUtwd0tUQWx2Q3FtY0hGSFZac19DMTNSaGZSLUljTmdVU1hGV29DZ1psa3dRa0NHeUNHMnpONA?oc=5)
-
----
-
-### [RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zS2V2b3N0R01ISUJPT1pwZ0lHQlBqNkZ0Q3VSMGVtcXVsR2h3emNaSmhiWmxBbHk5NXVkWDNiSXFJNmRQbkVlcDJrUnRRQ3E1MWhGcDR0WUF3ZGk5YUlUZ0sxQVZfdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [照護線上](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zS2V2b3N0R01ISUJPT1pwZ0lHQlBqNkZ0Q3VSMGVtcXVsR2h3emNaSmhiWmxBbHk5NXVkWDNiSXFJNmRQbkVlcDJrUnRRQ3E1MWhGcDR0WUF3ZGk5YUlUZ0sxQVZfdw?oc=5)
-
----
-
-### [專家指氣溫「壞回暖」不利健康 警惕誘發感冒及心腦血管疾病風險](https://news.google.com/rss/articles/CBMiiwNBVV95cUxQVy1IUGZXRF9EYW1oazlCaEFTb1l2dWpUMUlrZEtZbU1uMkF4a2x0R3Rha0tueVh5QVNLeWVaUE5ROWkzUDY4VHRINVRPRXJwNDBEWk1GaHJVT05YMTl4bGdraFQ0c25yOWEyY2xJNU5jU1hPLUs2UEIybk40NHQzdFBmb1NNUXBzTldQQ2tKaTY4MGJrd29IVEsyaV9zNUJsWnZzYVhRZFBXUi1HNFA0OHhzQ0tGRzZqWkdRVEZYQ1BWNmdtT1FjM3hwV2xBRXcyTE80Sk5Bc2dRZ1M2eGloeGplWDV3TVpoV3E4dmoydF9Pa2NLMDFzeUw5N3F2ZjJxNTJBNnVNc1pkQWdIazhtNkQta1NWUUZnSlhQR2NCM3NyZWhzb3hRS3AzdFFqUVg3MzJIVUpxZU9yS1lhY2x6MXJwb2k5aHcxYnp3d0JfYzRCQkdGa1ZIaWxjaEpWWklDQXhJVkoyWUt2dWp3NkVhQnYxamhUNDdZUzdUUG9HT3hMRExkMl9LRUk0UQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">腦血管疾病</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [TVB](https://news.google.com/rss/articles/CBMiiwNBVV95cUxQVy1IUGZXRF9EYW1oazlCaEFTb1l2dWpUMUlrZEtZbU1uMkF4a2x0R3Rha0tueVh5QVNLeWVaUE5ROWkzUDY4VHRINVRPRXJwNDBEWk1GaHJVT05YMTl4bGdraFQ0c25yOWEyY2xJNU5jU1hPLUs2UEIybk40NHQzdFBmb1NNUXBzTldQQ2tKaTY4MGJrd29IVEsyaV9zNUJsWnZzYVhRZFBXUi1HNFA0OHhzQ0tGRzZqWkdRVEZYQ1BWNmdtT1FjM3hwV2xBRXcyTE80Sk5Bc2dRZ1M2eGloeGplWDV3TVpoV3E4dmoydF9Pa2NLMDFzeUw5N3F2ZjJxNTJBNnVNc1pkQWdIazhtNkQta1NWUUZnSlhQR2NCM3NyZWhzb3hRS3AzdFFqUVg3MzJIVUpxZU9yS1lhY2x6MXJwb2k5aHcxYnp3d0JfYzRCQkdGa1ZIaWxjaEpWWklDQXhJVkoyWUt2dWp3NkVhQnYxamhUNDdZUzdUUG9HT3hMRExkMl9LRUk0UQ?oc=5)
 
 ---
 

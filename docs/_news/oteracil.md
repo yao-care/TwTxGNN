@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Oteracil 的相關健康新聞報導。原適應症：胃癌用藥。預測適應症 9 個。"
 permalink: /news/oteracil/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Oteracil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Oteracil 有什麼相關新聞？">
-<strong>Oteracil</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Oteracil</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/oteracil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（8 則）
 
 ### [胃癌｜「食極唔飽」竟是胃癌警號 男子以為食滯確診胃癌 醫生：8成早期患者零症狀 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMi0wNBVV95cUxONS1YZGhueUR3OUpmUTV6VHlQd0huLW9YUzlFeXdoVXMxWkJPdlJkUXBxeEx0cDJRTTAyOVprVmROQW1vT2ZRQTZJc3FmZm5DYnRUS1lVVk1QbmhpZ2hhdlo5WnRKUFhRaW5INXFYSEJaWjFndnNUQW5Eb3ZkX1hFSXJVVW5vZ2o2TWJxQ19EVkxSY1NXWkZlcHZONFNVMzdMdnpUajFMdFNIbjRIYnlfbFRPTFpVY0tnaDdYYUhfaVBaUFJONk5LQlVoQXJxSmxQQVE4akpHN1hsUGUzdENJLXVKWlhEQmJiT1pNa1BGUVprT0tydEFhYnd3emdaTl83UnlyY1Zqd2pSc19QR0tGd0VkTUR2RG9DS3dYRHJhcDFOaDlOMFBjcGpRSllmaTVuQUx0ME1EZmJoUTNFcFdBNWxFSXk2SHZ0a2hlSFNpZnBhVXFqZnVjZXdxdUljZ0V4QTdURTBTZ01VVUlKcDM2Y19UeEcwakdkYmpmZEpJR3dWX0txT01aNmp5V3BhYWFqWnV6NjY3a1RaWDhHV0dLdlhYNUlIMV9iNUJFcWx2V2xHWHF6Vm1NUXItbW1XQko0NHhyemRuaURQOW1HSElVZk5tNA?oc=5)
 
@@ -121,16 +121,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">對應：「胃癌」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Pajh3Y1R2bU1pTU11cXRPSXR5OF9icWdaaHF1SnEtVXdGcEUwQ3VUVTNkSmRzZDNmMXZ2Xzk5LThjNGkwMVIxYV9JZU4?oc=5)
-
----
-
-### [胃癌診斷的困惑（叶华青医师，MD/Ph.D）（美中报导）](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQzRLNzlkNkNhMDdjNjF3Rl9JdGVqTEc3a3VvOTd3dWYyNWU0dDFScXhMT3k0NjA5aW9NM3htUnYxQTU2WHY3NHBEY0c5NEMta3BSR3EtV3p0Zmp2Vm1ERHRGLVo5RFdwcm5GWGRVaTNwNUpyQjFOdnRCVlpGN1dQZHgwUVZlQ2NkcWIzRzFR?oc=5)
-
-2026-11-19 <span class="news-indication-tag">胃癌</span>
-
-<span class="news-basis">對應：「胃癌」→ 原適應症</span>
-
-來源: [uschinews.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQzRLNzlkNkNhMDdjNjF3Rl9JdGVqTEc3a3VvOTd3dWYyNWU0dDFScXhMT3k0NjA5aW9NM3htUnYxQTU2WHY3NHBEY0c5NEMta3BSR3EtV3p0Zmp2Vm1ERHRGLVo5RFdwcm5GWGRVaTNwNUpyQjFOdnRCVlpGN1dQZHgwUVZlQ2NkcWIzRzFR?oc=5)
 
 ---
 
