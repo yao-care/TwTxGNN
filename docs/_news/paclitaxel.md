@@ -37,6 +37,16 @@ last_modified_at: 2026-12-19
 
 ## 相關新聞（50 則）
 
+### [精準醫療綻放希望 花蓮慈院分享乳癌治療新資訊](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lRXN1RG9JQmZjdnNEMTM3aWg3QVhob2xVMU5ZM0NSU0xhc2V1cGVhbjg1bkZYOFVsbks2QUNYb2ZGa0VsVXRWQnAxYlNmYnVNSXliaXc3aTRzSGFrai1r?oc=5)
+
+2026-12-19 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [TCnews慈善新聞網](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lRXN1RG9JQmZjdnNEMTM3aWg3QVhob2xVMU5ZM0NSU0xhc2V1cGVhbjg1bkZYOFVsbks2QUNYb2ZGa0VsVXRWQnAxYlNmYnVNSXliaXc3aTRzSGFrai1r?oc=5)
+
+---
+
 ### [日本慶應大學研發卵巢癌AI血檢技術 特異度達99.5%](https://news.google.com/rss/articles/CBMiowJBVV95cUxQam5pQlNSeEZhN2pxYm00S0hpZWg3ZG9ORzk3Mmc2TlUycVZDbGItV2VfUEQ4QTAyYmNXdndTdC1xa1RMYUhCZUpaS0o3SG1jM1lHUUFETFQyeFN4cjV4OWNaeVRuVHBYdm12M1h1OS1EV0plLUVBTExKaWUyam5OdWxmRVhrNGxvbVJvRk5YSVRyUF9LbjBRR0hzcnRGRldlZE1vZlNXX0hjb2prQUFpSy1FZkQ4eGVGSjZLZDFRLXIzRVYwU2tvYTRablFhQzNqdkVnR2FzNXN3emxsMHkwNi1vNEI4cmtnSXd1dDA3RGRwSTZVQlAtZmZHcndkdDVEWTR5YXlpNkduS0I0OFgxYXFMZTNZOFFiek5wT0dMNXhQWlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">卵巢癌</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
-
----
-
-### [生華科(6492)CX-5461首次聯合AstraZeneca/第一三共上市ADC藥物 Trastuzumab Deruxtecan治療HER2陽性實體腫瘤及乳癌Phase1b臨 床試驗，已啟動收案並收治第一位患者。](https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWDlkY3NiRUZIYklKTjlmWnRUY3Zqc0pfcW1oS2xhOGxfSUk0dVAyaFNMeUdXdERpQnE5c1NNcTJMUm0xaEd2RDhJa3pqU3NNTl9HajB5ZmRZTThrVVNERS1CYTZFN2xfTUE4M192TndCR1k?oc=5)
-
-2026-12-15 <span class="news-drug-tag">Trastuzumab deruxtecan</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWDlkY3NiRUZIYklKTjlmWnRUY3Zqc0pfcW1oS2xhOGxfSUk0dVAyaFNMeUdXdERpQnE5c1NNcTJMUm0xaEd2RDhJa3pqU3NNTl9HajB5ZmRZTThrVVNERS1CYTZFN2xfTUE4M192TndCR1k?oc=5)
 
 ---
 

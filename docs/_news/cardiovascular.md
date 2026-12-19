@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心血管疾病 (cardiovascular) 相關新聞"
+title: "心血管 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管疾病 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "心血管 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
 last_modified_at: 2026-12-19
 ---
 
-# 心血管疾病 (cardiovascular) 相關新聞
+# 心血管 (cardiovascular) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心血管疾病 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管疾病 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
+<strong>心血管 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心血管疾病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心血管」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感高峰期將至！ 心臟科醫生籲接種疫苗 減感染及心血管病併發風險](https://news.google.com/rss/articles/CBMiwANBVV95cUxQeXRTbjVYX1J4NUo1cHl6ZGtnVmdfZ1hZNDJDUWRkclhwMk9ialVZdkhCV2ptay1SYzk3MFdXYUJaVUFVQUpVUWNGR0tVQjBHcW83Ry1NZTcyRnZBSGxqbmpjVWVoekMySnhDTEc4TXpyTW4tME9KM2ZTWXFXSkxxbHViM1VPalJIdFJkbzdXa3g3S19IZFQ3MDFFRmZ0MEhNOWJ6b3pEN0M1TWtGSE5LYXBORnFHbGgtdVM0N2FVdWkxblBfbC1TTzloc2ZGcTNPTlpmSXJQM2MzQ0E4T1NVN0hJUzN2cnkxcVM5a1E4V1RYTFVwS1ZJVzVSUVFrbUdyWTdZeTdyc3lvTzB5bE1feFhzNmJlZEgtNHg0NkVvMWI5NEN3ZmlaYWJIVHRleFJsU2N3ZXJKbXNLb0FqZEQtVDI5b1JwcUNramZNNTQwbF9PSUU4TDhreHVPR1hrbHY0SkNYWTZBb0dlc055c2pxSlFnZE1WVHAzS0hXc2Jid0ppa3BaUGpwai1ZdWJDVW9pZW5BTnJqNUdPUFE5WlI1ZXFTdE1ENUZKMktWdWVTTE5zX3ZGUDZxVEFmV1RqUmpM?oc=5)
+
+2026-12-18
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwANBVV95cUxQeXRTbjVYX1J4NUo1cHl6ZGtnVmdfZ1hZNDJDUWRkclhwMk9ialVZdkhCV2ptay1SYzk3MFdXYUJaVUFVQUpVUWNGR0tVQjBHcW83Ry1NZTcyRnZBSGxqbmpjVWVoekMySnhDTEc4TXpyTW4tME9KM2ZTWXFXSkxxbHViM1VPalJIdFJkbzdXa3g3S19IZFQ3MDFFRmZ0MEhNOWJ6b3pEN0M1TWtGSE5LYXBORnFHbGgtdVM0N2FVdWkxblBfbC1TTzloc2ZGcTNPTlpmSXJQM2MzQ0E4T1NVN0hJUzN2cnkxcVM5a1E4V1RYTFVwS1ZJVzVSUVFrbUdyWTdZeTdyc3lvTzB5bE1feFhzNmJlZEgtNHg0NkVvMWI5NEN3ZmlaYWJIVHRleFJsU2N3ZXJKbXNLb0FqZEQtVDI5b1JwcUNramZNNTQwbF9PSUU4TDhreHVPR1hrbHY0SkNYWTZBb0dlc055c2pxSlFnZE1WVHAzS0hXc2Jid0ppa3BaUGpwai1ZdWJDVW9pZW5BTnJqNUdPUFE5WlI1ZXFTdE1ENUZKMktWdWVTTE5zX3ZGUDZxVEFmV1RqUmpM?oc=5)
+
+---
 
 ### [年紀輕、身材瘦，床事卻不靈？可能是心血管疾病警訊，醫教3招改善性功能](https://news.google.com/rss/articles/CBMitgNBVV95cUxPYVNmeTJHU2lDend5amxTSFJDN193TGRxRW9kTzQtaEV2N3VDb2c2R2VPcTZOZ1Vwbm1UOGRHaTlMZEdqcWZNTHVSbzJxcmFOSnVjSG5wcjhnVVdOaXNUTHpCSXNtM1c4ZzBDa3BlSEQwVXlIanNGU01pcXZ1My1YanZqNk12Sk05a0hpQ3FGMU5YZ0drLWhZdHdzSTY5c1dDNEZUQ2tvcFpHaW5vbmhldFhTSlNCRnhnOFpyVE93N2JlNzVuREdmU3ZVaTFSajE4dDJPUHh6d1N2MTUyQ0JkVjJOT2xFOVhjRmhhTU5WSkRNblRpOF92bzlkckItS29QWkxBZUk5TGdLSVJ0aFdteVNsR0lQb0Y5RVhSdGNGQnJCQ1FHbmdVRm9QVV9FLXRFc09QUnFuX3BPdDFmMm1jVkdYTURTWjFjc2swa1g0X0RsdFRpR3JPaElfYkpMNWg4dXdqYjM3X0p3SXZvRHNyQXVyUF90a3pzczdHby0yczRSNUIwLTBsbURkNUJzZXEtQWRlbWVJVzRKdlF1VG52QVR4aEFKTXpPVkJFbElFSGZOTGF1THc?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-19
 2026-12-04
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vSjFoUE9uR09hcGdvRlZ1WlIwb01PNXVfWXdQTV9PcEEyOENrQVJGNDN1eGVxV1NxNGljNllPUlUxOGdqV29rR9IBTEFVX3lxTFBXNkhfajI1Q0tNb0JaYnBZeEpnZWVxR0x5NGhNb01EbDdYOXViME1yWlROMW1ZcmVpSVNrSEYyM3M0MWVnTWw1WTlEcl8?oc=5)
-
----
-
-### [2026 台灣醫療科技展 / 台中榮總聚焦質子與 AI 輔助精準醫療](https://heho.com.tw/archives/390055)
-
-2026-12-04
-
-來源: [Heho健康](https://heho.com.tw/archives/390055)
 
 ---
 

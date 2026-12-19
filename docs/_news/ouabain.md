@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ouabain 的相關健康新聞報導。原適應症：心臟衰竭、心房撲動、心房纖維顫動、陣發性上室性心博過速。預測適應症 10 個。"
 permalink: /news/ouabain/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ouabain 相關新聞
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-18
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
-<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心臟病發</span></li>
+<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心梗</span></li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 血栓症</span></li>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 甲狀腺亢進</span></li>
 <li>homozygous familial hypercholesterolemia</li>
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感高峰期將至！ 心臟科醫生籲接種疫苗 減感染及心血管病併發風險](https://news.google.com/rss/articles/CBMiwANBVV95cUxQeXRTbjVYX1J4NUo1cHl6ZGtnVmdfZ1hZNDJDUWRkclhwMk9ialVZdkhCV2ptay1SYzk3MFdXYUJaVUFVQUpVUWNGR0tVQjBHcW83Ry1NZTcyRnZBSGxqbmpjVWVoekMySnhDTEc4TXpyTW4tME9KM2ZTWXFXSkxxbHViM1VPalJIdFJkbzdXa3g3S19IZFQ3MDFFRmZ0MEhNOWJ6b3pEN0M1TWtGSE5LYXBORnFHbGgtdVM0N2FVdWkxblBfbC1TTzloc2ZGcTNPTlpmSXJQM2MzQ0E4T1NVN0hJUzN2cnkxcVM5a1E4V1RYTFVwS1ZJVzVSUVFrbUdyWTdZeTdyc3lvTzB5bE1feFhzNmJlZEgtNHg0NkVvMWI5NEN3ZmlaYWJIVHRleFJsU2N3ZXJKbXNLb0FqZEQtVDI5b1JwcUNramZNNTQwbF9PSUU4TDhreHVPR1hrbHY0SkNYWTZBb0dlc055c2pxSlFnZE1WVHAzS0hXc2Jid0ppa3BaUGpwai1ZdWJDVW9pZW5BTnJqNUdPUFE5WlI1ZXFTdE1ENUZKMktWdWVTTE5zX3ZGUDZxVEFmV1RqUmpM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwANBVV95cUxQeXRTbjVYX1J4NUo1cHl6ZGtnVmdfZ1hZNDJDUWRkclhwMk9ialVZdkhCV2ptay1SYzk3MFdXYUJaVUFVQUpVUWNGR0tVQjBHcW83Ry1NZTcyRnZBSGxqbmpjVWVoekMySnhDTEc4TXpyTW4tME9KM2ZTWXFXSkxxbHViM1VPalJIdFJkbzdXa3g3S19IZFQ3MDFFRmZ0MEhNOWJ6b3pEN0M1TWtGSE5LYXBORnFHbGgtdVM0N2FVdWkxblBfbC1TTzloc2ZGcTNPTlpmSXJQM2MzQ0E4T1NVN0hJUzN2cnkxcVM5a1E4V1RYTFVwS1ZJVzVSUVFrbUdyWTdZeTdyc3lvTzB5bE1feFhzNmJlZEgtNHg0NkVvMWI5NEN3ZmlaYWJIVHRleFJsU2N3ZXJKbXNLb0FqZEQtVDI5b1JwcUNramZNNTQwbF9PSUU4TDhreHVPR1hrbHY0SkNYWTZBb0dlc055c2pxSlFnZE1WVHAzS0hXc2Jid0ppa3BaUGpwai1ZdWJDVW9pZW5BTnJqNUdPUFE5WlI1ZXFTdE1ENUZKMktWdWVTTE5zX3ZGUDZxVEFmV1RqUmpM?oc=5)
+
+---
 
 ### [心臟專科學院：高危人士應盡早接種疫苗防止併發症](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ILVVRMzdKVFFpakhieXJTTDFKeS1yZFFlZWhtNnBCejVpeXpLaS1jNmVVWjNLYkU0eWQtSUg1ek5oTlRiUk5zc1pCaGxEd0NBYTRvTlhFbTROQldRSGxnZFZDalJObjlSRXluVC1B?oc=5)
-
----
-
-### [心臟病發後覺得冇事？新加坡專家警告：低密度脂蛋白膽固醇需更早、更強處理以防二次發作](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQWpGaE5LVzNKOFJkTjNfTDJ6b1A5NFU4YUZ3VHVoYnhZckluOUpQRFRJLXNDZlVEZzNSTVFobEhDdkgtYmhoOXpzbGxhRUt1OVkxLWpodmRBWUJ5TkQyRGpfRkltc19pd3RoSnlxR0RkWm93RjBXN2FoY2M3RzB6WnB5enlVZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [www.5news.com.hk](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQWpGaE5LVzNKOFJkTjNfTDJ6b1A5NFU4YUZ3VHVoYnhZckluOUpQRFRJLXNDZlVEZzNSTVFobEhDdkgtYmhoOXpzbGxhRUt1OVkxLWpodmRBWUJ5TkQyRGpfRkltc19pd3RoSnlxR0RkWm93RjBXN2FoY2M3RzB6WnB5enlVZw?oc=5)
 
 ---
 

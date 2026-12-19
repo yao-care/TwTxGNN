@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "aspirin 的相關健康新聞報導。原適應症：退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）; 退燒、止痛(緩解頭痛、牙痛...。預測適應症 7 個。"
 permalink: /news/aspirin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # aspirin 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感高峰期將至！ 心臟科醫生籲接種疫苗 減感染及心血管病併發風險](https://news.google.com/rss/articles/CBMiwANBVV95cUxQeXRTbjVYX1J4NUo1cHl6ZGtnVmdfZ1hZNDJDUWRkclhwMk9ialVZdkhCV2ptay1SYzk3MFdXYUJaVUFVQUpVUWNGR0tVQjBHcW83Ry1NZTcyRnZBSGxqbmpjVWVoekMySnhDTEc4TXpyTW4tME9KM2ZTWXFXSkxxbHViM1VPalJIdFJkbzdXa3g3S19IZFQ3MDFFRmZ0MEhNOWJ6b3pEN0M1TWtGSE5LYXBORnFHbGgtdVM0N2FVdWkxblBfbC1TTzloc2ZGcTNPTlpmSXJQM2MzQ0E4T1NVN0hJUzN2cnkxcVM5a1E4V1RYTFVwS1ZJVzVSUVFrbUdyWTdZeTdyc3lvTzB5bE1feFhzNmJlZEgtNHg0NkVvMWI5NEN3ZmlaYWJIVHRleFJsU2N3ZXJKbXNLb0FqZEQtVDI5b1JwcUNramZNNTQwbF9PSUU4TDhreHVPR1hrbHY0SkNYWTZBb0dlc055c2pxSlFnZE1WVHAzS0hXc2Jid0ppa3BaUGpwai1ZdWJDVW9pZW5BTnJqNUdPUFE5WlI1ZXFTdE1ENUZKMktWdWVTTE5zX3ZGUDZxVEFmV1RqUmpM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwANBVV95cUxQeXRTbjVYX1J4NUo1cHl6ZGtnVmdfZ1hZNDJDUWRkclhwMk9ialVZdkhCV2ptay1SYzk3MFdXYUJaVUFVQUpVUWNGR0tVQjBHcW83Ry1NZTcyRnZBSGxqbmpjVWVoekMySnhDTEc4TXpyTW4tME9KM2ZTWXFXSkxxbHViM1VPalJIdFJkbzdXa3g3S19IZFQ3MDFFRmZ0MEhNOWJ6b3pEN0M1TWtGSE5LYXBORnFHbGgtdVM0N2FVdWkxblBfbC1TTzloc2ZGcTNPTlpmSXJQM2MzQ0E4T1NVN0hJUzN2cnkxcVM5a1E4V1RYTFVwS1ZJVzVSUVFrbUdyWTdZeTdyc3lvTzB5bE1feFhzNmJlZEgtNHg0NkVvMWI5NEN3ZmlaYWJIVHRleFJsU2N3ZXJKbXNLb0FqZEQtVDI5b1JwcUNramZNNTQwbF9PSUU4TDhreHVPR1hrbHY0SkNYWTZBb0dlc055c2pxSlFnZE1WVHAzS0hXc2Jid0ppa3BaUGpwai1ZdWJDVW9pZW5BTnJqNUdPUFE5WlI1ZXFTdE1ENUZKMktWdWVTTE5zX3ZGUDZxVEFmV1RqUmpM?oc=5)
+
+---
 
 ### [心臟專科學院：高危人士應盡早接種疫苗防止併發症](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5idmV4dmxOai1HQTRxRjZBclZ5cWdldGY4TzhWY0d5ZV93aWlyZE5qSlNIbmh6STRoMkp2bjdMNkh2WHhrYXY4SWlUNzRPaW9n0gFPQVVfeXFMT1ROZ1otY0xGcVEyNkt1Q3ZkTUlmQkxOdm0yc2tNYWxlNFRneGtLWmJkVnNPN2pBbGRRM0diX2V2X3VrUHdHdUVWSUVzcHU0VQ?oc=5)
-
----
-
-### [危險！心肌梗塞「這時段易好發」 一早抽菸、洗冷水澡全中鏢](https://news.google.com/rss/articles/CBMifkFVX3lxTFBZQ0t3eFpsOER0d0s2Rm1UYjBfQ2pTWFdpVGFZT2xnRXpjaEE5NGkwdmozbWlpT0N5THdRYmMtUjVWbF9hRktYT3ZaVlZXY3FwcXdDdExmRms4eVhqMWRndDhTV0NfakhQb0lpVmh2bDFFYkVNdWZHT3d6UjE4Zw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTFBZQ0t3eFpsOER0d0s2Rm1UYjBfQ2pTWFdpVGFZT2xnRXpjaEE5NGkwdmozbWlpT0N5THdRYmMtUjVWbF9hRktYT3ZaVlZXY3FwcXdDdExmRms4eVhqMWRndDhTV0NfakhQb0lpVmh2bDFFYkVNdWZHT3d6UjE4Zw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "尿路上皮癌 (transitional cell carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "尿路上皮癌 (transitional cell carcinoma) 的相關健康新聞報導。1 則新聞、1 個相關藥物。"
+description: "尿路上皮癌 (transitional cell carcinoma) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
 permalink: /news/transitional-cell-carcinoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # 尿路上皮癌 (transitional cell carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="尿路上皮癌 (transitional cell carcinoma) 有什麼相關新聞？">
-<strong>尿路上皮癌 (transitional cell carcinoma)</strong> 目前有 <strong>1 則</strong>相關新聞報導，1 個相關藥物。
+<strong>尿路上皮癌 (transitional cell carcinoma)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [上尿路尿路上皮癌逾一成具家族病史 醫界籲術前落實林奇症候群篩檢 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNa21yNVV2RldUR1JxY1dZSGhZWG1XS3o5YTRUZmp6ZE9TVGVnZ0pYTHY0VGxzcXFIZ3dqV0dDVjIwVXl0YTlQT1FFcWs3MHdjb181MWxDanRuOGVoN1NuWUwxcnBUS0ZXM2tDNVA0VVFia000YTdiZ1dxeVVJYms0MVVLY0VBZklRUkZxUWM1TncyaFQtV0dKTVRaY3RLU3FCQzhRME55TTlRWkFuOVhKaGg0UTVmMm9hajNMSF9mcWJ6YkdqY3hwWUtWRk1McG81dGxuU3dkUVJMU0g1eVBLLUs3SURBUnRUbnpNWkFISU5BTWhLY2ZPQXVlaG9CVkNTU1VzNG1IT2xtMFNJZnBkTHRXTGJINXcwb1VjTzB2Q3VYNkNrM2p0M3NZQnQtZDhqVFIwSFJ3QTAzZlRwWEp6WFB1LW1RenR1U2Q1OHhTV0pzN05ROThoSnN1S3pBdGxiUC10c1ppTnMxVjhVZVoyUlR0U19ZMkVmM21BajhNblhUVklzNEphNF9LYkx2OFlXVnBfODFwLXpGWW5MX09LQWxUVEE?oc=5)
+
+2026-12-19
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNa21yNVV2RldUR1JxY1dZSGhZWG1XS3o5YTRUZmp6ZE9TVGVnZ0pYTHY0VGxzcXFIZ3dqV0dDVjIwVXl0YTlQT1FFcWs3MHdjb181MWxDanRuOGVoN1NuWUwxcnBUS0ZXM2tDNVA0VVFia000YTdiZ1dxeVVJYms0MVVLY0VBZklRUkZxUWM1TncyaFQtV0dKTVRaY3RLU3FCQzhRME55TTlRWkFuOVhKaGg0UTVmMm9hajNMSF9mcWJ6YkdqY3hwWUtWRk1McG81dGxuU3dkUVJMU0g1eVBLLUs3SURBUnRUbnpNWkFISU5BTWhLY2ZPQXVlaG9CVkNTU1VzNG1IT2xtMFNJZnBkTHRXTGJINXcwb1VjTzB2Q3VYNkNrM2p0M3NZQnQtZDhqVFIwSFJ3QTAzZlRwWEp6WFB1LW1RenR1U2Q1OHhTV0pzN05ROThoSnN1S3pBdGxiUC10c1ppTnMxVjhVZVoyUlR0U19ZMkVmM21BajhNblhUVklzNEphNF9LYkx2OFlXVnBfODFwLXpGWW5MX09LQWxUVEE?oc=5)
+
+---
 
 ### [生技新藥CORE-1201獲美FDA核准 啟動尿路上皮癌一期臨床試驗](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQb1R3MVNkYWFTeU9ERkJQbHJKVWxKWVJOZmZURG9mLTdTVHVaOHdIZmlhcE40d0psN2kxdDhkekRENnBLcUU5N0xtelFxUWQtMHpQOWJ1bDhPRjFFcXh4ellFZERpTEpfcVRUNW5QUUYzRFJ5Sk5fTkM0ZDljalhfZWpZbWVkSjR1TDBJQ1dWVjlTejdscy1RVXhPWjBHT2dfQ1Ntc2w1S0lnVkNMTWJQR2RTMUswQWVnR3lGbTRBaGd0WF9BbThaT1lRTTZkVkVXUlUtWVF5am9Sano4LW5ZMW9LMVFJTURqa0lnOEdxd3dpeHBtajluTzJXeHMtV29IeG1rbE9rN2hiMnBQX3RMQVRObUxYYWdod01OM1F2cjdGcWt0Wm01ZXNsSXpaWUdJTXRVNHZBVjk?oc=5)
 

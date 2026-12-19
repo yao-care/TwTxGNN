@@ -3,9 +3,9 @@ layout: default
 title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。17 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。20 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 漸凍症 (amyotrophic lateral sclerosis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>17 則</strong>相關新聞報導，3 個相關藥物。
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>20 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,37 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（20 則）
+
+### [漸凍症患者自稱用 Neuralink 發迷因幣！開盤幾秒被狙擊、跌掉 89%](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkpIODI4Z1AydUtSUXRjZm15SnBHaDZWNDNqUXJTQ1dnSmxXQTZ1WV9NRG5fZ3R3cG52YWcwLUo3aktweG9ueDM3S05TN0tmaWhJcVZUWXFwSWlhbndZNTZTMmF5bXI2RTRLWXJudVVjOXVuNnZUc1J0aEYtbmJsbWw1MG5uQlRvNkVXTm1KMkpKQU8xT091eUJDZGlDdG9qanNqRWJn?oc=5)
+
+2026-12-18
+
+來源: [動區動趨](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkpIODI4Z1AydUtSUXRjZm15SnBHaDZWNDNqUXJTQ1dnSmxXQTZ1WV9NRG5fZ3R3cG52YWcwLUo3aktweG9ueDM3S05TN0tmaWhJcVZUWXFwSWlhbndZNTZTMmF5bXI2RTRLWXJudVVjOXVuNnZUc1J0aEYtbmJsbWw1MG5uQlRvNkVXTm1KMkpKQU8xT091eUJDZGlDdG9qanNqRWJn?oc=5)
+
+---
+
+### [50歲父罹漸凍症插管！生命最後「眨眼拚出2字」 兒含淚點頭：我懂了](https://news.google.com/rss/articles/CBMiW0FVX3lxTE55UmdUZ1ZTSXgtWFdMbTczcXVKWGlyeUhGXzNHVzVOcHJjN3g3eDZnLVVYZ1RCVWR2UUZPZUJxZkE4RmZpaE5HdnN1SHRkQWk4VWhoTWRsRmFPMXc?oc=5)
+
+2026-12-15
+
+來源: [鏡新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE55UmdUZ1ZTSXgtWFdMbTczcXVKWGlyeUhGXzNHVzVOcHJjN3g3eDZnLVVYZ1RCVWR2UUZPZUJxZkE4RmZpaE5HdnN1SHRkQWk4VWhoTWRsRmFPMXc?oc=5)
+
+---
 
 ### [AI重建漸凍症病友聲音 慈善團體募款助溝通](https://news.google.com/rss/articles/CBMiUEFVX3lxTE02ODNCUlFManhZV1BNeEM3dXNCXzJ6cVExZzBpUlAyeU13WG1hWmZMbnAxOE5pZEVERXZjeU1seFFiYTR6MkotU2FtZ2pPOVAy?oc=5)
 
 2026-12-14
 
 來源: [https://bravo-idea.com.tw/](https://news.google.com/rss/articles/CBMiUEFVX3lxTE02ODNCUlFManhZV1BNeEM3dXNCXzJ6cVExZzBpUlAyeU13WG1hWmZMbnAxOE5pZEVERXZjeU1seFFiYTR6MkotU2FtZ2pPOVAy?oc=5)
+
+---
+
+### [漸凍人症音樂人 AI還原嗓音唱作](https://news.google.com/rss/articles/CBMixAJBVV95cUxQWDExdTVEQ0kteU9RXzc4Zk00aV9pWXpxZjB4ekQzX0YxdExoaC1NMm42ekFROGc1ZElLelVfYzNYaXR4cnZJdHM4QUNBYmNjM21TaDRxeEd3dEFPOGNNVExFWTZFc2g4THNqS0FoNEpXVVllUndMbUx4ZmN2VVBfWklLX3AyeFZRUnNEY2JYb1FwcW9lbGRvdDRFNnlkeHhISDVPcXByR2k2ZFBMZUNEVjJrR0luY1dpcGpsbG1PdEJwX2lPZGNWWnJ4MHM2dFpQLTRyVkI3Zzg5OWZVdGFxWGdJalplMzh6WFJJOHVjandYN291UGoxbjhHZ0w1Y1pZNEJMSmdfTlQ1ejFTNWlTVVc5QnNBOUhjTWpDX2ZlbXhDVm4xOXFBV2tlcnFZZ2dzanZ1VDBXRHQ4czBVbGpNRktobTQ?oc=5)
+
+2026-12-13
+
+來源: [東方日報](https://news.google.com/rss/articles/CBMixAJBVV95cUxQWDExdTVEQ0kteU9RXzc4Zk00aV9pWXpxZjB4ekQzX0YxdExoaC1NMm42ekFROGc1ZElLelVfYzNYaXR4cnZJdHM4QUNBYmNjM21TaDRxeEd3dEFPOGNNVExFWTZFc2g4THNqS0FoNEpXVVllUndMbUx4ZmN2VVBfWklLX3AyeFZRUnNEY2JYb1FwcW9lbGRvdDRFNnlkeHhISDVPcXByR2k2ZFBMZUNEVjJrR0luY1dpcGpsbG1PdEJwX2lPZGNWWnJ4MHM2dFpQLTRyVkI3Zzg5OWZVdGFxWGdJalplMzh6WFJJOHVjandYN291UGoxbjhHZ0w1Y1pZNEJMSmdfTlQ1ejFTNWlTVVc5QnNBOUhjTWpDX2ZlbXhDVm4xOXFBV2tlcnFZZ2dzanZ1VDBXRHQ4czBVbGpNRktobTQ?oc=5)
 
 ---
 

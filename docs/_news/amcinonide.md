@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Amcinonide 相關新聞
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-18
 
 ## 相關新聞（50 則）
 
+### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
+
+---
+
+### [淋巴癌｜每周跑48公里仍患癌 31歲馬拉松健將小腿痕癢誤當敏感 拖延1年確診「沉默的癌症」](https://news.google.com/rss/articles/CBMiuARBVV95cUxPWlBCOEFEbHJVZlVfM0NCMVNEQUNCVlI1Q3BUYmNoUVBFQ0FQaGE1ZGN6bURFRUxLa1hoNEhCU09HbjltRzdLVFhubWtvS01fUlppem9vbmUxcmt3QW9pdTB5SmNkcUxJanVVNktxNVpsZjBvdTFTODEyTVEwQU9iZE4zU2xjdHRXeDB0RHpEMG1UaHJqSF9Ob2c3dk9jMU9fZFdIMWVxXzhuSzI4WDR5R2J1eGU5aFFrdHNOT0FYTllwR3pqWkVUbW1DakNrQjBVd3JtSlJMM2xsVDBuV3E1TkphWjhJY2FPQ3FqUEt2TVdVUVJoQ1lsSExuOEZKWTJRYnl4SzZIOHhiTXhkbUowQkc5TGs1bVJ3U0loLTJOWUNOeHMyTkhoM3EzY004RG5IUWpuQ2FDMmRTam1OT1g3eC1JaVNZY3VER1V2QW9tbUF6OEY3bk4wOXU3ckZDMzNscmpFN09INDJuSVdpVGFRZ09vOWNOcFh1WFZGZ28yMTlvVzItVHVWTHlER2hzTk9KY0FuZ2VvcFlaYU85V1FMU2pseHNsNWVRWHEzam01dDV4ME5fb2dwcm5iNmdUcHJwY0tSWHdxOFVyemhIVnF1U3RoeTNJV0NuOWxCSTJUQThpdlJreG1EUDNOR2NUMGYzLW1WZ2Z5Qm9PeUdHMmZYUmN0ZkZkWFJaTmtMLVJKN2lqaGJyR3Z2ZDFmN1dnNXk0WWVhYkxma2JMbnFhVVlIX3dfUzBLV0ha?oc=5)
+
+2026-12-18 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiuARBVV95cUxPWlBCOEFEbHJVZlVfM0NCMVNEQUNCVlI1Q3BUYmNoUVBFQ0FQaGE1ZGN6bURFRUxLa1hoNEhCU09HbjltRzdLVFhubWtvS01fUlppem9vbmUxcmt3QW9pdTB5SmNkcUxJanVVNktxNVpsZjBvdTFTODEyTVEwQU9iZE4zU2xjdHRXeDB0RHpEMG1UaHJqSF9Ob2c3dk9jMU9fZFdIMWVxXzhuSzI4WDR5R2J1eGU5aFFrdHNOT0FYTllwR3pqWkVUbW1DakNrQjBVd3JtSlJMM2xsVDBuV3E1TkphWjhJY2FPQ3FqUEt2TVdVUVJoQ1lsSExuOEZKWTJRYnl4SzZIOHhiTXhkbUowQkc5TGs1bVJ3U0loLTJOWUNOeHMyTkhoM3EzY004RG5IUWpuQ2FDMmRTam1OT1g3eC1JaVNZY3VER1V2QW9tbUF6OEY3bk4wOXU3ckZDMzNscmpFN09INDJuSVdpVGFRZ09vOWNOcFh1WFZGZ28yMTlvVzItVHVWTHlER2hzTk9KY0FuZ2VvcFlaYU85V1FMU2pseHNsNWVRWHEzam01dDV4ME5fb2dwcm5iNmdUcHJwY0tSWHdxOFVyemhIVnF1U3RoeTNJV0NuOWxCSTJUQThpdlJreG1EUDNOR2NUMGYzLW1WZ2Z5Qm9PeUdHMmZYUmN0ZkZkWFJaTmtMLVJKN2lqaGJyR3Z2ZDFmN1dnNXk0WWVhYkxma2JMbnFhVVlIX3dfUzBLV0ha?oc=5)
+
+---
+
 ### [淋巴癌反覆復發還有救！78歲婦一度命危 靠健保新療法迎轉機 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE51bTRCWXZVV3MtR25WamVkRktwUEg2aGxDVW5XcEl3STlOaEFMcEpPLVBud2NoNFVwNHZ2S2wzXzJvTnJiMDM2aHNPVkJycUJoc1E?oc=5)
 
 2026-12-18 <span class="news-indication-tag">淋巴癌</span>
@@ -59,6 +79,36 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
+
+---
+
+### [異位性皮膚炎治療別只求「有改善」！醫揭快速止癢與精準控病關鍵](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wVGxlMnBHbDZKNVNWWGg3YmoxWjFPRHl4Q295WmpzZ1hJNG9wNGN3YmF5WlBqUEVxWkdydVRBOHFFendCMjNDdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">異位性皮膚炎</span>
+
+<span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
+
+來源: [台灣民眾電子報](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wVGxlMnBHbDZKNVNWWGg3YmoxWjFPRHl4Q295WmpzZ1hJNG9wNGN3YmF5WlBqUEVxWkdydVRBOHFFendCMjNDdw?oc=5)
+
+---
+
+### [陳科恩工業更新DERMAD牛皮癬治療乳膏產品說明文件](https://news.google.com/rss/articles/CBMitgJBVV95cUxQX3EzX3Yyb1FnVUgzV3dwdGdPbC05YTNMQlh2STV6bE5vNHQ1R09uNGFndk5kaW8yZHhrcG9kM2lJa0FxcHptYTZBRWYxbUt6VTVScTc1M0JLMXhwcU5TNmZpaWU2Mm1mM19NUGR4ZTFSRWpTcjVqbUg0dVBCVEt4dlJXdDRQMVNpQkRBakhMTV8wc2E4aWZlUVJtb2dJRmFrbDdUaHdFWVN1Uy12M2NGMWdWaTJsRUZsWGNPTUFYejdSWG1DR01ZLTNhdk5wOFBDdU0waGJIT3hieDNUTDNHRkNVOFR1SHh5RUh4dzc5LU1va2FvaXMzdmVTcDdnZkZOazNTSzhvVjhRYm80Y0t0d3pETkdNRmhyRVNjdGJTMl9JaUNDR2JLSkVaWW5pZTVzNFZ3Qmln?oc=5)
+
+2026-12-17 <span class="news-indication-tag">牛皮癬</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMitgJBVV95cUxQX3EzX3Yyb1FnVUgzV3dwdGdPbC05YTNMQlh2STV6bE5vNHQ1R09uNGFndk5kaW8yZHhrcG9kM2lJa0FxcHptYTZBRWYxbUt6VTVScTc1M0JLMXhwcU5TNmZpaWU2Mm1mM19NUGR4ZTFSRWpTcjVqbUg0dVBCVEt4dlJXdDRQMVNpQkRBakhMTV8wc2E4aWZlUVJtb2dJRmFrbDdUaHdFWVN1Uy12M2NGMWdWaTJsRUZsWGNPTUFYejdSWG1DR01ZLTNhdk5wOFBDdU0waGJIT3hieDNUTDNHRkNVOFR1SHh5RUh4dzc5LU1va2FvaXMzdmVTcDdnZkZOazNTSzhvVjhRYm80Y0t0d3pETkdNRmhyRVNjdGJTMl9JaUNDR2JLSkVaWW5pZTVzNFZ3Qmln?oc=5)
+
+---
+
+### [治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPTFFmSkNSZDA5VjRucmxUR3FnTVNaeFowWURtTjNSOHJaVWNoODBiYlNGT3lmRERuajVOTVR2OVBlSHB0MUo5M3piNkN4S084ajlQX0E4WTdhcGhXU3NFMXpraGxWYlh3TkJVdm0zQ3VGVjZVQlNBNGNvT2pHY3pPRExnMW9xWVo4eXBIRFJ2WDB4Y2hDeWpoQzZQQkJ6c1d5Z3IxbU9tYWpJb2FSWk9wNllaVjV6T3JhMmt2a25Ha3ZBaWljNDh2WGZLMUNuallFQVpyQkY4QTRSbVNydGFzd2xCTUR5V1lCQ1NXYVBPNUdkWGVVRFJHR3ZBQ3VaaHdwX0NYYWt2b0VmeV9xSTVTdjNZdXRNaEJ1bjRJVmw1SW5mSFdMc19QbVdyZ1pyREFObVI4T0NXa2RPS1Y4R0hkdVRkZFhGU1d1MjlydTkyMTdVbTdtTVlwdnExcEFZSUU1Z0hUdkJ0cHBzSlpjTHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">異位性皮膚炎</span>
+
+<span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPTFFmSkNSZDA5VjRucmxUR3FnTVNaeFowWURtTjNSOHJaVWNoODBiYlNGT3lmRERuajVOTVR2OVBlSHB0MUo5M3piNkN4S084ajlQX0E4WTdhcGhXU3NFMXpraGxWYlh3TkJVdm0zQ3VGVjZVQlNBNGNvT2pHY3pPRExnMW9xWVo4eXBIRFJ2WDB4Y2hDeWpoQzZQQkJ6c1d5Z3IxbU9tYWpJb2FSWk9wNllaVjV6T3JhMmt2a25Ha3ZBaWljNDh2WGZLMUNuallFQVpyQkY4QTRSbVNydGFzd2xCTUR5V1lCQ1NXYVBPNUdkWGVVRFJHR3ZBQ3VaaHdwX0NYYWt2b0VmeV9xSTVTdjNZdXRNaEJ1bjRJVmw1SW5mSFdMc19QbVdyZ1pyREFObVI4T0NXa2RPS1Y4R0hkdVRkZFhGU1d1MjlydTkyMTdVbTdtTVlwdnExcEFZSUU1Z0hUdkJ0cHBzSlpjTHc?oc=5)
 
 ---
 
@@ -159,6 +209,26 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5QdEZINDFQcEFjbDlFTFdpdUJMbXBLZDRmNlVwcUVjcFpIa0MwOW1kLUVLNTdLeUk5QWRNU2xvUkQ0NDlSOFNNNDFsdHdNVlRocmlUQnM0STR4dC01SFpERmV3ZUhzdFJIbUFVaEpVM3gwRm5DbVVnWEx3?oc=5)
+
+---
+
+### [Oruka Therapeutics Inc股價飆升16%，一年期牛皮癬臨床數據突破性亮眼 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1FbDAtRThTZnVHU2xEU2xUbWw2VkdoQS1rYlJVVXcwVi1JWml1ZllKc01hMEN6THk1eC1GZEY1V21EeVYtM0MxZTR0ckV0aHd0eTc2VjFQYmh0VGZzSFhIbmxuXzIwQjlfd1BNTWFRNC0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">牛皮癬</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1FbDAtRThTZnVHU2xEU2xUbWw2VkdoQS1rYlJVVXcwVi1JWml1ZllKc01hMEN6THk1eC1GZEY1V21EeVYtM0MxZTR0ckV0aHd0eTc2VjFQYmh0VGZzSFhIbmxuXzIwQjlfd1BNTWFRNC0?oc=5)
+
+---
+
+### [Oruka Therapeutics的ORKA-001在2a期試驗中展現持久牛皮癬清除效果 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">牛皮癬</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
 
 ---
 
@@ -469,76 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMisgJBVV95cUxNQXZSMFBNeHYtOTB4Tk8tc3hOWnhmOGJVbGE5MDR6eDZGd213a1lvLWJwSHRiZHZ0VUlIcF9xV1Q4V1NxZjlaazhzb2xQU3F5VGluQXQ2U2tRNl9KODIwSGNabXVLR0RQbjNEc3R0aEJJX1JoZFBWeWJ6NkNELWtQMHl1aFQzYmVNQWptOUU4QVAxTWF0bU9VTmYwT1BEcjB0SGI4cnhjdlg1Z0NJQXROZkVna0pXajVQYy1ZMDFfejBXM1lsNk1oWnluUFZ1NEZ3em4wSjBuWkVzN1J3cGJZYlVwWnRRVjkzT1Q2SFJRSmx2QUQ1R2xmX2Y3ejdRS2pOX1FpQnNjX19zd1ZVQVVBcW9oZ2hjYWxGSk1XWGhUN2cwaTdYMEpTWl9Tc25zaGtRVmc?oc=5)
-
----
-
-### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jLXU4VHlGUUFwLXhOaTZydTFmQVJQakJJb3hJRjJiclVUMkd2VGxWcUZrZzY2cGlxemRuckJETDFDX24yTElkN1N1QlJOc2V4R3c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jLXU4VHlGUUFwLXhOaTZydTFmQVJQakJJb3hJRjJiclVUMkd2VGxWcUZrZzY2cGlxemRuckJETDFDX24yTElkN1N1QlJOc2V4R3c?oc=5)
-
----
-
-### [壯年男嚴重乾癬「有如燒燙傷」得坐輪椅代步 生物製劑助有效控制病情](https://news.google.com/rss/articles/CBMiswNBVV95cUxPVGdubXlLc2k1bS01dkxhalJ4STd2N0tsSlNUQjlNSkh2V1l0a1JsS2xTRDdGZ3V3emx3by0zRFVucHk1ZkRyd1pPcm9BU3NTNFN2MlJfSW82bGVTcUlRUWtqV1VPY1pmMWhONDRlM3pta1NXZnUwOVU5bHR1ZExYT2FrbkM0MmNUX3IzRWVtcXFZeTdCRElSQ1F3bG5ZMlM2UjUtWWRFOUFvTkEzdFlscTdZZk5IMXQxVU9UYUVFcmpmLUpoQlo4MExIc2ZRYzhoTGtNR2pQNWtsTjdlZi1qVUlmU1FPdnhFV0pWLS1VLTI5cWVRMWRWQjJUWFdZbUtFeGJ5Ukh1VFpFMFZBdUpfVG5iQm0yalVUel9TR1Y3RVZqWVU4cjQ3U281RXJQVXZvWG50cmJ1OWo0WWhFTUFyYzUtaGdRYUZDUGxFTDlBUjNwVUlkWkxWUFhuNmI2N0NRaXFGR2FlcTk3MzJ2eGktM1E3Vkg3ZVFGOG4ySDc2dkNqdDZpajc1bUhuOHcyU0dlbVJ0bnBwbjExc2p6LWxQLXEyODJCUE9UdVROXzk0eDlNME0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiswNBVV95cUxPVGdubXlLc2k1bS01dkxhalJ4STd2N0tsSlNUQjlNSkh2V1l0a1JsS2xTRDdGZ3V3emx3by0zRFVucHk1ZkRyd1pPcm9BU3NTNFN2MlJfSW82bGVTcUlRUWtqV1VPY1pmMWhONDRlM3pta1NXZnUwOVU5bHR1ZExYT2FrbkM0MmNUX3IzRWVtcXFZeTdCRElSQ1F3bG5ZMlM2UjUtWWRFOUFvTkEzdFlscTdZZk5IMXQxVU9UYUVFcmpmLUpoQlo4MExIc2ZRYzhoTGtNR2pQNWtsTjdlZi1qVUlmU1FPdnhFV0pWLS1VLTI5cWVRMWRWQjJUWFdZbUtFeGJ5Ukh1VFpFMFZBdUpfVG5iQm0yalVUel9TR1Y3RVZqWVU4cjQ3U281RXJQVXZvWG50cmJ1OWo0WWhFTUFyYzUtaGdRYUZDUGxFTDlBUjNwVUlkWkxWUFhuNmI2N0NRaXFGR2FlcTk3MzJ2eGktM1E3Vkg3ZVFGOG4ySDc2dkNqdDZpajc1bUhuOHcyU0dlbVJ0bnBwbjExc2p6LWxQLXEyODJCUE9UdVROXzk0eDlNME0?oc=5)
-
----
-
-### [壯年男嚴重乾癬「有如燒燙傷」得坐輪椅代步 生物製劑助有效控制病情 | 黃天如 | 新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NZ0xaRjVGNVVFUkxHNUI1YmVfdGlBZUZ5UnkwT280d3BUQU41MU1ubm9xOEZuVUw1anc1Sk5NdW9HRWRqRDNFN2ozaldPdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NZ0xaRjVGNVVFUkxHNUI1YmVfdGlBZUZ5UnkwT280d3BUQU41MU1ubm9xOEZuVUw1anc1Sk5NdW9HRWRqRDNFN2ozaldPdw?oc=5)
-
----
-
-### [嚴重乾癬如燒燙傷 生物製劑有效控制病情](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCM3BsV01TODBYYnVoZVlyVjZIaHEwVF9ybnc3bnZBOFNEQ0NqXzhjdjREeHZfNm03TWh5MEVoQzRmcFNsaWNEcm1vTUVSTEtnek9WbUFROFJHb1k?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCM3BsV01TODBYYnVoZVlyVjZIaHEwVF9ybnc3bnZBOFNEQ0NqXzhjdjREeHZfNm03TWh5MEVoQzRmcFNsaWNEcm1vTUVSTEtnek9WbUFROFJHb1k?oc=5)
-
----
-
-### [45歲男嚴重乾癬需靠輪椅代步 生物製劑助成功穩控病情](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lblJrT0JCc2FMaFVWYzZTS0xrWHVPUGxwRzYzcnhrNUM4WTZqa0dWcFE1N3h3NTNZQWlIX0dpZ2NRbjc3RWI4MG5ZZkVsUGFzLUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lblJrT0JCc2FMaFVWYzZTS0xrWHVPUGxwRzYzcnhrNUM4WTZqa0dWcFE1N3h3NTNZQWlIX0dpZ2NRbjc3RWI4MG5ZZkVsUGFzLUE?oc=5)
-
----
-
-### [他乾癬全身紅腫、脫皮如燒燙傷！醫：嚴重恐引發心臟衰竭](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxTW5lUFNmbkNUS2pwWXhMM3pBc01CeDlSdlB6SkhaTUlDeEJrM05IakZVZXpzNjZzY1JOTnJrRGpxZkRGMnAta2NjVUVzLWxxRGdr?oc=5)
-
-2026-12-01 <span class="news-indication-tag">心臟衰竭</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxTW5lUFNmbkNUS2pwWXhMM3pBc01CeDlSdlB6SkhaTUlDeEJrM05IakZVZXpzNjZzY1JOTnJrRGpxZkRGMnAta2NjVUVzLWxxRGdr?oc=5)
-
----
-
-### [表面退紅不等於痊癒！打破異位性皮膚炎擦藥迷思，新型生物製劑助你終結反覆搔癢 - PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wT19PMDRDekZzbDZVSzIzYms4aEMwbU9kOXVybkFXV3NoRFBMN1phU0lXUDk4akVNcUNPODNqVHdHVlhnOWg4Ym5Fdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">異位性皮膚炎</span>
-
-<span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
-
-來源: [PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wT19PMDRDekZzbDZVSzIzYms4aEMwbU9kOXVybkFXV3NoRFBMN1phU0lXUDk4akVNcUNPODNqVHdHVlhnOWg4Ym5Fdw?oc=5)
 
 ---
 

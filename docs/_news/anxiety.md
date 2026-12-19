@@ -3,9 +3,9 @@ layout: default
 title: "焦慮 (anxiety) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮 (anxiety) 的相關健康新聞報導。32 則新聞、3 個相關藥物。"
+description: "焦慮 (anxiety) 的相關健康新聞報導。43 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="焦慮 (anxiety) 有什麼相關新聞？">
-<strong>焦慮 (anxiety)</strong> 目前有 <strong>32 則</strong>相關新聞報導，3 個相關藥物。
+<strong>焦慮 (anxiety)</strong> 目前有 <strong>43 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,95 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（43 則）
+
+### [美股恐慌指數自高點回落 投資人年底焦慮降溫](https://news.google.com/rss/articles/CBMizAJBVV95cUxQUkd4V2MyRDFsX2lPWnBlY2h3Wl8wa2hlTWxKRWktR21OSDlkUmxuZmFlOEJBLUhxZkY4aGw0NWU3ZncwTEtOelRaM2R2OUhUR0ZfbEdhb25Kdnlic0hiZEJ3cHBua3ExdzdhdkRIR2tJaUNXNENMS2ExM1doaWtFR2ZYTWo5cExMV3FiTzltcWl0MHotRmZUaDJHTTdmU256WV9YRDA4WHRXYnlhbk1Lay1sVDlmVVFkZkVsY0NIU2w2SUZDZ194UFd5SXR0dWtUUGpkQlZlTFVYa0t2UjV0ZUxDb295ZGZiMlctUTQ0QmMzQjFIQklIdjBoQWQ3cmZWOWVLdEJsWVNHNUFwb3NWMnRIUVoxWTVDQ3dqQmxsUU1RVmRFWjF0NXdnYThnWlM3XzVLOW90UVNrZk1vSTJrM1M5ZGZrQ3ZudG1OVA?oc=5)
+
+2026-12-19
+
+來源: [Yahoo股市](https://news.google.com/rss/articles/CBMizAJBVV95cUxQUkd4V2MyRDFsX2lPWnBlY2h3Wl8wa2hlTWxKRWktR21OSDlkUmxuZmFlOEJBLUhxZkY4aGw0NWU3ZncwTEtOelRaM2R2OUhUR0ZfbEdhb25Kdnlic0hiZEJ3cHBua3ExdzdhdkRIR2tJaUNXNENMS2ExM1doaWtFR2ZYTWo5cExMV3FiTzltcWl0MHotRmZUaDJHTTdmU256WV9YRDA4WHRXYnlhbk1Lay1sVDlmVVFkZkVsY0NIU2w2SUZDZ194UFd5SXR0dWtUUGpkQlZlTFVYa0t2UjV0ZUxDb295ZGZiMlctUTQ0QmMzQjFIQklIdjBoQWQ3cmZWOWVLdEJsWVNHNUFwb3NWMnRIUVoxWTVDQ3dqQmxsUU1RVmRFWjF0NXdnYThnWlM3XzVLOW90UVNrZk1vSTJrM1M5ZGZrQ3ZudG1OVA?oc=5)
+
+---
+
+### [過節不再焦慮，先從拒絕不喜歡的聚會開始](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ieUJfUkpDSTdjdW4wYVZzUXhfY0RBcHlqN05xOHlmeUxPNWJEWG5xaE9rVzVia3BaSkRJV2xHV1ZTeDVZYW1YSmx3?oc=5)
+
+2026-12-19
+
+來源: [草根影響力新視野](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ieUJfUkpDSTdjdW4wYVZzUXhfY0RBcHlqN05xOHlmeUxPNWJEWG5xaE9rVzVia3BaSkRJV2xHV1ZTeDVZYW1YSmx3?oc=5)
+
+---
+
+### [股市震盪焦慮睡不著？「5招舒壓飲食」找回好眠](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXbGFHdzhqUmVlTVhDMzRJYVZ3LW9jUlVuRzVqckxxTVpyaV82UHA0Ym9KWFY2a2sxeTQ0NFpTTVpOdjRfckptMGI5Nkt0LTlscWp0dXVpejc3a2s?oc=5)
+
+2026-12-18
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXbGFHdzhqUmVlTVhDMzRJYVZ3LW9jUlVuRzVqckxxTVpyaV82UHA0Ym9KWFY2a2sxeTQ0NFpTTVpOdjRfckptMGI5Nkt0LTlscWp0dXVpejc3a2s?oc=5)
+
+---
+
+### [討論牆 | 股市暴跌焦慮到睡不著？ 營養師揭：5招飲食舒緩壓力 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lcHpvM3hVdzZlbWFMQUtHMmJXc0pPSXFTdDZneVB4MmpoNmtiTkUzVXJqWE1kQmdneklWVU82dk4yV1l6b2NRc0NXeWp5OVlVUk9YMk5WSHFlcXpqUnNpMjRfYXE?oc=5)
+
+2026-12-18
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lcHpvM3hVdzZlbWFMQUtHMmJXc0pPSXFTdDZneVB4MmpoNmtiTkUzVXJqWE1kQmdneklWVU82dk4yV1l6b2NRc0NXeWp5OVlVUk9YMk5WSHFlcXpqUnNpMjRfYXE?oc=5)
+
+---
+
+### [股市震盪壓力大！投資焦慮求助增一成 營養師教五招舒壓飲食](https://news.google.com/rss/articles/CBMia0FVX3lxTE5vTUJjM3B3dXNEYXNScnVxQWgyNlJGeXN1dkxJN3NjOHptRnBFSE5XT1RmYjFxbVpOZ0ZGelhvQWNFVEFIOVJibmU4bUs1X0EtNEhDd3hoUlVMZTBxREtsSkd4V2JGSjFWbXlF?oc=5)
+
+2026-12-18
+
+來源: [台灣華報](https://news.google.com/rss/articles/CBMia0FVX3lxTE5vTUJjM3B3dXNEYXNScnVxQWgyNlJGeXN1dkxJN3NjOHptRnBFSE5XT1RmYjFxbVpOZ0ZGelhvQWNFVEFIOVJibmU4bUs1X0EtNEhDd3hoUlVMZTBxREtsSkd4V2JGSjFWbXlF?oc=5)
+
+---
+
+### [股市暴跌焦慮到睡不著？ 營養師揭：5招飲食舒緩壓力](https://news.google.com/rss/articles/CBMiUkFVX3lxTE14S1FLWlhzUDRDaGVDQ2Y1bkNUdnM0aUF3RG1BazkzSmlucUFBRDNBNEl4SVlLZnZCRnMxaDNvZXB0Mi1BdGZiYWdRcGdjUGVtbFE?oc=5)
+
+2026-12-18
+
+來源: [鏡新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE14S1FLWlhzUDRDaGVDQ2Y1bkNUdnM0aUF3RG1BazkzSmlucUFBRDNBNEl4SVlLZnZCRnMxaDNvZXB0Mi1BdGZiYWdRcGdjUGVtbFE?oc=5)
+
+---
+
+### [討論牆 | 江美琪走過焦慮低潮 罕見吐露私下真實狀態 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hWnFGS09GOF9VZ3NpOUFWY2NFWUpkaE5FOVJKcnNXbXZxVENRdjRKTVlmcE8wZjZITktPZE1pR3lCUkJMb3lfWGs0ZGhRZkI3N2RNU1g0MlZvWUZzOTUzbFJyWEo?oc=5)
+
+2026-12-18
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hWnFGS09GOF9VZ3NpOUFWY2NFWUpkaE5FOVJKcnNXbXZxVENRdjRKTVlmcE8wZjZITktPZE1pR3lCUkJMb3lfWGs0ZGhRZkI3N2RNU1g0MlZvWUZzOTUzbFJyWEo?oc=5)
+
+---
+
+### [股市震盪也影響食慾！台中醫院揭焦慮族增1成 營養師推「五招舒壓飲食」](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5XLVNSNDFoYmJweElNc1Bic1ZTdHN6YzB2a0p0emNVdC1Ed3M1aEhKcDNSWGtuaGhfT0ZWV21XNjZEOC1hZnc?oc=5)
+
+2026-12-18
+
+來源: [暢NEWS](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5XLVNSNDFoYmJweElNc1Bic1ZTdHN6YzB2a0p0emNVdC1Ed3M1aEhKcDNSWGtuaGhfT0ZWV21XNjZEOC1hZnc?oc=5)
+
+---
+
+### [江美琪走過焦慮低潮　罕見吐露私下真實狀態 | 娛樂 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Mb24zeWRWaVV1dkM5czIza3NsTlZCdHlMVUNhMVMwRWt4aVJaZENGX2ltQ09jQXBIdDRzZE5KaUxpVzZFV2thZXBuTkQxNzTSAVRBVV95cUxOcFYyRFAxTnVlODBacURkenRWR2FOZmNsaUhMY3Z6YVNhR1ZxRmd2VW16QkJpQkZjdVlRMmlRd0g5d29vdmgtUG02bHREdnUyMEFvcEo?oc=5)
+
+2026-12-18
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Mb24zeWRWaVV1dkM5czIza3NsTlZCdHlMVUNhMVMwRWt4aVJaZENGX2ltQ09jQXBIdDRzZE5KaUxpVzZFV2thZXBuTkQxNzTSAVRBVV95cUxOcFYyRFAxTnVlODBacURkenRWR2FOZmNsaUhMY3Z6YVNhR1ZxRmd2VW16QkJpQkZjdVlRMmlRd0g5d29vdmgtUG02bHREdnUyMEFvcEo?oc=5)
+
+---
+
+### [高哲翰：華府決策圈焦慮化為「矽盾掏空」堅守「根留台灣、先進製程領先」底線](https://news.google.com/rss/articles/CBMia0FVX3lxTFBONFp5cWFXZHRRQ1RSUHhSbEtQdlNzZThIN0QwZ1ZFR1ZPSG9wdXlLbEpxSVNPRnA4UFRUUENkN2U2WEdqc3ZqdExIUlJLVlNOUndsSlNrTWp6Qk9zckhySjNxX0hTV2Q5TFpF?oc=5)
+
+2026-12-18
+
+來源: [台灣華報](https://news.google.com/rss/articles/CBMia0FVX3lxTFBONFp5cWFXZHRRQ1RSUHhSbEtQdlNzZThIN0QwZ1ZFR1ZPSG9wdXlLbEpxSVNPRnA4UFRUUENkN2U2WEdqc3ZqdExIUlJLVlNOUndsSlNrTWp6Qk9zckhySjNxX0hTV2Q5TFpF?oc=5)
+
+---
+
+### [阿夜讚帕崎拉（PACHILA）會更強大 主唱Jimmy靠音樂對抗焦慮 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZGtFQmhORGw5WkhGclhGcG8teDN3a1FFVUxIanZWVnVVTnZsRGJvalJSNGt5aVI4ZGhSbE95OW9TWHh6LUNiRUN0S2JGV2F0U3VyOXpMZEtKUE9DLS1JNENac1d5UQ?oc=5)
+
+2026-12-15
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZGtFQmhORGw5WkhGclhGcG8teDN3a1FFVUxIanZWVnVVTnZsRGJvalJSNGt5aVI4ZGhSbE95OW9TWHh6LUNiRUN0S2JGV2F0U3VyOXpMZEtKUE9DLS1JNENac1d5UQ?oc=5)
+
+---
 
 ### [新手爸性格大變「一點就炸」！醫：恐是焦慮作祟 腹式呼吸幫大腦降溫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Etanercept 的相關健康新聞報導。原適應症：1、適用於對疾病緩解型抗風濕性藥物(即DMARDs，例如methotrexate)無適當療效之成人活...。預測適應症 3 個。"
 permalink: /news/etanercept/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Etanercept 相關新聞
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-18
 
 ## 相關新聞（50 則）
 
+### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
+
+---
+
 ### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
 
 2026-12-17 <span class="news-indication-tag">關節炎</span>
@@ -55,6 +65,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
+
+---
+
+### [陳科恩工業更新DERMAD牛皮癬治療乳膏產品說明文件](https://news.google.com/rss/articles/CBMitgJBVV95cUxQX3EzX3Yyb1FnVUgzV3dwdGdPbC05YTNMQlh2STV6bE5vNHQ1R09uNGFndk5kaW8yZHhrcG9kM2lJa0FxcHptYTZBRWYxbUt6VTVScTc1M0JLMXhwcU5TNmZpaWU2Mm1mM19NUGR4ZTFSRWpTcjVqbUg0dVBCVEt4dlJXdDRQMVNpQkRBakhMTV8wc2E4aWZlUVJtb2dJRmFrbDdUaHdFWVN1Uy12M2NGMWdWaTJsRUZsWGNPTUFYejdSWG1DR01ZLTNhdk5wOFBDdU0waGJIT3hieDNUTDNHRkNVOFR1SHh5RUh4dzc5LU1va2FvaXMzdmVTcDdnZkZOazNTSzhvVjhRYm80Y0t0d3pETkdNRmhyRVNjdGJTMl9JaUNDR2JLSkVaWW5pZTVzNFZ3Qmln?oc=5)
+
+2026-12-17 <span class="news-indication-tag">牛皮癬</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMitgJBVV95cUxQX3EzX3Yyb1FnVUgzV3dwdGdPbC05YTNMQlh2STV6bE5vNHQ1R09uNGFndk5kaW8yZHhrcG9kM2lJa0FxcHptYTZBRWYxbUt6VTVScTc1M0JLMXhwcU5TNmZpaWU2Mm1mM19NUGR4ZTFSRWpTcjVqbUg0dVBCVEt4dlJXdDRQMVNpQkRBakhMTV8wc2E4aWZlUVJtb2dJRmFrbDdUaHdFWVN1Uy12M2NGMWdWaTJsRUZsWGNPTUFYejdSWG1DR01ZLTNhdk5wOFBDdU0waGJIT3hieDNUTDNHRkNVOFR1SHh5RUh4dzc5LU1va2FvaXMzdmVTcDdnZkZOazNTSzhvVjhRYm80Y0t0d3pETkdNRmhyRVNjdGJTMl9JaUNDR2JLSkVaWW5pZTVzNFZ3Qmln?oc=5)
 
 ---
 
@@ -135,6 +155,26 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5QdEZINDFQcEFjbDlFTFdpdUJMbXBLZDRmNlVwcUVjcFpIa0MwOW1kLUVLNTdLeUk5QWRNU2xvUkQ0NDlSOFNNNDFsdHdNVlRocmlUQnM0STR4dC01SFpERmV3ZUhzdFJIbUFVaEpVM3gwRm5DbVVnWEx3?oc=5)
+
+---
+
+### [Oruka Therapeutics Inc股價飆升16%，一年期牛皮癬臨床數據突破性亮眼 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1FbDAtRThTZnVHU2xEU2xUbWw2VkdoQS1rYlJVVXcwVi1JWml1ZllKc01hMEN6THk1eC1GZEY1V21EeVYtM0MxZTR0ckV0aHd0eTc2VjFQYmh0VGZzSFhIbmxuXzIwQjlfd1BNTWFRNC0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">牛皮癬</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1FbDAtRThTZnVHU2xEU2xUbWw2VkdoQS1rYlJVVXcwVi1JWml1ZllKc01hMEN6THk1eC1GZEY1V21EeVYtM0MxZTR0ckV0aHd0eTc2VjFQYmh0VGZzSFhIbmxuXzIwQjlfd1BNTWFRNC0?oc=5)
+
+---
+
+### [Oruka Therapeutics的ORKA-001在2a期試驗中展現持久牛皮癬清除效果 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">牛皮癬</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bUk1aTFmanJvRVVxaVE0czBqaTc2d291SHdQaVFZemVJLXlkdWdsbFVGbzhMN28waWxnb3loTlIzSnJsaVFzSzNIb3g1ckw0SFBHN0E5alJTY05rZlgtaEFrdnE?oc=5)
-
----
-
-### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMisgJBVV95cUxNQXZSMFBNeHYtOTB4Tk8tc3hOWnhmOGJVbGE5MDR6eDZGd213a1lvLWJwSHRiZHZ0VUlIcF9xV1Q4V1NxZjlaazhzb2xQU3F5VGluQXQ2U2tRNl9KODIwSGNabXVLR0RQbjNEc3R0aEJJX1JoZFBWeWJ6NkNELWtQMHl1aFQzYmVNQWptOUU4QVAxTWF0bU9VTmYwT1BEcjB0SGI4cnhjdlg1Z0NJQXROZkVna0pXajVQYy1ZMDFfejBXM1lsNk1oWnluUFZ1NEZ3em4wSjBuWkVzN1J3cGJZYlVwWnRRVjkzT1Q2SFJRSmx2QUQ1R2xmX2Y3ejdRS2pOX1FpQnNjX19zd1ZVQVVBcW9oZ2hjYWxGSk1XWGhUN2cwaTdYMEpTWl9Tc25zaGtRVmc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMisgJBVV95cUxNQXZSMFBNeHYtOTB4Tk8tc3hOWnhmOGJVbGE5MDR6eDZGd213a1lvLWJwSHRiZHZ0VUlIcF9xV1Q4V1NxZjlaazhzb2xQU3F5VGluQXQ2U2tRNl9KODIwSGNabXVLR0RQbjNEc3R0aEJJX1JoZFBWeWJ6NkNELWtQMHl1aFQzYmVNQWptOUU4QVAxTWF0bU9VTmYwT1BEcjB0SGI4cnhjdlg1Z0NJQXROZkVna0pXajVQYy1ZMDFfejBXM1lsNk1oWnluUFZ1NEZ3em4wSjBuWkVzN1J3cGJZYlVwWnRRVjkzT1Q2SFJRSmx2QUQ1R2xmX2Y3ejdRS2pOX1FpQnNjX19zd1ZVQVVBcW9oZ2hjYWxGSk1XWGhUN2cwaTdYMEpTWl9Tc25zaGtRVmc?oc=5)
-
----
-
-### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jLXU4VHlGUUFwLXhOaTZydTFmQVJQakJJb3hJRjJiclVUMkd2VGxWcUZrZzY2cGlxemRuckJETDFDX24yTElkN1N1QlJOc2V4R3c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jLXU4VHlGUUFwLXhOaTZydTFmQVJQakJJb3hJRjJiclVUMkd2VGxWcUZrZzY2cGlxemRuckJETDFDX24yTElkN1N1QlJOc2V4R3c?oc=5)
-
----
-
-### [壯年男嚴重乾癬「有如燒燙傷」得坐輪椅代步 生物製劑助有效控制病情](https://news.google.com/rss/articles/CBMiswNBVV95cUxPVGdubXlLc2k1bS01dkxhalJ4STd2N0tsSlNUQjlNSkh2V1l0a1JsS2xTRDdGZ3V3emx3by0zRFVucHk1ZkRyd1pPcm9BU3NTNFN2MlJfSW82bGVTcUlRUWtqV1VPY1pmMWhONDRlM3pta1NXZnUwOVU5bHR1ZExYT2FrbkM0MmNUX3IzRWVtcXFZeTdCRElSQ1F3bG5ZMlM2UjUtWWRFOUFvTkEzdFlscTdZZk5IMXQxVU9UYUVFcmpmLUpoQlo4MExIc2ZRYzhoTGtNR2pQNWtsTjdlZi1qVUlmU1FPdnhFV0pWLS1VLTI5cWVRMWRWQjJUWFdZbUtFeGJ5Ukh1VFpFMFZBdUpfVG5iQm0yalVUel9TR1Y3RVZqWVU4cjQ3U281RXJQVXZvWG50cmJ1OWo0WWhFTUFyYzUtaGdRYUZDUGxFTDlBUjNwVUlkWkxWUFhuNmI2N0NRaXFGR2FlcTk3MzJ2eGktM1E3Vkg3ZVFGOG4ySDc2dkNqdDZpajc1bUhuOHcyU0dlbVJ0bnBwbjExc2p6LWxQLXEyODJCUE9UdVROXzk0eDlNME0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiswNBVV95cUxPVGdubXlLc2k1bS01dkxhalJ4STd2N0tsSlNUQjlNSkh2V1l0a1JsS2xTRDdGZ3V3emx3by0zRFVucHk1ZkRyd1pPcm9BU3NTNFN2MlJfSW82bGVTcUlRUWtqV1VPY1pmMWhONDRlM3pta1NXZnUwOVU5bHR1ZExYT2FrbkM0MmNUX3IzRWVtcXFZeTdCRElSQ1F3bG5ZMlM2UjUtWWRFOUFvTkEzdFlscTdZZk5IMXQxVU9UYUVFcmpmLUpoQlo4MExIc2ZRYzhoTGtNR2pQNWtsTjdlZi1qVUlmU1FPdnhFV0pWLS1VLTI5cWVRMWRWQjJUWFdZbUtFeGJ5Ukh1VFpFMFZBdUpfVG5iQm0yalVUel9TR1Y3RVZqWVU4cjQ3U281RXJQVXZvWG50cmJ1OWo0WWhFTUFyYzUtaGdRYUZDUGxFTDlBUjNwVUlkWkxWUFhuNmI2N0NRaXFGR2FlcTk3MzJ2eGktM1E3Vkg3ZVFGOG4ySDc2dkNqdDZpajc1bUhuOHcyU0dlbVJ0bnBwbjExc2p6LWxQLXEyODJCUE9UdVROXzk0eDlNME0?oc=5)
-
----
-
-### [壯年男嚴重乾癬「有如燒燙傷」得坐輪椅代步 生物製劑助有效控制病情 | 黃天如 | 新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NZ0xaRjVGNVVFUkxHNUI1YmVfdGlBZUZ5UnkwT280d3BUQU41MU1ubm9xOEZuVUw1anc1Sk5NdW9HRWRqRDNFN2ozaldPdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NZ0xaRjVGNVVFUkxHNUI1YmVfdGlBZUZ5UnkwT280d3BUQU41MU1ubm9xOEZuVUw1anc1Sk5NdW9HRWRqRDNFN2ozaldPdw?oc=5)
 
 ---
 

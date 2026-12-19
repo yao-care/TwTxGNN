@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acitretin 的相關健康新聞報導。原適應症：嚴重性牛皮癬、皮膚角化症。預測適應症 4 個。"
 permalink: /news/acitretin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Acitretin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Acitretin 有什麼相關新聞？">
-<strong>Acitretin</strong> 目前有 <strong>41 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Acitretin</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/acitretin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（41 則）
+## 相關新聞（45 則）
+
+### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
+
+---
 
 ### [健保12月1日放寬7類疾病用藥給付，克隆氏症、乾癬誰適用？](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
 
@@ -46,6 +56,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5namFyOEwtR29XOTF0TFhSQ0RONTQ0S0k4dFh3S1BSbFZwSmVYdkhjejV1N1EwanpLVWVXNzZpanQ3S3RUcGlTMVNMUQ?oc=5)
+
+---
+
+### [陳科恩工業更新DERMAD牛皮癬治療乳膏產品說明文件](https://news.google.com/rss/articles/CBMitgJBVV95cUxQX3EzX3Yyb1FnVUgzV3dwdGdPbC05YTNMQlh2STV6bE5vNHQ1R09uNGFndk5kaW8yZHhrcG9kM2lJa0FxcHptYTZBRWYxbUt6VTVScTc1M0JLMXhwcU5TNmZpaWU2Mm1mM19NUGR4ZTFSRWpTcjVqbUg0dVBCVEt4dlJXdDRQMVNpQkRBakhMTV8wc2E4aWZlUVJtb2dJRmFrbDdUaHdFWVN1Uy12M2NGMWdWaTJsRUZsWGNPTUFYejdSWG1DR01ZLTNhdk5wOFBDdU0waGJIT3hieDNUTDNHRkNVOFR1SHh5RUh4dzc5LU1va2FvaXMzdmVTcDdnZkZOazNTSzhvVjhRYm80Y0t0d3pETkdNRmhyRVNjdGJTMl9JaUNDR2JLSkVaWW5pZTVzNFZ3Qmln?oc=5)
+
+2026-12-17 <span class="news-indication-tag">牛皮癬</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMitgJBVV95cUxQX3EzX3Yyb1FnVUgzV3dwdGdPbC05YTNMQlh2STV6bE5vNHQ1R09uNGFndk5kaW8yZHhrcG9kM2lJa0FxcHptYTZBRWYxbUt6VTVScTc1M0JLMXhwcU5TNmZpaWU2Mm1mM19NUGR4ZTFSRWpTcjVqbUg0dVBCVEt4dlJXdDRQMVNpQkRBakhMTV8wc2E4aWZlUVJtb2dJRmFrbDdUaHdFWVN1Uy12M2NGMWdWaTJsRUZsWGNPTUFYejdSWG1DR01ZLTNhdk5wOFBDdU0waGJIT3hieDNUTDNHRkNVOFR1SHh5RUh4dzc5LU1va2FvaXMzdmVTcDdnZkZOazNTSzhvVjhRYm80Y0t0d3pETkdNRmhyRVNjdGJTMl9JaUNDR2JLSkVaWW5pZTVzNFZ3Qmln?oc=5)
 
 ---
 
@@ -116,6 +136,26 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5QdEZINDFQcEFjbDlFTFdpdUJMbXBLZDRmNlVwcUVjcFpIa0MwOW1kLUVLNTdLeUk5QWRNU2xvUkQ0NDlSOFNNNDFsdHdNVlRocmlUQnM0STR4dC01SFpERmV3ZUhzdFJIbUFVaEpVM3gwRm5DbVVnWEx3?oc=5)
+
+---
+
+### [Oruka Therapeutics Inc股價飆升16%，一年期牛皮癬臨床數據突破性亮眼 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1FbDAtRThTZnVHU2xEU2xUbWw2VkdoQS1rYlJVVXcwVi1JWml1ZllKc01hMEN6THk1eC1GZEY1V21EeVYtM0MxZTR0ckV0aHd0eTc2VjFQYmh0VGZzSFhIbmxuXzIwQjlfd1BNTWFRNC0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">牛皮癬</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1FbDAtRThTZnVHU2xEU2xUbWw2VkdoQS1rYlJVVXcwVi1JWml1ZllKc01hMEN6THk1eC1GZEY1V21EeVYtM0MxZTR0ckV0aHd0eTc2VjFQYmh0VGZzSFhIbmxuXzIwQjlfd1BNTWFRNC0?oc=5)
+
+---
+
+### [Oruka Therapeutics的ORKA-001在2a期試驗中展現持久牛皮癬清除效果 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">牛皮癬</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
 
 ---
 

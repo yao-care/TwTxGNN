@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Allopurinol 的相關健康新聞報導。原適應症：痛風症、痛風性關節炎、尿酸結石、癌症或經化學治療產生之高尿酸血症。預測適應症 10 個。"
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Allopurinol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Allopurinol 有什麼相關新聞？">
-<strong>Allopurinol</strong> 目前有 <strong>42 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Allopurinol</strong> 目前有 <strong>46 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（42 則）
+## 相關新聞（46 則）
+
+### [尿酸｜戒吃海鮮內臟都高尿酸兼痛風？醫生揭真正元兇 兩種飲品比豆製品更傷身 關節不痛≠痊癒 - myTV SUPER](https://news.google.com/rss/articles/CBMiiAVBVV95cUxOQWpyTF9YQ25aSm1HcFVpdTZhWktwMml4SklZbC1PT01WdDlrNUxUY1pUeVFrSzZWeFZYdjJGc2RrdzM0ODZiRERCaTNFRG9IbFd4Mno3VHdxNVVkUVRjdXZ5a3J2a21XOWMtLTgyRkd6Y3diQjFobUcwRDBFaVJWWm9Dd1ZzckpHZ2pxS2h2YVNub3cyclJUNkJ1RTN2UDdoUlB3V1JTd09vMGIzOHBSdnFCdXIxaFpjTUItUWpGRl9FeXI3bk1Nb214RHNRelotQkpYYndvV0VuUnFjTnRQZmdEelNQSVV4WElTRHU1b09lMlJvOW9pbDRFZ1JfWk9hRjh1QVFWSDhIQkJjNmpKcW4wTjFrTmJlbjBjcFNFMl9uZ3c2dDlmQWwtSUZ1ajdMTjFsa0RRQ0R2RUVlMkR5V3BHRGtvQ0V4MjdxODBLQ3l1SEVEN1BnUTJpZ1RCc0ZyckJmRGFURGNaUWlDRHV2cVJxd0xZN2luaGxXQ1pTNWNzbzhraW1qWkpWQldWSGwyWUR1TWk2cWE3R0U3S3VtUVlMZzR2UlFlTGJmTmtMNzJaeHQ3SWhuenRmeEJtc1JUMTNjMHhxVnQzNklzYmdZeTJfZTJmTkdhZjF0aXU0cU96azJoWXZKbnZ5dnkydXdUSnpzMGJFUEVSZWstY0FpREpVZ2pJZGVkQ0JpTzZyak9QMDNxVFpiN2ZHNGhCRnBSOXJJQ1BwOU5XSkxUc0dQbUU1SzVqVEl3WEgzeHJtZ0U0ZUl0MTZpMmk2MUU3RnNhX1ZNRlVBLS1rME5mTHVESEN2VDAwLUhmYzVzaWpiUFYyU3g5b1Y3YWNVQWlXV2RodzlfbUE4dk0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMiiAVBVV95cUxOQWpyTF9YQ25aSm1HcFVpdTZhWktwMml4SklZbC1PT01WdDlrNUxUY1pUeVFrSzZWeFZYdjJGc2RrdzM0ODZiRERCaTNFRG9IbFd4Mno3VHdxNVVkUVRjdXZ5a3J2a21XOWMtLTgyRkd6Y3diQjFobUcwRDBFaVJWWm9Dd1ZzckpHZ2pxS2h2YVNub3cyclJUNkJ1RTN2UDdoUlB3V1JTd09vMGIzOHBSdnFCdXIxaFpjTUItUWpGRl9FeXI3bk1Nb214RHNRelotQkpYYndvV0VuUnFjTnRQZmdEelNQSVV4WElTRHU1b09lMlJvOW9pbDRFZ1JfWk9hRjh1QVFWSDhIQkJjNmpKcW4wTjFrTmJlbjBjcFNFMl9uZ3c2dDlmQWwtSUZ1ajdMTjFsa0RRQ0R2RUVlMkR5V3BHRGtvQ0V4MjdxODBLQ3l1SEVEN1BnUTJpZ1RCc0ZyckJmRGFURGNaUWlDRHV2cVJxd0xZN2luaGxXQ1pTNWNzbzhraW1qWkpWQldWSGwyWUR1TWk2cWE3R0U3S3VtUVlMZzR2UlFlTGJmTmtMNzJaeHQ3SWhuenRmeEJtc1JUMTNjMHhxVnQzNklzYmdZeTJfZTJmTkdhZjF0aXU0cU96azJoWXZKbnZ5dnkydXdUSnpzMGJFUEVSZWstY0FpREpVZ2pJZGVkQ0JpTzZyak9QMDNxVFpiN2ZHNGhCRnBSOXJJQ1BwOU5XSkxUc0dQbUU1SzVqVEl3WEgzeHJtZ0U0ZUl0MTZpMmk2MUU3RnNhX1ZNRlVBLS1rME5mTHVESEN2VDAwLUhmYzVzaWpiUFYyU3g5b1Y3YWNVQWlXV2RodzlfbUE4dk0?oc=5)
+
+---
 
 ### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
 
@@ -52,6 +62,36 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+---
+
+### [【機張市場】總角大蟹총각대게，帝王蟹、松葉蟹一次吃，30萬韓元享受超豐盛痛風大餐！ ｜Ruby說美食享受旅... - WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FR3dIWGU5RE5uZkdWUWNYYmFDM2s5S1l2aVNzclRWX0FnOHhLeVFnR1BubUU0UmdnWUtDNUpMM2haZWVINHVaejFvdWhuOU1WTVBDWVktV0EtZDl2eXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FR3dIWGU5RE5uZkdWUWNYYmFDM2s5S1l2aVNzclRWX0FnOHhLeVFnR1BubUU0UmdnWUtDNUpMM2haZWVINHVaejFvdWhuOU1WTVBDWVktV0EtZDl2eXc?oc=5)
+
+---
+
+### [健康網》三高、痛風這樣吃火鍋！專家授4口訣 清湯小心藏高鈉](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9INnVhMFhHVUdTN09BNkVheEc1TDIwWV9aWW5wOTNQTkZ3c1B2QWFjczhPc2luTmFqLXNVOXFjbXUyTlpmTkl3YkkxUU5Qb081ZTd4NEsxemJFN2RtVHJuSFhKZE8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9INnVhMFhHVUdTN09BNkVheEc1TDIwWV9aWW5wOTNQTkZ3c1B2QWFjczhPc2luTmFqLXNVOXFjbXUyTlpmTkl3YkkxUU5Qb081ZTd4NEsxemJFN2RtVHJuSFhKZE8?oc=5)
+
+---
+
+### [都錯了！痛風可吃高普林食物　醫解答：「這2事」才是關鍵](https://news.google.com/rss/articles/CBMirgFBVV95cUxNalh2b2U2b0VWM1ppb0ZlOEo0bTlfdUMySzZtNkV4VmFNUzVLa1Z4bFVka2ZJZ2NrTk90MmNtQWxkVnRQWnVHMF9FVTZMal91akYtRHNyakhwQklsaFJXS3MyQUlMTGJ6Wngzdmw0eWZ2Tk82M2hlVlZmbkROYWZJMXNtVERWWTZaaVFXWVNTSTZNODBaNHkybVJCZ3Z3ZUJKZGtFaVBHaWp3dnhuYWfSAUxBVV95cUxQMUlXaE1jMWN3dk9ja2RXQ3RzZTNFaVYtV1Jjd2FZemVUcHpmSUVObkpHVkNSZVlSWjRYWEt4OVZWUFFEWFJyeEIxQkl0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMirgFBVV95cUxNalh2b2U2b0VWM1ppb0ZlOEo0bTlfdUMySzZtNkV4VmFNUzVLa1Z4bFVka2ZJZ2NrTk90MmNtQWxkVnRQWnVHMF9FVTZMal91akYtRHNyakhwQklsaFJXS3MyQUlMTGJ6Wngzdmw0eWZ2Tk82M2hlVlZmbkROYWZJMXNtVERWWTZaaVFXWVNTSTZNODBaNHkybVJCZ3Z3ZUJKZGtFaVBHaWp3dnhuYWfSAUxBVV95cUxQMUlXaE1jMWN3dk9ja2RXQ3RzZTNFaVYtV1Jjd2FZemVUcHpmSUVObkpHVkNSZVlSWjRYWEt4OVZWUFFEWFJyeEIxQkl0?oc=5)
 
 ---
 
