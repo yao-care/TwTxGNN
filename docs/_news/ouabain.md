@@ -30,7 +30,7 @@ last_modified_at: 2026-12-19
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
-<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心梗</span></li>
+<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心肌梗塞</span></li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 血栓症</span></li>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 甲狀腺亢進</span></li>
 <li>homozygous familial hypercholesterolemia</li>
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwANBVV95cUxQeXRTbjVYX1J4NUo1cHl6ZGtnVmdfZ1hZNDJDUWRkclhwMk9ialVZdkhCV2ptay1SYzk3MFdXYUJaVUFVQUpVUWNGR0tVQjBHcW83Ry1NZTcyRnZBSGxqbmpjVWVoekMySnhDTEc4TXpyTW4tME9KM2ZTWXFXSkxxbHViM1VPalJIdFJkbzdXa3g3S19IZFQ3MDFFRmZ0MEhNOWJ6b3pEN0M1TWtGSE5LYXBORnFHbGgtdVM0N2FVdWkxblBfbC1TTzloc2ZGcTNPTlpmSXJQM2MzQ0E4T1NVN0hJUzN2cnkxcVM5a1E4V1RYTFVwS1ZJVzVSUVFrbUdyWTdZeTdyc3lvTzB5bE1feFhzNmJlZEgtNHg0NkVvMWI5NEN3ZmlaYWJIVHRleFJsU2N3ZXJKbXNLb0FqZEQtVDI5b1JwcUNramZNNTQwbF9PSUU4TDhreHVPR1hrbHY0SkNYWTZBb0dlc055c2pxSlFnZE1WVHAzS0hXc2Jid0ppa3BaUGpwai1ZdWJDVW9pZW5BTnJqNUdPUFE5WlI1ZXFTdE1ENUZKMktWdWVTTE5zX3ZGUDZxVEFmV1RqUmpM?oc=5)
+
+---
+
+### [調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [healthyD](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5)
 
 ---
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「心臟衰竭」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRdmRoUTlGUXdJMUZ4UVpoY2ZhdldpTTJBeVRFU1B1c0l0eF9ON3c1aTNJY0xRNWJiTzFUS0Yyb0xJNHhwYVY1N1pjbzI1bzZnenE0?oc=5)
-
----
-
-### [起床後30分鐘決定血管命運！4動作錯了增心梗、糖尿病風險- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ILVVRMzdKVFFpakhieXJTTDFKeS1yZFFlZWhtNnBCejVpeXpLaS1jNmVVWjNLYkU0eWQtSUg1ek5oTlRiUk5zc1pCaGxEd0NBYTRvTlhFbTROQldRSGxnZFZDalJObjlSRXluVC1B?oc=5)
-
-2026-12-02 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ILVVRMzdKVFFpakhieXJTTDFKeS1yZFFlZWhtNnBCejVpeXpLaS1jNmVVWjNLYkU0eWQtSUg1ek5oTlRiUk5zc1pCaGxEd0NBYTRvTlhFbTROQldRSGxnZFZDalJObjlSRXluVC1B?oc=5)
 
 ---
 

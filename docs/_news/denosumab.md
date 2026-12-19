@@ -77,13 +77,13 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [億騰嘉和(06998.HK)EDP004多發性骨髓瘤I/II期臨床試驗IND獲國家藥監局批准](https://news.google.com/rss/articles/CBMicEFVX3lxTE5KcUtycHB2UmhHNkVsa2NjLWw5X3hWbWk1SElJN19LdEJZMENfYlU5ejU3SmF6ZGxKQmpkSzdkY0VpN2xNeGFYRHRxT2tkN2JaUGhoa0Z3NkVUTmNKMi1iVU9yNkJOUVB5ODFyMFUwSUo?oc=5)
+### [億騰嘉和(06998.HK)EDP004多發性骨髓瘤I/II期臨床試驗IND獲國家藥監局批准財經新聞Financial News](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LOVJybG51aUUxS1hLdGRoQVpYbTNJLVpzcEJPd2RxdXl3cjB4S0RHQS0zTVpSZE1qMkM5Zk91X1NaTUJXMmp1c0d3YUFEZmt5MkluSnV5SGpVR2tfMnZmX2syX0szRlE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">多發性骨髓瘤</span>
 
 <span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
 
-來源: [AAstocks](https://news.google.com/rss/articles/CBMicEFVX3lxTE5KcUtycHB2UmhHNkVsa2NjLWw5X3hWbWk1SElJN19LdEJZMENfYlU5ejU3SmF6ZGxKQmpkSzdkY0VpN2xNeGFYRHRxT2tkN2JaUGhoa0Z3NkVUTmNKMi1iVU9yNkJOUVB5ODFyMFUwSUo?oc=5) · [AAstocks](https://news.google.com/rss/articles/CBMihAFBVV95cUxNV25Wa3hnM1NXNGFjT2xRbVZRRzlFY0FHUkRqTzMzRXRlT0hOOWdWZzFFZ0pLTWNZb3lwbXo4VGlhWEZjT1RncXFvU0NiZHdhekw3QWw1T3BDODRCeUtMSWdBNy02bmpucVhMWldkbDZLZ1Vyei0tR0Fyb0RTWC1YaHZ0WGE?oc=5)
+來源: [AAstocks](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LOVJybG51aUUxS1hLdGRoQVpYbTNJLVpzcEJPd2RxdXl3cjB4S0RHQS0zTVpSZE1qMkM5Zk91X1NaTUJXMmp1c0d3YUFEZmt5MkluSnV5SGpVR2tfMnZmX2syX0szRlE?oc=5) · [AAstocks](https://news.google.com/rss/articles/CBMihAFBVV95cUxNV25Wa3hnM1NXNGFjT2xRbVZRRzlFY0FHUkRqTzMzRXRlT0hOOWdWZzFFZ0pLTWNZb3lwbXo4VGlhWEZjT1RncXFvU0NiZHdhekw3QWw1T3BDODRCeUtMSWdBNy02bmpucVhMWldkbDZLZ1Vyei0tR0Fyb0RTWC1YaHZ0WGE?oc=5)
 
 ---
 

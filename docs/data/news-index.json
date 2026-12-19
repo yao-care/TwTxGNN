@@ -1,7 +1,2824 @@
 {
-  "generated": "2026-12-19T08:13:26.406817+00:00",
-  "count": 1811,
+  "generated": "2026-12-19T14:26:16.716657+00:00",
+  "count": 1814,
   "news": [
+    {
+      "id": "37d690de61ea",
+      "title": "癌症疫苗能激發免疫反應 最新統整分析曝難轉化為存活優勢 - LIFE 生活網",
+      "published": "2026-12-19T04:43:12+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQMTV3aTFDN3dpTVY2aGRBTzZDMTFJSHNOU1dEVmh3bWhqVmFXNHY4WnY3YXpYUEZkTlZkTFRvNnNxVjRSQzBnLThkSEhUTGtHcGk5cFQ3RU1UWjFmbERXSTB3ZkF6TmlDMGR6TTkxMkdCeUFucGJjWDNRZ0NHaGoxOS1rd3dFV0pDVG5ST1hnSU84dWtOTEF2MVVEb2RuQUR4aERQdHNlUU8za241VFF0VWdUcWpqaGdNQ2RwMXBLSi1SSFU5aDhWYlZDZG1FdUNRNUtmN25ZcnZxOGhoRy05cjdmQk8yVmNJaEVMeUZaYlZwUUFzYVVVdUZlUUtVTFhVM0g0eTRyNk5BdDRlakRrYzhZaFlsbDFseUlZcXlaUFhqUTZkREI4RlptRXpaUEw4TVVaNmxacWRpeTVndE9Kc0dfRkFXY3kzc3ZSdkxPX3F4UDdFMGhqY2lkV25uZXZJNThFZ2VIN0FnZVFjbFRUMGFSVktWU2V5UjlrNFJ1VGY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "dehydrocholic-acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lutetium-lu-177-dotatate",
+              "name": "lutetium_lu_177_dotatate",
+              "url": "/drugs/lutetium-lu-177-dotatate/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "niraparib",
+              "url": "/drugs/niraparib/"
+            },
+            {
+              "slug": "pexidartinib",
+              "name": "pexidartinib",
+              "url": "/drugs/pexidartinib/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c39a4bad867f",
+      "title": "上尿路尿路上皮癌逾一成具家族病史 醫界籲術前落實林奇症候群篩檢 - LIFE 生活網",
+      "published": "2026-12-19T03:25:10+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxNa21yNVV2RldUR1JxY1dZSGhZWG1XS3o5YTRUZmp6ZE9TVGVnZ0pYTHY0VGxzcXFIZ3dqV0dDVjIwVXl0YTlQT1FFcWs3MHdjb181MWxDanRuOGVoN1NuWUwxcnBUS0ZXM2tDNVA0VVFia000YTdiZ1dxeVVJYms0MVVLY0VBZklRUkZxUWM1TncyaFQtV0dKTVRaY3RLU3FCQzhRME55TTlRWkFuOVhKaGg0UTVmMm9hajNMSF9mcWJ6YkdqY3hwWUtWRk1McG81dGxuU3dkUVJMU0g1eVBLLUs3SURBUnRUbnpNWkFISU5BTWhLY2ZPQXVlaG9CVkNTU1VzNG1IT2xtMFNJZnBkTHRXTGJINXcwb1VjTzB2Q3VYNkNrM2p0M3NZQnQtZDhqVFIwSFJ3QTAzZlRwWEp6WFB1LW1RenR1U2Q1OHhTV0pzN05ROThoSnN1S3pBdGxiUC10c1ppTnMxVjhVZVoyUlR0U19ZMkVmM21BajhNblhUVklzNEphNF9LYkx2OFlXVnBfODFwLXpGWW5MX09LQWxUVEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "transitional cell carcinoma",
+          "keyword": "尿路上皮癌",
+          "related_drugs": [
+            {
+              "slug": "sotatercept",
+              "name": "sotatercept",
+              "url": "/drugs/sotatercept/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9dc7ec150b60",
+      "title": "非癌症也非老衰 日本逾四成高血壓患者不知罹病淪沉默殺手 - LIFE 生活網",
+      "published": "2026-12-19T00:59:21+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "dehydrocholic-acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lutetium-lu-177-dotatate",
+              "name": "lutetium_lu_177_dotatate",
+              "url": "/drugs/lutetium-lu-177-dotatate/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "niraparib",
+              "url": "/drugs/niraparib/"
+            },
+            {
+              "slug": "pexidartinib",
+              "name": "pexidartinib",
+              "url": "/drugs/pexidartinib/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "高血壓",
+          "keyword": "高血壓",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3aa1d3299076",
+      "title": "日本慶應大學研發卵巢癌AI血檢技術 特異度達99.5%",
+      "published": "2026-12-18T23:04:11+00:00",
+      "sources": [
+        {
+          "name": "商傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQam5pQlNSeEZhN2pxYm00S0hpZWg3ZG9ORzk3Mmc2TlUycVZDbGItV2VfUEQ4QTAyYmNXdndTdC1xa1RMYUhCZUpaS0o3SG1jM1lHUUFETFQyeFN4cjV4OWNaeVRuVHBYdm12M1h1OS1EV0plLUVBTExKaWUyam5OdWxmRVhrNGxvbVJvRk5YSVRyUF9LbjBRR0hzcnRGRldlZE1vZlNXX0hjb2prQUFpSy1FZkQ4eGVGSjZLZDFRLXIzRVYwU2tvYTRablFhQzNqdkVnR2FzNXN3emxsMHkwNi1vNEI4cmtnSXd1dDA3RGRwSTZVQlAtZmZHcndkdDVEWTR5YXlpNkduS0I0OFgxYXFMZTNZOFFiek5wT0dMNXhQWlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "卵巢癌",
+          "keyword": "卵巢癌",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4baf135163ba",
+      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻 - TechNews 科技新報",
+      "published": "2026-12-18T16:02:49+00:00",
+      "sources": [
+        {
+          "name": "TechNews 科技新報",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56M2g5N253Skh4dndUaTg1c0hBUENjbkx4akRLUktsYi1jb1VvUFNtdzVwNWQxRHpndVNCM0p1MGlSTWVmc1d2NzByNXdWc0NnTTVXLXRpa29HRldSR3BCS2xIXy1QVTRzS2thTW9NNFdnalk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "skin cancer",
+          "keyword": "皮膚癌",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0d7a0193317f",
+      "title": "金門三總深化醫療合作 AI心電圖進駐金寧衛生所、掛號費優免與遠距照護齊步走",
+      "published": "2026-12-18T07:02:49+00:00",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TOUJYS1VvRkFfa2pibHhXV1lfZmd6UXJFWjlhYXh3Nk5LeTB1YnNEU3NDeVRtalZ1T3RMaHh0UEhrSi1sTFljMXFvTlM4bUpHZ0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "寧衛",
+          "name": "Simoctocog alfa",
+          "slug": "simoctocog-alfa",
+          "url": "/drugs/simoctocog-alfa/"
+        }
+      ]
+    },
+    {
+      "id": "23a100baa43c",
+      "title": "《骨髓瘤》嬌生三特異性抗體於多發性骨髓瘤二期試驗達成 100% 總緩解率 (ORR)",
+      "published": "2026-12-18T06:22:55+00:00",
+      "sources": [
+        {
+          "name": "生技投資第一站-Genet觀點",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IdDRjQ3JmR2YxLV84dDNBbTkzMTg0M1RCa3VjaW9HZm8xbU9uVW9IMWtFVzNkQVdTMFJwbkljRi1DX1E4b3hEQVZlbU1YMHFSM09VR1JuQVBrSkNpcUtDMkpYTndsMFlXeDJvMjd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "多發性骨髓瘤",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5c85305b15d",
+      "title": "今年接種了流感疫苗，還會感染流感嗎？",
+      "published": "2026-12-18T06:06:51+00:00",
+      "sources": [
+        {
+          "name": "桃園市政府衛生局",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEM1ExbWV3dG9BWnR6NU9UYy1aMzNmeGV2VUlxNEhqbVZ2WkdocnFkb3BOVFprMUV6M3M0WV9GREtDVzVZQWVyaG92MmhKOFQ2dV9wbnRkNDFCb2wwWHBoLWMzY0FvZ21Yd2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": [
+            {
+              "slug": "ascorbyl-phosphate",
+              "name": "ascorbyl_phosphate",
+              "url": "/drugs/ascorbyl-phosphate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aa48b319552d",
+      "title": "子宮頸癌早期存活率破八成 醫界籲定期篩檢搭配HPV疫苗防癌 - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-18T05:37:34+00:00",
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOZjNQVVNfM2JKZnFwazdjQlp2dGJGa2VnOGZtalpJSFNxWTcwOGRycjlOXzE0X3ZLZldYUHV1ZzRRVFpuMU5kcWhiaVZBUkdPa3J6dnkyaVQ3ajRGcjU4ZDR6cmtUSW84WnVtSC1GR01zRjg4N2t1RGJFVmpqUk8yaTdsRFR2YUt5YlVJSmFxazNkLVlZSHVVbm9Mc3g1Ty13dl83eUx2YWZXVmM5eDFnXzloREIyN3lzakJkM1UwbDk1QlBGeWxHTEcwVVZ2Wk5ubnhpZV9POUZDejEwenRQTVNjRGd6S0x1VU4xd2xiLXlOaUZKOUtRbFRqUkVVZE9nVElLUWdNbU1yWHZQOWlsSmkxQ2t3RVZlRDRHalhUSEF1azY5UkFmR1hXWHExLVBHRUN2QmF1LVRUMURwc0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "子宮頸癌",
+          "keyword": "子宮頸癌",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ddd5a329e5de",
+      "title": "Tamiflu恐增重症流感死亡率 國際重症試驗促ICU用量大砍逾七成 - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-18T05:00:43+00:00",
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOcHA0eXZiVEo1Y2JvSEdSUXdMSFVnbzB2V01vZ1pGTzgzSFdYN1lXMTdENVNzYjNIdGdSQzhmTjZ1NE01U3JwclZReXlqS0FJWURyQXlqblV5RTk4V3F1WW5TUFZ5dHhSU0tGd2VJWnpYS0lMbGJ0VDlIdVgyU0RQREk1V09vdDBPWWRfaFVpV1ZYazNNODlab0p3VzJIaW1BS3dCLVF2cDl5YmtDY0NhN1BpRS1UblVDSVQ3dzB1dEF6T0I4Q3JMRi10RlhxeGtabmNmaHozUjgyRjhWbVB3NG1MaXNRSmhFa2g3c1NNNHBJNWZXN0d4T2g2WlNhaGtnbGZCRGdfNjJVdWM1Zk5kMTk0eWlxbkJBSWNhVk1WTGJYYnR1dUh1c1J5SWQzREZsNy0zcnJRS1hyazVtNGZV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": [
+            {
+              "slug": "ascorbyl-phosphate",
+              "name": "ascorbyl_phosphate",
+              "url": "/drugs/ascorbyl-phosphate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e19d1af1f39b",
+      "title": "棄醫 3 年硬撐，天天起疹如「小鹿斑比」！邵庭重拾規律治療，再現光滑肌",
+      "published": "2026-12-18T04:35:53+00:00",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390587"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Tourette syndrome",
+          "keyword": "妥瑞症",
+          "related_drugs": [
+            {
+              "slug": "camphor",
+              "name": "camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "procaine",
+              "name": "procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "tizanidine",
+              "name": "Tizanidine",
+              "url": "/drugs/tizanidine/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "慢性自發性蕁麻疹",
+          "keyword": "慢性自發性蕁麻疹",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "76bc7cd46a26",
+      "title": "年紀輕、身材瘦，床事卻不靈？可能是心血管疾病警訊，醫教3招改善性功能",
+      "published": "2026-12-18T04:24:52+00:00",
+      "sources": [
+        {
+          "name": "Yahoo新聞",
+          "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPYVNmeTJHU2lDend5amxTSFJDN193TGRxRW9kTzQtaEV2N3VDb2c2R2VPcTZOZ1Vwbm1UOGRHaTlMZEdqcWZNTHVSbzJxcmFOSnVjSG5wcjhnVVdOaXNUTHpCSXNtM1c4ZzBDa3BlSEQwVXlIanNGU01pcXZ1My1YanZqNk12Sk05a0hpQ3FGMU5YZ0drLWhZdHdzSTY5c1dDNEZUQ2tvcFpHaW5vbmhldFhTSlNCRnhnOFpyVE93N2JlNzVuREdmU3ZVaTFSajE4dDJPUHh6d1N2MTUyQ0JkVjJOT2xFOVhjRmhhTU5WSkRNblRpOF92bzlkckItS29QWkxBZUk5TGdLSVJ0aFdteVNsR0lQb0Y5RVhSdGNGQnJCQ1FHbmdVRm9QVV9FLXRFc09QUnFuX3BPdDFmMm1jVkdYTURTWjFjc2swa1g0X0RsdFRpR3JPaElfYkpMNWg4dXdqYjM3X0p3SXZvRHNyQXVyUF90a3pzczdHby0yczRSNUIwLTBsbURkNUJzZXEtQWRlbWVJVzRKdlF1VG52QVR4aEFKTXpPVkJFbElFSGZOTGF1THc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular",
+          "keyword": "心血管疾病",
+          "related_drugs": [
+            {
+              "slug": "isosorbide-dinitrate",
+              "name": "Isosorbide dinitrate",
+              "url": "/drugs/isosorbide-dinitrate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4a95e6ecca2",
+      "title": "冬季運動、飲食都要顧 啟動健康護心行動",
+      "published": "2026-12-18T02:34:00+00:00",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88803-1.html"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular",
+          "keyword": "心血管",
+          "related_drugs": [
+            {
+              "slug": "isosorbide-dinitrate",
+              "name": "Isosorbide dinitrate",
+              "url": "/drugs/isosorbide-dinitrate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e6317dcf627",
+      "title": "日本流感疫情拉警報？醫：赴日旅遊別漏了「這一步」",
+      "published": "2026-12-18T01:53:23+00:00",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390567"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": [
+            {
+              "slug": "ascorbyl-phosphate",
+              "name": "ascorbyl_phosphate",
+              "url": "/drugs/ascorbyl-phosphate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9134e2e80894",
+      "title": "這波感冒拖3周！一票人崩潰「咳爆、黏痰卡喉嚨」　醫揭4原因",
+      "published": "2026-12-18T01:31:00+00:00",
+      "sources": [
+        {
+          "name": "ETtoday健康雲",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uZmJZbDVxdGdtYi1LQXdEU3JQMFRGWUNOYmhkNU40N3IwSkJGczhNMlBHQVd5UnFxX0FUeElaeGVIenJkLWJYNVlqRU5tN3Ew0gFPQVVfeXFMTmdGazBVdlM0ZWFxb2lLa196T3JxREYzR1JJbU45Z3dUTmVZWUxWd0pSQTkwUFRmMXZSekVxUGFRVko2cU1FQXlrUUQwcUJOTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e511612b0f10",
+      "title": "調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗",
+      "published": "2026-12-18T01:05:26+00:00",
+      "sources": [
+        {
+          "name": "healthyD",
+          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular",
+          "keyword": "心血管",
+          "related_drugs": [
+            {
+              "slug": "isosorbide-dinitrate",
+              "name": "Isosorbide dinitrate",
+              "url": "/drugs/isosorbide-dinitrate/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "高血壓",
+          "keyword": "高血壓",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "心梗",
+          "related_drugs": [
+            {
+              "slug": "ouabain",
+              "name": "Ouabain",
+              "url": "/drugs/ouabain/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": [
+            {
+              "slug": "ascorbyl-phosphate",
+              "name": "ascorbyl_phosphate",
+              "url": "/drugs/ascorbyl-phosphate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc425b669348",
+      "title": "癌症新藥竟能改善阿茲海默症 南卡醫科大學重啟腦部粒線體代謝 - LIFE 生活網",
+      "published": "2026-12-18T00:41:05+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQYldlYWdRNklkX3RvQWlrcTA0ZVRKYm1hT3RWeXB5Uks2Z0hKQ0ZQb011Q2p4d1JUUVduM2NUTzQ0WEVFUXJ6ZmN6OXR0TmMyUG5oczhFTktTMWJZV2tXTDFMTTVuLW1nUHkxVC1qUFNCT2N4dlBKenZNay1HbDl5aXd2NmkxYVNIQXNMcmxwSWJRRElvN3hmbDZ4c0FjeDZMeEFSTG9fam5Jd3d0aTI2VHpTUVE2RHQ5YXBmZm1DMVM2T183VzY0blV0NzRDYXV4d3RVdW9iTV9IY0VQUWpQY3FWb2tTMWtRX05CYmdrc3pXTG56S3RMNjdYVEk0aVljanJLRVNwXzBoWXc0anNERENhdFp0WGg0SEdMc3p5bE9QaG9jOTJsZkx5c2RwVzlNOW1ZNlhMLTF1NmpLemtIbmRQcUQzcUZ0QlVRNVNlNUpQbFVCeFl0RzVyREViajVleXAtY21PdjNzOVdRa1RmMmpza2E2WFd3cUJfaVg0MDk3VWd2SXhoTlVOX2ZiXzh5dzFEVS1xVVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "dehydrocholic-acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lutetium-lu-177-dotatate",
+              "name": "lutetium_lu_177_dotatate",
+              "url": "/drugs/lutetium-lu-177-dotatate/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "niraparib",
+              "url": "/drugs/niraparib/"
+            },
+            {
+              "slug": "pexidartinib",
+              "name": "pexidartinib",
+              "url": "/drugs/pexidartinib/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49640f2a35b3",
+      "title": "日本數百萬人受長新冠所苦 專家示警過度勉強恐加重病情 - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-17T23:38:37+00:00",
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMGhNSzktcTFocE1jSHdfUE9XZTA1aHdhNUMxc3dvcHZUdWRFX3ZTazhsc00xWUI3OEVUZmdsTklYU19YSE1GSUFjcmU4X1dPX3I2VGNZb0U5R0s3ejhMbWJMSnA3VTdZNGduZEtJaTdxWTB1VnlpNGVRbEs4NmlBMm82cXNkYmJGdUFRTkxvYnBWNVRuNFpwVlZvNkF3amJLZml2VlNYcWYtTVp3dzdmYWpJdVFEOWV4RnJPeVdacF9na1RxWHo1Y20wUXlicWVmX1dka3BYR1UxdGZ6a3NNcWFmY1VJVW0zY1BYVWx3aHZRckluT3RNYzZRVjJHZWFVZW52dnlOS3MzbWdfZ1BBN0FONlJ2MGc1b3lUNkhUM0ExVGZXVEtoSWdRUGpPRUd1SGdOSnJka0M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "長新冠",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "872ae61bbfaa",
+      "title": "每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News",
+      "published": "2026-12-17T23:04:13+00:00",
+      "sources": [
+        {
+          "name": "VOCO News",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "關節炎",
+          "related_drugs": [
+            {
+              "slug": "aluminum-oxide",
+              "name": "Aluminum oxide",
+              "url": "/drugs/aluminum-oxide/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "fluorescein",
+              "name": "fluorescein",
+              "url": "/drugs/fluorescein/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "rifampicin",
+              "url": "/drugs/rifampicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb8bff7c9a8c",
+      "title": "《新創動態》鼻腔沖洗照護整合升級，人因洗鼻器提升過敏性鼻炎依從性",
+      "published": "2026-12-17T17:09:59+00:00",
+      "sources": [
+        {
+          "name": "國家新創獎",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeG8zMjkwOXdIaElRVlFXYW9JSEd1RzdfbUJSVXYtOHFlMGZOSEgzQ1ZDeDZOSWY4X0VKMGRrQWVESWhrRE5OZWx3VjhDVFFBYXg0ZkFBMG9NdXFTZjZvb2tfdnctWGpBQ0tDTGI1c0VxRUlGazF2aDhmNTk4NGVKZUVNam81cnR2QUdqa0owR3Z3S2sxeXMzcEc1WUJhbnBxem1ncTFWUHpjQXQ0Q0haWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "過敏性鼻炎",
+          "keyword": "過敏性鼻炎",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "884beb7ab112",
+      "title": "《新創動態》AI量測膝關節間隙 臺中榮總KneeNet讓骨關節炎診斷更精準透明",
+      "published": "2026-12-17T17:09:55+00:00",
+      "sources": [
+        {
+          "name": "國家新創獎",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "骨關節炎",
+          "related_drugs": [
+            {
+              "slug": "cromoglicic-acid",
+              "name": "cromoglicic_acid",
+              "url": "/drugs/cromoglicic-acid/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "ioversol",
+              "url": "/drugs/ioversol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7cb2a0a842e0",
+      "title": "Century Therapeutics就iPSC衍生的1型糖尿病療法提交IND申請 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "published": "2026-12-17T12:26:23+00:00",
+      "sources": [
+        {
+          "name": "Investing.com 香港 - 股市報價& 財經新聞",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EeDdRcnRYSjQ2X09vTEh6Yy04aENQcllITDhoYXlkcU5EaUN2M3k5aTdSbk8wczRZSlhtQ3dPRVZCZGJjUl9qX3JNQnh4d2hIWGJpTVVIWWhxSFBuV01HS1p4SU5zT3hCMnRQUDJ2Sks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "type 1 diabetes mellitus",
+          "keyword": "1型糖尿病",
+          "related_drugs": [
+            {
+              "slug": "hymecromone",
+              "name": "hymecromone",
+              "url": "/drugs/hymecromone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5122136a8ac9",
+      "title": "眼壓太高怎麼辦？教你自我檢測及按對 5 個穴道降壓又明目",
+      "published": "2026-12-17T08:44:24+00:00",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/19138"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "乾眼症",
+          "related_drugs": [
+            {
+              "slug": "aluminum-chloride",
+              "name": "Aluminum chloride",
+              "url": "/drugs/aluminum-chloride/"
+            },
+            {
+              "slug": "lactic-acid",
+              "name": "lactic_acid",
+              "url": "/drugs/lactic-acid/"
+            },
+            {
+              "slug": "sodium-carbonate",
+              "name": "Sodium carbonate",
+              "url": "/drugs/sodium-carbonate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09ee645aea83",
+      "title": "失眠不只是睡不好，恐是心理健康發警訊！精神科醫籲：別忽略快就醫診治",
+      "published": "2026-12-17T06:31:17+00:00",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390538"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "insomnia (disease)",
+          "keyword": "失眠",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce03dd2195f2",
+      "title": "天氣轉冷中風風險大增！營養師揭8大「傷血管」危險習慣 打邊爐飲酒及急起床均高危",
+      "published": "2026-12-17T06:15:28+00:00",
+      "sources": [
+        {
+          "name": "singtao.ca",
+          "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxNckxMM0twc2xFbDFNRlEzclpUT1lvdDAzRUhtX1BpLTZ2cW51ekVNejM4UlpxclpaV0FqS3c0T1d1TnBZb3RiNExvZGZIT2pvbzhjZ2xqSldLMWJlUkxTc0JnRjhud1VlVHhDeWI5QU5JaGNydE9uYm0xeXQzLUxzWENqRl9XWWhOSkh6XzJuZEV0alMtNGNqbmdEUV9fTjhpREl1bUhtcE5VNUd3T3hVUkotZ2J3bXR2U01qclJsbktEcmwwSzdlOWZPYnE2WG5HbHNXMjFuc3BzRzAxVE81VXZhUkUtZGUwbEdPM2lfdm1uWFhDczRBNTZweWRSamR4NFJpdmpPMHNIWWVPbl93cVdDY3pNQjE2N2VDRFBlaFBGdFhoVjZmVDNXcE5BVzZYZk91TGloSDhwUU1CUy1HR2lhekl1Y2drV05jWGhWWG1xYThVMnVORVVveGN0Q2hFOU8tdVJOaFJJdjUwWDZNM0ZiaHViYzY5Yl9udGUtQ1dYcEZnekt4Y3NxSXVvcDdKQ2pBS0dEMTZfUGRvNjVmQUNia0FiLUtGLVJPUkJrVlp2bTNiQ1hjQlBBMWU2Uzcta0haa05RQ0NxVVFLQ0ZZTmhBQlVaaXFJd1c3UUpfbkNaTndqN3FINzd0TTNyc1FxcHFvcW44YkxWUk0yUTdqVFIta0wwdlZyQUo1NUNJcnhTZng2Um1LbV9EY9IBjwFBVV95cUxON3FsaVU0OFgybkJ3OWFiTDBGdWRrblh2dmJEQUpqLTJBRS15Q1FPdjRHaEtIdmp2QmhZaER1U1puVjhlemh3a1NiY2c2Y25pYnZBQ0lQQlE5MGVnZUM1d29ZMzUtNjVmVzdSX1c2QVFyYXpmZVUxUEQ5dVFrbVpvakNvVlNDbWpmS1NQTVZSSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c183f2ff9fa",
+      "title": "失眠、淺眠怎麼辦？睡前 6 招溫和伸展幫身體關機，避開 2 類地雷動作更好睡",
+      "published": "2026-12-17T04:36:21+00:00",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/66567"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "心臟病",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "高血壓",
+          "keyword": "高血壓",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "insomnia (disease)",
+          "keyword": "失眠",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e6e56318e6c0",
+      "title": "以為只是小感冒！29歲男鼻塞拖1個月竟變「顱內感染」 | 民視新聞網 - LINE TODAY",
+      "published": "2026-12-17T03:14:45+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kMl9NMTkzUW42eHV3VlFNdUZxZlFQSDVscnkyUkY3YXZfT0lDZzBBbHctS1g5aDNTX08zSkxTUlZFaG5XM0hzU3l3amZOa3lwTFNsNW5R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "鼻塞",
+          "keyword": "鼻塞",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "56af19f3e111",
+      "title": "穿戴裝置追蹤血癌患者步數 美學會發表居家連續監測成果 - LIFE 生活網",
+      "published": "2026-12-17T03:11:26+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQUG5DajJxMVJJMHNJQUJpNUpBMTV5MU5BTUpEdzZRbTkxTHRlY1lvVm9tSlNFeVlLdF9wZ3M1WE1PWVZnYnVJbGpxVUc3R3RTR0lLVF9jRXJwOHp2Vzc3RHhWV0Q1OTNBcHhsRE5BSjNHa0cxV3RFMW5EdWVmRHVHWUJFNVN3MU5ZREd5NjVFeXFqQ3k3aGRDcDZzbmNUWW5Yc0o4TFI3UDlYRC1oRkN1OE43RmRSQUFEU0ZUaF9qOFpnNUxOTlVia0c1bTVhUUY2R0dzZ05jUUljTGJqT19pMFV0Q0J4YVlOeXNrcE0yVXh4bVYwOEdnMUFyb1ZXSkxDaExGbWhvUG1Ha3NnZTRybVRwbjBfMmxhSURaYmpDbFVSMEJtT2lXSHJ1UFlBdWhDdmFuc2FKOVI0MnNJODBPX21QeG5IRDNxcTNRWDlhQWJhV0dVSGR3RWw0Y1JxUG10bTF5S2VaMHpzMTJzanRsTmJGQTY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血癌",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46a15c869ced",
+      "title": "冬至調體質把握三九貼！鼻過敏、氣喘族適用 敷貼時間、禁忌一次看",
+      "published": "2026-12-17T02:27:02+00:00",
+      "sources": [
+        {
+          "name": "民報",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "氣喘",
+          "keyword": "氣喘",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "92e975544bd1",
+      "title": "四藥聯合療法治骨髓瘤 臨床試驗降65%惡化與死亡風險 - LIFE 生活網",
+      "published": "2026-12-16T23:22:45+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOR3ZWaEtWNDVjVjI4OC1qSlVWTXoyaDc2cF9PUUxPMmxuemt4a1ZpbXRnc2VVaXIxUjcwTUtvSnd2NDZGWVFvLVQ4eDJaNWlTRUt5SG5kQy0ycE53OW8tbVJKMUJEOERsVXFPdHVNaEg0TmpuUkp2eHR4U2FiZUltaEZpYXUtcHRlTE50aG9Id2hSb3NZbDlqcXhOX24yODdIN3JDTzBVdC1UM2ZPVkVfWjl0Z1p2OEFmTVh5Z09iMkdhRzlUcFFaWFBoU2c1VEp6RWlxRUktZFFQZnJ5YUprTTdSVks3OFUyRFhMamFKWGtTZ2d4NWJrSEg4Z2JjeklvZzNudGh3bXdVNUVTdFIyTVF0X2xDQ1FURnNDRV9ObU5HdWNuenQ0MUEwSkNFRWsyR09acjg1YnlTY19saExyUkRuaGdvZ3ZlaDlOeGtOcjIzQVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "骨髓瘤",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73a026f3b1d4",
+      "title": "美國癌症年會揭多項血液腫瘤新突破 新型免疫藥物一年無惡化率破七成 - LIFE 生活網",
+      "published": "2026-12-16T22:58:35+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "dehydrocholic-acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lutetium-lu-177-dotatate",
+              "name": "lutetium_lu_177_dotatate",
+              "url": "/drugs/lutetium-lu-177-dotatate/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "niraparib",
+              "url": "/drugs/niraparib/"
+            },
+            {
+              "slug": "pexidartinib",
+              "name": "pexidartinib",
+              "url": "/drugs/pexidartinib/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "腫瘤",
+          "keyword": "腫瘤",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "dehydrocholic-acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lutetium-lu-177-dotatate",
+              "name": "lutetium_lu_177_dotatate",
+              "url": "/drugs/lutetium-lu-177-dotatate/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "niraparib",
+              "url": "/drugs/niraparib/"
+            },
+            {
+              "slug": "pexidartinib",
+              "name": "pexidartinib",
+              "url": "/drugs/pexidartinib/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e51af6cfaab6",
+      "title": "鼻塞流膿涕以為感冒！29歲男撐1個月昏迷送ICU險死　醫揭真相 | 生活 | CTWANT",
+      "published": "2026-12-16T14:47:09+00:00",
+      "sources": [
+        {
+          "name": "CTWANT",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TM2ZYX0gwMWZCeXM2WmtBNWlFei16ZjJkbHJZYldSRkYtSEJTRDRLeGUwT1ZPTkE0b3hiaEhweHhnUWQ1Wjdsb3QxWldob3PSAVRBVV95cUxOaTdHWUlUWm4tZW5kc1V5THZMcnhzNVN0SXh3UGVnanVLMTl2MS1YWnd2NGVfak05R1IwMHFFeVNZLXBwSTBHOUhFOVpCSGdBSHNaSEI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "感冒",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "鼻塞",
+          "keyword": "鼻塞",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "dd66d2bc166b",
+      "title": "浸大推首個AI中西醫協作證據平台 整合逾12萬文獻 支援痛經、濕疹及抑鬱症等常見病症",
+      "published": "2026-12-16T10:21:06+00:00",
+      "sources": [
+        {
+          "name": "星島頭條",
+          "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxNcGpWcjh4YzN6dGUyZXlTSVVubUthR3ZOMEZ1RUd5dWFtbE9BVTFiS1lxZkxQVjg0SFVjVXBqNzNyQnZjanlSLVZLMXd0MV9UOGtKTlZERnpRcGZiYjBvNFUtSDNWeG85UUNudTdib254aTM1a0lPdGFtZWY2YzhSLWRCU3VGaFgyVElPVmpzeHBiQ2l2MGY0Sk41c0VVbnN2c3FsN1gwREU0TS1vZmRTcXJvY3hfc1ZKajJkc0tGMEF0S1duOTQtMi13c3hfNDZZVHFzbjgxYVhqdWZWajhiUVQzSV9NSlVBSEVPWS1oOXFTWG9ZMmtWVDlVMHAta2JMRnV6bGc5aHlCTDNIN09ZOVJRU1hnLU9wUmlpZDNyaEtXaXFjSHJuVGVUQmczWl90alhjZmx6Y24xMnVzUVJGa0NYVEE2dzJlSVRpbVZ2cURqNVVoLUVjeGU5VW5ldlB4Mjk5VUJ3bVFqUFlWUm5SOG1hUmNGMkdwbGpYT0E2R0xmMFZpM1lyU2hzRGNrb0MwRFF2czdNSDlFS3ROVFoxSFpnUWJUY3d1TUMtRFF5LWN6NDk2aW1feTNxZmk0NTR6UXNmT3pqZmhJS0xDRUtZeXNGTGgzRzBFaExUQi0tYjI3bkVlNjI3S0haWHZVS0o1QlZzLXJFVXhPNU1lV3dsblJUZlFaR1lk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "濕疹",
+          "keyword": "濕疹",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "40cf19b2647d",
+      "title": "冬至後進入三九貼時節中醫師：不能取代氣喘用藥- 生活新聞 - PChome Online 新聞",
+      "published": "2026-12-16T09:26:51+00:00",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "氣喘",
+          "keyword": "氣喘",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cd1ed9d4c120",
+      "title": "潰瘍性結腸炎新藥三期達標 緩解率逾2成",
+      "published": "2026-12-16T07:30:00+00:00",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yVHVKUS1PaWJWTDhDZVQ2Rk5JSkdXelN1X0RuRG92R2dEU0dEQVlwUkdDZWRSUDM0NFBGZ1JCNnhIbUQ5WlFmRGJPX01oRkgwNHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "潰瘍性結腸炎",
+          "keyword": "潰瘍性結腸炎",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a0282f75dde3",
+      "title": "慢性發炎恐牽動心血管風險？抗發炎先改餐桌菜色！醫教調整2祕訣 - TVBS 健康2.0",
+      "published": "2026-12-16T06:51:00+00:00",
+      "sources": [
+        {
+          "name": "TVBS 健康2.0",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSmlhTFF0cGMzYmktaGNqTndGMGRNWlNEaUpLV1BQenpoRlgwQWdKaW5BdDJZS2VEVEVpRExuZklmVUVZNHZ3ZngzdlJzdjBkN0tDZFBR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular",
+          "keyword": "心血管",
+          "related_drugs": [
+            {
+              "slug": "isosorbide-dinitrate",
+              "name": "Isosorbide dinitrate",
+              "url": "/drugs/isosorbide-dinitrate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "731dacecb9ed",
+      "title": "癌症新藥兩年已投入百億預算 未來支持癌症新藥朝專款機制法制化",
+      "published": "2026-12-16T05:44:00+00:00",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88775-1.html"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "dehydrocholic-acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lutetium-lu-177-dotatate",
+              "name": "lutetium_lu_177_dotatate",
+              "url": "/drugs/lutetium-lu-177-dotatate/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "niraparib",
+              "url": "/drugs/niraparib/"
+            },
+            {
+              "slug": "pexidartinib",
+              "name": "pexidartinib",
+              "url": "/drugs/pexidartinib/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8d4aba5e6a54",
+      "title": "多發性骨髓瘤第三期試驗告捷 新型免疫療法無惡化存活率達74% - LIFE 生活網",
+      "published": "2026-12-16T03:00:49+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQeHNPU3NDV0oyUnk4TWM5MFlNamU4VFo4NWhBRnRZT084MHZSa252LWktVkJrc3ZrZzBLdGN5TkwxMXpDN0JVWi13emxhU25ZOC14aDRaODdqUG5CR2gzaldZOGdIcjB4ODRGcmFhd2JZN3lyblpKMERIUlhvU2hZWlgtY1I2blpKZ2xZZkpBNG0zZmljWXBaaW1ERnNrX1RHT29XQzZqREdZN19hU0JqLXhkdzJDaFFmeXlIMnJRWU5NWVdjOEdBbW1KZTRpcnJ3U3FsdkhBSkhXM3FoMFlrUV9OdTY2MHpiUkdSY01MU0ljYnh3RWliSFBGdGlIUGw2ZF9GSW5ibDdBNUNMbTZROFduenVaenZ0N2dRaXdaY0trZ250aEphVGxhcUctaDJoQTU4VGpvbGEyQzZCdzh5SDZnOGF4NjZhX3RTY0F0SV9uQkxXTUJTcEZaOWV1YUFNTGZ2dlJtUmNDUS1GaVpoYXB1dWZiZ3QxT1YwSEpJRzk4RjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "多發性骨髓瘤",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da59be143986",
+      "title": "億騰嘉和(06998.HK)EDP004多發性骨髓瘤I/II期臨床試驗IND獲國家藥監局批准財經新聞Financial News",
+      "published": "2026-12-16T01:47:00+00:00",
+      "sources": [
+        {
+          "name": "AAstocks",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LOVJybG51aUUxS1hLdGRoQVpYbTNJLVpzcEJPd2RxdXl3cjB4S0RHQS0zTVpSZE1qMkM5Zk91X1NaTUJXMmp1c0d3YUFEZmt5MkluSnV5SGpVR2tfMnZmX2syX0szRlE?oc=5"
+        },
+        {
+          "name": "AAstocks",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV25Wa3hnM1NXNGFjT2xRbVZRRzlFY0FHUkRqTzMzRXRlT0hOOWdWZzFFZ0pLTWNZb3lwbXo4VGlhWEZjT1RncXFvU0NiZHdhekw3QWw1T3BDODRCeUtMSWdBNy02bmpucVhMWldkbDZLZ1Vyei0tR0Fyb0RTWC1YaHZ0WGE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "多發性骨髓瘤",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "955b3e97239f",
+      "title": "白血病標靶組合療法告捷 七年無惡化存活率衝破九成 - LIFE 生活網",
+      "published": "2026-12-16T01:26:40+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPeS15UnhWcFFmNHlOZGdlcHY1U21rcXhKTVRuSDVXZGJHNXlxcDdQSG9JeFh5ZjF1X195UWpKQjBtN09WZUJDcG4yUk4wdTg3S1NiWDJtLVVGY01WLWc3dUlLbzJhRmFYbENsemZHcEZMaFlrYTdlUFpVa1V6ZzA0YTNuWUFPd0xUekh3b0dZUDhuSkF3VzhQYWJITDRKaHdCX3ZjWjl5eDU1Y0RsUWNqcXh6b1BBNmFaYTMtTUFBdTNvN0h3RzhxZ2N0V3VqUTkzeTZDMHVVd2xjRFFreWJJaU1GamhKa3NkN2RYQjVZUlhXdmMyM3Z1d1QtdEVWYXVfZWt2Y2RLQjQyOHJiT1VKUXd6LWhkLURqcm9ESlBDSEw4My05ZXp2NnN0cmNrYjdfVVM2cllVRXJuYzZqUndZMVJsOE1DRDk2WGtLejVueWF2M09YeWczaVA1VjY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "白血病",
+          "related_drugs": [
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "640263ec0e30",
+      "title": "急性骨髓性白血病新療法 標靶合併化療顯著提升存活率 - LIFE 生活網",
+      "published": "2026-12-16T01:16:08+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNNTZuR3B4eGs1bEh6VjNaUmJ2TWNERDA1eldpMUNQajNlWm1UQTAzRGFHWkRic2c1N29FTHI5ODM0WmtlSTNpMDNYVS1tU1VRel9adWlUaEwyVUxLX1BzY2JrMF83RTcyTHhYUmFHOUpZV0NPVEtLQTFHSFFWUlAxZWtzSnExMkhiWHVqVkVQcUdwTHJQdWw4Uy1wNnR6UEllZG5WRjNrUGJ1RGxzVERCLXFzd1dodzFFWnRzelZYaU5yb0x3ZXpqQVdjTmt3U3RrdWFVUGtZTFhRSk9CSmxYNURfajc3NGxhRzc5Nm1ydXBNSTd2dW1LVVNkYnlmVEthZjctMW1HS0NqbHpqQ09ld1J3QUt5UkxBak9HSkVCLUdsdmFrTWd1NUsyNE8yeXZ6a2FtaXEzczRFa2VVNE5MbVRiOFFYMDdkWkNidFZpSE51TVVVWGo3dGJHZ01QNUxLamVackdwdDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "骨髓性白血病",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18b1c4d9d637",
+      "title": "骨髓瘤二線治療迎突破 雙特異性抗體單藥無惡化存活率達63% - LIFE 生活網",
+      "published": "2026-12-16T01:05:33+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOWEJHSlpWS3gzZ0kwemF0ODlNQndBY2E3THRCSC1iOWtHSEpkSUQwZGlaVGFyUHVwZWNQc3VMTTk3aHFPb1ZtbmxYZ2tfUkxzaTVVbzNkeFEyNWxDM2loNXpHaWxHSFlnUThqNU1qc2lvVk9Qc1dmLU1wTjVybWFlTC1PMUQ1UUx1dGVmM0E4M3JmZ2pVVjZoa29zdG9iRnEzZV9IYUhWWEJHbEx3UHJybHFJTGVJMGlDalp0SjZkZTZLQ1BaMk9NY2Y1WkU5TzN2V3czQW9hdmdWUmNDRDMxRER3eG5QTjBRS3N4aFE1SjVaa3liX1lrT0Z0WWpjVjAtai13Q1dYNjJwTkdIay16N3RYekc1OEhsaUJFNHJFNkxtOENNeFpDU3R1Q1dfM0ExeVVUU0dYNHV4WW05UjljVnBQVW41ckoxeThwSnByQ2dnWUhmN3pIOTNaemlpMGZGRmZsSXZhUW8yOWhHMHl1RUxiZ05KbTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "骨髓瘤",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ced3f9df80d",
+      "title": "急性骨髓性白血病三聯療法報捷 患者存活率翻倍破兩年 - LIFE 生活網",
+      "published": "2026-12-16T00:26:46+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRHpJNURMTFl3TGR0N05mWFZhT3FRQU90WVZOMmlLZzJqNDlhS0xZQmxWUHZYb2w3LWtBeFU2N2Q0OVRXSExNTUUwaHEyaDYtalVoQkxyemw3cUxmanJEZHZGUDhzTVZrY2I3TF9SeFVGNVZqUmltQXBzckx4RVptYTl4bThfMTJFaXpYdmhhWWhFTmFiOUFGYzRnYXVKRXFzV1dVUzBXMlYtQVJBQlVscUtQRWRZVVNRRXZNdnFYa29udWdwaWhnaWg3eTI2Y25aNWMzcjNXU0VZS0RVVnFYR08wd0RiT2haTFpsdTlOS0hPSjl2NDZrblZMekhFQ21oc3FRUEloVXJMaHJGdjJmNnJQN0RqdklnZVV0YzdLVWtsSkNOZjVpa3lQamhfbzhhbEZ6T1hITHhKUkxSeW92Sm52eUwtY1BvZEE4M05iMGJQNTJZTHMyMVpqN2JoNVJfaDRnUFQ0aV8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "骨髓性白血病",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a92c054026b1",
+      "title": "慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵| TVBS - LINE TODAY",
+      "published": "2026-12-15T16:45:08+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular",
+          "keyword": "心血管疾病",
+          "related_drugs": [
+            {
+              "slug": "isosorbide-dinitrate",
+              "name": "Isosorbide dinitrate",
+              "url": "/drugs/isosorbide-dinitrate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "095e4aa72d6b",
+      "title": "聯邦制藥(03933)：UBT251注射液(肥胖合併膝骨關節炎) 獲中國新藥臨牀試驗默示許可作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
+      "published": "2026-12-15T15:42:08+00:00",
+      "sources": [
+        {
+          "name": "Investing.com 香港 - 股市報價& 財經新聞",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "骨關節炎",
+          "related_drugs": [
+            {
+              "slug": "cromoglicic-acid",
+              "name": "cromoglicic_acid",
+              "url": "/drugs/cromoglicic-acid/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "ioversol",
+              "url": "/drugs/ioversol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a407bda63ce",
+      "title": "輝瑞藥物elranatamab在試驗中將骨髓瘤病情惡化風險降低59% 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "published": "2026-12-15T13:56:02+00:00",
+      "sources": [
+        {
+          "name": "Investing.com 香港 - 股市報價& 財經新聞",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41T2FtOXU0MFNDSFV1WDZlenBGZXE1ZHhxMmNrTE4wWjdQQTZiajB6Nm9kX0lZSmprOHJMMlRyNDJIYzRJMUc5eWJoQTlmOFNaTkRQdHZjTGRBS18tRkxPU29meTltUzVUUU5FMFZoeU8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "骨髓瘤",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "634f3ca12c29",
+      "title": "2027年1月5日起擴大加強型流感疫苗公費對象至全國 65 歲以上尚未接種本季流感疫苗之長者",
+      "published": "2026-12-15T07:34:00+00:00",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88772-1.html"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": [
+            {
+              "slug": "ascorbyl-phosphate",
+              "name": "ascorbyl_phosphate",
+              "url": "/drugs/ascorbyl-phosphate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "360c4a92a94e",
+      "title": "國內新增1例境外移入屈公病個案 籲請民眾自流行地區返國後 如出現疑似症狀請儘速就醫並告知旅遊史",
+      "published": "2026-12-15T07:33:00+00:00",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88771-1.html"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "肌肉痛",
+          "keyword": "肌肉痛",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f452b9c4f884",
+      "title": "雙特異性抗體獲FDA擴大核准 多發性骨髓瘤患者復發一次即可使用 - LIFE 生活網",
+      "published": "2026-12-15T05:20:18+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxOU1Y0OG9tdTlzb3FuNVJkS21lWm1nenpmaWduOHVVUk9rM2w1ZWgwQ0ZfR3B1bUt4R1pUNmMzQUhwRW9faVprMWoxQWFPV2d4dk95b3lMNzB5V19LRk9ySHk4ODU1WDFQV2R0ZTJ0Tlh4MkdIWWhhR2xLelFBSVlIMG9oWXVGdXZ1YmJQeUhqM00xNDBXRTFGSEx6YkxkdkpXYnU4em1XT2RuM1ZnbXI2R184YVFzcmVqNjNPdGY4azlzZWtpVEJOXzIxa05CSklvTlFkQTRlbTlBZk5Sa1czUk52WHZrUXQwUkFBVzFVLXdXNENfZHpfU1FpQjZkWU5sNWdWZ29DWWVKR3FPNDBHcHhjSjlOR21mMFlhei1jX09EUjdWMWg1SnA4Y3h0VnJLZ2c4SndxTmlfR2RVYnItcWNrQUxFNVhnUmxqdmlmRkpkeU1NM01McVdOMFgxblZ6Z3RCY3ZnOU5nQm15NkV6VEx2ZmRRNHVodG9LNFR0NmNxZkpl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "多發性骨髓瘤",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1475c0701342",
+      "title": "多發性骨髓瘤短程免疫療法傳捷報 逾九成病患微量殘存病灶清零 - LIFE 生活網",
+      "published": "2026-12-15T04:15:17+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxOZ3oyLXV3V0h0YWhCQkNUa3BER1pZOV9ubHI4Q3hDcE5SNkx5Z2Z1b2Jkb0xJLVRtYVdBZzZocWFXSjY3bTFTUDI0TUowZWdnM21aNzZpZFZ4ajJyLXhlX3dnWFVxa0NvSzdPRTMwNkhVcUN0NVVTTVRNLXB6MzlpOE9naFZ1bFdENWFfQ04wbXBlczdWeWZ3OVNYb0plNVFVMDVtYnBMWkszTWtlS2RfUER3QWJzTXJLTTFaaWJNdTM3dDdNQjUxT2J2SHRKMGpXRGFmUmhnTUZsQkhWOVJWWUt1OTcyTXZJQkxsQ1Uzd1dfVFdDN3NjblRYemJXV2dhdVlzSkprbUlna0VMVDhocWZTNFNpR09BUmRMNkozLWVOUDJtVXR1dkpQUzJSSmVjajRvdEpBakRYVEtVNEdLcldqZWQ4Z1FzMnBKc2pMUmR0cXdienp1STh5TVIxWmhqVEx2RFVkZzd1QzYzTDNjR19rNjFuVkw2LWc5LUp6WmJtOG9TWXVNMVR4aFdnOFBGNkhnWXpsbV8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "多發性骨髓瘤",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3b2b657b117",
+      "title": "HPV不只害女性！醫警告：男罹口咽癌風險正式超車子宮頸癌",
+      "published": "2026-12-15T03:10:35+00:00",
+      "sources": [
+        {
+          "name": "中時新聞網",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CXzZsaGhMZHA0eHhsMi1qaXBzUjFFMDhFZGMtazlhSHB6b1NlcW5sOGEwdkpTdGRNNkhEaVhWRU40c0dUa0psNHpBNzJkSmozX3lLRTRrMEU2cExZbVZYZEZFZFlvVzB2ZHBJOTR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "子宮頸癌",
+          "keyword": "子宮頸癌",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b50cbaf4533d",
+      "title": "美調降乳癌篩檢年齡至40歲 年輕女性受檢率微升但拉大種族差距 - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-15T02:23:00+00:00",
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQLXhfUndiLWRlaXNydWJKWHdFRkM3T21GcFd0eUxzUVVPZ0xyZzlVQVd6RHIxcFUweXBwdHhndmFhSC0wSmJ1Ty05X0RURVJackZOaDJIb0Vyd0Q3Q2V6M2F2RDlGV1EyUFRxRTJZbEUzQmlBWXRjejg2MWx5WnYzSm92UjJxYmROaEpOc0YtRGlHbk5pMFR3WklUbEJ2RWUwVXFKM2pVR1o2cGRDWGphbVZBaDRpZHhfbkNZVFMtYWZ0X3d2YTNvVENpYk9uTmQtdW0wNnBqeE1ITzFKcEN5RE1VME5GbmpSNDV2SzRqWWw4MkozY0E4bW9pY25DYUdPYktoa0VTVHVpbGpGLU84YnlxN2NOWEVMTl9WR3Q3Wm84RjdpdUw3dVZ5REpMWGlNX0VvMjR3ei1jeFdycnVPczIycUloZUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌",
+          "related_drugs": [
+            {
+              "slug": "cabazitaxel",
+              "name": "cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7f359987cfc",
+      "title": "歐洲亞洲常用骨關節炎藥物雙醋瑞因 最大規模臨床試驗證實無效 - LIFE 生活網",
+      "published": "2026-12-15T00:19:36+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNUjBubWZ0U0pETUZoeTRzbnlONGUwWG5GdHg2ZlZYMmRIcGNIU0o4OHBBbkZFVmNsVmNmTTVaSFdUWlNMRS1XLThPREhud2RGZnlEbjNGS1g2YUtyZHp4RldwV0QtaEIwSFdabE45d3RwRXRSNkkwb21oVHVLVnphZnMzUW1tVkhhd2RKcXJHWUZvUzc1WmhCcU9OcWgyYTdpOVJTcXluWURFUzdQR3laS1dDcXlnRG5ZUEMzSTM3VHRGMUNaQ3F1b0NVVDNQUDhwMjcxWWwxMGViaU1PVllDX0FGUUc0aWdQSWtlWnNJQV9Pano0X29NTW04OHAySVNRam41Ylp4UkNtV3ZQZ1dGTGVjYTNCQWhQMHlnSl9kN05DLUdJWGVLSjRtMUdQNkdaNWxodEZETFFMeFVMYko5UkhyTk4wWFZyWnNxUTBseUVfM054ZWNYZzdsTGxDTE9zTjhQcVltOFVySWkzTWY2a1lRNkV3QXQ5SlhwR21LYzg1ekRJNGlQLWg1T2VOZXhlaWNScU9YZHk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "骨關節炎",
+          "related_drugs": [
+            {
+              "slug": "cromoglicic-acid",
+              "name": "cromoglicic_acid",
+              "url": "/drugs/cromoglicic-acid/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "ioversol",
+              "url": "/drugs/ioversol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a9747f77143",
+      "title": "【即時新聞】Incyte(INCY)血癌新療法試驗數據亮眼，獲華爾街肯定帶動股價上揚-川爺講美股",
+      "published": "2026-12-14T17:29:09+00:00",
+      "sources": [
+        {
+          "name": "CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUW9RZ1B6UEx5UEtrMnJha2VCWF9ZSm1jRWwzOTVqZnJma3p1RjhfRk5FWnBYd3dEclNxcjJnRjRNS1F0RUJGTVZpcGRGM04wZy1rcHdicmdhci1uSXNVMnhwSnNJdFU2NWFfbVFZazlyamVja2xuYjFsY3pycFFmdWQyVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血癌",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7083a2cc331",
+      "title": "動不動瘀青、發燒是白血病前兆？4 大急性血癌症狀與自測指南",
+      "published": "2026-12-14T12:54:06+00:00",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "dehydrocholic-acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lutetium-lu-177-dotatate",
+              "name": "lutetium_lu_177_dotatate",
+              "url": "/drugs/lutetium-lu-177-dotatate/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "niraparib",
+              "url": "/drugs/niraparib/"
+            },
+            {
+              "slug": "pexidartinib",
+              "name": "pexidartinib",
+              "url": "/drugs/pexidartinib/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血癌",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "白血病",
+          "keyword": "白血病",
+          "related_drugs": [
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e6c24134560",
+      "title": "DNA甲基化結合機器學習 新工具數小時分類急性白血病 - PChome Online 新聞",
+      "published": "2026-12-14T05:15:09+00:00",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "白血病",
+          "related_drugs": [
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "339c665d2540",
+      "title": "長輩寵孫釀禍！9歲男童「天天做1事」竟罹腎衰竭末期",
+      "published": "2026-12-14T04:22:00+00:00",
+      "sources": [
+        {
+          "name": "造咖",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80MWZvOW9uaGppSEt4QXVSSUZXNHQyTWtCdWszNEhlRk00Y096aENWeWViSEc4LTM5bGk1NHVObl9KTy1Call2UmFQdVF2MjVKNXYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "腎結石",
+          "related_drugs": [
+            {
+              "slug": "dehydrocholic-acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f55efb43447d",
+      "title": "抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48% - LIFE 生活網",
+      "published": "2026-12-14T04:06:37+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "type 1 diabetes mellitus",
+          "keyword": "第1型糖尿病",
+          "related_drugs": [
+            {
+              "slug": "hymecromone",
+              "name": "hymecromone",
+              "url": "/drugs/hymecromone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ebf9b926f0f",
+      "title": "白血病三合一標靶療法報捷 無法化療患者兩年存活率逼近七成 - LIFE 生活網",
+      "published": "2026-12-14T00:52:50+00:00",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxQak15dUlLb05kSGVEd1NidHZleHZSRkJhTXRJU3dqUnJWaTdSZk9QRGVCR2Q1Qm14WXY2dkFMdk1DODAzb0FMaG9tb2V5SWtDT1dNdFFiT0stWF8tRktTemVtWmEwSWpwM1pIVlBhbGQ4aVRyUjBmZldkRXhiMTVLMGh1TmF2YnBleVlJZVhfekx6bDJzUm5JZmx2blNISXhDV0tZZDZfMkx6WDFJS0xFQUp5Y2syYzVZUGRGWXE4akVHUlFVeU1lbm1OM2x6LWMwazFIOTk0bmY0aWtEbEpZaVJNSGxUcU8yWjRUdGVmRkx1azBlXzBGRTdPUVE5RjJraUFKMUY5ZlNSbHZjUXdOa0U5ZE5hSml5a19xNVdsMnNYZVA5U1Y3Wno4UEdKRkF5RFpjYnBWblUxSEt3Y3M5VG1SRUV0czZyV3MwRnQxdFEyTEpmUGs1X2VNSGpPdmY0cWRScF9hblkzc3ZxZE9qVWFKUHhDdkloWkI5TkFNSnNmd2o0MmNoSm52RTk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "白血病",
+          "related_drugs": [
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c807164e6ab0",
+      "title": "血癌移植併發症風險砍半 美臨床試驗糞便微生物膠囊見效 - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-14T00:43:45+00:00",
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPOW1fck5oRmpqVElmTlpnSmkzSDhaV0Z3SThnaEVoRjU0Z3QxdHRhWXpBWVhnUUpCb0JrZnZ0TWF1VVdGbjBvcmNWV0JyME1EOGR3YnNrRmxncllMcnZmakRoNDY3SWItNHc1RlVkbEgyMlFyd3NFZlZRNG1ZN3R6TTlpS3Y0cmhGbDlmaVRQM1E3d3owOS10TUpCTE8zek9QTlgtbl9LUjBMcmVLdmpUUVB0c25Bc3dpVDBGMWNkbEdhWEdZM0VCaGZVaEx6UUpxX2N0RU5hbnUxbmtEN3NoT0ZOc0syWk1DNkk0U0tQNVhRR1RRUkt3b1NZTHJGZTQydm9wTkFhYlBGY1RzcmNyRTdoQi1ReWg4Z190VEptZnZyLTdpUHVBR3R2U0YzM0VGdnVNMXFjX3I?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血癌",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0da9429e2d20",
+      "title": "血癌標靶藥併化療 2年無復發存活74%",
+      "published": "2026-12-14T00:30:00+00:00",
+      "sources": [
+        {
+          "name": "短新聞SHOTNEWS",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TTEgzTXdvc1RZb09TTVdKUXFCdGY2UHNPdTlBQ1VNU1JhLWh6WWI0S0R3QmxrM1RHcS1RWG0zbjBKcDJkLWNfNDVGd3JHV3JNcjNjMw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "血癌",
+          "related_drugs": [
+            {
+              "slug": "anastrozole",
+              "name": "Anastrozole",
+              "url": "/drugs/anastrozole/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "hesperidin",
+              "name": "hesperidin",
+              "url": "/drugs/hesperidin/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e889ac9bc07",
+      "title": "中風倖存者失智率近20年下降！但頭1年風險仍逾2倍！ - JUKSY 街星",
+      "published": "2026-12-13T22:41:43+00:00",
+      "sources": [
+        {
+          "name": "JUKSY 街星",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02WE5IZDdrb3N5ejN5NE52YXMtUC1NZVpSY2RPNEtReE5kS1RIT2FqSGx1QmFYUHlYRVU4QkZBVllqbmhoNlowSzdIN1Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b9e47dc92f3",
+      "title": "加州流感提早 已奪393命、逾1.5萬人住院",
+      "published": "2026-12-13T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43UnpGX2NOR1pvSVIwaG9XbFBYMGNsZm1IMEpydnEyOV83VWhfN3VyanBZLWIwN09vOWRkeG9sRk03UmlEMG1DWWg0YVNzcDBiZm93ZTV4VmstRjBQbVRWU25XSXZEU1hha3FlaklXSXBvYXNQQXRyRXYyWk5UZ9IBZ0FVX3lxTE9RZmFtOWVPb0tTNHFFLWg3QmtxdGNpcWZuZlVSVG5yRDBSQ0NCRHhZVmJqNXFFbUViQXhRUFltaVo4eS1XWk1FdF9DREZncThhQTYxZU94RDZCLUY3cTQ4dXU1WEUxLUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": [
+            {
+              "slug": "ascorbyl-phosphate",
+              "name": "ascorbyl_phosphate",
+              "url": "/drugs/ascorbyl-phosphate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "95a6f8127c2c",
+      "title": "已有女友父母卻為「一目的」逼娶越妻 男崩潰狂掉髮醫師也傻眼 - 鏡週刊Mirror Media",
+      "published": "2026-12-13T00:29:58+00:00",
+      "sources": [
+        {
+          "name": "鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocGJWRFBlb2NCZU5kQ0RUNlBaZUpmaHg2RVV5d250aTl1bndrcnNCcm4yWVJaMjU0bVZTeDlOZDJHU1Q4VmZMZ0tEZVY0d21WQmIxRnhMdlBKRGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "掉髮",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-dinitrate",
+              "name": "Isosorbide dinitrate",
+              "url": "/drugs/isosorbide-dinitrate/"
+            },
+            {
+              "slug": "isosorbide-mononitrate",
+              "name": "isosorbide_mononitrate",
+              "url": "/drugs/isosorbide-mononitrate/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "sennosides",
+              "url": "/drugs/sennosides/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2440d122f26b",
+      "title": "眼瘡分別｜眼生瘡未必只是眼挑針！麥粒腫、霰粒腫症狀大不同9種情況要求醫| 眼科",
+      "published": "2026-12-12T23:30:00+00:00",
+      "sources": [
+        {
+          "name": "東方新地",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNSXRkRmxnLW8wSzZYb181U3NYcEtJb0RMRTZoQzVZNVpfNERXT1I3OUw1clhLN2RfNXBacDJHaWZzY1RST3FmZlZINE5MOExPTlItcUVGVW9YYUtqQlJySUR3cGZ1Y3dNQk1GRmV2bkRWSGduNjdfVV9TRUQteHBKYXpRc3J3VUhBVnNDTmpTY3lZTDdtUWgwLXM2UHNDSjZ2bGFQS3RsazRldkU3NHRMb29KMzhvaGt4X2tCV1NpMmNsVDlaeWpvSFJncjFFTTB3YzVWMENXN1lEejZDXzRSLS1ndmRGUHFaOWVPZENHb2pxMlhNeXVhNGdvU2o2V3V2NUdYbWNkN09NTEJ3aGhWVDFxTjJUT19HTl9PMmVOdWFHWkotMUxTTTZIM29sTktoRHVIWTg0R3B6WllKeV9uZWhQcS1WLXhqVWRyMnlISFdHYm5q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hordeolum",
+          "keyword": "麥粒腫",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5a4e25dc826",
+      "title": "助血友病友一臂之力！新樓醫上線公益捐款",
+      "published": "2026-12-12T15:55:00+00:00",
+      "sources": [
+        {
+          "name": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42TGd5ejJ0aGxoXzZDZGFPSzk0TThTNmFHM0VRaFdiYjFJM1JxOVY2aGJWajQxNTBlbmw3WHRmUHpXZnZIdlJoU1RGZUJXbmJCWGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "血友病",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c7b2252226d",
+      "title": "網傳「感染新病毒」 疾管署澄清未偵測到新病毒 目前為多種呼吸道病原體同時流行 請民眾勿過度恐慌",
+      "published": "2026-12-10T09:20:00+00:00",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88734-1.html"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": [
+            {
+              "slug": "ascorbyl-phosphate",
+              "name": "ascorbyl_phosphate",
+              "url": "/drugs/ascorbyl-phosphate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3817c3943004",
+      "title": "癌症新藥專款加速新藥納入健保給付 完善癌症用藥照護",
+      "published": "2026-12-10T02:40:00+00:00",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "link": "https://www.mohw.gov.tw/cp-16-88728-1.html"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "generic_cancer",
+          "keyword": "癌症",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "berberine",
+              "name": "Berberine",
+              "url": "/drugs/berberine/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "dehydrocholic-acid",
+              "name": "Dehydrocholic acid",
+              "url": "/drugs/dehydrocholic-acid/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "interferon-beta-1b",
+              "name": "Interferon beta-1b",
+              "url": "/drugs/interferon-beta-1b/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "lutetium-lu-177-dotatate",
+              "name": "lutetium_lu_177_dotatate",
+              "url": "/drugs/lutetium-lu-177-dotatate/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "niraparib",
+              "url": "/drugs/niraparib/"
+            },
+            {
+              "slug": "pexidartinib",
+              "name": "pexidartinib",
+              "url": "/drugs/pexidartinib/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "beb6dc47265a",
       "title": "《大嘻哈3》選手癌症復發仍堅持登台！熊仔感動讚：我看過最有勇氣的人",
@@ -253,116 +3070,6 @@
       ]
     },
     {
-      "id": "37d690de61ea",
-      "title": "癌症疫苗能激發免疫反應 最新統整分析曝難轉化為存活優勢 - LIFE 生活網",
-      "published": "2026-12-19T04:43:12+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQMTV3aTFDN3dpTVY2aGRBTzZDMTFJSHNOU1dEVmh3bWhqVmFXNHY4WnY3YXpYUEZkTlZkTFRvNnNxVjRSQzBnLThkSEhUTGtHcGk5cFQ3RU1UWjFmbERXSTB3ZkF6TmlDMGR6TTkxMkdCeUFucGJjWDNRZ0NHaGoxOS1rd3dFV0pDVG5ST1hnSU84dWtOTEF2MVVEb2RuQUR4aERQdHNlUU8za241VFF0VWdUcWpqaGdNQ2RwMXBLSi1SSFU5aDhWYlZDZG1FdUNRNUtmN25ZcnZxOGhoRy05cjdmQk8yVmNJaEVMeUZaYlZwUUFzYVVVdUZlUUtVTFhVM0g0eTRyNk5BdDRlakRrYzhZaFlsbDFseUlZcXlaUFhqUTZkREI4RlptRXpaUEw4TVVaNmxacWRpeTVndE9Kc0dfRkFXY3kzc3ZSdkxPX3F4UDdFMGhqY2lkV25uZXZJNThFZ2VIN0FnZVFjbFRUMGFSVktWU2V5UjlrNFJ1VGY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "dehydrocholic-acid",
-              "name": "Dehydrocholic acid",
-              "url": "/drugs/dehydrocholic-acid/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lutetium-lu-177-dotatate",
-              "name": "lutetium_lu_177_dotatate",
-              "url": "/drugs/lutetium-lu-177-dotatate/"
-            },
-            {
-              "slug": "niraparib",
-              "name": "niraparib",
-              "url": "/drugs/niraparib/"
-            },
-            {
-              "slug": "pexidartinib",
-              "name": "pexidartinib",
-              "url": "/drugs/pexidartinib/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "23bc7122ce8d",
       "title": "美股恐慌指數自高點回落 投資人年底焦慮降溫",
       "published": "2026-12-19T04:13:57+00:00",
@@ -387,31 +3094,6 @@
               "slug": "iohexol",
               "name": "iohexol",
               "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c39a4bad867f",
-      "title": "上尿路尿路上皮癌逾一成具家族病史 醫界籲術前落實林奇症候群篩檢 - LIFE 生活網",
-      "published": "2026-12-19T03:25:10+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxNa21yNVV2RldUR1JxY1dZSGhZWG1XS3o5YTRUZmp6ZE9TVGVnZ0pYTHY0VGxzcXFIZ3dqV0dDVjIwVXl0YTlQT1FFcWs3MHdjb181MWxDanRuOGVoN1NuWUwxcnBUS0ZXM2tDNVA0VVFia000YTdiZ1dxeVVJYms0MVVLY0VBZklRUkZxUWM1TncyaFQtV0dKTVRaY3RLU3FCQzhRME55TTlRWkFuOVhKaGg0UTVmMm9hajNMSF9mcWJ6YkdqY3hwWUtWRk1McG81dGxuU3dkUVJMU0g1eVBLLUs3SURBUnRUbnpNWkFISU5BTWhLY2ZPQXVlaG9CVkNTU1VzNG1IT2xtMFNJZnBkTHRXTGJINXcwb1VjTzB2Q3VYNkNrM2p0M3NZQnQtZDhqVFIwSFJ3QTAzZlRwWEp6WFB1LW1RenR1U2Q1OHhTV0pzN05ROThoSnN1S3pBdGxiUC10c1ppTnMxVjhVZVoyUlR0U19ZMkVmM21BajhNblhUVklzNEphNF9LYkx2OFlXVnBfODFwLXpGWW5MX09LQWxUVEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "transitional cell carcinoma",
-          "keyword": "尿路上皮癌",
-          "related_drugs": [
-            {
-              "slug": "sotatercept",
-              "name": "sotatercept",
-              "url": "/drugs/sotatercept/"
             }
           ]
         }
@@ -494,141 +3176,6 @@
               "url": "/drugs/iohexol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "9dc7ec150b60",
-      "title": "非癌症也非老衰 日本逾四成高血壓患者不知罹病淪沉默殺手 - LIFE 生活網",
-      "published": "2026-12-19T00:59:21+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "dehydrocholic-acid",
-              "name": "Dehydrocholic acid",
-              "url": "/drugs/dehydrocholic-acid/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lutetium-lu-177-dotatate",
-              "name": "lutetium_lu_177_dotatate",
-              "url": "/drugs/lutetium-lu-177-dotatate/"
-            },
-            {
-              "slug": "niraparib",
-              "name": "niraparib",
-              "url": "/drugs/niraparib/"
-            },
-            {
-              "slug": "pexidartinib",
-              "name": "pexidartinib",
-              "url": "/drugs/pexidartinib/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "高血壓",
-          "keyword": "高血壓",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3aa1d3299076",
-      "title": "日本慶應大學研發卵巢癌AI血檢技術 特異度達99.5%",
-      "published": "2026-12-18T23:04:11+00:00",
-      "sources": [
-        {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQam5pQlNSeEZhN2pxYm00S0hpZWg3ZG9ORzk3Mmc2TlUycVZDbGItV2VfUEQ4QTAyYmNXdndTdC1xa1RMYUhCZUpaS0o3SG1jM1lHUUFETFQyeFN4cjV4OWNaeVRuVHBYdm12M1h1OS1EV0plLUVBTExKaWUyam5OdWxmRVhrNGxvbVJvRk5YSVRyUF9LbjBRR0hzcnRGRldlZE1vZlNXX0hjb2prQUFpSy1FZkQ4eGVGSjZLZDFRLXIzRVYwU2tvYTRablFhQzNqdkVnR2FzNXN3emxsMHkwNi1vNEI4cmtnSXd1dDA3RGRwSTZVQlAtZmZHcndkdDVEWTR5YXlpNkduS0I0OFgxYXFMZTNZOFFiek5wT0dMNXhQWlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "卵巢癌",
-          "keyword": "卵巢癌",
-          "related_drugs": []
         }
       ]
     },
@@ -1056,25 +3603,6 @@
               "url": "/drugs/ascorbyl-phosphate/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "4baf135163ba",
-      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻 - TechNews 科技新報",
-      "published": "2026-12-18T16:02:49+00:00",
-      "sources": [
-        {
-          "name": "TechNews 科技新報",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56M2g5N253Skh4dndUaTg1c0hBUENjbkx4akRLUktsYi1jb1VvUFNtdzVwNWQxRHpndVNCM0p1MGlSTWVmc1d2NzByNXdWc0NnTTVXLXRpa29HRldSR3BCS2xIXy1QVTRzS2thTW9NNFdnalk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "skin cancer",
-          "keyword": "皮膚癌",
-          "related_drugs": []
         }
       ]
     },
@@ -2121,161 +4649,6 @@
       ]
     },
     {
-      "id": "d5c85305b15d",
-      "title": "今年接種了流感疫苗，還會感染流感嗎？",
-      "published": "2026-12-18T06:06:51+00:00",
-      "sources": [
-        {
-          "name": "桃園市政府衛生局",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEM1ExbWV3dG9BWnR6NU9UYy1aMzNmeGV2VUlxNEhqbVZ2WkdocnFkb3BOVFprMUV6M3M0WV9GREtDVzVZQWVyaG92MmhKOFQ2dV9wbnRkNDFCb2wwWHBoLWMzY0FvZ21Yd2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感",
-          "related_drugs": [
-            {
-              "slug": "ascorbyl-phosphate",
-              "name": "ascorbyl_phosphate",
-              "url": "/drugs/ascorbyl-phosphate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aa48b319552d",
-      "title": "子宮頸癌早期存活率破八成 醫界籲定期篩檢搭配HPV疫苗防癌 - 商傳媒 - SUN MEDIA",
-      "published": "2026-12-18T05:37:34+00:00",
-      "sources": [
-        {
-          "name": "商傳媒 - SUN MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOZjNQVVNfM2JKZnFwazdjQlp2dGJGa2VnOGZtalpJSFNxWTcwOGRycjlOXzE0X3ZLZldYUHV1ZzRRVFpuMU5kcWhiaVZBUkdPa3J6dnkyaVQ3ajRGcjU4ZDR6cmtUSW84WnVtSC1GR01zRjg4N2t1RGJFVmpqUk8yaTdsRFR2YUt5YlVJSmFxazNkLVlZSHVVbm9Mc3g1Ty13dl83eUx2YWZXVmM5eDFnXzloREIyN3lzakJkM1UwbDk1QlBGeWxHTEcwVVZ2Wk5ubnhpZV9POUZDejEwenRQTVNjRGd6S0x1VU4xd2xiLXlOaUZKOUtRbFRqUkVVZE9nVElLUWdNbU1yWHZQOWlsSmkxQ2t3RVZlRDRHalhUSEF1azY5UkFmR1hXWHExLVBHRUN2QmF1LVRUMURwc0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "子宮頸癌",
-          "keyword": "子宮頸癌",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ddd5a329e5de",
-      "title": "Tamiflu恐增重症流感死亡率 國際重症試驗促ICU用量大砍逾七成 - 商傳媒 - SUN MEDIA",
-      "published": "2026-12-18T05:00:43+00:00",
-      "sources": [
-        {
-          "name": "商傳媒 - SUN MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOcHA0eXZiVEo1Y2JvSEdSUXdMSFVnbzB2V01vZ1pGTzgzSFdYN1lXMTdENVNzYjNIdGdSQzhmTjZ1NE01U3JwclZReXlqS0FJWURyQXlqblV5RTk4V3F1WW5TUFZ5dHhSU0tGd2VJWnpYS0lMbGJ0VDlIdVgyU0RQREk1V09vdDBPWWRfaFVpV1ZYazNNODlab0p3VzJIaW1BS3dCLVF2cDl5YmtDY0NhN1BpRS1UblVDSVQ3dzB1dEF6T0I4Q3JMRi10RlhxeGtabmNmaHozUjgyRjhWbVB3NG1MaXNRSmhFa2g3c1NNNHBJNWZXN0d4T2g2WlNhaGtnbGZCRGdfNjJVdWM1Zk5kMTk0eWlxbkJBSWNhVk1WTGJYYnR1dUh1c1J5SWQzREZsNy0zcnJRS1hyazVtNGZV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感",
-          "related_drugs": [
-            {
-              "slug": "ascorbyl-phosphate",
-              "name": "ascorbyl_phosphate",
-              "url": "/drugs/ascorbyl-phosphate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e19d1af1f39b",
-      "title": "棄醫 3 年硬撐，天天起疹如「小鹿斑比」！邵庭重拾規律治療，再現光滑肌",
-      "published": "2026-12-18T04:35:53+00:00",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390587"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "Tourette syndrome",
-          "keyword": "妥瑞症",
-          "related_drugs": [
-            {
-              "slug": "camphor",
-              "name": "camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "disopyramide",
-              "name": "Disopyramide",
-              "url": "/drugs/disopyramide/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "procaine",
-              "name": "procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "tizanidine",
-              "name": "Tizanidine",
-              "url": "/drugs/tizanidine/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "慢性自發性蕁麻疹",
-          "keyword": "慢性自發性蕁麻疹",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "76bc7cd46a26",
-      "title": "年紀輕、身材瘦，床事卻不靈？可能是心血管疾病警訊，醫教3招改善性功能",
-      "published": "2026-12-18T04:24:52+00:00",
-      "sources": [
-        {
-          "name": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPYVNmeTJHU2lDend5amxTSFJDN193TGRxRW9kTzQtaEV2N3VDb2c2R2VPcTZOZ1Vwbm1UOGRHaTlMZEdqcWZNTHVSbzJxcmFOSnVjSG5wcjhnVVdOaXNUTHpCSXNtM1c4ZzBDa3BlSEQwVXlIanNGU01pcXZ1My1YanZqNk12Sk05a0hpQ3FGMU5YZ0drLWhZdHdzSTY5c1dDNEZUQ2tvcFpHaW5vbmhldFhTSlNCRnhnOFpyVE93N2JlNzVuREdmU3ZVaTFSajE4dDJPUHh6d1N2MTUyQ0JkVjJOT2xFOVhjRmhhTU5WSkRNblRpOF92bzlkckItS29QWkxBZUk5TGdLSVJ0aFdteVNsR0lQb0Y5RVhSdGNGQnJCQ1FHbmdVRm9QVV9FLXRFc09QUnFuX3BPdDFmMm1jVkdYTURTWjFjc2swa1g0X0RsdFRpR3JPaElfYkpMNWg4dXdqYjM3X0p3SXZvRHNyQXVyUF90a3pzczdHby0yczRSNUIwLTBsbURkNUJzZXEtQWRlbWVJVzRKdlF1VG52QVR4aEFKTXpPVkJFbElFSGZOTGF1THc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular",
-          "keyword": "心血管疾病",
-          "related_drugs": [
-            {
-              "slug": "isosorbide-dinitrate",
-              "name": "Isosorbide dinitrate",
-              "url": "/drugs/isosorbide-dinitrate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "62bca5f558f4",
       "title": "淋巴癌反覆復發還有救！78歲婦一度命危 靠健保新療法迎轉機 - TVBS 健康2.0",
       "published": "2026-12-18T03:37:00+00:00",
@@ -2390,31 +4763,6 @@
       ]
     },
     {
-      "id": "f4a95e6ecca2",
-      "title": "冬季運動、飲食都要顧 啟動健康護心行動",
-      "published": "2026-12-18T02:34:00+00:00",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88803-1.html"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular",
-          "keyword": "心血管",
-          "related_drugs": [
-            {
-              "slug": "isosorbide-dinitrate",
-              "name": "Isosorbide dinitrate",
-              "url": "/drugs/isosorbide-dinitrate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2e5b65c9927c",
       "title": "血癌新療法陷財務毒性 四成患者治療前已背沉重負擔 - LIFE 生活網",
       "published": "2026-12-18T01:54:32+00:00",
@@ -2459,31 +4807,6 @@
               "slug": "zanubrutinib",
               "name": "Zanubrutinib",
               "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0e6317dcf627",
-      "title": "日本流感疫情拉警報？醫：赴日旅遊別漏了「這一步」",
-      "published": "2026-12-18T01:53:23+00:00",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390567"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感",
-          "related_drugs": [
-            {
-              "slug": "ascorbyl-phosphate",
-              "name": "ascorbyl_phosphate",
-              "url": "/drugs/ascorbyl-phosphate/"
             }
           ]
         }
@@ -2777,41 +5100,6 @@
       ]
     },
     {
-      "id": "5122136a8ac9",
-      "title": "眼壓太高怎麼辦？教你自我檢測及按對 5 個穴道降壓又明目",
-      "published": "2026-12-17T08:44:24+00:00",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/19138"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "乾眼症",
-          "related_drugs": [
-            {
-              "slug": "aluminum-chloride",
-              "name": "Aluminum chloride",
-              "url": "/drugs/aluminum-chloride/"
-            },
-            {
-              "slug": "lactic-acid",
-              "name": "lactic_acid",
-              "url": "/drugs/lactic-acid/"
-            },
-            {
-              "slug": "sodium-carbonate",
-              "name": "Sodium carbonate",
-              "url": "/drugs/sodium-carbonate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7164088db10b",
       "title": "異位性皮膚炎治療別只求「有改善」！醫揭快速止癢與精準控病關鍵",
       "published": "2026-12-17T08:37:01+00:00",
@@ -2856,37 +5144,6 @@
       ]
     },
     {
-      "id": "09ee645aea83",
-      "title": "失眠不只是睡不好，恐是心理健康發警訊！精神科醫籲：別忽略快就醫診治",
-      "published": "2026-12-17T06:31:17+00:00",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390538"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "insomnia (disease)",
-          "keyword": "失眠",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "77452372a57d",
       "title": "每天1杯大杯「美式咖啡」 研究發現：大腸直腸癌死亡風險低52%",
       "published": "2026-12-17T06:19:36+00:00",
@@ -2916,61 +5173,6 @@
               "slug": "hydroxyurea",
               "name": "Hydroxyurea",
               "url": "/drugs/hydroxyurea/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4c183f2ff9fa",
-      "title": "失眠、淺眠怎麼辦？睡前 6 招溫和伸展幫身體關機，避開 2 類地雷動作更好睡",
-      "published": "2026-12-17T04:36:21+00:00",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/66567"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart_disease",
-          "keyword": "心臟病",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "高血壓",
-          "keyword": "高血壓",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "insomnia (disease)",
-          "keyword": "失眠",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "iohexol",
-              "url": "/drugs/iohexol/"
             }
           ]
         }
@@ -3138,213 +5340,6 @@
       ]
     },
     {
-      "id": "73a026f3b1d4",
-      "title": "美國癌症年會揭多項血液腫瘤新突破 新型免疫藥物一年無惡化率破七成 - LIFE 生活網",
-      "published": "2026-12-16T22:58:35+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxPWjN4QzRtdEx6ZUpUTXlHOWRJbjN0Q2laQVp5ZndsdGgwc0o3RlpFT0tWV0czVEJTcVFLMWluNWJfVUViNl83V1FmVDdsNS1QdldfT1pXMEFZTmR0dlBoQzZNYzR3Rm91TnN0NXE1ZXo1WlRLUk1TQ3YzVV9vam9WcENkME1odEU2R244c09vUk1VOEFERW5iamtKSlJKNVlTc1VraUdKN1FUOGh1NE9HcVVKOTBQT0FmWXVCT1NIaS1NdnhjM2NhcjdhX0N3SE9rcmY4QnRVN0YzR1dwLVNELWl1aGZaUjRXY2p4UjNoNlF1ellRRVVjN0RiUGtET1c3U3pqb1Q5VnZ0ZmthMEFhREtDVVh5bkw5bk9QXzg0aGRMNVN6ZWZOMGloa2pYcXNweG5EUHRPR3N0cHJaa3ZVLVBOUUFJM0Q5dUpXdEtTQlBidTIySVlhZGthVE5ST0hFU2RINjFDaUlIMWFmbHVzek5Za0NPSVB0c19NQ1lwcDFkOEw2V2hNRE9KN181aWJxbGZyeG0xMlRFQjhXQTFKUjNxUGU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "dehydrocholic-acid",
-              "name": "Dehydrocholic acid",
-              "url": "/drugs/dehydrocholic-acid/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lutetium-lu-177-dotatate",
-              "name": "lutetium_lu_177_dotatate",
-              "url": "/drugs/lutetium-lu-177-dotatate/"
-            },
-            {
-              "slug": "niraparib",
-              "name": "niraparib",
-              "url": "/drugs/niraparib/"
-            },
-            {
-              "slug": "pexidartinib",
-              "name": "pexidartinib",
-              "url": "/drugs/pexidartinib/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "腫瘤",
-          "keyword": "腫瘤",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "dehydrocholic-acid",
-              "name": "Dehydrocholic acid",
-              "url": "/drugs/dehydrocholic-acid/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lutetium-lu-177-dotatate",
-              "name": "lutetium_lu_177_dotatate",
-              "url": "/drugs/lutetium-lu-177-dotatate/"
-            },
-            {
-              "slug": "niraparib",
-              "name": "niraparib",
-              "url": "/drugs/niraparib/"
-            },
-            {
-              "slug": "pexidartinib",
-              "name": "pexidartinib",
-              "url": "/drugs/pexidartinib/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b7f947282a7f",
       "title": "治療異位性皮膚炎不只要有效、還要快速！醫解析 3 大機轉，精準打破惡性循環",
       "published": "2026-12-16T22:00:00+00:00",
@@ -3464,116 +5459,6 @@
           "name": "癲癇",
           "keyword": "癲癇",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "731dacecb9ed",
-      "title": "癌症新藥兩年已投入百億預算 未來支持癌症新藥朝專款機制法制化",
-      "published": "2026-12-16T05:44:00+00:00",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88775-1.html"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "dehydrocholic-acid",
-              "name": "Dehydrocholic acid",
-              "url": "/drugs/dehydrocholic-acid/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lutetium-lu-177-dotatate",
-              "name": "lutetium_lu_177_dotatate",
-              "url": "/drugs/lutetium-lu-177-dotatate/"
-            },
-            {
-              "slug": "niraparib",
-              "name": "niraparib",
-              "url": "/drugs/niraparib/"
-            },
-            {
-              "slug": "pexidartinib",
-              "name": "pexidartinib",
-              "url": "/drugs/pexidartinib/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
         }
       ]
     },
@@ -3731,141 +5616,6 @@
           "type": "indication",
           "name": "myeloid leukemia",
           "keyword": "血癌",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "hesperidin",
-              "name": "hesperidin",
-              "url": "/drugs/hesperidin/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "955b3e97239f",
-      "title": "白血病標靶組合療法告捷 七年無惡化存活率衝破九成 - LIFE 生活網",
-      "published": "2026-12-16T01:26:40+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPeS15UnhWcFFmNHlOZGdlcHY1U21rcXhKTVRuSDVXZGJHNXlxcDdQSG9JeFh5ZjF1X195UWpKQjBtN09WZUJDcG4yUk4wdTg3S1NiWDJtLVVGY01WLWc3dUlLbzJhRmFYbENsemZHcEZMaFlrYTdlUFpVa1V6ZzA0YTNuWUFPd0xUekh3b0dZUDhuSkF3VzhQYWJITDRKaHdCX3ZjWjl5eDU1Y0RsUWNqcXh6b1BBNmFaYTMtTUFBdTNvN0h3RzhxZ2N0V3VqUTkzeTZDMHVVd2xjRFFreWJJaU1GamhKa3NkN2RYQjVZUlhXdmMyM3Z1d1QtdEVWYXVfZWt2Y2RLQjQyOHJiT1VKUXd6LWhkLURqcm9ESlBDSEw4My05ZXp2NnN0cmNrYjdfVVM2cllVRXJuYzZqUndZMVJsOE1DRDk2WGtLejVueWF2M09YeWczaVA1VjY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "白血病",
-          "related_drugs": [
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "640263ec0e30",
-      "title": "急性骨髓性白血病新療法 標靶合併化療顯著提升存活率 - LIFE 生活網",
-      "published": "2026-12-16T01:16:08+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNNTZuR3B4eGs1bEh6VjNaUmJ2TWNERDA1eldpMUNQajNlWm1UQTAzRGFHWkRic2c1N29FTHI5ODM0WmtlSTNpMDNYVS1tU1VRel9adWlUaEwyVUxLX1BzY2JrMF83RTcyTHhYUmFHOUpZV0NPVEtLQTFHSFFWUlAxZWtzSnExMkhiWHVqVkVQcUdwTHJQdWw4Uy1wNnR6UEllZG5WRjNrUGJ1RGxzVERCLXFzd1dodzFFWnRzelZYaU5yb0x3ZXpqQVdjTmt3U3RrdWFVUGtZTFhRSk9CSmxYNURfajc3NGxhRzc5Nm1ydXBNSTd2dW1LVVNkYnlmVEthZjctMW1HS0NqbHpqQ09ld1J3QUt5UkxBak9HSkVCLUdsdmFrTWd1NUsyNE8yeXZ6a2FtaXEzczRFa2VVNE5MbVRiOFFYMDdkWkNidFZpSE51TVVVWGo3dGJHZ01QNUxLamVackdwdDg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "骨髓性白血病",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "hesperidin",
-              "name": "hesperidin",
-              "url": "/drugs/hesperidin/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7ced3f9df80d",
-      "title": "急性骨髓性白血病三聯療法報捷 患者存活率翻倍破兩年 - LIFE 生活網",
-      "published": "2026-12-16T00:26:46+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRHpJNURMTFl3TGR0N05mWFZhT3FRQU90WVZOMmlLZzJqNDlhS0xZQmxWUHZYb2w3LWtBeFU2N2Q0OVRXSExNTUUwaHEyaDYtalVoQkxyemw3cUxmanJEZHZGUDhzTVZrY2I3TF9SeFVGNVZqUmltQXBzckx4RVptYTl4bThfMTJFaXpYdmhhWWhFTmFiOUFGYzRnYXVKRXFzV1dVUzBXMlYtQVJBQlVscUtQRWRZVVNRRXZNdnFYa29udWdwaWhnaWg3eTI2Y25aNWMzcjNXU0VZS0RVVnFYR08wd0RiT2haTFpsdTlOS0hPSjl2NDZrblZMekhFQ21oc3FRUEloVXJMaHJGdjJmNnJQN0RqdklnZVV0YzdLVWtsSkNOZjVpa3lQamhfbzhhbEZ6T1hITHhKUkxSeW92Sm52eUwtY1BvZEE4M05iMGJQNTJZTHMyMVpqN2JoNVJfaDRnUFQ0aV8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "骨髓性白血病",
           "related_drugs": [
             {
               "slug": "anastrozole",
@@ -4297,50 +6047,6 @@
       ]
     },
     {
-      "id": "634f3ca12c29",
-      "title": "2027年1月5日起擴大加強型流感疫苗公費對象至全國 65 歲以上尚未接種本季流感疫苗之長者",
-      "published": "2026-12-15T07:34:00+00:00",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88772-1.html"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感",
-          "related_drugs": [
-            {
-              "slug": "ascorbyl-phosphate",
-              "name": "ascorbyl_phosphate",
-              "url": "/drugs/ascorbyl-phosphate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "360c4a92a94e",
-      "title": "國內新增1例境外移入屈公病個案 籲請民眾自流行地區返國後 如出現疑似症狀請儘速就醫並告知旅遊史",
-      "published": "2026-12-15T07:33:00+00:00",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88771-1.html"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "肌肉痛",
-          "keyword": "肌肉痛",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "8aea8758ae03",
       "title": "焦慮症｜曾患抑鬱常無故流淚陳奕迅再爆患上焦慮症公開病況：一直不敢停藥【附4種性格易患焦慮症】",
       "published": "2026-12-15T04:13:33+00:00",
@@ -4367,25 +6073,6 @@
               "url": "/drugs/flunitrazepam/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "a3b2b657b117",
-      "title": "HPV不只害女性！醫警告：男罹口咽癌風險正式超車子宮頸癌",
-      "published": "2026-12-15T03:10:35+00:00",
-      "sources": [
-        {
-          "name": "中時新聞網",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CXzZsaGhMZHA0eHhsMi1qaXBzUjFFMDhFZGMtazlhSHB6b1NlcW5sOGEwdkpTdGRNNkhEaVhWRU40c0dUa0psNHpBNzJkSmozX3lLRTRrMEU2cExZbVZYZEZFZFlvVzB2ZHBJOTR3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "子宮頸癌",
-          "keyword": "子宮頸癌",
-          "related_drugs": []
         }
       ]
     },
@@ -4505,31 +6192,6 @@
       ]
     },
     {
-      "id": "339c665d2540",
-      "title": "長輩寵孫釀禍！9歲男童「天天做1事」竟罹腎衰竭末期",
-      "published": "2026-12-14T04:22:00+00:00",
-      "sources": [
-        {
-          "name": "造咖",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80MWZvOW9uaGppSEt4QXVSSUZXNHQyTWtCdWszNEhlRk00Y096aENWeWViSEc4LTM5bGk1NHVObl9KTy1Call2UmFQdVF2MjVKNXYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "腎結石",
-          "related_drugs": [
-            {
-              "slug": "dehydrocholic-acid",
-              "name": "Dehydrocholic acid",
-              "url": "/drugs/dehydrocholic-acid/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "8d2b203568a8",
       "title": "丹麥研發卵巢癌新血液檢測 可揪出輸卵管早期癌前病變 - LIFE 生活網",
       "published": "2026-12-14T00:21:08+00:00",
@@ -4560,31 +6222,6 @@
               "slug": "niraparib",
               "name": "niraparib",
               "url": "/drugs/niraparib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2e889ac9bc07",
-      "title": "中風倖存者失智率近20年下降！但頭1年風險仍逾2倍！ - JUKSY 街星",
-      "published": "2026-12-13T22:41:43+00:00",
-      "sources": [
-        {
-          "name": "JUKSY 街星",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02WE5IZDdrb3N5ejN5NE52YXMtUC1NZVpSY2RPNEtReE5kS1RIT2FqSGx1QmFYUHlYRVU4QkZBVllqbmhoNlowSzdIN1Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
             }
           ]
         }
@@ -4645,166 +6282,6 @@
       ]
     },
     {
-      "id": "9b9e47dc92f3",
-      "title": "加州流感提早 已奪393命、逾1.5萬人住院",
-      "published": "2026-12-13T06:00:00+00:00",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43UnpGX2NOR1pvSVIwaG9XbFBYMGNsZm1IMEpydnEyOV83VWhfN3VyanBZLWIwN09vOWRkeG9sRk03UmlEMG1DWWg0YVNzcDBiZm93ZTV4VmstRjBQbVRWU25XSXZEU1hha3FlaklXSXBvYXNQQXRyRXYyWk5UZ9IBZ0FVX3lxTE9RZmFtOWVPb0tTNHFFLWg3QmtxdGNpcWZuZlVSVG5yRDBSQ0NCRHhZVmJqNXFFbUViQXhRUFltaVo4eS1XWk1FdF9DREZncThhQTYxZU94RDZCLUY3cTQ4dXU1WEUxLUU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感",
-          "related_drugs": [
-            {
-              "slug": "ascorbyl-phosphate",
-              "name": "ascorbyl_phosphate",
-              "url": "/drugs/ascorbyl-phosphate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3c7b2252226d",
-      "title": "網傳「感染新病毒」 疾管署澄清未偵測到新病毒 目前為多種呼吸道病原體同時流行 請民眾勿過度恐慌",
-      "published": "2026-12-10T09:20:00+00:00",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88734-1.html"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感",
-          "related_drugs": [
-            {
-              "slug": "ascorbyl-phosphate",
-              "name": "ascorbyl_phosphate",
-              "url": "/drugs/ascorbyl-phosphate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3817c3943004",
-      "title": "癌症新藥專款加速新藥納入健保給付 完善癌症用藥照護",
-      "published": "2026-12-10T02:40:00+00:00",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "link": "https://www.mohw.gov.tw/cp-16-88728-1.html"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "dehydrocholic-acid",
-              "name": "Dehydrocholic acid",
-              "url": "/drugs/dehydrocholic-acid/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lutetium-lu-177-dotatate",
-              "name": "lutetium_lu_177_dotatate",
-              "url": "/drugs/lutetium-lu-177-dotatate/"
-            },
-            {
-              "slug": "niraparib",
-              "name": "niraparib",
-              "url": "/drugs/niraparib/"
-            },
-            {
-              "slug": "pexidartinib",
-              "name": "pexidartinib",
-              "url": "/drugs/pexidartinib/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a9168e4ae3ff",
       "title": "結合格化AI與MRD血液檢測 跨國三期臨床試驗啟動助攻大腸癌精準用藥 - LIFE 生活網",
       "published": "2026-12-19T00:15:39+00:00",
@@ -4834,31 +6311,6 @@
               "slug": "hydroxyurea",
               "name": "Hydroxyurea",
               "url": "/drugs/hydroxyurea/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "23a100baa43c",
-      "title": "《骨髓瘤》嬌生三特異性抗體於多發性骨髓瘤二期試驗達成 100% 總緩解率 (ORR)",
-      "published": "2026-12-18T06:22:55+00:00",
-      "sources": [
-        {
-          "name": "生技投資第一站-Genet觀點",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IdDRjQ3JmR2YxLV84dDNBbTkzMTg0M1RCa3VjaW9HZm8xbU9uVW9IMWtFVzNkQVdTMFJwbkljRi1DX1E4b3hEQVZlbU1YMHFSM09VR1JuQVBrSkNpcUtDMkpYTndsMFlXeDJvMjd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "多發性骨髓瘤",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
             }
           ]
         }
@@ -4995,199 +6447,6 @@
       ]
     },
     {
-      "id": "9134e2e80894",
-      "title": "這波感冒拖3周！一票人崩潰「咳爆、黏痰卡喉嚨」　醫揭4原因",
-      "published": "2026-12-18T01:31:00+00:00",
-      "sources": [
-        {
-          "name": "ETtoday健康雲",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uZmJZbDVxdGdtYi1LQXdEU3JQMFRGWUNOYmhkNU40N3IwSkJGczhNMlBHQVd5UnFxX0FUeElaeGVIenJkLWJYNVlqRU5tN3Ew0gFPQVVfeXFMTmdGazBVdlM0ZWFxb2lLa196T3JxREYzR1JJbU45Z3dUTmVZWUxWd0pSQTkwUFRmMXZSekVxUGFRVko2cU1FQXlrUUQwcUJOTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "49640f2a35b3",
-      "title": "日本數百萬人受長新冠所苦 專家示警過度勉強恐加重病情 - 商傳媒 - SUN MEDIA",
-      "published": "2026-12-17T23:38:37+00:00",
-      "sources": [
-        {
-          "name": "商傳媒 - SUN MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMGhNSzktcTFocE1jSHdfUE9XZTA1aHdhNUMxc3dvcHZUdWRFX3ZTazhsc00xWUI3OEVUZmdsTklYU19YSE1GSUFjcmU4X1dPX3I2VGNZb0U5R0s3ejhMbWJMSnA3VTdZNGduZEtJaTdxWTB1VnlpNGVRbEs4NmlBMm82cXNkYmJGdUFRTkxvYnBWNVRuNFpwVlZvNkF3amJLZml2VlNYcWYtTVp3dzdmYWpJdVFEOWV4RnJPeVdacF9na1RxWHo1Y20wUXlicWVmX1dka3BYR1UxdGZ6a3NNcWFmY1VJVW0zY1BYVWx3aHZRckluT3RNYzZRVjJHZWFVZW52dnlOS3MzbWdfZ1BBN0FONlJ2MGc1b3lUNkhUM0ExVGZXVEtoSWdRUGpPRUd1SGdOSnJka0M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "長新冠",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "acyclovir",
-              "url": "/drugs/acyclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "872ae61bbfaa",
-      "title": "每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News",
-      "published": "2026-12-17T23:04:13+00:00",
-      "sources": [
-        {
-          "name": "VOCO News",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "rheumatoid arthritis",
-          "keyword": "關節炎",
-          "related_drugs": [
-            {
-              "slug": "aluminum-oxide",
-              "name": "Aluminum oxide",
-              "url": "/drugs/aluminum-oxide/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "fluorescein",
-              "name": "fluorescein",
-              "url": "/drugs/fluorescein/"
-            },
-            {
-              "slug": "fulvestrant",
-              "name": "fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "gemfibrozil",
-              "name": "gemfibrozil",
-              "url": "/drugs/gemfibrozil/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "palbociclib",
-              "name": "palbociclib",
-              "url": "/drugs/palbociclib/"
-            },
-            {
-              "slug": "rifampicin",
-              "name": "rifampicin",
-              "url": "/drugs/rifampicin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "eb8bff7c9a8c",
-      "title": "《新創動態》鼻腔沖洗照護整合升級，人因洗鼻器提升過敏性鼻炎依從性",
-      "published": "2026-12-17T17:09:59+00:00",
-      "sources": [
-        {
-          "name": "國家新創獎",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeG8zMjkwOXdIaElRVlFXYW9JSEd1RzdfbUJSVXYtOHFlMGZOSEgzQ1ZDeDZOSWY4X0VKMGRrQWVESWhrRE5OZWx3VjhDVFFBYXg0ZkFBMG9NdXFTZjZvb2tfdnctWGpBQ0tDTGI1c0VxRUlGazF2aDhmNTk4NGVKZUVNam81cnR2QUdqa0owR3Z3S2sxeXMzcEc1WUJhbnBxem1ncTFWUHpjQXQ0Q0haWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "過敏性鼻炎",
-          "keyword": "過敏性鼻炎",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "884beb7ab112",
-      "title": "《新創動態》AI量測膝關節間隙 臺中榮總KneeNet讓骨關節炎診斷更精準透明",
-      "published": "2026-12-17T17:09:55+00:00",
-      "sources": [
-        {
-          "name": "國家新創獎",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "骨關節炎",
-          "related_drugs": [
-            {
-              "slug": "cromoglicic-acid",
-              "name": "cromoglicic_acid",
-              "url": "/drugs/cromoglicic-acid/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "ioversol",
-              "url": "/drugs/ioversol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7cb2a0a842e0",
-      "title": "Century Therapeutics就iPSC衍生的1型糖尿病療法提交IND申請 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
-      "published": "2026-12-17T12:26:23+00:00",
-      "sources": [
-        {
-          "name": "Investing.com 香港 - 股市報價& 財經新聞",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EeDdRcnRYSjQ2X09vTEh6Yy04aENQcllITDhoYXlkcU5EaUN2M3k5aTdSbk8wczRZSlhtQ3dPRVZCZGJjUl9qX3JNQnh4d2hIWGJpTVVIWWhxSFBuV01HS1p4SU5zT3hCMnRQUDJ2Sks?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "type 1 diabetes mellitus",
-          "keyword": "1型糖尿病",
-          "related_drugs": [
-            {
-              "slug": "hymecromone",
-              "name": "hymecromone",
-              "url": "/drugs/hymecromone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "20b30718822b",
       "title": "心臟專科學院：高危人士應盡早接種疫苗防止併發症",
       "published": "2026-12-17T04:51:47+00:00",
@@ -5243,100 +6502,6 @@
       ]
     },
     {
-      "id": "e6e56318e6c0",
-      "title": "以為只是小感冒！29歲男鼻塞拖1個月竟變「顱內感染」 | 民視新聞網 - LINE TODAY",
-      "published": "2026-12-17T03:14:45+00:00",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kMl9NMTkzUW42eHV3VlFNdUZxZlFQSDVscnkyUkY3YXZfT0lDZzBBbHctS1g5aDNTX08zSkxTUlZFaG5XM0hzU3l3amZOa3lwTFNsNW5R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "鼻塞",
-          "keyword": "鼻塞",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "56af19f3e111",
-      "title": "穿戴裝置追蹤血癌患者步數 美學會發表居家連續監測成果 - LIFE 生活網",
-      "published": "2026-12-17T03:11:26+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQUG5DajJxMVJJMHNJQUJpNUpBMTV5MU5BTUpEdzZRbTkxTHRlY1lvVm9tSlNFeVlLdF9wZ3M1WE1PWVZnYnVJbGpxVUc3R3RTR0lLVF9jRXJwOHp2Vzc3RHhWV0Q1OTNBcHhsRE5BSjNHa0cxV3RFMW5EdWVmRHVHWUJFNVN3MU5ZREd5NjVFeXFqQ3k3aGRDcDZzbmNUWW5Yc0o4TFI3UDlYRC1oRkN1OE43RmRSQUFEU0ZUaF9qOFpnNUxOTlVia0c1bTVhUUY2R0dzZ05jUUljTGJqT19pMFV0Q0J4YVlOeXNrcE0yVXh4bVYwOEdnMUFyb1ZXSkxDaExGbWhvUG1Ha3NnZTRybVRwbjBfMmxhSURaYmpDbFVSMEJtT2lXSHJ1UFlBdWhDdmFuc2FKOVI0MnNJODBPX21QeG5IRDNxcTNRWDlhQWJhV0dVSGR3RWw0Y1JxUG10bTF5S2VaMHpzMTJzanRsTmJGQTY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "血癌",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "hesperidin",
-              "name": "hesperidin",
-              "url": "/drugs/hesperidin/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "46a15c869ced",
-      "title": "冬至調體質把握三九貼！鼻過敏、氣喘族適用 敷貼時間、禁忌一次看",
-      "published": "2026-12-17T02:27:02+00:00",
-      "sources": [
-        {
-          "name": "民報",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "氣喘",
-          "keyword": "氣喘",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "2e4e919aca0c",
       "title": "HER2早期乳癌免開刀露曙光 臨床試驗3年無轉移存活率達98.5% - LIFE 生活網",
       "published": "2026-12-17T00:53:56+00:00",
@@ -5367,223 +6532,6 @@
       ]
     },
     {
-      "id": "92e975544bd1",
-      "title": "四藥聯合療法治骨髓瘤 臨床試驗降65%惡化與死亡風險 - LIFE 生活網",
-      "published": "2026-12-16T23:22:45+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOR3ZWaEtWNDVjVjI4OC1qSlVWTXoyaDc2cF9PUUxPMmxuemt4a1ZpbXRnc2VVaXIxUjcwTUtvSnd2NDZGWVFvLVQ4eDJaNWlTRUt5SG5kQy0ycE53OW8tbVJKMUJEOERsVXFPdHVNaEg0TmpuUkp2eHR4U2FiZUltaEZpYXUtcHRlTE50aG9Id2hSb3NZbDlqcXhOX24yODdIN3JDTzBVdC1UM2ZPVkVfWjl0Z1p2OEFmTVh5Z09iMkdhRzlUcFFaWFBoU2c1VEp6RWlxRUktZFFQZnJ5YUprTTdSVks3OFUyRFhMamFKWGtTZ2d4NWJrSEg4Z2JjeklvZzNudGh3bXdVNUVTdFIyTVF0X2xDQ1FURnNDRV9ObU5HdWNuenQ0MUEwSkNFRWsyR09acjg1YnlTY19saExyUkRuaGdvZ3ZlaDlOeGtOcjIzQVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "骨髓瘤",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e51af6cfaab6",
-      "title": "鼻塞流膿涕以為感冒！29歲男撐1個月昏迷送ICU險死　醫揭真相 | 生活 | CTWANT",
-      "published": "2026-12-16T14:47:09+00:00",
-      "sources": [
-        {
-          "name": "CTWANT",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TM2ZYX0gwMWZCeXM2WmtBNWlFei16ZjJkbHJZYldSRkYtSEJTRDRLeGUwT1ZPTkE0b3hiaEhweHhnUWQ1Wjdsb3QxWldob3PSAVRBVV95cUxOaTdHWUlUWm4tZW5kc1V5THZMcnhzNVN0SXh3UGVnanVLMTl2MS1YWnd2NGVfak05R1IwMHFFeVNZLXBwSTBHOUhFOVpCSGdBSHNaSEI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "感冒",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "鼻塞",
-          "keyword": "鼻塞",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "40cf19b2647d",
-      "title": "冬至後進入三九貼時節中醫師：不能取代氣喘用藥- 生活新聞 - PChome Online 新聞",
-      "published": "2026-12-16T09:26:51+00:00",
-      "sources": [
-        {
-          "name": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "氣喘",
-          "keyword": "氣喘",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "cd1ed9d4c120",
-      "title": "潰瘍性結腸炎新藥三期達標 緩解率逾2成",
-      "published": "2026-12-16T07:30:00+00:00",
-      "sources": [
-        {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yVHVKUS1PaWJWTDhDZVQ2Rk5JSkdXelN1X0RuRG92R2dEU0dEQVlwUkdDZWRSUDM0NFBGZ1JCNnhIbUQ5WlFmRGJPX01oRkgwNHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "潰瘍性結腸炎",
-          "keyword": "潰瘍性結腸炎",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "a0282f75dde3",
-      "title": "慢性發炎恐牽動心血管風險？抗發炎先改餐桌菜色！醫教調整2祕訣 - TVBS 健康2.0",
-      "published": "2026-12-16T06:51:00+00:00",
-      "sources": [
-        {
-          "name": "TVBS 健康2.0",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSmlhTFF0cGMzYmktaGNqTndGMGRNWlNEaUpLV1BQenpoRlgwQWdKaW5BdDJZS2VEVEVpRExuZklmVUVZNHZ3ZngzdlJzdjBkN0tDZFBR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular",
-          "keyword": "心血管",
-          "related_drugs": [
-            {
-              "slug": "isosorbide-dinitrate",
-              "name": "Isosorbide dinitrate",
-              "url": "/drugs/isosorbide-dinitrate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8d4aba5e6a54",
-      "title": "多發性骨髓瘤第三期試驗告捷 新型免疫療法無惡化存活率達74% - LIFE 生活網",
-      "published": "2026-12-16T03:00:49+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQeHNPU3NDV0oyUnk4TWM5MFlNamU4VFo4NWhBRnRZT084MHZSa252LWktVkJrc3ZrZzBLdGN5TkwxMXpDN0JVWi13emxhU25ZOC14aDRaODdqUG5CR2gzaldZOGdIcjB4ODRGcmFhd2JZN3lyblpKMERIUlhvU2hZWlgtY1I2blpKZ2xZZkpBNG0zZmljWXBaaW1ERnNrX1RHT29XQzZqREdZN19hU0JqLXhkdzJDaFFmeXlIMnJRWU5NWVdjOEdBbW1KZTRpcnJ3U3FsdkhBSkhXM3FoMFlrUV9OdTY2MHpiUkdSY01MU0ljYnh3RWliSFBGdGlIUGw2ZF9GSW5ibDdBNUNMbTZROFduenVaenZ0N2dRaXdaY0trZ250aEphVGxhcUctaDJoQTU4VGpvbGEyQzZCdzh5SDZnOGF4NjZhX3RTY0F0SV9uQkxXTUJTcEZaOWV1YUFNTGZ2dlJtUmNDUS1GaVpoYXB1dWZiZ3QxT1YwSEpJRzk4RjQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "多發性骨髓瘤",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "91a6b73a2000",
-      "title": "億騰嘉和(06998.HK)EDP004多發性骨髓瘤I/II期臨床試驗IND獲國家藥監局批准",
-      "published": "2026-12-16T01:47:00+00:00",
-      "sources": [
-        {
-          "name": "AAstocks",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KcUtycHB2UmhHNkVsa2NjLWw5X3hWbWk1SElJN19LdEJZMENfYlU5ejU3SmF6ZGxKQmpkSzdkY0VpN2xNeGFYRHRxT2tkN2JaUGhoa0Z3NkVUTmNKMi1iVU9yNkJOUVB5ODFyMFUwSUo?oc=5"
-        },
-        {
-          "name": "AAstocks",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV25Wa3hnM1NXNGFjT2xRbVZRRzlFY0FHUkRqTzMzRXRlT0hOOWdWZzFFZ0pLTWNZb3lwbXo4VGlhWEZjT1RncXFvU0NiZHdhekw3QWw1T3BDODRCeUtMSWdBNy02bmpucVhMWldkbDZLZ1Vyei0tR0Fyb0RTWC1YaHZ0WGE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "多發性骨髓瘤",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "18b1c4d9d637",
-      "title": "骨髓瘤二線治療迎突破 雙特異性抗體單藥無惡化存活率達63% - LIFE 生活網",
-      "published": "2026-12-16T01:05:33+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOWEJHSlpWS3gzZ0kwemF0ODlNQndBY2E3THRCSC1iOWtHSEpkSUQwZGlaVGFyUHVwZWNQc3VMTTk3aHFPb1ZtbmxYZ2tfUkxzaTVVbzNkeFEyNWxDM2loNXpHaWxHSFlnUThqNU1qc2lvVk9Qc1dmLU1wTjVybWFlTC1PMUQ1UUx1dGVmM0E4M3JmZ2pVVjZoa29zdG9iRnEzZV9IYUhWWEJHbEx3UHJybHFJTGVJMGlDalp0SjZkZTZLQ1BaMk9NY2Y1WkU5TzN2V3czQW9hdmdWUmNDRDMxRER3eG5QTjBRS3N4aFE1SjVaa3liX1lrT0Z0WWpjVjAtai13Q1dYNjJwTkdIay16N3RYekc1OEhsaUJFNHJFNkxtOENNeFpDU3R1Q1dfM0ExeVVUU0dYNHV4WW05UjljVnBQVW41ckoxeThwSnByQ2dnWUhmN3pIOTNaemlpMGZGRmZsSXZhUW8yOWhHMHl1RUxiZ05KbTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "骨髓瘤",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a92c054026b1",
-      "title": "慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵| TVBS - LINE TODAY",
-      "published": "2026-12-15T16:45:08+00:00",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular",
-          "keyword": "心血管疾病",
-          "related_drugs": [
-            {
-              "slug": "isosorbide-dinitrate",
-              "name": "Isosorbide dinitrate",
-              "url": "/drugs/isosorbide-dinitrate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f1bc28daa1d6",
       "title": "影音／慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵",
       "published": "2026-12-15T14:00:00+00:00",
@@ -5603,81 +6551,6 @@
               "slug": "isosorbide-dinitrate",
               "name": "Isosorbide dinitrate",
               "url": "/drugs/isosorbide-dinitrate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5a407bda63ce",
-      "title": "輝瑞藥物elranatamab在試驗中將骨髓瘤病情惡化風險降低59% 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
-      "published": "2026-12-15T13:56:02+00:00",
-      "sources": [
-        {
-          "name": "Investing.com 香港 - 股市報價& 財經新聞",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41T2FtOXU0MFNDSFV1WDZlenBGZXE1ZHhxMmNrTE4wWjdQQTZiajB6Nm9kX0lZSmprOHJMMlRyNDJIYzRJMUc5eWJoQTlmOFNaTkRQdHZjTGRBS18tRkxPU29meTltUzVUUU5FMFZoeU8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "骨髓瘤",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f452b9c4f884",
-      "title": "雙特異性抗體獲FDA擴大核准 多發性骨髓瘤患者復發一次即可使用 - LIFE 生活網",
-      "published": "2026-12-15T05:20:18+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxOU1Y0OG9tdTlzb3FuNVJkS21lWm1nenpmaWduOHVVUk9rM2w1ZWgwQ0ZfR3B1bUt4R1pUNmMzQUhwRW9faVprMWoxQWFPV2d4dk95b3lMNzB5V19LRk9ySHk4ODU1WDFQV2R0ZTJ0Tlh4MkdIWWhhR2xLelFBSVlIMG9oWXVGdXZ1YmJQeUhqM00xNDBXRTFGSEx6YkxkdkpXYnU4em1XT2RuM1ZnbXI2R184YVFzcmVqNjNPdGY4azlzZWtpVEJOXzIxa05CSklvTlFkQTRlbTlBZk5Sa1czUk52WHZrUXQwUkFBVzFVLXdXNENfZHpfU1FpQjZkWU5sNWdWZ29DWWVKR3FPNDBHcHhjSjlOR21mMFlhei1jX09EUjdWMWg1SnA4Y3h0VnJLZ2c4SndxTmlfR2RVYnItcWNrQUxFNVhnUmxqdmlmRkpkeU1NM01McVdOMFgxblZ6Z3RCY3ZnOU5nQm15NkV6VEx2ZmRRNHVodG9LNFR0NmNxZkpl?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "多發性骨髓瘤",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1475c0701342",
-      "title": "多發性骨髓瘤短程免疫療法傳捷報 逾九成病患微量殘存病灶清零 - LIFE 生活網",
-      "published": "2026-12-15T04:15:17+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxOZ3oyLXV3V0h0YWhCQkNUa3BER1pZOV9ubHI4Q3hDcE5SNkx5Z2Z1b2Jkb0xJLVRtYVdBZzZocWFXSjY3bTFTUDI0TUowZWdnM21aNzZpZFZ4ajJyLXhlX3dnWFVxa0NvSzdPRTMwNkhVcUN0NVVTTVRNLXB6MzlpOE9naFZ1bFdENWFfQ04wbXBlczdWeWZ3OVNYb0plNVFVMDVtYnBMWkszTWtlS2RfUER3QWJzTXJLTTFaaWJNdTM3dDdNQjUxT2J2SHRKMGpXRGFmUmhnTUZsQkhWOVJWWUt1OTcyTXZJQkxsQ1Uzd1dfVFdDN3NjblRYemJXV2dhdVlzSkprbUlna0VMVDhocWZTNFNpR09BUmRMNkozLWVOUDJtVXR1dkpQUzJSSmVjajRvdEpBakRYVEtVNEdLcldqZWQ4Z1FzMnBKc2pMUmR0cXdienp1STh5TVIxWmhqVEx2RFVkZzd1QzYzTDNjR19rNjFuVkw2LWc5LUp6WmJtOG9TWXVNMVR4aFdnOFBGNkhnWXpsbV8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "多發性骨髓瘤",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
             }
           ]
         }
@@ -5713,580 +6586,6 @@
               "slug": "zanubrutinib",
               "name": "Zanubrutinib",
               "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b50cbaf4533d",
-      "title": "美調降乳癌篩檢年齡至40歲 年輕女性受檢率微升但拉大種族差距 - 商傳媒 - SUN MEDIA",
-      "published": "2026-12-15T02:23:00+00:00",
-      "sources": [
-        {
-          "name": "商傳媒 - SUN MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQLXhfUndiLWRlaXNydWJKWHdFRkM3T21GcFd0eUxzUVVPZ0xyZzlVQVd6RHIxcFUweXBwdHhndmFhSC0wSmJ1Ty05X0RURVJackZOaDJIb0Vyd0Q3Q2V6M2F2RDlGV1EyUFRxRTJZbEUzQmlBWXRjejg2MWx5WnYzSm92UjJxYmROaEpOc0YtRGlHbk5pMFR3WklUbEJ2RWUwVXFKM2pVR1o2cGRDWGphbVZBaDRpZHhfbkNZVFMtYWZ0X3d2YTNvVENpYk9uTmQtdW0wNnBqeE1ITzFKcEN5RE1VME5GbmpSNDV2SzRqWWw4MkozY0E4bW9pY25DYUdPYktoa0VTVHVpbGpGLU84YnlxN2NOWEVMTl9WR3Q3Wm84RjdpdUw3dVZ5REpMWGlNX0VvMjR3ei1jeFdycnVPczIycUloZUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌",
-          "related_drugs": [
-            {
-              "slug": "cabazitaxel",
-              "name": "cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d7f359987cfc",
-      "title": "歐洲亞洲常用骨關節炎藥物雙醋瑞因 最大規模臨床試驗證實無效 - LIFE 生活網",
-      "published": "2026-12-15T00:19:36+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNUjBubWZ0U0pETUZoeTRzbnlONGUwWG5GdHg2ZlZYMmRIcGNIU0o4OHBBbkZFVmNsVmNmTTVaSFdUWlNMRS1XLThPREhud2RGZnlEbjNGS1g2YUtyZHp4RldwV0QtaEIwSFdabE45d3RwRXRSNkkwb21oVHVLVnphZnMzUW1tVkhhd2RKcXJHWUZvUzc1WmhCcU9OcWgyYTdpOVJTcXluWURFUzdQR3laS1dDcXlnRG5ZUEMzSTM3VHRGMUNaQ3F1b0NVVDNQUDhwMjcxWWwxMGViaU1PVllDX0FGUUc0aWdQSWtlWnNJQV9Pano0X29NTW04OHAySVNRam41Ylp4UkNtV3ZQZ1dGTGVjYTNCQWhQMHlnSl9kN05DLUdJWGVLSjRtMUdQNkdaNWxodEZETFFMeFVMYko5UkhyTk4wWFZyWnNxUTBseUVfM054ZWNYZzdsTGxDTE9zTjhQcVltOFVySWkzTWY2a1lRNkV3QXQ5SlhwR21LYzg1ekRJNGlQLWg1T2VOZXhlaWNScU9YZHk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "骨關節炎",
-          "related_drugs": [
-            {
-              "slug": "cromoglicic-acid",
-              "name": "cromoglicic_acid",
-              "url": "/drugs/cromoglicic-acid/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "ioversol",
-              "url": "/drugs/ioversol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0a9747f77143",
-      "title": "【即時新聞】Incyte(INCY)血癌新療法試驗數據亮眼，獲華爾街肯定帶動股價上揚-川爺講美股",
-      "published": "2026-12-14T17:29:09+00:00",
-      "sources": [
-        {
-          "name": "CMoney投資網誌",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUW9RZ1B6UEx5UEtrMnJha2VCWF9ZSm1jRWwzOTVqZnJma3p1RjhfRk5FWnBYd3dEclNxcjJnRjRNS1F0RUJGTVZpcGRGM04wZy1rcHdicmdhci1uSXNVMnhwSnNJdFU2NWFfbVFZazlyamVja2xuYjFsY3pycFFmdWQyVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "血癌",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "hesperidin",
-              "name": "hesperidin",
-              "url": "/drugs/hesperidin/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a7083a2cc331",
-      "title": "動不動瘀青、發燒是白血病前兆？4 大急性血癌症狀與自測指南",
-      "published": "2026-12-14T12:54:06+00:00",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RRDRLZHRLTXBQdDB2dmhtOUxRSmJJMzlZVWh6NmVQM2RpZFY3ZmROQUVwYmJIQWw1a1JXUzVwdTBXTXhXZUJpZnJB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "dehydrocholic-acid",
-              "name": "Dehydrocholic acid",
-              "url": "/drugs/dehydrocholic-acid/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lutetium-lu-177-dotatate",
-              "name": "lutetium_lu_177_dotatate",
-              "url": "/drugs/lutetium-lu-177-dotatate/"
-            },
-            {
-              "slug": "niraparib",
-              "name": "niraparib",
-              "url": "/drugs/niraparib/"
-            },
-            {
-              "slug": "pexidartinib",
-              "name": "pexidartinib",
-              "url": "/drugs/pexidartinib/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "血癌",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "hesperidin",
-              "name": "hesperidin",
-              "url": "/drugs/hesperidin/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "白血病",
-          "keyword": "白血病",
-          "related_drugs": [
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1e6c24134560",
-      "title": "DNA甲基化結合機器學習 新工具數小時分類急性白血病 - PChome Online 新聞",
-      "published": "2026-12-14T05:15:09+00:00",
-      "sources": [
-        {
-          "name": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "白血病",
-          "related_drugs": [
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f55efb43447d",
-      "title": "抽菸恐加速失明 研究指第1型糖尿病患視網膜病變風險激增48% - LIFE 生活網",
-      "published": "2026-12-14T04:06:37+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPb09kVFN5MmN4OVEyeFNjOFFDbTRwVnYyQVhRWVRsZTZuY2I5RXdDTk1rQXk5NlJfS0JDNHJsZXJHa0tpdUJ2U3k1VFdTT0R5QVJEcndNSktwaGFZSHlLU2QyUkJ3Wk1GY1NkSVIwMGwtUDlqdzduNFlnbWRXRTNvZFlBVnBOdjVnOUZRTUQxdHp4WTNXZEFPOGNsSGxiQTBSLThMOTBreF9iektwblVXRVluZHE5eDZvUW44NUdEaFJmaEFTS2o4Zi1wSnRMODFRNnh6ZEtmRjh5Ni1rdHQ2eVU5RWliQjg3bThEbzNPSUlxR3JodVhHMEtjM3JSWlQ1QXVuNnpJQkJyWFJFSS1LSThQdlZyeTJkbHROM3dZV3ZLYV9rOTlWN2FUMHJ3SFk5Ympsc0ZQakl3YWJTZDdwU1pKc3dqWm91SDBGSlZFczZKclJRRWFFVENZOEg1clhvY0w2ZXdwTVJFQ2EybjZEaFVfZEtMaDNa?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "type 1 diabetes mellitus",
-          "keyword": "第1型糖尿病",
-          "related_drugs": [
-            {
-              "slug": "hymecromone",
-              "name": "hymecromone",
-              "url": "/drugs/hymecromone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0ebf9b926f0f",
-      "title": "白血病三合一標靶療法報捷 無法化療患者兩年存活率逼近七成 - LIFE 生活網",
-      "published": "2026-12-14T00:52:50+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxQak15dUlLb05kSGVEd1NidHZleHZSRkJhTXRJU3dqUnJWaTdSZk9QRGVCR2Q1Qm14WXY2dkFMdk1DODAzb0FMaG9tb2V5SWtDT1dNdFFiT0stWF8tRktTemVtWmEwSWpwM1pIVlBhbGQ4aVRyUjBmZldkRXhiMTVLMGh1TmF2YnBleVlJZVhfekx6bDJzUm5JZmx2blNISXhDV0tZZDZfMkx6WDFJS0xFQUp5Y2syYzVZUGRGWXE4akVHUlFVeU1lbm1OM2x6LWMwazFIOTk0bmY0aWtEbEpZaVJNSGxUcU8yWjRUdGVmRkx1azBlXzBGRTdPUVE5RjJraUFKMUY5ZlNSbHZjUXdOa0U5ZE5hSml5a19xNVdsMnNYZVA5U1Y3Wno4UEdKRkF5RFpjYnBWblUxSEt3Y3M5VG1SRUV0czZyV3MwRnQxdFEyTEpmUGs1X2VNSGpPdmY0cWRScF9hblkzc3ZxZE9qVWFKUHhDdkloWkI5TkFNSnNmd2o0MmNoSm52RTk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "白血病",
-          "related_drugs": [
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c807164e6ab0",
-      "title": "血癌移植併發症風險砍半 美臨床試驗糞便微生物膠囊見效 - 商傳媒 - SUN MEDIA",
-      "published": "2026-12-14T00:43:45+00:00",
-      "sources": [
-        {
-          "name": "商傳媒 - SUN MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPOW1fck5oRmpqVElmTlpnSmkzSDhaV0Z3SThnaEVoRjU0Z3QxdHRhWXpBWVhnUUpCb0JrZnZ0TWF1VVdGbjBvcmNWV0JyME1EOGR3YnNrRmxncllMcnZmakRoNDY3SWItNHc1RlVkbEgyMlFyd3NFZlZRNG1ZN3R6TTlpS3Y0cmhGbDlmaVRQM1E3d3owOS10TUpCTE8zek9QTlgtbl9LUjBMcmVLdmpUUVB0c25Bc3dpVDBGMWNkbEdhWEdZM0VCaGZVaEx6UUpxX2N0RU5hbnUxbmtEN3NoT0ZOc0syWk1DNkk0U0tQNVhRR1RRUkt3b1NZTHJGZTQydm9wTkFhYlBGY1RzcmNyRTdoQi1ReWg4Z190VEptZnZyLTdpUHVBR3R2U0YzM0VGdnVNMXFjX3I?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "血癌",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "hesperidin",
-              "name": "hesperidin",
-              "url": "/drugs/hesperidin/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0da9429e2d20",
-      "title": "血癌標靶藥併化療 2年無復發存活74%",
-      "published": "2026-12-14T00:30:00+00:00",
-      "sources": [
-        {
-          "name": "短新聞SHOTNEWS",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TTEgzTXdvc1RZb09TTVdKUXFCdGY2UHNPdTlBQ1VNU1JhLWh6WWI0S0R3QmxrM1RHcS1RWG0zbjBKcDJkLWNfNDVGd3JHV3JNcjNjMw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myeloid leukemia",
-          "keyword": "血癌",
-          "related_drugs": [
-            {
-              "slug": "anastrozole",
-              "name": "Anastrozole",
-              "url": "/drugs/anastrozole/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "hesperidin",
-              "name": "hesperidin",
-              "url": "/drugs/hesperidin/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "95a6f8127c2c",
-      "title": "已有女友父母卻為「一目的」逼娶越妻 男崩潰狂掉髮醫師也傻眼 - 鏡週刊Mirror Media",
-      "published": "2026-12-13T00:29:58+00:00",
-      "sources": [
-        {
-          "name": "鏡週刊Mirror Media",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocGJWRFBlb2NCZU5kQ0RUNlBaZUpmaHg2RVV5d250aTl1bndrcnNCcm4yWVJaMjU0bVZTeDlOZDJHU1Q4VmZMZ0tEZVY0d21WQmIxRnhMdlBKRGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "掉髮",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "isosorbide-dinitrate",
-              "name": "Isosorbide dinitrate",
-              "url": "/drugs/isosorbide-dinitrate/"
-            },
-            {
-              "slug": "isosorbide-mononitrate",
-              "name": "isosorbide_mononitrate",
-              "url": "/drugs/isosorbide-mononitrate/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "sennosides",
-              "name": "sennosides",
-              "url": "/drugs/sennosides/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f5a4e25dc826",
-      "title": "助血友病友一臂之力！新樓醫上線公益捐款",
-      "published": "2026-12-12T15:55:00+00:00",
-      "sources": [
-        {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42TGd5ejJ0aGxoXzZDZGFPSzk0TThTNmFHM0VRaFdiYjFJM1JxOVY2aGJWajQxNTBlbmw3WHRmUHpXZnZIdlJoU1RGZUJXbmJCWGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hemophilia",
-          "keyword": "血友病",
-          "related_drugs": [
-            {
-              "slug": "caplacizumab",
-              "name": "Caplacizumab",
-              "url": "/drugs/caplacizumab/"
             }
           ]
         }
@@ -11442,165 +11741,6 @@
       ]
     },
     {
-      "id": "f36c79253a6f",
-      "title": "調查發現心血管疾病患者疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗",
-      "published": "2026-12-18T01:05:26+00:00",
-      "sources": [
-        {
-          "name": "healthyD",
-          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular",
-          "keyword": "心血管",
-          "related_drugs": [
-            {
-              "slug": "isosorbide-dinitrate",
-              "name": "Isosorbide dinitrate",
-              "url": "/drugs/isosorbide-dinitrate/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "心血管疾病",
-          "keyword": "心血管疾病",
-          "related_drugs": [
-            {
-              "slug": "isosorbide-dinitrate",
-              "name": "Isosorbide dinitrate",
-              "url": "/drugs/isosorbide-dinitrate/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "influenza",
-          "keyword": "流感",
-          "related_drugs": [
-            {
-              "slug": "ascorbyl-phosphate",
-              "name": "ascorbyl_phosphate",
-              "url": "/drugs/ascorbyl-phosphate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dc425b669348",
-      "title": "癌症新藥竟能改善阿茲海默症 南卡醫科大學重啟腦部粒線體代謝 - LIFE 生活網",
-      "published": "2026-12-18T00:41:05+00:00",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQYldlYWdRNklkX3RvQWlrcTA0ZVRKYm1hT3RWeXB5Uks2Z0hKQ0ZQb011Q2p4d1JUUVduM2NUTzQ0WEVFUXJ6ZmN6OXR0TmMyUG5oczhFTktTMWJZV2tXTDFMTTVuLW1nUHkxVC1qUFNCT2N4dlBKenZNay1HbDl5aXd2NmkxYVNIQXNMcmxwSWJRRElvN3hmbDZ4c0FjeDZMeEFSTG9fam5Jd3d0aTI2VHpTUVE2RHQ5YXBmZm1DMVM2T183VzY0blV0NzRDYXV4d3RVdW9iTV9IY0VQUWpQY3FWb2tTMWtRX05CYmdrc3pXTG56S3RMNjdYVEk0aVljanJLRVNwXzBoWXc0anNERENhdFp0WGg0SEdMc3p5bE9QaG9jOTJsZkx5c2RwVzlNOW1ZNlhMLTF1NmpLemtIbmRQcUQzcUZ0QlVRNVNlNUpQbFVCeFl0RzVyREViajVleXAtY21PdjNzOVdRa1RmMmpza2E2WFd3cUJfaVg0MDk3VWd2SXhoTlVOX2ZiXzh5dzFEVS1xVVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "generic_cancer",
-          "keyword": "癌症",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "berberine",
-              "name": "Berberine",
-              "url": "/drugs/berberine/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "dehydrocholic-acid",
-              "name": "Dehydrocholic acid",
-              "url": "/drugs/dehydrocholic-acid/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "interferon-beta-1b",
-              "name": "Interferon beta-1b",
-              "url": "/drugs/interferon-beta-1b/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "lutetium-lu-177-dotatate",
-              "name": "lutetium_lu_177_dotatate",
-              "url": "/drugs/lutetium-lu-177-dotatate/"
-            },
-            {
-              "slug": "niraparib",
-              "name": "niraparib",
-              "url": "/drugs/niraparib/"
-            },
-            {
-              "slug": "pexidartinib",
-              "name": "pexidartinib",
-              "url": "/drugs/pexidartinib/"
-            },
-            {
-              "slug": "pralatrexate",
-              "name": "Pralatrexate",
-              "url": "/drugs/pralatrexate/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            },
-            {
-              "slug": "zanubrutinib",
-              "name": "Zanubrutinib",
-              "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "db2cac4b8340",
       "title": "常用流感藥無助重症存活 最新臨床研究揭克流感恐增死亡風險 - 商傳媒 - SUN MEDIA",
       "published": "2026-12-17T23:16:26+00:00",
@@ -12838,31 +12978,6 @@
               "slug": "ascorbyl-phosphate",
               "name": "ascorbyl_phosphate",
               "url": "/drugs/ascorbyl-phosphate/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2440d122f26b",
-      "title": "眼瘡分別｜眼生瘡未必只是眼挑針！麥粒腫、霰粒腫症狀大不同9種情況要求醫| 眼科",
-      "published": "2026-12-12T23:30:00+00:00",
-      "sources": [
-        {
-          "name": "東方新地",
-          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNSXRkRmxnLW8wSzZYb181U3NYcEtJb0RMRTZoQzVZNVpfNERXT1I3OUw1clhLN2RfNXBacDJHaWZzY1RST3FmZlZINE5MOExPTlItcUVGVW9YYUtqQlJySUR3cGZ1Y3dNQk1GRmV2bkRWSGduNjdfVV9TRUQteHBKYXpRc3J3VUhBVnNDTmpTY3lZTDdtUWgwLXM2UHNDSjZ2bGFQS3RsazRldkU3NHRMb29KMzhvaGt4X2tCV1NpMmNsVDlaeWpvSFJncjFFTTB3YzVWMENXN1lEejZDXzRSLS1ndmRGUHFaOWVPZENHb2pxMlhNeXVhNGdvU2o2V3V2NUdYbWNkN09NTEJ3aGhWVDFxTjJUT19HTl9PMmVOdWFHWkotMUxTTTZIM29sTktoRHVIWTg0R3B6WllKeV9uZWhQcS1WLXhqVWRyMnlISFdHYm5q?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hordeolum",
-          "keyword": "麥粒腫",
-          "related_drugs": [
-            {
-              "slug": "fidaxomicin",
-              "name": "fidaxomicin",
-              "url": "/drugs/fidaxomicin/"
             }
           ]
         }
@@ -18657,51 +18772,6 @@
               "slug": "ouabain",
               "name": "Ouabain",
               "url": "/drugs/ouabain/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "095e4aa72d6b",
-      "title": "聯邦制藥(03933)：UBT251注射液(肥胖合併膝骨關節炎) 獲中國新藥臨牀試驗默示許可作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
-      "published": "2026-12-15T15:42:08+00:00",
-      "sources": [
-        {
-          "name": "Investing.com 香港 - 股市報價& 財經新聞",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUG1mZ1ZLTmNXUW5JanpwRGtWaWlXempNeFRpSDE0RndOMW84aWJjcWdtZHZDTU82ZFE4eU9vNVBuaUdQdjdBWGY1S09OT0xnLWJZRUFBejVJSm9EWmhJY00ybDRVbENoek1fNFVVdXY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "骨關節炎",
-          "related_drugs": [
-            {
-              "slug": "cromoglicic-acid",
-              "name": "cromoglicic_acid",
-              "url": "/drugs/cromoglicic-acid/"
-            },
-            {
-              "slug": "daptomycin",
-              "name": "daptomycin",
-              "url": "/drugs/daptomycin/"
-            },
-            {
-              "slug": "iodixanol",
-              "name": "Iodixanol",
-              "url": "/drugs/iodixanol/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "ioversol",
-              "url": "/drugs/ioversol/"
             }
           ]
         }

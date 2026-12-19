@@ -3,12 +3,12 @@
     {
       "url": "/news/acebutolol/",
       "title": "Acebutolol 相關新聞",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/心律不整/",
@@ -103,7 +103,7 @@
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/cerebrovascular-disorder/",
@@ -235,7 +235,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/dermatitis/",
@@ -279,13 +279,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -491,12 +491,12 @@
     {
       "url": "/news/benazepril/",
       "title": "Benazepril 相關新聞",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/benzylpenicillin/": [
@@ -562,7 +562,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/dermatitis/",
@@ -1306,13 +1306,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1548,12 +1548,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine 相關新聞",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/fenoprofen/": [
@@ -1947,13 +1947,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/common-cold/",
+      "title": "感冒 (common cold) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/common-cold/",
-      "title": "感冒 (common cold) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2032,7 +2032,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/dermatitis/",
@@ -2071,6 +2071,11 @@
       "count": 50
     },
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
@@ -2078,11 +2083,6 @@
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 50
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2419,12 +2419,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Irbesartan 相關新聞",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/isosorbide-dinitrate/": [
@@ -2446,7 +2446,7 @@
     {
       "url": "/news/心血管疾病/",
       "title": "心血管疾病 相關新聞",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2591,7 +2591,7 @@
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/loteprednol-etabonate/": [
@@ -2700,7 +2700,7 @@
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/心律不整/",
@@ -2724,12 +2724,12 @@
     {
       "url": "/news/minoxidil/",
       "title": "minoxidil 相關新聞",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/alopecia/",
@@ -2834,12 +2834,12 @@
     {
       "url": "/news/nebivolol/",
       "title": "Nebivolol 相關新聞",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/nefopam/": [
@@ -3173,7 +3173,7 @@
     {
       "url": "/news/高血壓/",
       "title": "高血壓 相關新聞",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/心臟衰竭/",
@@ -3424,7 +3424,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/dermatitis/",
@@ -3503,13 +3503,13 @@
       "count": 3
     },
     {
-      "url": "/news/hyperthyroidism/",
-      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
+      "url": "/news/過敏性鼻炎/",
+      "title": "過敏性鼻炎 相關新聞",
       "count": 2
     },
     {
-      "url": "/news/過敏性鼻炎/",
-      "title": "過敏性鼻炎 相關新聞",
+      "url": "/news/hyperthyroidism/",
+      "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
       "count": 2
     },
     {
@@ -3808,7 +3808,7 @@
     {
       "url": "/news/simoctocog_alfa/",
       "title": "Simoctocog alfa 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/hemophilia/",

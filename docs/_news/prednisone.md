@@ -84,6 +84,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [浸大推首個AI中西醫協作證據平台 整合逾12萬文獻 支援痛經、濕疹及抑鬱症等常見病症](https://news.google.com/rss/articles/CBMiiARBVV95cUxNcGpWcjh4YzN6dGUyZXlTSVVubUthR3ZOMEZ1RUd5dWFtbE9BVTFiS1lxZkxQVjg0SFVjVXBqNzNyQnZjanlSLVZLMXd0MV9UOGtKTlZERnpRcGZiYjBvNFUtSDNWeG85UUNudTdib254aTM1a0lPdGFtZWY2YzhSLWRCU3VGaFgyVElPVmpzeHBiQ2l2MGY0Sk41c0VVbnN2c3FsN1gwREU0TS1vZmRTcXJvY3hfc1ZKajJkc0tGMEF0S1duOTQtMi13c3hfNDZZVHFzbjgxYVhqdWZWajhiUVQzSV9NSlVBSEVPWS1oOXFTWG9ZMmtWVDlVMHAta2JMRnV6bGc5aHlCTDNIN09ZOVJRU1hnLU9wUmlpZDNyaEtXaXFjSHJuVGVUQmczWl90alhjZmx6Y24xMnVzUVJGa0NYVEE2dzJlSVRpbVZ2cURqNVVoLUVjeGU5VW5ldlB4Mjk5VUJ3bVFqUFlWUm5SOG1hUmNGMkdwbGpYT0E2R0xmMFZpM1lyU2hzRGNrb0MwRFF2czdNSDlFS3ROVFoxSFpnUWJUY3d1TUMtRFF5LWN6NDk2aW1feTNxZmk0NTR6UXNmT3pqZmhJS0xDRUtZeXNGTGgzRzBFaExUQi0tYjI3bkVlNjI3S0haWHZVS0o1QlZzLXJFVXhPNU1lV3dsblJUZlFaR1lk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMiiARBVV95cUxNcGpWcjh4YzN6dGUyZXlTSVVubUthR3ZOMEZ1RUd5dWFtbE9BVTFiS1lxZkxQVjg0SFVjVXBqNzNyQnZjanlSLVZLMXd0MV9UOGtKTlZERnpRcGZiYjBvNFUtSDNWeG85UUNudTdib254aTM1a0lPdGFtZWY2YzhSLWRCU3VGaFgyVElPVmpzeHBiQ2l2MGY0Sk41c0VVbnN2c3FsN1gwREU0TS1vZmRTcXJvY3hfc1ZKajJkc0tGMEF0S1duOTQtMi13c3hfNDZZVHFzbjgxYVhqdWZWajhiUVQzSV9NSlVBSEVPWS1oOXFTWG9ZMmtWVDlVMHAta2JMRnV6bGc5aHlCTDNIN09ZOVJRU1hnLU9wUmlpZDNyaEtXaXFjSHJuVGVUQmczWl90alhjZmx6Y24xMnVzUVJGa0NYVEE2dzJlSVRpbVZ2cURqNVVoLUVjeGU5VW5ldlB4Mjk5VUJ3bVFqUFlWUm5SOG1hUmNGMkdwbGpYT0E2R0xmMFZpM1lyU2hzRGNrb0MwRFF2czdNSDlFS3ROVFoxSFpnUWJUY3d1TUMtRFF5LWN6NDk2aW1feTNxZmk0NTR6UXNmT3pqZmhJS0xDRUtZeXNGTGgzRzBFaExUQi0tYjI3bkVlNjI3S0haWHZVS0o1QlZzLXJFVXhPNU1lV3dsblJUZlFaR1lk?oc=5)
+
+---
+
 ### [乾癬不只影響皮膚！心血管疾病風險約為常人2倍，醫提醒這5大危險因子也要管控](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ1Q3dEltV1U1YjljVEF6OERqM0VLR1hCZVg2UEdCOU03end0M19GalU1NFd5MWQ1amp4YzNrLWx1d3BUaXI2d2lXd0VyYks5blNFcGJvSDhvNXZDN09WcEtCOVBGR2hnTWc?oc=5)
 
 2026-12-16 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">乾癬</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOenU5UUlxWFR5bkY4WGk1YUplMWZJZ1NjTVhTVUNja1ZZdDhQWElaSnFFaEFRRHlBYUNmREllZE14TVNIU1p5UUxpTUk4SzZFdEFLc2xVbnZUdUJ1Z2l6Q0RhQkFCZGhpMG1oaHlEVnNCd00yamk1TUFJbnlvdnlIR0tDSXZWNFZwLVQyQm5YeVc?oc=5)
-
----
-
-### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">類風濕性關節炎</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 
 ---
 
