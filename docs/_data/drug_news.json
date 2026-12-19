@@ -25,7 +25,7 @@
     {
       "url": "/news/heart-disease/",
       "title": "心臟病 相關新聞",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/癲癇/",
@@ -279,13 +279,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -460,13 +460,13 @@
       "count": 5
     },
     {
-      "url": "/news/風濕/",
-      "title": "風濕 相關新聞",
-      "count": 1
-    },
-    {
       "url": "/news/潰瘍性結腸炎/",
       "title": "潰瘍性結腸炎 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/風濕/",
+      "title": "風濕 相關新聞",
       "count": 1
     }
   ],
@@ -645,7 +645,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -770,7 +770,7 @@
     {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/腸癌/",
@@ -800,14 +800,14 @@
       "count": 32
     },
     {
-      "url": "/news/肌炎/",
-      "title": "肌炎 相關新聞",
-      "count": 13
-    },
-    {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
-      "count": 13
+      "count": 14
+    },
+    {
+      "url": "/news/肌炎/",
+      "title": "肌炎 相關新聞",
+      "count": 12
     },
     {
       "url": "/news/神經痛/",
@@ -1025,7 +1025,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/cyclandelate/": [
@@ -1059,13 +1059,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1088,7 +1088,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/gout/",
@@ -1147,12 +1147,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Denosumab 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/deoxycholic-acid/": [
@@ -1237,13 +1237,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1306,8 +1306,8 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -1316,8 +1316,8 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1328,12 +1328,12 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/腫瘤/",
@@ -1643,7 +1643,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/腫瘤/",
@@ -1712,13 +1712,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1857,13 +1857,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1874,7 +1874,7 @@
     {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -1937,18 +1937,18 @@
     {
       "url": "/news/潰瘍性結腸炎/",
       "title": "潰瘍性結腸炎 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/hesperidin/": [
     {
-      "url": "/news/common-cold/",
-      "title": "感冒 (common cold) 相關新聞",
+      "url": "/news/influenza/",
+      "title": "流感 (influenza) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/influenza/",
-      "title": "流感 (influenza) 相關新聞",
+      "url": "/news/common-cold/",
+      "title": "感冒 (common cold) 相關新聞",
       "count": 50
     },
     {
@@ -1972,13 +1972,13 @@
       "count": 3
     },
     {
-      "url": "/news/肌肉痛/",
-      "title": "肌肉痛 相關新聞",
-      "count": 1
-    },
-    {
       "url": "/news/過敏性鼻炎/",
       "title": "過敏性鼻炎 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/肌肉痛/",
+      "title": "肌肉痛 相關新聞",
       "count": 1
     },
     {
@@ -2076,19 +2076,19 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -2213,7 +2213,7 @@
     {
       "url": "/news/肌炎/",
       "title": "肌炎 相關新聞",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2262,12 +2262,12 @@
     {
       "url": "/news/iodixanol/",
       "title": "Iodixanol 相關新聞",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/風濕/",
@@ -2301,7 +2301,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/風濕/",
@@ -2323,7 +2323,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/風濕/",
@@ -2744,13 +2744,13 @@
   ],
   "/drugs/mitomycin/": [
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -2817,7 +2817,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/gout/",
@@ -2868,7 +2868,7 @@
     {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/腫瘤/",
@@ -3027,19 +3027,19 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/卵巢癌/",
       "title": "卵巢癌 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/estrogen-receptor-negative-breast-cancer/",
@@ -3370,7 +3370,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/gout/",
@@ -3513,6 +3513,11 @@
       "count": 3
     },
     {
+      "url": "/news/過敏性鼻炎/",
+      "title": "過敏性鼻炎 相關新聞",
+      "count": 2
+    },
+    {
       "url": "/news/hyperthyroidism/",
       "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
       "count": 2
@@ -3521,11 +3526,6 @@
       "url": "/news/fibromyalgia/",
       "title": "纖維肌痛症 (fibromyalgia) 相關新聞",
       "count": 2
-    },
-    {
-      "url": "/news/過敏性鼻炎/",
-      "title": "過敏性鼻炎 相關新聞",
-      "count": 1
     },
     {
       "url": "/news/bronchitis/",
@@ -3583,13 +3583,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -3818,7 +3818,7 @@
     {
       "url": "/news/simoctocog_alfa/",
       "title": "Simoctocog alfa 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hemophilia/",
@@ -4063,7 +4063,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/gout/",
@@ -4132,13 +4132,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4254,13 +4254,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4335,7 +4335,7 @@
     {
       "url": "/news/過敏性鼻炎/",
       "title": "過敏性鼻炎 相關新聞",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/zanubrutinib/": [

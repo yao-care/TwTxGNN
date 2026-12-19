@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Simoctocog alfa 的相關健康新聞報導。原適應症：治療與預防A型血友病(先天性第八凝血因子缺乏)病人的出血。預測適應症 9 個。"
 permalink: /news/simoctocog_alfa/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Simoctocog alfa 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Simoctocog alfa 有什麼相關新聞？">
-<strong>Simoctocog alfa</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Simoctocog alfa</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/simoctocog-alfa/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [金門三總深化醫療合作 AI心電圖進駐金寧衛生所、掛號費優免與遠距照護齊步走 - PChome Online 新聞](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGZoRlA1aU1CTFRmSlpjN1BsakZKODQ3dDVwY0gtRXZuUG4xYU1nelhyTU1JRU05a0JnMGtOZlVLUzFaQ2VSR3JIXzNjNjN6d2poTDFSa3JhbmRzNmJ4QmpVbTlQR1FFWjRWZ2NKRVJaUHNPYnNjSWR3WC1SUnVMQm5mNHV0cFRjeWpTN0IzQ1VGUUZXdi1QdA?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Simoctocog alfa</span>
+
+<span class="news-basis">對應：「寧衛」→ 新聞提到本藥</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGZoRlA1aU1CTFRmSlpjN1BsakZKODQ3dDVwY0gtRXZuUG4xYU1nelhyTU1JRU05a0JnMGtOZlVLUzFaQ2VSR3JIXzNjNjN6d2poTDFSa3JhbmRzNmJ4QmpVbTlQR1FFWjRWZ2NKRVJaUHNPYnNjSWR3WC1SUnVMQm5mNHV0cFRjeWpTN0IzQ1VGUUZXdi1QdA?oc=5)
+
+---
 
 ### [B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qOERtSmlTQ2hYX1czYUhGWjlIU2dQcnhJSXRsZW91RDhSaERTMm0xc1cxUUgwWVh0NlM4T3VvVEEybG1BdGYtZUFWYXBteFZwOTZGeFF1SQ?oc=5)
 

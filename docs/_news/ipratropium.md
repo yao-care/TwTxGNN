@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。原適應症：慢性阻塞性支氣管炎、支氣管氣喘。; 慢性阻塞性支氣管炎、支氣管氣喘; 慢性阻塞性肺疾、支氣管氣喘; ...。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ipratropium 相關新聞
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
+
+### [這波感冒拖3周！一票人崩潰「咳爆、黏痰卡喉嚨」　醫揭4原因](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uZmJZbDVxdGdtYi1LQXdEU3JQMFRGWUNOYmhkNU40N3IwSkJGczhNMlBHQVd5UnFxX0FUeElaeGVIenJkLWJYNVlqRU5tN3Ew0gFPQVVfeXFMTmdGazBVdlM0ZWFxb2lLa196T3JxREYzR1JJbU45Z3dUTmVZWUxWd0pSQTkwUFRmMXZSekVxUGFRVko2cU1FQXlrUUQwcUJOTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uZmJZbDVxdGdtYi1LQXdEU3JQMFRGWUNOYmhkNU40N3IwSkJGczhNMlBHQVd5UnFxX0FUeElaeGVIenJkLWJYNVlqRU5tN3Ew0gFPQVVfeXFMTmdGazBVdlM0ZWFxb2lLa196T3JxREYzR1JJbU45Z3dUTmVZWUxWd0pSQTkwUFRmMXZSekVxUGFRVko2cU1FQXlrUUQwcUJOTQ?oc=5)
 
 ---
 
@@ -541,16 +551,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXFNNm5pekd0MDNOaFU2OXg5d1dCTWtCZXRtRUJ3QUNMTV9GZ3JERHQ3bHlRci1qVHFkZTdjcU02em1rNVdoajV5VE5rZEVFbkJienBSRDhCem9DTmF5NnB1Q2VrSjQ0dUdNbVV6RmZJdnFwVzBiWVdscHJKR04xNGhxeVFvUExtNHdMeXdpSk56Q0RHTndkUi0yRmxBNGx4R09IbjZmd0tCOXVqSHNVTnNTY2k2WXFVRjdDbXN6endpY1UyMUtkdTBtdFk3Yi1Ma0FFcmVjbzRLVDhCRWticU42bElGY1BXb3FzTDJFY3hYeXpJdWE4NW1hQjdwM2tsYWctSXZKOUowdE0?oc=5)
-
----
-
-### [感冒吃維生素C 效果有限 過量恐腹瀉](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">腹瀉</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
 
 ---
 

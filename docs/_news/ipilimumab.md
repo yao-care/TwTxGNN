@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipilimumab 的相關健康新聞報導。原適應症：無法切除或轉移性黑色素瘤（併用 nivolumab）、晚期腎細胞癌、MSI-H/dMMR 轉移性大腸...。預測適應症 1 個。"
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ipilimumab 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 相關新聞（50 則）
+
+### [結合格化AI與MRD血液檢測 跨國三期臨床試驗啟動助攻大腸癌精準用藥 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPYTZrYThaV3RBY2Nwc2RpTktWdnBUY1kzUFM3MzM3ZEwxNHFBejgtZVc4Z013TnRLZ1dYQW1UQ2xxdEI4YjkzNDRod3lsMUh6X1RHRnZhb254OHhVcUxzRXpFLVd2WXJDUlZoX0FJTWUwTXhtZ1VLVklTTjViNjhUZGg1ZkF4RjNXNlBjaEM1UE9yQkU5YlN0NzdRT09IUDZ1dGExNEYwTnpHdHBqX1h0MlgzcVVrTVN3VzRQY3Z4dlZ2eXdfSmtmc08xNHFjU3QtbS02dUJIN0RIb0plQUhQQ09RMWp3SU50N2RwVDc3VGRUWXhXZ1MwVE9GYm1Da0JjRHoxWnNZNjZkSjRSZHdfNC1wZHRzZjVZZzM5UGEyY1Ayd0pkQkxMdTJsT1gxSlR4aXIxbWZ5LThfdWhPVmN5RGJrNURUYmxLSi11YXpmRk9mMmZjRjJwNm5aUDBHZElKSDZTZU9JSWswdVBDM044?oc=5)
+
+2026-12-19 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPYTZrYThaV3RBY2Nwc2RpTktWdnBUY1kzUFM3MzM3ZEwxNHFBejgtZVc4Z013TnRLZ1dYQW1UQ2xxdEI4YjkzNDRod3lsMUh6X1RHRnZhb254OHhVcUxzRXpFLVd2WXJDUlZoX0FJTWUwTXhtZ1VLVklTTjViNjhUZGg1ZkF4RjNXNlBjaEM1UE9yQkU5YlN0NzdRT09IUDZ1dGExNEYwTnpHdHBqX1h0MlgzcVVrTVN3VzRQY3Z4dlZ2eXdfSmtmc08xNHFjU3QtbS02dUJIN0RIb0plQUhQQ09RMWp3SU50N2RwVDc3VGRUWXhXZ1MwVE9GYm1Da0JjRHoxWnNZNjZkSjRSZHdfNC1wZHRzZjVZZzM5UGEyY1Ayd0pkQkxMdTJsT1gxSlR4aXIxbWZ5LThfdWhPVmN5RGJrNURUYmxLSi11YXpmRk9mMmZjRjJwNm5aUDBHZElKSDZTZU9JSWswdVBDM044?oc=5)
+
+---
 
 ### [40歲女肚瀉1周揭晚期大腸癌！直腸腫瘤近8厘米已擴散肝臟／醫生揭5大警號 - U Food](https://news.google.com/rss/articles/CBMiugNBVV95cUxPOVJZYVJTZGhHNXB1am5FbW42TExrdHJ0LXJ3d3laYWV0M2Q2dnFEaW1QMlF1QVp5TVYybmVaZy05QTNEckpKUDJoaHh6M01nMU9JQ1N1NXdiTWVtTmlLYzhhSjhIWTAyd1NVWUhNd0VLLXpndHpsSnF4eUl1d2xqTTdhSzJxZlpOS2xaakJZTkZ4dEJUWEdUMXhFSzEwRHJaeENtdmN3VFJxYTY4Q2VYV21XWjNzRHlscUNsbGREQVJ5bk4xU2VoOFQ3Mi1Kd0NBakpVMFpqSkxOV2wzN01Kdm9jLU52S2ZsbVRxWHdUQl9zOUhYTDd1Y3c3Uk5hTGNqWWFzQTUwcFI4Zy12TWM1U1lYblBhZVVFa1I4YnYtdFF4U2xIaG9TRVlyWGgtd2lpWW5wODY3UUxHU0JMcTQyRXVaNTM3ZHJha0UwaGdyeXZaM2VzRlpPYzY2S1lHVGxGazdvQ2kwakM5VjZkRkQ4a3czV1BITzYyWXUwbVlTd2psTkhFbWQzTjV4enNGX1dVaVRYenpmMmNvN0lELU5OeTNFLXRDRnpKS0VfQ19OV3Z2TlZncFpEWUpR?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「大腸癌」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOZjROVVJfc3BxMHdPaUhrUGp0cWdjNW9PSmNmWG1KVW0tNWhDMXlBX1E1ODRBTlZTNWNJc3NSVTlRU2hnLUQ2YVlYTDhXSFJDUDVILVNia1Y3cWdKZHFaXzZtUmRtWHFldk00REl1Q0tZbWdvWERseTZmOWlEb0xTOHBGUnhfdkVZNExoaTliOUpwSVcwR2lxMU9JbTA2b2dWZm54ejEyeWFJZ2lMNWR4eEdXT25yRXJpSHctRzlxSlY5YzlhSjBCbENDS29kMG45UDBBeVJJaFVRVjY0dkc1bm4yTG9haktDVWpQOXRlNXJlU0RxaFlSMThfYktnc0xWY0RCZFVfdlFKcEhFQ3M2cHplZGV4dms3ak82UDlLNVJRaHlOaUthWGh6X215ZEM2dHNnUGV3YmRYcVZidnRtd1pBcw?oc=5)
-
----
-
-### [肺癌開刀後標靶治療納健保　每人每年省115萬元](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtTTZUb3VBMEt6OW9qcWJzX2g2Q0lERlZzN09EX2RuZ1pFbXlUQ2ktS2cyVF90V0Z4REstX3pESFBOdm1aeVB6UDZ5bFItZ1R0WktKbGlSck56NHRIdlHSAU9BVV95cUxNRHlCRGlGRUpGZXNuTC1vZ1g4eWp2N001X2FadXNodTRaRHpZQkF4Z3RMbnR6d3ZRUXl2SEM2aldGbEw1VGIyVmZONUREdmx3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtTTZUb3VBMEt6OW9qcWJzX2g2Q0lERlZzN09EX2RuZ1pFbXlUQ2ktS2cyVF90V0Z4REstX3pESFBOdm1aeVB6UDZ5bFItZ1R0WktKbGlSck56NHRIdlHSAU9BVV95cUxNRHlCRGlGRUpGZXNuTC1vZ1g4eWp2N001X2FadXNodTRaRHpZQkF4Z3RMbnR6d3ZRUXl2SEM2aldGbEw1VGIyVmZONUREdmx3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Regorafenib 的相關健康新聞報導。原適應症：大腸直腸癌（轉移性，曾接受含 fluoropyrimidine、oxaliplatin、irinot...。預測適應症 8 個。"
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Regorafenib 相關新聞
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-18
 <li><strong>預測適應症（8 個）</strong>:<ul>
 <li>liposarcoma</li>
 <li>ovarian myxoid liposarcoma</li>
-<li class="indication-matched">clear cell renal carcinoma<span class="indication-tag">📰 腎臟癌</span></li>
+<li class="indication-matched">clear cell renal carcinoma<span class="indication-tag">📰 腎細胞癌</span></li>
 <li>unclassified renal cell carcinoma</li>
 <li>renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions</li>
 <li>renal cell carcinoma associated with neuroblastoma</li>
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-18
 </div>
 
 ## 相關新聞（50 則）
+
+### [結合格化AI與MRD血液檢測 跨國三期臨床試驗啟動助攻大腸癌精準用藥 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPYTZrYThaV3RBY2Nwc2RpTktWdnBUY1kzUFM3MzM3ZEwxNHFBejgtZVc4Z013TnRLZ1dYQW1UQ2xxdEI4YjkzNDRod3lsMUh6X1RHRnZhb254OHhVcUxzRXpFLVd2WXJDUlZoX0FJTWUwTXhtZ1VLVklTTjViNjhUZGg1ZkF4RjNXNlBjaEM1UE9yQkU5YlN0NzdRT09IUDZ1dGExNEYwTnpHdHBqX1h0MlgzcVVrTVN3VzRQY3Z4dlZ2eXdfSmtmc08xNHFjU3QtbS02dUJIN0RIb0plQUhQQ09RMWp3SU50N2RwVDc3VGRUWXhXZ1MwVE9GYm1Da0JjRHoxWnNZNjZkSjRSZHdfNC1wZHRzZjVZZzM5UGEyY1Ayd0pkQkxMdTJsT1gxSlR4aXIxbWZ5LThfdWhPVmN5RGJrNURUYmxLSi11YXpmRk9mMmZjRjJwNm5aUDBHZElKSDZTZU9JSWswdVBDM044?oc=5)
+
+2026-12-19 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPYTZrYThaV3RBY2Nwc2RpTktWdnBUY1kzUFM3MzM3ZEwxNHFBejgtZVc4Z013TnRLZ1dYQW1UQ2xxdEI4YjkzNDRod3lsMUh6X1RHRnZhb254OHhVcUxzRXpFLVd2WXJDUlZoX0FJTWUwTXhtZ1VLVklTTjViNjhUZGg1ZkF4RjNXNlBjaEM1UE9yQkU5YlN0NzdRT09IUDZ1dGExNEYwTnpHdHBqX1h0MlgzcVVrTVN3VzRQY3Z4dlZ2eXdfSmtmc08xNHFjU3QtbS02dUJIN0RIb0plQUhQQ09RMWp3SU50N2RwVDc3VGRUWXhXZ1MwVE9GYm1Da0JjRHoxWnNZNjZkSjRSZHdfNC1wZHRzZjVZZzM5UGEyY1Ayd0pkQkxMdTJsT1gxSlR4aXIxbWZ5LThfdWhPVmN5RGJrNURUYmxLSi11YXpmRk9mMmZjRjJwNm5aUDBHZElKSDZTZU9JSWswdVBDM044?oc=5)
+
+---
 
 ### [詹皇竟一度離癌症超近？因腫瘤急住院：硬撐完季後賽才動6小時刀 | NBA | 運動](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KMzNkaDBOOUZ5N3RHU3huOHRFVUhFT1pmWUVlWHFDQXY4MnkwU2lQY0VsWG9Sc19rNEhIOWxnNUFUdGU3RHUyaktyTEY?oc=5)
 
@@ -536,16 +546,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）；「直腸癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYmJrZlRMd21FWTFvc2h6VFJ6TDdsTXlZdC1RWHRzcG5JVndBelQ1d0Z0N2tGSmxMNl9jbWNmWER1bmZoLTA3SlQ3VXdNXy00d3I2Q04tNEsydldYX2llVFhqaHhlZHJheDNZUG9iSDBKbGdlMWtibDhVc0RoUVZ6akc2cTFVaWJpaktzRVktRFVocUxjRkdFSWUzSU5QRFBuajE3X1UzWGNYbHNQcUN6UWs4d0ZsdG1nVWpTa3VfSzc0cUs0c1Q3a3RwN0NwVThEWXBzNUI3SGZuSzVjQ2xUNFFFT0prYTAzNzRBaTF2MEhtcHJuUXVEMjZTel91REV3TXB4UW1faGlEQlhqTDI3WlVuUUswMkV0V3d6N2FOWXRTLWZyc2JteUFuRWppYmZsQk9xTTZGU1dtLUE?oc=5)
-
----
-
-### [英國劍橋團隊研發AI篩檢 精準揪出近4千人中全部13例腎臟癌 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOeUQ0MmpxNGhUWUhidHZaUng2WUZCY05OV1k1SDloWS1LbC1JRzdtckdrT09feThjakxqSTNqVmJUemhoR2FpZzFhU09LQlFoZWs3RGg3bHpUdy0yYmhtWEoxcW4tM2VDaTZBQUpKZlBYUGRSSUtVWnF0Z2FyOFFiZEQtSEw2dks4NnpjUGxPaDhTclR2cHlyMmcyRmNCcW9zYUc3czFCRTJWdEJNSFlBVllxTFhqRU51am1haU9kZkp3Ri1tbjBOR185LWRCQmc1eW8tZVNEdU9Kb0JiMU9UMFpjSC1TcThuMlVCQWVBQXByUkc2SHdZem9YcGg2OWRVQV9VcjRCdzVEd3dhM0hHUGZKSnFJc0xMeS1HUkM0Z25nN2NqRHZpQS1mRmZYbDgwRVRGaGZZTTNzU0t4b1NTN0VnSTA4ZW82R0dSaDJfRVU1cmVDLUdWYlAxWDVucVdZZzduZTdCQXJQaWtRUVRr?oc=5)
-
-2026-12-16 <span class="news-indication-tag">腎臟癌</span>
-
-<span class="news-basis">對應：「腎臟癌」→ 預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOeUQ0MmpxNGhUWUhidHZaUng2WUZCY05OV1k1SDloWS1LbC1JRzdtckdrT09feThjakxqSTNqVmJUemhoR2FpZzFhU09LQlFoZWs3RGg3bHpUdy0yYmhtWEoxcW4tM2VDaTZBQUpKZlBYUGRSSUtVWnF0Z2FyOFFiZEQtSEw2dks4NnpjUGxPaDhTclR2cHlyMmcyRmNCcW9zYUc3czFCRTJWdEJNSFlBVllxTFhqRU51am1haU9kZkp3Ri1tbjBOR185LWRCQmc1eW8tZVNEdU9Kb0JiMU9UMFpjSC1TcThuMlVCQWVBQXByUkc2SHdZem9YcGg2OWRVQV9VcjRCdzVEd3dhM0hHUGZKSnFJc0xMeS1HUkM0Z25nN2NqRHZpQS1mRmZYbDgwRVRGaGZZTTNzU0t4b1NTN0VnSTA4ZW82R0dSaDJfRVU1cmVDLUdWYlAxWDVucVdZZzduZTdCQXJQaWtRUVRr?oc=5)
 
 ---
 

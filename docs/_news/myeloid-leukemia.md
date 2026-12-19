@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "血癌 (myeloid leukemia) 的相關健康新聞報導。50 則新聞、13 個相關藥物。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 血癌 (myeloid leukemia) 相關新聞
@@ -147,7 +147,7 @@ last_modified_at: 2026-12-18
 
 ---
 
-### [DNA甲基化結合機器學習新工具數小時分類急性白血病- 寵物新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5)
+### [DNA甲基化結合機器學習 新工具數小時分類急性白血病 - PChome Online 新聞](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTZCVEFBbHVMRUgtZjN4M2pkU2lYOFZheldHTzZyNnNnV1VtTGxCWnFxSWdNZFk0WlVkQWh0cm5kYzVlbm5HQWx0MTdOQnBWVFhKTXZjeWhZYkZDYXdDSW1KV2VlNHBEZWxHTWREd2d2MWl6YVJGdXFlSlV6SXAwemMtbEV6S0E?oc=5)
 
 2026-12-14
 

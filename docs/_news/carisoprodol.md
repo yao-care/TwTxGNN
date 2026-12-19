@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carisoprodol 的相關健康新聞報導。原適應症：焦慮緊張症、經常緊張、肌炎、椎間神經痛、坐骨神經痛、頸痛、風濕性關節炎、骨關節炎、肌肉僵硬、肌肉痛。預測適應症 1 個。"
 permalink: /news/carisoprodol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Carisoprodol 相關新聞
@@ -64,6 +64,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「肌炎」→ 原適應症</span>
 
 來源: [Facebook](https://news.google.com/rss/articles/CBMipwNBVV95cUxNcV95VzgyUzFoVlhLR2tsT2tUYXJMaHMzOWhPVWxJTFRpdHkzcnBsMnc1cTVCbVpsenBqV1FHV2pELTdqQ1NCUGt3eVR4Y3pWd1ZuOTVPLXpDZmFqSFpUOUNZQndLdjdPNk81VXI4VjZ0ME9RN3NSY3o5eWtCYnVmWkoyZjdfSk45b2lwcGk5ZGo2aFdTU2UtaEJ2aEdnUWdHN2dZUjdYR21SQk94M2FKaE0xVjIxOGtPV2xZdVE2eVBQd0RpMGhnYkdUZTRyWktkUkNVelh4YjVzMGxKUTNkeHFweDIxel93SExrRUZaMThNWUhuQnMwODRvLWVBWnhwX0RralpuNlBOWUNCeGE1bUQ2ajNFRlloTkVlOG9WdzNaOE1SS3FXdnpEWEpCNlpwVktqQXFGaGxtVTFvSHZ6clRTSHNvcWpNbE5hTmdxZ29zaTRqTGVBeVJ2REJBX0puTFp1V0hSX1FMREptMmVDdGpTT0R4SVBQdjdwMVJwOExqRHBYNUdoVnBocGxzX3VDSUlQZ1I5UU9vV2EzMXNpTVY2eVp1VFk?oc=5)
+
+---
+
+### [《新創動態》AI量測膝關節間隙 臺中榮總KneeNet讓骨關節炎診斷更精準透明](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
+
+來源: [國家新創獎](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
 來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yejgwbzM1S0FZVU9wRDFoS1NzVWR4T2s4ajBNaVpWckJPaWpGaVR2MERxR2xsemtvZ3prMFkxTXdRLVRkUlhrdWlxNWlOdlU?oc=5)
-
----
-
-### [Alvotech聯手Teva兩款新核准生物相似藥衝擊市場──Gomosdi直指J&J暢銷抗風濕藥Simponi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HTWZLTUV2czJSTWVmR2ZBNjRPNGZnZWF5ak5hdl9UVlBaODM1OEotQldfb2RhNEpWRnE5c2pzd25IMDdZOUhIdVU0YXJpMjY1NjZZYnlsTVQ?oc=5)
 
 ---
 

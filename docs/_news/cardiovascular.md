@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "心血管疾病 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 心血管疾病 (cardiovascular) 相關新聞
@@ -72,11 +72,27 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [慢性發炎恐牽動心血管風險？抗發炎先改餐桌菜色！醫教調整2祕訣 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSmlhTFF0cGMzYmktaGNqTndGMGRNWlNEaUpLV1BQenpoRlgwQWdKaW5BdDJZS2VEVEVpRExuZklmVUVZNHZ3ZngzdlJzdjBkN0tDZFBR?oc=5)
+
+2026-12-16
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSmlhTFF0cGMzYmktaGNqTndGMGRNWlNEaUpLV1BQenpoRlgwQWdKaW5BdDJZS2VEVEVpRExuZklmVUVZNHZ3ZngzdlJzdjBkN0tDZFBR?oc=5)
+
+---
+
 ### [乾癬不只影響皮膚！心血管疾病風險約為常人2倍，醫提醒這5大危險因子也要管控](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ1Q3dEltV1U1YjljVEF6OERqM0VLR1hCZVg2UEdCOU03end0M19GalU1NFd5MWQ1amp4YzNrLWx1d3BUaXI2d2lXd0VyYks5blNFcGJvSDhvNXZDN09WcEtCOVBGR2hnTWc?oc=5)
 
 2026-12-16
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ1Q3dEltV1U1YjljVEF6OERqM0VLR1hCZVg2UEdCOU03end0M19GalU1NFd5MWQ1amp4YzNrLWx1d3BUaXI2d2lXd0VyYks5blNFcGJvSDhvNXZDN09WcEtCOVBGR2hnTWc?oc=5)
+
+---
+
+### [慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵| TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5)
+
+2026-12-15
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-18
 2026-12-04
 
 來源: [Heho健康](https://heho.com.tw/archives/390055)
-
----
-
-### [頸部、腿部血管藏線索！研究：超音波有助發現隱匿性動脈硬化](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hbTlKM19iMWNQZHNOTVZYV1JmaEdmQnNWWDBnZ1psdGg5R3YwRTVHaVhnZHhpTUtETzhEaXFTZDV2TGJCYTBGT2djenpqbkNuUzMzdnYwNkZkNWJSWnZ4WU9uZ1A?oc=5)
-
-2026-12-04
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hbTlKM19iMWNQZHNOTVZYV1JmaEdmQnNWWDBnZ1psdGg5R3YwRTVHaVhnZHhpTUtETzhEaXFTZDV2TGJCYTBGT2djenpqbkNuUzMzdnYwNkZkNWJSWnZ4WU9uZ1A?oc=5)
-
----
-
-### [全球880萬人研究示警 超加工食品多吃百克心血管風險增14% - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxQcllpRUpNMnd3dDdvZ1VRRl95Y0Nzc1NNSVdtdkt2OGljbGNwLUE3M241TV8xQ2NLVmZFZDI4TlB3Sl9zRDNkX1NPd1htN2JadTdESFpFbXNiLVlKblQ5WFdqZm51OTZuM3lES3E4QXFRNEZENlZmNm9aM0JTekJxSmNtUjBqcENHck5pMzdqYUhYS25Kdnk5UlVqRjVWcGUtZHR5US1lWU16RlBzTW9vb2hqVF9sUXZkRlBsSFByRzVPeUJ0QnVFMFNzWS1KTzVldEItTFgxY0VTNUZmLTdMZGVvZnVkNmo0TFB3WnYtUDJTaThuM2tYTS0wMTQ4Q1N6cHlWNmh0MmJKbHJnUHZYZ015dkF2Tmh6ZXVkckxzbGJiSWlpZGgzRWJhNVFEMnEzZWF4RWhkcFhoa0RKVGZIS29iQ1pqX0ZzUTcxb0ZlT1FxbUQza2lid1ZSZ3RSVnFYbC1B?oc=5)
-
-2026-12-04
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxQcllpRUpNMnd3dDdvZ1VRRl95Y0Nzc1NNSVdtdkt2OGljbGNwLUE3M241TV8xQ2NLVmZFZDI4TlB3Sl9zRDNkX1NPd1htN2JadTdESFpFbXNiLVlKblQ5WFdqZm51OTZuM3lES3E4QXFRNEZENlZmNm9aM0JTekJxSmNtUjBqcENHck5pMzdqYUhYS25Kdnk5UlVqRjVWcGUtZHR5US1lWU16RlBzTW9vb2hqVF9sUXZkRlBsSFByRzVPeUJ0QnVFMFNzWS1KTzVldEItTFgxY0VTNUZmLTdMZGVvZnVkNmo0TFB3WnYtUDJTaThuM2tYTS0wMTQ4Q1N6cHlWNmh0MmJKbHJnUHZYZ015dkF2Tmh6ZXVkckxzbGJiSWlpZGgzRWJhNVFEMnEzZWF4RWhkcFhoa0RKVGZIS29iQ1pqX0ZzUTcxb0ZlT1FxbUQza2lid1ZSZ3RSVnFYbC1B?oc=5)
 
 ---
 

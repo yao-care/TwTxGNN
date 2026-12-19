@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-18
 <li>hypotrichosis simplex of the scalp</li>
 <li>pulmonary hypertension</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">vascular disease<span class="indication-tag">📰 血管疾病</span></li>
+<li>vascular disease</li>
 <li>hypertrichosis (disease)</li>
 <li>kyphoscoliotic heart disease</li>
 <li>visceral calciphylaxis</li>
@@ -95,6 +95,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [慢性發炎恐牽動心血管風險？抗發炎先改餐桌菜色！醫教調整2祕訣 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSmlhTFF0cGMzYmktaGNqTndGMGRNWlNEaUpLV1BQenpoRlgwQWdKaW5BdDJZS2VEVEVpRExuZklmVUVZNHZ3ZngzdlJzdjBkN0tDZFBR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSmlhTFF0cGMzYmktaGNqTndGMGRNWlNEaUpLV1BQenpoRlgwQWdKaW5BdDJZS2VEVEVpRExuZklmVUVZNHZ3ZngzdlJzdjBkN0tDZFBR?oc=5)
+
+---
+
 ### [乾癬不只影響皮膚！心血管疾病風險約為常人2倍，醫提醒這5大危險因子也要管控](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ1Q3dEltV1U1YjljVEF6OERqM0VLR1hCZVg2UEdCOU03end0M19GalU1NFd5MWQ1amp4YzNrLWx1d3BUaXI2d2lXd0VyYks5blNFcGJvSDhvNXZDN09WcEtCOVBGR2hnTWc?oc=5)
 
 2026-12-16 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">乾癬</span>
@@ -102,6 +112,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ1Q3dEltV1U1YjljVEF6OERqM0VLR1hCZVg2UEdCOU03end0M19GalU1NFd5MWQ1amp4YzNrLWx1d3BUaXI2d2lXd0VyYks5blNFcGJvSDhvNXZDN09WcEtCOVBGR2hnTWc?oc=5)
+
+---
+
+### [慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵| TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Dc3Y5WVBIanpBZFUxZklUamhZcHZ1Qy1VenlrTkZqM1lKaEZnXzJQaHhqdEstMzBLX190N1JzeC1LRHVuc1RBZml5UU1lakNTVG1Z?oc=5)
-
----
-
-### [代謝健康與泛血管疾病國際學術會議在合肥召開](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSFZzOTRXYm5oMjdlVjVrTVF6aGdrS1J6MHRkbjcyV29xMlM2U0VPRHZGSTZUcHNaNWw0LUI4YVlJRVh5V0x6SVVLYUd0ci1qNFB2bWdPbEJVNkZpY0l4N01CZ3NnZ3F2LXF2QVFaaVM?oc=5)
-
-2026-12-05 <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [人民网－安徽频道](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSFZzOTRXYm5oMjdlVjVrTVF6aGdrS1J6MHRkbjcyV29xMlM2U0VPRHZGSTZUcHNaNWw0LUI4YVlJRVh5V0x6SVVLYUd0ci1qNFB2bWdPbEJVNkZpY0l4N01CZ3NnZ3F2LXF2QVFaaVM?oc=5)
-
----
-
-### [蔡少芬放閃照驚現張晉暴瘦面容凹陷 曾心血管塞八成險猝死](https://news.google.com/rss/articles/CBMirwNBVV95cUxON1R0dHIzeHIyazRCXzNRMktPaDNHQ0IxR0tNbXNodENheFlBX0hxLTdQdUN6TjV2ZlktWl9FZGN6TlQ1Rkg3a2hrSm02Q0l2S1FKdUVrMUlHTlA0TW9Ld1lHdkRHOUJtZEd0VnZhN2EtZGlHa1FUclF1Tm40MnRjc09IQlRJQ3JlZkZVcU5OakNlOXl0RFhKRDJXQkpqNHRxODVCQ2lXS044N2VJcDh6LTh0S000WnpvMVFyYzd5cVpNc1VwQjJTcm0wRFlpa1A3MVpqd1ZjNmJQLW1yUW1PVVN3dF9tWnUyMG1uVzVFUUVyYmNMUXZkUklnTHBzZnoyUXdWVE1Mdmh1dXhCdndwVmwzZ3puRTE1dF9EcjlKbXY2SDNsM1VHRFJrSmxYZ2xNQ1A4N3BsUjlrZk9EM05RSmJJcGE4aG1NSnR0STlqZ3k3b1pCVmpZbjJYQnFuZGFja3l5NHBlS2d2aXFHZDBQZ0h1ZjNrNUZRWVE0ekRDdnRybUQ1M2dsbl9TSy0wSHBtZGFNTW9qYXhlcE9nVE4xWXREanBmQW41aWZuYTJTNA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMirwNBVV95cUxON1R0dHIzeHIyazRCXzNRMktPaDNHQ0IxR0tNbXNodENheFlBX0hxLTdQdUN6TjV2ZlktWl9FZGN6TlQ1Rkg3a2hrSm02Q0l2S1FKdUVrMUlHTlA0TW9Ld1lHdkRHOUJtZEd0VnZhN2EtZGlHa1FUclF1Tm40MnRjc09IQlRJQ3JlZkZVcU5OakNlOXl0RFhKRDJXQkpqNHRxODVCQ2lXS044N2VJcDh6LTh0S000WnpvMVFyYzd5cVpNc1VwQjJTcm0wRFlpa1A3MVpqd1ZjNmJQLW1yUW1PVVN3dF9tWnUyMG1uVzVFUUVyYmNMUXZkUklnTHBzZnoyUXdWVE1Mdmh1dXhCdndwVmwzZ3puRTE1dF9EcjlKbXY2SDNsM1VHRFJrSmxYZ2xNQ1A4N3BsUjlrZk9EM05RSmJJcGE4aG1NSnR0STlqZ3k3b1pCVmpZbjJYQnFuZGFja3l5NHBlS2d2aXFHZDBQZ0h1ZjNrNUZRWVE0ekRDdnRybUQ1M2dsbl9TSy0wSHBtZGFNTW9qYXhlcE9nVE4xWXREanBmQW41aWZuYTJTNA?oc=5)
 
 ---
 

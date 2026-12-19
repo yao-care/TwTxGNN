@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-18
 2026-12-18
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
+
+---
+
+### [這波感冒拖3周！一票人崩潰「咳爆、黏痰卡喉嚨」　醫揭4原因](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uZmJZbDVxdGdtYi1LQXdEU3JQMFRGWUNOYmhkNU40N3IwSkJGczhNMlBHQVd5UnFxX0FUeElaeGVIenJkLWJYNVlqRU5tN3Ew0gFPQVVfeXFMTmdGazBVdlM0ZWFxb2lLa196T3JxREYzR1JJbU45Z3dUTmVZWUxWd0pSQTkwUFRmMXZSekVxUGFRVko2cU1FQXlrUUQwcUJOTQ?oc=5)
+
+2026-12-18
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uZmJZbDVxdGdtYi1LQXdEU3JQMFRGWUNOYmhkNU40N3IwSkJGczhNMlBHQVd5UnFxX0FUeElaeGVIenJkLWJYNVlqRU5tN3Ew0gFPQVVfeXFMTmdGazBVdlM0ZWFxb2lLa196T3JxREYzR1JJbU45Z3dUTmVZWUxWd0pSQTkwUFRmMXZSekVxUGFRVko2cU1FQXlrUUQwcUJOTQ?oc=5)
 
 ---
 
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-18
 2026-11-26
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMie0FVX3lxTFBKZVYwR3dBSjNFOUJiOGNjRzF4UFRqUVM3UnNaX2twaEVTNTctUU5UYm9VRTJoc1lNQk5MRkthNVlWTG1GVXpsV1pjUXdvZ1NHOXpJS1RPUGNqVGpKbjlHWHJZUHhqN0V2a0E4Z1hwVG9RQzREVkVXZU94dw?oc=5)
-
----
-
-### [A流症狀有哪些？A流潛伏期、就醫警訊與感冒差異](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1acmY0MGNnNmFqYlA0UTZCNWdhWFVBZkVGMVhwaUhhSV82NzBLWnhJZ05hWVpsNDd6bHdmMGs4QmJBeTJMSkE?oc=5)
-
-2026-11-26
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1acmY0MGNnNmFqYlA0UTZCNWdhWFVBZkVGMVhwaUhhSV82NzBLWnhJZ05hWVpsNDd6bHdmMGs4QmJBeTJMSkE?oc=5)
 
 ---
 
