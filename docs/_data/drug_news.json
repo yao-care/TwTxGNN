@@ -583,7 +583,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "title": "腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -776,7 +776,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "title": "腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -787,7 +787,7 @@
     {
       "url": "/news/子宮頸癌/",
       "title": "子宮頸癌 相關新聞",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/腸癌/",
@@ -877,7 +877,7 @@
   "/drugs/cetuximab/": [
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "title": "腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -1426,7 +1426,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/非小細胞肺癌/",
@@ -1455,12 +1455,12 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/cerebral-infarction/",
       "title": "腦梗塞 (cerebral infarction) 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/leprosy/",
@@ -1719,13 +1719,13 @@
   ],
   "/drugs/fluorouracil/": [
     {
-      "url": "/news/liver-sarcoma/",
-      "title": "肝癌 (liver sarcoma) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -1734,8 +1734,8 @@
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/liver-sarcoma/",
+      "title": "肝癌 (liver sarcoma) 相關新聞",
       "count": 50
     },
     {
@@ -1869,19 +1869,19 @@
       "count": 50
     },
     {
+      "url": "/news/colonic-neoplasm/",
+      "title": "腸癌 (colonic neoplasm) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/卵巢癌/",
@@ -2083,13 +2083,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -2356,7 +2356,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "title": "腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -2768,7 +2768,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/胃癌/",
@@ -3596,7 +3596,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "title": "腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {

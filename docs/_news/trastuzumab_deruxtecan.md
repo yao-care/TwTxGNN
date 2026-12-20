@@ -36,6 +36,16 @@ last_modified_at: 2026-12-20
 
 ## 相關新聞（50 則）
 
+### [第一期肺癌開刀後要注意什麼？醫解析「復發風險」為何因人而異](https://news.google.com/rss/articles/CBMiSkFVX3lxTE11OXozSE13YWpfR2xCODlFVHZnancwemlSSGtwdjY3UHA4QVZjaE9HbE5TMzBkdi12dVVaa01hZFdQUWNGWTRvV1pB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [草根影響力新視野](https://news.google.com/rss/articles/CBMiSkFVX3lxTE11OXozSE13YWpfR2xCODlFVHZnancwemlSSGtwdjY3UHA4QVZjaE9HbE5TMzBkdi12dVVaa01hZFdQUWNGWTRvV1pB?oc=5)
+
+---
+
 ### [討論牆 | 早期EGFR肺癌里程碑！ 第三代標靶術後輔助治療12月納給付：8年存活率近8成 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wTUJpOVh6Tm9qNG04bHJhTWFSYk5MeklkZkg2ejM5bXBPRU5TeUFKWnhNYi1qalk3eVNEWFNoTXRJT2pXaWUtOENCbEp3RkFweGRXajRnR20zMmM1bzA1TGNDYk8?oc=5)
 
 2026-12-19 <span class="news-indication-tag">肺癌</span>
@@ -93,6 +103,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPM1M0Yk1kbHlIcXV1R1A1Q1FERWZRc1VMNWdVcHIyblhQWEVqT0hvamR3RGhMMFBVYWU5b1l3N0pGaHUyTnU3a3NBZWtJSVdydFJFZjBDa0I5b05JcUM1VnktQXFtb0hQN2Z3TkszQVk5bUw2b3FZQ3R4bkJuYnlheWl2RjV5eUpvNVVWcTdRUXZDdTVKZUpwWGxCNFl1SjdkdFF5ZFc5WlJvYzAtYXIycTRaVHdpampyQzNqMmNISW8wTlp4cXNLc0p0VjhNZnJqRTNiNnVSVktQT2cyQ29xTUVwZFI5bFdpdTdUbkJoWVhUc0tiVHV6bHk0N0RwcHJxV3c5d1pNVGp2c1dRLWRUQlhrQmliaXZ1dWFtSGw2UWdRV05RaDdyRXZKWURhcUVBVHdJZEFydTk5VjlGS3FQdGRDVEY4Mm5ydFFBdU5JWjRsd3ZHbVplTWxnTm9PQ3Z5cDNFTjNKVnRtNnhZTm1ySlUzaUpRN0RNOGZpdUFya3VvZ3E4MXNJaXBtekQ?oc=5)
+
+---
+
+### [男性也會得乳癌 腫瘤專家籲打破迷思應全面基因篩檢 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPYUl2dlR5TWEzMGhuTU5tYTFBVTk4VjU0Ml9GOHJzTV9FZTN1a1VBamkyZC11YXhJRzVWRHl1Ui1lY2syVW1zMkxORGQ4SEMwQWtCNFpZT0xUZTJuNTRxOVhZU2xDblRuUVZBNXdSSkVvME9KNjd1VnNEUW1uWVBBNmxhMzdyRW1ZbkNUaWd2Z2xaeHQ1cExQN2dwdlVJdjFpSXllTW1KX0NTcnl0NldjZFdudEswV09NWFY2eUpZTldGYWV2UUhwUnFEaVpWRmZISk9nYUpoc3NvVUxYWno4UjN6R3RaYkJFNjg4VVVnT3BUd3UxQTNRTXdHTmJZU1dCZ3BRVlRINk1vRkk2ZkVpRjE5b0xFcDVIVDZ4NnVWWkt5TzdiY3o5XzZfeENrYndaeTZmMENNWFZuVlJuR3VTQ3lJQmlqN0VWSmd2cUFrVkdneksxOXhGc0NFME0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPYUl2dlR5TWEzMGhuTU5tYTFBVTk4VjU0Ml9GOHJzTV9FZTN1a1VBamkyZC11YXhJRzVWRHl1Ui1lY2syVW1zMkxORGQ4SEMwQWtCNFpZT0xUZTJuNTRxOVhZU2xDblRuUVZBNXdSSkVvME9KNjd1VnNEUW1uWVBBNmxhMzdyRW1ZbkNUaWd2Z2xaeHQ1cExQN2dwdlVJdjFpSXllTW1KX0NTcnl0NldjZFdudEswV09NWFY2eUpZTldGYWV2UUhwUnFEaVpWRmZISk9nYUpoc3NvVUxYWno4UjN6R3RaYkJFNjg4VVVnT3BUd3UxQTNRTXdHTmJZU1dCZ3BRVlRINk1vRkk2ZkVpRjE5b0xFcDVIVDZ4NnVWWkt5TzdiY3o5XzZfeENrYndaeTZmMENNWFZuVlJuR3VTQ3lJQmlqN0VWSmd2cUFrVkdneksxOXhGc0NFME0?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi-wJBVV95cUxPNkFaanVzSmlqdTlsUm5RN19YcEQ1ZzA3d1hrN2FKUzhiNnN4NTFRbEItZmtfT09fbmY3QTRzZTJEeU43UjJfUXBVOWMtNkRzMWtoUl81U2k2bEZ6X3lyQzlvRXo5OW9KSmo4eDlFd2pvcm5iZVRwT3YtSDhiLXlqcFVKYzdfVzFKLUNvbUFVWTlJTVg2d0k0ZWhZU3NwVjI3YzAtdTlGRjZoeXVKbXJHalp5UkhXM1E1ZFgwdVhPSHNmXzN3SDE3MWNyaXBVdHJRSy1NeVpqMXhYWjBkYklLZmxsbzVwQkkxb0FmTFluMEc5cDYxN3kydE85THdWRGx1NlkzZzdwQXBwUTVkVC1wRGhLUTJTNDl3TXZXM29pTDd3b0FBRGNqM0laTHBuVUQzTXBWTndmY255LVgtS0N3RGo4YUZxWTkxcjlVTldmLTF0TmctVEFQY3B6NHJ4XzdFcHdGZU9nbU4tTVM1QXVvY0szdUdvVVhfeV8w?oc=5)
-
----
-
-### [不抽菸也中！癌症死因之首「肺癌年增2萬人」醫：2年還遇抗藥性](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vM0s1OXRHbjBKRDVxaWZOclJVbFFTeGM5aWNIcDhFbjBELVBCcW4xczdQV3dmVGZpZld1dmUzQkZNSHV1VmRTZTVRUTg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vM0s1OXRHbjBKRDVxaWZOclJVbFFTeGM5aWNIcDhFbjBELVBCcW4xczdQV3dmVGZpZld1dmUzQkZNSHV1VmRTZTVRUTg?oc=5)
-
----
-
-### [不抽菸也中！肺癌年增2萬人 抗藥性成擔憂 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSRTZoelY3aTZFVFRXZHJHVDZud0RZa0JtRFlNV29fYnhsTDVnclg5UXBCSk9fbDkya0NpSFBfSjd1Z05IOElrTmFvT01ZVzdEMlBWWi01YXUzbGRk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSRTZoelY3aTZFVFRXZHJHVDZud0RZa0JtRFlNV29fYnhsTDVnclg5UXBCSk9fbDkya0NpSFBfSjd1Z05IOElrTmFvT01ZVzdEMlBWWi01YXUzbGRk?oc=5)
 
 ---
 

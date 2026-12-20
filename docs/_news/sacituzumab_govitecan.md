@@ -69,6 +69,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [男性也會得乳癌 腫瘤專家籲打破迷思應全面基因篩檢 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPYUl2dlR5TWEzMGhuTU5tYTFBVTk4VjU0Ml9GOHJzTV9FZTN1a1VBamkyZC11YXhJRzVWRHl1Ui1lY2syVW1zMkxORGQ4SEMwQWtCNFpZT0xUZTJuNTRxOVhZU2xDblRuUVZBNXdSSkVvME9KNjd1VnNEUW1uWVBBNmxhMzdyRW1ZbkNUaWd2Z2xaeHQ1cExQN2dwdlVJdjFpSXllTW1KX0NTcnl0NldjZFdudEswV09NWFY2eUpZTldGYWV2UUhwUnFEaVpWRmZISk9nYUpoc3NvVUxYWno4UjN6R3RaYkJFNjg4VVVnT3BUd3UxQTNRTXdHTmJZU1dCZ3BRVlRINk1vRkk2ZkVpRjE5b0xFcDVIVDZ4NnVWWkt5TzdiY3o5XzZfeENrYndaeTZmMENNWFZuVlJuR3VTQ3lJQmlqN0VWSmd2cUFrVkdneksxOXhGc0NFME0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPYUl2dlR5TWEzMGhuTU5tYTFBVTk4VjU0Ml9GOHJzTV9FZTN1a1VBamkyZC11YXhJRzVWRHl1Ui1lY2syVW1zMkxORGQ4SEMwQWtCNFpZT0xUZTJuNTRxOVhZU2xDblRuUVZBNXdSSkVvME9KNjd1VnNEUW1uWVBBNmxhMzdyRW1ZbkNUaWd2Z2xaeHQ1cExQN2dwdlVJdjFpSXllTW1KX0NTcnl0NldjZFdudEswV09NWFY2eUpZTldGYWV2UUhwUnFEaVpWRmZISk9nYUpoc3NvVUxYWno4UjN6R3RaYkJFNjg4VVVnT3BUd3UxQTNRTXdHTmJZU1dCZ3BRVlRINk1vRkk2ZkVpRjE5b0xFcDVIVDZ4NnVWWkt5TzdiY3o5XzZfeENrYndaeTZmMENNWFZuVlJuR3VTQ3lJQmlqN0VWSmd2cUFrVkdneksxOXhGc0NFME0?oc=5)
+
+---
+
 ### [愛回家之三代同糖｜男人患乳癌的疑惑 問AI都唔去睇醫生？](https://news.google.com/rss/articles/CBMi7AJBVV95cUxObGpHanVYeUEzajVIMjR3LVNJQ0xUQjRFQmZDRG9ZMGJoX1lMVWNVdWk4QUtVakIwbGRhT1hQMGotWDNuNTVndzBwbTQtSi1TSmJNMEJPdWJpRzlZbVdpckFqZ081TlZzN0xuMnZ5V3l4Um1Xal94WFZsNjEyakNzZlJOcENMbnp5QTJPaHBXbklGRm81a3ptX2ZmdFlNOWk5VEU5TUtEbzhFRVV5bDd1T3VUc1hGUjhad3p4cW1jaTUtYThiVHA1Wjl5Q1U3OFc1RXR6cVVwVndsYm16SUw3TV9jZmwyWHB4M1JyYXF4QUxTVEdFRlBYbVBoeEQtR0NTRDV5OElSQ0s3QkJacjkwaXU1WXRFcVhkUjdBdUZVQXJXZEJRUjJoTGk0WUxleFpvMW13Yzk5ZjVjRkRtTVdHYl9uMHJKN2xTdEpzNVRfZk1fOThoelRhRXdVRmk1c0xpWFlwX1RqaTdVdjhz?oc=5)
 
 2026-12-18 <span class="news-indication-tag">乳癌</span>
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「三陰性乳癌」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQSlRaekM2NU9MUXRUcGJxbmdKX0RaV0RuOG1MakdEa19oZFJvSGQ3MlYwd0o3QjdjaGpnZkdZM2ZnNHh3ckRNUER6a3RTZmZsTnBJN0NVX09hb295WUtsZ1M0NDhpS1dfMFVIbHc3STFHMjI0dGdGRElXc05icjJoaGNvTEpyZGNXeXhZOFZzZW9fUG9nRXBCMGw1c0EtNFhJbzNNTnpCNmplajZUc0RsNVFJLVJvY2dHbFo5d0Y4ZjlsUExybzZyR2xGZ2xuWVdTRmtFekhXUG5xSlNGcWVWTUExblpWQ1NET2pMNzU4V2tuR0dwRTdWeVlxUU11d3dNYmloWDh5Vi1rNmp0cnhDV2Q2QklFZ0ZFMWdfdXNlNUJQZ2NhbDNyTnJUQzV0QUFtMW9CLVl1UTI?oc=5)
-
----
-
-### [HER2乳癌別被腫瘤大小騙了！沒淋巴轉移仍有復發風險 術前雙標靶、術後ADC接力治療](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TeTBscHpuUnpoUXZvZ05PT0thX05QVm1HV2QwRHRSWjBXU3V0VjVNR0poME1aMURWMHA2ZkFhM2w0RlFvS2VOM2dpR1JfbWZ5RU9MZUprdw?oc=5)
 
 ---
 

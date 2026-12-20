@@ -1,20 +1,8 @@
 {
   "source": "google_rss",
-  "fetched_at": "2026-12-20T12:50:29.420503+00:00",
-  "count": 69,
+  "fetched_at": "2026-12-20T13:35:06.754397+00:00",
+  "count": 66,
   "news": [
-    {
-      "id": "7b7071a088e1",
-      "title": "以為壓力大長皰疹！33歲女突雙手潰爛、呼吸困難 驚覺「對工作過敏」 - 三立新聞",
-      "published": "2026-12-20T11:50:46+00:00",
-      "summary": "以為壓力大長皰疹！33歲女突雙手潰爛、呼吸困難 驚覺「對工作過敏」&nbsp;&nbsp;三立新聞",
-      "sources": [
-        {
-          "name": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14TV9EazR1VlNXemhndG5fM3JoNEdiZlIwamRmRzJub0M2QTZOR3k3bHdEak1EalBFbHhjYllpM3dpaEdST0VXdXpnZjI?oc=5"
-        }
-      ]
-    },
     {
       "id": "72d53744e26d",
       "title": "美團隊開發不到 15 克 AI 生物貼片，即時預警戶外工作者高溫腎損傷 - TechNews 科技新報",
@@ -100,13 +88,13 @@
       ]
     },
     {
-      "id": "721e2e8eceab",
-      "title": "美國今年以來麻疹逾9200宗 超去年4倍 - TDM",
+      "id": "64ea57801118",
+      "title": "美國今年以來麻疹逾9200宗 超去年4倍 - 澳門廣播電視股份有限公司",
       "published": "2026-12-19T11:02:50+00:00",
-      "summary": "美國今年以來麻疹逾9200宗 超去年4倍&nbsp;&nbsp;TDM消除26年後再淪陷...美國失去「麻疹消除國」資格 今年確診5412例創35年新高&nbsp;&nbsp;倡議家賓夕法尼亞州新增兩例麻疹死亡病例&nbsp;&nbsp;大紀元TWiV 1384：Daniel Griffin 醫師的臨床快報｜This Week in Virology&nbsp;&nbsp;BigGo 財經全球公衛動態彙整：Gavi增資抗伊波拉與美麻疹疫情更新 | 民視新聞網&nbsp;&nbsp;LINE TODAY",
+      "summary": "美國今年以來麻疹逾9200宗 超去年4倍&nbsp;&nbsp;澳門廣播電視股份有限公司消除26年後再淪陷...美國失去「麻疹消除國」資格 今年確診5412例創35年新高&nbsp;&nbsp;倡議家賓夕法尼亞州新增兩例麻疹死亡病例&nbsp;&nbsp;大紀元TWiV 1384：Daniel Griffin 醫師的臨床快報｜This Week in Virology&nbsp;&nbsp;BigGo 財經全球公衛動態彙整：Gavi增資抗伊波拉與美麻疹疫情更新 | 民視新聞網&nbsp;&nbsp;LINE TODAY",
       "sources": [
         {
-          "name": "TDM",
+          "name": "澳門廣播電視股份有限公司",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdDZoWVI5VVRvRWV0ZF9RXzZPS3JsMnJ0NXYyT21ucXltTXdzZ05iU0drdTJuOWg0UzY4VGw1S0J5WjlZMEtLbTRjanZwMm56NFhNeVF4UXBMX1Zub1FZSFoxMEJTYjQxU0NrZlhFQXcxRFlOanRELV9VZWR3a2VUU1pXT0FsSnZNeVpvbXlPS2FQZ0JaYW12aEJjSTZYUEEwREdCUGp3?oc=5"
         }
       ]
@@ -304,18 +292,6 @@
       ]
     },
     {
-      "id": "431b9dd65f4d",
-      "title": "喉癌免疫治療成敗關鍵出爐 美研究：免疫細胞活性勝過數量 - LIFE 生活網",
-      "published": "2026-12-19T03:39:47+00:00",
-      "summary": "喉癌免疫治療成敗關鍵出爐 美研究：免疫細胞活性勝過數量&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOaUZEaUZBdnFyZXpBUGR0Z2lRdWJRUFBDd2xfMTV0WGpCbEpTMDhfcTJKX19vRXAxX2dJY1l5dFZsWE5Xc3A3QVBzaWJ3ak1OOG1ITG8xVzdPMFU1SG5SemZsNWNSSmRiTjFFUWY5eU94VThOZklvVmJYYmJ5clQydWFReVc1U3A4UVBPZTB4ZGxCcXM3eHZ6VE5qeERVNVA4NUJzdE51cVh5bEpGR24zYy1fa3RhbjZHSGxQRDZ1OHhsWklldWhpWFJvaEl2b2xjWVcweEJ6RmppYWRSTnkwazBQeDROVC1LdTg2VVRsd0JNbzZZQkJiZXRXeG1IUXZPSm9aZjRJMTluX1g0dU1Hd1dDaVREQ2J1UFkzMzMyeGIxR2lnRXZNMmR4Tnp3RlU5WVUxSlJya0VGZFJNVnI0U01iUVFlU2N2eU1ZZDhLMDBEbUhkY3AtQm1LdG5SZTJTQVNsWkxtTjZqT0E0ZVg3c093aUlLQQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "132b75bee9e8",
       "title": "晚睡更容易影響性能力？ 研究示警：「夜貓型」男性與後天早洩有關 - 蕃新聞",
       "published": "2026-12-15T09:02:33+00:00",
@@ -328,14 +304,26 @@
       ]
     },
     {
-      "id": "83961a61c44d",
-      "title": "巴西今年確診猴痘已超3000例 5人死亡 - 富途牛牛",
-      "published": "2026-12-18T13:30:32+00:00",
-      "summary": "巴西今年確診猴痘已超3000例 5人死亡&nbsp;&nbsp;富途牛牛巴西M痘確診破3000例釀5死 專家籲旅客提高警覺&nbsp;&nbsp;經濟日報巴西猴痘 | 確診破3000宗釀5死 專家籲遊客提高警覺&nbsp;&nbsp;星島頭條巴西M痘疫情升溫！確診突破3000例、5死 政府急增購疫苗&nbsp;&nbsp;TVBS新聞",
+      "id": "09312e72b1cc",
+      "title": "巴西M痘疫情升溫！確診突破3000例、5死 政府急增購疫苗 - TVBS新聞",
+      "published": "2026-12-18T04:17:00+00:00",
+      "summary": "巴西M痘疫情升溫！確診突破3000例、5死 政府急增購疫苗&nbsp;&nbsp;TVBS新聞巴西M痘確診破3000例釀5死 專家籲旅客提高警覺&nbsp;&nbsp;經濟日報巴西今年確診猴痘已超3000例 5人死亡&nbsp;&nbsp;富途牛牛巴西猴痘 | 確診破3000宗釀5死 專家籲遊客提高警覺&nbsp;&nbsp;星島頭條",
       "sources": [
         {
-          "name": "富途牛牛",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZnRSS0QzM3E3RGRuTk56Z3FDZmRSRTRZREo1OWprU0JvX1JjVzQ3c2hKSW1Rc0J5dFJPMkE3NHk3MFFmUXJvMXZZcjhGbEk3YXdSM2NSUVZWZG5pWEY5WHRFNWROdzRZN1FneTA5ckhPc3RodG04SXN4d3RtM0JFMmx2M3F4eXpBM2hra0M0WXpZaFhkNXlVLXVpdTBlWFJJUDdaZVFUajhkWHo3?oc=5"
+          "name": "TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02a2JIS3FzNlBtN29XbUFnX19hOWxZSEJMNXZaODdwOTY2NFB1QUlCSXVQN3NpdV9uNXhQUVgxeHNnMm5TMUtsUl9pQk9jQTA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "431b9dd65f4d",
+      "title": "喉癌免疫治療成敗關鍵出爐 美研究：免疫細胞活性勝過數量 - LIFE 生活網",
+      "published": "2026-12-19T03:39:47+00:00",
+      "summary": "喉癌免疫治療成敗關鍵出爐 美研究：免疫細胞活性勝過數量&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOaUZEaUZBdnFyZXpBUGR0Z2lRdWJRUFBDd2xfMTV0WGpCbEpTMDhfcTJKX19vRXAxX2dJY1l5dFZsWE5Xc3A3QVBzaWJ3ak1OOG1ITG8xVzdPMFU1SG5SemZsNWNSSmRiTjFFUWY5eU94VThOZklvVmJYYmJ5clQydWFReVc1U3A4UVBPZTB4ZGxCcXM3eHZ6VE5qeERVNVA4NUJzdE51cVh5bEpGR24zYy1fa3RhbjZHSGxQRDZ1OHhsWklldWhpWFJvaEl2b2xjWVcweEJ6RmppYWRSTnkwazBQeDROVC1LdTg2VVRsd0JNbzZZQkJiZXRXeG1IUXZPSm9aZjRJMTluX1g0dU1Hd1dDaVREQ2J1UFkzMzMyeGIxR2lnRXZNMmR4Tnp3RlU5WVUxSlJya0VGZFJNVnI0U01iUVFlU2N2eU1ZZDhLMDBEbUhkY3AtQm1LdG5SZTJTQVNsWkxtTjZqT0E0ZVg3c093aUlLQQ?oc=5"
         }
       ]
     },
@@ -388,18 +376,6 @@
       ]
     },
     {
-      "id": "57e5fe33609e",
-      "title": "【61歲生日露營】讓相差16歲變幸福｜開箱DARCHE蝙蝠帳車頂帳｜艷陽夕陽日出一次滿足｜罷工的生日蠟燭#洗水山露營區 - Mobile01",
-      "published": "2026-12-16T05:29:30+00:00",
-      "summary": "【61歲生日露營】讓相差16歲變幸福｜開箱DARCHE蝙蝠帳車頂帳｜艷陽夕陽日出一次滿足｜罷工的生日蠟燭#洗水山露營區&nbsp;&nbsp;Mobile01",
-      "sources": [
-        {
-          "name": "Mobile01",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5panBQbHNxMXdNMXVLTU1ET3VmdnFQUHFOYXlzUkR2ckdHMlU1QkRXcEdoVko2UllNWEZxb280UkJnelhyVE5LMW5HWHhwWkJLN3Z6bzZMYU5pdWc5akVsTkNzXzVlSUU?oc=5"
-        }
-      ]
-    },
-    {
       "id": "87c87133295a",
       "title": "營養調查：四成兒少平日睡不飽、逾九成蔬果未達標！2招外食微調救營養- 三立新聞- 股市爆料同學會 - CMoney",
       "published": "2026-12-14T19:52:17+00:00",
@@ -408,18 +384,6 @@
         {
           "name": "CMoney",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rVTYySVBjVEw5clBtOWZZR2xiMG1xbVhaeDY5aHVLVWlzd0tjY3lOWW5RNU9sbWk0Q3E3Ri1nal96MlBQRFgyNGlwMU00V3kxVmx0RzhnajA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b5cf894e5021",
-      "title": "【分享】健身人的飲控零食分享 - Mobile01",
-      "published": "2026-12-15T04:31:25+00:00",
-      "summary": "【分享】健身人的飲控零食分享&nbsp;&nbsp;Mobile01",
-      "sources": [
-        {
-          "name": "Mobile01",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUzlndXNoZl9jTFoxVEItN2dpUXFRTHY5amN5WG93TUhMMHVkWENSaVphOGJmdU5aSDNydnc4N0dVc1BYT2ljNTkxckw0MFVNZF9ZY1ZScjd6T3lLT1FRVjRWc0h2WFE?oc=5"
         }
       ]
     },
@@ -640,18 +604,6 @@
       ]
     },
     {
-      "id": "136b5758e6b7",
-      "title": "打瘦瘦針每天吃不到1份兒童餐！女瘦18公斤免疫崩盤 醫教這招吃回健康 - TVBS 健康2.0",
-      "published": "2026-12-19T02:00:00+00:00",
-      "summary": "打瘦瘦針每天吃不到1份兒童餐！女瘦18公斤免疫崩盤 醫教這招吃回健康&nbsp;&nbsp;TVBS 健康2.0",
-      "sources": [
-        {
-          "name": "TVBS 健康2.0",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vQmFtMmtoc216TlFiYUJSRXdSb0M4alAxeFBJM3ZpUmlYUWVWc2hCMlRuYTRHYmFPb2NnQTZSaXhnQUUwV3lDWm4zSFJEXzBBc2lJ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "1b071e75f378",
       "title": "護腎食物｜日本名醫推9大護腎食材 降三高改善腎功能 - 香港01",
       "published": "2026-12-20T09:30:31+00:00",
@@ -660,6 +612,18 @@
         {
           "name": "香港01",
           "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNWlN2TkVwZkxxUmtJOUJoUTlvbDA1dUNRU3FHUE5CQVpXWWJUcmFWOVBmY3RBV0lDOW5Kb3F0RnZ1Mk9uNm5PaHdDOE1VcDg1Y2x5U0xucTAxcXZPRlhwQzFrc0IzY28wSVFSNWFzdS1VLWQ3NmxScDZOanJzWm40cVllTlJLY1E4Y2xyek0xQTZZSGxWLWpmQU9MRzFLMlc0RlZqWjZ4MGJiSm1udmtRSTFQZlhkV05lSU5rUmRlb3VSUTZxZjRieVk1cTNYek92aWwwaldvVUtrM2k5YUJnVmtHWkdJenhIdlFKWWJoSjltQWQ2cGtTQTNsVndDZnNuSE04b0t5WUFZRUxBbzIxeDgwYlJxaDczQkxQLXlYQ2xPUlJWTU5Jb3R0MU9jMlZkV2QyWm56VGFzNk54dHFKMzBVU0FmNldPUEktdGtVVmQ0bF85MTFlcWh6dWtOUTBlSHBfZ0FEakZqelV0XzUw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "136b5758e6b7",
+      "title": "打瘦瘦針每天吃不到1份兒童餐！女瘦18公斤免疫崩盤 醫教這招吃回健康 - TVBS 健康2.0",
+      "published": "2026-12-19T02:00:00+00:00",
+      "summary": "打瘦瘦針每天吃不到1份兒童餐！女瘦18公斤免疫崩盤 醫教這招吃回健康&nbsp;&nbsp;TVBS 健康2.0",
+      "sources": [
+        {
+          "name": "TVBS 健康2.0",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vQmFtMmtoc216TlFiYUJSRXdSb0M4alAxeFBJM3ZpUmlYUWVWc2hCMlRuYTRHYmFPb2NnQTZSaXhnQUUwV3lDWm4zSFJEXzBBc2lJ?oc=5"
         }
       ]
     },
