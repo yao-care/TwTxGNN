@@ -48,6 +48,14 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家](https://heho.com.tw/archives/390626)
+
+2026-12-20
+
+來源: [Heho健康](https://heho.com.tw/archives/390626)
+
+---
+
 ### [洪國瑋醫師：入冬天冷注意腦中風](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRVppTXV3Tng2dlkzQzRZY0EyZVZsc19laGRkcGl5Q1c1MVRTeFJrUHVFSC0ydUpzZXNaNVRtUUZaZTFIWnNsWVpaX0RReWp5eUNNQ0ZGTWc4UUUyYmE3bkRZR3E1QjZIRW5lTkUtcnhsVnkzLUJkU3NDWEZqVE5zcnFn?oc=5)
 
 2026-12-19
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-20
 2026-12-14
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivAJBVV95cUxOb1M0dDJwN1hVck12N2FwTFdiQjNXWEpWUXB6WGJ4MzY1UlRpRkpYY1FmNjltWnpDLUZ6Y0duSmhJNldVMFNpbmtOR0x0S3pFRy1DOXlsZ2Y3aHF1R1JJNGotSHlBeXFlb3N3ZHdkSjQzRndET0tGdFJHN1RQeGlIbUl6MnBONGFiLTU3OF92UktiN21pVTNzenlUTWh0V1VmcVlBbl9OSWR2Q1plZ185TzVjQ0pxYmszb0ZoWm5HTi0yTllhcFlIekRPR2k2VVhUTkFCZGNoZ0YxVEpSdVFvcklsVjJ6S2hfZXJfM2pEWTFScUliRWRqYUlHQlpLT2J6bWpoMVowdDBxZTVEUUs5dVFVRDFqdEI2d21maUZYR29HbHNLbHNOR2l1T2xOcVRKM053UkFtWkgyRzYy?oc=5)
-
----
-
-### [國家衞生健康委：冬天中風高發識別這些預警信號- 神州](https://news.google.com/rss/articles/CBMid0FVX3lxTE8tc2w0R3JKQnVnYjRIbVhHRWdVT3VrUi1NQXlGdVdKZmRaUElEVTNXc3Fac1JkakJpUzF2MW1FUVFLZFlkeFBLbnAtcllTNWF6QTkxb3FTbXVDd0QtN0FwNE9TYkcyLWg0Vzk5RE1hZjh1V19MOUZJ?oc=5)
-
-2026-12-14
-
-來源: [香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE8tc2w0R3JKQnVnYjRIbVhHRWdVT3VrUi1NQXlGdVdKZmRaUElEVTNXc3Fac1JkakJpUzF2MW1FUVFLZFlkeFBLbnAtcllTNWF6QTkxb3FTbXVDd0QtN0FwNE9TYkcyLWg0Vzk5RE1hZjh1V19MOUZJ?oc=5)
 
 ---
 

@@ -53,6 +53,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [寒流來「雙腳像冰棒」！OL進補狂冒痘　醫推3穴位失眠掉髮都改善](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQM2pGZ0dzZUxBZkQyYmVTSjdLdDEwY1dOcmpfUzE4OFNmVVYxOXctNDA1M3J3VW5xbFhQM2xNNlphekF5VEVscUE1Z3E1bXU4M0lwR19PMkhpUGdZZmfSAUtBVV95cUxON2ozYTU2UjliaUlES1pmdEZMekJiSlZWWGktRU9SaXZPbE5JU2ZoMzZVX2ltSDJaNmdXRHVEekdVLTZveTZhRTdLMGs?oc=5)
+
+2026-12-20 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQM2pGZ0dzZUxBZkQyYmVTSjdLdDEwY1dOcmpfUzE4OFNmVVYxOXctNDA1M3J3VW5xbFhQM2xNNlphekF5VEVscUE1Z3E1bXU4M0lwR19PMkhpUGdZZmfSAUtBVV95cUxON2ozYTU2UjliaUlES1pmdEZMekJiSlZWWGktRU9SaXZPbE5JU2ZoMzZVX2ltSDJaNmdXRHVEekdVLTZveTZhRTdLMGs?oc=5)
+
+---
+
 ### [美股恐慌指數自高點回落 投資人年底焦慮降溫](https://news.google.com/rss/articles/CBMizAJBVV95cUxQUkd4V2MyRDFsX2lPWnBlY2h3Wl8wa2hlTWxKRWktR21OSDlkUmxuZmFlOEJBLUhxZkY4aGw0NWU3ZncwTEtOelRaM2R2OUhUR0ZfbEdhb25Kdnlic0hiZEJ3cHBua3ExdzdhdkRIR2tJaUNXNENMS2ExM1doaWtFR2ZYTWo5cExMV3FiTzltcWl0MHotRmZUaDJHTTdmU256WV9YRDA4WHRXYnlhbk1Lay1sVDlmVVFkZkVsY0NIU2w2SUZDZ194UFd5SXR0dWtUUGpkQlZlTFVYa0t2UjV0ZUxDb295ZGZiMlctUTQ0QmMzQjFIQklIdjBoQWQ3cmZWOWVLdEJsWVNHNUFwb3NWMnRIUVoxWTVDQ3dqQmxsUU1RVmRFWjF0NXdnYThnWlM3XzVLOW90UVNrZk1vSTJrM1M5ZGZrQ3ZudG1OVA?oc=5)
 
 2026-12-19 <span class="news-indication-tag">焦慮</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「失眠」→ 原適應症；「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRFI2aGYtbHlydVJKQllobGVKa3k5TTNKUTRnUWFkcW5QR0lQeTFzbTR2LWR5SG1ack1VODI4RU1mTGd1dkM4elh6c0JxOV9YR2FwOHUtVDdwb1h4c3fSAUtBVV95cUxQU1c3aWM0SExoQmNldWtvTlZuZkdqNlFacFMzR2VRUnc5MWVBTi1MQ1lsLWx0bUYtZmhjdFVBUUF2cUFraWd1cnpYSUk?oc=5)
-
----
-
-### [36 億清算引爆 BTC 暴跌，後量子焦慮加劇恐慌 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE13U21BR3djbThBNFQzVW5LOWxrci1BMmdFTVVuMWNmQUlVWWhpbHFoZUplSW14MUFIYl9VcGNOeEtlM05LQ2owOEVEZWZFakFSWUw1MmJXMUxQSjRuQUNwcVBWd0xvT3FIQVN1WjhOWkI?oc=5)
-
-2026-12-05 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE13U21BR3djbThBNFQzVW5LOWxrci1BMmdFTVVuMWNmQUlVWWhpbHFoZUplSW14MUFIYl9VcGNOeEtlM05LQ2owOEVEZWZFakFSWUw1MmJXMUxQSjRuQUNwcVBWd0xvT3FIQVN1WjhOWkI?oc=5)
 
 ---
 

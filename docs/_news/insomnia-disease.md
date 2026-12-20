@@ -3,9 +3,9 @@ layout: default
 title: "失眠 (insomnia (disease)) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia (disease)) 的相關健康新聞報導。44 則新聞、2 個相關藥物。"
+description: "失眠 (insomnia (disease)) 的相關健康新聞報導。45 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia (disease)) 有什麼相關新聞？">
-<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>44 則</strong>相關新聞報導，2 個相關藥物。
+<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>45 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（44 則）
+## 相關新聞（45 則）
+
+### [寒流來「雙腳像冰棒」！OL進補狂冒痘　醫推3穴位失眠掉髮都改善](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQM2pGZ0dzZUxBZkQyYmVTSjdLdDEwY1dOcmpfUzE4OFNmVVYxOXctNDA1M3J3VW5xbFhQM2xNNlphekF5VEVscUE1Z3E1bXU4M0lwR19PMkhpUGdZZmfSAUtBVV95cUxON2ozYTU2UjliaUlES1pmdEZMekJiSlZWWGktRU9SaXZPbE5JU2ZoMzZVX2ltSDJaNmdXRHVEekdVLTZveTZhRTdLMGs?oc=5)
+
+2026-12-20
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQM2pGZ0dzZUxBZkQyYmVTSjdLdDEwY1dOcmpfUzE4OFNmVVYxOXctNDA1M3J3VW5xbFhQM2xNNlphekF5VEVscUE1Z3E1bXU4M0lwR19PMkhpUGdZZmfSAUtBVV95cUxON2ozYTU2UjliaUlES1pmdEZMekJiSlZWWGktRU9SaXZPbE5JU2ZoMzZVX2ltSDJaNmdXRHVEekdVLTZveTZhRTdLMGs?oc=5)
+
+---
 
 ### [失眠不只是睡不好，恐是心理健康發警訊！精神科醫籲：別忽略快就醫診治](https://heho.com.tw/archives/390538)
 

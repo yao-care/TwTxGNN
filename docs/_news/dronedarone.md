@@ -64,6 +64,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家](https://heho.com.tw/archives/390626)
+
+2026-12-20 <span class="news-indication-tag">冠心病</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390626)
+
+---
+
 ### [脂肪肝患者每天喝1至2杯茶 死亡風險低15%、腦血管疾病風險低17%](https://news.google.com/rss/articles/CBMiPEFVX3lxTFBvcGRMYkhPckNBbWJyXzNMSkpVWlMxTko4VkQ0TGZnaXlFWjlDZWYwdkl2TzV3dzJmOUZFOA?oc=5)
 
 2026-12-19 <span class="news-indication-tag">腦血管疾病</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiUkFVX3lxTE54S0hLamJOWUIwUWpRVXBGYXZBTDAtZXE0cGVzdHVSMEs1SUd1cTA5RElIQ3U4cFV3UWxWdDJTZXZwTEY4UmlhWjFsVlV0NjBWQ1HSAVJBVV95cUxOeEtIS2piTllCMFFqUVVwRmF2QUwwLWVxNHBlc3R1UjBLNUlHdXEwOURJSEN1OHBVd1FsVnQyU2V2cExGOFJpYVoxbFZVdDYwVkNR?oc=5)
-
----
-
-### [AI 立大功！ChatGPT 成功幫助一名男子及時發現中風徵兆](https://news.google.com/rss/articles/CBMivAJBVV95cUxOb1M0dDJwN1hVck12N2FwTFdiQjNXWEpWUXB6WGJ4MzY1UlRpRkpYY1FmNjltWnpDLUZ6Y0duSmhJNldVMFNpbmtOR0x0S3pFRy1DOXlsZ2Y3aHF1R1JJNGotSHlBeXFlb3N3ZHdkSjQzRndET0tGdFJHN1RQeGlIbUl6MnBONGFiLTU3OF92UktiN21pVTNzenlUTWh0V1VmcVlBbl9OSWR2Q1plZ185TzVjQ0pxYmszb0ZoWm5HTi0yTllhcFlIekRPR2k2VVhUTkFCZGNoZ0YxVEpSdVFvcklsVjJ6S2hfZXJfM2pEWTFScUliRWRqYUlHQlpLT2J6bWpoMVowdDBxZTVEUUs5dVFVRDFqdEI2d21maUZYR29HbHNLbHNOR2l1T2xOcVRKM053UkFtWkgyRzYy?oc=5)
-
-2026-12-14 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivAJBVV95cUxOb1M0dDJwN1hVck12N2FwTFdiQjNXWEpWUXB6WGJ4MzY1UlRpRkpYY1FmNjltWnpDLUZ6Y0duSmhJNldVMFNpbmtOR0x0S3pFRy1DOXlsZ2Y3aHF1R1JJNGotSHlBeXFlb3N3ZHdkSjQzRndET0tGdFJHN1RQeGlIbUl6MnBONGFiLTU3OF92UktiN21pVTNzenlUTWh0V1VmcVlBbl9OSWR2Q1plZ185TzVjQ0pxYmszb0ZoWm5HTi0yTllhcFlIekRPR2k2VVhUTkFCZGNoZ0YxVEpSdVFvcklsVjJ6S2hfZXJfM2pEWTFScUliRWRqYUlHQlpLT2J6bWpoMVowdDBxZTVEUUs5dVFVRDFqdEI2d21maUZYR29HbHNLbHNOR2l1T2xOcVRKM053UkFtWkgyRzYy?oc=5)
 
 ---
 

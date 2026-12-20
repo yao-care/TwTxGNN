@@ -24,7 +24,7 @@
     },
     {
       "url": "/news/heart-disease/",
-      "title": "心臟病 相關新聞",
+      "title": "冠心病 相關新聞",
       "count": 50
     },
     {
@@ -313,7 +313,7 @@
     {
       "url": "/news/alopecia-areata/",
       "title": "斑禿 (alopecia areata) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/angular-cheilitis/",
@@ -1030,7 +1030,7 @@
     {
       "url": "/news/alopecia-areata/",
       "title": "斑禿 (alopecia areata) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/cromoglicic-acid/": [
@@ -1293,12 +1293,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/alopecia/",
-      "title": "禿髮 (alopecia) 相關新聞",
-      "count": 19
+      "title": "掉髮 (alopecia) 相關新聞",
+      "count": 20
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1692,7 +1692,7 @@
     {
       "url": "/news/insomnia-disease/",
       "title": "失眠 (insomnia (disease)) 相關新聞",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -1936,8 +1936,8 @@
   "/drugs/glycerin/": [
     {
       "url": "/news/alopecia/",
-      "title": "禿髮 (alopecia) 相關新聞",
-      "count": 19
+      "title": "掉髮 (alopecia) 相關新聞",
+      "count": 20
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1971,7 +1971,7 @@
     {
       "url": "/news/鼻塞/",
       "title": "鼻塞 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/氣喘/",
@@ -2039,7 +2039,7 @@
     {
       "url": "/news/alopecia-areata/",
       "title": "斑禿 (alopecia areata) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/濕疹/",
@@ -2296,7 +2296,7 @@
     {
       "url": "/news/insomnia-disease/",
       "title": "失眠 (insomnia (disease)) 相關新聞",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/iopromide/": [
@@ -2307,8 +2307,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "禿髮 (alopecia) 相關新聞",
-      "count": 19
+      "title": "掉髮 (alopecia) 相關新聞",
+      "count": 20
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2329,8 +2329,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "禿髮 (alopecia) 相關新聞",
-      "count": 19
+      "title": "掉髮 (alopecia) 相關新聞",
+      "count": 20
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2409,7 +2409,7 @@
     {
       "url": "/news/鼻塞/",
       "title": "鼻塞 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/氣喘/",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "禿髮 (alopecia) 相關新聞",
-      "count": 19
+      "title": "掉髮 (alopecia) 相關新聞",
+      "count": 20
     },
     {
       "url": "/news/心血管疾病/",
@@ -2474,8 +2474,8 @@
   "/drugs/isosorbide-mononitrate/": [
     {
       "url": "/news/alopecia/",
-      "title": "禿髮 (alopecia) 相關新聞",
-      "count": 19
+      "title": "掉髮 (alopecia) 相關新聞",
+      "count": 20
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2745,8 +2745,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "禿髮 (alopecia) 相關新聞",
-      "count": 19
+      "title": "掉髮 (alopecia) 相關新聞",
+      "count": 20
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2807,12 +2807,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Naphazoline 相關新聞",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
-      "title": "禿髮 (alopecia) 相關新聞",
-      "count": 19
+      "title": "掉髮 (alopecia) 相關新聞",
+      "count": 20
     }
   ],
   "/drugs/naproxen/": [
@@ -3402,14 +3402,14 @@
       "count": 34
     },
     {
-      "url": "/news/氣喘/",
-      "title": "氣喘 相關新聞",
+      "url": "/news/alopecia-areata/",
+      "title": "斑禿 (alopecia areata) 相關新聞",
       "count": 11
     },
     {
-      "url": "/news/alopecia-areata/",
-      "title": "斑禿 (alopecia areata) 相關新聞",
-      "count": 10
+      "url": "/news/氣喘/",
+      "title": "氣喘 相關新聞",
+      "count": 11
     },
     {
       "url": "/news/風濕/",
@@ -3436,7 +3436,7 @@
     {
       "url": "/news/alopecia-areata/",
       "title": "斑禿 (alopecia areata) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/濕疹/",
@@ -3492,7 +3492,7 @@
     {
       "url": "/news/鼻塞/",
       "title": "鼻塞 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -3817,8 +3817,8 @@
   "/drugs/sennosides/": [
     {
       "url": "/news/alopecia/",
-      "title": "禿髮 (alopecia) 相關新聞",
-      "count": 19
+      "title": "掉髮 (alopecia) 相關新聞",
+      "count": 20
     }
   ],
   "/drugs/simoctocog-alfa/": [
@@ -4327,7 +4327,7 @@
     {
       "url": "/news/鼻塞/",
       "title": "鼻塞 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/rhinitis/",

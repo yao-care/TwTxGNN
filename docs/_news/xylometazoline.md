@@ -102,7 +102,7 @@ last_modified_at: 2026-12-20
 
 <span class="news-basis">對應：「感冒」→ 原適應症；「鼻塞」→ 原適應症</span>
 
-來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
+來源: [AM730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
 
 ---
 
@@ -186,6 +186,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [陸人類偏肺病毒確診率上升　低燒久咳反覆鼻塞是最大特徵](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tU1ZTZGVZQjBtVFpLQWR3QXk3cXA0WmU2RFR1U25uWS12ZG9EeEFHTldBZlhRN1ZvTFBQTEFZRGU3XzdkUFdNVXp3SlhrNFZSREFYNkZadHBtdWttVmfSAUtBVV95cUxPTnVyQ3FQT2gwcjhuUFQxTWpEbF9OWkRHQzFOQnZJN1lVV3NVbFFVV0l1Tl9QN3RWZDJwSXBNZ0ctaWhJMDY3MUppUm8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tU1ZTZGVZQjBtVFpLQWR3QXk3cXA0WmU2RFR1U25uWS12ZG9EeEFHTldBZlhRN1ZvTFBQTEFZRGU3XzdkUFdNVXp3SlhrNFZSREFYNkZadHBtdWttVmfSAUtBVV95cUxPTnVyQ3FQT2gwcjhuUFQxTWpEbF9OWkRHQzFOQnZJN1lVV3NVbFFVV0l1Tl9QN3RWZDJwSXBNZ0ctaWhJMDY3MUppUm8?oc=5)
+
+---
+
 ### [感冒吃薑母鴨暖身反失聲！男大生隔天「說不出話」 醫揭喉嚨痛進補與用藥禁忌](https://heho.com.tw/archives/348279)
 
 2026-12-15 <span class="news-indication-tag">感冒</span>
@@ -223,6 +233,26 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWX2gxb1BVSm5hcl9aQ0dhSV96ejRxS3Z3ZW5nbkNOY1BYZ05DbmI4Y1hmRng1NXlHbHBUaXdoVkllR29iNENLSE80TXc5aVRzMng1aHk5SzJGUTlIeDR3YXZn0gFnQVVfeXFMT0lXdlUzVDVPUlBZbk1YY09tLUUxYnhiLUQzYXoyMVNkN3hDaHlxWDFlZWhxT0YwZ0lsdHVnMVA1blFvVHFDVUJ2eGFmcmRIa19CNWprOVNubG9QRmZkb2N0OVdqMkZzNA?oc=5)
+
+---
+
+### [傷風感冒｜狂食維他命C無助預防？醫揭真相：過量反致腸胃不適](https://news.google.com/rss/articles/CBMilANBVV95cUxNcWxZenNJZlZwakFBU09vQklUdmh6czcyQ09zSGUxT1NVUFR4SG9LcXlwQlZOc01HR2hrNkp0LWQtdWg5c0x1VE11N2ctNmdqY0MzTm13YXdnc0p0YkNaaG13cnk4YTFYbERGbm5LdDJ4T1RaYTZTTEN6cVhUbWtwYTQ3cXBvVU9QbTZFU2hDbGVWclRXdkNEdlo4Si0yS3lEVkFNOFZ2dVlVNTlMSmU1T2VQV1c5Zjh0NFdGeXVySk9IYmRXQUFaMkd3SzRtRmVtNHhMbDJla3ZKeG9tU25xeWl4VVhtUDBMVXdOMjdHTmpmXzdNd2xtaDM1QVp2T1p2djdoUnBXQmRIR3NmZ0F0VC1xc0ZQU1ZkaUl2Tnl3QjFaVXgtck40eUI3OElFdFlkbmNqUEMycnRvQ1N6TG9BSnhLVkhoeV9YN2xGYUtuOXM2cGZmOGNqR1hURnNfYjl5cHhxSEF4N3VVM0lDbXdZcTZQY2R3RGxpaGxRdzhwX1l0a1ZmVDhSSHVhRFV1dXhETml6UQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMilANBVV95cUxNcWxZenNJZlZwakFBU09vQklUdmh6czcyQ09zSGUxT1NVUFR4SG9LcXlwQlZOc01HR2hrNkp0LWQtdWg5c0x1VE11N2ctNmdqY0MzTm13YXdnc0p0YkNaaG13cnk4YTFYbERGbm5LdDJ4T1RaYTZTTEN6cVhUbWtwYTQ3cXBvVU9QbTZFU2hDbGVWclRXdkNEdlo4Si0yS3lEVkFNOFZ2dVlVNTlMSmU1T2VQV1c5Zjh0NFdGeXVySk9IYmRXQUFaMkd3SzRtRmVtNHhMbDJla3ZKeG9tU25xeWl4VVhtUDBMVXdOMjdHTmpmXzdNd2xtaDM1QVp2T1p2djdoUnBXQmRIR3NmZ0F0VC1xc0ZQU1ZkaUl2Tnl3QjFaVXgtck40eUI3OElFdFlkbmNqUEMycnRvQ1N6TG9BSnhLVkhoeV9YN2xGYUtuOXM2cGZmOGNqR1hURnNfYjl5cHhxSEF4N3VVM0lDbXdZcTZQY2R3RGxpaGxRdzhwX1l0a1ZmVDhSSHVhRFV1dXhETml6UQ?oc=5)
+
+---
+
+### [RSV感染不只是感冒！哪些孩子風險最高？長效型單株抗體該打嗎？醫師解答7大常見疑問](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUOTVUM05YQ2daQ21MWkdsNlVxTHZnVmRzQUxYV2JFM0Z0aG10OVJja3lxU3Z1M2dHYjVKcThqVXVLWjN0YUtXUTB5Vi1lSGVRRnd0cmVsekwzNkdESW1JemxMUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUOTVUM05YQ2daQ21MWkdsNlVxTHZnVmRzQUxYV2JFM0Z0aG10OVJja3lxU3Z1M2dHYjVKcThqVXVLWjN0YUtXUTB5Vi1lSGVRRnd0cmVsekwzNkdESW1JemxMUQ?oc=5)
 
 ---
 
@@ -513,36 +543,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [Facebook](https://news.google.com/rss/articles/CBMiowNBVV95cUxPZlJBbXk3V2JXYXJmeFYxN0UyYXlUOGFLMHJYSWVJNThILW1CRmFGWVZVal83SEJPQjRQZDNKYVV5WmxDV3VVYVdlc2xSQS0yclo3Z3AzTFoxaWJla1hhZnFYREp6MDdSaGRuaEtJWFBPdVRxcmZ2dnlPUEpCdjdscktfc3lIRXpiWTZWWHc3Y1pGazV2TC0tUUkza2JkbkxjeTU1XzFxVzA5cXZLZjRUSkpJbjRKZjU1dkg1M1M5UUZLZHN0b2QtZTd5TkJCc0doX3h1WmlwakdWdGdCVjJOMXN1d2p3SkVKS3NxUEg3YUx1SWptTjZTZldlQ3BSU0k1NVJNU0JoaTY1SEt1NFlJTGFTdGx6WHRfYkFfYjlraWpDN0hhR2tLUEtydTRhblZJVk16SEZMalBWQWtBczU2VUltNF91d2wtR3pXVlVuSHBOMjQzLW9KNC1BcklSajd6Q2dnYWlwZlVrbFNLaUE0ZGNPR0pLZnRZTjR3enhsRXQwcG9FZEdZV1JsS3dvSnhaQ0JOT1NMeGc3N09obTRObjdhWQ?oc=5)
-
----
-
-### [感冒吃維生素C 效果有限 過量恐腹瀉](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXFNNm5pekd0MDNOaFU2OXg5d1dCTWtCZXRtRUJ3QUNMTV9GZ3JERHQ3bHlRci1qVHFkZTdjcU02em1rNVdoajV5VE5rZEVFbkJienBSRDhCem9DTmF5NnB1Q2VrSjQ0dUdNbVV6RmZJdnFwVzBiWVdscHJKR04xNGhxeVFvUExtNHdMeXdpSk56Q0RHTndkUi0yRmxBNGx4R09IbjZmd0tCOXVqSHNVTnNTY2k2WXFVRjdDbXN6endpY1UyMUtkdTBtdFk3Yi1Ma0FFcmVjbzRLVDhCRWticU42bElGY1BXb3FzTDJFY3hYeXpJdWE4NW1hQjdwM2tsYWctSXZKOUowdE0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">腹瀉</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXFNNm5pekd0MDNOaFU2OXg5d1dCTWtCZXRtRUJ3QUNMTV9GZ3JERHQ3bHlRci1qVHFkZTdjcU02em1rNVdoajV5VE5rZEVFbkJienBSRDhCem9DTmF5NnB1Q2VrSjQ0dUdNbVV6RmZJdnFwVzBiWVdscHJKR04xNGhxeVFvUExtNHdMeXdpSk56Q0RHTndkUi0yRmxBNGx4R09IbjZmd0tCOXVqSHNVTnNTY2k2WXFVRjdDbXN6endpY1UyMUtkdTBtdFk3Yi1Ma0FFcmVjbzRLVDhCRWticU42bElGY1BXb3FzTDJFY3hYeXpJdWE4NW1hQjdwM2tsYWctSXZKOUowdE0?oc=5)
-
----
-
-### [感冒吃維生素C 效果有限 過量恐腹瀉](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">腹瀉</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
-
----
-
-### [病菌夾擊作病喉嚨痛？把握感冒初起黃金期 一噴對抗病菌](https://news.google.com/rss/articles/CBMihgNBVV95cUxNTkFKVldnOWtWUHdaX2NIR3JQcFRSc004UWRaQzZBNDVTSmhBcU4zQWhYdHJDQ1FqcldjaTFHZzRtRTVoRWExa21KQ2k2SVVFekEwamNWdWFSQ0ZZZ29nOERXd0FaY1RkdEJjNFlFaGJmLUNPejBXNTFoUWRocFlNbVF2NEdtWWdaekYzTDktUEgtSEloWWptemlBaEM2TUxmeXp1Q05ZZEFIdV91UDRRMk1VckYzV1A2Q1RJNFR5ZTZWY0FIRW1ZVjV4bnh6aWFJNUdWZHMwZk5jMXZaazdSZmFKRnNucjZxQWhXVVBMaTlhS2Z6VV9sUzVCWGt5YjliRnVmNFdfWEotYkY5cVNjQzNmOXVsdGQ1aFB6TkdfdWZTenVESTJ6SFFHandhazFiSEJJbnVMY2toa2xISTFzS2c1TlZhSUEtWnpYQk1YSndRTDR0MzJOZmZxbl9QNjBHM0JteE51ZnB3Y3pjMFVWQnA0WEtlTDgxaV9rQ2ljdzZqak1iRHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMihgNBVV95cUxNTkFKVldnOWtWUHdaX2NIR3JQcFRSc004UWRaQzZBNDVTSmhBcU4zQWhYdHJDQ1FqcldjaTFHZzRtRTVoRWExa21KQ2k2SVVFekEwamNWdWFSQ0ZZZ29nOERXd0FaY1RkdEJjNFlFaGJmLUNPejBXNTFoUWRocFlNbVF2NEdtWWdaekYzTDktUEgtSEloWWptemlBaEM2TUxmeXp1Q05ZZEFIdV91UDRRMk1VckYzV1A2Q1RJNFR5ZTZWY0FIRW1ZVjV4bnh6aWFJNUdWZHMwZk5jMXZaazdSZmFKRnNucjZxQWhXVVBMaTlhS2Z6VV9sUzVCWGt5YjliRnVmNFdfWEotYkY5cVNjQzNmOXVsdGQ1aFB6TkdfdWZTenVESTJ6SFFHandhazFiSEJJbnVMY2toa2xISTFzS2c1TlZhSUEtWnpYQk1YSndRTDR0MzJOZmZxbl9QNjBHM0JteE51ZnB3Y3pjMFVWQnA0WEtlTDgxaV9rQ2ljdzZqak1iRHc?oc=5)
 
 ---
 
