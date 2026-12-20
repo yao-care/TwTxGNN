@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Interferon beta-1b 的相關健康新聞報導。原適應症：降低反覆發作型多發性硬化症的發作頻率及嚴重度。降低續發型多發性硬化症(secondary progr...。預測適應症 2 個。"
 permalink: /news/interferon_beta-1b/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Interferon beta-1b 相關新聞
@@ -213,6 +213,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [討論牆| 不是韓劇才出現！「急性血癌」最快2週奪命…台大權威醫揭5大警訊：疲倦、痠痛別當小毛病 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xWHhMcy1rSEJUQkNBVGpjX0JTUWNFcXlQYWVTV01HUHpScVR0bHJpTDQxX09taDZ0RTZ5dlBiU2FKSThLV1o4WE1rLV9aT05qWnhRdXljSmE2TWhWc2U0dzY0ZWk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xWHhMcy1rSEJUQkNBVGpjX0JTUWNFcXlQYWVTV01HUHpScVR0bHJpTDQxX09taDZ0RTZ5dlBiU2FKSThLV1o4WE1rLV9aT05qWnhRdXljSmE2TWhWc2U0dzY0ZWk?oc=5)
+
+---
+
 ### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
 
 2026-12-18 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">感冒</span>
@@ -263,6 +273,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [討論牆 | 美妝網紅罹血癌7個月病逝...得年23歲 生前「2致命壞習慣」曝光 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zQlo5VmtiU3BJZElDNS1uNk9wamJrSHZIZkdibFVfVEdKTDZkRWZnanRCcEh0VGFZb2ljb1M5RFBGSlZSQkN3Xy1tUTJNWHNGaThLY0VtRkJhSUxQVzR4X3RJcjc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zQlo5VmtiU3BJZElDNS1uNk9wamJrSHZIZkdibFVfVEdKTDZkRWZnanRCcEh0VGFZb2ljb1M5RFBGSlZSQkN3Xy1tUTJNWHNGaThLY0VtRkJhSUxQVzR4X3RJcjc?oc=5)
+
+---
+
 ### [肚痛忍2天竟照出「疑似腫瘤」！微創開刀大翻盤 男體內藏罕見雙重闌尾](https://news.google.com/rss/articles/CBMidkFVX3lxTE5BTFlyQXdWNmZFbWxSSkcyNlBXWG5Od2pkMlB2dF9LeUNoanFZcTJNQmJhUnJmRHJzY24yNkswcXotS1FKQ1dBOGRiWDQ3NVdMd2tMSmhwM0ljamR4SHNPclV3SHBYczdKYjZaeXY4UThJbWhFM0E?oc=5)
 
 2026-12-18 <span class="news-indication-tag">腫瘤</span>
@@ -270,6 +290,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE5BTFlyQXdWNmZFbWxSSkcyNlBXWG5Od2pkMlB2dF9LeUNoanFZcTJNQmJhUnJmRHJzY24yNkswcXotS1FKQ1dBOGRiWDQ3NVdMd2tMSmhwM0ljamR4SHNPclV3SHBYczdKYjZaeXY4UThJbWhFM0E?oc=5)
+
+---
+
+### [國際醫界整合血癌分類標準 四大領域診斷共識出爐 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOczNJNkRJVGkxazBPckxNc2JhODE2ODNNYzh0TkJvZVNQdHZMc3RwRVZuZDEyRDhybnNkMEl4UUpkOU1ZSGFSMVUzSGJCeHBoYmJUR3NoaVRTY1JVR1pvN2xrUHdnSk9DQjhHWW9aczdTQkM3X2ZqQnZOMm5EN2pKMmctcmN0Nzd0SG1SZXVyWUg3X1lqc01MQ004T2VTci0yYzZXek45X1dBbWZNWVJMZzlYdEV0UmNmQkFwQnVlNVR2dVNsTm5hTFBLdEhYYklBOHRtcl83T3dDbWl2UVZ4VzRlTUVNWTlpLXVMMEJORGFReHRwRUQ2T0xyWTN0X2hOVmZwNjF2WEs1aUJ6OTRmMFZBUmlRNDFkSXpZUkpBSlpVaUgzd09uWG84d0FJY3NrcWY0RDFiSVhJTW0wNmZRd3hlOGJJTHNyenJwanhyNks?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOczNJNkRJVGkxazBPckxNc2JhODE2ODNNYzh0TkJvZVNQdHZMc3RwRVZuZDEyRDhybnNkMEl4UUpkOU1ZSGFSMVUzSGJCeHBoYmJUR3NoaVRTY1JVR1pvN2xrUHdnSk9DQjhHWW9aczdTQkM3X2ZqQnZOMm5EN2pKMmctcmN0Nzd0SG1SZXVyWUg3X1lqc01MQ004T2VTci0yYzZXek45X1dBbWZNWVJMZzlYdEV0UmNmQkFwQnVlNVR2dVNsTm5hTFBLdEhYYklBOHRtcl83T3dDbWl2UVZ4VzRlTUVNWTlpLXVMMEJORGFReHRwRUQ2T0xyWTN0X2hOVmZwNjF2WEs1aUJ6OTRmMFZBUmlRNDFkSXpZUkpBSlpVaUgzd09uWG84d0FJY3NrcWY0RDFiSVhJTW0wNmZRd3hlOGJJTHNyenJwanhyNks?oc=5)
 
 ---
 
@@ -290,6 +320,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「血癌」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSHh3WWdqZUd2RXpZYms1Ymd6X1E1X2pCX3Zzb2xsb1VwNU9SQUYwN000cm5KcThldXB6OUJPakRaZFlxS1NkakVCTDB4UTQ5ZHJXdTBjV0lCbkJKM2VRcGIwR19IWDJiZFJlRnJTM1RZbG5zZlJnQ005RUg4UWhVLUt3cnphMTdhUTJkdXFTb2VzOFkyTllaeGtCS2ljNWcyUElwTnpNVHlNSFFULVdfZGV4SDA3MldjU0Y0OERUby1QcWlGUjEwOURNdC1hMXl0bzZfb3NyUWNqbjBiQ2YtR3VtTHdlSWZLY2lHQ2lRclNUMm9ubmVwU3dpUkNMeHhMdkJQQVR4MTlEMEdNT20zMWo3Q0Rsd3dQOXpyRzNla1BXaGtSUUloWk5qVUZmR1VtV2lpUExmY2J0X1NCMHdPcmpxUmJ3blBMRnBqcWh1WEZnZkJ4ZzMxVWZTYXo?oc=5)
+
+---
+
+### [武田來搶血癌市場，藥華藥的好牌是有機會停藥](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmNV9YRDY5cEFfTl92Y0Z2NjY3OGFqaDBxeG54VlUzS1lpQl91NjQ4dno0ajVXM1BLRDM5UlJkMlhSQnJlV1ZsRWJKRjlsSFo5UFNjTFFjSEI?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmNV9YRDY5cEFfTl92Y0Z2NjY3OGFqaDBxeG54VlUzS1lpQl91NjQ4dno0ajVXM1BLRDM5UlJkMlhSQnJlV1ZsRWJKRjlsSFo5UFNjTFFjSEI?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「白血病」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMigwVBVV95cUxPNEFZazJBc2lWTEdoRG9keUNkMGFUN0h3Uk5GTFRlbi1SZXZTNlM2NnI5WVF0S0tRcmM0NjRiNmlUX3JTY0E5cFphdTVRRnJKOWNtM0EwMGhkdDRSR1NteDE3X3BhS0o3dGxUZU1LbkFLNVI5aFRTQVBlMUMxTUFtNHE4cFBXTnNZN0t4eV8xSHhJamp1Z1d1OUpRaUFCWHE0dzVsYWNyckhfQ1BQckY0QWY3QkRoUGJjc190NUxiLTV3M1MyM2hVRGxfVktjaU5ZVS1IdnNxTFAwUVUwNTZobHdNLS1jQzRZVjF6Y25McU9yLW95V0hZaS1Na0FzcENLUkZiSnFGR1BCdFlPOWQxMEthUUFndHhQd3VsOERjZjJCQS1OSnIwV3FGdHBZQjB1LThzM1ZwWnZzWTlIelhQaGxWLUVRSGNKNFNNOERmNUhncW9CRzFoTjRPdm1BVzNjMmttTHVlcDExY3dQRVhJQUJ0RW9saGF5eVZlTzFUMkdtWVZGbU0yYVF6RVlqcXNTRjgyZHVuNGp6U2hjM1NYTzZzUDM4MjgtNnd1ZDdhSjhva0R0ZTZ1MUxFTXdJOFN0eFJTUFlLQUtQNTgtWGR5bEk3XzYxUVZDYVo2dUtaMUZDQk1hVzRZTFVPM0o4Ukg1SUljVFNVOVhtcUhuRmNtVDAteFpBNk9McmZ2amZuUDNQV1JSV0lQWTBSSk1KRHJGQ3Zwd3g3bDNuV0JNMm91ZGdhQXJkcmpGNGE0X1cxdE1fUWZzZjBQY1FXc1BpaXVlUW8wbjhlSnU3MFdkV294V0RSaUdncUdFUjdHaUxzb0N3SVRCSGd6ZGlhSHNianVQcGY4?oc=5)
-
----
-
-### [2026 台灣醫療科技展回顧／從血糖監測到 AI 助聽器，9 大照護亮點一次看](https://heho.com.tw/archives/390510)
-
-2026-12-16 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390510)
-
----
-
-### [沈玉琳血癌！譚敦慈弟「健檢1紅字」1個月後確診　骨髓移植救不回](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVFBU3lBQ3htQ081R2pGOU5WQTRITEJZQU9FaUlKbkQ2TThLRmtjcWJGSTNrNHRQa0V1bXU0WWIzWENPUzQ3bFVJRXVLaVJOaGVTYnhuSW1lSVZwSDZPV1FzRnptYVZ6LXY3LWx5amNhcVh4XzVBVFI0THR2RzBfelBFUWx3UG5DQzlQRXFIRmdUNVJ2RW9ucmtJWkl6SnItNFRremF6UTZtNnVN0gFMQVVfeXFMUHkwckhFT1g2ajRBMnNJR1IzY25sVkNVMzE5RXVWMEdwTmpoaTIzdHRsOW42UVdaZ2ZIekFsSXdNLUV3dzQ2bXoza243WQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVFBU3lBQ3htQ081R2pGOU5WQTRITEJZQU9FaUlKbkQ2TThLRmtjcWJGSTNrNHRQa0V1bXU0WWIzWENPUzQ3bFVJRXVLaVJOaGVTYnhuSW1lSVZwSDZPV1FzRnptYVZ6LXY3LWx5amNhcVh4XzVBVFI0THR2RzBfelBFUWx3UG5DQzlQRXFIRmdUNVJ2RW9ucmtJWkl6SnItNFRremF6UTZtNnVN0gFMQVVfeXFMUHkwckhFT1g2ajRBMnNJR1IzY25sVkNVMzE5RXVWMEdwTmpoaTIzdHRsOW42UVdaZ2ZIekFsSXdNLUV3dzQ2bXoza243WQ?oc=5)
-
----
-
-### [便祕3天連屁都放不出！檢查驚見「5公分腫瘤」 醫揭大腸癌6警訊](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTllIbXNmc01iR0t6R09mazhqQVRkS203U3I1TFZQdzdhUGdKVEJWcmt4dUk0Ri1uN0h4UmJ2TFRLZXB4b2QtYzVJMEdXdXgx?oc=5)
-
-2026-12-16 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTllIbXNmc01iR0t6R09mazhqQVRkS203U3I1TFZQdzdhUGdKVEJWcmt4dUk0Ri1uN0h4UmJ2TFRLZXB4b2QtYzVJMEdXdXgx?oc=5)
-
----
-
-### [美首款癌症血液檢測獲核准上市 FDA：仍不能取代常規篩檢](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZMTZ5NUpQLUdKLUkzVE9SdmdEN2hzc0ZWeHMzNGN4dktKNF9yLTZEWV9GNmdKNnhmZGxHVXdZVTZjM2hiQWw5bUVEb0lYMUk?oc=5)
-
-2026-12-16 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZMTZ5NUpQLUdKLUkzVE9SdmdEN2hzc0ZWeHMzNGN4dktKNF9yLTZEWV9GNmdKNnhmZGxHVXdZVTZjM2hiQWw5bUVEb0lYMUk?oc=5)
 
 ---
 

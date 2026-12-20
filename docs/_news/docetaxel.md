@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Docetaxel 的相關健康新聞報導。原適應症：抗癌藥。; 乳癌、非小細胞肺癌、前列腺癌、頭頸癌、胃腺癌。; 抗乳癌、非小細胞肺癌、前列腺癌藥物。;...。預測適應症 7 個。"
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Docetaxel 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [精準醫療．綻放希望 花蓮慈院分享乳癌治療新資訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5) · [青年日報](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pX29KVG9NcEF1ZWg5WDZCa291cUlBalBkZllLME52emt1b2ItekpfbkV5RUpEVWhYNWpsUFBpam01cmthUmF5WnhsaW1kZ3F4VWNmTEZFUHpRYlVtLThjMlAzMEppeXZBS3VXSFF3?oc=5)
+
+---
 
 ### [《大嘻哈3》選手癌症復發仍堅持登台！熊仔感動讚：我看過最有勇氣的人](https://news.google.com/rss/articles/CBMi1ANBVV95cUxQdWNfVFVSV3lMekFNaTdOZ3dJTFNibXdfakV2RXFBaTBrUm92aGRPaVBIdXN5T1NfUktkUFRMa1YyRTJDdURJZ3J3clRLQVR2dXlraXFoeTA0bDEyaENLNUdLR21oLUhqNmFDRm5XclZHcFNLQ3lOb3lUVVdzNWh3RnhYejhkQ1NXNUU1ejBrT0JPbHhMT3JNNEI5WTU4V3M0Y0UyMWVyUEF1RXJMVGpIeUhKVXBtdkZtYUpUTGJXLUNxblV0SXRISWJlYk9hUmtpam9DZ3JFN1paUUl3TVJmLTVzc1QySEpILW85eFIyVWFBRGU5bDFQUmowMmd0RlFtWWI4QXJsTzN4NVA0ZlQwbFNtVzRpXy15VDJONUt2eFRKdVJLVGUzbm8xMllNOXVCcHA4M3ctVWotblJQTFhfTUhiajE5X01IV3VNakRzMFkyMnZyNXZJZXVhc1pNZm0wQnBzZ0syVU1tZEoweUNqX3I2YTRJOHhscHFGYm1HTVpVQXl2N1ZqRTdWajU1b2dBc3JCR014bkZXblJKOXczWGpkaFNjMzBaczRuSFlaSHhnYmoxWGIyUnRDMW5kQmpXWFdmZW5idF85T3FGUWRwQ3oxbzM?oc=5)
 
@@ -535,16 +545,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUU5GaEZUbTdqZUJGY3llUEdFdVB0eVNRdGhfOVBzQmZyRmlGN1VnSFV2S1VTOURsMUlRSWZ4c1Y4akxacjJ6czhGeTN6elFvXzZabWhmWm5Td0ZpLWJjSW1CcDFuLXZ5VDN5bzZGSXZXazY1OG5CdmJ4NTJFVk9QLWFSMA?oc=5)
-
----
-
-### [肺癌居台癌死因首位！長庚支氣管鏡機器人突破盲點 氣胸風險降1成以下](https://news.google.com/rss/articles/CBMivwNBVV95cUxNTXBWZGpvTFdhaVcwaUdURlV0ZF9QR3V3RVIxQkR4RVhzOVowM3pfdkJweWRmU1M5czJaZldESXhoTnNydWpCbVhScTJUa2ZoMUF5a3IyNlZ6a0ZlS3A0ZUlZUllZTkxzUXhyNmdXaHZGLTV6OFF2S2JDUWMxZ0pEN0pKMlhLQW40R2JyRXpRV2FmMzdrb0kwZnF6b2c4OUdZNEJ1WDJCUDVfOEdsYnZGR1VGdjhuaHp0Y1RIcGM0OUVMZ0dvNGFfSUxZYkZYbGJISjFlb0FBQ3BhWG9laXVCelExdFFfQXZIZmxwM1VsdzEtTzFtNG9SMHQ2a3hUSjJNczRpWF9ocUhNNEJSaFJEV1daZjI0NjdFM1dJLTNkSFFxNzMwVVVJeTIzcnNqT2ZjRkVfcGNLRC1rOTVfbTdBQkM1b09TQmlxU0RmcDVYT3JETTNHYXZjMFJyWllnbjNLS1FFQS1uaE9vYmxSZXhLc2NXc1pYcVBSdkNLOEsxeGdydk9iYW9NcVU3YnczcXFqWUFnYnFZYXRWYTFidVdNZXQ4bUxNSFkyQjZmcjhxRHV3VkdzQlF1NWlEbFo2Szg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivwNBVV95cUxNTXBWZGpvTFdhaVcwaUdURlV0ZF9QR3V3RVIxQkR4RVhzOVowM3pfdkJweWRmU1M5czJaZldESXhoTnNydWpCbVhScTJUa2ZoMUF5a3IyNlZ6a0ZlS3A0ZUlZUllZTkxzUXhyNmdXaHZGLTV6OFF2S2JDUWMxZ0pEN0pKMlhLQW40R2JyRXpRV2FmMzdrb0kwZnF6b2c4OUdZNEJ1WDJCUDVfOEdsYnZGR1VGdjhuaHp0Y1RIcGM0OUVMZ0dvNGFfSUxZYkZYbGJISjFlb0FBQ3BhWG9laXVCelExdFFfQXZIZmxwM1VsdzEtTzFtNG9SMHQ2a3hUSjJNczRpWF9ocUhNNEJSaFJEV1daZjI0NjdFM1dJLTNkSFFxNzMwVVVJeTIzcnNqT2ZjRkVfcGNLRC1rOTVfbTdBQkM1b09TQmlxU0RmcDVYT3JETTNHYXZjMFJyWllnbjNLS1FFQS1uaE9vYmxSZXhLc2NXc1pYcVBSdkNLOEsxeGdydk9iYW9NcVU3YnczcXFqWUFnYnFZYXRWYTFidVdNZXQ4bUxNSFkyQjZmcjhxRHV3VkdzQlF1NWlEbFo2Szg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Acetazolamide 相關新聞
@@ -55,13 +55,13 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [討論牆| 女性心臟病不只症狀不同！研究揭治療反應、用藥策略也有差異性別醫學成精準照護關鍵 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ib3lvYTRBYTM1elRNN20tTmlJT0NZS092VklKZFF4WmE2U19UT2VqU2lITTlGUVNJUHpaVjhqemNHVW9Hd0F4c01ob3V6bklXSzh5RW1HRlloQURZRVNPU2NBTDY?oc=5)
+### [女性心臟病不只症狀不同！研究揭治療反應、用藥策略也有差異 性別醫學成精準照護關鍵](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UFJ5TmRLVHQzS3B5MWpIVDFBR2p4X1lINDMxUHVqNnZZVGlXODRCZm9SZzVxdUpDMWlGRmJmV0QyR3hOUU8xemo4QlFiaE4yWVdTV1FCekxBdw?oc=5)
 
 2026-12-19 <span class="news-indication-tag">心臟病</span>
 
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ib3lvYTRBYTM1elRNN20tTmlJT0NZS092VklKZFF4WmE2U19UT2VqU2lITTlGUVNJUHpaVjhqemNHVW9Hd0F4c01ob3V6bklXSzh5RW1HRlloQURZRVNPU2NBTDY?oc=5) · [信傳媒](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UFJ5TmRLVHQzS3B5MWpIVDFBR2p4X1lINDMxUHVqNnZZVGlXODRCZm9SZzVxdUpDMWlGRmJmV0QyR3hOUU8xemo4QlFiaE4yWVdTV1FCekxBdw?oc=5)
+來源: [信傳媒](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15UFJ5TmRLVHQzS3B5MWpIVDFBR2p4X1lINDMxUHVqNnZZVGlXODRCZm9SZzVxdUpDMWlGRmJmV0QyR3hOUU8xemo4QlFiaE4yWVdTV1FCekxBdw?oc=5)
 
 ---
 

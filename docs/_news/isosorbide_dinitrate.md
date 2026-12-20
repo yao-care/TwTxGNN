@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -157,11 +157,41 @@ last_modified_at: 2026-12-19
 
 ### [調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5)
 
-2026-12-18 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">流感</span>
+2026-12-18 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">流感</span> <span class="news-indication-tag">心梗</span>
 
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [healthyD](https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5)
+
+---
+
+### [冬天手腳冰冷 腎友當心血管問題](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YRHZPVzdod3VUdVJwVGZmeF9WLTdtWE5KdFhSc2RnS0IwcFJoXzZlN1ZJOS0yc3Z1YmdRVGZrMjA3eDd2YVJqQkw2eTVud0w3Unc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YRHZPVzdod3VUdVJwVGZmeF9WLTdtWE5KdFhSc2RnS0IwcFJoXzZlN1ZJOS0yc3Z1YmdRVGZrMjA3eDd2YVJqQkw2eTVud0w3Unc?oc=5)
+
+---
+
+### [調查發現心血管疾病患者疫苗接種率偏低 香港心臟專科學院促市民盡快接種](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSzVZd2swc2hEUHBmaVV4eTV6NDVqVVdzYmFoS3lhY183Q094MXlmc0lqNU4yZnFBSkhCbkxGQ2xMaDBOUzR1YmFSRUZjZEVGSXVRZ2NnQklxTktIdmZmSmFvZ2RLdHRRY0dMTjZHUjd1QXdLX2RnQUsyeXc0azgxQjVvSlZXZk0yeUh3UnNucVh3VjBjR2R3eWlLcjNnZTFNU0RDNVZ2WTNfS1Y2SUFRV0ZSbUpLM0s2dVJXd3lrLVBoS2tRaGFxdE0zblFWREJtSnloZ2F5MUlRMDdmQzhESFZleUNNbWJVZExfM2JZSXA5YVJDNmRQSW9yX0JndUhXX1N4ekRiNlNHcmZxdUZ4Zkw5V3NjblNPdU5RQ3UzWDNNR0lKdXZhMFR6bENsLWx3U2dNaGN5VkYyVkJxdEQyUDA4NHJVaFhBcFh1QXh0QklnRlJEMmt0QVZpemVraFBZVlJxNXNDalZQZmVfcTBN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSzVZd2swc2hEUHBmaVV4eTV6NDVqVVdzYmFoS3lhY183Q094MXlmc0lqNU4yZnFBSkhCbkxGQ2xMaDBOUzR1YmFSRUZjZEVGSXVRZ2NnQklxTktIdmZmSmFvZ2RLdHRRY0dMTjZHUjd1QXdLX2RnQUsyeXc0azgxQjVvSlZXZk0yeUh3UnNucVh3VjBjR2R3eWlLcjNnZTFNU0RDNVZ2WTNfS1Y2SUFRV0ZSbUpLM0s2dVJXd3lrLVBoS2tRaGFxdE0zblFWREJtSnloZ2F5MUlRMDdmQzhESFZleUNNbWJVZExfM2JZSXA5YVJDNmRQSW9yX0JndUhXX1N4ekRiNlNHcmZxdUZ4Zkw5V3NjblNPdU5RQ3UzWDNNR0lKdXZhMFR6bENsLWx3U2dNaGN5VkYyVkJxdEQyUDA4NHJVaFhBcFh1QXh0QklnRlJEMmt0QVZpemVraFBZVlJxNXNDalZQZmVfcTBN?oc=5)
+
+---
+
+### [年紀輕、身材瘦，床事卻不靈？可能是心血管疾病警訊，醫教3招改善性功能](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FaWoxeDFMVlNLWTNPTkN4bE12OGtYR3B0Q3J5dndXWFNzblo2b1N6eWJ0NVhycm5GYVF1MmRaTlVYZFF4d1RUSzVJYmFqRWdCckJDTXhWOHY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FaWoxeDFMVlNLWTNPTkN4bE12OGtYR3B0Q3J5dndXWFNzblo2b1N6eWJ0NVhycm5GYVF1MmRaTlVYZFF4d1RUSzVJYmFqRWdCckJDTXhWOHY?oc=5)
 
 ---
 
@@ -315,16 +345,6 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [冬天浸腳養生暗藏心血管風險？醫生揭2類人泡腳恐致截肢/肺栓塞](https://news.google.com/rss/articles/CBMiqwNBVV95cUxPRkd6TEsyWGhBSU1IVURLcXB0Yy1GZUdrb0xJZEpVUk1DcGFQUXdaNkNEV3lhNk5XTWltTTBiSVVWdTE1eEhob2ppbllPdUVaMlo1NTgyRmxiUENSTTZUajJ3NFd1cndYYjRwVUZGeDhKTDI3WEVELVdrS0tMc3pnbjdPRWdiLVh0el9XZzJFTE9JaGtaeVNvYnNJUVV6TXg1Y2RidzhlQ21tWW1Dd0V2ZlZKYl9SVnpvck9XcWpXMGNRUmY2LTJGWk1PQ2xmU2V0RFI5eHFIYWZUbzc1Q216RFNoTktPMlhPcGVNRW56LUJxcFhsYlgxODV6WXFuS2pxakFmdFJjR2RGLTh4LTRNdmlrTzdFNlRuRk5Pa09CNjM1N25HcDdIcHRzTC13Z1huYVhJenh5SGJVRW56TVFMUlhQUXh1WHc0NFNPdEd1T3Z5OTd4eWhzajMwdUx2OXdMYXhtTjF1NVB4Y2l5WWNHSEF3bUxtanJHa0ZFeU53M2hGNzktWnUzUEVtQzcya0x5YkpuRmNLSERmOHNjLWdoSWgwblZzampWLUpr?oc=5)
-
-2026-12-13 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiqwNBVV95cUxPRkd6TEsyWGhBSU1IVURLcXB0Yy1GZUdrb0xJZEpVUk1DcGFQUXdaNkNEV3lhNk5XTWltTTBiSVVWdTE1eEhob2ppbllPdUVaMlo1NTgyRmxiUENSTTZUajJ3NFd1cndYYjRwVUZGeDhKTDI3WEVELVdrS0tMc3pnbjdPRWdiLVh0el9XZzJFTE9JaGtaeVNvYnNJUVV6TXg1Y2RidzhlQ21tWW1Dd0V2ZlZKYl9SVnpvck9XcWpXMGNRUmY2LTJGWk1PQ2xmU2V0RFI5eHFIYWZUbzc1Q216RFNoTktPMlhPcGVNRW56LUJxcFhsYlgxODV6WXFuS2pxakFmdFJjR2RGLTh4LTRNdmlrTzdFNlRuRk5Pa09CNjM1N25HcDdIcHRzTC13Z1huYVhJenh5SGJVRW56TVFMUlhQUXh1WHc0NFNPdEd1T3Z5OTd4eWhzajMwdUx2OXdMYXhtTjF1NVB4Y2l5WWNHSEF3bUxtanJHa0ZFeU53M2hGNzktWnUzUEVtQzcya0x5YkpuRmNLSERmOHNjLWdoSWgwblZzampWLUpr?oc=5)
-
----
-
 ### [冬天浸腳養生暗藏心血管風險？醫生揭2類人泡腳恐致截肢/肺栓塞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE11N1cwYWxGbGJFLWV3a0VGbnFXaGxtS3RtZTduTThpbW5qTlRkQUpqT3ROa3RLRnBSV3VsMlNVVXlBbFQ3Q0R0dW92S3pCUQ?oc=5)
 
 2026-12-13 <span class="news-indication-tag">心血管</span>
@@ -332,6 +352,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE11N1cwYWxGbGJFLWV3a0VGbnFXaGxtS3RtZTduTThpbW5qTlRkQUpqT3ROa3RLRnBSV3VsMlNVVXlBbFQ3Q0R0dW92S3pCUQ?oc=5)
+
+---
+
+### [冬天浸腳養生暗藏心血管風險？醫生揭2類人泡腳恐致截肢/肺栓塞](https://news.google.com/rss/articles/CBMiqwNBVV95cUxPRkd6TEsyWGhBSU1IVURLcXB0Yy1GZUdrb0xJZEpVUk1DcGFQUXdaNkNEV3lhNk5XTWltTTBiSVVWdTE1eEhob2ppbllPdUVaMlo1NTgyRmxiUENSTTZUajJ3NFd1cndYYjRwVUZGeDhKTDI3WEVELVdrS0tMc3pnbjdPRWdiLVh0el9XZzJFTE9JaGtaeVNvYnNJUVV6TXg1Y2RidzhlQ21tWW1Dd0V2ZlZKYl9SVnpvck9XcWpXMGNRUmY2LTJGWk1PQ2xmU2V0RFI5eHFIYWZUbzc1Q216RFNoTktPMlhPcGVNRW56LUJxcFhsYlgxODV6WXFuS2pxakFmdFJjR2RGLTh4LTRNdmlrTzdFNlRuRk5Pa09CNjM1N25HcDdIcHRzTC13Z1huYVhJenh5SGJVRW56TVFMUlhQUXh1WHc0NFNPdEd1T3Z5OTd4eWhzajMwdUx2OXdMYXhtTjF1NVB4Y2l5WWNHSEF3bUxtanJHa0ZFeU53M2hGNzktWnUzUEVtQzcya0x5YkpuRmNLSERmOHNjLWdoSWgwblZzampWLUpr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiqwNBVV95cUxPRkd6TEsyWGhBSU1IVURLcXB0Yy1GZUdrb0xJZEpVUk1DcGFQUXdaNkNEV3lhNk5XTWltTTBiSVVWdTE1eEhob2ppbllPdUVaMlo1NTgyRmxiUENSTTZUajJ3NFd1cndYYjRwVUZGeDhKTDI3WEVELVdrS0tMc3pnbjdPRWdiLVh0el9XZzJFTE9JaGtaeVNvYnNJUVV6TXg1Y2RidzhlQ21tWW1Dd0V2ZlZKYl9SVnpvck9XcWpXMGNRUmY2LTJGWk1PQ2xmU2V0RFI5eHFIYWZUbzc1Q216RFNoTktPMlhPcGVNRW56LUJxcFhsYlgxODV6WXFuS2pxakFmdFJjR2RGLTh4LTRNdmlrTzdFNlRuRk5Pa09CNjM1N25HcDdIcHRzTC13Z1huYVhJenh5SGJVRW56TVFMUlhQUXh1WHc0NFNPdEd1T3Z5OTd4eWhzajMwdUx2OXdMYXhtTjF1NVB4Y2l5WWNHSEF3bUxtanJHa0ZFeU53M2hGNzktWnUzUEVtQzcya0x5YkpuRmNLSERmOHNjLWdoSWgwblZzampWLUpr?oc=5)
 
 ---
 
@@ -512,36 +542,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [Cosmopolitan](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVkxbVVwY1ZKTTFrYkdRaGFWLXE5THRvUFJnRTVtSkdYRUxkUUZBTlNTc2V3bXZ2VlBFaG5qZFRMc0ZyWk5Nb281SmxkZVJKOFkwaW9QSjF4SFYtZjNuZEQ5bWdYWGhzWTVIY2VQdFRfWnBMcHRaa1NfVTFoTUpXUzNMSXVjTkg2NWI5THpKVQ?oc=5)
-
----
-
-### [「黑暗騎士歸來」作者法蘭克・米勒辭世！享壽69歲 家屬聲明動脈硬化奪命 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE85b081OXctUXFJcUxKWHI2RksxZ0YwZ2g5OVJyLWlzZzFpTUhrNkFMM3FyOGtray1EWldJSnBGMjMxdUk5c3RKclJOTXVlNHMtam9PQndHVHF1emplRDZYSWJEbERUbHh3RkVxbnVDUU9EekxlRTlz?oc=5)
-
-2026-12-08 <span class="news-indication-tag">動脈硬化</span>
-
-<span class="news-basis">對應：「動脈硬化」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE85b081OXctUXFJcUxKWHI2RksxZ0YwZ2g5OVJyLWlzZzFpTUhrNkFMM3FyOGtray1EWldJSnBGMjMxdUk5c3RKclJOTXVlNHMtam9PQndHVHF1emplRDZYSWJEbERUbHh3RkVxbnVDUU9EekxlRTlz?oc=5)
-
----
-
-### [小蠻從掉髮危機到髮量逆襲！公開「養髮豆漿」食譜，每天1杯養回濃密秀髮！](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fM0xjS0NpZFpMcFJKOFZEdFF0TFFvNlhJREVRLWpROC0xS0hvaG15b2tMTXJRMkd5YXpRWXk4eXpydUlFbHRGTzF2R3FrS3M?oc=5)
-
-2026-12-08 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fM0xjS0NpZFpMcFJKOFZEdFF0TFFvNlhJREVRLWpROC0xS0hvaG15b2tMTXJRMkd5YXpRWXk4eXpydUlFbHRGTzF2R3FrS3M?oc=5)
-
----
-
-### [歐洲大型研究追蹤15年 51種食品污染物增心血管與糖尿病風險](https://news.google.com/rss/articles/CBMivwJBVV95cUxQdmFrOVhFTVY3SS13cXo3cHpRbzNFR0JIWDllcEV6WnctN0RDZnBweFMtQ3dMay12Q3lQUUw0Si1iWE1oLUFMQ2x5dTVFcjM4QzEyR1RVdmVRSzJ3M1c4U1dXaGV2VGRLaXU5Z0p4ZmlKTXNsc2IyaTZjOHR1VHdjbGhzZS1aVnZVb3VGUXQ4OTBNVTJQcGhqWEZvekpFWkV0ek5kWHVHRHpkLWVVRjZfY2JBOWZZWXdValVpUzIxUFlEUjBFNUpMR1E1OHZvbFBpckdaS3VkRGoycjhzVXZkcEI4NGRNdllyODZuUjFfakhyWDlzdHJuYk81R0RIWllTZE5Rc2VPSFhmeGZyNUFXMV9JVUlvYjZmVko3ellkU01DbnFpTXlKamdITElXTWN2cGNwN1VCTFdMUkdHaVdn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMivwJBVV95cUxQdmFrOVhFTVY3SS13cXo3cHpRbzNFR0JIWDllcEV6WnctN0RDZnBweFMtQ3dMay12Q3lQUUw0Si1iWE1oLUFMQ2x5dTVFcjM4QzEyR1RVdmVRSzJ3M1c4U1dXaGV2VGRLaXU5Z0p4ZmlKTXNsc2IyaTZjOHR1VHdjbGhzZS1aVnZVb3VGUXQ4OTBNVTJQcGhqWEZvekpFWkV0ek5kWHVHRHpkLWVVRjZfY2JBOWZZWXdValVpUzIxUFlEUjBFNUpMR1E1OHZvbFBpckdaS3VkRGoycjhzVXZkcEI4NGRNdllyODZuUjFfakhyWDlzdHJuYk81R0RIWllTZE5Rc2VPSFhmeGZyNUFXMV9JVUlvYjZmVko3ellkU01DbnFpTXlKamdITElXTWN2cGNwN1VCTFdMUkdHaVdn?oc=5)
 
 ---
 

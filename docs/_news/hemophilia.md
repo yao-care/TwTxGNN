@@ -3,9 +3,9 @@ layout: default
 title: "血友病 (hemophilia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "血友病 (hemophilia) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
+description: "血友病 (hemophilia) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # 血友病 (hemophilia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="血友病 (hemophilia) 有什麼相關新聞？">
-<strong>血友病 (hemophilia)</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
+<strong>血友病 (hemophilia)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,21 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（13 則）
 
-### [B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qOERtSmlTQ2hYX1czYUhGWjlIU2dQcnhJSXRsZW91RDhSaERTMm0xc1cxUUgwWVh0NlM4T3VvVEEybG1BdGYtZUFWYXBteFZwOTZGeFF1SQ?oc=5)
+### [94要客訴 &sol; 血友病童媽呼喚武漢包機！誰在作怪？](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1veTBQTXU4UlpCVkFlRmEwYnJuZEhPUE0zU2RxN29Qb2FUY2V4aHpaUEF5eUEwekNPekRhSzFNYWQydjBLaFJuLU1tcGg4OWhlMTdV?oc=5)
+
+2026-12-18
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1veTBQTXU4UlpCVkFlRmEwYnJuZEhPUE0zU2RxN29Qb2FUY2V4aHpaUEF5eUEwekNPekRhSzFNYWQydjBLaFJuLU1tcGg4OWhlMTdV?oc=5)
+
+---
+
+### [B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zSmxxbDF0bXkyM3dSMFhjMG56NEhpMnBVaFhMN1c4S2JrZHpkVTdZdHVlRmxGczh4UWREbkxyX1hnelV4VzRCOUlSWWVEdVNCcHNfVzBR?oc=5)
 
 2026-12-15
 
-來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qOERtSmlTQ2hYX1czYUhGWjlIU2dQcnhJSXRsZW91RDhSaERTMm0xc1cxUUgwWVh0NlM4T3VvVEEybG1BdGYtZUFWYXBteFZwOTZGeFF1SQ?oc=5) · [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zSmxxbDF0bXkyM3dSMFhjMG56NEhpMnBVaFhMN1c4S2JrZHpkVTdZdHVlRmxGczh4UWREbkxyX1hnelV4VzRCOUlSWWVEdVNCcHNfVzBR?oc=5)
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zSmxxbDF0bXkyM3dSMFhjMG56NEhpMnBVaFhMN1c4S2JrZHpkVTdZdHVlRmxGczh4UWREbkxyX1hnelV4VzRCOUlSWWVEdVNCcHNfVzBR?oc=5)
 
 ---
 
@@ -61,6 +69,14 @@ last_modified_at: 2026-12-16
 2026-12-14
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE55ellhS1JNbE9sVTJnb0lYN1g0VzhSRmtkejFpUGVJR3drUWdnd0FRWEdQd3dwc0ZIWHQ5akhZYTVNQWl6WFYxM2FKZlZLWTJ0cTZsMWpueW5sTGpmQWNUUDJ1ZFpQdV9meUdvVlJWX3M?oc=5)
+
+---
+
+### [Novo公司用於治療A型血友病的在研藥物Denecimig在2026年ASH年會上展示積極的長期3期臨床結果](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWZmcEN1QW5pTUN2OG53aGlUM0M4Wjd0ZldCcERrZlhkT2NOb3pici0tVGttS2x0T2ZqWHl1bGsxbWllc3dmZEh0REdyTUw4VF9Rb29pNGpodXpQOF9yQk83NzRxNnIzZmNwNFBsc3dOLXF2M2M0eUJkdktOQkNMRUZfN05RMVZoN1ZxcVRFbTJwOElDbl9QajZKMF9neGU2OTlfTTZydHRjQ0xXR1RlMGdOSXdwVEw0dzJ5RUxPVVVzS1k?oc=5)
+
+2026-12-14
+
+來源: [Moomoo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWZmcEN1QW5pTUN2OG53aGlUM0M4Wjd0ZldCcERrZlhkT2NOb3pici0tVGttS2x0T2ZqWHl1bGsxbWllc3dmZEh0REdyTUw4VF9Rb29pNGpodXpQOF9yQk83NzRxNnIzZmNwNFBsc3dOLXF2M2M0eUJkdktOQkNMRUZfN05RMVZoN1ZxcVRFbTJwOElDbl9QajZKMF9neGU2OTlfTTZydHRjQ0xXR1RlMGdOSXdwVEw0dzJ5RUxPVVVzS1k?oc=5)
 
 ---
 

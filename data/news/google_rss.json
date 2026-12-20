@@ -1,7 +1,7 @@
 {
   "source": "google_rss",
-  "fetched_at": "2026-12-19T22:22:37.982565+00:00",
-  "count": 57,
+  "fetched_at": "2026-12-20T01:16:37.125051+00:00",
+  "count": 58,
   "news": [
     {
       "id": "14c1f0c3c11d",
@@ -40,18 +40,6 @@
       ]
     },
     {
-      "id": "77e849cfedd8",
-      "title": "美國罕見寵物兔確診狂犬病 四名飼主急打疫苗防感染 - 理財週刊",
-      "published": "2026-12-19T04:49:11+00:00",
-      "summary": "美國罕見寵物兔確診狂犬病 四名飼主急打疫苗防感染&nbsp;&nbsp;理財週刊",
-      "sources": [
-        {
-          "name": "理財週刊",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hWEU3UVQtdmxlQjNZOE5sQjJrSVFQY1poT0FHNDV1NmN5b0lhcTJoMUFvMzdDdEswSjZ1S0NFSWFTZlRtcU0xbFlFT0NRT0N1TkVBY01IUnBFbVZ2Z0Yycnk4Y0c0cGZQQWhjX0pDVQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "37d690de61ea",
       "title": "癌症疫苗能激發免疫反應 最新統整分析曝難轉化為存活優勢 - LIFE 生活網",
       "published": "2026-12-19T04:43:12+00:00",
@@ -60,6 +48,18 @@
         {
           "name": "LIFE 生活網",
           "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQMTV3aTFDN3dpTVY2aGRBTzZDMTFJSHNOU1dEVmh3bWhqVmFXNHY4WnY3YXpYUEZkTlZkTFRvNnNxVjRSQzBnLThkSEhUTGtHcGk5cFQ3RU1UWjFmbERXSTB3ZkF6TmlDMGR6TTkxMkdCeUFucGJjWDNRZ0NHaGoxOS1rd3dFV0pDVG5ST1hnSU84dWtOTEF2MVVEb2RuQUR4aERQdHNlUU8za241VFF0VWdUcWpqaGdNQ2RwMXBLSi1SSFU5aDhWYlZDZG1FdUNRNUtmN25ZcnZxOGhoRy05cjdmQk8yVmNJaEVMeUZaYlZwUUFzYVVVdUZlUUtVTFhVM0g0eTRyNk5BdDRlakRrYzhZaFlsbDFseUlZcXlaUFhqUTZkREI4RlptRXpaUEw4TVVaNmxacWRpeTVndE9Kc0dfRkFXY3kzc3ZSdkxPX3F4UDdFMGhqY2lkV25uZXZJNThFZ2VIN0FnZVFjbFRUMGFSVktWU2V5UjlrNFJ1VGY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "77e849cfedd8",
+      "title": "美國罕見寵物兔確診狂犬病 四名飼主急打疫苗防感染 - 理財週刊",
+      "published": "2026-12-19T04:49:11+00:00",
+      "summary": "美國罕見寵物兔確診狂犬病 四名飼主急打疫苗防感染&nbsp;&nbsp;理財週刊",
+      "sources": [
+        {
+          "name": "理財週刊",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hWEU3UVQtdmxlQjNZOE5sQjJrSVFQY1poT0FHNDV1NmN5b0lhcTJoMUFvMzdDdEswSjZ1S0NFSWFTZlRtcU0xbFlFT0NRT0N1TkVBY01IUnBFbVZ2Z0Yycnk4Y0c0cGZQQWhjX0pDVQ?oc=5"
         }
       ]
     },
@@ -90,7 +90,7 @@
     {
       "id": "a16679ccd626",
       "title": "多種呼吸道病毒同時流行 陳惟華從醫學研究解析免疫失調與植物性飲食防護 - 蕃新聞",
-      "published": "2026-12-17T10:57:51+00:00",
+      "published": "2026-12-16T18:45:00+00:00",
       "summary": "多種呼吸道病毒同時流行 陳惟華從醫學研究解析免疫失調與植物性飲食防護&nbsp;&nbsp;蕃新聞",
       "sources": [
         {
@@ -124,14 +124,14 @@
       ]
     },
     {
-      "id": "1b0943f3ee1e",
-      "title": "AI輔助大腸鏡腺瘤偵測率達29.1% 最新研究揭篩檢與治療潛力 - 商傳媒",
-      "published": "2026-12-18T01:50:27+00:00",
-      "summary": "AI輔助大腸鏡腺瘤偵測率達29.1% 最新研究揭篩檢與治療潛力&nbsp;&nbsp;商傳媒",
+      "id": "a9168e4ae3ff",
+      "title": "結合格化AI與MRD血液檢測 跨國三期臨床試驗啟動助攻大腸癌精準用藥 - LIFE 生活網",
+      "published": "2026-12-19T00:15:39+00:00",
+      "summary": "結合格化AI與MRD血液檢測 跨國三期臨床試驗啟動助攻大腸癌精準用藥&nbsp;&nbsp;LIFE 生活網",
       "sources": [
         {
-          "name": "商傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNUVRaelpCLXZMalhmYVpxbmlXY3dQSFRhdEVMeTUwZDhmbTJkb0VfdTlTdm54ckNOazZwMTNfcWNCRU9nVVFqeDZhVF9VUXl3MEFtV0VINlJ1WXpQb0RwM3ZKRmZzQUtFcTZnaEpWcXdlMV85a0hGdWRpMFBsNW13YXhUQjdKYVFhR3NZaHdUM2xqQTZwZm9TTk1NNmk3bVVyTFM4dElnemJDc0FSaFptM281bzlNVmFFYzdmcl9tQ3M2Y1NuQVoyYzRDR3hhS1dhSnR2aTVkMjlseTVORENQZFpqazlMT2FmaVVqUTFvMW15czRUeU5UVi1Ea1FHSXZkNVVIVC1XdEJ1WDcwZ2o0ZzNPS2dUaDlhVkhDYnZHMFRaeWYwbXRBSzJ2cTJMalBKSWlteVZiS1k?oc=5"
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPYTZrYThaV3RBY2Nwc2RpTktWdnBUY1kzUFM3MzM3ZEwxNHFBejgtZVc4Z013TnRLZ1dYQW1UQ2xxdEI4YjkzNDRod3lsMUh6X1RHRnZhb254OHhVcUxzRXpFLVd2WXJDUlZoX0FJTWUwTXhtZ1VLVklTTjViNjhUZGg1ZkF4RjNXNlBjaEM1UE9yQkU5YlN0NzdRT09IUDZ1dGExNEYwTnpHdHBqX1h0MlgzcVVrTVN3VzRQY3Z4dlZ2eXdfSmtmc08xNHFjU3QtbS02dUJIN0RIb0plQUhQQ09RMWp3SU50N2RwVDc3VGRUWXhXZ1MwVE9GYm1Da0JjRHoxWnNZNjZkSjRSZHdfNC1wZHRzZjVZZzM5UGEyY1Ayd0pkQkxMdTJsT1gxSlR4aXIxbWZ5LThfdWhPVmN5RGJrNURUYmxLSi11YXpmRk9mMmZjRjJwNm5aUDBHZElKSDZTZU9JSWswdVBDM044?oc=5"
         }
       ]
     },
@@ -148,13 +148,13 @@
       ]
     },
     {
-      "id": "19005081204f",
-      "title": "子宮頸癌早期存活率破八成 醫界籲定期篩檢搭配HPV疫苗防癌 - 商傳媒",
+      "id": "aa48b319552d",
+      "title": "子宮頸癌早期存活率破八成 醫界籲定期篩檢搭配HPV疫苗防癌 - 商傳媒 - SUN MEDIA",
       "published": "2026-12-18T05:37:34+00:00",
-      "summary": "子宮頸癌早期存活率破八成 醫界籲定期篩檢搭配HPV疫苗防癌&nbsp;&nbsp;商傳媒行動醫療車助街友自採檢測 高風險HPV陽性率達兩成&nbsp;&nbsp;商傳媒柳葉刀刊登子宮頸癌篩檢新研究 助攻世衛推動全球防治&nbsp;&nbsp;民視新聞網公衛專家示警：低發生率國家仍須推動子宮頸癌篩檢&nbsp;&nbsp;商傳媒歐盟發布子宮頸癌篩檢新指引 建議揚棄抹片改採HPV自主採檢&nbsp;&nbsp;LIFE 生活網",
+      "summary": "子宮頸癌早期存活率破八成 醫界籲定期篩檢搭配HPV疫苗防癌&nbsp;&nbsp;商傳媒 - SUN MEDIA前往 Google 新聞瀏覽更多頭條新聞和觀點",
       "sources": [
         {
-          "name": "商傳媒",
+          "name": "商傳媒 - SUN MEDIA",
           "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOZjNQVVNfM2JKZnFwazdjQlp2dGJGa2VnOGZtalpJSFNxWTcwOGRycjlOXzE0X3ZLZldYUHV1ZzRRVFpuMU5kcWhiaVZBUkdPa3J6dnkyaVQ3ajRGcjU4ZDR6cmtUSW84WnVtSC1GR01zRjg4N2t1RGJFVmpqUk8yaTdsRFR2YUt5YlVJSmFxazNkLVlZSHVVbm9Mc3g1Ty13dl83eUx2YWZXVmM5eDFnXzloREIyN3lzakJkM1UwbDk1QlBGeWxHTEcwVVZ2Wk5ubnhpZV9POUZDejEwenRQTVNjRGd6S0x1VU4xd2xiLXlOaUZKOUtRbFRqUkVVZE9nVElLUWdNbU1yWHZQOWlsSmkxQ2t3RVZlRDRHalhUSEF1azY5UkFmR1hXWHExLVBHRUN2QmF1LVRUMURwc0E?oc=5"
         }
       ]
@@ -208,14 +208,26 @@
       ]
     },
     {
-      "id": "09312e72b1cc",
-      "title": "巴西M痘疫情升溫！確診突破3000例、5死 政府急增購疫苗 - TVBS新聞",
-      "published": "2026-12-18T04:17:00+00:00",
-      "summary": "巴西M痘疫情升溫！確診突破3000例、5死 政府急增購疫苗&nbsp;&nbsp;TVBS新聞巴西M痘確診破3000例釀5死 專家籲旅客提高警覺&nbsp;&nbsp;經濟日報巴西今年確診猴痘已超3000例 5人死亡&nbsp;&nbsp;富途牛牛巴西猴痘 | 確診破3000宗釀5死 專家籲遊客提高警覺&nbsp;&nbsp;星島頭條",
+      "id": "8da2820ef2ae",
+      "title": "不是失智、中風！「這疾病」讓大腦快速衰老：害人變笨 - 三立新聞",
+      "published": "2026-12-17T06:47:45+00:00",
+      "summary": "不是失智、中風！「這疾病」讓大腦快速衰老：害人變笨&nbsp;&nbsp;三立新聞",
       "sources": [
         {
-          "name": "TVBS新聞",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02a2JIS3FzNlBtN29XbUFnX19hOWxZSEJMNXZaODdwOTY2NFB1QUlCSXVQN3NpdV9uNXhQUVgxeHNnMm5TMUtsUl9pQk9jQTA?oc=5"
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pQThPUkpTRVVBT1pPNFNnZ0RZR1RFTU10aTN6OU1IdHVtNXVIYlhDMkRrZXdJMFVWSTBSd2NWejVJMFZaQjZPVlBCZmw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "83961a61c44d",
+      "title": "巴西今年確診猴痘已超3000例 5人死亡 - 富途牛牛",
+      "published": "2026-12-18T13:30:32+00:00",
+      "summary": "巴西今年確診猴痘已超3000例 5人死亡&nbsp;&nbsp;富途牛牛巴西M痘確診破3000例釀5死 專家籲旅客提高警覺&nbsp;&nbsp;經濟日報巴西猴痘 | 確診破3000宗釀5死 專家籲遊客提高警覺&nbsp;&nbsp;星島頭條巴西M痘疫情升溫！確診突破3000例、5死 政府急增購疫苗&nbsp;&nbsp;TVBS新聞",
+      "sources": [
+        {
+          "name": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZnRSS0QzM3E3RGRuTk56Z3FDZmRSRTRZREo1OWprU0JvX1JjVzQ3c2hKSW1Rc0J5dFJPMkE3NHk3MFFmUXJvMXZZcjhGbEk3YXdSM2NSUVZWZG5pWEY5WHRFNWROdzRZN1FneTA5ckhPc3RodG04SXN4d3RtM0JFMmx2M3F4eXpBM2hra0M0WXpZaFhkNXlVLXVpdTBlWFJJUDdaZVFUajhkWHo3?oc=5"
         }
       ]
     },
@@ -232,18 +244,6 @@
       ]
     },
     {
-      "id": "73ee842ed2ee",
-      "title": "農田土壤發現新抗生素 可鎖定引發結核病細菌 - on.cc東網",
-      "published": "2026-12-17T21:18:33+00:00",
-      "summary": "農田土壤發現新抗生素 可鎖定引發結核病細菌&nbsp;&nbsp;on.cc東網",
-      "sources": [
-        {
-          "name": "on.cc東網",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUVVpQlN2OWZQZFFuM2FoZzI2aUk4QmNqb3ZHUVVnQUpIa2ItcjRnNXBFeHBJYkNwTnpvZk9UbVAyU3dwajJwUGVUY2FVT3J1b0JVOVF5UV9nVDdCdlNHb3kzUWVOd1A0TFA3OHF0enZNaE9rNXFhd1UxRnR2SmJ6R2hRRi1TWFd0anhjTTcxVQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "5b847014f019",
       "title": "新家床墊怎麼挑？猶豫超久，最後選了雲朵飯店系列的心得分享 - Mobile01",
       "published": "2026-12-17T10:35:59+00:00",
@@ -256,14 +256,26 @@
       ]
     },
     {
-      "id": "fbfa721a683e",
-      "title": "Tamiflu恐增重症流感死亡率 國際重症試驗促ICU用量大砍逾七成 - LIFE 生活網",
-      "published": "2026-12-18T05:00:43+00:00",
-      "summary": "Tamiflu恐增重症流感死亡率 國際重症試驗促ICU用量大砍逾七成&nbsp;&nbsp;LIFE 生活網",
+      "id": "73ee842ed2ee",
+      "title": "農田土壤發現新抗生素 可鎖定引發結核病細菌 - on.cc東網",
+      "published": "2026-12-17T21:18:33+00:00",
+      "summary": "農田土壤發現新抗生素 可鎖定引發結核病細菌&nbsp;&nbsp;on.cc東網",
       "sources": [
         {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNOXQ4RmRTUkhhbXVlbTlZcTFzVmpsZVR3QlN3eGdINXlXcy01RTBwOUtrQnBoeUo0SHExclhhemhyUldTUnRSUW52d1ZMaGtLdFdtdnRRazY2WDdIcXNITDhTNWJlWm4wd21sQ1ZqZWU4dGdhWFFjT1pwUUlQbUowcXJLZjBFMkVqeWhqTDg3Y3lxaXBYZm9oQWFxUEJHZ1B3NDlKQmtxbTRscl9Xb1pweXdTWUxRV2lMam5yNTFMalZ6OUplX011bnFlNGpSbENJZGdDaXZNaE1LU19Ncm9tbEM5MTBma0NvSldEbE5FQ0FvalA1UHRaVFZkREtkRkdseHNkYlhPQjVvendoR2ZSeEhmaGdhU21SLWZNTWVMQlFqbE8ySE1EZ0E0b0l2UW5MRGJINF9NSUpVdw?oc=5"
+          "name": "on.cc東網",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUVVpQlN2OWZQZFFuM2FoZzI2aUk4QmNqb3ZHUVVnQUpIa2ItcjRnNXBFeHBJYkNwTnpvZk9UbVAyU3dwajJwUGVUY2FVT3J1b0JVOVF5UV9nVDdCdlNHb3kzUWVOd1A0TFA3OHF0enZNaE9rNXFhd1UxRnR2SmJ6R2hRRi1TWFd0anhjTTcxVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ddd5a329e5de",
+      "title": "Tamiflu恐增重症流感死亡率 國際重症試驗促ICU用量大砍逾七成 - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-18T05:00:43+00:00",
+      "summary": "Tamiflu恐增重症流感死亡率 國際重症試驗促ICU用量大砍逾七成&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+      "sources": [
+        {
+          "name": "商傳媒 - SUN MEDIA",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOcHA0eXZiVEo1Y2JvSEdSUXdMSFVnbzB2V01vZ1pGTzgzSFdYN1lXMTdENVNzYjNIdGdSQzhmTjZ1NE01U3JwclZReXlqS0FJWURyQXlqblV5RTk4V3F1WW5TUFZ5dHhSU0tGd2VJWnpYS0lMbGJ0VDlIdVgyU0RQREk1V09vdDBPWWRfaFVpV1ZYazNNODlab0p3VzJIaW1BS3dCLVF2cDl5YmtDY0NhN1BpRS1UblVDSVQ3dzB1dEF6T0I4Q3JMRi10RlhxeGtabmNmaHozUjgyRjhWbVB3NG1MaXNRSmhFa2g3c1NNNHBJNWZXN0d4T2g2WlNhaGtnbGZCRGdfNjJVdWM1Zk5kMTk0eWlxbkJBSWNhVk1WTGJYYnR1dUh1c1J5SWQzREZsNy0zcnJRS1hyazVtNGZV?oc=5"
         }
       ]
     },
@@ -364,30 +376,6 @@
       ]
     },
     {
-      "id": "971da6aa3421",
-      "title": "腹痛伴分泌物多 恐骨盆腔炎 拖延恐輸卵管沾黏 - 世界新聞網",
-      "published": "2026-12-19T06:00:00+00:00",
-      "summary": "腹痛伴分泌物多 恐骨盆腔炎 拖延恐輸卵管沾黏&nbsp;&nbsp;世界新聞網",
-      "sources": [
-        {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SUzI3Q3ZCNWFHTk5VY2RSc3BramFlbzdRQmN6cEpCZEdJZ0U4SHp1aVI5UlVvZHBtdFFSQlZwMDA4S0d1UXhEcjBRVWJNVVVyMUQ0U05sY0JwVGpWeTNTZUFR0gFnQVVfeXFMTkNWR21meDhvSGZ6MFBCZE14ak1fTDRJVWIycXAzdmtVSUkxVnRBX1RtS1RGNnhfRml1c0Y5VVJMSUJfZWNmbERwSEw4eWNHLVBWVmJpcGxOTGtnc0tTeEFHam0tWTg4QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "330f90e03fca",
-      "title": "伊利諾州推大腸癌篩檢計畫 首年接觸逾萬人揪出早期病灶 - LIFE 生活網",
-      "published": "2026-12-15T07:14:14+00:00",
-      "summary": "伊利諾州推大腸癌篩檢計畫 首年接觸逾萬人揪出早期病灶&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPSUJpVHpUNUhSazRwOUUxb2YzOUNyOVhWTHU4OHJvejZTVFA3VWd0WU0xOVJCckVMODAxdVY3RjJZcUtlbm9OakhnTTZhYzJlNkRKekxCakVfWlQ2WWpfX2FzVHM4bEFrOGdZUTJTWTJXcFZEVWoxcWhEREZkZjFPS3hOMU1pN0RENWNGbHV6NlBhLVN3dms1VENTYUVtOGRLN1cxcmF6OFdtRzlpU05meUdhRWNnMjd6clRJd3dmUFkxZGxJZ3YyRlJGc0taT3JFU3YyOFpCUTFrVnRhWWFNSXE0cnZrMkJzQ21PcHlQNjBaT2lLMUxpWmtueV9HdWk5TDQ5RmtxUGd2V3dITkdIVlJiaGZkT1doM21nOHVNWG1xbTlsM3ZnUndHS3hiQkVMUzA3NUNZaXpvUHlDdk9Ucl9YOGp6QjMxd1gzNkJPQ3RGbWxKNy15TmhEaGJpd2NWRnNGdWdxWjdlNHVocmVDM2V4ZFo?oc=5"
-        }
-      ]
-    },
-    {
       "id": "c807164e6ab0",
       "title": "血癌移植併發症風險砍半 美臨床試驗糞便微生物膠囊見效 - 商傳媒 - SUN MEDIA",
       "published": "2026-12-14T00:43:45+00:00",
@@ -408,6 +396,30 @@
         {
           "name": "商傳媒 - SUN MEDIA",
           "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOWU9uekFDb3ZmdllZTW1MSGd3dlI4dXFZWkQ1R0dMeDNLOFpzRTZubXhfYVlIdDN5QUJPWGNzTjNyZ2xHVTUyanZpck5nUnFnS1hNVXoxXy1ra2FueTJ4OUNWenRMNkdTV2xFemI3OG1oRlF2TDcwOEZNdk9XT2hSSkxDYUhNZEdWenZTQjFJMU8wQXAzZF83NHJqT1JKbzg4ZGdlQzRGLWd4UmoyQ1ZDTU5yTm1PM0ZpQlU3WkUtNzl4cXJPbGhZd3hBQ2JFemJha1gtZXRXakN6QkZWRFlJa2dXZUhBUlpwRTByU1FmOVdfWC1xbFVvZkwxUEdWT0dfYlF2RGwwWjl1Snc1VEQxcXVNcllDVjZfODhUTjdJR21Ua0VBS0JfbnRkQXdjQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "330f90e03fca",
+      "title": "伊利諾州推大腸癌篩檢計畫 首年接觸逾萬人揪出早期病灶 - LIFE 生活網",
+      "published": "2026-12-15T07:14:14+00:00",
+      "summary": "伊利諾州推大腸癌篩檢計畫 首年接觸逾萬人揪出早期病灶&nbsp;&nbsp;LIFE 生活網",
+      "sources": [
+        {
+          "name": "LIFE 生活網",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPSUJpVHpUNUhSazRwOUUxb2YzOUNyOVhWTHU4OHJvejZTVFA3VWd0WU0xOVJCckVMODAxdVY3RjJZcUtlbm9OakhnTTZhYzJlNkRKekxCakVfWlQ2WWpfX2FzVHM4bEFrOGdZUTJTWTJXcFZEVWoxcWhEREZkZjFPS3hOMU1pN0RENWNGbHV6NlBhLVN3dms1VENTYUVtOGRLN1cxcmF6OFdtRzlpU05meUdhRWNnMjd6clRJd3dmUFkxZGxJZ3YyRlJGc0taT3JFU3YyOFpCUTFrVnRhWWFNSXE0cnZrMkJzQ21PcHlQNjBaT2lLMUxpWmtueV9HdWk5TDQ5RmtxUGd2V3dITkdIVlJiaGZkT1doM21nOHVNWG1xbTlsM3ZnUndHS3hiQkVMUzA3NUNZaXpvUHlDdk9Ucl9YOGp6QjMxd1gzNkJPQ3RGbWxKNy15TmhEaGJpd2NWRnNGdWdxWjdlNHVocmVDM2V4ZFo?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "971da6aa3421",
+      "title": "腹痛伴分泌物多 恐骨盆腔炎 拖延恐輸卵管沾黏 - 世界新聞網",
+      "published": "2026-12-19T06:00:00+00:00",
+      "summary": "腹痛伴分泌物多 恐骨盆腔炎 拖延恐輸卵管沾黏&nbsp;&nbsp;世界新聞網",
+      "sources": [
+        {
+          "name": "世界新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SUzI3Q3ZCNWFHTk5VY2RSc3BramFlbzdRQmN6cEpCZEdJZ0U4SHp1aVI5UlVvZHBtdFFSQlZwMDA4S0d1UXhEcjBRVWJNVVVyMUQ0U05sY0JwVGpWeTNTZUFR0gFnQVVfeXFMTkNWR21meDhvSGZ6MFBCZE14ak1fTDRJVWIycXAzdmtVSUkxVnRBX1RtS1RGNnhfRml1c0Y5VVJMSUJfZWNmbERwSEw4eWNHLVBWVmJpcGxOTGtnc0tTeEFHam0tWTg4QQ?oc=5"
         }
       ]
     },
@@ -448,14 +460,14 @@
       ]
     },
     {
-      "id": "bd3b82cbee9c",
-      "title": "早餐搭配一食物、每周至少5次 阿茲海默症風險減少27% - 世界新聞網",
-      "published": "2026-12-14T12:20:40+00:00",
-      "summary": "早餐搭配一食物、每周至少5次 阿茲海默症風險減少27%&nbsp;&nbsp;世界新聞網",
+      "id": "f5a1e1a3452f",
+      "title": "雞蛋不只補蛋白質！研究：每週吃至少5次，阿茲海默症風險低27% - 元氣網",
+      "published": "2026-12-15T02:16:57+00:00",
+      "summary": "雞蛋不只補蛋白質！研究：每週吃至少5次，阿茲海默症風險低27%&nbsp;&nbsp;元氣網",
       "sources": [
         {
-          "name": "世界新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91RzNqNnNkXy1TcVQ0RFRfblZPbXN3XzlSNXNSREVrQVNtMmpGclVva1lUbGxnYWc2akRXNjBhNFJQTFozNm9YNDFsNDh2TVJFQmVCZ3oySmVleGJRZ2NoNUFB0gFnQVVfeXFMTTRyaDI1QWdkNDdfQUdyY3NGYnlnN0FEVWplbFM3QnVyQ0ZQREpiTmtCWUFRRFBJcjRyZ3VQb0lET0pNbDhacjk0Q1UxaURtb0tBYkk2a1J0ZXJVUGNGOWNERnBueW41Yw?oc=5"
+          "name": "元氣網",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcmtRVXREN1FtR2V5M0dHSHhEQUw4QW5IS1d0MVF1NU1IYlpWUEZVNFNtZTBFQ3hFbGlHOE1MOW1MbG1HWnIwQ3I0N0tDeXlqd0pIODZoMUx5RzM5ZnpKN2pZbDVxQTJVQ1pWcF9XVjJHZ0k0QUJOdjNJTnJFZXV6SG43Y9IBY0FVX3lxTFBpbV9PTkgtdkk1ZjJVNVZqZEVsWDBlZUV0aFVQYVdJZ09QanItczA1R2NyUjVETEdoeTJoWE1VcFkwWXZ1Sjk2VXVUbWQzcUJLNnlaWmgydzVoN3RuQlFNZS1Iaw?oc=5"
         }
       ]
     },
@@ -544,18 +556,6 @@
       ]
     },
     {
-      "id": "e511612b0f10",
-      "title": "調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗 - healthyD",
-      "published": "2026-12-18T01:05:26+00:00",
-      "summary": "調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗&nbsp;&nbsp;healthyD心血管病患疫苗接種率偏低陷雙重危機 香港心臟專科學院促儘快接種護心&nbsp;&nbsp;Capital 資本平台疫苗接種｜高血壓婦人無打流感針染甲流誘發心梗翌日亡 香港心臟專科學院揭疫苗2大謬誤&nbsp;&nbsp;香港經濟日報HKET心臟專科學院：高危人士應盡早接種疫苗防止併發症&nbsp;&nbsp;Yahoo",
-      "sources": [
-        {
-          "name": "healthyD",
-          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNdGRscTdhUDdDVzdTWEh3MEFrdEpSUmtlLXlzR3lidFZEd1RpWW9TamdZYzl3WHpGNkxGUnU1ZnV2VGdkXzA4c0hhX2JSSThRTUJiMXFtQWNVS2ZFMWg5Rmg0b1JKWm9YMzdzVGhKcWxzWG9meVloRjI0cnNZVWkxb1p5MmJ6ZmFhZmlJMmllYkt2dHJncU5mcTBRZDU3Tk84X3ViVTZBdE5SMFAwN3A4cXNkaVk0Y2hUcWhYNERLWDNGS29Wd0Nqb1RHZWVkZmlYc1pJR2JzN0JYeFNJOW1BYlhiazk3NkRmOHVvN193SmNjdF9HRGp1Qy1CekJyeUNNSTR3NTFKMTZEcmZ4MFBOcHBvNjdCajI0NlRfQ083VjE5NUQ1T2IzUk1GM0NBdC1ETEtwNVZiZFduYm8wbHRtOWYyY0c3dW5rSDlNaTNxd04tXzg1Z19Sd2ZR?oc=5"
-        }
-      ]
-    },
-    {
       "id": "e94a69ffeef6",
       "title": "2026 流行病學重點藍圖：全球傳染病影響與潛伏風險 - GeneOnline",
       "published": "2026-12-14T11:05:16+00:00",
@@ -576,6 +576,18 @@
         {
           "name": "BigGo 財經",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KcWZ5VVotMTkyLTF3R0dxazk5WDdQQ2ttaFhqNTZrUmd5MHkzeHBVT2daU1cwdXZ4RWFaWHBFS3lPNWlreEsyWUY2QkVlbzh2VXBKemFsMlhqQnBoQnh3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "20b30718822b",
+      "title": "心臟專科學院：高危人士應盡早接種疫苗防止併發症 - Yahoo",
+      "published": "2026-12-17T04:51:47+00:00",
+      "summary": "心臟專科學院：高危人士應盡早接種疫苗防止併發症&nbsp;&nbsp;Yahoo調查發現心血管病患疫苗接種率偏低！香港心臟專科學院強烈建議儘快接種流感、新冠及肺炎鏈球菌疫苗&nbsp;&nbsp;healthyD心血管病患疫苗接種率偏低陷雙重危機 香港心臟專科學院促儘快接種護心&nbsp;&nbsp;Capital 資本平台疫苗接種｜高血壓婦人無打流感針染甲流誘發心梗翌日亡 香港心臟專科學院揭疫苗2大謬誤&nbsp;&nbsp;香港經濟日報HKET",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5"
         }
       ]
     },

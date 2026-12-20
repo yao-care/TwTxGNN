@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。原適應症：血管擴張劑。（另一張許可證：最近 6 個月內有陣發性或持續性 AF/AFL，且目前處於竇性節律者，降...。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dronedarone 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [脂肪肝患者每天喝1至2杯茶 死亡風險低15%、腦血管疾病風險低17%](https://news.google.com/rss/articles/CBMiPEFVX3lxTFBvcGRMYkhPckNBbWJyXzNMSkpVWlMxTko4VkQ0TGZnaXlFWjlDZWYwdkl2TzV3dzJmOUZFOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">腦血管疾病</span>
+
+<span class="news-basis">對應：「腦血管疾病」→ 預測適應症「腦血管疾病 (cerebrovascular disorder)」（L5）</span>
+
+來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTFBvcGRMYkhPckNBbWJyXzNMSkpVWlMxTko4VkQ0TGZnaXlFWjlDZWYwdkl2TzV3dzJmOUZFOA?oc=5)
+
+---
 
 ### [洪國瑋醫師：入冬天冷注意腦中風 - LIFE 生活網](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUUQ4dEcxUFFBalVYR3pjVkFHYlptR0lsUXpEUG1mYk5XVDJSYkplMDdBVVpnT0VwTGxoY1A1MVEzY2hyMGVkRXc0ZlZTaVVQT0ZRTjlMVUNseWZacjIwZHBpZ2lhVnQ1c25ZZ0lCTWxySjJKbWdoTHN2UWFUMUpPdVBmMHY3VHBMNHc2VVhCVDBCWWpUZDBSYVRWcFMzU2Judm01U2VrMVJZbzNXalFjR1hONVA2bFo2bUVqYkgyN3VaR19zRGstRlZQblVIZFJWTFozcnVvVHRXZGozUjljV3Q4THlNZGl6dWtLRGxhOXU?oc=5)
 
@@ -271,6 +281,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12QW0wXzFObHVBdzdlTnpHcUgxTkF4dHp5bkRNdkFmdW1idVNuU3AzeThQeDh1a2x2WUdFR1FvMXpCd25ZQld1TXdqTko2SDBZV1hz?oc=5)
+
+---
+
+### [不是失智、中風！「這疾病」讓大腦快速衰老：害人變笨](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pQThPUkpTRVVBT1pPNFNnZ0RZR1RFTU10aTN6OU1IdHVtNXVIYlhDMkRrZXdJMFVWSTBSd2NWejVJMFZaQjZPVlBCZmw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pQThPUkpTRVVBT1pPNFNnZ0RZR1RFTU10aTN6OU1IdHVtNXVIYlhDMkRrZXdJMFVWSTBSd2NWejVJMFZaQjZPVlBCZmw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [遠見雜誌](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnRhWTVsekcyLUJ3aFVmTjZUV1FSU2VaSE1hSUUxaWt5WWIteVNHSXlTcXZFMDh6VU5QVVF1V2R0bkpKdm83ZWI3RWVGa2JBY2J5RENNSG1rVXVEbVBmeUhWTUlWYUNBdHJLRk1XNHNiVklobHJvTGNQaWc1VmNaYkFzLVlrUm14akp1dlFVcEwtcU9uQUE?oc=5)
-
----
-
-### [手腳發麻是「姿勢不良or中風」？醫揭1關鍵差異 5種人要特別注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tZTVZb0U0NFhuemFoUlE3SnpzVmJPOEppVHg3V201eXh6NG42akRtQ1VBOXV6Tm9PaC00bFlvWjQ0YUpmSjJjRTV4akJDOF8ybVRWZEUySQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tZTVZb0U0NFhuemFoUlE3SnpzVmJPOEppVHg3V201eXh6NG42akRtQ1VBOXV6Tm9PaC00bFlvWjQ0YUpmSjJjRTV4akJDOF8ybVRWZEUySQ?oc=5)
-
----
-
-### [日皇室傳健康警訊！天皇91歲叔父常陸宮腦中風住院　宮內廳曝現況](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EVEFPMUlydWNCNUgzYWRjblg5eGlkUlpJR3lFTldyMEZUYzZQMTFrMlJWbEdvbnVTeTI5NzdMS1dFeXhOSEJ2VmV3ejVDVnFGbkHSAVJBVV95cUxPRFRBTzFJcnVjQjVIM2FkY25YOXhpZFJaSUd5RU5XcjBGVGM2UDExazJSVmxHb251U3kyOTc3TEtXRXl4TkhCdlZld3o1Q1ZxRm5B?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EVEFPMUlydWNCNUgzYWRjblg5eGlkUlpJR3lFTldyMEZUYzZQMTFrMlJWbEdvbnVTeTI5NzdMS1dFeXhOSEJ2VmV3ejVDVnFGbkHSAVJBVV95cUxPRFRBTzFJcnVjQjVIM2FkY25YOXhpZFJaSUd5RU5XcjBGVGM2UDExazJSVmxHb251U3kyOTc3TEtXRXl4TkhCdlZld3o1Q1ZxRm5B?oc=5)
 
 ---
 

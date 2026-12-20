@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "腦中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 腦中風 (stroke) 相關新聞
@@ -216,6 +216,14 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [不是失智、中風！「這疾病」讓大腦快速衰老：害人變笨](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pQThPUkpTRVVBT1pPNFNnZ0RZR1RFTU10aTN6OU1IdHVtNXVIYlhDMkRrZXdJMFVWSTBSd2NWejVJMFZaQjZPVlBCZmw?oc=5)
+
+2026-12-17
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pQThPUkpTRVVBT1pPNFNnZ0RZR1RFTU10aTN6OU1IdHVtNXVIYlhDMkRrZXdJMFVWSTBSd2NWejVJMFZaQjZPVlBCZmw?oc=5)
+
+---
+
 ### [天氣轉冷中風風險大增！營養師揭8大「傷血管」危險習慣 打邊爐飲酒及急起床均高危](https://news.google.com/rss/articles/CBMimwRBVV95cUxNckxMM0twc2xFbDFNRlEzclpUT1lvdDAzRUhtX1BpLTZ2cW51ekVNejM4UlpxclpaV0FqS3c0T1d1TnBZb3RiNExvZGZIT2pvbzhjZ2xqSldLMWJlUkxTc0JnRjhud1VlVHhDeWI5QU5JaGNydE9uYm0xeXQzLUxzWENqRl9XWWhOSkh6XzJuZEV0alMtNGNqbmdEUV9fTjhpREl1bUhtcE5VNUd3T3hVUkotZ2J3bXR2U01qclJsbktEcmwwSzdlOWZPYnE2WG5HbHNXMjFuc3BzRzAxVE81VXZhUkUtZGUwbEdPM2lfdm1uWFhDczRBNTZweWRSamR4NFJpdmpPMHNIWWVPbl93cVdDY3pNQjE2N2VDRFBlaFBGdFhoVjZmVDNXcE5BVzZYZk91TGloSDhwUU1CUy1HR2lhekl1Y2drV05jWGhWWG1xYThVMnVORVVveGN0Q2hFOU8tdVJOaFJJdjUwWDZNM0ZiaHViYzY5Yl9udGUtQ1dYcEZnekt4Y3NxSXVvcDdKQ2pBS0dEMTZfUGRvNjVmQUNia0FiLUtGLVJPUkJrVlp2bTNiQ1hjQlBBMWU2Uzcta0haa05RQ0NxVVFLQ0ZZTmhBQlVaaXFJd1c3UUpfbkNaTndqN3FINzd0TTNyc1FxcHFvcW44YkxWUk0yUTdqVFIta0wwdlZyQUo1NUNJcnhTZng2Um1LbV9EY9IBjwFBVV95cUxON3FsaVU0OFgybkJ3OWFiTDBGdWRrblh2dmJEQUpqLTJBRS15Q1FPdjRHaEtIdmp2QmhZaER1U1puVjhlemh3a1NiY2c2Y25pYnZBQ0lQQlE5MGVnZUM1d29ZMzUtNjVmVzdSX1c2QVFyYXpmZVUxUEQ5dVFrbVpvakNvVlNDbWpmS1NQTVZSSQ?oc=5)
 
 2026-12-17
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-19
 2026-12-14
 
 來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tZTVZb0U0NFhuemFoUlE3SnpzVmJPOEppVHg3V201eXh6NG42akRtQ1VBOXV6Tm9PaC00bFlvWjQ0YUpmSjJjRTV4akJDOF8ybVRWZEUySQ?oc=5)
-
----
-
-### [日皇室傳健康警訊！天皇91歲叔父常陸宮腦中風住院　宮內廳曝現況](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EVEFPMUlydWNCNUgzYWRjblg5eGlkUlpJR3lFTldyMEZUYzZQMTFrMlJWbEdvbnVTeTI5NzdMS1dFeXhOSEJ2VmV3ejVDVnFGbkHSAVJBVV95cUxPRFRBTzFJcnVjQjVIM2FkY25YOXhpZFJaSUd5RU5XcjBGVGM2UDExazJSVmxHb251U3kyOTc3TEtXRXl4TkhCdlZld3o1Q1ZxRm5B?oc=5)
-
-2026-12-14
-
-來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EVEFPMUlydWNCNUgzYWRjblg5eGlkUlpJR3lFTldyMEZUYzZQMTFrMlJWbEdvbnVTeTI5NzdMS1dFeXhOSEJ2VmV3ejVDVnFGbkHSAVJBVV95cUxPRFRBTzFJcnVjQjVIM2FkY25YOXhpZFJaSUd5RU5XcjBGVGM2UDExazJSVmxHb251U3kyOTc3TEtXRXl4TkhCdlZld3o1Q1ZxRm5B?oc=5)
 
 ---
 
