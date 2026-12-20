@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Omalizumab 的相關健康新聞報導。原適應症：過敏性氣喘附加療法（重度持續過敏性氣喘，需證實為 IgE 媒介型）；慢性鼻竇炎併鼻息肉附加療法；慢性...。預測適應症 9 個。"
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Omalizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Omalizumab 有什麼相關新聞？">
-<strong>Omalizumab</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Omalizumab</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（15 則）
+
+### [棄醫 3 年硬撐，天天起疹如「小鹿斑比」！邵庭重拾規律治療，再現光滑肌](https://heho.com.tw/archives/390587)
+
+2026-12-18 <span class="news-indication-tag">妥瑞症</span> <span class="news-indication-tag">慢性自發性蕁麻疹</span>
+
+<span class="news-basis">對應：「慢性自發性蕁麻疹」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390587)
+
+---
+
+### [冬至調體質把握三九貼！鼻過敏、氣喘族適用 敷貼時間、禁忌一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
+
+---
+
+### [冬至後進入三九貼時節中醫師：不能取代氣喘用藥- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5)
+
+---
 
 ### [3個月大嬰兒染RSV住院祖孫都要留意重症警訊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
 

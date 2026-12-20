@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "乾眼 (dry eye syndrome) 相關新聞"
+title: "乾眼症 (dry eye syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乾眼 (dry eye syndrome) 的相關健康新聞報導。10 則新聞、3 個相關藥物。"
+description: "乾眼症 (dry eye syndrome) 的相關健康新聞報導。22 則新聞、3 個相關藥物。"
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-18
 ---
 
-# 乾眼 (dry eye syndrome) 相關新聞
+# 乾眼症 (dry eye syndrome) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="乾眼 (dry eye syndrome) 有什麼相關新聞？">
-<strong>乾眼 (dry eye syndrome)</strong> 目前有 <strong>10 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="乾眼症 (dry eye syndrome) 有什麼相關新聞？">
+<strong>乾眼症 (dry eye syndrome)</strong> 目前有 <strong>22 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「乾眼」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「乾眼症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,104 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（22 則）
+
+### [冷氣房待太久 眼睛乾？醫揭乾眼症警訊](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rRlJEWnNfZGl6RXQzaG1qMS1FR0ZLNElMSXJKSGwwMmtHSnJidXNhcU5wWm5Kdmw4MnBvcl9ZbDFfQ3F3U3hWV0ZIZW5VX1pIM05wVA?oc=5)
+
+2026-12-18
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rRlJEWnNfZGl6RXQzaG1qMS1FR0ZLNElMSXJKSGwwMmtHSnJidXNhcU5wWm5Kdmw4MnBvcl9ZbDFfQ3F3U3hWV0ZIZW5VX1pIM05wVA?oc=5)
+
+---
+
+### [別再狂灌橄欖油、苦茶油治乾眼症了！醫搖頭：一堆人吃錯 對眼睛好的是「這種」油](https://news.google.com/rss/articles/CBMiqANBVV95cUxOQ1VvWVhKSU1zaDh0RlYxY0R3OVJHdG1ocV9FVlkwRjVlaEp1YWt3OHRrcDFqQTdxQldXdS1pYi1EaC1TWTlPYmtlTWJKQ0RTUG5raFBWMjBxanBHeHctSnd0UjUzLS0wTy1PLW5ldnFuSGpxREpJTHQ5MjB3OXlkYVd3eTVrTFp3UWZkS2ljdEJ2NkpPMVhBczBFVGx5ci1OZzA4X3RpOVdkS2trZU5nQTBQdUQzZEVsZlFsV3dNUGVhTHU5TE5FZkptS1R1ZHJ6VGxwUTMyNjZSQ3NZbzV3aTc5UWR1ZkdfY0xXTFNKVTQ3VThSWURjeDJwc1lQVXlsUGx6aV9Zc2dwSVlBdXg4UXpsZUtrdS1QVkF4dlMzNkFWZ1N5Q3ItcDcxNFdNOUJKUlI4dWdwdVhuNVNiZUxPYTN5OWUwelZFbjlfRENldDZQc1VCa3gtUEo5bnBqN1BwRFdWNFItSUFhZi1vLVJocDFVTGFRTlM2MDVXMlpyTFA3SEMxaHg3NDF3RFZ5dHRBa1NfUE4zWFBYSjkyUnJaNUd6cnNHa2Ry?oc=5)
+
+2026-12-17
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiqANBVV95cUxOQ1VvWVhKSU1zaDh0RlYxY0R3OVJHdG1ocV9FVlkwRjVlaEp1YWt3OHRrcDFqQTdxQldXdS1pYi1EaC1TWTlPYmtlTWJKQ0RTUG5raFBWMjBxanBHeHctSnd0UjUzLS0wTy1PLW5ldnFuSGpxREpJTHQ5MjB3OXlkYVd3eTVrTFp3UWZkS2ljdEJ2NkpPMVhBczBFVGx5ci1OZzA4X3RpOVdkS2trZU5nQTBQdUQzZEVsZlFsV3dNUGVhTHU5TE5FZkptS1R1ZHJ6VGxwUTMyNjZSQ3NZbzV3aTc5UWR1ZkdfY0xXTFNKVTQ3VThSWURjeDJwc1lQVXlsUGx6aV9Zc2dwSVlBdXg4UXpsZUtrdS1QVkF4dlMzNkFWZ1N5Q3ItcDcxNFdNOUJKUlI4dWdwdVhuNVNiZUxPYTN5OWUwelZFbjlfRENldDZQc1VCa3gtUEo5bnBqN1BwRFdWNFItSUFhZi1vLVJocDFVTGFRTlM2MDVXMlpyTFA3SEMxaHg3NDF3RFZ5dHRBa1NfUE4zWFBYSjkyUnJaNUd6cnNHa2Ry?oc=5) · [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpcjhOUmFlUWxSejRVMVZqaDV4cUs1anMwc0ZBaVNsOWxGYk11enFQOHNoWExGOVZrQnB6NldIcV90c3VNcTd3dVBOcjN3dm91Um1wNUN0b1VwNl9QN2NsQXJhU2g?oc=5)
+
+---
+
+### [討論牆 | 乾眼症只是眼睛乾澀？從2026年跨國研究揭開眼睛健康3大迷思 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tdDZrTEpjaGs2TWhMaUh6TjNNZXl6N0RibVlIYm1SVUNlV1NsbU5iZi1MQWpOb3FxY0VvQkJTSFlqZk9jS254MFUyUnpFTUNNNHluVTY2Vkd1WTlrSlI5SktSNkY?oc=5)
+
+2026-12-17
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tdDZrTEpjaGs2TWhMaUh6TjNNZXl6N0RibVlIYm1SVUNlV1NsbU5iZi1MQWpOb3FxY0VvQkJTSFlqZk9jS254MFUyUnpFTUNNNHluVTY2Vkd1WTlrSlI5SktSNkY?oc=5)
+
+---
+
+### [眼壓太高怎麼辦？教你自我檢測及按對 5 個穴道降壓又明目](https://heho.com.tw/archives/19138)
+
+2026-12-17
+
+來源: [Heho健康](https://heho.com.tw/archives/19138)
+
+---
+
+### [乾眼症只是眼睛乾澀？從2026年跨國研究揭開眼睛健康3大迷思](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZVVzeUtIUWRkMDFtV1RvRFJ4b2lGa1JQMmtfdS0wOWtLdjdsUU1CakVmcWVWUW1aRS0tWVVnZFVNazd5TFU0UkJNT21kTkJSV0E?oc=5)
+
+2026-12-16
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZVVzeUtIUWRkMDFtV1RvRFJ4b2lGa1JQMmtfdS0wOWtLdjdsUU1CakVmcWVWUW1aRS0tWVVnZFVNazd5TFU0UkJNT21kTkJSV0E?oc=5)
+
+---
+
+### [美國FDA要求補充資訊 乾眼症新藥上訴裁決估明年1月出爐](https://news.google.com/rss/articles/CBMiREFVX3lxTE9vRkZ1Zi1Ndi1UM1FsR3cycFFQcWl1WGY3Mnlwc0VhM29wcGwxQzB4MTBtV2Vtc3BGY09FNnJfNGxuUjY2?oc=5)
+
+2026-12-16
+
+來源: [民生電子報](https://news.google.com/rss/articles/CBMiREFVX3lxTE9vRkZ1Zi1Ndi1UM1FsR3cycFFQcWl1WGY3Mnlwc0VhM29wcGwxQzB4MTBtV2Vtc3BGY09FNnJfNGxuUjY2?oc=5)
+
+---
+
+### [近視、老花不會互相抵銷！ 醫揭雷射術前3大評估重點、乾眼症須先治療](https://news.google.com/rss/articles/CBMib0FVX3lxTE42eExHb1p4LWY2QUphc0prSXNTeGcwaTFiREp0UW5zMkxqNVZwSW05UHFjSHhoWVpsd09lWjdwT0E4X3JES21ydnRzdm41emQ0RUd4R19Lam5hY3ZRYlZVU0tkOERVaVdoNk1BVElCbw?oc=5)
+
+2026-12-14
+
+來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE42eExHb1p4LWY2QUphc0prSXNTeGcwaTFiREp0UW5zMkxqNVZwSW05UHFjSHhoWVpsd09lWjdwT0E4X3JES21ydnRzdm41emQ0RUd4R19Lam5hY3ZRYlZVU0tkOERVaVdoNk1BVElCbw?oc=5)
+
+---
+
+### [49歲周蕙乾眼症嚴重到拔隱眼像摳眼球！自曝抗乾眼、甩老花靠「這1步」 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMZUFtVXN6cktQRGJ5SEtJVGpxWTJEQlNHYXQ4QWVjR3NVdk16OGFQQjBBVllXa0tnZ1FUbG50aWZXTHRra3RVNHBoSmNNQU84dmdn?oc=5)
+
+2026-12-14
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMZUFtVXN6cktQRGJ5SEtJVGpxWTJEQlNHYXQ4QWVjR3NVdk16OGFQQjBBVllXa0tnZ1FUbG50aWZXTHRra3RVNHBoSmNNQU84dmdn?oc=5)
+
+---
+
+### [沈伯洋敗選「小水滴氣到得乾眼症」 徐巧芯譏：記得滴眼藥水- 政治](https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZGloRWdhcTl3NGtORU83cjJjZ1JMVVRaT2g3OGQwamtnNVRrUFVnekU3QjBkcFk3cWZNaWs0dUhLMUNoYnZLVVQ4UnpqQXVVNHBCaTBNUnU1SkFzTkNyWmJHcGd0UnJZTkZEU2ZR?oc=5)
+
+2026-12-14
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZGloRWdhcTl3NGtORU83cjJjZ1JMVVRaT2g3OGQwamtnNVRrUFVnekU3QjBkcFk3cWZNaWs0dUhLMUNoYnZLVVQ4UnpqQXVVNHBCaTBNUnU1SkFzTkNyWmJHcGd0UnJZTkZEU2ZR?oc=5)
+
+---
+
+### [【不爽蔣萬安連任！台中女氣到乾眼症發作 怒跟台北親友斷交】
+氣得吃不下、也睡不著 ...  （#豬頭皮）](https://news.google.com/rss/articles/CBMiqARBVV95cUxOb21OV3RsZkIycmg5ZTJCOWwyUFNLZUlFSHZPdmlON2JCTGt1SF9mUDhfeUlFdmVTV05OSnpYYWVVSUdkVllrOUJNdGFzTktwbElHbjlmb1RFa1hUOUk4eUQ1clJGcUFhU3JYMmoxNG13UjF6d0M5NmlmMzd6Xy16cWZSUzM4dDdmaGRSaFZYUFJDRjAxa0UtZW9hbTlidjFsMWg2eUNsb1dRWGdjY0x2blVIYzJmTEtwU1hJT0Z5YklRQkZaMlE2MFhjWWdiaDNkaXZhYlQ2UW9FV094OUFJWmJKQUFnRG1YTmNZNjdDYmhDTXFBdEMzb1RDMkt5WXNKOEdNWTNFUktaNDlaVVFiUmVGdHoydWktN21FRHRFdWtwZHJmRzN0QVlYQkk2WlN0ZVRJM3U2czlVbnNxSTQ4M2p2emh0SGlMeFlFaGtfR2FmcnhYS2RONXE4TUprT0xzSlJ6aG1wWm1ILTg3Q2lqTmc0c1VqYS1kc0xicVFQdC03MFRUZTFueVhrajVoa0ZUSlRTdnRMS3BPdlA2YmE1MmRLMmFNQ3d4eGpqWExLRU1odVJ1ekVDMFREZUFvMk9aY29NaW41b21yNjVMUFN2ZTd6Nmk0a0lmaGJMdXI3Z3NwRGtmQ2tna2NJSWZCaWNlbXZMeDBISGE5RjNIenVJQmc2SjVyZ3pSb3VQT2hCS2Z1T2JvZ1pRblluRFFKblV0ZXU1aTdldXo?oc=5)
+
+2026-12-13
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMiqARBVV95cUxOb21OV3RsZkIycmg5ZTJCOWwyUFNLZUlFSHZPdmlON2JCTGt1SF9mUDhfeUlFdmVTV05OSnpYYWVVSUdkVllrOUJNdGFzTktwbElHbjlmb1RFa1hUOUk4eUQ1clJGcUFhU3JYMmoxNG13UjF6d0M5NmlmMzd6Xy16cWZSUzM4dDdmaGRSaFZYUFJDRjAxa0UtZW9hbTlidjFsMWg2eUNsb1dRWGdjY0x2blVIYzJmTEtwU1hJT0Z5YklRQkZaMlE2MFhjWWdiaDNkaXZhYlQ2UW9FV094OUFJWmJKQUFnRG1YTmNZNjdDYmhDTXFBdEMzb1RDMkt5WXNKOEdNWTNFUktaNDlaVVFiUmVGdHoydWktN21FRHRFdWtwZHJmRzN0QVlYQkk2WlN0ZVRJM3U2czlVbnNxSTQ4M2p2emh0SGlMeFlFaGtfR2FmcnhYS2RONXE4TUprT0xzSlJ6aG1wWm1ILTg3Q2lqTmc0c1VqYS1kc0xicVFQdC03MFRUZTFueVhrajVoa0ZUSlRTdnRMS3BPdlA2YmE1MmRLMmFNQ3d4eGpqWExLRU1odVJ1ekVDMFREZUFvMk9aY29NaW41b21yNjVMUFN2ZTd6Nmk0a0lmaGJMdXI3Z3NwRGtmQ2tna2NJSWZCaWNlbXZMeDBISGE5RjNIenVJQmc2SjVyZ3pSb3VQT2hCS2Z1T2JvZ1pRblluRFFKblV0ZXU1aTdldXo?oc=5)
+
+---
+
+### [不爽蔣萬安連任！台中女氣到乾眼症發作　怒跟台北親友斷交](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xRDRTSkFmU1ltVzNQNnBEN3RxbVpzSGx3VTNycDVoTExfNEVWVU1zaEc1Z1ZoaXEzRnlNTnVTaXZtWGE2Q3JQV0lxdnUySl9GSmhwaGxkQTBEX19pQ0HSAUtBVV95cUxOQW5IOWE0SUVIWE5kRjNrMGVWVUNQcG1oNEUyRUxGUHU2LVpMbllRZTFzSHgzbGhzMW5vSW96UmhqRzFqM0RXQTRFVG8?oc=5)
+
+2026-12-13
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xRDRTSkFmU1ltVzNQNnBEN3RxbVpzSGx3VTNycDVoTExfNEVWVU1zaEc1Z1ZoaXEzRnlNTnVTaXZtWGE2Q3JQV0lxdnUySl9GSmhwaGxkQTBEX19pQ0HSAUtBVV95cUxOQW5IOWE0SUVIWE5kRjNrMGVWVUNQcG1oNEUyRUxGUHU2LVpMbllRZTFzSHgzbGhzMW5vSW96UmhqRzFqM0RXQTRFVG8?oc=5)
+
+---
+
+### [「1動作」恐讓乾眼症惡化 嚴重恐視網膜剝離！眼睛不適快用3招緩解 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ZF8zcno5OUcxbjBGVV92MXdyakpCMmhjQVdQUV9vLXlXUXZlUmNMTnBOTnV1ZE1lV0w1ZUhpX09ZTy1SMERVamNSRzZYYnp2ZUo1RDFEN3BHd09OYl81WW1kbXk?oc=5)
+
+2026-12-12
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ZF8zcno5OUcxbjBGVV92MXdyakpCMmhjQVdQUV9vLXlXUXZlUmNMTnBOTnV1ZE1lV0w1ZUhpX09ZTy1SMERVamNSRzZYYnp2ZUo1RDFEN3BHd09OYl81WW1kbXk?oc=5)
+
+---
 
 ### [日本LDK嚴選7款日本最強眼藥水！12元起極速擊退眼乾眼矇CP值高 - U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
 

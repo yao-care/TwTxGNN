@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Trihexyphenidyl 的相關健康新聞報導。原適應症：帕金森氏症候群。預測適應症 10 個。"
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Trihexyphenidyl 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 有什麼相關新聞？">
-<strong>Trihexyphenidyl</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Trihexyphenidyl</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,37 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（13 則）
+
+### [討論牆 | 一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBING5KT3ZzOFFGc2hsdGh6QUpqbUV6eW5JaDhBVTFWN0ZXeXpsUExXVW5ITlBqY2lWUkF4cVVkYTE1TDI2TnZ2UFFNMDNRdnZfRHdYc2FWRi1NU2g5UU1wMkRJY2E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">脊髓炎</span>
+
+<span class="news-basis">對應：「脊髓炎」→ 預測適應症「myelitis」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBING5KT3ZzOFFGc2hsdGh6QUpqbUV6eW5JaDhBVTFWN0ZXeXpsUExXVW5ITlBqY2lWUkF4cVVkYTE1TDI2TnZ2UFFNMDNRdnZfRHdYc2FWRi1NU2g5UU1wMkRJY2E?oc=5)
+
+---
+
+### [一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81NDVTQ0ZZWDlSNmJ3TGFFbTktTFpnTExJcnd0eEtsbEY1UXE3MVE1TnBua2FsV0RNNWw2V18teHJ2OUZmUHpjVHRBLW9CSXUzRnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">脊髓炎</span>
+
+<span class="news-basis">對應：「脊髓炎」→ 預測適應症「myelitis」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81NDVTQ0ZZWDlSNmJ3TGFFbTktTFpnTExJcnd0eEtsbEY1UXE3MVE1TnBua2FsV0RNNWw2V18teHJ2OUZmUHpjVHRBLW9CSXUzRnc?oc=5)
+
+---
+
+### [兒科醫籲泛視神經脊髓炎健保給付 降低復發門檻 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPLVZjY3FGQjFGTEdKMmFtQlQ0V3hGQWVVcnpfTVJzMVdhOUR2NUlJSFMxQUxON3JkZl8wbVJWZVlBOVBpWjJVV0R3dFFsdWpkTTNyb3NjM1BGU0FIZzF0TV9pTUdMUGoxeGtoUF9kLWp4UjBKOHhrc0dOamhPeVpCNEIzcFk3TW1ENjN5OWJ1VmFuOEtnNGJVMk9vMnhmV19XbGZ4ZDZKTkRvNEtvdm1tNFhHSFZVaUM2WjE0eVFlMDBhQ0ZPUTJvZkZYLTZoTm9FeC1QWmZ1ZXJJM2ZESUx0UkZ0ejNvMjA3NG9mSEp4NkJBS2w0UGhCNExIdTZIMGNkT0ZlYlh1RERjOTcyUTBRbDlFZnEtU201a2ZYLUd3OUtEc1piOXFaTkdhU0hOZUFLazlaZHBuMHRlN1VvRmVhMnVqUVl2cEhpcmp1N2xnQXh3ekhFRFhVa2hMODA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">脊髓炎</span>
+
+<span class="news-basis">對應：「脊髓炎」→ 預測適應症「myelitis」（L5）</span>
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPLVZjY3FGQjFGTEdKMmFtQlQ0V3hGQWVVcnpfTVJzMVdhOUR2NUlJSFMxQUxON3JkZl8wbVJWZVlBOVBpWjJVV0R3dFFsdWpkTTNyb3NjM1BGU0FIZzF0TV9pTUdMUGoxeGtoUF9kLWp4UjBKOHhrc0dOamhPeVpCNEIzcFk3TW1ENjN5OWJ1VmFuOEtnNGJVMk9vMnhmV19XbGZ4ZDZKTkRvNEtvdm1tNFhHSFZVaUM2WjE0eVFlMDBhQ0ZPUTJvZkZYLTZoTm9FeC1QWmZ1ZXJJM2ZESUx0UkZ0ejNvMjA3NG9mSEp4NkJBS2w0UGhCNExIdTZIMGNkT0ZlYlh1RERjOTcyUTBRbDlFZnEtU201a2ZYLUd3OUtEc1piOXFaTkdhU0hOZUFLazlaZHBuMHRlN1VvRmVhMnVqUVl2cEhpcmp1N2xnQXh3ekhFRFhVa2hMODA?oc=5)
+
+---
 
 ### [兒科醫籲泛視神經脊髓炎健保給付降低復發門檻- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlBtT014cF9GVm5mVnlCWC1qcHJRcXpKLTMyV28tWktQRzQ5UmdVRXh1WGRMM3ZhTmpyNFZWTHlvbTlrV2lSeHI4dGxTMGlDZk1zNVN4MUpxRnBrOGZ5ZTZTQWlRbVJObUJWMllhajIxVkhxb0Nyc2JPX2xMMWx3V2J3c0kwQWs5dW9N?oc=5)
 
@@ -82,6 +112,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L4）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWl4Nl9fM3gzSjg3amxEWWFyMF9BN0tfeWI1S0Y2TnhIOHFHM1Q5OVloQzYxWHV1UWRzeTRKSFkxN2xSZDVPWjk5M0hNLVVuUGtYWXo1cE1GX0xQS1E4VWJCbFRYd25uZnFTRTkyTUlpbVBscXRqQlRkbXd5OVZHRU56a3ZtUDNVQWVTbw?oc=5)
+
+---
+
+### [一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xSnZSREhMZFcxV3BIOUVtNlZvMUxYTk5nZVhXeGNhUURZampKemtQYlNnYk1ZNXRuUnV2T1dYdkZ5UW00OUZOb0trZ1RMNklMQUNKVGFfU2tiSHRBUllid3lONVhtZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">脊髓炎</span>
+
+<span class="news-basis">對應：「脊髓炎」→ 預測適應症「myelitis」（L5）</span>
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xSnZSREhMZFcxV3BIOUVtNlZvMUxYTk5nZVhXeGNhUURZampKemtQYlNnYk1ZNXRuUnV2T1dYdkZ5UW00OUZOb0trZ1RMNklMQUNKVGFfU2tiSHRBUllid3lONVhtZw?oc=5)
 
 ---
 

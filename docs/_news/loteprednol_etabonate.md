@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Loteprednol etabonate 的相關健康新聞報導。原適應症：眼瞼結膜及眼球結膜、角膜及眼球前部構造等對類固醇有反應之發炎，如過敏性結膜炎、酒渣鼻角膜炎、表淺性點...。預測適應症 9 個。"
 permalink: /news/loteprednol_etabonate/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Loteprednol etabonate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Loteprednol etabonate 有什麼相關新聞？">
-<strong>Loteprednol etabonate</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Loteprednol etabonate</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/loteprednol-etabonate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [討論牆 | 17萬件理賠揭貓狗最常見傷病 狗愛得外耳炎貓常嘔吐 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9raUVkRlN0MFBhbXVGd3paMGdKMnJxd0NTOWs4T2RaYW12TWg5dHY4RUk0U2VtSkZwcWlDOHRnNV9hRkJZQnQ4YTJYOU14NVgtS1pDVi1IUjczcm90bGp5Qnp2ZGo?oc=5)
+
+2026-12-19 <span class="news-indication-tag">外耳炎</span>
+
+<span class="news-basis">對應：「外耳炎」→ 預測適應症「外耳炎 (otitis externa)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9raUVkRlN0MFBhbXVGd3paMGdKMnJxd0NTOWs4T2RaYW12TWg5dHY4RUk0U2VtSkZwcWlDOHRnNV9hRkJZQnQ4YTJYOU14NVgtS1pDVi1IUjczcm90bGp5Qnp2ZGo?oc=5)
+
+---
 
 ### [游泳耳藥水市場2035年展望：預防照護與戲水活動推升需求 - 新聞與統計](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORktPRHFRMXpBWUhveS1nQ25wZE5pSURFdDRhcElBMjEtTFhibjd3cnQ3VzlqWFlyMVJVTjVsTDRveFFHRnY3QWV5eWR3Zkw2RzZtUGxFOE43b1BPOXZoNkRuTkVNLUc5d3NUcm5aN2lrbmljUTdQaERvblVCNGE5Rzgtb1A2VG5Vd29WOGRTdEhWY1J0NDNYRG03Z2NaSjhkYjdhUFQ0ZlVleEliejVHMTdOLVJDT0I4SUJDVGtUWGtCeF8zZDd1RF9JZGlaNHJ3R3Jtd0NuZkM0X2dGUGFCOFdJT2d2S09CUGZLbHZZcUJQcWc?oc=5)
 

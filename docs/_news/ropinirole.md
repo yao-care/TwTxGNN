@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ropinirole 的相關健康新聞報導。原適應症：治療帕金森氏症。預測適應症 10 個。"
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Ropinirole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Ropinirole 有什麼相關新聞？">
-<strong>Ropinirole</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ropinirole</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（15 則）
+
+### [從害怕人群到獨立賺錢養自己！20 多歲思覺失調症康復者走出人生新道路 - 奧丁丁新聞 OwlNews](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJN1RSX3h5Y3NiYjJYbk03NHVXZkE3UXg5VDJGbU5SQ29ERlhNejZrLXVoQUpILXVqc3J0d3Y4Vk00TFd5Q2d5dExSbkQxMmhIMGZz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">思覺失調症</span>
+
+<span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
+
+來源: [奧丁丁新聞 OwlNews](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJN1RSX3h5Y3NiYjJYbk03NHVXZkE3UXg5VDJGbU5SQ29ERlhNejZrLXVoQUpILXVqc3J0d3Y4Vk00TFd5Q2d5dExSbkQxMmhIMGZz?oc=5)
+
+---
 
 ### [過動症可能不吵鬧！ 「分心型ADHD」 淪安靜的隱形患者](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWDgtZm9KMGZ4N25maDBUOTJoMzF2NXdJWjhSQndTamFrTlVsX3AxMmliRVpmWmM3RDNYbzBpc0M3NXZRNmMyR013?oc=5)
 
@@ -62,6 +72,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L5）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWl4Nl9fM3gzSjg3amxEWWFyMF9BN0tfeWI1S0Y2TnhIOHFHM1Q5OVloQzYxWHV1UWRzeTRKSFkxN2xSZDVPWjk5M0hNLVVuUGtYWXo1cE1GX0xQS1E4VWJCbFRYd25uZnFTRTkyTUlpbVBscXRqQlRkbXd5OVZHRU56a3ZtUDNVQWVTbw?oc=5)
+
+---
+
+### [Leal Therapeutics執行長Asa Abeliovich押注大腦代謝，以禮來3,000萬美元攻克思覺失調症與ALS - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PQURGcGV2RmhsQllOb1JwT0QwSmdJQ0MyeXU2WXpMTU1XLXQtbHV5d0Q5UDhJNU5lYVdfVG1scXRmbmlxV3dZdlE2T0hwMy1Ma09zVEhZWTlFU3FmVjM4?oc=5)
+
+2026-12-11 <span class="news-indication-tag">思覺失調症</span>
+
+<span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PQURGcGV2RmhsQllOb1JwT0QwSmdJQ0MyeXU2WXpMTU1XLXQtbHV5d0Q5UDhJNU5lYVdfVG1scXRmbmlxV3dZdlE2T0hwMy1Ma09zVEhZWTlFU3FmVjM4?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "漸凍人症 (amyotrophic lateral sclerosis) 相關新聞"
+title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍人症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。17 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。20 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
-# 漸凍人症 (amyotrophic lateral sclerosis) 相關新聞
+# 漸凍症 (amyotrophic lateral sclerosis) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="漸凍人症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍人症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>17 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>20 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「漸凍人症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「漸凍症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,39 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（20 則）
+
+### [漸凍症患者自稱用 Neuralink 發迷因幣！開盤幾秒被狙擊、跌掉 89%](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkpIODI4Z1AydUtSUXRjZm15SnBHaDZWNDNqUXJTQ1dnSmxXQTZ1WV9NRG5fZ3R3cG52YWcwLUo3aktweG9ueDM3S05TN0tmaWhJcVZUWXFwSWlhbndZNTZTMmF5bXI2RTRLWXJudVVjOXVuNnZUc1J0aEYtbmJsbWw1MG5uQlRvNkVXTm1KMkpKQU8xT091eUJDZGlDdG9qanNqRWJn?oc=5)
+
+2026-12-18
+
+來源: [動區動趨](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkpIODI4Z1AydUtSUXRjZm15SnBHaDZWNDNqUXJTQ1dnSmxXQTZ1WV9NRG5fZ3R3cG52YWcwLUo3aktweG9ueDM3S05TN0tmaWhJcVZUWXFwSWlhbndZNTZTMmF5bXI2RTRLWXJudVVjOXVuNnZUc1J0aEYtbmJsbWw1MG5uQlRvNkVXTm1KMkpKQU8xT091eUJDZGlDdG9qanNqRWJn?oc=5)
+
+---
+
+### [50歲父罹漸凍症插管！生命最後「眨眼拚出2字」 兒含淚點頭：我懂了](https://news.google.com/rss/articles/CBMiW0FVX3lxTE55UmdUZ1ZTSXgtWFdMbTczcXVKWGlyeUhGXzNHVzVOcHJjN3g3eDZnLVVYZ1RCVWR2UUZPZUJxZkE4RmZpaE5HdnN1SHRkQWk4VWhoTWRsRmFPMXc?oc=5)
+
+2026-12-15
+
+來源: [鏡新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE55UmdUZ1ZTSXgtWFdMbTczcXVKWGlyeUhGXzNHVzVOcHJjN3g3eDZnLVVYZ1RCVWR2UUZPZUJxZkE4RmZpaE5HdnN1SHRkQWk4VWhoTWRsRmFPMXc?oc=5)
+
+---
+
+### [AI重建漸凍症病友聲音 慈善團體募款助溝通](https://news.google.com/rss/articles/CBMiUEFVX3lxTE02ODNCUlFManhZV1BNeEM3dXNCXzJ6cVExZzBpUlAyeU13WG1hWmZMbnAxOE5pZEVERXZjeU1seFFiYTR6MkotU2FtZ2pPOVAy?oc=5)
+
+2026-12-14
+
+來源: [https://bravo-idea.com.tw/](https://news.google.com/rss/articles/CBMiUEFVX3lxTE02ODNCUlFManhZV1BNeEM3dXNCXzJ6cVExZzBpUlAyeU13WG1hWmZMbnAxOE5pZEVERXZjeU1seFFiYTR6MkotU2FtZ2pPOVAy?oc=5)
+
+---
+
+### [漸凍人症音樂人 AI還原嗓音唱作](https://news.google.com/rss/articles/CBMixAJBVV95cUxQWDExdTVEQ0kteU9RXzc4Zk00aV9pWXpxZjB4ekQzX0YxdExoaC1NMm42ekFROGc1ZElLelVfYzNYaXR4cnZJdHM4QUNBYmNjM21TaDRxeEd3dEFPOGNNVExFWTZFc2g4THNqS0FoNEpXVVllUndMbUx4ZmN2VVBfWklLX3AyeFZRUnNEY2JYb1FwcW9lbGRvdDRFNnlkeHhISDVPcXByR2k2ZFBMZUNEVjJrR0luY1dpcGpsbG1PdEJwX2lPZGNWWnJ4MHM2dFpQLTRyVkI3Zzg5OWZVdGFxWGdJalplMzh6WFJJOHVjandYN291UGoxbjhHZ0w1Y1pZNEJMSmdfTlQ1ejFTNWlTVVc5QnNBOUhjTWpDX2ZlbXhDVm4xOXFBV2tlcnFZZ2dzanZ1VDBXRHQ4czBVbGpNRktobTQ?oc=5)
+
+2026-12-13
+
+來源: [東方日報](https://news.google.com/rss/articles/CBMixAJBVV95cUxQWDExdTVEQ0kteU9RXzc4Zk00aV9pWXpxZjB4ekQzX0YxdExoaC1NMm42ekFROGc1ZElLelVfYzNYaXR4cnZJdHM4QUNBYmNjM21TaDRxeEd3dEFPOGNNVExFWTZFc2g4THNqS0FoNEpXVVllUndMbUx4ZmN2VVBfWklLX3AyeFZRUnNEY2JYb1FwcW9lbGRvdDRFNnlkeHhISDVPcXByR2k2ZFBMZUNEVjJrR0luY1dpcGpsbG1PdEJwX2lPZGNWWnJ4MHM2dFpQLTRyVkI3Zzg5OWZVdGFxWGdJalplMzh6WFJJOHVjandYN291UGoxbjhHZ0w1Y1pZNEJMSmdfTlQ1ejFTNWlTVVc5QnNBOUhjTWpDX2ZlbXhDVm4xOXFBV2tlcnFZZ2dzanZ1VDBXRHQ4czBVbGpNRktobTQ?oc=5)
+
+---
 
 ### [鍾麗淇近況丨9月傳患漸凍人症入ICU 梁靖琪每周探望鍾麗淇揭近況：一直給予陪伴與支持](https://news.google.com/rss/articles/CBMinwRBVV95cUxObzlvNTJNSTA0VFJ4eFo5cFRveEs5SDR5a3VGNlpsMFF3SEdjMXVYUWdfTlZiQ1lmUjBwUmNQWE10UzN2VGxfWGl4WFRkMkJqUUs1QXMtaHNsZ18wNnRvdFpENkhrMGwyMEQ4QUNXclp2dGM4MzZBQnJFeUk0dklianRFczgyTlExSTI2NmFmMkN1TENIMU9MbjdWa3Y3V253V29CLW9NY1U1TW5XMi11dXcyeE1vNXVwdkozV29odGV4U1lYd09rbl81MUZKSUFyaTZQSHh3T0JLdHFOT2JBVVdSS1V3N0lDLU4tRVZCTkVQTmZwR25EcUxfS2xvTHI5UExickRPOTIxcGFoZ3JyVzRCTGRpZEpQSVg3WEpYaGZXZWpVMU5XcFpTTGMyVWI5X0R4Z0JWR1hjTENwVko5akY4TF9sa0ZTZi1QbmdvNjJOeXMtdXNTbXlwRVVkaF90RkRXOWFoeUFycW5oanhlaVlTUk1maFlmM29ETV90R3dzUWpZcDZmU3VyQk9sLWxTaWlTQ0UwU1dGUmRZUHg0Z2dPYk5nQU8xdnRUc25mVjhlYXRCSWxmajhVWVcxWUl2SEJQVGszOTctRlBfVHkzYU51bVphR1RqVUNXdXd3RW0xTk8tNFN5YWJWckx3TzJaQTROd3hLajhJQ0hCNnlUMEVsNExuNFBJenQ4YXBmc2RXWExtY285VFpLQWVFOGs?oc=5)
 
@@ -159,14 +191,6 @@ last_modified_at: 2026-12-12
 2026-11-26
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBiSlh4ZzhteUhINXhlbUdGSzk4OTNfV1dBcVdvcVk2NnVVa3o4ak5DaW5Oc2J6WUdxblEzV1c5MGk1TFRuUHN2aXJjN04zUGtYb25YcnpMT2FFWVJvVFZEUTlCOVQ5M0szV2w2V1VldHM1N2RWbmRXTENB?oc=5)
-
----
-
-### [韓國研究團隊解開漸凍症與失智症神經細胞死亡路徑，抗氧化蛋白成關鍵 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1kMWptNlRlbjlBc2lvRGtYNjRXTlh3V1FrYUlvTGszWDV6cjZqMlE1bWI3YmtQbTJnZXJ4dHZEVy1lcHpOc3BHNEt3T09QcUVUUENRU2NZcktHRGhNLS1QaEZIdDBiYVNsRGNfbVZLc3J1ajlzajhqQ05n?oc=5)
-
-2026-11-18
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1kMWptNlRlbjlBc2lvRGtYNjRXTlh3V1FrYUlvTGszWDV6cjZqMlE1bWI3YmtQbTJnZXJ4dHZEVy1lcHpOc3BHNEt3T09QcUVUUENRU2NZcktHRGhNLS1QaEZIdDBiYVNsRGNfbVZLc3J1ajlzajhqQ05n?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "人類免疫缺乏病毒感染 (HIV infectious disease) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "人類免疫缺乏病毒感染 (HIV infectious disease) 的相關健康新聞報導。2 則新聞、13 個相關藥物。"
+description: "人類免疫缺乏病毒感染 (HIV infectious disease) 的相關健康新聞報導。3 則新聞、13 個相關藥物。"
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # 人類免疫缺乏病毒感染 (HIV infectious disease) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="人類免疫缺乏病毒感染 (HIV infectious disease) 有什麼相關新聞？">
-<strong>人類免疫缺乏病毒感染 (HIV infectious disease)</strong> 目前有 <strong>2 則</strong>相關新聞報導，13 個相關藥物。
+<strong>人類免疫缺乏病毒感染 (HIV infectious disease)</strong> 目前有 <strong>3 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [討論牆 | 我國捐血具多重安全把關機制 網傳人類免疫缺乏病毒感染者捐血貼文 疾管署將依法送辦 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bENGWW50T1NrTmJsZE5YQm1VdjJmVGozQUZmLWJXcktUS3czWmx6WktieDdLREtVa0pENjNBSncycmlrZk92VzFGVTdYVnoxYW1sbVI4Uy1UMlZGRDlLSS1VU2Y?oc=5)
+
+2026-12-08
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bENGWW50T1NrTmJsZE5YQm1VdjJmVGozQUZmLWJXcktUS3czWmx6WktieDdLREtVa0pENjNBSncycmlrZk92VzFGVTdYVnoxYW1sbVI4Uy1UMlZGRDlLSS1VU2Y?oc=5)
+
+---
 
 ### [回應網傳人類免疫缺乏病毒感染者捐血貼文 疾病管制署表示相關訊息將依法移送法辦 並澄清我國捐血已具多重安全把關機制](https://www.mohw.gov.tw/cp-16-88718-1.html)
 

@@ -3,9 +3,9 @@ layout: default
 title: "針眼 (hordeolum) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "針眼 (hordeolum) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
+description: "針眼 (hordeolum) 的相關健康新聞報導。3 則新聞、2 個相關藥物。"
 permalink: /news/hordeolum/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # 針眼 (hordeolum) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="針眼 (hordeolum) 有什麼相關新聞？">
-<strong>針眼 (hordeolum)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
+<strong>針眼 (hordeolum)</strong> 目前有 <strong>3 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,21 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
 
 ### [中秋節烤肉吃太油！小心免疫力下降、眼睛發炎長針眼| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTE53QXc1WDdxallfbHJCNXNEdXdwVDRsNFRaaGlVX3NxbkpFNjBfcmhWaDd0Z1QwaDNnMFBCMFF0eTVrRHNHUGc?oc=5)
 
-2026-12-06
+2026-12-13
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE53QXc1WDdxallfbHJCNXNEdXdwVDRsNFRaaGlVX3NxbkpFNjBfcmhWaDd0Z1QwaDNnMFBCMFF0eTVrRHNHUGc?oc=5)
+
+---
+
+### [眼瘡分別｜眼生瘡未必只是眼挑針！麥粒腫、霰粒腫症狀大不同9種情況要求醫| 眼科](https://news.google.com/rss/articles/CBMi1AJBVV95cUxNSXRkRmxnLW8wSzZYb181U3NYcEtJb0RMRTZoQzVZNVpfNERXT1I3OUw1clhLN2RfNXBacDJHaWZzY1RST3FmZlZINE5MOExPTlItcUVGVW9YYUtqQlJySUR3cGZ1Y3dNQk1GRmV2bkRWSGduNjdfVV9TRUQteHBKYXpRc3J3VUhBVnNDTmpTY3lZTDdtUWgwLXM2UHNDSjZ2bGFQS3RsazRldkU3NHRMb29KMzhvaGt4X2tCV1NpMmNsVDlaeWpvSFJncjFFTTB3YzVWMENXN1lEejZDXzRSLS1ndmRGUHFaOWVPZENHb2pxMlhNeXVhNGdvU2o2V3V2NUdYbWNkN09NTEJ3aGhWVDFxTjJUT19HTl9PMmVOdWFHWkotMUxTTTZIM29sTktoRHVIWTg0R3B6WllKeV9uZWhQcS1WLXhqVWRyMnlISFdHYm5q?oc=5)
+
+2026-12-12
+
+來源: [東方新地](https://news.google.com/rss/articles/CBMi1AJBVV95cUxNSXRkRmxnLW8wSzZYb181U3NYcEtJb0RMRTZoQzVZNVpfNERXT1I3OUw1clhLN2RfNXBacDJHaWZzY1RST3FmZlZINE5MOExPTlItcUVGVW9YYUtqQlJySUR3cGZ1Y3dNQk1GRmV2bkRWSGduNjdfVV9TRUQteHBKYXpRc3J3VUhBVnNDTmpTY3lZTDdtUWgwLXM2UHNDSjZ2bGFQS3RsazRldkU3NHRMb29KMzhvaGt4X2tCV1NpMmNsVDlaeWpvSFJncjFFTTB3YzVWMENXN1lEejZDXzRSLS1ndmRGUHFaOWVPZENHb2pxMlhNeXVhNGdvU2o2V3V2NUdYbWNkN09NTEJ3aGhWVDFxTjJUT19HTl9PMmVOdWFHWkotMUxTTTZIM29sTktoRHVIWTg0R3B6WllKeV9uZWhQcS1WLXhqVWRyMnlISFdHYm5q?oc=5)
 
 ---
 

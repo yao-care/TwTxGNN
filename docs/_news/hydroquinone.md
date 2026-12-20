@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Hydroquinone 的相關健康新聞報導。原適應症：黑斑、雀斑。預測適應症 4 個。"
 permalink: /news/hydroquinone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # Hydroquinone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Hydroquinone 有什麼相關新聞？">
-<strong>Hydroquinone</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Hydroquinone</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/hydroquinone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [男子失眠求醫驚揭三期大腸癌！醫揭耳朵現「1種黑斑」早已成警號：附4種患癌異常面相 - UHK 港生活](https://news.google.com/rss/articles/CBMiggRBVV95cUxPdWhtNG9Uc1VpUU1lb25rX2RTanBKNFFYcnJnZG42Zk1DbURsU2RmbExwRUpIZ3dKT3I5YzZjTXJvRi1QcmhrMGNSbTFJS3hzVkd0cnJCSXhGV3BaVjFKSnkzNi1IMXZnZ25MY0VsMk1iSW85RDIxM3A5M3otZlBseUVBWVI5V3ZzcjBaZEd2dDRHWkVxOThaazFEbHJvTzVpSnc2M0JTVnUxTHM1QjhmUVI0dnRQYTRBUFR3R1V5SmotNUxNOXJuZnVlN3RnRi1zMVk0NkNrdFhNTzRMNkpQV3F5cmZSWlk1Ri1zaEhvZVFXTXFRVnpRS2NvWXBGV2U4Si1uR3BRNTNNVHN1V2hqYWo4ZkNaU212SlFickdYV0p5c0JHQlBLTGc3WnNqekJlNTlVRVVaa1NsNjZudHpJZG9xc3ZUVUI3by1QN0Fva1pObERHd2t3RS04eEw2S1ZncURWNEU0aWNzWTRnVURVUzhJX25oZUZxa3RHQkU5Z2pRRWdYZUY0OHRxVVRrSkRWTWN3WG5JVVI3UlRlamFxRUNhV0Q1eWVFck1Ra3ZzVHVYTnBOcXJoUWk5ZC0zR2ZsOC0zT09XOFJTVjdoNXk0UHhaU1pnelVOUHVuNjVMZEJHUFkzb2RPVF8yWHAtOW9fMnMtdzN1c3JIRVhlcG5DLTln?oc=5)
+
+2026-12-15 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">黑斑</span>
+
+<span class="news-basis">對應：「黑斑」→ 原適應症</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMiggRBVV95cUxPdWhtNG9Uc1VpUU1lb25rX2RTanBKNFFYcnJnZG42Zk1DbURsU2RmbExwRUpIZ3dKT3I5YzZjTXJvRi1QcmhrMGNSbTFJS3hzVkd0cnJCSXhGV3BaVjFKSnkzNi1IMXZnZ25MY0VsMk1iSW85RDIxM3A5M3otZlBseUVBWVI5V3ZzcjBaZEd2dDRHWkVxOThaazFEbHJvTzVpSnc2M0JTVnUxTHM1QjhmUVI0dnRQYTRBUFR3R1V5SmotNUxNOXJuZnVlN3RnRi1zMVk0NkNrdFhNTzRMNkpQV3F5cmZSWlk1Ri1zaEhvZVFXTXFRVnpRS2NvWXBGV2U4Si1uR3BRNTNNVHN1V2hqYWo4ZkNaU212SlFickdYV0p5c0JHQlBLTGc3WnNqekJlNTlVRVVaa1NsNjZudHpJZG9xc3ZUVUI3by1QN0Fva1pObERHd2t3RS04eEw2S1ZncURWNEU0aWNzWTRnVURVUzhJX25oZUZxa3RHQkU5Z2pRRWdYZUY0OHRxVVRrSkRWTWN3WG5JVVI3UlRlamFxRUNhV0Q1eWVFck1Ra3ZzVHVYTnBOcXJoUWk5ZC0zR2ZsOC0zT09XOFJTVjdoNXk0UHhaU1pnelVOUHVuNjVMZEJHUFkzb2RPVF8yWHAtOW9fMnMtdzN1c3JIRVhlcG5DLTln?oc=5)
+
+---
 
 ### [原隻椰子外觀正常切開驚現「發霉黑斑」！專家警告恐藏3大風險 外國曾有男子飲一啖即致命](https://news.google.com/rss/articles/CBMivwRBVV95cUxNV3J0Y3BmZmlOT25zX2s5RGF5aVJiQ3JIdy1KM01TT0I4QkhnR3JrTGhCUjQ5V1dvalhaUWliZWlxMlBYeUhwaU83SEl6WTBpSFJSMVF6TU1teVZTNmhhNkhLUzJVOWMycTFhTG13MlBsQTZJaF82enl0VUZpZUFlc2ZMSENfeHd2VTJRSjJkTkVLb2poQkVONU4wb2NpTDdEbWUzN01SUGNLVndlNkgzTkQtaXVhTlZ1X3FCWE96czNFUzY1N3l5T2JJZ28tS0RvWEJVd0FfT2NMN0ktQ0gwMUM4ZzBTVGlNa0Zhc3hNZjJiQWRmSmJDbEI2QkQ3YmNLUEpKem85Rzl3OWZoc3VPQ3Y1eE5wU09RVTJiSERQNERuWC0tcS1uaGxvOXJqUVY2LTI3dXctWWhSR0hPdlNoTm1JdWoxT1NQODdYRnpVUVNMZi1kOFN1a3d2bjRiM2M4MGFYaGw5bjJLaUJnWm9mcTFPdlR0SjN6bmFJVURsZkY1WXZOY2xHY0VFSEszbVpaVFlqUEpSdExlb3lCSzluOWg3dWo3ZV9vT0RVa2lMaDJ3VmJfMzZDUE96a2xjamN5VGNrYUpCaXpoTnM2dENHcjNsNlA2QzU3YnVibVdWUU5wcXd6Z294aUJ0VWc5UmVPTlhId3hwLXJjWmRnaW9yd3o4V0NCNVNBTTFTSlhYSk1MdVZqZDJ2N1NmWmxoUHZMUklNVjlucDdYN19CTjYxSDhIdV9TcU9hMWJ5RmtHTdIBjwFBVV95cUxQeUNSbGZzZDJGbjZ3WDVETHpiWGxkOWxTSHRjVVFMdFl6WWM4SUZvbExDYm1Sb29ZMnAzODRZdHg3Y1o2QWZkSnhQemxobVZUNkx0VzNQN3VFV1F3aFhtc3FySWFmY2Jmdjd2NzhVcE10SnRQejNUTkJaQzhSZlRqLVZPZ1NvVFdaWkpPcVdtTQ?oc=5)
 

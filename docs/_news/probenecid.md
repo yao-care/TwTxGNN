@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Probenecid 的相關健康新聞報導。原適應症：痛風、痛風性關節炎、青黴素及 PAS 之血中濃度增強維持。預測適應症 3 個。"
 permalink: /news/probenecid/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Probenecid 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Probenecid 有什麼相關新聞？">
-<strong>Probenecid</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Probenecid</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,67 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/probenecid/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（39 則）
+## 相關新聞（44 則）
+
+### [尿酸｜戒吃海鮮內臟都高尿酸兼痛風？醫生揭真正元兇 兩種飲品比豆製品更傷身 關節不痛≠痊癒 - myTV SUPER](https://news.google.com/rss/articles/CBMiiAVBVV95cUxOQWpyTF9YQ25aSm1HcFVpdTZhWktwMml4SklZbC1PT01WdDlrNUxUY1pUeVFrSzZWeFZYdjJGc2RrdzM0ODZiRERCaTNFRG9IbFd4Mno3VHdxNVVkUVRjdXZ5a3J2a21XOWMtLTgyRkd6Y3diQjFobUcwRDBFaVJWWm9Dd1ZzckpHZ2pxS2h2YVNub3cyclJUNkJ1RTN2UDdoUlB3V1JTd09vMGIzOHBSdnFCdXIxaFpjTUItUWpGRl9FeXI3bk1Nb214RHNRelotQkpYYndvV0VuUnFjTnRQZmdEelNQSVV4WElTRHU1b09lMlJvOW9pbDRFZ1JfWk9hRjh1QVFWSDhIQkJjNmpKcW4wTjFrTmJlbjBjcFNFMl9uZ3c2dDlmQWwtSUZ1ajdMTjFsa0RRQ0R2RUVlMkR5V3BHRGtvQ0V4MjdxODBLQ3l1SEVEN1BnUTJpZ1RCc0ZyckJmRGFURGNaUWlDRHV2cVJxd0xZN2luaGxXQ1pTNWNzbzhraW1qWkpWQldWSGwyWUR1TWk2cWE3R0U3S3VtUVlMZzR2UlFlTGJmTmtMNzJaeHQ3SWhuenRmeEJtc1JUMTNjMHhxVnQzNklzYmdZeTJfZTJmTkdhZjF0aXU0cU96azJoWXZKbnZ5dnkydXdUSnpzMGJFUEVSZWstY0FpREpVZ2pJZGVkQ0JpTzZyak9QMDNxVFpiN2ZHNGhCRnBSOXJJQ1BwOU5XSkxUc0dQbUU1SzVqVEl3WEgzeHJtZ0U0ZUl0MTZpMmk2MUU3RnNhX1ZNRlVBLS1rME5mTHVESEN2VDAwLUhmYzVzaWpiUFYyU3g5b1Y3YWNVQWlXV2RodzlfbUE4dk0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMiiAVBVV95cUxOQWpyTF9YQ25aSm1HcFVpdTZhWktwMml4SklZbC1PT01WdDlrNUxUY1pUeVFrSzZWeFZYdjJGc2RrdzM0ODZiRERCaTNFRG9IbFd4Mno3VHdxNVVkUVRjdXZ5a3J2a21XOWMtLTgyRkd6Y3diQjFobUcwRDBFaVJWWm9Dd1ZzckpHZ2pxS2h2YVNub3cyclJUNkJ1RTN2UDdoUlB3V1JTd09vMGIzOHBSdnFCdXIxaFpjTUItUWpGRl9FeXI3bk1Nb214RHNRelotQkpYYndvV0VuUnFjTnRQZmdEelNQSVV4WElTRHU1b09lMlJvOW9pbDRFZ1JfWk9hRjh1QVFWSDhIQkJjNmpKcW4wTjFrTmJlbjBjcFNFMl9uZ3c2dDlmQWwtSUZ1ajdMTjFsa0RRQ0R2RUVlMkR5V3BHRGtvQ0V4MjdxODBLQ3l1SEVEN1BnUTJpZ1RCc0ZyckJmRGFURGNaUWlDRHV2cVJxd0xZN2luaGxXQ1pTNWNzbzhraW1qWkpWQldWSGwyWUR1TWk2cWE3R0U3S3VtUVlMZzR2UlFlTGJmTmtMNzJaeHQ3SWhuenRmeEJtc1JUMTNjMHhxVnQzNklzYmdZeTJfZTJmTkdhZjF0aXU0cU96azJoWXZKbnZ5dnkydXdUSnpzMGJFUEVSZWstY0FpREpVZ2pJZGVkQ0JpTzZyak9QMDNxVFpiN2ZHNGhCRnBSOXJJQ1BwOU5XSkxUc0dQbUU1SzVqVEl3WEgzeHJtZ0U0ZUl0MTZpMmk2MUU3RnNhX1ZNRlVBLS1rME5mTHVESEN2VDAwLUhmYzVzaWpiUFYyU3g5b1Y3YWNVQWlXV2RodzlfbUE4dk0?oc=5)
+
+---
+
+### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+---
+
+### [【機張市場】總角大蟹총각대게，帝王蟹、松葉蟹一次吃，30萬韓元享受超豐盛痛風大餐！ ｜Ruby說美食享受旅... - WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FR3dIWGU5RE5uZkdWUWNYYmFDM2s5S1l2aVNzclRWX0FnOHhLeVFnR1BubUU0UmdnWUtDNUpMM2haZWVINHVaejFvdWhuOU1WTVBDWVktV0EtZDl2eXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FR3dIWGU5RE5uZkdWUWNYYmFDM2s5S1l2aVNzclRWX0FnOHhLeVFnR1BubUU0UmdnWUtDNUpMM2haZWVINHVaejFvdWhuOU1WTVBDWVktV0EtZDl2eXc?oc=5)
+
+---
+
+### [健康網》三高、痛風這樣吃火鍋！專家授4口訣 清湯小心藏高鈉](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9INnVhMFhHVUdTN09BNkVheEc1TDIwWV9aWW5wOTNQTkZ3c1B2QWFjczhPc2luTmFqLXNVOXFjbXUyTlpmTkl3YkkxUU5Qb081ZTd4NEsxemJFN2RtVHJuSFhKZE8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9INnVhMFhHVUdTN09BNkVheEc1TDIwWV9aWW5wOTNQTkZ3c1B2QWFjczhPc2luTmFqLXNVOXFjbXUyTlpmTkl3YkkxUU5Qb081ZTd4NEsxemJFN2RtVHJuSFhKZE8?oc=5)
+
+---
+
+### [都錯了！痛風可吃高普林食物　醫解答：「這2事」才是關鍵](https://news.google.com/rss/articles/CBMirgFBVV95cUxNalh2b2U2b0VWM1ppb0ZlOEo0bTlfdUMySzZtNkV4VmFNUzVLa1Z4bFVka2ZJZ2NrTk90MmNtQWxkVnRQWnVHMF9FVTZMal91akYtRHNyakhwQklsaFJXS3MyQUlMTGJ6Wngzdmw0eWZ2Tk82M2hlVlZmbkROYWZJMXNtVERWWTZaaVFXWVNTSTZNODBaNHkybVJCZ3Z3ZUJKZGtFaVBHaWp3dnhuYWfSAUxBVV95cUxQMUlXaE1jMWN3dk9ja2RXQ3RzZTNFaVYtV1Jjd2FZemVUcHpmSUVObkpHVkNSZVlSWjRYWEt4OVZWUFFEWFJyeEIxQkl0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMirgFBVV95cUxNalh2b2U2b0VWM1ppb0ZlOEo0bTlfdUMySzZtNkV4VmFNUzVLa1Z4bFVka2ZJZ2NrTk90MmNtQWxkVnRQWnVHMF9FVTZMal91akYtRHNyakhwQklsaFJXS3MyQUlMTGJ6Wngzdmw0eWZ2Tk82M2hlVlZmbkROYWZJMXNtVERWWTZaaVFXWVNTSTZNODBaNHkybVJCZ3Z3ZUJKZGtFaVBHaWp3dnhuYWfSAUxBVV95cUxQMUlXaE1jMWN3dk9ja2RXQ3RzZTNFaVYtV1Jjd2FZemVUcHpmSUVObkpHVkNSZVlSWjRYWEt4OVZWUFFEWFJyeEIxQkl0?oc=5)
+
+---
+
+### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+---
 
 ### [Sick問識答｜骨科醫生拆解 退化性膝關節炎4大常見症狀 非老人獨有！1類人退化特別快 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
 
@@ -48,6 +108,16 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [韓國Hyundai Bioscience子公司Penitrium Bio放棄類風濕事業，全力投入抗癌藥…向CnPharm支付30億韓元技術授權金 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
+
+---
+
 ### [興業證券：類風溼性關節炎現有療法相對成熟新一代靶向療法有望突破現有療效天花板作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
 
 2026-12-11 <span class="news-indication-tag">關節炎</span>
@@ -55,6 +125,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9nM256aDIzOTJ3UHBfTDl0Y1FtMllkdlRuUjUtbThmaUppbWVxcnZGTlVnTHlIelpab0ZQQlcxZmhoTllpTzhob1Vsay1qZjZwdGM0d1dBb0lxTWh1OWthTm5Vd0UxdnZBRUlHU09DSnA?oc=5)
+
+---
+
+### [【即時新聞】Zenas BioPharma(ZBIO)獲摩根士丹利調升評等，看好風濕病新藥潛力目標價上看44美元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdUNUNUZuY25sSEFFdi16TFkweC1FUDdJdzk0STM0VWdwMEF2TjlrUmNPenc3NW9UQU1kZzhpQ3h0QkNETFA0MlhSLW5UWjk3OTNYNEN4dEJBVUZaNkVSVzZkYjZkeVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdUNUNUZuY25sSEFFdi16TFkweC1FUDdJdzk0STM0VWdwMEF2TjlrUmNPenc3NW9UQU1kZzhpQ3h0QkNETFA0MlhSLW5UWjk3OTNYNEN4dEJBVUZaNkVSVzZkYjZkeVE?oc=5)
 
 ---
 
@@ -395,36 +475,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「痛風」→ 原適應症</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFVLY3lha0FzYVZuXzVMaVhnQlRvRWFOcFV2SVJsWXdtMllTU2IySFdxTUZkWG5TMFBqYjk2OTBSNDRkbGg0dHFsWXFCODg0blY2bHN3RUt3emlZYmd2alVYb1hoUk5MQ0EwOHpqckZzMVpiVDBxLWZfaEFCMm9XUmx3?oc=5)
-
----
-
-### [痛風病例激增醫師：做這3件事能減低發作風險| 家居大小事| 生活 | 世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZcF9mU3RYelBPR2MwcFJCd2d4T0V2cGJ6djd5TGtNRGpSMzh3cXh0eVFEb2RkSkphRHhiSldad2JNU3lTNTdudDVLQlJ5R3JqVC1SVEJsYWo4VlNuWXN0bEJR?oc=5)
-
-2026-11-19 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">對應：「痛風」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZcF9mU3RYelBPR2MwcFJCd2d4T0V2cGJ6djd5TGtNRGpSMzh3cXh0eVFEb2RkSkphRHhiSldad2JNU3lTNTdudDVLQlJ5R3JqVC1SVEJsYWo4VlNuWXN0bEJR?oc=5)
-
----
-
-### [痛風病例激增 醫師：做這3件事能減低發作風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZcF9mU3RYelBPR2MwcFJCd2d4T0V2cGJ6djd5TGtNRGpSMzh3cXh0eVFEb2RkSkphRHhiSldad2JNU3lTNTdudDVLQlJ5R3JqVC1SVEJsYWo4VlNuWXN0bEJR0gFnQVVfeXFMTmVfMzY0MVhtYjBrU3gwcUNuTTdpeVFENHdoMGE1OEJmN3RnZzBianQ2N2lmTDdkM1dmRVZoaGZjTmxTc1l1c2ItWjd3Znd1djUzUkk2REZiaEZpNUxBUnl0cXRURFhycw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">對應：「痛風」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZcF9mU3RYelBPR2MwcFJCd2d4T0V2cGJ6djd5TGtNRGpSMzh3cXh0eVFEb2RkSkphRHhiSldad2JNU3lTNTdudDVLQlJ5R3JqVC1SVEJsYWo4VlNuWXN0bEJR0gFnQVVfeXFMTmVfMzY0MVhtYjBrU3gwcUNuTTdpeVFENHdoMGE1OEJmN3RnZzBianQ2N2lmTDdkM1dmRVZoaGZjTmxTc1l1c2ItWjd3Znd1djUzUkk2REZiaEZpNUxBUnl0cXRURFhycw?oc=5)
-
----
-
-### [全球痛風患者2050年恐近億 肥胖增風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qb0owMVZHekdrOHRPSk9XYjdhRU9HTEFVeUFxTFZCSEJJMXQ4Y2doOUZzX1Jac0FmUEdVVllfc0N3RTQxbkZmMlp0TTlKTEdsM2VlWGlMaFIycXEyLTV4NjlR0gFnQVVfeXFMTkRkc1ZhSVpEYU5mZmFTeUJyZzBvOVItenplUUt4QS05VFZ5M29NOEZHcFZkaHRRV0U4cGZTOVpHWVdfYWs5X1pOTWtRdXAweU9EbHUxWktsa3dMTFpoWXB2ZnRFVEFnWQ?oc=5)
-
-2026-11-17 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">對應：「痛風」→ 原適應症</span>
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qb0owMVZHekdrOHRPSk9XYjdhRU9HTEFVeUFxTFZCSEJJMXQ4Y2doOUZzX1Jac0FmUEdVVllfc0N3RTQxbkZmMlp0TTlKTEdsM2VlWGlMaFIycXEyLTV4NjlR0gFnQVVfeXFMTkRkc1ZhSVpEYU5mZmFTeUJyZzBvOVItenplUUt4QS05VFZ5M29NOEZHcFZkaHRRV0U4cGZTOVpHWVdfYWs5X1pOTWtRdXAweU9EbHUxWktsa3dMTFpoWXB2ZnRFVEFnWQ?oc=5)
 
 ---
 

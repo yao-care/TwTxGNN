@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "圓形禿 (alopecia areata) 相關新聞"
+title: "斑禿 (alopecia areata) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "圓形禿 (alopecia areata) 的相關健康新聞報導。9 則新聞、5 個相關藥物。"
+description: "斑禿 (alopecia areata) 的相關健康新聞報導。10 則新聞、5 個相關藥物。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
-# 圓形禿 (alopecia areata) 相關新聞
+# 斑禿 (alopecia areata) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="圓形禿 (alopecia areata) 有什麼相關新聞？">
-<strong>圓形禿 (alopecia areata)</strong> 目前有 <strong>9 則</strong>相關新聞報導，5 個相關藥物。
+<p class="key-answer" data-question="斑禿 (alopecia areata) 有什麼相關新聞？">
+<strong>斑禿 (alopecia areata)</strong> 目前有 <strong>10 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「圓形禿」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「斑禿」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [朱珠拆下髮片、露出斑禿畫面太震撼 針對角色回應了](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+2026-12-13
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+---
 
 ### [掉髮原因不單純！雄性禿、圓形禿大不同，中醫師解析火針治療- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWN2U1VYUlJlbHRscFptWWJZdXViRnBpYW9KT3BHOTZ3Uy1jUFhwQllSUi1QU0hLcUp6M0ZMazJNUTQwWVRxUjJqMGVNSXM0NWFDS2syUWhEN0dhdWxUcndQeEZXRS1Ba0JFbFZJMmJhRkFQdmd3WGtXeWRkcHNLVlY0bUNuaWw0ZEpUczFJeVdmUQ?oc=5)
 

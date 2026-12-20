@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone 的相關健康新聞報導。原適應症：風濕性疾患、支氣管氣喘、腎炎症候群、過敏性皮膚疾患。預測適應症 9 個。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Prednisolone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Prednisolone 有什麼相關新聞？">
-<strong>Prednisolone</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Prednisolone</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/prednisolone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（48 則）
+## 相關新聞（50 則）
+
+### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
+
+---
+
+### [冬至調體質把握三九貼！鼻過敏、氣喘族適用 敷貼時間、禁忌一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
+
+---
+
+### [冬至後進入三九貼時節中醫師：不能取代氣喘用藥- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1BVT3ZjYUlubnl3Q0M5WGZIY1dGRzVsQk5lbk5BMUZ0dGs0ODRmbzd4Z25tUHY0aUNmZEYyYUw4Zm5neGlVWWYyN1NxREpOWmpsSHBack1ZQlBKbHlsMzNuRENVYk5PWV9HLUNYNnZkaVZQUWFNbzJlTGRGdnR3NFBCZFFHZklKazZZ?oc=5)
+
+---
+
+### [肯亞成千兒童罹風濕性心臟病 慈善組織攜手醫院補貼百萬手術費 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+---
 
 ### [3個月大嬰兒染RSV住院祖孫都要留意重症警訊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
 
@@ -54,6 +94,16 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [朱珠拆下髮片、露出斑禿畫面太震撼 針對角色回應了](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">斑禿</span>
+
+<span class="news-basis">對應：「斑禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iOGlIZHFoekRES0VndUlfZ19nMlpySjFpU2VGTzhvQ0ozRWJ5RlNSNjJFQXlyVTlPUHkwRVVTaEhPS3VGZkFESklkcEs3dnhvZ1VhVUFjbnA5SG5NbUJwNGFn0gFnQVVfeXFMUDVSdkd4TDdHT1Q1NEwzVElfdS1lUXF5SjJiSEl2RGl3MXpsYXBYODlSblE2Z2dJdjdpczMycS15SGZyMHBYVXEyUUxqWmRuZXh1VGpYTFhJbGcxbzF6b0FrU09XcGotWQ?oc=5)
+
+---
+
 ### [Sick問識答｜骨科醫生拆解 退化性膝關節炎4大常見症狀 非老人獨有！1類人退化特別快 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
 
 2026-12-13 <span class="news-indication-tag">關節炎</span>
@@ -61,6 +111,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
+
+---
+
+### [韓國Hyundai Bioscience子公司Penitrium Bio放棄類風濕事業，全力投入抗癌藥…向CnPharm支付30億韓元技術授權金 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE51OXgxQWxoWkNBWktoRWhCUVY0TmZORks3QjdxWjVMT3dCZW1vR1l1dlFhV3FXRkxYUjlVX3pIVVhFMHk2NkNwSEtGSENFMnpjREVZTWtEQU9jcXJlQ3FIaXdWaGZCRjJOclJ2QnU2NVNjMGdLMlpEVHZR?oc=5)
 
 ---
 
@@ -81,6 +141,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「圓形禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWN2U1VYUlJlbHRscFptWWJZdXViRnBpYW9KT3BHOTZ3Uy1jUFhwQllSUi1QU0hLcUp6M0ZMazJNUTQwWVRxUjJqMGVNSXM0NWFDS2syUWhEN0dhdWxUcndQeEZXRS1Ba0JFbFZJMmJhRkFQdmd3WGtXeWRkcHNLVlY0bUNuaWw0ZEpUczFJeVdmUQ?oc=5)
+
+---
+
+### [【即時新聞】Zenas BioPharma(ZBIO)獲摩根士丹利調升評等，看好風濕病新藥潛力目標價上看44美元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdUNUNUZuY25sSEFFdi16TFkweC1FUDdJdzk0STM0VWdwMEF2TjlrUmNPenc3NW9UQU1kZzhpQ3h0QkNETFA0MlhSLW5UWjk3OTNYNEN4dEJBVUZaNkVSVzZkYjZkeVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vdUNUNUZuY25sSEFFdi16TFkweC1FUDdJdzk0STM0VWdwMEF2TjlrUmNPenc3NW9UQU1kZzhpQ3h0QkNETFA0MlhSLW5UWjk3OTNYNEN4dEJBVUZaNkVSVzZkYjZkeVE?oc=5)
 
 ---
 
@@ -471,56 +541,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXYtSTJ4MmRpUjdvbHdjZUtNZTV0WmlmRmVKVlJIa1JXQ294bUl2a3Q3QkJYWlFvbms5d2FSSFNFMnhlNDhSb3FSNHh5REdpTXc?oc=5)
-
----
-
-### [浸大聯合研究 | 揭示免疫細胞新機制，預防類風濕關節炎的潛在解決方案](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fVlJFR2Z5ZW5XNDhqd3U5SHNLN3VNNWRKNWJ6QmxvdTVGN1dWRFl1dVozQVFUWV9wa0dfTS04blFRRDRnU3RXSjFNcW1jSVE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">類風濕關節炎</span>
-
-<span class="news-basis">對應：「類風濕關節炎」→ 原適應症</span>
-
-來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fVlJFR2Z5ZW5XNDhqd3U5SHNLN3VNNWRKNWJ6QmxvdTVGN1dWRFl1dVozQVFUWV9wa0dfTS04blFRRDRnU3RXSjFNcW1jSVE?oc=5)
-
----
-
-### [討論牆 | 搞笑諾貝爾獎研究證實：「鬼剃頭」會影響到鼻毛數量 讓人更容易過敏！ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV0RtUV9QZ09OVXR0ZnpiM2tRZEJfOTZQQkE1NlJUVWVZYWtRbTQ5V21NQzR3bHRkUFBrWE5Lal9icU05Q1pobzAtQXBWampKeVBCWW9ORzlmV215Rnl5ZEEzcTI?oc=5)
-
-2026-11-26 <span class="news-indication-tag">鬼剃頭</span>
-
-<span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV0RtUV9QZ09OVXR0ZnpiM2tRZEJfOTZQQkE1NlJUVWVZYWtRbTQ5V21NQzR3bHRkUFBrWE5Lal9icU05Q1pobzAtQXBWampKeVBCWW9ORzlmV215Rnl5ZEEzcTI?oc=5)
-
----
-
-### [不喘不代表痊癒…40歲女氣喘未治療 急性發作險喪命](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbFRvOTlLSENnempnRDJIOUdHMmYzX1p1UUhqeGVnV1lqQ0pyNzZsMGgzQlA3MFJfZkhfRE9qT1NXRW0taWwxNUJEMEpVTGxM0gFWQVVfeXFMT3pkSkhyQ3dmY0JLdVUySnRXbjI5Um5SSGtaVjhKM2JIenRzZjRrTUxiRXptUTFoV0NXS1NLekdjYW9ucnZGbVhvanVKeW1VTlpPVUpZdXc?oc=5)
-
-2026-11-26 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbFRvOTlLSENnempnRDJIOUdHMmYzX1p1UUhqeGVnV1lqQ0pyNzZsMGgzQlA3MFJfZkhfRE9qT1NXRW0taWwxNUJEMEpVTGxM0gFWQVVfeXFMT3pkSkhyQ3dmY0JLdVUySnRXbjI5Um5SSGtaVjhKM2JIenRzZjRrTUxiRXptUTFoV0NXS1NLekdjYW9ucnZGbVhvanVKeW1VTlpPVUpZdXc?oc=5)
-
----
-
-### [韓菲《媽祖在人間》親吐與媽祖奇妙緣分 喬湲媛為戲真剃「鬼剃頭」拚了](https://news.google.com/rss/articles/CBMikANBVV95cUxPYTVuRDl3SzFjVm9DLWRWVk9rWUxUbHh0STRvaFVaTHRiQVZidU1YM0otbmdDdWpRY2xoMFRMS2xfbHJFYjhrVTRTTnBZZTRpZGpKMXlYUFR5OHVZamFnWDUwcTdZc1dUV2IxUkZRWERITmpyRXVDX3QzWW1obWpyWldLbC1mbi0wcm9OTzhhbHpObUVXbzdraG93SUlDS0Z1cEdQcDVIUElUQ3hqNDFwQVNpbzNPbnE3VGFDZmxGUk1EamdUS3NSd183NmkydEh1elVtRGVZX3B1RTdmRlQtWWd1RWkyOHhMTjh0eXQ4VWRESUlJUnM3ZklYSHk2NHM2R0Y2Y1lPbmctTGZjQ1hSek5Id0RMSEN1aFRVMDc5eld6MlhjYkR6VVJBUTlLYW04a1IyaUotSzBSajFXLWhmbmNWQXpSNlBLMUdnbzB5ZVFnWWZmVndMUGFCNVZPYUpEcmRFUlRoQnc0S0ZRYUJPQy1kQ1VUOUhKdWk2Slp6N2tPSDhwWEJudkFQM25HV2Yw?oc=5)
-
-2026-11-26 <span class="news-indication-tag">鬼剃頭</span>
-
-<span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMikANBVV95cUxPYTVuRDl3SzFjVm9DLWRWVk9rWUxUbHh0STRvaFVaTHRiQVZidU1YM0otbmdDdWpRY2xoMFRMS2xfbHJFYjhrVTRTTnBZZTRpZGpKMXlYUFR5OHVZamFnWDUwcTdZc1dUV2IxUkZRWERITmpyRXVDX3QzWW1obWpyWldLbC1mbi0wcm9OTzhhbHpObUVXbzdraG93SUlDS0Z1cEdQcDVIUElUQ3hqNDFwQVNpbzNPbnE3VGFDZmxGUk1EamdUS3NSd183NmkydEh1elVtRGVZX3B1RTdmRlQtWWd1RWkyOHhMTjh0eXQ4VWRESUlJUnM3ZklYSHk2NHM2R0Y2Y1lPbmctTGZjQ1hSek5Id0RMSEN1aFRVMDc5eld6MlhjYkR6VVJBUTlLYW04a1IyaUotSzBSajFXLWhmbmNWQXpSNlBLMUdnbzB5ZVFnWWZmVndMUGFCNVZPYUpEcmRFUlRoQnc0S0ZRYUJPQy1kQ1VUOUhKdWk2Slp6N2tPSDhwWEJudkFQM25HV2Yw?oc=5)
-
----
-
-### [沒喘不代表氣喘好了！ 醫揭只靠救急藥風險 恐造成肺功能不可逆損傷](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fbkg0WWhmSzRxQWVrM0VEMENCSHR3M1oyQjFENjkyZDM3MDZqbWdQdHRXZk1RaG8zeEIxNXdoVGFWNG1VbllhWGlaYmpENF9JZV9OcDFWU2pGSENi0gFiQVVfeXFMTU91TjhrWFNVeW9RQkVZeWdpcWtMaFBDdnZrYnZJcTEwNEUwLVZXQ3VfdU9POU00WlVkU0UzaW1GbC1pR0N5djNwV2tWSFMyYVNrY3BsaXZqVHNXUTkzYzNWX2c?oc=5)
-
-2026-11-26 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fbkg0WWhmSzRxQWVrM0VEMENCSHR3M1oyQjFENjkyZDM3MDZqbWdQdHRXZk1RaG8zeEIxNXdoVGFWNG1VbllhWGlaYmpENF9JZV9OcDFWU2pGSENi0gFiQVVfeXFMTU91TjhrWFNVeW9RQkVZeWdpcWtMaFBDdnZrYnZJcTEwNEUwLVZXQ3VfdU9POU00WlVkU0UzaW1GbC1pR0N5djNwV2tWSFMyYVNrY3BsaXZqVHNXUTkzYzNWX2c?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE45Zlo3bklOb0xMNlAyR0dYYnFiZ180VF9NTTZibzMtOEFBZDJpWFRDTVM1d1kzUmNnTzljU3BKT2dLcEpQaHFWWlpjY1dZSVR00gFWQVVfeXFMTUJ1RkRIX3ktWGY0VDVqM3pZUTBrOEw2aVdTSlp2RmJqV1dkQXZ0UC1aSTlFQnJES2hnMjItaVJ3Zl9UMzFzbjdWeWpfUmJaSm1SV2t6SEE?oc=5)
 
 ---
 

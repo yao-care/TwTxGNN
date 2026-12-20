@@ -3,9 +3,9 @@ layout: default
 title: "思覺失調症 (schizophrenia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "思覺失調症 (schizophrenia) 的相關健康新聞報導。7 則新聞、2 個相關藥物。"
+description: "思覺失調症 (schizophrenia) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # 思覺失調症 (schizophrenia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="思覺失調症 (schizophrenia) 有什麼相關新聞？">
-<strong>思覺失調症 (schizophrenia)</strong> 目前有 <strong>7 則</strong>相關新聞報導，2 個相關藥物。
+<strong>思覺失調症 (schizophrenia)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
+
+### [從害怕人群到獨立賺錢養自己！20 多歲思覺失調症康復者走出人生新道路 - 奧丁丁新聞 OwlNews](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJN1RSX3h5Y3NiYjJYbk03NHVXZkE3UXg5VDJGbU5SQ29ERlhNejZrLXVoQUpILXVqc3J0d3Y4Vk00TFd5Q2d5dExSbkQxMmhIMGZz?oc=5)
+
+2026-12-17
+
+來源: [奧丁丁新聞 OwlNews](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJN1RSX3h5Y3NiYjJYbk03NHVXZkE3UXg5VDJGbU5SQ29ERlhNejZrLXVoQUpILXVqc3J0d3Y4Vk00TFd5Q2d5dExSbkQxMmhIMGZz?oc=5)
+
+---
+
+### [Leal Therapeutics執行長Asa Abeliovich押注大腦代謝，以禮來3,000萬美元攻克思覺失調症與ALS - BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PQURGcGV2RmhsQllOb1JwT0QwSmdJQ0MyeXU2WXpMTU1XLXQtbHV5d0Q5UDhJNU5lYVdfVG1scXRmbmlxV3dZdlE2T0hwMy1Ma09zVEhZWTlFU3FmVjM4?oc=5)
+
+2026-12-11
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PQURGcGV2RmhsQllOb1JwT0QwSmdJQ0MyeXU2WXpMTU1XLXQtbHV5d0Q5UDhJNU5lYVdfVG1scXRmbmlxV3dZdlE2T0hwMy1Ma09zVEhZWTlFU3FmVjM4?oc=5)
+
+---
 
 ### [《思覺失調症》神經精神疾病療法開發公司Neurosterix 獲得 1.05 億美元B 輪融資，並招募Karuna Therapeutics 前高管團隊，推進思覺失調症新藥二期臨床- 生技投資第一站](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcUlvSUx4anB4Nk5walpkUVU1RjhQMnJhV21xWUZRQU41SGJsOGdFYjBYbnJ2blVXbGVrR3NlZFZrOVY0enJXa2FkQjdka0JLUGFFb0p0N1Nqd3lPaC1NY1JLRnVjUHBLaDBVTQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。6 則新聞、9 個相關藥物。"
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # 過動症 (attention deficit-hyperactivity disorder) 相關新聞

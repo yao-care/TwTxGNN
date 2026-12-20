@@ -3,9 +3,9 @@ layout: default
 title: "胃病 (stomach disease) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "胃病 (stomach disease) 的相關健康新聞報導。3 則新聞、1 個相關藥物。"
+description: "胃病 (stomach disease) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
 permalink: /news/stomach-disease/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-17
 ---
 
 # 胃病 (stomach disease) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="胃病 (stomach disease) 有什麼相關新聞？">
-<strong>胃病 (stomach disease)</strong> 目前有 <strong>3 則</strong>相關新聞報導，1 個相關藥物。
+<strong>胃病 (stomach disease)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [討論牆 | 一直打嗝不是胃病？醫揭恐是自律神經失調 2招快速止嗝 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UeXFSUzBxeFZ1QWtxcnRuaGF3aDJ0eWIybFF4bldzaUZac0dTV1FHV2tyaFdJTEp6QU10NnNtVUtxNllQQTN1V1FxTm9Lbms4anNNcVViTnV5U3pPNXFxc2RVOXY?oc=5)
+
+2026-12-16
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UeXFSUzBxeFZ1QWtxcnRuaGF3aDJ0eWIybFF4bldzaUZac0dTV1FHV2tyaFdJTEp6QU10NnNtVUtxNllQQTN1V1FxTm9Lbms4anNNcVViTnV5U3pPNXFxc2RVOXY?oc=5)
+
+---
 
 ### [討論牆 | 胃藥吃不停還是痛？小心不是胃病，可能是膽結石在作怪 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YRWQ5eW1OZDR4M3ZEMEM5Z3Q0ME9mMG1xY1NmSzU5S2Vyank0THQ5TC0wQzJSZ2hzOC1jbGYxYlpyLXlCZmZadjBjY2J4ZjVJTmgycHlEeXRjaTRCUmJtaGg0Z1Q?oc=5)
 

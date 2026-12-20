@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Caplacizumab 的相關健康新聞報導。原適應症：合併血漿置換術及免疫抑制劑，治療成人及 12 歲以上且體重 40 公斤以上青少年的後天性血栓性血小板...。預測適應症 9 個。"
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 ---
 
 # Caplacizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Caplacizumab 有什麼相關新聞？">
-<strong>Caplacizumab</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Caplacizumab</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（13 則）
+
+### [94要客訴 &sol; 血友病童媽呼喚武漢包機！誰在作怪？](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1veTBQTXU4UlpCVkFlRmEwYnJuZEhPUE0zU2RxN29Qb2FUY2V4aHpaUEF5eUEwekNPekRhSzFNYWQydjBLaFJuLU1tcGg4OWhlMTdV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1veTBQTXU4UlpCVkFlRmEwYnJuZEhPUE0zU2RxN29Qb2FUY2V4aHpaUEF5eUEwekNPekRhSzFNYWQydjBLaFJuLU1tcGg4OWhlMTdV?oc=5)
+
+---
+
+### [B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zSmxxbDF0bXkyM3dSMFhjMG56NEhpMnBVaFhMN1c4S2JrZHpkVTdZdHVlRmxGczh4UWREbkxyX1hnelV4VzRCOUlSWWVEdVNCcHNfVzBR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zSmxxbDF0bXkyM3dSMFhjMG56NEhpMnBVaFhMN1c4S2JrZHpkVTdZdHVlRmxGczh4UWREbkxyX1hnelV4VzRCOUlSWWVEdVNCcHNfVzBR?oc=5)
+
+---
+
+### [血友病新藥2年數據 逾半病童改月打1針](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VdnVlMmZIeVV1SmdnaHRlc3lFVmdjQjdHalRnSWdIVmdBbGh5dUlTcjRGOVVzWkRoa1hiR1hBdDJ6TXhrd0lsN09pM29JcEl0UFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VdnVlMmZIeVV1SmdnaHRlc3lFVmdjQjdHalRnSWdIVmdBbGh5dUlTcjRGOVVzWkRoa1hiR1hBdDJ6TXhrd0lsN09pM29JcEl0UFE?oc=5)
+
+---
+
+### [Metagenomi在ASH年會上公布MGX-001血友病A臨床前數據 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE55ellhS1JNbE9sVTJnb0lYN1g0VzhSRmtkejFpUGVJR3drUWdnd0FRWEdQd3dwc0ZIWHQ5akhZYTVNQWl6WFYxM2FKZlZLWTJ0cTZsMWpueW5sTGpmQWNUUDJ1ZFpQdV9meUdvVlJWX3M?oc=5)
+
+2026-12-14 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE55ellhS1JNbE9sVTJnb0lYN1g0VzhSRmtkejFpUGVJR3drUWdnd0FRWEdQd3dwc0ZIWHQ5akhZYTVNQWl6WFYxM2FKZlZLWTJ0cTZsMWpueW5sTGpmQWNUUDJ1ZFpQdV9meUdvVlJWX3M?oc=5)
+
+---
+
+### [Novo公司用於治療A型血友病的在研藥物Denecimig在2026年ASH年會上展示積極的長期3期臨床結果](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWZmcEN1QW5pTUN2OG53aGlUM0M4Wjd0ZldCcERrZlhkT2NOb3pici0tVGttS2x0T2ZqWHl1bGsxbWllc3dmZEh0REdyTUw4VF9Rb29pNGpodXpQOF9yQk83NzRxNnIzZmNwNFBsc3dOLXF2M2M0eUJkdktOQkNMRUZfN05RMVZoN1ZxcVRFbTJwOElDbl9QajZKMF9neGU2OTlfTTZydHRjQ0xXR1RlMGdOSXdwVEw0dzJ5RUxPVVVzS1k?oc=5)
+
+2026-12-14 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [Moomoo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWZmcEN1QW5pTUN2OG53aGlUM0M4Wjd0ZldCcERrZlhkT2NOb3pici0tVGttS2x0T2ZqWHl1bGsxbWllc3dmZEh0REdyTUw4VF9Rb29pNGpodXpQOF9yQk83NzRxNnIzZmNwNFBsc3dOLXF2M2M0eUJkdktOQkNMRUZfN05RMVZoN1ZxcVRFbTJwOElDbl9QajZKMF9neGU2OTlfTTZydHRjQ0xXR1RlMGdOSXdwVEw0dzJ5RUxPVVVzS1k?oc=5)
+
+---
+
+### [助血友病友一臂之力！新樓醫上線公益捐款](https://news.google.com/rss/articles/CBMiUkFVX3lxTE42TGd5ejJ0aGxoXzZDZGFPSzk0TThTNmFHM0VRaFdiYjFJM1JxOVY2aGJWajQxNTBlbmw3WHRmUHpXZnZIdlJoU1RGZUJXbmJCWGc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE42TGd5ejJ0aGxoXzZDZGFPSzk0TThTNmFHM0VRaFdiYjFJM1JxOVY2aGJWajQxNTBlbmw3WHRmUHpXZnZIdlJoU1RGZUJXbmJCWGc?oc=5)
+
+---
+
+### [新樓醫院血友病中心舉辦「新知同行」衛教講座 同步啟動「肌少症輔助計畫」與線上公益捐款平台](https://news.google.com/rss/articles/CBMiwANBVV95cUxNUmU5RnFGVU1JSy1FR3RlRzRZazdOM2NVbzE4YzcwNGVHYUtTMmVHUnNHU1ZOV3lhVDE1YnphVWNnR214MFdsRHFxWHNjVW1MTjA3QkRpTkJCUUtsT1NmTjJQUmg0M2tqRkFDaGRoUmJ2NmNERVI2cWFsN1dlZDNDZmtCcmoxVXVYY0M2ZExZU2lTMnZuMDhiOEUzR1U5bExZcWczWGFwYTB5czF6c0Flb1BxZEJIRndESkVKR3duV0FlR3NZV1VVRWd1T280czhEZndENVphTGZLc3cxczB5RUVTbXJFbnBDZGhXVWdYZ0twN1hkZ3lEYkRnTmZWV2FfeFl0eGRoN1Jva29fQ0l2dFVDUmVQRERzb0ZmMkl2c0I0cXZZQW5DQVZKVnBiMmU3UEtzTF9IWDdOdnF2WmVZWGhhMkxnMFVpamF0VFQyZ2h6YzRCUzUxNVpNWFk5dGJmMW1vM19zelc0bDU1bWRGaDRoYWlGdVdKVU5QMDBxemFvY0RIMDRtalF0OV9ZZ2I5VVozTkpuSGczcDRxZkwyQUZBOFVMdFdpdVo5aTRBcVFERS1SQWtEWVd6LTdNWDBp?oc=5)
+
+2026-12-12 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiwANBVV95cUxNUmU5RnFGVU1JSy1FR3RlRzRZazdOM2NVbzE4YzcwNGVHYUtTMmVHUnNHU1ZOV3lhVDE1YnphVWNnR214MFdsRHFxWHNjVW1MTjA3QkRpTkJCUUtsT1NmTjJQUmg0M2tqRkFDaGRoUmJ2NmNERVI2cWFsN1dlZDNDZmtCcmoxVXVYY0M2ZExZU2lTMnZuMDhiOEUzR1U5bExZcWczWGFwYTB5czF6c0Flb1BxZEJIRndESkVKR3duV0FlR3NZV1VVRWd1T280czhEZndENVphTGZLc3cxczB5RUVTbXJFbnBDZGhXVWdYZ0twN1hkZ3lEYkRnTmZWV2FfeFl0eGRoN1Jva29fQ0l2dFVDUmVQRERzb0ZmMkl2c0I0cXZZQW5DQVZKVnBiMmU3UEtzTF9IWDdOdnF2WmVZWGhhMkxnMFVpamF0VFQyZ2h6YzRCUzUxNVpNWFk5dGJmMW1vM19zelc0bDU1bWRGaDRoYWlGdVdKVU5QMDBxemFvY0RIMDRtalF0OV9ZZ2I5VVozTkpuSGczcDRxZkwyQUZBOFVMdFdpdVo5aTRBcVFERS1SQWtEWVd6LTdNWDBp?oc=5)
+
+---
+
+### [新樓醫院血友病中心舉辦「新知同行」衛教講座 同步啟動「肌少症輔助計畫」與線上公益捐款平台](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vazRabS01cGlfdlRfNWFwWGJvZm5nemVoVlFIMWRMSEZpS3gyZ3RQNjZiM1J1MFJNZUFJeEV2VUFjT1F4X2hjU3dMbVRrWE9aWmc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vazRabS01cGlfdlRfNWFwWGJvZm5nemVoVlFIMWRMSEZpS3gyZ3RQNjZiM1J1MFJNZUFJeEV2VUFjT1F4X2hjU3dMbVRrWE9aWmc?oc=5)
+
+---
+
+### [申向信託基金注資4500萬 支援染愛滋血友病患](https://news.google.com/rss/articles/CBMigwNBVV95cUxQaHZiUVNwM2p4aWdOMXBRUnlsOG5mblpRVGI0YVJUTHlKVEZfaDJHZjAxbi1XN1MxM3FGX0pjRWVHLXFtX2VGX3hMUzV0MGJBMXdrNTBEOFFEY09Ka1dMZG0wU09VVVNUcnRDR09ZaWthRnBuUDJ6Z2V4NzY5TGthQ1EyMWlxd3d5RnYzajVsXzUyMTh5SXV2djVVV3FOOW5JVGVoaEtmLVVWWHozRUZiMzVtaXNISnlZano2aVJCM1hhMjktX2xTM2VFTVFjbTJIVkt2VjZ6MkJ3Z29pdnVnVlJFbTcwa3Nmc1EyNGtwaFlKSzhfZHVQUnBQT0lkVkcyOGdhXzVLVjZGM296dGViWGJ3V1RMcUYwQmpVVnN2YmpRLWpPOGNwb1g5WmtySExrejJQbUJNR3pMUm44V2Y2ZmEwcFhETk5uYWNZbTlkMkhfZGhqRFBobll6YzBfcTNsWWNkSHB4U05ydEJia2x5MEJrZnExYUFhZTFRb3l4ZXpLWFk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [東方日報](https://news.google.com/rss/articles/CBMigwNBVV95cUxQaHZiUVNwM2p4aWdOMXBRUnlsOG5mblpRVGI0YVJUTHlKVEZfaDJHZjAxbi1XN1MxM3FGX0pjRWVHLXFtX2VGX3hMUzV0MGJBMXdrNTBEOFFEY09Ka1dMZG0wU09VVVNUcnRDR09ZaWthRnBuUDJ6Z2V4NzY5TGthQ1EyMWlxd3d5RnYzajVsXzUyMTh5SXV2djVVV3FOOW5JVGVoaEtmLVVWWHozRUZiMzVtaXNISnlZano2aVJCM1hhMjktX2xTM2VFTVFjbTJIVkt2VjZ6MkJ3Z29pdnVnVlJFbTcwa3Nmc1EyNGtwaFlKSzhfZHVQUnBQT0lkVkcyOGdhXzVLVjZGM296dGViWGJ3V1RMcUYwQmpVVnN2YmpRLWpPOGNwb1g5WmtySExrejJQbUJNR3pMUm44V2Y2ZmEwcFhETk5uYWNZbTlkMkhfZGhqRFBobll6YzBfcTNsWWNkSHB4U05ydEJia2x5MEJrZnExYUFhZTFRb3l4ZXpLWFk?oc=5)
+
+---
 
 ### [神州細胞(688520.SH)：SCT810擬用於A型/B型血友病](https://news.google.com/rss/articles/CBMiakFVX3lxTE44eEFtYmZfS2pNQUhBUTZBbXE1YmtsbDhVV3Y4d3pDTjhVcS03T3dzb2N3MGJNNXV1cTFXMWFCajRMV1hJV3JnN2szWklSYTBXTGpxNTFURGtkSGpkSUpodkJqMHF6RzFDc0E?oc=5)
 

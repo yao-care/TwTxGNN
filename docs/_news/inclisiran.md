@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Inclisiran 的相關健康新聞報導。原適應症：原發性高血脂症（家族性高膽固醇血症僅適用於異合子型 HeFH）：作為飲食及其他降血脂藥品（例如最大耐...。預測適應症 9 個。"
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 ---
 
 # Inclisiran 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Inclisiran 有什麼相關新聞？">
-<strong>Inclisiran</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Inclisiran</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [吞藥只喝一口水？藥師警告：這動作超危險 嚴重恐導致食道潰瘍](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81VV9RWTYxR1dNNk5aVVh3X2hmemFIcEVLeVZBTzlheVJDV0VHZkI4UzJqOXA4SXVVOURtVVdfZklNZWFHczlZYXNaTnFFSHdzQWxyag?oc=5)
+
+2026-12-12 <span class="news-indication-tag">食道潰瘍</span>
+
+<span class="news-basis">對應：「食道潰瘍」→ 預測適應症「esophageal ulcer」（L5）</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81VV9RWTYxR1dNNk5aVVh3X2hmemFIcEVLeVZBTzlheVJDV0VHZkI4UzJqOXA4SXVVOURtVVdfZklNZWFHczlZYXNaTnFFSHdzQWxyag?oc=5)
+
+---
 
 ### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOcEowTDQtRVU1NkZ4aV9LWUdxRW1FZDBEbHNhQ0tLYUZGSmlacTg1dUt3TWE0NWNqS0JBUWprZGVYaGpsYU10bnplbVA1WjB2a3BpZUZ5bEo5U1RkQVRuU05EWEc2alFsT1JpQ21UOElMd2NmWU9scElBQmgxMF9XcWFZcmZyWEpnR2hEbVUwMDczRWp2dVQ0a2VpQVExc0pSVjZneGJwS0VLR0Z3ZnUyLWJaT0tzbzNGWnM3bTZJSHUwc2RiR2JwTEtKZHd5M09haVpYRFNqVnQxQlJ5UUR0Rm1HZC1ESHVmblVDZW91aWlKdmIwR2dmOXowUUFnblM0S3BWNUNuNnF0aE4xT1U5ajl5RHFVSHZtbWdidjA4QVVaU3NKMGpkVGJLRlFXMURYX040MHplcnNpM1NwZmRKdERibXVHeUt1eTlwOWpBQ3NNRGJvX1FhZWZPUmRUVnFv?oc=5)
 

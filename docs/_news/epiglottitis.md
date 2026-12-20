@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "會厭炎 (epiglottitis) 相關新聞"
+title: "急性會厭炎 (epiglottitis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "會厭炎 (epiglottitis) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
+description: "急性會厭炎 (epiglottitis) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
 permalink: /news/epiglottitis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
-# 會厭炎 (epiglottitis) 相關新聞
+# 急性會厭炎 (epiglottitis) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="會厭炎 (epiglottitis) 有什麼相關新聞？">
-<strong>會厭炎 (epiglottitis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
+<p class="key-answer" data-question="急性會厭炎 (epiglottitis) 有什麼相關新聞？">
+<strong>急性會厭炎 (epiglottitis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「會厭炎」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「急性會厭炎」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -33,11 +33,11 @@ last_modified_at: 2026-12-10
 
 ## 相關新聞（2 則）
 
-### [感冒流鼻水是排毒？醫示警4大就醫警訊：不是快好了](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YX0JMcWZYMXk2bXVKSElXNk1YeXVpTW96V2ZzdTh3bnNBNTBYVXhRNk5uTmZDX2ExODhvUGxDekc2d3hOTXc?oc=5)
+### [喉嚨痛到流口水？小心急性會厭炎鎖喉](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VMzhpRzcweElnM1U1bXVYaThWeXo3TlBTblZ3Z2xPWnVjLXRNU1BqTUQwVHRiRi1QcXdHWkl6NXN3UUJSTHpkeEQwejAzQWF5T3dtUw?oc=5)
 
-2026-12-10
+2026-12-18
 
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YX0JMcWZYMXk2bXVKSElXNk1YeXVpTW96V2ZzdTh3bnNBNTBYVXhRNk5uTmZDX2ExODhvUGxDekc2d3hOTXc?oc=5)
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VMzhpRzcweElnM1U1bXVYaThWeXo3TlBTblZ3Z2xPWnVjLXRNU1BqTUQwVHRiRi1QcXdHWkl6NXN3UUJSTHpkeEQwejAzQWF5T3dtUw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Benzylpenicillin 的相關健康新聞報導。原適應症：急慢性感染症（由葡萄球菌、鏈球菌、肺炎球菌、髓膜炎菌、放線菌、紡錘狀菌等引起的化膿性疾患）、髓膜炎、...。預測適應症 7 個。"
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 ---
 
 # Benzylpenicillin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Benzylpenicillin 有什麼相關新聞？">
-<strong>Benzylpenicillin</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Benzylpenicillin</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ last_modified_at: 2026-12-10
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（7 個）</strong>:<ul>
 <li>pericoronitis</li>
-<li>gingival recession</li>
+<li class="indication-matched">gingival recession<span class="indication-tag">📰 牙齦萎縮</span></li>
 <li class="indication-matched">canker sore<span class="indication-tag">📰 嘴破</span></li>
 <li>ulcerative stomatitis</li>
 <li>denture stomatitis</li>
@@ -40,7 +40,47 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（11 則）
+
+### [討論牆 | 為提神每天花500元嚼檳榔！65歲男嘴破拖3個月「爛到見骨」 醫列7大就醫警訊 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IZUNYTTNmZG1CTk5tVDhPdjNjVnZSM1VocVBRM0xkNzcwSUE4VGU4OVY2SVE5NEgweV9QSlhuS1AxaDdIY25BdERfWDlZMmVzcnh5Tmo2UHlHbjRlZ19xVllBdEI?oc=5)
+
+2026-12-16 <span class="news-indication-tag">嘴破</span>
+
+<span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IZUNYTTNmZG1CTk5tVDhPdjNjVnZSM1VocVBRM0xkNzcwSUE4VGU4OVY2SVE5NEgweV9QSlhuS1AxaDdIY25BdERfWDlZMmVzcnh5Tmo2UHlHbjRlZ19xVllBdEI?oc=5) · [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6cFhYY3hmZ3I5MTNUX0NMMHFfbEpIa3V1cGZnRkN3VDZCQjVFNGtGanZMcmR2R0gzMF9seGdEWWRKMUNLakI1NDBCdE1TbHZ0YUww?oc=5)
+
+---
+
+### [牙齦萎縮就是牙周病？醫揭2警訊、關鍵在牙肉到骨頭深度](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOOG5pX2lYUjJ6RFR2cl9XdXdlQVpNeUlQQUJRRkRXQ3BOWUZEU1BhdHZTWjJTdU1ETnRlR2d1aUZvdjQ4RHlIeUNramRSVVUwQl9HUzRJd2p3djhvY19rTlBaVS1tbHdQNlE4emRVc2MwR3VzdkFwRVdXY0pnRzJReDFicFlDX0FtOTNudk82a19ZT0RXNjB0MjRnWFV0RGh0NVJtMGx0OVJ3TTFpR0EydzVhcno1OVVzOWNNcGRfWlVrXzJNdElSWDlfZjdpLVpxd1R4VzRub2FJaEVhTDVzLS1XU09mQ3JQSmdrSEpQTGwyampIVGoyMmNLSkdiTnBUVE5CVTVTSUZoQXU3T0NNUlYtUU1MeGt5d2xBRHRqWHlXR2h4d0Z0T3lGWlVQM3R0OHVQS014LWdBRTNxUE9DcVZNRzBPa1poOU4wNnBEWGZOd2dsU01RU19rQUNlWmNCdUppaUowMmtobjA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">牙齦萎縮</span>
+
+<span class="news-basis">對應：「牙齦萎縮」→ 預測適應症「gingival recession」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOOG5pX2lYUjJ6RFR2cl9XdXdlQVpNeUlQQUJRRkRXQ3BOWUZEU1BhdHZTWjJTdU1ETnRlR2d1aUZvdjQ4RHlIeUNramRSVVUwQl9HUzRJd2p3djhvY19rTlBaVS1tbHdQNlE4emRVc2MwR3VzdkFwRVdXY0pnRzJReDFicFlDX0FtOTNudk82a19ZT0RXNjB0MjRnWFV0RGh0NVJtMGx0OVJ3TTFpR0EydzVhcno1OVVzOWNNcGRfWlVrXzJNdElSWDlfZjdpLVpxd1R4VzRub2FJaEVhTDVzLS1XU09mQ3JQSmdrSEpQTGwyampIVGoyMmNLSkdiTnBUVE5CVTVTSUZoQXU3T0NNUlYtUU1MeGt5d2xBRHRqWHlXR2h4d0Z0T3lGWlVQM3R0OHVQS014LWdBRTNxUE9DcVZNRzBPa1poOU4wNnBEWGZOd2dsU01RU19rQUNlWmNCdUppaUowMmtobjA?oc=5)
+
+---
+
+### [臉腫、嘴破別只買成藥！醫示警「3種症狀」恐是口腔癌警訊](https://news.google.com/rss/articles/CBMiVEFVX3lxTE55d3JEQ3M4SlQxTGNkX0pnMkhpOUJ3OFlZYUVxQ0t2dUx0QWpkbXNuR3pWX2V1dFdIMkV0RHdMYUIxWFkyVnZmeHVCNTlRc182V3JuaQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">嘴破</span>
+
+<span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE55d3JEQ3M4SlQxTGNkX0pnMkhpOUJ3OFlZYUVxQ0t2dUx0QWpkbXNuR3pWX2V1dFdIMkV0RHdMYUIxWFkyVnZmeHVCNTlRc182V3JuaQ?oc=5)
+
+---
+
+### [免疫系統失控不只關節痛！嘴破、紅疹都可能是全身性警訊](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iWmVwQWZHTE1PSE95Sl9iQ2lqRE9OSExVUmVIaUF0WUprOG9jTzhaRTJtVGlKN3BOQ0wwYmcwd0w0OTMwRm9WVGNITEMzS0FXTWhFVnh0OA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">嘴破</span>
+
+<span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iWmVwQWZHTE1PSE95Sl9iQ2lqRE9OSExVUmVIaUF0WUprOG9jTzhaRTJtVGlKN3BOQ0wwYmcwd0w0OTMwRm9WVGNITEMzS0FXTWhFVnh0OA?oc=5)
+
+---
 
 ### [免疫系統失控不只關節痛！嘴破、紅疹都可能是全身性警訊](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRlM3cmRXRXg0QkdzamJtZmhGeUVxOUM0bWhJeVdqX0FQemJHNnQ0djhNTEdiQ2kyY3hIRWk3REFRZ19kRXNKNkcwZnl1X1h2eVEzbWxxenJ6VjA4cWs4bXpwRGRmSXpWa0ROV1ZnSmVkUUx4UHQ0ZHd1S2ZCTnVrckNrWjEycngwM0dqa2lNenV0YmxzRUwtclYxT3RaU25sY0xUU0NOWGNFdnV0cGY1aFl5dVVOTzZuRG1LZFJCV05zZ0dxbUFzRThrTWpPMjEyLVJaU1RUMEs2WU5nY0h2QUREZzNqbC1TZVk5Yk0zeG9OaTA2Zkx1dU9CUlFCMng1NXJYNzhrZURfNDlXQk9zN2I5OFFGckY2TllNTlVUdzM3WF9aTS1FbU5WYWVrMk9HOFdBTHBmUHZybk9GVGVyVFFweW0zR0FyVFBWdjl5R2I2UmtJT1VFMXlDNU52UXYwVElIX2ZaUHE4UnBwOUEyN0dsRE51dw?oc=5)
 

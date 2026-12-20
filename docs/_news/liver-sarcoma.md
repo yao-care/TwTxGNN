@@ -3,9 +3,9 @@ layout: default
 title: "肝癌 (liver sarcoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "肝癌 (liver sarcoma) 的相關健康新聞報導。28 則新聞、2 個相關藥物。"
+description: "肝癌 (liver sarcoma) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-19
 ---
 
 # 肝癌 (liver sarcoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="肝癌 (liver sarcoma) 有什麼相關新聞？">
-<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>28 則</strong>相關新聞報導，2 個相關藥物。
+<strong>肝癌 (liver sarcoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,183 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（50 則）
+
+### [🎧｜B肝病毒測不到仍會得肝癌？高階主管2年半沒追蹤　竟長出5公分腫瘤](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zczBDbGxEclJXbVJMSWVjNlZvNGlCSUVwY3UyZHBIUFFTaVVKTzF5VE44THA0R0RJNllLdXE2SlhvcHBEY2k0NHA3Y1RvYlZFeHpPT0VjNW9YOElKVWhRUndERE7SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
+
+2026-12-18
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zczBDbGxEclJXbVJMSWVjNlZvNGlCSUVwY3UyZHBIUFFTaVVKTzF5VE44THA0R0RJNllLdXE2SlhvcHBEY2k0NHA3Y1RvYlZFeHpPT0VjNW9YOElKVWhRUndERE7SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
+
+---
+
+### [肝癌症狀︱40歲男急性肝衰竭康復肝指數正常卻現1痛症 確診晚期肝癌半年離世](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQMnNBaXVPSmNKcG50QUpUcnUtLVpPSnRaTWdZM0Fpa1p5TEFBVWpSLXFLTXA2UnVuTENZY3pqcWpRTUJTWFEwOTl2N2NXQTdHT1dHLWlWSmVHRkdLQUVYM2dwZkRUR3ppcGVfZlEtd0JULW1fUDVuNlBUbnFsdFhxb0x5dENBcmM4S0FJVWhCUTZLQ0RHb3JQQ2RsWjIzRkRraU8tZWd1YzJKZnV5bkMzal9MZ2JKa0ZzbjhiN25iS0NhWWlrLWUtWVdBcUNXc2tvNXczSlZmSWRLZTNhZzJVbTRTVG51Q2FmeVdLVnpIRHBvbGpkWWowNXBhQTU3a3ZwRHg1ZFhRZ1Uxc2EwN0FsaDRBQ3N4aG92ck12V3FvcDY3eExHWEJaeHBJU0ZOY0o5MVFoeDdqc3JjeU5HcEt6UXBCT1A2cGdqQVE4Z0ROY3g0cndUS2JDaGU5cVU0cF9JZHlFa1BzZGptanZFWGJGZVJKc2lRYUdQWWJQWUhUU1dqZ3U2WWo4UWkzbUlaX3paekhPaTIwWjVTTGxLendHR1hBOWZ2dF8zNUJLbnF2enlseVl6Qm84ZVVDY28ycFdCcjBKZ0lCamZaVTZ6c2hSS0xmeWJzV0Z1M2NrWUw4RkdfekV3Z3RWVzlYdlJwQQ?oc=5)
+
+2026-12-17
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQMnNBaXVPSmNKcG50QUpUcnUtLVpPSnRaTWdZM0Fpa1p5TEFBVWpSLXFLTXA2UnVuTENZY3pqcWpRTUJTWFEwOTl2N2NXQTdHT1dHLWlWSmVHRkdLQUVYM2dwZkRUR3ppcGVfZlEtd0JULW1fUDVuNlBUbnFsdFhxb0x5dENBcmM4S0FJVWhCUTZLQ0RHb3JQQ2RsWjIzRkRraU8tZWd1YzJKZnV5bkMzal9MZ2JKa0ZzbjhiN25iS0NhWWlrLWUtWVdBcUNXc2tvNXczSlZmSWRLZTNhZzJVbTRTVG51Q2FmeVdLVnpIRHBvbGpkWWowNXBhQTU3a3ZwRHg1ZFhRZ1Uxc2EwN0FsaDRBQ3N4aG92ck12V3FvcDY3eExHWEJaeHBJU0ZOY0o5MVFoeDdqc3JjeU5HcEt6UXBCT1A2cGdqQVE4Z0ROY3g0cndUS2JDaGU5cVU0cF9JZHlFa1BzZGptanZFWGJGZVJKc2lRYUdQWWJQWUhUU1dqZ3U2WWo4UWkzbUlaX3paekhPaTIwWjVTTGxLendHR1hBOWZ2dF8zNUJLbnF2enlseVl6Qm84ZVVDY28ycFdCcjBKZ0lCamZaVTZ6c2hSS0xmeWJzV0Z1M2NrWUw4RkdfekV3Z3RWVzlYdlJwQQ?oc=5)
+
+---
+
+### [沒肝硬化、肝功能正常仍罹肝癌！67歲男靠1檢查揪出腫瘤 精準手術2年未復發 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMRVduQWVsNmpwLVpZbWNUaU9YUXRkbUtnN2c5Z1lvZHpneEFJd2dLWnlWLTdkc2Nqbl93Z0lhb09lTGRPbXpBVl9abFFOZGFLV0E?oc=5)
+
+2026-12-17
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMRVduQWVsNmpwLVpZbWNUaU9YUXRkbUtnN2c5Z1lvZHpneEFJd2dLWnlWLTdkc2Nqbl93Z0lhb09lTGRPbXpBVl9abFFOZGFLV0E?oc=5)
+
+---
+
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNcF9iQkMzX3dRQ2o0cjlDZXd4eXpnOGZlOHA2bTZhY1A3VVgtTENrbXk1czN5MmVlNTFOa2VBRXd2ODllM2RranVDMEV1dkJSTWdGd2tQRktWLTl1U1JKd2I0aTFUcHI0b3hndzltTk5SWVZCRFUxYnB4Z2dPNEg0UE96bUR5VXQzQ2pUajJBTlQweE1tTXFRV1lYRlo1RTRidFNUMmh5ODQ3WEUzdVF3NlVDZUQ2Vkg5T0RXRm9rTGVWa0d0Yk02V3lzQmNSeHRkcDhaV1NxVW1HZFJuMTlxYzVjZzc2a25fVnZvM2FWSjRISV9FMml2bWZCWFZPTkl4eVlyMDdLSGw4ZWR4cnczRDhjZVd4NXNXSEdFdWVrVkJ5WG0yUW5KQWdRZWVsc2xfYTZmWEJBR1IzZTJNRkpRVjNUdTFRVmh3LW4xbXI2N1ZUX25JUUdhUnNsVDc2Wm1lb1doTnU1OTl4Y3NRUGEtMzJmSHl4V3dmdGlsTEJNM1hGVEJs?oc=5)
+
+2026-12-17
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxNcF9iQkMzX3dRQ2o0cjlDZXd4eXpnOGZlOHA2bTZhY1A3VVgtTENrbXk1czN5MmVlNTFOa2VBRXd2ODllM2RranVDMEV1dkJSTWdGd2tQRktWLTl1U1JKd2I0aTFUcHI0b3hndzltTk5SWVZCRFUxYnB4Z2dPNEg0UE96bUR5VXQzQ2pUajJBTlQweE1tTXFRV1lYRlo1RTRidFNUMmh5ODQ3WEUzdVF3NlVDZUQ2Vkg5T0RXRm9rTGVWa0d0Yk02V3lzQmNSeHRkcDhaV1NxVW1HZFJuMTlxYzVjZzc2a25fVnZvM2FWSjRISV9FMml2bWZCWFZPTkl4eVlyMDdLSGw4ZWR4cnczRDhjZVd4NXNXSEdFdWVrVkJ5WG0yUW5KQWdRZWVsc2xfYTZmWEJBR1IzZTJNRkpRVjNUdTFRVmh3LW4xbXI2N1ZUX25JUUdhUnNsVDc2Wm1lb1doTnU1OTl4Y3NRUGEtMzJmSHl4V3dmdGlsTEJNM1hGVEJs?oc=5)
+
+---
+
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
+
+2026-12-17
+
+來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rRzZyd0d6dGR3cnJ1SWtGclpYMWFjTV9HalY3a215OXlfVWdLYmwwTXpSaWpFVE93aExBbkxZU3FJTnY3M3lfYnNIRnZJM1BrZjNF?oc=5)
+
+---
+
+### [信為演《藍調時光》開口借錢破千萬！朋友全答應原因曝光 被評「像肝癌末期」親吐心聲](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wTXUyVkxuYkR1dGd0UFV2R2V5VzltRFNURW1EeDYtcFRoX1M1emFpM0RtQ3EyakY4VXh0bExKSnpGdHlkUGY3SHgyaEJodnc1alE?oc=5)
+
+2026-12-15
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wTXUyVkxuYkR1dGd0UFV2R2V5VzltRFNURW1EeDYtcFRoX1M1emFpM0RtQ3EyakY4VXh0bExKSnpGdHlkUGY3SHgyaEJodnc1alE?oc=5)
+
+---
+
+### [信演《藍調》遭酸像樹懶、肝癌末期！笑看負評曝「到處借千萬」](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzaFpubFM3U2VXZUJwZlE2QlAtbjBZZm5ZZ2tTMUdTYzI1ZEx4b3pyRTVRZi1rZk1PRm9SOFpqenVjNHl1TlptT2dYekVlQS1GTnRyNGlTekgtNFpfTjJvNXZVS1lkLWdBbkk0RXRB?oc=5)
+
+2026-12-15
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzaFpubFM3U2VXZUJwZlE2QlAtbjBZZm5ZZ2tTMUdTYzI1ZEx4b3pyRTVRZi1rZk1PRm9SOFpqenVjNHl1TlptT2dYekVlQS1GTnRyNGlTekgtNFpfTjJvNXZVS1lkLWdBbkk0RXRB?oc=5)
+
+---
+
+### [信曝「股票失利」向朋友借千萬真相挨酸演技像肝癌末期吐心聲| 影視 - 太報 TaiSounds](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wNjZkak1OZlVjSEpKZ2VLOEY3TDVpd0t6RGVKaktHSmI2bTRSa29oXzhNX1FJd3ZxVTRiVWhoYTZqSEk5VWtSTDBIU2tpMXhHRnVVTjVCVHhvcjhBNVE?oc=5)
+
+2026-12-15
+
+來源: [太報 TaiSounds](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wNjZkak1OZlVjSEpKZ2VLOEY3TDVpd0t6RGVKaktHSmI2bTRSa29oXzhNX1FJd3ZxVTRiVWhoYTZqSEk5VWtSTDBIU2tpMXhHRnVVTjVCVHhvcjhBNVE?oc=5)
+
+---
+
+### [信《藍調時光》落魄遭酸演成肝癌末出戲 首露面高EQ回應曝接演祕辛](https://news.google.com/rss/articles/CBMingNBVV95cUxON29CN2xZc2Z4VldsdTl6cmt0SzlicjRyUE9JUzZRR1FZQV9zbm1qZ1VlVUNOMy1Ob2hJMEFwSmRqdmtOeV9qTk5aVzliSkpBcTdGT2tRZVFSQjlXZmptOTRSaFJYLUw3VTBwWDBEbGpyS1pCVmFiLTNzV0tGRjUzd2dJZmpldjZHMXR3VkRKejdQM3lCTlN3ZmJHa3VGLVl1Q2lrUkhnbmhWNzk1M0lYOUdneURIQ3ZCUGhlZE95c0JHbzFHYnNqUFNqTHVsTzlWdklGZGNSNTNISTFBSFllVUFDYVNUTzdiX3FBZ1JWQlZMejFwS0FfcVZGT3REeEdaeVczSFNiOGtRcVh6NEc5Y2l2RVNTTTVkWTZHbURFZ01Nek1lUURUU1FrVDVqYXY2YjVGT1pyQ3lUbWI5aUg2ckJvT1NrM3E3YlZ2YVQ0THVESGtSa25sTDJaU0ZFZmdXZms5RzZOTkkwRU93aVZibldYVlFERVRSRUlhQTZsTzRHVmg5dlBGTnJqNlFqdEN4eUlYb3NCTlY4MU93X2c?oc=5)
+
+2026-12-15
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMingNBVV95cUxON29CN2xZc2Z4VldsdTl6cmt0SzlicjRyUE9JUzZRR1FZQV9zbm1qZ1VlVUNOMy1Ob2hJMEFwSmRqdmtOeV9qTk5aVzliSkpBcTdGT2tRZVFSQjlXZmptOTRSaFJYLUw3VTBwWDBEbGpyS1pCVmFiLTNzV0tGRjUzd2dJZmpldjZHMXR3VkRKejdQM3lCTlN3ZmJHa3VGLVl1Q2lrUkhnbmhWNzk1M0lYOUdneURIQ3ZCUGhlZE95c0JHbzFHYnNqUFNqTHVsTzlWdklGZGNSNTNISTFBSFllVUFDYVNUTzdiX3FBZ1JWQlZMejFwS0FfcVZGT3REeEdaeVczSFNiOGtRcVh6NEc5Y2l2RVNTTTVkWTZHbURFZ01Nek1lUURUU1FrVDVqYXY2YjVGT1pyQ3lUbWI5aUg2ckJvT1NrM3E3YlZ2YVQ0THVESGtSa25sTDJaU0ZFZmdXZms5RzZOTkkwRU93aVZibldYVlFERVRSRUlhQTZsTzRHVmg5dlBGTnJqNlFqdEN4eUlYb3NCTlY4MU93X2c?oc=5)
+
+---
+
+### [大咖歌手自爆開口向友借千萬！驚人原因曝光 遭批演技像「肝癌末期」高EQ回應了](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xMzFZTjFPX3o0RzR1cXlCMEV6TFVyUlVVc19vV0NMMEJFaEFrbFBqUldKNW9rQkhnYXozZ3hQSW1WUEd3aGk0aFY3TkhwdEFSbS00?oc=5)
+
+2026-12-15
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xMzFZTjFPX3o0RzR1cXlCMEV6TFVyUlVVc19vV0NMMEJFaEFrbFBqUldKNW9rQkhnYXozZ3hQSW1WUEd3aGk0aFY3TkhwdEFSbS00?oc=5)
+
+---
+
+### [《我們的藍調時光》信笑看遭酸「演得像肝癌末期」 郭泓志展現脆弱面惹妻泛淚](https://news.google.com/rss/articles/CBMi-ANBVV95cUxQck8xeEhKZFhKRmpSRzB6RDM2a2R0YVJBOS1VQzJUTTFxUjNpa1FWZTJHaUF0MUp0MXR2QzI4ZjZTTkRibGRXbUE2eC1wUC10NWt1YWlLLW10MEstZmllWWtodmh2U1pjNlJmalduVVpEU1h0ZEFhNkNSNXlkNUQ0QTQxUHp1elZweUFSTzliWG5iSXNiWndZM043TkNOQkRQM3llV3Bjek5tbDMyZ2I5N1F6RlNoU2xLc0VJOHNjbGJ3T0xINmdFX0RKYnkxbXBCcXJuUGNuOG04cXhwamRGX0ZoNHJoeVIyODdSSFlkdmJhOHQtTlJkT2dNRkp6ZzBWSDZJVGlBVWh4eUlRVEU5YmZRRWc0WTR0QkloOGtFN1p5ZXh3RTVWQmdfcnJMM0c2anZyTEhEQmxmSl9BOXFYUENzSW14SkZKYmd3RUVkVGVsTGFSNzFtVGRHbjF3bTNadTlIUWh4dFdQZzhHZEdQUDBXSG93eU5QVFd5QVduRVAwLTdDZmNEM29fMVdhWEhxN1FvMUdtS01abmIxbktkQkp1anEtS01sMXdnbkJMNjVjSjFDbHBSdXgyODF2OU56X05HV2gyaXI0d2xnT1cxeGxKTUZiaFJkMzM0dlpRTzl5SGNKZXI3SWVmRkc0bjNpa1JiZTdIeXQ?oc=5)
+
+2026-12-15
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi-ANBVV95cUxQck8xeEhKZFhKRmpSRzB6RDM2a2R0YVJBOS1VQzJUTTFxUjNpa1FWZTJHaUF0MUp0MXR2QzI4ZjZTTkRibGRXbUE2eC1wUC10NWt1YWlLLW10MEstZmllWWtodmh2U1pjNlJmalduVVpEU1h0ZEFhNkNSNXlkNUQ0QTQxUHp1elZweUFSTzliWG5iSXNiWndZM043TkNOQkRQM3llV3Bjek5tbDMyZ2I5N1F6RlNoU2xLc0VJOHNjbGJ3T0xINmdFX0RKYnkxbXBCcXJuUGNuOG04cXhwamRGX0ZoNHJoeVIyODdSSFlkdmJhOHQtTlJkT2dNRkp6ZzBWSDZJVGlBVWh4eUlRVEU5YmZRRWc0WTR0QkloOGtFN1p5ZXh3RTVWQmdfcnJMM0c2anZyTEhEQmxmSl9BOXFYUENzSW14SkZKYmd3RUVkVGVsTGFSNzFtVGRHbjF3bTNadTlIUWh4dFdQZzhHZEdQUDBXSG93eU5QVFd5QVduRVAwLTdDZmNEM29fMVdhWEhxN1FvMUdtS01abmIxbktkQkp1anEtS01sMXdnbkJMNjVjSjFDbHBSdXgyODF2OU56X05HV2gyaXI0d2xnT1cxeGxKTUZiaFJkMzM0dlpRTzl5SGNKZXI3SWVmRkc0bjNpa1JiZTdIeXQ?oc=5)
+
+---
+
+### [信《藍調時光》被酸像樹懶、肝癌末期！本人笑不停：至少願意評價 | 戲劇 | 娛樂](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHczBuMG01b3lySHloWlloYkdNdUc1U2Z5UllveTRJSzZhWTdseEhpVEhwQXFHUG9TdE11Z1Z5NldMUUdLN1k4VVBiRE0?oc=5)
+
+2026-12-15
+
+來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHczBuMG01b3lySHloWlloYkdNdUc1U2Z5UllveTRJSzZhWTdseEhpVEhwQXFHUG9TdE11Z1Z5NldMUUdLN1k4VVBiRE0?oc=5)
+
+---
+
+### [演《藍調》遭酸像肝癌末期！信自爆「開口借千萬」郭泓志霸氣喊：領退休金借他](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIa0dfSkVDVURDa1FsMV9WN2xkMlgzNnVpMGtqT1FGUDZJaGdVc0xzUkhfSEo4TVEwaDliWmw5N2tzTGJNNkVkOUpWWVhHRVpoTmNHT25QZHZZbHVO0gFiQVVfeXFMTTN6LWdkOTlXRHVxWnBOZEtxY1NPMzYyWTFfYXhpdHBZS3UwWHNNd1E2Z25adnBRdkdRSGdLLWxHZnRaZjdOSmk4WFZadlRqSDVxa0pYdm1sOFZPZnJhVVMyMFE?oc=5)
+
+2026-12-15
+
+來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIa0dfSkVDVURDa1FsMV9WN2xkMlgzNnVpMGtqT1FGUDZJaGdVc0xzUkhfSEo4TVEwaDliWmw5N2tzTGJNNkVkOUpWWVhHRVpoTmNHT25QZHZZbHVO0gFiQVVfeXFMTTN6LWdkOTlXRHVxWnBOZEtxY1NPMzYyWTFfYXhpdHBZS3UwWHNNd1E2Z25adnBRdkdRSGdLLWxHZnRaZjdOSmk4WFZadlRqSDVxa0pYdm1sOFZPZnJhVVMyMFE?oc=5)
+
+---
+
+### [信自爆「股票失利」向友借破千萬　《藍調》被酸像肝癌末期親發聲 - ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HTzFBZDBGUUlZOFVrQjNJV1NNYUhqNS1paE95WTU4THoxdVdvTzltUjd5ZzRCb1pGWkMyUVBSSGZtWmd4T05SZ2N2bmxBZ9IBTEFVX3lxTFBBT19yczg4LXptVUZzbGp5eHE0MEhFcWxnVDNCYl9tQl9HNWxmZHFVZnVJTU1PZV9wdF9ReDNVcnRaQ3NrRVJnQS1tWUs?oc=5)
+
+2026-12-15
+
+來源: [ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HTzFBZDBGUUlZOFVrQjNJV1NNYUhqNS1paE95WTU4THoxdVdvTzltUjd5ZzRCb1pGWkMyUVBSSGZtWmd4T05SZ2N2bmxBZ9IBTEFVX3lxTFBBT19yczg4LXptVUZzbGp5eHE0MEhFcWxnVDNCYl9tQl9HNWxmZHFVZnVJTU1PZV9wdF9ReDNVcnRaQ3NrRVJnQS1tWUs?oc=5)
+
+---
+
+### [信《藍調》演技遭酸像「肝癌末期」！為戲向圈內好友借千萬元 慘被嗆4字](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVBoWnFMenNnQlpmRjhkeXhmVlV5aVdmLVZIaDN2SlBTTHh4eFVqVjVqbDRpUjltb1ZUcjJNbjJyQ3dMNlY5b0w1OUZJRlVzSlI1eVZPUGV6ckJFM19kWXZveVRmZHJqRFBBbUdGdUhkYS1xcXZfZFZvYmt0QUFPMjM5Q2RtcGs3anc?oc=5)
+
+2026-12-15
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVBoWnFMenNnQlpmRjhkeXhmVlV5aVdmLVZIaDN2SlBTTHh4eFVqVjVqbDRpUjltb1ZUcjJNbjJyQ3dMNlY5b0w1OUZJRlVzSlI1eVZPUGV6ckJFM19kWXZveVRmZHJqRFBBbUdGdUhkYS1xcXZfZFZvYmt0QUFPMjM5Q2RtcGs3anc?oc=5)
+
+---
+
+### [中期肝癌也能爭取手術機會！免疫合併標靶成治療選項之一 臨床策略一次看](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnMmVBeVFUb25vNi1IYU9PaEdEVkMyRHlydkdjZHlSekdEVTdHUWcwemZxT2s0WnVXSUI2cUlObGFjNmw1LVJHUmVkcUkzYmJ6OGc?oc=5)
+
+2026-12-15
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnMmVBeVFUb25vNi1IYU9PaEdEVkMyRHlydkdjZHlSekdEVTdHUWcwemZxT2s0WnVXSUI2cUlObGFjNmw1LVJHUmVkcUkzYmJ6OGc?oc=5)
+
+---
+
+### [中期肝癌也能爭取手術機會！免疫合併標靶成治療選項之一 臨床策略一次看](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SHBhWFoxYVN6RTJwZkhfNTNmUHZydUxYUHBLWS1hWEd6eHIxOHcwUm9oVkVTaVUzSi1SbzEtQXZpazZxOGd5QUdsM21qc29YYXhjWmFR?oc=5)
+
+2026-12-15
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SHBhWFoxYVN6RTJwZkhfNTNmUHZydUxYUHBLWS1hWEd6eHIxOHcwUm9oVkVTaVUzSi1SbzEtQXZpazZxOGd5QUdsM21qc29YYXhjWmFR?oc=5)
+
+---
+
+### [中期肝癌也能爭取手術機會！免疫合併標靶成治療選項之一臨床策略一次看](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QQzNremJBZG9RNzJNRGNFSF9SbVdITXZydUh6TDFHZHdVZzdSN0pMdEFMOWpxZGVXUFl4SlktREVlUUZPSjZEbGdNbllhcUhhSlk0ZmdlTHNGRVlpOWNSRzhkYWJ1RWc?oc=5)
+
+2026-12-14
+
+來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QQzNremJBZG9RNzJNRGNFSF9SbVdITXZydUh6TDFHZHdVZzdSN0pMdEFMOWpxZGVXUFl4SlktREVlUUZPSjZEbGdNbllhcUhhSlk0ZmdlTHNGRVlpOWNSRzhkYWJ1RWc?oc=5)
+
+---
+
+### [2026/12/14【中廣】脂肪肝成全民隱憂 AI助攻揪出肝腫瘤](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hTDFoSHZpcWhBTWt3NEQ3MngxU2RsU2N3dkJnUFdIMXRjbjM3WlVpMzBhV0I2aWNfd2RlOE5xSnNwR2JfVk9jT2RHWWMwbnhTUzVsTzFSa0VheUlUckZlX21HZw?oc=5)
+
+2026-12-14
+
+來源: [肝病防治學術基金會](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hTDFoSHZpcWhBTWt3NEQ3MngxU2RsU2N3dkJnUFdIMXRjbjM3WlVpMzBhV0I2aWNfd2RlOE5xSnNwR2JfVk9jT2RHWWMwbnhTUzVsTzFSa0VheUlUckZlX21HZw?oc=5)
+
+---
+
+### [討論牆 | 影／脂肪肝成全民隱憂 AI助攻揪出肝腫瘤 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVDQycWFneF9lb1VybGVHdWFlcEVTRlhXelZKRFBqMFZ6VlZaWWZvSEswSTZlQkUydzlUbE85bTBpU2ttcDQtekdfaV8tM21tWklrNHhmWHpJSmpUN0JLMUxaOHE?oc=5)
+
+2026-12-14
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVDQycWFneF9lb1VybGVHdWFlcEVTRlhXelZKRFBqMFZ6VlZaWWZvSEswSTZlQkUydzlUbE85bTBpU2ttcDQtekdfaV8tM21tWklrNHhmWHpJSmpUN0JLMUxaOHE?oc=5)
+
+---
+
+### [影／脂肪肝成全民隱憂 AI助攻揪出肝腫瘤](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdUpidkpIZ2pHOFZjNjRHeWJCMHBaaDNST1FRUjd1WTlvWVloLURqRk9jZ0lIVVJZNGhwRzlja0JvbUUwQjRJUEhJbFNKRXVRdGdjazQyeHRneEFTR3hQRzBCbEMzbFlUaTV4aVR1cHY5MXRXT3o0UmN1VlppdEQyV2lTSHFHUjRkM2w5eUtfdFpxVng5ZldubGZubzlzX2M4QW9Gb0E5SWthblJGa1JMQWcyYzB4NS0xWTRIdkFNa24zZVFBMlhwQU1VRmF6YjVHbmlRQm9mcC02R0FpN1h3U0hKOFBwMlJiaXZ4M3BxUlRNUnc0Unk3QnpHV1JkVTl5Y1NPZG5wcGpXOUM2NzhrUVdfRHBnN2tL?oc=5)
+
+2026-12-14
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdUpidkpIZ2pHOFZjNjRHeWJCMHBaaDNST1FRUjd1WTlvWVloLURqRk9jZ0lIVVJZNGhwRzlja0JvbUUwQjRJUEhJbFNKRXVRdGdjazQyeHRneEFTR3hQRzBCbEMzbFlUaTV4aVR1cHY5MXRXT3o0UmN1VlppdEQyV2lTSHFHUjRkM2w5eUtfdFpxVng5ZldubGZubzlzX2M4QW9Gb0E5SWthblJGa1JMQWcyYzB4NS0xWTRIdkFNa24zZVFBMlhwQU1VRmF6YjVHbmlRQm9mcC02R0FpN1h3U0hKOFBwMlJiaXZ4M3BxUlRNUnc0Unk3QnpHV1JkVTl5Y1NPZG5wcGpXOUM2NzhrUVdfRHBnN2tL?oc=5)
+
+---
+
+### [B肝多無症狀！醫：肝炎、肝硬化、肝癌未必是「3部曲」 籲做這事](https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WU5kaWVFcDlsdExaMWlTM2hWZmxrMkJuZmZOVlJfTWFhcVAyTnBpX3F4bVBmQXgtWUVIeWhKOGZDbWJjNHlSLVZZV2tqcWc3d1pDaDRn?oc=5)
+
+2026-12-11
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WU5kaWVFcDlsdExaMWlTM2hWZmxrMkJuZmZOVlJfTWFhcVAyTnBpX3F4bVBmQXgtWUVIeWhKOGZDbWJjNHlSLVZZV2tqcWc3d1pDaDRn?oc=5)
+
+---
 
 ### [肝癌：本港第五大常見癌症 乙肝帶菌者患癌機率高？｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
 

@@ -13,12 +13,12 @@
  "licence_snapshot": "tfda_licenses.json.gz",
  "licence": {
   "drugs_with_data": 292,
-  "drugs_with_current": 280,
-  "drugs_none_current": 12,
+  "drugs_with_current": 279,
+  "drugs_none_current": 13,
   "drugs_without_data": 0,
   "drugs_partial": 0,
   "items_total": 18475,
-  "items_current": 5215
+  "items_current": 5212
  },
  "reviews": {
   "records": 892,
@@ -45,7 +45,7 @@
    "u": "/drugs/thiamine/",
    "l": "L5",
    "lt": 2282,
-   "lv": 388,
+   "lv": 389,
    "r": 0,
    "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta"
   },
@@ -81,7 +81,7 @@
    "u": "/drugs/ibuprofen/",
    "l": "L5",
    "lt": 421,
-   "lv": 188,
+   "lv": 187,
    "r": 1,
    "i": "acromesomelic dysplasia, Hunter-Thompson type"
   },
@@ -140,6 +140,15 @@
    "lv": 0,
    "r": 5,
    "i": "nasal cavity disease"
+  },
+  {
+   "t": "Hydroxyprogesterone Caproate",
+   "u": "/drugs/hydroxyprogesterone-caproate/",
+   "l": "L5",
+   "lt": 23,
+   "lv": 0,
+   "r": 4,
+   "i": "endometriosis of uterus"
   },
   {
    "t": "Interferon Beta-1B",
@@ -212,18 +221,9 @@
    "lv": 0,
    "r": 3,
    "i": "gout"
-  },
-  {
-   "t": "Vasopressin",
-   "u": "/drugs/vasopressin/",
-   "l": "L5",
-   "lt": 4,
-   "lv": 0,
-   "r": 2,
-   "i": "congenital prothrombin deficiency"
   }
  ],
- "no_current_more": 0,
+ "no_current_more": 1,
  "most_reviewed": [
   {
    "t": "Magnesium Sulfate",
@@ -466,7 +466,7 @@
   },
   "L5": {
    "n": 236,
-   "current": 226
+   "current": 225
   }
  },
  "cross": {

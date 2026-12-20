@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pitolisant 的相關健康新聞報導。原適應症：1、治療 6 歲以上猝睡症（伴隨或未伴隨猝倒現象）的病人。2、改善患有 OSA 成人病人的覺醒狀態並...。預測適應症 3 個。"
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Pitolisant 相關新聞

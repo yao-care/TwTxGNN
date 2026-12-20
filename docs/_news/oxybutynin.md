@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Oxybutynin 的相關健康新聞報導。原適應症：適用於12歲以上之原發性手掌多汗症病人（擦劑）；錠劑、貼片則用於膀胱過動症及排尿症狀緩解。預測適應症 3 個。"
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Oxybutynin 相關新聞

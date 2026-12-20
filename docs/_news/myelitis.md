@@ -3,9 +3,9 @@ layout: default
 title: "脊髓炎 (myelitis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "脊髓炎 (myelitis) 的相關健康新聞報導。3 則新聞、3 個相關藥物。"
+description: "脊髓炎 (myelitis) 的相關健康新聞報導。7 則新聞、3 個相關藥物。"
 permalink: /news/myelitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # 脊髓炎 (myelitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="脊髓炎 (myelitis) 有什麼相關新聞？">
-<strong>脊髓炎 (myelitis)</strong> 目前有 <strong>3 則</strong>相關新聞報導，3 個相關藥物。
+<strong>脊髓炎 (myelitis)</strong> 目前有 <strong>7 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（7 則）
+
+### [討論牆 | 一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBING5KT3ZzOFFGc2hsdGh6QUpqbUV6eW5JaDhBVTFWN0ZXeXpsUExXVW5ITlBqY2lWUkF4cVVkYTE1TDI2TnZ2UFFNMDNRdnZfRHdYc2FWRi1NU2g5UU1wMkRJY2E?oc=5)
+
+2026-12-15
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBING5KT3ZzOFFGc2hsdGh6QUpqbUV6eW5JaDhBVTFWN0ZXeXpsUExXVW5ITlBqY2lWUkF4cVVkYTE1TDI2TnZ2UFFNMDNRdnZfRHdYc2FWRi1NU2g5UU1wMkRJY2E?oc=5)
+
+---
+
+### [一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81NDVTQ0ZZWDlSNmJ3TGFFbTktTFpnTExJcnd0eEtsbEY1UXE3MVE1TnBua2FsV0RNNWw2V18teHJ2OUZmUHpjVHRBLW9CSXUzRnc?oc=5)
+
+2026-12-13
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE81NDVTQ0ZZWDlSNmJ3TGFFbTktTFpnTExJcnd0eEtsbEY1UXE3MVE1TnBua2FsV0RNNWw2V18teHJ2OUZmUHpjVHRBLW9CSXUzRnc?oc=5)
+
+---
+
+### [兒科醫籲泛視神經脊髓炎健保給付 降低復發門檻 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPLVZjY3FGQjFGTEdKMmFtQlQ0V3hGQWVVcnpfTVJzMVdhOUR2NUlJSFMxQUxON3JkZl8wbVJWZVlBOVBpWjJVV0R3dFFsdWpkTTNyb3NjM1BGU0FIZzF0TV9pTUdMUGoxeGtoUF9kLWp4UjBKOHhrc0dOamhPeVpCNEIzcFk3TW1ENjN5OWJ1VmFuOEtnNGJVMk9vMnhmV19XbGZ4ZDZKTkRvNEtvdm1tNFhHSFZVaUM2WjE0eVFlMDBhQ0ZPUTJvZkZYLTZoTm9FeC1QWmZ1ZXJJM2ZESUx0UkZ0ejNvMjA3NG9mSEp4NkJBS2w0UGhCNExIdTZIMGNkT0ZlYlh1RERjOTcyUTBRbDlFZnEtU201a2ZYLUd3OUtEc1piOXFaTkdhU0hOZUFLazlaZHBuMHRlN1VvRmVhMnVqUVl2cEhpcmp1N2xnQXh3ekhFRFhVa2hMODA?oc=5)
+
+2026-12-12
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPLVZjY3FGQjFGTEdKMmFtQlQ0V3hGQWVVcnpfTVJzMVdhOUR2NUlJSFMxQUxON3JkZl8wbVJWZVlBOVBpWjJVV0R3dFFsdWpkTTNyb3NjM1BGU0FIZzF0TV9pTUdMUGoxeGtoUF9kLWp4UjBKOHhrc0dOamhPeVpCNEIzcFk3TW1ENjN5OWJ1VmFuOEtnNGJVMk9vMnhmV19XbGZ4ZDZKTkRvNEtvdm1tNFhHSFZVaUM2WjE0eVFlMDBhQ0ZPUTJvZkZYLTZoTm9FeC1QWmZ1ZXJJM2ZESUx0UkZ0ejNvMjA3NG9mSEp4NkJBS2w0UGhCNExIdTZIMGNkT0ZlYlh1RERjOTcyUTBRbDlFZnEtU201a2ZYLUd3OUtEc1piOXFaTkdhU0hOZUFLazlaZHBuMHRlN1VvRmVhMnVqUVl2cEhpcmp1N2xnQXh3ekhFRFhVa2hMODA?oc=5)
+
+---
 
 ### [兒科醫籲泛視神經脊髓炎健保給付降低復發門檻- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlBtT014cF9GVm5mVnlCWC1qcHJRcXpKLTMyV28tWktQRzQ5UmdVRXh1WGRMM3ZhTmpyNFZWTHlvbTlrV2lSeHI4dGxTMGlDZk1zNVN4MUpxRnBrOGZ5ZTZTQWlRbVJObUJWMllhajIxVkhxb0Nyc2JPX2xMMWx3V2J3c0kwQWs5dW9N?oc=5)
 
@@ -54,6 +78,14 @@ last_modified_at: 2026-12-13
 2026-12-12
 
 來源: [台灣好報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xX3EyTEtaVDFPQTRwYV9jWlhrRGRKeTFwc2JqR0haWEUzYUZCc0NRaFIzVlFpQ1V0eHRkSG4zNFg2SHdrWmkzMHVFeEhicGZ6bEln?oc=5)
+
+---
+
+### [一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xSnZSREhMZFcxV3BIOUVtNlZvMUxYTk5nZVhXeGNhUURZampKemtQYlNnYk1ZNXRuUnV2T1dYdkZ5UW00OUZOb0trZ1RMNklMQUNKVGFfU2tiSHRBUllid3lONVhtZw?oc=5)
+
+2026-12-09
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xSnZSREhMZFcxV3BIOUVtNlZvMUxYTk5nZVhXeGNhUURZampKemtQYlNnYk1ZNXRuUnV2T1dYdkZ5UW00OUZOb0trZ1RMNklMQUNKVGFfU2tiSHRBUllid3lONVhtZw?oc=5)
 
 ---
 

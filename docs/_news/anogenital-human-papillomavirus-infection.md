@@ -3,9 +3,9 @@ layout: default
 title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。20 則新聞、1 個相關藥物。"
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。27 則新聞、1 個相關藥物。"
 permalink: /news/anogenital-human-papillomavirus-infection/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # 菜花 (anogenital human papillomavirus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
-<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>20 則</strong>相關新聞報導，1 個相關藥物。
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>27 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,61 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（27 則）
 
-### [肛門、嘴唇是同一種皮膚？醫驚揭「1真相」：2者都會長菜花 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nUm1KclQ5N3FSLV96UW0ySGFJU1kwQ0N2S2FNcWV4R2oxZ2pFYl9ETkZkSTBjclRDN0dWTV9BTGJ0UWZaVmdfRXYybFlXcVBKaXV3d3hhWkFEU2xVZDFOX2Y1MGM?oc=5)
+### [健康網》喉嚨長菜花？醫談「口咽乳突瘤」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Q19OcTBXa3QtQk9NY0JOQmFuWGhsNTZLNnpBU0VablpucmFGTUVGS1ZsVEJYb2FhMkhJVW82Um5UQzBteVc2VW14Q1lCSFhMMDVKcV9DLTNvdUZ4c01ZSnZ6b3k?oc=5)
 
-2026-12-10
+2026-12-18
 
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nUm1KclQ5N3FSLV96UW0ySGFJU1kwQ0N2S2FNcWV4R2oxZ2pFYl9ETkZkSTBjclRDN0dWTV9BTGJ0UWZaVmdfRXYybFlXcVBKaXV3d3hhWkFEU2xVZDFOX2Y1MGM?oc=5)
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Q19OcTBXa3QtQk9NY0JOQmFuWGhsNTZLNnpBU0VablpucmFGTUVGS1ZsVEJYb2FhMkhJVW82Um5UQzBteVc2VW14Q1lCSFhMMDVKcV9DLTNvdUZ4c01ZSnZ6b3k?oc=5)
+
+---
+
+### [沒進入也得性病！菜花、皰疹、梅毒都可能傳染 這些親密接觸要小心](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Gb1BGNUdlc3J4Q2FkNjRvZFo1bkRqRmFycFgwTldKV2dGN3FucXI1ZXF4dnlrNFVyU0xrN1NQYWNnbm14MXltS1NyZFNHdm9WV09YdU5KYVhTckNyMURmWFhOdnNNc0doMTNNY1VLcl9tOF9OTlFrWFhGUWtodw?oc=5)
+
+2026-12-16
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Gb1BGNUdlc3J4Q2FkNjRvZFo1bkRqRmFycFgwTldKV2dGN3FucXI1ZXF4dnlrNFVyU0xrN1NQYWNnbm14MXltS1NyZFNHdm9WV09YdU5KYVhTckNyMURmWFhOdnNNc0doMTNNY1VLcl9tOF9OTlFrWFhGUWtodw?oc=5)
+
+---
+
+### [「只蹭蹭沒進去」一樣中鏢！醫曝菜花3性病摩擦就傳染：套子也蓋不住- 生活](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ldUpMdjVaaTRzelJxWk9QSnVPbDhtbzRldXpxQ1VITWZ0bmpfTi1GblhNMlVvY3RYMkdySV91eXhCdHpZSExWVlNvcmZ1cU9ya3NTeTZRS1kyRzRrcEFwWGdnLVRTSUpQTHRqOXlR?oc=5)
+
+2026-12-15
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ldUpMdjVaaTRzelJxWk9QSnVPbDhtbzRldXpxQ1VITWZ0bmpfTi1GblhNMlVvY3RYMkdySV91eXhCdHpZSExWVlNvcmZ1cU9ya3NTeTZRS1kyRzRrcEFwWGdnLVRTSUpQTHRqOXlR?oc=5)
+
+---
+
+### [「沒進去」也會出事！醫揭「3種性病」光摩擦就中鏢 菜花上榜](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Td0dBWFQ1U1FLUEFnaksyQVM2eENzbEJDcFR5U3F1em05aDZBTGdmVE9zbExGMFQ5WnFiYk9HSWNnQVpaR3YtVGJqVnk?oc=5)
+
+2026-12-15
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Td0dBWFQ1U1FLUEFnaksyQVM2eENzbEJDcFR5U3F1em05aDZBTGdmVE9zbExGMFQ5WnFiYk9HSWNnQVpaR3YtVGJqVnk?oc=5)
+
+---
+
+### [討論牆| 初戀都還沒開始！男大生驚見喉嚨長「菜花表兄弟」急延後約會醫一照揭真相：不只GG會長 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UaUVlYVBKZS12NUROT3lpZUxpMjcwRlZHeVcxbVE4ZHRuM3hzX3VqOFU4TTZjcTNTZkVza3Bpb1g1ZzlvVU1NRXBrelg2SGEzekxsTHdhTnpueWlMMUtQcmo1d1Q?oc=5)
+
+2026-12-15
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UaUVlYVBKZS12NUROT3lpZUxpMjcwRlZHeVcxbVE4ZHRuM3hzX3VqOFU4TTZjcTNTZkVza3Bpb1g1ZzlvVU1NRXBrelg2SGEzekxsTHdhTnpueWlMMUtQcmo1d1Q?oc=5) · [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZUERibjhyYlBjYXZ6UzFKYWdVRWMzN3JXSXU2RWw0ZklDRmFCTDdFTUp0SEVfVVo1ZzNqc2FjYXM3cXdYQ05LMG5GWTRRRF9oUnM4?oc=5)
+
+---
+
+### [初戀都還沒開始！男大生驚見喉嚨長「菜花表兄弟」急延後約會 醫一照揭真相：不只GG會長 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UMnhTYUpnOG5mVVQ5SW83ZWMxdDBOekJidUlNTXlKSWxseU05M1pmODZScFNGRmdMSlUxT2lLNkF3LTFxblhvNnVCeGhwMFdmTkVuc1ZZRXdWaXZpZkMtTWV1R1RkZw?oc=5)
+
+2026-12-15
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UMnhTYUpnOG5mVVQ5SW83ZWMxdDBOekJidUlNTXlKSWxseU05M1pmODZScFNGRmdMSlUxT2lLNkF3LTFxblhvNnVCeGhwMFdmTkVuc1ZZRXdWaXZpZkMtTWV1R1RkZw?oc=5)
+
+---
+
+### [盤中食事：鯷魚炒椰菜花無知得如孩子- 20261213 - 明報 Our Lifestyle](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOTHd3Z3N4aTRfaHB5cVl1bVg5VmgzZWR3Q2tjS3c4eEk3eEFTWWMzdHB4bEV3M3lucGtpczNaMXJYdTMwV3JOSzVZUWN6QjhITHI4TjdSQzhvbXpVZEx3MTRIMWlqVHVJNlVSdU1WRXJ4WVZSYXUtNXRiR0pSMm5CTGRnR1JFY0h1V1ZfRVFJT0Vod3M3LXB3N0g1eG1fZWhXajE4Njl3S1dRM25zWi1Md09iVVFWSXdLNkZ0SUhPdlV1SVAySXpiX1FfWjRhSE5ybWhPS3VfSW1UbG1QSFp6eDlub0x6emtrOGI4NzJHZDcxM0JvVHVEMGZBczF5LWc1NVJyaURiWlQwV2JIVmM2Qkw4RFZuUTZoWlB1eGlCQzJILTJ5MGJEeWJrZEFGSHVWWmt5bk9VNm9tLWJGcG44OA?oc=5)
+
+2026-12-12
+
+來源: [明報 Our Lifestyle](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOTHd3Z3N4aTRfaHB5cVl1bVg5VmgzZWR3Q2tjS3c4eEk3eEFTWWMzdHB4bEV3M3lucGtpczNaMXJYdTMwV3JOSzVZUWN6QjhITHI4TjdSQzhvbXpVZEx3MTRIMWlqVHVJNlVSdU1WRXJ4WVZSYXUtNXRiR0pSMm5CTGRnR1JFY0h1V1ZfRVFJT0Vod3M3LXB3N0g1eG1fZWhXajE4Njl3S1dRM25zWi1Md09iVVFWSXdLNkZ0SUhPdlV1SVAySXpiX1FfWjRhSE5ybWhPS3VfSW1UbG1QSFp6eDlub0x6emtrOGI4NzJHZDcxM0JvVHVEMGZBczF5LWc1NVJyaURiWlQwV2JIVmM2Qkw4RFZuUTZoWlB1eGlCQzJILTJ5MGJEeWJrZEFGSHVWWmt5bk9VNm9tLWJGcG44OA?oc=5)
 
 ---
 
@@ -45,6 +93,14 @@ last_modified_at: 2026-12-13
 2026-12-10
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUpYZXRGd0FLSng2TGg4TjFIV1RlbnBBUUFlOTdIWkpKeENOZlN2WlVFd2ExVkVrcFpwWDVMRHBtZ3VZVlktR3VzOThiMlNBTmFqM0FBeENHWkE5bmcxM0hTakZJWWFVekxHME54LV9RQjNpY3hsbFVzb3dQR0gyRUl0d3B1ZlVMNFRtSWhkZU9wSHhNbnQ4SkJSNGFlTjlaMUF3Q3hqTU8xcjgtRkNJMm1Hb01pRjF0MVNmR3JuTFg2MjktNzZpTnBQYms0ektZd1UtMUZ0amh6OGkyS2tVUXVWbndkN2p2YlNkbVMzbVlUY1FhN2IwU0w4azJ4M3U2b0E?oc=5)
+
+---
+
+### [肛門、嘴唇是同一種皮膚？醫驚揭「1真相」：2者都會長菜花 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nUm1KclQ5N3FSLV96UW0ySGFJU1kwQ0N2S2FNcWV4R2oxZ2pFYl9ETkZkSTBjclRDN0dWTV9BTGJ0UWZaVmdfRXYybFlXcVBKaXV3d3hhWkFEU2xVZDFOX2Y1MGM?oc=5)
+
+2026-12-10
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nUm1KclQ5N3FSLV96UW0ySGFJU1kwQ0N2S2FNcWV4R2oxZ2pFYl9ETkZkSTBjclRDN0dWTV9BTGJ0UWZaVmdfRXYybFlXcVBKaXV3d3hhWkFEU2xVZDFOX2Y1MGM?oc=5)
 
 ---
 

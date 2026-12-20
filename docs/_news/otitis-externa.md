@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "游泳耳 (otitis externa) 相關新聞"
+title: "外耳炎 (otitis externa) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "游泳耳 (otitis externa) 的相關健康新聞報導。1 則新聞、2 個相關藥物。"
+description: "外耳炎 (otitis externa) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
 permalink: /news/otitis-externa/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
-# 游泳耳 (otitis externa) 相關新聞
+# 外耳炎 (otitis externa) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="游泳耳 (otitis externa) 有什麼相關新聞？">
-<strong>游泳耳 (otitis externa)</strong> 目前有 <strong>1 則</strong>相關新聞報導，2 個相關藥物。
+<p class="key-answer" data-question="外耳炎 (otitis externa) 有什麼相關新聞？">
+<strong>外耳炎 (otitis externa)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「游泳耳」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「外耳炎」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [討論牆 | 17萬件理賠揭貓狗最常見傷病 狗愛得外耳炎貓常嘔吐 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9raUVkRlN0MFBhbXVGd3paMGdKMnJxd0NTOWs4T2RaYW12TWg5dHY4RUk0U2VtSkZwcWlDOHRnNV9hRkJZQnQ4YTJYOU14NVgtS1pDVi1IUjczcm90bGp5Qnp2ZGo?oc=5)
+
+2026-12-19
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9raUVkRlN0MFBhbXVGd3paMGdKMnJxd0NTOWs4T2RaYW12TWg5dHY4RUk0U2VtSkZwcWlDOHRnNV9hRkJZQnQ4YTJYOU14NVgtS1pDVi1IUjczcm90bGp5Qnp2ZGo?oc=5)
+
+---
 
 ### [游泳耳藥水市場2035年展望：預防照護與戲水活動推升需求 - 新聞與統計](https://news.google.com/rss/articles/CBMi8wFBVV95cUxORktPRHFRMXpBWUhveS1nQ25wZE5pSURFdDRhcElBMjEtTFhibjd3cnQ3VzlqWFlyMVJVTjVsTDRveFFHRnY3QWV5eWR3Zkw2RzZtUGxFOE43b1BPOXZoNkRuTkVNLUc5d3NUcm5aN2lrbmljUTdQaERvblVCNGE5Rzgtb1A2VG5Vd29WOGRTdEhWY1J0NDNYRG03Z2NaSjhkYjdhUFQ0ZlVleEliejVHMTdOLVJDT0I4SUJDVGtUWGtCeF8zZDd1RF9JZGlaNHJ3R3Jtd0NuZkM0X2dGUGFCOFdJT2d2S09CUGZLbHZZcUJQcWc?oc=5)
 

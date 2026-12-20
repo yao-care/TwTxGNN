@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pimozide 的相關健康新聞報導。原適應症：精神病狀態。預測適應症 10 個。"
 permalink: /news/pimozide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Pimozide 相關新聞
