@@ -3,9 +3,9 @@ layout: default
 title: "勃起功能障礙 (erectile dysfunction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "勃起功能障礙 (erectile dysfunction) 的相關健康新聞報導。19 則新聞、2 個相關藥物。"
+description: "勃起功能障礙 (erectile dysfunction) 的相關健康新聞報導。20 則新聞、2 個相關藥物。"
 permalink: /news/erectile-dysfunction/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # 勃起功能障礙 (erectile dysfunction) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="勃起功能障礙 (erectile dysfunction) 有什麼相關新聞？">
-<strong>勃起功能障礙 (erectile dysfunction)</strong> 目前有 <strong>19 則</strong>相關新聞報導，2 個相關藥物。
+<strong>勃起功能障礙 (erectile dysfunction)</strong> 目前有 <strong>20 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（20 則）
+
+### [勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZ3BVczVJWENlbnlqX0VJTjdWVUhfVmR5TnlodUtTUTN1UWxnSmFhX1EtZnBXb0dvd2VWMFVGNURNMTJZNFB3cE5QQWFqa0NsMnltZGxWaGVfaWh4NllDR0VwRElid19DRWlUZ2ZEQllnak1lamR5UFFnQlRnVHdZU3NDVGpKNE5maHVuWHFzV3lFejZha0liVll4VTF0RUVMM05UUEVrYTdyVGYtcGRuTVhQLWVBdElXMThIVjB2cmZLalM5MGM5cWJ6RW1DX2lIeDAtd0xsVXlGVzdNa3JZa3ZUUGs1TDR3dHFzWXRIMTRhcnFJa1AwLUZJYXVSUmRRbFFEbUxyUGFzVTBjZmpESFQ5c1Q5dUgycXVuQjdqYWt5QUxoLVlRY0JfS2NqWU9pZVRMeDV4LW9uN1FMOGU5bFVvdnlCanprcGlGa0RpM1ZkZkU?oc=5)
+
+2026-12-18
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZ3BVczVJWENlbnlqX0VJTjdWVUhfVmR5TnlodUtTUTN1UWxnSmFhX1EtZnBXb0dvd2VWMFVGNURNMTJZNFB3cE5QQWFqa0NsMnltZGxWaGVfaWh4NllDR0VwRElid19DRWlUZ2ZEQllnak1lamR5UFFnQlRnVHdZU3NDVGpKNE5maHVuWHFzV3lFejZha0liVll4VTF0RUVMM05UUEVrYTdyVGYtcGRuTVhQLWVBdElXMThIVjB2cmZLalM5MGM5cWJ6RW1DX2lIeDAtd0xsVXlGVzdNa3JZa3ZUUGs1TDR3dHFzWXRIMTRhcnFJa1AwLUZJYXVSUmRRbFFEbUxyUGFzVTBjZmpESFQ5c1Q5dUgycXVuQjdqYWt5QUxoLVlRY0JfS2NqWU9pZVRMeDV4LW9uN1FMOGU5bFVvdnlCanprcGlGa0RpM1ZkZkU?oc=5)
+
+---
 
 ### [勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNTkg0QkVib0pBdHZCTlYyUGRIZWxSZmt5RDhoRkgxX0xNZmRBbXk1czlXR1YyM196eGxrR3FZYXVreTVzSTUyMlFPWjBSV1E5bUZHVUZ5a0pCT0dqTEM2ZERpTjdNT0ptWkV6NXcxN0pYQ3N1N05ZMzlQOW9IaG1seDRreUc4T29KS214VkpJMzg0YXBUZHBFcUZYaE15Y2Z3OHRmSVdxYk1VZHN4Y1M0N245N3dzS3p1REpJY1NyMDhMMjdycDRhOU9ZU2RtY0ZQNUZwdk1UbWpjS0JzcTV0MmhkclVNQ0ZreUlmQW1OUTRSOG9tVFkwZUNWNjhMWHpmdVZfd3hkVjl2Mi1KWXRnRWFReVVaNGZROWZzRVlia1VSQURRYU5VaXY3NWF0MGlSc2JMN0ZzV1c0Tnd6RlU3OURaeWg5U3NPeEFMNU5sV2NCUGl0TzRtWEM5YVhBSzFSVE12T0w2UFhuUkFoSDZ6UV8ya2gzQXIzM2tvTExYWldLQi1wMzNuT05iSU84SnNCTXpjaGRjUnR5c0JQNW9LVlhwQ20?oc=5)
 

@@ -44,6 +44,16 @@ last_modified_at: 2026-12-20
 
 ## 相關新聞（50 則）
 
+### [家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家](https://heho.com.tw/archives/390626)
+
+2026-12-20 <span class="news-indication-tag">冠心病</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390626)
+
+---
+
 ### [脂肪肝患者每天喝1至2杯茶 死亡風險低15%、腦血管疾病風險低17%](https://news.google.com/rss/articles/CBMiPEFVX3lxTFBvcGRMYkhPckNBbWJyXzNMSkpVWlMxTko4VkQ0TGZnaXlFWjlDZWYwdkl2TzV3dzJmOUZFOA?oc=5)
 
 2026-12-19 <span class="news-indication-tag">腦血管疾病</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMirwJBVV95cUxNWkxuVllHd0xPS3NYS1A0b0J5TXFxbGk0X2R4M09xUlotaURhRXlXeHdtY3Y0dk9DTThTWk9tTE0ta1pWcVlsRVlrX1R6Y0RybVdJN1RLTzUzWjUtQ1ZldGZsWjNEc2dwUWdVQmdySnNodkJmcEd3RWRacFlsSWFQaUQxRXBSaGp5dlJUSTRvMWR1cWUzTEtDUFhHMEwzLWlabm1HQl9FV0g2dzdfbTFDcjhJMGFxTUVEMkZSeVBwZW1neExIUWg4Qm9tVi15T2VrM3NHVEJmZDRJTHZhR3l1bTQ3Wjk1MVFGWXg2VWJuNE1iNmRkTkw2Q3B6RzNpbHRWamRlTmgxczZJWDN2cEdtamkxc1U2SHhNODlWVk1NVkIwamVTNU5rTDNDRzdFeUU?oc=5)
-
----
-
-### [腦中風高風險期，氣溫起伏的影響是否勝過低溫的直接威脅？](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnRhWTVsekcyLUJ3aFVmTjZUV1FSU2VaSE1hSUUxaWt5WWIteVNHSXlTcXZFMDh6VU5QVVF1V2R0bkpKdm83ZWI3RWVGa2JBY2J5RENNSG1rVXVEbVBmeUhWTUlWYUNBdHJLRk1XNHNiVklobHJvTGNQaWc1VmNaYkFzLVlrUm14akp1dlFVcEwtcU9uQUE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [遠見雜誌](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnRhWTVsekcyLUJ3aFVmTjZUV1FSU2VaSE1hSUUxaWt5WWIteVNHSXlTcXZFMDh6VU5QVVF1V2R0bkpKdm83ZWI3RWVGa2JBY2J5RENNSG1rVXVEbVBmeUhWTUlWYUNBdHJLRk1XNHNiVklobHJvTGNQaWc1VmNaYkFzLVlrUm14akp1dlFVcEwtcU9uQUE?oc=5)
 
 ---
 

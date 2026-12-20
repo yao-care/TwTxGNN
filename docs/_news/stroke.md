@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腦中風 (stroke) 相關新聞"
+title: "中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腦中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
 last_modified_at: 2026-12-20
 ---
 
-# 腦中風 (stroke) 相關新聞
+# 中風 (stroke) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腦中風 (stroke) 有什麼相關新聞？">
-<strong>腦中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
+<strong>中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腦中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家](https://heho.com.tw/archives/390626)
+
+2026-12-20
+
+來源: [Heho健康](https://heho.com.tw/archives/390626)
+
+---
 
 ### [洪國瑋醫師：入冬天冷注意腦中風 - LIFE 生活網](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUUQ4dEcxUFFBalVYR3pjVkFHYlptR0lsUXpEUG1mYk5XVDJSYkplMDdBVVpnT0VwTGxoY1A1MVEzY2hyMGVkRXc0ZlZTaVVQT0ZRTjlMVUNseWZacjIwZHBpZ2lhVnQ1c25ZZ0lCTWxySjJKbWdoTHN2UWFUMUpPdVBmMHY3VHBMNHc2VVhCVDBCWWpUZDBSYVRWcFMzU2Judm01U2VrMVJZbzNXalFjR1hONVA2bFo2bUVqYkgyN3VaR19zRGstRlZQblVIZFJWTFozcnVvVHRXZGozUjljV3Q4THlNZGl6dWtLRGxhOXU?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-20
 2026-12-14
 
 來源: [遠見雜誌](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnRhWTVsekcyLUJ3aFVmTjZUV1FSU2VaSE1hSUUxaWt5WWIteVNHSXlTcXZFMDh6VU5QVVF1V2R0bkpKdm83ZWI3RWVGa2JBY2J5RENNSG1rVXVEbVBmeUhWTUlWYUNBdHJLRk1XNHNiVklobHJvTGNQaWc1VmNaYkFzLVlrUm14akp1dlFVcEwtcU9uQUE?oc=5)
-
----
-
-### [手腳發麻是「姿勢不良or中風」？醫揭1關鍵差異 5種人要特別注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tZTVZb0U0NFhuemFoUlE3SnpzVmJPOEppVHg3V201eXh6NG42akRtQ1VBOXV6Tm9PaC00bFlvWjQ0YUpmSjJjRTV4akJDOF8ybVRWZEUySQ?oc=5)
-
-2026-12-14
-
-來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tZTVZb0U0NFhuemFoUlE3SnpzVmJPOEppVHg3V201eXh6NG42akRtQ1VBOXV6Tm9PaC00bFlvWjQ0YUpmSjJjRTV4akJDOF8ybVRWZEUySQ?oc=5)
 
 ---
 

@@ -350,6 +350,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [洛杉磯富人區血癌病例上升 疑因天然氣外洩造成](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWjZVQ0dhNXVvVTdPNnZINy0yOWRFS0tLc3lVekU5aVBZT1lpUzFaOTRoLTMzN21VS2Mxa3U4REdmMS1Eei1zWlA3SHRfWXNZc1hrSlV2aE05NkswSWlSR2JWbGlaSUVpaHhwb3diMGFzSWExWjdaY2dneUdNbmg3RA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [Singtaousa](https://news.google.com/rss/articles/CBMigAFBVV95cUxOWjZVQ0dhNXVvVTdPNnZINy0yOWRFS0tLc3lVekU5aVBZT1lpUzFaOTRoLTMzN21VS2Mxa3U4REdmMS1Eei1zWlA3SHRfWXNZc1hrSlV2aE05NkswSWlSR2JWbGlaSUVpaHhwb3diMGFzSWExWjdaY2dneUdNbmg3RA?oc=5)
+
+---
+
 ### [遠離骨鬆／韓德生：高齡骨鬆、骨折，比大腸癌、乳癌更具衝擊性](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ULXZGRUlkdE45c00tOG9iS2V4b29zWjVMUDBCTnFNZFgzSjgwc09ady1FYTZzamQ2Z1RsU05LOEI4NEVNR1JqcEsxUmF5VUN5M2ZpcjUxeTZ3Wm1YR1JFLVl1RnrSAWRBVV95cUxPVC12RkVJZHROOXNNLThvYktleG9vc1o1TFAwQk5xTWRYM0o4MHNPWnctRWE2c2pkNmdUbFNOSzhCODRFTUdSanBLMVJheVVDeTNmaXI1MXk2d1ptWEdSRS1ZdUZ6?oc=5)
 
 2026-12-15 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">大腸癌</span>
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
-
----
-
-### [ABL Bio乳癌雙抗體臨床反應率達75%，ADC治療無效患者也見療效 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1hd1RwSHFmLUZSNVZBRHNTWGE5bmktaFdlV2RIZnBVV1JLZEczLTlnWXFyS2xFajNwb0ZCWGNrdTZzZ1pqMThBemNOZ2JkWklSY0dMT0kxZzdpdHg0UXkzc1Z3cFgzenpnSmZ4WmpEeVRyb0NSWXZyMjF3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1hd1RwSHFmLUZSNVZBRHNTWGE5bmktaFdlV2RIZnBVV1JLZEczLTlnWXFyS2xFajNwb0ZCWGNrdTZzZ1pqMThBemNOZ2JkWklSY0dMT0kxZzdpdHg0UXkzc1Z3cFgzenpnSmZ4WmpEeVRyb0NSWXZyMjF3?oc=5)
 
 ---
 

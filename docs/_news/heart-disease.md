@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心臟病 相關新聞"
+title: "冠心病 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心臟病 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "冠心病 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-20
 ---
 
-# 心臟病 相關新聞
+# 冠心病 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心臟病 有什麼相關新聞？">
-<strong>心臟病</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="冠心病 有什麼相關新聞？">
+<strong>冠心病</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心臟病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「冠心病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家](https://heho.com.tw/archives/390626)
+
+2026-12-20
+
+來源: [Heho健康](https://heho.com.tw/archives/390626)
+
+---
 
 ### [專家提醒慎防聖誕心臟病 節日期間應注意保護心臟健康](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOVVdiR2FfRld2T0hLb0NENGRYWTNGbjVoMTFFaUdpdXljQWhnRUY3d0NFRnF3NVlEN1dPZ1JBWjhzVDl3RXhFdlp3bE12cDUtYmg5SVdTZnR6YlhsOWlnQk9ycmRLUUF1cDZodVN1bWU1d2dBTVpFZW1yLVpucUdhanRpSlpadEJGQ2VPZXpGZERiQUlGblN1OFRUYnBnZE1YZHVKWEhGQmkzSFZCS3c4X25PLUJMcnhXNXhGRE9ob0dJbkR3UmJvMEZFMGcxVUcweGtJWmVLRC1YTlZHd0ZOMzFoWmYyZ194SFRhX2pQZms0YmJNRFd3Uk5XQmlVZVB5M21NZnhCSzdpQWlBRVBqRFFnUDhzU2x3WHZaNzlFR1ZnbTBORzFkSjJhMWp1NE53X0h6TDVvU1plX29mYzhPUHJWQjM2aVZMS3Q2eXpWSFVUVnJfckk1MG44S3BDZnZ0ZUpjZlVid2hlWW5jMXlB?oc=5)
 
@@ -77,6 +85,14 @@ last_modified_at: 2026-12-20
 2026-12-18
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE96NGEwTGRBRUpTTW82Y3ZoUG95ZkZ3a0hFVS1fUGl5MUNKTW4yeGNyLWM2ZXVqY0pmcU1lR01SR1lqUTd4V2dCRVBWNHJXQm50cEE?oc=5)
+
+---
+
+### [勃起功能障礙與內膜異位症成心臟病警訊 美新指南示警生殖健康風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZ3BVczVJWENlbnlqX0VJTjdWVUhfVmR5TnlodUtTUTN1UWxnSmFhX1EtZnBXb0dvd2VWMFVGNURNMTJZNFB3cE5QQWFqa0NsMnltZGxWaGVfaWh4NllDR0VwRElid19DRWlUZ2ZEQllnak1lamR5UFFnQlRnVHdZU3NDVGpKNE5maHVuWHFzV3lFejZha0liVll4VTF0RUVMM05UUEVrYTdyVGYtcGRuTVhQLWVBdElXMThIVjB2cmZLalM5MGM5cWJ6RW1DX2lIeDAtd0xsVXlGVzdNa3JZa3ZUUGs1TDR3dHFzWXRIMTRhcnFJa1AwLUZJYXVSUmRRbFFEbUxyUGFzVTBjZmpESFQ5c1Q5dUgycXVuQjdqYWt5QUxoLVlRY0JfS2NqWU9pZVRMeDV4LW9uN1FMOGU5bFVvdnlCanprcGlGa0RpM1ZkZkU?oc=5)
+
+2026-12-18
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZ3BVczVJWENlbnlqX0VJTjdWVUhfVmR5TnlodUtTUTN1UWxnSmFhX1EtZnBXb0dvd2VWMFVGNURNMTJZNFB3cE5QQWFqa0NsMnltZGxWaGVfaWh4NllDR0VwRElid19DRWlUZ2ZEQllnak1lamR5UFFnQlRnVHdZU3NDVGpKNE5maHVuWHFzV3lFejZha0liVll4VTF0RUVMM05UUEVrYTdyVGYtcGRuTVhQLWVBdElXMThIVjB2cmZLalM5MGM5cWJ6RW1DX2lIeDAtd0xsVXlGVzdNa3JZa3ZUUGs1TDR3dHFzWXRIMTRhcnFJa1AwLUZJYXVSUmRRbFFEbUxyUGFzVTBjZmpESFQ5c1Q5dUgycXVuQjdqYWt5QUxoLVlRY0JfS2NqWU9pZVRMeDV4LW9uN1FMOGU5bFVvdnlCanprcGlGa0RpM1ZkZkU?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-20
 2026-11-28
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PVmZvRE12VFhEOVFhTWVhYWxyTDNuS1V5Z2NDc1YxM24zS2trTk03V2ZxRlVRSTJJN1QwTGhOVEZ5S3ZkVDJic2Nxd3Q1MWt5QVRXd1FZSUdZUEkydkVvTUd30gFnQVVfeXFMT1hST2phd29Xd0t2Y25ubjNicFVMbjRSVF9rSnRybUFXZTI1TnRuUDdyNnNENUZCNmZsajVtNG03cF9PLUZRMnpJTDBtYlNJbERJd1RkSWczTEZHR0ZaT05uSFpRUUNDZw?oc=5)
-
----
-
-### [創業失利又罹心臟病流落板橋車站 阿德重返職場、租屋安身](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qMy1vQU1BeFA4R3F5WWE2clU1U1gwZ2R2aVNfbXJZZ09yc3pidk1SR0tjSVBSN3BfdTRnY05SV241NmJMRXd6YWF3TFBkb2lB0gFWQVVfeXFMTXZKRE9mUGR5QVVqM0xjcG1rSnlQWlBCcG1vYkxFOXFkdk16a2hkYlNCanZwQjI3Z09qTXowendQV0VJaE8wbnRXZ2tTXzNjb2IxZkY0M1E?oc=5)
-
-2026-11-27
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qMy1vQU1BeFA4R3F5WWE2clU1U1gwZ2R2aVNfbXJZZ09yc3pidk1SR0tjSVBSN3BfdTRnY05SV241NmJMRXd6YWF3TFBkb2lB0gFWQVVfeXFMTXZKRE9mUGR5QVVqM0xjcG1rSnlQWlBCcG1vYkxFOXFkdk16a2hkYlNCanZwQjI3Z09qTXowendQV0VJaE8wbnRXZ2tTXzNjb2IxZkY0M1E?oc=5)
-
----
-
-### [心臟病｜40歲港爸扒龍舟突發心臟病靠瑪麗醫院「綠色通道」46分鐘極速通波仔術後減逾26磅盼伴4歲兒成長 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMixwRBVV95cUxNbjkwb1dQbkJHZTNZSVRMV1FsRDRCVXM5X29NaVZsQ3hwOU9hM20zN1VHUXptUE9KdHJJVTlscUVuRmQ4WGlyQy1hamFxTlBPd2d4dVdFdTczcEdBM3F3ekhCbkV0NnBLanZXajhzSmN0YnFQand6TWhtTVh0SW9sbmszd2xjZ1laYU1xdjl3TmNaNUpBTEQyd1FyQl9DWnoxSEJFTHViRmt4YnFlMDFGS05BUnVXNFVCVHFEb1otbjdJRXZiMldpaGdPLXVBRWs5NGpoaWhvM19uTnd1dUVRS3pnMkxHbmVyVFFfeVB5NmZvUlhza1JDWmhyaHNzNGhLYXM5NkF2VU1kZDJXSjFtWEJhRERaTk02NXNaTHctUWR2NEEwX2t3ZUJTS0dCejZOWkNoY0VnQURDNVJnSkRYc1hiMWZZVVBraEllbnNqZW9Cb0VRMUZDNEpTSWRTWndoUzhrT3VlWmc2aVo4TzdmMkNMTTZ5eHB1cWJxTGJ4cF94aFNEdnliLW9sZHc0QzVHZVNqUEhBT05EQ2N0dHRfaTBZVG45NnBwN0ZUQjVoNHd2di1iWF96OWVxdElpdXZBeXc5RmFSbmJzT3RsRV9QOG1aeG9LT2paaHUyVkN4T3Z2dzlyYWlQLXd1bmU1TDJYX3lPSGx4NGlMUjRfSWEweGd2dGhWb2NXVWNzUGxNZEJ0UEJNQUk4eTNJLVplSHNRQUlLQzAyTzFmZzc5S2pvTVB1U0pQLXVwOU1MTWZTWDV3RzVQTWhF?oc=5)
-
-2026-11-26
-
-來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMixwRBVV95cUxNbjkwb1dQbkJHZTNZSVRMV1FsRDRCVXM5X29NaVZsQ3hwOU9hM20zN1VHUXptUE9KdHJJVTlscUVuRmQ4WGlyQy1hamFxTlBPd2d4dVdFdTczcEdBM3F3ekhCbkV0NnBLanZXajhzSmN0YnFQand6TWhtTVh0SW9sbmszd2xjZ1laYU1xdjl3TmNaNUpBTEQyd1FyQl9DWnoxSEJFTHViRmt4YnFlMDFGS05BUnVXNFVCVHFEb1otbjdJRXZiMldpaGdPLXVBRWs5NGpoaWhvM19uTnd1dUVRS3pnMkxHbmVyVFFfeVB5NmZvUlhza1JDWmhyaHNzNGhLYXM5NkF2VU1kZDJXSjFtWEJhRERaTk02NXNaTHctUWR2NEEwX2t3ZUJTS0dCejZOWkNoY0VnQURDNVJnSkRYc1hiMWZZVVBraEllbnNqZW9Cb0VRMUZDNEpTSWRTWndoUzhrT3VlWmc2aVo4TzdmMkNMTTZ5eHB1cWJxTGJ4cF94aFNEdnliLW9sZHc0QzVHZVNqUEhBT05EQ2N0dHRfaTBZVG45NnBwN0ZUQjVoNHd2di1iWF96OWVxdElpdXZBeXc5RmFSbmJzT3RsRV9QOG1aeG9LT2paaHUyVkN4T3Z2dzlyYWlQLXd1bmU1TDJYX3lPSGx4NGlMUjRfSWEweGd2dGhWb2NXVWNzUGxNZEJ0UEJNQUk4eTNJLVplSHNRQUlLQzAyTzFmZzc5S2pvTVB1U0pQLXVwOU1MTWZTWDV3RzVQTWhF?oc=5)
 
 ---
 
