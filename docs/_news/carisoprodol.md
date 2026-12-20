@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carisoprodol 的相關健康新聞報導。原適應症：焦慮緊張症、經常緊張、肌炎、椎間神經痛、坐骨神經痛、頸痛、風濕性關節炎、骨關節炎、肌肉僵硬、肌肉痛。預測適應症 1 個。"
 permalink: /news/carisoprodol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Carisoprodol 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [心若不動，風又奈何！腦科學揭「迷走神經」開關：不硬撐，拉長吐氣反而能幫大腦關掉焦慮](https://heho.com.tw/archives/390604)
+
+2026-12-20 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390604)
+
+---
 
 ### [美股恐慌指數自高點回落 投資人年底焦慮降溫](https://news.google.com/rss/articles/CBMizAJBVV95cUxQUkd4V2MyRDFsX2lPWnBlY2h3Wl8wa2hlTWxKRWktR21OSDlkUmxuZmFlOEJBLUhxZkY4aGw0NWU3ZncwTEtOelRaM2R2OUhUR0ZfbEdhb25Kdnlic0hiZEJ3cHBua3ExdzdhdkRIR2tJaUNXNENMS2ExM1doaWtFR2ZYTWo5cExMV3FiTzltcWl0MHotRmZUaDJHTTdmU256WV9YRDA4WHRXYnlhbk1Lay1sVDlmVVFkZkVsY0NIU2w2SUZDZ194UFd5SXR0dWtUUGpkQlZlTFVYa0t2UjV0ZUxDb295ZGZiMlctUTQ0QmMzQjFIQklIdjBoQWQ3cmZWOWVLdEJsWVNHNUFwb3NWMnRIUVoxWTVDQ3dqQmxsUU1RVmRFWjF0NXdnYThnWlM3XzVLOW90UVNrZk1vSTJrM1M5ZGZrQ3ZudG1OVA?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sNEFvZUI3OEZ2TmtCV2U0YVBwOExMMFpXZTJyYjFnU29CbzBfcElKVC1RRjMyMlhKaEtFNzlmZExySGYtWDFvZHZIZ0hTcjhTNDVZ?oc=5)
-
----
-
-### [股票大跌崩盤 心情好差好絕望！4食物抗憂鬱、緩解焦慮、降低壓力](https://news.google.com/rss/articles/CBMikgNBVV95cUxNMzhmSWdkZHNxSEJBLU1sZXVOamMxS2htTUxKTDZNaHZIRC04UWZiQWZKR0xOcG1IWHY5aGpwaUJwNVROTGY2UzIzSEVyWWFqMFFkTlBCNm5fZ2NERXZoeGJsUlpIOGJ2Y0ZJS3VoMHJ5QjByV19wRGFQSGhiZElGa3hxVGN1Y25yNEdsM3h2VVNqWDh5YzJvbkNuNHRzMDdiODV4WnVZN1lDYVZuQU44dDduU1E4a1U0MTVGOVM2RnE5M2d6bnZJbU9nbklZamV2U1pOS2tPWndYOWRyWEg5UHc4RWNfejFMQXFJM01JM1RlU0EybS12N25FY3Npd1pTRHg1WFJPbGNZQU96RW04bmhhSnF5czlpQl9KdTlOZm03M1pZZHRqbFNwcnRXNTAzRUtlckZIQnVMYU5FNkNZMHd3U0xnNFF1Qjk3Q0NMQk45WjAtcUhOZHkzU0hNUWNLNVY5b2lmb0NzdkN5Rjk5ZzhuZ3VGY3FVNW5PbnBjSGRHeUd6eEhYeFAxajF3YTZieXc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMikgNBVV95cUxNMzhmSWdkZHNxSEJBLU1sZXVOamMxS2htTUxKTDZNaHZIRC04UWZiQWZKR0xOcG1IWHY5aGpwaUJwNVROTGY2UzIzSEVyWWFqMFFkTlBCNm5fZ2NERXZoeGJsUlpIOGJ2Y0ZJS3VoMHJ5QjByV19wRGFQSGhiZElGa3hxVGN1Y25yNEdsM3h2VVNqWDh5YzJvbkNuNHRzMDdiODV4WnVZN1lDYVZuQU44dDduU1E4a1U0MTVGOVM2RnE5M2d6bnZJbU9nbklZamV2U1pOS2tPWndYOWRyWEg5UHc4RWNfejFMQXFJM01JM1RlU0EybS12N25FY3Npd1pTRHg1WFJPbGNZQU96RW04bmhhSnF5czlpQl9KdTlOZm03M1pZZHRqbFNwcnRXNTAzRUtlckZIQnVMYU5FNkNZMHd3U0xnNFF1Qjk3Q0NMQk45WjAtcUhOZHkzU0hNUWNLNVY5b2lmb0NzdkN5Rjk5ZzhuZ3VGY3FVNW5PbnBjSGRHeUd6eEhYeFAxajF3YTZieXc?oc=5)
 
 ---
 

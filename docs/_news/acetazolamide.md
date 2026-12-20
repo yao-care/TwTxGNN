@@ -45,16 +45,6 @@ last_modified_at: 2026-12-20
 
 ## 相關新聞（50 則）
 
-### [家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家](https://heho.com.tw/archives/390626)
-
-2026-12-20 <span class="news-indication-tag">冠心病</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「冠心病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390626)
-
----
-
 ### [專家提醒慎防聖誕心臟病 節日期間應注意保護心臟健康](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOVVdiR2FfRld2T0hLb0NENGRYWTNGbjVoMTFFaUdpdXljQWhnRUY3d0NFRnF3NVlEN1dPZ1JBWjhzVDl3RXhFdlp3bE12cDUtYmg5SVdTZnR6YlhsOWlnQk9ycmRLUUF1cDZodVN1bWU1d2dBTVpFZW1yLVpucUdhanRpSlpadEJGQ2VPZXpGZERiQUlGblN1OFRUYnBnZE1YZHVKWEhGQmkzSFZCS3c4X25PLUJMcnhXNXhGRE9ob0dJbkR3UmJvMEZFMGcxVUcweGtJWmVLRC1YTlZHd0ZOMzFoWmYyZ194SFRhX2pQZms0YmJNRFd3Uk5XQmlVZVB5M21NZnhCSzdpQWlBRVBqRFFnUDhzU2x3WHZaNzlFR1ZnbTBORzFkSjJhMWp1NE53X0h6TDVvU1plX29mYzhPUHJWQjM2aVZMS3Q2eXpWSFVUVnJfckk1MG44S3BDZnZ0ZUpjZlVid2hlWW5jMXlB?oc=5)
 
 2026-12-19 <span class="news-indication-tag">心臟病</span>
@@ -542,6 +532,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「癲癇」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sMEc0WWVrUTB6SzkxXzVkSlpzdTlJb0VPdXNvSTc2UUN1cmdLVVBNQWlOM3U5enVFekpQbWpwY29RYWZKUVRXc1VHdWo3YkFEcC1teU13?oc=5)
+
+---
+
+### [討論牆 | 心臟病患者睡越久越危險？研究：每天睡9小時以上，死亡風險增加51 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3UTVvbS1fZVVKU2pJLUtBSWdVRjRGX2k4NXZ5d0lUTXFodHE4S205R084ZUlZSlZabmVHcWxiMXBXRE1vVmpXQ3F4bVcwMFBleHA3OVVCR1pHa1M1VXl3VGJsbXA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3UTVvbS1fZVVKU2pJLUtBSWdVRjRGX2k4NXZ5d0lUTXFodHE4S205R084ZUlZSlZabmVHcWxiMXBXRE1vVmpXQ3F4bVcwMFBleHA3OVVCR1pHa1M1VXl3VGJsbXA?oc=5)
 
 ---
 
