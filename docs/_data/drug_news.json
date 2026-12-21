@@ -746,7 +746,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞症 (Tourette syndrome) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -790,14 +790,14 @@
       "count": 50
     },
     {
-      "url": "/news/卵巢癌/",
-      "title": "卵巢癌 相關新聞",
+      "url": "/news/子宮頸癌/",
+      "title": "子宮頸癌 相關新聞",
       "count": 17
     },
     {
-      "url": "/news/子宮頸癌/",
-      "title": "子宮頸癌 相關新聞",
-      "count": 16
+      "url": "/news/卵巢癌/",
+      "title": "卵巢癌 相關新聞",
+      "count": 17
     },
     {
       "url": "/news/腸癌/",
@@ -915,7 +915,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞症 (Tourette syndrome) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1234,12 +1234,12 @@
     {
       "url": "/news/disopyramide/",
       "title": "Disopyramide 相關新聞",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞症 (Tourette syndrome) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1700,13 +1700,13 @@
       "count": 50
     },
     {
-      "url": "/news/anxiety/",
-      "title": "焦慮 (anxiety) 相關新聞",
-      "count": 45
-    },
-    {
       "url": "/news/insomnia-disease/",
       "title": "失眠 (insomnia (disease)) 相關新聞",
+      "count": 46
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "焦慮 (anxiety) 相關新聞",
       "count": 45
     },
     {
@@ -1734,6 +1734,11 @@
   ],
   "/drugs/fluorouracil/": [
     {
+      "url": "/news/liver-sarcoma/",
+      "title": "肝癌 (liver sarcoma) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
@@ -1741,11 +1746,6 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 50
-    },
-    {
-      "url": "/news/liver-sarcoma/",
-      "title": "肝癌 (liver sarcoma) 相關新聞",
       "count": 50
     },
     {
@@ -2314,13 +2314,13 @@
   ],
   "/drugs/iohexol/": [
     {
-      "url": "/news/anxiety/",
-      "title": "焦慮 (anxiety) 相關新聞",
-      "count": 45
-    },
-    {
       "url": "/news/insomnia-disease/",
       "title": "失眠 (insomnia (disease)) 相關新聞",
+      "count": 46
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "焦慮 (anxiety) 相關新聞",
       "count": 45
     }
   ],
@@ -2512,14 +2512,14 @@
     {
       "url": "/news/anogenital-human-papillomavirus-infection/",
       "title": "菜花 (anogenital human papillomavirus infection) 相關新聞",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/lacosamide/": [
     {
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞症 (Tourette syndrome) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/癲癇/",
@@ -2951,7 +2951,7 @@
     {
       "url": "/news/omalizumab/",
       "title": "Omalizumab 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/氣喘/",
@@ -2959,14 +2959,14 @@
       "count": 11
     },
     {
-      "url": "/news/dermatitis/",
-      "title": "皮膚炎 (dermatitis) 相關新聞",
+      "url": "/news/慢性自發性蕁麻疹/",
+      "title": "慢性自發性蕁麻疹 相關新聞",
       "count": 2
     },
     {
-      "url": "/news/慢性自發性蕁麻疹/",
-      "title": "慢性自發性蕁麻疹 相關新聞",
-      "count": 1
+      "url": "/news/dermatitis/",
+      "title": "皮膚炎 (dermatitis) 相關新聞",
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
@@ -3527,7 +3527,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞症 (Tourette syndrome) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -3938,14 +3938,14 @@
   ],
   "/drugs/sotatercept/": [
     {
-      "url": "/news/pulmonary-arterial-hypertension/",
-      "title": "肺動脈高壓 (pulmonary arterial hypertension) 相關新聞",
+      "url": "/news/transitional-cell-carcinoma/",
+      "title": "尿路上皮癌 (transitional cell carcinoma) 相關新聞",
       "count": 3
     },
     {
-      "url": "/news/transitional-cell-carcinoma/",
-      "title": "尿路上皮癌 (transitional cell carcinoma) 相關新聞",
-      "count": 2
+      "url": "/news/pulmonary-arterial-hypertension/",
+      "title": "肺動脈高壓 (pulmonary arterial hypertension) 相關新聞",
+      "count": 3
     },
     {
       "url": "/news/her2-positive-breast-carcinoma/",
@@ -4088,12 +4088,12 @@
     {
       "url": "/news/tizanidine/",
       "title": "Tizanidine 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞症 (Tourette syndrome) 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/tolmetin/": [
@@ -4133,6 +4133,11 @@
       "url": "/news/心臟衰竭/",
       "title": "心臟衰竭 相關新聞",
       "count": 8
+    },
+    {
+      "url": "/news/hypertrichosis-disease/",
+      "title": "多毛症 (hypertrichosis (disease)) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/trabectedin/": [
@@ -4416,7 +4421,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞症 (Tourette syndrome) 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/癲癇/",

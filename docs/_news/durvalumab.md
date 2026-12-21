@@ -41,6 +41,16 @@ last_modified_at: 2026-12-21
 
 ## 相關新聞（50 則）
 
+### [肺癌精準免疫治療新突破 美研究鎖定特定基因缺陷助攻藥效 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOTWRCVUNMWjVmT3RLQ2NCZVI0OXl3VUt3MXVSWUYweVRjN1I2QXpFSVdzRTlqY0xteVVEbjVMaERIRkJBY0pJVTRWSDA0VXVpdGNialM2ZjcyUHNheDZ1RENTbjJEY25ubVJCMzc0QTFLQzdOUzRrbm5yZGVKemkyckJ0bGNwMnBrVEZKOU1wdjlIYVlnVWx0LTQ2TUE4akVER0FDME5nQUhESFlQbDhkRUs1RFZoVWlKY2lSTjdycWY0RG9rOVRiQ2xadVdPRUF6VHJUcXE0QWU3MThjcXdZVGx4NHhJQjc2NDU1a05IZ3d4a3NDM0o5bmpxYjRlc2tRNHROSW02THBOaloyN1ktVTJ0dTdmOGNCaE9GTDZWbHpuUlBfYkhTNElOUDVNUmNuOG1OUDBtdzhJbEh2RnRFbV9mZWVfa2ZsSmR5T25USVNxNkRqaV8tNzVyeWdmS0p0eGdKc193c19KRFhoTkI0eUtHdDRTNXVoc19wRkZoM0c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOTWRCVUNMWjVmT3RLQ2NCZVI0OXl3VUt3MXVSWUYweVRjN1I2QXpFSVdzRTlqY0xteVVEbjVMaERIRkJBY0pJVTRWSDA0VXVpdGNialM2ZjcyUHNheDZ1RENTbjJEY25ubVJCMzc0QTFLQzdOUzRrbm5yZGVKemkyckJ0bGNwMnBrVEZKOU1wdjlIYVlnVWx0LTQ2TUE4akVER0FDME5nQUhESFlQbDhkRUs1RFZoVWlKY2lSTjdycWY0RG9rOVRiQ2xadVdPRUF6VHJUcXE0QWU3MThjcXdZVGx4NHhJQjc2NDU1a05IZ3d4a3NDM0o5bmpxYjRlc2tRNHROSW02THBOaloyN1ktVTJ0dTdmOGNCaE9GTDZWbHpuUlBfYkhTNElOUDVNUmNuOG1OUDBtdzhJbEh2RnRFbV9mZWVfa2ZsSmR5T25USVNxNkRqaV8tNzVyeWdmS0p0eGdKc193c19KRFhoTkI0eUtHdDRTNXVoc19wRkZoM0c?oc=5)
+
+---
+
 ### [肺癌精準免疫治療新突破 美研究鎖定特定基因缺陷助攻藥效 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxNdkdlaFNHeW9iZWNjTnNMLTdBU2FwWUFlSXd3N1NyX0FSMHk4ZEg5M2xGaU1Id2tobVJ0ZHF0d2t3bTRpRjVvaHlQZFQ5YTQzTFp0TnZhSlBQRTFZZmxMUE9ObEs4WlhNZ2Z2VktWMU1DRXAxWWdVVzdxbjkyY3ZJVktMcXhybGtiSVNSUWpEam42eWZSVzF1bUhWZlBUaUh4ai1DSVMxTVp3RWdmVWdkaFVCems0S1JCZlJsMWlyREM2dDdHeTJaRDMxTmtqQ0RWSkJtWjFVUlpMUkxsTmFpM2hKS3NOQ0tOa0x5U2lWZFpHTmZvbHhoSnpQb2o1ZVQ4Rmp5WU1HeUktczdMaU5nSlN0Q0dpTDNPQVJJM0lVZ2hIcFR3cTMtZ2dGQU1rNVJNMi12eGFVTjlYNlVQc3c?oc=5)
 
 2026-12-21 <span class="news-indication-tag">肺癌</span>
@@ -367,6 +377,36 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [早期EGFR肺癌術後標靶輔助治療12月起納健保 估3,500人受惠 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HYkdYWW84ZXNnTWZ3RjFPMXZBY2F5T1RfX0pOWnhVQ1dtLUl2OGdCN2ZseUhYUk1kQjQtVTViUzI4NGVGNXJzbWtHUmxHdWJrblVRcm5QSGJWYlZQM2FROXV3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HYkdYWW84ZXNnTWZ3RjFPMXZBY2F5T1RfX0pOWnhVQ1dtLUl2OGdCN2ZseUhYUk1kQjQtVTViUzI4NGVGNXJzbWtHUmxHdWJrblVRcm5QSGJWYlZQM2FROXV3?oc=5)
+
+---
+
+### [早期肺癌術後恐復發 健保12月起給付標靶輔助治療](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTMDlTV0Qwd0lEaWJNYm5aTmtwMG43VXVzTG5XSEt3enpDN050RV9jVWJQZTR6Um1mYXVhVjR5SVktcWN1Yk9GOTlSN2RUekNZ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [https://bravo-idea.com.tw/](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTMDlTV0Qwd0lEaWJNYm5aTmtwMG43VXVzTG5XSEt3enpDN050RV9jVWJQZTR6Um1mYXVhVjR5SVktcWN1Yk9GOTlSN2RUekNZ?oc=5)
+
+---
+
+### [早期肺癌術後也有復發風險！健保12月起納入標靶輔助治療，符合條件每年省115萬元 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTNwLUVEUGZMamZ6TjJFUG50Y1ZUcUhrMDhmb3NUamFkcHlUU1hUd3R0QW5weGVWVWpCN2ZpXzlzeXlwTFNNR3cxYXJHRThvOGZRZnJMM29UR0xUZXlOQ3dPbDRzRkpVTVlLcUxuQ2U1enFBOFBFaTQwTVFOTlpBSlBXbjFyZ29YbEpIR1JzRndsZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTNwLUVEUGZMamZ6TjJFUG50Y1ZUcUhrMDhmb3NUamFkcHlUU1hUd3R0QW5weGVWVWpCN2ZpXzlzeXlwTFNNR3cxYXJHRThvOGZRZnJMM29UR0xUZXlOQ3dPbDRzRkpVTVlLcUxuQ2U1enFBOFBFaTQwTVFOTlpBSlBXbjFyZ29YbEpIR1JzRndsZw?oc=5)
+
+---
+
 ### [膀胱癌治療新突破！「圍手術期免疫合併化療」提升療效　醫盼健保減輕病人治療負擔](https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SWE0Wk1LakVfYU1hNUVBVS00YUN3R2VhTXhNaGFZRm5rN1JGNV81Ym5OVDh2Yk5kYW9KcVBmUDVwUUVYU0FTRXNTLWk0UGFyWnV6UzJXVUUyUzhQR0lMTmhFbHrSAWRBVV95cUxPdElhNFpNS2pFX2FNYTVFQVUtNGFDd0dlYU14TWhhWUZuazdSRjVfNWJuTlQ4dmJOZGFvSnFQZlA1cFFFWFNBU0VzUy1pNFBhclp1elMyV1VFMlM4UEdJTE5oRWx6?oc=5)
 
 2026-12-16 <span class="news-indication-tag">膀胱癌</span>
@@ -377,6 +417,26 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [晚期肺癌標靶治療出現抗藥性 新一代TROP2 ADC開啟後線治療新契機](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EX005eWxEWDZVb3JfM2FBNlBMbl85S21CQ3NJQXpXU1FPSlZNcnd0MzBpblF0Q0lSdDljXzhEaDVNVDdtVG1tT290bjJpdjVSM1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EX005eWxEWDZVb3JfM2FBNlBMbl85S21CQ3NJQXpXU1FPSlZNcnd0MzBpblF0Q0lSdDljXzhEaDVNVDdtVG1tT290bjJpdjVSM1E?oc=5)
+
+---
+
+### [早期肺癌術後仍有復發風險！12月起標靶輔助治療納健保，適用對象一次看](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHN3hRYU9tOVRnWF9jaTEzNjJjMjhoMWgwSk5QWERnMy1LTzRpa1R6cjNSMWJsTkpWNDZKYkV4bVJDbUZwNjdJY1hiYWZWLW1KYWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHN3hRYU9tOVRnWF9jaTEzNjJjMjhoMWgwSk5QWERnMy1LTzRpa1R6cjNSMWJsTkpWNDZKYkV4bVJDbUZwNjdJY1hiYWZWLW1KYWc?oc=5)
+
+---
+
 ### [尿液變紅別只當成火氣大！膀胱癌的隱形徵兆 一次教你看懂](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMU040Mko0TVpWdXZIUEZTdTYweHJ5eHlmaWRNQk9PT21CWFJfNnZ0NmIwWW9waDNmWEQ5V1JkejU4NVBFUmdiX2JYUG5TRmZRekRBbg?oc=5)
 
 2026-12-15 <span class="news-indication-tag">膀胱癌</span>
@@ -384,6 +444,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMU040Mko0TVpWdXZIUEZTdTYweHJ5eHlmaWRNQk9PT21CWFJfNnZ0NmIwWW9waDNmWEQ5V1JkejU4NVBFUmdiX2JYUG5TRmZRekRBbg?oc=5)
+
+---
+
+### [早期肺癌術後標靶納健保 估3500名病友受惠](https://news.google.com/rss/articles/CBMiUEFVX3lxTE54UjhlaXZDMzRnRkpDQkJYLTJHVnB3alZWb3o1MWxhT3A0RDRnaU80TnJFMUFjQk1EV2NGaGlpRWpFeE9IZnhhV0FveG9KbmFs?oc=5)
+
+2026-12-15 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [信吉衛視+](https://news.google.com/rss/articles/CBMiUEFVX3lxTE54UjhlaXZDMzRnRkpDQkJYLTJHVnB3alZWb3o1MWxhT3A0RDRnaU80TnJFMUFjQk1EV2NGaGlpRWpFeE9IZnhhV0FveG9KbmFs?oc=5)
 
 ---
 
@@ -474,76 +544,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYenpaMEtzdzl0UHBZV0pXN2ZVUjVIekJYTTJFMl9ld24ySk5pZUd2VWdyRVdfZDlVRUVnVUFYalRQeEQ4bmdQY0gyQ1QxdDZZOFEyQjRJRHZxWElnNWI0?oc=5)
-
----
-
-### [估3500名病友受惠！早期肺癌術後標靶納健保 每人年省115萬元藥費](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3WURTVmwtMkVDX1E3WXlwM0VCX205eDlCczZ0aHhsVHloYmpiMzEtVHQ4RU5vd0VrMXZjZHVFb0laN3NpdDVxTzc3M0F0eTR5c3R4TlRB0gFWQVVfeXFMUDdZRFNWbC0yRUNfUTdZeXAzRUJfbTl4OUJzNnRoeGxUeWhiamIzMS1UdDhFTm93RWsxdmNkdUVvSVo3c2l0NXFPNzczQXR5NHlzdHhOVEE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [udn](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3WURTVmwtMkVDX1E3WXlwM0VCX205eDlCczZ0aHhsVHloYmpiMzEtVHQ4RU5vd0VrMXZjZHVFb0laN3NpdDVxTzc3M0F0eTR5c3R4TlRB0gFWQVVfeXFMUDdZRFNWbC0yRUNfUTdZeXAzRUJfbTl4OUJzNnRoeGxUeWhiamIzMS1UdDhFTm93RWsxdmNkdUVvSVo3c2l0NXFPNzczQXR5NHlzdHhOVEE?oc=5)
-
----
-
-### [每年可省115萬！早期肺癌術後標靶納健保 估3500人受惠](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00VWdNYV9vLUFmZjMwdW9mcDVWMEx4Z3F0dmhEY2xqNXN0UmFyUnIzNS1UdkR0RncwRUVoZGFqZ1dLNnQ5YWRQZGlsRjhTQnZyZktkUXpWNFoxeE9xZXRfcTcwa3E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00VWdNYV9vLUFmZjMwdW9mcDVWMEx4Z3F0dmhEY2xqNXN0UmFyUnIzNS1UdkR0RncwRUVoZGFqZ1dLNnQ5YWRQZGlsRjhTQnZyZktkUXpWNFoxeE9xZXRfcTcwa3E?oc=5)
-
----
-
-### [肺癌開刀後標靶治療納健保　每人每年省115萬元](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtTTZUb3VBMEt6OW9qcWJzX2g2Q0lERlZzN09EX2RuZ1pFbXlUQ2ktS2cyVF90V0Z4REstX3pESFBOdm1aeVB6UDZ5bFItZ1R0WktKbGlSck56NHRIdlHSAU9BVV95cUxNRHlCRGlGRUpGZXNuTC1vZ1g4eWp2N001X2FadXNodTRaRHpZQkF4Z3RMbnR6d3ZRUXl2SEM2aldGbEw1VGIyVmZONUREdmx3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtTTZUb3VBMEt6OW9qcWJzX2g2Q0lERlZzN09EX2RuZ1pFbXlUQ2ktS2cyVF90V0Z4REstX3pESFBOdm1aeVB6UDZ5bFItZ1R0WktKbGlSck56NHRIdlHSAU9BVV95cUxNRHlCRGlGRUpGZXNuTC1vZ1g4eWp2N001X2FadXNodTRaRHpZQkF4Z3RMbnR6d3ZRUXl2SEM2aldGbEw1VGIyVmZONUREdmx3?oc=5)
-
----
-
-### [肺癌新藥候選品試驗腫瘤縮小率達46% 鎖定突變基因 - LIFE 生活網](https://news.google.com/rss/articles/CBMixwJBVV95cUxPbzc1elozbVJuNTRNZkxzcG9YSzZiSEplM1Q2bmNmR1FhOEtvN0prUnU0OWpJdWhrZmRnakJOdVJyLXlyWFRYd0Myd2xhTGxjU21tVlU1cy16SWwxUXFVdlpwUlhTLS1xazVPVS1NX0lOMlRxNjc0QXR4SmxLUHhZRlJSRzg0bFZOaWt3QWh3WnNIRHJnV0k1MXM4dnJ5amdmRURlcXNtdmJrVWVfSFNzdHpuSVBFczNHWVB6Z0RQalJLS3NwVGhZSFFXMVpQbGFiNHNaVWxzcWF2S1hSaUtFZU1ESUlWbF9aUUY1ekpMTFlKOWxBVjA4SVc2WF9Sc2hEOGJoNklUQWF3dkJ1LUdKMGJ0cU9nVVB1RkI4RHlLbENGRGUtQlAyVGN2Q05yY2RXdzlDQTU0TF9pbXFLTmJaQUtwdUdPNGc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMixwJBVV95cUxPbzc1elozbVJuNTRNZkxzcG9YSzZiSEplM1Q2bmNmR1FhOEtvN0prUnU0OWpJdWhrZmRnakJOdVJyLXlyWFRYd0Myd2xhTGxjU21tVlU1cy16SWwxUXFVdlpwUlhTLS1xazVPVS1NX0lOMlRxNjc0QXR4SmxLUHhZRlJSRzg0bFZOaWt3QWh3WnNIRHJnV0k1MXM4dnJ5amdmRURlcXNtdmJrVWVfSFNzdHpuSVBFczNHWVB6Z0RQalJLS3NwVGhZSFFXMVpQbGFiNHNaVWxzcWF2S1hSaUtFZU1ESUlWbF9aUUY1ekpMTFlKOWxBVjA4SVc2WF9Sc2hEOGJoNklUQWF3dkJ1LUdKMGJ0cU9nVVB1RkI4RHlLbENGRGUtQlAyVGN2Q05yY2RXdzlDQTU0TF9pbXFLTmJaQUtwdUdPNGc?oc=5)
-
----
-
-### [早期肺癌切除仍有復發風險 醫籲掌握基因檢測、術後輔助治療時機](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SY0tNYTdoRUpEMjVCNVNKSHVxal9qSDRmMTZIX0hMRm5oUHdzQWNNckF6TU8zVHpLSTJTUG1hWGY2cDJ0U0x1eWhR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [草根影響力新視野](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SY0tNYTdoRUpEMjVCNVNKSHVxal9qSDRmMTZIX0hMRm5oUHdzQWNNckF6TU8zVHpLSTJTUG1hWGY2cDJ0U0x1eWhR?oc=5)
-
----
-
-### [肺癌標靶治療出現抗藥性怎麼辦？重新掌握腫瘤特性，接力治療延續希望](https://news.google.com/rss/articles/CBMivgNBVV95cUxPQmN6T3hiclV3YVhKXzlaQlVGRmlCVC1uXzFLdW56ZG5iVkNxbndjS1pmc1ZPT3Z2ZXhvUmpqQmFVNGN0Ty1WSUE1WkRoMFRxZm5VZ3ZFQmlYeE04Y1FmcUNEems4Mk83Zzh0bXhyUnRDNjF6VWEwSl9ubVBkdE11UHlNTDl0WGtPcF9FUFdXVlNRRWdONzg4dTZjWDQ1WE5SMldoQkQxNkRUMlBFSldVQ3BqRll0Vm9TaEFyWUNtWWdBM29nNHgxZ0M1dElCQ2dBSGdZMHlRTGxzVkhqWU1FelROMWM5M0NGWi1IS2l0Yk9PcC1OM0c2d3RaUVBJbkdRdExOeVB2QUlnUHhqQU93eDV4VnNhbmw2Z2RKeTAxMEJOM2lIak00SElZTDNRSGpfenZkUUlib210TG1EV0pObHNrX3I3R1Jhd01zbnkzcmpoLTFVU3BCUVhNbm1rakdXRklENzBnRlR5bWhQQkZzUjZwT1B3Q01tTjMtZHp0QVhqRzdxVlRRZDVqOUt6WnJuaTVuR04xaURvekxybUwzN3lPMlM0eGJfaldlVkpyWF9TRVdaY1lMb3VWRWRWUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivgNBVV95cUxPQmN6T3hiclV3YVhKXzlaQlVGRmlCVC1uXzFLdW56ZG5iVkNxbndjS1pmc1ZPT3Z2ZXhvUmpqQmFVNGN0Ty1WSUE1WkRoMFRxZm5VZ3ZFQmlYeE04Y1FmcUNEems4Mk83Zzh0bXhyUnRDNjF6VWEwSl9ubVBkdE11UHlNTDl0WGtPcF9FUFdXVlNRRWdONzg4dTZjWDQ1WE5SMldoQkQxNkRUMlBFSldVQ3BqRll0Vm9TaEFyWUNtWWdBM29nNHgxZ0M1dElCQ2dBSGdZMHlRTGxzVkhqWU1FelROMWM5M0NGWi1IS2l0Yk9PcC1OM0c2d3RaUVBJbkdRdExOeVB2QUlnUHhqQU93eDV4VnNhbmw2Z2RKeTAxMEJOM2lIak00SElZTDNRSGpfenZkUUlib210TG1EV0pObHNrX3I3R1Jhd01zbnkzcmpoLTFVU3BCUVhNbm1rakdXRklENzBnRlR5bWhQQkZzUjZwT1B3Q01tTjMtZHp0QVhqRzdxVlRRZDVqOUt6WnJuaTVuR04xaURvekxybUwzN3lPMlM0eGJfaldlVkpyWF9TRVdaY1lMb3VWRWRWUQ?oc=5)
-
----
-
-### [肺癌標靶治療出現抗藥性怎麼辦？重新掌握腫瘤特性，接力治療延續希望- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Flunitrazepam 的相關健康新聞報導。原適應症：失眠; 失眠。; 寧神藥; 寧神藥。; 鎮靜、安眠; 安眠、鎮靜; 失眠症。預測適應症 8 個。"
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Flunitrazepam 相關新聞
@@ -80,6 +80,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [草根影響力新視野](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ieUJfUkpDSTdjdW4wYVZzUXhfY0RBcHlqN05xOHlmeUxPNWJEWG5xaE9rVzVia3BaSkRJV2xHV1ZTeDVZYW1YSmx3?oc=5)
+
+---
+
+### [秋冬晚上睡不著、半夜容易醒? 中醫師教你從飲食、助眠茶飲到生活作息改善失眠 - Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiakFVX3lxTE03VGY3T2FRMWpwUGxuY1ZNcC1kUUdwbmJ1YUpQZ3g2OV9KTzduZHdKcnNkZ3djTk1GUzdCYmdYSWloSEJEem1DbG1aTkZCMVZHVzIybHU5b0c5clZhRC1JTXoyMnpZdlVfQVE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiakFVX3lxTE03VGY3T2FRMWpwUGxuY1ZNcC1kUUdwbmJ1YUpQZ3g2OV9KTzduZHdKcnNkZ3djTk1GUzdCYmdYSWloSEJEem1DbG1aTkZCMVZHVzIybHU5b0c5clZhRC1JTXoyMnpZdlVfQVE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [自由時報](https://news.google.com/rss/articles/CBMibkFVX3lxTE51dzFxVXQtSmVuSzJmeFU3MGdGbkFCc09rR0ZkUGR5dGpsVlhzS0pYR1pEdTREbDFxblRPSGRtMkFfYnNxMllWeG9idjFZMmZIam5RODFfTTF1cXRJd19EdG1uLXhieHJQM0tNNzV30gFuQVVfeXFMTnV3MXFVdC1KZW5LMmZ4VTcwZ0ZuQUJzT2tHRmRQZHl0amxWWHNLSlhHWkR1NERsMXFuVE9IZG0yQV9ic3EyWVZ4b2J2MVkyZkhqblE4MV9NMXVxdEl3X0R0bW4teGJ4clAzS003NXc?oc=5)
-
----
-
-### [「選舉症候群」焦慮、失眠！醫分享3招調整情緒　恢復生活步調](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRFI2aGYtbHlydVJKQllobGVKa3k5TTNKUTRnUWFkcW5QR0lQeTFzbTR2LWR5SG1ack1VODI4RU1mTGd1dkM4elh6c0JxOV9YR2FwOHUtVDdwb1h4c3fSAUtBVV95cUxQU1c3aWM0SExoQmNldWtvTlZuZkdqNlFacFMzR2VRUnc5MWVBTi1MQ1lsLWx0bUYtZmhjdFVBUUF2cUFraWd1cnpYSUk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症；「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRFI2aGYtbHlydVJKQllobGVKa3k5TTNKUTRnUWFkcW5QR0lQeTFzbTR2LWR5SG1ack1VODI4RU1mTGd1dkM4elh6c0JxOV9YR2FwOHUtVDdwb1h4c3fSAUtBVV95cUxQU1c3aWM0SExoQmNldWtvTlZuZkdqNlFacFMzR2VRUnc5MWVBTi1MQ1lsLWx0bUYtZmhjdFVBUUF2cUFraWd1cnpYSUk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "肝癌 (liver sarcoma) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 肝癌 (liver sarcoma) 相關新聞
@@ -32,6 +32,14 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOEVIWFpCUTh5aEZBc0dDQ2xQbFprMTdKT2thYmxkaHI0QzdfWGhwcUZyNG5BZ0hjZnlTblBINi0wdVViT2FMNkhiS20xVEVHbUxiMjNWOVV5YzF1cmdNLXNwS1duRHhUd2hGSm5oMXRWYWlYdWdqNnJZMzd5OUN2NFJ4TGhpV2RqQ1hjMEMyNzhlZ25xSWtfaEgyclNlU196d3lVaE41X1ZOOVdkaUZpRWZJMXlobnZIYVpVMldCRXhtTElTNXF1d2lRS1BZb0dweUM5dmxzb1JGcDg2WWNlaGU5Qmk2MWd6UkZjc1M3b3BtQUZsU3FvSy1LbGw0QkJuRFZ0X3hFaEJYWWxJV1Azai0wQk9ibnhhQmpTNFlCVkxEVC1ncjR2MHR6dlJjVXZsU2djcUpfdXowaXFxOWpzbHVFVVZOSy1rOUpxc0NLSW1iM3VtcE1SLUc3TFIzQQ?oc=5)
+
+2026-12-21
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOEVIWFpCUTh5aEZBc0dDQ2xQbFprMTdKT2thYmxkaHI0QzdfWGhwcUZyNG5BZ0hjZnlTblBINi0wdVViT2FMNkhiS20xVEVHbUxiMjNWOVV5YzF1cmdNLXNwS1duRHhUd2hGSm5oMXRWYWlYdWdqNnJZMzd5OUN2NFJ4TGhpV2RqQ1hjMEMyNzhlZ25xSWtfaEgyclNlU196d3lVaE41X1ZOOVdkaUZpRWZJMXlobnZIYVpVMldCRXhtTElTNXF1d2lRS1BZb0dweUM5dmxzb1JGcDg2WWNlaGU5Qmk2MWd6UkZjc1M3b3BtQUZsU3FvSy1LbGw0QkJuRFZ0X3hFaEJYWWxJV1Azai0wQk9ibnhhQmpTNFlCVkxEVC1ncjR2MHR6dlJjVXZsU2djcUpfdXowaXFxOWpzbHVFVVZOSy1rOUpxc0NLSW1iM3VtcE1SLUc3TFIzQQ?oc=5)
+
+---
 
 ### [抗肝癌20年18病友再相聚 南市醫癌友5年存活率增至54％](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tNzRRYXlGdjBlUWhyQWR2cGcwb0hLTjVzbXdsY045UkFXVjB0WHgwMkFZTWkzRUIyVURaM3F3VFJobUR5aG9aa2dIV1JtckV5a0pjSmxDNFBDRUsxZU9SMHdhdGw?oc=5)
 
@@ -422,14 +430,6 @@ last_modified_at: 2026-12-20
 2026-12-03
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
-
----
-
-### [80歲晚期肝癌合併心臟問題增加治療困難 醫建議整合治療成功手術](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZUjFNMFdmNVZRU2h3dWxrQlZIVTNVMFNPcnNkRVRlaTB4OW5TWEpOb2xWdWZCWmg5NmNOTGpISWY4RFFReWpLQU1xVHBEem4yNU9jMkFCNzZZV2w5?oc=5)
-
-2026-12-01
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZUjFNMFdmNVZRU2h3dWxrQlZIVTNVMFNPcnNkRVRlaTB4OW5TWEpOb2xWdWZCWmg5NmNOTGpISWY4RFFReWpLQU1xVHBEem4yNU9jMkFCNzZZV2w5?oc=5)
 
 ---
 

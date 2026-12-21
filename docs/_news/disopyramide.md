@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Disopyramide 的相關健康新聞報導。原適應症：心室性不整律。預測適應症 10 個。"
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Disopyramide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Disopyramide 有什麼相關新聞？">
-<strong>Disopyramide</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Disopyramide</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（17 則）
 
 ### [棄醫 3 年硬撐，天天起疹如「小鹿斑比」！邵庭重拾規律治療，再現光滑肌](https://heho.com.tw/archives/390587)
 
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「妥瑞症」→ 預測適應症「Tourette syndrome」（L5）</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/390587)
+
+---
+
+### [討論牆 | 頑童小春12歲兒罹妥瑞氏症！前妻見「1異狀」急送醫：不是長大就好 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObDMtMmp6TUJWTGI5Yy1WWjdXY1FoT0ZGQm5MRV90TE1qWjRRbHZPWUFnUFkwTHNGUXBGTzNwc1pCdXFVelF4eDFMWk9OUWNrTG1CY0UxN2VNRVNmUzMtX0lxZDk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">妥瑞氏症</span>
+
+<span class="news-basis">對應：「妥瑞氏症」→ 預測適應症「Tourette syndrome」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObDMtMmp6TUJWTGI5Yy1WWjdXY1FoT0ZGQm5MRV90TE1qWjRRbHZPWUFnUFkwTHNGUXBGTzNwc1pCdXFVelF4eDFMWk9OUWNrTG1CY0UxN2VNRVNmUzMtX0lxZDk?oc=5)
 
 ---
 

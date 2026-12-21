@@ -3,9 +3,9 @@ layout: default
 title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。27 則新聞、1 個相關藥物。"
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。28 則新聞、1 個相關藥物。"
 permalink: /news/anogenital-human-papillomavirus-infection/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 菜花 (anogenital human papillomavirus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
-<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>27 則</strong>相關新聞報導，1 個相關藥物。
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>28 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（28 則）
 
 ### [健康網》喉嚨長菜花？醫談「口咽乳突瘤」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Q19OcTBXa3QtQk9NY0JOQmFuWGhsNTZLNnpBU0VablpucmFGTUVGS1ZsVEJYb2FhMkhJVW82Um5UQzBteVc2VW14Q1lCSFhMMDVKcV9DLTNvdUZ4c01ZSnZ6b3k?oc=5)
 
@@ -61,6 +61,14 @@ last_modified_at: 2026-12-20
 2026-12-15
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Td0dBWFQ1U1FLUEFnaksyQVM2eENzbEJDcFR5U3F1em05aDZBTGdmVE9zbExGMFQ5WnFiYk9HSWNnQVpaR3YtVGJqVnk?oc=5)
+
+---
+
+### [菜花](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNX0NQTWFUeFlISEI1UGNqTElrMnRBSi01aTRHcjY0Q0NrZkNmQlQ2SlVlU3lQbHUtTXUtNV9STGphWHJ3Mk01N0JMdXRqSmRGTGM2ZHBaX2ZZdU41QXlzNHZhZlFYNVBtVkFz?oc=5)
+
+2026-12-15
+
+來源: [旺得富理財網](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNX0NQTWFUeFlISEI1UGNqTElrMnRBSi01aTRHcjY0Q0NrZkNmQlQ2SlVlU3lQbHUtTXUtNV9STGphWHJ3Mk01N0JMdXRqSmRGTGM2ZHBaX2ZZdU41QXlzNHZhZlFYNVBtVkFz?oc=5)
 
 ---
 

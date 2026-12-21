@@ -3,9 +3,9 @@ layout: default
 title: "妥瑞症 (Tourette syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "妥瑞症 (Tourette syndrome) 的相關健康新聞報導。10 則新聞、7 個相關藥物。"
+description: "妥瑞症 (Tourette syndrome) 的相關健康新聞報導。11 則新聞、7 個相關藥物。"
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # 妥瑞症 (Tourette syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="妥瑞症 (Tourette syndrome) 有什麼相關新聞？">
-<strong>妥瑞症 (Tourette syndrome)</strong> 目前有 <strong>10 則</strong>相關新聞報導，7 個相關藥物。
+<strong>妥瑞症 (Tourette syndrome)</strong> 目前有 <strong>11 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,21 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
 
 ### [棄醫 3 年硬撐，天天起疹如「小鹿斑比」！邵庭重拾規律治療，再現光滑肌](https://heho.com.tw/archives/390587)
 
 2026-12-18
 
 來源: [Heho健康](https://heho.com.tw/archives/390587)
+
+---
+
+### [討論牆 | 頑童小春12歲兒罹妥瑞氏症！前妻見「1異狀」急送醫：不是長大就好 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObDMtMmp6TUJWTGI5Yy1WWjdXY1FoT0ZGQm5MRV90TE1qWjRRbHZPWUFnUFkwTHNGUXBGTzNwc1pCdXFVelF4eDFMWk9OUWNrTG1CY0UxN2VNRVNmUzMtX0lxZDk?oc=5)
+
+2026-12-14
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ObDMtMmp6TUJWTGI5Yy1WWjdXY1FoT0ZGQm5MRV90TE1qWjRRbHZPWUFnUFkwTHNGUXBGTzNwc1pCdXFVelF4eDFMWk9OUWNrTG1CY0UxN2VNRVNmUzMtX0lxZDk?oc=5)
 
 ---
 
