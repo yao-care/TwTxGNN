@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "minoxidil 的相關健康新聞報導。原適應症：雄激素禿髮（ＡＬＯＰＥＣＩＡ　ＡＮＤＲＯＧＥＮＥＴＩＣＡ）; 雄激素性禿髮; 雄激素性禿髮。; 雄激...。預測適應症 10 個。"
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # minoxidil 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [食品著色劑吃多 高血壓風險增39%！法國11萬人研究揭心臟風險 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hTTg1RlZCczlZMkp1WDNpN1ZDRnRNSHN6MGJDSUtQVTkycGRSc0hGVVc2NzFDclBNaTZmWHVmRmtJYmFsR2RMaHEtMEM1UWRuRnpNVjNpbmlISVVyNUgzSXpJRldUY012azFzMXU1SmRGZFpvMnZR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hTTg1RlZCczlZMkp1WDNpN1ZDRnRNSHN6MGJDSUtQVTkycGRSc0hGVVc2NzFDclBNaTZmWHVmRmtJYmFsR2RMaHEtMEM1UWRuRnpNVjNpbmlISVVyNUgzSXpJRldUY012azFzMXU1SmRGZFpvMnZR?oc=5)
+
+---
 
 ### [寒流來「雙腳像冰棒」！OL進補狂冒痘　醫推3穴位失眠掉髮都改善](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQM2pGZ0dzZUxBZkQyYmVTSjdLdDEwY1dOcmpfUzE4OFNmVVYxOXctNDA1M3J3VW5xbFhQM2xNNlphekF5VEVscUE1Z3E1bXU4M0lwR19PMkhpUGdZZmfSAUtBVV95cUxON2ozYTU2UjliaUlES1pmdEZMekJiSlZWWGktRU9SaXZPbE5JU2ZoMzZVX2ltSDJaNmdXRHVEekdVLTZveTZhRTdLMGs?oc=5)
 
@@ -122,6 +132,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
+
+---
+
+### [日本推估高血壓患者達4,300萬人 專家破解多重降壓藥迷思 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxNdWpxVU9yN3dUQmMxd2ZXUEhHdDA3U1lGamo4cjkwT2YxTURrOHJZc0lLNF9VaDdSWW9YZUpGMVg2NTE5bzlzU21BSWpydkdIYzFhQWZxN3VTd25VeElISVEyMmJidkRocEhhaFlMMGxBMmhCc3NNUGprb0x1WlNFamRxTjB2cUlJT212M2otZW42VWNwTEVXNGZ2M05PSjhyTkdXQTk2cnp5MlNnOXZvbEZ1U21WTGJtUWNmSmluM2dKNlpXUnhIX1o0MGF4bGFXNjBGcks1NW1KX3BBYzdDdnFqQXI1Y0V0VS10aHhzY2hDWHpxck5raENyd3BKQldTbm1EczQzbFVUemthYmlHMzhyX2NROHRGMHNBeGg4NzdLV2FTa2swb2V5NmdRd3ZKZTM3V0dn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxNdWpxVU9yN3dUQmMxd2ZXUEhHdDA3U1lGamo4cjkwT2YxTURrOHJZc0lLNF9VaDdSWW9YZUpGMVg2NTE5bzlzU21BSWpydkdIYzFhQWZxN3VTd25VeElISVEyMmJidkRocEhhaFlMMGxBMmhCc3NNUGprb0x1WlNFamRxTjB2cUlJT212M2otZW42VWNwTEVXNGZ2M05PSjhyTkdXQTk2cnp5MlNnOXZvbEZ1U21WTGJtUWNmSmluM2dKNlpXUnhIX1o0MGF4bGFXNjBGcks1NW1KX3BBYzdDdnFqQXI1Y0V0VS10aHhzY2hDWHpxck5raENyd3BKQldTbm1EczQzbFVUemthYmlHMzhyX2NROHRGMHNBeGg4NzdLV2FTa2swb2V5NmdRd3ZKZTM3V0dn?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「掉髮」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3TWRnbWZfaFBPblVRRWlibWJFbDZaeXZ4amFVQTJlM3hIVTBfYmFYdFdfMjlYV0l5c0RUbW54MjdVRDF6M0IxRNIBTEFVX3lxTE1PZHVzSy1mNng2YzY4bURBX2N3OWhsTV93WXZ0S085NzZ3alNocVNhQ2dZNWt0Q0ViWVZvVjVBaTR4anBPbGNDM3RQNi0?oc=5)
-
----
-
-### [化療掉髮 選用溫和洗護產品 忌自行服用生髮藥方](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yMlJTd2FjanVabzZ1VUN2WDc5MTl3c3ZOeGxPaXVpb3NnZk9JNkw2V2I5MHJkb2tZY2t4UVN3R1Z6cWxVSmE3cFNaZmR3QzFIQzEyUXRVb3JnXzR4RE1XS0hn0gFnQVVfeXFMTjlIOUljalE3cm83OXQ1SkRXSlF4MTVyS1pKX18zUWtMd2JTS2oyR1N1SVUxaEt1cVdpQk9vTGJvRWZmRXhTa1h1cklBYWpRYjc0RDMzdHN2UlVVUTd4NG9NLUVoZjZNSQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yMlJTd2FjanVabzZ1VUN2WDc5MTl3c3ZOeGxPaXVpb3NnZk9JNkw2V2I5MHJkb2tZY2t4UVN3R1Z6cWxVSmE3cFNaZmR3QzFIQzEyUXRVb3JnXzR4RE1XS0hn0gFnQVVfeXFMTjlIOUljalE3cm83OXQ1SkRXSlF4MTVyS1pKX18zUWtMd2JTS2oyR1N1SVUxaEt1cVdpQk9vTGJvRWZmRXhTa1h1cklBYWpRYjc0RDMzdHN2UlVVUTd4NG9NLUVoZjZNSQ?oc=5)
-
----
-
-### [瘦下來卻禿了 醫揭瘦瘦針狂掉髮三大元凶 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTE5FOG03bDNYamQ2WUpwTkhVNjhZemczYjVUWnFkV3JpX2FXSUd3TXhKZWo5MmR2QjVtUlp5YWFuWFhrYU1peFpEa0d3MG1QUGtCV3o1b05NQjFnQzBMZmFPa3FScm1iOVJCc2V3Mw?oc=5)
-
-2026-11-26 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 原適應症</span>
-
-來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTE5FOG03bDNYamQ2WUpwTkhVNjhZemczYjVUWnFkV3JpX2FXSUd3TXhKZWo5MmR2QjVtUlp5YWFuWFhrYU1peFpEa0d3MG1QUGtCV3o1b05NQjFnQzBMZmFPa3FScm1iOVJCc2V3Mw?oc=5)
 
 ---
 

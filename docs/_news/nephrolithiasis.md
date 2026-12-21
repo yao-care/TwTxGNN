@@ -3,9 +3,9 @@ layout: default
 title: "腎結石 (nephrolithiasis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。20 則新聞、1 個相關藥物。"
+description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。21 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 腎結石 (nephrolithiasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>20 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>21 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（21 則）
+
+### [網傳喝檸檬水可排腎結石？醫生打臉：喝水還比較有效| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Femo2azNUV3Y4VGdDYXpIT2NxMzFaNGo2Q1EySW5PcHQ3N0lpeDNNcUpzR1Q1SDY4cDJvN0lsalZ0QzBKWmc?oc=5)
+
+2026-12-20
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Femo2azNUV3Y4VGdDYXpIT2NxMzFaNGo2Q1EySW5PcHQ3N0lpeDNNcUpzR1Q1SDY4cDJvN0lsalZ0QzBKWmc?oc=5)
+
+---
 
 ### [打腎結石不用跑台灣！澎湖醫院砸3100萬 引進頂尖碎石機](https://news.google.com/rss/articles/CBMibkFVX3lxTE1WODJvQ0p2aW5PdWlTNm42ZzhLVFVqdjFvUlVNd09uWC00eUdsb0NqZnBPZFZKeGJkNlFBYjMxM2hfVG9oSFhjempTUFFCUk82VU14TFpFaFBFemxVRkh2OEFTb0M1ZTlDVlVVTEVB?oc=5)
 
@@ -40,11 +48,11 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [生腎石現增加趨勢 見字飲水遠離腎結石危機](https://news.google.com/rss/articles/CBMiygJBVV95cUxQR3JvUThDR0k2ZTBMN21RbzFWSDZiQUZlN3VoTmQ4WWJBbUNaRmxseWxmZ1VTT1RZajdoaFlLM3R1WVZISXNJcmNUb0szVTRiM1pXUVFSLWwzdjJyNDhfMmpPUXFhTy1pUVlDemxxYjdyUnlDNXVtLVNjN1RtdXp4RzZzRmxwX2Q5REdRS19yeG13ZFJMbTlMa1hRemVMeEF4NVRkRHluR1QzdlczU25IOVNnVDdSemNqaHBlVS1pQWs0QllDa19QMl84c201N3paY0VlQXZVT01qQkNrQlUxdXdQZmFobFZJQzdkT2ZpODJWSjh4dFNPTHozbVJpYndlX3daSFdWeVhHMnZJTHpEMEZGMFNUMmwydGIyWElZa29WZkktYXNFRUw1RU8zb1g0RWNXUHFDcE1CX1UxVjdFaEozbnktaGZYdVE?oc=5)
+### [生腎石現增加趨勢 見字飲水遠離腎結石危機](https://news.google.com/rss/articles/CBMif0FVX3lxTE5YemEzVkN4bU5rVDNMUzFYYVhRelIzazFaSFB5Qmlpb2p4c1J0X2hjZkJEY3ZtVnN3ZkRyZzgwa0QxRWtDbV9yMnpKVUJJRHlKZXJvbUZsdE5MbW9mUWtmZmdLd0pVa2dKVDI5TllFMUtoT0V1UFNJMWFnaXhvQTQ?oc=5)
 
 2026-12-18
 
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiygJBVV95cUxQR3JvUThDR0k2ZTBMN21RbzFWSDZiQUZlN3VoTmQ4WWJBbUNaRmxseWxmZ1VTT1RZajdoaFlLM3R1WVZISXNJcmNUb0szVTRiM1pXUVFSLWwzdjJyNDhfMmpPUXFhTy1pUVlDemxxYjdyUnlDNXVtLVNjN1RtdXp4RzZzRmxwX2Q5REdRS19yeG13ZFJMbTlMa1hRemVMeEF4NVRkRHluR1QzdlczU25IOVNnVDdSemNqaHBlVS1pQWs0QllDa19QMl84c201N3paY0VlQXZVT01qQkNrQlUxdXdQZmFobFZJQzdkT2ZpODJWSjh4dFNPTHozbVJpYndlX3daSFdWeVhHMnZJTHpEMEZGMFNUMmwydGIyWElZa29WZkktYXNFRUw1RU8zb1g0RWNXUHFDcE1CX1UxVjdFaEozbnktaGZYdVE?oc=5)
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMif0FVX3lxTE5YemEzVkN4bU5rVDNMUzFYYVhRelIzazFaSFB5Qmlpb2p4c1J0X2hjZkJEY3ZtVnN3ZkRyZzgwa0QxRWtDbV9yMnpKVUJJRHlKZXJvbUZsdE5MbW9mUWtmZmdLd0pVa2dKVDI5TllFMUtoT0V1UFNJMWFnaXhvQTQ?oc=5) · [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiygJBVV95cUxQR3JvUThDR0k2ZTBMN21RbzFWSDZiQUZlN3VoTmQ4WWJBbUNaRmxseWxmZ1VTT1RZajdoaFlLM3R1WVZISXNJcmNUb0szVTRiM1pXUVFSLWwzdjJyNDhfMmpPUXFhTy1pUVlDemxxYjdyUnlDNXVtLVNjN1RtdXp4RzZzRmxwX2Q5REdRS19yeG13ZFJMbTlMa1hRemVMeEF4NVRkRHluR1QzdlczU25IOVNnVDdSemNqaHBlVS1pQWs0QllDa19QMl84c201N3paY0VlQXZVT01qQkNrQlUxdXdQZmFobFZJQzdkT2ZpODJWSjh4dFNPTHozbVJpYndlX3daSFdWeVhHMnZJTHpEMEZGMFNUMmwydGIyWElZa29WZkktYXNFRUw1RU8zb1g0RWNXUHFDcE1CX1UxVjdFaEozbnktaGZYdVE?oc=5)
 
 ---
 

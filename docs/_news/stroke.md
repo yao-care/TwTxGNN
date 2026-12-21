@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "中風 (stroke) 相關新聞"
+title: "腦中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "腦中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# 中風 (stroke) 相關新聞
+# 腦中風 (stroke) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="腦中風 (stroke) 有什麼相關新聞？">
+<strong>腦中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腦中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [賴桑腦中風，經員基、彰基遠距會診確認，接力取栓救回一命（示意圖非當事人）。（照片彰基提供）](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFbTJmZVY4S1R4LXZEWUpMcjhLbFdqTk9hWFZBX05aR3RaS2dqZVhwc3V2TEt1Z1NhMjhtOVlhbkZLR2s2a3FSZE9XUnNHNGR5UjIwUXFuLU04bE5Oek5LNmJnMWxvekdweGhVZ2haVVNaS09iUktDSEdNNk40UQ?oc=5)
+
+2026-12-20
+
+來源: [台灣華報](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFbTJmZVY4S1R4LXZEWUpMcjhLbFdqTk9hWFZBX05aR3RaS2dqZVhwc3V2TEt1Z1NhMjhtOVlhbkZLR2s2a3FSZE9XUnNHNGR5UjIwUXFuLU04bE5Oek5LNmJnMWxvekdweGhVZ2haVVNaS09iUktDSEdNNk40UQ?oc=5)
+
+---
 
 ### [丹南衛生局傳授中風預防知識籲民衆培養健康生活習慣](https://news.google.com/rss/articles/CBMi8wJBVV95cUxNRk82QWtRTllXeU04STI3T1I4WnFLQkdpWW02WjRPSmYwY0JSWW80ZXptX0JwU2k5X2lLd1NodnJ5Qm9iWERHLVFHOVlHcTIyU0FPWjRsZVhWTDRUalgwS3dnVVJSNkZwSi1HOGJjS1VPa2lVYUVnaV91c25jZ281OXZNemV3aXJpRHdYRUVMeHlXSjdETGxER2xIM3BvMFNmSnFXUlhlYlVYcDVaZWdPc2FpUTF3OFFDdGEyc0xEMGhSUDRzTHlwOGc0WUpWOV93RzRZUEZPRVRpSjRjZ0ZsMWpXc3F1M0N2VTRxVldINFlndkFuN3NOYS1odEpRMGNqOTZ2MlVsdmt6U0lGZk5iaTluZzYzdlF0LU1vckYtVUNwVmdpTGkzbTVxX3FJQWVqcFQ3eXhLeWxRMFRseUtLcUt0SVI3OXZHNXAzeWdac2VoY2lkekpHRnAtUHd3MVJnZ0VvOXh4Vzh3clhvNXZwOG85UQ?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-20
 2026-12-14
 
 來源: [今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiUkFVX3lxTE54S0hLamJOWUIwUWpRVXBGYXZBTDAtZXE0cGVzdHVSMEs1SUd1cTA5RElIQ3U4cFV3UWxWdDJTZXZwTEY4UmlhWjFsVlV0NjBWQ1HSAVJBVV95cUxOeEtIS2piTllCMFFqUVVwRmF2QUwwLWVxNHBlc3R1UjBLNUlHdXEwOURJSEN1OHBVd1FsVnQyU2V2cExGOFJpYVoxbFZVdDYwVkNR?oc=5)
-
----
-
-### [AI 立大功！ChatGPT 成功幫助一名男子及時發現中風徵兆](https://news.google.com/rss/articles/CBMivAJBVV95cUxOb1M0dDJwN1hVck12N2FwTFdiQjNXWEpWUXB6WGJ4MzY1UlRpRkpYY1FmNjltWnpDLUZ6Y0duSmhJNldVMFNpbmtOR0x0S3pFRy1DOXlsZ2Y3aHF1R1JJNGotSHlBeXFlb3N3ZHdkSjQzRndET0tGdFJHN1RQeGlIbUl6MnBONGFiLTU3OF92UktiN21pVTNzenlUTWh0V1VmcVlBbl9OSWR2Q1plZ185TzVjQ0pxYmszb0ZoWm5HTi0yTllhcFlIekRPR2k2VVhUTkFCZGNoZ0YxVEpSdVFvcklsVjJ6S2hfZXJfM2pEWTFScUliRWRqYUlHQlpLT2J6bWpoMVowdDBxZTVEUUs5dVFVRDFqdEI2d21maUZYR29HbHNLbHNOR2l1T2xOcVRKM053UkFtWkgyRzYy?oc=5)
-
-2026-12-14
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivAJBVV95cUxOb1M0dDJwN1hVck12N2FwTFdiQjNXWEpWUXB6WGJ4MzY1UlRpRkpYY1FmNjltWnpDLUZ6Y0duSmhJNldVMFNpbmtOR0x0S3pFRy1DOXlsZ2Y3aHF1R1JJNGotSHlBeXFlb3N3ZHdkSjQzRndET0tGdFJHN1RQeGlIbUl6MnBONGFiLTU3OF92UktiN21pVTNzenlUTWh0V1VmcVlBbl9OSWR2Q1plZ185TzVjQ0pxYmszb0ZoWm5HTi0yTllhcFlIekRPR2k2VVhUTkFCZGNoZ0YxVEpSdVFvcklsVjJ6S2hfZXJfM2pEWTFScUliRWRqYUlHQlpLT2J6bWpoMVowdDBxZTVEUUs5dVFVRDFqdEI2d21maUZYR29HbHNLbHNOR2l1T2xOcVRKM053UkFtWkgyRzYy?oc=5)
 
 ---
 

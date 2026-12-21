@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。原適應症：血管擴張劑。（另一張許可證：最近 6 個月內有陣發性或持續性 AF/AFL，且目前處於竇性節律者，降...。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Dronedarone 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [賴桑腦中風，經員基、彰基遠距會診確認，接力取栓救回一命（示意圖非當事人）。（照片彰基提供）](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFbTJmZVY4S1R4LXZEWUpMcjhLbFdqTk9hWFZBX05aR3RaS2dqZVhwc3V2TEt1Z1NhMjhtOVlhbkZLR2s2a3FSZE9XUnNHNGR5UjIwUXFuLU04bE5Oek5LNmJnMWxvekdweGhVZ2haVVNaS09iUktDSEdNNk40UQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [台灣華報](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFbTJmZVY4S1R4LXZEWUpMcjhLbFdqTk9hWFZBX05aR3RaS2dqZVhwc3V2TEt1Z1NhMjhtOVlhbkZLR2s2a3FSZE9XUnNHNGR5UjIwUXFuLU04bE5Oek5LNmJnMWxvekdweGhVZ2haVVNaS09iUktDSEdNNk40UQ?oc=5)
+
+---
 
 ### [丹南衛生局傳授中風預防知識籲民衆培養健康生活習慣](https://news.google.com/rss/articles/CBMi8wJBVV95cUxNRk82QWtRTllXeU04STI3T1I4WnFLQkdpWW02WjRPSmYwY0JSWW80ZXptX0JwU2k5X2lLd1NodnJ5Qm9iWERHLVFHOVlHcTIyU0FPWjRsZVhWTDRUalgwS3dnVVJSNkZwSi1HOGJjS1VPa2lVYUVnaV91c25jZ281OXZNemV3aXJpRHdYRUVMeHlXSjdETGxER2xIM3BvMFNmSnFXUlhlYlVYcDVaZWdPc2FpUTF3OFFDdGEyc0xEMGhSUDRzTHlwOGc0WUpWOV93RzRZUEZPRVRpSjRjZ0ZsMWpXc3F1M0N2VTRxVldINFlndkFuN3NOYS1odEpRMGNqOTZ2MlVsdmt6U0lGZk5iaTluZzYzdlF0LU1vckYtVUNwVmdpTGkzbTVxX3FJQWVqcFQ3eXhLeWxRMFRseUtLcUt0SVI3OXZHNXAzeWdac2VoY2lkekpHRnAtUHd3MVJnZ0VvOXh4Vzh3clhvNXZwOG85UQ?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1na1hMVFp5aGRid2JaTkgxR1oxcExSZl9NbHQ3WXdjaUlzV05JaF9YNTRicGJMbE11YTZiUmg3ckdaZEVNdTY5MFYzbFhnY0NmZ2s1Y2Uyd1U5WFJmcXRqdk9aeGFGeXlaWmZicmxXak5xZ3BGUC1JcW1B?oc=5)
-
----
-
-### [倒臥分隔島疑中風　北興警即時警戒護送就醫 - 今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiUkFVX3lxTE54S0hLamJOWUIwUWpRVXBGYXZBTDAtZXE0cGVzdHVSMEs1SUd1cTA5RElIQ3U4cFV3UWxWdDJTZXZwTEY4UmlhWjFsVlV0NjBWQ1HSAVJBVV95cUxOeEtIS2piTllCMFFqUVVwRmF2QUwwLWVxNHBlc3R1UjBLNUlHdXEwOURJSEN1OHBVd1FsVnQyU2V2cExGOFJpYVoxbFZVdDYwVkNR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiUkFVX3lxTE54S0hLamJOWUIwUWpRVXBGYXZBTDAtZXE0cGVzdHVSMEs1SUd1cTA5RElIQ3U4cFV3UWxWdDJTZXZwTEY4UmlhWjFsVlV0NjBWQ1HSAVJBVV95cUxOeEtIS2piTllCMFFqUVVwRmF2QUwwLWVxNHBlc3R1UjBLNUlHdXEwOURJSEN1OHBVd1FsVnQyU2V2cExGOFJpYVoxbFZVdDYwVkNR?oc=5)
 
 ---
 
