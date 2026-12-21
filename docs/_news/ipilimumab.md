@@ -36,6 +36,16 @@ last_modified_at: 2026-12-21
 
 ## 相關新聞（50 則）
 
+### [癌友最愛問／晚期肺癌HER2基因突變，跟乳癌一樣嗎？](https://news.google.com/rss/articles/CBMiUEFVX3lxTE55eFFPSEJ5NVp2MFI4UnBVdEk5RXhuaUxhTDJ3VmR5OUl0dXc1NEVTY0tmbmNFMEtwa2hIMU1jMzJSWWt4M0VRbE1FLVhyZVZF0gFWQVVfeXFMUFl5TXNVc2l4YnVXY3Y0Q1djMDFlLXhBUHJOUGpwWGhralVqTVM2bEpIblFadExiY3dxSy0xODQ3NGUyYXhkZkFMeXVwTWhpc3k4dzZmMEE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE55eFFPSEJ5NVp2MFI4UnBVdEk5RXhuaUxhTDJ3VmR5OUl0dXc1NEVTY0tmbmNFMEtwa2hIMU1jMzJSWWt4M0VRbE1FLVhyZVZF0gFWQVVfeXFMUFl5TXNVc2l4YnVXY3Y0Q1djMDFlLXhBUHJOUGpwWGhralVqTVM2bEpIblFadExiY3dxSy0xODQ3NGUyYXhkZkFMeXVwTWhpc3k4dzZmMEE?oc=5)
+
+---
+
 ### [癌症都有樣睇？醫生一眼看穿同事面色有異揭患腸癌 拆解3大癌症面相 - U Food](https://news.google.com/rss/articles/CBMiwwNBVV95cUxQNkJyZG5NcXdNbW5la0FSdVZSS183Q1h1X2wzdzhHLUpUdFBuUnIzVjFWdExPWUROYzV3bVlWU256UHpuS19pMXRrYWwySF9Db0w4a2xjem13TTNzY1VqaWxYVXBFMWZneWMyNGJ5UTVPbVVod2JJcjB2bXptQVdUNFFzQWxjNU1uRnRQUWpNc2NZM0tEdTdocklic0dVS1BLRmRncnNRYU44LTJya2NydzRlSWhKRVVuRmY3bUxaUzNoczFvYkt5RDcySTc3cWlINXcxelQyU1Nyc19LcnZZc1VqSnVnekV1bzBWQ1JPNENzZjZIaVlpZzR4ZE9CekpJZDhsWXNsNVJJcEZfcW9vUjJZMmU3OS1YZ21DdTVfaW1yRnNCcWp2S3NzdzhJVllZNEhjQjcxTUo2WXRLNExRODZNVUJKSFN6c2F3a2wwd0NiV1ZVMnA5amEzNndVV0o0LWo1b2J5MFRlNHFScUNqVGMxVjNxbl9ZM3p4TDZ1VVVabFNZYm9KZGg1UDBUTTVMMU9OMDM0STdPZ01taF9vNUdNYzlhX2kwZTd0aVlIYWlyVk5uSHg4N1J2S1pSVWtNQnZj?oc=5)
 
 2026-12-21 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腸癌</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「大腸癌」→ 原適應症</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zdWdYYW83Vzc1TjlERnRlRW1fMFdad2llZ1VkeWpDRUhBWlQ4SVNzb21CX2d3M2EwNEZUWVpNRWVEaG90aVozamZsOFN3bjJ1Q2tMYw?oc=5)
-
----
-
-### [早期肺癌術後也有復發風險！健保12月起納入標靶輔助治療，符合條件每年省115萬元 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTNwLUVEUGZMamZ6TjJFUG50Y1ZUcUhrMDhmb3NUamFkcHlUU1hUd3R0QW5weGVWVWpCN2ZpXzlzeXlwTFNNR3cxYXJHRThvOGZRZnJMM29UR0xUZXlOQ3dPbDRzRkpVTVlLcUxuQ2U1enFBOFBFaTQwTVFOTlpBSlBXbjFyZ29YbEpIR1JzRndsZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTNwLUVEUGZMamZ6TjJFUG50Y1ZUcUhrMDhmb3NUamFkcHlUU1hUd3R0QW5weGVWVWpCN2ZpXzlzeXlwTFNNR3cxYXJHRThvOGZRZnJMM29UR0xUZXlOQ3dPbDRzRkpVTVlLcUxuQ2U1enFBOFBFaTQwTVFOTlpBSlBXbjFyZ29YbEpIR1JzRndsZw?oc=5)
 
 ---
 

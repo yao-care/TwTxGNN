@@ -45,6 +45,26 @@ last_modified_at: 2026-12-21
 
 ## 相關新聞（50 則）
 
+### [男人不舉是心臟病中風警號？比心肌梗塞早5年出現 醫生教3招護心防猝死](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOWlY1MGZKNFRjM3R6RUNRdUtjSG1HUTM2cmRETVpnalRLRm9CSHVNSTVKaGxHc2VXVzRMNWJkUmlKNVNZU25OV3Npb0l3M3ZzZGNNOXAtM3BIYUhwS3JuZFJGMjhURi1YRkllUnJqNXZOQVFHdnoyc1ZtcU1IMzJ5WUxjQXIwTldVWVNRX2pHUnVjSTJBdjJ3UDVmV1kwR1NSempKYWNFY1BQU1dwcXhrcmVtNUZQSW42d3pmY0tLaEliR2Jyb2VuU3cwSzVUeHVJc2JpZld4QmlFZUV6MTVDdm53WFNsZnZVRlhMdk9GVmdRSEdwUXZVZm9MeXA2NDlkX29ac3hCTFBqeFZvbTBubE5qUE53dWZHU290aXBZQi12NFlJSllGTVMtdmdPOU5GVFUyaVFBSmItMkxWQjlNM3BDVkh6TDhUR3psQlpsSUswc1Y4U1JJb3ZIQWtiamM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOWlY1MGZKNFRjM3R6RUNRdUtjSG1HUTM2cmRETVpnalRLRm9CSHVNSTVKaGxHc2VXVzRMNWJkUmlKNVNZU25OV3Npb0l3M3ZzZGNNOXAtM3BIYUhwS3JuZFJGMjhURi1YRkllUnJqNXZOQVFHdnoyc1ZtcU1IMzJ5WUxjQXIwTldVWVNRX2pHUnVjSTJBdjJ3UDVmV1kwR1NSempKYWNFY1BQU1dwcXhrcmVtNUZQSW42d3pmY0tLaEliR2Jyb2VuU3cwSzVUeHVJc2JpZld4QmlFZUV6MTVDdm53WFNsZnZVRlhMdk9GVmdRSEdwUXZVZm9MeXA2NDlkX29ac3hCTFBqeFZvbTBubE5qUE53dWZHU290aXBZQi12NFlJSllGTVMtdmdPOU5GVFUyaVFBSmItMkxWQjlNM3BDVkh6TDhUR3psQlpsSUswc1Y4U1JJb3ZIQWtiamM?oc=5)
+
+---
+
+### [冷氣團來了！醫揭「上衣穿超多」沒有用 1舉動心梗風險降18% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
+
+---
+
 ### [全台急凍長者注意！美心臟科醫師授護心5招留意心肌梗塞警訊- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yU0RucnAwNFcwVFctSDBhYkg4RGdlQzdLcWFHOU9GMEp4bmxKRldqSEc3X0lScnpkVDVxbDE2eHpRMmFlQ2t1RXNOeEJ2MmNBc1lzQmQ3elo?oc=5)
 
 2026-12-19 <span class="news-indication-tag">心肌梗塞</span>
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「血栓症」→ 預測適應症「thrombotic disease」（L5）</span>
 
 來源: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jU0tIZ1lPeEw0VmxhbEdTQ3JFNUJMaFFYSHlrbXBmdGdZaG9mRGsxa29RU21rLVF6SWJkZEx4bFRyT0ZGZ1N3SVRBa1VFa1VRb2pKTGtTV0YyajlLR0thSThTT00?oc=5)
-
----
-
-### [糖尿病越瘦越致命！206萬人研究震驚醫界：過瘦心梗飆69% 比重度肥胖更危險- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fQ3NvQmpERXlTcEtobWJWSldmRlFyQ2RqbEF2Uk5HM2ZQZS1hd1BvMXVaZXctT2ZDNWxhWUtiZ2JKU3d3TzczNDJRbXYxTktoZ3pYaWlB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fQ3NvQmpERXlTcEtobWJWSldmRlFyQ2RqbEF2Uk5HM2ZQZS1hd1BvMXVaZXctT2ZDNWxhWUtiZ2JKU3d3TzczNDJRbXYxTktoZ3pYaWlB?oc=5)
-
----
-
-### [討論牆 | 吳明賢心梗命危！醫示警：不是胸悶痛「1症狀」竟是心梗 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3TXJhT1UyeUpCMGZta2liOC1YbDN0bDFFVGdlWndnNk53M1hBSEZNamNTMzIzNm1RSUx2ZDM5UnlTVmJGUXlRN0k0VHdhQjNKcnk4Q2d3TDZJQ25HaFk4MG1YZVg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3TXJhT1UyeUpCMGZta2liOC1YbDN0bDFFVGdlWndnNk53M1hBSEZNamNTMzIzNm1RSUx2ZDM5UnlTVmJGUXlRN0k0VHdhQjNKcnk4Q2d3TDZJQ25HaFk4MG1YZVg?oc=5)
 
 ---
 

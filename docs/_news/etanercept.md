@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Etanercept 的相關健康新聞報導。原適應症：1、適用於對疾病緩解型抗風濕性藥物(即DMARDs，例如methotrexate)無適當療效之成人活...。預測適應症 3 個。"
 permalink: /news/etanercept/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Etanercept 相關新聞
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5) · [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5lT2N1UW1IQnQ3RGFYak52VzVGdmxIWEpXNmYwT2FSWHFSMmh4ZGFlM1ZBeDFwck5yY2w1ZTYtdVJHSXk2dWd1eTJaX1NwME5tRjhNTVNEUXVqelZXMVYzMkt6Skx1RlFzSzcza1ZHQUk?oc=5)
+
+---
 
 ### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「風濕」→ 原適應症</span>
 
 來源: [台灣大學醫學院附設醫院](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
-
----
-
-### [討論牆 | 45歲男嚴重乾癬需靠輪椅代步 生物製劑助成功穩控病情 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bUk1aTFmanJvRVVxaVE0czBqaTc2d291SHdQaVFZemVJLXlkdWdsbFVGbzhMN28waWxnb3loTlIzSnJsaVFzSzNIb3g1ckw0SFBHN0E5alJTY05rZlgtaEFrdnE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bUk1aTFmanJvRVVxaVE0czBqaTc2d291SHdQaVFZemVJLXlkdWdsbFVGbzhMN28waWxnb3loTlIzSnJsaVFzSzNIb3g1ckw0SFBHN0E5alJTY05rZlgtaEFrdnE?oc=5)
 
 ---
 

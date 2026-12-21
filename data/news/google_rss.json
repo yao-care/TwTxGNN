@@ -1,8 +1,20 @@
 {
   "source": "google_rss",
-  "fetched_at": "2026-12-21T16:08:49.759174+00:00",
-  "count": 63,
+  "fetched_at": "2026-12-21T19:18:35.418675+00:00",
+  "count": 60,
   "news": [
+    {
+      "id": "3eef63c3c367",
+      "title": "改變光照就能突破螺旋藻營養限制！活性維生素B12含量媲美牛肉 冰島布局營養補充品開發 - 食力 foodNEXT",
+      "published": "2026-12-21T16:02:13+00:00",
+      "summary": "改變光照就能突破螺旋藻營養限制！活性維生素B12含量媲美牛肉 冰島布局營養補充品開發&nbsp;&nbsp;食力 foodNEXT",
+      "sources": [
+        {
+          "name": "食力 foodNEXT",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1MWJDYkVIWEwtdkNXNEpoT0JXWGpha28wRkJidzY3RExfNVZxTmsxdXhTR1lkVTBxNzBPei1mcnlLNW9Wamh4aXBPZ3VyUkFwc040XzhtaXpaUVBlNm1tTWJZWllEWEJmekhUYw?oc=5"
+        }
+      ]
+    },
     {
       "id": "f15d5ea99f88",
       "title": "這項發現提供了強有力的證據，顯示在現代社會中，導致體重增加與肥胖的主要因素是飲食——而非缺乏身體活動。 - Mobile01",
@@ -16,14 +28,14 @@
       ]
     },
     {
-      "id": "b8286f20f096",
-      "title": "夜間頻繁醒來，會對健康造成什麼影響？ - 國家地理雜誌",
-      "published": "2026-12-21T10:10:29+00:00",
-      "summary": "夜間頻繁醒來，會對健康造成什麼影響？&nbsp;&nbsp;國家地理雜誌心臟科醫評健康長壽5方法「只有2項拿滿分」：不是飲食和運動&nbsp;&nbsp;元氣網睡眠健康｜年紀愈大愈難一覺到天光？醫生拆解4大半夜醒來原因及3個重新入睡方法&nbsp;&nbsp;etnet 經濟通",
+      "id": "2b9ee5d31cbc",
+      "title": "心臟科醫評健康長壽5方法「只有2項拿滿分」：不是飲食和運動 - 元氣網",
+      "published": "2026-12-21T00:11:15+00:00",
+      "summary": "心臟科醫評健康長壽5方法「只有2項拿滿分」：不是飲食和運動&nbsp;&nbsp;元氣網前往 Google 新聞瀏覽更多頭條新聞和觀點",
       "sources": [
         {
-          "name": "國家地理雜誌",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KMEtXZloyeFlNU0NOWmFrNGFsdXJlZHhEa01qTHp6RWp0a1lTSlZtTUV6RWp4M1lpX1BZcWUyMFVITmtqV1pUTkVCVTFITzd1bEhWSnVGVVRHVVRQQ05QM0JCZ3dFN08yM2Nxek5Raw?oc=5"
+          "name": "元氣網",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16Y21QOENuVEpqXy11MTlocWJKVVlfTTBDZUZDZEFnWWluWWJMR2NBWk42RENEWVFHbE9FcjJvR2hTYWYwdzVhQ2c2SDNVZkY5SDZacmMwUWJ0SC0tTi01TWFjVDc3WkVMSVE4NmhHallUZ9IBYkFVX3lxTE9vbjk4NFFneW5LNFZ2TkZzbno3WHh0OHgyR0lMWUpWamNfQkZVZk1KM1lzcGlBbUJTVFJBYXdKb2ZHQ0NtNUdaZXJ2cFVZSjNxcGRad1VjUHhkWHNRc1VvNW1B?oc=5"
         }
       ]
     },
@@ -220,18 +232,6 @@
       ]
     },
     {
-      "id": "e9bdf9645a7b",
-      "title": "印度腫瘤醫學會引進國際技術 力拚減少癌友出國就醫負擔 - LIFE 生活網",
-      "published": "2026-12-19T02:16:14+00:00",
-      "summary": "印度腫瘤醫學會引進國際技術 力拚減少癌友出國就醫負擔&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNQkpEdWh4cU90MVNyZWJEX1ZJVngweWQ0M0wxM2xXMEFLNVZKM196NGtLZzl5VUVQQlZfWkpBQjZ4SHlrN0pZYUoyUWYybm1jeTgwa0hvTG5Jd1JWTlBrb1laR1p0ZnBxckNPaUlOa2FZZG84c253RDl3WmgyVlFsdlBNQlBhMGZjanQ1bUFYNHhFeEw4TkREejQ5RDJrMy0tOHJCaURDYnNRSV9JRjNNdFVDQlJnWEpkTGFERS1Kb0xJLTc0U0sxWmtpWGpKaW15R19UQ25Va1JkVHZWSTB5UF9zWkVqTGFCNzdPcUJzZk9pdnBNRWdPalBscnZ3YlhjQ05kRjhOeTFMeGZRSVBCeGtkRGhWN1ZSYnp4SkpDbHFPSmtsb1I5bGhySE1fOEhyZ3Jwa0puUnhHTXpWdzZOeGFqS3NaZVE4QWdSakpDbENCQmlLbmFtRlF1eC1wSW5OZXZfTmFZdHA0N0liT1RXaXFvaWo?oc=5"
-        }
-      ]
-    },
-    {
       "id": "3a5cf74d224a",
       "title": "日本推估高血壓患者達4,300萬人 專家破解多重降壓藥迷思 - 商傳媒 - SUN MEDIA",
       "published": "2026-12-15T07:02:39+00:00",
@@ -252,18 +252,6 @@
         {
           "name": "TechNews 科技新報",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56M2g5N253Skh4dndUaTg1c0hBUENjbkx4akRLUktsYi1jb1VvUFNtdzVwNWQxRHpndVNCM0p1MGlSTWVmc1d2NzByNXdWc0NnTTVXLXRpa29HRldSR3BCS2xIXy1QVTRzS2thTW9NNFdnalk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a75347c89e20",
-      "title": "破解轉移與抗藥性 MSK公布2026年十大癌症研究關鍵突破 - LIFE 生活網",
-      "published": "2026-12-18T05:37:32+00:00",
-      "summary": "破解轉移與抗藥性 MSK公布2026年十大癌症研究關鍵突破&nbsp;&nbsp;LIFE 生活網",
-      "sources": [
-        {
-          "name": "LIFE 生活網",
-          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQMGxEU2x2WjhETEF6YjF1WHZJT0lQVEpsakJnblNKSWZmdlloNDdOTmNvT0JvV3Qyb2FEVFI1R25mY1FKM1ZhZG50QjZudkJHMTd6NnZ5YUNhaWhmdmdhM1c3N192bzZLaG4zU1NMeDRKR2NuRzlFVXByR3FBY08xYXNyZUNpdWpxYXhaektVT1p1WU1xbW5JdTc5Vi1SNWhLYWpLOXJET1VsVFRUU3ZxSTZJWVV4dDdiX3lQa19QYTdpMmpfekNNODJSTnJyU3N6S0NVRkdVRXVDOUNLZ0NxeEo1dGc1WHhtejZGam1oejFueUVBeUlMcDRHdXp0NlVPQmJKNzF0anpuRG9zVTUxQ3FpMjVwZHl5eklCZGZCNXFJcFp0Y2VaeWxveDJNcVllVGxvVkhmMXRWcHdBNjFLTm5ybTZ3T0VQYnVCZ3d3?oc=5"
         }
       ]
     },
@@ -292,14 +280,14 @@
       ]
     },
     {
-      "id": "71b09746c7cc",
-      "title": "癌症新藥竟能改善阿茲海默症 南卡醫科大學重啟腦部粒線體代謝 - 商傳媒 - SUN MEDIA",
-      "published": "2026-12-18T00:41:05+00:00",
-      "summary": "癌症新藥竟能改善阿茲海默症 南卡醫科大學重啟腦部粒線體代謝&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+      "id": "21773a10dadd",
+      "title": "抗癌候選藥逆轉阿茲海默症 動物實驗成功清除腦部病變 - 商傳媒 - SUN MEDIA",
+      "published": "2026-12-15T08:11:44+00:00",
+      "summary": "抗癌候選藥逆轉阿茲海默症 動物實驗成功清除腦部病變&nbsp;&nbsp;商傳媒 - SUN MEDIA",
       "sources": [
         {
           "name": "商傳媒 - SUN MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOaEMyWHFINHRnSkNYWS1UNkRpS2pyUkJCQ3VUdkNoVUxZSjJfY3VETXlMR0pWZHlYTWlza0JJWWY1VFg1QlBJdkk1S19nRFY1OWJJWWZVS1AzRDA4aGNER1FKYTlNWmZSRmotRjAxYWtVS2JxSHc3MDRBRFI3TWF4M1hnS2t0bENBUDdyWVI3Tm42RjFwSjJqZEZ5T1FvVS10Qjd6TmZIUkJiSWVYNzU5SkpKWll3N0pYcXRHU2xTSFgtRVFPdFluR1pvUXk1WUNPb2F6WUQzUDdwQTdCMl9oS2F1Z1J4SlFoLXNVdjBna2xsa2ZoZ3RHcUlXOWVBTDl2MmFsMmkzM09HdWVXVFN5UlZTdHl0c284Ry0yWFhSS1g3d3FrN1ZwZXI1MFZjcnZoaDQ3TDZuTnpQUWJDdDdnZWV0VE5oRFlq?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUkUxNFBLdnEtcmpWa2xEZnhVcEFvRmdudzc3aW55dm5QVm1RVzVsRUY1TnVrVkd5Y0FKdDZoczBSd0JFZ05UVGs0dkxJSEp1VVRmaFhHMXlGZThQWldQcWlnT0VlQS05UlVqTnJqdUlUTUgzZGxNZFRHSDlfSWV0Y1kwSDVIcWJERzBSUjhSckU4aWJnV3JpVVE4NDJmOGFPdjVsaTRwQkhXVG8xSVA3UlFCNERoOGx6eVpTZW5zLXAtMVM3azc4VUhjR29UYk56NC1YS2VVVDdzaDl1Q3dudThTaW9TNlkyOGFoUEZTWjRaX21pRk9tREpSLTljNjBFVEJMS2VfMGFMMmFBUnpwdXpxM1p0Z01WQkhWNHFSQmx4M2tqd0R4bThfQkg3VkxBbTRN?oc=5"
         }
       ]
     },
@@ -340,18 +328,6 @@
       ]
     },
     {
-      "id": "4b528bbcc978",
-      "title": "感染單純疱疹恐讓失智風險翻倍 美國最新研究示警 - 商傳媒 - SUN MEDIA",
-      "published": "2026-12-17T03:37:10+00:00",
-      "summary": "感染單純疱疹恐讓失智風險翻倍 美國最新研究示警&nbsp;&nbsp;商傳媒 - SUN MEDIA",
-      "sources": [
-        {
-          "name": "商傳媒 - SUN MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQNGZDN2ZCMVpnT0ZQV2lkdThkNHZSUi1ZS1pGbTdRT0t2NGplbGZJVm9EOHktMk9OelNacGxwRXVWUENSU19KOGVmZTAxN01GOEt2MGdGUE45Z2J2dEQ0ekp0WXhhU1VlYWdrbUh3VVQ2VVpCbmt5Qjk3NW1kaUY1ZGlldUxQcGUwWHI3c0VmT3B2U2cyR2w3LVk1VzBTd1A4V2NuTVlJU0UwQmxKMnhRZGVPbWVva2FsdGxQOGdZRkM1bF9CNW1qM3hfM0czY05FTmhFNnRUN2l3bmJoSVFQSG1WUXc3d3dXYXlyQzJZZFNyaVI2aUo3V1hEdXRmaWltUzV1bENNNUV2Tl9GRWgyaFNERklMTEREaTJRY29FNGdMbWlPcHZTcg?oc=5"
-        }
-      ]
-    },
-    {
       "id": "09312e72b1cc",
       "title": "巴西M痘疫情升溫！確診突破3000例、5死 政府急增購疫苗 - TVBS新聞",
       "published": "2026-12-18T04:17:00+00:00",
@@ -360,18 +336,6 @@
         {
           "name": "TVBS新聞",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02a2JIS3FzNlBtN29XbUFnX19hOWxZSEJMNXZaODdwOTY2NFB1QUlCSXVQN3NpdV9uNXhQUVgxeHNnMm5TMUtsUl9pQk9jQTA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5e356bf8ebde",
-      "title": "印度年逾5萬人死於口腔癌 逾七成確診已晚期 - 商傳媒 - SUN MEDIA",
-      "published": "2026-12-17T00:36:17+00:00",
-      "summary": "印度年逾5萬人死於口腔癌 逾七成確診已晚期&nbsp;&nbsp;商傳媒 - SUN MEDIA",
-      "sources": [
-        {
-          "name": "商傳媒 - SUN MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOY0dkcU1hRjlmQzVURWJfUVRXSmFHTmk2cFBRZkhMNHFxUTBKcnJXd0VlaHdtdlY2UlcxWGwyZUF3MS0zdkpVSFlLRF9heXRwbnFNRy0xdVVzSGFDUERiMTdicHNnQmxHSk10cXhjNTVKaFU0X094NjNydW43TEtXY1JYOE9BS2k4SjZjc3Z2NlE3ZEpTUzgtd180bG1BcWZDemI0SHRUdFluMzZnZnRlS1FQanBxakhsRXZUNkpOSUIyNl9FQ1FJSHRrZF9pbUVrajhBbjRUQWNtZXBnTWx6d1BCNGNtV2FJVDBIbTJETzlsQjVaOVp4MzQ4UEdIcV9yTV9GTHpwWmtLZHlzSVQ2Q2p6MkpmZjVMX3c?oc=5"
         }
       ]
     },
@@ -388,13 +352,13 @@
       ]
     },
     {
-      "id": "5f7105579832",
-      "title": "加拿大研究追蹤15萬人 中風首年失智風險翻倍且威脅長達5年 - 商傳媒 - SUN MEDIA",
+      "id": "3e9a04d9e64b",
+      "title": "加拿大研究追蹤15萬人 中風首年失智風險翻倍且威脅長達5年 - 商傳媒",
       "published": "2026-12-16T06:01:57+00:00",
-      "summary": "加拿大研究追蹤15萬人 中風首年失智風險翻倍且威脅長達5年&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+      "summary": "加拿大研究追蹤15萬人 中風首年失智風險翻倍且威脅長達5年&nbsp;&nbsp;商傳媒",
       "sources": [
         {
-          "name": "商傳媒 - SUN MEDIA",
+          "name": "商傳媒",
           "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQSHJHeGM2ZnNnODhpSTZpcWJDcnh6U193c2hHNDFmeVpaZnZQcHFVV3lsQy1sSjNka2xHX3JYN0JDeGlTcW1WZ1dnb3N5ZWktemF4Y010cWhpemtobWozUEhOWnUyTGtNbjl5NkVUWXVsZTJ6aFVZTF9HdEZJbmxJOVVtT3VJazZxeFZHRGZNX3BqOFd3cjM1a2VZQThKNktYSWJweURod0VjVWFPQktfS0dHYVFBOFhQOHkwVkdDZUxfS0YzOVZoMXNNQTJsUFJEcWt0UWZCb1BuTnRjeGNpWWdnODRCSjlZNnVkbFlTV2VEWlBPTS1KU3h6dnA2RFZYb21tYTRRemtuZWFuRkJtUlZNQ3ZhWk0yUHJIaHpzbkV3b1psMmF0UWRMdWFRbXE3VTJMZF9Lb0Jhem1manc?oc=5"
         }
       ]
@@ -568,14 +532,14 @@
       ]
     },
     {
-      "id": "4293a3e1f8fe",
-      "title": "科學家發現一種能增強抗癌免疫力的大腦“記憶”蛋白 - 鉅亨號",
-      "published": "2026-12-20T03:05:17+00:00",
-      "summary": "科學家發現一種能增強抗癌免疫力的大腦“記憶”蛋白&nbsp;&nbsp;鉅亨號",
+      "id": "b0b237c8e28f",
+      "title": "年逾50歲有這個習慣 罹患流感風險恐增至3倍 - 大紀元",
+      "published": "2026-12-21T09:49:00+00:00",
+      "summary": "年逾50歲有這個習慣 罹患流感風險恐增至3倍&nbsp;&nbsp;大紀元",
       "sources": [
         {
-          "name": "鉅亨號",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yNEFMdHhYOHdzTEJ6M2pSRHY1M2VYU3V1VWtrRThvNUNBZ3Q2YVk5MFBsZ292WlhRSlpuQTYtODZpcllXYnowMQ?oc=5"
+          "name": "大紀元",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TUmZzbDV1Wlo3RXFuczhWT3pZTkJDb21vc05TanIyTGhGOTBZenkxVUdqbVJYQjVHRGFSaFZ4ZlpWUjRjckdUNlRVNFQ3S0RuOThvTEppQTZFblpMNjA0bzJn0gFnQVVfeXFMTzRGVlowTEVtZ043RE5iTVU0Y0VpaTF1SVAxTHlYYTRSbmFzbU1NY2RtV2pudll4UEpQclFBTVM3WlU4S3Byam9URFdzcGV3WVFSRmh2ZElDcFgtU3hLTWFEc3gwbEJOZw?oc=5"
         }
       ]
     },
@@ -592,14 +556,14 @@
       ]
     },
     {
-      "id": "b0b237c8e28f",
-      "title": "年逾50歲有這個習慣 罹患流感風險恐增至3倍 - 大紀元",
-      "published": "2026-12-21T09:49:00+00:00",
-      "summary": "年逾50歲有這個習慣 罹患流感風險恐增至3倍&nbsp;&nbsp;大紀元",
+      "id": "4293a3e1f8fe",
+      "title": "科學家發現一種能增強抗癌免疫力的大腦“記憶”蛋白 - 鉅亨號",
+      "published": "2026-12-20T03:05:17+00:00",
+      "summary": "科學家發現一種能增強抗癌免疫力的大腦“記憶”蛋白&nbsp;&nbsp;鉅亨號",
       "sources": [
         {
-          "name": "大紀元",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TUmZzbDV1Wlo3RXFuczhWT3pZTkJDb21vc05TanIyTGhGOTBZenkxVUdqbVJYQjVHRGFSaFZ4ZlpWUjRjckdUNlRVNFQ3S0RuOThvTEppQTZFblpMNjA0bzJn0gFnQVVfeXFMTzRGVlowTEVtZ043RE5iTVU0Y0VpaTF1SVAxTHlYYTRSbmFzbU1NY2RtV2pudll4UEpQclFBTVM3WlU4S3Byam9URFdzcGV3WVFSRmh2ZElDcFgtU3hLTWFEc3gwbEJOZw?oc=5"
+          "name": "鉅亨號",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yNEFMdHhYOHdzTEJ6M2pSRHY1M2VYU3V1VWtrRThvNUNBZ3Q2YVk5MFBsZ292WlhRSlpuQTYtODZpcllXYnowMQ?oc=5"
         }
       ]
     },

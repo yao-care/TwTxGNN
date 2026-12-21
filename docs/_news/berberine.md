@@ -45,6 +45,16 @@ last_modified_at: 2026-12-21
 
 ## 相關新聞（50 則）
 
+### [City of Hope將參與2027 年玫瑰花車巡游致敬癌症及糖尿病患者](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPSk0wblNJRHNDTTNGX2FUVEtiSkhocUJPR3BVRktlMkVmNVFGTm93TTkxdmgzTjAyMEZfNVk3RWhxQUtDb2t3d2RUXy1hUFFCQ3I3SFA4OU5zaU9PZHRIWWdYSEx5Um55U0I1Wl9zQkp5Z0ZITEZ4TzdZLVVzRXlmbGwtLWdVQ0NBalNhczdvRnRLdjM3VEVmZWlwX3ZSZFQyUDRkR0NHTTBGWEFweXdUQk5pLTVic1dTTGxqdUJxOXdROTRNbGtJTzBCUmhMdHgzbVlQNTBwZTRDNEhWUzZvQ3pFZnZYdWRJQzRLYXdrUnN2aDFPbWQ0aXpPSVgwdEk0WC1Fd19ZcDN3NDY4MTZGbEdGcDNzeVhQQUJ1d0UwOUkwSmJDZnpya2dLZmx1Q01ONk9EQW9va1VUNHdSQ3BKemd5RDFoelo4VjJWTlNEMG1oMTRpOVh3eFVDUWRySzFBODhwY01pcl9tU1U?oc=5)
+
+2026-12-21 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPSk0wblNJRHNDTTNGX2FUVEtiSkhocUJPR3BVRktlMkVmNVFGTm93TTkxdmgzTjAyMEZfNVk3RWhxQUtDb2t3d2RUXy1hUFFCQ3I3SFA4OU5zaU9PZHRIWWdYSEx5Um55U0I1Wl9zQkp5Z0ZITEZ4TzdZLVVzRXlmbGwtLWdVQ0NBalNhczdvRnRLdjM3VEVmZWlwX3ZSZFQyUDRkR0NHTTBGWEFweXdUQk5pLTVic1dTTGxqdUJxOXdROTRNbGtJTzBCUmhMdHgzbVlQNTBwZTRDNEhWUzZvQ3pFZnZYdWRJQzRLYXdrUnN2aDFPbWQ0aXpPSVgwdEk0WC1Fd19ZcDN3NDY4MTZGbEdGcDNzeVhQQUJ1d0UwOUkwSmJDZnpya2dLZmx1Q01ONk9EQW9va1VUNHdSQ3BKemd5RDFoelo4VjJWTlNEMG1oMTRpOVh3eFVDUWRySzFBODhwY01pcl9tU1U?oc=5)
+
+---
+
 ### [Ipsen 取得 Corellia 臨床前血癌 ADC 授權，交易總額上看 8.8 億美元 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XSmhLdnprZkJsejJDTHEyTkZEa0wxb3ZNUWtPQUJIaDJPRF82YXQ5cEprRUVodndNbWRFTzBHcUJ4ZE5IZDU0bUQ5dkxneU9MUEZXakNSXzR4U1NadHBESlJsYUlqeThrZXVSUUY3V1NrdVY2bFJmLWZn?oc=5)
 
 2026-12-21 <span class="news-indication-tag">血癌</span>
@@ -202,6 +212,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZelV6UmRNa19hTEZyS01tcnN6V0VteElqY3JpUmo3Ym4zQUs1VUhaYmhEN1BSQkpoNElwcnJRRVVwTzFUb0RyTlNoOURoZ05peExZOHM4TVZIc1J2VmdUZndRX1I?oc=5)
+
+---
+
+### [討論牆 | 國人女性癌症發生率第一！掌握3大利器，早期揪出乳房癌細胞 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳房癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
 
 ---
 
@@ -528,26 +548,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE9ycXZDZlNEdm9BMkdlYWNyNWRIUWtpUEtwX3hVQUpJd2VRb01hTDBGSldkSEtwR2N5NmtUcWtpYVJZV3p4UV8weXBZME5NdnNwQW1xQzhnUW5MVHZ6Q25LTENZdzN4UGNMRkE?oc=5)
-
----
-
-### [血癌新療法陷財務毒性 四成患者治療前已背沉重負擔 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSHh3WWdqZUd2RXpZYms1Ymd6X1E1X2pCX3Zzb2xsb1VwNU9SQUYwN000cm5KcThldXB6OUJPakRaZFlxS1NkakVCTDB4UTQ5ZHJXdTBjV0lCbkJKM2VRcGIwR19IWDJiZFJlRnJTM1RZbG5zZlJnQ005RUg4UWhVLUt3cnphMTdhUTJkdXFTb2VzOFkyTllaeGtCS2ljNWcyUElwTnpNVHlNSFFULVdfZGV4SDA3MldjU0Y0OERUby1QcWlGUjEwOURNdC1hMXl0bzZfb3NyUWNqbjBiQ2YtR3VtTHdlSWZLY2lHQ2lRclNUMm9ubmVwU3dpUkNMeHhMdkJQQVR4MTlEMEdNT20zMWo3Q0Rsd3dQOXpyRzNla1BXaGtSUUloWk5qVUZmR1VtV2lpUExmY2J0X1NCMHdPcmpxUmJ3blBMRnBqcWh1WEZnZkJ4ZzMxVWZTYXo?oc=5)
-
-2026-12-18 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSHh3WWdqZUd2RXpZYms1Ymd6X1E1X2pCX3Zzb2xsb1VwNU9SQUYwN000cm5KcThldXB6OUJPakRaZFlxS1NkakVCTDB4UTQ5ZHJXdTBjV0lCbkJKM2VRcGIwR19IWDJiZFJlRnJTM1RZbG5zZlJnQ005RUg4UWhVLUt3cnphMTdhUTJkdXFTb2VzOFkyTllaeGtCS2ljNWcyUElwTnpNVHlNSFFULVdfZGV4SDA3MldjU0Y0OERUby1QcWlGUjEwOURNdC1hMXl0bzZfb3NyUWNqbjBiQ2YtR3VtTHdlSWZLY2lHQ2lRclNUMm9ubmVwU3dpUkNMeHhMdkJQQVR4MTlEMEdNT20zMWo3Q0Rsd3dQOXpyRzNla1BXaGtSUUloWk5qVUZmR1VtV2lpUExmY2J0X1NCMHdPcmpxUmJ3blBMRnBqcWh1WEZnZkJ4ZzMxVWZTYXo?oc=5)
-
----
-
-### [武田來搶血癌市場，藥華藥的好牌是有機會停藥](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmNV9YRDY5cEFfTl92Y0Z2NjY3OGFqaDBxeG54VlUzS1lpQl91NjQ4dno0ajVXM1BLRDM5UlJkMlhSQnJlV1ZsRWJKRjlsSFo5UFNjTFFjSEI?oc=5)
-
-2026-12-18 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmNV9YRDY5cEFfTl92Y0Z2NjY3OGFqaDBxeG54VlUzS1lpQl91NjQ4dno0ajVXM1BLRDM5UlJkMlhSQnJlV1ZsRWJKRjlsSFo5UFNjTFFjSEI?oc=5)
 
 ---
 

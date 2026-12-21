@@ -43,6 +43,16 @@ last_modified_at: 2026-12-21
 
 ## 相關新聞（50 則）
 
+### [年底越忙越焦慮？原來冬至「小團圓」的儀式感，反而能啟動副交感神經讓大腦真正放鬆](https://heho.com.tw/archives/390614)
+
+2026-12-21 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390614)
+
+---
+
 ### [心若不動，風又奈何！腦科學揭「迷走神經」開關：不硬撐，拉長吐氣反而能幫大腦關掉焦慮](https://heho.com.tw/archives/390604)
 
 2026-12-20 <span class="news-indication-tag">焦慮</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnZUU1ljaVluNFM5Ry1USnYwVmVPa2RfMVd4emtaUm5mNEc2ZHlUZmtWS3c4a3ZBWk96WHYwOHZpSHVLaUlMSXZ1VGctd3dGQnc?oc=5)
-
----
-
-### [男子陳屍南鯤鯓代天府萬善堂金爐 家屬指近日曾失眠](https://news.google.com/rss/articles/CBMibkFVX3lxTE51dzFxVXQtSmVuSzJmeFU3MGdGbkFCc09rR0ZkUGR5dGpsVlhzS0pYR1pEdTREbDFxblRPSGRtMkFfYnNxMllWeG9idjFZMmZIam5RODFfTTF1cXRJd19EdG1uLXhieHJQM0tNNzV30gFuQVVfeXFMTnV3MXFVdC1KZW5LMmZ4VTcwZ0ZuQUJzT2tHRmRQZHl0amxWWHNLSlhHWkR1NERsMXFuVE9IZG0yQV9ic3EyWVZ4b2J2MVkyZkhqblE4MV9NMXVxdEl3X0R0bW4teGJ4clAzS003NXc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [自由時報](https://news.google.com/rss/articles/CBMibkFVX3lxTE51dzFxVXQtSmVuSzJmeFU3MGdGbkFCc09rR0ZkUGR5dGpsVlhzS0pYR1pEdTREbDFxblRPSGRtMkFfYnNxMllWeG9idjFZMmZIam5RODFfTTF1cXRJd19EdG1uLXhieHJQM0tNNzV30gFuQVVfeXFMTnV3MXFVdC1KZW5LMmZ4VTcwZ0ZuQUJzT2tHRmRQZHl0amxWWHNLSlhHWkR1NERsMXFuVE9IZG0yQV9ic3EyWVZ4b2J2MVkyZkhqblE4MV9NMXVxdEl3X0R0bW4teGJ4clAzS003NXc?oc=5)
 
 ---
 
