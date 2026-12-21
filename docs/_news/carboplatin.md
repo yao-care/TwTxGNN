@@ -44,6 +44,26 @@ last_modified_at: 2026-12-21
 
 ## 相關新聞（50 則）
 
+### [這項遺傳性病症40歲前大腸癌變率近100％ 醫提2個保命關鍵](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VOGlVYkliN0FGZkl1X2diV25IUmpJMDNsMFd2VkdBblJuX0dDMEEtQmpMLXdwMEJMRndHYVJsTXliVm1oYkI0NE14NlZWdFJvRWNnXzJhaFVfU1Q5T1FvX0lkOEU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VOGlVYkliN0FGZkl1X2diV25IUmpJMDNsMFd2VkdBblJuX0dDMEEtQmpMLXdwMEJMRndHYVJsTXliVm1oYkI0NE14NlZWdFJvRWNnXzJhaFVfU1Q5T1FvX0lkOEU?oc=5)
+
+---
+
+### [糞便潛血陽性就是大腸癌嗎？腸胃科醫師破解大腸癌檢查4大迷思](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBteVFZdHZwcC1jWlpXbXk3MkFLQzBJM21vMjhfNzlNenlMX3J3STQ2SjFHUTllUkl5aDUtSnRGd1hYalZVS0E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBteVFZdHZwcC1jWlpXbXk3MkFLQzBJM21vMjhfNzlNenlMX3J3STQ2SjFHUTllUkl5aDUtSnRGd1hYalZVS0E?oc=5)
+
+---
+
 ### [子宮頸抹片多久做一次？公費年齡、HPV檢測差別整理 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1RJb2VvXzlEWjk0eGFuYWJEWThlenlYTFN5ZWJQNjFwTWY4QlB1dXdDSjVyM21QWkVyeGxpNHl2WmZFclM0a0I4RmNwQklwXzUxVll6RWNVUDFwUjM2bk1hd1hoOFZoYWw1cG9xUS1Oc0RNajVWZV85a0xrUTVKa1pyZUV1VE5kY1RBY0Vza21WN0U?oc=5)
 
 2026-12-20 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">子宮頸癌</span>
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [經濟日報](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MUk05enY0b3dydXJ2THU1V0I0UFltcllhTXVPdEJIemgzWDZhY08xWC1HeFkyOEpVREFUd1RPSjZaSnBCSE1zWUl4ZFJmb1JJOXJLNi1YVGd1cnZMWmRkbzVhblZZWGdJQmxIR1FDMmh4MkM1U3Y00gFiQVVfeXFMTjNrVjdTNjNxT3I5bFlvdllraGcxVTNhX2JOX2MwUjRkakVwQi03S2VoZkxLWUVidnZHOTFka3VxX0JzSU1KYnozMzJ3WnNOQWt5MmRPNy1rWDgyeFRuOFU0OFE?oc=5)
-
----
-
-### [癌症早篩大突破！中山大AI辨識模型 鎖定肺癌、大腸癌與乳癌](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbmJRUWdSdXJjQWVYeERKZEtMUHczcklDS0RMSWtKQWd2ZHo4UUdVaEpIZm00QUhNYlR2X2l6RUpVejM1Z2ppSk9WajJROEJlWkJocjhKS1hUWUE0YXA0aUZKaVQwSDZsM2xqTGN3?oc=5)
-
----
-
-### [美國頂尖癌症中心盤點年度突破 CAR-T擴大攻向大腸癌 - LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOTnRSY19qME85OExCek1lby1VQ1NHa0xSTlMwUXBxdlV6cU9TN1kxVFpLaFF3TFVic0thUFliUlNyUUZQMXp6RVRZLXpYSnNyQUVNYnptOV9EUDBHWWdpRlhmMmhoVnNPMG40Q0cydzBGZDhHV2V0bDgtOEp2cGw4eEV0TU1EMkRFeEQtTGlzV0dLUllpY3kyY0VjcDcxSlVoazBnRXNwcV9xZW5vajhGSkdxaEJNV1RndnFRbEdrYzVYR3V5TndSWktYVk4wYy1oTGZ2WENiOG1DWUJQLUJqalExVUFPc0dQVmVSbXltY3gzSlpkZkY5QXZwX2JvYWNOeU1PTVZRcEk5WklGOUxxeDRnQ1pCVVhsbzQ5c2U0bmsxZ2JFb2FGUWJJMmVJRTdrR0R2alk2Y0RWV3V2d2t4MEN2bkRXdGlNRklz?oc=5)
-
-2026-12-14 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOTnRSY19qME85OExCek1lby1VQ1NHa0xSTlMwUXBxdlV6cU9TN1kxVFpLaFF3TFVic0thUFliUlNyUUZQMXp6RVRZLXpYSnNyQUVNYnptOV9EUDBHWWdpRlhmMmhoVnNPMG40Q0cydzBGZDhHV2V0bDgtOEp2cGw4eEV0TU1EMkRFeEQtTGlzV0dLUllpY3kyY0VjcDcxSlVoazBnRXNwcV9xZW5vajhGSkdxaEJNV1RndnFRbEdrYzVYR3V5TndSWktYVk4wYy1oTGZ2WENiOG1DWUJQLUJqalExVUFPc0dQVmVSbXltY3gzSlpkZkY5QXZwX2JvYWNOeU1PTVZRcEk5WklGOUxxeDRnQ1pCVVhsbzQ5c2U0bmsxZ2JFb2FGUWJJMmVJRTdrR0R2alk2Y0RWV3V2d2t4MEN2bkRXdGlNRklz?oc=5)
 
 ---
 

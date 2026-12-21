@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [名醫自曝輕忽健檢警訊 南希·斯尼德曼險釀心血管重症 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZ05sUTR5R2MyZVY5ZXB5Z01TUUJUMFhLdDRrSHRXNk5BSUFYbHBlV3VnNUhEVDhBN0J4Zk9SczRzczFqaVhVdDlzR0o5NEpKd1ZFai1oRVRRMFpyT1BhcGc2YWExblYxaFVZS2ZCQWd5amticmtPY3FZRjlaam9zV05lMHAyZkNRQ0RoaVNQa2JfUll6aDhhUTBYX2FHX2NPR213RVNvVE50RkpxbmZnUFFkb3Y5LUV0Y3RmazllbTNlX0R2TkdVZ2NYenpPdVBveEpFd2EyNGVGOU1uVFcwejgxMEdvSTdwd1JWNDJoU1hBRm84anBEamZ5WmRXSkp5dURxU3pFWEVhVk1ZMnlmOGotTnVvbzVvd19VR1FFZ28xc3FGblN0cjZTRlhrSFJYMUl4Y2l2Z0NqN0poT0JMdmpjM3BVM21VUWwwOWNvbF9nRGoyaHNGdWIxSkM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZ05sUTR5R2MyZVY5ZXB5Z01TUUJUMFhLdDRrSHRXNk5BSUFYbHBlV3VnNUhEVDhBN0J4Zk9SczRzczFqaVhVdDlzR0o5NEpKd1ZFai1oRVRRMFpyT1BhcGc2YWExblYxaFVZS2ZCQWd5amticmtPY3FZRjlaam9zV05lMHAyZkNRQ0RoaVNQa2JfUll6aDhhUTBYX2FHX2NPR213RVNvVE50RkpxbmZnUFFkb3Y5LUV0Y3RmazllbTNlX0R2TkdVZ2NYenpPdVBveEpFd2EyNGVGOU1uVFcwejgxMEdvSTdwd1JWNDJoU1hBRm84anBEamZ5WmRXSkp5dURxU3pFWEVhVk1ZMnlmOGotTnVvbzVvd19VR1FFZ28xc3FGblN0cjZTRlhrSFJYMUl4Y2l2Z0NqN0poT0JMdmpjM3BVM21VUWwwOWNvbF9nRGoyaHNGdWIxSkM?oc=5)
+
+---
 
 ### [寒流來「雙腳像冰棒」！OL進補狂冒痘　醫推3穴位失眠掉髮都改善](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQM2pGZ0dzZUxBZkQyYmVTSjdLdDEwY1dOcmpfUzE4OFNmVVYxOXctNDA1M3J3VW5xbFhQM2xNNlphekF5VEVscUE1Z3E1bXU4M0lwR19PMkhpUGdZZmfSAUtBVV95cUxON2ozYTU2UjliaUlES1pmdEZMekJiSlZWWGktRU9SaXZPbE5JU2ZoMzZVX2ltSDJaNmdXRHVEekdVLTZveTZhRTdLMGs?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNE5oTnQtVWF1Y2N1ZVdHYi11UGJuZVYzRDNkTVN3ejlrYVBHU1hkR3N4bVlobEZNTFZUYnVWYm5rWFhoR1VGU3dqb29WR2NL?oc=5)
-
----
-
-### [天氣熱死人？醫師：氣溫過高容易引發心血管疾病| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tV25BT0x5MWc5V29RX0t0RWkxTDBfMXN5RDRmLTNJdzRleXhUS3NyQTlBeS1VVWN0cDFWamhXQjEzcUItdnc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">心血管疾病</span>
-
-<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tV25BT0x5MWc5V29RX0t0RWkxTDBfMXN5RDRmLTNJdzRleXhUS3NyQTlBeS1VVWN0cDFWamhXQjEzcUItdnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "心血管 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # 心血管 (cardiovascular) 相關新聞
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [名醫自曝輕忽健檢警訊 南希·斯尼德曼險釀心血管重症 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZ05sUTR5R2MyZVY5ZXB5Z01TUUJUMFhLdDRrSHRXNk5BSUFYbHBlV3VnNUhEVDhBN0J4Zk9SczRzczFqaVhVdDlzR0o5NEpKd1ZFai1oRVRRMFpyT1BhcGc2YWExblYxaFVZS2ZCQWd5amticmtPY3FZRjlaam9zV05lMHAyZkNRQ0RoaVNQa2JfUll6aDhhUTBYX2FHX2NPR213RVNvVE50RkpxbmZnUFFkb3Y5LUV0Y3RmazllbTNlX0R2TkdVZ2NYenpPdVBveEpFd2EyNGVGOU1uVFcwejgxMEdvSTdwd1JWNDJoU1hBRm84anBEamZ5WmRXSkp5dURxU3pFWEVhVk1ZMnlmOGotTnVvbzVvd19VR1FFZ28xc3FGblN0cjZTRlhrSFJYMUl4Y2l2Z0NqN0poT0JMdmpjM3BVM21VUWwwOWNvbF9nRGoyaHNGdWIxSkM?oc=5)
+
+2026-12-21
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZ05sUTR5R2MyZVY5ZXB5Z01TUUJUMFhLdDRrSHRXNk5BSUFYbHBlV3VnNUhEVDhBN0J4Zk9SczRzczFqaVhVdDlzR0o5NEpKd1ZFai1oRVRRMFpyT1BhcGc2YWExblYxaFVZS2ZCQWd5amticmtPY3FZRjlaam9zV05lMHAyZkNRQ0RoaVNQa2JfUll6aDhhUTBYX2FHX2NPR213RVNvVE50RkpxbmZnUFFkb3Y5LUV0Y3RmazllbTNlX0R2TkdVZ2NYenpPdVBveEpFd2EyNGVGOU1uVFcwejgxMEdvSTdwd1JWNDJoU1hBRm84anBEamZ5WmRXSkp5dURxU3pFWEVhVk1ZMnlmOGotTnVvbzVvd19VR1FFZ28xc3FGblN0cjZTRlhrSFJYMUl4Y2l2Z0NqN0poT0JMdmpjM3BVM21VUWwwOWNvbF9nRGoyaHNGdWIxSkM?oc=5)
+
+---
 
 ### [健康日曆｜每天被狗狗拉出門散步，研究發現：心血管死亡風險大降 31%](https://heho.com.tw/archives/390412)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-20
 2026-12-08
 
 來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE85b081OXctUXFJcUxKWHI2RksxZ0YwZ2g5OVJyLWlzZzFpTUhrNkFMM3FyOGtray1EWldJSnBGMjMxdUk5c3RKclJOTXVlNHMtam9PQndHVHF1emplRDZYSWJEbERUbHh3RkVxbnVDUU9EekxlRTlz?oc=5)
-
----
-
-### [歐洲大型研究追蹤15年 51種食品污染物增心血管與糖尿病風險](https://news.google.com/rss/articles/CBMivwJBVV95cUxQdmFrOVhFTVY3SS13cXo3cHpRbzNFR0JIWDllcEV6WnctN0RDZnBweFMtQ3dMay12Q3lQUUw0Si1iWE1oLUFMQ2x5dTVFcjM4QzEyR1RVdmVRSzJ3M1c4U1dXaGV2VGRLaXU5Z0p4ZmlKTXNsc2IyaTZjOHR1VHdjbGhzZS1aVnZVb3VGUXQ4OTBNVTJQcGhqWEZvekpFWkV0ek5kWHVHRHpkLWVVRjZfY2JBOWZZWXdValVpUzIxUFlEUjBFNUpMR1E1OHZvbFBpckdaS3VkRGoycjhzVXZkcEI4NGRNdllyODZuUjFfakhyWDlzdHJuYk81R0RIWllTZE5Rc2VPSFhmeGZyNUFXMV9JVUlvYjZmVko3ellkU01DbnFpTXlKamdITElXTWN2cGNwN1VCTFdMUkdHaVdn?oc=5)
-
-2026-12-08
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMivwJBVV95cUxQdmFrOVhFTVY3SS13cXo3cHpRbzNFR0JIWDllcEV6WnctN0RDZnBweFMtQ3dMay12Q3lQUUw0Si1iWE1oLUFMQ2x5dTVFcjM4QzEyR1RVdmVRSzJ3M1c4U1dXaGV2VGRLaXU5Z0p4ZmlKTXNsc2IyaTZjOHR1VHdjbGhzZS1aVnZVb3VGUXQ4OTBNVTJQcGhqWEZvekpFWkV0ek5kWHVHRHpkLWVVRjZfY2JBOWZZWXdValVpUzIxUFlEUjBFNUpMR1E1OHZvbFBpckdaS3VkRGoycjhzVXZkcEI4NGRNdllyODZuUjFfakhyWDlzdHJuYk81R0RIWllTZE5Rc2VPSFhmeGZyNUFXMV9JVUlvYjZmVko3ellkU01DbnFpTXlKamdITElXTWN2cGNwN1VCTFdMUkdHaVdn?oc=5)
 
 ---
 

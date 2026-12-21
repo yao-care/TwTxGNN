@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心梗 (myocardial infarction) 相關新聞"
+title: "心肌梗塞 (myocardial infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
+description: "心肌梗塞 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# 心梗 (myocardial infarction) 相關新聞
+# 心肌梗塞 (myocardial infarction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
-<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
+<p class="key-answer" data-question="心肌梗塞 (myocardial infarction) 有什麼相關新聞？">
+<strong>心肌梗塞 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心梗」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心肌梗塞」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,14 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [全台急凍長者注意！美心臟科醫師授護心5招留意心肌梗塞警訊- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yU0RucnAwNFcwVFctSDBhYkg4RGdlQzdLcWFHOU9GMEp4bmxKRldqSEc3X0lScnpkVDVxbDE2eHpRMmFlQ2t1RXNOeEJ2MmNBc1lzQmQ3elo?oc=5)
+
+2026-12-19
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yU0RucnAwNFcwVFctSDBhYkg4RGdlQzdLcWFHOU9GMEp4bmxKRldqSEc3X0lScnpkVDVxbDE2eHpRMmFlQ2t1RXNOeEJ2MmNBc1lzQmQ3elo?oc=5)
+
+---
 
 ### [流感高峰期將至！ 心臟科醫生籲接種疫苗 減感染及心血管病併發風險](https://news.google.com/rss/articles/CBMiwANBVV95cUxQeXRTbjVYX1J4NUo1cHl6ZGtnVmdfZ1hZNDJDUWRkclhwMk9ialVZdkhCV2ptay1SYzk3MFdXYUJaVUFVQUpVUWNGR0tVQjBHcW83Ry1NZTcyRnZBSGxqbmpjVWVoekMySnhDTEc4TXpyTW4tME9KM2ZTWXFXSkxxbHViM1VPalJIdFJkbzdXa3g3S19IZFQ3MDFFRmZ0MEhNOWJ6b3pEN0M1TWtGSE5LYXBORnFHbGgtdVM0N2FVdWkxblBfbC1TTzloc2ZGcTNPTlpmSXJQM2MzQ0E4T1NVN0hJUzN2cnkxcVM5a1E4V1RYTFVwS1ZJVzVSUVFrbUdyWTdZeTdyc3lvTzB5bE1feFhzNmJlZEgtNHg0NkVvMWI5NEN3ZmlaYWJIVHRleFJsU2N3ZXJKbXNLb0FqZEQtVDI5b1JwcUNramZNNTQwbF9PSUU4TDhreHVPR1hrbHY0SkNYWTZBb0dlc055c2pxSlFnZE1WVHAzS0hXc2Jid0ppa3BaUGpwai1ZdWJDVW9pZW5BTnJqNUdPUFE5WlI1ZXFTdE1ENUZKMktWdWVTTE5zX3ZGUDZxVEFmV1RqUmpM?oc=5)
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-20
 2026-12-02
 
 來源: [GameApps.hk](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWklPVUs0REZWcXZ0ZGVqOTFKTWowaEItWElQNTl1LVNHYmJCVmo0TTFFdkJkUERyS053ZlI0djlpSW5HTnFaUk9teURHLVk4Y2ZKaVVLWm5zSzZQX1p3RVFCYVlhTDZuakV4MXFPaFYyN2tfMnotWnVQYTlJNVQ2MEYzaEZyV0lrSE1udFpCbHB2WllpQUE?oc=5)
-
----
-
-### [他每周運動400分鐘、不吃炸物，血管竟堵塞50％！為何心肌梗塞常在清晨發生？醫教2招顧血管，5種護心食物這樣吃](https://news.google.com/rss/articles/CBMigAFBVV95cUxPcVpieHVYLWhxX3ZkLXJJUm5JNHF4N0w5cklDaW9Ka0JEYWliZk8zYUN0M0pKSm1VLV93QWgzVG05ckpuYkp6ZWxKUU1scVEzQnZ4bDQ3WThrb1dFUWdKYkFkUG9IWlVDSXp3NEZFeWRTd19iZmZKLUwwNEFnVGJSMw?oc=5)
-
-2026-12-02
-
-來源: [今周刊](https://news.google.com/rss/articles/CBMigAFBVV95cUxPcVpieHVYLWhxX3ZkLXJJUm5JNHF4N0w5cklDaW9Ka0JEYWliZk8zYUN0M0pKSm1VLV93QWgzVG05ckpuYkp6ZWxKUU1scVEzQnZ4bDQ3WThrb1dFUWdKYkFkUG9IWlVDSXp3NEZFeWRTd19iZmZKLUwwNEFnVGJSMw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Caplacizumab 的相關健康新聞報導。原適應症：合併血漿置換術及免疫抑制劑，治療成人及 12 歲以上且體重 40 公斤以上青少年的後天性血栓性血小板...。預測適應症 9 個。"
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Caplacizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Caplacizumab 有什麼相關新聞？">
-<strong>Caplacizumab</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Caplacizumab</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
+
+### [類血友病因子檢測試劑市場展望至2035年：診斷增加與自動化檢測推升需求 - 新聞與統計](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWGM3RlA2cXprZGwydGxybFctTTJtSVJVVGs2SkdZWFNadUhPVS1oZUYycWhLaWlMNDA1dHZ6eFI5RTMyVEZ6VnlWX2hFbndBem04VjRGVXA3YWNTY0dmZEUzQ0RoV1pDdktaTmFYY2V2U0NnbmdlSGpENnAzbFZmQTQzS1JYV3lBS3psZXBKNFVLbzVsZEtZUFFMT1gtcU9QWlNqQVc3bGMzQzFoekFFWmxJVVdNOWk3TEJjRVR3cy03ZjVVckVuWTg1Y1JFYlJJR0VIYWJyQnZ5MWZHcEE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">血友病</span>
+
+<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
+
+來源: [IndexBox](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWGM3RlA2cXprZGwydGxybFctTTJtSVJVVGs2SkdZWFNadUhPVS1oZUYycWhLaWlMNDA1dHZ6eFI5RTMyVEZ6VnlWX2hFbndBem04VjRGVXA3YWNTY0dmZEUzQ0RoV1pDdktaTmFYY2V2U0NnbmdlSGpENnAzbFZmQTQzS1JYV3lBS3psZXBKNFVLbzVsZEtZUFFMT1gtcU9QWlNqQVc3bGMzQzFoekFFWmxJVVdNOWk3TEJjRVR3cy03ZjVVckVuWTg1Y1JFYlJJR0VIYWJyQnZ5MWZHcEE?oc=5)
+
+---
 
 ### [94要客訴 &sol; 血友病童媽呼喚武漢包機！誰在作怪？](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1veTBQTXU4UlpCVkFlRmEwYnJuZEhPUE0zU2RxN29Qb2FUY2V4aHpaUEF5eUEwekNPekRhSzFNYWQydjBLaFJuLU1tcGg4OWhlMTdV?oc=5)
 
