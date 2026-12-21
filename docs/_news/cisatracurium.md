@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cisatracurium 的相關健康新聞報導。原適應症：高選擇性及競爭性的非去極化神經肌肉阻斷劑，作為全身麻醉之輔助劑或加護病房使用，用以鬆弛骨骼肌，幫助氣...。預測適應症 10 個。"
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-21
 ---
 
 # Cisatracurium 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Cisatracurium 有什麼相關新聞？">
-<strong>Cisatracurium</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Cisatracurium</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [美時(1795) - Alvogen US合併綜效較預期低、關注腸躁症藥Rifaximin的後續展望｜豐雲學堂2026 年 12 月](https://news.google.com/rss/articles/CBMipwNBVV95cUxNeWN5WGxNbVExajd4RUFJQUxfT0F2VFQ4eXB2MGxpTmlERXBKV3hzLW84TjFLdUJNeVFiVDF5V0k2V05tdmNUWG9HY3VKQVJ0NWpUdlV4UG9PVEtIRjBuUE4zSldoTE9VNy1hT201VG1GUVAxVGtmZF8zVjg3X1g2UGZfU0t2bzVNcmtBOTNka1MtU18zaU5wZDBBbTAxeExReG5Ca0QwWEVpRWxOVlFTcUhSTVkyTUpPU1hySXNwTHB1eWk4Rk9SYTR0WHNKLXh5aVVxQmhBSFplblpTTWxUN0xvc0NXVG5Wb2hHQnM1T1I2UXk4cW5DNzZENTExemdvNmgyRHJFWkdjNUhUR25xR2RVcjZQN0lhVnROWThFajR2WGJSZW5CdEVKcFVtMUxsVDF5UElLMGtHNVZ2ckktYjRsUEJUcE1QUE1yU2R6R3NiYU4zM1BCM2NFdXJuYjlsZDRXSW95YnRVUHd5eVk1aWlmN3RFUy1uVVc3R0RWTTVCY3VJMVJSUkptMnJLbjJUd1Nfa3lyQlFneDQxUU1jUktRaHcwUU0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「腸躁症」→ 預測適應症「irritable bowel syndrome」（L5）</span>
+
+來源: [永豐金證券](https://news.google.com/rss/articles/CBMipwNBVV95cUxNeWN5WGxNbVExajd4RUFJQUxfT0F2VFQ4eXB2MGxpTmlERXBKV3hzLW84TjFLdUJNeVFiVDF5V0k2V05tdmNUWG9HY3VKQVJ0NWpUdlV4UG9PVEtIRjBuUE4zSldoTE9VNy1hT201VG1GUVAxVGtmZF8zVjg3X1g2UGZfU0t2bzVNcmtBOTNka1MtU18zaU5wZDBBbTAxeExReG5Ca0QwWEVpRWxOVlFTcUhSTVkyTUpPU1hySXNwTHB1eWk4Rk9SYTR0WHNKLXh5aVVxQmhBSFplblpTTWxUN0xvc0NXVG5Wb2hHQnM1T1I2UXk4cW5DNzZENTExemdvNmgyRHJFWkdjNUhUR25xR2RVcjZQN0lhVnROWThFajR2WGJSZW5CdEVKcFVtMUxsVDF5UElLMGtHNVZ2ckktYjRsUEJUcE1QUE1yU2R6R3NiYU4zM1BCM2NFdXJuYjlsZDRXSW95YnRVUHd5eVk1aWlmN3RFUy1uVVc3R0RWTTVCY3VJMVJSUkptMnJLbjJUd1Nfa3lyQlFneDQxUU1jUktRaHcwUU0?oc=5)
+
+---
 
 ### [從「間諜氣球」到「晶片獵巫」：華盛頓患上「唐老鴨腸躁症」](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQelpjTzFJTWNoaVN1ZDRGTjMwcDlTXy0yaUI2U3ZGY1kwQktqMlRVdjRwdmQ2Tk03cTVySEctZ01tMTFNTFJLVGo5QmxyWTc0VXp4ZVNtWFBmWEVYcEVwT3JyVTRjemt3MWdIWnM4T212dy1PSkRPdVJqZUNtQ0RDdUZfVEp1NEpEbVlnbVN0NjhmUURmNEktNWotSEpJZDI3U2NnQnVFTkg4T2VvQW15c0ZyTGtibE5INmZVaXJFWVVKeTNmXzZWd01CVFliampsMmdYSWlROTJoMzRFWDFjbEJXeEpHNGRyNzYtRGdHNktUQ013VTdqeHUwY0dyUDhlOFJWeXN1eFo0b2lIN3ZuU0JQYi1tTVZ4SlhUVUdRQks4Uk9QZGNtdUVnaFQ1SnlwQmNkLTJLQTJnSktyUFowaUVobWtvOTVLeFJhX1hCYUI5ODlBYnNOUW9jM0NpYWFReGpwbjQ5WkZGcmdiWkJQR0I3cDFDazln?oc=5)
 

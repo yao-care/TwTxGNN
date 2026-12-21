@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acebutolol 的相關健康新聞報導。原適應症：高血壓、狹心症、心律不整（心室性心律不整、上心室性心律不整）。預測適應症 1 個。"
 permalink: /news/acebutolol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Acebutolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Acebutolol 有什麼相關新聞？">
-<strong>Acebutolol</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Acebutolol</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/acebutolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（32 則）
+## 相關新聞（35 則）
+
+### [食品著色劑吃多 高血壓風險增39%！法國11萬人研究揭心臟風險 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hTTg1RlZCczlZMkp1WDNpN1ZDRnRNSHN6MGJDSUtQVTkycGRSc0hGVVc2NzFDclBNaTZmWHVmRmtJYmFsR2RMaHEtMEM1UWRuRnpNVjNpbmlISVVyNUgzSXpJRldUY012azFzMXU1SmRGZFpvMnZR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hTTg1RlZCczlZMkp1WDNpN1ZDRnRNSHN6MGJDSUtQVTkycGRSc0hGVVc2NzFDclBNaTZmWHVmRmtJYmFsR2RMaHEtMEM1UWRuRnpNVjNpbmlISVVyNUgzSXpJRldUY012azFzMXU1SmRGZFpvMnZR?oc=5)
+
+---
 
 ### [非癌症也非老衰 日本逾四成高血壓患者不知罹病淪沉默殺手 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNamRzTDZUaWIya0tPWEZTUmdoTWJ2MVJwODJ2bmxoVFVpMHJ3MjZrRWVXdGRicG5oeld6TGduYXBHc1JpUlNOVjdkamh6V1kxUC0xTDZna191SUxOV2QxT1JVaUgzbFRTdUVuNXVMYmw3SkxBS3ZocDZrVnhJTFkzLVRoNFBFcGFleUY2azY4Z3JPMjJ0d25iTDRIdmZ4YkFoV1pLX3hWVjkwUC1xNzJyX0dGd0lqbHVEbnVVWWpnN3VxTHZhbFNGdng5RFRkMFBHQVhwd29NNjBxN2RjRnlObDZiUk5NdE1WZXVkc2ZXVkdqcFpua29ubWNRdzFRazlyMGhkNTdRaUxtNFBER3g2THZOSUwwWG9IMVdiQk42TU9HbGQxYUZqMURPRGxwRTM0eExlMWpzdUNoUUpxTE5ld2RReDZGQ2FxaUtTbTBSRVFmYXY4d2NQaDZDcGFUZUZQY0gyeDM2YnFLeUJLN1l6ZGt0LW9feXk0N2ZhVmNYQ2o?oc=5)
 
@@ -96,6 +106,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [色素負擔大！11萬人研究：常攝取「色素添加物」高血壓風險增3成 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETGtETV80VzVpMGJSbk1pTHFlRjdGcnUyQnI2SDREbU5mdzBLbGlrNDdFZ1F1TkVMVktXOVJhM3lUeWtYWTVHSnFya3RLb2t2QXRfekFB?oc=5)
+
+---
+
 ### [食品化學污染物增心血管風險大型研究揭日常飲食隱形危害- LIFE 生活網- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
 
 2026-12-15 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span>
@@ -103,6 +123,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
+
+---
+
+### [日本推估高血壓患者達4,300萬人 專家破解多重降壓藥迷思 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxNdWpxVU9yN3dUQmMxd2ZXUEhHdDA3U1lGamo4cjkwT2YxTURrOHJZc0lLNF9VaDdSWW9YZUpGMVg2NTE5bzlzU21BSWpydkdIYzFhQWZxN3VTd25VeElISVEyMmJidkRocEhhaFlMMGxBMmhCc3NNUGprb0x1WlNFamRxTjB2cUlJT212M2otZW42VWNwTEVXNGZ2M05PSjhyTkdXQTk2cnp5MlNnOXZvbEZ1U21WTGJtUWNmSmluM2dKNlpXUnhIX1o0MGF4bGFXNjBGcks1NW1KX3BBYzdDdnFqQXI1Y0V0VS10aHhzY2hDWHpxck5raENyd3BKQldTbm1EczQzbFVUemthYmlHMzhyX2NROHRGMHNBeGg4NzdLV2FTa2swb2V5NmdRd3ZKZTM3V0dn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxNdWpxVU9yN3dUQmMxd2ZXUEhHdDA3U1lGamo4cjkwT2YxTURrOHJZc0lLNF9VaDdSWW9YZUpGMVg2NTE5bzlzU21BSWpydkdIYzFhQWZxN3VTd25VeElISVEyMmJidkRocEhhaFlMMGxBMmhCc3NNUGprb0x1WlNFamRxTjB2cUlJT212M2otZW42VWNwTEVXNGZ2M05PSjhyTkdXQTk2cnp5MlNnOXZvbEZ1U21WTGJtUWNmSmluM2dKNlpXUnhIX1o0MGF4bGFXNjBGcks1NW1KX3BBYzdDdnFqQXI1Y0V0VS10aHhzY2hDWHpxck5raENyd3BKQldTbm1EczQzbFVUemthYmlHMzhyX2NROHRGMHNBeGg4NzdLV2FTa2swb2V5NmdRd3ZKZTM3V0dn?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "第一型糖尿病 (type 1 diabetes mellitus) 相關新聞"
+title: "1型糖尿病 (type 1 diabetes mellitus) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。14 則新聞、1 個相關藥物。"
+description: "1型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。16 則新聞、1 個相關藥物。"
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
-# 第一型糖尿病 (type 1 diabetes mellitus) 相關新聞
+# 1型糖尿病 (type 1 diabetes mellitus) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="第一型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
-<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>14 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="1型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
+<strong>1型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>16 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「第一型糖尿病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「1型糖尿病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（16 則）
+
+### [Sana Biotechnology Inc股價飆漲近20%，FDA批准1型糖尿病療法進入人體試驗作者Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE83Vnk0dFlFTk1mZDRjS01OZlVPWTdvdldYOWVDaHc1dk5RQUJ3UGZ4aDUzZ2wwRHBjOW45N0J5dEUtZGtTTVI5X1NyTndVZFZYcTAzS0kwb2o3TUNYMTdoamVyYVMzSzgyRVdyb2czdXk?oc=5)
+
+2026-12-21
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE83Vnk0dFlFTk1mZDRjS01OZlVPWTdvdldYOWVDaHc1dk5RQUJ3UGZ4aDUzZ2wwRHBjOW45N0J5dEUtZGtTTVI5X1NyTndVZFZYcTAzS0kwb2o3TUNYMTdoamVyYVMzSzgyRVdyb2czdXk?oc=5)
+
+---
+
+### [極低碳水飲食 有助1型糖尿病兒童健康](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SVUxEWnRpcWZKVlltQlZ5dktndUlWVWJoYndsRzBsc3ZlUkVOTUw5QzF2U2ptUzIydzM4TlVLTWxyWWk0RlA1TjVCQ3BwUDkwNEpuVDhzMjdsRUpnYXVBOGd30gFnQVVfeXFMT3JXLVRSbDRoVDhma3hLOHlzUEh5YTVwLTdod0JwTVVlVFlnVmw3RWgyYk5rdS12RHIxWDlpWlVjWFY1bWVZYXJDMWhlY00wazlLWTlFa2ttbkF4NE5uaVZUMjE1MzA5TQ?oc=5)
+
+2026-12-21
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SVUxEWnRpcWZKVlltQlZ5dktndUlWVWJoYndsRzBsc3ZlUkVOTUw5QzF2U2ptUzIydzM4TlVLTWxyWWk0RlA1TjVCQ3BwUDkwNEpuVDhzMjdsRUpnYXVBOGd30gFnQVVfeXFMT3JXLVRSbDRoVDhma3hLOHlzUEh5YTVwLTdod0JwTVVlVFlnVmw3RWgyYk5rdS12RHIxWDlpWlVjWFY1bWVZYXJDMWhlY00wazlLWTlFa2ttbkF4NE5uaVZUMjE1MzA5TQ?oc=5)
+
+---
 
 ### [幹細胞與基因改造胰島齊發 第一型糖尿病臨床試驗傳進展 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPUVI0TENldGdNTFVqdFYyd2I2TDhHU1J6d1hBYUh5WXJnckpIZWxFemxfaVVlY0dVUXhnODJVLUFCcG5ZY2ZrLTEtT3lCVmZLTWs1dE9nZ1FFY0JJVE5OYWZlenV0cFZEd1RicDM3NmxTeGVUeXpzX2RlQUdaclZnUmg3b050N2VEZ2lCUXdlekhUU0V5RkwxNlFTRzZ5U0JidWZESGNyTV9KTVpVcHViN2hHZk1KWmtUcG5jbTBWNzZBNGhuekh4Mm54bnpsUzg4NHJRY3hmeEtBbDhLZ3ZnUTdNckVlVHlucGNQWjhIbVI0THk5YTB0Mno3Tl9qb0hwNUVlZHpGYm5wc3lVWUVGNXZNZEdVSU0wT3ZPQnFyeXBuTE5ZRks4cF9jMlVpNnFoSzhTUGNMTklRNmc1SDVxOWFlUWlRWDBrM0FCRnpkTWZHNDdEMUVBbjAzc3JMQW5paXBQcGZIb1hQOUpaZ2p0a3FGdDU?oc=5)
 

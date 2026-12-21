@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Flunitrazepam 的相關健康新聞報導。原適應症：失眠; 失眠。; 寧神藥; 寧神藥。; 鎮靜、安眠; 安眠、鎮靜; 失眠症。預測適應症 8 個。"
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Flunitrazepam 相關新聞
@@ -43,6 +43,36 @@ last_modified_at: 2026-12-19
 
 ## 相關新聞（50 則）
 
+### [年底越忙越焦慮？原來冬至「小團圓」的儀式感，反而能啟動副交感神經讓大腦真正放鬆](https://heho.com.tw/archives/390614)
+
+2026-12-21 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390614)
+
+---
+
+### [心若不動，風又奈何！腦科學揭「迷走神經」開關：不硬撐，拉長吐氣反而能幫大腦關掉焦慮](https://heho.com.tw/archives/390604)
+
+2026-12-20 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390604)
+
+---
+
+### [寒流來「雙腳像冰棒」！OL進補狂冒痘　醫推3穴位失眠掉髮都改善](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQM2pGZ0dzZUxBZkQyYmVTSjdLdDEwY1dOcmpfUzE4OFNmVVYxOXctNDA1M3J3VW5xbFhQM2xNNlphekF5VEVscUE1Z3E1bXU4M0lwR19PMkhpUGdZZmfSAUtBVV95cUxON2ozYTU2UjliaUlES1pmdEZMekJiSlZWWGktRU9SaXZPbE5JU2ZoMzZVX2ltSDJaNmdXRHVEekdVLTZveTZhRTdLMGs?oc=5)
+
+2026-12-20 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQM2pGZ0dzZUxBZkQyYmVTSjdLdDEwY1dOcmpfUzE4OFNmVVYxOXctNDA1M3J3VW5xbFhQM2xNNlphekF5VEVscUE1Z3E1bXU4M0lwR19PMkhpUGdZZmfSAUtBVV95cUxON2ozYTU2UjliaUlES1pmdEZMekJiSlZWWGktRU9SaXZPbE5JU2ZoMzZVX2ltSDJaNmdXRHVEekdVLTZveTZhRTdLMGs?oc=5)
+
+---
+
 ### [美股恐慌指數自高點回落 投資人年底焦慮降溫](https://news.google.com/rss/articles/CBMizAJBVV95cUxQUkd4V2MyRDFsX2lPWnBlY2h3Wl8wa2hlTWxKRWktR21OSDlkUmxuZmFlOEJBLUhxZkY4aGw0NWU3ZncwTEtOelRaM2R2OUhUR0ZfbEdhb25Kdnlic0hiZEJ3cHBua3ExdzdhdkRIR2tJaUNXNENMS2ExM1doaWtFR2ZYTWo5cExMV3FiTzltcWl0MHotRmZUaDJHTTdmU256WV9YRDA4WHRXYnlhbk1Lay1sVDlmVVFkZkVsY0NIU2w2SUZDZ194UFd5SXR0dWtUUGpkQlZlTFVYa0t2UjV0ZUxDb295ZGZiMlctUTQ0QmMzQjFIQklIdjBoQWQ3cmZWOWVLdEJsWVNHNUFwb3NWMnRIUVoxWTVDQ3dqQmxsUU1RVmRFWjF0NXdnYThnWlM3XzVLOW90UVNrZk1vSTJrM1M5ZGZrQ3ZudG1OVA?oc=5)
 
 2026-12-19 <span class="news-indication-tag">焦慮</span>
@@ -60,6 +90,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [草根影響力新視野](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ieUJfUkpDSTdjdW4wYVZzUXhfY0RBcHlqN05xOHlmeUxPNWJEWG5xaE9rVzVia3BaSkRJV2xHV1ZTeDVZYW1YSmx3?oc=5)
+
+---
+
+### [秋冬晚上睡不著、半夜容易醒? 中醫師教你從飲食、助眠茶飲到生活作息改善失眠 - Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiakFVX3lxTE03VGY3T2FRMWpwUGxuY1ZNcC1kUUdwbmJ1YUpQZ3g2OV9KTzduZHdKcnNkZ3djTk1GUzdCYmdYSWloSEJEem1DbG1aTkZCMVZHVzIybHU5b0c5clZhRC1JTXoyMnpZdlVfQVE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [Marie Claire 美麗佳人](https://news.google.com/rss/articles/CBMiakFVX3lxTE03VGY3T2FRMWpwUGxuY1ZNcC1kUUdwbmJ1YUpQZ3g2OV9KTzduZHdKcnNkZ3djTk1GUzdCYmdYSWloSEJEem1DbG1aTkZCMVZHVzIybHU5b0c5clZhRC1JTXoyMnpZdlVfQVE?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnZUU1ljaVluNFM5Ry1USnYwVmVPa2RfMVd4emtaUm5mNEc2ZHlUZmtWS3c4a3ZBWk96WHYwOHZpSHVLaUlMSXZ1VGctd3dGQnc?oc=5)
-
----
-
-### [男子陳屍南鯤鯓代天府萬善堂金爐 家屬指近日曾失眠](https://news.google.com/rss/articles/CBMibkFVX3lxTE51dzFxVXQtSmVuSzJmeFU3MGdGbkFCc09rR0ZkUGR5dGpsVlhzS0pYR1pEdTREbDFxblRPSGRtMkFfYnNxMllWeG9idjFZMmZIam5RODFfTTF1cXRJd19EdG1uLXhieHJQM0tNNzV30gFuQVVfeXFMTnV3MXFVdC1KZW5LMmZ4VTcwZ0ZuQUJzT2tHRmRQZHl0amxWWHNLSlhHWkR1NERsMXFuVE9IZG0yQV9ic3EyWVZ4b2J2MVkyZkhqblE4MV9NMXVxdEl3X0R0bW4teGJ4clAzS003NXc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [自由時報](https://news.google.com/rss/articles/CBMibkFVX3lxTE51dzFxVXQtSmVuSzJmeFU3MGdGbkFCc09rR0ZkUGR5dGpsVlhzS0pYR1pEdTREbDFxblRPSGRtMkFfYnNxMllWeG9idjFZMmZIam5RODFfTTF1cXRJd19EdG1uLXhieHJQM0tNNzV30gFuQVVfeXFMTnV3MXFVdC1KZW5LMmZ4VTcwZ0ZuQUJzT2tHRmRQZHl0amxWWHNLSlhHWkR1NERsMXFuVE9IZG0yQV9ic3EyWVZ4b2J2MVkyZkhqblE4MV9NMXVxdEl3X0R0bW4teGJ4clAzS003NXc?oc=5)
-
----
-
-### [「選舉症候群」焦慮、失眠！醫分享3招調整情緒　恢復生活步調](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRFI2aGYtbHlydVJKQllobGVKa3k5TTNKUTRnUWFkcW5QR0lQeTFzbTR2LWR5SG1ack1VODI4RU1mTGd1dkM4elh6c0JxOV9YR2FwOHUtVDdwb1h4c3fSAUtBVV95cUxQU1c3aWM0SExoQmNldWtvTlZuZkdqNlFacFMzR2VRUnc5MWVBTi1MQ1lsLWx0bUYtZmhjdFVBUUF2cUFraWd1cnpYSUk?oc=5)
-
-2026-12-05 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症；「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRFI2aGYtbHlydVJKQllobGVKa3k5TTNKUTRnUWFkcW5QR0lQeTFzbTR2LWR5SG1ack1VODI4RU1mTGd1dkM4elh6c0JxOV9YR2FwOHUtVDdwb1h4c3fSAUtBVV95cUxQU1c3aWM0SExoQmNldWtvTlZuZkdqNlFacFMzR2VRUnc5MWVBTi1MQ1lsLWx0bUYtZmhjdFVBUUF2cUFraWd1cnpYSUk?oc=5)
-
----
-
-### [36 億清算引爆 BTC 暴跌，後量子焦慮加劇恐慌 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE13U21BR3djbThBNFQzVW5LOWxrci1BMmdFTVVuMWNmQUlVWWhpbHFoZUplSW14MUFIYl9VcGNOeEtlM05LQ2owOEVEZWZFakFSWUw1MmJXMUxQSjRuQUNwcVBWd0xvT3FIQVN1WjhOWkI?oc=5)
-
-2026-12-05 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE13U21BR3djbThBNFQzVW5LOWxrci1BMmdFTVVuMWNmQUlVWWhpbHFoZUplSW14MUFIYl9VcGNOeEtlM05LQ2owOEVEZWZFakFSWUw1MmJXMUxQSjRuQUNwcVBWd0xvT3FIQVN1WjhOWkI?oc=5)
-
----
-
-### [為暗戀男孩偷偷弄直頭髮！《自然捲》揭女孩心事 容貌焦慮從小悄悄扎根 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95dkVCM3BDWDlsb290UkZUaXZLamZXUEs1X2h6Q3duR2JTZFN2UXRmVHY5U3NWYmlBWWVTZHl2dUF5NmM5S3dXY0p5aDlxbXNLajJ6alZXVHVZR1BqMVI5LXpHeGQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95dkVCM3BDWDlsb290UkZUaXZLamZXUEs1X2h6Q3duR2JTZFN2UXRmVHY5U3NWYmlBWWVTZHl2dUF5NmM5S3dXY0p5aDlxbXNLajJ6alZXVHVZR1BqMVI5LXpHeGQ?oc=5)
 
 ---
 

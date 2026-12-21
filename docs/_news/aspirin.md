@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "aspirin 的相關健康新聞報導。原適應症：退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）; 退燒、止痛(緩解頭痛、牙痛...。預測適應症 7 個。"
 permalink: /news/aspirin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # aspirin 相關新聞
@@ -41,6 +41,36 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [男人不舉是心臟病中風警號？比心肌梗塞早5年出現 醫生教3招護心防猝死](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOWlY1MGZKNFRjM3R6RUNRdUtjSG1HUTM2cmRETVpnalRLRm9CSHVNSTVKaGxHc2VXVzRMNWJkUmlKNVNZU25OV3Npb0l3M3ZzZGNNOXAtM3BIYUhwS3JuZFJGMjhURi1YRkllUnJqNXZOQVFHdnoyc1ZtcU1IMzJ5WUxjQXIwTldVWVNRX2pHUnVjSTJBdjJ3UDVmV1kwR1NSempKYWNFY1BQU1dwcXhrcmVtNUZQSW42d3pmY0tLaEliR2Jyb2VuU3cwSzVUeHVJc2JpZld4QmlFZUV6MTVDdm53WFNsZnZVRlhMdk9GVmdRSEdwUXZVZm9MeXA2NDlkX29ac3hCTFBqeFZvbTBubE5qUE53dWZHU290aXBZQi12NFlJSllGTVMtdmdPOU5GVFUyaVFBSmItMkxWQjlNM3BDVkh6TDhUR3psQlpsSUswc1Y4U1JJb3ZIQWtiamM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOWlY1MGZKNFRjM3R6RUNRdUtjSG1HUTM2cmRETVpnalRLRm9CSHVNSTVKaGxHc2VXVzRMNWJkUmlKNVNZU25OV3Npb0l3M3ZzZGNNOXAtM3BIYUhwS3JuZFJGMjhURi1YRkllUnJqNXZOQVFHdnoyc1ZtcU1IMzJ5WUxjQXIwTldVWVNRX2pHUnVjSTJBdjJ3UDVmV1kwR1NSempKYWNFY1BQU1dwcXhrcmVtNUZQSW42d3pmY0tLaEliR2Jyb2VuU3cwSzVUeHVJc2JpZld4QmlFZUV6MTVDdm53WFNsZnZVRlhMdk9GVmdRSEdwUXZVZm9MeXA2NDlkX29ac3hCTFBqeFZvbTBubE5qUE53dWZHU290aXBZQi12NFlJSllGTVMtdmdPOU5GVFUyaVFBSmItMkxWQjlNM3BDVkh6TDhUR3psQlpsSUswc1Y4U1JJb3ZIQWtiamM?oc=5)
+
+---
+
+### [冷氣團來了！醫揭「上衣穿超多」沒有用 1舉動心梗風險降18% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
+
+---
+
+### [全台急凍長者注意！美心臟科醫師授護心5招留意心肌梗塞警訊- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yU0RucnAwNFcwVFctSDBhYkg4RGdlQzdLcWFHOU9GMEp4bmxKRldqSEc3X0lScnpkVDVxbDE2eHpRMmFlQ2t1RXNOeEJ2MmNBc1lzQmQ3elo?oc=5)
+
+2026-12-19 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yU0RucnAwNFcwVFctSDBhYkg4RGdlQzdLcWFHOU9GMEp4bmxKRldqSEc3X0lScnpkVDVxbDE2eHpRMmFlQ2t1RXNOeEJ2MmNBc1lzQmQ3elo?oc=5)
+
+---
 
 ### [流感高峰期將至！ 心臟科醫生籲接種疫苗 減感染及心血管病併發風險](https://news.google.com/rss/articles/CBMiwANBVV95cUxQeXRTbjVYX1J4NUo1cHl6ZGtnVmdfZ1hZNDJDUWRkclhwMk9ialVZdkhCV2ptay1SYzk3MFdXYUJaVUFVQUpVUWNGR0tVQjBHcW83Ry1NZTcyRnZBSGxqbmpjVWVoekMySnhDTEc4TXpyTW4tME9KM2ZTWXFXSkxxbHViM1VPalJIdFJkbzdXa3g3S19IZFQ3MDFFRmZ0MEhNOWJ6b3pEN0M1TWtGSE5LYXBORnFHbGgtdVM0N2FVdWkxblBfbC1TTzloc2ZGcTNPTlpmSXJQM2MzQ0E4T1NVN0hJUzN2cnkxcVM5a1E4V1RYTFVwS1ZJVzVSUVFrbUdyWTdZeTdyc3lvTzB5bE1feFhzNmJlZEgtNHg0NkVvMWI5NEN3ZmlaYWJIVHRleFJsU2N3ZXJKbXNLb0FqZEQtVDI5b1JwcUNramZNNTQwbF9PSUU4TDhreHVPR1hrbHY0SkNYWTZBb0dlc055c2pxSlFnZE1WVHAzS0hXc2Jid0ppa3BaUGpwai1ZdWJDVW9pZW5BTnJqNUdPUFE5WlI1ZXFTdE1ENUZKMktWdWVTTE5zX3ZGUDZxVEFmV1RqUmpM?oc=5)
 
@@ -149,6 +179,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「心臟病發」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQZXR4eGM1SU9HQkVrR2N4WUk3NXpMdWVsaW9yNEhBZDJhN3EtbE1wa3p2bGl4ajZKakpobnNhUHJseXFpN1JualJvQlNiMXRkeU9OM1Z1SllMd3pxZEVRTS1Zb05OZEpxek9YQjVMeFVzNDdBMTMyNmxaNUthbzVCUUdQNmN4d1U4c2RhNm1aNkhyMzYwMXBPVW5FTENLVHRlVE9XQ3oyVGQ1UnZVZ3hDX29ES2JUbjgxRTNCMmI3elZ0Tl81aUV4WjZ3VTVFUnk4aER2bDlvejlEcnlTYXg5cVk0ekp3eFZaZWo4NXcwVU1DYVZaaXU5b2NCRVRGRzYteXNCU1NhYkgtb1BPa2gwWW9xVmUwMVk1WFJnTl9WdU9ydmpjOHlpNWdMZzZwdzNfMGZlQTJobDJkbjg?oc=5)
+
+---
+
+### [膽固醇高沒症狀可以不吃藥？小心血管傷害累積！研究揭提早用藥心肌梗塞住院率降20% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6LXBWc290R3E0YWQ1YzdQRUhrSU9PZHU4bUgyeE9HNlNCQk5tVk5jc0lEaFJ6ZXZEUFVoV3dMODR3RWJ4NUFfeWtKZEwtanJLSHRHbXN5NEF0RzFPZ1VXYjA3R3E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6LXBWc290R3E0YWQ1YzdQRUhrSU9PZHU4bUgyeE9HNlNCQk5tVk5jc0lEaFJ6ZXZEUFVoV3dMODR3RWJ4NUFfeWtKZEwtanJLSHRHbXN5NEF0RzFPZ1VXYjA3R3E?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE16dHVEVUphRE95MVZPNXdXUzJvVGxuQXR5Z1p5T2VTcXFoSFBSak9KS0g3OVpTeC0xUkplbGpGQVZVNlRzejZZcw?oc=5)
-
----
-
-### [腹痛、冒冷汗 沒胸痛竟心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4ZFAzY2NweFl6SEdkVDR5NkVWTzc4TEZxeVh2cFdkS0dpYmdyYWJwaHd5dllPMzNTNFhfem1kQVVNYnJvTURwbkpfZWN4bFlqVzM0N2ZuR2R3WFFrR3JpMmRB0gFnQVVfeXFMT3RNUm1OaDFmaWtRdHczT3RBNXl4QnZ4dkFzT01qcEJIRGFWSDVLTUpCZDZYZjFwY08yQkYydndTckFwYTVkamRCbzFiTXcxVTVKNjJkbS01RUdGRjZUUzlHTnh6XzRiaw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4ZFAzY2NweFl6SEdkVDR5NkVWTzc4TEZxeVh2cFdkS0dpYmdyYWJwaHd5dllPMzNTNFhfem1kQVVNYnJvTURwbkpfZWN4bFlqVzM0N2ZuR2R3WFFrR3JpMmRB0gFnQVVfeXFMT3RNUm1OaDFmaWtRdHczT3RBNXl4QnZ4dkFzT01qcEJIRGFWSDVLTUpCZDZYZjFwY08yQkYydndTckFwYTVkamRCbzFiTXcxVTVKNjJkbS01RUdGRjZUUzlHTnh6XzRiaw?oc=5)
-
----
-
-### [心肌梗塞不一定胸痛！連續打嗝4天也可能是警訊](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wbFNCT3BNdkN4YWVSbHpfbVpYQ1F2R2dDenh5VzZjZm5RRTlnaW1nUGUyYkxweThyMGwwSnN2MzNNb3lFQlhydWNSYzNBOHdSalJB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wbFNCT3BNdkN4YWVSbHpfbVpYQ1F2R2dDenh5VzZjZm5RRTlnaW1nUGUyYkxweThyMGwwSnN2MzNNb3lFQlhydWNSYzNBOHdSalJB?oc=5)
-
----
-
-### [30歲工程師半身無力拖2天　就醫竟已「腦中風合併心肌梗塞」](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KM0Z5RzdfaW0wazZVSkFJTTN4cVprc180cnhSVDZjYVdyS2dvQjIzVTNtVXF4MkZhTHpzaTRGdTJBSk5sb05UNjJZeXR3Wndm0gFPQVVfeXFMTkdTemhaQXRwaEFMNm9ad1dZNWVuTWxKOHNfbk1CQUh3bHJBcHZQTUx0LXR2STVCdkxTc3dlaG5uT0JuSnZtS0ljYmNINU0xMA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KM0Z5RzdfaW0wazZVSkFJTTN4cVprc180cnhSVDZjYVdyS2dvQjIzVTNtVXF4MkZhTHpzaTRGdTJBSk5sb05UNjJZeXR3Wndm0gFPQVVfeXFMTkdTemhaQXRwaEFMNm9ad1dZNWVuTWxKOHNfbk1CQUh3bHJBcHZQTUx0LXR2STVCdkxTc3dlaG5uT0JuSnZtS0ljYmNINU0xMA?oc=5)
-
----
-
-### [AI 可預測未來10年心臟病發風險 英國NHS正式批准使用](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWklPVUs0REZWcXZ0ZGVqOTFKTWowaEItWElQNTl1LVNHYmJCVmo0TTFFdkJkUERyS053ZlI0djlpSW5HTnFaUk9teURHLVk4Y2ZKaVVLWm5zSzZQX1p3RVFCYVlhTDZuakV4MXFPaFYyN2tfMnotWnVQYTlJNVQ2MEYzaEZyV0lrSE1udFpCbHB2WllpQUE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
-
-來源: [GameApps.hk](https://news.google.com/rss/articles/CBMilgFBVV95cUxPWklPVUs0REZWcXZ0ZGVqOTFKTWowaEItWElQNTl1LVNHYmJCVmo0TTFFdkJkUERyS053ZlI0djlpSW5HTnFaUk9teURHLVk4Y2ZKaVVLWm5zSzZQX1p3RVFCYVlhTDZuakV4MXFPaFYyN2tfMnotWnVQYTlJNVQ2MEYzaEZyV0lrSE1udFpCbHB2WllpQUE?oc=5)
 
 ---
 

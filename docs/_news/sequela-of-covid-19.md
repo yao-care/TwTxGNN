@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "長新冠 (sequela of covid-19) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # 長新冠 (sequela of covid-19) 相關新聞

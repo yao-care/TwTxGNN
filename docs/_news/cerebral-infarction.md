@@ -3,9 +3,9 @@ layout: default
 title: "腦梗塞 (cerebral infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。11 則新聞、1 個相關藥物。"
+description: "腦梗塞 (cerebral infarction) 的相關健康新聞報導。12 則新聞、1 個相關藥物。"
 permalink: /news/cerebral-infarction/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # 腦梗塞 (cerebral infarction) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="腦梗塞 (cerebral infarction) 有什麼相關新聞？">
-<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>11 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腦梗塞 (cerebral infarction)</strong> 目前有 <strong>12 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
 
 ### [討論牆 | 蘭嶼男腦梗塞 黑鷹直升機馳援送醫(圖) - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KSC1PNkRVQjJGY2JqeEp0MThJcXFKVGpQSkxPTVJpd25NRWxNWmpfUFdoeERuSHlhY3hlWG9wMkpmbEdNTWtvaHhNOTJiYXM4ZHNGMC0xQV9FTTdrVmR6ZmptOWQ?oc=5)
 
@@ -77,6 +77,14 @@ last_modified_at: 2026-12-18
 2026-12-14
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wMGlXeHgtaS04Rklwci11RWlEa1hzX3Q5Tk9wNGIyXzcxN2tvQTRMRFBjQVFxaTVvRGRYeGV6WDU3T3Z5OVNzeUdEVy05RGZhd29zSHpLNk9PclpRM0pxclJR0gFnQVVfeXFMT0xRRi1zeTFzVS1xNzNCMm1PT1doclNMZS1VMV9CbGxvNmNNM0VKdzJnWnRYUEJMeGxjZnF6dGkxSGZiSmpGck1LWWlVcmlQUkE1Y1RRTE1mVE5kM3FEbmZHRE9vVWF3Yw?oc=5)
+
+---
+
+### [日本上皇明仁胞弟「正仁親王」驚傳腦梗塞！送醫現況曝](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45QXpBRmU4WDRObTc1VUYwT1ROT1JTd2F0MnhJa2N0aGZUZHMwM1VqVlM4UzYzZVZFWjNJcTF2OGJFRXI1MlVZVjZzSmZoc054Z3lv?oc=5)
+
+2026-12-14
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45QXpBRmU4WDRObTc1VUYwT1ROT1JTd2F0MnhJa2N0aGZUZHMwM1VqVlM4UzYzZVZFWjNJcTF2OGJFRXI1MlVZVjZzSmZoc054Z3lv?oc=5)
 
 ---
 

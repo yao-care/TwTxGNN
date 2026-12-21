@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。原適應症：暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水症狀。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Xylometazoline 相關新聞
@@ -35,6 +35,26 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [下雨天就生病、全身痠痛？中西醫解析「氣象病」5 大常見症狀與排濕解方](https://heho.com.tw/archives/60870)
+
+2026-12-20 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/60870)
+
+---
+
+### [惱人過敏性鼻炎7-6：辛夷通鼻茶袪風散寒通鼻竅| 節目](https://news.google.com/rss/articles/CBMiREFVX3lxTE5HRmNxTlZ6ZktFUFZEcG80ZDllU2hBVS1LT0dZNDNSbmwyN3JQUkFIdmp0RkROa2RQU0xiMUg2NVBYV0c4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">過敏性鼻炎</span>
+
+<span class="news-basis">對應：「過敏性鼻炎」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiREFVX3lxTE5HRmNxTlZ6ZktFUFZEcG80ZDllU2hBVS1LT0dZNDNSbmwyN3JQUkFIdmp0RkROa2RQU0xiMUg2NVBYV0c4?oc=5)
+
+---
 
 ### [沒感冒卻喉嚨卡卡？異物感不一定是腫瘤！小心喉球症找上門](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZLW5KaXZDbW12TnhHYndGY0pjWmpmeThsb1NDelZZcWpzVmY3a040Y2hFSXctZm80SGs0MXdTaXhDQTJOenZUaUpBOWJpb25IQm1v?oc=5)
 
@@ -92,7 +112,7 @@ last_modified_at: 2026-12-19
 
 <span class="news-basis">對應：「感冒」→ 原適應症；「鼻塞」→ 原適應症</span>
 
-來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
+來源: [AM730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
 
 ---
 
@@ -176,6 +196,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [陸人類偏肺病毒確診率上升　低燒久咳反覆鼻塞是最大特徵](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tU1ZTZGVZQjBtVFpLQWR3QXk3cXA0WmU2RFR1U25uWS12ZG9EeEFHTldBZlhRN1ZvTFBQTEFZRGU3XzdkUFdNVXp3SlhrNFZSREFYNkZadHBtdWttVmfSAUtBVV95cUxPTnVyQ3FQT2gwcjhuUFQxTWpEbF9OWkRHQzFOQnZJN1lVV3NVbFFVV0l1Tl9QN3RWZDJwSXBNZ0ctaWhJMDY3MUppUm8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tU1ZTZGVZQjBtVFpLQWR3QXk3cXA0WmU2RFR1U25uWS12ZG9EeEFHTldBZlhRN1ZvTFBQTEFZRGU3XzdkUFdNVXp3SlhrNFZSREFYNkZadHBtdWttVmfSAUtBVV95cUxPTnVyQ3FQT2gwcjhuUFQxTWpEbF9OWkRHQzFOQnZJN1lVV3NVbFFVV0l1Tl9QN3RWZDJwSXBNZ0ctaWhJMDY3MUppUm8?oc=5)
+
+---
+
 ### [感冒吃薑母鴨暖身反失聲！男大生隔天「說不出話」 醫揭喉嚨痛進補與用藥禁忌](https://heho.com.tw/archives/348279)
 
 2026-12-15 <span class="news-indication-tag">感冒</span>
@@ -213,6 +243,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWX2gxb1BVSm5hcl9aQ0dhSV96ejRxS3Z3ZW5nbkNOY1BYZ05DbmI4Y1hmRng1NXlHbHBUaXdoVkllR29iNENLSE80TXc5aVRzMng1aHk5SzJGUTlIeDR3YXZn0gFnQVVfeXFMT0lXdlUzVDVPUlBZbk1YY09tLUUxYnhiLUQzYXoyMVNkN3hDaHlxWDFlZWhxT0YwZ0lsdHVnMVA1blFvVHFDVUJ2eGFmcmRIa19CNWprOVNubG9QRmZkb2N0OVdqMkZzNA?oc=5)
+
+---
+
+### [傷風感冒｜狂食維他命C無助預防？醫揭真相：過量反致腸胃不適](https://news.google.com/rss/articles/CBMilANBVV95cUxNcWxZenNJZlZwakFBU09vQklUdmh6czcyQ09zSGUxT1NVUFR4SG9LcXlwQlZOc01HR2hrNkp0LWQtdWg5c0x1VE11N2ctNmdqY0MzTm13YXdnc0p0YkNaaG13cnk4YTFYbERGbm5LdDJ4T1RaYTZTTEN6cVhUbWtwYTQ3cXBvVU9QbTZFU2hDbGVWclRXdkNEdlo4Si0yS3lEVkFNOFZ2dVlVNTlMSmU1T2VQV1c5Zjh0NFdGeXVySk9IYmRXQUFaMkd3SzRtRmVtNHhMbDJla3ZKeG9tU25xeWl4VVhtUDBMVXdOMjdHTmpmXzdNd2xtaDM1QVp2T1p2djdoUnBXQmRIR3NmZ0F0VC1xc0ZQU1ZkaUl2Tnl3QjFaVXgtck40eUI3OElFdFlkbmNqUEMycnRvQ1N6TG9BSnhLVkhoeV9YN2xGYUtuOXM2cGZmOGNqR1hURnNfYjl5cHhxSEF4N3VVM0lDbXdZcTZQY2R3RGxpaGxRdzhwX1l0a1ZmVDhSSHVhRFV1dXhETml6UQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMilANBVV95cUxNcWxZenNJZlZwakFBU09vQklUdmh6czcyQ09zSGUxT1NVUFR4SG9LcXlwQlZOc01HR2hrNkp0LWQtdWg5c0x1VE11N2ctNmdqY0MzTm13YXdnc0p0YkNaaG13cnk4YTFYbERGbm5LdDJ4T1RaYTZTTEN6cVhUbWtwYTQ3cXBvVU9QbTZFU2hDbGVWclRXdkNEdlo4Si0yS3lEVkFNOFZ2dVlVNTlMSmU1T2VQV1c5Zjh0NFdGeXVySk9IYmRXQUFaMkd3SzRtRmVtNHhMbDJla3ZKeG9tU25xeWl4VVhtUDBMVXdOMjdHTmpmXzdNd2xtaDM1QVp2T1p2djdoUnBXQmRIR3NmZ0F0VC1xc0ZQU1ZkaUl2Tnl3QjFaVXgtck40eUI3OElFdFlkbmNqUEMycnRvQ1N6TG9BSnhLVkhoeV9YN2xGYUtuOXM2cGZmOGNqR1hURnNfYjl5cHhxSEF4N3VVM0lDbXdZcTZQY2R3RGxpaGxRdzhwX1l0a1ZmVDhSSHVhRFV1dXhETml6UQ?oc=5)
+
+---
+
+### [RSV感染不只是感冒！哪些孩子風險最高？長效型單株抗體該打嗎？醫師解答7大常見疑問](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUOTVUM05YQ2daQ21MWkdsNlVxTHZnVmRzQUxYV2JFM0Z0aG10OVJja3lxU3Z1M2dHYjVKcThqVXVLWjN0YUtXUTB5Vi1lSGVRRnd0cmVsekwzNkdESW1JemxMUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [照護線上](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUOTVUM05YQ2daQ21MWkdsNlVxTHZnVmRzQUxYV2JFM0Z0aG10OVJja3lxU3Z1M2dHYjVKcThqVXVLWjN0YUtXUTB5Vi1lSGVRRnd0cmVsekwzNkdESW1JemxMUQ?oc=5)
 
 ---
 
@@ -483,66 +533,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NTWRoaXZRbzJ3RkFkUDA1b0MwM3VYU2NsTVdjRTlIV09RcHV6d1RQb3ZzOEctMGp1MDM5V05sVkFVNzc2dG8xV1d5bHhHU2tnZUp6andMYXQ4eE1B0gFiQVVfeXFMUExFU0dIbXE5Z2lIZTB0c0JzR0tnbVRZblpuZXJqWU1IbW1uVmlYR0FURmc2cExhdFFyQ3AzMWlhQ05nM0VxdG9mSDU3RXhyN0Vqb3YzcTRaSGhjcXpuQnNIWHc?oc=5)
-
----
-
-### [ETtoday新聞雲. . 【肺癌健康衛教分享】
-⚠️ 咳嗽一直好不了，真的只是普通感冒嗎？
-義大癌治療醫院內科部長魏裕峯醫師指出小細胞肺癌可能出現咳嗽、胸痛、喘，甚至咳血等症狀，容易與一般呼吸道疾病混淆
-尤其長期吸菸、暴露於粉塵等環境的族群，更應留意肺部健康
-
-隨著醫療持續進展，小細胞肺癌的治療也有更多選擇
-在接受第一線治療後，針對疾病未惡化的擴散期患者，也可由醫師評估使用新型海鞘化療藥物合併免疫檢查點抑制劑，作為後續維持治療的選項之一，幫助持續控制疾病
-
-📌 提醒：相關症狀不一定代表罹癌，若持續未改善，應尋求專業醫師評估；治療方式須依個別病況決定
-更多內容: https://pse.is/9xmddr 
-#肺癌衛教 #小細胞肺癌 #肺部健康 #健康知識](https://news.google.com/rss/articles/CBMiowNBVV95cUxPZlJBbXk3V2JXYXJmeFYxN0UyYXlUOGFLMHJYSWVJNThILW1CRmFGWVZVal83SEJPQjRQZDNKYVV5WmxDV3VVYVdlc2xSQS0yclo3Z3AzTFoxaWJla1hhZnFYREp6MDdSaGRuaEtJWFBPdVRxcmZ2dnlPUEpCdjdscktfc3lIRXpiWTZWWHc3Y1pGazV2TC0tUUkza2JkbkxjeTU1XzFxVzA5cXZLZjRUSkpJbjRKZjU1dkg1M1M5UUZLZHN0b2QtZTd5TkJCc0doX3h1WmlwakdWdGdCVjJOMXN1d2p3SkVKS3NxUEg3YUx1SWptTjZTZldlQ3BSU0k1NVJNU0JoaTY1SEt1NFlJTGFTdGx6WHRfYkFfYjlraWpDN0hhR2tLUEtydTRhblZJVk16SEZMalBWQWtBczU2VUltNF91d2wtR3pXVlVuSHBOMjQzLW9KNC1BcklSajd6Q2dnYWlwZlVrbFNLaUE0ZGNPR0pLZnRZTjR3enhsRXQwcG9FZEdZV1JsS3dvSnhaQ0JOT1NMeGc3N09obTRObjdhWQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [Facebook](https://news.google.com/rss/articles/CBMiowNBVV95cUxPZlJBbXk3V2JXYXJmeFYxN0UyYXlUOGFLMHJYSWVJNThILW1CRmFGWVZVal83SEJPQjRQZDNKYVV5WmxDV3VVYVdlc2xSQS0yclo3Z3AzTFoxaWJla1hhZnFYREp6MDdSaGRuaEtJWFBPdVRxcmZ2dnlPUEpCdjdscktfc3lIRXpiWTZWWHc3Y1pGazV2TC0tUUkza2JkbkxjeTU1XzFxVzA5cXZLZjRUSkpJbjRKZjU1dkg1M1M5UUZLZHN0b2QtZTd5TkJCc0doX3h1WmlwakdWdGdCVjJOMXN1d2p3SkVKS3NxUEg3YUx1SWptTjZTZldlQ3BSU0k1NVJNU0JoaTY1SEt1NFlJTGFTdGx6WHRfYkFfYjlraWpDN0hhR2tLUEtydTRhblZJVk16SEZMalBWQWtBczU2VUltNF91d2wtR3pXVlVuSHBOMjQzLW9KNC1BcklSajd6Q2dnYWlwZlVrbFNLaUE0ZGNPR0pLZnRZTjR3enhsRXQwcG9FZEdZV1JsS3dvSnhaQ0JOT1NMeGc3N09obTRObjdhWQ?oc=5)
-
----
-
-### [感冒吃維生素C 效果有限 過量恐腹瀉](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXFNNm5pekd0MDNOaFU2OXg5d1dCTWtCZXRtRUJ3QUNMTV9GZ3JERHQ3bHlRci1qVHFkZTdjcU02em1rNVdoajV5VE5rZEVFbkJienBSRDhCem9DTmF5NnB1Q2VrSjQ0dUdNbVV6RmZJdnFwVzBiWVdscHJKR04xNGhxeVFvUExtNHdMeXdpSk56Q0RHTndkUi0yRmxBNGx4R09IbjZmd0tCOXVqSHNVTnNTY2k2WXFVRjdDbXN6endpY1UyMUtkdTBtdFk3Yi1Ma0FFcmVjbzRLVDhCRWticU42bElGY1BXb3FzTDJFY3hYeXpJdWE4NW1hQjdwM2tsYWctSXZKOUowdE0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">腹瀉</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXFNNm5pekd0MDNOaFU2OXg5d1dCTWtCZXRtRUJ3QUNMTV9GZ3JERHQ3bHlRci1qVHFkZTdjcU02em1rNVdoajV5VE5rZEVFbkJienBSRDhCem9DTmF5NnB1Q2VrSjQ0dUdNbVV6RmZJdnFwVzBiWVdscHJKR04xNGhxeVFvUExtNHdMeXdpSk56Q0RHTndkUi0yRmxBNGx4R09IbjZmd0tCOXVqSHNVTnNTY2k2WXFVRjdDbXN6endpY1UyMUtkdTBtdFk3Yi1Ma0FFcmVjbzRLVDhCRWticU42bElGY1BXb3FzTDJFY3hYeXpJdWE4NW1hQjdwM2tsYWctSXZKOUowdE0?oc=5)
-
----
-
-### [感冒吃維生素C 效果有限 過量恐腹瀉](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">腹瀉</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
-
----
-
-### [病菌夾擊作病喉嚨痛？把握感冒初起黃金期 一噴對抗病菌](https://news.google.com/rss/articles/CBMihgNBVV95cUxNTkFKVldnOWtWUHdaX2NIR3JQcFRSc004UWRaQzZBNDVTSmhBcU4zQWhYdHJDQ1FqcldjaTFHZzRtRTVoRWExa21KQ2k2SVVFekEwamNWdWFSQ0ZZZ29nOERXd0FaY1RkdEJjNFlFaGJmLUNPejBXNTFoUWRocFlNbVF2NEdtWWdaekYzTDktUEgtSEloWWptemlBaEM2TUxmeXp1Q05ZZEFIdV91UDRRMk1VckYzV1A2Q1RJNFR5ZTZWY0FIRW1ZVjV4bnh6aWFJNUdWZHMwZk5jMXZaazdSZmFKRnNucjZxQWhXVVBMaTlhS2Z6VV9sUzVCWGt5YjliRnVmNFdfWEotYkY5cVNjQzNmOXVsdGQ1aFB6TkdfdWZTenVESTJ6SFFHandhazFiSEJJbnVMY2toa2xISTFzS2c1TlZhSUEtWnpYQk1YSndRTDR0MzJOZmZxbl9QNjBHM0JteE51ZnB3Y3pjMFVWQnA0WEtlTDgxaV9rQ2ljdzZqak1iRHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMihgNBVV95cUxNTkFKVldnOWtWUHdaX2NIR3JQcFRSc004UWRaQzZBNDVTSmhBcU4zQWhYdHJDQ1FqcldjaTFHZzRtRTVoRWExa21KQ2k2SVVFekEwamNWdWFSQ0ZZZ29nOERXd0FaY1RkdEJjNFlFaGJmLUNPejBXNTFoUWRocFlNbVF2NEdtWWdaekYzTDktUEgtSEloWWptemlBaEM2TUxmeXp1Q05ZZEFIdV91UDRRMk1VckYzV1A2Q1RJNFR5ZTZWY0FIRW1ZVjV4bnh6aWFJNUdWZHMwZk5jMXZaazdSZmFKRnNucjZxQWhXVVBMaTlhS2Z6VV9sUzVCWGt5YjliRnVmNFdfWEotYkY5cVNjQzNmOXVsdGQ1aFB6TkdfdWZTenVESTJ6SFFHandhazFiSEJJbnVMY2toa2xISTFzS2c1TlZhSUEtWnpYQk1YSndRTDR0MzJOZmZxbl9QNjBHM0JteE51ZnB3Y3pjMFVWQnA0WEtlTDgxaV9rQ2ljdzZqak1iRHc?oc=5)
-
----
-
-### [久咳多痰易喘別當感冒或老化 苗栗醫院提醒恐是肺阻塞警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MdGd5MWRXNkp3ZmRHN2picURMZEhNZWYxZjRpNWhmTXE1RHE5RlBNd3dOMTk2dkFiQnBZODgzenB6OGNCelkydnVMZEtTLTdaTEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MdGd5MWRXNkp3ZmRHN2picURMZEhNZWYxZjRpNWhmTXE1RHE5RlBNd3dOMTk2dkFiQnBZODgzenB6OGNCelkydnVMZEtTLTdaTEE?oc=5)
 
 ---
 

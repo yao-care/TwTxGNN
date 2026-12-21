@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone 的相關健康新聞報導。原適應症：風濕性疾患、支氣管氣喘、腎炎症候群、過敏性皮膚疾患。預測適應症 9 個。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Prednisolone 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-17
 
 ## 相關新聞（50 則）
 
+### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5) · [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5lT2N1UW1IQnQ3RGFYak52VzVGdmxIWEpXNmYwT2FSWHFSMmh4ZGFlM1ZBeDFwck5yY2w1ZTYtdVJHSXk2dWd1eTJaX1NwME5tRjhNTVNEUXVqelZXMVYzMkt6Skx1RlFzSzcza1ZHQUk?oc=5)
+
+---
+
 ### [每天少走1千步恐是膝關節炎警訊！ 研究：確診前3個月就看得出 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Qy1GZWR3aUVZblhwWlNlSDVUd1d6cTlsX05oY1M3Tk9Td0w5SEtaQ0M3dUgwR0pob1hTVjRvMkw5bXNRRm9SZXp4UVRMdEdpSmZXbHF0M1NWZE1OdWFKRmowaFZHNkUyUUJ5bUtFX201SHFOclhz?oc=5)
 
 2026-12-17 <span class="news-indication-tag">關節炎</span>
@@ -81,6 +91,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「風濕」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
+
+---
+
+### [朱珠斑禿畫面網驚呆 霸氣回應「只想好看就別當演員」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RYlBydzFYdVV6bWJPdlB0VFQ0UlZrNXMtek9TOHBqV3NnSUN1MUZ1N2RhYmx2RFdnN1JVdngxempZeHhrVEtzRXVFVVNfdXpOQjY5NS01bWFpTGE0Mi0zQnd30gFnQVVfeXFMTWUwa3lUdXB3ZThtazBfWGNTcGtqcmttS2xhWm9Bckx2TS1kdTZVaDR4YXBqb2R4VUNubS1sMkh3OHlGTVh2ellibDhTUmJ3dXN2RGtTdXBlNXVVX2pLaVdkb05XZ21ORQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">斑禿</span>
+
+<span class="news-basis">對應：「斑禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RYlBydzFYdVV6bWJPdlB0VFQ0UlZrNXMtek9TOHBqV3NnSUN1MUZ1N2RhYmx2RFdnN1JVdngxempZeHhrVEtzRXVFVVNfdXpOQjY5NS01bWFpTGE0Mi0zQnd30gFnQVVfeXFMTWUwa3lUdXB3ZThtazBfWGNTcGtqcmttS2xhWm9Bckx2TS1kdTZVaDR4YXBqb2R4VUNubS1sMkh3OHlGTVh2ellibDhTUmJ3dXN2RGtTdXBlNXVVX2pLaVdkb05XZ21ORQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">對應：「類風濕性關節炎」→ 原適應症；「風濕」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88633-1.html)
-
----
-
-### [機械式人工心臟瓣膜植入物市場展望2035年：人口老化與風濕性心臟病推升需求 - 新聞與統計](https://news.google.com/rss/articles/CBMimwJBVV95cUxOZVRodzZoWW8wdjB1STlRSWZnYWI2S1JJZS05LXVBUE5zMlllSGRULV9JbXFtU0xqSmp3TDJjTnM1SXJWLUkwUS1UV1NLeE1Cb2tUaUQybWc1ZUQ3OHpxX1RxdWdBTVUweFltM3NJV3c2b2JCZGpJRmY5djVvb2pVY0xLZVJKLUdCY1pTakVlSjVLbUx4ZHF4Q2lTVFFfcUhJZ1h4ZDZZMDY1aTV1bEFzeW5XN0pWeVJ0OC10aVhBYnFYYzd6aDJOMEYxbzJ5cTJCVVREdHRvNHJJVXEwWmFqMmVyVkVEdWtLUTNRMHBMSGdwS3VRN1N4V0dReU9md2FYX1pDSmRmX1dmbU1zcHZrVmxrdUltZ2dqclA4?oc=5)
-
-2026-11-29 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [IndexBox](https://news.google.com/rss/articles/CBMimwJBVV95cUxOZVRodzZoWW8wdjB1STlRSWZnYWI2S1JJZS05LXVBUE5zMlllSGRULV9JbXFtU0xqSmp3TDJjTnM1SXJWLUkwUS1UV1NLeE1Cb2tUaUQybWc1ZUQ3OHpxX1RxdWdBTVUweFltM3NJV3c2b2JCZGpJRmY5djVvb2pVY0xLZVJKLUdCY1pTakVlSjVLbUx4ZHF4Q2lTVFFfcUhJZ1h4ZDZZMDY1aTV1bEFzeW5XN0pWeVJ0OC10aVhBYnFYYzd6aDJOMEYxbzJ5cTJCVVREdHRvNHJJVXEwWmFqMmVyVkVEdWtLUTNRMHBMSGdwS3VRN1N4V0dReU9md2FYX1pDSmRmX1dmbU1zcHZrVmxrdUltZ2dqclA4?oc=5)
-
----
-
-### [行幾步路就氣來氣喘？醫生提醒「肺動脈高壓」警號 頭暈、水腫都要留意](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXYtSTJ4MmRpUjdvbHdjZUtNZTV0WmlmRmVKVlJIa1JXQ294bUl2a3Q3QkJYWlFvbms5d2FSSFNFMnhlNDhSb3FSNHh5REdpTXc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">肺動脈高壓</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXYtSTJ4MmRpUjdvbHdjZUtNZTV0WmlmRmVKVlJIa1JXQ294bUl2a3Q3QkJYWlFvbms5d2FSSFNFMnhlNDhSb3FSNHh5REdpTXc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "腸躁症 (irritable bowel syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腸躁症 (irritable bowel syndrome) 的相關健康新聞報導。8 則新聞、7 個相關藥物。"
+description: "腸躁症 (irritable bowel syndrome) 的相關健康新聞報導。9 則新聞、7 個相關藥物。"
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-21
 ---
 
 # 腸躁症 (irritable bowel syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="腸躁症 (irritable bowel syndrome) 有什麼相關新聞？">
-<strong>腸躁症 (irritable bowel syndrome)</strong> 目前有 <strong>8 則</strong>相關新聞報導，7 個相關藥物。
+<strong>腸躁症 (irritable bowel syndrome)</strong> 目前有 <strong>9 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [美時(1795) - Alvogen US合併綜效較預期低、關注腸躁症藥Rifaximin的後續展望｜豐雲學堂2026 年 12 月](https://news.google.com/rss/articles/CBMipwNBVV95cUxNeWN5WGxNbVExajd4RUFJQUxfT0F2VFQ4eXB2MGxpTmlERXBKV3hzLW84TjFLdUJNeVFiVDF5V0k2V05tdmNUWG9HY3VKQVJ0NWpUdlV4UG9PVEtIRjBuUE4zSldoTE9VNy1hT201VG1GUVAxVGtmZF8zVjg3X1g2UGZfU0t2bzVNcmtBOTNka1MtU18zaU5wZDBBbTAxeExReG5Ca0QwWEVpRWxOVlFTcUhSTVkyTUpPU1hySXNwTHB1eWk4Rk9SYTR0WHNKLXh5aVVxQmhBSFplblpTTWxUN0xvc0NXVG5Wb2hHQnM1T1I2UXk4cW5DNzZENTExemdvNmgyRHJFWkdjNUhUR25xR2RVcjZQN0lhVnROWThFajR2WGJSZW5CdEVKcFVtMUxsVDF5UElLMGtHNVZ2ckktYjRsUEJUcE1QUE1yU2R6R3NiYU4zM1BCM2NFdXJuYjlsZDRXSW95YnRVUHd5eVk1aWlmN3RFUy1uVVc3R0RWTTVCY3VJMVJSUkptMnJLbjJUd1Nfa3lyQlFneDQxUU1jUktRaHcwUU0?oc=5)
+
+2026-12-21
+
+來源: [永豐金證券](https://news.google.com/rss/articles/CBMipwNBVV95cUxNeWN5WGxNbVExajd4RUFJQUxfT0F2VFQ4eXB2MGxpTmlERXBKV3hzLW84TjFLdUJNeVFiVDF5V0k2V05tdmNUWG9HY3VKQVJ0NWpUdlV4UG9PVEtIRjBuUE4zSldoTE9VNy1hT201VG1GUVAxVGtmZF8zVjg3X1g2UGZfU0t2bzVNcmtBOTNka1MtU18zaU5wZDBBbTAxeExReG5Ca0QwWEVpRWxOVlFTcUhSTVkyTUpPU1hySXNwTHB1eWk4Rk9SYTR0WHNKLXh5aVVxQmhBSFplblpTTWxUN0xvc0NXVG5Wb2hHQnM1T1I2UXk4cW5DNzZENTExemdvNmgyRHJFWkdjNUhUR25xR2RVcjZQN0lhVnROWThFajR2WGJSZW5CdEVKcFVtMUxsVDF5UElLMGtHNVZ2ckktYjRsUEJUcE1QUE1yU2R6R3NiYU4zM1BCM2NFdXJuYjlsZDRXSW95YnRVUHd5eVk1aWlmN3RFUy1uVVc3R0RWTTVCY3VJMVJSUkptMnJLbjJUd1Nfa3lyQlFneDQxUU1jUktRaHcwUU0?oc=5)
+
+---
 
 ### [從「間諜氣球」到「晶片獵巫」：華盛頓患上「唐老鴨腸躁症」](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQelpjTzFJTWNoaVN1ZDRGTjMwcDlTXy0yaUI2U3ZGY1kwQktqMlRVdjRwdmQ2Tk03cTVySEctZ01tMTFNTFJLVGo5QmxyWTc0VXp4ZVNtWFBmWEVYcEVwT3JyVTRjemt3MWdIWnM4T212dy1PSkRPdVJqZUNtQ0RDdUZfVEp1NEpEbVlnbVN0NjhmUURmNEktNWotSEpJZDI3U2NnQnVFTkg4T2VvQW15c0ZyTGtibE5INmZVaXJFWVVKeTNmXzZWd01CVFliampsMmdYSWlROTJoMzRFWDFjbEJXeEpHNGRyNzYtRGdHNktUQ013VTdqeHUwY0dyUDhlOFJWeXN1eFo0b2lIN3ZuU0JQYi1tTVZ4SlhUVUdRQks4Uk9QZGNtdUVnaFQ1SnlwQmNkLTJLQTJnSktyUFowaUVobWtvOTVLeFJhX1hCYUI5ODlBYnNOUW9jM0NpYWFReGpwbjQ5WkZGcmdiWkJQR0I3cDFDazln?oc=5)
 

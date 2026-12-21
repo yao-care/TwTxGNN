@@ -248,7 +248,7 @@
     "l": "L3",
     "i": "alopecia areata",
     "lt": 442,
-    "lv": 141,
+    "lv": 140,
     "r": 2,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
     "x": 0
@@ -489,7 +489,7 @@
     "l": "L5",
     "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
     "lt": 2282,
-    "lv": 389,
+    "lv": 390,
     "r": 0,
     "rs": "",
     "x": 0
@@ -511,7 +511,7 @@
     "l": "L5",
     "i": "偏頭痛",
     "lt": 423,
-    "lv": 170,
+    "lv": 169,
     "r": 8,
     "rs": "「中有 N 張仍有效」是舊資料集的有效張數",
     "x": 0
@@ -1639,17 +1639,6 @@
     "x": 0
    },
    {
-    "t": "Benazepril",
-    "u": "/drugs/benazepril/",
-    "l": "L5",
-    "i": "惡性高血壓腎病",
-    "lt": 8,
-    "lv": 5,
-    "r": 4,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
-    "x": 0
-   },
-   {
     "t": "Bevacizumab",
     "u": "/drugs/bevacizumab/",
     "l": "L5",
@@ -1716,6 +1705,17 @@
     "x": 0
    },
    {
+    "t": "Isosorbide Dinitrate",
+    "u": "/drugs/isosorbide-dinitrate/",
+    "l": "L5",
+    "i": "alopecia",
+    "lt": 71,
+    "lv": 5,
+    "r": 1,
+    "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+    "x": 0
+   },
+   {
     "t": "Nebivolol",
     "u": "/drugs/nebivolol/",
     "l": "L5",
@@ -1760,6 +1760,17 @@
     "x": 0
    },
    {
+    "t": "Benazepril",
+    "u": "/drugs/benazepril/",
+    "l": "L5",
+    "i": "惡性高血壓腎病",
+    "lt": 8,
+    "lv": 4,
+    "r": 4,
+    "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+    "x": 0
+   },
+   {
     "t": "Deoxycholic Acid",
     "u": "/drugs/deoxycholic-acid/",
     "l": "L5",
@@ -1787,17 +1798,6 @@
     "l": "L5",
     "i": "insomnia (disease)",
     "lt": 18,
-    "lv": 4,
-    "r": 1,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
-    "x": 0
-   },
-   {
-    "t": "Isosorbide Dinitrate",
-    "u": "/drugs/isosorbide-dinitrate/",
-    "l": "L5",
-    "i": "alopecia",
-    "lt": 71,
     "lv": 4,
     "r": 1,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",

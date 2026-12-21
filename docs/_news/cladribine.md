@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cladribine 的相關健康新聞報導。原適應症：復發型多發性硬化症（臨床上有發作，且前二年有二次復發者）。預測適應症 7 個。"
 permalink: /news/cladribine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Cladribine 相關新聞
@@ -34,13 +34,73 @@ last_modified_at: 2026-12-19
 <li>prostate embryonal rhabdomyosarcoma</li>
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
 <li>rhabdomyosarcoma (disease)</li>
-<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝癌</span></li>
+<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝腫瘤</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
 ## 相關新聞（50 則）
+
+### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOEVIWFpCUTh5aEZBc0dDQ2xQbFprMTdKT2thYmxkaHI0QzdfWGhwcUZyNG5BZ0hjZnlTblBINi0wdVViT2FMNkhiS20xVEVHbUxiMjNWOVV5YzF1cmdNLXNwS1duRHhUd2hGSm5oMXRWYWlYdWdqNnJZMzd5OUN2NFJ4TGhpV2RqQ1hjMEMyNzhlZ25xSWtfaEgyclNlU196d3lVaE41X1ZOOVdkaUZpRWZJMXlobnZIYVpVMldCRXhtTElTNXF1d2lRS1BZb0dweUM5dmxzb1JGcDg2WWNlaGU5Qmk2MWd6UkZjc1M3b3BtQUZsU3FvSy1LbGw0QkJuRFZ0X3hFaEJYWWxJV1Azai0wQk9ibnhhQmpTNFlCVkxEVC1ncjR2MHR6dlJjVXZsU2djcUpfdXowaXFxOWpzbHVFVVZOSy1rOUpxc0NLSW1iM3VtcE1SLUc3TFIzQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOEVIWFpCUTh5aEZBc0dDQ2xQbFprMTdKT2thYmxkaHI0QzdfWGhwcUZyNG5BZ0hjZnlTblBINi0wdVViT2FMNkhiS20xVEVHbUxiMjNWOVV5YzF1cmdNLXNwS1duRHhUd2hGSm5oMXRWYWlYdWdqNnJZMzd5OUN2NFJ4TGhpV2RqQ1hjMEMyNzhlZ25xSWtfaEgyclNlU196d3lVaE41X1ZOOVdkaUZpRWZJMXlobnZIYVpVMldCRXhtTElTNXF1d2lRS1BZb0dweUM5dmxzb1JGcDg2WWNlaGU5Qmk2MWd6UkZjc1M3b3BtQUZsU3FvSy1LbGw0QkJuRFZ0X3hFaEJYWWxJV1Azai0wQk9ibnhhQmpTNFlCVkxEVC1ncjR2MHR6dlJjVXZsU2djcUpfdXowaXFxOWpzbHVFVVZOSy1rOUpxc0NLSW1iM3VtcE1SLUc3TFIzQQ?oc=5)
+
+---
+
+### [抗肝癌20年18病友再相聚 南市醫癌友5年存活率增至54％](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tNzRRYXlGdjBlUWhyQWR2cGcwb0hLTjVzbXdsY045UkFXVjB0WHgwMkFZTWkzRUIyVURaM3F3VFJobUR5aG9aa2dIV1JtckV5a0pjSmxDNFBDRUsxZU9SMHdhdGw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tNzRRYXlGdjBlUWhyQWR2cGcwb0hLTjVzbXdsY045UkFXVjB0WHgwMkFZTWkzRUIyVURaM3F3VFJobUR5aG9aa2dIV1JtckV5a0pjSmxDNFBDRUsxZU9SMHdhdGw?oc=5)
+
+---
+
+### [醫路相伴20年 18肝癌鬥士齊聚分享](https://news.google.com/rss/articles/CBMiUkFVX3lxTE94c1ptZ3hZSFpxenVDQTNHTG5ncmw3Sms5OHc1RXB2TlJGNXZhMkNjYUV0T0JOV3dsVkhWVmFkQlVOdVdyWU1udmF0UG9yRS1wdnc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE94c1ptZ3hZSFpxenVDQTNHTG5ncmw3Sms5OHc1RXB2TlJGNXZhMkNjYUV0T0JOV3dsVkhWVmFkQlVOdVdyWU1udmF0UG9yRS1wdnc?oc=5)
+
+---
+
+### [討論牆 | 南市醫舉辦抗肝癌20年病友會 見證醫療照護成果 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE41bTllbnoydUpSX2tWb1lKbW5KUW5tb3FkSVhwR1oybmY4TWRXakZud19YeVlDdzNBOHVxdFlDZjNtazVWdzZ2OU1NbkZVbHktT1hTNmRUUlRwanZIZHdUUmFtZmo?oc=5)
+
+2026-12-19 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE41bTllbnoydUpSX2tWb1lKbW5KUW5tb3FkSVhwR1oybmY4TWRXakZud19YeVlDdzNBOHVxdFlDZjNtazVWdzZ2OU1NbkZVbHktT1hTNmRUUlRwanZIZHdUUmFtZmo?oc=5)
+
+---
+
+### [南市醫舉辦抗肝癌20年病友會 見證醫療照護成果](https://news.google.com/rss/articles/CBMixAJBVV95cUxPVGNYdG1zVnB1MzNMMk1mV1JESlFzUjFmMUJjZWtuRWVva203a0NoZjFJbWtFM3hjVVZ3T05xZHgyZXpIVkpoQndWOGh6ZHVBbHRTY051Ui15T2xIdHBHdU51eXY0UHlxaHNFS3JWanJqdl92bmF5WFdfdDVZNmZwV3A5WHdSMWNBQXFuTXBhNXF6VU5XdWNOT3NoeXA4R29XblBuZzRHNmRERXZ5THUtclJNZlZXa3BxNDNwZE5LU3pSZFR5Mm56OXJJdDVSMF8xaUJhWnNPLTFlbnF4b1hqTVV1d1ZhVlI3MGFPYkFqRV9Cb1dRWS1IQWZTVkdxVHdMZ01MOVM3YXd5b09wN3JnXzhxa2N0aGc2eGprdDZxNy04NkhocmtER213MEV1VG96Nk9qVmM3Zk0xUUpaSE9tS2R2QkY?oc=5)
+
+2026-12-19 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [台灣好新聞](https://news.google.com/rss/articles/CBMixAJBVV95cUxPVGNYdG1zVnB1MzNMMk1mV1JESlFzUjFmMUJjZWtuRWVva203a0NoZjFJbWtFM3hjVVZ3T05xZHgyZXpIVkpoQndWOGh6ZHVBbHRTY051Ui15T2xIdHBHdU51eXY0UHlxaHNFS3JWanJqdl92bmF5WFdfdDVZNmZwV3A5WHdSMWNBQXFuTXBhNXF6VU5XdWNOT3NoeXA4R29XblBuZzRHNmRERXZ5THUtclJNZlZXa3BxNDNwZE5LU3pSZFR5Mm56OXJJdDVSMF8xaUJhWnNPLTFlbnF4b1hqTVV1d1ZhVlI3MGFPYkFqRV9Cb1dRWS1IQWZTVkdxVHdMZ01MOVM3YXd5b09wN3JnXzhxa2N0aGc2eGprdDZxNy04NkhocmtER213MEV1VG96Nk9qVmM3Zk0xUUpaSE9tS2R2QkY?oc=5)
+
+---
+
+### [脂肪肝恐走向肝癌 肝基會籲40歲以上每年做「腹超」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yejhxQUllcmpEc0plWFg3a3NmR0UwakJoYV9uUzQwNnAtRFkwYkdaalIxbWRGYVl2cmZuMVBaN0syeWlnckxZVElSV1ZFZ3QzZnFtX1N3aDNROUprbHZTOE54V3o?oc=5)
+
+2026-12-19 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yejhxQUllcmpEc0plWFg3a3NmR0UwakJoYV9uUzQwNnAtRFkwYkdaalIxbWRGYVl2cmZuMVBaN0syeWlnckxZVElSV1ZFZ3QzZnFtX1N3aDNROUprbHZTOE54V3o?oc=5)
+
+---
 
 ### [🎧｜B肝病毒測不到仍會得肝癌？高階主管2年半沒追蹤　竟長出5公分腫瘤](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zczBDbGxEclJXbVJMSWVjNlZvNGlCSUVwY3UyZHBIUFFTaVVKTzF5VE44THA0R0RJNllLdXE2SlhvcHBEY2k0NHA3Y1RvYlZFeHpPT0VjNW9YOElKVWhRUndERE7SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
 
@@ -49,6 +109,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zczBDbGxEclJXbVJMSWVjNlZvNGlCSUVwY3UyZHBIUFFTaVVKTzF5VE44THA0R0RJNllLdXE2SlhvcHBEY2k0NHA3Y1RvYlZFeHpPT0VjNW9YOElKVWhRUndERE7SAWRBVV95cUxOc3MwQ2xsRHJSV21STEllYzZWbzRpQklFcGN1MmRwSFBRU2lVSk8xeVROOExwNEdESTZZS3VxNkpYb3BwRGNpNDRwN2NUb2JWRXh6T09FYzVvWDhJSlVoUVJ3RERO?oc=5)
+
+---
+
+### [日本醫療團隊創寮國首例 成功完成首宗小兒肝癌手術 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQQktUZXU0Wkl2M1FsSXl6Rm85UWdOcmVzSXh5UnZPWXI5TmRMZWxmNEY1TkVyU2ZYM3V1anVTc3ROWk9VZlRONTdzVV84ajlGV1RWUXB2MElNNmYtRjA4TTQ0UHdjVE9FRnZySEhqbzVNNjRka19qZk84T1RacDlpR3lYQkFLZ3RUNVgwakxYS2RKeUt4MktNWUtGUmNoWVByakZ6dExjVjI4NmttN2VwcEdIU3d5N3ZQQUYxdFZrSzdUV2FkblFtaUR4U0pfUUJGMmN5TkQ4ZG9rdXR0eFJVMW1ycmR2WlFXc2gwVnAxWFAydVN6WFI2SFFKOHhUZ2lwaU1IM0owcmdqTnhXeE1OZFNMNU1ETkoycjMzbndoN1pWTEVwLXRBUjFpQzd6djlocWliajdYUGhiMzAyZkNvODdnMVlNc29ZSzhQYlEzYy1wMnpTRXFpQWlXcnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxQQktUZXU0Wkl2M1FsSXl6Rm85UWdOcmVzSXh5UnZPWXI5TmRMZWxmNEY1TkVyU2ZYM3V1anVTc3ROWk9VZlRONTdzVV84ajlGV1RWUXB2MElNNmYtRjA4TTQ0UHdjVE9FRnZySEhqbzVNNjRka19qZk84T1RacDlpR3lYQkFLZ3RUNVgwakxYS2RKeUt4MktNWUtGUmNoWVByakZ6dExjVjI4NmttN2VwcEdIU3d5N3ZQQUYxdFZrSzdUV2FkblFtaUR4U0pfUUJGMmN5TkQ4ZG9rdXR0eFJVMW1ycmR2WlFXc2gwVnAxWFAydVN6WFI2SFFKOHhUZ2lwaU1IM0owcmdqTnhXeE1OZFNMNU1ETkoycjMzbndoN1pWTEVwLXRBUjFpQzd6djlocWliajdYUGhiMzAyZkNvODdnMVlNc29ZSzhQYlEzYy1wMnpTRXFpQWlXcnc?oc=5)
 
 ---
 
@@ -62,6 +132,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保 讓腫瘤縮小爭取開刀機會 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2RvS2Jzb2pyRk80V2JXTVhJU0FxV0RTVFhqcDFNaW9pd25IZWhnRVVPTnlfQmJzMW5vUGdkZGVwQ0NtcEZmU0dzOEpYYmx3cmpna0N6T0Ric1hYQWlEQzlyTVRGV3NVemZsN3hpeVMxNk9VZ3hqSU1aSm1ncGtCMVk4SGxfZHQ0YzRkLVE1M20?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2RvS2Jzb2pyRk80V2JXTVhJU0FxV0RTVFhqcDFNaW9pd25IZWhnRVVPTnlfQmJzMW5vUGdkZGVwQ0NtcEZmU0dzOEpYYmx3cmpna0N6T0Ric1hYQWlEQzlyTVRGV3NVemZsN3hpeVMxNk9VZ3hqSU1aSm1ncGtCMVk4SGxfZHQ0YzRkLVE1M20?oc=5)
+
+---
+
 ### [沒肝硬化、肝功能正常仍罹肝癌！67歲男靠1檢查揪出腫瘤 精準手術2年未復發 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMRVduQWVsNmpwLVpZbWNUaU9YUXRkbUtnN2c5Z1lvZHpneEFJd2dLWnlWLTdkc2Nqbl93Z0lhb09lTGRPbXpBVl9abFFOZGFLV0E?oc=5)
 
 2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">肝硬化</span>
@@ -69,6 +149,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMRVduQWVsNmpwLVpZbWNUaU9YUXRkbUtnN2c5Z1lvZHpneEFJd2dLWnlWLTdkc2Nqbl93Z0lhb09lTGRPbXpBVl9abFFOZGFLV0E?oc=5)
+
+---
+
+### [省下百萬自費！晚期肝癌「雙免疫療法」納健保，讓腫瘤縮小爭取開刀機會](https://news.google.com/rss/articles/CBMiUkFVX3lxTE41enh0SzBuYlQ3OWNSVEJ4ZkliWWNMTnd3Q1E2bVJOSWw3OGFRc0tqaVJBbEdsejVlcm0tOXdvRjVOQk15MXFlN19aRVQxZXBkM3c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE41enh0SzBuYlQ3OWNSVEJ4ZkliWWNMTnd3Q1E2bVJOSWw3OGFRc0tqaVJBbEdsejVlcm0tOXdvRjVOQk15MXFlN19aRVQxZXBkM3c?oc=5)
 
 ---
 
@@ -449,96 +539,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TckR6N0d1Y3oyU0xTVk83Tm43bVBEeEJBUjhnU1F4VGQ3Y0tteFNjakNRNkpOSGJGcGxOT1V0RElWWlpqYS11ZVF3ZFZGOUppYWhDS2xmZzFNT1FEQVR4ZFlmQjY?oc=5)
-
----
-
-### [B肝未追蹤慘了！他血尿就醫揪出「肝腎雙瘤」　肝腫瘤逾10公分](https://news.google.com/rss/articles/CBMiSEFVX3lxTE81WmFFLTlxbVVRd1Bac1dHdFRPYzZpV0lFMTgxZFJJaV9BUDRzOWI0blpOQVVBczk2U1NOY01iSkNROWlpazEyc9IBTEFVX3lxTE15ay15SFVCb1dfZ3B5d05lWVRsZmFhdHRCSTdNWVFrTHNDeGh0UXhWUmdseF9uNU1FcHBwcE1Ta0ZyMm9rcHp3bUxOSkc?oc=5)
-
-2026-12-06 <span class="news-indication-tag">肝腫瘤</span>
-
-<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE81WmFFLTlxbVVRd1Bac1dHdFRPYzZpV0lFMTgxZFJJaV9BUDRzOWI0blpOQVVBczk2U1NOY01iSkNROWlpazEyc9IBTEFVX3lxTE15ay15SFVCb1dfZ3B5d05lWVRsZmFhdHRCSTdNWVFrTHNDeGh0UXhWUmdseF9uNU1FcHBwcE1Ta0ZyMm9rcHp3bUxOSkc?oc=5)
-
----
-
-### [B肝未追蹤慘了！他血尿就醫揪出「肝腎雙瘤」 肝腫瘤逾10公分](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUFhQQWpYeGNTcXJoMDZPN3pPNE1DaTZZUzBjRS14N0ZleFB0c3k0QkZ3cUJlTmhwNE1LWlVOak9aZjZBQ1NkTEk4d3FQQ2pMSmtpVlVLRkJpSl9pMDEwbUtWVnJncGxKV3lIa1VLR1g4UmlGV0tSY2x2aldibGtfQlI3Z1BaWXdjOGNocW9zdV9CdVJyVkxob1lJRHlFLUVxMUt0MklCVC1iWjNVbjRZeHUwZkJlaWdmLURYUXVqRmFndE01UmZzbE1qZS1lcTItLVJzZVVNdGtYNThiWTN5ZmstempWWUtqWjB2bm1yR0g5Q0NGcUViLXlwOXVBWjFhWENGMWRJc09yc2gyZkxhWVEzYUdLNjJSdHpzWVhSSWM1MzZybXhXMEVwVHhQek9FZ0VfMTduUERlNHpyckFnd3A3VGNfemd3QjNrR1B6Tl9mU0U4N2NTYWswUDN3MHNSaGxJRHJCb1hpRmxpRlg0?oc=5)
-
-2026-12-06 <span class="news-indication-tag">肝腫瘤</span>
-
-<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNUFhQQWpYeGNTcXJoMDZPN3pPNE1DaTZZUzBjRS14N0ZleFB0c3k0QkZ3cUJlTmhwNE1LWlVOak9aZjZBQ1NkTEk4d3FQQ2pMSmtpVlVLRkJpSl9pMDEwbUtWVnJncGxKV3lIa1VLR1g4UmlGV0tSY2x2aldibGtfQlI3Z1BaWXdjOGNocW9zdV9CdVJyVkxob1lJRHlFLUVxMUt0MklCVC1iWjNVbjRZeHUwZkJlaWdmLURYUXVqRmFndE01UmZzbE1qZS1lcTItLVJzZVVNdGtYNThiWTN5ZmstempWWUtqWjB2bm1yR0g5Q0NGcUViLXlwOXVBWjFhWENGMWRJc09yc2gyZkxhWVEzYUdLNjJSdHpzWVhSSWM1MzZybXhXMEVwVHhQek9FZ0VfMTduUERlNHpyckFnd3A3VGNfemd3QjNrR1B6Tl9mU0U4N2NTYWswUDN3MHNSaGxJRHJCb1hpRmxpRlg0?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sZXZnMFF1X1RQTkVITXlXMmwwbHozekhZbnJTdEJoMW9JZ2Qycm5jVEVlVFBtdzF4QnpueW9Rc2hOeXU4TVBoWWc3OEI?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE15ay15SFVCb1dfZ3B5d05lWVRsZmFhdHRCSTdNWVFrTHNDeGh0UXhWUmdseF9uNU1FcHBwcE1Ta0ZyMm9rcHp3bUxOSkfSAUxBVV95cUxNeWsteUhVQm9XX2dweXdOZVlUbGZhYXR0Qkk3TVlRa0xzQ3hodFF4VlJnbHhfbjVNRXBwcHBNU2tGcjJva3B6d21MTkpH?oc=5)
-
----
-
-### [「脂肪肝.血糖異常」 C肝治癒後仍有肝癌風險](https://news.google.com/rss/articles/CBMifEFVX3lxTE9oV0FabnNhVFhfbVN6Y01rMGdZQ3VlUnJFY3JMREcyR3M3LWlCckMzLVBvUHFPZWw5anlkQWNJQmlNeFZNQjRKQzJFcTJwcmdpSzgyS3Vob1F3OU5VQThmbnA5RzhEV2VaVzl0WDI3VmJTUmRqMTVNVkJERUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE9oV0FabnNhVFhfbVN6Y01rMGdZQ3VlUnJFY3JMREcyR3M3LWlCckMzLVBvUHFPZWw5anlkQWNJQmlNeFZNQjRKQzJFcTJwcmdpSzgyS3Vob1F3OU5VQThmbnA5RzhEV2VaVzl0WDI3VmJTUmRqMTVNVkJERUQ?oc=5)
-
----
-
-### [討論牆 | 長庚大學顧正崙、謝森永教授突破免疫缺失與肝癌致病機制 勇奪教育部第70屆學術獎 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95a0g5WC1HNGRDcEw1YXFlUEFjX1Q4T05fTXJiSUEzbHBUdUZsVm14WW9hMklFTHROUTZ6cW1iTVZIcG1YZ09od0lyTUxFMWZUMEdJWm5rWUZoNGxhejRJWDl4S0k?oc=5)
-
-2026-12-05 <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95a0g5WC1HNGRDcEw1YXFlUEFjX1Q4T05fTXJiSUEzbHBUdUZsVm14WW9hMklFTHROUTZ6cW1iTVZIcG1YZ09od0lyTUxFMWZUMEdJWm5rWUZoNGxhejRJWDl4S0k?oc=5)
-
----
-
-### [討論牆 | 共信-KY肝癌新藥治療成果獲刊國際期刊，預計Q3規劃全球三期臨床試驗 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yYnlFN2YwLTN4ZThtU2ZWeHBaQm8weFFKWTJGdjNtQjl3cTFfUXBJOVd5cV9SZ1F2eFctcE9LR0ltS0ozNEpKWWdtUlg4Y3g0bmJuMmpBSlFEeGFHRmZBNUZENHI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yYnlFN2YwLTN4ZThtU2ZWeHBaQm8weFFKWTJGdjNtQjl3cTFfUXBJOVd5cV9SZ1F2eFctcE9LR0ltS0ozNEpKWWdtUlg4Y3g0bmJuMmpBSlFEeGFHRmZBNUZENHI?oc=5)
-
----
-
-### [脂肪肝近5成！不胖、不喝酒也可能中？肝基會年揪25例疑似肝癌，2027年新增1檢查 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GN0RDNVMzYnIwSkhUQTloRy1vNFVScjhjYXA5c3BkX2JXSEVHTWRaOEFRdC0xNS14dWJKdDVCQUh6cWZCLW9fX244aDhiMk5OOWhz?oc=5)
-
-2026-12-04 <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GN0RDNVMzYnIwSkhUQTloRy1vNFVScjhjYXA5c3BkX2JXSEVHTWRaOEFRdC0xNS14dWJKdDVCQUh6cWZCLW9fX244aDhiMk5OOWhz?oc=5)
-
----
-
-### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
-
-2026-12-03 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">小細胞肺癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">直腸癌</span> <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">多發性骨髓瘤</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
-
----
-
-### [80歲晚期肝癌合併心臟問題增加治療困難 醫建議整合治療成功手術](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZUjFNMFdmNVZRU2h3dWxrQlZIVTNVMFNPcnNkRVRlaTB4OW5TWEpOb2xWdWZCWmg5NmNOTGpISWY4RFFReWpLQU1xVHBEem4yNU9jMkFCNzZZV2w5?oc=5)
-
-2026-12-01 <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZUjFNMFdmNVZRU2h3dWxrQlZIVTNVMFNPcnNkRVRlaTB4OW5TWEpOb2xWdWZCWmg5NmNOTGpISWY4RFFReWpLQU1xVHBEem4yNU9jMkFCNzZZV2w5?oc=5)
-
----
-
-### [🎙️乙肝治療重大進展…這些患者可望「功能性治癒」降低肝癌、肝硬化風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbFlqSmNWWE9yUGJHZjRQY2pEX0tTS3dDX2VQZGd3VDJFNVRwcWJ0NU1faG5sdVBTVldZcVMweVNqMnlnazlmaU1DWlVtWUtFYjFMVEhkZXRVVzB6MGtleVVn0gFnQVVfeXFMT2ZQUWVYSmRlTGFRUVNRX3BycTRsNEctTHIxU3RvbjNLQmR4RU51SkVxMmk3RUh5NGlrVHNtOHRHVWxsYTJtNmItMDJnQ1I5YUVFR2I1c3QxRFZIR0N6VWFwbG5lekhzMA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">肝硬化</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbFlqSmNWWE9yUGJHZjRQY2pEX0tTS3dDX2VQZGd3VDJFNVRwcWJ0NU1faG5sdVBTVldZcVMweVNqMnlnazlmaU1DWlVtWUtFYjFMVEhkZXRVVzB6MGtleVVn0gFnQVVfeXFMT2ZQUWVYSmRlTGFRUVNRX3BycTRsNEctTHIxU3RvbjNLQmR4RU51SkVxMmk3RUh5NGlrVHNtOHRHVWxsYTJtNmItMDJnQ1I5YUVFR2I1c3QxRFZIR0N6VWFwbG5lekhzMA?oc=5)
 
 ---
 

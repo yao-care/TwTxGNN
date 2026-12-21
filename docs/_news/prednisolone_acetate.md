@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone acetate 的相關健康新聞報導。原適應症：僂麻質斯性關節炎、骨關節炎、痛風性關節炎、僂麻質斯性脊椎炎、肌肉僂麻質斯、滑液囊炎。預測適應症 10 個。"
 permalink: /news/prednisolone_acetate/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Prednisolone acetate 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5) · [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5lT2N1UW1IQnQ3RGFYak52VzVGdmxIWEpXNmYwT2FSWHFSMmh4ZGFlM1ZBeDFwck5yY2w1ZTYtdVJHSXk2dWd1eTJaX1NwME5tRjhNTVNEUXVqelZXMVYzMkt6Skx1RlFzSzcza1ZHQUk?oc=5)
+
+---
 
 ### [尿酸｜戒吃海鮮內臟都高尿酸兼痛風？醫生揭真正元兇 兩種飲品比豆製品更傷身 關節不痛≠痊癒 - myTV SUPER](https://news.google.com/rss/articles/CBMiiAVBVV95cUxOQWpyTF9YQ25aSm1HcFVpdTZhWktwMml4SklZbC1PT01WdDlrNUxUY1pUeVFrSzZWeFZYdjJGc2RrdzM0ODZiRERCaTNFRG9IbFd4Mno3VHdxNVVkUVRjdXZ5a3J2a21XOWMtLTgyRkd6Y3diQjFobUcwRDBFaVJWWm9Dd1ZzckpHZ2pxS2h2YVNub3cyclJUNkJ1RTN2UDdoUlB3V1JTd09vMGIzOHBSdnFCdXIxaFpjTUItUWpGRl9FeXI3bk1Nb214RHNRelotQkpYYndvV0VuUnFjTnRQZmdEelNQSVV4WElTRHU1b09lMlJvOW9pbDRFZ1JfWk9hRjh1QVFWSDhIQkJjNmpKcW4wTjFrTmJlbjBjcFNFMl9uZ3c2dDlmQWwtSUZ1ajdMTjFsa0RRQ0R2RUVlMkR5V3BHRGtvQ0V4MjdxODBLQ3l1SEVEN1BnUTJpZ1RCc0ZyckJmRGFURGNaUWlDRHV2cVJxd0xZN2luaGxXQ1pTNWNzbzhraW1qWkpWQldWSGwyWUR1TWk2cWE3R0U3S3VtUVlMZzR2UlFlTGJmTmtMNzJaeHQ3SWhuenRmeEJtc1JUMTNjMHhxVnQzNklzYmdZeTJfZTJmTkdhZjF0aXU0cU96azJoWXZKbnZ5dnkydXdUSnpzMGJFUEVSZWstY0FpREpVZ2pJZGVkQ0JpTzZyak9QMDNxVFpiN2ZHNGhCRnBSOXJJQ1BwOU5XSkxUc0dQbUU1SzVqVEl3WEgzeHJtZ0U0ZUl0MTZpMmk2MUU3RnNhX1ZNRlVBLS1rME5mTHVESEN2VDAwLUhmYzVzaWpiUFYyU3g5b1Y3YWNVQWlXV2RodzlfbUE4dk0?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88633-1.html)
-
----
-
-### [機械式人工心臟瓣膜植入物市場展望2035年：人口老化與風濕性心臟病推升需求 - 新聞與統計](https://news.google.com/rss/articles/CBMimwJBVV95cUxOZVRodzZoWW8wdjB1STlRSWZnYWI2S1JJZS05LXVBUE5zMlllSGRULV9JbXFtU0xqSmp3TDJjTnM1SXJWLUkwUS1UV1NLeE1Cb2tUaUQybWc1ZUQ3OHpxX1RxdWdBTVUweFltM3NJV3c2b2JCZGpJRmY5djVvb2pVY0xLZVJKLUdCY1pTakVlSjVLbUx4ZHF4Q2lTVFFfcUhJZ1h4ZDZZMDY1aTV1bEFzeW5XN0pWeVJ0OC10aVhBYnFYYzd6aDJOMEYxbzJ5cTJCVVREdHRvNHJJVXEwWmFqMmVyVkVEdWtLUTNRMHBMSGdwS3VRN1N4V0dReU9md2FYX1pDSmRmX1dmbU1zcHZrVmxrdUltZ2dqclA4?oc=5)
-
-2026-11-29 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [IndexBox](https://news.google.com/rss/articles/CBMimwJBVV95cUxOZVRodzZoWW8wdjB1STlRSWZnYWI2S1JJZS05LXVBUE5zMlllSGRULV9JbXFtU0xqSmp3TDJjTnM1SXJWLUkwUS1UV1NLeE1Cb2tUaUQybWc1ZUQ3OHpxX1RxdWdBTVUweFltM3NJV3c2b2JCZGpJRmY5djVvb2pVY0xLZVJKLUdCY1pTakVlSjVLbUx4ZHF4Q2lTVFFfcUhJZ1h4ZDZZMDY1aTV1bEFzeW5XN0pWeVJ0OC10aVhBYnFYYzd6aDJOMEYxbzJ5cTJCVVREdHRvNHJJVXEwWmFqMmVyVkVEdWtLUTNRMHBMSGdwS3VRN1N4V0dReU9md2FYX1pDSmRmX1dmbU1zcHZrVmxrdUltZ2dqclA4?oc=5)
 
 ---
 

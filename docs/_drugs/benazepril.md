@@ -50,8 +50,8 @@ TxGNN 模型預測它可能對**惡性高血壓腎病 (malignant hypertensive re
 | 預測新適應症 | 惡性高血壓腎病 (malignant hypertensive renal disease) |
 | TxGNN 預測分數 | 0.9965 |
 | 證據等級 | L5 |
-| 台灣上市 | 上市中（有效許可證 5 張／共 8 張） |
-| 許可證數 | 8 張（有效單方 1／有效複方 4／已註銷 3） |
+| 台灣上市 | 上市中（有效許可證 4 張／共 8 張） |
+| 許可證數 | 8 張（有效單方 1／有效複方 3／已過期 1／已註銷 3） |
 | 建議決策 | Hold |
 
 ## 為什麼這個預測合理？
@@ -76,22 +76,24 @@ TxGNN 模型預測它可能對**惡性高血壓腎病 (malignant hypertensive re
 
 ### 台灣許可證（依 TFDA 資料集自動產生）
 
-依衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）（檔案日期 2026-12-08），主成分含 Benazepril 的不重複許可證共 **8 張**：有效單方 1 張、有效複方 4 張、已註銷 3 張。本表由程式依主成分比對產生，適應症為許可證原文（過長者截斷）。資料來源：[TFDA 開放資料](https://data.fda.gov.tw/data/opendata/export/36/json)。
+依衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）（檔案日期 2026-12-16），主成分含 Benazepril 的不重複許可證共 **8 張**：有效單方 1 張、有效複方 3 張、已過期 1 張（未註銷但有效日期早於資料集日期）、已註銷 3 張。本表由程式依主成分比對產生，適應症為許可證原文（過長者截斷）。資料來源：[TFDA 開放資料](https://data.fda.gov.tw/data/opendata/export/36/json)。
 
-**有效・單方（截至資料集日期 2026-12-08）**（1 張）
+**有效・單方（截至資料集日期 2026-12-16）**（1 張）
 
 | 許可證字號 | 品名 | 劑型 | 申請商 | 有效日期 | 核准適應症 |
 |------|------|------|------|------|------|
 | 衛署藥輸字第025881號 | 鹽酸貝那普利 | （粉） | 鴻傑藥品有限公司 | 2027/12/28 | 血管收縮素轉化每抑制劑 |
 
-**有效・複方（截至資料集日期 2026-12-08；適應症屬整個複方，不是本藥單獨的適應症）**（4 張）
+**有效・複方（截至資料集日期 2026-12-16；適應症屬整個複方，不是本藥單獨的適應症）**（3 張）
 
 | 許可證字號 | 品名 | 主成分 | 劑型 | 核准適應症 |
 |------|------|------|------|------|
-| 衛署藥製字第046742號 | 諾壓錠 | BENAZEPRIL HYDROCHLORIDE、AMLODIPINE BESYLATE | 錠劑 | 治療高血壓，此複方藥品不適合用於起始治療。 |
-| 衛署藥製字第056647號 | 紓心膠囊 | BENAZEPRIL HYDROCHLORIDE、AMLODIPINE BESYLATE | 膠囊劑 | 治療高血壓，此複方藥品不適合用於起始治療 |
+| 衛署藥製字第046742號 | 諾壓錠 | AMLODIPINE BESYLATE、BENAZEPRIL HYDROCHLORIDE | 錠劑 | 治療高血壓，此複方藥品不適合用於起始治療。 |
+| 衛署藥製字第056647號 | 紓心膠囊 | AMLODIPINE BESYLATE、BENAZEPRIL HYDROCHLORIDE | 膠囊劑 | 治療高血壓，此複方藥品不適合用於起始治療 |
 | 衛署藥製字第057325號 | 壓諾本錠 | AMLODIPINE BESYLATE、BENAZEPRIL HYDROCHLORIDE | 錠劑 | 治療高血壓，此複方藥品不適合用於起始治療。 |
-| 衛部藥製字第059395號 | 可得寧膜衣錠5/10毫克 | BENAZEPRIL HYDROCHLORIDE、AMLODIPINE BESYLATE | 膜衣錠 | 治療高血壓。此複方藥品不適合用於起始治療。 |
+
+<details><summary><strong>已過期（未註銷但有效日期早於資料集日期 2026-12-16）</strong>（1 張，展開）</summary>
+<table><thead><tr><th>許可證字號</th><th>品名</th><th>主成分</th><th>有效日期</th></tr></thead><tbody><tr><td>衛部藥製字第059395號</td><td>可得寧膜衣錠5/10毫克</td><td>AMLODIPINE BESYLATE、BENAZEPRIL HYDROCHLORIDE</td><td>2026/12/09</td></tr></tbody></table></details>
 
 <details><summary><strong>已註銷</strong>（3 張，展開）</summary>
 <table><thead><tr><th>許可證字號</th><th>品名</th><th>主成分</th><th>註銷日期</th></tr></thead><tbody><tr><td>衛署藥輸字第019089號</td><td>汽巴欣膜衣錠5毫克</td><td>BENAZEPRIL HYDROCHLORIDE</td><td>2018/07/13</td></tr><tr><td>衛署藥輸字第019090號</td><td>汽巴欣膜衣錠１０公絲</td><td>BENAZEPRIL HYDROCHLORIDE</td><td>2016/06/03</td></tr><tr><td>衛署藥輸字第019091號</td><td>汽巴欣膜衣錠２０公絲</td><td>BENAZEPRIL HYDROCHLORIDE</td><td>2005/06/03</td></tr></tbody></table></details>

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Scopolamine 的相關健康新聞報導。原適應症：胃、十二指腸潰瘍、胃炎、十二指腸炎、腸疝痛、膽管尿路痙攣。預測適應症 6 個。"
 permalink: /news/scopolamine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-21
 ---
 
 # Scopolamine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Scopolamine 有什麼相關新聞？">
-<strong>Scopolamine</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Scopolamine</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/scopolamine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [臺灣「護國神珊」開啟新藥研發新契機 跨機構團隊發現全球首個海洋衍生STING蛋白質降解劑](https://www.mohw.gov.tw/cp-16-88811-1.html)
+
+2026-12-21 <span class="news-indication-tag">腸炎</span>
+
+<span class="news-basis">對應：「腸炎」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88811-1.html)
+
+---
 
 ### [沙門氏菌不只引發腸胃炎！70歲翁吃半熟蛋險釀血管破裂 醫示警3類人別碰](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yenFMRVVNM1dvYlYteGxwQ0gxZ0VEdDE3YkdBcFBNQWdhbldiaHA1ZElqT09La2NnbEVRcWZXVjJ6dHFuSWE3dTFQUHp2QlE2bUkxVERsSQ?oc=5)
 
