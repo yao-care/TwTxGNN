@@ -41,6 +41,26 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [破解胰臟癌治療異質性 跨國團隊發表自適應精準腫瘤學綜述 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxQRWkzMUJ2Y0dpekdtVHcwVVlEZ3dMZmloRnVmZUhzT3dZT1VjcVdjRldJendoVllEajZXU0lnTHJqZGoySmV2S19hM0t3TUVqNlVPc3NsbDJpb0kxWXgtdXgxdmp5Q0lwb3FtbHJHQ2xCb1VlM3B1d20xQjJBMjNnalZRODY5MWNxYzFib1VvT0c2MS1tY2plRndMNmlRY0hrTDB6a1RSaW8xOXBneHg1a09iaXNwcll0MkdPc3FTbE5lb0NWNC1zY1N2OHdja296ZDZ3OUFBeDdXdjUzMVIxS3BPV2M5cWZXZ2RrYXRIcGNQSjRFNGQ3cFN4OTYwUkZlWHpOOXB4a0FFV1U3X0JMTkpxZ3lRRy1FVWtjd09YM0VkYWxZZVMyU3ZDSnRURThtQ2JUbU4xRnZrNi1qVVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxQRWkzMUJ2Y0dpekdtVHcwVVlEZ3dMZmloRnVmZUhzT3dZT1VjcVdjRldJendoVllEajZXU0lnTHJqZGoySmV2S19hM0t3TUVqNlVPc3NsbDJpb0kxWXgtdXgxdmp5Q0lwb3FtbHJHQ2xCb1VlM3B1d20xQjJBMjNnalZRODY5MWNxYzFib1VvT0c2MS1tY2plRndMNmlRY0hrTDB6a1RSaW8xOXBneHg1a09iaXNwcll0MkdPc3FTbE5lb0NWNC1zY1N2OHdja296ZDZ3OUFBeDdXdjUzMVIxS3BPV2M5cWZXZ2RrYXRIcGNQSjRFNGQ3cFN4OTYwUkZlWHpOOXB4a0FFV1U3X0JMTkpxZ3lRRy1FVWtjd09YM0VkYWxZZVMyU3ZDSnRURThtQ2JUbU4xRnZrNi1qVVE?oc=5)
+
+---
+
+### [全球近99%成人水果吃不夠 研究示警恐增心血管與癌症風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQUHdMYTFVeXkzY1dxRks1UGxBMDJQWkxpZ1VNdTYyN3FWY21IU2tibnp4UEVURmk3cmtTbHpvN3VyUlAzRzJRWENrWVdJOW9MNk5Gb1lRLV9Gb2FqMzJTd25IcEgwZFpVNXR1WHR1TkdXOHAxOGFfWDIybklIUDFYRnllQ2YzT1docF81d2RmSHI3d2l5eWxlYnVPclo5a29fY0dZUkRQa0FoU0FjVXVJWWtlMUIyeTJwcDREZnRRZ2JDU0xHVWRna2tLWTl4c201akZqVWV3NkhtYjNPMURjd2YzQ3JIbjJFOTI5bXI5dS01eDFVV1JhaWQ5ZENBb1QyOTRpZVhyMVJWTEQxa2lsTEtFb1VLNGVBM1g4Slg1RUNTX1lpSENRRXBFWkNSZHpfbEFYUWc2dUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQUHdMYTFVeXkzY1dxRks1UGxBMDJQWkxpZ1VNdTYyN3FWY21IU2tibnp4UEVURmk3cmtTbHpvN3VyUlAzRzJRWENrWVdJOW9MNk5Gb1lRLV9Gb2FqMzJTd25IcEgwZFpVNXR1WHR1TkdXOHAxOGFfWDIybklIUDFYRnllQ2YzT1docF81d2RmSHI3d2l5eWxlYnVPclo5a29fY0dZUkRQa0FoU0FjVXVJWWtlMUIyeTJwcDREZnRRZ2JDU0xHVWRna2tLWTl4c201akZqVWV3NkhtYjNPMURjd2YzQ3JIbjJFOTI5bXI5dS01eDFVV1JhaWQ5ZENBb1QyOTRpZVhyMVJWTEQxa2lsTEtFb1VLNGVBM1g4Slg1RUNTX1lpSENRRXBFWkNSZHpfbEFYUWc2dUQ?oc=5)
+
+---
+
 ### [80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人 發燒已是晚期](https://news.google.com/rss/articles/CBMizgNBVV95cUxQUnd4Nkhta0RTY0IxQ04zT3F6NXNIbVFVY2hQaFJDR3RYdm8zZFIwNzJ5WUFXR1dhbkpGT0dJekhjVDVLb1RWV3VsenB4bUFycEppaDU2SW9TZUo4Y0I5YmpiclJBSkJrU1hjWlA3a3VWWkFKaE5IUVVqYmpNTldTRjU1S0FnVExjSGExRWVGdVZmR3BmcVgxM3lVSVczazVTQklDaF9ObGkwMzJYSlJOeHN1MFFsM24xcS03Z0I3YjBCSjJ5dlN5Q0lhNXNndDZXUGFvaHFlRWlOUWZlZ0hvTkhwbXFGdWUyLWRyNVNkQ0pERkY2ZnJlWGU2OEMwc2hib21SaHI3X3pzazdGVFdJUFdHVmZXOVZ6WXB3elNSRDlKVW5TTVZRVXlHUk55M1B3d0JMZVp5clJUclU3ajRURU8zc2RGZ2RJbGVfb2ZrQ0NBMzNsN3F6OHh6Mk12ZHprUm4yQjFDTWd4Q01PVlpwdnhHN2NRanJxRDB2TklqeDV5Tko5cTFrc214RWtSSGlZbFVJREtXQzRxeF93cFk3VE9TTDVWMkszSndpUHlzc1hDUWdFa3NwZHlRbUd6RXVLN295bndLdUNoNXc5OFE?oc=5)
 
 2026-12-21 <span class="news-indication-tag">淋巴癌</span>
@@ -524,26 +544,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMizARBVV95cUxNUHVKUl9NS19FaFFZZFFaenozN1JkZW01c0podVNrTG85bUFZZmtGLXNNTl9xeHVGc2RDS0Q3elRqMndDRm9pUEhVSW15Q1R5TkdSYlFnRXJrbkVXYWxFcGozbEh1TmpmeEJyMXo3TWVqcF81Rl9zQmItYWF4XzFNOTAwMEhKcmNZR0c5aWJFRjVIMF8zR1g5TTBTQldtdFNQV3dZY0RYdjQzWXpab0VKNE5taXotNjQweXZrVW9rUTR1Yzc0NWwtRFh0bnhndnV6dW9adEROSF9hZjdwbDhrWUYwcVZfUVVGNGJ3NFRnMm0tVUE0UGRYMG1ybjZHUmJKTEM0LXRrdnZpUjJZUUpOMjRNVTctU1JULVgxaDMtS1ZBNGEyWFhTZnNiNE1PUjdpVHVtQVduNlNBY2dJX0w3alBSYzBSR3FpT1BkX1VsN1c3UnNYYy1uUnpfbTJpbVI4T1hqQkVkb09PM3lNRjI1MUZVWkJrcTN3ZUZkbFFnNkRJWUxpSlNzUGlwT3FJVlI3QVR4T0RXdXNfa2hJSmVlMElvYkZGYkxPT1hqYmpERmdGMkM5Y1BqdzM0el9LTFJwcUdLMXRwSU50TnJYdnZrb2JwQjNHaW55TjlPREVSbWVXM1lnY2NYZkZwWEJiQTV2dlA0VHpaZ2pub3VCZFhLVmtFdV85eS12S2trM0Zsa0sxTE1LbG4xZHBfOHc1cExzTmdvNGw0aVZGSGFETWZRcDE4MGcyUW5TVllqT3FENGZkT0ZGR3F4VFJ5RUc?oc=5)
-
----
-
-### [獨／謝金晶切4.5公分腫瘤「胸留凹洞」！體內仍有2顆：很怕又變大](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jUVIyMWdNX2NMX0RLc2duNkJQQnZlTF92ckhNQWpzUGdWNmo1WUlEVTh2Y2xRRDhPYllwRml3MXpfaU1yVDFsQlRFZklsVnFvMlozSEgwZHR2QjFNa0dYNGZR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jUVIyMWdNX2NMX0RLc2duNkJQQnZlTF92ckhNQWpzUGdWNmo1WUlEVTh2Y2xRRDhPYllwRml3MXpfaU1yVDFsQlRFZklsVnFvMlozSEgwZHR2QjFNa0dYNGZR?oc=5)
-
----
-
-### [乳癌居女性癌症之首！「一站式篩檢」破除沒隱私、怕痛心魔](https://news.google.com/rss/articles/CBMiUEFVX3lxTE95Nkpja0dKbzlPRU5STGJLeDN5b2dlNjl4N05wQ3NjNFpRb0RPekQ4dTJtSHJIY2gxeFVlUFhHcnYxdUNUdnhiQ3dITzBtc25X?oc=5)
-
-2026-12-18 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE95Nkpja0dKbzlPRU5STGJLeDN5b2dlNjl4N05wQ3NjNFpRb0RPekQ4dTJtSHJIY2gxeFVlUFhHcnYxdUNUdnhiQ3dITzBtc25X?oc=5)
 
 ---
 

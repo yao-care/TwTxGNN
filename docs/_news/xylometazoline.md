@@ -36,6 +36,16 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [常擁抱感冒症狀較輕！400人感冒病毒實驗揭密，吵架後更該抱一下！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rMFAweE5EYXRxVWk4QnRxVnhvR3ZtdkZYOWhpbkpFZl80QW5EMGUzNkNNT2dCZkpOUmw5ME9nOGR1d0t1M016bmJRRzQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rMFAweE5EYXRxVWk4QnRxVnhvR3ZtdkZYOWhpbkpFZl80QW5EMGUzNkNNT2dCZkpOUmw5ME9nOGR1d0t1M016bmJRRzQ?oc=5)
+
+---
+
 ### [流感升溫！感冒藥恐致嗜睡 中榮提醒注意開車安全](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mV25FZUtnMEdyX0t6SzVBY3FqT080S0x2ZGlwRl85Yk9Sc2x0anVjUmJodGQ2UkhsMjY2TlI2ZjY1N1lfTUhvdTRHYlFZRVVHeXBsU2xR?oc=5)
-
----
-
-### [以為只是過敏竟動手術！31歲女子鼻塞數月　息肉塞住鼻腔](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KSnBkX2ZOUUhvRklMVkV5WU5FQzNVRVNfaXZId3hzQmVLVDlBYUI3UlBaU3dhSlNDZTFSRkJyZTF2Z1NPS2I1eVpfTVhleXpWOXJyOVRn0gFWQVVfeXFMTUpKcGRfZk5RSG9GSUxWRXlZTkVDM1VFU19pdkh3eHNCZUtUOUFhQjdSUFpTd2FKU0NlMVJGQnJlMXZnU09LYjV5Wl9NWGV5elY5cnI5VGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">鼻塞</span>
-
-<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KSnBkX2ZOUUhvRklMVkV5WU5FQzNVRVNfaXZId3hzQmVLVDlBYUI3UlBaU3dhSlNDZTFSRkJyZTF2Z1NPS2I1eVpfTVhleXpWOXJyOVRn0gFWQVVfeXFMTUpKcGRfZk5RSG9GSUxWRXlZTkVDM1VFU19pdkh3eHNCZUtUOUFhQjdSUFpTd2FKU0NlMVJGQnJlMXZnU09LYjV5Wl9NWGV5elY5cnI5VGc?oc=5)
 
 ---
 

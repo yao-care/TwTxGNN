@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Inclisiran 的相關健康新聞報導。原適應症：原發性高血脂症（家族性高膽固醇血症僅適用於異合子型 HeFH）：作為飲食及其他降血脂藥品（例如最大耐...。預測適應症 9 個。"
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Inclisiran 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Inclisiran 有什麼相關新聞？">
-<strong>Inclisiran</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Inclisiran</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（8 則）
+
+### [冬至燉補湯、喝潤喉茶又吃中藥，小心甘草重複攝取！醫師提醒：長期過量恐血壓飆升、低血鉀](https://news.google.com/rss/articles/CBMi8ANBVV95cUxOMHd4QkxicEl2eGttRWhqQUwyYmZVdWNobmhjNmw3MnF6N1ZoVjRSWjN6RGhiQ084NjdzX3UyZUs0eE9zdzhIR2JvaVVJa0hXc2ppUGhTQXU5MXhRVk1EYUt1UU1DZ0FZR2hNQURKM1VqNmlBZVZ3SFNxVUpaSWtDX2xHb2MwSFdxbXVuYXFLcHl5MHZXVDgta2JDR2VibXgxRmY5MklTa3ZiYWgycmpTSnBhc2F5SjJSY1RtTFUxdzJva19wYjZ4VzlDQzZDVkFjS2t6QVB5elVTRkg3WDhIUzhBRmotbjRONVFrWTZLT2g1cC1RZVRaWHpwczNLWFN0T1V4LWtMWXhoUkZwcEtsS2dqdlllMXhlck5PVWhkcktLeTZwdnpvTU1Za3B3RWE2M3VvZ3pvV2RIMWV2enlHMFR5enQyRlpwVzNiXzdOblkyOFpnV2F4MVVhUWNxczQwM0Q1RUhXNXd6QzdjdmtRS01wSzcxYVJoRVV1UHdGbXQ4bkdWT2VsWHJWQmp4elFlQU1rNmxGZjJPSGJzcE5LTlpWRUg4WjRTWnVicnZvaGJMUlVvYjFSS2cxUkIzSERkUjFCYlJVRnJZWnR2TjN4bnhwaGpHbFRkMGZCdmI2UXRvR244YzJCSjh2LVdmYVU2?oc=5)
+
+2026-12-22 <span class="news-indication-tag">低血鉀</span>
+
+<span class="news-basis">對應：「低血鉀」→ 預測適應症「鉀缺乏症 (potassium deficiency disease)」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi8ANBVV95cUxOMHd4QkxicEl2eGttRWhqQUwyYmZVdWNobmhjNmw3MnF6N1ZoVjRSWjN6RGhiQ084NjdzX3UyZUs0eE9zdzhIR2JvaVVJa0hXc2ppUGhTQXU5MXhRVk1EYUt1UU1DZ0FZR2hNQURKM1VqNmlBZVZ3SFNxVUpaSWtDX2xHb2MwSFdxbXVuYXFLcHl5MHZXVDgta2JDR2VibXgxRmY5MklTa3ZiYWgycmpTSnBhc2F5SjJSY1RtTFUxdzJva19wYjZ4VzlDQzZDVkFjS2t6QVB5elVTRkg3WDhIUzhBRmotbjRONVFrWTZLT2g1cC1RZVRaWHpwczNLWFN0T1V4LWtMWXhoUkZwcEtsS2dqdlllMXhlck5PVWhkcktLeTZwdnpvTU1Za3B3RWE2M3VvZ3pvV2RIMWV2enlHMFR5enQyRlpwVzNiXzdOblkyOFpnV2F4MVVhUWNxczQwM0Q1RUhXNXd6QzdjdmtRS01wSzcxYVJoRVV1UHdGbXQ4bkdWT2VsWHJWQmp4elFlQU1rNmxGZjJPSGJzcE5LTlpWRUg4WjRTWnVicnZvaGJMUlVvYjFSS2cxUkIzSERkUjFCYlJVRnJZWnR2TjN4bnhwaGpHbFRkMGZCdmI2UXRvR244YzJCSjh2LVdmYVU2?oc=5)
+
+---
+
+### [冬至補湯、藥茶別喝過頭！中醫提醒甘草重複攝取恐引發血壓升高、低血鉀](https://news.google.com/rss/articles/CBMiywJBVV95cUxQYkNfQVg5c0RpaFBsUFVqOE5pTWtTQUd5UVZRYVBJV1REcFNXUFZ5QWpOMWNoWHhyWFoxMUdyYWgta2t6TGprdkU4bE9rTGdDckRnbXlSWEVCa1BNMy1PcklhOC1Ec0w0RWttSWlFVXVnazZ0SWt4LWxNX09PcS0wWFVEbkVoNjhxNDEyb1dfRFFVWmRKY2JlNlgtR2dUR19wQlJRTmExWGlvRzdvYTVqRnM0YnBJLTA5b2xOc3p5MUZyX2ZlakVyQ1ljQVIzMnVYbmxaSWxDQi01X2tnVkpiUlBaZnFxUGotandFUlBQdHBxMWhNZ3psT3d4cng2UkZOd0ZqSjBtc2xmcW1ybklUbUljVE1aMFRUREZZNjM2RVUwU09IMkZaM01Pc0E3Y3lzQWNWazNDMUk3ZzRyQ2lxVmdiaDZaX1BiM2ZF?oc=5)
+
+2026-12-22 <span class="news-indication-tag">低血鉀</span>
+
+<span class="news-basis">對應：「低血鉀」→ 預測適應症「鉀缺乏症 (potassium deficiency disease)」（L5）</span>
+
+來源: [https://www.yesmedia.com.tw/](https://news.google.com/rss/articles/CBMiywJBVV95cUxQYkNfQVg5c0RpaFBsUFVqOE5pTWtTQUd5UVZRYVBJV1REcFNXUFZ5QWpOMWNoWHhyWFoxMUdyYWgta2t6TGprdkU4bE9rTGdDckRnbXlSWEVCa1BNMy1PcklhOC1Ec0w0RWttSWlFVXVnazZ0SWt4LWxNX09PcS0wWFVEbkVoNjhxNDEyb1dfRFFVWmRKY2JlNlgtR2dUR19wQlJRTmExWGlvRzdvYTVqRnM0YnBJLTA5b2xOc3p5MUZyX2ZlakVyQ1ljQVIzMnVYbmxaSWxDQi01X2tnVkpiUlBaZnFxUGotandFUlBQdHBxMWhNZ3psT3d4cng2UkZOd0ZqSjBtc2xmcW1ybklUbUljVE1aMFRUREZZNjM2RVUwU09IMkZaM01Pc0E3Y3lzQWNWazNDMUk3ZzRyQ2lxVmdiaDZaX1BiM2ZF?oc=5)
+
+---
 
 ### [吞藥只喝一口水？藥師警告：這動作超危險 嚴重恐導致食道潰瘍](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81VV9RWTYxR1dNNk5aVVh3X2hmemFIcEVLeVZBTzlheVJDV0VHZkI4UzJqOXA4SXVVOURtVVdfZklNZWFHczlZYXNaTnFFSHdzQWxyag?oc=5)
 

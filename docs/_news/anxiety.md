@@ -53,7 +53,7 @@ last_modified_at: 2026-12-22
 
 2026-12-21
 
-來源: [Heho健康](https://heho.com.tw/archives/390614) · [Heho健康](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nOFVnQzlnZjRjYUJHWFlqbms4MVloamFTTldwWkdhemRzemt0MndacFJNZkV6NmhrYzBRdFNfVW1jN05YanA4NDRnNA?oc=5)
+來源: [Heho健康](https://heho.com.tw/archives/390614)
 
 ---
 
