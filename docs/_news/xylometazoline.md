@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。原適應症：暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水症狀。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Xylometazoline 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感升溫！感冒藥恐致嗜睡 中榮提醒注意開車安全](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
+
+---
 
 ### [下雨天就生病、全身痠痛？中西醫解析「氣象病」5 大常見症狀與排濕解方](https://heho.com.tw/archives/60870)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「鼻塞」→ 原適應症</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KSnBkX2ZOUUhvRklMVkV5WU5FQzNVRVNfaXZId3hzQmVLVDlBYUI3UlBaU3dhSlNDZTFSRkJyZTF2Z1NPS2I1eVpfTVhleXpWOXJyOVRn0gFWQVVfeXFMTUpKcGRfZk5RSG9GSUxWRXlZTkVDM1VFU19pdkh3eHNCZUtUOUFhQjdSUFpTd2FKU0NlMVJGQnJlMXZnU09LYjV5Wl9NWGV5elY5cnI5VGc?oc=5)
-
----
-
-### [感冒吃維生素C好得比較快？醫師揭實際效果：不是吃愈多愈好](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NTWRoaXZRbzJ3RkFkUDA1b0MwM3VYU2NsTVdjRTlIV09RcHV6d1RQb3ZzOEctMGp1MDM5V05sVkFVNzc2dG8xV1d5bHhHU2tnZUp6andMYXQ4eE1B0gFiQVVfeXFMUExFU0dIbXE5Z2lIZTB0c0JzR0tnbVRZblpuZXJqWU1IbW1uVmlYR0FURmc2cExhdFFyQ3AzMWlhQ05nM0VxdG9mSDU3RXhyN0Vqb3YzcTRaSGhjcXpuQnNIWHc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NTWRoaXZRbzJ3RkFkUDA1b0MwM3VYU2NsTVdjRTlIV09RcHV6d1RQb3ZzOEctMGp1MDM5V05sVkFVNzc2dG8xV1d5bHhHU2tnZUp6andMYXQ4eE1B0gFiQVVfeXFMUExFU0dIbXE5Z2lIZTB0c0JzR0tnbVRZblpuZXJqWU1IbW1uVmlYR0FURmc2cExhdFFyQ3AzMWlhQ05nM0VxdG9mSDU3RXhyN0Vqb3YzcTRaSGhjcXpuQnNIWHc?oc=5)
 
 ---
 

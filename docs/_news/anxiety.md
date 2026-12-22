@@ -3,9 +3,9 @@ layout: default
 title: "焦慮 (anxiety) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮 (anxiety) 的相關健康新聞報導。46 則新聞、3 個相關藥物。"
+description: "焦慮 (anxiety) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="焦慮 (anxiety) 有什麼相關新聞？">
-<strong>焦慮 (anxiety)</strong> 目前有 <strong>46 則</strong>相關新聞報導，3 個相關藥物。
+<strong>焦慮 (anxiety)</strong> 目前有 <strong>50 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,77 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（46 則）
+## 相關新聞（50 則）
+
+### [準退休族陷股災焦慮 美案例對打工仔啟示](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdzlWNVlFMVBzd2ZlU3B0bUdGb05NV1NVVzVqeDJoTUxtell1YUhkMWYyeE1jeDZtclhJOGwxX3QyU2k5N084d0F0UnpyOGRub1ZyNGZrb1I2TFhoem5yZUxRcWJrY29HQUVQb2VUXzJLdmNuMS1KVmY3UndlUHFtT0NNVUZxWnlnZGFyVzlGb3dvV2p6TFdVbDZ3TFdXZXEtOG5LMWxfVzV1elE3aDBObFpqN1VCNzd4NGl6dmNlN3l6REJzZXRINmpVYWRKZnNnNlBrbGpIUkVVQVdDTE9zek9uTF9QYWNFczNfeDJ3Tm43a180SWF4d1lqdnQyVjl2enFyTXNsZUFhNElWVGNZeE1uRW82ZEZBX1I0SGpMUkpZX0wxdDcyWHNMWmU0S0xpYXUyV2RMdG4wSTZSejd4cmh1dw?oc=5)
+
+2026-12-21
+
+來源: [信報網站](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdzlWNVlFMVBzd2ZlU3B0bUdGb05NV1NVVzVqeDJoTUxtell1YUhkMWYyeE1jeDZtclhJOGwxX3QyU2k5N084d0F0UnpyOGRub1ZyNGZrb1I2TFhoem5yZUxRcWJrY29HQUVQb2VUXzJLdmNuMS1KVmY3UndlUHFtT0NNVUZxWnlnZGFyVzlGb3dvV2p6TFdVbDZ3TFdXZXEtOG5LMWxfVzV1elE3aDBObFpqN1VCNzd4NGl6dmNlN3l6REJzZXRINmpVYWRKZnNnNlBrbGpIUkVVQVdDTE9zek9uTF9QYWNFczNfeDJ3Tm43a180SWF4d1lqdnQyVjl2enFyTXNsZUFhNElWVGNZeE1uRW82ZEZBX1I0SGpMUkpZX0wxdDcyWHNMWmU0S0xpYXUyV2RMdG4wSTZSejd4cmh1dw?oc=5)
+
+---
 
 ### [年底越忙越焦慮？原來冬至「小團圓」的儀式感，反而能啟動副交感神經讓大腦真正放鬆](https://heho.com.tw/archives/390614)
 
 2026-12-21
 
-來源: [Heho健康](https://heho.com.tw/archives/390614)
+來源: [Heho健康](https://heho.com.tw/archives/390614) · [Heho健康](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nOFVnQzlnZjRjYUJHWFlqbms4MVloamFTTldwWkdhemRzemt0MndacFJNZkV6NmhrYzBRdFNfVW1jN05YanA4NDRnNA?oc=5)
+
+---
+
+### [超加工食品可能不只影響身體健康！加拿大研究發現幼兒吃太多恐與焦慮、過動有關 - 食力 foodNEXT](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByRWNsZnlMT01SemRBVzR2cl9yaDNpMVhBd2Z0eGFNd3NXM1FIRkRCMV9CLTVveXhrWl9mcjJVeHg0aW1Ea2ZqSWwzSDJSeGlfU3lyN2dSNS1MNmxaQm5PQnpVYng?oc=5)
+
+2026-12-21
+
+來源: [食力 foodNEXT](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByRWNsZnlMT01SemRBVzR2cl9yaDNpMVhBd2Z0eGFNd3NXM1FIRkRCMV9CLTVveXhrWl9mcjJVeHg0aW1Ea2ZqSWwzSDJSeGlfU3lyN2dSNS1MNmxaQm5PQnpVYng?oc=5)
+
+---
+
+### [#育兒焦慮](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPcE44el9IVjdTRmFEWU10MkR0YVo1Mm9OVmdiMG5WblFqMkt5QXFmaTdyZ3k3bk56cjM2cGdVLVZ2MklvM0dhbnhkc1Z6dGc?oc=5)
+
+2026-12-21
+
+來源: [優活健康網](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPcE44el9IVjdTRmFEWU10MkR0YVo1Mm9OVmdiMG5WblFqMkt5QXFmaTdyZ3k3bk56cjM2cGdVLVZ2MklvM0dhbnhkc1Z6dGc?oc=5)
+
+---
+
+### [羅智強憂心大家土城相見 黃敬平：藍委焦慮非毫無原因](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNR2p0d0pfbk9WWXNDalJOVmxTZzBvMnhnbEVxeTBsQWgwdXpyRUJ3WE5WSkttejM5UGhOU2k2OU1yeWRiRzRNV210OEhQdDZ3YjRxMEhhckltVEJZSkg0Mm1mVy03LUhLX0VTUmtUODUxMUZZRWxyYzFpMXlJclJKaExHUnhvYjh1TTA0YkcteHQ1RGhZMFN0ekNVUkxsbF9iNlB4YmlLV1dKV2NEa2k2UnlGQ3REMjBvQkVRRlY1cDUwWmRNdDJqY0lsRmNHUFd0UlhPWUUtUjlmMlUzUGFoWXphYVhTM1BacmV0SUcyaFp2NV80Y29ZUUs0N3BvSEgzczBOMUQ2NHk0ZWZxY242NnlFZUI0c3kwTzdlbVFLRFU2dTdoRzhncERtN2Y2RjRmeVRabUN3UTR6SGJqUElSOXJHZHNqWWtDSXlYdlJWdHFKbmdGaE1EM3QtSWNpTFdyeUZfQV9wWmZ6dw?oc=5)
+
+2026-12-21
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNR2p0d0pfbk9WWXNDalJOVmxTZzBvMnhnbEVxeTBsQWgwdXpyRUJ3WE5WSkttejM5UGhOU2k2OU1yeWRiRzRNV210OEhQdDZ3YjRxMEhhckltVEJZSkg0Mm1mVy03LUhLX0VTUmtUODUxMUZZRWxyYzFpMXlJclJKaExHUnhvYjh1TTA0YkcteHQ1RGhZMFN0ekNVUkxsbF9iNlB4YmlLV1dKV2NEa2k2UnlGQ3REMjBvQkVRRlY1cDUwWmRNdDJqY0lsRmNHUFd0UlhPWUUtUjlmMlUzUGFoWXphYVhTM1BacmV0SUcyaFp2NV80Y29ZUUs0N3BvSEgzczBOMUQ2NHk0ZWZxY242NnlFZUI0c3kwTzdlbVFLRFU2dTdoRzhncERtN2Y2RjRmeVRabUN3UTR6SGJqUElSOXJHZHNqWWtDSXlYdlJWdHFKbmdGaE1EM3QtSWNpTFdyeUZfQV9wWmZ6dw?oc=5)
+
+---
+
+### [【即時新聞】全球網路攻擊頻傳引發資安焦慮，CrowdStrike(CRWD)大漲逾4%-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkpxTjFVTTY2dVNJNk8xajNnNWIzLTh2cTQ3VE0xS2hTc0VMSUVLMDQ3bWZOS3Q1aXBBc2xkVENJN1lVS25JeTc0VXg0MDMwUHR3YUxRdFlJMUp4OWRKOUxKLTFBdXAzb2Zqd1gtemJienNBSjNHRkxHUE9KdEJFV2pEUQ?oc=5)
+
+2026-12-21
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkpxTjFVTTY2dVNJNk8xajNnNWIzLTh2cTQ3VE0xS2hTc0VMSUVLMDQ3bWZOS3Q1aXBBc2xkVENJN1lVS25JeTc0VXg0MDMwUHR3YUxRdFlJMUp4OWRKOUxKLTFBdXAzb2Zqd1gtemJienNBSjNHRkxHUE9KdEJFV2pEUQ?oc=5)
+
+---
+
+### [80後死亡超千萬？大陸網路的年齡焦慮](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvNzd4VDFSVU8tX19IUGlKYk5EVU9CakZ4ZjF2eDNGWjFyZjlwZXVIcEVtSy0xVUp0T3VCR1NrUlpOVmhiRG1YNUJJTGh4ZDZ3b0RFSlZWZjRramFWMjlRcFBqTlJtTHV1UjNhVGt3?oc=5)
+
+2026-12-21
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvNzd4VDFSVU8tX19IUGlKYk5EVU9CakZ4ZjF2eDNGWjFyZjlwZXVIcEVtSy0xVUp0T3VCR1NrUlpOVmhiRG1YNUJJTGh4ZDZ3b0RFSlZWZjRramFWMjlRcFBqTlJtTHV1UjNhVGt3?oc=5)
+
+---
+
+### [聊出心的路／癌友最怕的不只是癌症！想擺脫焦慮、失眠，心理求助第一步怎麼走？](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UHBlbzRrMXlGZnBsWldMZk55eTN2MVJaNFVIZk9IaVhiQm5ETXdHZGZwOWs0TnVMbVRGbnoxN1hOT2Uwei1xd1NaZkFIX3VaNVktWG9vZEdDLXpsOEdfWDJn0gFiQVVfeXFMUDhQcGVvNGsxeUZmcGxaV0xmTnl5M3YxUlo0VUhmT0hpWGJCbkRNd0dkZnA5azROdUxtVEZuejE3WE5PZTB6LXF3U1pmQUhfdVo1WS1Yb29kR0Mtemw4R19YMmc?oc=5)
+
+2026-12-21
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UHBlbzRrMXlGZnBsWldMZk55eTN2MVJaNFVIZk9IaVhiQm5ETXdHZGZwOWs0TnVMbVRGbnoxN1hOT2Uwei1xd1NaZkFIX3VaNVktWG9vZEdDLXpsOEdfWDJn0gFiQVVfeXFMUDhQcGVvNGsxeUZmcGxaV0xmTnl5M3YxUlo0VUhmT0hpWGJCbkRNd0dkZnA5azROdUxtVEZuejE3WE5PZTB6LXF3U1pmQUhfdVo1WS1Yb29kR0Mtemw4R19YMmc?oc=5)
+
+---
+
+### [《匯市簡訊》澳元/美元小升，美股焦慮情緒緩解](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNNUVieVhuMEd3TWtQRlFndjFHYnpoa3haZ2ViZ1pLM19XWEZBRnBhNV95bXFpME1ZQ21zQ0FkdEZkTUVNelo3WTFqMzRIUXdZLXp3WnVLR1JNLUlYX3dsMEo4THJCUHhSRl9JVDRDcVllbGRvTzFB?oc=5)
+
+2026-12-21
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNNUVieVhuMEd3TWtQRlFndjFHYnpoa3haZ2ViZ1pLM19XWEZBRnBhNV95bXFpME1ZQ21zQ0FkdEZkTUVNelo3WTFqMzRIUXdZLXp3WnVLR1JNLUlYX3dsMEo4THJCUHhSRl9JVDRDcVllbGRvTzFB?oc=5)
 
 ---
 
@@ -142,6 +206,14 @@ last_modified_at: 2026-12-21
 2026-12-16
 
 來源: [台灣公益新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
+
+---
+
+### [新手爸性格大變「一點就炸」！醫：恐是焦慮作祟 腹式呼吸幫大腦降溫](https://news.google.com/rss/articles/CBMiekFVX3lxTFBJT2s4Q1JkdjFtLWpCR2FlQVFmZFl6RHN0Vy0zelRKTm5Lcmh3OUpIUzl6VldzMFNyRFk4LVk2dm1fU25iOHdyNVV1eXFIN1Vnemh6S3NEakNHSFdSNTg3Vkthc0JraXY2aUh2S09VaUY3b1I1U2xxRHJ3?oc=5)
+
+2026-12-16
+
+來源: [美麗島電子報](https://news.google.com/rss/articles/CBMiekFVX3lxTFBJT2s4Q1JkdjFtLWpCR2FlQVFmZFl6RHN0Vy0zelRKTm5Lcmh3OUpIUzl6VldzMFNyRFk4LVk2dm1fU25iOHdyNVV1eXFIN1Vnemh6S3NEakNHSFdSNTg3Vkthc0JraXY2aUh2S09VaUY3b1I1U2xxRHJ3?oc=5)
 
 ---
 
@@ -366,46 +438,6 @@ last_modified_at: 2026-12-21
 2026-12-02
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ROHJZYjVIeld5VnhSY0pxVXk3b0FDS2trR3VHd1hVNDhrQ052MlZGVFZrcktzcEwyNnR2NEtKekNycWpZT0EyWURTZVctMG5EVFBTR1hXUzlrYW5i?oc=5)
-
----
-
-### [《妻子的誘惑》惡女蔡煐引認離婚！焦慮暴食胖到95公斤 狠甩40公斤復出](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hZWlMUkp0Qk9nUG1ybFJYQVFtZGhrSkNiSWRXN055SU9aMXNwbVo0TWtYYkdVVXcxeGhpYUtLbmRiejFJcHhOTW5adllSVkpDX2dzMXZZZ2dXQdIBX0FVX3lxTE92dEN1OE0yMEhnaThSNHBGeENlT0pzWVNfVVFMdVU3ajhacXRsTTlOM0djNFd6N1RjUG1nbUxBT0RYQWZ6aGQyZE5ieURfWnJhSGhZOUpRX3ZjUDR5SmVZ?oc=5)
-
-2026-12-02
-
-來源: [噓！星聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hZWlMUkp0Qk9nUG1ybFJYQVFtZGhrSkNiSWRXN055SU9aMXNwbVo0TWtYYkdVVXcxeGhpYUtLbmRiejFJcHhOTW5adllSVkpDX2dzMXZZZ2dXQdIBX0FVX3lxTE92dEN1OE0yMEhnaThSNHBGeENlT0pzWVNfVVFMdVU3ajhacXRsTTlOM0djNFd6N1RjUG1nbUxBT0RYQWZ6aGQyZE5ieURfWnJhSGhZOUpRX3ZjUDR5SmVZ?oc=5)
-
----
-
-### [TRXDEFI：告別月底餘額焦慮 在震盪市里做個安穩的「鏈上包租公」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QMlBicDhGZmxFZG5FY3BmSnAzdkoxcHNsUUt3WERSLUhkOUJmMmZhWFk4V1R4eXhVTTFZTHhWUVNDV2p1aDlMN192LW1QaEE?oc=5)
-
-2026-12-02
-
-來源: [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QMlBicDhGZmxFZG5FY3BmSnAzdkoxcHNsUUt3WERSLUhkOUJmMmZhWFk4V1R4eXhVTTFZTHhWUVNDV2p1aDlMN192LW1QaEE?oc=5)
-
----
-
-### [中美論壇社》衰敗霸權的焦慮（佟秉宇）](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNSGRWeHp4dHJpVFNkakU2aUZYS0pVZlVnWUNWZy1ocUEzbU05akZpQU91Mk1ZdnpJUGc0d0JRejFtNnNib2RfUVNOWkhDNTV5YU1RZlRERkhDWWh5ei1CWFY1STZ1b00?oc=5)
-
-2026-12-01
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNSGRWeHp4dHJpVFNkakU2aUZYS0pVZlVnWUNWZy1ocUEzbU05akZpQU91Mk1ZdnpJUGc0d0JRejFtNnNib2RfUVNOWkhDNTV5YU1RZlRERkhDWWh5ei1CWFY1STZ1b00?oc=5)
-
----
-
-### [看起來乖巧又安靜，竟也可能是ADHD？醫揭分心型3大特徵，長期挫折恐引發憂鬱、焦慮](https://news.google.com/rss/articles/CBMiakFVX3lxTFBVekhGcUJOcHRORC1JQkdIVGp1SEl6bFJNbEdqLWpGWi03QTZkeFBTbXliekpEMm1QWkdsZkhqZFdheEhtd2VsbzFOV09yYUFLdm1CbjdjbXZ2RmJtN0J0a3gtZ2VGcEN0ZEE?oc=5)
-
-2026-12-01
-
-來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBVekhGcUJOcHRORC1JQkdIVGp1SEl6bFJNbEdqLWpGWi03QTZkeFBTbXliekpEMm1QWkdsZkhqZFdheEhtd2VsbzFOV09yYUFLdm1CbjdjbXZ2RmJtN0J0a3gtZ2VGcEN0ZEE?oc=5)
-
----
-
-### [心理健康︱親睹同事猝死衝擊一幕男子反覆頭痛活在焦慮慘被家人斥扮病醫生揭成因：1類人常見](https://news.google.com/rss/articles/CBMi4wRBVV95cUxQSEEwdWh4ZDBFUG8tRmNfVHk5enZ0SGhHbHp2NTItd1B3YVE0TVJ5RlBBMEdWRDlfT0V0SldvQV9sejEtUW0xakhpR1U4VGM3YjZBQU44NmhQaXdQTDFQanZObW1YcWdEd1lRTktXNjVVRHNwbDR6N1VBOUM2NllHWFdnUFZVd1h5Wmx6b0xnZGJZY3VXR0ZrWERzSEpENDVOUTB3TWN0UHRtX2cwM21jVS1KUUkxTkhfd3dta1hPc1lGalZoX1JldHZyYkVseXFSc1dfbXlpWFFhT1doOExwUkZmdFRTWU9xeFczTVJGX3Q3YkE1RHNHMWVMeFBxNWhtLVZzYXRtM2tpSXRCeS1FRWxhODRpWUx3b1NaOTRQQTVTWTRpMEhrSHM1Q09NZ1R3SVA0NmNVaGowUjVOQ0VpT2FiZFdYUWJWR1k0Y0pUR2xycEIzR2ctaERlU0VjSnBqREN6Zk81QTU2bEpudzU2S3FUd1dPTTAxMERqdVhMaGY2M3g5a2NpZ2tVd29hSnNtbXNEU2tTNUlVdEgzXzNGblpaNkp4eEJDWmFiTVZNUjdBZU8wWUpORURFZ1AtamkzZ05mUnpNVVBSN0t4clJVR1dUU3RKR18xSFQzR1Jqd2JwVXR0U0ttamdqNGh2Um5Fb0puQ29NeHAtVWlxeEY5YkRVdV9KbFRxTmxCa0lPQnBFZ1ViTFpleE1wa2ZqUWpQdExodGl2bERVSFlBZ0FGM0hOb0ZydVpCRFpFeGR2R2ZKbWN4amVnbVFJc0t5bWxJS3J2V0NfNjlRUzZRRG0zSnNDQQ?oc=5)
-
-2026-11-26
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi4wRBVV95cUxQSEEwdWh4ZDBFUG8tRmNfVHk5enZ0SGhHbHp2NTItd1B3YVE0TVJ5RlBBMEdWRDlfT0V0SldvQV9sejEtUW0xakhpR1U4VGM3YjZBQU44NmhQaXdQTDFQanZObW1YcWdEd1lRTktXNjVVRHNwbDR6N1VBOUM2NllHWFdnUFZVd1h5Wmx6b0xnZGJZY3VXR0ZrWERzSEpENDVOUTB3TWN0UHRtX2cwM21jVS1KUUkxTkhfd3dta1hPc1lGalZoX1JldHZyYkVseXFSc1dfbXlpWFFhT1doOExwUkZmdFRTWU9xeFczTVJGX3Q3YkE1RHNHMWVMeFBxNWhtLVZzYXRtM2tpSXRCeS1FRWxhODRpWUx3b1NaOTRQQTVTWTRpMEhrSHM1Q09NZ1R3SVA0NmNVaGowUjVOQ0VpT2FiZFdYUWJWR1k0Y0pUR2xycEIzR2ctaERlU0VjSnBqREN6Zk81QTU2bEpudzU2S3FUd1dPTTAxMERqdVhMaGY2M3g5a2NpZ2tVd29hSnNtbXNEU2tTNUlVdEgzXzNGblpaNkp4eEJDWmFiTVZNUjdBZU8wWUpORURFZ1AtamkzZ05mUnpNVVBSN0t4clJVR1dUU3RKR18xSFQzR1Jqd2JwVXR0U0ttamdqNGh2Um5Fb0puQ29NeHAtVWlxeEY5YkRVdV9KbFRxTmxCa0lPQnBFZ1ViTFpleE1wa2ZqUWpQdExodGl2bERVSFlBZ0FGM0hOb0ZydVpCRFpFeGR2R2ZKbWN4amVnbVFJc0t5bWxJS3J2V0NfNjlRUzZRRG0zSnNDQQ?oc=5)
 
 ---
 

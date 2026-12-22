@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -33,6 +33,14 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感升溫！感冒藥恐致嗜睡 中榮提醒注意開車安全](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
+
+2026-12-21
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
+
+---
 
 ### [下雨天就生病、全身痠痛？中西醫解析「氣象病」5 大常見症狀與排濕解方](https://heho.com.tw/archives/60870)
 
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-20
 2026-12-01
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPOFQ3REJQTHRKN2dfN0N6Z2V0WTljR2M3SWpNMmQ4azlMRnpLR1hKSVJxdFdEQmlCTGlXTkZlamlTMGFIQlU2SWVJQzRZVUdXWXBnMHNSUkJlMU1abFRzSlJrU3BvYTBES25pODZWUmpnZFhVSXR4QncwYWNYX3NPcG9KaWF6MlRXM3BlZWN6Sk1yOWdJb3ZPN2NKUTdBSW1SbGNDSkl6VExzdkx0Mm1QR1QwLWJkS3NkRFBlSjRWektxczdLM18yLXRMbks5dml0X2Z3Y3FZdndqd2RYa2l0TEtsRjJGZUo3N3hqemYtLWVNVzdwRkZaanRUemRnWHBsTE5zczZoMmJoLU5HOEtfZW5zM3M4Um9scldjY3ZoMDBTaC1qMEJTNnpqU2tXUnhFMU1fQWhsUHVUYWlub2REbWN5elRlWGIwWUF0V1BYM1lsMlVPM2QwSTE4V0hIZw?oc=5)
-
----
-
-### [感冒後出現聽覺模糊？恐屬耳咽管障礙！醫生解構成因症狀 長期忽視易誘發中耳炎](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
-
-2026-12-01
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMi8wNBVV95cUxOc0RDUXA5bXp1d05TZlV3M1lydlZDTExXQmFwQUd4LXVhOXZXOVpUdlgySkxNSm54M3NvcldJLWpBNGQ3WkNXTTZuS0dBWlBBT1NOX2t2NnJlNjY2UXRYS3E4ekY2aEQ3aEVfU2JfMW9ybFAxSGdQTnBtYzhsd0tFdjlnZXJJcmVKdXJ0eF9scEoyMGJHSllSVHNxUnU1c3c3VHBTOE82VGZIMnhncTVuRS1ZWGxMdFBQaktjZkVIUUc1c0t3aUNnZkNrQ3VjOHhERlVNMVZqSEZPeXRlRkhQOGE3NENpY0VzTnQ3d0dPemUyVnozWXM2SXc5MEkzcldPUUdGWjk3djZxbzdxUUZPaWM0N2RJcUtaWURvMkgxeFl3RzRZOFRrLTd0ajJzR3Z5UlFzcFBKYjFVZHR6di1HUkh4OGx3ek9SSjhjSHhobk1OdHpMVHpiNlBuWU1Ia01XaEkxSVgxTV9GRllUQ0NYbkE5UV9uZ2RJVVF5T21yeTcwMFY3QlpBU1UwX0cyWVo5M25ka0VQb2hNY0JBSGV1ZzNzbGg0d1k3anBuaUtnb3BuNXdkQXhzT3llM3Rxci00MzZTOEJ4M3YzNlJ6dmJRbWMxQ3JpZmtqaEotSGdJVVRNbXlmT2JNWjZnb1BNZ2FVUHJV?oc=5)
 
 ---
 

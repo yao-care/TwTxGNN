@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。原適應症：慢性阻塞性支氣管炎、支氣管氣喘。; 慢性阻塞性支氣管炎、支氣管氣喘; 慢性阻塞性肺疾、支氣管氣喘; ...。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Ipratropium 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-20
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感升溫！感冒藥恐致嗜睡 中榮提醒注意開車安全](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
+
+---
 
 ### [下雨天就生病、全身痠痛？中西醫解析「氣象病」5 大常見症狀與排濕解方](https://heho.com.tw/archives/60870)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「鼻塞」→ 原適應症</span>
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWFh4TS11ZjlzbU1fUEhrR3ZPUUhNZ2V4c3MtLXhfVkQ4M2VTNTJCcjVtSzBqcVlpbTZxcXJRcVlmVFktMjBacmZKSFhSUHFScURtdEFldXpTY3NZamfSAUtBVV95cUxQa1FxZ3daVnNtNFhxMHpSMVJ5bHRoangwbko4M2ZpVGhKVUVfdW1xNXNJU3M1Uk40WnMxYUhhNm5LdFFEaGplTlFDeVE?oc=5)
-
----
-
-### [鼻塞狂吸薄荷棒緩解？醫曝真相：常用恐害鼻黏膜乾裂流鼻血](https://news.google.com/rss/articles/CBMiTEFVX3lxTE93ZnhlVW9NN1FaYnFvUHpfLVdoa2xaSlVfMTY0eG1XblU0YkFvSW9adDltRUJoY01hV0p4OVZlTHhnOEhTTElGTm1XODA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">鼻塞</span>
-
-<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE93ZnhlVW9NN1FaYnFvUHpfLVdoa2xaSlVfMTY0eG1XblU0YkFvSW9adDltRUJoY01hV0p4OVZlTHhnOEhTTElGTm1XODA?oc=5)
 
 ---
 

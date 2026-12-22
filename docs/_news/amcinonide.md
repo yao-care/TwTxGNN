@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Amcinonide 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-19
 </div>
 
 ## 相關新聞（50 則）
+
+### [80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人 發燒已是晚期](https://news.google.com/rss/articles/CBMizgNBVV95cUxQUnd4Nkhta0RTY0IxQ04zT3F6NXNIbVFVY2hQaFJDR3RYdm8zZFIwNzJ5WUFXR1dhbkpGT0dJekhjVDVLb1RWV3VsenB4bUFycEppaDU2SW9TZUo4Y0I5YmpiclJBSkJrU1hjWlA3a3VWWkFKaE5IUVVqYmpNTldTRjU1S0FnVExjSGExRWVGdVZmR3BmcVgxM3lVSVczazVTQklDaF9ObGkwMzJYSlJOeHN1MFFsM24xcS03Z0I3YjBCSjJ5dlN5Q0lhNXNndDZXUGFvaHFlRWlOUWZlZ0hvTkhwbXFGdWUyLWRyNVNkQ0pERkY2ZnJlWGU2OEMwc2hib21SaHI3X3pzazdGVFdJUFdHVmZXOVZ6WXB3elNSRDlKVW5TTVZRVXlHUk55M1B3d0JMZVp5clJUclU3ajRURU8zc2RGZ2RJbGVfb2ZrQ0NBMzNsN3F6OHh6Mk12ZHprUm4yQjFDTWd4Q01PVlpwdnhHN2NRanJxRDB2TklqeDV5Tko5cTFrc214RWtSSGlZbFVJREtXQzRxeF93cFk3VE9TTDVWMkszSndpUHlzc1hDUWdFa3NwZHlRbUd6RXVLN295bndLdUNoNXc5OFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMizgNBVV95cUxQUnd4Nkhta0RTY0IxQ04zT3F6NXNIbVFVY2hQaFJDR3RYdm8zZFIwNzJ5WUFXR1dhbkpGT0dJekhjVDVLb1RWV3VsenB4bUFycEppaDU2SW9TZUo4Y0I5YmpiclJBSkJrU1hjWlA3a3VWWkFKaE5IUVVqYmpNTldTRjU1S0FnVExjSGExRWVGdVZmR3BmcVgxM3lVSVczazVTQklDaF9ObGkwMzJYSlJOeHN1MFFsM24xcS03Z0I3YjBCSjJ5dlN5Q0lhNXNndDZXUGFvaHFlRWlOUWZlZ0hvTkhwbXFGdWUyLWRyNVNkQ0pERkY2ZnJlWGU2OEMwc2hib21SaHI3X3pzazdGVFdJUFdHVmZXOVZ6WXB3elNSRDlKVW5TTVZRVXlHUk55M1B3d0JMZVp5clJUclU3ajRURU8zc2RGZ2RJbGVfb2ZrQ0NBMzNsN3F6OHh6Mk12ZHprUm4yQjFDTWd4Q01PVlpwdnhHN2NRanJxRDB2TklqeDV5Tko5cTFrc214RWtSSGlZbFVJREtXQzRxeF93cFk3VE9TTDVWMkszSndpUHlzc1hDUWdFa3NwZHlRbUd6RXVLN295bndLdUNoNXc5OFE?oc=5)
+
+---
 
 ### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「濕疹」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNNGJ4V3dHTU41R3JhQ0ZESjhxeEp0c1VDQmh5YW5hYTY1SVBCVkFtaS1oZTdnbnZVMk9UYWVwUHBFakJ4X0Vfa0M5eFFkb21ucktkSW01dy1uMDRfY2ZsTlZqRkZBV1Y4WG94TG9mVzN5Yk9Ba0ZEYU1WNVJBSGVfSkRuU1VtaFF3dklkSzYyVWYySTIwU2xaZ19nSmlBeHg2aU92RE9KZHdEUG5lU3FoMzUzZVVBaFktZ0plVFRJNUNyTXJFN1dBVENTT29wT1NUVG9LWWxGQVduMTMtWFFnSWIybjVsbVplUEo2REMxZGdfTWJKZUFEaHBscW9QaUVMYUp4dC1DRVdHVm83eUd4ejVxZHVsbE5SREJRTjVXMXY2OE9uZTQ3VWtZNWN6RkZVQzlVVHoteklaQjhEc0hYd3pXS3lqYVIxSFUxT0luNUZ1SHdkWnY3UXhDSkxPSjRjNzR4eXVuM2I?oc=5)
-
----
-
-### [討論牆 | 45歲男嚴重乾癬需靠輪椅代步 生物製劑助成功穩控病情 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bUk1aTFmanJvRVVxaVE0czBqaTc2d291SHdQaVFZemVJLXlkdWdsbFVGbzhMN28waWxnb3loTlIzSnJsaVFzSzNIb3g1ckw0SFBHN0E5alJTY05rZlgtaEFrdnE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bUk1aTFmanJvRVVxaVE0czBqaTc2d291SHdQaVFZemVJLXlkdWdsbFVGbzhMN28waWxnb3loTlIzSnJsaVFzSzNIb3g1ckw0SFBHN0E5alJTY05rZlgtaEFrdnE?oc=5)
 
 ---
 

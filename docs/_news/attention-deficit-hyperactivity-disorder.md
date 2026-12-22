@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "過動症 (attention deficit-hyperactivity disorder) 相關新聞"
+title: "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。6 則新聞、9 個相關藥物。"
+description: "注意力不足過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。7 則新聞、9 個相關藥物。"
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
-# 過動症 (attention deficit-hyperactivity disorder) 相關新聞
+# 注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="過動症 (attention deficit-hyperactivity disorder) 有什麼相關新聞？">
-<strong>過動症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>6 則</strong>相關新聞報導，9 個相關藥物。
+<p class="key-answer" data-question="注意力不足過動症 (attention deficit-hyperactivity disorder) 有什麼相關新聞？">
+<strong>注意力不足過動症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>7 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「過動症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「注意力不足過動症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
+
+2026-12-18
+
+來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5) · [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kR1VKV3QwOUNKWjBBSTI5aUhBRmJYeVJUUU1ERTBKUWZ5VlBvOEdBRTFWZzBUSm41ZzlNQ0k0NVFDVDk4dGpOUk0xZ2tVeGxKNGF0UkhlY2FjTGo2amlLb21EMXhTNG90bTk0Mm1rSFMyQ2JpTmd3?oc=5)
+
+---
 
 ### [過動症可能不吵鬧！ 「分心型ADHD」 淪安靜的隱形患者](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWDgtZm9KMGZ4N25maDBUOTJoMzF2NXdJWjhSQndTamFrTlVsX3AxMmliRVpmWmM3RDNYbzBpc0M3NXZRNmMyR013?oc=5)
 
