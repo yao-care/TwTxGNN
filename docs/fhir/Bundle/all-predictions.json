@@ -2,7 +2,7 @@
   "resourceType": "Bundle",
   "id": "all-predictions",
   "type": "collection",
-  "timestamp": "2026-11-16T14:21:34.204299",
+  "timestamp": "2026-12-22T19:23:43.800357",
   "total": 2259,
   "link": [
     {
@@ -101494,8 +101494,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "aliskiren",
-              "display": "DB09026"
+              "code": "DB09026",
+              "display": "Aliskiren"
             }
           ],
           "text": "aliskiren"
@@ -101822,8 +101822,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "balsalazide",
-              "display": "DB01014"
+              "code": "DB01014",
+              "display": "Balsalazide"
             }
           ],
           "text": "balsalazide"
@@ -102342,8 +102342,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "cetuximab",
-              "display": "DB00002"
+              "code": "DB00002",
+              "display": "Cetuximab"
             }
           ],
           "text": "cetuximab"
@@ -102862,8 +102862,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "cobimetinib",
-              "display": "DB05239"
+              "code": "DB05239",
+              "display": "Cobimetinib"
             }
           ],
           "text": "cobimetinib"
@@ -103334,8 +103334,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "dexketoprofen",
-              "display": "DB09214"
+              "code": "DB09214",
+              "display": "Dexketoprofen"
             }
           ],
           "text": "dexketoprofen"
@@ -103854,8 +103854,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "doripenem",
-              "display": "DB06211"
+              "code": "DB06211",
+              "display": "Doripenem"
             }
           ],
           "text": "doripenem"
@@ -104134,8 +104134,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "eltrombopag",
-              "display": "DB06210"
+              "code": "DB06210",
+              "display": "Eltrombopag"
             }
           ],
           "text": "eltrombopag"
@@ -104222,8 +104222,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "fluphenazine",
-              "display": "DB00623"
+              "code": "DB00623",
+              "display": "Fluphenazine"
             }
           ],
           "text": "fluphenazine"
@@ -104742,8 +104742,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "gabexate",
-              "display": "DB12831"
+              "code": "DB12831",
+              "display": "Gabexate"
             }
           ],
           "text": "gabexate"
@@ -104926,8 +104926,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "gadoxetic-acid",
-              "display": "DB08884"
+              "code": "DB08884",
+              "display": "Gadoxetic Acid"
             }
           ],
           "text": "gadoxetic acid"
@@ -105446,8 +105446,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "guaiacol",
-              "display": "DB11359"
+              "code": "DB11359",
+              "display": "Guaiacol"
             }
           ],
           "text": "guaiacol"
@@ -105534,8 +105534,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "lenvatinib",
-              "display": "DB09078"
+              "code": "DB09078",
+              "display": "Lenvatinib"
             }
           ],
           "text": "lenvatinib"
@@ -105814,8 +105814,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "lorcaserin",
-              "display": "DB04871"
+              "code": "DB04871",
+              "display": "Lorcaserin"
             }
           ],
           "text": "lorcaserin"
@@ -106046,8 +106046,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "mitiglinide",
-              "display": "DB01252"
+              "code": "DB01252",
+              "display": "Mitiglinide"
             }
           ],
           "text": "mitiglinide"
@@ -106134,8 +106134,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "mitomycin",
-              "display": "DB00305"
+              "code": "DB00305",
+              "display": "Mitomycin"
             }
           ],
           "text": "mitomycin"
@@ -106510,8 +106510,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "pefloxacin",
-              "display": "DB00487"
+              "code": "DB00487",
+              "display": "Pefloxacin"
             }
           ],
           "text": "pefloxacin"
@@ -107030,8 +107030,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "perindopril",
-              "display": "DB00790"
+              "code": "DB00790",
+              "display": "Perindopril"
             }
           ],
           "text": "perindopril"
@@ -107262,8 +107262,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "posaconazole",
-              "display": "DB01263"
+              "code": "DB01263",
+              "display": "Posaconazole"
             }
           ],
           "text": "posaconazole"
@@ -107350,8 +107350,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "sacubitril",
-              "display": "DB09292"
+              "code": "DB09292",
+              "display": "Sacubitril"
             }
           ],
           "text": "sacubitril"
@@ -107630,8 +107630,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "safinamide",
-              "display": "DB06654"
+              "code": "DB06654",
+              "display": "Safinamide"
             }
           ],
           "text": "safinamide"
@@ -107814,8 +107814,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "sennosides",
-              "display": "DB11365"
+              "code": "DB11365",
+              "display": "Sennosides"
             }
           ],
           "text": "sennosides"
@@ -108142,8 +108142,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "sorafenib",
-              "display": "DB00398"
+              "code": "DB00398",
+              "display": "Sorafenib"
             }
           ],
           "text": "sorafenib"
@@ -108470,8 +108470,8 @@
           "coding": [
             {
               "system": "https://twtxgnn.yao.care/drugs",
-              "code": "vasopressin",
-              "display": "DB00067"
+              "code": "DB00067",
+              "display": "Vasopressin"
             }
           ],
           "text": "vasopressin"
