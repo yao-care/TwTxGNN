@@ -1,6 +1,6 @@
 {
   "total": 286,
-  "generated_at": "2026-12-22T05:08:38.472892",
+  "generated_at": "2026-12-22T18:37:57.164690",
   "drugs": [
     {
       "name": "Acebutolol",
@@ -3711,7 +3711,7 @@
       "file": "prucalopride.md",
       "evidence_level": "L5",
       "indication_count": 10,
-      "predicted_indication": "低 α 脂蛋白血症 (Hypoalphalipoproteinemia)",
+      "predicted_indication": "低 α 脂蛋白血症 (hypoalphalipoproteinemia)",
       "inn": "Prucalopride",
       "predicted_indications": [
         "hypoalphalipoproteinemia",
