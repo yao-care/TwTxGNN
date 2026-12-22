@@ -50,7 +50,7 @@ TxGNN 模型預測它可能對**低 α 脂蛋白血症 (hypoalphalipoproteinemia
 | 預測新適應症 | 低 α 脂蛋白血症 (hypoalphalipoproteinemia) |
 | TxGNN 預測分數 | 0.9982 |
 | 證據等級 | L5 |
-| 台灣上市 | ✓ 已上市 |
+| 台灣上市 | 上市中（有效許可證 3 張／共 5 張） |
 | 許可證數 | 5 張（有效單方 3／有效複方 0／已註銷 2） |
 | 建議決策 | Hold |
 

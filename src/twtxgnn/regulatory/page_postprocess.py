@@ -195,6 +195,11 @@ def replace_tfda(text: str, display_name: str, lics: list[dict], data_date: str)
 MARKET_ROW_RE = re.compile(r"^(\|\s*台灣上市(?:狀態)?\s*\|)\s*(?:上市中（有效許可證 \d+ 張／共 \d+ 張）|未上市（已註銷許可證 \d+ 張／共 \d+ 張）)\s*(\|)", re.M)
 
 
+# 2026-12-22（另成一組，原條件不動）：批次重產的頁用舊寫法「✓ 已上市」「✗ 未上市」，
+# MARKET_ROW_RE 認不得、這一列永遠不更新（checker M1：aspirin、prucalopride）。只在標準寫法沒比中時才用。
+MARKET_ROW_LEGACY_RE = re.compile(r"^(\|\s*台灣上市(?:狀態)?\s*\|)\s*[✓✗×]?\s*(?:已上市|未上市|有上市|無上市)\s*(\|)", re.M)
+
+
 def market_text(s: dict) -> str | None:
     if s["total"] == 0:
         return None
@@ -209,7 +214,9 @@ def _count_row(text: str, s: dict) -> str:
                   text, flags=re.M)
     mt = market_text(s)
     if mt:
-        text = MARKET_ROW_RE.sub(lambda m: f"{m.group(1)} {mt} {m.group(2)}", text)
+        text, n = MARKET_ROW_RE.subn(lambda m: f"{m.group(1)} {mt} {m.group(2)}", text)
+        if not n:
+            text = MARKET_ROW_LEGACY_RE.sub(lambda m: f"{m.group(1)} {mt} {m.group(2)}", text)
     return text
 
 
