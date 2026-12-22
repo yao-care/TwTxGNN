@@ -3,9 +3,9 @@ layout: default
 title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。20 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。25 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # 漸凍症 (amyotrophic lateral sclerosis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>20 則</strong>相關新聞報導，3 個相關藥物。
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>25 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（25 則）
 
 ### [漸凍症患者自稱用 Neuralink 發迷因幣！開盤幾秒被狙擊、跌掉 89%](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkpIODI4Z1AydUtSUXRjZm15SnBHaDZWNDNqUXJTQ1dnSmxXQTZ1WV9NRG5fZ3R3cG52YWcwLUo3aktweG9ueDM3S05TN0tmaWhJcVZUWXFwSWlhbndZNTZTMmF5bXI2RTRLWXJudVVjOXVuNnZUc1J0aEYtbmJsbWw1MG5uQlRvNkVXTm1KMkpKQU8xT091eUJDZGlDdG9qanNqRWJn?oc=5)
 
@@ -42,11 +42,51 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [50歲父罹漸凍症插管！生命最後「眨眼拚出2字」 兒含淚點頭：我懂了](https://news.google.com/rss/articles/CBMiW0FVX3lxTE55UmdUZ1ZTSXgtWFdMbTczcXVKWGlyeUhGXzNHVzVOcHJjN3g3eDZnLVVYZ1RCVWR2UUZPZUJxZkE4RmZpaE5HdnN1SHRkQWk4VWhoTWRsRmFPMXc?oc=5)
+### [加護病房最催淚告別！漸凍症父眨眼拼出最後心願 名醫曝父子淚別：放手是最大的溫柔 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SaTRuTGRicE0wLWhfdDR4LUk3dUpodmxqR25GWF83VU83ZDM1cW9IV1Vid181cGpTV25GMTVsMUlRQ2M5TGljRTNpWG1ZUjQ?oc=5)
+
+2026-12-16
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SaTRuTGRicE0wLWhfdDR4LUk3dUpodmxqR25GWF83VU83ZDM1cW9IV1Vid181cGpTV25GMTVsMUlRQ2M5TGljRTNpWG1ZUjQ?oc=5)
+
+---
+
+### [健康網》漸凍症父親要求移除維生系統！ 醫揭ICU最難忘的告別](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xRklMdDJhek9KdWhLVHpDMG02YjBVc05PcDctN29wd2ktU2lfRHZjUEo4Q2JQekVyZ1hfOXRsN0NvTEI5U3F3VUpNVnQzSTFPRmRtYXhNU2otbmY2Q3lDdWM1bmc?oc=5)
 
 2026-12-15
 
-來源: [鏡新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE55UmdUZ1ZTSXgtWFdMbTczcXVKWGlyeUhGXzNHVzVOcHJjN3g3eDZnLVVYZ1RCVWR2UUZPZUJxZkE4RmZpaE5HdnN1SHRkQWk4VWhoTWRsRmFPMXc?oc=5)
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xRklMdDJhek9KdWhLVHpDMG02YjBVc05PcDctN29wd2ktU2lfRHZjUEo4Q2JQekVyZ1hfOXRsN0NvTEI5U3F3VUpNVnQzSTFPRmRtYXhNU2otbmY2Q3lDdWM1bmc?oc=5)
+
+---
+
+### [50歲父罹漸凍症插管！生命最後「眨眼拚出2字」 兒含淚點頭：我懂了](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fR01mS09YSF9TMmVpOWdOZk9hTTZ4WGxTbFBXb0JjczlBRlBXcTFUUEx3S0hwWHp4WVV6R3BoeWRXSGd5WjQwY2lRcHRUQVNtWUFF?oc=5)
+
+2026-12-15
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fR01mS09YSF9TMmVpOWdOZk9hTTZ4WGxTbFBXb0JjczlBRlBXcTFUUEx3S0hwWHp4WVV6R3BoeWRXSGd5WjQwY2lRcHRUQVNtWUFF?oc=5) · [鏡新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE55UmdUZ1ZTSXgtWFdMbTczcXVKWGlyeUhGXzNHVzVOcHJjN3g3eDZnLVVYZ1RCVWR2UUZPZUJxZkE4RmZpaE5HdnN1SHRkQWk4VWhoTWRsRmFPMXc?oc=5)
+
+---
+
+### [漸凍症父親僅剩眼睛能動！生命最後眨眼「拼出2字」眾人淚崩](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtR2pqLW94YlFnNUV1cnR2WlZyeTNQU1pLQ1drbHpzSEZVNG9fVHZYMWc4WW5CbW1sVUtuNXRaYXRsLXlzUElzZdIBTEFVX3lxTE5sRkdBUmhYbDhhS0E3bUF4LVVzN3lVbHo0UFdXdjVRRFVMTk5Qdzloamo2ZC1xVlBUbWpxZFZSMUt3MUpwbUtPdlhIOFg?oc=5)
+
+2026-12-15
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtR2pqLW94YlFnNUV1cnR2WlZyeTNQU1pLQ1drbHpzSEZVNG9fVHZYMWc4WW5CbW1sVUtuNXRaYXRsLXlzUElzZdIBTEFVX3lxTE5sRkdBUmhYbDhhS0E3bUF4LVVzN3lVbHo0UFdXdjVRRFVMTk5Qdzloamo2ZC1xVlBUbWpxZFZSMUt3MUpwbUtPdlhIOFg?oc=5)
+
+---
+
+### [艾瑞克丹恩回憶錄金句曝光！漸凍症下仍自稱鬥士與競爭者！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyUFdaZWZkNmJZTGExQ2tENm5DM0ZuRUlXdFN0ZjctYXRjbkQ2NUM1UU5keEZFWEpfQ1ZkX0V6ejZMYzkyeEdLMnNQZEU?oc=5)
+
+2026-12-15
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyUFdaZWZkNmJZTGExQ2tENm5DM0ZuRUlXdFN0ZjctYXRjbkQ2NUM1UU5keEZFWEpfQ1ZkX0V6ejZMYzkyeEdLMnNQZEU?oc=5)
+
+---
+
+### [片仔癀迴應漸凍症療效： 目前只是申請，還沒有獲批](https://news.google.com/rss/articles/CBMia0FVX3lxTFB5N2hOLXVHb1hCeVBYUHU1dDJOSGt5bjR5Sm10c2RBWnJnZXFTRWdVdERuUVNrNnNkSjAxZ0VJeTZoVmNRZk5rbE1Jck44enR2RVQzemgzVThVUjRnQUlhd2xDSTYxRjUxdlVv?oc=5)
+
+2026-12-15
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB5N2hOLXVHb1hCeVBYUHU1dDJOSGt5bjR5Sm10c2RBWnJnZXFTRWdVdERuUVNrNnNkSjAxZ0VJeTZoVmNRZk5rbE1Jck44enR2RVQzemgzVThVUjRnQUlhd2xDSTYxRjUxdlVv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Trihexyphenidyl 的相關健康新聞報導。原適應症：帕金森氏症候群。預測適應症 10 個。"
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Trihexyphenidyl 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 有什麼相關新聞？">
-<strong>Trihexyphenidyl</strong> 目前有 <strong>13 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Trihexyphenidyl</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
+
+### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
+
+2026-12-18 <span class="news-indication-tag">注意力不足過動症</span>
+
+<span class="news-basis">對應：「注意力不足過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L4）</span>
+
+來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5) · [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kR1VKV3QwOUNKWjBBSTI5aUhBRmJYeVJUUU1ERTBKUWZ5VlBvOEdBRTFWZzBUSm41ZzlNQ0k0NVFDVDk4dGpOUk0xZ2tVeGxKNGF0UkhlY2FjTGo2amlLb21EMXhTNG90bTk0Mm1rSFMyQ2JpTmd3?oc=5)
+
+---
 
 ### [討論牆 | 一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBING5KT3ZzOFFGc2hsdGh6QUpqbUV6eW5JaDhBVTFWN0ZXeXpsUExXVW5ITlBqY2lWUkF4cVVkYTE1TDI2TnZ2UFFNMDNRdnZfRHdYc2FWRi1NU2g5UU1wMkRJY2E?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acitretin 的相關健康新聞報導。原適應症：嚴重性牛皮癬、皮膚角化症。預測適應症 4 個。"
 permalink: /news/acitretin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Acitretin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Acitretin 有什麼相關新聞？">
-<strong>Acitretin</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Acitretin</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/acitretin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（45 則）
+## 相關新聞（48 則）
+
+### [ChatGPT-5 看照片認乾癬！專家說治療建議還不夠準！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Hb3kwZUEwSzhZSnYtZTdnbWdldVdPaXFlSngzbzhHWmUwaFM3c0pHN3dmaFBqTjlpNGF6Ri0tZmJKckVPMlRzY1A2ZFc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Hb3kwZUEwSzhZSnYtZTdnbWdldVdPaXFlSngzbzhHWmUwaFM3c0pHN3dmaFBqTjlpNGF6Ri0tZmJKckVPMlRzY1A2ZFc?oc=5)
+
+---
+
+### [不只是皮膚病 罹乾癬心血管風險加倍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xWi1QRTZCOG5rdnpaNkU1Rjliem1KX0Z1M0pvWUcxMnlsT0pTSHJubEdJZnp5R0piS1YzemVaUDNoQU9UdkptcURHa21GbDFMXzJTTmRZaTRlOVlmbmNSalZn0gFnQVVfeXFMUDI3UTlWelA5NUtOeWNyVlJpNFhDSGVBdjFiS1hhN3k0aTBqVTZoRWloUXpfeGJnb19tNmpvOG13UV8xbmR0Q0EyQ1NrOE1SWE9Dc2lGT0pZTFdacURnTFdqTTdLM2VCQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xWi1QRTZCOG5rdnpaNkU1Rjliem1KX0Z1M0pvWUcxMnlsT0pTSHJubEdJZnp5R0piS1YzemVaUDNoQU9UdkptcURHa21GbDFMXzJTTmRZaTRlOVlmbmNSalZn0gFnQVVfeXFMUDI3UTlWelA5NUtOeWNyVlJpNFhDSGVBdjFiS1hhN3k0aTBqVTZoRWloUXpfeGJnb19tNmpvOG13UV8xbmR0Q0EyQ1NrOE1SWE9Dc2lGT0pZTFdacURnTFdqTTdLM2VCQQ?oc=5)
+
+---
 
 ### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
 
@@ -76,6 +96,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ1Q3dEltV1U1YjljVEF6OERqM0VLR1hCZVg2UEdCOU03end0M19GalU1NFd5MWQ1amp4YzNrLWx1d3BUaXI2d2lXd0VyYks5blNFcGJvSDhvNXZDN09WcEtCOVBGR2hnTWc?oc=5)
+
+---
+
+### [艾爾生醫(7437)再度取得工研院新藥技術授權專屬授權乾癬植物新藥預定2027年展開澳洲臨床試驗- 生技投資第一站](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oTVBUckdCMExFclFseC1fQ1p2em1NYjdZUXRNaXdkbktmbENVYTkxMjZPMWdCcEtlWlFKQy04UUxQcWtrMFpNdVJ3VndUUm1pcm8yVmsycUM3elNMV1cwcnNyQldLQlBTRGp4M1dB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oTVBUckdCMExFclFseC1fQ1p2em1NYjdZUXRNaXdkbktmbENVYTkxMjZPMWdCcEtlWlFKQy04UUxQcWtrMFpNdVJ3VndUUm1pcm8yVmsycUM3elNMV1cwcnNyQldLQlBTRGp4M1dB?oc=5)
 
 ---
 

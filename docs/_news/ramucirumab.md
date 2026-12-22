@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ramucirumab 的相關健康新聞報導。原適應症：胃癌：與 paclitaxel 併用，或單一藥物用於接受過 fluoropyrimidine 和 p...。預測適應症 10 個。"
 permalink: /news/ramucirumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Ramucirumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Ramucirumab 有什麼相關新聞？">
-<strong>Ramucirumab</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ramucirumab</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/ramucirumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（8 則）
 
 ### [天文台料下周分區僅6°C│熱水千萬別亂喝 20歲女1習慣 揭患胃癌](https://news.google.com/rss/articles/CBMiogNBVV95cUxOanRDYXJDcHpBdU9GYzAyWldTYVkzX3d5eklRakgtX1FTUy1BQkdoMk82VFVIRkRQX3dIZ291cDNKdHhjU2MxaDVqb0pkWmxJS3k3R2tjUHRCOW54WGZXYnUzUkxIZGd6R2N5eGFpZEY1NzBCWW9kSU1Fa1JZUUF6cUJuZW1wbDVTQ2FtNkZSdllXQjJTS0x5N0c2V3NEV2RNSm1tVzBEdVQzZkR3bnVKeFZWMTRTVC02dlFLLTRsbkRhVy10dUNBQVZMSWlFRU9kYXluU3VMWTQxTzh5QmVvbjlwZzlpY3ZSRVdNOHNVV3BGek5POEZwLWtGTzZwSlhJNVVCSU9pemNOQjhpNjdTVmRwZTZ0dDltb3pZeUxhMU5ya1pnZlRwTDhUU1gxZHZYNmlqREdRc09SbGZtQjVHbkJxM01XYUpjYWt4eVUwSVlfaV80Um9pWWdGMDRXbEZZRXp6S3lVQmNGdG4tbFh6bHcwdFoxQmRKeUZoWVRBQ2NIOW12TWNHOUtrS0U1Y3dfWXh2bmJBQndjdFV2YV9IQTV3?oc=5)
 
@@ -122,16 +122,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">對應：「胃癌」→ 原適應症</span>
 
 來源: [信報網站](https://news.google.com/rss/articles/CBMi5AJBVV95cUxOdk1kTV9QQjkwdzVYWmJIdzdIME4yYS1TUFhDY29VMExOdVFsd1ZacVkzSFQ2Wm5qSF8yVmd5UmY5X3N5aXF5TjdHaFp4LWQ3clVreGd0SkFoM3RxR0tmMHNIVzhGR3V4RDJqZEZpUmVGaFZwY3Y1RzBYelZkYUQ1SmttenlzUDc1di1qVm9uVlF3SjhIWUxSS0dGTEhfODhTaEhOY3NmOFhJbkVnOFZicXJNeVcyVWtOYVI3d1I3RE1pSUJla3VVTnU4QTZrOWV2Um1HREdpWFNkUzVJei1lNF85dVN6a1B3aXQyRE5sWFVNLTFsaF9yUUNqM2ZXU0Y2em9EZjRvbUJUWU1FMERXdHZBOGZoenZycDM5TmpNM1BNMEF0TGNaMlZYRHNxLUlnRUo0c256cGNoT0lVcVozSU5aaVFla19nQVJvR053aGlrV0luN1lMcnRrMEp3M1JsbkNsdw?oc=5)
-
----
-
-### [21歲陸女「2症狀」慘胃癌末期！醫示警：年輕人、中年人好發](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Pajh3Y1R2bU1pTU11cXRPSXR5OF9icWdaaHF1SnEtVXdGcEUwQ3VUVTNkSmRzZDNmMXZ2Xzk5LThjNGkwMVIxYV9JZU4?oc=5)
-
-2026-11-22 <span class="news-indication-tag">胃癌</span>
-
-<span class="news-basis">對應：「胃癌」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Pajh3Y1R2bU1pTU11cXRPSXR5OF9icWdaaHF1SnEtVXdGcEUwQ3VUVTNkSmRzZDNmMXZ2Xzk5LThjNGkwMVIxYV9JZU4?oc=5)
 
 ---
 

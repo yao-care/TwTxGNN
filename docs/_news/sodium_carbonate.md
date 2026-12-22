@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sodium carbonate 的相關健康新聞報導。原適應症：無菌製劑輔助劑(鹼化藥)（唯一單方原料藥許可證「展旺無菌碳酸鈉」，2023-06-30 已註銷）；現...。預測適應症 6 個。"
 permalink: /news/sodium_carbonate/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Sodium carbonate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Sodium carbonate 有什麼相關新聞？">
-<strong>Sodium carbonate</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Sodium carbonate</strong> 目前有 <strong>30 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/sodium-carbonate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（30 則）
+
+### [英國近200隻狗疑吃鮮食罹乾眼症 獸醫眼科醫學會展開調查 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPSFZKYnFsZENKd0ZWdUNuUTRtTzFrUzg1ckdHcFB6SWFyME1sR215WlNxU2lRMGJ1Rzd2Q3JLeEFwRGVKZlpQWHYzVW9zdF9LVmhvSmZHV2t6QS1UVmlKZU1WQ0FrbURPcGhhVDRSZ1I4b0VsRVhpZG5tZlI0X25jVDgyUEx3eHZ3RlFxc0lTUW8zM19mY2JsNjdobGt5OWdkM3FZazVRTzBGTmU5QUQ3SjJwX3F3SlBjUlZTbE12ZDNtNHpCOVRYNWVaU19HWHhrMkhOUFMyb3VkY0FGN1dvWURhekh2dHd0T21pNWx2c2tOaVRwbnN0X3ZhUjB2UFpYSFpiRUcwbDVLSzBZOTdxNDFjWHNZRVJ3TEdubGt2OWw5YWJZQUlaWFU0eFdrZjJ4RkEySXBQTUFLQU9GVi1TZm5PODd5aWo3Mm43SzlySmxaT1cwR05aZU1lRXVzWFZqLVc0UEFWVTJFSW55?oc=5)
+
+2026-12-21 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPSFZKYnFsZENKd0ZWdUNuUTRtTzFrUzg1ckdHcFB6SWFyME1sR215WlNxU2lRMGJ1Rzd2Q3JLeEFwRGVKZlpQWHYzVW9zdF9LVmhvSmZHV2t6QS1UVmlKZU1WQ0FrbURPcGhhVDRSZ1I4b0VsRVhpZG5tZlI0X25jVDgyUEx3eHZ3RlFxc0lTUW8zM19mY2JsNjdobGt5OWdkM3FZazVRTzBGTmU5QUQ3SjJwX3F3SlBjUlZTbE12ZDNtNHpCOVRYNWVaU19HWHhrMkhOUFMyb3VkY0FGN1dvWURhekh2dHd0T21pNWx2c2tOaVRwbnN0X3ZhUjB2UFpYSFpiRUcwbDVLSzBZOTdxNDFjWHNZRVJ3TEdubGt2OWw5YWJZQUlaWFU0eFdrZjJ4RkEySXBQTUFLQU9GVi1TZm5PODd5aWo3Mm43SzlySmxaT1cwR05aZU1lRXVzWFZqLVc0UEFWVTJFSW55?oc=5)
+
+---
 
 ### [冷氣房待太久 眼睛乾？醫揭乾眼症警訊](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rRlJEWnNfZGl6RXQzaG1qMS1FR0ZLNElMSXJKSGwwMmtHSnJidXNhcU5wWm5Kdmw4MnBvcl9ZbDFfQ3F3U3hWV0ZIZW5VX1pIM05wVA?oc=5)
 
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [《壹起下午茶》名醫解惑老花雷射網路熱蒐話題解析術後乾眼眩光怎辦評估視覺分工適應_健康 | 壹新聞](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtV1hKejlaall4RjMtZ3JVdVZROHBHX2lJYjhKU3NQcDVvNlpydHlKYS1zb3Y1bFRodUVIS2ZqUk1oay1rbXBOX0JibzJmNHhlZ1RRY0dYQnVVekJpNEZ3VGVXdklaWUppbEpPSVZQZWlGbUlQVWRIenJyTUpKMEU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">乾眼</span>
+
+<span class="news-basis">對應：「乾眼」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [壹電視](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtV1hKejlaall4RjMtZ3JVdVZROHBHX2lJYjhKU3NQcDVvNlpydHlKYS1zb3Y1bFRodUVIS2ZqUk1oay1rbXBOX0JibzJmNHhlZ1RRY0dYQnVVekJpNEZ3VGVXdklaWUppbEpPSVZQZWlGbUlQVWRIenJyTUpKMEU?oc=5)
+
+---
+
 ### [眼壓太高怎麼辦？教你自我檢測及按對 5 個穴道降壓又明目](https://heho.com.tw/archives/19138)
 
 2026-12-17 <span class="news-indication-tag">乾眼症</span>
@@ -88,6 +108,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZVVzeUtIUWRkMDFtV1RvRFJ4b2lGa1JQMmtfdS0wOWtLdjdsUU1CakVmcWVWUW1aRS0tWVVnZFVNazd5TFU0UkJNT21kTkJSV0E?oc=5)
+
+---
+
+### [不自主流淚？乾眼症原因多 不一定是「缺水」 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4R1VhOGdNaTByNTVvWUstem43RzMxdzZGN2JRZGQ4OGRQbFVzOVFwc3dtRS0tbW1HVkZkNFMxdmk4WU9RSHFxeXZDVExkMlo5LWgzRDQyenh5QQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4R1VhOGdNaTByNTVvWUstem43RzMxdzZGN2JRZGQ4OGRQbFVzOVFwc3dtRS0tbW1HVkZkNFMxdmk4WU9RSHFxeXZDVExkMlo5LWgzRDQyenh5QQ?oc=5)
 
 ---
 

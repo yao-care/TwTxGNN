@@ -3,9 +3,9 @@ layout: default
 title: "消化不良 (dyspepsia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "消化不良 (dyspepsia) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
+description: "消化不良 (dyspepsia) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # 消化不良 (dyspepsia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="消化不良 (dyspepsia) 有什麼相關新聞？">
-<strong>消化不良 (dyspepsia)</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
+<strong>消化不良 (dyspepsia)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（9 則）
+
+### [大谷翔平稱2026是「消化不良的一年」 7月3日後未再登板 2027年續拚二刀流](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwSHg1aE9oS3I2ZXU2aTdQTHhKMS1qNzFVaDBQcjM0UVU2NGhCeVNsZTdwdHJmbFl6c1Vya0NNNGN5WlljT1hCekszckhuVGg3V2c?oc=5)
+
+2026-12-22
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwSHg1aE9oS3I2ZXU2aTdQTHhKMS1qNzFVaDBQcjM0UVU2NGhCeVNsZTdwdHJmbFl6c1Vya0NNNGN5WlljT1hCekszckhuVGg3V2c?oc=5)
+
+---
+
+### [白雲山旗下王老吉藥業保濟口服液獲准新增兒童消化不良臨床試驗 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1aVDBQRlQyOWE1WUZyc3I5TmR0ZF9GVWpDTDFYRm9DbnhuUWl3UFJLbFdwNFdpOElMc2pDczBsdkJCR2FVMHcxYXkzMlFNQmhQZE9tQ3pSZmQyT1VtTEN2bDVvRThVdE5NYTZlTkh6MmpvdUVXTklGcWhB?oc=5)
+
+2026-12-21
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1aVDBQRlQyOWE1WUZyc3I5TmR0ZF9GVWpDTDFYRm9DbnhuUWl3UFJLbFdwNFdpOElMc2pDczBsdkJCR2FVMHcxYXkzMlFNQmhQZE9tQ3pSZmQyT1VtTEN2bDVvRThVdE5NYTZlTkh6MmpvdUVXTklGcWhB?oc=5)
+
+---
+
+### [白雲山子公司保濟口服液獲兒童消化不良臨牀試驗批准](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zamk4RUdpNXU5U3hIeERJaF8ySXEzNlQtbXFkcE9FM2dXWXJoTkhCVGF1TmtzeDhMemM2MThuSDlhWV9GV0hneGwyc0FhQU9tNTAtelEzb2lUc2NwSG4zV005aDE?oc=5)
+
+2026-12-21
+
+來源: [觀點網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zamk4RUdpNXU5U3hIeERJaF8ySXEzNlQtbXFkcE9FM2dXWXJoTkhCVGF1TmtzeDhMemM2MThuSDlhWV9GV0hneGwyc0FhQU9tNTAtelEzb2lUc2NwSG4zV005aDE?oc=5)
+
+---
+
+### [討論牆 | 別再被卡通騙了！貓咪真的愛喝牛奶嗎？小心乳糖消化不良惹禍 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE90NzllRkFZeTJJaElWak9xWXBYa2l4OVdRT19UcEhVX0NnbWFLSGFyOVpidEtHWkc1ZmtPWS1rT2lxUFFVM1NHWlY4c1VWd2NwVXBkZnhzc0cxYmp4cF9uY2NVZ2E?oc=5)
+
+2026-12-20
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE90NzllRkFZeTJJaElWak9xWXBYa2l4OVdRT19UcEhVX0NnbWFLSGFyOVpidEtHWkc1ZmtPWS1rT2lxUFFVM1NHWlY4c1VWd2NwVXBkZnhzc0cxYmp4cF9uY2NVZ2E?oc=5)
+
+---
+
+### [別再被卡通騙了！貓咪真的愛喝牛奶嗎？小心乳糖消化不良惹禍](https://news.google.com/rss/articles/CBMijgNBVV95cUxQZjZpR3NNaDd0Y3VEVUVVT3lfRmZHUkhHbjk5eFZ1c2JwSEwwNVRzRG9YbmZQYnByWXFzRGV6aHhjYVBkODU5blF1N0RrRGxmdHBIS2NDR2hTTDBqYW1JRU9uRHVKWmF3OHg4Y1ZoWmtGeEN1ZnpWMkdkRWNSc0dnYklvTXMyUkZrTGRMU21RUnVWNVFMNWhPMmI5bXlUR1VwSG1uRTFCX0c2UHA3OF9scU5RVk5nQnBpSHhtWXJsVTdZMWlYMGV5V2JWRTVQelloSFJQNEdHUmJ4R3QwNUxmbnRDcW9zSVRSM1d0V25HZGhFZC0zbTRwZnBRTEJUYVZ2djlVOTh2ZkQzRk1zemVHcFlpS2NGQ3gtLTBuWHp0R0ZYeHRTVUhyb3ItcXY5MDZyNE1ueHhkcm9NNG5aa21zVnV2aU5CQy1mSGFWT0x4dFBfc1BvT1ZRaS1hd1kyNUFKd0NjZTJUOWI2bUh2ZVU1eXpxSThxb3BQMHpucjdlSDBKVnd0Z2F2QTFBcXdkUQ?oc=5)
+
+2026-12-20
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMijgNBVV95cUxQZjZpR3NNaDd0Y3VEVUVVT3lfRmZHUkhHbjk5eFZ1c2JwSEwwNVRzRG9YbmZQYnByWXFzRGV6aHhjYVBkODU5blF1N0RrRGxmdHBIS2NDR2hTTDBqYW1JRU9uRHVKWmF3OHg4Y1ZoWmtGeEN1ZnpWMkdkRWNSc0dnYklvTXMyUkZrTGRMU21RUnVWNVFMNWhPMmI5bXlUR1VwSG1uRTFCX0c2UHA3OF9scU5RVk5nQnBpSHhtWXJsVTdZMWlYMGV5V2JWRTVQelloSFJQNEdHUmJ4R3QwNUxmbnRDcW9zSVRSM1d0V25HZGhFZC0zbTRwZnBRTEJUYVZ2djlVOTh2ZkQzRk1zemVHcFlpS2NGQ3gtLTBuWHp0R0ZYeHRTVUhyb3ItcXY5MDZyNE1ueHhkcm9NNG5aa21zVnV2aU5CQy1mSGFWT0x4dFBfc1BvT1ZRaS1hd1kyNUFKd0NjZTJUOWI2bUh2ZVU1eXpxSThxb3BQMHpucjdlSDBKVnd0Z2F2QTFBcXdkUQ?oc=5)
+
+---
 
 ### [2330 台積電 - 瓦克斯曼a16z專訪：2000億美元AI晶片「躺在倉庫」基建消化不良- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jalV4SG9wTGVWck5MTzJBeVNjalM2RGlHUHVJZkZUUmdiUzBBbnNXNHBqbmFGdHdrdlkwNUtBVUVJNUp2a3p5SU1nLXIxYTNpRkJmT1gxRHc?oc=5)
 

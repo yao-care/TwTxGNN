@@ -3,9 +3,9 @@ layout: default
 title: "乾燥症 (sjogren syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乾燥症 (sjogren syndrome) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
+description: "乾燥症 (sjogren syndrome) 的相關健康新聞報導。3 則新聞、1 個相關藥物。"
 permalink: /news/sjogren-syndrome/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # 乾燥症 (sjogren syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="乾燥症 (sjogren syndrome) 有什麼相關新聞？">
-<strong>乾燥症 (sjogren syndrome)</strong> 目前有 <strong>2 則</strong>相關新聞報導，1 個相關藥物。
+<strong>乾燥症 (sjogren syndrome)</strong> 目前有 <strong>3 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [美剛核准的諾華乾燥症藥 血小板三期未達標](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zQlZIT0VTT2tYdVZoOXpEVkdrVzBwWWdXOWhIeEt5Q3NpV1hUVjZiTWdvM2M2SVhJeWF0UkwyQmtEZXUwSmtQMjdiRHNoWi1XRUE?oc=5)
+
+2026-12-22
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zQlZIT0VTT2tYdVZoOXpEVkdrVzBwWWdXOWhIeEt5Q3NpV1hUVjZiTWdvM2M2SVhJeWF0UkwyQmtEZXUwSmtQMjdiRHNoWi1XRUE?oc=5)
+
+---
 
 ### [美准乾燥症首款標靶藥 限重症每4週1針](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JbHJmcW9zbkRQNklLWWpJSXZTbjVGWUFoOVI5aEJ2S1dUTzZqLThtR0luWnZHUlZ4aXNHckNtS3JjWER5LVY5MjVZNGI0R2d5UzhOaw?oc=5)
 
