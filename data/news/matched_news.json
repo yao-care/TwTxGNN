@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-22T16:11:50.246620+00:00",
-  "total_count": 2200,
-  "matched_count": 2078,
+  "last_updated": "2026-12-22T17:02:17.752816+00:00",
+  "total_count": 2201,
+  "matched_count": 2079,
   "news": [
+    {
+      "id": "83cf9c6b89c2",
+      "title": "比雪中送炭更難得的是「替我們開心」！原來「主動建設性回應」才是關係長久與減壓關鍵",
+      "published": "2026-12-22T16:23:00+00:00",
+      "summary": "願我們都能遇見這樣的人： 在低谷時拉你一把 在巔峰時為你鼓掌 歲末年終，回顧這一年走過的路，我們常會想起低潮時默默陪在身邊、遞來衛生紙的人。 但細想一下，當我們拿到好消息、健康檢查變漂亮，或是完成一件小小成就時，真正願意眼睛發亮、替我們鼓掌的人，其實沒有想像中多。 為什麼分享好消息，有時反而讓人感覺孤單？ 我們可能都遇過這種微妙的時刻。興高采烈地在聚會或群組裡分享一件開心事，換來的卻是淡淡一句：「喔，不錯啊。」 有時甚至會聽到：「運氣真好，不過接下來壓力也會變大喔」、「別高興得太早。」這些話聽起來沒惡意，卻像在剛點燃的營火上潑了一杯溫開水。 原本想把快樂放大兩倍，結果心裡卻悄悄涼了半截。久而久",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390616"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "078bfe49c815",
+      "title": "高齡病人返家 轉銜照護舒適有尊嚴",
+      "published": "2026-12-22T16:20:50+00:00",
+      "summary": "高齡病人返家 轉銜照護舒適有尊嚴&nbsp;&nbsp;UDN",
+      "sources": [
+        {
+          "name": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBibTZpWmRXV01zTXJlZnJGQmkwZTRRdWZEazg2cUxkN2VCZXA2NjBjX2ZkVVhuci04SFlSN0lhcXRuR29NMlREZXgyb2ZWNDF0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "110aa922e64f",
       "title": "大腸癌遺傳風險高也別慌！新研究揭生活習慣會影響罹癌機率！ - JUKSY 街星",
@@ -36,6 +62,19 @@
       "matched_keywords": []
     },
     {
+      "id": "fe63edda23db",
+      "title": "白冰冰感念孔鏘當年雪中送炭！自掏腰包訂50斤切片龜幫慶生 40年交情藏洋蔥",
+      "published": "2026-12-22T14:52:00+00:00",
+      "summary": "白冰冰感念孔鏘當年雪中送炭！自掏腰包訂50斤切片龜幫慶生 40年交情藏洋蔥&nbsp;&nbsp;鏡報",
+      "sources": [
+        {
+          "name": "鏡報",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TaGo0NWRxeXAwa01hRklQM0FXc2w3MXhBdTNHYVFmclBKQVdsX0RFVWFqVmd2cG9LSjhTNTNTOHBhUmpiTjRucTNyT3RsTFNvR1dJ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "de504e8d0069",
       "title": "11月才喊卡東京演唱會！中島美嘉確診聲帶息肉 宣布暫停歌唱活動、專心治療",
       "published": "2026-12-22T14:34:00+00:00",
@@ -53,6 +92,19 @@
           "keyword": "聲帶息肉"
         }
       ]
+    },
+    {
+      "id": "d4ba10207eb0",
+      "title": "「內耗」也被列中國用語？知名作家自掏腰包付急件費 親曝重剪內幕",
+      "published": "2026-12-22T14:29:00+00:00",
+      "summary": "「內耗」也被列中國用語？知名作家自掏腰包付急件費 親曝重剪內幕&nbsp;&nbsp;鏡報",
+      "sources": [
+        {
+          "name": "鏡報",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoOXNCbFk0TjFsTVV4TzhCMkVVNFBnWTRqX1dwMmRvajhIV3hQZEJidk5ZU19Fa3hOSU5EUVkxazJLWXZ0SGRBQUYzZnRkTGJwSExB?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "e081266bf324",
@@ -252,19 +304,6 @@
       "matched_keywords": []
     },
     {
-      "id": "8f132091cd6e",
-      "title": "科學研究揭示兒童與青少年上肢動作控制發展規律與量化指標",
-      "published": "2026-12-22T09:03:15+00:00",
-      "summary": "科學研究揭示兒童與青少年上肢動作控制發展規律與量化指標&nbsp;&nbsp;GeneOnline",
-      "sources": [
-        {
-          "name": "GeneOnline",
-          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNc3hoUDhRSUVVOVF6Q1l4MjJhbU41XzhDX3NSeXhBSHozWmllaGE5dmRUUC1CZEpzVW5QU1M0WlFiSW1nSktSZUVoU0JQMllmQkdPSHN6WUV6eUk5dWRYVWt2SXBKaWxvQ0RtdDNhYVRMSzJRZGZyemYxS0hIT1ZhZnpMd0F5UWxybHQ0TUFXcjZzSTJpc3lTY0ctVWJqWVlaZ21uOWxrWm40NUpoUjgxTXpid0ExY2wwS3EwZmowcHN4bzU5cGlvaUxaZkJtZElqTGVYbnA3Z01GNlcyQVFDaUZJc2xKQVFDc1pzTFMwNjJFN05DbHp5cXlINDF5VEY2dkdHMUVySVFNMFZhOHpTV2llR1hJQjVBRkJ5UW45VEZBRXNGQ2tubEpISWpYTFlNcHNIWEthWllZTlNUN1o3QVZvMl9sdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "42837a70b52f",
       "title": "中島美嘉聲帶息肉暫停唱歌專心治療明年5月香港個唱暫未受影響- 娛樂",
       "published": "2026-12-22T08:20:06+00:00",
@@ -329,19 +368,6 @@
       ]
     },
     {
-      "id": "b80bdf09cdd9",
-      "title": "中島美嘉聲帶有息肉暫停歌唱活動 未知是否影響明年5月來港開騷",
-      "published": "2026-12-22T07:06:24+00:00",
-      "summary": "中島美嘉聲帶有息肉暫停歌唱活動 未知是否影響明年5月來港開騷&nbsp;&nbsp;香港01",
-      "sources": [
-        {
-          "name": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNcW1Md3ppVjZyYXV5djJKWjBMWmxRRFliakswZ1NBMHZHQUpzcWctZjZqWTkyT3J3M3VQaXF0bmtoZm15amlWWlZBd3liQUZtR2NhemZDVVFaSzJ3cDNDYTA4a0hvMno1eWlfV2drVld3VENQSTZheTBBZWRVSTQwdVk5SEZMZnJ4OEsteTNlSWtCLUhNMzNtbThuOTVLNk1feVVFQnRvMHdDbFZQbW9BT2ZXbkdUSXA5QzNTOENHaUZHQUFoNVg3NWtqUEtpZ1dRXzJGTktxMmhRNUdKRVdkNzR1bmcwNENaWC16dzAzZXFkNFF4QVNDbGZyZ2tBak5nZGRsUXJBcjl3dHAyTFhuM2JVNnluRnVmRjF5c2lid2NhTlYxR2hadHQwOWFWOEpIUHUyQVFqZVMxOV9hT1NDWklJbmxRd25ydDZVRXpiaXQ1S05RbWxaZFA4NmpYNzEzeW0zNmNmTVJIZDY2M09udTBfMVhWQVg4dEZSWGZGS0xhTWlVejNGdVZ6azRIZ0RpcS02QlpncWROSm50UWhaMGFhZjBURDROVzRtWk5iVW5OZEd1dWRjaEg5R2tnWWEwa2tvOUJ1RVc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a9089ff3127c",
       "title": "出生年份為民國66年者 明年1月1日起可符合接種公費流感及新冠疫苗接種對象 已規劃歲末年終出遊且符合資格民眾亦請把握機會儘速接種",
       "published": "2026-12-22T07:05:00+00:00",
@@ -396,7 +422,7 @@
       "id": "d163c7a30273",
       "title": "A型主動脈剝離未即時動手術 發病後48小時逾半死亡",
       "published": "2026-12-22T06:00:00+00:00",
-      "summary": "A型主動脈剝離未即時動手術 發病後48小時逾半死亡&nbsp;&nbsp;世界新聞網前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "summary": "A型主動脈剝離未即時動手術 發病後48小時逾半死亡&nbsp;&nbsp;世界新聞網主動脈根部病變恐危及性命！一次搞懂「主動脈根部重建」手術，新型帶人工血管生物瓣如何兼顧生活品質與終身瓣膜管理？&nbsp;&nbsp;PanSci 泛科學照護線上》終身瓣膜管理的關鍵決策，主動脈根部重建與帶人工血管生物瓣解析，專科醫師圖文解說&nbsp;&nbsp;CMoney",
       "sources": [
         {
           "name": "世界新聞網",
@@ -426,25 +452,6 @@
           "type": "indication",
           "name": "牛皮癬",
           "keyword": "乾癬"
-        }
-      ]
-    },
-    {
-      "id": "219c41889d61",
-      "title": "中島美嘉宣布罹患聲帶息肉暫停歌唱相關活動 將專心接受治療期望趕上未來演出 - 玩具人 TOY PEOPLE",
-      "published": "2026-12-22T05:38:34+00:00",
-      "summary": "中島美嘉宣布罹患聲帶息肉暫停歌唱相關活動 將專心接受治療期望趕上未來演出&nbsp;&nbsp;玩具人 TOY PEOPLE",
-      "sources": [
-        {
-          "name": "玩具人 TOY PEOPLE",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6QVk3TjZUZHFSVnBkeFNhaWVobnF2M2kzemgyYjY3WF9kTl95M3MwcXoyRHlpUkxFWnhaTmF0dldCRWFSS3hSVmZ6dzA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "polyp of vocal cord",
-          "keyword": "聲帶息肉"
         }
       ]
     },
@@ -501,10 +508,10 @@
       "matched_keywords": []
     },
     {
-      "id": "07caf8f8ba94",
-      "title": "常擁抱感冒症狀較輕！400人感冒病毒實驗揭密，吵架後更該抱一下！ - JUKSY 街星",
+      "id": "669155d451cd",
+      "title": "常被擁抱的人感冒症狀較輕！400人病毒實驗吵架後更該抱！ - JUKSY 街星",
       "published": "2026-12-22T04:28:26+00:00",
-      "summary": "常擁抱感冒症狀較輕！400人感冒病毒實驗揭密，吵架後更該抱一下！&nbsp;&nbsp;JUKSY 街星",
+      "summary": "常被擁抱的人感冒症狀較輕！400人病毒實驗吵架後更該抱！&nbsp;&nbsp;JUKSY 街星",
       "sources": [
         {
           "name": "JUKSY 街星",
@@ -516,25 +523,6 @@
           "type": "indication",
           "name": "common cold",
           "keyword": "感冒"
-        }
-      ]
-    },
-    {
-      "id": "122e0e610740",
-      "title": "乳癌｜每晚睡12小時仍極度疲倦！27歲女7年間多番求醫被拒揭患末期乳癌擴散全身結婚做繼母奇蹟抗癌- 東張+ - myTV SUPER",
-      "published": "2026-12-22T04:00:56+00:00",
-      "summary": "乳癌｜每晚睡12小時仍極度疲倦！27歲女7年間多番求醫被拒揭患末期乳癌擴散全身結婚做繼母奇蹟抗癌- 東張+&nbsp;&nbsp;myTV SUPER",
-      "sources": [
-        {
-          "name": "myTV SUPER",
-          "link": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOZXotaDNWZ2U1MnphQUNTaUVaaFR3ZlNpQXBmVld3b2xESWljcE1rMDJLRi03M1JnUmpOQXMtQVk0UUhBdGNhMnVzbkl6UkIzOU9OZlVwbWQzLWEyWEFOMl9KSzBiWG0teUNrcktSME82T3B0MGRCcmtqTW11WTg3SzA5dmtMNmljcjVBMElRQTVqSVd6eTY1STZhSERGTzZhOXRJRHlldVNPdTRhNE80Tk4ySXhpczhDNkR1QndMNjFNQ3lCdHcxLVpib1R0TXE2bEdQamNILVAxWGVqZlVWT3FuWGg4NTV4UzVnX1diTnMzdTF2SUpEN0tkbXVHUHM3dVZrTDA1Wm50MmFVY3ZqUkdBRUxhOU52LW1LV1ZZRWZDdXh3eXJaVGV6VUdEdUZfT0pKZU5FTHpycDhteFRiTW9yTjg3T3lKamdOd2ZnYlR5UWxmMjJhZ2tLc3JjWE1LdHBsYXBkVmdNUlJBN2FGekppT2tjXzJNTndaLUhXOE5MekZIM2w1bFVmdnVmUFI3QjNxd1l4cXNBQ0dUX3R0QjEzV3NWSkpHTzJzOThvQjVCTENneWJoWm82YVRWa0duY05zMDl6cml6U05hMDVkZFZaOWI2NG40YXhyeWRBR0hNU2NTMy1qY3BHc2NYSDZsRjM3V2pfcjE4RkxUbHhYVUJha3ZVTnpWUVVieFFuTS1yY2ZLQUFHdFE1bkNCWlk3UVpPWnFUa2ZEb2lub05NQ2FxWDB0SUJ3d0ZDaVdYZk5WbGJNWlVzcnMtcGFsYlRoWUFzbXlGdXQ0Q2NtNXZ6ZGYwUEdIWXlVNHhPZW9WMjN0Nkg2U3ZiWmRFQkRVNFMwSmJuMDhJZTEwckF6blJGR2hpOHExUzBlVW1paEpRRXpQMU4xaHc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌"
         }
       ]
     },
@@ -572,6 +560,25 @@
           "type": "indication",
           "name": "stroke",
           "keyword": "中風"
+        }
+      ]
+    },
+    {
+      "id": "122e0e610740",
+      "title": "乳癌｜每晚睡12小時仍極度疲倦！27歲女7年間多番求醫被拒揭患末期乳癌擴散全身結婚做繼母奇蹟抗癌- 東張+ - myTV SUPER",
+      "published": "2026-12-22T03:30:00+00:00",
+      "summary": "乳癌｜每晚睡12小時仍極度疲倦！27歲女7年間多番求醫被拒揭患末期乳癌擴散全身結婚做繼母奇蹟抗癌- 東張+&nbsp;&nbsp;myTV SUPER",
+      "sources": [
+        {
+          "name": "myTV SUPER",
+          "link": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOZXotaDNWZ2U1MnphQUNTaUVaaFR3ZlNpQXBmVld3b2xESWljcE1rMDJLRi03M1JnUmpOQXMtQVk0UUhBdGNhMnVzbkl6UkIzOU9OZlVwbWQzLWEyWEFOMl9KSzBiWG0teUNrcktSME82T3B0MGRCcmtqTW11WTg3SzA5dmtMNmljcjVBMElRQTVqSVd6eTY1STZhSERGTzZhOXRJRHlldVNPdTRhNE80Tk4ySXhpczhDNkR1QndMNjFNQ3lCdHcxLVpib1R0TXE2bEdQamNILVAxWGVqZlVWT3FuWGg4NTV4UzVnX1diTnMzdTF2SUpEN0tkbXVHUHM3dVZrTDA1Wm50MmFVY3ZqUkdBRUxhOU52LW1LV1ZZRWZDdXh3eXJaVGV6VUdEdUZfT0pKZU5FTHpycDhteFRiTW9yTjg3T3lKamdOd2ZnYlR5UWxmMjJhZ2tLc3JjWE1LdHBsYXBkVmdNUlJBN2FGekppT2tjXzJNTndaLUhXOE5MekZIM2w1bFVmdnVmUFI3QjNxd1l4cXNBQ0dUX3R0QjEzV3NWSkpHTzJzOThvQjVCTENneWJoWm82YVRWa0duY05zMDl6cml6U05hMDVkZFZaOWI2NG40YXhyeWRBR0hNU2NTMy1qY3BHc2NYSDZsRjM3V2pfcjE4RkxUbHhYVUJha3ZVTnpWUVVieFFuTS1yY2ZLQUFHdFE1bkNCWlk3UVpPWnFUa2ZEb2lub05NQ2FxWDB0SUJ3d0ZDaVdYZk5WbGJNWlVzcnMtcGFsYlRoWUFzbXlGdXQ0Q2NtNXZ6ZGYwUEdIWXlVNHhPZW9WMjN0Nkg2U3ZiWmRFQkRVNFMwSmJuMDhJZTEwckF6blJGR2hpOHExUzBlVW1paEpRRXpQMU4xaHc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌"
         }
       ]
     },
@@ -643,7 +650,7 @@
       "id": "905203d89da7",
       "title": "全球近99%成人水果吃不夠 研究示警恐增心血管與癌症風險 - LIFE 生活網",
       "published": "2026-12-22T01:03:39+00:00",
-      "summary": "全球近99%成人水果吃不夠 研究示警恐增心血管與癌症風險&nbsp;&nbsp;LIFE 生活網前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "summary": "全球近99%成人水果吃不夠 研究示警恐增心血管與癌症風險&nbsp;&nbsp;LIFE 生活網水果吃太少、鈉攝取太多 全球研究揭飲食3大健康風險&nbsp;&nbsp;元氣網大家都怕吃太鹹！研究揪另一飲食缺口 不到1％成人吃到這個量&nbsp;&nbsp;自由健康網全球飲食風險排行出爐！水果吃太少高居榜首，全穀也上榜！&nbsp;&nbsp;JUKSY 街星刺胳針研究示警：飲食不良致死率在印度攀升至近15%&nbsp;&nbsp;LIFE 生活網",
       "sources": [
         {
           "name": "LIFE 生活網",
@@ -951,7 +958,7 @@
       "id": "3753f3bab9b0",
       "title": "三高恐連帶影響心腎！認識CKM症候群 及早掌握心臟、腎臟與代謝健康風險 - PChome Online 新聞",
       "published": "2026-12-21T06:00:00+00:00",
-      "summary": "三高恐連帶影響心腎！認識CKM症候群 及早掌握心臟、腎臟與代謝健康風險&nbsp;&nbsp;PChome Online 新聞前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "summary": "三高恐連帶影響心腎！認識CKM症候群 及早掌握心臟、腎臟與代謝健康風險&nbsp;&nbsp;PChome Online 新聞醫揭肥胖、三高連鎖風險 小心腎功能悄悄下降&nbsp;&nbsp;民報沒胸悶、沒喘不代表心臟健康醫揭心腎代謝連鎖風險| 代謝症候群| 心腎疾病&nbsp;&nbsp;台灣大紀元三高控制好就夠了嗎？2026最新國際指引揭心、腎、代謝健康關鍵&nbsp;&nbsp;Mobile01CKM症候群｜小心一症狀暗藏「心腎代謝」危機醫生解構CKM 症候群 3個壞習慣加劇患病風險| 心臟健康&nbsp;&nbsp;東方新地",
       "sources": [
         {
           "name": "PChome Online 新聞",
@@ -1187,7 +1194,7 @@
       "id": "8f7981fe1458",
       "title": "重症流感臨床試驗翻盤 克流感未降死亡率恐不具療效 - 商傳媒 - SUN MEDIA",
       "published": "2026-12-20T23:51:53+00:00",
-      "summary": "重症流感臨床試驗翻盤 克流感未降死亡率恐不具療效&nbsp;&nbsp;商傳媒 - SUN MEDIA前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "summary": "重症流感臨床試驗翻盤 克流感未降死亡率恐不具療效&nbsp;&nbsp;商傳媒 - SUN MEDIA《刺針》：特敏福醫治流感病危者無效&nbsp;&nbsp;信報網站Tamiflu恐增重症流感死亡率 國際重症試驗促ICU用量大砍逾七成&nbsp;&nbsp;LIFE 生活網常用流感藥無助重症存活 最新臨床研究揭克流感恐增死亡風險&nbsp;&nbsp;商傳媒 - SUN MEDIA",
       "sources": [
         {
           "name": "商傳媒 - SUN MEDIA",
@@ -1199,29 +1206,6 @@
           "type": "indication",
           "name": "influenza",
           "keyword": "流感"
-        }
-      ]
-    },
-    {
-      "id": "2d4a301c1612",
-      "title": "討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀 - LINE TODAY",
-      "published": "2026-12-20T22:36:17+00:00",
-      "summary": "討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀&nbsp;&nbsp;LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5"
-        },
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oTDhVOEk3blpTdHA5Q2FNTXJRZ1Z2U1FSUF9Ja1lzYlVVY1lfZGNNcXdHSHV2RERyMzBQU1NleFRydEtUMkFTUUZBVzJ6LWZkdHdsc2RB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "tendinitis",
-          "keyword": "肌腱炎"
         }
       ]
     },
@@ -1253,6 +1237,19 @@
         {
           "name": "巴士的報",
           "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQemlrRWZUY1dxVC1iZ1hkQUtRelM0bzV0WkVGRUVVRDVlUU5SZElJMnhYUnhhOFg0OTZscklMUmJoS0s3WURkTTlqaDNidU1kT29tTnhBWlZISlF3QVRSU19NM0VxZVcyVUR1SWEyOFlxcWF1RGRaQW5UWDBpM2xYMmI3NGtkek8ybllpYUp0LWw1a2RQZ1ViN2RWaHpHdTUwZXpCRTk1VmV5VHRtQ3UzeGtxaURBejdmZE1GdkpDaFgtYlp6c1NJdnZQSG1GSE50NTNMZFh6d0k2NVdTVVExU3NfNHVkQlR2M0F5Tmw1VTJHWENDbGhmYVB1VGNldENMcmlxd00xSXVtODU1MVZ6R1lyUWdFUnJJYU0tS3c1ZEhfcE10N295TnpvSzJiWjlXLWJFbnBLWWRQNkJkTFZTSjBOWkttQlljUlRCSFI4OUN4R1hMb3FJTU1HeVJUbzhHTlNNVkUwQWkxeDZjQW1n?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2993501e2e92",
+      "title": "捍衛自己的彩色人生！林宗哲醫師分享肝病三部曲| 生活",
+      "published": "2026-12-20T21:30:46+00:00",
+      "summary": "捍衛自己的彩色人生！林宗哲醫師分享肝病三部曲| 生活&nbsp;&nbsp;三立新聞",
+      "sources": [
+        {
+          "name": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14RkN6Nm5ycTJDTVpHd1JRREdXSHIyU1JuT3EwMFp4VzVfM2x1WjJKczl1UV9LVnlZV2hpNGdzUkUtdWJjOW84?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1399,30 +1396,6 @@
       ]
     },
     {
-      "id": "8686210c17d1",
-      "title": "家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家",
-      "published": "2026-12-20T04:58:14+00:00",
-      "summary": "歲末年終祭祀活動頻繁，對許多台灣家庭來說，早晚在神明廳點上一柱香，更是再自然不過的生活日常。過去我們大多以為「燒香的煙頂多傷肺、讓人咳嗽」，但這股看不見的室內煙霧，其實正悄悄影響著全身的血管健康。 發表於環境醫學權威期刊《環境健康展望》（ Environmental Health Perspectives ）的大型華人世代研究，追蹤 6.3 萬人近 19 年後發現，長期在家中每日燒香，不只與中風、冠心病死亡率上升有關，更會讓嚴重下肢動脈阻塞（俗稱「腳中風」）的風險顯著增加 25%，而且即使本身「不抽菸、沒有糖尿病」，這項風險依然存在。 本文重點摘要 全身血管皆受影響： 追蹤 6.3 萬名新加坡",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390626"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "heart_disease",
-          "keyword": "冠心病"
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風"
-        }
-      ]
-    },
-    {
       "id": "d5cecf144692",
       "title": "結核病年奪113萬命！農田挖出「眼鏡蛇形」抗生素 攻擊現有藥物盲點",
       "published": "2026-12-20T04:05:00+00:00",
@@ -1449,19 +1422,6 @@
       "matched_keywords": []
     },
     {
-      "id": "4293a3e1f8fe",
-      "title": "科學家發現一種能增強抗癌免疫力的大腦“記憶”蛋白",
-      "published": "2026-12-20T03:05:17+00:00",
-      "summary": "科學家發現一種能增強抗癌免疫力的大腦“記憶”蛋白&nbsp;&nbsp;鉅亨號",
-      "sources": [
-        {
-          "name": "鉅亨號",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yNEFMdHhYOHdzTEJ6M2pSRHY1M2VYU3V1VWtrRThvNUNBZ3Q2YVk5MFBsZ292WlhRSlpuQTYtODZpcllXYnowMQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "da55b7d05e73",
       "title": "太平茲卡篩檢12月20日續開 咬人狗坑周邊3站，上午8點到下午2點半 - PChome Online 新聞",
       "published": "2026-12-19T22:15:46+00:00",
@@ -1473,25 +1433,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "05eb6f52d133",
-      "title": "醫路相伴20年 18肝癌鬥士齊聚分享",
-      "published": "2026-12-19T22:10:55+00:00",
-      "summary": "醫路相伴20年 18肝癌鬥士齊聚分享&nbsp;&nbsp;中華新聞雲／中華日報",
-      "sources": [
-        {
-          "name": "中華新聞雲／中華日報",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94c1ptZ3hZSFpxenVDQTNHTG5ncmw3Sms5OHc1RXB2TlJGNXZhMkNjYUV0T0JOV3dsVkhWVmFkQlVOdVdyWU1udmF0UG9yRS1wdnc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "liver sarcoma",
-          "keyword": "肝癌"
-        }
-      ]
     },
     {
       "id": "ff093fe45aa8",
@@ -1614,19 +1555,6 @@
           "keyword": "腦中風"
         }
       ]
-    },
-    {
-      "id": "f88af3fc60ad",
-      "title": "台中太平咬人狗坑步道設採檢站 衛生局：全力防堵茲卡病毒疫情擴散 | 觀傳媒 - LINE TODAY",
-      "published": "2026-12-19T09:05:27+00:00",
-      "summary": "台中太平咬人狗坑步道設採檢站 衛生局：全力防堵茲卡病毒疫情擴散 | 觀傳媒&nbsp;&nbsp;LINE TODAY",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hZTN2Y3lYWERTWklQNjFJeUFfQ3ZYaTV6SWgxbjc3cVh1aF9mWDctcnZLRnRqZVhmZjNnVnZObFdUbHppdkxkUjlEdkw4dVg2dFRaZTh3?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "257415c83507",
@@ -1817,6 +1745,19 @@
       "matched_keywords": []
     },
     {
+      "id": "a0ba0e1a8add",
+      "title": "台中擴大茲卡篩檢 大里先設站，太平咬人狗坑周邊12月19、20日接力 - PChome Online 新聞",
+      "published": "2026-12-18T17:30:00+00:00",
+      "summary": "台中擴大茲卡篩檢 大里先設站，太平咬人狗坑周邊12月19、20日接力&nbsp;&nbsp;PChome Online 新聞",
+      "sources": [
+        {
+          "name": "PChome Online 新聞",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejluOW93bTNTTTBCN2szZ1BQRWVFaGxnX0ZucXNUXzlmVEk1LU5UdkxDRlhvTzZTRlc0QUNlWFE5SUJ5b2xHVlIzWndNV0hla1lXS3NaZVQwNFdzaGhoelBDeV9Zck5XYjdVY1lpOXpqRUpabE1YTi1MOG1YVVktZXFLS3lnQkRh?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "b8fba090765e",
       "title": "冷水煮蛋「營養流失40％」？蛋黃冒灰綠色薄膜 營養師揭真相",
       "published": "2026-12-18T17:00:00+00:00",
@@ -1857,23 +1798,6 @@
         {
           "name": "CTWANT",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wYmZKYlRWN1ZlU2FQQUtwZFR0ZDR0bGVkRFkzZzFGOE5vbjVIR2xjNjRLZjk3clFyM1dvcDlFRGZ1cGtWRTczWTVUMlRsdWvSAVRBVV95cUxNVmtlOGtZelBOSmR4VkZHYTdvMTFBWUZrODFaZkI5cFJENUhwbXBpWDJtQnk3dEU3cDZ2OUtsal9oYlFXUXo5TTJSSGFyTEdVeVEwUVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ee89a78cb8dc",
-      "title": "市場老闆肩膀痛到無法工作 「增生治療」免開刀重返攤位",
-      "published": "2026-12-18T06:22:25+00:00",
-      "summary": "市場老闆肩膀痛到無法工作 「增生治療」免開刀重返攤位&nbsp;&nbsp;蕃新聞",
-      "sources": [
-        {
-          "name": "蕃新聞",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ndzNOdE1FYnRoQnlFWjNMeWc4eXlia0xTTll2TUFya3pwZHFtRnMyUUhQLU5kTVowRmRwNnZhNnN6YlFucmtNWWQxNVVCY2FDZkE?oc=5"
-        },
-        {
-          "name": "udn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oVm1ha3RnajJZUzBBWjRtS2VLNUl2Zk0waldjNFNIaXhna1hGTmY2bTNtMmNJZGlsYVRGNTZOdVAxby1teW5hcmVYZ3lCVlNTSExMNUNfWG81WEx2TXY5TlIxS1FsMUp4dFhUMHRuSC1tdkF1MU11WVBpTdIBVkFVX3lxTFB1S25CMXNSQ2p6T0dPdjB3UC1iWkc2T3JmeFZBb3UtSnpTZHF3Wk52Y2hDdGJwZFVZeFZJQVdjTjZGVXdvU1p0N05WcXJDOG5ibHJEWDZR?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2244,7 +2168,7 @@
       "id": "fa082cfd419c",
       "title": "健康網》半夜醒來難入睡 新研究：缺維生素D每晚少睡23分鐘",
       "published": "2026-12-17T11:22:00+00:00",
-      "summary": "健康網》半夜醒來難入睡 新研究：缺維生素D每晚少睡23分鐘&nbsp;&nbsp;自由健康網前往 Google 新聞瀏覽更多頭條新聞和觀點",
+      "summary": "健康網》半夜醒來難入睡 新研究：缺維生素D每晚少睡23分鐘&nbsp;&nbsp;自由健康網缺維生素D恐睡不好！研究揭每晚少睡23分鐘 搭配2招還能延緩老化&nbsp;&nbsp;UDN維生素D缺乏與睡眠有關？研究曝多睡近20分鐘 青壯年不足率破8成&nbsp;&nbsp;中時新聞網半夜醒來睡不回去？研究：維生素D不足每晚少睡23分鐘&nbsp;&nbsp;中天新聞網半夜醒來難入睡 新研究：缺維生素D每晚少睡23分鐘&nbsp;&nbsp;希望之聲電台",
       "sources": [
         {
           "name": "自由健康網",
@@ -2548,6 +2472,25 @@
       "matched_keywords": []
     },
     {
+      "id": "ba7d601a8a91",
+      "title": "血糖控制不佳恐影響免疫力！糖友慎防肺炎鏈球菌感染",
+      "published": "2026-12-17T01:30:00+00:00",
+      "summary": "血糖控制不佳恐影響免疫力！糖友慎防肺炎鏈球菌感染&nbsp;&nbsp;鏡新聞40～64歲也要打肺炎鏈球菌疫苗？小心得流感後免疫力驟降得肺炎&nbsp;&nbsp;TVBS 健康2.0腸道菌失衡恐加劇流感病情 新研究揭糖尿病患重症關鍵路徑&nbsp;&nbsp;LIFE 生活網小孩得流感、爸媽接著倒！醫揭家庭防疫最大盲點50歲後肺炎鏈球菌風險增！20、21價怎麼選？關鍵在「這」&nbsp;&nbsp;良醫健康網肺炎球菌血清型大洗牌 預防疫苗助建保護屏障&nbsp;&nbsp;香港經濟日報HKET",
+      "sources": [
+        {
+          "name": "鏡新聞",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FOGpTLVZaWXVKV0c1cnRCVXJyWGEzWnZocEM4OU03MVI3WThRazRhMmJiVHhYZkpTQmJIM2RzVm1IajVHUXRmVDRKTXhxRWlVMUxRN3ludGQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感"
+        }
+      ]
+    },
+    {
       "id": "67d4c7b178bd",
       "title": "GLP-1不是瘦瘦針！醫揭5大用藥風險：膽結石、胰臟炎、肌肉流失都要注意 | 信傳媒 - LINE TODAY",
       "published": "2026-12-17T01:24:43+00:00",
@@ -2556,6 +2499,19 @@
         {
           "name": "LINE TODAY",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwNnVwaGt5dUFGWTk0ZEV2SXhHSUtPMmtIaGJ0dEhpZlZkRXI2dWtteDl3QlNqZlg5REdacG9keVdxN2ZQUlpWNWtmM3BjUy1ST0VaNFd3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "170ff0e0a6a9",
+      "title": "維立志博(09887.HK)合作夥伴Dianthus披露LBL-047明年全球臨床節點 料觸發里程碑付款",
+      "published": "2026-12-17T01:24:00+00:00",
+      "summary": "維立志博(09887.HK)合作夥伴Dianthus披露LBL-047明年全球臨床節點 料觸發里程碑付款&nbsp;&nbsp;AASTOCKS.com",
+      "sources": [
+        {
+          "name": "AASTOCKS.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbHlrSEQtc2dSa3hGSndIbEZVLTJITWhUamw4c0hQcTFKelFUcEdIQTBLQ2J3SFlrbGk0b2lnQW5JaTkzYTA0LTJ2MS0yWklCdktVOTRYQUdBVjV1elFsMjBfR0FkcGVoS0lFdzBrZmpiRkZudUFCOFhBYkwtUXpKMnlrRXR1YzludjdQUkh1WW1GcTQyOHhTdGpJTQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2875,30 +2831,89 @@
       ]
     },
     {
-      "id": "5476a3ae2569",
-      "title": "不只多喝水！譚敦慈曝「1平價食材」護腎又穩血糖最強吃法曝光| 三立新聞網 - LINE TODAY",
-      "published": "2026-12-15T16:47:19+00:00",
-      "summary": "不只多喝水！譚敦慈曝「1平價食材」護腎又穩血糖最強吃法曝光| 三立新聞網&nbsp;&nbsp;LINE TODAY",
+      "id": "219c41889d61",
+      "title": "中島美嘉宣布罹患聲帶息肉暫停歌唱相關活動 將專心接受治療期望趕上未來演出 - 玩具人 TOY PEOPLE",
+      "published": "2026-12-22T05:38:34+00:00",
+      "summary": "中島美嘉宣布罹患聲帶息肉暫停歌唱相關活動 將專心接受治療期望趕上未來演出&nbsp;&nbsp;玩具人 TOY PEOPLE",
+      "sources": [
+        {
+          "name": "玩具人 TOY PEOPLE",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6QVk3TjZUZHFSVnBkeFNhaWVobnF2M2kzemgyYjY3WF9kTl95M3MwcXoyRHlpUkxFWnhaTmF0dldCRWFSS3hSVmZ6dzA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "polyp of vocal cord",
+          "keyword": "聲帶息肉"
+        }
+      ]
+    },
+    {
+      "id": "2d4a301c1612",
+      "title": "討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀 - LINE TODAY",
+      "published": "2026-12-20T22:36:17+00:00",
+      "summary": "討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀&nbsp;&nbsp;LINE TODAY",
       "sources": [
         {
           "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbFZZQlp2em81STNHemZUc3k5SEc1TXNsbjJkRHI2WHNpeGdqeGlNc29iRU12eUgzS2NhWEYwR2R1X2xpUnJZOHpyU2g5UkZVU295Rzc5TjhZMkF0OWxvZG5vN1JKbHNMazBBTHBzV0p5ZzA2cG50Q043NGxJUWJIRHFRaE8tb3Uxa2JF?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5"
+        },
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oTDhVOEk3blpTdHA5Q2FNTXJRZ1Z2U1FSUF9Ja1lzYlVVY1lfZGNNcXdHSHV2RERyMzBQU1NleFRydEtUMkFTUUZBVzJ6LWZkdHdsc2RB?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "肌腱炎"
+        }
+      ]
     },
     {
-      "id": "88a8b828e6b0",
-      "title": "王薀精舍另案開庭堅持無罪 律師質疑傷勢因果關係：刑事審判不應淪為信仰審判",
-      "published": "2026-12-15T16:15:31+00:00",
-      "summary": "王薀精舍另案開庭堅持無罪 律師質疑傷勢因果關係：刑事審判不應淪為信仰審判&nbsp;&nbsp;樂聯網",
+      "id": "8686210c17d1",
+      "title": "家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家",
+      "published": "2026-12-20T04:58:14+00:00",
+      "summary": "歲末年終祭祀活動頻繁，對許多台灣家庭來說，早晚在神明廳點上一柱香，更是再自然不過的生活日常。過去我們大多以為「燒香的煙頂多傷肺、讓人咳嗽」，但這股看不見的室內煙霧，其實正悄悄影響著全身的血管健康。 發表於環境醫學權威期刊《環境健康展望》（ Environmental Health Perspectives ）的大型華人世代研究，追蹤 6.3 萬人近 19 年後發現，長期在家中每日燒香，不只與中風、冠心病死亡率上升有關，更會讓嚴重下肢動脈阻塞（俗稱「腳中風」）的風險顯著增加 25%，而且即使本身「不抽菸、沒有糖尿病」，這項風險依然存在。 本文重點摘要 全身血管皆受影響： 追蹤 6.3 萬名新加坡",
       "sources": [
         {
-          "name": "樂聯網",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52dm1sWjhKT1RBZUdxU25HYWtnRmNpQ3ZLeGlqbUFoZlp2LTQ3THZMRmhXMEdpMDZWNGk0R2hqcUUwSFZmSTNULTBfYw?oc=5"
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390626"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "冠心病"
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風"
+        }
+      ]
+    },
+    {
+      "id": "05eb6f52d133",
+      "title": "醫路相伴20年 18肝癌鬥士齊聚分享",
+      "published": "2026-12-19T22:10:55+00:00",
+      "summary": "醫路相伴20年 18肝癌鬥士齊聚分享&nbsp;&nbsp;中華新聞雲／中華日報",
+      "sources": [
+        {
+          "name": "中華新聞雲／中華日報",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94c1ptZ3hZSFpxenVDQTNHTG5ncmw3Sms5OHc1RXB2TlJGNXZhMkNjYUV0T0JOV3dsVkhWVmFkQlVOdVdyWU1udmF0UG9yRS1wdnc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "肝癌"
+        }
+      ]
     },
     {
       "id": "ac5e1a57fb3f",

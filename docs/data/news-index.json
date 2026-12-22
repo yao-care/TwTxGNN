@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T16:11:50.565293+00:00",
-  "count": 2078,
+  "generated": "2026-12-22T17:02:18.054591+00:00",
+  "count": 2079,
   "news": [
     {
       "id": "110aa922e64f",
@@ -299,33 +299,8 @@
       ]
     },
     {
-      "id": "219c41889d61",
-      "title": "中島美嘉宣布罹患聲帶息肉暫停歌唱相關活動 將專心接受治療期望趕上未來演出 - 玩具人 TOY PEOPLE",
-      "published": "2026-12-22T05:38:34+00:00",
-      "sources": [
-        {
-          "name": "玩具人 TOY PEOPLE",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6QVk3TjZUZHFSVnBkeFNhaWVobnF2M2kzemgyYjY3WF9kTl95M3MwcXoyRHlpUkxFWnhaTmF0dldCRWFSS3hSVmZ6dzA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "polyp of vocal cord",
-          "keyword": "聲帶息肉",
-          "related_drugs": [
-            {
-              "slug": "peppermint-oil",
-              "name": "peppermint_oil",
-              "url": "/drugs/peppermint-oil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "07caf8f8ba94",
-      "title": "常擁抱感冒症狀較輕！400人感冒病毒實驗揭密，吵架後更該抱一下！ - JUKSY 街星",
+      "id": "669155d451cd",
+      "title": "常被擁抱的人感冒症狀較輕！400人病毒實驗吵架後更該抱！ - JUKSY 街星",
       "published": "2026-12-22T04:28:26+00:00",
       "sources": [
         {
@@ -339,36 +314,6 @@
           "name": "common cold",
           "keyword": "感冒",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "122e0e610740",
-      "title": "乳癌｜每晚睡12小時仍極度疲倦！27歲女7年間多番求醫被拒揭患末期乳癌擴散全身結婚做繼母奇蹟抗癌- 東張+ - myTV SUPER",
-      "published": "2026-12-22T04:00:56+00:00",
-      "sources": [
-        {
-          "name": "myTV SUPER",
-          "link": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOZXotaDNWZ2U1MnphQUNTaUVaaFR3ZlNpQXBmVld3b2xESWljcE1rMDJLRi03M1JnUmpOQXMtQVk0UUhBdGNhMnVzbkl6UkIzOU9OZlVwbWQzLWEyWEFOMl9KSzBiWG0teUNrcktSME82T3B0MGRCcmtqTW11WTg3SzA5dmtMNmljcjVBMElRQTVqSVd6eTY1STZhSERGTzZhOXRJRHlldVNPdTRhNE80Tk4ySXhpczhDNkR1QndMNjFNQ3lCdHcxLVpib1R0TXE2bEdQamNILVAxWGVqZlVWT3FuWGg4NTV4UzVnX1diTnMzdTF2SUpEN0tkbXVHUHM3dVZrTDA1Wm50MmFVY3ZqUkdBRUxhOU52LW1LV1ZZRWZDdXh3eXJaVGV6VUdEdUZfT0pKZU5FTHpycDhteFRiTW9yTjg3T3lKamdOd2ZnYlR5UWxmMjJhZ2tLc3JjWE1LdHBsYXBkVmdNUlJBN2FGekppT2tjXzJNTndaLUhXOE5MekZIM2w1bFVmdnVmUFI3QjNxd1l4cXNBQ0dUX3R0QjEzV3NWSkpHTzJzOThvQjVCTENneWJoWm82YVRWa0duY05zMDl6cml6U05hMDVkZFZaOWI2NG40YXhyeWRBR0hNU2NTMy1qY3BHc2NYSDZsRjM3V2pfcjE4RkxUbHhYVUJha3ZVTnpWUVVieFFuTS1yY2ZLQUFHdFE1bkNCWlk3UVpPWnFUa2ZEb2lub05NQ2FxWDB0SUJ3d0ZDaVdYZk5WbGJNWlVzcnMtcGFsYlRoWUFzbXlGdXQ0Q2NtNXZ6ZGYwUEdIWXlVNHhPZW9WMjN0Nkg2U3ZiWmRFQkRVNFMwSmJuMDhJZTEwckF6blJGR2hpOHExUzBlVW1paEpRRXpQMU4xaHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "female breast carcinoma",
-          "keyword": "乳癌",
-          "related_drugs": [
-            {
-              "slug": "cabazitaxel",
-              "name": "cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "trabectedin",
-              "name": "Trabectedin",
-              "url": "/drugs/trabectedin/"
-            }
-          ]
         }
       ]
     },
@@ -404,6 +349,36 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "122e0e610740",
+      "title": "乳癌｜每晚睡12小時仍極度疲倦！27歲女7年間多番求醫被拒揭患末期乳癌擴散全身結婚做繼母奇蹟抗癌- 東張+ - myTV SUPER",
+      "published": "2026-12-22T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "myTV SUPER",
+          "link": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOZXotaDNWZ2U1MnphQUNTaUVaaFR3ZlNpQXBmVld3b2xESWljcE1rMDJLRi03M1JnUmpOQXMtQVk0UUhBdGNhMnVzbkl6UkIzOU9OZlVwbWQzLWEyWEFOMl9KSzBiWG0teUNrcktSME82T3B0MGRCcmtqTW11WTg3SzA5dmtMNmljcjVBMElRQTVqSVd6eTY1STZhSERGTzZhOXRJRHlldVNPdTRhNE80Tk4ySXhpczhDNkR1QndMNjFNQ3lCdHcxLVpib1R0TXE2bEdQamNILVAxWGVqZlVWT3FuWGg4NTV4UzVnX1diTnMzdTF2SUpEN0tkbXVHUHM3dVZrTDA1Wm50MmFVY3ZqUkdBRUxhOU52LW1LV1ZZRWZDdXh3eXJaVGV6VUdEdUZfT0pKZU5FTHpycDhteFRiTW9yTjg3T3lKamdOd2ZnYlR5UWxmMjJhZ2tLc3JjWE1LdHBsYXBkVmdNUlJBN2FGekppT2tjXzJNTndaLUhXOE5MekZIM2w1bFVmdnVmUFI3QjNxd1l4cXNBQ0dUX3R0QjEzV3NWSkpHTzJzOThvQjVCTENneWJoWm82YVRWa0duY05zMDl6cml6U05hMDVkZFZaOWI2NG40YXhyeWRBR0hNU2NTMy1qY3BHc2NYSDZsRjM3V2pfcjE4RkxUbHhYVUJha3ZVTnpWUVVieFFuTS1yY2ZLQUFHdFE1bkNCWlk3UVpPWnFUa2ZEb2lub05NQ2FxWDB0SUJ3d0ZDaVdYZk5WbGJNWlVzcnMtcGFsYlRoWUFzbXlGdXQ0Q2NtNXZ6ZGYwUEdIWXlVNHhPZW9WMjN0Nkg2U3ZiWmRFQkRVNFMwSmJuMDhJZTEwckF6blJGR2hpOHExUzBlVW1paEpRRXpQMU4xaHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "female breast carcinoma",
+          "keyword": "乳癌",
+          "related_drugs": [
+            {
+              "slug": "cabazitaxel",
+              "name": "cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "trabectedin",
+              "name": "Trabectedin",
+              "url": "/drugs/trabectedin/"
             }
           ]
         }
@@ -1171,45 +1146,6 @@
       ]
     },
     {
-      "id": "2d4a301c1612",
-      "title": "討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀 - LINE TODAY",
-      "published": "2026-12-20T22:36:17+00:00",
-      "sources": [
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5"
-        },
-        {
-          "name": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oTDhVOEk3blpTdHA5Q2FNTXJRZ1Z2U1FSUF9Ja1lzYlVVY1lfZGNNcXdHSHV2RERyMzBQU1NleFRydEtUMkFTUUZBVzJ6LWZkdHdsc2RB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tendinitis",
-          "keyword": "肌腱炎",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
-            },
-            {
-              "slug": "procaine",
-              "name": "procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "75155375eb96",
       "title": "防堵青少年成癮濫用 印度衛生部將神經痛藥物列嚴格管制 - 商傳媒 - SUN MEDIA",
       "published": "2026-12-20T22:48:30+00:00",
@@ -1418,73 +1354,6 @@
               "slug": "zanubrutinib",
               "name": "Zanubrutinib",
               "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8686210c17d1",
-      "title": "家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家",
-      "published": "2026-12-20T04:58:14+00:00",
-      "sources": [
-        {
-          "name": "Heho健康",
-          "link": "https://heho.com.tw/archives/390626"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart_disease",
-          "keyword": "冠心病",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "中風",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "05eb6f52d133",
-      "title": "醫路相伴20年 18肝癌鬥士齊聚分享",
-      "published": "2026-12-19T22:10:55+00:00",
-      "sources": [
-        {
-          "name": "中華新聞雲／中華日報",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94c1ptZ3hZSFpxenVDQTNHTG5ncmw3Sms5OHc1RXB2TlJGNXZhMkNjYUV0T0JOV3dsVkhWVmFkQlVOdVdyWU1udmF0UG9yRS1wdnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "liver sarcoma",
-          "keyword": "肝癌",
-          "related_drugs": [
-            {
-              "slug": "cladribine",
-              "name": "Cladribine",
-              "url": "/drugs/cladribine/"
-            },
-            {
-              "slug": "fluorouracil",
-              "name": "fluorouracil",
-              "url": "/drugs/fluorouracil/"
             }
           ]
         }
@@ -2544,6 +2413,31 @@
       ]
     },
     {
+      "id": "ba7d601a8a91",
+      "title": "血糖控制不佳恐影響免疫力！糖友慎防肺炎鏈球菌感染",
+      "published": "2026-12-17T01:30:00+00:00",
+      "sources": [
+        {
+          "name": "鏡新聞",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FOGpTLVZaWXVKV0c1cnRCVXJyWGEzWnZocEM4OU03MVI3WThRazRhMmJiVHhYZkpTQmJIM2RzVm1IajVHUXRmVDRKTXhxRWlVMUxRN3ludGQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "influenza",
+          "keyword": "流感",
+          "related_drugs": [
+            {
+              "slug": "ascorbyl-phosphate",
+              "name": "ascorbyl_phosphate",
+              "url": "/drugs/ascorbyl-phosphate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "45d1dc7a9131",
       "title": "印度醫學龍頭推動AI醫療 乳癌篩檢與眼科照護納入臨床 - LIFE 生活網",
       "published": "2026-12-16T23:29:51+00:00",
@@ -2876,6 +2770,137 @@
           "name": "子宮頸癌",
           "keyword": "子宮頸癌",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "219c41889d61",
+      "title": "中島美嘉宣布罹患聲帶息肉暫停歌唱相關活動 將專心接受治療期望趕上未來演出 - 玩具人 TOY PEOPLE",
+      "published": "2026-12-22T05:38:34+00:00",
+      "sources": [
+        {
+          "name": "玩具人 TOY PEOPLE",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6QVk3TjZUZHFSVnBkeFNhaWVobnF2M2kzemgyYjY3WF9kTl95M3MwcXoyRHlpUkxFWnhaTmF0dldCRWFSS3hSVmZ6dzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "polyp of vocal cord",
+          "keyword": "聲帶息肉",
+          "related_drugs": [
+            {
+              "slug": "peppermint-oil",
+              "name": "peppermint_oil",
+              "url": "/drugs/peppermint-oil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d4a301c1612",
+      "title": "討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀 - LINE TODAY",
+      "published": "2026-12-20T22:36:17+00:00",
+      "sources": [
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5"
+        },
+        {
+          "name": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oTDhVOEk3blpTdHA5Q2FNTXJRZ1Z2U1FSUF9Ja1lzYlVVY1lfZGNNcXdHSHV2RERyMzBQU1NleFRydEtUMkFTUUZBVzJ6LWZkdHdsc2RB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tendinitis",
+          "keyword": "肌腱炎",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "lornoxicam",
+              "name": "Lornoxicam",
+              "url": "/drugs/lornoxicam/"
+            },
+            {
+              "slug": "procaine",
+              "name": "procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8686210c17d1",
+      "title": "家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家",
+      "published": "2026-12-20T04:58:14+00:00",
+      "sources": [
+        {
+          "name": "Heho健康",
+          "link": "https://heho.com.tw/archives/390626"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart_disease",
+          "keyword": "冠心病",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "中風",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05eb6f52d133",
+      "title": "醫路相伴20年 18肝癌鬥士齊聚分享",
+      "published": "2026-12-19T22:10:55+00:00",
+      "sources": [
+        {
+          "name": "中華新聞雲／中華日報",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94c1ptZ3hZSFpxenVDQTNHTG5ncmw3Sms5OHc1RXB2TlJGNXZhMkNjYUV0T0JOV3dsVkhWVmFkQlVOdVdyWU1udmF0UG9yRS1wdnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liver sarcoma",
+          "keyword": "肝癌",
+          "related_drugs": [
+            {
+              "slug": "cladribine",
+              "name": "Cladribine",
+              "url": "/drugs/cladribine/"
+            },
+            {
+              "slug": "fluorouracil",
+              "name": "fluorouracil",
+              "url": "/drugs/fluorouracil/"
+            }
+          ]
         }
       ]
     },

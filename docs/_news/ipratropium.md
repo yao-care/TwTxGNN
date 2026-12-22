@@ -44,7 +44,7 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
-### [常擁抱感冒症狀較輕！400人感冒病毒實驗揭密，吵架後更該抱一下！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rMFAweE5EYXRxVWk4QnRxVnhvR3ZtdkZYOWhpbkpFZl80QW5EMGUzNkNNT2dCZkpOUmw5ME9nOGR1d0t1M016bmJRRzQ?oc=5)
+### [常被擁抱的人感冒症狀較輕！400人病毒實驗吵架後更該抱！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rMFAweE5EYXRxVWk4QnRxVnhvR3ZtdkZYOWhpbkpFZl80QW5EMGUzNkNNT2dCZkpOUmw5ME9nOGR1d0t1M016bmJRRzQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">感冒</span>
 
