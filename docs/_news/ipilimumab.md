@@ -36,6 +36,16 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [大腸癌遺傳風險高也別慌！新研究揭生活習慣會影響罹癌機率！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xMDRWbHp3eEFNNUxXdUJ6VHZ5TTJPWnhFSDlSRWlvQ3lzaUVSX2NjQVVLcFhMcmRpSFRhWk54QmdKWFR1MkZ3NmlWQjI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xMDRWbHp3eEFNNUxXdUJ6VHZ5TTJPWnhFSDlSRWlvQ3lzaUVSX2NjQVVLcFhMcmRpSFRhWk54QmdKWFR1MkZ3NmlWQjI?oc=5)
+
+---
+
 ### [摸到乳房腫塊竟是肺癌第四期 無抽菸健身教練驚覺肋膜積水 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxPc29XR1dBUjVpWTNoQ21EajMzRnBjTXAyalNtdjBQR0tTa3VCQTJjdHJPb0FxdlZ4R1hoYjU2TU5ab0U1cnpLVlVWeTgyV1lGT2NBLXdkWnNYR2xnX1BVaFdJbE5qUm1JRlFPMVpUWnYzY2IzVTBCWlY1TEdOWG93V0U3aGdXM1dBSkNuWkpxR2JxLTBJWXdJNXI0OUdQdFo0dUlXcFVVcXlZZVZTai13V1U0WWdvQ1Vua1UzbFE0ajZ0emh3NXR5V0hESERpQ1NXalF1elUwd0Rfak9vZlFEWFp3aUw4VnRvNXdIc2lTRGk1dENob1B2eVV4OEtPUDFqSXhPd0pjT3VaaFZLemdMZUYyTmJwalJMcnQ0UlBQbVQxQkx1cmgwMTZNY0k5cTNmYW4wZFZ6LUZsWExieXdycGljQm5kYjJfU0F3eWREU0pCRmpjQXlIYzlOSUVwNDVWRzZ3SktHT2pOcFJTdFR2NHpxNXlkN3hFWEhNQXZhMy0?oc=5)
 
 2026-12-22 <span class="news-indication-tag">肺癌</span>
@@ -402,6 +412,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [日本營養師推薦5種長壽水果！蘋果1吃法降大腸癌風險50％ - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEVDJJNHJtS01aYk1qV3BtZW0zcVZJSjcwZmp0RWVnLXZEUC1yaGRqTGJQOU5HbEg5NWFiLXFZUEM0RVhoYkIzaUUwU09XZkVMem8xUEJR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEVDJJNHJtS01aYk1qV3BtZW0zcVZJSjcwZmp0RWVnLXZEUC1yaGRqTGJQOU5HbEg5NWFiLXFZUEM0RVhoYkIzaUUwU09XZkVMem8xUEJR?oc=5)
+
+---
+
 ### [早期肺癌開刀後仍可能復發！術後標靶健保給付，誰符合年省115萬元](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVRkIxVV9CX3VEOE96THVfc2plSmhhQllPc0lrRF9GN3NIcFlpYzNTRnhDYWxYaUVPbkl0aXZLOUxUVGIxQ1E?oc=5)
 
 2026-12-17 <span class="news-indication-tag">肺癌</span>
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「直腸癌」→ 原適應症</span>
 
 來源: [50+全國最大熟齡媒體](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbE5xcDlRU2xpSTJRS1M4akh3TXpHbEtSQktXNEkwU1NiTjRZSUxWOVlHVnYzT1NGdXY2N2Jqb2l5U1B1RWdKRFgxWURmWG5zV0VrLUdn?oc=5)
-
----
-
-### [連續3天排不出便、連屁都放不出來！45歲男急診驚見5公分大腸癌腫瘤 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hY0FiaFJBbnZERkVfVmRYTnhjcTRwR0dfVDBWMzBUZWY0WVVjNXpQVFZ4TURYRG9rWFI4V01URFloZllxU2dtWTdaR2VnSlpQZkZqYXprRUtOV3U1eGd5X2loSTM?oc=5)
-
-2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hY0FiaFJBbnZERkVfVmRYTnhjcTRwR0dfVDBWMzBUZWY0WVVjNXpQVFZ4TURYRG9rWFI4V01URFloZllxU2dtWTdaR2VnSlpQZkZqYXprRUtOV3U1eGd5X2loSTM?oc=5)
-
----
-
-### [連續3天排不出便、連屁都放不出來！45歲男急診驚見5公分大腸癌腫瘤](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FbDhpMm5EcmtCVFlqQnJvMVllalBHOXZZNGFCS1F3SnA1WnJCOHlBRTI1bUtNMVJUNDdfYzZneHI2cC1WQTRuclpDTWoxS0JtVmU0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
-
-來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FbDhpMm5EcmtCVFlqQnJvMVllalBHOXZZNGFCS1F3SnA1WnJCOHlBRTI1bUtNMVJUNDdfYzZneHI2cC1WQTRuclpDTWoxS0JtVmU0?oc=5)
 
 ---
 

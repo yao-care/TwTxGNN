@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sulfamerazine 的相關健康新聞報導。原適應症：肺炎球菌、鏈球菌、葡萄球菌、腦膜炎菌感染症。預測適應症 4 個。"
 permalink: /news/sulfamerazine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Sulfamerazine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Sulfamerazine 有什麼相關新聞？">
-<strong>Sulfamerazine</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Sulfamerazine</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,23 @@ last_modified_at: 2026-12-19
 <li class="indication-matched">gout<span class="indication-tag">📰 痛風</span></li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 結膜炎</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/sulfamerazine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [兒童過敏性鼻結膜炎有解！國際三期試驗證實舌下滴劑顯著改善症狀](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lWjZ4WDM1eFZJaFdwVEtWZUFpWUFoWWVfR1ZpY19pM2N0a1FPdDdVSVgwTHhBRklUVnFEbWJLcUQyX251c0FBaVNIMF9PT2VDWER0VWVsZ2hJRXZleHhMSQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">結膜炎</span>
+
+<span class="news-basis">對應：「結膜炎」→ 預測適應症「conjunctivitis」（L5）</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lWjZ4WDM1eFZJaFdwVEtWZUFpWUFoWWVfR1ZpY19pM2N0a1FPdDdVSVgwTHhBRklUVnFEbWJLcUQyX251c0FBaVNIMF9PT2VDWER0VWVsZ2hJRXZleHhMSQ?oc=5)
+
+---
 
 ### [尿酸｜戒吃海鮮內臟都高尿酸兼痛風？醫生揭真正元兇 兩種飲品比豆製品更傷身 關節不痛≠痊癒 - myTV SUPER](https://news.google.com/rss/articles/CBMiiAVBVV95cUxOQWpyTF9YQ25aSm1HcFVpdTZhWktwMml4SklZbC1PT01WdDlrNUxUY1pUeVFrSzZWeFZYdjJGc2RrdzM0ODZiRERCaTNFRG9IbFd4Mno3VHdxNVVkUVRjdXZ5a3J2a21XOWMtLTgyRkd6Y3diQjFobUcwRDBFaVJWWm9Dd1ZzckpHZ2pxS2h2YVNub3cyclJUNkJ1RTN2UDdoUlB3V1JTd09vMGIzOHBSdnFCdXIxaFpjTUItUWpGRl9FeXI3bk1Nb214RHNRelotQkpYYndvV0VuUnFjTnRQZmdEelNQSVV4WElTRHU1b09lMlJvOW9pbDRFZ1JfWk9hRjh1QVFWSDhIQkJjNmpKcW4wTjFrTmJlbjBjcFNFMl9uZ3c2dDlmQWwtSUZ1ajdMTjFsa0RRQ0R2RUVlMkR5V3BHRGtvQ0V4MjdxODBLQ3l1SEVEN1BnUTJpZ1RCc0ZyckJmRGFURGNaUWlDRHV2cVJxd0xZN2luaGxXQ1pTNWNzbzhraW1qWkpWQldWSGwyWUR1TWk2cWE3R0U3S3VtUVlMZzR2UlFlTGJmTmtMNzJaeHQ3SWhuenRmeEJtc1JUMTNjMHhxVnQzNklzYmdZeTJfZTJmTkdhZjF0aXU0cU96azJoWXZKbnZ5dnkydXdUSnpzMGJFUEVSZWstY0FpREpVZ2pJZGVkQ0JpTzZyak9QMDNxVFpiN2ZHNGhCRnBSOXJJQ1BwOU5XSkxUc0dQbUU1SzVqVEl3WEgzeHJtZ0U0ZUl0MTZpMmk2MUU3RnNhX1ZNRlVBLS1rME5mTHVESEN2VDAwLUhmYzVzaWpiUFYyU3g5b1Y3YWNVQWlXV2RodzlfbUE4dk0?oc=5)
 

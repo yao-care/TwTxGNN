@@ -36,6 +36,16 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [新發現生物標記CCL8可預測皮肌炎併發間質性肺病死亡風險](https://news.google.com/rss/articles/CBMivwJBVV95cUxPeFFVcEJhbHlXcklZSnB6ZjFjRm1lNnF6YW5ZOGJ1cktiZm5HQWhibUdsR2Q5TlJ5S05mSUs3dDJtWmNycmdIZnZ5ck5GSkNDbWJQZkF5SmJadE9PSV9HWjlVOFQ3T0dYeXh0LW9tRndoZVNacng4QzZ3U1RPaFJlSVBCZS01VWFrUFBkcDJMb1gtQlphRnNjLTNLOWdvSDlNMjdvMWF1dUhMZ2t2VFVVcjd4WTM4UmlHMTBvc1poSzZqbFB0Tm1FU2Q0RFlwZEpKQ3VLMXllbXRYcFVTeXZ6UDBNR1U4Nml0eU9vbkI4OFJGOVVnZnhVTktKalhLeXRBVTJtaXlKaWk2cmZYaHhVTXhOaHlBOUFKc1FEaE5kYVd3QWoycGIxLXM0RUlkcWVibE9za09mTzBhWjlLelQ4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">肌炎</span>
+
+<span class="news-basis">對應：「肌炎」→ 原適應症</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMivwJBVV95cUxPeFFVcEJhbHlXcklZSnB6ZjFjRm1lNnF6YW5ZOGJ1cktiZm5HQWhibUdsR2Q5TlJ5S05mSUs3dDJtWmNycmdIZnZ5ck5GSkNDbWJQZkF5SmJadE9PSV9HWjlVOFQ3T0dYeXh0LW9tRndoZVNacng4QzZ3U1RPaFJlSVBCZS01VWFrUFBkcDJMb1gtQlphRnNjLTNLOWdvSDlNMjdvMWF1dUhMZ2t2VFVVcjd4WTM4UmlHMTBvc1poSzZqbFB0Tm1FU2Q0RFlwZEpKQ3VLMXllbXRYcFVTeXZ6UDBNR1U4Nml0eU9vbkI4OFJGOVVnZnhVTktKalhLeXRBVTJtaXlKaWk2cmZYaHhVTXhOaHlBOUFKc1FEaE5kYVd3QWoycGIxLXM0RUlkcWVibE9za09mTzBhWjlLelQ4?oc=5)
+
+---
+
 ### [準退休族陷股災焦慮 美案例對打工仔啟示](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdzlWNVlFMVBzd2ZlU3B0bUdGb05NV1NVVzVqeDJoTUxtell1YUhkMWYyeE1jeDZtclhJOGwxX3QyU2k5N084d0F0UnpyOGRub1ZyNGZrb1I2TFhoem5yZUxRcWJrY29HQUVQb2VUXzJLdmNuMS1KVmY3UndlUHFtT0NNVUZxWnlnZGFyVzlGb3dvV2p6TFdVbDZ3TFdXZXEtOG5LMWxfVzV1elE3aDBObFpqN1VCNzd4NGl6dmNlN3l6REJzZXRINmpVYWRKZnNnNlBrbGpIUkVVQVdDTE9zek9uTF9QYWNFczNfeDJ3Tm43a180SWF4d1lqdnQyVjl2enFyTXNsZUFhNElWVGNZeE1uRW82ZEZBX1I0SGpMUkpZX0wxdDcyWHNMWmU0S0xpYXUyV2RMdG4wSTZSejd4cmh1dw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">焦慮</span>
@@ -133,6 +143,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNNUVieVhuMEd3TWtQRlFndjFHYnpoa3haZ2ViZ1pLM19XWEZBRnBhNV95bXFpME1ZQ21zQ0FkdEZkTUVNelo3WTFqMzRIUXdZLXp3WnVLR1JNLUlYX3dsMEo4THJCUHhSRl9JVDRDcVllbGRvTzFB?oc=5)
+
+---
+
+### [防堵青少年成癮濫用 印度衛生部將神經痛藥物列嚴格管制 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOelN2NTdaOU5ZcWJnWEsyQWVVeW1oSlJIZ3UxOV9vTUlGVWpYZFphWUw0cDVFTVdadG00WWhvZHdSMFJjTnFJZmlUblNRTE5VQXlnN2lVZjg4WHVfZ3ZyOWxjRF85TWtFZFE1ZW1YTmR1aEpONTl2d0Q4ekE3VzZQWklBQndiVmpETExsRjFWUjhXX3BIQnVBb2lCZnJKRTByVUZBSEZ5Nmh2bHhESXFWTzMwb0t6LUotQ1pyYjVfVGRZTzVYdGxpc0h2RUo3ejhZaV91MVNxeVZBWlhhdzhBQkFZcWNvb2RQS0hicTIyeDJJWHdUcDhHdHY5TGhrWVlGWDU5ZGdTU3RrcGtUVWswNWhueVhQV19CY01MS1RfbjFkU0MzSG5iRnpIaG8zdnc5Vm5fVEhhcnc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOelN2NTdaOU5ZcWJnWEsyQWVVeW1oSlJIZ3UxOV9vTUlGVWpYZFphWUw0cDVFTVdadG00WWhvZHdSMFJjTnFJZmlUblNRTE5VQXlnN2lVZjg4WHVfZ3ZyOWxjRF85TWtFZFE1ZW1YTmR1aEpONTl2d0Q4ekE3VzZQWklBQndiVmpETExsRjFWUjhXX3BIQnVBb2lCZnJKRTByVUZBSEZ5Nmh2bHhESXFWTzMwb0t6LUotQ1pyYjVfVGRZTzVYdGxpc0h2RUo3ejhZaV91MVNxeVZBWlhhdzhBQkFZcWNvb2RQS0hicTIyeDJJWHdUcDhHdHY5TGhrWVlGWDU5ZGdTU3RrcGtUVWswNWhueVhQV19CY01MS1RfbjFkU0MzSG5iRnpIaG8zdnc5Vm5fVEhhcnc?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5vWVNLZFFZTDIyREs0bTZQenpJZU16UWhnbldnaUdWQVB6aVZSSUE5b01uT0o1MGU1SERnN1J0dGRMWHcxS1plNDRaWlJLcERZYVRiLTNxSzlmM0JwakxiQWh5cEpkZE00UHA1S2ViMkFjbFYzSHpwZmZR?oc=5)
-
----
-
-### [討論牆 | 醫療科技展 膝關節炎治療新趨勢 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05Z3oxMmctQ3FxZDNGTk45R0FZMmM3cjlIQkFOdWtwQ1NwZ1NRaHlWRXVLNm9pbkhHN2Nqd3FqbUNGZWxlMXkzdTdlWGZNUUVKOXphQkhHZklVOTJFel9iUU5tUWU?oc=5)
-
-2026-12-06 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05Z3oxMmctQ3FxZDNGTk45R0FZMmM3cjlIQkFOdWtwQ1NwZ1NRaHlWRXVLNm9pbkhHN2Nqd3FqbUNGZWxlMXkzdTdlWGZNUUVKOXphQkhHZklVOTJFel9iUU5tUWU?oc=5)
-
----
-
-### [醫療科技展 膝關節炎治療新趨勢](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcUJseGt4N2NxXzNsbERQTUlnUWk0b3VHa0I3dUNPNnB0blpkb3N1dEw3M2xHcmVtV201aFpEZFBfNXd5M0lRUEJocm9uYXN3cUdpSGlZSFFjaVVlMzFHd1hzQk80Y1RvdjNLTHhpbGlqOWdwcHZkaS1BN3J4Tk5SbjZtandvWHQwWlVqZVNtSkpWNVYtYlJub1hHLWtsbFJBaV9XMVNGRTZTTnhsWjJYYmFTcS1LRzNkMFp0MVRsdkswZjd5NmJVQVNJRC1YSkdSbjBIQmQ0aDg4Z3hxOW5seG9zbl9mRm5JZzhpRDBETnNKTVZTTnAyVGZ3NHY?oc=5)
-
-2026-12-06 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcUJseGt4N2NxXzNsbERQTUlnUWk0b3VHa0I3dUNPNnB0blpkb3N1dEw3M2xHcmVtV201aFpEZFBfNXd5M0lRUEJocm9uYXN3cUdpSGlZSFFjaVVlMzFHd1hzQk80Y1RvdjNLTHhpbGlqOWdwcHZkaS1BN3J4Tk5SbjZtandvWHQwWlVqZVNtSkpWNVYtYlJub1hHLWtsbFJBaV9XMVNGRTZTTnhsWjJYYmFTcS1LRzNkMFp0MVRsdkswZjd5NmJVQVNJRC1YSkdSbjBIQmQ0aDg4Z3hxOW5seG9zbl9mRm5JZzhpRDBETnNKTVZTTnAyVGZ3NHY?oc=5)
 
 ---
 

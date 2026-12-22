@@ -42,6 +42,16 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [濕疹總在同處復發皮脂腺裡藏著記憶免疫細胞- 醫藥新知- 新聞](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QMGdZMjBma3F0NTRmZktGSjJPZWFrT283dnllaEhIQTZrbEkyUWJXR1d2Q2lrVkZYMmZpd3dtSEwwM2piVUducklVekphZ1dua3IyeDloVG5DYk41NlpoUmozVmRJQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [華人今日網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QMGdZMjBma3F0NTRmZktGSjJPZWFrT283dnllaEhIQTZrbEkyUWJXR1d2Q2lrVkZYMmZpd3dtSEwwM2piVUducklVekphZ1dua3IyeDloVG5DYk41NlpoUmozVmRJQQ?oc=5)
+
+---
+
 ### [ChatGPT-5 看照片認乾癬！專家說治療建議還不夠準！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Hb3kwZUEwSzhZSnYtZTdnbWdldVdPaXFlSngzbzhHWmUwaFM3c0pHN3dmaFBqTjlpNGF6Ri0tZmJKckVPMlRzY1A2ZFc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">乾癬</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [匯流新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yeXZlcnNoZWxfZW02UjdUXzFNWlhUYUItanBjNWhuOENVSlQ5c0syUzdWaXl1MDZvUmZRLURqVm5MdUpSNVVMVTB3?oc=5)
-
----
-
-### [法國單車手柏列比安查確診淋巴癌 團隊指已接受治療](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMHNjd1pYRFZEYnNjV2dneVQ4SEo1TnhJTW9ZQlIwNXkxWWJBajNNZDUwRXozY3MxVVhONFhPaUREcU5RQThrMWFTT3dvOTZmZVdQQ1locUVZTzV6TE5mX2sxTXdmdkR3S3BNcmJrRUVKS1lZVHduOTNLMWNFeF9QSk55SUd3dFU2R0FBMG04V01sNTloZmYxSmtsM3Jyd18zQ2JRbE9GSlpnWjQ1eUZOU09GYzlCU3FnNVB1N1pjck5FYW9zNmF3VWh3VVBFR1p5N1hMTjlwZklsY09obnM0dC12Z1ZKd3pma3RVT0YxUUxYQmFIbU1SdGhxLVdvcTBlQU00SVFmNlkxOWY5Mzh1clZ3ZGsyeDcycHZKSENnREk2V01ScnlMTkhZNHZCTEZKYUFDWWc3LThYblZnMGhqMDhkazRVNjhzV05sakVkNnBrYlE2SndpVjNmdHFtNDlfOGl3N2FjakdwVFRGQnJB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">淋巴癌</span>
-
-<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
-
-來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMHNjd1pYRFZEYnNjV2dneVQ4SEo1TnhJTW9ZQlIwNXkxWWJBajNNZDUwRXozY3MxVVhONFhPaUREcU5RQThrMWFTT3dvOTZmZVdQQ1locUVZTzV6TE5mX2sxTXdmdkR3S3BNcmJrRUVKS1lZVHduOTNLMWNFeF9QSk55SUd3dFU2R0FBMG04V01sNTloZmYxSmtsM3Jyd18zQ2JRbE9GSlpnWjQ1eUZOU09GYzlCU3FnNVB1N1pjck5FYW9zNmF3VWh3VVBFR1p5N1hMTjlwZklsY09obnM0dC12Z1ZKd3pma3RVT0YxUUxYQmFIbU1SdGhxLVdvcTBlQU00SVFmNlkxOWY5Mzh1clZ3ZGsyeDcycHZKSENnREk2V01ScnlMTkhZNHZCTEZKYUFDWWc3LThYblZnMGhqMDhkazRVNjhzV05sakVkNnBrYlE2SndpVjNmdHFtNDlfOGl3N2FjakdwVFRGQnJB?oc=5)
 
 ---
 

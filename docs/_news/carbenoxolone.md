@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carbenoxolone 的相關健康新聞報導。原適應症：胃潰瘍（單方許可證中，目前仍有效者為口內潰瘍：緩解及治療口內潰瘍）。預測適應症 7 個。"
 permalink: /news/carbenoxolone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Carbenoxolone 相關新聞
@@ -52,13 +52,13 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [10歲遭蚊子叮咬竟罹象皮病！17歲少年雙腿嚴重腫脹苦熬7年終獲治療| 奇聞不要看| 全球](https://news.google.com/rss/articles/CBMiekFVX3lxTE5aQUk4UGtaNDNXMTc0QUZ6QjdVTWliWFNMa09ZLXA4cHFQQTdFMU03TDlRTWdNaFBDLTJQN3c3THR0bll0eW05TXRjbVV5VnVkWGQ2UmZFYk1RcVhBWE1IX0RmSl84aHUxd2ZlZER4RmRGRkV3MUE4bk5n?oc=5)
+### [10歲遭蚊子叮咬竟罹象皮病！17歲少年雙腿嚴重腫脹苦熬7年終獲治療| 奇聞不要看| 全球](https://news.google.com/rss/articles/CBMiUEFVX3lxTE94bGt2RS1ERHFuNFZNM1BrMlNveEhGOFpQcWgwcmotWGNJUTJKUU1CQXRUQWR0ZFVrTDNoVTd4dVluRVdCX3IwYlduTm1MbmNK?oc=5)
 
 2026-12-15 <span class="news-indication-tag">象皮病</span>
 
 <span class="news-basis">對應：「象皮病」→ 預測適應症「filariasis」（L5）</span>
 
-來源: [UDN](https://news.google.com/rss/articles/CBMiekFVX3lxTE5aQUk4UGtaNDNXMTc0QUZ6QjdVTWliWFNMa09ZLXA4cHFQQTdFMU03TDlRTWdNaFBDLTJQN3c3THR0bll0eW05TXRjbVV5VnVkWGQ2UmZFYk1RcVhBWE1IX0RmSl84aHUxd2ZlZER4RmRGRkV3MUE4bk5n?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE94bGt2RS1ERHFuNFZNM1BrMlNveEhGOFpQcWgwcmotWGNJUTJKUU1CQXRUQWR0ZFVrTDNoVTd4dVluRVdCX3IwYlduTm1MbmNK?oc=5)
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE94bGt2RS1ERHFuNFZNM1BrMlNveEhGOFpQcWgwcmotWGNJUTJKUU1CQXRUQWR0ZFVrTDNoVTd4dVluRVdCX3IwYlduTm1MbmNK?oc=5)
 
 ---
 

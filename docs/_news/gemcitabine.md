@@ -43,6 +43,16 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [大腸癌遺傳風險高也別慌！新研究揭生活習慣會影響罹癌機率！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xMDRWbHp3eEFNNUxXdUJ6VHZ5TTJPWnhFSDlSRWlvQ3lzaUVSX2NjQVVLcFhMcmRpSFRhWk54QmdKWFR1MkZ3NmlWQjI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xMDRWbHp3eEFNNUxXdUJ6VHZ5TTJPWnhFSDlSRWlvQ3lzaUVSX2NjQVVLcFhMcmRpSFRhWk54QmdKWFR1MkZ3NmlWQjI?oc=5)
+
+---
+
 ### [乳癌｜58歲《紅樓夢》「最美丫鬟晴雯」安雯乳癌逝世 最後帖文極唏噓 曾熬9年為丈夫還千萬巨債](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HaHVIM1RIVU9FWWpWYXhXa01NMFFpZ2xCa0ZkcFZLS2ltejhmbnphSld1MlpvUFpGczNSck5oeVk4akNqV2dwNURLZjQtRjFL?oc=5)
 
 2026-12-22 <span class="news-indication-tag">乳癌</span>
@@ -536,16 +546,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「肺癌」→ 原適應症；「非小細胞肺癌」→ 原適應症</span>
 
 來源: [Facebook](https://news.google.com/rss/articles/CBMi9AdBVV95cUxOYU8xVzdpUkl2dWVEVmJudUNEM0M0SnQweFdVSXRKLVFXc2xfUDFKanREN2pfR0gtM0tkM0oyN2p5NC1pQXZqbFM0cUptb1JiTkxocjF1dFliQ19GMWlaSGVLZUZkSFNRM1pMZm9VNjBjZ3prc294NFVWMHg3MXRmTWpELVlraUVwMU56RUFsSGU5ZVYzNGxleXhaZGpmUmFtVnFicVhWUEVucHBmOFVkY2FJZTNHTTExbmNVZWdsTVN1d2RNQ2drcjdocVU1VFV3Q1dXbC1NNXZGalYyZHhCZ0hmb0ZHZnZ4NWZhbW1TMnFGNHItbG96Rm1vUHNFU1RwdS1jU0E5VEFPTElNeXEza2dadmtDM0hMaGotcUhTaWNZX1JCRXgtekZsZkJrSkVYVGx6eENSTjhwUkl6dUozekJjZmNSeXRCc1huQUo3ak1fVlRReG9OeUpaTWRfOTBGSTlLdk1kYWZIcUtMbnBnX1ZEQ3FlNjZsVWtlYVRybEhYd2ZnSnVWZ2RPWlBQWTA1RVhvOFNKRHRFSko5cjEyQ0dOSnZOWGZibjFNRGlrZlVXVEVhLWczUlBlM1U2R1ladDZLMGlQUk52akNHTFZWOXRqZW5tQi1lQ3VJUFRBWTQ1djZLUHJkbGlzSEJ3SjJ0eHk4eXNtNHNrVmUwcVBwMVFBVFNIaFNTbWFndlVrYU1lakVQMUhybFFMbERlMTl6VHhvbDRzZl96bG9KZUViY2dyVG42LU41UnVZVzM1NnF6Qm1uVV9MczFDWkktd0Z0b0NGTklEd0pneFN1VHAxT1I0MXhzYmMyYlN4YmkxbElpSlpIdm9FU3JqLVpNR1Npdi1jZ3k2dWdWVHR5SWJoc0lfQTNWOFFsRWFBZXJEV0tWUUJrNFVZRlpsLVdfWHc3cHIzUjFpZU5LWUp3eFRmU2thZlpmVWV1TVlsOTBiZ1FtYVlhbU9VblA4NUZFd2FvS3h6dTFWSlVwdWVkNk1VWnJEZlc1bTRHYk5jWlcwNWgxR3pYclU3c1Z5QTVQcEQycUx2amE4SnJtblhya205aEhtUnlEVnpRRTI3c1dTaEVBdkNtVjlsMGtCNzBfdFljLXpYNlFBNXp3dE1OUFhrNXRnQzB4dnoweFNxZ3BZbnNqT1REdm56LXJ3eERGTHRyT19VbnN0SUszZm96UzYzZHhjRWxDa0xEMmRmOVdEcUc5cDdYbjVISm5YUGtOSWQxM3dtOFZ1Smw2ZHMwT28zdmxxM0F5RTE5SlBXNmpzVGZSeV9ReGw3QkpQTHBHbDFvRnBKX0dBc1BRcFRZOFhNU0F1OEdOSWpVQmx4MlNBTUR2dGlt?oc=5)
-
----
-
-### [不菸不酒還吃素！父子先後得大腸癌 營養師揭「3大地雷」](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PcU9jeXNLc01JNjJnSWZITklQZW95Ukp6dnZFMjdhcS1YT3VnTDRYRkhnZE95aEl1R0ZhWWF5amROR0M1QmUteko4YTU?oc=5)
-
-2026-12-18 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PcU9jeXNLc01JNjJnSWZITklQZW95Ukp6dnZFMjdhcS1YT3VnTDRYRkhnZE95aEl1R0ZhWWF5amROR0M1QmUteko4YTU?oc=5)
 
 ---
 

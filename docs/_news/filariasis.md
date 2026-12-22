@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "象皮病 (filariasis) 的相關健康新聞報導。2 則新聞、1 個相關藥物。"
 permalink: /news/filariasis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # 象皮病 (filariasis) 相關新聞
@@ -40,11 +40,11 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [10歲遭蚊子叮咬竟罹象皮病！17歲少年雙腿嚴重腫脹苦熬7年終獲治療| 奇聞不要看| 全球](https://news.google.com/rss/articles/CBMiekFVX3lxTE5aQUk4UGtaNDNXMTc0QUZ6QjdVTWliWFNMa09ZLXA4cHFQQTdFMU03TDlRTWdNaFBDLTJQN3c3THR0bll0eW05TXRjbVV5VnVkWGQ2UmZFYk1RcVhBWE1IX0RmSl84aHUxd2ZlZER4RmRGRkV3MUE4bk5n?oc=5)
+### [10歲遭蚊子叮咬竟罹象皮病！17歲少年雙腿嚴重腫脹苦熬7年終獲治療| 奇聞不要看| 全球](https://news.google.com/rss/articles/CBMiUEFVX3lxTE94bGt2RS1ERHFuNFZNM1BrMlNveEhGOFpQcWgwcmotWGNJUTJKUU1CQXRUQWR0ZFVrTDNoVTd4dVluRVdCX3IwYlduTm1MbmNK?oc=5)
 
 2026-12-15
 
-來源: [UDN](https://news.google.com/rss/articles/CBMiekFVX3lxTE5aQUk4UGtaNDNXMTc0QUZ6QjdVTWliWFNMa09ZLXA4cHFQQTdFMU03TDlRTWdNaFBDLTJQN3c3THR0bll0eW05TXRjbVV5VnVkWGQ2UmZFYk1RcVhBWE1IX0RmSl84aHUxd2ZlZER4RmRGRkV3MUE4bk5n?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE94bGt2RS1ERHFuNFZNM1BrMlNveEhGOFpQcWgwcmotWGNJUTJKUU1CQXRUQWR0ZFVrTDNoVTd4dVluRVdCX3IwYlduTm1MbmNK?oc=5)
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE94bGt2RS1ERHFuNFZNM1BrMlNveEhGOFpQcWgwcmotWGNJUTJKUU1CQXRUQWR0ZFVrTDNoVTd4dVluRVdCX3IwYlduTm1MbmNK?oc=5)
 
 ---
 

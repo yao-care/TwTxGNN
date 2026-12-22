@@ -235,7 +235,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/dermatitis/",
@@ -357,7 +357,7 @@
     {
       "url": "/news/神經痛/",
       "title": "神經痛 相關新聞",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/atezolizumab/": [
@@ -572,7 +572,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/dermatitis/",
@@ -593,7 +593,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -786,7 +786,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -834,12 +834,12 @@
     {
       "url": "/news/肌炎/",
       "title": "肌炎 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/神經痛/",
       "title": "神經痛 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/肌肉痛/",
@@ -887,7 +887,7 @@
   "/drugs/cetuximab/": [
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -1211,6 +1211,11 @@
       "url": "/news/fibromyalgia/",
       "title": "纖維肌痛症 (fibromyalgia) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "肌腱炎 (tendinitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/風濕/",
@@ -1636,6 +1641,11 @@
       "count": 5
     },
     {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
+    },
+    {
       "url": "/news/腸炎/",
       "title": "腸炎 相關新聞",
       "count": 1
@@ -1734,13 +1744,8 @@
   ],
   "/drugs/fluorouracil/": [
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
-      "count": 50
-    },
-    {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -1749,8 +1754,13 @@
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "count": 50
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1845,6 +1855,11 @@
       "count": 2
     },
     {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
+    },
+    {
       "url": "/news/thrombotic-disease/",
       "title": "血栓症 (thrombotic disease) 相關新聞",
       "count": 1
@@ -1879,6 +1894,11 @@
       "count": 50
     },
     {
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
@@ -1886,11 +1906,6 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 50
-    },
-    {
-      "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -2069,7 +2084,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/dermatitis/",
@@ -2108,6 +2123,11 @@
       "count": 50
     },
     {
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
@@ -2115,11 +2135,6 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 50
-    },
-    {
-      "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -2184,7 +2199,7 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Ibuprofen 相關新聞",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2194,7 +2209,7 @@
     {
       "url": "/news/神經痛/",
       "title": "神經痛 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/風濕/",
@@ -2250,7 +2265,7 @@
     {
       "url": "/news/肌炎/",
       "title": "肌炎 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2375,13 +2390,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -2631,16 +2646,33 @@
       "count": 30
     }
   ],
+  "/drugs/lornoxicam/": [
+    {
+      "url": "/news/lornoxicam/",
+      "title": "Lornoxicam 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "肌腱炎 (tendinitis) 相關新聞",
+      "count": 1
+    }
+  ],
   "/drugs/loteprednol-etabonate/": [
     {
       "url": "/news/loteprednol_etabonate/",
       "title": "Loteprednol etabonate 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/otitis-externa/",
       "title": "外耳炎 (otitis externa) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/lutetium-lu-177-dotatate/": [
@@ -2688,7 +2720,7 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Methocarbamol 相關新聞",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2704,6 +2736,11 @@
       "url": "/news/uveitis/",
       "title": "葡萄膜炎 (uveitis) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ],
   "/drugs/methylprednisone/": [
@@ -3201,14 +3238,14 @@
   ],
   "/drugs/peppermint-oil/": [
     {
-      "url": "/news/leprosy/",
-      "title": "漢生病 (leprosy) 相關新聞",
+      "url": "/news/polyp-of-vocal-cord/",
+      "title": "聲帶息肉 (polyp of vocal cord) 相關新聞",
       "count": 5
     },
     {
-      "url": "/news/polyp-of-vocal-cord/",
-      "title": "聲帶息肉 (polyp of vocal cord) 相關新聞",
-      "count": 1
+      "url": "/news/leprosy/",
+      "title": "漢生病 (leprosy) 相關新聞",
+      "count": 5
     },
     {
       "url": "/news/coronary-artery-disease/",
@@ -3476,7 +3513,7 @@
     {
       "url": "/news/濕疹/",
       "title": "濕疹 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/dermatitis/",
@@ -3493,7 +3530,7 @@
     {
       "url": "/news/神經痛/",
       "title": "神經痛 相關新聞",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/rhinitis/",
@@ -3570,8 +3607,8 @@
       "count": 2
     },
     {
-      "url": "/news/腸炎/",
-      "title": "腸炎 相關新聞",
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
       "count": 1
     }
   ],
@@ -3625,13 +3662,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -3704,6 +3741,11 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "人類免疫缺乏病毒感染 (HIV infectious disease) 相關新聞",
       "count": 3
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/風濕/",
@@ -3962,24 +4004,34 @@
     {
       "url": "/news/sulfamerazine/",
       "title": "Sulfamerazine 相關新聞",
-      "count": 10
-    },
-    {
-      "url": "/news/gout/",
-      "title": "痛風 (gout) 相關新聞",
-      "count": 10
-    }
-  ],
-  "/drugs/sulfamethazine/": [
-    {
-      "url": "/news/sulfamethazine/",
-      "title": "Sulfamethazine 相關新聞",
       "count": 11
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
       "count": 10
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/sulfamethazine/": [
+    {
+      "url": "/news/sulfamethazine/",
+      "title": "Sulfamethazine 相關新聞",
+      "count": 12
+    },
+    {
+      "url": "/news/gout/",
+      "title": "痛風 (gout) 相關新聞",
+      "count": 10
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -4023,6 +4075,18 @@
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
       "title": "慢性B肝 (chronic hepatitis B virus infection) 相關新聞",
+      "count": 1
+    }
+  ],
+  "/drugs/tetryzoline/": [
+    {
+      "url": "/news/tetryzoline/",
+      "title": "Tetryzoline 相關新聞",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
       "count": 1
     }
   ],
@@ -4437,6 +4501,11 @@
       "url": "/news/fibromyalgia/",
       "title": "纖維肌痛症 (fibromyalgia) 相關新聞",
       "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "count": 1
     }
   ]
 }

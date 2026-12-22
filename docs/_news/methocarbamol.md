@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Methocarbamol 的相關健康新聞報導。原適應症：肌肉攣縮症狀、肩痛斜頸、肌肉痙攣。預測適應症 10 個。"
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Methocarbamol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Methocarbamol 有什麼相關新聞？">
-<strong>Methocarbamol</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Methocarbamol</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,14 +36,24 @@ last_modified_at: 2026-12-21
 <li class="indication-matched">uveitis<span class="indication-tag">📰 葡萄膜炎</span></li>
 <li>ventricular tachycardia</li>
 <li>food-dependent exercise-induced anaphylaxis</li>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 結膜炎</span></li>
 <li>obsolete bundle branch block</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（17 則）
+
+### [兒童過敏性鼻結膜炎有解！國際三期試驗證實舌下滴劑顯著改善症狀](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lWjZ4WDM1eFZJaFdwVEtWZUFpWUFoWWVfR1ZpY19pM2N0a1FPdDdVSVgwTHhBRklUVnFEbWJLcUQyX251c0FBaVNIMF9PT2VDWER0VWVsZ2hJRXZleHhMSQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">結膜炎</span>
+
+<span class="news-basis">對應：「結膜炎」→ 預測適應症「conjunctivitis」（L5）</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lWjZ4WDM1eFZJaFdwVEtWZUFpWUFoWWVfR1ZpY19pM2N0a1FPdDdVSVgwTHhBRklUVnFEbWJLcUQyX251c0FBaVNIMF9PT2VDWER0VWVsZ2hJRXZleHhMSQ?oc=5)
+
+---
 
 ### [美時(1795) - Alvogen US合併綜效較預期低、關注腸躁症藥Rifaximin的後續展望｜豐雲學堂2026 年 12 月](https://news.google.com/rss/articles/CBMipwNBVV95cUxNeWN5WGxNbVExajd4RUFJQUxfT0F2VFQ4eXB2MGxpTmlERXBKV3hzLW84TjFLdUJNeVFiVDF5V0k2V05tdmNUWG9HY3VKQVJ0NWpUdlV4UG9PVEtIRjBuUE4zSldoTE9VNy1hT201VG1GUVAxVGtmZF8zVjg3X1g2UGZfU0t2bzVNcmtBOTNka1MtU18zaU5wZDBBbTAxeExReG5Ca0QwWEVpRWxOVlFTcUhSTVkyTUpPU1hySXNwTHB1eWk4Rk9SYTR0WHNKLXh5aVVxQmhBSFplblpTTWxUN0xvc0NXVG5Wb2hHQnM1T1I2UXk4cW5DNzZENTExemdvNmgyRHJFWkdjNUhUR25xR2RVcjZQN0lhVnROWThFajR2WGJSZW5CdEVKcFVtMUxsVDF5UElLMGtHNVZ2ckktYjRsUEJUcE1QUE1yU2R6R3NiYU4zM1BCM2NFdXJuYjlsZDRXSW95YnRVUHd5eVk1aWlmN3RFUy1uVVc3R0RWTTVCY3VJMVJSUkptMnJLbjJUd1Nfa3lyQlFneDQxUU1jUktRaHcwUU0?oc=5)
 
