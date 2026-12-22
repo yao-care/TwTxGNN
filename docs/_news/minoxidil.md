@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "minoxidil 的相關健康新聞報導。原適應症：雄激素禿髮（ＡＬＯＰＥＣＩＡ　ＡＮＤＲＯＧＥＮＥＴＩＣＡ）; 雄激素性禿髮; 雄激素性禿髮。; 雄激...。預測適應症 10 個。"
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # minoxidil 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-21
 </div>
 
 ## 相關新聞（50 則）
+
+### [天天吃蛋卻掉髮？這個吃法快戒掉](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wTTJzRFhKVzR1X2NHMnZVNTNtbE9qdWdSaHR1SGFpRVltTF8zNVhEUjNkdXFtMWliaUc0TGlwUjRVWjJsdnR0UHFFR3VFS0s0blBDZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 原適應症</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wTTJzRFhKVzR1X2NHMnZVNTNtbE9qdWdSaHR1SGFpRVltTF8zNVhEUjNkdXFtMWliaUc0TGlwUjRVWjJsdnR0UHFFR3VFS0s0blBDZw?oc=5)
+
+---
 
 ### [食品著色劑吃多 高血壓風險增39%！法國11萬人研究揭心臟風險 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hTTg1RlZCczlZMkp1WDNpN1ZDRnRNSHN6MGJDSUtQVTkycGRSc0hGVVc2NzFDclBNaTZmWHVmRmtJYmFsR2RMaHEtMEM1UWRuRnpNVjNpbmlISVVyNUgzSXpJRldUY012azFzMXU1SmRGZFpvMnZR?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「掉髮」→ 原適應症</span>
 
 來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVFFIRjM4UEUtQ0FOQUhUUGd6eVVkV1UzMWttRGQ2aldCSWVEZDNmNHRpakw2U0ZlUFRubG1TeGZybU5IWTBUQUxCN0Z0U1RPRlBoXzdCekJGZlAwQncwWA?oc=5)
-
----
-
-### [營養師點名蛋白質不足7症狀　恐掉髮、容易感冒又骨折](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3TWRnbWZfaFBPblVRRWlibWJFbDZaeXZ4amFVQTJlM3hIVTBfYmFYdFdfMjlYV0l5c0RUbW54MjdVRDF6M0IxRNIBTEFVX3lxTE1PZHVzSy1mNng2YzY4bURBX2N3OWhsTV93WXZ0S085NzZ3alNocVNhQ2dZNWt0Q0ViWVZvVjVBaTR4anBPbGNDM3RQNi0?oc=5)
-
-2026-11-27 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3TWRnbWZfaFBPblVRRWlibWJFbDZaeXZ4amFVQTJlM3hIVTBfYmFYdFdfMjlYV0l5c0RUbW54MjdVRDF6M0IxRNIBTEFVX3lxTE1PZHVzSy1mNng2YzY4bURBX2N3OWhsTV93WXZ0S085NzZ3alNocVNhQ2dZNWt0Q0ViWVZvVjVBaTR4anBPbGNDM3RQNi0?oc=5)
 
 ---
 

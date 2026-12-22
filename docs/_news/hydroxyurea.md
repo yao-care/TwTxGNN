@@ -61,6 +61,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [8點檔裴琳「沾毒」重生近況曝光！痛「妹妹」乳腺癌末期逝](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XelFGM2dKejZxdjFZX1FyUy0yYTRucUpNcFJqM3Uzc19mTEVMYnBlN3VmOE15VVpKLUFhaU90YlJ3ZEMzSTNWcNIBTEFVX3lxTFBsVDhWZWRaTVd4LXVaQkVLaHoyUUdGOHlSaUZ2UzBrVFhrVGlCTkVPSWNxRXEzWVAxZFJicHZHOWoxUS1hSl9qcnJBQkE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">乳腺癌</span>
+
+<span class="news-basis">對應：「乳腺癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XelFGM2dKejZxdjFZX1FyUy0yYTRucUpNcFJqM3Uzc19mTEVMYnBlN3VmOE15VVpKLUFhaU90YlJ3ZEMzSTNWcNIBTEFVX3lxTFBsVDhWZWRaTVd4LXVaQkVLaHoyUUdGOHlSaUZ2UzBrVFhrVGlCTkVPSWNxRXEzWVAxZFJicHZHOWoxUS1hSl9qcnJBQkE?oc=5)
+
+---
+
 ### [Ipsen 取得 Corellia 臨床前血癌 ADC 授權，交易總額上看 8.8 億美元 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XSmhLdnprZkJsejJDTHEyTkZEa0wxb3ZNUWtPQUJIaDJPRF82YXQ5cEprRUVodndNbWRFTzBHcUJ4ZE5IZDU0bUQ5dkxneU9MUEZXakNSXzR4U1NadHBESlJsYUlqeThrZXVSUUY3V1NrdVY2bFJmLWZn?oc=5)
 
 2026-12-21 <span class="news-indication-tag">血癌</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpd01WU2JTTFQ0dlhER3V1VWk4ME9ua2NzMDVVYzZmdzg0b2lreFdDNjRqYm9NTHB1Y0hZU3pOMVJmNG0yMW5UYzVaQzNCc3hnb0s0?oc=5)
-
----
-
-### [挺過血癌工作量暴增 沈玉琳年終豪發超狂紅包](https://news.google.com/rss/articles/CBMiUkFVX3lxTE44a2k3cXZEWmpEYTgxX2czSWlPZnIwUmpOU1VETDNJVkJYaG5YV3ZwNVFFWm1mODNoWF9mUUFpZ0RnbkNEWU44WDlHSHl3NExtdUE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [鏡報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE44a2k3cXZEWmpEYTgxX2czSWlPZnIwUmpOU1VETDNJVkJYaG5YV3ZwNVFFWm1mODNoWF9mUUFpZ0RnbkNEWU44WDlHSHl3NExtdUE?oc=5)
 
 ---
 

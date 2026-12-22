@@ -44,6 +44,16 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [癌友最愛問／晚期肺癌驗出HER2基因突變，跟乳癌HER2一樣嗎？](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DYTYtaFNjbVdQcVRNYXJxU1ZBWHVNdnZhRmJyZlAwby1RZ0hFUnlsZ2dvWnBNdEtiTnMzRzVONEcxVUx6SktId1dmcEQyaFRRTlpVSDdyR3p2VG16TE9RWkx30gFiQVVfeXFMT0NhNi1oU2NtV1BxVE1hcnFTVkFYdU12dmFGYnJmUDBvLVFnSEVSeWxnZ29acE10S2JOczNHNU40RzFVTHpKS0h3V2ZwRDJoVFFOWlVIN3JHenZUbXpMT1FaTHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DYTYtaFNjbVdQcVRNYXJxU1ZBWHVNdnZhRmJyZlAwby1RZ0hFUnlsZ2dvWnBNdEtiTnMzRzVONEcxVUx6SktId1dmcEQyaFRRTlpVSDdyR3p2VG16TE9RWkx30gFiQVVfeXFMT0NhNi1oU2NtV1BxVE1hcnFTVkFYdU12dmFGYnJmUDBvLVFnSEVSeWxnZ29acE10S2JOczNHNU40RzFVTHpKS0h3V2ZwRDJoVFFOWlVIN3JHenZUbXpMT1FaTHc?oc=5)
+
+---
+
 ### [摸到乳房腫塊竟是肺癌第四期 無抽菸健身教練驚覺肋膜積水 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxPc29XR1dBUjVpWTNoQ21EajMzRnBjTXAyalNtdjBQR0tTa3VCQTJjdHJPb0FxdlZ4R1hoYjU2TU5ab0U1cnpLVlVWeTgyV1lGT2NBLXdkWnNYR2xnX1BVaFdJbE5qUm1JRlFPMVpUWnYzY2IzVTBCWlY1TEdOWG93V0U3aGdXM1dBSkNuWkpxR2JxLTBJWXdJNXI0OUdQdFo0dUlXcFVVcXlZZVZTai13V1U0WWdvQ1Vua1UzbFE0ajZ0emh3NXR5V0hESERpQ1NXalF1elUwd0Rfak9vZlFEWFp3aUw4VnRvNXdIc2lTRGk1dENob1B2eVV4OEtPUDFqSXhPd0pjT3VaaFZLemdMZUYyTmJwalJMcnQ0UlBQbVQxQkx1cmgwMTZNY0k5cTNmYW4wZFZ6LUZsWExieXdycGljQm5kYjJfU0F3eWREU0pCRmpjQXlIYzlOSUVwNDVWRzZ3SktHT2pOcFJTdFR2NHpxNXlkN3hFWEhNQXZhMy0?oc=5)
 
 2026-12-22 <span class="news-indication-tag">肺癌</span>
@@ -537,16 +547,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
-
----
-
-### [晚期肺癌標靶治療新契機 新一代TROP2 ADC帶來希望](https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ellXRVBadWhIdU01TW14VS1Hbm5JVzlRS1J3OXFtMHJXem1HbEF6TE9TZ1Y3RFpSZm1GVU1PZTNQMXZSdXMzbjQwRFFRNnVaR2t3TWZ6Y3kwTGs?oc=5)
-
-2026-12-14 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [Newtalk新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ellXRVBadWhIdU01TW14VS1Hbm5JVzlRS1J3OXFtMHJXem1HbEF6TE9TZ1Y3RFpSZm1GVU1PZTNQMXZSdXMzbjQwRFFRNnVaR2t3TWZ6Y3kwTGs?oc=5)
 
 ---
 

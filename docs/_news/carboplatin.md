@@ -386,7 +386,7 @@ last_modified_at: 2026-12-22
 
 ### [Atila BioSystems憑藉ScreenFire® HPV RS檢測推進全球子宮頸癌篩查，相關成果發表於《刺胳針》針對逾4.9萬名女性的研究論文](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBdnRENGRxbXRjTkd3MGYyVU52Ni0ySTVSQkRvS1hDUzBEdVMwX2lkcXlMYjFXeWtPb2Q3RjlRcnI0NG1XdUZLRGFmRGlKcm9JcW1KTjVkZVA?oc=5)
 
-2026-12-16 <span class="news-indication-tag">子宮頸癌</span>
+2026-12-16 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">子宮頸癌</span>
 
 <span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
 

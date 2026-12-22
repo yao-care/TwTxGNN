@@ -1264,13 +1264,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -1308,12 +1308,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide 相關新聞",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1333,13 +1333,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -1641,13 +1641,13 @@
       "count": 5
     },
     {
-      "url": "/news/conjunctivitis/",
-      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "url": "/news/腸炎/",
+      "title": "腸炎 相關新聞",
       "count": 1
     },
     {
-      "url": "/news/腸炎/",
-      "title": "腸炎 相關新聞",
+      "url": "/news/conjunctivitis/",
+      "title": "結膜炎 (conjunctivitis) 相關新聞",
       "count": 1
     },
     {
@@ -1749,11 +1749,6 @@
       "count": 50
     },
     {
-      "url": "/news/liver-sarcoma/",
-      "title": "肝癌 (liver sarcoma) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
@@ -1761,6 +1756,11 @@
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "count": 50
+    },
+    {
+      "url": "/news/liver-sarcoma/",
+      "title": "肝癌 (liver sarcoma) 相關新聞",
       "count": 50
     },
     {
@@ -1967,7 +1967,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2248,12 +2248,12 @@
     {
       "url": "/news/inclisiran/",
       "title": "Inclisiran 相關新聞",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/potassium-deficiency-disease/",
       "title": "低血鉀 (potassium deficiency disease) 相關新聞",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/esophageal-ulcer/",
@@ -2348,7 +2348,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2370,7 +2370,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2493,7 +2493,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/心血管疾病/",
@@ -2515,7 +2515,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2808,7 +2808,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2869,12 +2869,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Naphazoline 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/naproxen/": [
@@ -3607,8 +3607,8 @@
       "count": 2
     },
     {
-      "url": "/news/conjunctivitis/",
-      "title": "結膜炎 (conjunctivitis) 相關新聞",
+      "url": "/news/腸炎/",
+      "title": "腸炎 相關新聞",
       "count": 1
     }
   ],
@@ -3900,7 +3900,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/simoctocog-alfa/": [
@@ -4370,13 +4370,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
