@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "balsalazide",
-        "display": "DB01014"
+        "code": "DB01014",
+        "display": "Balsalazide"
       }
     ],
     "text": "balsalazide"

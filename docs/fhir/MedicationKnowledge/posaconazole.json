@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "posaconazole",
-        "display": "DB01263"
+        "code": "DB01263",
+        "display": "Posaconazole"
       }
     ],
     "text": "posaconazole"

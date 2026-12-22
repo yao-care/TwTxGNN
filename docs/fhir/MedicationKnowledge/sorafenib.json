@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "sorafenib",
-        "display": "DB00398"
+        "code": "DB00398",
+        "display": "Sorafenib"
       }
     ],
     "text": "sorafenib"

@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "dexketoprofen",
-        "display": "DB09214"
+        "code": "DB09214",
+        "display": "Dexketoprofen"
       }
     ],
     "text": "dexketoprofen"

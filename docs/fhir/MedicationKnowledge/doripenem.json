@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "doripenem",
-        "display": "DB06211"
+        "code": "DB06211",
+        "display": "Doripenem"
       }
     ],
     "text": "doripenem"

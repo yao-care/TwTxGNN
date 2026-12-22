@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "fluphenazine",
-        "display": "DB00623"
+        "code": "DB00623",
+        "display": "Fluphenazine"
       }
     ],
     "text": "fluphenazine"

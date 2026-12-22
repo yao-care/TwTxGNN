@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "mitomycin",
-        "display": "DB00305"
+        "code": "DB00305",
+        "display": "Mitomycin"
       }
     ],
     "text": "mitomycin"

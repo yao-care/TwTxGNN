@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "sennosides",
-        "display": "DB11365"
+        "code": "DB11365",
+        "display": "Sennosides"
       }
     ],
     "text": "sennosides"

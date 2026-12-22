@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "pefloxacin",
-        "display": "DB00487"
+        "code": "DB00487",
+        "display": "Pefloxacin"
       }
     ],
     "text": "pefloxacin"

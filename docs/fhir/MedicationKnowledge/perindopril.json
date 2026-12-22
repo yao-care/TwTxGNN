@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "perindopril",
-        "display": "DB00790"
+        "code": "DB00790",
+        "display": "Perindopril"
       }
     ],
     "text": "perindopril"

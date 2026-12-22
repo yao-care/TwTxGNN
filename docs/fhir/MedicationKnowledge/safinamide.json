@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "safinamide",
-        "display": "DB06654"
+        "code": "DB06654",
+        "display": "Safinamide"
       }
     ],
     "text": "safinamide"

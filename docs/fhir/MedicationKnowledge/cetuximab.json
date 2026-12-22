@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "cetuximab",
-        "display": "DB00002"
+        "code": "DB00002",
+        "display": "Cetuximab"
       }
     ],
     "text": "cetuximab"

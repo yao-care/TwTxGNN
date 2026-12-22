@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "mitiglinide",
-        "display": "DB01252"
+        "code": "DB01252",
+        "display": "Mitiglinide"
       }
     ],
     "text": "mitiglinide"

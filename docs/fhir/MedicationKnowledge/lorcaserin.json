@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "lorcaserin",
-        "display": "DB04871"
+        "code": "DB04871",
+        "display": "Lorcaserin"
       }
     ],
     "text": "lorcaserin"

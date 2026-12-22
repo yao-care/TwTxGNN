@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "aliskiren",
-        "display": "DB09026"
+        "code": "DB09026",
+        "display": "Aliskiren"
       }
     ],
     "text": "aliskiren"

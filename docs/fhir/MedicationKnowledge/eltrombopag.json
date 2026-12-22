@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "eltrombopag",
-        "display": "DB06210"
+        "code": "DB06210",
+        "display": "Eltrombopag"
       }
     ],
     "text": "eltrombopag"

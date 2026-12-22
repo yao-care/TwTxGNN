@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "vasopressin",
-        "display": "DB00067"
+        "code": "DB00067",
+        "display": "Vasopressin"
       }
     ],
     "text": "vasopressin"

@@ -11,8 +11,8 @@
     "coding": [
       {
         "system": "https://twtxgnn.yao.care/drugs",
-        "code": "guaiacol",
-        "display": "DB11359"
+        "code": "DB11359",
+        "display": "Guaiacol"
       }
     ],
     "text": "guaiacol"
