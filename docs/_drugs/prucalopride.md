@@ -33,13 +33,14 @@ description: "Prucalopride：預測新適應症為低 α 脂蛋白血症 (hypoal
 
 </div>
 
-## Prucalopride：5-HT4 受體促效劑（促腸道蠕動藥）→ 低 α 脂蛋白血症 (hypoalphalipoproteinemia)
+## Prucalopride：5-HT4 受體促效劑（腸道促動力藥） → 低 α 脂蛋白血症 (hypoalphalipoproteinemia)
 {: .text-alpha }
 
 ## 一句話總結
 
-Prucalopride 是一種選擇性 5-HT4 受體促效劑，能增強腸道蠕動。
-TxGNN 模型預測它可能對**低 α 脂蛋白血症 (hypoalphalipoproteinemia)** 有效，但目前**沒有任何臨床試驗或文獻**支持這個方向，僅有模型預測。
+Prucalopride 是一種選擇性 5-HT4 受體促效劑，能增強腸胃道蠕動。
+TxGNN 模型預測它可能對**低 α 脂蛋白血症 (hypoalphalipoproteinemia)** 有效，
+但目前**沒有任何臨床試驗與文獻**支持這個方向，且機轉上也找不到合理關聯，這個預測較可能是模型網路的假象。
 
 ## 快速總覽
 
@@ -55,17 +56,19 @@ TxGNN 模型預測它可能對**低 α 脂蛋白血症 (hypoalphalipoproteinemia
 
 ## 為什麼這個預測合理？
 
-根據美國 FDA 核准的 Prucalopride 仿單（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Prucalopride 為一種選擇性血清素第 4 型（5-HT 4 ）受體促效劑，屬胃腸道（GI）促動力藥，可刺激結腸蠕動（高振幅推進性收縮 [HAPCs]），從而增加腸道蠕動。在體外試驗中，於濃度超過 5-HT 4 受體親和力 150 倍或以上時，prucalopride 並未產生經由 5-HT 2A、5-HT 2B、5-HT 3、胃動素（motilin）或 CCK-A 受體所介導的作用。」英文原文："Prucalopride, a selective serotonin type 4 (5-HT 4 ) receptor agonist, is a gastrointestinal (GI) prokinetic agent that stimulates colonic peristalsis (high-amplitude propagating contractions [HAPCs]), which increases bowel motility. Prucalopride was devoid of effects mediated via 5-HT 2A, 5-HT 2B, 5-HT 3, motilin or CCK-A receptors in vitro at concentrations exceeding 5-HT 4 receptor affinity by 150-fold or greater."（[DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b)，版本日期 2025-07-17；查閱日期 2026-11-19）。已知 Prucalopride 為選擇性 5-HT4 受體促效劑，透過促進腸道蠕動發揮作用。
+根據美國 FDA 核准的 Prucalopride 仿單（Prescribing Information）「Mechanism of Action」段（非官方翻譯）：「Prucalopride 為一種選擇性血清素第 4 型（5-HT 4 ）受體促效劑，屬胃腸道（GI）促動力藥，可刺激結腸蠕動（高振幅推進性收縮 [HAPCs]），從而增加腸道蠕動。在體外試驗中，於濃度超過 5-HT 4 受體親和力 150 倍或以上時，prucalopride 並未產生經由 5-HT 2A、5-HT 2B、5-HT 3、胃動素（motilin）或 CCK-A 受體所介導的作用。」英文原文："Prucalopride, a selective serotonin type 4 (5-HT 4 ) receptor agonist, is a gastrointestinal (GI) prokinetic agent that stimulates colonic peristalsis (high-amplitude propagating contractions [HAPCs]), which increases bowel motility. Prucalopride was devoid of effects mediated via 5-HT 2A, 5-HT 2B, 5-HT 3, motilin or CCK-A receptors in vitro at concentrations exceeding 5-HT 4 receptor affinity by 150-fold or greater."（[DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b)，版本日期 2025-07-17；查閱日期 2026-12-22）。就已知藥理而言，prucalopride 是選擇性 5-HT4 受體促效劑，作用在於促進腸胃道動力，主要影響結腸傳輸。
 
-就機轉而言，5-HT4 受體促效作用與高密度脂蛋白（HDL）的代謝之間，並無明顯的合理關聯。這項預測目前僅來自模型分數，缺乏生物學上的支持，應視為低可信度的假說，而非有依據的再利用方向。
+低 α 脂蛋白血症是以血中 HDL 膽固醇偏低為特徵的脂質代謝異常。5-HT4 受體促效作用與 HDL 代謝或脂蛋白疾病之間，並沒有已知的合理關聯。
+
+因此，這個高分預測缺乏生物學上的支持，較可能是知識網路結構造成的假象，不宜解讀為療效訊號。
 
 ## 臨床試驗證據
 
-目前無相關臨床試驗登記
+目前無相關臨床試驗登記。
 
 ## 文獻證據
 
-目前無相關文獻
+目前無相關文獻。
 
 ## 台灣上市資訊
 
@@ -92,9 +95,9 @@ TxGNN 模型預測它可能對**低 α 脂蛋白血症 (hypoalphalipoproteinemia
 
 ## 安全性考量
 
-- **藥物交互作用**：共查得 98 筆交互作用紀錄，以下為部分例子：
-  - 中度：Aclidinium、Levonorgestrel、Norethisterone、Hyoscyamine、Ethinylestradiol、Atropine、Benzatropine、Biperiden、Glycopyrronium、Clidinium
-  - 輕度：Nifedipine、Afatinib、Alpelisib、Amiodarone、Cobicistat、Captopril、Diltiazem、Spironolactone、Carvedilol、Conivaptan
+- **藥物交互作用**：資料庫共記錄 98 項交互作用，主要包括：
+  - 中度：Aclidinium、Atropine、Benzatropine、Biperiden、Glycopyrronium、Hyoscyamine、Clidinium（多為抗膽鹼類藥物）；以及 Levonorgestrel、Norethisterone、Ethinylestradiol（荷爾蒙類避孕藥）
+  - 輕微：Nifedipine、Afatinib、Alpelisib、Amiodarone、Cobicistat、Captopril、Diltiazem、Spironolactone、Carvedilol、Conivaptan 等
 
 其他警語與禁忌請參考原廠仿單。
 
@@ -103,13 +106,14 @@ TxGNN 模型預測它可能對**低 α 脂蛋白血症 (hypoalphalipoproteinemia
 **決策：Hold**
 
 **理由：**
-- 預測缺乏任何臨床試驗與文獻佐證，機轉上也找不到 5-HT4 促效作用與 HDL 代謝的關聯，證據等級僅為 L5。
-- 模型分數雖高，但不足以支持進一步投入資源。
+- 此預測沒有任何臨床試驗或文獻佐證，證據等級為 L5，且 5-HT4 促效作用與 HDL 代謝之間缺乏機轉關聯。
+- 高分很可能源自模型的網路假象，現階段不具備推進的依據。
 
 **若要推進需要：**
-- 補充詳細的作用機轉資料，並釐清是否存在任何與脂蛋白代謝相關的生物學路徑
-- 進行文獻與前臨床研究的系統性檢索，確認是否有支持此關聯的訊號
-- 若出現可信的機轉或前臨床證據，再重新評估是否值得啟動後續研究
+- 提出可驗證的機轉假說，說明 5-HT4 訊號如何影響 HDL 或脂質代謝
+- 進行前臨床研究或回溯性資料分析，確認是否有任何血脂變化訊號
+- 取得完整的作用機轉資料（MOA）
+- 在有初步證據之前，建議優先將資源投入其他機轉較合理的候選方向
 
 <!-- review:begin log -->
 
