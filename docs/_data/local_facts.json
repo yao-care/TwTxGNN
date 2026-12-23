@@ -18,7 +18,7 @@
   "drugs_without_data": 0,
   "drugs_partial": 0,
   "items_total": 18475,
-  "items_current": 5212
+  "items_current": 5207
  },
  "reviews": {
   "records": 892,
@@ -90,7 +90,7 @@
    "u": "/drugs/dexamethasone/",
    "l": "N/A",
    "lt": 566,
-   "lv": 175,
+   "lv": 174,
    "r": 7,
    "i": "alopecia areata"
   },
