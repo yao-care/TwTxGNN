@@ -36,6 +36,36 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [研究：高強度間歇運動後血清 抑制三陰性乳癌細胞最多29%](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQcm9ZZmExMU02MzZteWh2cGh1X2VGaW9WWGhObnJBeTBWOGR1M2EwVnFHVkM3NVc1S1RYY0ZuUk1td09JRDh5U2JndERvVEJneW96T09Rd0tRSG5tbFJRZUJYOXNzRUY2ZTRJNFpiWDduTVVKSVNxd0hnSU9WaWJZTlpSMjM0RjNETkltbWVVYzlvR18xZDdySTZNRklUTFVFbk9FTEdxQXVnRVVITzBCOHhZRG0tSm13QVpsTXBlWGhRVHBqZG5qU1JyOWJpRFN2alo3bk1VcDF1XzlqcmphYUJHNlBTUXVWa1QyazhGVEdHTkpueFFITXRvR1hUMzQwYXE5VHZ1MWFlM1lWUFY5WnJ3RXNqQ1ZGUnNoTHF5WWd3RXNPMTcxSS14Q0dqME1KcE5TRUpQYzlkSlJydHc4enpYUWVTdXRNNkFaajh3a1B3Q29rN2NTVmVDU2I5OHFtRllHWFpNS0VwUWFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">三陰性乳癌</span>
+
+<span class="news-basis">對應：「三陰性乳癌」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQcm9ZZmExMU02MzZteWh2cGh1X2VGaW9WWGhObnJBeTBWOGR1M2EwVnFHVkM3NVc1S1RYY0ZuUk1td09JRDh5U2JndERvVEJneW96T09Rd0tRSG5tbFJRZUJYOXNzRUY2ZTRJNFpiWDduTVVKSVNxd0hnSU9WaWJZTlpSMjM0RjNETkltbWVVYzlvR18xZDdySTZNRklUTFVFbk9FTEdxQXVnRVVITzBCOHhZRG0tSm13QVpsTXBlWGhRVHBqZG5qU1JyOWJpRFN2alo3bk1VcDF1XzlqcmphYUJHNlBTUXVWa1QyazhGVEdHTkpueFFITXRvR1hUMzQwYXE5VHZ1MWFlM1lWUFY5WnJ3RXNqQ1ZGUnNoTHF5WWd3RXNPMTcxSS14Q0dqME1KcE5TRUpQYzlkSlJydHc4enpYUWVTdXRNNkFaajh3a1B3Q29rN2NTVmVDU2I5OHFtRllHWFpNS0VwUWFE?oc=5)
+
+---
+
+### [判讀國際癌症研究新聞 專家提醒留意臨床試驗階段與數據落差 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPcW45QlZaV2tDSHVQRE41SlYzUHVNMzctNGJXakNkenQ1NGJZV3dLckpiT3hfZjFiT1pFVmQ5dmh1Mm1PbUx6VmxGRDFoYjFYWjlmd2dsSFY0enFWOFA2b3FaSjlGeDhuVVB4ZUdpdU9QUXl3eVdTZHFnLWNEMGhpV0NadENUZXRjTUR4OEpCWW9CRFJkR0pmRTJ5cjVMa05ob1laUE1tWkFwMUNsTmMzUWVOLWRDLVdKOVVyeEZ6N3cwNnhPSXFoRFdnbUgzaHlfbGRLYmtWTTROTDZ5aDE4NjF0MTNtd1c3VllPaU5DaXVka0xuVFFDOTU3RVpLMlE5TENFSEVmdVc3cmNBRktldzJzMFJkVVpORkNPNTFOZjZkV0lqODFMU2d1RzhxOXg1ci1mMlc4TzBFUkxxMnZUSldHUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPcW45QlZaV2tDSHVQRE41SlYzUHVNMzctNGJXakNkenQ1NGJZV3dLckpiT3hfZjFiT1pFVmQ5dmh1Mm1PbUx6VmxGRDFoYjFYWjlmd2dsSFY0enFWOFA2b3FaSjlGeDhuVVB4ZUdpdU9QUXl3eVdTZHFnLWNEMGhpV0NadENUZXRjTUR4OEpCWW9CRFJkR0pmRTJ5cjVMa05ob1laUE1tWkFwMUNsTmMzUWVOLWRDLVdKOVVyeEZ6N3cwNnhPSXFoRFdnbUgzaHlfbGRLYmtWTTROTDZ5aDE4NjF0MTNtd1c3VllPaU5DaXVka0xuVFFDOTU3RVpLMlE5TENFSEVmdVc3cmNBRktldzJzMFJkVVpORkNPNTFOZjZkV0lqODFMU2d1RzhxOXg1ci1mMlc4TzBFUkxxMnZUSldHUQ?oc=5)
+
+---
+
+### [澳洲研究發現現有乳癌藥新用途 可望抑制三陰性乳癌擴散 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWGJCS3AwQjF6YmpLVDRhN0F5OElYWW5yUC1rd2k3ZVNsdXk4YW5GWjZocGtUdGZQempEblU1SXhPRTltQ0xNdWFnOEhybW1zSU1kT0lna3JIMU5VZzNNblRlc1VfV2tmMUoxc0huNnZKNFJmZ200SmwxNmtmODcza2ljbnpIdVl4cEliTzN1RU9zeE1teERrUnFqMjM2SjcxZGR0Znlna1g3TjRTZVdKczY0RnNJTDFJS1B1QU5tb2w4TFQzbWxuWmxaT0E3WnJOQzN6UVprUTRidWtNVzBXNXhtZ0lyc3B0ZXpfWFZ1MWt0eS1abGdqYUhyZHgySEN0R0gweFY2bXZwN3V3RmlnUkhCcHNkY2ZqSWlOb19wT2dMblp0a1M2VGU0Q08wb2w2WnlOWUVYdjVBaGNQZlBLTklnSEpBbFpxTExEbFU0VEtpLXppcldLMHJoNFVUTWFvNXkxa2dmVDk5OVlqdm9rUW0yQTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">三陰性乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 預測適應症「female breast carcinoma」（L2）；「三陰性乳癌」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWGJCS3AwQjF6YmpLVDRhN0F5OElYWW5yUC1rd2k3ZVNsdXk4YW5GWjZocGtUdGZQempEblU1SXhPRTltQ0xNdWFnOEhybW1zSU1kT0lna3JIMU5VZzNNblRlc1VfV2tmMUoxc0huNnZKNFJmZ200SmwxNmtmODcza2ljbnpIdVl4cEliTzN1RU9zeE1teERrUnFqMjM2SjcxZGR0Znlna1g3TjRTZVdKczY0RnNJTDFJS1B1QU5tb2w4TFQzbWxuWmxaT0E3WnJOQzN6UVprUTRidWtNVzBXNXhtZ0lyc3B0ZXpfWFZ1MWt0eS1abGdqYUhyZHgySEN0R0gweFY2bXZwN3V3RmlnUkhCcHNkY2ZqSWlOb19wT2dMblp0a1M2VGU0Q08wb2w2WnlOWUVYdjVBaGNQZlBLTklnSEpBbFpxTExEbFU0VEtpLXppcldLMHJoNFVUTWFvNXkxa2dmVDk5OVlqdm9rUW0yQTg?oc=5)
+
+---
+
 ### [華上生醫拚明年1月下旬上櫃　乳癌藥帶動營收年增逾10倍](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fd09iWlpyQTR2clJUcVBzRVNFNC05cTROempxdmhMNE9RUEJ0bXJCbUxTR3cxekdzN2k0RTlnaUVDWFYxTTVZZFZxVHB2QWprbVHSAVBBVV95cUxOdjFsZkRlY044S3J4d1JhWFl6c29qSzJFcWY1ZDYtVTBMdnUzWExaX29OZjhoUFl3b0NqN0V0a2w0d0pfOHpFQUpLM1YyMGJJTQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">乳癌</span>
@@ -43,6 +73,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「乳癌」→ 預測適應症「female breast carcinoma」（L2）</span>
 
 來源: [ETtoday財經雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fd09iWlpyQTR2clJUcVBzRVNFNC05cTROempxdmhMNE9RUEJ0bXJCbUxTR3cxekdzN2k0RTlnaUVDWFYxTTVZZFZxVHB2QWprbVHSAVBBVV95cUxOdjFsZkRlY044S3J4d1JhWFl6c29qSzJFcWY1ZDYtVTBMdnUzWExaX29OZjhoUFl3b0NqN0V0a2w0d0pfOHpFQUpLM1YyMGJJTQ?oc=5)
+
+---
+
+### [吉利德新癌症療法獲FDA核准 原開發商收購價最高78億美元 - 優分析 UAnalyze](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UclpTak1HSlpqRklyX25zYTJPWFdveFV4QmJTamZSWVI4bXJzZzdhWndpRmtsSXVSTW1rZ3NBd1lBdWs5RWlkV01GZElhZGQ4MnBfZGNR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [優分析 UAnalyze](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UclpTak1HSlpqRklyX25zYTJPWFdveFV4QmJTamZSWVI4bXJzZzdhWndpRmtsSXVSTW1rZ3NBd1lBdWs5RWlkV01GZElhZGQ4MnBfZGNR?oc=5)
 
 ---
 
@@ -113,6 +153,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「三陰性乳癌」→ 預測適應症「female breast carcinoma」（L2）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPalNfSVVmc3hsSTcwMlhTUmlFNzM3RzdNOTV0UjgtX2t3ZlFMemcwTUw5U3g5ckJqSFVDalVhekZBUG9zeEd3dzFzRGlJcHBoemJlX3lMX0Y3cWdabVZUX1hqeXNfc256bGpPWlVLUGFPbTFMU0ktWW5uWDdRTW9LekFwQmlrbEpIaVpXQkhiUFVfclJCOXBnN2YxX2JqVElfenhlczhiVFBMUGpVbDR1U3p6RC1OMHhnOHRpdmJqMjdYanZ5dDJ6aHhsMFctV19IVGhrRjE5WHVaSmlfV19vMVBwSnZTZWFNb2ZXMmpReTdiV3dSbm9tenAxUkpIQVlYdjljVHlwLXRfTnBDWWFKS2dRRFlBbFlFNWJVemZPQVFjcUZjb0QtLThYdUNPNnhiemxxeVNURUtJdWdVUm04TmNfMU5kZ3I5NERHVFF0ZURqUGVQQzBLQmhzdGNnbnJ2d1c2a05XdG01d2RyRm9PUFV0SjAyWWdNTFM4VzhHUWtyRWVyMGlISkxuUlV0azJGVEhSS25KVlg?oc=5)
+
+---
+
+### [破解胰臟癌治療異質性 跨國團隊發表自適應精準腫瘤學綜述 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQS1JGRWVWY1d2WFJycXdUejdrR1ZnWHF2YkU1RXkyaXduMHVQQmstVWdOZ2hMUVZLdE9pRlZORXVQV0gteUR5ZFVPRGFHS3YweVFxQ19WMUdXT0x1MWdaRDRIZ1BIR2pXY1cwTjhhTWowWHJYWHZQaERvVTRucVB3elBBZWdaN0ZEOGgxQU9ZZ1hHMUl3ZU05WU1GcHItWUoxOVNyWnFWNUJvQ1V1bzlpRENLSXJmLWRGQmw2Q2hia2pMRG8tWFBxcnNISXR6ZUVsbG5jLWhtZjRlMkNXS2gzVlI3SGVoSUxfdy1YaUNnYjAzSmJVLXFTeHNZNEcxRzZDREwtSFB2bW5USktxRGlER3NtZWpOMjFFRV9rR0xPdkVBQnFGbjdNc0lxdm5ZSy1uSEZSS3lpazNhay14X0FQSFFTLTV3VVBSMThfbXZDbEpXQ2RuYk1saDNYOWhhVUY3REhHVkhCbU42ZEpReDlSbi1SeWFMb3Y5NlJwb1JuOFo?oc=5)
+
+2026-12-22 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQS1JGRWVWY1d2WFJycXdUejdrR1ZnWHF2YkU1RXkyaXduMHVQQmstVWdOZ2hMUVZLdE9pRlZORXVQV0gteUR5ZFVPRGFHS3YweVFxQ19WMUdXT0x1MWdaRDRIZ1BIR2pXY1cwTjhhTWowWHJYWHZQaERvVTRucVB3elBBZWdaN0ZEOGgxQU9ZZ1hHMUl3ZU05WU1GcHItWUoxOVNyWnFWNUJvQ1V1bzlpRENLSXJmLWRGQmw2Q2hia2pMRG8tWFBxcnNISXR6ZUVsbG5jLWhtZjRlMkNXS2gzVlI3SGVoSUxfdy1YaUNnYjAzSmJVLXFTeHNZNEcxRzZDREwtSFB2bW5USktxRGlER3NtZWpOMjFFRV9rR0xPdkVBQnFGbjdNc0lxdm5ZSy1uSEZSS3lpazNhay14X0FQSFFTLTV3VVBSMThfbXZDbEpXQ2RuYk1saDNYOWhhVUY3REhHVkhCbU42ZEpReDlSbi1SeWFMb3Y5NlJwb1JuOFo?oc=5)
 
 ---
 
@@ -356,6 +406,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
+
+---
+
 ### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOEVIWFpCUTh5aEZBc0dDQ2xQbFprMTdKT2thYmxkaHI0QzdfWGhwcUZyNG5BZ0hjZnlTblBINi0wdVViT2FMNkhiS20xVEVHbUxiMjNWOVV5YzF1cmdNLXNwS1duRHhUd2hGSm5oMXRWYWlYdWdqNnJZMzd5OUN2NFJ4TGhpV2RqQ1hjMEMyNzhlZ25xSWtfaEgyclNlU196d3lVaE41X1ZOOVdkaUZpRWZJMXlobnZIYVpVMldCRXhtTElTNXF1d2lRS1BZb0dweUM5dmxzb1JGcDg2WWNlaGU5Qmk2MWd6UkZjc1M3b3BtQUZsU3FvSy1LbGw0QkJuRFZ0X3hFaEJYWWxJV1Azai0wQk9ibnhhQmpTNFlCVkxEVC1ncjR2MHR6dlJjVXZsU2djcUpfdXowaXFxOWpzbHVFVVZOSy1rOUpxc0NLSW1iM3VtcE1SLUc3TFIzQQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
@@ -466,73 +526,13 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [精準醫療抗乳癌！花蓮慈院分享最新資訊　為晚期患者帶來新希望](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vcF9Ed1MtT2tXYkZJd1Y2ZWVwN2UtZ3I2WjVhTW9UNzcwZkR6YUxCMVZqVFhMNk52NEd0akhPQ2IzT0hjVldfV1FPQ0hDa2Mxd3docjBpR2NJeVloeVHSAU9BVV95cUxORVd6ckxrekl4LUpIZnZEcmg5aFdMSUpWZkw5Q0xxeHZ4b2ZEOGRsaDZhOW1aR0VrUmFzUnBHemswQnlNYk40NjJ4bFlZOE9N?oc=5)
+### [精準醫療抗乳癌！花蓮慈院分享最新資訊　為晚期患者帶來新希望](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZdjdOQTljbGVJMkVfSy1oQ3ljZWZjaW0wWXNweUZwWWtpU0xjcmtVczBocFRKS0VVbkdVOHUxMFU3WjlUTTVzRlljb1ZYRDEz0gFPQVVfeXFMTkVXenJMa3pJeC1KSGZ2RHJoOWhXTElKVmZMOUNMcXh2eG9mRDhkbGg2YTltWkdFa1Jhc1JwR3prMEJ5TWJONDYyeGxZWThPTQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">乳癌</span>
 
 <span class="news-basis">對應：「乳癌」→ 預測適應症「female breast carcinoma」（L2）</span>
 
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vcF9Ed1MtT2tXYkZJd1Y2ZWVwN2UtZ3I2WjVhTW9UNzcwZkR6YUxCMVZqVFhMNk52NEd0akhPQ2IzT0hjVldfV1FPQ0hDa2Mxd3docjBpR2NJeVloeVHSAU9BVV95cUxORVd6ckxrekl4LUpIZnZEcmg5aFdMSUpWZkw5Q0xxeHZ4b2ZEOGRsaDZhOW1aR0VrUmFzUnBHemswQnlNYk40NjJ4bFlZOE9N?oc=5)
-
----
-
-### [討論牆 | 十二指腸腫瘤嘉基內視鏡切除縫合 當天下床活動近4年未復發 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MUU5meEo0bWdHODhJVjlHaV9vaF90TnRCdkhIcnBNZHp6cHNzWFM4dks1ZzROT3JEUlg1cnJrZzhZYjhaU0k5SklwRS0xdTkwcnh4MkNhbUswcG9BcUJjN3R2VlE?oc=5)
-
-2026-12-19 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MUU5meEo0bWdHODhJVjlHaV9vaF90TnRCdkhIcnBNZHp6cHNzWFM4dks1ZzROT3JEUlg1cnJrZzhZYjhaU0k5SklwRS0xdTkwcnh4MkNhbUswcG9BcUJjN3R2VlE?oc=5)
-
----
-
-### [養黃金獵犬前必看：母黃金結紮與癌症風險，研究怎麼說？](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OemN3MnhBZUVqVjYwRUVRTGhoQ0U3Yml0TFFGZXlqRjJUTnVOUDlmVW94NTJ6UjZIR3hoMzNSbVNZWG9uZV8wSXFUWDVqNE5udWJrNU1XaFNYS3pDRUU2cFdXenBrLWM?oc=5)
-
-2026-12-19 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OemN3MnhBZUVqVjYwRUVRTGhoQ0U3Yml0TFFGZXlqRjJUTnVOUDlmVW94NTJ6UjZIR3hoMzNSbVNZWG9uZV8wSXFUWDVqNE5udWJrNU1XaFNYS3pDRUU2cFdXenBrLWM?oc=5)
-
----
-
-### [討論牆 | 國人女性癌症發生率第一！掌握3大利器，早期揪出乳房癌細胞 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
-
-2026-12-19 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">乳房癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）；「乳房癌」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
-
----
-
-### [精準醫療．綻放希望 花蓮慈院分享乳癌治療新資訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5)
-
-2026-12-19 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5)
-
----
-
-### [熬夜致癌｜浙江夫妻長期凌晨1時睡 半年內先後患甲狀腺癌及乳癌](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOVlZVV3FpMVVadmJxYUhVbmQ0MjZ4NWFSRmU1SExKTHo5cThSRDBFR3QwNWpQOUFEY2RLdU4tMlVreXBBYUNsTC0zQ2Z5VUhCX2traFBkNXRFcDBDVm9zaXhScFpwS0RXVW1SOFpuTEFGRzJCLW1ZUzZzMk5ma3RUZzZiV0dSVzc2ekJoNzJ1N2ZWMHhqVW1nM1c4Yi0xenBWZW96cjFxNjRZbHpXZXFTTHZWWFpRck5SQW5aRUU0RzJCMml5M29jVW9XUWdVcVZTVmJaNkdOTHJtZ3YwWVRqYlZZRDdoYVVnSjItS3BkUWNEb2tBaGpJRzhPQnhxYUUzQXVyd0VfQllJYnA0N2pHcGUzVC1sQUJmQWFwb2x6ZVBZM3lwMExHSm5KaE9FQ2sxcmlzRnJycDc4ME1NQ0ZwMzJVWjgwUjAxZWlaN3pNSTBrRDBlc3VxdHdrN2pkNlVfZ3ZPVkE2Z1Jubi05cWN0ZTVCcktZallhRkQyMGs3TmRPazc3ZUhEMzZJaTJEY3NzWGVmRnhENkpPcENkY3hTZVgyb2hNYVBCR1gw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOVlZVV3FpMVVadmJxYUhVbmQ0MjZ4NWFSRmU1SExKTHo5cThSRDBFR3QwNWpQOUFEY2RLdU4tMlVreXBBYUNsTC0zQ2Z5VUhCX2traFBkNXRFcDBDVm9zaXhScFpwS0RXVW1SOFpuTEFGRzJCLW1ZUzZzMk5ma3RUZzZiV0dSVzc2ekJoNzJ1N2ZWMHhqVW1nM1c4Yi0xenBWZW96cjFxNjRZbHpXZXFTTHZWWFpRck5SQW5aRUU0RzJCMml5M29jVW9XUWdVcVZTVmJaNkdOTHJtZ3YwWVRqYlZZRDdoYVVnSjItS3BkUWNEb2tBaGpJRzhPQnhxYUUzQXVyd0VfQllJYnA0N2pHcGUzVC1sQUJmQWFwb2x6ZVBZM3lwMExHSm5KaE9FQ2sxcmlzRnJycDc4ME1NQ0ZwMzJVWjgwUjAxZWlaN3pNSTBrRDBlc3VxdHdrN2pkNlVfZ3ZPVkE2Z1Jubi05cWN0ZTVCcktZallhRkQyMGs3TmRPazc3ZUhEMzZJaTJEY3NzWGVmRnhENkpPcENkY3hTZVgyb2hNYVBCR1gw?oc=5)
-
----
-
-### [《大嘻哈3》選手癌症復發仍堅持登台！熊仔感動讚：我看過最有勇氣的人](https://news.google.com/rss/articles/CBMi1ANBVV95cUxQdWNfVFVSV3lMekFNaTdOZ3dJTFNibXdfakV2RXFBaTBrUm92aGRPaVBIdXN5T1NfUktkUFRMa1YyRTJDdURJZ3J3clRLQVR2dXlraXFoeTA0bDEyaENLNUdLR21oLUhqNmFDRm5XclZHcFNLQ3lOb3lUVVdzNWh3RnhYejhkQ1NXNUU1ejBrT0JPbHhMT3JNNEI5WTU4V3M0Y0UyMWVyUEF1RXJMVGpIeUhKVXBtdkZtYUpUTGJXLUNxblV0SXRISWJlYk9hUmtpam9DZ3JFN1paUUl3TVJmLTVzc1QySEpILW85eFIyVWFBRGU5bDFQUmowMmd0RlFtWWI4QXJsTzN4NVA0ZlQwbFNtVzRpXy15VDJONUt2eFRKdVJLVGUzbm8xMllNOXVCcHA4M3ctVWotblJQTFhfTUhiajE5X01IV3VNakRzMFkyMnZyNXZJZXVhc1pNZm0wQnBzZ0syVU1tZEoweUNqX3I2YTRJOHhscHFGYm1HTVpVQXl2N1ZqRTdWajU1b2dBc3JCR014bkZXblJKOXczWGpkaFNjMzBaczRuSFlaSHhnYmoxWGIyUnRDMW5kQmpXWFdmZW5idF85T3FGUWRwQ3oxbzM?oc=5)
-
-2026-12-19 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi1ANBVV95cUxQdWNfVFVSV3lMekFNaTdOZ3dJTFNibXdfakV2RXFBaTBrUm92aGRPaVBIdXN5T1NfUktkUFRMa1YyRTJDdURJZ3J3clRLQVR2dXlraXFoeTA0bDEyaENLNUdLR21oLUhqNmFDRm5XclZHcFNLQ3lOb3lUVVdzNWh3RnhYejhkQ1NXNUU1ejBrT0JPbHhMT3JNNEI5WTU4V3M0Y0UyMWVyUEF1RXJMVGpIeUhKVXBtdkZtYUpUTGJXLUNxblV0SXRISWJlYk9hUmtpam9DZ3JFN1paUUl3TVJmLTVzc1QySEpILW85eFIyVWFBRGU5bDFQUmowMmd0RlFtWWI4QXJsTzN4NVA0ZlQwbFNtVzRpXy15VDJONUt2eFRKdVJLVGUzbm8xMllNOXVCcHA4M3ctVWotblJQTFhfTUhiajE5X01IV3VNakRzMFkyMnZyNXZJZXVhc1pNZm0wQnBzZ0syVU1tZEoweUNqX3I2YTRJOHhscHFGYm1HTVpVQXl2N1ZqRTdWajU1b2dBc3JCR014bkZXblJKOXczWGpkaFNjMzBaczRuSFlaSHhnYmoxWGIyUnRDMW5kQmpXWFdmZW5idF85T3FGUWRwQ3oxbzM?oc=5)
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZdjdOQTljbGVJMkVfSy1oQ3ljZWZjaW0wWXNweUZwWWtpU0xjcmtVczBocFRKS0VVbkdVOHUxMFU3WjlUTTVzRlljb1ZYRDEz0gFPQVVfeXFMTkVXenJMa3pJeC1KSGZ2RHJoOWhXTElKVmZMOUNMcXh2eG9mRDhkbGg2YTltWkdFa1Jhc1JwR3prMEJ5TWJONDYyeGxZWThPTQ?oc=5)
 
 ---
 

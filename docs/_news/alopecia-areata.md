@@ -3,7 +3,7 @@ layout: default
 title: "鬼剃頭 (alopecia areata) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "鬼剃頭 (alopecia areata) 的相關健康新聞報導。17 則新聞、5 個相關藥物。"
+description: "鬼剃頭 (alopecia areata) 的相關健康新聞報導。20 則新聞、5 個相關藥物。"
 permalink: /news/alopecia-areata/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="鬼剃頭 (alopecia areata) 有什麼相關新聞？">
-<strong>鬼剃頭 (alopecia areata)</strong> 目前有 <strong>17 則</strong>相關新聞報導，5 個相關藥物。
+<strong>鬼剃頭 (alopecia areata)</strong> 目前有 <strong>20 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（20 則）
+
+### [高雄榮總破解「鬼剃頭」免疫機轉 新型療法助重度圓禿患者重拾秀髮 | 醫藥生技 | 商情](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVHJLcnhWVnluVXFZWFN2R2x3VjB3VG0zTHMtU0g5Mm5QRjdGZjlscjNvTUZTWWYtUTZpQ1JnY2lHVTJHcDZjZkl1QjFPaEplUTgzZnphY0pZdw?oc=5)
+
+2026-12-23
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVHJLcnhWVnluVXFZWFN2R2x3VjB3VG0zTHMtU0g5Mm5QRjdGZjlscjNvTUZTWWYtUTZpQ1JnY2lHVTJHcDZjZkl1QjFPaEplUTgzZnphY0pZdw?oc=5)
+
+---
 
 ### [鬼剃頭不是壓力大 恐是自體免疫疾病](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSXFPU3RXWHQ1QlNIS2xEUWRTZno2V2FtdWdpck9ZQkdsWS1XX21JSHhhT3F5dV84MUlvUEpLLXFUR1NHVS1jNzFjMEZDX1l3NGEtSUpsSlhnVGs?oc=5)
 
@@ -60,6 +68,14 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [口服標靶藥讓鬼剃頭有治療新選擇](https://news.google.com/rss/articles/CBMihwJBVV95cUxOdnEyQlZ5bDM2R2FWUVc3VkZvamFGWWRkQ29wa0pPRk9OY1BZV1Z3QjdGTTUwWjQ4NUgwTDFKVEgycl82ZzV1M1BYT0dxRHBXM2VfTE5PakZQY2FOWExaUm9UUENrd3AzdXhXMHFzX0ZFeks1WTBvbUptcHJoMEJhM1VwaWVxWk5wMk5yN2NaeVBFYi1CbnZZZ1h2bkdjWDY0NVVQMmNOQThYMXRuU29RdmJ4cHh2czZjblotY0Itd0VucG1qRk5RbE5fanBmQ1Zsd3Q3X2FWc1pNRWh4TEpOOVBDUFMzS2pvZkFmX2E2ck9ZaVRYLTAzX3FCTENxOFM3NjJOQVhPRQ?oc=5)
+
+2026-12-22
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMihwJBVV95cUxOdnEyQlZ5bDM2R2FWUVc3VkZvamFGWWRkQ29wa0pPRk9OY1BZV1Z3QjdGTTUwWjQ4NUgwTDFKVEgycl82ZzV1M1BYT0dxRHBXM2VfTE5PakZQY2FOWExaUm9UUENrd3AzdXhXMHFzX0ZFeks1WTBvbUptcHJoMEJhM1VwaWVxWk5wMk5yN2NaeVBFYi1CbnZZZ1h2bkdjWDY0NVVQMmNOQThYMXRuU29RdmJ4cHh2czZjblotY0Itd0VucG1qRk5RbE5fanBmQ1Zsd3Q3X2FWc1pNRWh4TEpOOVBDUFMzS2pvZkFmX2E2ck9ZaVRYLTAzX3FCTENxOFM3NjJOQVhPRQ?oc=5)
+
+---
+
 ### [討論牆 | 圓形禿不是壓力大 高雄榮總揭掉髮真相 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Id1B0M2hmMXdxMFVRclZIbmg0TDBYUUZ4Y2pfVnFJcHVEYzU3X0dFNEgwWks0c0U5QWNLMFdnSER5OGp2UFlDS05tRkVGSHROVWZBa3ZrR2NqZG1kcG5GWWg1ZFg?oc=5)
 
 2026-12-22
@@ -81,6 +97,14 @@ last_modified_at: 2026-12-23
 2026-12-22
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5QllNNkNqTmppQ0lVTllfU2RCenpkTWx3SkdWLXhMNkZScVlldWRFNUNSbk0xQ0x3VEZrcFlMRW9nLVRPNW5oaUlWcVVIaDl5ZUZvYVdvanZaVmxJUFlSWTdLS3Y?oc=5)
+
+---
+
+### [掉髮禿一塊不是鬼剃頭！醫揭免疫系統暴走才是元凶：這類人白斑風險飆6.6倍 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40LVQ2dW9uOUVjRk5ZS3lRbGtRb19PcHZCV0RxYW56blhCbUF3QjhRXzdMM1N0cVVkUTc5VTNpSTV5eUF6NHlkbDBVMlBfak10YVNn?oc=5)
+
+2026-12-22
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40LVQ2dW9uOUVjRk5ZS3lRbGtRb19PcHZCV0RxYW56blhCbUF3QjhRXzdMM1N0cVVkUTc5VTNpSTV5eUF6NHlkbDBVMlBfak10YVNn?oc=5)
 
 ---
 

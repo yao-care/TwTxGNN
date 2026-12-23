@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Gefitinib 的相關健康新聞報導。原適應症：具 EGFR-TK 突變之局部侵犯性或轉移性非小細胞肺癌（NSCLC）第一線治療；先前接受化學治療後...。預測適應症 9 個。"
 permalink: /news/gefitinib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Gefitinib 相關新聞
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DYTYtaFNjbVdQcVRNYXJxU1ZBWHVNdnZhRmJyZlAwby1RZ0hFUnlsZ2dvWnBNdEtiTnMzRzVONEcxVUx6SktId1dmcEQyaFRRTlpVSDdyR3p2VG16TE9RWkx30gFiQVVfeXFMT0NhNi1oU2NtV1BxVE1hcnFTVkFYdU12dmFGYnJmUDBvLVFnSEVSeWxnZ29acE10S2JOczNHNU40RzFVTHpKS0h3V2ZwRDJoVFFOWlVIN3JHenZUbXpMT1FaTHc?oc=5)
+
+---
+
+### [摸到乳房腫塊竟是肺癌第四期 無抽菸健身教練驚覺肋膜積水 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxOZU1rQUlVS0diTXVlNW5TajBjcXE4ZHlRcDMtdUgzTVAzNG00WVFDb2ozU0h0U0dCU1UwY1pKWXhzMEJrV0dfT2ZRS3lrRTQ1cG9XTTZOSGxqOWtpWXBQNlVoQ0laZ0Y2eGdnblZ1ZVVuRm9kcFo3MVBLelB5WDhtRVJCWndISk1ybzhnT2RSUzYwOGhlWkNMM2Y5dGRmLTlUd2NyOHU1a0w0ZXhIMGxYVGJMUWlJdmVMYWdfRFptOFRMdzBuX183cWlXSm1ZaU1yUVl1R1FOb09MWkZpeURCTWRxSFp0YnhFSVU1V3k5RC1wRmZvZE5lazFIQmhlbUJGaVVackYwZEMzSXVuRHhCRjBwdFNUNzZKdml2MzFVSTUxQ0Vrc1BXb2tpdnFpdmJ2LTNTYmxWLTNPdGhOUnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxOZU1rQUlVS0diTXVlNW5TajBjcXE4ZHlRcDMtdUgzTVAzNG00WVFDb2ozU0h0U0dCU1UwY1pKWXhzMEJrV0dfT2ZRS3lrRTQ1cG9XTTZOSGxqOWtpWXBQNlVoQ0laZ0Y2eGdnblZ1ZVVuRm9kcFo3MVBLelB5WDhtRVJCWndISk1ybzhnT2RSUzYwOGhlWkNMM2Y5dGRmLTlUd2NyOHU1a0w0ZXhIMGxYVGJMUWlJdmVMYWdfRFptOFRMdzBuX183cWlXSm1ZaU1yUVl1R1FOb09MWkZpeURCTWRxSFp0YnhFSVU1V3k5RC1wRmZvZE5lazFIQmhlbUJGaVVackYwZEMzSXVuRHhCRjBwdFNUNzZKdml2MzFVSTUxQ0Vrc1BXb2tpdnFpdmJ2LTNTYmxWLTNPdGhOUnc?oc=5)
 
 ---
 
@@ -537,16 +547,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivgNBVV95cUxPQmN6T3hiclV3YVhKXzlaQlVGRmlCVC1uXzFLdW56ZG5iVkNxbndjS1pmc1ZPT3Z2ZXhvUmpqQmFVNGN0Ty1WSUE1WkRoMFRxZm5VZ3ZFQmlYeE04Y1FmcUNEems4Mk83Zzh0bXhyUnRDNjF6VWEwSl9ubVBkdE11UHlNTDl0WGtPcF9FUFdXVlNRRWdONzg4dTZjWDQ1WE5SMldoQkQxNkRUMlBFSldVQ3BqRll0Vm9TaEFyWUNtWWdBM29nNHgxZ0M1dElCQ2dBSGdZMHlRTGxzVkhqWU1FelROMWM5M0NGWi1IS2l0Yk9PcC1OM0c2d3RaUVBJbkdRdExOeVB2QUlnUHhqQU93eDV4VnNhbmw2Z2RKeTAxMEJOM2lIak00SElZTDNRSGpfenZkUUlib210TG1EV0pObHNrX3I3R1Jhd01zbnkzcmpoLTFVU3BCUVhNbm1rakdXRklENzBnRlR5bWhQQkZzUjZwT1B3Q01tTjMtZHp0QVhqRzdxVlRRZDVqOUt6WnJuaTVuR04xaURvekxybUwzN3lPMlM0eGJfaldlVkpyWF9TRVdaY1lMb3VWRWRWUQ?oc=5)
-
----
-
-### [肺癌標靶治療出現抗藥性怎麼辦？重新掌握腫瘤特性，接力治療延續希望- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFdKZVRValhXMzI3OUhqdFJhaWNoZGFjZlU2WXppWVVBVk1CZXZwbGZ5RHZVN0tqZFNwVkp0RnNfUHJtUlpJbDZzOFpzc0psQV85T21wNDVxcGdBMnZmdXNrZ09TZXZNQ21tV0R1NjZkNEtwNUZvNFVUMTRONERGWkdObi14czhEcnJ6VEtOVWljQQ?oc=5)
 
 ---
 

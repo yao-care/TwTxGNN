@@ -3,9 +3,9 @@ layout: default
 title: "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "三陰性乳癌 (estrogen-receptor negative breast cancer) 的相關健康新聞報導。7 則新聞、17 個相關藥物。"
+description: "三陰性乳癌 (estrogen-receptor negative breast cancer) 的相關健康新聞報導。9 則新聞、17 個相關藥物。"
 permalink: /news/estrogen-receptor-negative-breast-cancer/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="三陰性乳癌 (estrogen-receptor negative breast cancer) 有什麼相關新聞？">
-<strong>三陰性乳癌 (estrogen-receptor negative breast cancer)</strong> 目前有 <strong>7 則</strong>相關新聞報導，17 個相關藥物。
+<strong>三陰性乳癌 (estrogen-receptor negative breast cancer)</strong> 目前有 <strong>9 則</strong>相關新聞報導，17 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
+
+### [研究：高強度間歇運動後血清 抑制三陰性乳癌細胞最多29%](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQcm9ZZmExMU02MzZteWh2cGh1X2VGaW9WWGhObnJBeTBWOGR1M2EwVnFHVkM3NVc1S1RYY0ZuUk1td09JRDh5U2JndERvVEJneW96T09Rd0tRSG5tbFJRZUJYOXNzRUY2ZTRJNFpiWDduTVVKSVNxd0hnSU9WaWJZTlpSMjM0RjNETkltbWVVYzlvR18xZDdySTZNRklUTFVFbk9FTEdxQXVnRVVITzBCOHhZRG0tSm13QVpsTXBlWGhRVHBqZG5qU1JyOWJpRFN2alo3bk1VcDF1XzlqcmphYUJHNlBTUXVWa1QyazhGVEdHTkpueFFITXRvR1hUMzQwYXE5VHZ1MWFlM1lWUFY5WnJ3RXNqQ1ZGUnNoTHF5WWd3RXNPMTcxSS14Q0dqME1KcE5TRUpQYzlkSlJydHc4enpYUWVTdXRNNkFaajh3a1B3Q29rN2NTVmVDU2I5OHFtRllHWFpNS0VwUWFE?oc=5)
+
+2026-12-23
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQcm9ZZmExMU02MzZteWh2cGh1X2VGaW9WWGhObnJBeTBWOGR1M2EwVnFHVkM3NVc1S1RYY0ZuUk1td09JRDh5U2JndERvVEJneW96T09Rd0tRSG5tbFJRZUJYOXNzRUY2ZTRJNFpiWDduTVVKSVNxd0hnSU9WaWJZTlpSMjM0RjNETkltbWVVYzlvR18xZDdySTZNRklUTFVFbk9FTEdxQXVnRVVITzBCOHhZRG0tSm13QVpsTXBlWGhRVHBqZG5qU1JyOWJpRFN2alo3bk1VcDF1XzlqcmphYUJHNlBTUXVWa1QyazhGVEdHTkpueFFITXRvR1hUMzQwYXE5VHZ1MWFlM1lWUFY5WnJ3RXNqQ1ZGUnNoTHF5WWd3RXNPMTcxSS14Q0dqME1KcE5TRUpQYzlkSlJydHc4enpYUWVTdXRNNkFaajh3a1B3Q29rN2NTVmVDU2I5OHFtRllHWFpNS0VwUWFE?oc=5)
+
+---
+
+### [澳洲研究發現現有乳癌藥新用途 可望抑制三陰性乳癌擴散 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWGJCS3AwQjF6YmpLVDRhN0F5OElYWW5yUC1rd2k3ZVNsdXk4YW5GWjZocGtUdGZQempEblU1SXhPRTltQ0xNdWFnOEhybW1zSU1kT0lna3JIMU5VZzNNblRlc1VfV2tmMUoxc0huNnZKNFJmZ200SmwxNmtmODcza2ljbnpIdVl4cEliTzN1RU9zeE1teERrUnFqMjM2SjcxZGR0Znlna1g3TjRTZVdKczY0RnNJTDFJS1B1QU5tb2w4TFQzbWxuWmxaT0E3WnJOQzN6UVprUTRidWtNVzBXNXhtZ0lyc3B0ZXpfWFZ1MWt0eS1abGdqYUhyZHgySEN0R0gweFY2bXZwN3V3RmlnUkhCcHNkY2ZqSWlOb19wT2dMblp0a1M2VGU0Q08wb2w2WnlOWUVYdjVBaGNQZlBLTklnSEpBbFpxTExEbFU0VEtpLXppcldLMHJoNFVUTWFvNXkxa2dmVDk5OVlqdm9rUW0yQTg?oc=5)
+
+2026-12-23
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWGJCS3AwQjF6YmpLVDRhN0F5OElYWW5yUC1rd2k3ZVNsdXk4YW5GWjZocGtUdGZQempEblU1SXhPRTltQ0xNdWFnOEhybW1zSU1kT0lna3JIMU5VZzNNblRlc1VfV2tmMUoxc0huNnZKNFJmZ200SmwxNmtmODcza2ljbnpIdVl4cEliTzN1RU9zeE1teERrUnFqMjM2SjcxZGR0Znlna1g3TjRTZVdKczY0RnNJTDFJS1B1QU5tb2w4TFQzbWxuWmxaT0E3WnJOQzN6UVprUTRidWtNVzBXNXhtZ0lyc3B0ZXpfWFZ1MWt0eS1abGdqYUhyZHgySEN0R0gweFY2bXZwN3V3RmlnUkhCcHNkY2ZqSWlOb19wT2dMblp0a1M2VGU0Q08wb2w2WnlOWUVYdjVBaGNQZlBLTklnSEpBbFpxTExEbFU0VEtpLXppcldLMHJoNFVUTWFvNXkxa2dmVDk5OVlqdm9rUW0yQTg?oc=5)
+
+---
 
 ### [早期三陰性乳癌減藥新契機 免疫標記助高反應患者免受重度化療 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPalNfSVVmc3hsSTcwMlhTUmlFNzM3RzdNOTV0UjgtX2t3ZlFMemcwTUw5U3g5ckJqSFVDalVhekZBUG9zeEd3dzFzRGlJcHBoemJlX3lMX0Y3cWdabVZUX1hqeXNfc256bGpPWlVLUGFPbTFMU0ktWW5uWDdRTW9LekFwQmlrbEpIaVpXQkhiUFVfclJCOXBnN2YxX2JqVElfenhlczhiVFBMUGpVbDR1U3p6RC1OMHhnOHRpdmJqMjdYanZ5dDJ6aHhsMFctV19IVGhrRjE5WHVaSmlfV19vMVBwSnZTZWFNb2ZXMmpReTdiV3dSbm9tenAxUkpIQVlYdjljVHlwLXRfTnBDWWFKS2dRRFlBbFlFNWJVemZPQVFjcUZjb0QtLThYdUNPNnhiemxxeVNURUtJdWdVUm04TmNfMU5kZ3I5NERHVFF0ZURqUGVQQzBLQmhzdGNnbnJ2d1c2a05XdG01d2RyRm9PUFV0SjAyWWdNTFM4VzhHUWtyRWVyMGlISkxuUlV0azJGVEhSS25KVlg?oc=5)
 

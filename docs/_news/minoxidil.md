@@ -45,6 +45,16 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [不只少鹽！研究：多吃「1物」能降低中風、糖尿病機率- 尋夢新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ21UUXRnVVZnZVM4TW1zV2tFYllFbmJDaUp5SEc4MkdnSXQ1cW0zVGJlVFh4RTJDN2lFMWtaY244UDFITHZjWEMydjZuVXRhWmtjZE9rX3BhUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ21UUXRnVVZnZVM4TW1zV2tFYllFbmJDaUp5SEc4MkdnSXQ1cW0zVGJlVFh4RTJDN2lFMWtaY244UDFITHZjWEMydjZuVXRhWmtjZE9rX3BhUQ?oc=5)
+
+---
+
 ### [Verlinvest注資逾6,000萬美元，印度掉髮新創Traya估值達3.6億美元 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wbUdOMVBqb19XYUU0V2VLQ0pUb3hSam5FV3p3ZkdrWlhOckpEdHk3UjVSZlBoWXctcmtwdXZBRkdZN2h2RzBqQnJ2R2NMclhWUGJJXzIyTnRpSW9yWUlaTno5STVlREJrMnI3aDZCQl9UaE9MOVo3T1R3?oc=5)
 
 2026-12-22 <span class="news-indication-tag">掉髮</span>
@@ -82,6 +92,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「掉髮」→ 原適應症</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wTTJzRFhKVzR1X2NHMnZVNTNtbE9qdWdSaHR1SGFpRVltTF8zNVhEUjNkdXFtMWliaUc0TGlwUjRVWjJsdnR0UHFFR3VFS0s0blBDZw?oc=5)
+
+---
+
+### [掉髮禿一塊不是鬼剃頭！醫揭免疫系統暴走才是元凶：這類人白斑風險飆6.6倍 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40LVQ2dW9uOUVjRk5ZS3lRbGtRb19PcHZCV0RxYW56blhCbUF3QjhRXzdMM1N0cVVkUTc5VTNpSTV5eUF6NHlkbDBVMlBfak10YVNn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">鬼剃頭</span>
+
+<span class="news-basis">對應：「掉髮」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40LVQ2dW9uOUVjRk5ZS3lRbGtRb19PcHZCV0RxYW56blhCbUF3QjhRXzdMM1N0cVVkUTc5VTNpSTV5eUF6NHlkbDBVMlBfak10YVNn?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「掉髮」→ 原適應症</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ERXhPdG1kY0RVVkVZVVliUDdFQ2tBbWM4TC0tMGJLRDlfSDBKM2o2MEQyUVk3YzM4cy1NbWI5RTYwQXlXNmpMN1NSZFUzMHI0UFl0SA?oc=5)
-
----
-
-### [討論牆 | 狂掉髮找不出原因！醫示警「缺鐵4徵兆」 易累、臉色蒼白都中 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WGtmUHpkNjF5R0Ewd1EydS1VbTcwV25rQ3dLS2VYbG1Ddmtmb0VaN1FKeGZxMHU4T19HckluMmlURjZjT3VRVzg3LWNjOWo2ZG9HcTg5ZTRYMkFZWXpiYk1obWM?oc=5)
-
-2026-11-29 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WGtmUHpkNjF5R0Ewd1EydS1VbTcwV25rQ3dLS2VYbG1Ddmtmb0VaN1FKeGZxMHU4T19HckluMmlURjZjT3VRVzg3LWNjOWo2ZG9HcTg5ZTRYMkFZWXpiYk1obWM?oc=5)
-
----
-
-### [討論牆 | 沒遺傳禿頭卻一直掉髮？伴隨疲倦、臉色蒼白恐是缺鐵警訊 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XU2Vja2NLN0xLVzZNV0s5Ri1HQm9JclBoQy15WTh2blVWSU0zeUlHTkU5SUx4dWpBVWlrbXhUMG45NklTRG85UXRoQ2R3dzdFampLT2RlVGI0OVlWTjZTLXZUc2M?oc=5)
-
-2026-11-29 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XU2Vja2NLN0xLVzZNV0s5Ri1HQm9JclBoQy15WTh2blVWSU0zeUlHTkU5SUx4dWpBVWlrbXhUMG45NklTRG85UXRoQ2R3dzdFampLT2RlVGI0OVlWTjZTLXZUc2M?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Iodixanol 的相關健康新聞報導。原適應症：X 光對比劑：用於心臟血管、腦血管、周邊動脈造影、腹腔動脈造影、泌尿道攝影、靜脈造影、電腦斷層影像加...。預測適應症 2 個。"
 permalink: /news/iodixanol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Iodixanol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Iodixanol 有什麼相關新聞？">
-<strong>Iodixanol</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Iodixanol</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/iodixanol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（23 則）
+
+### [6794 向榮生技- 向榮退化性膝骨關節炎產品送件申請臨時藥證拚加速臨床落地- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwWnp6UG5JTGF0YnZVQ3huV212Z0pBUlZ3bFotWkYtdDBOcnJvVzBjUzJZd2x3TDBDOTFQNXl2dzZTbVBTVG9RYVJ5cEF1XzVMNEpEYzNnUDY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwWnp6UG5JTGF0YnZVQ3huV212Z0pBUlZ3bFotWkYtdDBOcnJvVzBjUzJZd2x3TDBDOTFQNXl2dzZTbVBTVG9RYVJ5cEF1XzVMNEpEYzNnUDY?oc=5)
+
+---
+
+### [向榮退化性膝骨關節炎產品送件申請臨時藥證 拚加速臨床落地](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hb0w3TXh1Z1gtanduUWJUX0s0amcwY2pBTGNSWTFSazhZcEVzYTR2WWNzOFhENkNNM1ZobXM1LUhRZjdQaDMzUkg0MmJ6VzQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
+
+來源: [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hb0w3TXh1Z1gtanduUWJUX0s0amcwY2pBTGNSWTFSazhZcEVzYTR2WWNzOFhENkNNM1ZobXM1LUhRZjdQaDMzUkg0MmJ6VzQ?oc=5)
+
+---
 
 ### [《新創動態》AI量測膝關節間隙 臺中榮總KneeNet讓骨關節炎診斷更精準透明](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdER5WjMzclhzNjVjLWw1T1J0d3RXRGZDX0tKWEVQVEZud2swMktVakc5YVJ2UzlQdXpXeU1raGxYMERobGt2OUg3a09mbVk2ZC1qNlZIVHFDQlUzRGYyMWNiSlUwWUhMSDZfQThnX0tJamJNcEtNSnhWa09PbXQtbFhsUzY2dEtEN2dMZC16YXVzTTFBNWQya3h6Q3psV1QxOU8xeHp1bC13NWMydGVCYg?oc=5)
 

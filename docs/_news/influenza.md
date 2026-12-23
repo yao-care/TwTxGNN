@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 流感 (influenza) 相關新聞
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 相關新聞（50 則）
+
+### [流感疫情提前4週預測？ 星國用AI、台灣也有預報站 - 台灣醒報 Awakening News Network](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xVFY2M3p5TGhlV1RybGVjMURqa1lpRE9YZDVvSS1xWnpTQkZlMUJCTlVoTWRiSVdHVVZ0Wm82Y2lvYnBhX0s4QVRWaHU0OC1fVjdBMEpvMA?oc=5)
+
+2026-12-23
+
+來源: [台灣醒報 Awakening News Network](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xVFY2M3p5TGhlV1RybGVjMURqa1lpRE9YZDVvSS1xWnpTQkZlMUJCTlVoTWRiSVdHVVZ0Wm82Y2lvYnBhX0s4QVRWaHU0OC1fVjdBMEpvMA?oc=5)
+
+---
 
 ### [39歲女不煙不酒2個月猝逝！醫揭患胰臟癌擴散全身：6大警號最易被誤當流感 - UHK 港生活](https://news.google.com/rss/articles/CBMimwRBVV95cUxPY0YybndFZTQwR2JYekhERVpsclRPSVZUeFMtTXdPU2JLUlhIWWtKQnJxV1RWQTc3M0JMa0paMmZrT1FNU1E3WkFVSGloUnlhM0hETlZ0YnpGMjg0LXNRLUlMZDhObllHM0VQamVUbms4TnlFWThrVWMtLTQ4dUNaYXgwRlk4ajhPWS1SSlI0d3pKbEROZHdpQ05ScmdOZl85eVk4ZE1RN3hLaEVLb1RHN2cxZHJRYUdRTjcwRnZacHF2UDhqZGNvVmpfaHlQN29XWjczTDlWSWpid1hhZ1IxNVJlcnBzM1loWmlwelEtbnVDTDV6d3piV1FJRG80UkMxMk5CTHQyV2ZGU2xULUZVY3RSOG40SkVPeVVDMktfZm9Mdi16MlVfNlZJc2JfaGxBUmZlakVzR3dnSWVaUHNiajVoVWZPVVozb1dwNVpLRTFHeUZsMHQ3bm5pakV0eC1GRmJkcmo2d2prb0xXU1J2Q1ZhNWNpTzlFbTF1NTBWZHJHM212LWNVV0hoSTNSQnVfWm1USmlJQ3ZFY3pTaTdEaFplV3RMTjMzN2pvME5xdnB1LXVZTXdjOWhzS2Vxa19rX2JzdjlnMTZiNmJmWG53YmxLa2h0SVlsVXVkREpNN0Vxa2Z0RmltNXpFWjZXVHBJSTg2SmItZnZKVzRKdjdodEY2elhhWU0wMS0yeENzQWhLaGJ0OXpZQ05yNA?oc=5)
 
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-22
 2026-12-17
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE43S2oyWDNsX3I3Y3dhb3hKdWV0dHhNX2RUbUJ4TEhQamM5OWVKXzNhSHlRQV9Xa3pPSmdhLXpEQlVUd3RSUVVyUWthTFBma3cxbmc?oc=5)
-
----
-
-### [彰化竹塘鄉鵪鶉場染禽流感病毒 撲殺10萬4,785隻](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZYmxpQmZxWmRtcmcxclZRNW9wQ2Z0Rk5qSGdlSlFFX1NSMXV2bUpjdnQxblNKcXpCczZZQWJ6LXR5ajJJX3JucTRxTnEtZw?oc=5)
-
-2026-12-17
-
-來源: [記者爆料網](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZYmxpQmZxWmRtcmcxclZRNW9wQ2Z0Rk5qSGdlSlFFX1NSMXV2bUpjdnQxblNKcXpCczZZQWJ6LXR5ajJJX3JucTRxTnEtZw?oc=5)
 
 ---
 

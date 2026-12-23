@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "焦慮 (anxiety) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -40,6 +40,14 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 相關新聞（50 則）
+
+### [清明夢有助於緩解焦慮，背後的科學原理是什麼？](https://news.google.com/rss/articles/CBMib0FVX3lxTE04TC15MnJ4OXB6U0M2d0dzb0JUOVB2SXU1T0JMU1RIc2pZVTBhb1lhdk9LM3RWMVZtUlBiWllFZEhXdE9HV2thekc2MzlFNnV0OW0temdYYWpTY056cDZ5RjdraDZhOG42RldSVDV4dw?oc=5)
+
+2026-12-23
+
+來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMib0FVX3lxTE04TC15MnJ4OXB6U0M2d0dzb0JUOVB2SXU1T0JMU1RIc2pZVTBhb1lhdk9LM3RWMVZtUlBiWllFZEhXdE9HV2thekc2MzlFNnV0OW0temdYYWpTY056cDZ5RjdraDZhOG42RldSVDV4dw?oc=5)
+
+---
 
 ### [準退休族陷股災焦慮 美案例對打工仔啟示](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdzlWNVlFMVBzd2ZlU3B0bUdGb05NV1NVVzVqeDJoTUxtell1YUhkMWYyeE1jeDZtclhJOGwxX3QyU2k5N084d0F0UnpyOGRub1ZyNGZrb1I2TFhoem5yZUxRcWJrY29HQUVQb2VUXzJLdmNuMS1KVmY3UndlUHFtT0NNVUZxWnlnZGFyVzlGb3dvV2p6TFdVbDZ3TFdXZXEtOG5LMWxfVzV1elE3aDBObFpqN1VCNzd4NGl6dmNlN3l6REJzZXRINmpVYWRKZnNnNlBrbGpIUkVVQVdDTE9zek9uTF9QYWNFczNfeDJ3Tm43a180SWF4d1lqdnQyVjl2enFyTXNsZUFhNElWVGNZeE1uRW82ZEZBX1I0SGpMUkpZX0wxdDcyWHNMWmU0S0xpYXUyV2RMdG4wSTZSejd4cmh1dw?oc=5)
 
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-22
 2026-12-02
 
 來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QbmM1REtlaEpEUzVEVzlabHJqaU1hR1FZZXYtNXlHLXdhTUZSeDhJUm1aV2pVZTdvaUs2emNHY0dxa0dOekd1cFZR0gFfQVVfeXFMUGNUWjFJbldxZkRyV1MxaGNBSVA2WFFOOHZPamtNX2hGVEY5NjNzRmxfeEwwTVlOdldUUnlNWHhmX1Nka0wtTlZqajFicGJ3cEhJSEQ5V2JMa3Y3d0hYdFE?oc=5)
-
----
-
-### [女星證實結束10年婚姻 焦慮暴肥近況曝光 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ROHJZYjVIeld5VnhSY0pxVXk3b0FDS2trR3VHd1hVNDhrQ052MlZGVFZrcktzcEwyNnR2NEtKekNycWpZT0EyWURTZVctMG5EVFBTR1hXUzlrYW5i?oc=5)
-
-2026-12-02
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ROHJZYjVIeld5VnhSY0pxVXk3b0FDS2trR3VHd1hVNDhrQ052MlZGVFZrcktzcEwyNnR2NEtKekNycWpZT0EyWURTZVctMG5EVFBTR1hXUzlrYW5i?oc=5)
 
 ---
 

@@ -44,6 +44,36 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [嚴重鼻塞 + 微整後寬塌大鼻！醫用 1 手術重拾自然美鼻與順暢呼吸](https://heho.com.tw/archives/390793)
+
+2026-12-23 <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390793)
+
+---
+
+### [運動太猛反常感冒？醫揭3大警訊](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSVXloQm14b0ZJMElQVXU5QWpIMUtyeF8xckhUZUNuM3lsUXUxVXFfX0wySG1NdDBmekRGWndzQ2ZINm1teksyNHZ2SG1Mbzd6aVBybw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSVXloQm14b0ZJMElQVXU5QWpIMUtyeF8xckhUZUNuM3lsUXUxVXFfX0wySG1NdDBmekRGWndzQ2ZINm1teksyNHZ2SG1Mbzd6aVBybw?oc=5)
+
+---
+
+### [感冒泡澡恐惡化病情？溫泉醫學專家提體溫「37.5度」分水嶺 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxPRExELWx4SzlGcDRPdGtEaVBKWDBlYlQ3WHlHMmNseExiS3pxM3F6SktUUExZU1dwMWV5NEFpdFhhd1Q4Y3Nrc3VjSWpCLU5Nc1BJWW9ZWmJocEV6NXd2eDBWMUVCdjhCMDYtdWdMbEN6eG90azRiMkw5NjhPbGhPclh4S3VzT21OUWctVFNPZHNqb2VLRExham1KMkVCRTQyX2xiXy1QM3BLT3pYdldjcWs3ZmZBamFYUXVrRXlKeElVQWszNUxhR1hYS0xZc2NMM2RZSzZSa2dhN2NhVFlYLWRJXzJ3U3Nvc2c2cEt1UzRnLV92ZTBUSFZIY1ZEZ3UxRk5vdzQ3cDBHZk1CNlltelNzNGhZa2d0LWF3NEFUOFlDNGNTM196RGVVY2VUVDlmM2lz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxPRExELWx4SzlGcDRPdGtEaVBKWDBlYlQ3WHlHMmNseExiS3pxM3F6SktUUExZU1dwMWV5NEFpdFhhd1Q4Y3Nrc3VjSWpCLU5Nc1BJWW9ZWmJocEV6NXd2eDBWMUVCdjhCMDYtdWdMbEN6eG90azRiMkw5NjhPbGhPclh4S3VzT21OUWctVFNPZHNqb2VLRExham1KMkVCRTQyX2xiXy1QM3BLT3pYdldjcWs3ZmZBamFYUXVrRXlKeElVQWszNUxhR1hYS0xZc2NMM2RZSzZSa2dhN2NhVFlYLWRJXzJ3U3Nvc2c2cEt1UzRnLV92ZTBUSFZIY1ZEZ3UxRk5vdzQ3cDBHZk1CNlltelNzNGhZa2d0LWF3NEFUOFlDNGNTM196RGVVY2VUVDlmM2lz?oc=5)
+
+---
+
 ### [沒出門也中標！嬰兒染RSV氣喘增4倍，全台近60家產後護理之家築防線守護](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLN016U0w0bkw0VHVVTnlXQTdMejJwSVA5WHpfTkEwTXI0bFctVDlYQkpPcVRvSTZudmlVZng2RzVkUWVHUE5jd1c3NXd0TGl0MXc0?oc=5)
 
 2026-12-23 <span class="news-indication-tag">氣喘</span>
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
 
 來源: [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YWFNFcU1hZEZXQTRQZzdZU3RBOEZYa1gwN3h1VGRSRE1ZenlQbjZ1NUQ3a19MdXpiZWE3b1d0ZDhuV3NZQ2JRYjA5NmpiaWZCUWFMQjN4TQ?oc=5)
-
----
-
-### [RSV不只是感冒！嬰幼兒感染恐呼吸衰竭 醫：喝奶中斷、睡不好都是警訊](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5)
-
----
-
-### [氣喘不喘別停藥 慢性發炎恐奪命](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVWVZ5VjBaUjdab254Qjd6Z1FGbmxtMUdRNTJLV2NIdmZscTRxRWlfRzYtd0g0V2JaUDFPQy1rMTJKSmF4a3ZfYjJkTlZYdi1QTm03U21ZOVpDZjNLTzBMX0Nn0gFnQVVfeXFMUFZJTzlFSTJzcHVFNE5udmxyazJIY0p5emMwVnZRZTNwclBsS2M2SFBBRDlRSjdzdVoxT2lldHZiTnFOd1hJSUFRQ3BRd3pCQjM0bjJSejl5X3M5dk9lNEpacHE2UGw3dw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVWVZ5VjBaUjdab254Qjd6Z1FGbmxtMUdRNTJLV2NIdmZscTRxRWlfRzYtd0g0V2JaUDFPQy1rMTJKSmF4a3ZfYjJkTlZYdi1QTm03U21ZOVpDZjNLTzBMX0Nn0gFnQVVfeXFMUFZJTzlFSTJzcHVFNE5udmxyazJIY0p5emMwVnZRZTNwclBsS2M2SFBBRDlRSjdzdVoxT2lldHZiTnFOd1hJSUFRQ3BRd3pCQjM0bjJSejl5X3M5dk9lNEpacHE2UGw3dw?oc=5)
-
----
-
-### [感冒發燒、咳嗽、流鼻水都不是壞事！專家揭免疫系統6大防禦機制](https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5)
 
 ---
 

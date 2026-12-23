@@ -3,9 +3,9 @@ layout: default
 title: "外耳炎 (otitis externa) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "外耳炎 (otitis externa) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
+description: "外耳炎 (otitis externa) 的相關健康新聞報導。3 則新聞、2 個相關藥物。"
 permalink: /news/otitis-externa/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # 外耳炎 (otitis externa) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="外耳炎 (otitis externa) 有什麼相關新聞？">
-<strong>外耳炎 (otitis externa)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
+<strong>外耳炎 (otitis externa)</strong> 目前有 <strong>3 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（3 則）
+
+### [耳朵劇痛、臉歪嘴斜竟不是中風！醫提醒 1 疾病也可能引發](https://heho.com.tw/archives/390782)
+
+2026-12-23
+
+來源: [Heho健康](https://heho.com.tw/archives/390782)
+
+---
 
 ### [討論牆 | 17萬件理賠揭貓狗最常見傷病 狗愛得外耳炎貓常嘔吐 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9raUVkRlN0MFBhbXVGd3paMGdKMnJxd0NTOWs4T2RaYW12TWg5dHY4RUk0U2VtSkZwcWlDOHRnNV9hRkJZQnQ4YTJYOU14NVgtS1pDVi1IUjczcm90bGp5Qnp2ZGo?oc=5)
 

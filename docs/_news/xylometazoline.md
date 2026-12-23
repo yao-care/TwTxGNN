@@ -36,6 +36,36 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [嚴重鼻塞 + 微整後寬塌大鼻！醫用 1 手術重拾自然美鼻與順暢呼吸](https://heho.com.tw/archives/390793)
+
+2026-12-23 <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390793)
+
+---
+
+### [運動太猛反常感冒？醫揭3大警訊](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSVXloQm14b0ZJMElQVXU5QWpIMUtyeF8xckhUZUNuM3lsUXUxVXFfX0wySG1NdDBmekRGWndzQ2ZINm1teksyNHZ2SG1Mbzd6aVBybw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSVXloQm14b0ZJMElQVXU5QWpIMUtyeF8xckhUZUNuM3lsUXUxVXFfX0wySG1NdDBmekRGWndzQ2ZINm1teksyNHZ2SG1Mbzd6aVBybw?oc=5)
+
+---
+
+### [感冒泡澡恐惡化病情？溫泉醫學專家提體溫「37.5度」分水嶺 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxPRExELWx4SzlGcDRPdGtEaVBKWDBlYlQ3WHlHMmNseExiS3pxM3F6SktUUExZU1dwMWV5NEFpdFhhd1Q4Y3Nrc3VjSWpCLU5Nc1BJWW9ZWmJocEV6NXd2eDBWMUVCdjhCMDYtdWdMbEN6eG90azRiMkw5NjhPbGhPclh4S3VzT21OUWctVFNPZHNqb2VLRExham1KMkVCRTQyX2xiXy1QM3BLT3pYdldjcWs3ZmZBamFYUXVrRXlKeElVQWszNUxhR1hYS0xZc2NMM2RZSzZSa2dhN2NhVFlYLWRJXzJ3U3Nvc2c2cEt1UzRnLV92ZTBUSFZIY1ZEZ3UxRk5vdzQ3cDBHZk1CNlltelNzNGhZa2d0LWF3NEFUOFlDNGNTM196RGVVY2VUVDlmM2lz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxPRExELWx4SzlGcDRPdGtEaVBKWDBlYlQ3WHlHMmNseExiS3pxM3F6SktUUExZU1dwMWV5NEFpdFhhd1Q4Y3Nrc3VjSWpCLU5Nc1BJWW9ZWmJocEV6NXd2eDBWMUVCdjhCMDYtdWdMbEN6eG90azRiMkw5NjhPbGhPclh4S3VzT21OUWctVFNPZHNqb2VLRExham1KMkVCRTQyX2xiXy1QM3BLT3pYdldjcWs3ZmZBamFYUXVrRXlKeElVQWszNUxhR1hYS0xZc2NMM2RZSzZSa2dhN2NhVFlYLWRJXzJ3U3Nvc2c2cEt1UzRnLV92ZTBUSFZIY1ZEZ3UxRk5vdzQ3cDBHZk1CNlltelNzNGhZa2d0LWF3NEFUOFlDNGNTM196RGVVY2VUVDlmM2lz?oc=5)
+
+---
+
 ### [嗅覺變差別當成感冒 鼻內視鏡抓出真兇息肉 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWGktWFRnLTNWMjlua3h6S3pVQUxqZ0xueVBsZHppLW5NSDloRTNzVUxZSFlQTHBfNHZGQ05QNVk2ajFvU2lxem55MkozOFBOMllZRmQ0SEVJTkRON2RROXMtbVc5aHhpWUltbg?oc=5)
 
 2026-12-22 <span class="news-indication-tag">感冒</span>
@@ -503,36 +533,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [東方新地](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNYk9xemFTclM3UUN5cTNCUEVBank3R0VId3h0NG9hSUVQRUFuUEZJM2NwNW15SE9hZ0FHUTBTOGZxNW0tRHVrWlJTX2Qtal9POWhDcEtTYURON2JxS0JFWDZMSVFuekVmbjNwRFFsYUdyVUlmcC1JOXZKcndzaVJCRmNNS3hNWi05MFZUb1dqQ0VCVUZadVBjS1NpU0lrbmx1TC1mR0ZjdGhlMnBkX0RXODVHdzA0WGdzeVpuekhCcmt5ZXFNUjFXS0pDZnMySFQycWN6SjlTNXdpUzdtLWVld1pkbHhwYWdyMHB2ZlU5Rm5xUzFSNlk1ejZVWlppdmlJMDFWdzlDcHRGT3EzRmJMWjU4TTM0Z2x2M1JoSldsOF9wX2VfQWZ6UDBaelBvdFlpNExzMl8yM2lBdnpVOGJfQ0lERjJxM1EwYnF0OGpnRmU?oc=5)
-
----
-
-### [西九人造草皮疑脫色有市民報稱鼻腔染綠色 醫生指含有機化合物或引發鼻炎](https://news.google.com/rss/articles/CBMiowNBVV95cUxQSGlKUnhqQWcwTkl4V2EzX21oc2FJUjhaRnNRS1NSNWxZOUZVY0xJbHdJamtFTkFCS2pCNGtZaTJIbEhabm1aNl9ibTg4V1UtX2I2T2xhSkRUd2RjMkRNaHBKUlE0TDRVTi12a1d3cW9zMXMxc2FjNlNQYllpM0N1NWZUN2dod0E4aXpxX20wTGdVQmJfYTc0cnRMdHltd3EwRnljd0xFYmxZWG16LUZmeXA2LU9oaVloOGlEQVdNX2hlbkppWDlwUWxZaFhDZ2tnZUFTNW5ldHJZMVNjQkxKcTdibU5ael9jaWRhNm0wMlBacGdXNkNZN1kyTXRjenRhVW5rV1ZUZ0ZJb05ER3VVemRMTUFqbUxmb1RoVWNvMDcxMHQ3czlmM2NoX0p4R0tZOFE2ekdvakVCRHVYZmVkTWdEN1ljY2w5Yjd6WW5DVFhzSWlrT2FVenktX2tCZ1FlWnNtRlo1U051RGh1eXpNM2JuY2tDb0JTU2tzOGpqcjlTN2hVV2lMeU9BUWZNVE1TNEJLVFZZN2ZLY3h3S3Q5c01SSQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">鼻炎</span>
-
-<span class="news-basis">對應：「鼻炎」→ 原適應症</span>
-
-來源: [TVB](https://news.google.com/rss/articles/CBMiowNBVV95cUxQSGlKUnhqQWcwTkl4V2EzX21oc2FJUjhaRnNRS1NSNWxZOUZVY0xJbHdJamtFTkFCS2pCNGtZaTJIbEhabm1aNl9ibTg4V1UtX2I2T2xhSkRUd2RjMkRNaHBKUlE0TDRVTi12a1d3cW9zMXMxc2FjNlNQYllpM0N1NWZUN2dod0E4aXpxX20wTGdVQmJfYTc0cnRMdHltd3EwRnljd0xFYmxZWG16LUZmeXA2LU9oaVloOGlEQVdNX2hlbkppWDlwUWxZaFhDZ2tnZUFTNW5ldHJZMVNjQkxKcTdibU5ael9jaWRhNm0wMlBacGdXNkNZN1kyTXRjenRhVW5rV1ZUZ0ZJb05ER3VVemRMTUFqbUxmb1RoVWNvMDcxMHQ3czlmM2NoX0p4R0tZOFE2ekdvakVCRHVYZmVkTWdEN1ljY2w5Yjd6WW5DVFhzSWlrT2FVenktX2tCZ1FlWnNtRlo1U051RGh1eXpNM2JuY2tDb0JTU2tzOGpqcjlTN2hVV2lMeU9BUWZNVE1TNEJLVFZZN2ZLY3h3S3Q5c01SSQ?oc=5)
-
----
-
-### [鼻塞流鼻血影響睡眠！女患上頜竇後鼻孔息肉　手術後終於通了](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWFh4TS11ZjlzbU1fUEhrR3ZPUUhNZ2V4c3MtLXhfVkQ4M2VTNTJCcjVtSzBqcVlpbTZxcXJRcVlmVFktMjBacmZKSFhSUHFScURtdEFldXpTY3NZamfSAUtBVV95cUxQa1FxZ3daVnNtNFhxMHpSMVJ5bHRoangwbko4M2ZpVGhKVUVfdW1xNXNJU3M1Uk40WnMxYUhhNm5LdFFEaGplTlFDeVE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">鼻塞</span>
-
-<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWFh4TS11ZjlzbU1fUEhrR3ZPUUhNZ2V4c3MtLXhfVkQ4M2VTNTJCcjVtSzBqcVlpbTZxcXJRcVlmVFktMjBacmZKSFhSUHFScURtdEFldXpTY3NZamfSAUtBVV95cUxQa1FxZ3daVnNtNFhxMHpSMVJ5bHRoangwbko4M2ZpVGhKVUVfdW1xNXNJU3M1Uk40WnMxYUhhNm5LdFFEaGplTlFDeVE?oc=5)
-
----
-
-### [鼻塞狂吸薄荷棒緩解？醫曝真相：常用恐害鼻黏膜乾裂流鼻血](https://news.google.com/rss/articles/CBMiTEFVX3lxTE93ZnhlVW9NN1FaYnFvUHpfLVdoa2xaSlVfMTY0eG1XblU0YkFvSW9adDltRUJoY01hV0p4OVZlTHhnOEhTTElGTm1XODA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">鼻塞</span>
-
-<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE93ZnhlVW9NN1FaYnFvUHpfLVdoa2xaSlVfMTY0eG1XblU0YkFvSW9adDltRUJoY01hV0p4OVZlTHhnOEhTTElGTm1XODA?oc=5)
 
 ---
 

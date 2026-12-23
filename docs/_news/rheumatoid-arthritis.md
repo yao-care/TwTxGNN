@@ -3,9 +3,9 @@ layout: default
 title: "關節炎 (rheumatoid arthritis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。35 則新聞、36 個相關藥物。"
+description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。36 則新聞、36 個相關藥物。"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # 關節炎 (rheumatoid arthritis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="關節炎 (rheumatoid arthritis) 有什麼相關新聞？">
-<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>35 則</strong>相關新聞報導，36 個相關藥物。
+<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>36 則</strong>相關新聞報導，36 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -72,7 +72,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（36 則）
+
+### [個股：再生醫療雙法首例！向榮生技膝關節炎新藥送件，拚明年Q2獲有附款藥證](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEVNclhrcGkwbkRzQWkxcG5adVIycE1JejlvQy1PY0RUT0NDS2k5eFBLRUlJM1pvUzNWTWo5U3kwWjZZbGlnRDFMRm5xdTgtcjFnV0NHd1AzY0FrZ3I3VkQyc0V4UnZ2NFJScXJHUHJMREVaLUFtSTNIVTRZbUxQQnlUd1VnSmJP?oc=5)
+
+2026-12-23
+
+來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEVNclhrcGkwbkRzQWkxcG5adVIycE1JejlvQy1PY0RUT0NDS2k5eFBLRUlJM1pvUzNWTWo5U3kwWjZZbGlnRDFMRm5xdTgtcjFnV0NHd1AzY0FrZ3I3VkQyc0V4UnZ2NFJScXJHUHJMREVaLUFtSTNIVTRZbUxQQnlUd1VnSmJP?oc=5)
+
+---
 
 ### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
 

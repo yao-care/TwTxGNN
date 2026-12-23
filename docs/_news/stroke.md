@@ -32,11 +32,27 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [耳朵劇痛、臉歪嘴斜竟不是中風！醫提醒 1 疾病也可能引發](https://heho.com.tw/archives/390782)
+
+2026-12-23
+
+來源: [Heho健康](https://heho.com.tw/archives/390782)
+
+---
+
 ### [睡覺打呼竟影響中風恢復？亞東研究：睡眠治療有助心臟、神經健康](https://heho.com.tw/archives/390766)
 
 2026-12-23
 
 來源: [Heho健康](https://heho.com.tw/archives/390766)
+
+---
+
+### [不只少鹽！研究：多吃「1物」能降低中風、糖尿病機率- 尋夢新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ21UUXRnVVZnZVM4TW1zV2tFYllFbmJDaUp5SEc4MkdnSXQ1cW0zVGJlVFh4RTJDN2lFMWtaY244UDFITHZjWEMydjZuVXRhWmtjZE9rX3BhUQ?oc=5)
+
+2026-12-23
+
+來源: [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ21UUXRnVVZnZVM4TW1zV2tFYllFbmJDaUp5SEc4MkdnSXQ1cW0zVGJlVFh4RTJDN2lFMWtaY244UDFITHZjWEMydjZuVXRhWmtjZE9rX3BhUQ?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-23
 2026-12-16
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YMXBxS0lwdkN0al9zWHl1OFhmWGdwcTZjRlVJbHd2bXkwUjFWUVY0Z3VObHZkUzRXUUpSSl9fSHNJd2lwUUVYbkI3S1NOXzBERWc?oc=5)
-
----
-
-### [天冷小心腦中風！營養師揭8大NG習慣 起床、喝火鍋湯都要注意](https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ob25aRDJZeEgwLXl5UmhFMnZlUkRYLVVoYWRBd3djU0l1SV9YdEV6blZKNGVtYUxIMUhTdV9YMy0wWjhnSXhYaWNTNENLa1NGazgwMGhkSk1aMmk0R01pUFZPVnlzekRmV1V4ZlZKcWVBMFVCY05ZTEh2LVAyUQ?oc=5)
-
-2026-12-16
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ob25aRDJZeEgwLXl5UmhFMnZlUkRYLVVoYWRBd3djU0l1SV9YdEV6blZKNGVtYUxIMUhTdV9YMy0wWjhnSXhYaWNTNENLa1NGazgwMGhkSk1aMmk0R01pUFZPVnlzekRmV1V4ZlZKcWVBMFVCY05ZTEh2LVAyUQ?oc=5)
-
----
-
-### [歲末溫差大小心腦中風！醫：起床別急、夜尿備尿壺，徵兆出現快打119](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRLXJDTGRvcklMOFA2SHkwOVVqdTlvY294OVNaYzRvSXFDTXJkS2xUTmxLb2gwNm8wNHFmR3EtR1liRDNpN2tTN2hVV204cU5NMzVZ?oc=5)
-
-2026-12-16
-
-來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRLXJDTGRvcklMOFA2SHkwOVVqdTlvY294OVNaYzRvSXFDTXJkS2xUTmxLb2gwNm8wNHFmR3EtR1liRDNpN2tTN2hVV204cU5NMzVZ?oc=5)
 
 ---
 

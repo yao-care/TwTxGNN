@@ -3,7 +3,7 @@ layout: default
 title: "掉髮 (alopecia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "掉髮 (alopecia) 的相關健康新聞報導。24 則新聞、9 個相關藥物。"
+description: "掉髮 (alopecia) 的相關健康新聞報導。25 則新聞、9 個相關藥物。"
 permalink: /news/alopecia/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="掉髮 (alopecia) 有什麼相關新聞？">
-<strong>掉髮 (alopecia)</strong> 目前有 <strong>24 則</strong>相關新聞報導，9 個相關藥物。
+<strong>掉髮 (alopecia)</strong> 目前有 <strong>25 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（25 則）
 
 ### [Verlinvest注資逾6,000萬美元，印度掉髮新創Traya估值達3.6億美元 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wbUdOMVBqb19XYUU0V2VLQ0pUb3hSam5FV3p3ZkdrWlhOckpEdHk3UjVSZlBoWXctcmtwdXZBRkdZN2h2RzBqQnJ2R2NMclhWUGJJXzIyTnRpSW9yWUlaTno5STVlREJrMnI3aDZCQl9UaE9MOVo3T1R3?oc=5)
 
@@ -76,6 +76,14 @@ last_modified_at: 2026-12-23
 2026-12-22
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wTTJzRFhKVzR1X2NHMnZVNTNtbE9qdWdSaHR1SGFpRVltTF8zNVhEUjNkdXFtMWliaUc0TGlwUjRVWjJsdnR0UHFFR3VFS0s0blBDZw?oc=5)
+
+---
+
+### [掉髮禿一塊不是鬼剃頭！醫揭免疫系統暴走才是元凶：這類人白斑風險飆6.6倍 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40LVQ2dW9uOUVjRk5ZS3lRbGtRb19PcHZCV0RxYW56blhCbUF3QjhRXzdMM1N0cVVkUTc5VTNpSTV5eUF6NHlkbDBVMlBfak10YVNn?oc=5)
+
+2026-12-22
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40LVQ2dW9uOUVjRk5ZS3lRbGtRb19PcHZCV0RxYW56blhCbUF3QjhRXzdMM1N0cVVkUTc5VTNpSTV5eUF6NHlkbDBVMlBfak10YVNn?oc=5)
 
 ---
 
