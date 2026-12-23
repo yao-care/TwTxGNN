@@ -3,9 +3,9 @@ layout: default
 title: "思覺失調症 (schizophrenia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "思覺失調症 (schizophrenia) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
+description: "思覺失調症 (schizophrenia) 的相關健康新聞報導。10 則新聞、2 個相關藥物。"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # 思覺失調症 (schizophrenia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="思覺失調症 (schizophrenia) 有什麼相關新聞？">
-<strong>思覺失調症 (schizophrenia)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
+<strong>思覺失調症 (schizophrenia)</strong> 目前有 <strong>10 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [幻聽，是「卡到陰」嗎？真相其實是「思覺失調症」](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFdXpzWG5aM1lnUmhVYnVmeEJLWGdPQWN0SUw3RkF3NmI5R1FrVVpmZzZyNDVHYXhjekJpUldJbVNKRjF5elE?oc=5)
+
+2026-12-22
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFdXpzWG5aM1lnUmhVYnVmeEJLWGdPQWN0SUw3RkF3NmI5R1FrVVpmZzZyNDVHYXhjekJpUldJbVNKRjF5elE?oc=5)
+
+---
 
 ### [從害怕人群到獨立賺錢養自己！20 多歲思覺失調症康復者走出人生新道路 - 奧丁丁新聞 OwlNews](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJN1RSX3h5Y3NiYjJYbk03NHVXZkE3UXg5VDJGbU5SQ29ERlhNejZrLXVoQUpILXVqc3J0d3Y4Vk00TFd5Q2d5dExSbkQxMmhIMGZz?oc=5)
 

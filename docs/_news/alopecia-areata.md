@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "斑禿 (alopecia areata) 相關新聞"
+title: "鬼剃頭 (alopecia areata) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "斑禿 (alopecia areata) 的相關健康新聞報導。11 則新聞、5 個相關藥物。"
+description: "鬼剃頭 (alopecia areata) 的相關健康新聞報導。17 則新聞、5 個相關藥物。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
-# 斑禿 (alopecia areata) 相關新聞
+# 鬼剃頭 (alopecia areata) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="斑禿 (alopecia areata) 有什麼相關新聞？">
-<strong>斑禿 (alopecia areata)</strong> 目前有 <strong>11 則</strong>相關新聞報導，5 個相關藥物。
+<p class="key-answer" data-question="鬼剃頭 (alopecia areata) 有什麼相關新聞？">
+<strong>鬼剃頭 (alopecia areata)</strong> 目前有 <strong>17 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「斑禿」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「鬼剃頭」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,55 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（17 則）
+
+### [鬼剃頭不是壓力大 恐是自體免疫疾病](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSXFPU3RXWHQ1QlNIS2xEUWRTZno2V2FtdWdpck9ZQkdsWS1XX21JSHhhT3F5dV84MUlvUEpLLXFUR1NHVS1jNzFjMEZDX1l3NGEtSUpsSlhnVGs?oc=5)
+
+2026-12-22
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSXFPU3RXWHQ1QlNIS2xEUWRTZno2V2FtdWdpck9ZQkdsWS1XX21JSHhhT3F5dV84MUlvUEpLLXFUR1NHVS1jNzFjMEZDX1l3NGEtSUpsSlhnVGs?oc=5)
+
+---
+
+### [鬼剃頭恐是自體免疫警訊！高雄榮總揭圓禿成因與治療關鍵](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HLU5ia25rVjFWeEptaXNjdDgyUWtSU1hpODg1SmdZTEFyUGZXOW1EamxvSm8xOFgwWS15ZTlpRUYyU1BWZFdyNUJtRnVhZGhGU3FERGl0SQ?oc=5)
+
+2026-12-22
+
+來源: [焦點時報](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HLU5ia25rVjFWeEptaXNjdDgyUWtSU1hpODg1SmdZTEFyUGZXOW1EamxvSm8xOFgwWS15ZTlpRUYyU1BWZFdyNUJtRnVhZGhGU3FERGl0SQ?oc=5)
+
+---
+
+### [圓禿不是壓力大！高雄榮總揭「鬼剃頭」真相](https://news.google.com/rss/articles/CBMiUkFVX3lxTE55OS12M09NRHNEcU1wcC1WUHdNbXN6cTI4amVlcEhXYTdJZGRSSlI1c2RCX1FpZjZ1ZE1zbzJkLTRJRXZIMGhtSWMtN2dHVkx4alE?oc=5)
+
+2026-12-22
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE55OS12M09NRHNEcU1wcC1WUHdNbXN6cTI4amVlcEhXYTdJZGRSSlI1c2RCX1FpZjZ1ZE1zbzJkLTRJRXZIMGhtSWMtN2dHVkx4alE?oc=5)
+
+---
+
+### [討論牆 | 圓形禿不是壓力大 高雄榮總揭掉髮真相 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Id1B0M2hmMXdxMFVRclZIbmg0TDBYUUZ4Y2pfVnFJcHVEYzU3X0dFNEgwWks0c0U5QWNLMFdnSER5OGp2UFlDS05tRkVGSHROVWZBa3ZrR2NqZG1kcG5GWWg1ZFg?oc=5)
+
+2026-12-22
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Id1B0M2hmMXdxMFVRclZIbmg0TDBYUUZ4Y2pfVnFJcHVEYzU3X0dFNEgwWks0c0U5QWNLMFdnSER5OGp2UFlDS05tRkVGSHROVWZBa3ZrR2NqZG1kcG5GWWg1ZFg?oc=5)
+
+---
+
+### [圓形禿不是壓力大 高雄榮總揭掉髮真相](https://news.google.com/rss/articles/CBMibkFVX3lxTFBsSDR0bDk1S2FJTFVYTklnc1RubEk4cFF3Nkt2OC1ZZndjd3llZFpFQzBHVUNHU1BXU2gyUXZORjhncG0tUFhVbWxtdy1yMElZeUNMa1NQV1k5MVJkUWR0VEMyNDdiN2c0UGhtZWtR?oc=5)
+
+2026-12-22
+
+來源: [青年日報](https://news.google.com/rss/articles/CBMibkFVX3lxTFBsSDR0bDk1S2FJTFVYTklnc1RubEk4cFF3Nkt2OC1ZZndjd3llZFpFQzBHVUNHU1BXU2gyUXZORjhncG0tUFhVbWxtdy1yMElZeUNMa1NQV1k5MVJkUWR0VEMyNDdiN2c0UGhtZWtR?oc=5)
+
+---
+
+### [鬼剃頭不是壓力大 高榮揭圓禿真正原因與治療](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5QllNNkNqTmppQ0lVTllfU2RCenpkTWx3SkdWLXhMNkZScVlldWRFNUNSbk0xQ0x3VEZrcFlMRW9nLVRPNW5oaUlWcVVIaDl5ZUZvYVdvanZaVmxJUFlSWTdLS3Y?oc=5)
+
+2026-12-22
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5QllNNkNqTmppQ0lVTllfU2RCenpkTWx3SkdWLXhMNkZScVlldWRFNUNSbk0xQ0x3VEZrcFlMRW9nLVRPNW5oaUlWcVVIaDl5ZUZvYVdvanZaVmxJUFlSWTdLS3Y?oc=5)
+
+---
 
 ### [朱珠斑禿畫面網驚呆 霸氣回應「只想好看就別當演員」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RYlBydzFYdVV6bWJPdlB0VFQ0UlZrNXMtek9TOHBqV3NnSUN1MUZ1N2RhYmx2RFdnN1JVdngxempZeHhrVEtzRXVFVVNfdXpOQjY5NS01bWFpTGE0Mi0zQnd30gFnQVVfeXFMTWUwa3lUdXB3ZThtazBfWGNTcGtqcmttS2xhWm9Bckx2TS1kdTZVaDR4YXBqb2R4VUNubS1sMkh3OHlGTVh2ellibDhTUmJ3dXN2RGtTdXBlNXVVX2pLaVdkb05XZ21ORQ?oc=5)
 

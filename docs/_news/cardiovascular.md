@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "心血管 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 心血管 (cardiovascular) 相關新聞
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 相關新聞（50 則）
+
+### [睡覺打呼竟影響中風恢復？亞東研究：睡眠治療有助心臟、神經健康](https://heho.com.tw/archives/390766)
+
+2026-12-23
+
+來源: [Heho健康](https://heho.com.tw/archives/390766)
+
+---
 
 ### [不只是皮膚病 罹乾癬心血管風險加倍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xWi1QRTZCOG5rdnpaNkU1Rjliem1KX0Z1M0pvWUcxMnlsT0pTSHJubEdJZnp5R0piS1YzemVaUDNoQU9UdkptcURHa21GbDFMXzJTTmRZaTRlOVlmbmNSalZn0gFnQVVfeXFMUDI3UTlWelA5NUtOeWNyVlJpNFhDSGVBdjFiS1hhN3k0aTBqVTZoRWloUXpfeGJnb19tNmpvOG13UV8xbmR0Q0EyQ1NrOE1SWE9Dc2lGT0pZTFdacURnTFdqTTdLM2VCQQ?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-22
 2026-12-09
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNE5oTnQtVWF1Y2N1ZVdHYi11UGJuZVYzRDNkTVN3ejlrYVBHU1hkR3N4bVlobEZNTFZUYnVWYm5rWFhoR1VGU3dqb29WR2NL?oc=5)
-
----
-
-### [天氣熱死人？醫師：氣溫過高容易引發心血管疾病| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tV25BT0x5MWc5V29RX0t0RWkxTDBfMXN5RDRmLTNJdzRleXhUS3NyQTlBeS1VVWN0cDFWamhXQjEzcUItdnc?oc=5)
-
-2026-12-09
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tV25BT0x5MWc5V29RX0t0RWkxTDBfMXN5RDRmLTNJdzRleXhUS3NyQTlBeS1VVWN0cDFWamhXQjEzcUItdnc?oc=5)
 
 ---
 

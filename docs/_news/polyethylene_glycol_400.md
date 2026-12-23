@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Polyethylene glycol 400 的相關健康新聞報導。原適應症：暫時緩解因眼睛乾澀所引起之灼熱感與刺激感（含 PEG 400 的現行有效許可證都是人工淚液複方，如衛...。預測適應症 2 個。"
 permalink: /news/polyethylene_glycol_400/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-23
 ---
 
 # Polyethylene glycol 400 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Polyethylene glycol 400 有什麼相關新聞？">
-<strong>Polyethylene glycol 400</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Polyethylene glycol 400</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/polyethylene-glycol-400/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [科學家發現鈣網蛋白為傳染性支氣管炎病毒關鍵宿主因子並揭示抗病毒新標靶](https://news.google.com/rss/articles/CBMixgJBVV95cUxPRG80R3pxTFk2V2lBWG5RVWlZZ3ZvZU5JczkyVVJwVjFvdXJWeFFmeWNJZlVFYzhZYms1WXAtNGxxUXUwWmc0NU1pbWx1bzFubGZCNS1yWU9qbG9FQmtEV1ZtSWMweWNTSGJ2R25Cd3Rsc3dfNnFmcy0yMUJVUU5aS092OUxvbEoxajdOb2RDejZaNC1lc3h0TGdOa3UydS1pRTF3Y1hzYXB0Wm8xenF2TTZOcDFvZUhmV19kSy1Jc1V5UDVzcU1JeGszWGpqVUtRSWkyeUs5TkRadFNTTnJlQ1dXMVlMS0c1NEVOY2tZWEtkS0FOOTBMdXBDNUlJUGNCYkdVMG9rUnN4c2ZkWVpEZjhrWTl6VFlEdnY4R1ZLVDZfMGtmMVB6b01RR0pyR3hQdWpIT0hYWVVmSHFzdVBnMUZqY19SQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">支氣管炎</span>
+
+<span class="news-basis">對應：「支氣管炎」→ 預測適應症「bronchitis」（L1）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxPRG80R3pxTFk2V2lBWG5RVWlZZ3ZvZU5JczkyVVJwVjFvdXJWeFFmeWNJZlVFYzhZYms1WXAtNGxxUXUwWmc0NU1pbWx1bzFubGZCNS1yWU9qbG9FQmtEV1ZtSWMweWNTSGJ2R25Cd3Rsc3dfNnFmcy0yMUJVUU5aS092OUxvbEoxajdOb2RDejZaNC1lc3h0TGdOa3UydS1pRTF3Y1hzYXB0Wm8xenF2TTZOcDFvZUhmV19kSy1Jc1V5UDVzcU1JeGszWGpqVUtRSWkyeUs5TkRadFNTTnJlQ1dXMVlMS0c1NEVOY2tZWEtkS0FOOTBMdXBDNUlJUGNCYkdVMG9rUnN4c2ZkWVpEZjhrWTl6VFlEdnY4R1ZLVDZfMGtmMVB6b01RR0pyR3hQdWpIT0hYWVVmSHFzdVBnMUZqY19SQQ?oc=5)
+
+---
 
 ### [32歲女染髮後狂嘔兼支氣管炎 腎功能急跌 醫生揭兩大中毒途徑](https://news.google.com/rss/articles/CBMioANBVV95cUxQSnAxYUVPcFFJQzFNNzB4TlpSektCZE95RU5JZUJDUk9qbm9GWm1GOTYxWi1HLXlPanN2ZU5aUXB3T0pIeGpDWENVaXhqUFJ0QlJKZHpHOHdKNTNqbXkxV1BSa0JmeDZMT2ZIb2FBS1I2VXp5VEdCcDNnMnJxRmY4WmxXalExaVJDNll2Nmd4eHpPRTI4SnRXcGlGQ0VydC1tcEREbHVHZm02U04wdm9sS0hfUTVkeWhmWm9uMGRqeFlNNlFHNjNQWUhGdnJnQ2pwdXoyT0FIVmNHeEV3WkJaLS0zRG5id2dxXzY5SVhOZ1lDNFVkTEFXVnlvejN0Qldsc09TVWdueGx1U3pFTkZjbWpteG9yQ0htSmZ4MGZBbGFQazFzeGhZQ1BFQV90Wjl6TlNfeFRIZVVpR0VGdng3SjI0NGc4TkwtcW1SdFBuYWtmQnJRZ2szc1J4cEg4a3M0TE5OOG83X3NZYUp1VWJNamg2RkwtMmZ2cUxQSmtrcmdfWlJtU1VZLWpKTmlmTW5QekU0MWROY2tKYVFSRHpvYw?oc=5)
 

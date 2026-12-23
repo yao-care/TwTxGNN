@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sacituzumab govitecan 的相關健康新聞報導。原適應症：1. 先前已接受兩次以上全身性治療無效（其中一次需為治療晚期疾病）之無法切除的局部晚期或轉移性三陰性...。預測適應症 4 個。"
 permalink: /news/sacituzumab_govitecan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Sacituzumab govitecan 相關新聞
@@ -289,16 +289,6 @@ last_modified_at: 2026-12-22
 
 ---
 
-### [乳癌荷爾蒙治療解析 醫師揭Tamoxifen抑癌機轉 - LIFE 生活網](https://news.google.com/rss/articles/CBMilAJBVV95cUxOZVlhaVBBQmkyUVdsUHNMSVRqLXpZb3lxMVNiMjlfWHV0NFZaSlhpTVV2dHNhanpvMmNWMVpUbkd2ZVVuRlltWTMtUlBMMzhMV1JqV3ltSkNQXzhnZTFLd0JpWUkxdlpwN2lvZFYxLXNKb0tfYms2NTFCTzkxZDNuYVk2dXlrZzIwR3kzODN4eVlLdGtCcHpxd1R3RnAtZldQVXQxNmNYdWVYai1TeHBfaEFZUlFiaFM3ZFJ1UHBnTXlKcklWWldaSGxNcTVtSGR2aENpa1BUQUZPVjVqUjB5SlNyVlFPYlA3aVBOMEd4cTI2YlpkaF94VkFoMEFSMFJpblRwWlBxdFBtQV9VLU5rTUFtQjM?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMilAJBVV95cUxOZVlhaVBBQmkyUVdsUHNMSVRqLXpZb3lxMVNiMjlfWHV0NFZaSlhpTVV2dHNhanpvMmNWMVpUbkd2ZVVuRlltWTMtUlBMMzhMV1JqV3ltSkNQXzhnZTFLd0JpWUkxdlpwN2lvZFYxLXNKb0tfYms2NTFCTzkxZDNuYVk2dXlrZzIwR3kzODN4eVlLdGtCcHpxd1R3RnAtZldQVXQxNmNYdWVYai1TeHBfaEFZUlFiaFM3ZFJ1UHBnTXlKcklWWldaSGxNcTVtSGR2aENpa1BUQUZPVjVqUjB5SlNyVlFPYlA3aVBOMEd4cTI2YlpkaF94VkFoMEFSMFJpblRwWlBxdFBtQV9VLU5rTUFtQjM?oc=5)
-
----
-
 ### [乳癌荷爾蒙治療解析 醫師揭Tamoxifen抑癌機轉 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMimAJBVV95cUxNanBmWUd6TVM3bGNnUVA1dWpsMUVOazRjbERVcXVKNVFkTnBDTjJLZjhNV1F5emtwcm12VWtlLXRCT0ZkRnd2YWFZNFJlZklLZ3RvMUNGdG5VQmstZU5BWUUyRTJpVkRmOGVBMXNaeG9vaTR3dEppQVBQbVlCd05TYzhoY1Z6MHdjMEs1N3c3aDZVTG5RM1NzSC11Y0VsWktxSnFZWHRaZFI4QUduaGVOaktXM0ZXRnJoRzJfazEzTjVlUENxRXFHdnhFeUxFZ0JWUllodXVDWkJIbWJKd2NhRjJRMEViYTJFM3V4ZEotVlQxaC1aOVd4amNJYXN5MUlhR2VrSFgyd1JUUU9EZzNaR3p2Y0ZjT3NI?oc=5)
 
 2026-12-21 <span class="news-indication-tag">乳癌</span>
@@ -306,6 +296,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMimAJBVV95cUxNanBmWUd6TVM3bGNnUVA1dWpsMUVOazRjbERVcXVKNVFkTnBDTjJLZjhNV1F5emtwcm12VWtlLXRCT0ZkRnd2YWFZNFJlZklLZ3RvMUNGdG5VQmstZU5BWUUyRTJpVkRmOGVBMXNaeG9vaTR3dEppQVBQbVlCd05TYzhoY1Z6MHdjMEs1N3c3aDZVTG5RM1NzSC11Y0VsWktxSnFZWHRaZFI4QUduaGVOaktXM0ZXRnJoRzJfazEzTjVlUENxRXFHdnhFeUxFZ0JWUllodXVDWkJIbWJKd2NhRjJRMEViYTJFM3V4ZEotVlQxaC1aOVd4amNJYXN5MUlhR2VrSFgyd1JUUU9EZzNaR3p2Y0ZjT3NI?oc=5)
+
+---
+
+### [乳癌荷爾蒙治療解析 醫師揭Tamoxifen抑癌機轉 - LIFE 生活網](https://news.google.com/rss/articles/CBMilAJBVV95cUxOZVlhaVBBQmkyUVdsUHNMSVRqLXpZb3lxMVNiMjlfWHV0NFZaSlhpTVV2dHNhanpvMmNWMVpUbkd2ZVVuRlltWTMtUlBMMzhMV1JqV3ltSkNQXzhnZTFLd0JpWUkxdlpwN2lvZFYxLXNKb0tfYms2NTFCTzkxZDNuYVk2dXlrZzIwR3kzODN4eVlLdGtCcHpxd1R3RnAtZldQVXQxNmNYdWVYai1TeHBfaEFZUlFiaFM3ZFJ1UHBnTXlKcklWWldaSGxNcTVtSGR2aENpa1BUQUZPVjVqUjB5SlNyVlFPYlA3aVBOMEd4cTI2YlpkaF94VkFoMEFSMFJpblRwWlBxdFBtQV9VLU5rTUFtQjM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMilAJBVV95cUxOZVlhaVBBQmkyUVdsUHNMSVRqLXpZb3lxMVNiMjlfWHV0NFZaSlhpTVV2dHNhanpvMmNWMVpUbkd2ZVVuRlltWTMtUlBMMzhMV1JqV3ltSkNQXzhnZTFLd0JpWUkxdlpwN2lvZFYxLXNKb0tfYms2NTFCTzkxZDNuYVk2dXlrZzIwR3kzODN4eVlLdGtCcHpxd1R3RnAtZldQVXQxNmNYdWVYai1TeHBfaEFZUlFiaFM3ZFJ1UHBnTXlKcklWWldaSGxNcTVtSGR2aENpa1BUQUZPVjVqUjB5SlNyVlFPYlA3aVBOMEd4cTI2YlpkaF94VkFoMEFSMFJpblRwWlBxdFBtQV9VLU5rTUFtQjM?oc=5)
 
 ---
 

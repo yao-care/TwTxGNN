@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Fenoterol 的相關健康新聞報導。原適應症：下列支氣管痙攣疾患之治療與預防：支氣管氣喘、阻塞性支氣管炎、肺氣腫和伴有支氣管痙攣之肺支氣管障害。預測適應症 8 個。"
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Fenoterol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Fenoterol 有什麼相關新聞？">
-<strong>Fenoterol</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Fenoterol</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（14 則）
+
+### [沒出門也中標！嬰兒染RSV氣喘增4倍，全台近60家產後護理之家築防線守護](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLN016U0w0bkw0VHVVTnlXQTdMejJwSVA5WHpfTkEwTXI0bFctVDlYQkpPcVRvSTZudmlVZng2RzVkUWVHUE5jd1c3NXd0TGl0MXc0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLN016U0w0bkw0VHVVTnlXQTdMejJwSVA5WHpfTkEwTXI0bFctVDlYQkpPcVRvSTZudmlVZng2RzVkUWVHUE5jd1c3NXd0TGl0MXc0?oc=5)
+
+---
+
+### [科學家發現鈣網蛋白為傳染性支氣管炎病毒關鍵宿主因子並揭示抗病毒新標靶](https://news.google.com/rss/articles/CBMixgJBVV95cUxPRG80R3pxTFk2V2lBWG5RVWlZZ3ZvZU5JczkyVVJwVjFvdXJWeFFmeWNJZlVFYzhZYms1WXAtNGxxUXUwWmc0NU1pbWx1bzFubGZCNS1yWU9qbG9FQmtEV1ZtSWMweWNTSGJ2R25Cd3Rsc3dfNnFmcy0yMUJVUU5aS092OUxvbEoxajdOb2RDejZaNC1lc3h0TGdOa3UydS1pRTF3Y1hzYXB0Wm8xenF2TTZOcDFvZUhmV19kSy1Jc1V5UDVzcU1JeGszWGpqVUtRSWkyeUs5TkRadFNTTnJlQ1dXMVlMS0c1NEVOY2tZWEtkS0FOOTBMdXBDNUlJUGNCYkdVMG9rUnN4c2ZkWVpEZjhrWTl6VFlEdnY4R1ZLVDZfMGtmMVB6b01RR0pyR3hQdWpIT0hYWVVmSHFzdVBnMUZqY19SQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">支氣管炎</span>
+
+<span class="news-basis">對應：「支氣管炎」→ 原適應症</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxPRG80R3pxTFk2V2lBWG5RVWlZZ3ZvZU5JczkyVVJwVjFvdXJWeFFmeWNJZlVFYzhZYms1WXAtNGxxUXUwWmc0NU1pbWx1bzFubGZCNS1yWU9qbG9FQmtEV1ZtSWMweWNTSGJ2R25Cd3Rsc3dfNnFmcy0yMUJVUU5aS092OUxvbEoxajdOb2RDejZaNC1lc3h0TGdOa3UydS1pRTF3Y1hzYXB0Wm8xenF2TTZOcDFvZUhmV19kSy1Jc1V5UDVzcU1JeGszWGpqVUtRSWkyeUs5TkRadFNTTnJlQ1dXMVlMS0c1NEVOY2tZWEtkS0FOOTBMdXBDNUlJUGNCYkdVMG9rUnN4c2ZkWVpEZjhrWTl6VFlEdnY4R1ZLVDZfMGtmMVB6b01RR0pyR3hQdWpIT0hYWVVmSHFzdVBnMUZqY19SQQ?oc=5)
+
+---
 
 ### [冬至調體質把握三九貼！鼻過敏、氣喘族適用 敷貼時間、禁忌一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
 

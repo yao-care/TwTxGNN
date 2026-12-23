@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "minoxidil 的相關健康新聞報導。原適應症：雄激素禿髮（ＡＬＯＰＥＣＩＡ　ＡＮＤＲＯＧＥＮＥＴＩＣＡ）; 雄激素性禿髮; 雄激素性禿髮。; 雄激...。預測適應症 10 個。"
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # minoxidil 相關新聞
@@ -44,6 +44,36 @@ last_modified_at: 2026-12-22
 </div>
 
 ## 相關新聞（50 則）
+
+### [Verlinvest注資逾6,000萬美元，印度掉髮新創Traya估值達3.6億美元 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wbUdOMVBqb19XYUU0V2VLQ0pUb3hSam5FV3p3ZkdrWlhOckpEdHk3UjVSZlBoWXctcmtwdXZBRkdZN2h2RzBqQnJ2R2NMclhWUGJJXzIyTnRpSW9yWUlaTno5STVlREJrMnI3aDZCQl9UaE9MOVo3T1R3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wbUdOMVBqb19XYUU0V2VLQ0pUb3hSam5FV3p3ZkdrWlhOckpEdHk3UjVSZlBoWXctcmtwdXZBRkdZN2h2RzBqQnJ2R2NMclhWUGJJXzIyTnRpSW9yWUlaTno5STVlREJrMnI3aDZCQl9UaE9MOVo3T1R3?oc=5)
+
+---
+
+### [討論牆 | 圓形禿不是壓力大 高雄榮總揭掉髮真相 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Id1B0M2hmMXdxMFVRclZIbmg0TDBYUUZ4Y2pfVnFJcHVEYzU3X0dFNEgwWks0c0U5QWNLMFdnSER5OGp2UFlDS05tRkVGSHROVWZBa3ZrR2NqZG1kcG5GWWg1ZFg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
+
+<span class="news-basis">對應：「掉髮」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Id1B0M2hmMXdxMFVRclZIbmg0TDBYUUZ4Y2pfVnFJcHVEYzU3X0dFNEgwWks0c0U5QWNLMFdnSER5OGp2UFlDS05tRkVGSHROVWZBa3ZrR2NqZG1kcG5GWWg1ZFg?oc=5)
+
+---
+
+### [圓形禿不是壓力大 高雄榮總揭掉髮真相](https://news.google.com/rss/articles/CBMibkFVX3lxTFBsSDR0bDk1S2FJTFVYTklnc1RubEk4cFF3Nkt2OC1ZZndjd3llZFpFQzBHVUNHU1BXU2gyUXZORjhncG0tUFhVbWxtdy1yMElZeUNMa1NQV1k5MVJkUWR0VEMyNDdiN2c0UGhtZWtR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
+
+<span class="news-basis">對應：「掉髮」→ 原適應症</span>
+
+來源: [青年日報](https://news.google.com/rss/articles/CBMibkFVX3lxTFBsSDR0bDk1S2FJTFVYTklnc1RubEk4cFF3Nkt2OC1ZZndjd3llZFpFQzBHVUNHU1BXU2gyUXZORjhncG0tUFhVbWxtdy1yMElZeUNMa1NQV1k5MVJkUWR0VEMyNDdiN2c0UGhtZWtR?oc=5)
+
+---
 
 ### [天天吃蛋卻掉髮？這個吃法快戒掉](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wTTJzRFhKVzR1X2NHMnZVNTNtbE9qdWdSaHR1SGFpRVltTF8zNVhEUjNkdXFtMWliaUc0TGlwUjRVWjJsdnR0UHFFR3VFS0s0blBDZw?oc=5)
 
@@ -512,36 +542,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「掉髮」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XU2Vja2NLN0xLVzZNV0s5Ri1HQm9JclBoQy15WTh2blVWSU0zeUlHTkU5SUx4dWpBVWlrbXhUMG45NklTRG85UXRoQ2R3dzdFampLT2RlVGI0OVlWTjZTLXZUc2M?oc=5)
-
----
-
-### [狂掉髮找不出原因！醫示警「缺鐵4徵兆」 易累、臉色蒼白都中](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwdjZBYXNNczZxMHRIY0UwcDRCcjRwT2ZsVFU3LUF0TGVYYk5zR2JPTXBLZ3VocHZ5N0pVbHFSS0VlVUJFRDhNN0c2Z3dKRXJ2?oc=5)
-
-2026-11-29 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 原適應症</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwdjZBYXNNczZxMHRIY0UwcDRCcjRwT2ZsVFU3LUF0TGVYYk5zR2JPTXBLZ3VocHZ5N0pVbHFSS0VlVUJFRDhNN0c2Z3dKRXJ2?oc=5)
-
----
-
-### [行幾步路就氣來氣喘？醫生提醒「肺動脈高壓」警號 頭暈、水腫都要留意](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXYtSTJ4MmRpUjdvbHdjZUtNZTV0WmlmRmVKVlJIa1JXQ294bUl2a3Q3QkJYWlFvbms5d2FSSFNFMnhlNDhSb3FSNHh5REdpTXc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">肺動脈高壓</span>
-
-<span class="news-basis">對應：「肺動脈高壓」→ 預測適應症「肺動脈高壓 (pulmonary arterial hypertension)」（L5）</span>
-
-來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXYtSTJ4MmRpUjdvbHdjZUtNZTV0WmlmRmVKVlJIa1JXQ294bUl2a3Q3QkJYWlFvbms5d2FSSFNFMnhlNDhSb3FSNHh5REdpTXc?oc=5)
-
----
-
-### [找回自我價值！ 美健康教育機構助掉髮患者走出低潮](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVFFIRjM4UEUtQ0FOQUhUUGd6eVVkV1UzMWttRGQ2aldCSWVEZDNmNHRpakw2U0ZlUFRubG1TeGZybU5IWTBUQUxCN0Z0U1RPRlBoXzdCekJGZlAwQncwWA?oc=5)
-
-2026-11-29 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 原適應症</span>
-
-來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVFFIRjM4UEUtQ0FOQUhUUGd6eVVkV1UzMWttRGQ2aldCSWVEZDNmNHRpakw2U0ZlUFRubG1TeGZybU5IWTBUQUxCN0Z0U1RPRlBoXzdCekJGZlAwQncwWA?oc=5)
 
 ---
 

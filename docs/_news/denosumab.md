@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Denosumab 的相關健康新聞報導。原適應症：多發性骨髓瘤及實質腫瘤骨轉移：適用於實體腫瘤已有骨轉移及多發性骨髓瘤之成人病人，預防發生骨骼相關事件。預測適應症 2 個。"
 permalink: /news/denosumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Denosumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Denosumab 有什麼相關新聞？">
-<strong>Denosumab</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Denosumab</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（28 則）
+
+### [《CAR-T》FDA加速核准吉立亞(Gilead)治療多發性骨髓瘤自體CAR-T療法ZENDDMYA 公司股價開盤大漲4% 競爭對手南京傳奇生物大跌15%](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uUVRmc1B3SlU2U1pDZnM3bXZIUHVOcW1Na0NrNFQ1TlZJSWVDdjMyMVdXdEdpN3pXdlJ1YmdGTUhkUWZSa1lySmlOVmhWUkRzanFlSFAtdDNpR3FldktJbnpuZW1waVJqZGZRSVdn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">多發性骨髓瘤</span>
+
+<span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uUVRmc1B3SlU2U1pDZnM3bXZIUHVOcW1Na0NrNFQ1TlZJSWVDdjMyMVdXdEdpN3pXdlJ1YmdGTUhkUWZSa1lySmlOVmhWUkRzanFlSFAtdDNpR3FldktJbnpuZW1waVJqZGZRSVdn?oc=5)
+
+---
 
 ### [《骨髓瘤》嬌生三特異性抗體於多發性骨髓瘤二期試驗達成 100% 總緩解率 (ORR)](https://news.google.com/rss/articles/CBMibkFVX3lxTE1IdDRjQ3JmR2YxLV84dDNBbTkzMTg0M1RCa3VjaW9HZm8xbU9uVW9IMWtFVzNkQVdTMFJwbkljRi1DX1E4b3hEQVZlbU1YMHFSM09VR1JuQVBrSkNpcUtDMkpYTndsMFlXeDJvMjd3?oc=5)
 

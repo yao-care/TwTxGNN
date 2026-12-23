@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。原適應症：暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水症狀。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Xylometazoline 相關新聞
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [嗅覺變差別當成感冒 鼻內視鏡抓出真兇息肉 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWGktWFRnLTNWMjlua3h6S3pVQUxqZ0xueVBsZHppLW5NSDloRTNzVUxZSFlQTHBfNHZGQ05QNVk2ajFvU2lxem55MkozOFBOMllZRmQ0SEVJTkRON2RROXMtbVc5aHhpWUltbg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFWGktWFRnLTNWMjlua3h6S3pVQUxqZ0xueVBsZHppLW5NSDloRTNzVUxZSFlQTHBfNHZGQ05QNVk2ajFvU2lxem55MkozOFBOMllZRmQ0SEVJTkRON2RROXMtbVc5aHhpWUltbg?oc=5)
+
+---
+
 ### [常被擁抱的人感冒症狀較輕！400人病毒實驗吵架後更該抱！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rMFAweE5EYXRxVWk4QnRxVnhvR3ZtdkZYOWhpbkpFZl80QW5EMGUzNkNNT2dCZkpOUmw5ME9nOGR1d0t1M016bmJRRzQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">感冒</span>
@@ -43,6 +53,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rMFAweE5EYXRxVWk4QnRxVnhvR3ZtdkZYOWhpbkpFZl80QW5EMGUzNkNNT2dCZkpOUmw5ME9nOGR1d0t1M016bmJRRzQ?oc=5)
+
+---
+
+### [影音／感冒吃藥遲遲不好？鼻塞、黃鼻涕、嗅覺變差 當心罹這疾病下場慘！](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nTGNPNWRGQzkwTWJLUHFLM2Nja1REWnZrcFdybnFIRUk4Szd5T0s3ZG1Zam1EUU1EaWdRRzhTaUw4ZE1SeDQyZURlbGQzUUpX?oc=5)
+
+2026-12-21 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症；「鼻塞」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nTGNPNWRGQzkwTWJLUHFLM2Nja1REWnZrcFdybnFIRUk4Szd5T0s3ZG1Zam1EUU1EaWdRRzhTaUw4ZE1SeDQyZURlbGQzUUpX?oc=5)
 
 ---
 
@@ -132,7 +152,7 @@ last_modified_at: 2026-12-22
 
 <span class="news-basis">對應：「感冒」→ 原適應症；「鼻塞」→ 原適應症</span>
 
-來源: [AM730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
+來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RNU5acEduRlRPSWQ4YWlmR0oyX3dmcVpYMGZNY24zendqLTZkWWFjTWRWMHlabW5Xbzg5SkFLb2pLaHc0eGJldjFaVm5vYWc4VGc?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「鼻塞」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE93ZnhlVW9NN1FaYnFvUHpfLVdoa2xaSlVfMTY0eG1XblU0YkFvSW9adDltRUJoY01hV0p4OVZlTHhnOEhTTElGTm1XODA?oc=5)
-
----
-
-### [鼻塞狂吸薄荷棒緩解？醫曝真相：常用恐害鼻黏膜乾裂流鼻血](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4MEN0LUZnNzA2WDJkU3RReXRGQ051cE5YVE9LTXZGMUhmeHpFT3lyTEJMQkoxSzdVcWs1aGV2dEdZeXVWWUZIQdIBTEFVX3lxTFB5UURwN0pwUlFfOEpQWGtaZXNvbFRkMFVVYnRVeDk2eTF6c1lZdDFBaXJDYlFJUjFSSGNpdWJDaE1JUnZMWFNoU2pOdmU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">鼻塞</span>
-
-<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4MEN0LUZnNzA2WDJkU3RReXRGQ051cE5YVE9LTXZGMUhmeHpFT3lyTEJMQkoxSzdVcWs1aGV2dEdZeXVWWUZIQdIBTEFVX3lxTFB5UURwN0pwUlFfOEpQWGtaZXNvbFRkMFVVYnRVeDk2eTF6c1lZdDFBaXJDYlFJUjFSSGNpdWJDaE1JUnZMWFNoU2pOdmU?oc=5)
-
----
-
-### [感冒快好了反而更會傳染？耳鼻喉醫揭傳染力高峰，這時最容易忽略防護 - Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mV25FZUtnMEdyX0t6SzVBY3FqT080S0x2ZGlwRl85Yk9Sc2x0anVjUmJodGQ2UkhsMjY2TlI2ZjY1N1lfTUhvdTRHYlFZRVVHeXBsU2xR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mV25FZUtnMEdyX0t6SzVBY3FqT080S0x2ZGlwRl85Yk9Sc2x0anVjUmJodGQ2UkhsMjY2TlI2ZjY1N1lfTUhvdTRHYlFZRVVHeXBsU2xR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dupilumab 的相關健康新聞報導。原適應症：1. 異位性皮膚炎：可用於治療患有中度至重度異位性皮膚炎且對局部處方治療控制不佳或不適合使用該療法的...。預測適應症 9 個。"
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Dupilumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Dupilumab 有什麼相關新聞？">
-<strong>Dupilumab</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Dupilumab</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（17 則）
+
+### [沒出門也中標！嬰兒染RSV氣喘增4倍，全台近60家產後護理之家築防線守護](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLN016U0w0bkw0VHVVTnlXQTdMejJwSVA5WHpfTkEwTXI0bFctVDlYQkpPcVRvSTZudmlVZng2RzVkUWVHUE5jd1c3NXd0TGl0MXc0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLN016U0w0bkw0VHVVTnlXQTdMejJwSVA5WHpfTkEwTXI0bFctVDlYQkpPcVRvSTZudmlVZng2RzVkUWVHUE5jd1c3NXd0TGl0MXc0?oc=5)
+
+---
+
+### [三生國健(688336.SH)：卡泰奇拜單抗注射液(皮下注射)慢性鼻竇炎伴鼻息肉適應症的上市申請獲得受理](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhNMVp4N0oyN3F1LXdzT3dXYXJ2TVppalpFQjkyaTN6U1JhZGtHWGZCSFcteDE4d0pfRlAydDFvQmNWYW40NVlEZG9qYkxzSllHN29ORWIteG90RElGU292SWlVSEpzdXlQOVZ5TlJqa1BTakR6bDZqQjMxY3ZqbTY4dDNJRHB2bnpUSnFyalp3TlVMZC1PSTU0WWJEcVJzQnlydjFHNG4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">慢性鼻竇炎</span>
+
+<span class="news-basis">對應：「慢性鼻竇炎」→ 原適應症</span>
+
+來源: [AAstocks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhNMVp4N0oyN3F1LXdzT3dXYXJ2TVppalpFQjkyaTN6U1JhZGtHWGZCSFcteDE4d0pfRlAydDFvQmNWYW40NVlEZG9qYkxzSllHN29ORWIteG90RElGU292SWlVSEpzdXlQOVZ5TlJqa1BTakR6bDZqQjMxY3ZqbTY4dDNJRHB2bnpUSnFyalp3TlVMZC1PSTU0WWJEcVJzQnlydjFHNG4?oc=5)
+
+---
+
+### [科學家發現鈣網蛋白為傳染性支氣管炎病毒關鍵宿主因子並揭示抗病毒新標靶](https://news.google.com/rss/articles/CBMixgJBVV95cUxPRG80R3pxTFk2V2lBWG5RVWlZZ3ZvZU5JczkyVVJwVjFvdXJWeFFmeWNJZlVFYzhZYms1WXAtNGxxUXUwWmc0NU1pbWx1bzFubGZCNS1yWU9qbG9FQmtEV1ZtSWMweWNTSGJ2R25Cd3Rsc3dfNnFmcy0yMUJVUU5aS092OUxvbEoxajdOb2RDejZaNC1lc3h0TGdOa3UydS1pRTF3Y1hzYXB0Wm8xenF2TTZOcDFvZUhmV19kSy1Jc1V5UDVzcU1JeGszWGpqVUtRSWkyeUs5TkRadFNTTnJlQ1dXMVlMS0c1NEVOY2tZWEtkS0FOOTBMdXBDNUlJUGNCYkdVMG9rUnN4c2ZkWVpEZjhrWTl6VFlEdnY4R1ZLVDZfMGtmMVB6b01RR0pyR3hQdWpIT0hYWVVmSHFzdVBnMUZqY19SQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">支氣管炎</span>
+
+<span class="news-basis">對應：「支氣管炎」→ 預測適應症「支氣管炎 (bronchitis)」（L5）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxPRG80R3pxTFk2V2lBWG5RVWlZZ3ZvZU5JczkyVVJwVjFvdXJWeFFmeWNJZlVFYzhZYms1WXAtNGxxUXUwWmc0NU1pbWx1bzFubGZCNS1yWU9qbG9FQmtEV1ZtSWMweWNTSGJ2R25Cd3Rsc3dfNnFmcy0yMUJVUU5aS092OUxvbEoxajdOb2RDejZaNC1lc3h0TGdOa3UydS1pRTF3Y1hzYXB0Wm8xenF2TTZOcDFvZUhmV19kSy1Jc1V5UDVzcU1JeGszWGpqVUtRSWkyeUs5TkRadFNTTnJlQ1dXMVlMS0c1NEVOY2tZWEtkS0FOOTBMdXBDNUlJUGNCYkdVMG9rUnN4c2ZkWVpEZjhrWTl6VFlEdnY4R1ZLVDZfMGtmMVB6b01RR0pyR3hQdWpIT0hYWVVmSHFzdVBnMUZqY19SQQ?oc=5)
+
+---
 
 ### [冬至調體質把握三九貼！鼻過敏、氣喘族適用 敷貼時間、禁忌一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mcnlHeE9MZmcwSFZGcXBvNnNKR09aTDJmSkZmLWwySE5Ncy11eE54cjNQOWFXdEpyODlMQkxEbldhaTdHcTdMbWtEcnlETDVPZ1pGOEhFdFk3b2RKWGs4SQ?oc=5)
 

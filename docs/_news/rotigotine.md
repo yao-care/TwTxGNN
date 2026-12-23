@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Rotigotine 的相關健康新聞報導。原適應症：原發性帕金森氏症。預測適應症 10 個。"
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Rotigotine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Rotigotine 有什麼相關新聞？">
-<strong>Rotigotine</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Rotigotine</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（17 則）
+
+### [幻聽，是「卡到陰」嗎？真相其實是「思覺失調症」](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFdXpzWG5aM1lnUmhVYnVmeEJLWGdPQWN0SUw3RkF3NmI5R1FrVVpmZzZyNDVHYXhjekJpUldJbVNKRjF5elE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">思覺失調症</span>
+
+<span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFdXpzWG5aM1lnUmhVYnVmeEJLWGdPQWN0SUw3RkF3NmI5R1FrVVpmZzZyNDVHYXhjekJpUldJbVNKRjF5elE?oc=5)
+
+---
 
 ### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
 
