@@ -42,6 +42,16 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [耳朵劇痛、臉歪嘴斜竟不是中風！醫提醒 1 疾病也可能引發](https://heho.com.tw/archives/390782)
+
+2026-12-23 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">外耳炎</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390782)
+
+---
+
 ### [天冷皮膚乾癢又發作？醫揭「異位性皮膚炎誘發因素」日常照護這樣做](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82QjFzWEVyUkZsNEt0ZDFhaHhIYWdoN1lCTXZPX3I5d2lRYUhXMFQydmtxWHlUWGxYbEM1c3hzRnlGX3hKNTItMk9rU29EOWVzSFgyak13?oc=5)
 
 2026-12-22 <span class="news-indication-tag">異位性皮膚炎</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「濕疹」→ 原適應症</span>
 
 來源: [大紀元新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
-
----
-
-### [濕疹為何總在同一處復發 皮脂腺裡藏著記憶免疫細胞 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLTBhYlhCbDMtTDNXeUV4TTRlNHI4UlJUZE5KS0JldDU1RWRwN3FXbkV1X1RacDZIUXFSSWthdE83eVRxZDBOZEdEckJYa2hrWjdwVHY4VFJ1QnZ1Y2lMM2JNblRwZDFrejFBd1RPbHFjdy1GVk00TXRaLWpXMnNKUTdmMEhqeElBTDhuTl9mSkFNNGx0WEF6SDhhMGRUZTdzbWRySlM4OW9JQkpqRzlxNE12WUswUzRDSXRIV0FHbENYbGtEbnkyb29HUjdGY0tuM0xqNURuSEFCc2VNRWJr?oc=5)
-
-2026-12-10 <span class="news-indication-tag">濕疹</span>
-
-<span class="news-basis">對應：「濕疹」→ 原適應症</span>
-
-來源: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLTBhYlhCbDMtTDNXeUV4TTRlNHI4UlJUZE5KS0JldDU1RWRwN3FXbkV1X1RacDZIUXFSSWthdE83eVRxZDBOZEdEckJYa2hrWjdwVHY4VFJ1QnZ1Y2lMM2JNblRwZDFrejFBd1RPbHFjdy1GVk00TXRaLWpXMnNKUTdmMEhqeElBTDhuTl9mSkFNNGx0WEF6SDhhMGRUZTdzbWRySlM4OW9JQkpqRzlxNE12WUswUzRDSXRIV0FHbENYbGtEbnkyb29HUjdGY0tuM0xqNURuSEFCc2VNRWJr?oc=5)
 
 ---
 

@@ -54,13 +54,23 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [耳朵劇痛、臉歪嘴斜竟不是中風！醫提醒 1 疾病也可能引發](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93Nzdva1E2dWU1eDB5Q3JiekNwS2NIMEZIUjdhdzZoOXdFWkc0c082eGZjWlJRLUpNbmlFd3d6ZjVnRTJzMlJPRl9wS0lLTGVkZ1E?oc=5)
+### [美國醫學中心推「食物即藥物」試驗 客製飲食處方助糖尿病患控血糖 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
 
-2026-12-23 <span class="news-indication-tag">中風</span>
+2026-12-23 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
 
 <span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93Nzdva1E2dWU1eDB5Q3JiekNwS2NIMEZIUjdhdzZoOXdFWkc0c082eGZjWlJRLUpNbmlFd3d6ZjVnRTJzMlJPRl9wS0lLTGVkZ1E?oc=5) · [Heho健康](https://heho.com.tw/archives/390782)
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
+
+---
+
+### [耳朵劇痛、臉歪嘴斜竟不是中風！醫提醒 1 疾病也可能引發](https://heho.com.tw/archives/390782)
+
+2026-12-23 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">外耳炎</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）；「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390782)
 
 ---
 
@@ -111,6 +121,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMingNBVV95cUxQRHFERmRWcDN4anZkMnZtMndaR2dhZlVmbjJGSTEtaEd6Uy1hYVNBeE5PZlVQVHB4QlE3X3F2dVFUM3drYnVuRnF1Y0dneUJTLUdMYlhIMFgzSVRtRV9rOU5lbHB6cS1NSGRCT3JsWF9HY0NGQW5IbVV1VjRaZzVUX3pfeXNvRVQ1aU91TkVRbjRMSFBzVWFCMlgtdExlb01HU1lvbk1WSTlmVGdmdkZTTm13SlJQSDVmTHV2Vll4ZmYxaUtKUDhxeXhaYU8xMktrNUVjVFQ0TWk0aUdhc0NzckhzV3A4YXRTWldVaHR3UVhXUDdobFlySE9saVRVN3hSUE1odDhjZHBwM1B3ejVOdkRmMnQ3NUdzRjRMY0xmM04tU09NOFFEeXUxOG9qOTZyVEJ6YXlZaVhGT0FYNU5xRHRCX2hVUThNbDRDNk1rOGkwaXpoa2xDcWRTMlZhOGEtbWRBTmZiUUwxRUFLcTVLSzkySzVxY25rWGxTSnJkZmVBUkQ4WENtRHhPYlBLT1FlNEhMeUZVQm45RzRaRnc?oc=5)
+
+---
+
+### [全球近99%成人水果吃不夠 研究示警恐增心血管與癌症風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxQNnlBWERDS3VYb2owT1BHSkw2MkxRQmRJZ2g5OUJFNWhqT0ZsNWNFMW1FazlyUDJPWDhBSlVGUzNXMmlfbWVuY2s4czRqc1NyUzNoQV9oenJtN0YybzdVNnpLNGdZd0lBMlhObmpIdFh5dU9GV1p6c2plNTRfS05IdEJGYXItUHRjODRvcXJnZWJmWXlJV05Fck9ma2JIeGdvdng1ZjhfTkNGc0tqdHBORS00eElnSWRxeFkwN212ck5LMUFoaUd3aXByRUlVTVpBc096X2dLeHNPeWxoa2VBNnRxdk9RQzJNbHJCTnhhLVAwSHVCSTVhMTV4aTY1eTdEbHVOQmJzMWY2WWtCM3dtdWlNWFZKZzBVR3BuTHMzc2dvbER4RWRQbm9VVzRjdEtOZURqM0xrLXBuVmVqeDJ5V2xia0tCWTFkbVNKQjFXSGh1cDVUMHNOMldYRThPSHpKNUVEVE5rMW5LdWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxQNnlBWERDS3VYb2owT1BHSkw2MkxRQmRJZ2g5OUJFNWhqT0ZsNWNFMW1FazlyUDJPWDhBSlVGUzNXMmlfbWVuY2s4czRqc1NyUzNoQV9oenJtN0YybzdVNnpLNGdZd0lBMlhObmpIdFh5dU9GV1p6c2plNTRfS05IdEJGYXItUHRjODRvcXJnZWJmWXlJV05Fck9ma2JIeGdvdng1ZjhfTkNGc0tqdHBORS00eElnSWRxeFkwN212ck5LMUFoaUd3aXByRUlVTVpBc096X2dLeHNPeWxoa2VBNnRxdk9RQzJNbHJCTnhhLVAwSHVCSTVhMTV4aTY1eTdEbHVOQmJzMWY2WWtCM3dtdWlNWFZKZzBVR3BuTHMzc2dvbER4RWRQbm9VVzRjdEtOZURqM0xrLXBuVmVqeDJ5V2xia0tCWTFkbVNKQjFXSGh1cDVUMHNOMldYRThPSHpKNUVEVE5rMW5LdWc?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Bb2hGYlNGTWhtR041Zk12eWpLSTllbi1OOHNMUGVVUFJPU2tEV3U4REFva3RGaFliMGhoX2I0dDBReE96U0hoVy1IUm5UaVFWaU1iZVVwaF9PVVFHMUM5NW1iRzZiSFY3V1l3?oc=5)
-
----
-
-### [每天運動、飲食規律還是中風！68歲男突臉歪手無力](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12QW0wXzFObHVBdzdlTnpHcUgxTkF4dHp5bkRNdkFmdW1idVNuU3AzeThQeDh1a2x2WUdFR1FvMXpCd25ZQld1TXdqTko2SDBZV1hz?oc=5)
-
-2026-12-17 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12QW0wXzFObHVBdzdlTnpHcUgxTkF4dHp5bkRNdkFmdW1idVNuU3AzeThQeDh1a2x2WUdFR1FvMXpCd25ZQld1TXdqTko2SDBZV1hz?oc=5)
-
----
-
-### [不是失智、中風！「這疾病」讓大腦快速衰老：害人變笨](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pQThPUkpTRVVBT1pPNFNnZ0RZR1RFTU10aTN6OU1IdHVtNXVIYlhDMkRrZXdJMFVWSTBSd2NWejVJMFZaQjZPVlBCZmw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pQThPUkpTRVVBT1pPNFNnZ0RZR1RFTU10aTN6OU1IdHVtNXVIYlhDMkRrZXdJMFVWSTBSd2NWejVJMFZaQjZPVlBCZmw?oc=5)
 
 ---
 

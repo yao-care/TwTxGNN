@@ -185,6 +185,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [逾55歲熟女為「心臟病」高危險群 95%不知](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlFPUnF0ZngtNGtWNWpqUnYyOXRhYkZsaGM5LW00SDNBOWlQUHdiUXpRREF1c1JGSEZVTWltWU1ZLWk0aExYUGlzMkZJeUdoMFdYeTdwSkFZUl9zVk5TNzlwQUN3SUVFaXFMWDlOa0lCR0xPVEJBRGJkVk80V0ZpVVIzVi1BYVg0akQ5b0RZLW1XNGZaNWFaNVZqRTMzU0dPX0Exc0lVNXhfM2s?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlFPUnF0ZngtNGtWNWpqUnYyOXRhYkZsaGM5LW00SDNBOWlQUHdiUXpRREF1c1JGSEZVTWltWU1ZLWk0aExYUGlzMkZJeUdoMFdYeTdwSkFZUl9zVk5TNzlwQUN3SUVFaXFMWDlOa0lCR0xPVEJBRGJkVk80V0ZpVVIzVi1BYVg0akQ5b0RZLW1XNGZaNWFaNVZqRTMzU0dPX0Exc0lVNXhfM2s?oc=5)
+
+---
+
 ### [三總「癲癇跨領域治療暨研究中心」揭牌 精準醫療守護軍民健康](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVjYmJObE9kdF9GR0t6WjgxUkV0dUN3OUVSMkNpYjlSZHVOOHBxZGZiaWl1MEVwYmNYNldHa3ZWNWNUYU5pa3NyaEZDRWpLX3NzcjBoYUtiS1pvNVdEYkRaUUhDQjdRckFUOW04VWZyYjhUeVNZVy1tTk9rZGM5VWtCLTBXY2M?oc=5)
 
 2026-12-16 <span class="news-indication-tag">癲癇</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNaVAtcExKYl9lN2JTWHo5TVNhMVNBUDdVT0FFSWdzcmpVNEVYV3RBWlBpUEFTT0RMbFJqc2tXYnM1OTl5U0tkajhqbWlzd1loM2J6Q1hMYWF5U2Z0akd5SUk2ZFBrYkhzQUVaZHRNdHVWWEliXzIyUkstV3JxaEJiWmM5MGZXTWNWekZOc2NIQlJtU2xnR2x5NXgzQncyeDhGc2JjZEVEQ3dDeHhLdzlVVXkyeWl2SkJmX3JVY0d1SUgzakVSWUt6TmNoMlNKZlhpZklXQ0xRNnUzNTNJbGNoTVdtUDEyYWpWT0hYTVJCUmRTaHFqVzZFN1JPRFMyQktwb3lzeUtVaGZVNW45NkVNN2ZXYnRoWk9GSTdGbkVrMWVhRE1ldUJqanBPamJHdzEwc05fX3B0eVQxYy1LWURJVFpndWNvaE5IdVYzV3BlSzZpU05YY0swanBXTkc?oc=5)
-
----
-
-### [維生素D驚見抗癲癇藥混入 美國FDA急令下架多款藥品補品](https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVkhyNEUzMHJnQ2hGajhlUm5wM292M2lzU2FwOUhkMHh6Z2IwSDhqUk5QZXV2d3A0MVlUYzN0WG1nTzY1elpCZXBjWGc4SUFTRTZRVk5uV3ZFZE4tZzBqbk9oQXhaRVZRUlI5bEVzYw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">癲癇</span>
-
-<span class="news-basis">對應：「癲癇」→ 原適應症</span>
-
-來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVkhyNEUzMHJnQ2hGajhlUm5wM292M2lzU2FwOUhkMHh6Z2IwSDhqUk5QZXV2d3A0MVlUYzN0WG1nTzY1elpCZXBjWGc4SUFTRTZRVk5uV3ZFZE4tZzBqbk9oQXhaRVZRUlI5bEVzYw?oc=5)
 
 ---
 
