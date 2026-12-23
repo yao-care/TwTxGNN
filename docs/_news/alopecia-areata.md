@@ -3,7 +3,7 @@ layout: default
 title: "鬼剃頭 (alopecia areata) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "鬼剃頭 (alopecia areata) 的相關健康新聞報導。20 則新聞、5 個相關藥物。"
+description: "鬼剃頭 (alopecia areata) 的相關健康新聞報導。21 則新聞、5 個相關藥物。"
 permalink: /news/alopecia-areata/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="鬼剃頭 (alopecia areata) 有什麼相關新聞？">
-<strong>鬼剃頭 (alopecia areata)</strong> 目前有 <strong>20 則</strong>相關新聞報導，5 個相關藥物。
+<strong>鬼剃頭 (alopecia areata)</strong> 目前有 <strong>21 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（21 則）
+
+### [高雄榮總破解「鬼剃頭」免疫機轉 新型療法助重度圓禿患者重拾秀髮 | 醫藥生技 | 商情](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjZtYzlic29MUWppeE5TbnFMQU9GbDRGSUxuREQ1aXpqOGFwdW5hMzNyblI3LW90VnVTbUM3UmtLc0ZLbmdqWlNiOTlySUcwSk5WSU9ianBFR0VMUUcwMDZ3ZFc5WlNvTGMxR0c4aVRTcXVPTkRFM2ZMR2E3NjNjazRn?oc=5)
+
+2026-12-23
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjZtYzlic29MUWppeE5TbnFMQU9GbDRGSUxuREQ1aXpqOGFwdW5hMzNyblI3LW90VnVTbUM3UmtLc0ZLbmdqWlNiOTlySUcwSk5WSU9ianBFR0VMUUcwMDZ3ZFc5WlNvTGMxR0c4aVRTcXVPTkRFM2ZMR2E3NjNjazRn?oc=5)
+
+---
 
 ### [高雄榮總破解「鬼剃頭」免疫機轉 新型療法助重度圓禿患者重拾秀髮 | 醫藥生技 | 商情](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVHJLcnhWVnluVXFZWFN2R2x3VjB3VG0zTHMtU0g5Mm5QRjdGZjlscjNvTUZTWWYtUTZpQ1JnY2lHVTJHcDZjZkl1QjFPaEplUTgzZnphY0pZdw?oc=5)
 

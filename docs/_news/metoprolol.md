@@ -41,6 +41,16 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [突發四肢無力不一定是中風！醫揭甲狀腺毒性週期性麻痺警訊，嚴重恐引發致命心律不整](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">心律不整</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心律不整」→ 原適應症</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
+
+---
+
 ### [不只少鹽！研究：多吃「1物」能降低中風、糖尿病機率- 尋夢新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ21UUXRnVVZnZVM4TW1zV2tFYllFbmJDaUp5SEc4MkdnSXQ1cW0zVGJlVFh4RTJDN2lFMWtaY244UDFITHZjWEMydjZuVXRhWmtjZE9rX3BhUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
@@ -48,6 +58,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ21UUXRnVVZnZVM4TW1zV2tFYllFbmJDaUp5SEc4MkdnSXQ1cW0zVGJlVFh4RTJDN2lFMWtaY244UDFITHZjWEMydjZuVXRhWmtjZE9rX3BhUQ?oc=5)
+
+---
+
+### [三高飲食｜防高血壓不用餐餐食豆！國際研究揭黃金份量護心血管](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Ea0VmMmszMm5YdklNc294cGVad1djajJnNGpIR0E0NUNENHdUemxjSlJSdkNubDZ1ZEhidXR6bzNmaTdiWTJ2Tmw5SWU4dw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Ea0VmMmszMm5YdklNc294cGVad1djajJnNGpIR0E0NUNENHdUemxjSlJSdkNubDZ1ZEhidXR6bzNmaTdiWTJ2Tmw5SWU4dw?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNY0gyRFNwTEhPVGZzUEQ5SjF2Wnk4X1RtS1EzWXpRU19YQzVzcERzYVdXTXFubWhiT3ZKbEl2YnhFRl9DRnlnRHZzUHd2ME5uZ0pJTW0zZGFQYURwV2FRLdIBZkFVX3lxTE9xbE00aWgwMktfN3ZNdFNQTTVBM3hOQTVUWFVaRDJXcjRDbVdWT1ZxeGxndWctellpdEFzRUJUb19fZzE4RExKSWJCa0x6VU1ybjhlWS1iNS02NS12NEIyaW1SdHBWdw?oc=5)
-
----
-
-### [高血壓不只引發中風 醫學專家示警恐成精神疾病導火線 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPclpqMWprakxmLWVfNzkxeDlOcUlLcGZxRF9xWklyNThBbUllNGIxbW8xQ1ZkNVhtazhqb0hZU3BZeW1kYS1OT0c4LXc3UjFhVXRreVFxMlA2cm9qSlBGRk9MYzdIVEFiUHRWN3ZrT08tbnozOEQwMGFXMlBIWG9Ldlp5S3BSNnNqWDhuVEwxTDVaWnRNVTlhZDhiWFVPemR5aFlKNHlyZC1ndWxRLXJoSzB4akFkOGJxOUE1cHo0WHhnYkFjR2IySGdxa0tuVDZoczVLWEFTemo3eFJtMndHay04dUIxdDRYbl83Q05zb3UxcXVoalRLMktQWnd2LW9VbEgzWWpNMlpLalN1SzhIczNkbHdwbzgyc2lHX0E2aFNMbzA2RV9Ldm9QNlZDUXBGYVlUOUx3REpNWHNOSWQ2SzNmcUd3eEVZTFp2ai13N0NYc0plVGNnZThuZkV6WXFEREZIaHdFTEc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPclpqMWprakxmLWVfNzkxeDlOcUlLcGZxRF9xWklyNThBbUllNGIxbW8xQ1ZkNVhtazhqb0hZU3BZeW1kYS1OT0c4LXc3UjFhVXRreVFxMlA2cm9qSlBGRk9MYzdIVEFiUHRWN3ZrT08tbnozOEQwMGFXMlBIWG9Ldlp5S3BSNnNqWDhuVEwxTDVaWnRNVTlhZDhiWFVPemR5aFlKNHlyZC1ndWxRLXJoSzB4akFkOGJxOUE1cHo0WHhnYkFjR2IySGdxa0tuVDZoczVLWEFTemo3eFJtMndHay04dUIxdDRYbl83Q05zb3UxcXVoalRLMktQWnd2LW9VbEgzWWpNMlpLalN1SzhIczNkbHdwbzgyc2lHX0E2aFNMbzA2RV9Ldm9QNlZDUXBGYVlUOUx3REpNWHNOSWQ2SzNmcUd3eEVZTFp2ai13N0NYc0plVGNnZThuZkV6WXFEREZIaHdFTEc?oc=5)
-
----
-
-### [85歲韓資深男演員心肌梗塞逝世獲總統獻花前一晚仍登台演出活躍舞台半世紀戲劇環境差曾迫用汽油洗臉- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMi0AVBVV95cUxQNkc2M1B2aVVNcldDbTdnaHItTUt3MExFX3pXSW1jT2dqSkRoMmM1blRpanVTZ3I4MloyZVJpQjJXQmVSaGFRdDN2SlJpd3pHUzFXT1pfaGNnQ3Rnd2RzR1hIM0dFT1ZhWmhMZ0hYWW53dklRdkNGYXVNX1ROblpMQlhuREVVZC1IWkhrcEJrTUFmc1FzS0pxc3I4RmpPa1htbTg4cXNFU3BOcEpYNHNCNXRaQWsxbUZ6VkpfazVxaHYxM2pLVnVmRTlZaG1qWXJHTlFzb1ZzOWhiQjY3Sko5TjZwbWJ3MDVhaHBEdDZuRlRLNVdEbUc2a3gxMVZhTlhPOE5SYnFNUjNYYmxXeXRYZmlmWEU5ZnU2cTJzMWVOckVwYkpYZjQxWkFoWlBlM3VMNWhDc0hXa0VnTFBLWldPdXl2dDV6SzZsdjlTRXh1U0JVRmVNc1RieWlNRV9oWWYteFJjWEswaTcwZ2FTUGRyN1VhYTlnR2hDUGFoSHFIMTVfVjhBVU5TLXc4RlFtR21BaUVkRGgyaHdEbmo5d3dMdGlOcUdodFFXN29GbGloaFlkbWNZWU9obXgyNGo3ZVJEWVY1dWR6c2lya1lDUThJc3llNGZKTmZVUTUwNXMwSFUyaG04UkxHOThwSENIRzlESWh2UUtlaEdiVmpsQWl4bmdCR0ZDNjJXYktQNVpTMnctYm42NGJhX2JnNk9ndFBSNnh4WGFMWVNPWUpDRUFudGxRT2RpVnZPMU5Kbl9oSm5FOTBKZmk4U011MUJzYnRPMEVuWTMybEZKcFBvNTIwZy1QREVNUlZWSkNodWNULWVCVW01enlVQUl3LXJBWjdIQU5ZYy1CYktpdDhReDJIRTN5VFRQMHFuN29Fa3lzb3I0c0psRDY2ak52Qm1pLUlPSHVNZ0h4N1Nub1NuUXhfek81Ymk5N3p5Sm9aNThOZ0M?oc=5)
-
-2026-12-07 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [myTV SUPER](https://news.google.com/rss/articles/CBMi0AVBVV95cUxQNkc2M1B2aVVNcldDbTdnaHItTUt3MExFX3pXSW1jT2dqSkRoMmM1blRpanVTZ3I4MloyZVJpQjJXQmVSaGFRdDN2SlJpd3pHUzFXT1pfaGNnQ3Rnd2RzR1hIM0dFT1ZhWmhMZ0hYWW53dklRdkNGYXVNX1ROblpMQlhuREVVZC1IWkhrcEJrTUFmc1FzS0pxc3I4RmpPa1htbTg4cXNFU3BOcEpYNHNCNXRaQWsxbUZ6VkpfazVxaHYxM2pLVnVmRTlZaG1qWXJHTlFzb1ZzOWhiQjY3Sko5TjZwbWJ3MDVhaHBEdDZuRlRLNVdEbUc2a3gxMVZhTlhPOE5SYnFNUjNYYmxXeXRYZmlmWEU5ZnU2cTJzMWVOckVwYkpYZjQxWkFoWlBlM3VMNWhDc0hXa0VnTFBLWldPdXl2dDV6SzZsdjlTRXh1U0JVRmVNc1RieWlNRV9oWWYteFJjWEswaTcwZ2FTUGRyN1VhYTlnR2hDUGFoSHFIMTVfVjhBVU5TLXc4RlFtR21BaUVkRGgyaHdEbmo5d3dMdGlOcUdodFFXN29GbGloaFlkbWNZWU9obXgyNGo3ZVJEWVY1dWR6c2lya1lDUThJc3llNGZKTmZVUTUwNXMwSFUyaG04UkxHOThwSENIRzlESWh2UUtlaEdiVmpsQWl4bmdCR0ZDNjJXYktQNVpTMnctYm42NGJhX2JnNk9ndFBSNnh4WGFMWVNPWUpDRUFudGxRT2RpVnZPMU5Kbl9oSm5FOTBKZmk4U011MUJzYnRPMEVuWTMybEZKcFBvNTIwZy1QREVNUlZWSkNodWNULWVCVW01enlVQUl3LXJBWjdIQU5ZYy1CYktpdDhReDJIRTN5VFRQMHFuN29Fa3lzb3I0c0psRDY2ak52Qm1pLUlPSHVNZ0h4N1Nub1NuUXhfek81Ymk5N3p5Sm9aNThOZ0M?oc=5)
 
 ---
 

@@ -54,6 +54,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [高雄榮總破解「鬼剃頭」免疫機轉 新型療法助重度圓禿患者重拾秀髮 | 醫藥生技 | 商情](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjZtYzlic29MUWppeE5TbnFMQU9GbDRGSUxuREQ1aXpqOGFwdW5hMzNyblI3LW90VnVTbUM3UmtLc0ZLbmdqWlNiOTlySUcwSk5WSU9ianBFR0VMUUcwMDZ3ZFc5WlNvTGMxR0c4aVRTcXVPTkRFM2ZMR2E3NjNjazRn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">鬼剃頭</span>
+
+<span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjZtYzlic29MUWppeE5TbnFMQU9GbDRGSUxuREQ1aXpqOGFwdW5hMzNyblI3LW90VnVTbUM3UmtLc0ZLbmdqWlNiOTlySUcwSk5WSU9ianBFR0VMUUcwMDZ3ZFc5WlNvTGMxR0c4aVRTcXVPTkRFM2ZMR2E3NjNjazRn?oc=5)
+
+---
+
 ### [高雄榮總破解「鬼剃頭」免疫機轉 新型療法助重度圓禿患者重拾秀髮 | 醫藥生技 | 商情](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVHJLcnhWVnluVXFZWFN2R2x3VjB3VG0zTHMtU0g5Mm5QRjdGZjlscjNvTUZTWWYtUTZpQ1JnY2lHVTJHcDZjZkl1QjFPaEplUTgzZnphY0pZdw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">鬼剃頭</span>
@@ -61,16 +71,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
 
 來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVHJLcnhWVnluVXFZWFN2R2x3VjB3VG0zTHMtU0g5Mm5QRjdGZjlscjNvTUZTWWYtUTZpQ1JnY2lHVTJHcDZjZkl1QjFPaEplUTgzZnphY0pZdw?oc=5)
-
----
-
-### [耳朵劇痛、臉歪嘴斜竟不是中風！醫提醒 1 疾病也可能引發](https://heho.com.tw/archives/390782)
-
-2026-12-23 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">外耳炎</span>
-
-<span class="news-basis">對應：「濕疹」→ 原適應症</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390782)
 
 ---
 
@@ -121,6 +121,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「濕疹」→ 原適應症</span>
 
 來源: [華人今日網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QMGdZMjBma3F0NTRmZktGSjJPZWFrT283dnllaEhIQTZrbEkyUWJXR1d2Q2lrVkZYMmZpd3dtSEwwM2piVUducklVekphZ1dua3IyeDloVG5DYk41NlpoUmozVmRJQQ?oc=5)
+
+---
+
+### [濕疹反覆發作好崩潰！過來人勸戒掉「1食物」最有感！10大惡化元兇：改掉這件事更重要](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BeHBLMG9HRHVzVURvejlRVy1LXzk2TV81cEp6SWJKRVVsR2ZQeVZraWNOTmQ0alV6VjdfUlcxMzg2X3UtSHQ5bllQdmY4bms?oc=5)
+
+2026-12-22 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BeHBLMG9HRHVzVURvejlRVy1LXzk2TV81cEp6SWJKRVVsR2ZQeVZraWNOTmQ0alV6VjdfUlcxMzg2X3UtSHQ5bllQdmY4bms?oc=5)
 
 ---
 
@@ -191,6 +201,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5) · [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5lT2N1UW1IQnQ3RGFYak52VzVGdmxIWEpXNmYwT2FSWHFSMmh4ZGFlM1ZBeDFwck5yY2w1ZTYtdVJHSXk2dWd1eTJaX1NwME5tRjhNTVNEUXVqelZXMVYzMkt6Skx1RlFzSzcza1ZHQUk?oc=5)
+
+---
+
+### [濕疹不靠搽藥戒口？專家教全套控炎飲食法！牛皮癬/鼻敏感/異位性皮膚炎都關事 - U Food](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPRzhjLTJhMHY3R05XYXBDLUo3eXJ6eHVqM2g3c0hZV3h2UzBNWDV0dmZWeG5TUDkta3FxX0R0bWRHLTRjNHdETVhBRi0xX1VuM0lxdHFxbFhfSmxVc1ZBQ2hSb1JlWG5XODE5N1E0dENoQWRlbGY5by1CN3RVbkRUN2doZ3llcE0xUUI0b3FXdnRSNFBEN1NWd3pHZXZnU3ZwRkZXNloycEtfNklNeFNMMnExbUk5TGdkQU9idXRzUEMyc3h5MFhWNkdvd2xCeldPSk1ZQWItMW5PVU9BRkh3LXNfLW1Sc1I1TWhmcU9vMGpBS3NGZ3BBRHlVdDZ6TzBNSnA1VkQtYUZONTlVQW5hRC13RXlpYkczYzNNclhIYkZOdW5JOE9NeGlrTkdpQ2tIWVNOXzFuUlpRc0tlYmhzMGpFSkRGcnVIRnhhbHN3cTNGY1BRR2k5Z2tjUHJOYTdubEdVenpfdEZGOVRVdEJsU1N1eVFqLW4tMkZpQ0pYSjdjWnpiQ09DbVdwUGluTkkxQWZjWHpsdFByQTlSTHp5RFF6UU1YamFVWG1fanp3UXdlZzBXdmJ1TndxeXVDamVxSWVnV0prOWNvdWp6X2NkcGdsNVNHc0dFandreDdpZkQ0RGVRX2pOOGR2WjFLYVVNclVnUVZSYS1tVDFKcFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">牛皮癬</span> <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">異位性皮膚炎</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症；「濕疹」→ 原適應症</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPRzhjLTJhMHY3R05XYXBDLUo3eXJ6eHVqM2g3c0hZV3h2UzBNWDV0dmZWeG5TUDkta3FxX0R0bWRHLTRjNHdETVhBRi0xX1VuM0lxdHFxbFhfSmxVc1ZBQ2hSb1JlWG5XODE5N1E0dENoQWRlbGY5by1CN3RVbkRUN2doZ3llcE0xUUI0b3FXdnRSNFBEN1NWd3pHZXZnU3ZwRkZXNloycEtfNklNeFNMMnExbUk5TGdkQU9idXRzUEMyc3h5MFhWNkdvd2xCeldPSk1ZQWItMW5PVU9BRkh3LXNfLW1Sc1I1TWhmcU9vMGpBS3NGZ3BBRHlVdDZ6TzBNSnA1VkQtYUZONTlVQW5hRC13RXlpYkczYzNNclhIYkZOdW5JOE9NeGlrTkdpQ2tIWVNOXzFuUlpRc0tlYmhzMGpFSkRGcnVIRnhhbHN3cTNGY1BRR2k5Z2tjUHJOYTdubEdVenpfdEZGOVRVdEJsU1N1eVFqLW4tMkZpQ0pYSjdjWnpiQ09DbVdwUGluTkkxQWZjWHpsdFByQTlSTHp5RFF6UU1YamFVWG1fanp3UXdlZzBXdmJ1TndxeXVDamVxSWVnV0prOWNvdWp6X2NkcGdsNVNHc0dFandreDdpZkQ0RGVRX2pOOGR2WjFLYVVNclVnUVZSYS1tVDFKcFE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「濕疹」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GWlU4c1ZYcjFURkpEck15dTVmZWhaWE9TOEltSjVjM0c3WFM0R3lSdkhaUlNOWS12SUE3SXc1b2hpZWVleDNYQTN3Tm9UdkJtcmc?oc=5)
-
----
-
-### [濕疹總是復發？研究發現皮膚內藏「祕密基地」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">濕疹</span>
-
-<span class="news-basis">對應：「濕疹」→ 原適應症</span>
-
-來源: [大紀元新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVjgxQkdxTXAyV0JCSGtHM09NeG9kc3BmSng1c1dQUDFLR0gzbGRmQUF0bUpKaEx3cC00ZzBOOFg3c0ZNbF9HQlczR1BYSnNEYmhnZVIzQU9WZThFNzRIWUdn0gFnQVVfeXFMTllxaW9jZGE2ZFBMeUQ3b0Y2bm5zNUY1MTFlelVRUk5WSExjQk5oMmoxRGFSM3dXZkZLR0dHT3pLZmxQM1J6UWo4YjZYdFpxVk9uVFFrTVlxbHpnWlNrNE5MWlJ2eDVvRQ?oc=5)
-
----
-
-### [濕疹為何總在同一處復發 皮脂腺裡藏著記憶免疫細胞 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLTBhYlhCbDMtTDNXeUV4TTRlNHI4UlJUZE5KS0JldDU1RWRwN3FXbkV1X1RacDZIUXFSSWthdE83eVRxZDBOZEdEckJYa2hrWjdwVHY4VFJ1QnZ1Y2lMM2JNblRwZDFrejFBd1RPbHFjdy1GVk00TXRaLWpXMnNKUTdmMEhqeElBTDhuTl9mSkFNNGx0WEF6SDhhMGRUZTdzbWRySlM4OW9JQkpqRzlxNE12WUswUzRDSXRIV0FHbENYbGtEbnkyb29HUjdGY0tuM0xqNURuSEFCc2VNRWJr?oc=5)
-
-2026-12-10 <span class="news-indication-tag">濕疹</span>
-
-<span class="news-basis">對應：「濕疹」→ 原適應症</span>
-
-來源: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLTBhYlhCbDMtTDNXeUV4TTRlNHI4UlJUZE5KS0JldDU1RWRwN3FXbkV1X1RacDZIUXFSSWthdE83eVRxZDBOZEdEckJYa2hrWjdwVHY4VFJ1QnZ1Y2lMM2JNblRwZDFrejFBd1RPbHFjdy1GVk00TXRaLWpXMnNKUTdmMEhqeElBTDhuTl9mSkFNNGx0WEF6SDhhMGRUZTdzbWRySlM4OW9JQkpqRzlxNE12WUswUzRDSXRIV0FHbENYbGtEbnkyb29HUjdGY0tuM0xqNURuSEFCc2VNRWJr?oc=5)
 
 ---
 

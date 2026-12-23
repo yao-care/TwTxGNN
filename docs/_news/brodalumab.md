@@ -85,6 +85,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [濕疹不靠搽藥戒口？專家教全套控炎飲食法！牛皮癬/鼻敏感/異位性皮膚炎都關事 - U Food](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPRzhjLTJhMHY3R05XYXBDLUo3eXJ6eHVqM2g3c0hZV3h2UzBNWDV0dmZWeG5TUDkta3FxX0R0bWRHLTRjNHdETVhBRi0xX1VuM0lxdHFxbFhfSmxVc1ZBQ2hSb1JlWG5XODE5N1E0dENoQWRlbGY5by1CN3RVbkRUN2doZ3llcE0xUUI0b3FXdnRSNFBEN1NWd3pHZXZnU3ZwRkZXNloycEtfNklNeFNMMnExbUk5TGdkQU9idXRzUEMyc3h5MFhWNkdvd2xCeldPSk1ZQWItMW5PVU9BRkh3LXNfLW1Sc1I1TWhmcU9vMGpBS3NGZ3BBRHlVdDZ6TzBNSnA1VkQtYUZONTlVQW5hRC13RXlpYkczYzNNclhIYkZOdW5JOE9NeGlrTkdpQ2tIWVNOXzFuUlpRc0tlYmhzMGpFSkRGcnVIRnhhbHN3cTNGY1BRR2k5Z2tjUHJOYTdubEdVenpfdEZGOVRVdEJsU1N1eVFqLW4tMkZpQ0pYSjdjWnpiQ09DbVdwUGluTkkxQWZjWHpsdFByQTlSTHp5RFF6UU1YamFVWG1fanp3UXdlZzBXdmJ1TndxeXVDamVxSWVnV0prOWNvdWp6X2NkcGdsNVNHc0dFandreDdpZkQ0RGVRX2pOOGR2WjFLYVVNclVnUVZSYS1tVDFKcFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">牛皮癬</span> <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">異位性皮膚炎</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPRzhjLTJhMHY3R05XYXBDLUo3eXJ6eHVqM2g3c0hZV3h2UzBNWDV0dmZWeG5TUDkta3FxX0R0bWRHLTRjNHdETVhBRi0xX1VuM0lxdHFxbFhfSmxVc1ZBQ2hSb1JlWG5XODE5N1E0dENoQWRlbGY5by1CN3RVbkRUN2doZ3llcE0xUUI0b3FXdnRSNFBEN1NWd3pHZXZnU3ZwRkZXNloycEtfNklNeFNMMnExbUk5TGdkQU9idXRzUEMyc3h5MFhWNkdvd2xCeldPSk1ZQWItMW5PVU9BRkh3LXNfLW1Sc1I1TWhmcU9vMGpBS3NGZ3BBRHlVdDZ6TzBNSnA1VkQtYUZONTlVQW5hRC13RXlpYkczYzNNclhIYkZOdW5JOE9NeGlrTkdpQ2tIWVNOXzFuUlpRc0tlYmhzMGpFSkRGcnVIRnhhbHN3cTNGY1BRR2k5Z2tjUHJOYTdubEdVenpfdEZGOVRVdEJsU1N1eVFqLW4tMkZpQ0pYSjdjWnpiQ09DbVdwUGluTkkxQWZjWHpsdFByQTlSTHp5RFF6UU1YamFVWG1fanp3UXdlZzBXdmJ1TndxeXVDamVxSWVnV0prOWNvdWp6X2NkcGdsNVNHc0dFandreDdpZkQ0RGVRX2pOOGR2WjFLYVVNclVnUVZSYS1tVDFKcFE?oc=5)
+
+---
+
 ### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">乾癬</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
-
----
-
-### [風濕病醫學會](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RYWZvbnlUYTBZX1B6T2lRdW1iRlZxbzY5NXM1dWZMM09HQ2laTkJTeXVrWjh5ZFFLNWlVbGl3UTMzbVlOTDViXzNjX01xYUk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RYWZvbnlUYTBZX1B6T2lRdW1iRlZxbzY5NXM1dWZMM09HQ2laTkJTeXVrWjh5ZFFLNWlVbGl3UTMzbVlOTDViXzNjX01xYUk?oc=5)
 
 ---
 

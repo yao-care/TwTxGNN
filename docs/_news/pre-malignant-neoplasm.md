@@ -3,9 +3,9 @@ layout: default
 title: "癌前病變 (pre-malignant neoplasm) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "癌前病變 (pre-malignant neoplasm) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
+description: "癌前病變 (pre-malignant neoplasm) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
 permalink: /news/pre-malignant-neoplasm/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # 癌前病變 (pre-malignant neoplasm) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="癌前病變 (pre-malignant neoplasm) 有什麼相關新聞？">
-<strong>癌前病變 (pre-malignant neoplasm)</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
+<strong>癌前病變 (pre-malignant neoplasm)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [討論牆 | 胃食道逆流！六旬婦檢查驚見癌前病變！「內視鏡射頻消融術」及時阻斷癌化風險 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE12dmw3MkRlbjF5bGZzSGNkVlBnWXplRVVaQ3o2SzFUNDJjSWl5SDhPYUw1cXpxekx1akVfVTRhc01EcUItb1d2WXNuMVpQYjVWd3RtbXN6aDhmdlhKc29IaHpueGo?oc=5)
+
+2026-12-20
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE12dmw3MkRlbjF5bGZzSGNkVlBnWXplRVVaQ3o2SzFUNDJjSWl5SDhPYUw1cXpxekx1akVfVTRhc01EcUItb1d2WXNuMVpQYjVWd3RtbXN6aDhmdlhKc29IaHpueGo?oc=5)
+
+---
 
 ### [丹麥研發卵巢癌新血液檢測 可揪出輸卵管早期癌前病變 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOLU95SWdSanJkMzRkdW44MzRSNEpDZHVqQ2hTMjVjM2paTkFOTUZnX2I0b2g0YXRXZkZEMm1YWjJ0VTh6TTQwck5BNzNFdnVTS0JhaGVPYU56NnRfUjF2T2EzZG1fSFJfUmI2OFlNOFJ0bHJmZFY4SmMwSXFlT0w1dWhQR2dpZ2w5UVpDeU5OenBHMGdRd1Y0clZFMmNsTDV6VUcyYWJMNzhFVmFNNlh2TW9NRWN6NnBERVdQNjBmVzZWTGUyX0VpaGg4TmJ5SE5GSlhBdHJjR3FCV2dDR2h3bHduS0pfRUFaaExwZXA0SDNtMXRUNVFwYUJBMVA4THlNN2gwWHZCbG1rekgzbGM4QlBuMFhONzBVZ2VWM1hULTJEbkRPX2ZIc0FmMzk2aVlfTWNLZXA3bUpMd3cxYllqUEx0RE5QT2JoYWF4ekFlT0dMN041NWM4TXBuMkJtdllTMWNJY2hlbEE?oc=5)
 

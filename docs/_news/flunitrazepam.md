@@ -43,6 +43,116 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [周守仁聖誕文告：過度強調國安造成焦慮 倡為年輕人提供希望 聖公會陳謳明稱市民鬱悶不安](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPLWxJdC1EM0IyUUVacXpncEMwMkNEbnJoWGNRRGxfT25VaWoxd0syVUJyN1V4aEpiaGQyaGpCZHBvZVE2Z0VLSi1JWUVrZzFvV01oVEx5TTNwNXhPc2ozOEZrWDkwU3djRHNyMEZBQV9vd0E1MWdONmg5SVNQazRaaFNVWEprM2xGZ0JnVllVeHRYRWNNRDdBTEZMWEhqMENlS0ZVSUVDSzZGNXJyeGxWQWgzaWNvY2o5YVNnb0J2cmo1U3E5QTR5eTVjN2dwOVNnSEx6VHhOMGowdHVkUEpFdUR2dVl6c0Q0eXFTbFZKaGgtUzBVMDM5RzcySEo2dzFpbngwblZiUXVpTEZzVVlCWTJZVlozVlpILXdNOUhTZWNzRF9xWVdveXBWbFBHbVpmdnIxSm1tRHJHTUdNcFZsdHVGbGVxMW9CS2xQRngzZ2I2S1VsemFVQnVKVWVlZjVTMGgw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [棱角媒體](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPLWxJdC1EM0IyUUVacXpncEMwMkNEbnJoWGNRRGxfT25VaWoxd0syVUJyN1V4aEpiaGQyaGpCZHBvZVE2Z0VLSi1JWUVrZzFvV01oVEx5TTNwNXhPc2ozOEZrWDkwU3djRHNyMEZBQV9vd0E1MWdONmg5SVNQazRaaFNVWEprM2xGZ0JnVllVeHRYRWNNRDdBTEZMWEhqMENlS0ZVSUVDSzZGNXJyeGxWQWgzaWNvY2o5YVNnb0J2cmo1U3E5QTR5eTVjN2dwOVNnSEx6VHhOMGowdHVkUEpFdUR2dVl6c0Q0eXFTbFZKaGgtUzBVMDM5RzcySEo2dzFpbngwblZiUXVpTEZzVVlCWTJZVlozVlpILXdNOUhTZWNzRF9xWVdveXBWbFBHbVpmdnIxSm1tRHJHTUdNcFZsdHVGbGVxMW9CS2xQRngzZ2I2S1VsemFVQnVKVWVlZjVTMGgw?oc=5)
+
+---
+
+### [女性ADHD平均晚男性5年確診！常先被誤診成焦慮症！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
+
+---
+
+### [181cm激帥新人竟有容貌焦慮！　痛揭「青春期1事」留下陰影 - ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yQS1qaGRrVldWWHNlNUhKRFd0b0dhQ3JsTENubWxHQzB0RC1hRGt3SGFiTWVTTDBoa1poRW5KSTRsTkt5TTI2WFJtN01LZ9IBTEFVX3lxTE9lQzhNM1FsLVcxaTM2aVJLNV90ZmxkdHhhMm1ZUkVtelcxalkxYXFwNTdBQTFRVGZBNkRiSG5BQXB5Z0FQVm1GS0lFcDc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yQS1qaGRrVldWWHNlNUhKRFd0b0dhQ3JsTENubWxHQzB0RC1hRGt3SGFiTWVTTDBoa1poRW5KSTRsTkt5TTI2WFJtN01LZ9IBTEFVX3lxTE9lQzhNM1FsLVcxaTM2aVJLNV90ZmxkdHhhMm1ZUkVtelcxalkxYXFwNTdBQTFRVGZBNkRiSG5BQXB5Z0FQVm1GS0lFcDc?oc=5)
+
+---
+
+### [181cm、長相俊秀還容貌焦慮！創作新人自招：青春期滿臉痘痘](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMTBmczIxd2tSSEJLVVFBMExDWmxhYmFhNkhaM1BRaWl5ZGNlUktvS3c4X3ZPYWloWVVjamZaWFU3VFZ3cFUwRmVvc1V3V3FyY3luVGxIejEyOHZodEVoNDhPb3BQVlZpWGJTb0hrc1JQbm9SSldXd2lHVVhYLWExTHQtTFY1aDVwWkE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMTBmczIxd2tSSEJLVVFBMExDWmxhYmFhNkhaM1BRaWl5ZGNlUktvS3c4X3ZPYWloWVVjamZaWFU3VFZ3cFUwRmVvc1V3V3FyY3luVGxIejEyOHZodEVoNDhPb3BQVlZpWGJTb0hrc1JQbm9SSldXd2lHVVhYLWExTHQtTFY1aDVwWkE?oc=5)
+
+---
+
+### [181cm、65kg竟有容貌焦慮！陳彥勛射手座卻是I人 - Play Music 音樂網](https://news.google.com/rss/articles/CBMia0FVX3lxTE94NGNIbEJKX0swbzNWczN4ZThtSS0tcG9RT3dnc2Q4bGxwcXNGdUE2c2lrQlhOMG5KYUY2WmlBTGFHQUtJZlFaMkJ3RnNGVFBleTU3NmE1OGxfQWFJd3Z1MmQ5d3pud0Q4WU1N?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Play Music 音樂網](https://news.google.com/rss/articles/CBMia0FVX3lxTE94NGNIbEJKX0swbzNWczN4ZThtSS0tcG9RT3dnc2Q4bGxwcXNGdUE2c2lrQlhOMG5KYUY2WmlBTGFHQUtJZlFaMkJ3RnNGVFBleTU3NmE1OGxfQWFJd3Z1MmQ5d3pud0Q4WU1N?oc=5)
+
+---
+
+### [周守仁聖誕文告｜過度強調國安造成焦慮不滿 安全和平失衡令人失去內心平安 - 追光者 Pulse HK News](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJWHVBSEFHbHlXazIwZTVzMHV2VnhQbm9oVFNvTERkaXRhUVQ0YTNGTXluMUFyS1pEbElMRTlqTWcwR2dybTZyZGl5Y19taGE5RlJz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [追光者 Pulse HK News](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJWHVBSEFHbHlXazIwZTVzMHV2VnhQbm9oVFNvTERkaXRhUVQ0YTNGTXluMUFyS1pEbElMRTlqTWcwR2dybTZyZGl5Y19taGE5RlJz?oc=5)
+
+---
+
+### [年終特稿：從AI焦慮到“熬”出共鳴 2026全球年度字詞裡的世界圖景](https://news.google.com/rss/articles/CBMic0FVX3lxTE84c2IxY0J1TDhUbk9mRUZFWk5sYXJvWXl6S01PV3hWWXBZSlFfb3FMc29VUVlpcHBjVjItTS1ZM19hQWRuWjlFQkp2WjlSNTNDLTUxOVpBZ3oyb0NGTkpXckZxbjR1ZzNVc2VPR1ExeDlsOHc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [www.hkcna.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTE84c2IxY0J1TDhUbk9mRUZFWk5sYXJvWXl6S01PV3hWWXBZSlFfb3FMc29VUVlpcHBjVjItTS1ZM19hQWRuWjlFQkp2WjlSNTNDLTUxOVpBZ3oyb0NGTkpXckZxbjR1ZzNVc2VPR1ExeDlsOHc?oc=5)
+
+---
+
+### [醫揭「囤積症」5大心理機制　恐和完美主義、焦慮有關](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqaENvMjh5UTRlRmZyM1RBakJ2TGRVVjhMVFNrN0pPYVpUNmZnQUN3NHp2aEFtNXFLbzR6cFhKY1ZzLVdOQmhjeFhxLU1sMERM0gFPQVVfeXFMUFZYY1RFTFo0UFhRWE1Qb0JYS09iVlkxLXBLYXFibWs3TkNqS0dlcWJXd1NzektFSkhTWlNxWS1kb2VfTVJvUzlVbGhuV25kcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqaENvMjh5UTRlRmZyM1RBakJ2TGRVVjhMVFNrN0pPYVpUNmZnQUN3NHp2aEFtNXFLbzR6cFhKY1ZzLVdOQmhjeFhxLU1sMERM0gFPQVVfeXFMUFZYY1RFTFo0UFhRWE1Qb0JYS09iVlkxLXBLYXFibWs3TkNqS0dlcWJXd1NzektFSkhTWlNxWS1kb2VfTVJvUzlVbGhuV25kcw?oc=5)
+
+---
+
+### [沈伯洋每周直播藏焦慮？ 陳以信：8席立委補選將驗證洋流- 政治](https://news.google.com/rss/articles/CBMibkFVX3lxTE05ODBWTkh3UFR1YS13OTJDSGlOZUI2VFp3UUg2YVkxdUJCLUMxdV8tOE9lN3NPYTFSWW1FdjZkQTZncEpCQm90dXcycFlXLXVRS0V2RmIyNndPMHFBc2tPTGc0U2haUXZkYTRJQnpB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE05ODBWTkh3UFR1YS13OTJDSGlOZUI2VFp3UUg2YVkxdUJCLUMxdV8tOE9lN3NPYTFSWW1FdjZkQTZncEpCQm90dXcycFlXLXVRS0V2RmIyNndPMHFBc2tPTGc0U2haUXZkYTRJQnpB?oc=5)
+
+---
+
+### [「性感男神」也會容貌焦慮 傑米道南44歲才學會放下](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NWThIQnlPczFveks1cnVkMjlhdmNZOGo2dkI2X2RpSzFCYzlvcUFVbVYtOFBmNFNDLUhzeUl0Y3NQczJfbG9nNXN6WFBVZ1lSQXYtYmZUMVZackNaRTFER3pUd29oYzjSAWdBVV95cUxOTVk4SEJ5T3Mxb3pLNXJ1ZDI5YXZjWThqNnZCNl9kaUsxQmM5b3FBVW1WLThQZjRTQy1Ic3lJdGNzUHMyX2xvZzVzelhQVWdZUkF2LWJmVDFWWnJDWkUxREd6VHdvaGM4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NWThIQnlPczFveks1cnVkMjlhdmNZOGo2dkI2X2RpSzFCYzlvcUFVbVYtOFBmNFNDLUhzeUl0Y3NQczJfbG9nNXN6WFBVZ1lSQXYtYmZUMVZackNaRTFER3pUd29oYzjSAWdBVV95cUxOTVk4SEJ5T3Mxb3pLNXJ1ZDI5YXZjWThqNnZCNl9kaUsxQmM5b3FBVW1WLThQZjRTQy1Ic3lJdGNzUHMyX2xvZzVzelhQVWdZUkF2LWJmVDFWWnJDWkUxREd6VHdvaGM4?oc=5)
+
+---
+
+### [Emily Blunt 罹患嚴重恐慌症，幸好老公懂她：要接受焦慮，也是人生很正常的一部分 - A Day Magazine](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTllwaVB4aUV4alV2eC1NUVpqbzhHSDFzdk5iNDRCXzR2TGIzbnU3OWNLTE5RQU95N05ldGZGcUZkTmxvUktHcDdYd3FxOVhjQ1hoODFUZi1jWHVNLU5XcHplVFRwWVZRT21rVVZVUENBMWFjNUUtT0NhNzlGWFRraGphLUIyZk50ejhINnRsMHhzUlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [A Day Magazine](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTllwaVB4aUV4alV2eC1NUVpqbzhHSDFzdk5iNDRCXzR2TGIzbnU3OWNLTE5RQU95N05ldGZGcUZkTmxvUktHcDdYd3FxOVhjQ1hoODFUZi1jWHVNLU5XcHplVFRwWVZRT21rVVZVUENBMWFjNUUtT0NhNzlGWFRraGphLUIyZk50ejhINnRsMHhzUlE?oc=5)
+
+---
+
 ### [清明夢有助於緩解焦慮，背後的科學原理是什麼？](https://news.google.com/rss/articles/CBMib0FVX3lxTE04TC15MnJ4OXB6U0M2d0dzb0JUOVB2SXU1T0JMU1RIc2pZVTBhb1lhdk9LM3RWMVZtUlBiWllFZEhXdE9HV2thekc2MzlFNnV0OW0temdYYWpTY056cDZ5RjdraDZhOG42RldSVDV4dw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">焦慮</span>
@@ -50,6 +160,46 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMib0FVX3lxTE04TC15MnJ4OXB6U0M2d0dzb0JUOVB2SXU1T0JMU1RIc2pZVTBhb1lhdk9LM3RWMVZtUlBiWllFZEhXdE9HV2thekc2MzlFNnV0OW0temdYYWpTY056cDZ5RjdraDZhOG42RldSVDV4dw?oc=5)
+
+---
+
+### [憂鬱症、焦慮症會遺傳給孩子嗎？研究揭遺傳率最高43％，醫教5招降低風險](https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZzhvNmMtd2I1S3QtbHBOUktWN3dWZDVRR1gtX29GNjJSR1JrSEdUZmZuQmJEb1pNZVhiZlFKZ2hMTkRseDAxdWd2ekJReUQ2Sjgw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZzhvNmMtd2I1S3QtbHBOUktWN3dWZDVRR1gtX29GNjJSR1JrSEdUZmZuQmJEb1pNZVhiZlFKZ2hMTkRseDAxdWd2ekJReUQ2Sjgw?oc=5)
+
+---
+
+### [憂鬱症、焦慮症會遺傳給孩子嗎？研究揭遺傳率最高43％，醫教5招降低風險 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NSmxUOU9pR0dEQ2o2d2hiRGVlc0VLcmNzNUhOVWdFc1VXMHNZWWFBN05nZGRUMFpaSG5NTmxoTF9wUjFqVXR3VGNjbGlvNkZyWkZ5RVhYTVc1UjNGbmJGT3Jjd1U?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NSmxUOU9pR0dEQ2o2d2hiRGVlc0VLcmNzNUhOVWdFc1VXMHNZWWFBN05nZGRUMFpaSG5NTmxoTF9wUjFqVXR3VGNjbGlvNkZyWkZ5RVhYTVc1UjNGbmJGT3Jjd1U?oc=5)
+
+---
+
+### [告別社群健康陷阱！專家點名應淘汰的極端養生風潮與睡眠焦慮症](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KaEItak4xY1NUUU91dXY4Y0J5MlJmLWFNQUNYckpsSGZNcjd5Y0lVTXhUSWVWLURsU2lpNEhtUVY5RUwwa2plQUFhbll5bnc4VkE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KaEItak4xY1NUUU91dXY4Y0J5MlJmLWFNQUNYckpsSGZNcjd5Y0lVTXhUSWVWLURsU2lpNEhtUVY5RUwwa2plQUFhbll5bnc4VkE?oc=5)
+
+---
+
+### [「我在派對上感到恐慌」：如何應對聖誕節社交焦慮](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RYkxuZWsxMnZiSkJkV3RLd2RuaDNyZ2M2aFdubTNRcVNUMEx4bFIyMWlocm56S0E4MC1JMXpiQk1WcXEwWU5lajFCdkJfTTZreWJteF91ZGtqUWhiN1doaTQzMktXNFXSAWxBVV95cUxPNnpERW9JX1A2VzNFYnRMaDlXQlhEcmtPSHVySnUxUVRTMHg5SXlCUzc2QmxaRDIyMUhnaDA0WXJIcC16ZmpYQnNENkpCalFiVVlKOWJOczM1ZTJmNkhrZk9pTFV6V085UUtKRWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [BBC](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RYkxuZWsxMnZiSkJkV3RLd2RuaDNyZ2M2aFdubTNRcVNUMEx4bFIyMWlocm56S0E4MC1JMXpiQk1WcXEwWU5lajFCdkJfTTZreWJteF91ZGtqUWhiN1doaTQzMktXNFXSAWxBVV95cUxPNnpERW9JX1A2VzNFYnRMaDlXQlhEcmtPSHVySnUxUVRTMHg5SXlCUzc2QmxaRDIyMUhnaDA0WXJIcC16ZmpYQnNENkpCalFiVVlKOWJOczM1ZTJmNkhrZk9pTFV6V085UUtKRWc?oc=5)
 
 ---
 
@@ -390,156 +540,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMiggRBVV95cUxPdWhtNG9Uc1VpUU1lb25rX2RTanBKNFFYcnJnZG42Zk1DbURsU2RmbExwRUpIZ3dKT3I5YzZjTXJvRi1QcmhrMGNSbTFJS3hzVkd0cnJCSXhGV3BaVjFKSnkzNi1IMXZnZ25MY0VsMk1iSW85RDIxM3A5M3otZlBseUVBWVI5V3ZzcjBaZEd2dDRHWkVxOThaazFEbHJvTzVpSnc2M0JTVnUxTHM1QjhmUVI0dnRQYTRBUFR3R1V5SmotNUxNOXJuZnVlN3RnRi1zMVk0NkNrdFhNTzRMNkpQV3F5cmZSWlk1Ri1zaEhvZVFXTXFRVnpRS2NvWXBGV2U4Si1uR3BRNTNNVHN1V2hqYWo4ZkNaU212SlFickdYV0p5c0JHQlBLTGc3WnNqekJlNTlVRVVaa1NsNjZudHpJZG9xc3ZUVUI3by1QN0Fva1pObERHd2t3RS04eEw2S1ZncURWNEU0aWNzWTRnVURVUzhJX25oZUZxa3RHQkU5Z2pRRWdYZUY0OHRxVVRrSkRWTWN3WG5JVVI3UlRlamFxRUNhV0Q1eWVFck1Ra3ZzVHVYTnBOcXJoUWk5ZC0zR2ZsOC0zT09XOFJTVjdoNXk0UHhaU1pnelVOUHVuNjVMZEJHUFkzb2RPVF8yWHAtOW9fMnMtdzN1c3JIRVhlcG5DLTln?oc=5)
-
----
-
-### [阿夜讚帕崎拉（PACHILA）會更強大 主唱Jimmy靠音樂對抗焦慮 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZGtFQmhORGw5WkhGclhGcG8teDN3a1FFVUxIanZWVnVVTnZsRGJvalJSNGt5aVI4ZGhSbE95OW9TWHh6LUNiRUN0S2JGV2F0U3VyOXpMZEtKUE9DLS1JNENac1d5UQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZGtFQmhORGw5WkhGclhGcG8teDN3a1FFVUxIanZWVnVVTnZsRGJvalJSNGt5aVI4ZGhSbE95OW9TWHh6LUNiRUN0S2JGV2F0U3VyOXpMZEtKUE9DLS1JNENac1d5UQ?oc=5)
-
----
-
-### [當華爾街爲AI失眠，英國股市卻悄悄領跑：低科技權重+高股息，成動盪期對沖利器 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oZFVEWFFTbmppOVJoa3h2bDlxYkt2TEVUZ2ctdzFPcjdfNndTNWNXSjBxWjdRNkRabjV1dEI5NEk5SDQxNklvRnNReXlBMjdlaHV0VXVCVWxDTlY4MnNBNmtLdFRabGFER0dtOVpvY3A?oc=5)
-
-2026-12-15 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oZFVEWFFTbmppOVJoa3h2bDlxYkt2TEVUZ2ctdzFPcjdfNndTNWNXSjBxWjdRNkRabjV1dEI5NEk5SDQxNklvRnNReXlBMjdlaHV0VXVCVWxDTlY4MnNBNmtLdFRabGFER0dtOVpvY3A?oc=5)
-
----
-
-### [剛出道就全員死會！主唱只有國中畢業 罹焦慮症上台前發作](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fckdIVk9BZmZveWFWbWN5czlnaUotMnFkNndZeFAtTEl0UWVhRG1fNDRReEhqb2dScXFtLTdLcUowSFdfRURGUXlaUlhaemgyTlFaR3RGaUdOaTctQTFiaTdR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fckdIVk9BZmZveWFWbWN5czlnaUotMnFkNndZeFAtTEl0UWVhRG1fNDRReEhqb2dScXFtLTdLcUowSFdfRURGUXlaUlhaemgyTlFaR3RGaUdOaTctQTFiaTdR?oc=5)
-
----
-
-### [帕崎拉主唱學歷僅國中 因焦慮症輟學靠玩團療癒](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWhwT1J2MmNLVlN0TlZTQnZZX3NldkJLT0pmNTNneFVkTDl5bFdEaDhXMWVvMkFpZmdlTFhwaG5qN2xzMGZuNzVaQzJ4b0o5ZDRydWx2dk8xbk5IU2dHVnlwaTN6VDNuQndDbDhiclhqTUt0UlJXWVA3TUFkRkkzekFjaVotVy04d1E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWhwT1J2MmNLVlN0TlZTQnZZX3NldkJLT0pmNTNneFVkTDl5bFdEaDhXMWVvMkFpZmdlTFhwaG5qN2xzMGZuNzVaQzJ4b0o5ZDRydWx2dk8xbk5IU2dHVnlwaTN6VDNuQndDbDhiclhqTUt0UlJXWVA3TUFkRkkzekFjaVotVy04d1E?oc=5)
-
----
-
-### [失眠門診擬五間衛生中心試點推行](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ00zR3RKYzZ5bENPdmpKbjhSdE5SdkxqRktGMExaakQ1aHBVRVVqaURvNTh3MnlBeWZJQ1BFR3pCYzFwN0RZTXl6MWIyZFVZUkgxUVBnRGQxVFhDdnFKa2g2dTRHR0tfSVB4YmFGT1lja0dCemtuN01INXVQdlZwV2NwTm9rbk8yNXV3cVdJZkkyWnV4cWRn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [TDM](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ00zR3RKYzZ5bENPdmpKbjhSdE5SdkxqRktGMExaakQ1aHBVRVVqaURvNTh3MnlBeWZJQ1BFR3pCYzFwN0RZTXl6MWIyZFVZUkgxUVBnRGQxVFhDdnFKa2g2dTRHR0tfSVB4YmFGT1lja0dCemtuN01INXVQdlZwV2NwTm9rbk8yNXV3cVdJZkkyWnV4cWRn?oc=5)
-
----
-
-### [揀被子都大有學問？研究證「重被子」助改善失眠 一文揭最佳重量](https://news.google.com/rss/articles/CBMioANBVV95cUxObFRPNlFQZ2U3R0tjQUpqMXBCWk9YMjlDYnYxT25qODltT0RNdzJtY1l2cnFiWWdSSUhsTE0xVDVEZXpQR3pkZ2paLTJaWnNha0hsTkdDQk5mNWVaN0tRWllwcWplb0dyNEpqWWZGMXh3N3EzR1g3ZUJkYzhGY2ZVTThzTXdTekVSWEJSdlVEMkpMSDZ0R0Fjbm5qV01qU0s0b0dUTDRncWdsRjMzbGpYMjkyZERJU2Y4M0s3VndjVkozWUJLZ19QSW1kSkJPTl9pc2hPdGJfTUtoM0FNYndnalpuRzRkc3lWM2FEdWtHOTdTQnR3WmItclQ5QVJIVzVza1hlei0xWUlsWDRVMTVfTjZKcW15VDdLOExyQ1NkbGtwWXZCTmhiMUQtaWJLSFB3OUFQNGNMZENVcTAzVzY5bnFyS3pOVUNsUWVwZFFCekVSanVsUjBkOVJOeFBWNF9ZdHFFcFA4NTkwSWsybDQyaTI1UmgwUUVkUUFodWFEc25CUXFteVdjQUhxbzc5ZUQxeS1RNzFsaTRmTjByNjhxaA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxObFRPNlFQZ2U3R0tjQUpqMXBCWk9YMjlDYnYxT25qODltT0RNdzJtY1l2cnFiWWdSSUhsTE0xVDVEZXpQR3pkZ2paLTJaWnNha0hsTkdDQk5mNWVaN0tRWllwcWplb0dyNEpqWWZGMXh3N3EzR1g3ZUJkYzhGY2ZVTThzTXdTekVSWEJSdlVEMkpMSDZ0R0Fjbm5qV01qU0s0b0dUTDRncWdsRjMzbGpYMjkyZERJU2Y4M0s3VndjVkozWUJLZ19QSW1kSkJPTl9pc2hPdGJfTUtoM0FNYndnalpuRzRkc3lWM2FEdWtHOTdTQnR3WmItclQ5QVJIVzVza1hlei0xWUlsWDRVMTVfTjZKcW15VDdLOExyQ1NkbGtwWXZCTmhiMUQtaWJLSFB3OUFQNGNMZENVcTAzVzY5bnFyS3pOVUNsUWVwZFFCekVSanVsUjBkOVJOeFBWNF9ZdHFFcFA4NTkwSWsybDQyaTI1UmgwUUVkUUFodWFEc25CUXFteVdjQUhxbzc5ZUQxeS1RNzFsaTRmTjByNjhxaA?oc=5)
-
----
-
-### [王彩樺曾靠減肥藥2週狂瘦10公斤！副作用嚴重整夜心悸失眠，揭極端減重血淚史](https://news.google.com/rss/articles/CBMiT0FVX3lxTE00LUhKdy1hc2pKaEJjSkFtTlZ1VkQ1dGptTktseUpzYUliT204WS0tTkJVb0dEY0ltcURaV3pkWnU4SmtJTWR5S1hyTlIwbHM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE00LUhKdy1hc2pKaEJjSkFtTlZ1VkQ1dGptTktseUpzYUliT204WS0tTkJVb0dEY0ltcURaV3pkWnU4SmtJTWR5S1hyTlIwbHM?oc=5)
-
----
-
-### [帕崎拉成軍6年加盟華納出道 主唱Jimmy揭焦慮症靠唱歌共存](https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkdCTHc0V3V4UTV4cEpLR2VYcFQyZTVOLUM4RE9XeHZ5dWg2TlJGOWUzaWxIWUU4dC1vdXMzMVlKZTFfbS1LakVJbnF4d1hKaGcyM3VMR0tqWVI3dXlVWjNwWEJzVG5peFV2ZzE3LW81UkUwN0JRQ1BKYmN2MHZKUXpkQ0FZUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
-
-來源: [緯來新聞網](https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkdCTHc0V3V4UTV4cEpLR2VYcFQyZTVOLUM4RE9XeHZ5dWg2TlJGOWUzaWxIWUU4dC1vdXMzMVlKZTFfbS1LakVJbnF4d1hKaGcyM3VMR0tqWVI3dXlVWjNwWEJzVG5peFV2ZzE3LW81UkUwN0JRQ1BKYmN2MHZKUXpkQ0FZUQ?oc=5)
-
----
-
-### [輕按翳風穴自療 緩解頭痛.耳鳴.失眠](https://news.google.com/rss/articles/CBMihAJBVV95cUxPZmJXcjRRRENwYjU0YzdfZnEyeUJrQUZRbWFZcVFMcFF6QndpTk5LbDd4c1duOEFYaG1HbWhLdWpielJsMXZJN1Zxb3o0VlliWVFSUl9JTGVmYXFnSXRPZ1hJd0tlR1VCVjF6ZkRsdy1qZkNkYm5UMWVqODJIZnFUeGRFak1ZdWlEczhycG5JN2FfcWFuc1ZBUmxDaFdLWHVpYU9UR0pyem1pTnh6VFlqSngzbnBaamZIM0NwR0NmeENMdFczMmhlbEcwRFEwVUx6WTkwS3lWcnM2U0t2SzhqQ1lGTGwzYm50V195X0U0dFN2M3Zpc1ZSMkZaLV9OSTk0V0lndw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [Yahoo](https://news.google.com/rss/articles/CBMihAJBVV95cUxPZmJXcjRRRENwYjU0YzdfZnEyeUJrQUZRbWFZcVFMcFF6QndpTk5LbDd4c1duOEFYaG1HbWhLdWpielJsMXZJN1Zxb3o0VlliWVFSUl9JTGVmYXFnSXRPZ1hJd0tlR1VCVjF6ZkRsdy1qZkNkYm5UMWVqODJIZnFUeGRFak1ZdWlEczhycG5JN2FfcWFuc1ZBUmxDaFdLWHVpYU9UR0pyem1pTnh6VFlqSngzbnBaamZIM0NwR0NmeENMdFczMmhlbEcwRFEwVUx6WTkwS3lWcnM2U0t2SzhqQ1lGTGwzYm50V195X0U0dFN2M3Zpc1ZSMkZaLV9OSTk0V0lndw?oc=5)
-
----
-
-### [阿嬌鍾欣潼實測「3大治失眠法」睡超好 醫揭「這招」恐有健康風險](https://news.google.com/rss/articles/CBMieEFVX3lxTE5ab2NldHBYODRRZnNiS1Iyd0dEVEVvM2JnUkRDcHdFbE8yMXJELWpiNXlHaV9mNlA1MFdORjExMVg1RTEzb29QNTBSR1FrN21SUlAxbzI5SjBycWNxb0pRMW92VXVScXZHOFIwNGZCYmhVMmx4NFZWbw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [TVBS](https://news.google.com/rss/articles/CBMieEFVX3lxTE5ab2NldHBYODRRZnNiS1Iyd0dEVEVvM2JnUkRDcHdFbE8yMXJELWpiNXlHaV9mNlA1MFdORjExMVg1RTEzb29QNTBSR1FrN21SUlAxbzI5SjBycWNxb0pRMW92VXVScXZHOFIwNGZCYmhVMmx4NFZWbw?oc=5)
-
----
-
-### [焦慮症｜曾患抑鬱常無故流淚陳奕迅再爆患上焦慮症公開病況：一直不敢停藥【附4種性格易患焦慮症】](https://news.google.com/rss/articles/CBMihwVBVV95cUxQaVl0R0t0THV6alVweDByaVV1c1BMNnBubGgxRmNGNHZUX016dE5qRmdXa3YxS1BPWU9GQnpxc2xtLW5PM1VVc1UxejBrVGIwbFRsa1UxM0djOXJidlp5VHhHYlpqeGszRkJmZzhPcG1TWUh1UkpickI0Yk9QUldiaElPak15MVhKdzkxTlp1VDliVlFCSm12NzZYNE5xRDRfckpjUU5SdUhPa3RibjU3Yk9RTDBxRjhxT1h2ejdGUW1YVS1CcTczZ0hHVXRCaFd1aENBUmZyNW4tSHYyVGE3V2ZfZ2xXQ3IzV2h0Vl9uWTRoVXVKa1FpdDdHX21SUkx3U3dOeFpVa3hBbk4wdUlnRTRDeUJyY21QQUV6Tll2MEdYdnlFaHZuZG1HV2Z2WG1mQTN3Mm1laEJ6alU1bjVxOUhzUFpXYm1MWC01Q0d5ekRjUUc5R2NqWXlDQzNJazJlQjhWWEtSRzM1T0hJRUZ0WGFBQ2gyWDhHX2ItbTY3NnFnei1NUlZUeno1MzJkYk9mU05GZk5PUFQ3V1F6T1BrOVhCYXlweS1SM1JKbzRLWE9wbktpakpDVzBuUmRqcVhRSTJ0WXcxNGxHbjdnekN2NWpyUTBhTGR1bmxqRzRJZlA0dlpIbWNFRmZLdkpnLVZiTkg1VXNpNmZYMGhPRVpabW8ybldpMjljeVhEYzlnNzAxZGJQTTRiLUFhRVc0YjRTaVBMU1l5OVM0cTJxU0YwX3RZNzFqSUZsU09KcmQ0M0I4bWpKVTFzTTcwT1otNEEwMlJKeXkxVDk5eFQwQnIyMVJXcGE4UVppNEFreVdaS1dPQ3dFRVV0SDNSQndSeG5fOXc0OGozVQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMihwVBVV95cUxQaVl0R0t0THV6alVweDByaVV1c1BMNnBubGgxRmNGNHZUX016dE5qRmdXa3YxS1BPWU9GQnpxc2xtLW5PM1VVc1UxejBrVGIwbFRsa1UxM0djOXJidlp5VHhHYlpqeGszRkJmZzhPcG1TWUh1UkpickI0Yk9QUldiaElPak15MVhKdzkxTlp1VDliVlFCSm12NzZYNE5xRDRfckpjUU5SdUhPa3RibjU3Yk9RTDBxRjhxT1h2ejdGUW1YVS1CcTczZ0hHVXRCaFd1aENBUmZyNW4tSHYyVGE3V2ZfZ2xXQ3IzV2h0Vl9uWTRoVXVKa1FpdDdHX21SUkx3U3dOeFpVa3hBbk4wdUlnRTRDeUJyY21QQUV6Tll2MEdYdnlFaHZuZG1HV2Z2WG1mQTN3Mm1laEJ6alU1bjVxOUhzUFpXYm1MWC01Q0d5ekRjUUc5R2NqWXlDQzNJazJlQjhWWEtSRzM1T0hJRUZ0WGFBQ2gyWDhHX2ItbTY3NnFnei1NUlZUeno1MzJkYk9mU05GZk5PUFQ3V1F6T1BrOVhCYXlweS1SM1JKbzRLWE9wbktpakpDVzBuUmRqcVhRSTJ0WXcxNGxHbjdnekN2NWpyUTBhTGR1bmxqRzRJZlA0dlpIbWNFRmZLdkpnLVZiTkg1VXNpNmZYMGhPRVpabW8ybldpMjljeVhEYzlnNzAxZGJQTTRiLUFhRVc0YjRTaVBMU1l5OVM0cTJxU0YwX3RZNzFqSUZsU09KcmQ0M0I4bWpKVTFzTTcwT1otNEEwMlJKeXkxVDk5eFQwQnIyMVJXcGE4UVppNEFreVdaS1dPQ3dFRVV0SDNSQndSeG5fOXc0OGozVQ?oc=5)
-
----
-
-### [安眠藥吃久了就戒不掉？精神科醫揭「2階段減藥法」，降低戒斷症狀、反彈性失眠風險有3大關鍵](https://news.google.com/rss/articles/CBMiakFVX3lxTE1zLVNHbDlSSDlWVTFjazhoeWhSU3NDclJGSmVrUEdzazZXT2hLSlMzVDBZb2lpX1FLNndWTWxLSl9vdDAwUkxubkRieTZybDlWYzJRY1pWSWNZWEJhakFiMENMOWJUOUJFc2c?oc=5)
-
-2026-12-15 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1zLVNHbDlSSDlWVTFjazhoeWhSU3NDclJGSmVrUEdzazZXT2hLSlMzVDBZb2lpX1FLNndWTWxLSl9vdDAwUkxubkRieTZybDlWYzJRY1pWSWNZWEJhakFiMENMOWJUOUJFc2c?oc=5)
-
----
-
-### [新手爸性格大變「一點就炸」！醫：恐是焦慮作祟 腹式呼吸幫大腦降溫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
-
----
-
-### [12/14 擁抱情人節｜年底焦慮睡不好？每天一個 20 秒擁抱，是最溫暖的天然紓壓藥](https://heho.com.tw/archives/390411)
-
-2026-12-13 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390411)
-
----
-
-### [別只靠吞藥！醫揭失眠背後真兇](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wXzJWellPakxIOE5KX3B2LS1RZVNnZEJsa1R3UHJ3OFRBNlBCMGhrMlUyZk8tNk5ScExwQWV2TXBhSUFyTXNFcnlGYlBnYkRFbUhZQQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wXzJWellPakxIOE5KX3B2LS1RZVNnZEJsa1R3UHJ3OFRBNlBCMGhrMlUyZk8tNk5ScExwQWV2TXBhSUFyTXNFcnlGYlBnYkRFbUhZQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Inclisiran 的相關健康新聞報導。原適應症：原發性高血脂症（家族性高膽固醇血症僅適用於異合子型 HeFH）：作為飲食及其他降血脂藥品（例如最大耐...。預測適應症 9 個。"
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Inclisiran 相關新聞
@@ -50,7 +50,7 @@ last_modified_at: 2026-12-22
 
 <span class="news-basis">對應：「低血鉀」→ 預測適應症「鉀缺乏症 (potassium deficiency disease)」（L5）</span>
 
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CVF9aeHFCMEhiZWRMWVBZLXd1SjNUNjJFWDJCRktaSG51OWpfaU00TTRZbFRHeVRMaTVQZGI5bXNEVzJhb2xWS3BHQXJoN1V5clE?oc=5) · [LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxQZl9SR2xmOTdoYzNibDgwWEdyUEhlSUFKNW1HS2NBOW8wYkFydmtCZUJ5TEk4aXRUWWpZOEdrblQyakhoS3JNWUswY3dSYzVTSGhQd0R0d2kwMUVNTzhRVGRLVFhEVFUteHd6V3VLSTZPMWlkZnh0OWRDVGdrU1ZWSmpvVVZ4bDF4eHpCY2R6bW1zeDZYYkxETE54LVEtTTNFVmdhUndOSUtHS21JcjluZVI2TzNPVC1OaFV6eEZBa004bW52bG1MbEk5UlpsMjJaTW9nVWNWeFF2WS1rVFduVk92blNKcG1raFlPdGJPdW1Td0lCNi1paXEtQzd2b0VOZ2xwWC14aVYySTdiX2RrelVhcWdMMEtkOC15ZWRSX1lDM0hTZ3pWRWNhSks5SW80c3prZHBVRTB4SlVoZGczaXlIbjFtVjZDTk1uSjZtM3Q1RTZETEtoTWdJZFpPVVM2WWtrTFpDSm13S2ZRQmJ6OG1HVkU5dzl5QTh3YV9veElRLWRUU2hSZEVSUTZKMm82NWdFS2hjWllmUQ?oc=5)
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CVF9aeHFCMEhiZWRMWVBZLXd1SjNUNjJFWDJCRktaSG51OWpfaU00TTRZbFRHeVRMaTVQZGI5bXNEVzJhb2xWS3BHQXJoN1V5clE?oc=5)
 
 ---
 
