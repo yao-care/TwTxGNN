@@ -41,13 +41,23 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
-### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ObG51U3hleVJFRzdpejR6S2lrRkVEY21GVkpfdXdmQ01lUFRRWjVRUWRmT1AwVzQ5Q0wtN19WMndEMHNMTDRIWk11ZW9zOUEzeGc?oc=5)
 
-2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心肌梗塞</span>
+2026-12-24 <span class="news-indication-tag">心肌梗塞</span>
 
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
-來源: [Heho健康](https://heho.com.tw/archives/390842)
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ObG51U3hleVJFRzdpejR6S2lrRkVEY21GVkpfdXdmQ01lUFRRWjVRUWRmT1AwVzQ5Q0wtN19WMndEMHNMTDRIWk11ZW9zOUEzeGc?oc=5) · [Heho健康](https://heho.com.tw/archives/390842)
+
+---
+
+### [平安夜心臟最怕「6事」！心梗發生率增37% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XYURyeUZJb0xJS2R1RnEwTEp1d3BKNkptSzdaRExiS0p3bG9QRFpOd3l5R09DcjZkNE0tbmhfUm9BU3BFaEFVRVFhYWtWbVRxbGI4R0paNFRiSUNC?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XYURyeUZJb0xJS2R1RnEwTEp1d3BKNkptSzdaRExiS0p3bG9QRFpOd3l5R09DcjZkNE0tbmhfUm9BU3BFaEFVRVFhYWtWbVRxbGI4R0paNFRiSUNC?oc=5)
 
 ---
 
@@ -148,16 +158,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「心律不整」→ 原適應症</span>
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
-
----
-
-### [美國醫學中心推「食物即藥物」試驗 客製飲食處方助糖尿病患控血糖 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
 
 ---
 

@@ -95,6 +95,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [血癌｜人造草場藏致癌微粒！15歲少年患白血病背痛暴瘦疑踢10年中招近300足球員同患癌守龍最高危- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMikAVBVV95cUxPVTZnRU5paUVfQlFsaURPZDBRLWpqTC1zTGJ6TVY4MkxoYnlCa3Y4UkljYWxQWXREcVZCdzhvQnRVUnU2eUpWMTNSckE3VVBtYU1IaTRLRDd2ZnJ6M2g4T3dycG1DVGhtckJnVVNLMl9IWDBhRXNXampvOGx5enV3S1k2SmFDTTdUMFNYRzdqLWFlQVY3WS1PUkRBNzhfRlRNdXd0bVl4aWNRY2UwMnFpS0JNblVVRWlTeTFQRjVDcmxiQUJiSW9JTjc1YS1xSmpzbXY0V2pJRmpYd1FqNGMxTGY2SkwtdXZlc01oM1N0b2hKZ3FmelM0MnZ0MGdaOWxGbUVTemJrMlZ2U0xmWl93T3VZeFRJVUdjWTN5N0FQeVM2QUgwN0Z6THcyRG85YVhPT0g4bnlWZjJIemxaVmZpam9TTlI1cHBrdmtVMHMzc2YxTUVoSDRtaEM4ZnlvMWFoVjRuNzRrQUNjeDZjYVBNdkRFbXY1RlVjeXFNMlRjUEgyM2hfRGVTMC1TeU5ZdXl5UGJuMUFUWUtIYlN0QjJjMlBKODFOZGs3ZzljdXQ4eDNQNlVyN1piSE1JMUs1ZWtNbGdlX25oSkFzVVhmM1B6RFVGODU0dHFxT0w4QnQyaWx2Tzlod0hhSVFObWRSRzNkTzYzd1lDNloxOEVqYnNQS1hSTXBmWXlSdnBxSWc0bWYwaGZNQjU5U19FOTlSbm5zajBGbG1HS3VSZHQ3ckM0elBDUEVIR0kwY0Jad1lRQnNoZE1oRmpVd0ZBTkhURnNRem5HM204T01iekZTTmNnOXBKTFgtZHRGbHRGUUlSTVlWenUtbVhKUWZWSmVnbXJYanM2djlPYUNHS1EwYnBiMg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L4）；「白血病」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMikAVBVV95cUxPVTZnRU5paUVfQlFsaURPZDBRLWpqTC1zTGJ6TVY4MkxoYnlCa3Y4UkljYWxQWXREcVZCdzhvQnRVUnU2eUpWMTNSckE3VVBtYU1IaTRLRDd2ZnJ6M2g4T3dycG1DVGhtckJnVVNLMl9IWDBhRXNXampvOGx5enV3S1k2SmFDTTdUMFNYRzdqLWFlQVY3WS1PUkRBNzhfRlRNdXd0bVl4aWNRY2UwMnFpS0JNblVVRWlTeTFQRjVDcmxiQUJiSW9JTjc1YS1xSmpzbXY0V2pJRmpYd1FqNGMxTGY2SkwtdXZlc01oM1N0b2hKZ3FmelM0MnZ0MGdaOWxGbUVTemJrMlZ2U0xmWl93T3VZeFRJVUdjWTN5N0FQeVM2QUgwN0Z6THcyRG85YVhPT0g4bnlWZjJIemxaVmZpam9TTlI1cHBrdmtVMHMzc2YxTUVoSDRtaEM4ZnlvMWFoVjRuNzRrQUNjeDZjYVBNdkRFbXY1RlVjeXFNMlRjUEgyM2hfRGVTMC1TeU5ZdXl5UGJuMUFUWUtIYlN0QjJjMlBKODFOZGs3ZzljdXQ4eDNQNlVyN1piSE1JMUs1ZWtNbGdlX25oSkFzVVhmM1B6RFVGODU0dHFxT0w4QnQyaWx2Tzlod0hhSVFObWRSRzNkTzYzd1lDNloxOEVqYnNQS1hSTXBmWXlSdnBxSWc0bWYwaGZNQjU5U19FOTlSbm5zajBGbG1HS3VSZHQ3ckM0elBDUEVIR0kwY0Jad1lRQnNoZE1oRmpVd0ZBTkhURnNRem5HM204T01iekZTTmNnOXBKTFgtZHRGbHRGUUlSTVlWenUtbVhKUWZWSmVnbXJYanM2djlPYUNHS1EwYnBiMg?oc=5)
+
+---
+
 ### [阻斷自噬併用化療 美研究破解胰臟癌抗藥性減緩腫瘤生長 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPS2NRdDVXYWs1N2w2LWxuaGlnN1IzYXR6T24tejJGal9OY3hxdkxEQVh4c3BzZTk0N0o1TkhMWnhnelBDVktYeUNubmpaWV9ycDhGTlRxTENCTTNKRk9CeFUtMGVHVlJoSEpIOE9Hb25sTWxSTk1BdG03RHRTVGt3WW1ZTHN2UDdTZ1c4c0Mzc2h2LXpLU25QRTAxRUNkcVpIVDM2eF9kV0R6cGZhZzh1VFhycUQzOVJ6a2ZZUWFXbnBkTWdBVXVJV1J1S0IyMWhGc2xod1lTMGVyMjlKeG80dV9pb0s4RzdDY2xmTWRkSnRyaGhWSlZmQmZPeTZDZHdjeEtJaUhJTDNGcmVQd0FjcnV3SGwxWDJwS3ZiWUxOZ3NvZGpFY0k2OFU5RHFXYWZSdGpBRnVXdC0?oc=5)
 
 2026-12-24 <span class="news-indication-tag">腫瘤</span>
@@ -102,6 +112,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxPS2NRdDVXYWs1N2w2LWxuaGlnN1IzYXR6T24tejJGal9OY3hxdkxEQVh4c3BzZTk0N0o1TkhMWnhnelBDVktYeUNubmpaWV9ycDhGTlRxTENCTTNKRk9CeFUtMGVHVlJoSEpIOE9Hb25sTWxSTk1BdG03RHRTVGt3WW1ZTHN2UDdTZ1c4c0Mzc2h2LXpLU25QRTAxRUNkcVpIVDM2eF9kV0R6cGZhZzh1VFhycUQzOVJ6a2ZZUWFXbnBkTWdBVXVJV1J1S0IyMWhGc2xod1lTMGVyMjlKeG80dV9pb0s4RzdDY2xmTWRkSnRyaGhWSlZmQmZPeTZDZHdjeEtJaUhJTDNGcmVQd0FjcnV3SGwxWDJwS3ZiWUxOZ3NvZGpFY0k2OFU5RHFXYWZSdGpBRnVXdC0?oc=5)
+
+---
+
+### [癌症新療法｜血癌新免疫療法獲FDA准用 - EJ Tech](https://news.google.com/rss/articles/CBMikwJBVV95cUxNUVhNRzlaeGhRU3dJbUVrNWlPdXNFeWYyR292WWtiNFBQWGNqV2dfZXBDbXgzVW5KSFlrTmxzdjB4b0s5UG45MVA2Ml9aaXFiNFJPbVBCMnd3SXMwcjVVUE5xOHVEbmxrbV9LNkpsaERUSlFBYm04bF9wcW9lWk9UZE9abk50ODNwSm5ueVdIZGdqbHh5dHJLZ0xHeS1PYno3dENVQk44RDJJQkJ6VFo4T0FaLVhsd1B0TVFMN1M1UnlXOHNuSkwtd0hFOUM0eXZYWlVkSnlWcnhoZFZwdDJTLVRqQUNKdzZOT2dRaWJDd1VmNU1mNnJKS09wSmFtME5OM01HRko4UV9xOTZnbVZZd2c3OA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）；「血癌」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [EJ Tech](https://news.google.com/rss/articles/CBMikwJBVV95cUxNUVhNRzlaeGhRU3dJbUVrNWlPdXNFeWYyR292WWtiNFBQWGNqV2dfZXBDbXgzVW5KSFlrTmxzdjB4b0s5UG45MVA2Ml9aaXFiNFJPbVBCMnd3SXMwcjVVUE5xOHVEbmxrbV9LNkpsaERUSlFBYm04bF9wcW9lWk9UZE9abk50ODNwSm5ueVdIZGdqbHh5dHJLZ0xHeS1PYno3dENVQk44RDJJQkJ6VFo4T0FaLVhsd1B0TVFMN1M1UnlXOHNuSkwtd0hFOUM0eXZYWlVkSnlWcnhoZFZwdDJTLVRqQUNKdzZOT2dRaWJDd1VmNU1mNnJKS09wSmFtME5OM01HRko4UV9xOTZnbVZZd2c3OA?oc=5)
 
 ---
 
@@ -215,16 +235,6 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [判讀國際癌症研究新聞 專家提醒留意臨床試驗階段與數據落差 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPZHUtdkpVRzljVnBSbGZDZklQSWJHSk9ROWRTOXBiRXZqZXRXYnVqLTVRX0N6RXRqZTN0UktGbjdmQ3piS3RsRmJTRHBCR0JIcWJEQXlTQ1ZrNzdBY0xoMXJXQS13VVpyN3FRS0I4YzZ2RVBEallhZU0wNUN1SjM2WEIzTEV3M1hDUURMdUpZSk1VY3JRWHF3dUR4al80cVJhM2xGYTQ0c05aYWpUYTlidXlSc2oyT2NUWkFJYWtSempZQjROUmE1UGxuTk9RallFSTNLR1FYUFpCSVhqUk5sTzNybE5HUzhTR1dSYmNRMFJOVi1iRi1mNzV0SUpJV0tRcHY0RmFUNkpidU0tdzRqRVN0U2tSaDFiV0VmdDZId25ubF9Xb1k0Q19fSWNoMDlXVWVLUHRrem44TFpTd1VDMURKTkVEWk00NGdmQmg2cXZYamlnQ1gzcUNKSFFuVWptNFdtX1N1ZnBCYXNwU25vdjhuMHozX3Joc2JZQmxwMDlfUEVjQmN5VldRZGg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPZHUtdkpVRzljVnBSbGZDZklQSWJHSk9ROWRTOXBiRXZqZXRXYnVqLTVRX0N6RXRqZTN0UktGbjdmQ3piS3RsRmJTRHBCR0JIcWJEQXlTQ1ZrNzdBY0xoMXJXQS13VVpyN3FRS0I4YzZ2RVBEallhZU0wNUN1SjM2WEIzTEV3M1hDUURMdUpZSk1VY3JRWHF3dUR4al80cVJhM2xGYTQ0c05aYWpUYTlidXlSc2oyT2NUWkFJYWtSempZQjROUmE1UGxuTk9RallFSTNLR1FYUFpCSVhqUk5sTzNybE5HUzhTR1dSYmNRMFJOVi1iRi1mNzV0SUpJV0tRcHY0RmFUNkpidU0tdzRqRVN0U2tSaDFiV0VmdDZId25ubF9Xb1k0Q19fSWNoMDlXVWVLUHRrem44TFpTd1VDMURKTkVEWk00NGdmQmg2cXZYamlnQ1gzcUNKSFFuVWptNFdtX1N1ZnBCYXNwU25vdjhuMHozX3Joc2JZQmxwMDlfUEVjQmN5VldRZGg?oc=5)
-
----
-
 ### [判讀國際癌症研究新聞 專家提醒留意臨床試驗階段與數據落差 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPcW45QlZaV2tDSHVQRE41SlYzUHVNMzctNGJXakNkenQ1NGJZV3dLckpiT3hfZjFiT1pFVmQ5dmh1Mm1PbUx6VmxGRDFoYjFYWjlmd2dsSFY0enFWOFA2b3FaSjlGeDhuVVB4ZUdpdU9QUXl3eVdTZHFnLWNEMGhpV0NadENUZXRjTUR4OEpCWW9CRFJkR0pmRTJ5cjVMa05ob1laUE1tWkFwMUNsTmMzUWVOLWRDLVdKOVVyeEZ6N3cwNnhPSXFoRFdnbUgzaHlfbGRLYmtWTTROTDZ5aDE4NjF0MTNtd1c3VllPaU5DaXVka0xuVFFDOTU3RVpLMlE5TENFSEVmdVc3cmNBRktldzJzMFJkVVpORkNPNTFOZjZkV0lqODFMU2d1RzhxOXg1ci1mMlc4TzBFUkxxMnZUSldHUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">癌症</span>
@@ -232,6 +242,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPcW45QlZaV2tDSHVQRE41SlYzUHVNMzctNGJXakNkenQ1NGJZV3dLckpiT3hfZjFiT1pFVmQ5dmh1Mm1PbUx6VmxGRDFoYjFYWjlmd2dsSFY0enFWOFA2b3FaSjlGeDhuVVB4ZUdpdU9QUXl3eVdTZHFnLWNEMGhpV0NadENUZXRjTUR4OEpCWW9CRFJkR0pmRTJ5cjVMa05ob1laUE1tWkFwMUNsTmMzUWVOLWRDLVdKOVVyeEZ6N3cwNnhPSXFoRFdnbUgzaHlfbGRLYmtWTTROTDZ5aDE4NjF0MTNtd1c3VllPaU5DaXVka0xuVFFDOTU3RVpLMlE5TENFSEVmdVc3cmNBRktldzJzMFJkVVpORkNPNTFOZjZkV0lqODFMU2d1RzhxOXg1ci1mMlc4TzBFUkxxMnZUSldHUQ?oc=5)
+
+---
+
+### [判讀國際癌症研究新聞 專家提醒留意臨床試驗階段與數據落差 - LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPZHUtdkpVRzljVnBSbGZDZklQSWJHSk9ROWRTOXBiRXZqZXRXYnVqLTVRX0N6RXRqZTN0UktGbjdmQ3piS3RsRmJTRHBCR0JIcWJEQXlTQ1ZrNzdBY0xoMXJXQS13VVpyN3FRS0I4YzZ2RVBEallhZU0wNUN1SjM2WEIzTEV3M1hDUURMdUpZSk1VY3JRWHF3dUR4al80cVJhM2xGYTQ0c05aYWpUYTlidXlSc2oyT2NUWkFJYWtSempZQjROUmE1UGxuTk9RallFSTNLR1FYUFpCSVhqUk5sTzNybE5HUzhTR1dSYmNRMFJOVi1iRi1mNzV0SUpJV0tRcHY0RmFUNkpidU0tdzRqRVN0U2tSaDFiV0VmdDZId25ubF9Xb1k0Q19fSWNoMDlXVWVLUHRrem44TFpTd1VDMURKTkVEWk00NGdmQmg2cXZYamlnQ1gzcUNKSFFuVWptNFdtX1N1ZnBCYXNwU25vdjhuMHozX3Joc2JZQmxwMDlfUEVjQmN5VldRZGg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijANBVV95cUxPZHUtdkpVRzljVnBSbGZDZklQSWJHSk9ROWRTOXBiRXZqZXRXYnVqLTVRX0N6RXRqZTN0UktGbjdmQ3piS3RsRmJTRHBCR0JIcWJEQXlTQ1ZrNzdBY0xoMXJXQS13VVpyN3FRS0I4YzZ2RVBEallhZU0wNUN1SjM2WEIzTEV3M1hDUURMdUpZSk1VY3JRWHF3dUR4al80cVJhM2xGYTQ0c05aYWpUYTlidXlSc2oyT2NUWkFJYWtSempZQjROUmE1UGxuTk9RallFSTNLR1FYUFpCSVhqUk5sTzNybE5HUzhTR1dSYmNRMFJOVi1iRi1mNzV0SUpJV0tRcHY0RmFUNkpidU0tdzRqRVN0U2tSaDFiV0VmdDZId25ubF9Xb1k0Q19fSWNoMDlXVWVLUHRrem44TFpTd1VDMURKTkVEWk00NGdmQmg2cXZYamlnQ1gzcUNKSFFuVWptNFdtX1N1ZnBCYXNwU25vdjhuMHozX3Joc2JZQmxwMDlfUEVjQmN5VldRZGg?oc=5)
 
 ---
 
@@ -292,6 +312,26 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAycmY2dHd5NnNGWUNib1NjMXY0M1o0N3NETGxUYThwUEQxZG9RLUxBX3B4U1ZmYUc1OXMwZjBhYmlYMzF2c0JKZjhfSUpIUlBjMHV6SnlkbXZtQkJ5SVHSAUtBVV95cUxOcHUzQ28tVDdSeTRISUw2QjV4WUREWlBmMEFQQnZ1VEw1aC1XV3J2djlwQzluT1FfYkpYWk84WXN5Y3E2ZWd6cWdkNTg?oc=5)
+
+---
+
+### [吉利德競品血癌療法獲批，傳奇生物大跌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVFFEdnF4VmJwRFVKdkg0Yld5WHJLT2VCeVpMZkJaclY0cXFpbTV5d2Y4bzVodkNNTGUxZmJLOHBXY0xxem0wb3BaX01XcUI0aUd4V3ZNa21ON05NcVFWT0FOZWp2X2lYMjBfSm1aaGF2YjE0cllr?oc=5)
+
+2026-12-22 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVFFEdnF4VmJwRFVKdkg0Yld5WHJLT2VCeVpMZkJaclY0cXFpbTV5d2Y4bzVodkNNTGUxZmJLOHBXY0xxem0wb3BaX01XcUI0aUd4V3ZNa21ON05NcVFWT0FOZWp2X2lYMjBfSm1aaGF2YjE0cllr?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE85SHN2MXBHa0FFLVVjemtTOHE5UXRONmFERjlNeU9KSnUzVUV6WkhvenNwaThZNl8ySjdTbDRSZzZMWDlkZmVteHo5d0lMOHNCdVk1eERLS2dxcU1UcmxXaWMySnRPM2tPbE9KVm0xRlFvYXFqLXRheg?oc=5)
+
+---
+
+### [吉利德獲美批新血癌療法後上漲](https://news.google.com/rss/articles/CBMid0FVX3lxTFBaREktNkZiTVFpYUZMZWRkOUJtZThMa25ZYWRmdm5QRVZuMEdnNW53bDRadlRkR1dvQnlFZGEyT3ZYT0hEX1owM3J1ZFNvNWo3ZmJ3Y0E2bjl5c1RNZzlaaDhuazZaZmY1aXc5VDZDbFdkTXRwdXNJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBaREktNkZiTVFpYUZMZWRkOUJtZThMa25ZYWRmdm5QRVZuMEdnNW53bDRadlRkR1dvQnlFZGEyT3ZYT0hEX1owM3J1ZFNvNWo3ZmJ3Y0E2bjl5c1RNZzlaaDhuazZaZmY1aXc5VDZDbFdkTXRwdXNJ?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9wM1plWDFWejlRZUlsN3NSVWFRLVhsZVlISzNTSG5saFZEVmNTc180Rm9Ud2pxOWdkUXdQUVBrbFdIb0dXa2w1bFIxSUpqbEtWRTFSTW9rWGxtRzdVVDJMZTBGY29wLXllX0tPZW5vTlc5bjNBZU9R?oc=5)
 
 ---
 
@@ -502,46 +542,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE00Ylo2RDY3RG9icm1hNzR0QmljUFJ1WGtIVzVPNkpoQWk0dk5nQldSdm1WQ25CbUhkc3M2d1RJQWI1c0tiSFl0Tno2SkZ0RzlOR3c?oc=5)
-
----
-
-### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOEVIWFpCUTh5aEZBc0dDQ2xQbFprMTdKT2thYmxkaHI0QzdfWGhwcUZyNG5BZ0hjZnlTblBINi0wdVViT2FMNkhiS20xVEVHbUxiMjNWOVV5YzF1cmdNLXNwS1duRHhUd2hGSm5oMXRWYWlYdWdqNnJZMzd5OUN2NFJ4TGhpV2RqQ1hjMEMyNzhlZ25xSWtfaEgyclNlU196d3lVaE41X1ZOOVdkaUZpRWZJMXlobnZIYVpVMldCRXhtTElTNXF1d2lRS1BZb0dweUM5dmxzb1JGcDg2WWNlaGU5Qmk2MWd6UkZjc1M3b3BtQUZsU3FvSy1LbGw0QkJuRFZ0X3hFaEJYWWxJV1Azai0wQk9ibnhhQmpTNFlCVkxEVC1ncjR2MHR6dlJjVXZsU2djcUpfdXowaXFxOWpzbHVFVVZOSy1rOUpxc0NLSW1iM3VtcE1SLUc3TFIzQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOEVIWFpCUTh5aEZBc0dDQ2xQbFprMTdKT2thYmxkaHI0QzdfWGhwcUZyNG5BZ0hjZnlTblBINi0wdVViT2FMNkhiS20xVEVHbUxiMjNWOVV5YzF1cmdNLXNwS1duRHhUd2hGSm5oMXRWYWlYdWdqNnJZMzd5OUN2NFJ4TGhpV2RqQ1hjMEMyNzhlZ25xSWtfaEgyclNlU196d3lVaE41X1ZOOVdkaUZpRWZJMXlobnZIYVpVMldCRXhtTElTNXF1d2lRS1BZb0dweUM5dmxzb1JGcDg2WWNlaGU5Qmk2MWd6UkZjc1M3b3BtQUZsU3FvSy1LbGw0QkJuRFZ0X3hFaEJYWWxJV1Azai0wQk9ibnhhQmpTNFlCVkxEVC1ncjR2MHR6dlJjVXZsU2djcUpfdXowaXFxOWpzbHVFVVZOSy1rOUpxc0NLSW1iM3VtcE1SLUc3TFIzQQ?oc=5)
-
----
-
-### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
-
----
-
-### [國人平均壽命81.27歲 排除惡性腫瘤可增3.7歲【最新快訊】](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YSkdBemxfWEpxYlY1RUpXTlB2UnpkblZfdGllT09nQVdubU9rT2s5ZjhqaHFJZ2dESzE1dUJXU0t0aTNHWUUxb1F3MUdacE1HUmZZU3FfZGduYm5nWUpieGFZa05FMExMZWVIMWk5N2ZiS3ZYSEp4LVdwZi0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">惡性腫瘤</span>
-
-<span class="news-basis">對應：「惡性腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YSkdBemxfWEpxYlY1RUpXTlB2UnpkblZfdGllT09nQVdubU9rT2s5ZjhqaHFJZ2dESzE1dUJXU0t0aTNHWUUxb1F3MUdacE1HUmZZU3FfZGduYm5nWUpieGFZa05FMExMZWVIMWk5N2ZiS3ZYSEp4LVdwZi0?oc=5)
-
----
-
-### [臺灣「護國神珊」開啟新藥研發新契機 跨機構團隊發現全球首個海洋衍生STING蛋白質降解劑](https://www.mohw.gov.tw/cp-16-88811-1.html)
-
-2026-12-21 <span class="news-indication-tag">腸炎</span>
-
-<span class="news-basis">對應：「腸炎」→ 原適應症</span>
-
-來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88811-1.html)
 
 ---
 

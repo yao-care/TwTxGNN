@@ -44,6 +44,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [肚子突大一圈！40歲女就醫「竟是卵巢癌末期」 4隱藏警訊曝光](https://news.google.com/rss/articles/CBMiTEFVX3lxTE10WmVaZks2M2pKSW5CUTR2d3VTaW1CTGE0eFFjSG9wbldWWEJBSEFyamlNWE1hNDNVMklYN1JfbVFCc2k3Nl9XaW4tR2Y?oc=5)
+
+2026-12-24 <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE10WmVaZks2M2pKSW5CUTR2d3VTaW1CTGE0eFFjSG9wbldWWEJBSEFyamlNWE1hNDNVMklYN1JfbVFCc2k3Nl9XaW4tR2Y?oc=5)
+
+---
+
 ### [50歲後突便祕、腸躁症醫：卵巢癌重大警訊- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNUZ4T1hEWVY1M1ZMQ3ZxNE4tblpYa2h1bm5WRWRrTU13aTlBbFFFdFlsaFRHSWgyVzdWbjUyQlBkR3lWc2V0TThLQ2k4LUNOWVVYOFpHbEZEX01WcmhONTQ5MnctWTZVd1IxamJn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">腸躁症</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrWXEwV1NpbS1VdjZVX1JqX3Z4YTQ3Z0cyNzNEaTNyWVpMT3YxbXd2NDhKNG5EelItVGNTMzliSEFqZU40SW9tUnl0NGFoVm9pN0NudmQzZl82b0lXS2pDUXdqZG8?oc=5)
-
----
-
-### [大腸癌標靶藥恐引發流鼻血 腫瘤專家傳授居家止血與應對法 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQTjBIS1Qyb09faWctZGN5QXZ2OFpNVloxZGxtdDU2M1kxcG5IeTQweGk2MkViaF8xWUdtclU5QXpydXVXTHRRTnJDQzhGdTdnWmdkTmtqR1o2bGFSZWRKSEJqbVdTY2ZkMUduUWJjQkQ5UzRVMFJkMnJIRklfenR3c1haMG9KS0NiQ0pNSWVzd3Bnam9sSThZYW1lVklVcy05M3ZTZWtMbDhRZWlpZEtlQ2ExT2V6b3dUcTVVcy1vRW5sa1NZY0FxM2lwMlZUQjQyaXQ1X2w3Slc5MGdnakxOckZFYWVScTU3azJfeG1fNEEtMFk3c2NrNV9XNHBlMFlHc0dqeHFzTGgxc2pETlduVTlGamJrcUdHUnpscTFuX3FLT3FfenZ4OVhqZjRjS3JCeDZiV2VPTnYtZUdkdnQzTmhpZFFkZmc4dmRZMnkxem9FNWZaQXFwWVVqUVA4bXhxOFRoMlhCNGt5ZFB4MUR1bFRTUkw2RU13ODF5ckZfQWU?oc=5)
-
-2026-12-15 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQTjBIS1Qyb09faWctZGN5QXZ2OFpNVloxZGxtdDU2M1kxcG5IeTQweGk2MkViaF8xWUdtclU5QXpydXVXTHRRTnJDQzhGdTdnWmdkTmtqR1o2bGFSZWRKSEJqbVdTY2ZkMUduUWJjQkQ5UzRVMFJkMnJIRklfenR3c1haMG9KS0NiQ0pNSWVzd3Bnam9sSThZYW1lVklVcy05M3ZTZWtMbDhRZWlpZEtlQ2ExT2V6b3dUcTVVcy1vRW5sa1NZY0FxM2lwMlZUQjQyaXQ1X2w3Slc5MGdnakxOckZFYWVScTU3azJfeG1fNEEtMFk3c2NrNV9XNHBlMFlHc0dqeHFzTGgxc2pETlduVTlGamJrcUdHUnpscTFuX3FLT3FfenZ4OVhqZjRjS3JCeDZiV2VPTnYtZUdkdnQzTmhpZFFkZmc4dmRZMnkxem9FNWZaQXFwWVVqUVA4bXhxOFRoMlhCNGt5ZFB4MUR1bFRTUkw2RU13ODF5ckZfQWU?oc=5)
 
 ---
 

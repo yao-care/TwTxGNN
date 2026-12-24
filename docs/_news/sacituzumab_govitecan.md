@@ -429,16 +429,6 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [精準醫療．綻放希望 花蓮慈院分享乳癌治療新資訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5)
-
-2026-12-19 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5)
-
----
-
 ### [熬夜致癌｜浙江夫妻長期凌晨1時睡 半年內先後患甲狀腺癌及乳癌](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOVlZVV3FpMVVadmJxYUhVbmQ0MjZ4NWFSRmU1SExKTHo5cThSRDBFR3QwNWpQOUFEY2RLdU4tMlVreXBBYUNsTC0zQ2Z5VUhCX2traFBkNXRFcDBDVm9zaXhScFpwS0RXVW1SOFpuTEFGRzJCLW1ZUzZzMk5ma3RUZzZiV0dSVzc2ekJoNzJ1N2ZWMHhqVW1nM1c4Yi0xenBWZW96cjFxNjRZbHpXZXFTTHZWWFpRck5SQW5aRUU0RzJCMml5M29jVW9XUWdVcVZTVmJaNkdOTHJtZ3YwWVRqYlZZRDdoYVVnSjItS3BkUWNEb2tBaGpJRzhPQnhxYUUzQXVyd0VfQllJYnA0N2pHcGUzVC1sQUJmQWFwb2x6ZVBZM3lwMExHSm5KaE9FQ2sxcmlzRnJycDc4ME1NQ0ZwMzJVWjgwUjAxZWlaN3pNSTBrRDBlc3VxdHdrN2pkNlVfZ3ZPVkE2Z1Jubi05cWN0ZTVCcktZallhRkQyMGs3TmRPazc3ZUhEMzZJaTJEY3NzWGVmRnhENkpPcENkY3hTZVgyb2hNYVBCR1gw?oc=5)
 
 2026-12-19 <span class="news-indication-tag">乳癌</span>
@@ -446,6 +436,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOVlZVV3FpMVVadmJxYUhVbmQ0MjZ4NWFSRmU1SExKTHo5cThSRDBFR3QwNWpQOUFEY2RLdU4tMlVreXBBYUNsTC0zQ2Z5VUhCX2traFBkNXRFcDBDVm9zaXhScFpwS0RXVW1SOFpuTEFGRzJCLW1ZUzZzMk5ma3RUZzZiV0dSVzc2ekJoNzJ1N2ZWMHhqVW1nM1c4Yi0xenBWZW96cjFxNjRZbHpXZXFTTHZWWFpRck5SQW5aRUU0RzJCMml5M29jVW9XUWdVcVZTVmJaNkdOTHJtZ3YwWVRqYlZZRDdoYVVnSjItS3BkUWNEb2tBaGpJRzhPQnhxYUUzQXVyd0VfQllJYnA0N2pHcGUzVC1sQUJmQWFwb2x6ZVBZM3lwMExHSm5KaE9FQ2sxcmlzRnJycDc4ME1NQ0ZwMzJVWjgwUjAxZWlaN3pNSTBrRDBlc3VxdHdrN2pkNlVfZ3ZPVkE2Z1Jubi05cWN0ZTVCcktZallhRkQyMGs3TmRPazc3ZUhEMzZJaTJEY3NzWGVmRnhENkpPcENkY3hTZVgyb2hNYVBCR1gw?oc=5)
+
+---
+
+### [精準醫療．綻放希望 花蓮慈院分享乳癌治療新資訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5) · [Yahoo新聞](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQN000Z3otM1ptTlZrcHlEc3ZwYUdtMHdkSE5QOWwtaUdzaXo3TUh6bDJybDlTMTlSUTNCYVlHQzFZeWkzZ1RBMjVvdmE0d3RTeERnRXA3Vk5RQ2pLUkE1RlpaaDh5OHI5WFhEVWd1V3J6VGN2ZmF3RXNjN0VObkpQMmhhQ1NvRG1ibDRYX0VnTTZUeTA3QXVuYWljLXNuaGxXT0J4a1dNRHVrN3dUZUdyb1NPc1M5bkNBQ3U3cjBJQU5xVm0wUi0tdjk1MlZfMGp1QndqSTBGc3p4N0ZSem5FbGkxVFdaNXpCSTFZM1NJWV83a2xnblRMVXJYaUJlRzZoMUp6WGJtdVBRRTRCaXZ3V3NlRTMzeUU5ZWVLbGVuOF9WZEQwWmp1ZXhial9KU0Z4NDhHQV9PSmx3WWM5dlRSRW5GZDNNeFF0NEtWNzNjZ0k?oc=5)
 
 ---
 

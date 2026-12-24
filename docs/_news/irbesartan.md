@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Irbesartan 的相關健康新聞報導。原適應症：本態性高血壓之治療。治療併有高血壓及第二型糖尿病患者的高血壓及糖尿病性腎病變。; 本態性高血壓。治療...。預測適應症 3 個。"
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Irbesartan 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Irbesartan 有什麼相關新聞？">
-<strong>Irbesartan</strong> 目前有 <strong>33 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Irbesartan</strong> 目前有 <strong>32 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,17 +36,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/irbesartan/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（33 則）
-
-### [美國醫學中心推「食物即藥物」試驗 客製飲食處方助糖尿病患控血糖 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
-
----
+## 相關新聞（32 則）
 
 ### [不只少鹽！研究：多吃「1物」能降低中風、糖尿病機率- 尋夢新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ21UUXRnVVZnZVM4TW1zV2tFYllFbmJDaUp5SEc4MkdnSXQ1cW0zVGJlVFh4RTJDN2lFMWtaY244UDFITHZjWEMydjZuVXRhWmtjZE9rX3BhUQ?oc=5)
 

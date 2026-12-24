@@ -42,13 +42,23 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
-### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ObG51U3hleVJFRzdpejR6S2lrRkVEY21GVkpfdXdmQ01lUFRRWjVRUWRmT1AwVzQ5Q0wtN19WMndEMHNMTDRIWk11ZW9zOUEzeGc?oc=5)
 
-2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心肌梗塞</span>
+2026-12-24 <span class="news-indication-tag">心肌梗塞</span>
 
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
-來源: [Heho健康](https://heho.com.tw/archives/390842)
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ObG51U3hleVJFRzdpejR6S2lrRkVEY21GVkpfdXdmQ01lUFRRWjVRUWRmT1AwVzQ5Q0wtN19WMndEMHNMTDRIWk11ZW9zOUEzeGc?oc=5) · [Heho健康](https://heho.com.tw/archives/390842)
+
+---
+
+### [平安夜心臟最怕「6事」！心梗發生率增37% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XYURyeUZJb0xJS2R1RnEwTEp1d3BKNkptSzdaRExiS0p3bG9QRFpOd3l5R09DcjZkNE0tbmhfUm9BU3BFaEFVRVFhYWtWbVRxbGI4R0paNFRiSUNC?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XYURyeUZJb0xJS2R1RnEwTEp1d3BKNkptSzdaRExiS0p3bG9QRFpOd3l5R09DcjZkNE0tbmhfUm9BU3BFaEFVRVFhYWtWbVRxbGI4R0paNFRiSUNC?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「心臟病發」→ 原適應症</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZlFsb09kYnJhMlNGVVVQYzZXSzFwNVFybktmMnNkOXZvOHNZT3FJQ3YxdHo2LTFPRzFaeUFHekItZDQzU3I4S3NEdjVjTUctbkJGbUc4bU1KalNHanQw?oc=5)
-
----
-
-### [討論牆 | 吳明賢心梗命危！醫喊：不只膽固醇 「這現象」是關鍵：牙周炎也中 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SZlFOd0llcE5ZNjJqVVNXdG9EVUNCcTAwWnJjRjZzRXpHQVU4SUpjNHJhQUlvN3hKV1NlY0xTSlFFUVM4ck9RdnFYTjNsNl8xeW45eUZIWVQtNHlQanFHamhCQk8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SZlFOd0llcE5ZNjJqVVNXdG9EVUNCcTAwWnJjRjZzRXpHQVU4SUpjNHJhQUlvN3hKV1NlY0xTSlFFUVM4ck9RdnFYTjNsNl8xeW45eUZIWVQtNHlQanFHamhCQk8?oc=5)
 
 ---
 

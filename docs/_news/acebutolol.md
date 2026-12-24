@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acebutolol 的相關健康新聞報導。原適應症：高血壓、狹心症、心律不整（心室性心律不整、上心室性心律不整）。預測適應症 1 個。"
 permalink: /news/acebutolol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Acebutolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Acebutolol 有什麼相關新聞？">
-<strong>Acebutolol</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Acebutolol</strong> 目前有 <strong>38 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/acebutolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（39 則）
+## 相關新聞（38 則）
 
 ### [突發四肢無力不一定是中風！醫揭甲狀腺毒性週期性麻痺警訊，嚴重恐引發致命心律不整](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
 
@@ -43,16 +43,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「心律不整」→ 原適應症</span>
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
-
----
-
-### [美國醫學中心推「食物即藥物」試驗 客製飲食處方助糖尿病患控血糖 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
 
 ---
 

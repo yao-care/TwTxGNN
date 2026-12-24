@@ -74,16 +74,6 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [美國醫學中心推「食物即藥物」試驗 客製飲食處方助糖尿病患控血糖 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
-
----
-
 ### [耳朵劇痛、臉歪嘴斜竟不是中風！醫提醒 1 疾病也可能引發](https://heho.com.tw/archives/390782)
 
 2026-12-23 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">外耳炎</span>
@@ -541,6 +531,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtbFZOVjQ5QVBWdnUyN0xTUXp5eC01MkFSMFF5Zl9rTjNjSG9JdzFLaDM0LWF1YWdTYmZxdlZqZUlUMEJheDhQdmJ6VlN4LUd0dk1oYkh5Q3ExRWREX2c?oc=5)
+
+---
+
+### [精實熟男天天運動仍突發中風 彰基遠距會診 48分鐘內接力取栓 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlhDT2Zjd2d5UzJIRWR2VTdfUG91M0wyZC0zWVJWZ1hFRWdoeHd4QWVKUmFkblJUemV6TVByaTlGOGdKXzNGMjJmWFM2dnU4VE9xSWdpQ3p5S0VmTUc4WXFHRFR5Q2p0LW1iak9pR2N1ek5xelFQVzlWX3Vxc1NHR05pVG9EdjdrWHlwYmg2SQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlhDT2Zjd2d5UzJIRWR2VTdfUG91M0wyZC0zWVJWZ1hFRWdoeHd4QWVKUmFkblJUemV6TVByaTlGOGdKXzNGMjJmWFM2dnU4VE9xSWdpQ3p5S0VmTUc4WXFHRFR5Q2p0LW1iak9pR2N1ek5xelFQVzlWX3Vxc1NHR05pVG9EdjdrWHlwYmg2SQ?oc=5)
 
 ---
 

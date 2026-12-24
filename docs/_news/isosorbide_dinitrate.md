@@ -55,13 +55,23 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+### [喝茶護心 太燙反傷心血管- 醫藥新知- 新聞](https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Q2NZX1o3MDRmZUdKeTNqekhsallibnpBdE5pTGN0RFZPUFZubzY1RjEtUkxrcGdMczlfUUZrd0lJOTJqZ01HV3RaQlUyRU1IbzVzTkF6VGFrZUgyQW04dVN3Z0RDZw?oc=5)
 
-2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心肌梗塞</span>
+2026-12-24 <span class="news-indication-tag">心血管</span>
 
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
-來源: [Heho健康](https://heho.com.tw/archives/390842)
+來源: [華人今日網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Q2NZX1o3MDRmZUdKeTNqekhsallibnpBdE5pTGN0RFZPUFZubzY1RjEtUkxrcGdMczlfUUZrd0lJOTJqZ01HV3RaQlUyRU1IbzVzTkF6VGFrZUgyQW04dVN3Z0RDZw?oc=5)
+
+---
+
+### [聖誕節起冷空氣南下 三高族群與長者慎防心血管疾病](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRGxpRzdrbVhteGlWc081YkcwWVEwRmdZNXdqY3Z6QUlqREJla09mM2pYMzZ5SllGaUlCeW9pQnRYcE45dmVWUWxabmx5cEJCY1lhX2llNXVpM1BmNTA5VVJOQXJ4SVJZVklpNlRzQ1YtdUJmNk1RWFk2c3pjZWRSNWJXdl9pUEtuaEJFemZ6TkxyRkxLeV9Ic3VLRW1WTmVWTFR1eW1kSnVaLWx2UEFBbHVYbkdRekZTbTNaWUdWbHZpalVPMGMwdXF4SWRiM042T1lDTUtqaEJZUXRjeExkUDIwQ0NJM19jaXlsUVhvR2s0Q1g3TW42ZHVrSGhoWkxLM2lqWEtCd2xJUWpZbkpmV2dydGE4VFM5QWx5RXVnSVJvYlZoaHR6ZExVQnBGZzlZTVNzbGJadFNaLWs3RkZtR21KcW1Ia1FnOEIya1RuNHdIWWw2cm5ZQ2VnaTBkcHBFZW8xRTJBdGI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRGxpRzdrbVhteGlWc081YkcwWVEwRmdZNXdqY3Z6QUlqREJla09mM2pYMzZ5SllGaUlCeW9pQnRYcE45dmVWUWxabmx5cEJCY1lhX2llNXVpM1BmNTA5VVJOQXJ4SVJZVklpNlRzQ1YtdUJmNk1RWFk2c3pjZWRSNWJXdl9pUEtuaEJFemZ6TkxyRkxLeV9Ic3VLRW1WTmVWTFR1eW1kSnVaLWx2UEFBbHVYbkdRekZTbTNaWUdWbHZpalVPMGMwdXF4SWRiM042T1lDTUtqaEJZUXRjeExkUDIwQ0NJM19jaXlsUVhvR2s0Q1g3TW42ZHVrSGhoWkxLM2lqWEtCd2xJUWpZbkpmV2dydGE4VFM5QWx5RXVnSVJvYlZoaHR6ZExVQnBGZzlZTVNzbGJadFNaLWs3RkZtR21KcW1Ia1FnOEIya1RuNHdIWWw2cm5ZQ2VnaTBkcHBFZW8xRTJBdGI?oc=5)
 
 ---
 
@@ -92,6 +102,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPRFQ5OXdXWnk1bmlkcjJUMEtYRDdPakp6MV9EWmlEOVJYMldVaFZBSmRkYjNlOUlEdXNicE51QjBlOE0yeHBXa2g5Um15QjVCTHJfTFN0dnptM1c4VzJQY05WU3ZDV2NQVUpDQjN2dEl6QTRxNWNuQjNlYTRMSHplbjdQYi1ybFhSdkNqV3hremp1aHBTSjlndjBxMEVwa09CYVZNMnJSVXl6blVBblpzU0NQVHc0MnNPRXRqNGhpM0VQbWR6V1lLbVFzMS1ibnlBbFYtb2k4Qy1TWll2MWpURXRnWExucFNMTm1FYmxXbV96UjVDX2txSGtjZWczTnMzRnctazZaaWUwYzZkT1oyUHRuRTlPVmdrR1lsejFGNDhqV1p6alhoMERuc21IeHhKckNXQUMyOGJxTmFFTV9oZ1ZMRGQ5NVhxYk5ldVhGNklHc1RINnc4MUo4YVpHblhhUmxMUnFVbUpOdWJWdGltOGN5amotdHRhVV9QZzZRdWNuRVctaTVfUllPel9QbmZmSEZPd1dyLU1zSHdWYklHZUNUNDQ?oc=5)
+
+---
+
+### [溫差大心血管拉警報！醫點名「2時刻」最危險 三高族群尤須警覺](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LSUhmb1NhTG04cGR2MmE0OUQ0TGRHS3BCcHFOTk9CazJFc2VwUExfV0Q5MHd2Rng1eXA3M2hpeTVrTWpXYUVDVVMtMFdwTHlF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LSUhmb1NhTG04cGR2MmE0OUQ0TGRHS3BCcHFOTk9CazJFc2VwUExfV0Q5MHd2Rng1eXA3M2hpeTVrTWpXYUVDVVMtMFdwTHlF?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDJibTI1QUNuQmtxMnlIYllEZVBxbVpabzFYemxNZzRqNmdsbWIwNzRjVTBDY05FVzlKVWpzLUdsblFMZGdoT1ZEUE1RWTdaVnpZNTNwelVicWlXZlBLdVRDNWxYYnlVUU84NWc5RFVPYTFNN0xqUDEzLWU1X2kzbF9ndVdhR1hPZ2lGQWxkVmdXUQ?oc=5)
-
----
-
-### [低溫血管收縮恐增心臟負擔 專家列冬季心血管防護要點 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNaEJ4QVRWQjVUSU1ITWVtaU5td2xmSXRJSnpGU01hQVNXbmY3VnlyNUZ6MmdOeWZualY0cHdwQnNSNjIyUXRfTWYyM0NTa1NkSmJBQ1lRRWQ3TW40SzRPcWxMWHBvOVg5R0FKcEtCZlVWa3lKMURjLWN5UkwzVzhmM0hScmEwUkgwbWpCd2h5bVEyRVFnWXZSMUJMUl9EQ3hxWlZ4MlNGMTBiQVRORTFEbTljZGN2Zl9CRzVjZmhCQkE2VjYwaHdXeWNUaW5vbE9zOUdTVVpSTkk1T3FnY2V5bzBJVXZFTG5kZEVsaUdYUFF4cXhNYTBGUWtma0RhaGI0MDEySXNSLTM4WXR0U0lCTTlQS0VVTVlMZzI3bXI5R1ZoMkJuaGxxTGJXaGY4eTVwdmtGMVprbE84NG9SNUJuanQxbXl1a3NZTG5Mdm1GQmZPdnRkUEp0UElfc1h1aVVTNHkyNHZqU0s?oc=5)
-
-2026-12-13 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNaEJ4QVRWQjVUSU1ITWVtaU5td2xmSXRJSnpGU01hQVNXbmY3VnlyNUZ6MmdOeWZualY0cHdwQnNSNjIyUXRfTWYyM0NTa1NkSmJBQ1lRRWQ3TW40SzRPcWxMWHBvOVg5R0FKcEtCZlVWa3lKMURjLWN5UkwzVzhmM0hScmEwUkgwbWpCd2h5bVEyRVFnWXZSMUJMUl9EQ3hxWlZ4MlNGMTBiQVRORTFEbTljZGN2Zl9CRzVjZmhCQkE2VjYwaHdXeWNUaW5vbE9zOUdTVVpSTkk1T3FnY2V5bzBJVXZFTG5kZEVsaUdYUFF4cXhNYTBGUWtma0RhaGI0MDEySXNSLTM4WXR0U0lCTTlQS0VVTVlMZzI3bXI5R1ZoMkJuaGxxTGJXaGY4eTVwdmtGMVprbE84NG9SNUJuanQxbXl1a3NZTG5Mdm1GQmZPdnRkUEp0UElfc1h1aVVTNHkyNHZqU0s?oc=5)
-
----
-
-### [冬天浸腳養生暗藏心血管風險？醫生揭2類人泡腳恐致截肢/肺栓塞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE11N1cwYWxGbGJFLWV3a0VGbnFXaGxtS3RtZTduTThpbW5qTlRkQUpqT3ROa3RLRnBSV3VsMlNVVXlBbFQ3Q0R0dW92S3pCUQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE11N1cwYWxGbGJFLWV3a0VGbnFXaGxtS3RtZTduTThpbW5qTlRkQUpqT3ROa3RLRnBSV3VsMlNVVXlBbFQ3Q0R0dW92S3pCUQ?oc=5)
 
 ---
 
