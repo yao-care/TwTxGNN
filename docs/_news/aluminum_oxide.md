@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Aluminum oxide 的相關健康新聞報導。原適應症：緩解胃部不適或灼熱感、或經診斷為胃及十二指腸潰瘍、胃炎、食道炎所伴隨之胃酸過多。。預測適應症 10 個。"
 permalink: /news/aluminum_oxide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Aluminum oxide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Aluminum oxide 有什麼相關新聞？">
-<strong>Aluminum oxide</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aluminum oxide</strong> 目前有 <strong>47 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/aluminum-oxide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（45 則）
+## 相關新聞（47 則）
+
+### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+2026-12-24 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L3）</span>
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+---
+
+### [討論牆 | 軟骨磨損只能換人工關節？醫解析「退化性膝關節炎治療新觀念」 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAta1B0aGxFOFVpOTItQXlRMWNpc3RZRkNPYl94WFlGU3hmNDVWQk9pNjNwMlBXejJmUVNnZWdRaG4wNGY4WVlON1BVRWlPR2tMNzlweFhvZHNrNks5dHd6al9lSG4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L3）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAta1B0aGxFOFVpOTItQXlRMWNpc3RZRkNPYl94WFlGU3hmNDVWQk9pNjNwMlBXejJmUVNnZWdRaG4wNGY4WVlON1BVRWlPR2tMNzlweFhvZHNrNks5dHd6al9lSG4?oc=5)
+
+---
 
 ### [個股：再生醫療雙法首例！向榮生技膝關節炎新藥送件，拚明年Q2獲有附款藥證](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEVNclhrcGkwbkRzQWkxcG5adVIycE1JejlvQy1PY0RUT0NDS2k5eFBLRUlJM1pvUzNWTWo5U3kwWjZZbGlnRDFMRm5xdTgtcjFnV0NHd1AzY0FrZ3I3VkQyc0V4UnZ2NFJScXJHUHJMREVaLUFtSTNIVTRZbUxQQnlUd1VnSmJP?oc=5)
 

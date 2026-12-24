@@ -43,6 +43,26 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [每晚睡12小時仍極疲倦！27歲女發現乳房小腫塊7年多次求醫被拒 確診末期乳癌擴散全身](https://news.google.com/rss/articles/CBMihgRBVV95cUxOYUdudElBZ3hjazBWeTFGZnVUd05nZElrUzZmXzRqSWhRX1JKY3VSY1RfVXhNZXRwcWk0NEFmNTBYcDhxMGl2OVBhZk9nWHdka3ZVREY1Qm5ETF9oN0kyZ0pHTVRHMGNNVFZvYVNQZGx4eHpzTUdKY1d4VGlkLXZoeGVnemdpMmFVSThCQkJGMTF3a0Q1TllPaldpRTItM05IXy1iTFlRRmExOWZoMGtMRjNlYVVrV0N3STJVc045TXlJa1owdDFlMDNnR2NSNV9VaDJDbGtYeU9UZUNjT1RDR0tGejBPQWFJM0Q4S0tJYUk4d1MwcTdzMlFLeDBxZUtEbFVycFEtaHVtYWJRU2JfSm1ackF6cGhwMXlzbG9GNmpsYVNidzdkbkFJbUFoTVgxa3N0akdGZWNmR2gyRGVMN1FtbjM1VjdiMGJlaHc1R3dob1JKS3JmcUQ3YUpxZUp3UVI3emVuS3U4cVdJSERhVkkzbDBTekFickZkaWNEakpINE5lMURJNXEyeFIwdlZpS0c1bUdQTWIzUUxQekhaTl8ydUZZdlo3dWwyMU9PWDJ4TW5VYXZfTUo3aUg1QTB2QUF1SXo3TFFRTDZxdDJMcTQ1YnlzTmJxQWNlQ3Z2WGhUT3VCNlF5NUhxUWxndU85SFM4VDUzZXQ5eWtjWGhRZ2RvX3N1Zw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMihgRBVV95cUxOYUdudElBZ3hjazBWeTFGZnVUd05nZElrUzZmXzRqSWhRX1JKY3VSY1RfVXhNZXRwcWk0NEFmNTBYcDhxMGl2OVBhZk9nWHdka3ZVREY1Qm5ETF9oN0kyZ0pHTVRHMGNNVFZvYVNQZGx4eHpzTUdKY1d4VGlkLXZoeGVnemdpMmFVSThCQkJGMTF3a0Q1TllPaldpRTItM05IXy1iTFlRRmExOWZoMGtMRjNlYVVrV0N3STJVc045TXlJa1owdDFlMDNnR2NSNV9VaDJDbGtYeU9UZUNjT1RDR0tGejBPQWFJM0Q4S0tJYUk4d1MwcTdzMlFLeDBxZUtEbFVycFEtaHVtYWJRU2JfSm1ackF6cGhwMXlzbG9GNmpsYVNidzdkbkFJbUFoTVgxa3N0akdGZWNmR2gyRGVMN1FtbjM1VjdiMGJlaHc1R3dob1JKS3JmcUQ3YUpxZUp3UVI3emVuS3U4cVdJSERhVkkzbDBTekFickZkaWNEakpINE5lMURJNXEyeFIwdlZpS0c1bUdQTWIzUUxQekhaTl8ydUZZdlo3dWwyMU9PWDJ4TW5VYXZfTUo3aUg1QTB2QUF1SXo3TFFRTDZxdDJMcTQ1YnlzTmJxQWNlQ3Z2WGhUT3VCNlF5NUhxUWxndU85SFM4VDUzZXQ5eWtjWGhRZ2RvX3N1Zw?oc=5)
+
+---
+
+### [50歲後突便祕、腸躁症醫：卵巢癌重大警訊- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNUZ4T1hEWVY1M1ZMQ3ZxNE4tblpYa2h1bm5WRWRrTU13aTlBbFFFdFlsaFRHSWgyVzdWbjUyQlBkR3lWc2V0TThLQ2k4LUNOWVVYOFpHbEZEX01WcmhONTQ5MnctWTZVd1IxamJn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNUZ4T1hEWVY1M1ZMQ3ZxNE4tblpYa2h1bm5WRWRrTU13aTlBbFFFdFlsaFRHSWgyVzdWbjUyQlBkR3lWc2V0TThLQ2k4LUNOWVVYOFpHbEZEX01WcmhONTQ5MnctWTZVd1IxamJn?oc=5)
+
+---
+
 ### [52歲男「左肩疼痛」急送醫！一查竟是肺癌擴散 背後原因曝光](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tWUV0RF9CMjIwc0UtUmh0d3Y0Wm9FOUxiUGRTMEhmaTNlV0stWm1tSG9na0I2d096M3ZGY0cyWUZVWUEyOG5YV19XRVo0TF9haUI0TW1odw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">肺癌</span>
@@ -50,6 +70,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tWUV0RF9CMjIwc0UtUmh0d3Y0Wm9FOUxiUGRTMEhmaTNlV0stWm1tSG9na0I2d096M3ZGY0cyWUZVWUEyOG5YV19XRVo0TF9haUI0TW1odw?oc=5)
+
+---
+
+### [乳癌康復者心血管風險恐遭嚴重低估 研究指現行預測模型失準近半 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxQWEIwRXdFdE5ScjhNczdhQ1pFTW5RT014RHRJN0JfcmVIQ0NCWl9zZm9lWXFoVWRxbU51S0hMX3NzbTNFbWF6aXJvLTBhUlpwZnFrQXQwLUswN0Facld1bW1QQ1k1YXpzR01vN3JHN2F1NW1LbmV2eFE5dDhubUF0eXdHQ3I3cnBmNmlUN0kteHdZcFA2QVV3RkJYenRVel9OTUdnYzdvbnV5NXRYY25PSlg4alJIYk1hckMxZ3dBbng1azV2RmFFOTBMS243eVQzNWEyc2hWOGNYX1psTkY2NHNYUFY1WUg4LVppMzZROEpoMGhUNjk1NEdmN3RJVFJqYk50dEM1NUdsMG1sRU53ZFhwZGxGRkVTSGlOMlZRMFJxS2xDdS1MTzNVenJTMUQ3emVKSUd2MEhIbXZSak13ODVIMXVWVG9pNjEtVjl3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxQWEIwRXdFdE5ScjhNczdhQ1pFTW5RT014RHRJN0JfcmVIQ0NCWl9zZm9lWXFoVWRxbU51S0hMX3NzbTNFbWF6aXJvLTBhUlpwZnFrQXQwLUswN0Facld1bW1QQ1k1YXpzR01vN3JHN2F1NW1LbmV2eFE5dDhubUF0eXdHQ3I3cnBmNmlUN0kteHdZcFA2QVV3RkJYenRVel9OTUdnYzdvbnV5NXRYY25PSlg4alJIYk1hckMxZ3dBbng1azV2RmFFOTBMS243eVQzNWEyc2hWOGNYX1psTkY2NHNYUFY1WUg4LVppMzZROEpoMGhUNjk1NEdmN3RJVFJqYk50dEM1NUdsMG1sRU53ZFhwZGxGRkVTSGlOMlZRMFJxS2xDdS1MTzNVenJTMUQ3emVKSUd2MEhIbXZSak13ODVIMXVWVG9pNjEtVjl3?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vR2JVYjVNdHNyT2NnVjZ5Rkp4V2RULWpBZllPbEx1ckxzRU1YRDFlb01sVXNsVGpDTndEd0dySTBfNlI3X2tTTG1ZbjgxMGgtd3hHR3JTYlF5YTFu0gFiQVVfeXFMT1ZWbEpXNGJRZC1SamJUMGRDTVZnVlM0bDhzMVNwYURtOHZrRU1DZEd6RWJWYWttODV3cFZLQlMzRWVpYTI1U0VsZ1VQX3d5elVac0dBa09VekJZOVczUlNkSHc?oc=5)
-
----
-
-### [曾替尪還千萬債！《紅樓夢》女星乳癌病逝 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44bE1OaElYNGZtc0JIcEs5akJJWFI4Z2JvaWpJbW9oaXZlTHpSVEZON1p6UzV2U2JiaVVaM0FBYzJFcTZPX0xURUVieXNSNU9ETTlmZW53RGlQZlVu?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE44bE1OaElYNGZtc0JIcEs5akJJWFI4Z2JvaWpJbW9oaXZlTHpSVEZON1p6UzV2U2JiaVVaM0FBYzJFcTZPX0xURUVieXNSNU9ETTlmZW53RGlQZlVu?oc=5)
-
----
-
-### [台康生技授權夥伴向美國FDA申覆 乳癌用藥150毫克規格待審](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JTnAwU1E0OHRWeDEya3hKcTdfcEdjSjE3OHpDOGJvZVhZSk5pemlzaFRtc294bmR4YzI2OW43ZnNQdklBT3lVYUw3SkxCVW1wQm5ZQXpSZi14d0Zqc1E?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [鉅聞天下](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JTnAwU1E0OHRWeDEya3hKcTdfcEdjSjE3OHpDOGJvZVhZSk5pemlzaFRtc294bmR4YzI2OW43ZnNQdklBT3lVYUw3SkxCVW1wQm5ZQXpSZi14d0Zqc1E?oc=5)
-
----
-
-### [《紅樓夢》「晴雯」安雯58歲乳癌病逝 昔熬9年替夫還清千萬債務](https://news.google.com/rss/articles/CBMikgNBVV95cUxQNzd2MXJSQzhnZE9YaDBrczE5TnN4S215T3hDQlFqQnJodzBaRHNXeXkxM1pKOXo3ZWhWOF9OUGl3OUZ2eC0tVUVyOFZuRzYyeDYtbVUycTZwQ1FtYlJuX1lsbkRKMmpZQnZKWi1qcDdvb3dMdUJOZ19NTEo5VWlsZ3Q1S3Uwa1hlYlVMb18zaS1iVmN1bFJ4dU9LLW8zODhJV2k3c3d6TFIwQU5Cc205cVkzdmc1Ylo0Y0FWVkNCbG5tbEdnTFhIZE9fTnJ3T3UtVXdfZERwYTVLX2dTUEVreDYwRDROYkxSWFdBYWNyYzJaYm1BQm13eUNUak5MWVlJb2xJV1M1RHJiR0t4bVFfZGkzbmttS2daNm9NSF9aalAtSTVZcmpOVmdScjVJLTkxaXpPRWIyOFJXTERJblctY01hcXR1Y3BfRmFwa1JEejdydWJrUExHRk9QZ3A2U0pFY1VBektLb013Q1NmbjdSRjIzbzNZWGlMTDhtUDdIYWIwSjVOTUxMVzc5dHhrNUl0TFE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMikgNBVV95cUxQNzd2MXJSQzhnZE9YaDBrczE5TnN4S215T3hDQlFqQnJodzBaRHNXeXkxM1pKOXo3ZWhWOF9OUGl3OUZ2eC0tVUVyOFZuRzYyeDYtbVUycTZwQ1FtYlJuX1lsbkRKMmpZQnZKWi1qcDdvb3dMdUJOZ19NTEo5VWlsZ3Q1S3Uwa1hlYlVMb18zaS1iVmN1bFJ4dU9LLW8zODhJV2k3c3d6TFIwQU5Cc205cVkzdmc1Ylo0Y0FWVkNCbG5tbEdnTFhIZE9fTnJ3T3UtVXdfZERwYTVLX2dTUEVreDYwRDROYkxSWFdBYWNyYzJaYm1BQm13eUNUak5MWVlJb2xJV1M1RHJiR0t4bVFfZGkzbmttS2daNm9NSF9aalAtSTVZcmpOVmdScjVJLTkxaXpPRWIyOFJXTERJblctY01hcXR1Y3BfRmFwa1JEejdydWJrUExHRk9QZ3A2U0pFY1VBektLb013Q1NmbjdSRjIzbzNZWGlMTDhtUDdIYWIwSjVOTUxMVzc5dHhrNUl0TFE?oc=5)
 
 ---
 

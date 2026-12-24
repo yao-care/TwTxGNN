@@ -41,6 +41,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+
+2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390842)
+
+---
+
 ### [強冷空氣來襲！醫曝「跌破15度注意」：每降1度心梗風險增1.6%](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nSVktOHNKTXoySm5lVDFRS3gtTVRINTlHOGFZWVZmUnR2c0N0NURQTHhKMGI1a0JnalRGLWZsLVNnOFRDTTUwVUFWa21hRXA4?oc=5)
 
 2026-12-24 <span class="news-indication-tag">心梗</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RkJGV2RRYXNmSW1xUlJsUFhaMi1JQ2dyWEdNc0h6S2duQnpnb3JOaXFDMWgtaEZ2X1NZdThkVWN2Y0dQZWNIMWNZR2p0TGtpOHN3?oc=5)
-
----
-
-### [迦納慢性病死因逼近五成 高血壓患者僅兩成妥善控制 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNdUxqbWVscWt5MFhPbFlWaVMzUm1DRk42RG1HbTBMM1M0ejczOTZMLUM4R0FwVGE0VkVYcm0tN2dQWHh5N2pmZF9RTFZPS3BFXzg2TFZkY21ONlM5Z2k2Q3Btc2xqT2gzbjNzVWZBR2Z5SF9ZRDdmeDBNbGZOejI3MktURjAtNVNSTy1aNS1TQVBJank4VmJkMDdMamdXOGNJdjVKVEg0VnBhLVJRQ3phenktWkd2WHoyRXdOY2c0SnZ5ZW9teG53R0dCYWw3cmtKUE14cTB3RGhEcnVFN2hyWnV6cnBDbWFJQTVRUjBSYldJTVhLcmprSGFrQjN6MVJIQWhGZXR0cE4tVzdBXzhsaTQzOHNKWXRQMTN1dWEzWVRLYUlVZEFVNGFWSjI2bE5yeFFQcHlxY1hHaEk3Ty1pOV9QSXJGNkZuOWpWWE8yMVdPWHN4c2ltTENxSTE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNdUxqbWVscWt5MFhPbFlWaVMzUm1DRk42RG1HbTBMM1M0ejczOTZMLUM4R0FwVGE0VkVYcm0tN2dQWHh5N2pmZF9RTFZPS3BFXzg2TFZkY21ONlM5Z2k2Q3Btc2xqT2gzbjNzVWZBR2Z5SF9ZRDdmeDBNbGZOejI3MktURjAtNVNSTy1aNS1TQVBJank4VmJkMDdMamdXOGNJdjVKVEg0VnBhLVJRQ3phenktWkd2WHoyRXdOY2c0SnZ5ZW9teG53R0dCYWw3cmtKUE14cTB3RGhEcnVFN2hyWnV6cnBDbWFJQTVRUjBSYldJTVhLcmprSGFrQjN6MVJIQWhGZXR0cE4tVzdBXzhsaTQzOHNKWXRQMTN1dWEzWVRLYUlVZEFVNGFWSjI2bE5yeFFQcHlxY1hHaEk3Ty1pOV9QSXJGNkZuOWpWWE8yMVdPWHN4c2ltTENxSTE?oc=5)
 
 ---
 

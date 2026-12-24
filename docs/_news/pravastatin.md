@@ -41,6 +41,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+
+2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390842)
+
+---
+
 ### [強冷空氣來襲！醫曝「跌破15度注意」：每降1度心梗風險增1.6%](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nSVktOHNKTXoySm5lVDFRS3gtTVRINTlHOGFZWVZmUnR2c0N0NURQTHhKMGI1a0JnalRGLWZsLVNnOFRDTTUwVUFWa21hRXA4?oc=5)
 
 2026-12-24 <span class="news-indication-tag">心梗</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNR2ZrSHd5ZzR2d0lyQjFDTXVFcFIxbHhtdGxQWWx6TF95Wk5BbEl6WFVuLWF5V1VYWGE3TmxEYU9qVFd6OXJSNzRiMGtZN0I3dEluTmhudHBaTWtqeVJPYzM4Tk1qNHVTd0s0M18wenlmbUtSR0tNakU3bEdEWk8ycmtfRXlBVTRLcTB4TV9IdUQzd1RkRGtHc01YSFlUMWt5NzgwUHhqTFhNTk52b1NtaVBxQ0NRLWlWUmEzLVJZN1dURTVYMHljX3dtNmNyMEVob0dDV2MwZTdnVHZPMWJaeEtaaHljZFZGMm96R2tUbmcwVzZsYTZ3U2V6emkyUnpPZUhWVnByU19WS0pRay1VVzFQRlRtbkZHMGN0ci1mVXdIUkcxbkxTUkNWbi10VVlZNEZTSUtrTlB4QW16dzZvczFpSjl2TnphdlB2eVFWOHlCVXRDTmNkSVVUN2lnWldH?oc=5)
-
----
-
-### [陳建州心肌梗塞送醫 網友質疑「為何馬上有病床？」【最新快訊】](https://news.google.com/rss/articles/CBMifEFVX3lxTE5xSFZyNU1lRU10YlhXdVR3NVlqZjNBWElWR2JqeXQwSjNvSXJxNi0zZVYyQ1FmYmlEYjRSdmtfal9VN2FMaDhUU2FtZGM3NFpaUjNkakNTWGQ4Slp3dzQwUk9uZHUxTVlLSWlmNS1nTlBFRUVNME41TnB1aF8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE5xSFZyNU1lRU10YlhXdVR3NVlqZjNBWElWR2JqeXQwSjNvSXJxNi0zZVYyQ1FmYmlEYjRSdmtfal9VN2FMaDhUU2FtZGM3NFpaUjNkakNTWGQ4Slp3dzQwUk9uZHUxTVlLSWlmNS1nTlBFRUVNME41TnB1aF8?oc=5)
 
 ---
 

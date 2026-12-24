@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone acetate 的相關健康新聞報導。原適應症：僂麻質斯性關節炎、骨關節炎、痛風性關節炎、僂麻質斯性脊椎炎、肌肉僂麻質斯、滑液囊炎。預測適應症 10 個。"
 permalink: /news/prednisolone_acetate/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Prednisolone acetate 相關新聞
@@ -45,6 +45,36 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+2026-12-24 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+---
+
+### [【即時新聞】向榮生技退化性關節炎新藥送件，力拚縮短審查至120天取得許可](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXZ5OGUyaVItTUZlbXZfWVNxaXc3RDlhRDBwbTJzelNzNmoteWxoMUpiX0pPdzg3YXVEWWhjZVI1NFczd0VqQTlUYVFQVEl5S3FaajJoM3pxOUdLMDB0bTlaZXdYZWNORzR5dklwWW5zMlVncTV1ekxWZVduZDFZTWJRYWR5cTZHUnpEYkdtMlk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">退化性關節炎</span>
+
+<span class="news-basis">對應：「退化性關節炎」→ 原適應症</span>
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXZ5OGUyaVItTUZlbXZfWVNxaXc3RDlhRDBwbTJzelNzNmoteWxoMUpiX0pPdzg3YXVEWWhjZVI1NFczd0VqQTlUYVFQVEl5S3FaajJoM3pxOUdLMDB0bTlaZXdYZWNORzR5dklwWW5zMlVncTV1ekxWZVduZDFZTWJRYWR5cTZHUnpEYkdtMlk?oc=5)
+
+---
+
+### [討論牆 | 軟骨磨損只能換人工關節？醫解析「退化性膝關節炎治療新觀念」 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAta1B0aGxFOFVpOTItQXlRMWNpc3RZRkNPYl94WFlGU3hmNDVWQk9pNjNwMlBXejJmUVNnZWdRaG4wNGY4WVlON1BVRWlPR2tMNzlweFhvZHNrNks5dHd6al9lSG4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAta1B0aGxFOFVpOTItQXlRMWNpc3RZRkNPYl94WFlGU3hmNDVWQk9pNjNwMlBXejJmUVNnZWdRaG4wNGY4WVlON1BVRWlPR2tMNzlweFhvZHNrNks5dHd6al9lSG4?oc=5)
+
+---
+
 ### [個股：再生醫療雙法首例！向榮生技膝關節炎新藥送件，拚明年Q2獲有附款藥證](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEVNclhrcGkwbkRzQWkxcG5adVIycE1JejlvQy1PY0RUT0NDS2k5eFBLRUlJM1pvUzNWTWo5U3kwWjZZbGlnRDFMRm5xdTgtcjFnV0NHd1AzY0FrZ3I3VkQyc0V4UnZ2NFJScXJHUHJMREVaLUFtSTNIVTRZbUxQQnlUd1VnSmJP?oc=5)
 
 2026-12-23 <span class="news-indication-tag">關節炎</span>
@@ -62,6 +92,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwWnp6UG5JTGF0YnZVQ3huV212Z0pBUlZ3bFotWkYtdDBOcnJvVzBjUzJZd2x3TDBDOTFQNXl2dzZTbVBTVG9RYVJ5cEF1XzVMNEpEYzNnUDY?oc=5)
+
+---
+
+### [向榮退化性膝骨關節炎產品送件申請臨時藥證 拚加速臨床落地](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zZzA0b1BGWnpFZkRFY2JmNUMzSEZ6WE01WUdQRjF3SF9yRGxFNjNueERhbl9BZVJMZmN5UGJ5dmRxQ0s1enVDUF92eEloUHc1R09r?oc=5)
+
+2026-12-23 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
+
+來源: [鉅亨網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zZzA0b1BGWnpFZkRFY2JmNUMzSEZ6WE01WUdQRjF3SF9yRGxFNjNueERhbl9BZVJMZmN5UGJ5dmRxQ0s1enVDUF92eEloUHc1R09r?oc=5) · [Yahoo 財經](https://news.google.com/rss/articles/CBMiowNBVV95cUxPckNQUkVJZEZXdUtLWDl3dmdsMURqWmhza2p3NENTSjdDLUdUU1FqZ1hOMWdXa2FyN1RXYllMejdaX3EtVml0b1g3eHNzTGF1b3B0eVNKOWF4Qmo2YXBqbGp3UlQ1bC1VNXZJV0RINU1LcDdjRWl2el90ZmVYMlNiUnllSzJRWWoxV1dQVml0UlpTcDEwNlhhaHpid1ljcnFlOVFsXzF6NGNzRnlIb1NSd1lPckRUaDM0VE9hRTI5WTd6bjEzd1laMDR5THZYVm1vM1BzSzVxcmtUZjJ0dXBrZVRqb3hyMTk4cUVvZnhHUEJPX0N5Q19mVzB2R3g1ZkQ1dmdfQldHZ3gzNFBYajBHTlR1QnFDQXJtSFlNcF9WTHRrRUFZT0JBNWZlb0hyTnlBYUpzbU12M0NqSC1DUllDN0htM2NsUno2TXZmX1BIX3diZEVwZnNzVGpNcl9paFVnZU1JWmhwcURDX2Jkd0R5cVlvM2wzb3E0a1hPZm9PaHNpUXowSm9hMnhqS3d0RkdqSExZclJqWk1XQWQ2RjI5bFpZNA?oc=5)
 
 ---
 
@@ -502,46 +542,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「風濕」→ 原適應症</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQWFRKY2RhNWJHVXcwTDVTTGloMml2YVQ4UnhDdlhiWkNSRFQ0OHRBN3d6WENwREZMcmhwd2ViV1FlcDl0a0VEX2ZudVRBVnRVR1FNX2doRUlQUTNFNGZ1eVJFb0JyZW1MNENYVHB2UEI1WEpwT0l1RU1vamtIMm9Xejc5VnFFeUNpZ0ZSY21SQk84cWN4aklIcGFiaGFGM2haNVU3X3FTMV9LRHJQWEMzVk5SRnVfNEMzdzMtckJlX24wYnRkLVhpYzQ3SDRkVkZsUUJ4R1hYZ3hsOTFsbHNaMW9mcm1hY0dURUVWbnRqMGZhTDZWRnFWNnhDQTZCTm96WlFaeHE4M0VweV9rVTU4b0Ywa0dNc08xV3JQRWhzbEN1R293ZE5hN2h2VFUtdHdZMDYyMzNHZTdTeGRVYUc2MFRES1pZbUkwZG01dHMwSlJraXN2X3lhbW9R?oc=5)
-
----
-
-### [皮蛋與青龍椒塞進炸雞堡！週末炸雞漢堡俱樂部聯名痛風老饕開吃|美食 - WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">對應：「痛風」→ 原適應症</span>
-
-來源: [WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
-
----
-
-### [討論牆 | 創新博覽會搶先曝光 溫感水膠助退化性關節炎治療 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BejhGV2RSQXpTeXZtWFVQMlkwcWxTUjhaN2VVUzF1bVgtcWNiSmdaVlBRdjlrY3hWNjlXVDAzdFU4cE5DY1RLUGpmRm1HaXBtRmItUGtfWVViMDQ0enY5SXFDZDM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">退化性關節炎</span>
-
-<span class="news-basis">對應：「退化性關節炎」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BejhGV2RSQXpTeXZtWFVQMlkwcWxTUjhaN2VVUzF1bVgtcWNiSmdaVlBRdjlrY3hWNjlXVDAzdFU4cE5DY1RLUGpmRm1HaXBtRmItUGtfWVViMDQ0enY5SXFDZDM?oc=5)
-
----
-
-### [民生醫院深化臺大醫療合作　12月再增風濕免疫及腎臟內科門診 臺大醫院專科醫師定期支援 - 今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BcHVjMFJyYlg1cnc4N2tsR2JpNWktUnJkM2haRnFEb25MWVZjbkVkc0Fsa2NDdDFjVmNQMGRPN2Z2dXhwb2FQdHV3aHpqdnFHNGfSAVJBVV95cUxNQXB1YzBScmJYNXJ3ODdrbEdiaTVpLVJyZDNoWkZxRG9uTFlWY25FZHNBbGtjQ3QxY1ZjUDBkTzdmdnV4cG9hUHR1d2h6anZxRzRn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [今傳媒 JNEWS](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BcHVjMFJyYlg1cnc4N2tsR2JpNWktUnJkM2haRnFEb25MWVZjbkVkc0Fsa2NDdDFjVmNQMGRPN2Z2dXhwb2FQdHV3aHpqdnFHNGfSAVJBVV95cUxNQXB1YzBScmJYNXJ3ODdrbEdiaTVpLVJyZDNoWkZxRG9uTFlWY25FZHNBbGtjQ3QxY1ZjUDBkTzdmdnV4cG9hUHR1d2h6anZxRzRn?oc=5)
-
----
-
-### [7自體免疫疾病今起擴大給付 僵直性脊椎炎、類風濕性關節炎入列](https://news.google.com/rss/articles/CBMimwNBVV95cUxOdTA5SEpNa3g5M2YyR3VBQ2V5dzRBbllhMVdjRUNlYWt6OWgyQUUwM21oc1kyUm1PaGhJUzVXZUFfV0lzcUJCUGJReUY4ZUk4SVVBTTdHd3UwZE5XM0RDTU5CU0FfOGZra1hCZGE5ZUp1d3BuT25ZSkhGOHZBRVJkMDU5Mnl6ZEF4QkxNWEwtR3J5d3p0Q1pPVi1ycTZwV0RRVVJNTXFJYjRJSXZmMkkyYS00UWdHZ0VPZnZOM3ZCSVFDbmdQd3RjU2xUSzlhNWk1aF9oSkt2aFg0MTMwVEtIaUNkS2dxZ2J1UGpxRmdVand4TlhhXzVwX29QaWh3OXNTY0dXQmh0NFFxQXhwSDZRLThyeHItYWRheDRIT3gwZ25ocnNLelhQWko4allxYTBzUjBTT1lFMWVDYTdaZDJvNl8wdzZZeko2QkZEYXVoTDh6TG8xaGt6a3FQTl9vTDE3ZDVJZ0MxSVFBZ1J2Qk5YMERGSk1VN1A1YkJ6Q2U5bnNRTTNiN0l3MEZ3ZkRzUTlMY25oVGpibHRzUkE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">僵直性脊椎炎</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimwNBVV95cUxOdTA5SEpNa3g5M2YyR3VBQ2V5dzRBbllhMVdjRUNlYWt6OWgyQUUwM21oc1kyUm1PaGhJUzVXZUFfV0lzcUJCUGJReUY4ZUk4SVVBTTdHd3UwZE5XM0RDTU5CU0FfOGZra1hCZGE5ZUp1d3BuT25ZSkhGOHZBRVJkMDU5Mnl6ZEF4QkxNWEwtR3J5d3p0Q1pPVi1ycTZwV0RRVVJNTXFJYjRJSXZmMkkyYS00UWdHZ0VPZnZOM3ZCSVFDbmdQd3RjU2xUSzlhNWk1aF9oSkt2aFg0MTMwVEtIaUNkS2dxZ2J1UGpxRmdVand4TlhhXzVwX29QaWh3OXNTY0dXQmh0NFFxQXhwSDZRLThyeHItYWRheDRIT3gwZ25ocnNLelhQWko4allxYTBzUjBTT1lFMWVDYTdaZDJvNl8wdzZZeko2QkZEYXVoTDh6TG8xaGt6a3FQTl9vTDE3ZDVJZ0MxSVFBZ1J2Qk5YMERGSk1VN1A1YkJ6Q2U5bnNRTTNiN0l3MEZ3ZkRzUTlMY25oVGpibHRzUkE?oc=5)
 
 ---
 

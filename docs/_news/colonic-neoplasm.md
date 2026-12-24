@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "大腸癌 (colonic neoplasm) 相關新聞"
+title: "腸癌 (colonic neoplasm) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。50 則新聞、8 個相關藥物。"
+description: "腸癌 (colonic neoplasm) 的相關健康新聞報導。50 則新聞、8 個相關藥物。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# 大腸癌 (colonic neoplasm) 相關新聞
+# 腸癌 (colonic neoplasm) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="大腸癌 (colonic neoplasm) 有什麼相關新聞？">
-<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>50 則</strong>相關新聞報導，8 個相關藥物。
+<p class="key-answer" data-question="腸癌 (colonic neoplasm) 有什麼相關新聞？">
+<strong>腸癌 (colonic neoplasm)</strong> 目前有 <strong>50 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「大腸癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腸癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,6 +45,14 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 相關新聞（50 則）
+
+### [末期腸癌｜39歲女長期腹痛被誤診「腸躁症」 延醫5年始揭患末期腸癌 擴散全身2個月即病逝](https://news.google.com/rss/articles/CBMixARBVV95cUxQZGJPZzZmamRhWXlLM1ZsZS1VZGctdnlseDFMaHFXdWdXMHlIaGJZVnZvZm5aMHBoZkYxaG9tZmFHZ2JrMk5xaEZqZFVmSkhmY1c0Vk4zSzN1Sm1nWVdpZGhMTk9Ca3Jwd2JlWHJvUUJ3T2Jpb3hjUUxqYUhhUnVhbHV4c2Z0RDNYVHdaUkJyX2VNcktfMnJwdVhUOC1CekVCVEpocFFkOWRNQ3lZVW9xbVZOd29BYmFZUVlyUEZvTk9SRkJQUkhJVjVNQXplODNoLVh2THNmNC1ZYWVReHR3OC1CTE9nV0xkMkZ6MXpOYURMZkhmZ2pJN20xRzluOGtvU0JCV3M2eFg4ekFjQzFMZDZPa1VjTW9MN3NHd0JKN1YzeVU4VFNRcjlzU0VVRUI4VDJXMGtKcjNYS05jbzN0M3lvZTB0YVN1ZUNlZW9lOEhFQ08xQ0gwN3dGbE9lZzlZRk5nb2diYS0xa1RLbDYyQkM0Q3JvUF91NDVvdTdnTzZJWFlITkhMS2JSem1fTkpWMXB0UjFBTS1tUk5SWDItelExMkxuOXRxOU1YYzRSX2t0eGQ3cW5UelMwR1NTSFljajBtOEJfbFVONldWQmpCSExCd1NLWElEUk5TNXpSM0hSeTh3QW1MUWUxTEZWdmlMcFFoNlExT1ZBdzloLWxFSkZ2Zm1yeVF3RUxvdllXa25BdDdpeGwzaU1uY3hhZHgtNUZCV0pLME0wZ3RkNC1TeGVLYTRsTkRzWk9IU2JDS2NLTTNf?oc=5)
+
+2026-12-24
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMixARBVV95cUxQZGJPZzZmamRhWXlLM1ZsZS1VZGctdnlseDFMaHFXdWdXMHlIaGJZVnZvZm5aMHBoZkYxaG9tZmFHZ2JrMk5xaEZqZFVmSkhmY1c0Vk4zSzN1Sm1nWVdpZGhMTk9Ca3Jwd2JlWHJvUUJ3T2Jpb3hjUUxqYUhhUnVhbHV4c2Z0RDNYVHdaUkJyX2VNcktfMnJwdVhUOC1CekVCVEpocFFkOWRNQ3lZVW9xbVZOd29BYmFZUVlyUEZvTk9SRkJQUkhJVjVNQXplODNoLVh2THNmNC1ZYWVReHR3OC1CTE9nV0xkMkZ6MXpOYURMZkhmZ2pJN20xRzluOGtvU0JCV3M2eFg4ekFjQzFMZDZPa1VjTW9MN3NHd0JKN1YzeVU4VFNRcjlzU0VVRUI4VDJXMGtKcjNYS05jbzN0M3lvZTB0YVN1ZUNlZW9lOEhFQ08xQ0gwN3dGbE9lZzlZRk5nb2diYS0xa1RLbDYyQkM0Q3JvUF91NDVvdTdnTzZJWFlITkhMS2JSem1fTkpWMXB0UjFBTS1tUk5SWDItelExMkxuOXRxOU1YYzRSX2t0eGQ3cW5UelMwR1NTSFljajBtOEJfbFVONldWQmpCSExCd1NLWElEUk5TNXpSM0hSeTh3QW1MUWUxTEZWdmlMcFFoNlExT1ZBdzloLWxFSkZ2Zm1yeVF3RUxvdllXa25BdDdpeGwzaU1uY3hhZHgtNUZCV0pLME0wZ3RkNC1TeGVLYTRsTkRzWk9IU2JDS2NLTTNf?oc=5)
+
+---
 
 ### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkelY1cjloSjJTT044R0ZOdEFnTy1ZUjdvXzNxSW1UZ2dJeC01dWhwQ01kTnQ3Y0pGWUE4QlR0cnlCdm05ME9sQkNqdk9kWTA?oc=5)
 
@@ -435,14 +443,6 @@ last_modified_at: 2026-12-23
 2026-12-14
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiywJBVV95cUxOTnRSY19qME85OExCek1lby1VQ1NHa0xSTlMwUXBxdlV6cU9TN1kxVFpLaFF3TFVic0thUFliUlNyUUZQMXp6RVRZLXpYSnNyQUVNYnptOV9EUDBHWWdpRlhmMmhoVnNPMG40Q0cydzBGZDhHV2V0bDgtOEp2cGw4eEV0TU1EMkRFeEQtTGlzV0dLUllpY3kyY0VjcDcxSlVoazBnRXNwcV9xZW5vajhGSkdxaEJNV1RndnFRbEdrYzVYR3V5TndSWktYVk4wYy1oTGZ2WENiOG1DWUJQLUJqalExVUFPc0dQVmVSbXltY3gzSlpkZkY5QXZwX2JvYWNOeU1PTVZRcEk5WklGOUxxeDRnQ1pCVVhsbzQ5c2U0bmsxZ2JFb2FGUWJJMmVJRTdrR0R2alk2Y0RWV3V2d2t4MEN2bkRXdGlNRklz?oc=5)
-
----
-
-### [德國夏裡特醫院揭新進展 標靶療法助腸癌存活期翻倍 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxONHdpVEhaX2YtV3p3eHlBWmN1UHlrVW5tSTNQV1ozVFJ6MEhoSm1YNVFIX0JEa01PSXNEWTVVSW1tdW5hZHhEVUhyRGJCSC0zWmhJam5XZ0JGOEdnQ29qX2lEdjNldGNDSGNaakgwVzRwSjRxekxHYS0zcEloZF9EVjdXeHRNXzdKWVlJam9KdEJHcmM1by0xdkFXbHBBYkc5TUJCVHRQd1ZJXzdfd2pWaERQaW1mUWNPQ0Iyb0pSdVZyZUxMQ25PdGlHWXUzQlJ4bmN3NDd2OWJYWERMUlRGRzJGV0QxVmhqU2JSa3FHeGFpVkppV1J3MEtxZWpYTUozWlpqbzlnX3ZZbk1yNnJVNnJhWkNWXzZsYWthYkJjUFdTMDZiVFlRRF93WVlzbHRDV3lReHZJUm9TT1pfVXhmYzNUVHlkVEttaFJ3MFdhcm5nWlUxc196cUJLNmk?oc=5)
-
-2026-12-14
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxONHdpVEhaX2YtV3p3eHlBWmN1UHlrVW5tSTNQV1ozVFJ6MEhoSm1YNVFIX0JEa01PSXNEWTVVSW1tdW5hZHhEVUhyRGJCSC0zWmhJam5XZ0JGOEdnQ29qX2lEdjNldGNDSGNaakgwVzRwSjRxekxHYS0zcEloZF9EVjdXeHRNXzdKWVlJam9KdEJHcmM1by0xdkFXbHBBYkc5TUJCVHRQd1ZJXzdfd2pWaERQaW1mUWNPQ0Iyb0pSdVZyZUxMQ25PdGlHWXUzQlJ4bmN3NDd2OWJYWERMUlRGRzJGV0QxVmhqU2JSa3FHeGFpVkppV1J3MEtxZWpYTUozWlpqbzlnX3ZZbk1yNnJVNnJhWkNWXzZsYWthYkJjUFdTMDZiVFlRRF93WVlzbHRDV3lReHZJUm9TT1pfVXhmYzNUVHlkVEttaFJ3MFdhcm5nWlUxc196cUJLNmk?oc=5)
 
 ---
 

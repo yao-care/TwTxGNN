@@ -232,6 +232,14 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [民視異言堂-瘦瘦針 眼中風](https://news.google.com/rss/articles/CBMid0FVX3lxTE1xTFlySjdiRkVYVkZrTWE4NlhTRDZDUlRtZDJTY2x4QjZGUlgwVzE4WnRVbTZfS0NhUUQzX0FKeWNIOVEzdTNfQWliRFg0VXZmemxpVzVNZW1UVnp3Qi1oYmxZT2IydlhJNHZNRVN5WUNkTHo2M2Rz?oc=5)
+
+2026-12-20
+
+來源: [美洲台灣日報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1xTFlySjdiRkVYVkZrTWE4NlhTRDZDUlRtZDJTY2x4QjZGUlgwVzE4WnRVbTZfS0NhUUQzX0FKeWNIOVEzdTNfQWliRFg0VXZmemxpVzVNZW1UVnp3Qi1oYmxZT2IydlhJNHZNRVN5WUNkTHo2M2Rz?oc=5)
+
+---
+
 ### [家裡拜拜燒香不只傷肺！大型華人研究揭增「血管阻塞」風險，5 招安心祭祀護全家](https://heho.com.tw/archives/390626)
 
 2026-12-20
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-24
 2026-12-17
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQQUp6aGlJVlJZdkFGMFVuMTR3bWJvc0I5ZTd1NjBFMTAtV0tQSWFkak9FUlZRUnRCR3FVcnpWcF9zeFBWVjNqTGo2aVl0RF9vQ2xXVzVLU0tKbXE4WTg1WWk1VkJoN2c4YmtLWENGMGltbzFydlZhbng4M1B0LTN4c3o5UDJWdHhwcEJ0c1p0cnJPdHJmX2ZZVEgtUlFNcUx0ZFRYbl92NlZncWtiSlh3OGRyZUpwd1JxRzBuS3Q1d2s1LWZYRzNnTVZ4NzdqYVBIdlpPLWhDTGZaYzV4cXVSUlFKNWR6M2F3Njhlek9xQTVyQ3N2YW5qSDFlV0JneTRBQWJ3RXE0SllMTXVBWGlwVGVFOVVSTTNSZnVfcXhoNE45SkZhUWRUZU9FUU5FY3F6bDdjS2Z3ZkJSaDhIQXN0LUNhZW8wNkN1cDFkazJ1a3FYRjIyR1ZQQWZKajU3Qmc3UlF1bkVfbkw1dFdibkZfOWt2RjZBQQ?oc=5)
-
----
-
-### [精實熟男天天運動仍突發中風 醫揭他少做這件事 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Bb2hGYlNGTWhtR041Zk12eWpLSTllbi1OOHNMUGVVUFJPU2tEV3U4REFva3RGaFliMGhoX2I0dDBReE96U0hoVy1IUm5UaVFWaU1iZVVwaF9PVVFHMUM5NW1iRzZiSFY3V1l3?oc=5)
-
-2026-12-17
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Bb2hGYlNGTWhtR041Zk12eWpLSTllbi1OOHNMUGVVUFJPU2tEV3U4REFva3RGaFliMGhoX2I0dDBReE96U0hoVy1IUm5UaVFWaU1iZVVwaF9PVVFHMUM5NW1iRzZiSFY3V1l3?oc=5)
 
 ---
 

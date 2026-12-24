@@ -45,6 +45,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+
+2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390842)
+
+---
+
 ### [強冷空氣來襲！醫曝「跌破15度注意」：每降1度心梗風險增1.6%](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nSVktOHNKTXoySm5lVDFRS3gtTVRINTlHOGFZWVZmUnR2c0N0NURQTHhKMGI1a0JnalRGLWZsLVNnOFRDTTUwVUFWa21hRXA4?oc=5)
 
 2026-12-24 <span class="news-indication-tag">心梗</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SZlFOd0llcE5ZNjJqVVNXdG9EVUNCcTAwWnJjRjZzRXpHQVU4SUpjNHJhQUlvN3hKV1NlY0xTSlFFUVM4ck9RdnFYTjNsNl8xeW45eUZIWVQtNHlQanFHamhCQk8?oc=5)
-
----
-
-### [陳建州心梗裝支架仍心律不整 續留ICU觀察](https://news.google.com/rss/articles/CBMifEFVX3lxTE9INzhkdURnUGxCX1lrRVBSQk5IUTNQVVdTVVcwbEwzMWNmM1FMb01zOW5zdW5JZ0RrNm5BWDhteTRqQmcxWE5GUTBBZldpSUtDcTZsMXBlMU5kMDNoNGtZV1FaQXFEbmtrMlhmc2xqRC1Ic2FYVWtWZzJqbnE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">心律不整</span>
-
-<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE9INzhkdURnUGxCX1lrRVBSQk5IUTNQVVdTVVcwbEwzMWNmM1FMb01zOW5zdW5JZ0RrNm5BWDhteTRqQmcxWE5GUTBBZldpSUtDcTZsMXBlMU5kMDNoNGtZV1FaQXFEbmtrMlhmc2xqRC1Ic2FYVWtWZzJqbnE?oc=5)
 
 ---
 

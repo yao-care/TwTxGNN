@@ -45,6 +45,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+
+2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390842)
+
+---
+
 ### [強冷空氣來襲！醫曝「跌破15度注意」：每降1度心梗風險增1.6%](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nSVktOHNKTXoySm5lVDFRS3gtTVRINTlHOGFZWVZmUnR2c0N0NURQTHhKMGI1a0JnalRGLWZsLVNnOFRDTTUwVUFWa21hRXA4?oc=5)
 
 2026-12-24 <span class="news-indication-tag">心梗</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkZVFqWnZmUXB3bDdUMndMU0hkaHJKdjNJZDl0M2RZQlFYTFQ1eTkyb3p5NjFidGFZT081RUpYMWF4VmhNelM4UlVtc2xWX3NpdXVCUzU1RUpmQ3I5MS1JU0FRdm84dldubVNoY3hyaUNzRExlYXRBS0VyZFE?oc=5)
-
----
-
-### [代謝健康與泛血管疾病國際學術會議在合肥召開](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSFZzOTRXYm5oMjdlVjVrTVF6aGdrS1J6MHRkbjcyV29xMlM2U0VPRHZGSTZUcHNaNWw0LUI4YVlJRVh5V0x6SVVLYUd0ci1qNFB2bWdPbEJVNkZpY0l4N01CZ3NnZ3F2LXF2QVFaaVM?oc=5)
-
-2026-12-05 <span class="news-indication-tag">血管疾病</span>
-
-<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
-
-來源: [人民网－安徽频道](https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSFZzOTRXYm5oMjdlVjVrTVF6aGdrS1J6MHRkbjcyV29xMlM2U0VPRHZGSTZUcHNaNWw0LUI4YVlJRVh5V0x6SVVLYUd0ci1qNFB2bWdPbEJVNkZpY0l4N01CZ3NnZ3F2LXF2QVFaaVM?oc=5)
 
 ---
 

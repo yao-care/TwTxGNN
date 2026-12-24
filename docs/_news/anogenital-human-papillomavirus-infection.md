@@ -3,9 +3,9 @@ layout: default
 title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。29 則新聞、1 個相關藥物。"
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。30 則新聞、1 個相關藥物。"
 permalink: /news/anogenital-human-papillomavirus-infection/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # 菜花 (anogenital human papillomavirus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
-<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>29 則</strong>相關新聞報導，1 個相關藥物。
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>30 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（30 則）
+
+### [男懷疑女友劈腿急驗性病　醫揭「早得過」還意外揪出菜花](https://news.google.com/rss/articles/CBMiUEFVX3lxTE90RldOb3hhX05TcjJ0OFItUWxRTkl6QTNjaXNhbmpfdUpBbi1MT0MwRVZJX3NwSGZhZWd4SlZCUW1oaS1Kam5UZVZMNHlkVmFk0gFPQVVfeXFMTTF6YS1YakdGV2IwYlktSFlaRDlvNGk4bVU5WlBzTnJzakx4YTlwLUktdFNxaGU5UEpCdThja0pjOXljZDAzc3ZFVlRXOHVzWQ?oc=5)
+
+2026-12-22
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE90RldOb3hhX05TcjJ0OFItUWxRTkl6QTNjaXNhbmpfdUpBbi1MT0MwRVZJX3NwSGZhZWd4SlZCUW1oaS1Kam5UZVZMNHlkVmFk0gFPQVVfeXFMTTF6YS1YakdGV2IwYlktSFlaRDlvNGk4bVU5WlBzTnJzakx4YTlwLUktdFNxaGU5UEpCdThja0pjOXljZDAzc3ZFVlRXOHVzWQ?oc=5)
+
+---
 
 ### [控前夫偷拍片還染「菜花」害她中招！新北女求償80萬 法院揭2關鍵判敗訴](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qcDNod1VVSm5IT3RkZXIwVUJEZm1aZVhXdkRJRTc5X18zX2FDajdSZWhOQm9LRm9oRFZsQ2ljM095cnNtVTlTRGN6Mm43RVhsd25B?oc=5)
 

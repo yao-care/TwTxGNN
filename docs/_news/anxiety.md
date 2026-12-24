@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "焦慮 (anxiety) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -41,6 +41,14 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（50 則）
 
+### [陳彥勛平安夜發片自爆容貌焦慮！寫歌悼念失智外婆超催淚 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
+
+2026-12-24
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
+
+---
+
 ### [周守仁聖誕文告：過度強調國安造成焦慮 倡為年輕人提供希望 聖公會陳謳明稱市民鬱悶不安](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPLWxJdC1EM0IyUUVacXpncEMwMkNEbnJoWGNRRGxfT25VaWoxd0syVUJyN1V4aEpiaGQyaGpCZHBvZVE2Z0VLSi1JWUVrZzFvV01oVEx5TTNwNXhPc2ozOEZrWDkwU3djRHNyMEZBQV9vd0E1MWdONmg5SVNQazRaaFNVWEprM2xGZ0JnVllVeHRYRWNNRDdBTEZMWEhqMENlS0ZVSUVDSzZGNXJyeGxWQWgzaWNvY2o5YVNnb0J2cmo1U3E5QTR5eTVjN2dwOVNnSEx6VHhOMGowdHVkUEpFdUR2dVl6c0Q0eXFTbFZKaGgtUzBVMDM5RzcySEo2dzFpbngwblZiUXVpTEZzVVlCWTJZVlozVlpILXdNOUhTZWNzRF9xWVdveXBWbFBHbVpmdnIxSm1tRHJHTUdNcFZsdHVGbGVxMW9CS2xQRngzZ2I2S1VsemFVQnVKVWVlZjVTMGgw?oc=5)
 
 2026-12-23
@@ -73,6 +81,14 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [181公分男星大二就被簽下！自爆嚴重容貌焦慮 痛揭失智外婆臨終「1句話」淚崩 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94emVsOFFkVFR3aXpjVG1YUTZUQU12S2Q3anQ3RjUzUHM3YlhaQjhuU3c4eTVVYi1mRVZ0T1BDQWxxUFJEMXdxWDdXckdUSEtBdUFyQTUtdzRxZHA5TFNCYXFhREE?oc=5)
+
+2026-12-23
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94emVsOFFkVFR3aXpjVG1YUTZUQU12S2Q3anQ3RjUzUHM3YlhaQjhuU3c4eTVVYi1mRVZ0T1BDQWxxUFJEMXdxWDdXckdUSEtBdUFyQTUtdzRxZHA5TFNCYXFhREE?oc=5) · [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QU2RWM3YtRkNIT0JNdnZYNm1DOGVzcVdfVE4tZXVlaGQzTlBWVlRDOVhCTjR3YllCdFYtcTc5WVd2eVYyVnloM2tyQkFMVVNiUllv?oc=5)
+
+---
+
 ### [周守仁聖誕文告｜過度強調國安造成焦慮不滿 安全和平失衡令人失去內心平安 - 追光者 Pulse HK News](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJWHVBSEFHbHlXazIwZTVzMHV2VnhQbm9oVFNvTERkaXRhUVQ0YTNGTXluMUFyS1pEbElMRTlqTWcwR2dybTZyZGl5Y19taGE5RlJz?oc=5)
 
 2026-12-23
@@ -94,6 +110,14 @@ last_modified_at: 2026-12-23
 2026-12-23
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqaENvMjh5UTRlRmZyM1RBakJ2TGRVVjhMVFNrN0pPYVpUNmZnQUN3NHp2aEFtNXFLbzR6cFhKY1ZzLVdOQmhjeFhxLU1sMERM0gFPQVVfeXFMUFZYY1RFTFo0UFhRWE1Qb0JYS09iVlkxLXBLYXFibWs3TkNqS0dlcWJXd1NzektFSkhTWlNxWS1kb2VfTVJvUzlVbGhuV25kcw?oc=5)
+
+---
+
+### [身高181公分陳彥勛出道前曝「容貌焦慮」！青春期狂冒痘曾想藏起自己 盼用音樂感動大家 - LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxNeHVBaDI4a091NUZHZWVIeUNXYi14eTNYY0p6SDQ3MTJHa1A3cWFhRE1OME9jZkV4dWxZRURWcDdzdTdTRkhzQkNLV0Z3TTA0ZHdwdjFVUEJsYkRyanpHa0xtZ01xUml0SmwxRFpaZC03ZjlFcHpTSktpNEVkcjlxRmpBMTQ3ZlY5Q2JSNEdITFBKVnRLU3dLaTVqc0dCSVkwd3NGVVBCUnFxRUFkQTJHektEMjI1R2NKcGlxbkpKdDB3VERhZm9SeGhMVUZHc2xfTWFub3lTTnUwVS1DZi1WcVRZeHB1UXZCd0pXdWpSZjh3cmx5dG1nVi1IbVlRbkJVUU9RYlY5dmRRX3pVenN4d21heFZvejNXSl8xaE50TGdDMnF6cnFLckp3cF9XMTFvTlN6Q0NyX2libk9nWWVOaVZFb0Zpc3dYelgyYmlGbnlfLURlWGRLdlNEX0pYUHFNZnA3SEIxc1J5RnVoUGYzX0QzaVEzT2taYkE?oc=5)
+
+2026-12-23
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxNeHVBaDI4a091NUZHZWVIeUNXYi14eTNYY0p6SDQ3MTJHa1A3cWFhRE1OME9jZkV4dWxZRURWcDdzdTdTRkhzQkNLV0Z3TTA0ZHdwdjFVUEJsYkRyanpHa0xtZ01xUml0SmwxRFpaZC03ZjlFcHpTSktpNEVkcjlxRmpBMTQ3ZlY5Q2JSNEdITFBKVnRLU3dLaTVqc0dCSVkwd3NGVVBCUnFxRUFkQTJHektEMjI1R2NKcGlxbkpKdDB3VERhZm9SeGhMVUZHc2xfTWFub3lTTnUwVS1DZi1WcVRZeHB1UXZCd0pXdWpSZjh3cmx5dG1nVi1IbVlRbkJVUU9RYlY5dmRRX3pVenN4d21heFZvejNXSl8xaE50TGdDMnF6cnFLckp3cF9XMTFvTlN6Q0NyX2libk9nWWVOaVZFb0Zpc3dYelgyYmlGbnlfLURlWGRLdlNEX0pYUHFNZnA3SEIxc1J5RnVoUGYzX0QzaVEzT2taYkE?oc=5)
 
 ---
 
@@ -414,30 +438,6 @@ last_modified_at: 2026-12-23
 2026-12-04
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sRW9vX2hQY0NFRUI2QThXNzVsamI2eEtQRkpNdTF0ZWVyc1ZrU3J2b1Vhd0Q4NEJ6dXNuaWU2bnlEQ0ZJQ0FsbFJOSU1nMkVGZTl4Nw?oc=5)
-
----
-
-### [焦慮只是心理作用？焦慮症5大常見迷思解析：原來這些觀念都錯了！ - Harper's BAZAAR](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHV3WnZZM2VBWm9YUlEwTGFfNEpsb3U0VWtOaTJJdkFYOEdwLXNGVktOakZtaG9MS1dybHNleXVsY2dmOWpYZ1MzVjIwTkZBWXNqVE0yeGhYRjVoV0x3NGpqRzhSdkV3RnVUdnVqVHlXS09lWHlSREdqNTZlQ21ocHVta1pKOEZRTVM3a1VFYlEwUUJLYU1LYQ?oc=5)
-
-2026-12-04
-
-來源: [Harper's BAZAAR](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHV3WnZZM2VBWm9YUlEwTGFfNEpsb3U0VWtOaTJJdkFYOEdwLXNGVktOakZtaG9MS1dybHNleXVsY2dmOWpYZ1MzVjIwTkZBWXNqVE0yeGhYRjVoV0x3NGpqRzhSdkV3RnVUdnVqVHlXS09lWHlSREdqNTZlQ21ocHVta1pKOEZRTVM3a1VFYlEwUUJLYU1LYQ?oc=5)
-
----
-
-### [徐佳瑩也有年齡焦慮？暢談魚油葉黃素「自嘲身體走下坡」](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TWDkxNi1yeWdTMmUwbFp6T19BcVIzempzNHVhSmY3Vm9kWUJsV3d4T2RjR1lFeFZXSEJEbWd0V3ItaVM3Z2ZmdXppLTR1VFlvd3h4Q3AxYkpSRHFESXc?oc=5)
-
-2026-12-04
-
-來源: [鉅聞天下](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TWDkxNi1yeWdTMmUwbFp6T19BcVIzempzNHVhSmY3Vm9kWUJsV3d4T2RjR1lFeFZXSEJEbWd0V3ItaVM3Z2ZmdXppLTR1VFlvd3h4Q3AxYkpSRHFESXc?oc=5)
-
----
-
-### [健康網》「普發1萬」抗老化！醫引美研究：生活不焦慮](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ta2pzWW1ZblZlckZhRlh2OFNkUHQybUxsUnBZUnN4RzVjQ1Z6OVRKVnBsRFBSUGxZeVlHRkxuQTZlbnlNZnF3eFg3dHQtWk1yWE9NQUNRXzhHUzRlYmRuNFBLVXM?oc=5)
-
-2026-12-04
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ta2pzWW1ZblZlckZhRlh2OFNkUHQybUxsUnBZUnN4RzVjQ1Z6OVRKVnBsRFBSUGxZeVlHRkxuQTZlbnlNZnF3eFg3dHQtWk1yWE9NQUNRXzhHUzRlYmRuNFBLVXM?oc=5)
 
 ---
 

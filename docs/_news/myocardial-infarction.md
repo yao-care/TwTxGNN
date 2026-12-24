@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心梗 (myocardial infarction) 相關新聞"
+title: "心肌梗塞 (myocardial infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
+description: "心肌梗塞 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
 permalink: /news/myocardial-infarction/
 last_modified_at: 2026-12-24
 ---
 
-# 心梗 (myocardial infarction) 相關新聞
+# 心肌梗塞 (myocardial infarction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
-<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
+<p class="key-answer" data-question="心肌梗塞 (myocardial infarction) 有什麼相關新聞？">
+<strong>心肌梗塞 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心梗」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心肌梗塞」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,14 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 相關新聞（50 則）
+
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+
+2026-12-24
+
+來源: [Heho健康](https://heho.com.tw/archives/390842)
+
+---
 
 ### [強冷空氣來襲！醫曝「跌破15度注意」：每降1度心梗風險增1.6%](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nSVktOHNKTXoySm5lVDFRS3gtTVRINTlHOGFZWVZmUnR2c0N0NURQTHhKMGI1a0JnalRGLWZsLVNnOFRDTTUwVUFWa21hRXA4?oc=5)
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-24
 2026-12-05
 
 來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkZVFqWnZmUXB3bDdUMndMU0hkaHJKdjNJZDl0M2RZQlFYTFQ1eTkyb3p5NjFidGFZT081RUpYMWF4VmhNelM4UlVtc2xWX3NpdXVCUzU1RUpmQ3I5MS1JU0FRdm84dldubVNoY3hyaUNzRExlYXRBS0VyZFE?oc=5)
-
----
-
-### [討論牆 | 吳明賢傳心梗搶救中！2天前才感嘆「內科住院醫招收率創新低」 醫師也共鳴 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOb1hTWXdjdl9mT1Y1cWFRdFZYdzB4M2s1U283NlRjT09rUVotS2VlT3VZOTlKUlFRejRmRnVnM0pKSkhfMEFOUjhBc2NwRF9mSlV3WmM2ZWtwQ3ZhWktweV9HZ3M?oc=5)
-
-2026-12-04
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOb1hTWXdjdl9mT1Y1cWFRdFZYdzB4M2s1U283NlRjT09rUVotS2VlT3VZOTlKUlFRejRmRnVnM0pKSkhfMEFOUjhBc2NwRF9mSlV3WmM2ZWtwQ3ZhWktweV9HZ3M?oc=5)
 
 ---
 

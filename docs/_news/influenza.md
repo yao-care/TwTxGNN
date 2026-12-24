@@ -40,11 +40,27 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [網傳「中國醫院爆滿」疾管署說明中國呼吸道疫情處高峰且以A型H1N1流感為主 新疆MERS並非不明病毒 國內則流感及新冠疫情處低點持平 疾管署持續監測](https://www.mohw.gov.tw/cp-16-88888-1.html)
+
+2026-12-24
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88888-1.html)
+
+---
+
 ### [為什麼特別容易得流感？哈佛醫師揭抽菸如何影響呼吸道防禦力，每天睡飽很重要](https://news.google.com/rss/articles/CBMie0FVX3lxTFAxWFJQcEVWdEE3endIVk1USUswVDhHR2FwTkZXYVYzTGV5N2pJQ1Fob2hFVjl0LUg0Y0xaMU9CRkM5WkpqUzFDTk5iYkFXWnl1bGpubW9CSTVkdms0NENiT3pNSHA2WUllR1ZkVVUxanc1TnVVN2g4ZzNObw?oc=5)
 
 2026-12-23
 
 來源: [ELLE](https://news.google.com/rss/articles/CBMie0FVX3lxTFAxWFJQcEVWdEE3endIVk1USUswVDhHR2FwTkZXYVYzTGV5N2pJQ1Fob2hFVjl0LUg0Y0xaMU9CRkM5WkpqUzFDTk5iYkFXWnl1bGpubW9CSTVkdms0NENiT3pNSHA2WUllR1ZkVVUxanc1TnVVN2g4ZzNObw?oc=5)
+
+---
+
+### [流感疫情提前4周預測？ 星國用AI、台灣也有預報站| 世界萬象| 全球](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mb3RMdUY1VEsyU1R2Q2ZjYl8tM2owS0JrRTVmaVBpVWliVXQwRnhib2pMN1VJOWVLYm1XSHFfUlRMa2lQdEhRNzdrM3hSYWRu?oc=5)
+
+2026-12-23
+
+來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mb3RMdUY1VEsyU1R2Q2ZjYl8tM2owS0JrRTVmaVBpVWliVXQwRnhib2pMN1VJOWVLYm1XSHFfUlRMa2lQdEhRNzdrM3hSYWRu?oc=5)
 
 ---
 
@@ -422,22 +438,6 @@ last_modified_at: 2026-12-24
 2026-12-17
 
 來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oSU14N1d5czd4ZTMzZjRVZ1NjRlN1Vk9YT1haVHZWYlJyYi13Z3d2cXp4cmFSZThwLVNFWFdjWTN0VXlyTmVJWXZMbTM3Sjg?oc=5)
-
----
-
-### [彰化流感疫苗接種率長者、幼兒仍待提升 衛生局籲把握公費機會](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tU0ViSlQ5bXRURUpZaWZqbFpPQUR0ME4yQl8xN2FqWGJtZ0NUVHljREg2X0pvajljd1Y2NlM1UFllRFV5UzA3bFVJME4?oc=5)
-
-2026-12-17
-
-來源: [https://www.atanews.net/](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tU0ViSlQ5bXRURUpZaWZqbFpPQUR0ME4yQl8xN2FqWGJtZ0NUVHljREg2X0pvajljd1Y2NlM1UFllRFV5UzA3bFVJME4?oc=5)
-
----
-
-### [彰化1鵪鶉場確診感染高病原禽流感 撲殺全場10萬多隻鵪鶉](https://news.google.com/rss/articles/CBMiUEFVX3lxTE44cHh6aU5lXzU5Z19KcWxoeF9YOFN2YkotdmxDN1pURFl0OElRdnhIUE5CRldQVWhxTEZmMzRTQ2drOVpWdXhydHcwMnZXcUdW0gFWQVVfeXFMT1UxamJHdlVMWXFnV0xQWVplcWd4NUktOE5kNjR6RWczVkdKc2luOGJOWmctdUdUSGEzS1l6Y2Zra2N6LUVGbzU5Z1pRQURLT2JuSC1kN1E?oc=5)
-
-2026-12-17
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE44cHh6aU5lXzU5Z19KcWxoeF9YOFN2YkotdmxDN1pURFl0OElRdnhIUE5CRldQVWhxTEZmMzRTQ2drOVpWdXhydHcwMnZXcUdW0gFWQVVfeXFMT1UxamJHdlVMWXFnV0xQWVplcWd4NUktOE5kNjR6RWczVkdKc2luOGJOWmctdUdUSGEzS1l6Y2Zra2N6LUVGbzU5Z1pRQURLT2JuSC1kN1E?oc=5)
 
 ---
 
