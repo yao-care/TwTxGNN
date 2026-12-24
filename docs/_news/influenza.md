@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 流感 (influenza) 相關新聞
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 相關新聞（50 則）
+
+### [為什麼特別容易得流感？哈佛醫師揭抽菸如何影響呼吸道防禦力，每天睡飽很重要](https://news.google.com/rss/articles/CBMie0FVX3lxTFAxWFJQcEVWdEE3endIVk1USUswVDhHR2FwTkZXYVYzTGV5N2pJQ1Fob2hFVjl0LUg0Y0xaMU9CRkM5WkpqUzFDTk5iYkFXWnl1bGpubW9CSTVkdms0NENiT3pNSHA2WUllR1ZkVVUxanc1TnVVN2g4ZzNObw?oc=5)
+
+2026-12-23
+
+來源: [ELLE](https://news.google.com/rss/articles/CBMie0FVX3lxTFAxWFJQcEVWdEE3endIVk1USUswVDhHR2FwTkZXYVYzTGV5N2pJQ1Fob2hFVjl0LUg0Y0xaMU9CRkM5WkpqUzFDTk5iYkFXWnl1bGpubW9CSTVkdms0NENiT3pNSHA2WUllR1ZkVVUxanc1TnVVN2g4ZzNObw?oc=5)
+
+---
 
 ### [流感疫情提前4週預測？ 星國用AI、台灣也有預報站 - 台灣醒報 Awakening News Network](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xVFY2M3p5TGhlV1RybGVjMURqa1lpRE9YZDVvSS1xWnpTQkZlMUJCTlVoTWRiSVdHVVZ0Wm82Y2lvYnBhX0s4QVRWaHU0OC1fVjdBMEpvMA?oc=5)
 
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-23
 2026-12-17
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE44cHh6aU5lXzU5Z19KcWxoeF9YOFN2YkotdmxDN1pURFl0OElRdnhIUE5CRldQVWhxTEZmMzRTQ2drOVpWdXhydHcwMnZXcUdW0gFWQVVfeXFMT1UxamJHdlVMWXFnV0xQWVplcWd4NUktOE5kNjR6RWczVkdKc2luOGJOWmctdUdUSGEzS1l6Y2Zra2N6LUVGbzU5Z1pRQURLT2JuSC1kN1E?oc=5)
-
----
-
-### [接種流感疫苗 賺450枚健康幣](https://news.google.com/rss/articles/CBMiUkFVX3lxTE43S2oyWDNsX3I3Y3dhb3hKdWV0dHhNX2RUbUJ4TEhQamM5OWVKXzNhSHlRQV9Xa3pPSmdhLXpEQlVUd3RSUVVyUWthTFBma3cxbmc?oc=5)
-
-2026-12-17
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE43S2oyWDNsX3I3Y3dhb3hKdWV0dHhNX2RUbUJ4TEhQamM5OWVKXzNhSHlRQV9Xa3pPSmdhLXpEQlVUd3RSUVVyUWthTFBma3cxbmc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 相關新聞（50 則）
+
+### [乳癌康復者心血管風險恐遭嚴重低估 研究指現行預測模型失準近半 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPRFQ5OXdXWnk1bmlkcjJUMEtYRDdPakp6MV9EWmlEOVJYMldVaFZBSmRkYjNlOUlEdXNicE51QjBlOE0yeHBXa2g5Um15QjVCTHJfTFN0dnptM1c4VzJQY05WU3ZDV2NQVUpDQjN2dEl6QTRxNWNuQjNlYTRMSHplbjdQYi1ybFhSdkNqV3hremp1aHBTSjlndjBxMEVwa09CYVZNMnJSVXl6blVBblpzU0NQVHc0MnNPRXRqNGhpM0VQbWR6V1lLbVFzMS1ibnlBbFYtb2k4Qy1TWll2MWpURXRnWExucFNMTm1FYmxXbV96UjVDX2txSGtjZWczTnMzRnctazZaaWUwYzZkT1oyUHRuRTlPVmdrR1lsejFGNDhqV1p6alhoMERuc21IeHhKckNXQUMyOGJxTmFFTV9oZ1ZMRGQ5NVhxYk5ldVhGNklHc1RINnc4MUo4YVpHblhhUmxMUnFVbUpOdWJWdGltOGN5amotdHRhVV9QZzZRdWNuRVctaTVfUllPel9QbmZmSEZPd1dyLU1zSHdWYklHZUNUNDQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPRFQ5OXdXWnk1bmlkcjJUMEtYRDdPakp6MV9EWmlEOVJYMldVaFZBSmRkYjNlOUlEdXNicE51QjBlOE0yeHBXa2g5Um15QjVCTHJfTFN0dnptM1c4VzJQY05WU3ZDV2NQVUpDQjN2dEl6QTRxNWNuQjNlYTRMSHplbjdQYi1ybFhSdkNqV3hremp1aHBTSjlndjBxMEVwa09CYVZNMnJSVXl6blVBblpzU0NQVHc0MnNPRXRqNGhpM0VQbWR6V1lLbVFzMS1ibnlBbFYtb2k4Qy1TWll2MWpURXRnWExucFNMTm1FYmxXbV96UjVDX2txSGtjZWczTnMzRnctazZaaWUwYzZkT1oyUHRuRTlPVmdrR1lsejFGNDhqV1p6alhoMERuc21IeHhKckNXQUMyOGJxTmFFTV9oZ1ZMRGQ5NVhxYk5ldVhGNklHc1RINnc4MUo4YVpHblhhUmxMUnFVbUpOdWJWdGltOGN5amotdHRhVV9QZzZRdWNuRVctaTVfUllPel9QbmZmSEZPd1dyLU1zSHdWYklHZUNUNDQ?oc=5)
+
+---
 
 ### [睡覺打呼竟影響中風恢復？亞東研究：睡眠治療有助心臟、神經健康](https://heho.com.tw/archives/390766)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE01ZkJYT1Qxdllrd0E1MFFmVEFacVNPSi1JQjhxTG90X0puaGY3ZGRiU09jSjg1NS1SYmZhWTFiMnBiRU80ZVhsMGN4cUdPOUNieEt4X284Ylh5QmdENVU5TWczWkRXMXUwR2Z3YlZGVGN4U1FXS3ln?oc=5)
-
----
-
-### [乾癬恐增心血管疾病風險 醫：50歲以下患者出現心臟問題 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQaTREWWFDbTQ0YWVQelZvRkl2NEYtUTlNOVpYVENlU29hS1Nlb19lRmxfMmxoVU8zLW5FSklpRklEdFZubUlnUjJFNnhFWUx5X05ldU5zdm9TckdFQ3FISHdqd1JWNUNvc1hKNzVzVFBZMTd5SUstQU9xUXY3Y2NsdTdoQUxmZWpDQnVITmxzWGp4aVdEN1hyZVFDQ0kxU2ZsWWwzaUdTSlFUeFpkZ2tZWUVCOEFBN095SnFOTzJyNFlZSnExN3ZvOXZzTFViMFZTZ3V5MEhQR3NRME02YmcxRFZxMm9OLU9IQVh4T2lvSWpuaVdtY3AyU0l5NFBOamE1T3ZpdU9nRFdsMU80MDlLQ0tLbThjNTVaUjRJVFhRVlRQVnZQcWlvLWtCTjcwcUlTWjA1QXBfcnNPaHRScXVUa2RzTTNPcnFlRk42Z1VzMFQyTDBWc013UHZLc2tPRm03?oc=5)
-
-2026-12-11 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQaTREWWFDbTQ0YWVQelZvRkl2NEYtUTlNOVpYVENlU29hS1Nlb19lRmxfMmxoVU8zLW5FSklpRklEdFZubUlnUjJFNnhFWUx5X05ldU5zdm9TckdFQ3FISHdqd1JWNUNvc1hKNzVzVFBZMTd5SUstQU9xUXY3Y2NsdTdoQUxmZWpDQnVITmxzWGp4aVdEN1hyZVFDQ0kxU2ZsWWwzaUdTSlFUeFpkZ2tZWUVCOEFBN095SnFOTzJyNFlZSnExN3ZvOXZzTFViMFZTZ3V5MEhQR3NRME02YmcxRFZxMm9OLU9IQVh4T2lvSWpuaVdtY3AyU0l5NFBOamE1T3ZpdU9nRFdsMU80MDlLQ0tLbThjNTVaUjRJVFhRVlRQVnZQcWlvLWtCTjcwcUlTWjA1QXBfcnNPaHRScXVUa2RzTTNPcnFlRk42Z1VzMFQyTDBWc013UHZLc2tPRm03?oc=5)
 
 ---
 

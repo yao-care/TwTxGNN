@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cytarabine 的相關健康新聞報導。原適應症：急性顆粒白血病及其他急性白血病（衛署藥輸字第001879號）；抗腫瘤劑（衛署藥輸字第025603號、...。預測適應症 9 個。"
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Cytarabine 相關新聞
@@ -28,7 +28,7 @@ last_modified_at: 2026-12-23
 <li><strong>原適應症</strong>: 急性顆粒白血病及其他急性白血病（衛署藥輸字第001879號）；抗腫瘤劑（衛署藥輸字第025603號、衛部藥輸字第028975號）</li>
 <li><strong>證據等級</strong>: L4</li>
 <li><strong>預測適應症（9 個）</strong>:<ul>
-<li>small cell lung carcinoma</li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 小細胞肺癌</span></li>
 <li>primary pulmonary lymphoma</li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 <li>pulmonary blastoma</li>
@@ -101,6 +101,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「白血病」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQWnpITElHOTFia3dWLTJjNFhseDZabUdMUzN6Y3pXLTlVYXE2ZG9mNGhGUWtvS3RTVDV1aURxeG4yZ3ZDSXo0UlFieG1uTFJieThMOUMyeXNKbHA5akx0a3ZRR0REeTlmaE5rMGh5cTNtSzJtVjEtaDJ5NGlNOWFGRDIzaWZRSzc0Y0g1MnU5ckM2SnJucmx5dElCZ0ZRUjhVQzZ4cUgxVEE5dFVlY0xaR2dqNUY4dG1VdVRkNmNRcGdPS1pvY21KcXQyWWNPOC00RUJnQUJmVVIxdjB2ZU1qR2hJYzBEblp2LVhPZUs2YmZiaHdyLXJOVDFibEsyVXFTS1pzRWtZQW5CRkdaUjJCUzFham5jOUpscFBMeFBvMjNtN3dsd1dUMEhuSjZuZDUtc0NLRl92QzZrU3hmUW4ycDF0aFBTT2pHMEhrWUtQVkt4dlN3NldCQmJPMnAxcHItUDBDX0NqWGw?oc=5)
+
+---
+
+### [5旬男肩痛竟是小細胞肺癌 新技術助精準切片確診](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Vc1ZCVTU0MkY1Q2ZrTUxlN0haTC1pRl9NbkhNMjBzSzlLUzZxSVZXdEJSdGw0REQtZFdvZGRwSlRFNFcweEF1WFlUU1FXYkg2bDFicXBPYWRkbzNucS1vMWk2X3o?oc=5)
+
+2026-12-23 <span class="news-indication-tag">小細胞肺癌</span>
+
+<span class="news-basis">對應：「小細胞肺癌」→ 預測適應症「small cell lung carcinoma」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Vc1ZCVTU0MkY1Q2ZrTUxlN0haTC1pRl9NbkhNMjBzSzlLUzZxSVZXdEJSdGw0REQtZFdvZGRwSlRFNFcweEF1WFlUU1FXYkg2bDFicXBPYWRkbzNucS1vMWk2X3o?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SRldQOW93YmFLcUpzNVVOU1RXeldocnVYZHdyamQwc1c1cG5UVnQ1bVNHUi1KZUFqMkt0Q0diTFpTUmM1c2xtdHZYWGRFX2dwYlE?oc=5)
-
----
-
-### [洛加大研究：洛杉磯富裕社區血癌激增 或與這設施有關](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rbUJnN0oxY051bEdQWnBpTDNDWWRhZkFPWUYyVmRPd0ZSSW1KQzk0QmlVT1MzeU1QWXI2RDJ6SXZCQk41QjZDNkFIRWRUZ0dRUzNsQXhNZ2tJU1NhSGZ0R0dGUV9ISVHSAWdBVV95cUxOa21CZzdKMWNOdWxHUFpwaUwzQ1lkYWZBT1lGMlZkT3dGUkltSkM5NEJpVU9TM3lNUFlyNkQyekl2QkJONUI2QzZBSEVkVGdHUVMzbEF4TWdrSVNTYUhmdEdHRlFfSElR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 中風 (stroke) 相關新聞
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 相關新聞（50 則）
+
+### [一大笑就漏尿！6旬婦怕出糗不敢出門 微創「尿道填充」15分鐘找回乾爽自信](https://heho.com.tw/archives/390760)
+
+2026-12-24
+
+來源: [Heho健康](https://heho.com.tw/archives/390760)
+
+---
 
 ### [突發四肢無力不一定是中風！醫揭甲狀腺毒性週期性麻痺警訊，嚴重恐引發致命心律不整](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
 
@@ -304,19 +312,19 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [經常頭痛恐是腦動脈瘤警訊？吳明珠曝降壓祕訣 喝菊花茶護血管防中風 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
-
-2026-12-18
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
-
----
-
 ### [68歲性學權威簡邦平猝逝！心臟驟停 不是心梗、無中風，醫揭心律不整警訊 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WbkMwdGNYc2tPSHd6alg0dHdDenJoS1Y2WWtMU2pIdFQxU2hqT3RGOVRDMkYyNGdmQk9PdmRjaTZQek0xaUw1YXNfNlV5QWlFVEZn?oc=5)
 
 2026-12-18
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WbkMwdGNYc2tPSHd6alg0dHdDenJoS1Y2WWtMU2pIdFQxU2hqT3RGOVRDMkYyNGdmQk9PdmRjaTZQek0xaUw1YXNfNlV5QWlFVEZn?oc=5)
+
+---
+
+### [經常頭痛恐是腦動脈瘤警訊？吳明珠曝降壓祕訣 喝菊花茶護血管防中風 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
+
+2026-12-18
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-23
 2026-12-17
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMia0FVX3lxTE1Bb2hGYlNGTWhtR041Zk12eWpLSTllbi1OOHNMUGVVUFJPU2tEV3U4REFva3RGaFliMGhoX2I0dDBReE96U0hoVy1IUm5UaVFWaU1iZVVwaF9PVVFHMUM5NW1iRzZiSFY3V1l3?oc=5)
-
----
-
-### [每天運動、飲食規律還是中風！68歲男突臉歪手無力](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12QW0wXzFObHVBdzdlTnpHcUgxTkF4dHp5bkRNdkFmdW1idVNuU3AzeThQeDh1a2x2WUdFR1FvMXpCd25ZQld1TXdqTko2SDBZV1hz?oc=5)
-
-2026-12-17
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12QW0wXzFObHVBdzdlTnpHcUgxTkF4dHp5bkRNdkFmdW1idVNuU3AzeThQeDh1a2x2WUdFR1FvMXpCd25ZQld1TXdqTko2SDBZV1hz?oc=5)
 
 ---
 

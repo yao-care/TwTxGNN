@@ -3,9 +3,9 @@ layout: default
 title: "子宮肌腺症 (endometriosis of uterus) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "子宮肌腺症 (endometriosis of uterus) 的相關健康新聞報導。3 則新聞、2 個相關藥物。"
+description: "子宮肌腺症 (endometriosis of uterus) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
 permalink: /news/endometriosis-of-uterus/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-24
 ---
 
 # 子宮肌腺症 (endometriosis of uterus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="子宮肌腺症 (endometriosis of uterus) 有什麼相關新聞？">
-<strong>子宮肌腺症 (endometriosis of uterus)</strong> 目前有 <strong>3 則</strong>相關新聞報導，2 個相關藥物。
+<strong>子宮肌腺症 (endometriosis of uterus)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（8 則）
+
+### [討論牆 | 經痛、經血量多困擾12年 中藥調理4個月改善子宮肌腺症 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44X2NxWEZkVGEweW9mNWZJZmhmN2t1S2duMzlvMmhqdUk3cnJqN2h3bkJJTlVFb1RqM1Q2VVp2N1oxaFh2NE9hNlFfVm1RN1ZYUzdTRGJtUjE2bjlSX2JjT3Q1NHc?oc=5)
+
+2026-12-23
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44X2NxWEZkVGEweW9mNWZJZmhmN2t1S2duMzlvMmhqdUk3cnJqN2h3bkJJTlVFb1RqM1Q2VVp2N1oxaFh2NE9hNlFfVm1RN1ZYUzdTRGJtUjE2bjlSX2JjT3Q1NHc?oc=5)
+
+---
+
+### [經痛、經血量多困擾12年 中藥調理4個月改善子宮肌腺症 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnFMTVBtRjhTRktvaHZwZ0l3V09fQUpkV25acm84bTBYTXdodTZleWNzZmhla3lCVElhNkg3LUprYWp0VEZHRmdSSVFzSzE2bHpuUkZCZ0JRLXdhOUdDTmZpbWZhbkdTMjdwclZaZ0lRd0VaNm1ISXRLcVBjTVp3d2owWmpqU2dWWUR0NW5xWXcxZw?oc=5)
+
+2026-12-22
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnFMTVBtRjhTRktvaHZwZ0l3V09fQUpkV25acm84bTBYTXdodTZleWNzZmhla3lCVElhNkg3LUprYWp0VEZHRmdSSVFzSzE2bHpuUkZCZ0JRLXdhOUdDTmZpbWZhbkdTMjdwclZaZ0lRd0VaNm1ISXRLcVBjTVp3d2owWmpqU2dWWUR0NW5xWXcxZw?oc=5)
+
+---
+
+### [中藥治療可改善經痛、經血 子宮肌腺症 未必要開刀](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RcHFiMEJqN182cWlmZ1Y5bFUwdy1ocy02NHg0eXVDNWF5RFAwOWVnUWVoSVhUdGtGeUZKeGo3OGF6d2Jtd2pnSy1SQ3pkRzZVT09ibkU3ZjdmZHM?oc=5)
+
+2026-12-22
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RcHFiMEJqN182cWlmZ1Y5bFUwdy1ocy02NHg0eXVDNWF5RFAwOWVnUWVoSVhUdGtGeUZKeGo3OGF6d2Jtd2pnSy1SQ3pkRzZVT09ibkU3ZjdmZHM?oc=5)
+
+---
+
+### [女子患子宮肌腺症經血多到穿紙尿褲中醫調理改善| 生活 - 中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9obDFiZFgzUEpaWnVEdEN5NS1xNUtiZzh6dUdQd3EzcDFBUEZXTUlZRXF3TDBuMUQ0M0xobWZxY3pCNEVQenZ4REpTY2FpaHdON0JsTTJVQW1oQWtNUkpZ?oc=5)
+
+2026-12-22
+
+來源: [中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9obDFiZFgzUEpaWnVEdEN5NS1xNUtiZzh6dUdQd3EzcDFBUEZXTUlZRXF3TDBuMUQ0M0xobWZxY3pCNEVQenZ4REpTY2FpaHdON0JsTTJVQW1oQWtNUkpZ?oc=5)
+
+---
+
+### [子宮肌腺症未必要開刀！ 中醫可有效改善經痛、血量及腫瘤指數](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81cS1aZVc5aWR2Wk1nNzR1SUNOV1VYSl9aX1NQR0dQeExlR1FQcXUwcDJaRWRVZmU5SkNPd2ctRnB6VmtPVjJFbW9rVmJMdG1jandkQnBDcEhlZGVBMHJKSUFfWHk?oc=5)
+
+2026-12-22
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81cS1aZVc5aWR2Wk1nNzR1SUNOV1VYSl9aX1NQR0dQeExlR1FQcXUwcDJaRWRVZmU5SkNPd2ctRnB6VmtPVjJFbW9rVmJMdG1jandkQnBDcEhlZGVBMHJKSUFfWHk?oc=5)
+
+---
 
 ### [45歲女突經血暴增罹「子宮肌腺症」　醫示警3大症狀](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JaTlhN1gzamh5dGF1enJmZzdtUlhNR1h2aU5Ka0VWU2xZOEw4WDE2a205WThYSGxKNE5jLUtUX2ZMc0c1MkR0aDFpX3ByUFM10gFPQVVfeXFMUElsY3I5UmZjNzQxYktHNXVLTTVhRVRQakxVUVRGVHZjeGFNZjlNLUNkTDJyeXM0NVRCNTBkVFBWSDZRaTNZWW1ORFFuNWU3MA?oc=5)
 

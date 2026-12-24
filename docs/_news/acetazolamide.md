@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Acetazolamide 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 相關新聞（50 則）
+
+### [新型瓣膜9月納健保！男罹「先天心臟病」逛街險休克 成全臺首批受惠患者](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Njk5Y0VIbi1tc05scUtfNGltNUgtOURmdGRsakpodjFkNm81d2lpeXRQbGxPTnk3Zlh4Y2txTmlXcnBiQlNVc2pmaDlLRFdMLWV5ZjZR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Njk5Y0VIbi1tc05scUtfNGltNUgtOURmdGRsakpodjFkNm81d2lpeXRQbGxPTnk3Zlh4Y2txTmlXcnBiQlNVc2pmaDlLRFdMLWV5ZjZR?oc=5)
+
+---
 
 ### [眼袋浮腫是慢性過敏？面部現9大異樣恐是中風心臟病大病前兆](https://news.google.com/rss/articles/CBMingNBVV95cUxQRHFERmRWcDN4anZkMnZtMndaR2dhZlVmbjJGSTEtaEd6Uy1hYVNBeE5PZlVQVHB4QlE3X3F2dVFUM3drYnVuRnF1Y0dneUJTLUdMYlhIMFgzSVRtRV9rOU5lbHB6cS1NSGRCT3JsWF9HY0NGQW5IbVV1VjRaZzVUX3pfeXNvRVQ1aU91TkVRbjRMSFBzVWFCMlgtdExlb01HU1lvbk1WSTlmVGdmdkZTTm13SlJQSDVmTHV2Vll4ZmYxaUtKUDhxeXhaYU8xMktrNUVjVFQ0TWk0aUdhc0NzckhzV3A4YXRTWldVaHR3UVhXUDdobFlySE9saVRVN3hSUE1odDhjZHBwM1B3ejVOdkRmMnQ3NUdzRjRMY0xmM04tU09NOFFEeXUxOG9qOTZyVEJ6YXlZaVhGT0FYNU5xRHRCX2hVUThNbDRDNk1rOGkwaXpoa2xDcWRTMlZhOGEtbWRBTmZiUUwxRUFLcTVLSzkySzVxY25rWGxTSnJkZmVBUkQ4WENtRHhPYlBLT1FlNEhMeUZVQm45RzRaRnc?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSWRNUEhMOEFJSndGNnk5WHVyWDg1dnRQR0V6ZFFIYnM3VFFSZlNtYnNXenJ3bE40ektXLXJYSFdPZlowMFdmb0MzWHpCaEk2aklwdW1mWC1idW5aME9sSTBEVkgwTUlvczZpSnNkdjVkTmNKelFIN3RscmJQVkVSdDVHMFl0YVlMRkcyWkNyOEFVdHhSd1ZCWER2bW8wdkdNN0gwbVBtcE9TazdVRzBYTjNiaEdIZTZyblpVZUZIeDM5eWhjaWxLUGt5RG5CSjdNdThNbDdoSWxScHB3WDFJVTB1Q1FyN0JFV3p4UDZTbFY3c0NvS2tzZXNEUTRWTkxXVXBwQlRPdkhya1pXSkYxZzg3cWZyRlZheW9vUW8ySGF0VnRWaV9oTw?oc=5)
-
----
-
-### [頸部與腿部動脈斑塊 醫學研究揭露隱性心臟病新線索 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNaVAtcExKYl9lN2JTWHo5TVNhMVNBUDdVT0FFSWdzcmpVNEVYV3RBWlBpUEFTT0RMbFJqc2tXYnM1OTl5U0tkajhqbWlzd1loM2J6Q1hMYWF5U2Z0akd5SUk2ZFBrYkhzQUVaZHRNdHVWWEliXzIyUkstV3JxaEJiWmM5MGZXTWNWekZOc2NIQlJtU2xnR2x5NXgzQncyeDhGc2JjZEVEQ3dDeHhLdzlVVXkyeWl2SkJmX3JVY0d1SUgzakVSWUt6TmNoMlNKZlhpZklXQ0xRNnUzNTNJbGNoTVdtUDEyYWpWT0hYTVJCUmRTaHFqVzZFN1JPRFMyQktwb3lzeUtVaGZVNW45NkVNN2ZXYnRoWk9GSTdGbkVrMWVhRE1ldUJqanBPamJHdzEwc05fX3B0eVQxYy1LWURJVFpndWNvaE5IdVYzV3BlSzZpU05YY0swanBXTkc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNaVAtcExKYl9lN2JTWHo5TVNhMVNBUDdVT0FFSWdzcmpVNEVYV3RBWlBpUEFTT0RMbFJqc2tXYnM1OTl5U0tkajhqbWlzd1loM2J6Q1hMYWF5U2Z0akd5SUk2ZFBrYkhzQUVaZHRNdHVWWEliXzIyUkstV3JxaEJiWmM5MGZXTWNWekZOc2NIQlJtU2xnR2x5NXgzQncyeDhGc2JjZEVEQ3dDeHhLdzlVVXkyeWl2SkJmX3JVY0d1SUgzakVSWUt6TmNoMlNKZlhpZklXQ0xRNnUzNTNJbGNoTVdtUDEyYWpWT0hYTVJCUmRTaHFqVzZFN1JPRFMyQktwb3lzeUtVaGZVNW45NkVNN2ZXYnRoWk9GSTdGbkVrMWVhRE1ldUJqanBPamJHdzEwc05fX3B0eVQxYy1LWURJVFpndWNvaE5IdVYzV3BlSzZpU05YY0swanBXTkc?oc=5)
 
 ---
 

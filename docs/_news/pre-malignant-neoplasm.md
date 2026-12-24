@@ -3,9 +3,9 @@ layout: default
 title: "癌前病變 (pre-malignant neoplasm) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "癌前病變 (pre-malignant neoplasm) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
+description: "癌前病變 (pre-malignant neoplasm) 的相關健康新聞報導。6 則新聞、2 個相關藥物。"
 permalink: /news/pre-malignant-neoplasm/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 癌前病變 (pre-malignant neoplasm) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="癌前病變 (pre-malignant neoplasm) 有什麼相關新聞？">
-<strong>癌前病變 (pre-malignant neoplasm)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
+<strong>癌前病變 (pre-malignant neoplasm)</strong> 目前有 <strong>6 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [口腔癌前病變會不會惡化？美研究揪出關鍵免疫特徵 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQSlFoMWdNNnNfbkxxTjNIN1kwalE0QnA2ejkzRWJ3dkhVaHo4dVJqaXFwRGNGSG9UYWpKQUJnWnlTdTdOZ2RhWTBTOUhZdFZ3Nk5VWEd4SUNXTU5mSVByaFlRYWNHS0tnaWNjTlVhZFZodHRESFN3b0tpOUZZaVo0Rld1bW9yMk5CdW1yTWRZdWVWcGh5VHJmY2pROXFTQ1ozdlpYTnZzaWIwblhTVkhXWVVFYVNpVHBpTDJUZUc3RW13MFUxZlR5eVd1T1R4Z0w2bUpra2tDdXZNRlBFT2NzYXcyLXdGZDZ1UzQ5dFJORThVLUdxWlg0MjN5WldtemtEb201RGhBU0s0R2VKV0stb0ZDc0hMT3p0U0F4TUFFcWhaTW5xM0RCZw?oc=5)
+
+2026-12-24
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQSlFoMWdNNnNfbkxxTjNIN1kwalE0QnA2ejkzRWJ3dkhVaHo4dVJqaXFwRGNGSG9UYWpKQUJnWnlTdTdOZ2RhWTBTOUhZdFZ3Nk5VWEd4SUNXTU5mSVByaFlRYWNHS0tnaWNjTlVhZFZodHRESFN3b0tpOUZZaVo0Rld1bW9yMk5CdW1yTWRZdWVWcGh5VHJmY2pROXFTQ1ozdlpYTnZzaWIwblhTVkhXWVVFYVNpVHBpTDJUZUc3RW13MFUxZlR5eVd1T1R4Z0w2bUpra2tDdXZNRlBFT2NzYXcyLXdGZDZ1UzQ5dFJORThVLUdxWlg0MjN5WldtemtEb201RGhBU0s0R2VKV0stb0ZDc0hMT3p0U0F4TUFFcWhaTW5xM0RCZw?oc=5)
+
+---
 
 ### [討論牆 | 胃食道逆流！六旬婦檢查驚見癌前病變！「內視鏡射頻消融術」及時阻斷癌化風險 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE12dmw3MkRlbjF5bGZzSGNkVlBnWXplRVVaQ3o2SzFUNDJjSWl5SDhPYUw1cXpxekx1akVfVTRhc01EcUItb1d2WXNuMVpQYjVWd3RtbXN6aDhmdlhKc29IaHpueGo?oc=5)
 

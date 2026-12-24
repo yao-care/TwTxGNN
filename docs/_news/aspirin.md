@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "aspirin 的相關健康新聞報導。原適應症：退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）; 退燒、止痛(緩解頭痛、牙痛...。預測適應症 7 個。"
 permalink: /news/aspirin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # aspirin 相關新聞
@@ -41,6 +41,96 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 相關新聞（50 則）
+
+### [強冷空氣來襲！醫曝「跌破15度注意」：每降1度心梗風險增1.6%](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nSVktOHNKTXoySm5lVDFRS3gtTVRINTlHOGFZWVZmUnR2c0N0NURQTHhKMGI1a0JnalRGLWZsLVNnOFRDTTUwVUFWa21hRXA4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nSVktOHNKTXoySm5lVDFRS3gtTVRINTlHOGFZWVZmUnR2c0N0NURQTHhKMGI1a0JnalRGLWZsLVNnOFRDTTUwVUFWa21hRXA4?oc=5)
+
+---
+
+### [天冷猝死｜章家瑄老公施柏全睡夢中猝逝寒流來襲清晨叫不醒疑心肌梗塞奪命醫揭5情況氣溫驟降易猝死【附10大猝死徵兆】](https://news.google.com/rss/articles/CBMi9wVBVV95cUxOY2JTWXRwcFE1OHF2aklKVWtONjByYlBkRmJZRUhMSUYtRjVPMmoyc0JUWTcxdTBRNVEyMXRCTjN4b0FpVUZWT3M1cERDOHhIa0ZzUGZWVWJOOVR6Sy1fSnE0eUNsTW9PRlY3N0NORFYzblFjVjhKSWthY3NNNnVsRkpxVmpCb0JhS3JGd2RTSHZrbmlyRGNXNjdZTFBGS0s2c2QtaEN4RlhVSkRVS2djblk3SmlOeWFJVjVNNzBDN2VRMUdjYjBWY3dMS25XbzR2cmI0akpfU0xsMGM5M2VXTjRtTUNDbmhvYmxwd1Rjei1HYWRQZGpZRnNEUkFGYjNzNEdILW9wcExrdE5xWjNnV1JzMy1DdVZzSzF4TkcyaVZoNU1JWVhXUThER1A3dlUzNkxFd1RaVG4tRUpBc2draGhNNW1GMklTcl83OHA2bDJ6YmRrM3ZTbnVBVlU2YUdCdklqTEo5RHVwSWlNSl9DV0VqWVR1WTdGNVplSXhRcTBGNGxMTFctRTNoRnFCTGNFRWo4WjVrMnBROTZTazQ0SlYwNEsxSG5hNS02SHFMQlBPYTd1Zl9yOGU1MVFHWkptU21Oc1hqUGtyV2MxUE9fUjZEYURQbmo2dGk2d0w2SHA1MnZjVWNUWFRpbF90YkYzdFFlTnd1RnlBVGY2RmFncDlpLTktaGpoSEQ2ZFJSS1dxZm5hX0xZTmhhbjVqWW9zSFNhNWR1SzJqMmpUM2NERjdJNUQ3SXpvMDY3aEphTk45TzZicUc5cmMwVGdZWEpCdlJZLXBNMFhwY3BjcDdJNEk5TFI3OUxQS2NSRGM5cE1LZ2tDekE3NUFIRFZvOEhjR0VKNHNIX2dyTWRBN1ZENXFVcVpiT1RZeVRTREs3c2JHUTNRUi01WW9JUHNOb2JvYWRTVVFmRUFNX2YwRnFjYXpKV2NJN1ZpajA3UG53VDlXX1M1Q21VOURTQk5fbERDZnRrVHdHV2dXcG5XbExpRlVEODE1UFE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi9wVBVV95cUxOY2JTWXRwcFE1OHF2aklKVWtONjByYlBkRmJZRUhMSUYtRjVPMmoyc0JUWTcxdTBRNVEyMXRCTjN4b0FpVUZWT3M1cERDOHhIa0ZzUGZWVWJOOVR6Sy1fSnE0eUNsTW9PRlY3N0NORFYzblFjVjhKSWthY3NNNnVsRkpxVmpCb0JhS3JGd2RTSHZrbmlyRGNXNjdZTFBGS0s2c2QtaEN4RlhVSkRVS2djblk3SmlOeWFJVjVNNzBDN2VRMUdjYjBWY3dMS25XbzR2cmI0akpfU0xsMGM5M2VXTjRtTUNDbmhvYmxwd1Rjei1HYWRQZGpZRnNEUkFGYjNzNEdILW9wcExrdE5xWjNnV1JzMy1DdVZzSzF4TkcyaVZoNU1JWVhXUThER1A3dlUzNkxFd1RaVG4tRUpBc2draGhNNW1GMklTcl83OHA2bDJ6YmRrM3ZTbnVBVlU2YUdCdklqTEo5RHVwSWlNSl9DV0VqWVR1WTdGNVplSXhRcTBGNGxMTFctRTNoRnFCTGNFRWo4WjVrMnBROTZTazQ0SlYwNEsxSG5hNS02SHFMQlBPYTd1Zl9yOGU1MVFHWkptU21Oc1hqUGtyV2MxUE9fUjZEYURQbmo2dGk2d0w2SHA1MnZjVWNUWFRpbF90YkYzdFFlTnd1RnlBVGY2RmFncDlpLTktaGpoSEQ2ZFJSS1dxZm5hX0xZTmhhbjVqWW9zSFNhNWR1SzJqMmpUM2NERjdJNUQ3SXpvMDY3aEphTk45TzZicUc5cmMwVGdZWEpCdlJZLXBNMFhwY3BjcDdJNEk5TFI3OUxQS2NSRGM5cE1LZ2tDekE3NUFIRFZvOEhjR0VKNHNIX2dyTWRBN1ZENXFVcVpiT1RZeVRTREs3c2JHUTNRUi01WW9JUHNOb2JvYWRTVVFmRUFNX2YwRnFjYXpKV2NJN1ZpajA3UG53VDlXX1M1Q21VOURTQk5fbERDZnRrVHdHV2dXcG5XbExpRlVEODE1UFE?oc=5)
+
+---
+
+### [章家瑄老公心肌梗塞猝逝，發長文悲訴！醫：前一個月內注意5症狀](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VdnEzd1VfU0dqQmZBMGJwQkl4X0U0TEphMDJDRWFJWWdlTXRuU09yOXpYLWNLdkdLbHFwcWExZHlhWXlDZDNyV2RsYjA3VWNaQlNv?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VdnEzd1VfU0dqQmZBMGJwQkl4X0U0TEphMDJDRWFJWWdlTXRuU09yOXpYLWNLdkdLbHFwcWExZHlhWXlDZDNyV2RsYjA3VWNaQlNv?oc=5)
+
+---
+
+### [50歲老公施柏全心肌梗塞猝逝！章家瑄首發聲崩潰喊：確定你離開我了](https://news.google.com/rss/articles/CBMiW0FVX3lxTE16UUhicTlib0ZEeVZFT3hHblNrc3BHQXowSkNCVlpfSmxnUVZ1Zl8ydElLSnFiSXVyMjgyY2d3TzIyQjlzdXV6QjlxYlRjSjJhUmlaelVObzVMZ0E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [Newtalk新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE16UUhicTlib0ZEeVZFT3hHblNrc3BHQXowSkNCVlpfSmxnUVZ1Zl8ydElLSnFiSXVyMjgyY2d3TzIyQjlzdXV6QjlxYlRjSjJhUmlaelVObzVMZ0E?oc=5)
+
+---
+
+### [屏東「零距離救心網」到院前判讀心電圖 3年搶救130例心肌梗塞病患](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QY2ljYzJXd1Y2RmNVTHdHd1dMdHZOSG1yWHp3VjV2eFljYjlrVDZ1YTZKOUhiZElUTFRWV0FPUGJJRDZ6MDhXS1d2R2V6YkJNQVE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QY2ljYzJXd1Y2RmNVTHdHd1dMdHZOSG1yWHp3VjV2eFljYjlrVDZ1YTZKOUhiZElUTFRWV0FPUGJJRDZ6MDhXS1d2R2V6YkJNQVE?oc=5)
+
+---
+
+### [章家瑄老公冷到猝逝！醫揭10大心肌梗塞徵兆 牙痛、頭暈也是警訊 | 戲劇 | 娛樂](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tcGRHSGZiQVM4OGtLazIzNWNhazZ5RnJoZ3FOOTNpY3ZQeDRFQ3pURUEwbWNFUjV4SEJEQ3FUWk9RWXVHTEZSNUJRRDQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tcGRHSGZiQVM4OGtLazIzNWNhazZ5RnJoZ3FOOTNpY3ZQeDRFQ3pURUEwbWNFUjV4SEJEQ3FUWk9RWXVHTEZSNUJRRDQ?oc=5)
+
+---
+
+### [《推動3年》高屏澎救護車心電圖判讀 搶救501人次心梗](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NVXU2UjZUWXRxeWtHOTNFTzNyNG9EaEpjMTdwUVZuVjJuOU1zYnFmN1JrU1EwSE1Oa2o0N1k3eWxtNDk1emRNZUd4QjFTcm9mZGJYVVJSMVRmaTTSAWBBVV95cUxNNjRIb0Z1RWw1a25qZjdyTjNKSGVEZUxVVy1JOE9aTDRWaW8yTzhFdU5NZmJ1RS1maTJCZFNvX01CcVMxXzNtUTVTMmI4VHFPY3lvMHhxSGF2TzdxMHNZODc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NVXU2UjZUWXRxeWtHOTNFTzNyNG9EaEpjMTdwUVZuVjJuOU1zYnFmN1JrU1EwSE1Oa2o0N1k3eWxtNDk1emRNZUd4QjFTcm9mZGJYVVJSMVRmaTTSAWBBVV95cUxNNjRIb0Z1RWw1a25qZjdyTjNKSGVEZUxVVy1JOE9aTDRWaW8yTzhFdU5NZmJ1RS1maTJCZFNvX01CcVMxXzNtUTVTMmI4VHFPY3lvMHhxSGF2TzdxMHNZODc?oc=5)
+
+---
+
+### [「極道千金」製片尪心肌梗塞逝享年50歲 醫：天冷增發生率、4族群要小心 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
+
+2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
+
+---
+
+### [新聞挖挖哇-心肌梗塞 跟死神搶人 1223](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kUEwwcEFZQTkzZkVkVEhER3VkZHc2VHctOW1lQjhaMFVwZTI4V09VUE1pWDVBSXlrUjJ0MlNYeTItVGtscmtobF9USVRnNHNlYXhiaWNwV2ttZTZKWnB2OHZhY25qNERvNEg3clVwRFc0b1ZMZzRz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [美洲台灣日報](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kUEwwcEFZQTkzZkVkVEhER3VkZHc2VHctOW1lQjhaMFVwZTI4V09VUE1pWDVBSXlrUjJ0MlNYeTItVGtscmtobF9USVRnNHNlYXhiaWNwV2ttZTZKWnB2OHZhY25qNERvNEg3clVwRFc0b1ZMZzRz?oc=5)
+
+---
 
 ### [討論牆 | 竟天帶狀疱疹後神經痛噴霧新藥三期臨床試驗 美國完成首例受試者收案 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYzczejRZZl90RFVOUGdrWnFrLXZaTDNFb0lIQlNUbTVmcHQ3VDlrVmJGNG1SUi1tb1MyMTlNWWcwQk5WOG8zQnN1b2ltalA4TGtpWEhPUjV3STJRX3h5a1l3TDM?oc=5)
 
@@ -449,96 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE9INzhkdURnUGxCX1lrRVBSQk5IUTNQVVdTVVcwbEwzMWNmM1FMb01zOW5zdW5JZ0RrNm5BWDhteTRqQmcxWE5GUTBBZldpSUtDcTZsMXBlMU5kMDNoNGtZV1FaQXFEbmtrMlhmc2xqRC1Ic2FYVWtWZzJqbnE?oc=5)
-
----
-
-### [女性心肌梗塞不一定會「摀胸倒地」！小心被當成胃痛、太累，這些隱性症狀更容易被忽略](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNR2ZrSHd5ZzR2d0lyQjFDTXVFcFIxbHhtdGxQWWx6TF95Wk5BbEl6WFVuLWF5V1VYWGE3TmxEYU9qVFd6OXJSNzRiMGtZN0I3dEluTmhudHBaTWtqeVJPYzM4Tk1qNHVTd0s0M18wenlmbUtSR0tNakU3bEdEWk8ycmtfRXlBVTRLcTB4TV9IdUQzd1RkRGtHc01YSFlUMWt5NzgwUHhqTFhNTk52b1NtaVBxQ0NRLWlWUmEzLVJZN1dURTVYMHljX3dtNmNyMEVob0dDV2MwZTdnVHZPMWJaeEtaaHljZFZGMm96R2tUbmcwVzZsYTZ3U2V6emkyUnpPZUhWVnByU19WS0pRay1VVzFQRlRtbkZHMGN0ci1mVXdIUkcxbkxTUkNWbi10VVlZNEZTSUtrTlB4QW16dzZvczFpSjl2TnphdlB2eVFWOHlCVXRDTmNkSVVUN2lnWldH?oc=5)
-
-2026-12-05 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNR2ZrSHd5ZzR2d0lyQjFDTXVFcFIxbHhtdGxQWWx6TF95Wk5BbEl6WFVuLWF5V1VYWGE3TmxEYU9qVFd6OXJSNzRiMGtZN0I3dEluTmhudHBaTWtqeVJPYzM4Tk1qNHVTd0s0M18wenlmbUtSR0tNakU3bEdEWk8ycmtfRXlBVTRLcTB4TV9IdUQzd1RkRGtHc01YSFlUMWt5NzgwUHhqTFhNTk52b1NtaVBxQ0NRLWlWUmEzLVJZN1dURTVYMHljX3dtNmNyMEVob0dDV2MwZTdnVHZPMWJaeEtaaHljZFZGMm96R2tUbmcwVzZsYTZ3U2V6emkyUnpPZUhWVnByU19WS0pRay1VVzFQRlRtbkZHMGN0ci1mVXdIUkcxbkxTUkNWbi10VVlZNEZTSUtrTlB4QW16dzZvczFpSjl2TnphdlB2eVFWOHlCVXRDTmNkSVVUN2lnWldH?oc=5)
-
----
-
-### [陳建州心肌梗塞送醫 網友質疑「為何馬上有病床？」【最新快訊】](https://news.google.com/rss/articles/CBMifEFVX3lxTE5xSFZyNU1lRU10YlhXdVR3NVlqZjNBWElWR2JqeXQwSjNvSXJxNi0zZVYyQ1FmYmlEYjRSdmtfal9VN2FMaDhUU2FtZGM3NFpaUjNkakNTWGQ4Slp3dzQwUk9uZHUxTVlLSWlmNS1nTlBFRUVNME41TnB1aF8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE5xSFZyNU1lRU10YlhXdVR3NVlqZjNBWElWR2JqeXQwSjNvSXJxNi0zZVYyQ1FmYmlEYjRSdmtfal9VN2FMaDhUU2FtZGM3NFpaUjNkakNTWGQ4Slp3dzQwUk9uZHUxTVlLSWlmNS1nTlBFRUVNME41TnB1aF8?oc=5)
-
----
-
-### [黑人陳建州看球突不適 急送台大醫院確認急性心梗](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkZVFqWnZmUXB3bDdUMndMU0hkaHJKdjNJZDl0M2RZQlFYTFQ1eTkyb3p5NjFidGFZT081RUpYMWF4VmhNelM4UlVtc2xWX3NpdXVCUzU1RUpmQ3I5MS1JU0FRdm84dldubVNoY3hyaUNzRExlYXRBS0VyZFE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkZVFqWnZmUXB3bDdUMndMU0hkaHJKdjNJZDl0M2RZQlFYTFQ1eTkyb3p5NjFidGFZT081RUpYMWF4VmhNelM4UlVtc2xWX3NpdXVCUzU1RUpmQ3I5MS1JU0FRdm84dldubVNoY3hyaUNzRExlYXRBS0VyZFE?oc=5)
-
----
-
-### [討論牆 | 吳明賢傳心梗搶救中！2天前才感嘆「內科住院醫招收率創新低」 醫師也共鳴 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOb1hTWXdjdl9mT1Y1cWFRdFZYdzB4M2s1U283NlRjT09rUVotS2VlT3VZOTlKUlFRejRmRnVnM0pKSkhfMEFOUjhBc2NwRF9mSlV3WmM2ZWtwQ3ZhWktweV9HZ3M?oc=5)
-
-2026-12-04 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOb1hTWXdjdl9mT1Y1cWFRdFZYdzB4M2s1U283NlRjT09rUVotS2VlT3VZOTlKUlFRejRmRnVnM0pKSkhfMEFOUjhBc2NwRF9mSlV3WmM2ZWtwQ3ZhWktweV9HZ3M?oc=5)
-
----
-
-### [討論牆 | 心肌梗塞不一定胸痛！連續打嗝4天也可能是警訊 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uZ0Z4V0NXUnVfQXdKUjBIWEJyQU9OMnZ2YnlfODlFRkRYN0FxaDB5dk1RRy1Yei1rYThNNWRwNm5QV042NXVoQ0xnZTNvMHN0NzhBMUFwS29CRUJQajZNcXl4UWE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uZ0Z4V0NXUnVfQXdKUjBIWEJyQU9OMnZ2YnlfODlFRkRYN0FxaDB5dk1RRy1Yei1rYThNNWRwNm5QV042NXVoQ0xnZTNvMHN0NzhBMUFwS29CRUJQajZNcXl4UWE?oc=5)
-
----
-
-### [討論牆 | 胸痛冒冷汗是心肌梗塞嗎？症狀警訊、急救步驟與天冷預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE13bzVVNEhob2l2amRHcUxkbmo1RG55QmE5cHp6eEVCSUVuNlNOcl8zMXd4YmZWcjBOVmxHMDJTMUg4YXNTakN4U204Q3llaHlxQmN0TXpLaE5qNTFsOVJMbWVudVU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE13bzVVNEhob2l2amRHcUxkbmo1RG55QmE5cHp6eEVCSUVuNlNOcl8zMXd4YmZWcjBOVmxHMDJTMUg4YXNTakN4U204Q3llaHlxQmN0TXpLaE5qNTFsOVJMbWVudVU?oc=5)
-
----
-
-### [討論牆 | 腦轉移、三叉神經痛有哪些治療選擇？不可不知精準放射手術...關鍵是它 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdnNrcmpnb0QzdDF6VUpJeWQxVW1kaERwaHh2Y1ZHdTlzeVdlTWpBZTVKOEdyeVpCX25VVnNwRTVXSVlsNGNHZXlmcE1veV9jX3pkWTl5c19mZUV6OGhXTVhtZ00?oc=5)
-
-2026-12-04 <span class="news-indication-tag">神經痛</span>
-
-<span class="news-basis">對應：「神經痛」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kdnNrcmpnb0QzdDF6VUpJeWQxVW1kaERwaHh2Y1ZHdTlzeVdlTWpBZTVKOEdyeVpCX25VVnNwRTVXSVlsNGNHZXlmcE1veV9jX3pkWTl5c19mZUV6OGhXTVhtZ00?oc=5)
-
----
-
-### [腦轉移、三叉神經痛有哪些治療選擇？不可不知精準放射手術...關鍵是它](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TWVprMUpEMjFheHpLa3gwNUtoY2xXdDJ1ajNCRkFrbWh6MFFXNktvY2dzRnNFNXRHOGQtZFFiQmV6X2xBdHRfNFlqUzFNZDlV?oc=5)
-
-2026-12-04 <span class="news-indication-tag">神經痛</span>
-
-<span class="news-basis">對應：「神經痛」→ 原適應症</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TWVprMUpEMjFheHpLa3gwNUtoY2xXdDJ1ajNCRkFrbWh6MFFXNktvY2dzRnNFNXRHOGQtZFFiQmV6X2xBdHRfNFlqUzFNZDlV?oc=5)
-
----
-
-### [全台近3成成人有高血壓！冬季低溫恐引發心肌梗塞、中風國健署提醒掌握722量血壓原則- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHFBMmEtczhhZGZKWVVmYXFaanZTVVJqMzFjNkQ5a3RHYmxwYU92U1RFUEFMNmVTaWNMQU5UcmdSUTVMczltY00tRmE3SmxYdmZ2ZmRBaGdhdS11aEk3VW0xUWxCX3hpRmRzUDZjLUI1dEZzV2ZXb3hSR1lXYmRyTExQRFJHZ3R6?oc=5)
-
-2026-12-04 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHFBMmEtczhhZGZKWVVmYXFaanZTVVJqMzFjNkQ5a3RHYmxwYU92U1RFUEFMNmVTaWNMQU5UcmdSUTVMczltY00tRmE3SmxYdmZ2ZmRBaGdhdS11aEk3VW0xUWxCX3hpRmRzUDZjLUI1dEZzV2ZXb3hSR1lXYmRyTExQRFJHZ3R6?oc=5)
 
 ---
 
