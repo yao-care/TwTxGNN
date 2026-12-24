@@ -3,9 +3,9 @@ layout: default
 title: "消化不良 (dyspepsia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "消化不良 (dyspepsia) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
+description: "消化不良 (dyspepsia) 的相關健康新聞報導。10 則新聞、2 個相關藥物。"
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 消化不良 (dyspepsia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="消化不良 (dyspepsia) 有什麼相關新聞？">
-<strong>消化不良 (dyspepsia)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
+<strong>消化不良 (dyspepsia)</strong> 目前有 <strong>10 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [大谷翔平稱2026是「消化不良的一年」 7月3日後未再登板 2027年續拚二刀流 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeFotaDc1RlhkaXdEVXk1QWNlZUxVZS05Vk1EZEZoeVZSZzE1UjFGRzU0T1VOUkNyMFlveUhva1ZrUVNyVzlwTHVxR0lVa0lKekFZUEt3TTZfZUtJYXBRcXNZMHQyOEJKcUxkZ1dqZ0lXLVpLVy11cUtVVEMyNE9tYWQ5Z2p2em95Ylk4OW5EVGlHTWQ3cXVhZmc4SnJSYlRCN0hHWU5mUWJMQ3NzQWc?oc=5)
+
+2026-12-22
+
+來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeFotaDc1RlhkaXdEVXk1QWNlZUxVZS05Vk1EZEZoeVZSZzE1UjFGRzU0T1VOUkNyMFlveUhva1ZrUVNyVzlwTHVxR0lVa0lKekFZUEt3TTZfZUtJYXBRcXNZMHQyOEJKcUxkZ1dqZ0lXLVpLVy11cUtVVEMyNE9tYWQ5Z2p2em95Ylk4OW5EVGlHTWQ3cXVhZmc4SnJSYlRCN0hHWU5mUWJMQ3NzQWc?oc=5)
+
+---
 
 ### [大谷翔平稱2026是「消化不良的一年」 7月3日後未再登板 2027年續拚二刀流](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwSHg1aE9oS3I2ZXU2aTdQTHhKMS1qNzFVaDBQcjM0UVU2NGhCeVNsZTdwdHJmbFl6c1Vya0NNNGN5WlljT1hCekszckhuVGg3V2c?oc=5)
 

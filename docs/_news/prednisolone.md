@@ -54,6 +54,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [頭皮突然出現圓形禿斑別只怪壓力！免疫系統恐攻擊毛囊 眉毛、睫毛掉落也須留意 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">圓形禿</span>
+
+<span class="news-basis">對應：「圓形禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
+
+---
+
 ### [討論牆 | 軟骨磨損只能換人工關節？醫解析「退化性膝關節炎治療新觀念」 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAta1B0aGxFOFVpOTItQXlRMWNpc3RZRkNPYl94WFlGU3hmNDVWQk9pNjNwMlBXejJmUVNnZWdRaG4wNGY4WVlON1BVRWlPR2tMNzlweFhvZHNrNks5dHd6al9lSG4?oc=5)
 
 2026-12-23 <span class="news-indication-tag">關節炎</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
 
 來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc053VXVqa1UtY19vZ2szbk9TRHBFQzdDOEdST0NWX1lDOE1tZzZOd1M4TmpycUpvakVzakxRenZGNzhhUmNaV2M3TTNrMFI0VV81Q3loOExnNnhJMnBZMUh2S1Y3VDhOZFdueTFJeTJyMERrVGhKSHcwOWR4dDhvd1RXVTZBUlVnYzUtSFk3Z3A5eWdXRTJSRQ?oc=5)
-
----
-
-### [網民實測「最見效養髮洗頭水」！HK$148起入手：連鬼剃頭都救到！ - U Beauty](https://news.google.com/rss/articles/CBMinwNBVV95cUxQUmthX3JUZG4xVUt2VHRFNmhUMlVna3hhOXc2YmVWQVZnYTFuamxNcUJpeFBDN2ZfZFhOZV9LWFdWeEpUS1l2cnFDYUtTdFB0LWplNVBRckJIS053ZXdmd05TRkdrcDdtQ21GS3RpT1EtU0xhUXV3ek5yc1p4UmVKdWpSTzVIS0FGdTdraXEtXzd2X3gxTTdiblRId0xPNnlhU2hhaExKbGtWU2g2bE9YeEtzSFlnMmFBaXhDUlJqelV6N2w1YUhybkJlZ05Ic19CeUpSeVpEay1fZ2ZyQnIwb09oa2dtYXk0SVBvWXhNbUJ4aWVoMnRWTXZ5bF9ZS1U3aGMzRDBxRHJnclBfQTUybWRGRjVwS21SYURQMGRTdmhWM1A4Q1owLVF3VjNqUUZEMGs1OW5fQkJseEVxWmo1NWljczdadnlWWElfSl9DVTQ1a1l3dVBBU203UERXMldFTUp3RUdYV3RxSHdSY3NmM2ZmXzFJUTNMMUhqd1BSclhJVU1WSWpuZE5qVVVPMWlmaW13cm9LQ2E0R1diZUdr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">鬼剃頭</span>
-
-<span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
-
-來源: [U Beauty](https://news.google.com/rss/articles/CBMinwNBVV95cUxQUmthX3JUZG4xVUt2VHRFNmhUMlVna3hhOXc2YmVWQVZnYTFuamxNcUJpeFBDN2ZfZFhOZV9LWFdWeEpUS1l2cnFDYUtTdFB0LWplNVBRckJIS053ZXdmd05TRkdrcDdtQ21GS3RpT1EtU0xhUXV3ek5yc1p4UmVKdWpSTzVIS0FGdTdraXEtXzd2X3gxTTdiblRId0xPNnlhU2hhaExKbGtWU2g2bE9YeEtzSFlnMmFBaXhDUlJqelV6N2w1YUhybkJlZ05Ic19CeUpSeVpEay1fZ2ZyQnIwb09oa2dtYXk0SVBvWXhNbUJ4aWVoMnRWTXZ5bF9ZS1U3aGMzRDBxRHJnclBfQTUybWRGRjVwS21SYURQMGRTdmhWM1A4Q1owLVF3VjNqUUZEMGs1OW5fQkJseEVxWmo1NWljczdadnlWWElfSl9DVTQ1a1l3dVBBU203UERXMldFTUp3RUdYV3RxSHdSY3NmM2ZmXzFJUTNMMUhqd1BSclhJVU1WSWpuZE5qVVVPMWlmaW13cm9LQ2E0R1diZUdr?oc=5)
 
 ---
 

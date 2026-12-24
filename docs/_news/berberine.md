@@ -45,6 +45,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [喉嚨痛別輕忽！醫揭5大危險警訊 單側疼痛超過三週 當心頭頸部腫瘤！](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mWnZVa3dzcDViTFhhel9FTE9sQVpPS2pXWEt1ZGx5b29VRTZObGczU1JTOUVXR05WMkNLdURWX2Y1Q1ZFTEh0dTlCU2dqVzY3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mWnZVa3dzcDViTFhhel9FTE9sQVpPS2pXWEt1ZGx5b29VRTZObGczU1JTOUVXR05WMkNLdURWX2Y1Q1ZFTEh0dTlCU2dqVzY3?oc=5)
+
+---
+
 ### [年末聚餐吃太多別擔心！跟著中醫師學消食撇步，快樂享受美食](https://heho.com.tw/archives/390832)
 
 2026-12-24 <span class="news-indication-tag">腹瀉</span>
@@ -62,6 +72,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88891-1.html)
+
+---
+
+### [把長髮變成最暖歲末禮物 台灣癌症基金會號召全民一起完成假髮製作](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JSlNSRy1wZk85eS1fVWwzRnNUU0ZROEE2cnVkVnV0RER6QkV5aXhkcjNETE8wcUVCZGdDV2xENnhYQmkzQ0Q0WS1wYkJzNUtyVUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JSlNSRy1wZk85eS1fVWwzRnNUU0ZROEE2cnVkVnV0RER6QkV5aXhkcjNETE8wcUVCZGdDV2xENnhYQmkzQ0Q0WS1wYkJzNUtyVUE?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「腸炎」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88811-1.html)
-
----
-
-### [聊出心的路／癌友最怕的不只是癌症！想擺脫焦慮、失眠，心理求助第一步怎麼走？](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UHBlbzRrMXlGZnBsWldMZk55eTN2MVJaNFVIZk9IaVhiQm5ETXdHZGZwOWs0TnVMbVRGbnoxN1hOT2Uwei1xd1NaZkFIX3VaNVktWG9vZEdDLXpsOEdfWDJn0gFiQVVfeXFMUDhQcGVvNGsxeUZmcGxaV0xmTnl5M3YxUlo0VUhmT0hpWGJCbkRNd0dkZnA5azROdUxtVEZuejE3WE5PZTB6LXF3U1pmQUhfdVo1WS1Yb29kR0Mtemw4R19YMmc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UHBlbzRrMXlGZnBsWldMZk55eTN2MVJaNFVIZk9IaVhiQm5ETXdHZGZwOWs0TnVMbVRGbnoxN1hOT2Uwei1xd1NaZkFIX3VaNVktWG9vZEdDLXpsOEdfWDJn0gFiQVVfeXFMUDhQcGVvNGsxeUZmcGxaV0xmTnl5M3YxUlo0VUhmT0hpWGJCbkRNd0dkZnA5azROdUxtVEZuejE3WE5PZTB6LXF3U1pmQUhfdVo1WS1Yb29kR0Mtemw4R19YMmc?oc=5)
-
----
-
-### [化療恐加速細胞老化15年 腫瘤專家籲納入乳癌術前評估 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3wJBVV95cUxORmU0NXp2N011RU9FcFc5cWRRUGQ0MWhPWC1OeUFTN3FpLXNxSmtucUE1M29sdFVUSjFnZWtGRnpzN3BxdE5iaXZQRnByMjU1bjYzb2FlVFZrYVpyZ21Ub3ZyR3JVVm5sUEk5ajRSSkZyNDBoMHlfcjNnRkVtWWJGUlhVNzQyNVE3UzQ4YTVxX1hWb0xMd0NEMGRINW5mdTh0ZGNHTG1ybXMwbzFUWGJUVzZNQXcxYmw2VnJIR2RRVWtoMGxXanVHV2tQLW9mN2RBY0w2ZzFhYk1tSGhOc201MnlncVRkSExnYWNtYmlDekkzbEU3ZG5wNUVkZWFlVEdYRzJ2TnZKWU1jR1JCVF9FUkhnUkliMjd2NlVLMjhIajdTZXhRa1o2VDRXZVFBenB0TXlkYWpENXFkSUdzTDVNZHhFVGtKNmpHZ0lrdnFxWnJBYmswZ2xMWGhMOXZNUU0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3wJBVV95cUxORmU0NXp2N011RU9FcFc5cWRRUGQ0MWhPWC1OeUFTN3FpLXNxSmtucUE1M29sdFVUSjFnZWtGRnpzN3BxdE5iaXZQRnByMjU1bjYzb2FlVFZrYVpyZ21Ub3ZyR3JVVm5sUEk5ajRSSkZyNDBoMHlfcjNnRkVtWWJGUlhVNzQyNVE3UzQ4YTVxX1hWb0xMd0NEMGRINW5mdTh0ZGNHTG1ybXMwbzFUWGJUVzZNQXcxYmw2VnJIR2RRVWtoMGxXanVHV2tQLW9mN2RBY0w2ZzFhYk1tSGhOc201MnlncVRkSExnYWNtYmlDekkzbEU3ZG5wNUVkZWFlVEdYRzJ2TnZKWU1jR1JCVF9FUkhnUkliMjd2NlVLMjhIajdTZXhRa1o2VDRXZVFBenB0TXlkYWpENXFkSUdzTDVNZHhFVGtKNmpHZ0lrdnFxWnJBYmswZ2xMWGhMOXZNUU0?oc=5)
 
 ---
 

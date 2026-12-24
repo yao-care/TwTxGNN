@@ -42,6 +42,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [喉嚨痛別輕忽！醫揭5大危險警訊 單側疼痛超過三週 當心頭頸部腫瘤！](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mWnZVa3dzcDViTFhhel9FTE9sQVpPS2pXWEt1ZGx5b29VRTZObGczU1JTOUVXR05WMkNLdURWX2Y1Q1ZFTEh0dTlCU2dqVzY3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mWnZVa3dzcDViTFhhel9FTE9sQVpPS2pXWEt1ZGx5b29VRTZObGczU1JTOUVXR05WMkNLdURWX2Y1Q1ZFTEh0dTlCU2dqVzY3?oc=5)
+
+---
+
 ### [每晚睡12小時仍極疲倦！27歲女發現乳房小腫塊7年多次求醫被拒 確診末期乳癌擴散全身](https://news.google.com/rss/articles/CBMihgRBVV95cUxOYUdudElBZ3hjazBWeTFGZnVUd05nZElrUzZmXzRqSWhRX1JKY3VSY1RfVXhNZXRwcWk0NEFmNTBYcDhxMGl2OVBhZk9nWHdka3ZVREY1Qm5ETF9oN0kyZ0pHTVRHMGNNVFZvYVNQZGx4eHpzTUdKY1d4VGlkLXZoeGVnemdpMmFVSThCQkJGMTF3a0Q1TllPaldpRTItM05IXy1iTFlRRmExOWZoMGtMRjNlYVVrV0N3STJVc045TXlJa1owdDFlMDNnR2NSNV9VaDJDbGtYeU9UZUNjT1RDR0tGejBPQWFJM0Q4S0tJYUk4d1MwcTdzMlFLeDBxZUtEbFVycFEtaHVtYWJRU2JfSm1ackF6cGhwMXlzbG9GNmpsYVNidzdkbkFJbUFoTVgxa3N0akdGZWNmR2gyRGVMN1FtbjM1VjdiMGJlaHc1R3dob1JKS3JmcUQ3YUpxZUp3UVI3emVuS3U4cVdJSERhVkkzbDBTekFickZkaWNEakpINE5lMURJNXEyeFIwdlZpS0c1bUdQTWIzUUxQekhaTl8ydUZZdlo3dWwyMU9PWDJ4TW5VYXZfTUo3aUg1QTB2QUF1SXo3TFFRTDZxdDJMcTQ1YnlzTmJxQWNlQ3Z2WGhUT3VCNlF5NUhxUWxndU85SFM4VDUzZXQ5eWtjWGhRZ2RvX3N1Zw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">乳癌</span>
@@ -59,6 +69,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88891-1.html)
+
+---
+
+### [把長髮變成最暖歲末禮物 台灣癌症基金會號召全民一起完成假髮製作](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JSlNSRy1wZk85eS1fVWwzRnNUU0ZROEE2cnVkVnV0RER6QkV5aXhkcjNETE8wcUVCZGdDV2xENnhYQmkzQ0Q0WS1wYkJzNUtyVUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JSlNSRy1wZk85eS1fVWwzRnNUU0ZROEE2cnVkVnV0RER6QkV5aXhkcjNETE8wcUVCZGdDV2xENnhYQmkzQ0Q0WS1wYkJzNUtyVUE?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「轉移性乳癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxNaW9HZVVBbnZvTHBIQmFDZHNpc1QtRkdneHl3cGVuMC10bWV5NVJFOUxmV1huSnNFeFEyWW0zSVQxMGtMS2drM2NGZnhpcDBSaXJlZU95U19pWlNJckxlaERlVGpXQWdmaWxLV1hoeEUyTmpPckZPQzIwR2FyNkluOV9UVW1PalU0aU5rWWRJRkEtS3VpNk5ldHFWLXhzOUhaYndIY2lzX1RVOW1CTDVITlBZOF9GYUQ1SHIybzFtM2hqS25JcjZPc25MQzZwekZxejFyd2pmdGx1STJuV0tKekswR0tMcF9BRll4NXNEUWtYY3JyLUY2cDVkVkxrVUxFRzFrNWZUb203d0JIN1JRZHlleFp2ZGlTd0llQVIycVhLdDdsamt0elhnWUNTcE5xTi1RWGE2WE5TN0hkUUxiX1BpSWw0T0puRGxqOGlORzZVVTdHQ2VfQW5rNWdvUHBoTGg3QlFLd0Q4TFNXd1pHS0tHUm5LZw?oc=5)
-
----
-
-### [抗發炎藥初試啼聲 縮小高風險肺結節為肺癌預防開新路 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdHZnRm5RY2h0ZDVCVUh2OS1zazNNU0JOWWljSGh3ZlFva01vOTlZWm5pelZDVGFtUEhua2ZmRXZ6aTBlNjIzUThCcVlFSjF2UVZlQ1lpd2V4VDhybTZqbHlnQmhkLURBOU1PYjQzcVU3Y3hQMHh0U3h5R3ptaV9pUzZWUlpLUTc4YXlXZDJ2alpXQ1NlTEpDR0x5X1QyeEZ0RGE4dG1hWV9BTW9EZVp0R2NDS1MwWDVUVjZxN1R0ekF3c0p3UEpuRmk4RExBTVJqOEZ3cjhqbkpYZjFROWZjUHVnOUVkbF9jVThxUHRkNFU0VE5PVXlJM2lvU09SRjlZUVl0bW5MYjNqN3RUVDlUamtTVXhONFhHSGtSRkl6dmpVT0hHSk84RVFoa3FxZ1dxcWRwZHgzMkRNMnU1RDR6dGFjMWNDNkdSYURRaVp6SW5GWk5weE4wczMtMjFCeGt5WDhjNVVmR3M?oc=5)
-
-2026-12-22 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdHZnRm5RY2h0ZDVCVUh2OS1zazNNU0JOWWljSGh3ZlFva01vOTlZWm5pelZDVGFtUEhua2ZmRXZ6aTBlNjIzUThCcVlFSjF2UVZlQ1lpd2V4VDhybTZqbHlnQmhkLURBOU1PYjQzcVU3Y3hQMHh0U3h5R3ptaV9pUzZWUlpLUTc4YXlXZDJ2alpXQ1NlTEpDR0x5X1QyeEZ0RGE4dG1hWV9BTW9EZVp0R2NDS1MwWDVUVjZxN1R0ekF3c0p3UEpuRmk4RExBTVJqOEZ3cjhqbkpYZjFROWZjUHVnOUVkbF9jVThxUHRkNFU0VE5PVXlJM2lvU09SRjlZUVl0bW5MYjNqN3RUVDlUamtTVXhONFhHSGtSRkl6dmpVT0hHSk84RVFoa3FxZ1dxcWRwZHgzMkRNMnU1RDR6dGFjMWNDNkdSYURRaVp6SW5GWk5weE4wczMtMjFCeGt5WDhjNVVmR3M?oc=5)
-
----
-
-### [南加州橙縣出現罕見兒童癌症群聚現象](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTUpzZERKbEV6aGhDQWxSUkhhdUxRdzdycThqQXdFOEl4RzVnTHIzODV2d3JyTkxnQlJ4WUZVc2FZQWRncTdiejJ4UVBhQnBuTEUyRngyRm9uOExHdkRVTWEwV0NsZWhHM0x6LUtuS3FrY0hmWVQ4LUVQMkY2QXpXMVY3YXQ0bFRqT25lVGd0UXNEX1lERHhPdWhhTEJxYVZOb09jWkZrU3o?oc=5)
-
-2026-12-21 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
-
-來源: [Singtaousa](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTUpzZERKbEV6aGhDQWxSUkhhdUxRdzdycThqQXdFOEl4RzVnTHIzODV2d3JyTkxnQlJ4WUZVc2FZQWRncTdiejJ4UVBhQnBuTEUyRngyRm9uOExHdkRVTWEwV0NsZWhHM0x6LUtuS3FrY0hmWVQ4LUVQMkY2QXpXMVY3YXQ0bFRqT25lVGd0UXNEX1lERHhPdWhhTEJxYVZOb09jWkZrU3o?oc=5)
 
 ---
 

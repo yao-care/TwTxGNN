@@ -36,6 +36,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（11 則）
 
+### [男性夏日的困擾 泌尿道結石的中西醫治療](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
+
+2026-12-24 <span class="news-indication-tag">泌尿道結石</span>
+
+<span class="news-basis">對應：「泌尿道結石」→ 原適應症</span>
+
+來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
+
+---
+
 ### [臺灣「護國神珊」開啟新藥研發新契機 跨機構團隊發現全球首個海洋衍生STING蛋白質降解劑](https://www.mohw.gov.tw/cp-16-88811-1.html)
 
 2026-12-21 <span class="news-indication-tag">腸炎</span>
@@ -43,16 +53,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「腸炎」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88811-1.html)
-
----
-
-### [男性夏日的困擾 泌尿道結石的中西醫治療](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
-
-2026-12-19 <span class="news-indication-tag">泌尿道結石</span>
-
-<span class="news-basis">對應：「泌尿道結石」→ 原適應症</span>
-
-來源: [台中慈濟醫院](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1NUWnNWUjk4bXFKZGFtcXByam9DQ2RfaS1RNWdaUDFqa0hMT3V6dGxOd1N2T1BmRDZQWkViZ3NfaXpVV0t1Mm5vQnFSR19DZlJjZmVzM2NJMU93REdlSXY3SWFNWnNNQVEtNi11OWtqbGQzVHNhQzJtZkVZVEs0ZU1RUElWWUxySVJ0N3NiWUdyamNUREVIYTJrNHdwMktScVUtYnY2cGpja3BVVmdhVUhPMHllc1BENnJwVlJEU0QtS3h2anoyckxhV1lwU3ZPYnBRUVFoanpXaFVDSWxhZFM2c3pCTjhK?oc=5)
 
 ---
 

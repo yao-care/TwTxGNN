@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。原適應症：慢性阻塞性支氣管炎、支氣管氣喘。; 慢性阻塞性支氣管炎、支氣管氣喘; 慢性阻塞性肺疾、支氣管氣喘; ...。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Ipratropium 相關新聞
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSVXloQm14b0ZJMElQVXU5QWpIMUtyeF8xckhUZUNuM3lsUXUxVXFfX0wySG1NdDBmekRGWndzQ2ZINm1teksyNHZ2SG1Mbzd6aVBybw?oc=5)
+
+---
+
+### [感冒泡澡恐惡化病情？溫泉醫學專家提體溫「37.5度」分水嶺 - LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOSGx1UEdMTkZ1Z1lCQUhaMG1TZktqOWxER1M5LXhRbktYYllkYVgwWEJlNm5hYk9ibGtiQlhhZ3o5NFlUb29FNUxjTHJEUGxVTDlGSnVNSDl2ZEYtNjAtdTVTckhEczBNV00tLTlvTUJuYzYtcXhVU2t6aTU5aDNOd0l5aUZTcG1sRWZRRTFEdElNVFlRdGZHT1lZLU43WVdDTjFpMWQyVnJ5eHNBU1g2N1ZjUUFqazlyWWJ4NHdCNGF3NXFrR2NVRGVfRjJIRk4zWkcwcnJOZjFWOERGaGZxeTVIVWdvVXdfWGFfV2pwekxPUHdpNndtaG1iRzl0WWFmTlRlM0RrQkFudlBoR2ltWlNISWhhcExjWVJaaFJxb2dsMTVYMm9NWEZjTk15dTJtR1JBRXRRTGtZbE1LT1JQeElOczk0NkNiSGpnVG5ibVBEYWt4VzVN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOSGx1UEdMTkZ1Z1lCQUhaMG1TZktqOWxER1M5LXhRbktYYllkYVgwWEJlNm5hYk9ibGtiQlhhZ3o5NFlUb29FNUxjTHJEUGxVTDlGSnVNSDl2ZEYtNjAtdTVTckhEczBNV00tLTlvTUJuYzYtcXhVU2t6aTU5aDNOd0l5aUZTcG1sRWZRRTFEdElNVFlRdGZHT1lZLU43WVdDTjFpMWQyVnJ5eHNBU1g2N1ZjUUFqazlyWWJ4NHdCNGF3NXFrR2NVRGVfRjJIRk4zWkcwcnJOZjFWOERGaGZxeTVIVWdvVXdfWGFfV2pwekxPUHdpNndtaG1iRzl0WWFmTlRlM0RrQkFudlBoR2ltWlNISWhhcExjWVJaaFJxb2dsMTVYMm9NWEZjTk15dTJtR1JBRXRRTGtZbE1LT1JQeElOczk0NkNiSGpnVG5ibVBEYWt4VzVN?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KdlN4NHBiYkxrbFFfRk16cWJzd3JrVHh3STljWldYSXJ2MkVTM3hQZVBRTmhDRENlU1lOdF9UbVA4TTRNM19OTGlWNWJyclZoRVhwRTdpcjZiYVpOaDhXeE9FYm4?oc=5)
-
----
-
-### [腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險](https://news.google.com/rss/articles/CBMijgNBVV95cUxOcUo5SHRLWDZRalFCbURqY0RFOTFzNUJtLVIzbjdPYzB5bDhmTFdONVBicWs5WkgzWlJTNy02R0VmVjlDZFVITjYtOVdIZXhjRERSYWh3OUJldHdtSnpOc0t2aWRBdnVueTNJYV9zZFBORDBtdlNRTkRybTVGdnd2NHRMczRSTFc2MlFzUndxeUJ5eHZOSWQ2a1pyQjZxWmNQZFBRR3h4TlJXdEFrN09EbDQ1Q1pZSjFvaktJN1VicE1iMkpqOFRzZXpYWVpyVzV2U0pMbDhKWXBDSmZ2WlJCRC1vbEFyV1NLei1JU0wzNTM2cTMzYkR0a1NIMUFVRnVBZW1aZC1hNXVyMFRSb2x1emF5UUdNOXdqaDI1NVg2eVJobkhVekNMRkhYWWtlMjNaczY1UllZZDNUWFZ5TDF0Q29CVWVGNFZTcWRRV2oxU1BnYmZzWUFOX3lIaXRJMDBER0JXRTRLcVQzVnZTTTZWYXMydk1tTE5EckdhaUJyTC01YTJ5T1FxOFVoNnB5Zw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">過敏性休克</span>
-
-<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMijgNBVV95cUxOcUo5SHRLWDZRalFCbURqY0RFOTFzNUJtLVIzbjdPYzB5bDhmTFdONVBicWs5WkgzWlJTNy02R0VmVjlDZFVITjYtOVdIZXhjRERSYWh3OUJldHdtSnpOc0t2aWRBdnVueTNJYV9zZFBORDBtdlNRTkRybTVGdnd2NHRMczRSTFc2MlFzUndxeUJ5eHZOSWQ2a1pyQjZxWmNQZFBRR3h4TlJXdEFrN09EbDQ1Q1pZSjFvaktJN1VicE1iMkpqOFRzZXpYWVpyVzV2U0pMbDhKWXBDSmZ2WlJCRC1vbEFyV1NLei1JU0wzNTM2cTMzYkR0a1NIMUFVRnVBZW1aZC1hNXVyMFRSb2x1emF5UUdNOXdqaDI1NVg2eVJobkhVekNMRkhYWWtlMjNaczY1UllZZDNUWFZ5TDF0Q29CVWVGNFZTcWRRV2oxU1BnYmZzWUFOX3lIaXRJMDBER0JXRTRLcVQzVnZTTTZWYXMydk1tTE5EckdhaUJyTC01YTJ5T1FxOFVoNnB5Zw?oc=5)
 
 ---
 

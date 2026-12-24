@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "minoxidil 的相關健康新聞報導。原適應症：雄激素禿髮（ＡＬＯＰＥＣＩＡ　ＡＮＤＲＯＧＥＮＥＴＩＣＡ）; 雄激素性禿髮; 雄激素性禿髮。; 雄激...。預測適應症 10 個。"
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # minoxidil 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 相關新聞（50 則）
+
+### [全聯1款洗髮精好用到掃光貨架！內行實測「控油清爽、頭髮柔順香味自然」： 掉髮改善很多](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YbzZTTWZKQ0JDTUlpQlNLQW9DeWQxTk12ZXBCRV9DLXNzN2FpREhlZGxXNFNoV1ctSm5SZFhmNFFrZTJaZmhpaDgtQXM1elhG?oc=5)
+
+2026-12-24 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 原適應症</span>
+
+來源: [風傳媒](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YbzZTTWZKQ0JDTUlpQlNLQW9DeWQxTk12ZXBCRV9DLXNzN2FpREhlZGxXNFNoV1ctSm5SZFhmNFFrZTJaZmhpaDgtQXM1elhG?oc=5)
+
+---
 
 ### [美國醫學中心推「食物即藥物」試驗 客製飲食處方助糖尿病患控血糖 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizAJBVV95cUxQcmU3ckZDMzFGY1NJQ0F4NzN2bHRHMk9Ib3ZpdW94YUE0YXdoTXRKSGhzUmNwVTVkZTBad1NxX2pWR2dhckFlalI1NFQxOUxCMGdtczQ2SGZtSW96MUJCQUtOb2tmcDdmb2ZwUjQ0YWpMZ0Z3VjJuSlc3QUxpMVhWdHRpS3IxRW5OSEFENldaRGNMRFFLWDdid0lScmxXMERXd2IzSmU1MEdQeE5wMXJkYm1yLURNWW1UWTcxbkgyOWlOdE5YVDVYN2VxRW4yMml3QlNsWGtDbTNMNFBTQUdGODU0M2IxNEViSmZXWWZCRGZXV1BUTVhTMFhQTFpSa2lVVk4za3lGblVjY0tjbmlEM2JIRHpGWnY5Y0xZV29mQV9fWHNPZ1JhcGRNNXRTSDkyV1lZazh5aUdhQ01zUWV1ejJDNU5JRzJSX0NTcg?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxPNnZ4QUM0azh6TGNNTmxtS25WbVNUQ29qUWVPeVNNUW9pQU1BM2ZfcHZHQldfYlk3NndHOGtyaEtuOHQ0QnpxTlUxREloYV82X1VzamZsVDB3Y1ZJSFBBZndUTDN3elRHZkd5VUtSUnRYZVczZk44MkpvanQtWVpNQUhLRXNELVRLMENnaFVrLXdOZ3VCZm0taWQzcXYxaVY0NTB6QXViemJDZFNNY2Zxcm5rRnRBS0JhS0ZZaDN4UV9zVlhiLVVIeGRLQ29CNl9DNnROdUZkQ1pBdWNGZDl3VHJaS0ZxQ2cwN3kwVGtvdkh1b0t4RDBCa2tnWV9zbXotS1lDQWZLMGFNOG8yYnZ1ZkJhYmktWHBVRG5VaFpiS0JjVFJvVlVDTnkxMk1lOWN4Y09ibVZQYU1hSW5JanRtWW1lQlRDNzViLVNOT3BPUnJodV9yeE8yWWhVYzc2clAxZGk0U1J2dncwcERQVXB6bmcxRHotNEx0Q3FtV3NXLU9iN2Q3a3AwNWZRemN1S2l6WFhmLVNFcW52WkFsNTNGcFFWdlVweXFYQ2xUM1VScTZpdXZsaWNwX2hfdzkzQ1daeHlXWTdXZ2h6WmJpOUNtOFlmLVN3QmVLUDlDMnJNUVh2bXBYRzFzR1hkakJnRV8tZ0E4MmhBNmoxR1NxclNiNVRsQzh1ajZKamVZR2tBb2FYaWdFXzNhTTlERzEyTEVxX0pvRGNmOGZpcmRHMHFPRVNieGk4MFZUc0ZBRWdvdVV2NWtvNkUwOGVTUmNEckdhLXJXT3VOSENmYzVaTGtkZEtDYlp6VEpTd2dBSEtjeGl6VzVUX04tR01GSHFpV1AzVG1iSWwzZmhIRE1jQ2pLREtjVlhLclk?oc=5)
-
----
-
-### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tSmFPbEZEa1NvenU3OG5vTFF4dURzSGF4REZrVllWdHFsaW9xRVZ5V0ZuVXkzYTFhTXUwWjdwYzdBelRseFIxN01qRExtaUFMUGttOF9IcjZUQ2tydHpLNGlB0gFnQVVfeXFMUE5SSXoxOEFrUGM2dW82M1BwdWdMajBCSFBXWnkyM21tV3NfS1lKcFhORHhsTFNmTEtET2JkUzBWNUZmYnhUcHVvaE9uejZPM1FZMFpSOGRfVzZWMkVoZmR1dFBtblVEVQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">低血鉀</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tSmFPbEZEa1NvenU3OG5vTFF4dURzSGF4REZrVllWdHFsaW9xRVZ5V0ZuVXkzYTFhTXUwWjdwYzdBelRseFIxN01qRExtaUFMUGttOF9IcjZUQ2tydHpLNGlB0gFnQVVfeXFMUE5SSXoxOEFrUGM2dW82M1BwdWdMajBCSFBXWnkyM21tV3NfS1lKcFhORHhsTFNmTEtET2JkUzBWNUZmYnhUcHVvaE9uejZPM1FZMFpSOGRfVzZWMkVoZmR1dFBtblVEVQ?oc=5)
 
 ---
 

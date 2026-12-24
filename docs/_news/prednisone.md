@@ -54,6 +54,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [頭皮突然出現圓形禿斑別只怪壓力！免疫系統恐攻擊毛囊 眉毛、睫毛掉落也須留意 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">圓形禿</span>
+
+<span class="news-basis">對應：「圓形禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
+
+---
+
 ### [討論牆 | 軟骨磨損只能換人工關節？醫解析「退化性膝關節炎治療新觀念」 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAta1B0aGxFOFVpOTItQXlRMWNpc3RZRkNPYl94WFlGU3hmNDVWQk9pNjNwMlBXejJmUVNnZWdRaG4wNGY4WVlON1BVRWlPR2tMNzlweFhvZHNrNks5dHd6al9lSG4?oc=5)
 
 2026-12-23 <span class="news-indication-tag">關節炎</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oNFFUR2dkeVZsMWhvRTJ1Si1FVUZ5QzExWFNnTm56UXl3SGNCMVdFd1pFWG45ME1rLXBZMGR5Z0tEOTZ4UHpMSlktMA?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxaXVXUUNvTEJ5Q3lMM0VLckRBSDFXY0FDblFzYm9abHJCbW53bVF3Z1czeTZ4UkRKVU1fXzJDWDRrYkV4SW03ZXNxblhuNWxvS2c?oc=5)
-
----
-
-### [討論牆 | 以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HNnI3SU1JajJHRm54SGdORy1mQm9zckN5Y19lOTluek1IMzc0SldRTDJSVW1TUGNkUldSUi1aMmVNa2tQYmRoc2dEQzVRSHpPRGZ0b1Y0ck5mdGhoRWJJY19TeGw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HNnI3SU1JajJHRm54SGdORy1mQm9zckN5Y19lOTluek1IMzc0SldRTDJSVW1TUGNkUldSUi1aMmVNa2tQYmRoc2dEQzVRSHpPRGZ0b1Y0ck5mdGhoRWJJY19TeGw?oc=5)
 
 ---
 

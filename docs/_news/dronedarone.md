@@ -44,6 +44,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [眼中風不只是眼睛的問題！研究揭腦中風風險高出36％...「9大高風險族群」要當心](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuR01xSVp3R0VJTG5yeGdYSC1xYjFycWZpcVJ5MHBId1JzbkRfN0lLX0RjNDQyblJyTHNRSDRKRXBGY2oxODVudnFIZ1NsS0MtSTZWV3A2b1R3alRiTzg5aFVaWTRMeFh5WkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）；「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuR01xSVp3R0VJTG5yeGdYSC1xYjFycWZpcVJ5MHBId1JzbkRfN0lLX0RjNDQyblJyTHNRSDRKRXBGY2oxODVudnFIZ1NsS0MtSTZWV3A2b1R3alRiTzg5aFVaWTRMeFh5WkE?oc=5)
+
+---
+
 ### [一大笑就漏尿！6旬婦怕出糗不敢出門 微創「尿道填充」15分鐘找回乾爽自信](https://heho.com.tw/archives/390760)
 
 2026-12-24 <span class="news-indication-tag">中風</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtbFZOVjQ5QVBWdnUyN0xTUXp5eC01MkFSMFF5Zl9rTjNjSG9JdzFLaDM0LWF1YWdTYmZxdlZqZUlUMEJheDhQdmJ6VlN4LUd0dk1oYkh5Q3ExRWREX2c?oc=5)
-
----
-
-### [精實熟男天天運動仍突發中風 彰基遠距會診 48分鐘內接力取栓 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlhDT2Zjd2d5UzJIRWR2VTdfUG91M0wyZC0zWVJWZ1hFRWdoeHd4QWVKUmFkblJUemV6TVByaTlGOGdKXzNGMjJmWFM2dnU4VE9xSWdpQ3p5S0VmTUc4WXFHRFR5Q2p0LW1iak9pR2N1ek5xelFQVzlWX3Vxc1NHR05pVG9EdjdrWHlwYmg2SQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlhDT2Zjd2d5UzJIRWR2VTdfUG91M0wyZC0zWVJWZ1hFRWdoeHd4QWVKUmFkblJUemV6TVByaTlGOGdKXzNGMjJmWFM2dnU4VE9xSWdpQ3p5S0VmTUc4WXFHRFR5Q2p0LW1iak9pR2N1ek5xelFQVzlWX3Vxc1NHR05pVG9EdjdrWHlwYmg2SQ?oc=5)
 
 ---
 

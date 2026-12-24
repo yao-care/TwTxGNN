@@ -28,13 +28,23 @@ last_modified_at: 2026-12-24
 <li><strong>原適應症</strong>: 無法切除或轉移性脂肪肉瘤 (liposarcoma) 或平滑肌肉瘤 (leiomyosarcoma)，且曾接受一種含 anthracycline 療程的病人</li>
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（1 個）</strong>:<ul>
-<li class="indication-matched">female breast carcinoma<span class="indication-tag">📰 乳腺癌</span></li>
+<li class="indication-matched">female breast carcinoma<span class="indication-tag">📰 乳癌</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/trabectedin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
 ## 相關新聞（50 則）
+
+### [喉嚨痛別輕忽！醫揭5大危險警訊 單側疼痛超過三週 當心頭頸部腫瘤！](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mWnZVa3dzcDViTFhhel9FTE9sQVpPS2pXWEt1ZGx5b29VRTZObGczU1JTOUVXR05WMkNLdURWX2Y1Q1ZFTEh0dTlCU2dqVzY3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mWnZVa3dzcDViTFhhel9FTE9sQVpPS2pXWEt1ZGx5b29VRTZObGczU1JTOUVXR05WMkNLdURWX2Y1Q1ZFTEh0dTlCU2dqVzY3?oc=5)
+
+---
 
 ### [每晚睡12小時仍極疲倦！27歲女發現乳房小腫塊7年多次求醫被拒 確診末期乳癌擴散全身](https://news.google.com/rss/articles/CBMihgRBVV95cUxOYUdudElBZ3hjazBWeTFGZnVUd05nZElrUzZmXzRqSWhRX1JKY3VSY1RfVXhNZXRwcWk0NEFmNTBYcDhxMGl2OVBhZk9nWHdka3ZVREY1Qm5ETF9oN0kyZ0pHTVRHMGNNVFZvYVNQZGx4eHpzTUdKY1d4VGlkLXZoeGVnemdpMmFVSThCQkJGMTF3a0Q1TllPaldpRTItM05IXy1iTFlRRmExOWZoMGtMRjNlYVVrV0N3STJVc045TXlJa1owdDFlMDNnR2NSNV9VaDJDbGtYeU9UZUNjT1RDR0tGejBPQWFJM0Q4S0tJYUk4d1MwcTdzMlFLeDBxZUtEbFVycFEtaHVtYWJRU2JfSm1ackF6cGhwMXlzbG9GNmpsYVNidzdkbkFJbUFoTVgxa3N0akdGZWNmR2gyRGVMN1FtbjM1VjdiMGJlaHc1R3dob1JKS3JmcUQ3YUpxZUp3UVI3emVuS3U4cVdJSERhVkkzbDBTekFickZkaWNEakpINE5lMURJNXEyeFIwdlZpS0c1bUdQTWIzUUxQekhaTl8ydUZZdlo3dWwyMU9PWDJ4TW5VYXZfTUo3aUg1QTB2QUF1SXo3TFFRTDZxdDJMcTQ1YnlzTmJxQWNlQ3Z2WGhUT3VCNlF5NUhxUWxndU85SFM4VDUzZXQ5eWtjWGhRZ2RvX3N1Zw?oc=5)
 
@@ -53,6 +63,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88891-1.html)
+
+---
+
+### [把長髮變成最暖歲末禮物 台灣癌症基金會號召全民一起完成假髮製作](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JSlNSRy1wZk85eS1fVWwzRnNUU0ZROEE2cnVkVnV0RER6QkV5aXhkcjNETE8wcUVCZGdDV2xENnhYQmkzQ0Q0WS1wYkJzNUtyVUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「female breast carcinoma」（L2）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JSlNSRy1wZk85eS1fVWwzRnNUU0ZROEE2cnVkVnV0RER6QkV5aXhkcjNETE8wcUVCZGdDV2xENnhYQmkzQ0Q0WS1wYkJzNUtyVUE?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「female breast carcinoma」（L2）</span>
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fRXlzcHBLR2ZvTGUyZ1NrV0F2V0JOZWh4ZUpnUTNoUlFlN1hERkpYVW45SmtXc0VqX003WGJVZl9sNGUwSDBBXzhDQ2lmT0pQMldiQ0NfTHM?oc=5)
-
----
-
-### [討論牆 | 《紅樓夢》女星乳腺癌逝！昔替尪扛千萬債務 享年58歲 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0Q3kzTGs3bVN3dlF1cWNmTmVsRWtHek5OaFRSaUdMYUw4OFRvZ3AtcWRmYUJpNUp2TXJWNG4tbW42dkhKZkZxb0o2M3NlLVh3UDF1VkRlWTlJMWExbmFDZmtvSU8?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0Q3kzTGs3bVN3dlF1cWNmTmVsRWtHek5OaFRSaUdMYUw4OFRvZ3AtcWRmYUJpNUp2TXJWNG4tbW42dkhKZkZxb0o2M3NlLVh3UDF1VkRlWTlJMWExbmFDZmtvSU8?oc=5)
-
----
-
-### [87版《紅樓夢》晴雯扮演者安雯因乳腺癌擴散去世，終年58歲](https://news.google.com/rss/articles/CBMidEFVX3lxTE15dlhORXdUdTU1eUFxUVNGTm1WdmRIRUc3R3czajZVWjlJeEZtOTdUWEhjczBXTGZ3eDlkeEdKdWtPQ1FyU2tnenROSUR2RE1jUTJDd2VrNjVpQ3hHZGU3eUZUNmRoZFRERkNaaVFocE5lN1At?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 預測適應症「female breast carcinoma」（L2）</span>
-
-來源: [風火輪傳媒有限公司](https://news.google.com/rss/articles/CBMidEFVX3lxTE15dlhORXdUdTU1eUFxUVNGTm1WdmRIRUc3R3czajZVWjlJeEZtOTdUWEhjczBXTGZ3eDlkeEdKdWtPQ1FyU2tnenROSUR2RE1jUTJDd2VrNjVpQ3hHZGU3eUZUNmRoZFRERkNaaVFocE5lN1At?oc=5) · [www.hkcna.hk](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McjRJMjU1c0x5MmhyS21fa3B2OGtyTGtmeUZXZkFuU3FMTWpHazluM0xPV29NSHpVYTBudXV1STloaHdvZms1SzRrbGhXVUV3V0E0SXBZeFU0dXo4TGVrOGJJMXg0dS1kWnlBb3U1cw?oc=5)
 
 ---
 

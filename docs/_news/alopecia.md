@@ -3,9 +3,9 @@ layout: default
 title: "掉髮 (alopecia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "掉髮 (alopecia) 的相關健康新聞報導。25 則新聞、9 個相關藥物。"
+description: "掉髮 (alopecia) 的相關健康新聞報導。26 則新聞、9 個相關藥物。"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 掉髮 (alopecia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="掉髮 (alopecia) 有什麼相關新聞？">
-<strong>掉髮 (alopecia)</strong> 目前有 <strong>25 則</strong>相關新聞報導，9 個相關藥物。
+<strong>掉髮 (alopecia)</strong> 目前有 <strong>26 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（26 則）
+
+### [全聯1款洗髮精好用到掃光貨架！內行實測「控油清爽、頭髮柔順香味自然」： 掉髮改善很多](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YbzZTTWZKQ0JDTUlpQlNLQW9DeWQxTk12ZXBCRV9DLXNzN2FpREhlZGxXNFNoV1ctSm5SZFhmNFFrZTJaZmhpaDgtQXM1elhG?oc=5)
+
+2026-12-24
+
+來源: [風傳媒](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YbzZTTWZKQ0JDTUlpQlNLQW9DeWQxTk12ZXBCRV9DLXNzN2FpREhlZGxXNFNoV1ctSm5SZFhmNFFrZTJaZmhpaDgtQXM1elhG?oc=5)
+
+---
 
 ### [Verlinvest注資逾6,000萬美元，印度掉髮新創Traya估值達3.6億美元 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wbUdOMVBqb19XYUU0V2VLQ0pUb3hSam5FV3p3ZkdrWlhOckpEdHk3UjVSZlBoWXctcmtwdXZBRkdZN2h2RzBqQnJ2R2NMclhWUGJJXzIyTnRpSW9yWUlaTno5STVlREJrMnI3aDZCQl9UaE9MOVo3T1R3?oc=5)
 

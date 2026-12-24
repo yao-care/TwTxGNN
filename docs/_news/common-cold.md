@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-23
 2026-12-23
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSVXloQm14b0ZJMElQVXU5QWpIMUtyeF8xckhUZUNuM3lsUXUxVXFfX0wySG1NdDBmekRGWndzQ2ZINm1teksyNHZ2SG1Mbzd6aVBybw?oc=5)
+
+---
+
+### [感冒泡澡恐惡化病情？溫泉醫學專家提體溫「37.5度」分水嶺 - LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOSGx1UEdMTkZ1Z1lCQUhaMG1TZktqOWxER1M5LXhRbktYYllkYVgwWEJlNm5hYk9ibGtiQlhhZ3o5NFlUb29FNUxjTHJEUGxVTDlGSnVNSDl2ZEYtNjAtdTVTckhEczBNV00tLTlvTUJuYzYtcXhVU2t6aTU5aDNOd0l5aUZTcG1sRWZRRTFEdElNVFlRdGZHT1lZLU43WVdDTjFpMWQyVnJ5eHNBU1g2N1ZjUUFqazlyWWJ4NHdCNGF3NXFrR2NVRGVfRjJIRk4zWkcwcnJOZjFWOERGaGZxeTVIVWdvVXdfWGFfV2pwekxPUHdpNndtaG1iRzl0WWFmTlRlM0RrQkFudlBoR2ltWlNISWhhcExjWVJaaFJxb2dsMTVYMm9NWEZjTk15dTJtR1JBRXRRTGtZbE1LT1JQeElOczk0NkNiSGpnVG5ibVBEYWt4VzVN?oc=5)
+
+2026-12-23
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOSGx1UEdMTkZ1Z1lCQUhaMG1TZktqOWxER1M5LXhRbktYYllkYVgwWEJlNm5hYk9ibGtiQlhhZ3o5NFlUb29FNUxjTHJEUGxVTDlGSnVNSDl2ZEYtNjAtdTVTckhEczBNV00tLTlvTUJuYzYtcXhVU2t6aTU5aDNOd0l5aUZTcG1sRWZRRTFEdElNVFlRdGZHT1lZLU43WVdDTjFpMWQyVnJ5eHNBU1g2N1ZjUUFqazlyWWJ4NHdCNGF3NXFrR2NVRGVfRjJIRk4zWkcwcnJOZjFWOERGaGZxeTVIVWdvVXdfWGFfV2pwekxPUHdpNndtaG1iRzl0WWFmTlRlM0RrQkFudlBoR2ltWlNISWhhcExjWVJaaFJxb2dsMTVYMm9NWEZjTk15dTJtR1JBRXRRTGtZbE1LT1JQeElOczk0NkNiSGpnVG5ibVBEYWt4VzVN?oc=5)
 
 ---
 
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-23
 2026-12-02
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXFNNm5pekd0MDNOaFU2OXg5d1dCTWtCZXRtRUJ3QUNMTV9GZ3JERHQ3bHlRci1qVHFkZTdjcU02em1rNVdoajV5VE5rZEVFbkJienBSRDhCem9DTmF5NnB1Q2VrSjQ0dUdNbVV6RmZJdnFwVzBiWVdscHJKR04xNGhxeVFvUExtNHdMeXdpSk56Q0RHTndkUi0yRmxBNGx4R09IbjZmd0tCOXVqSHNVTnNTY2k2WXFVRjdDbXN6endpY1UyMUtkdTBtdFk3Yi1Ma0FFcmVjbzRLVDhCRWticU42bElGY1BXb3FzTDJFY3hYeXpJdWE4NW1hQjdwM2tsYWctSXZKOUowdE0?oc=5)
-
----
-
-### [感冒吃維生素C 效果有限 過量恐腹瀉](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
-
-2026-12-02
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE82a2Vxa2kyT0d6VVh6S0Z6RHlIbkpaU0RNQ0FSZmFhSko0RmZWdk01cTd2NERCU1E5cmlYd3NNdlo0MGVUd2lDclVUR01TUnNu0gFWQVVfeXFMTmdPX24wQ3JmVFIwY2hrenprbm1ud24tYXVCM2FzdnVOeDhURF9wYnJrOHJQa3NidzVMbWRYU2xlRmkyT1pIaGIxOEgtV1dPVjhZbWI2aEE?oc=5)
 
 ---
 

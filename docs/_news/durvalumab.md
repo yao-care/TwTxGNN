@@ -387,16 +387,6 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [莫德納mRNA膀胱癌疫苗傳喜訊 盤中狂飆近28%](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejEyM0k3R3JQbWlPU2hVNVQ5Q3FOeUNlVlBlTDZmZ3pJX3NjX0hBYmlxT2ZBNUJfeFBiWkVRaTFBanpWUTBYWFVrcFRlR0V5SjZhUndQVGNSbmVJOGl6V0ZVeFRDQWJCWVUtTG9JYzROU3pTSUVQYVd1TlZrTmYyd21QbzFHMF91WndzRTdlUjNzcE1MNHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
-
-來源: [MoneyDJ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejEyM0k3R3JQbWlPU2hVNVQ5Q3FOeUNlVlBlTDZmZ3pJX3NjX0hBYmlxT2ZBNUJfeFBiWkVRaTFBanpWUTBYWFVrcFRlR0V5SjZhUndQVGNSbmVJOGl6V0ZVeFRDQWJCWVUtTG9JYzROU3pTSUVQYVd1TlZrTmYyd21QbzFHMF91WndzRTdlUjNzcE1MNHc?oc=5)
-
----
-
 ### [莫德納mRNA膀胱癌疫苗傳喜訊 盤中狂飆近28%](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0RXMUJ3UG9aWF9raklUbnNNYlNja09tNkVRaTNfSDRHWUs3TmxITzhTaUhOUUhCVXNud2x0Wl9KaVJZSFRyLUZXblc0dzVDRFZQRDV6a1FRZURSMExmWUdxTGlacG5SNFF3cjRJUF9OX2ZlbzVEMDhFTEdtYUhpT1VtZ195dy1XSG9LWmFDdUVPUQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">膀胱癌</span>
@@ -404,6 +394,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
 
 來源: [MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0RXMUJ3UG9aWF9raklUbnNNYlNja09tNkVRaTNfSDRHWUs3TmxITzhTaUhOUUhCVXNud2x0Wl9KaVJZSFRyLUZXblc0dzVDRFZQRDV6a1FRZURSMExmWUdxTGlacG5SNFF3cjRJUF9OX2ZlbzVEMDhFTEdtYUhpT1VtZ195dy1XSG9LWmFDdUVPUQ?oc=5)
+
+---
+
+### [莫德納mRNA膀胱癌疫苗傳喜訊 盤中狂飆近28%](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejEyM0k3R3JQbWlPU2hVNVQ5Q3FOeUNlVlBlTDZmZ3pJX3NjX0hBYmlxT2ZBNUJfeFBiWkVRaTFBanpWUTBYWFVrcFRlR0V5SjZhUndQVGNSbmVJOGl6V0ZVeFRDQWJCWVUtTG9JYzROU3pTSUVQYVd1TlZrTmYyd21QbzFHMF91WndzRTdlUjNzcE1MNHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">膀胱癌</span>
+
+<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
+
+來源: [MoneyDJ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejEyM0k3R3JQbWlPU2hVNVQ5Q3FOeUNlVlBlTDZmZ3pJX3NjX0hBYmlxT2ZBNUJfeFBiWkVRaTFBanpWUTBYWFVrcFRlR0V5SjZhUndQVGNSbmVJOGl6V0ZVeFRDQWJCWVUtTG9JYzROU3pTSUVQYVd1TlZrTmYyd21QbzFHMF91WndzRTdlUjNzcE1MNHc?oc=5)
 
 ---
 

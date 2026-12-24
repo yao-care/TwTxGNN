@@ -264,7 +264,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "腸躁症 (irritable bowel syndrome) 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/uveitis/",
@@ -312,8 +312,8 @@
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "鬼剃頭 (alopecia areata) 相關新聞",
-      "count": 23
+      "title": "圓形禿 (alopecia areata) 相關新聞",
+      "count": 24
     },
     {
       "url": "/news/angular-cheilitis/",
@@ -386,12 +386,12 @@
     {
       "url": "/news/atracurium_besylate/",
       "title": "Atracurium besylate 相關新聞",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "腸躁症 (irritable bowel syndrome) 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -424,7 +424,7 @@
   "/drugs/axitinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -529,7 +529,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -692,13 +692,13 @@
   ],
   "/drugs/cabazitaxel/": [
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -790,13 +790,13 @@
       "count": 50
     },
     {
-      "url": "/news/卵巢癌/",
-      "title": "卵巢癌 相關新聞",
+      "url": "/news/子宮頸癌/",
+      "title": "子宮頸癌 相關新聞",
       "count": 16
     },
     {
-      "url": "/news/子宮頸癌/",
-      "title": "子宮頸癌 相關新聞",
+      "url": "/news/卵巢癌/",
+      "title": "卵巢癌 相關新聞",
       "count": 16
     },
     {
@@ -936,12 +936,12 @@
     {
       "url": "/news/cisatracurium/",
       "title": "Cisatracurium 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "腸躁症 (irritable bowel syndrome) 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -1034,8 +1034,8 @@
   "/drugs/cortisone-acetate/": [
     {
       "url": "/news/alopecia-areata/",
-      "title": "鬼剃頭 (alopecia areata) 相關新聞",
-      "count": 23
+      "title": "圓形禿 (alopecia areata) 相關新聞",
+      "count": 24
     }
   ],
   "/drugs/cromoglicic-acid/": [
@@ -1126,7 +1126,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -1254,13 +1254,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1303,12 +1303,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide 相關新聞",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1323,13 +1323,13 @@
   ],
   "/drugs/doxorubicin/": [
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1387,7 +1387,7 @@
     {
       "url": "/news/腦中風/",
       "title": "腦中風 相關新聞",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/cerebrovascular-disorder/",
@@ -1664,7 +1664,7 @@
   "/drugs/fludarabine/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -1776,7 +1776,7 @@
     {
       "url": "/news/胃癌/",
       "title": "胃癌 相關新聞",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/skin-cancer/",
@@ -1967,12 +1967,12 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "腸躁症 (irritable bowel syndrome) 相關新聞",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/guselkumab/": [
@@ -2078,8 +2078,8 @@
   "/drugs/hydrocortisone/": [
     {
       "url": "/news/alopecia-areata/",
-      "title": "鬼剃頭 (alopecia areata) 相關新聞",
-      "count": 23
+      "title": "圓形禿 (alopecia areata) 相關新聞",
+      "count": 24
     },
     {
       "url": "/news/濕疹/",
@@ -2220,7 +2220,7 @@
   "/drugs/imatinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -2281,7 +2281,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -2348,7 +2348,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2370,7 +2370,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2493,7 +2493,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2515,7 +2515,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2581,7 +2581,7 @@
   "/drugs/lenvatinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -2678,7 +2678,7 @@
   "/drugs/lutetium-lu-177-dotatate/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -2720,12 +2720,12 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Methocarbamol 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "腸躁症 (irritable bowel syndrome) 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2808,7 +2808,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2835,7 +2835,7 @@
     {
       "url": "/news/胃癌/",
       "title": "胃癌 相關新聞",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/肺癌/",
@@ -2869,12 +2869,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Naphazoline 相關新聞",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/naproxen/": [
@@ -2931,7 +2931,7 @@
   "/drugs/niraparib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -3020,12 +3020,12 @@
     {
       "url": "/news/oteracil/",
       "title": "Oteracil 相關新聞",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/胃癌/",
       "title": "胃癌 相關新聞",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/ouabain/": [
@@ -3197,7 +3197,7 @@
     {
       "url": "/news/dyspepsia/",
       "title": "消化不良 (dyspepsia) 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/squamous-cell-lung-carcinoma/",
@@ -3283,7 +3283,7 @@
   "/drugs/pexidartinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -3382,7 +3382,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
@@ -3485,8 +3485,8 @@
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "鬼剃頭 (alopecia areata) 相關新聞",
-      "count": 23
+      "title": "圓形禿 (alopecia areata) 相關新聞",
+      "count": 24
     },
     {
       "url": "/news/氣喘/",
@@ -3517,8 +3517,8 @@
     },
     {
       "url": "/news/alopecia-areata/",
-      "title": "鬼剃頭 (alopecia areata) 相關新聞",
-      "count": 23
+      "title": "圓形禿 (alopecia areata) 相關新聞",
+      "count": 24
     },
     {
       "url": "/news/濕疹/",
@@ -3626,12 +3626,12 @@
     {
       "url": "/news/propantheline/",
       "title": "Propantheline 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "腸躁症 (irritable bowel syndrome) 相關新聞",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/胃炎/",
@@ -3650,12 +3650,12 @@
     {
       "url": "/news/ramucirumab/",
       "title": "Ramucirumab 相關新聞",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/胃癌/",
       "title": "胃癌 相關新聞",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/ravulizumab/": [
@@ -3672,13 +3672,13 @@
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -3779,7 +3779,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "腸躁症 (irritable bowel syndrome) 相關新聞",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/ropinirole/": [
@@ -3910,7 +3910,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/simoctocog-alfa/": [
@@ -3929,7 +3929,7 @@
     {
       "url": "/news/dyspepsia/",
       "title": "消化不良 (dyspepsia) 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/epiglottitis/",
@@ -4155,12 +4155,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Tinidazole 相關新聞",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/aids/",
       "title": "AIDS 相關新聞",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/tizanidine/": [
@@ -4226,13 +4226,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4275,7 +4275,7 @@
     {
       "url": "/news/胃癌/",
       "title": "胃癌 相關新聞",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/非小細胞肺癌/",
@@ -4375,13 +4375,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4472,7 +4472,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "title": "腫瘤 相關新聞",
       "count": 50
     },
     {

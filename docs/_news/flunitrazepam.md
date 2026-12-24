@@ -43,6 +43,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [年底越忙越焦慮？其實「大笑與被愛」就能啟動催產素，反而比硬撐更能幫大腦降壓](https://heho.com.tw/archives/390620)
+
+2026-12-24 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390620)
+
+---
+
 ### [陳彥勛平安夜發片自爆容貌焦慮！寫歌悼念失智外婆超催淚 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
 
 2026-12-24 <span class="news-indication-tag">焦慮</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMigwVBVV95cUxNQnVyTkU5QjNweVI5eFRqU0hYc2N0aUEwVXFhZURMOTFoME5tOVJKcXZKM0djWDkyU295QTNTUnVMaElmUDRCbldSZG9WQXp6eXEzQ3gyazZNVXBGVFFLMmpjWEVxR0wtdE5IM3E5WUpELWlJNWhfNVNwSVZiejk1SlFiSU9QZmFHZlJMX0x4blFJMjZvZVp0U0dkcXBBUS0zSzhBZUk3YkJQXzUwajNnSloxcDZ1eWplUjF6MFRxdV9DekpoZExVcVFMTC12ZGhCeXUwd0RjV0dFMjJ6SzI2Sy03NWdZWlVCMVBfN2xsSlFYbXlTZWZuWnFMNWU0dHZ1UmNqYnJkQzQ4eU4xU2NqYzNpb09iNHZDdzFZakRvS2xGUXlyTjFBQ2xuOWtwOFNUaERueDB3aDhTTkg0bHF4R0RVbWMwZFNsalQ4VDV2cmctMlMyY1V3eGpXRm5aeEVWdmlmQ2d1U1I4WXdURmtrT3FUUkZSd3E1Y3ZtS2lacURCMEVJNlp5NXIwUzRiMWFHdWwyWFU4TzczYVpjcXZpN3ptaFhMZzROVThHRkZZTkZ5bnlPZkQyT2lfdU15bThrSnNMZU04RjI4TDhhN1BzQ04tQVlFOVpGMzN4VVJoemF6MHdSZ01XSVFnS2tUU2RRRW9zQWV2ZG8ybXcwMjl4N1BZa3lWM2VNV3NKQ3hPamNNQzh1V3gzalZ5QndDanhVaEtOaFBrbXNLakhMWU85LWpGbEd4MVdESGY0TmFBeGNYLWo5dzQ0UHhMbDV3Qmxxa2lBZ3hMLU5aM01jZl9sT3Qzell3RjVtVDdLR092Rld3VW5TX3JDbzBPc0liU21DUm1B?oc=5)
-
----
-
-### [MLB／一場咖啡廳會面讓自己失眠 道奇奪冠功臣親揭離隊原因](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IOU9RZS1qaGc0cmJEOFlPREhoMVVWWU5mSmhscXN6S3BqQzJRV09rWno5WVZFd1RZU216X1REb19CWm5FU1BjNWNhQnFBSmx20gFWQVVfeXFMTVVUV0lkZGJXUG5rRi1vZ3YzOVFCM21XeXZwelZ2bFNaRFRaMElMNzlWRS1mVTNwemE4NUdoTXFjU1hpT0Njci05R0FJRE5CU3JXcndzLUE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IOU9RZS1qaGc0cmJEOFlPREhoMVVWWU5mSmhscXN6S3BqQzJRV09rWno5WVZFd1RZU216X1REb19CWm5FU1BjNWNhQnFBSmx20gFWQVVfeXFMTVVUV0lkZGJXUG5rRi1vZ3YzOVFCM21XeXZwelZ2bFNaRFRaMElMNzlWRS1mVTNwemE4NUdoTXFjU1hpT0Njci05R0FJRE5CU3JXcndzLUE?oc=5)
 
 ---
 

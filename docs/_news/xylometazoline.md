@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。原適應症：暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水症狀。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Xylometazoline 相關新聞
@@ -53,6 +53,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSVXloQm14b0ZJMElQVXU5QWpIMUtyeF8xckhUZUNuM3lsUXUxVXFfX0wySG1NdDBmekRGWndzQ2ZINm1teksyNHZ2SG1Mbzd6aVBybw?oc=5)
+
+---
+
+### [感冒泡澡恐惡化病情？溫泉醫學專家提體溫「37.5度」分水嶺 - LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOSGx1UEdMTkZ1Z1lCQUhaMG1TZktqOWxER1M5LXhRbktYYllkYVgwWEJlNm5hYk9ibGtiQlhhZ3o5NFlUb29FNUxjTHJEUGxVTDlGSnVNSDl2ZEYtNjAtdTVTckhEczBNV00tLTlvTUJuYzYtcXhVU2t6aTU5aDNOd0l5aUZTcG1sRWZRRTFEdElNVFlRdGZHT1lZLU43WVdDTjFpMWQyVnJ5eHNBU1g2N1ZjUUFqazlyWWJ4NHdCNGF3NXFrR2NVRGVfRjJIRk4zWkcwcnJOZjFWOERGaGZxeTVIVWdvVXdfWGFfV2pwekxPUHdpNndtaG1iRzl0WWFmTlRlM0RrQkFudlBoR2ltWlNISWhhcExjWVJaaFJxb2dsMTVYMm9NWEZjTk15dTJtR1JBRXRRTGtZbE1LT1JQeElOczk0NkNiSGpnVG5ibVBEYWt4VzVN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOSGx1UEdMTkZ1Z1lCQUhaMG1TZktqOWxER1M5LXhRbktYYllkYVgwWEJlNm5hYk9ibGtiQlhhZ3o5NFlUb29FNUxjTHJEUGxVTDlGSnVNSDl2ZEYtNjAtdTVTckhEczBNV00tLTlvTUJuYzYtcXhVU2t6aTU5aDNOd0l5aUZTcG1sRWZRRTFEdElNVFlRdGZHT1lZLU43WVdDTjFpMWQyVnJ5eHNBU1g2N1ZjUUFqazlyWWJ4NHdCNGF3NXFrR2NVRGVfRjJIRk4zWkcwcnJOZjFWOERGaGZxeTVIVWdvVXdfWGFfV2pwekxPUHdpNndtaG1iRzl0WWFmTlRlM0RrQkFudlBoR2ltWlNISWhhcExjWVJaaFJxb2dsMTVYMm9NWEZjTk15dTJtR1JBRXRRTGtZbE1LT1JQeElOczk0NkNiSGpnVG5ibVBEYWt4VzVN?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5)
-
----
-
-### [咳嗽超過3週還沒好？別以為是感冒沒斷根，醫揭3大可能原因- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ05MVmJ6QWtJTThLc3NNQTNneHl3Rk52RWxhM2NNWE82ZVJ4MFl2anN2b01rc1JFU0N5X3ZBWVpVc1dEdUZMV2hwdjdoaXM2b0Y2ME1sdVVxYTItbUdDSC1wZ2dzLTBYN09HQVVXT1JkVEtQb1pqWWdEbEtxNXRTY3ZlQ01MUFhiOGZEN0xsVXB0Zw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ05MVmJ6QWtJTThLc3NNQTNneHl3Rk52RWxhM2NNWE82ZVJ4MFl2anN2b01rc1JFU0N5X3ZBWVpVc1dEdUZMV2hwdjdoaXM2b0Y2ME1sdVVxYTItbUdDSC1wZ2dzLTBYN09HQVVXT1JkVEtQb1pqWWdEbEtxNXRTY3ZlQ01MUFhiOGZEN0xsVXB0Zw?oc=5)
 
 ---
 
