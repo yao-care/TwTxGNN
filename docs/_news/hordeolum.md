@@ -3,9 +3,9 @@ layout: default
 title: "針眼 (hordeolum) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "針眼 (hordeolum) 的相關健康新聞報導。3 則新聞、2 個相關藥物。"
+description: "針眼 (hordeolum) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
 permalink: /news/hordeolum/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # 針眼 (hordeolum) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="針眼 (hordeolum) 有什麼相關新聞？">
-<strong>針眼 (hordeolum)</strong> 目前有 <strong>3 則</strong>相關新聞報導，2 個相關藥物。
+<strong>針眼 (hordeolum)</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,21 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
 
 ### [中秋節烤肉吃太油！小心免疫力下降、眼睛發炎長針眼| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTE53QXc1WDdxallfbHJCNXNEdXdwVDRsNFRaaGlVX3NxbkpFNjBfcmhWaDd0Z1QwaDNnMFBCMFF0eTVrRHNHUGc?oc=5)
 
-2026-12-13
+2026-12-21
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE53QXc1WDdxallfbHJCNXNEdXdwVDRsNFRaaGlVX3NxbkpFNjBfcmhWaDd0Z1QwaDNnMFBCMFF0eTVrRHNHUGc?oc=5)
+
+---
+
+### [「鹽巴+貼布黏肚臍」治針眼？ 不慎恐腹膜炎](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkNG9Xck9mc2hnVW5zV3h1WV9PN0xWRHFtWkdXQUtZOWdPVlE5ZDhzbVBuM3VfRWprcHNYT19zQXZJZ1pOZXdheXlqUXM4VWJyNVAyeWUwVFBnalRTUU5lb0t3cVNIb1JjTnNsS3FrZ3JncEJfdXNhMFRsSWs?oc=5)
+
+2026-12-20
+
+來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkNG9Xck9mc2hnVW5zV3h1WV9PN0xWRHFtWkdXQUtZOWdPVlE5ZDhzbVBuM3VfRWprcHNYT19zQXZJZ1pOZXdheXlqUXM4VWJyNVAyeWUwVFBnalRTUU5lb0t3cVNIb1JjTnNsS3FrZ3JncEJfdXNhMFRsSWs?oc=5)
 
 ---
 

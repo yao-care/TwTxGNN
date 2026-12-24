@@ -3,7 +3,7 @@ layout: default
 title: "鬼剃頭 (alopecia areata) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "鬼剃頭 (alopecia areata) 的相關健康新聞報導。20 則新聞、5 個相關藥物。"
+description: "鬼剃頭 (alopecia areata) 的相關健康新聞報導。23 則新聞、5 個相關藥物。"
 permalink: /news/alopecia-areata/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="鬼剃頭 (alopecia areata) 有什麼相關新聞？">
-<strong>鬼剃頭 (alopecia areata)</strong> 目前有 <strong>20 則</strong>相關新聞報導，5 個相關藥物。
+<strong>鬼剃頭 (alopecia areata)</strong> 目前有 <strong>23 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（23 則）
+
+### [高雄榮總破解「鬼剃頭」免疫機轉 新型療法助重度圓禿患者重拾秀髮 | 醫藥生技 | 商情](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjZtYzlic29MUWppeE5TbnFMQU9GbDRGSUxuREQ1aXpqOGFwdW5hMzNyblI3LW90VnVTbUM3UmtLc0ZLbmdqWlNiOTlySUcwSk5WSU9ianBFR0VMUUcwMDZ3ZFc5WlNvTGMxR0c4aVRTcXVPTkRFM2ZMR2E3NjNjazRn?oc=5)
+
+2026-12-23
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjZtYzlic29MUWppeE5TbnFMQU9GbDRGSUxuREQ1aXpqOGFwdW5hMzNyblI3LW90VnVTbUM3UmtLc0ZLbmdqWlNiOTlySUcwSk5WSU9ianBFR0VMUUcwMDZ3ZFc5WlNvTGMxR0c4aVRTcXVPTkRFM2ZMR2E3NjNjazRn?oc=5)
+
+---
 
 ### [高雄榮總破解「鬼剃頭」免疫機轉 新型療法助重度圓禿患者重拾秀髮 | 醫藥生技 | 商情](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVHJLcnhWVnluVXFZWFN2R2x3VjB3VG0zTHMtU0g5Mm5QRjdGZjlscjNvTUZTWWYtUTZpQ1JnY2lHVTJHcDZjZkl1QjFPaEplUTgzZnphY0pZdw?oc=5)
 
@@ -52,11 +60,35 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [量販店旁百元快剪成「鬼剃頭」 男子氣炸投訴| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEZUJVVFpBSnlwMF9UR0ZMci02Ui1rcUJBWHlaSEFkSGpzVld6bWt1NnlXLUVkNnFXanY0STh1QzY5QXJnMHc?oc=5)
+
+2026-12-22
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEZUJVVFpBSnlwMF9UR0ZMci02Ui1rcUJBWHlaSEFkSGpzVld6bWt1NnlXLUVkNnFXanY0STh1QzY5QXJnMHc?oc=5)
+
+---
+
+### [鬼剃頭恐是自體免疫警訊！高雄榮總揭圓禿成因與治療關鍵 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNT1lfQXNfR241Q3gwSmYtclROWjg1MFV3T01nLU9EakdUX1gxX0N5OHg3Skg2Z2FkMnRjaUVXWnVJald1QTA2OHFrcG4xaHJ2TW5FVml0YnJ6aE9ja0hnR3RrY08wYmtsWUpFUjJJWF9XbFUwaXBRM3E4UkZBMGI5bWdFdVpNdndIT2toVg?oc=5)
+
+2026-12-22
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNT1lfQXNfR241Q3gwSmYtclROWjg1MFV3T01nLU9EakdUX1gxX0N5OHg3Skg2Z2FkMnRjaUVXWnVJald1QTA2OHFrcG4xaHJ2TW5FVml0YnJ6aE9ja0hnR3RrY08wYmtsWUpFUjJJWF9XbFUwaXBRM3E4UkZBMGI5bWdFdVpNdndIT2toVg?oc=5)
+
+---
+
 ### [鬼剃頭恐是自體免疫警訊！高雄榮總揭圓禿成因與治療關鍵](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HLU5ia25rVjFWeEptaXNjdDgyUWtSU1hpODg1SmdZTEFyUGZXOW1EamxvSm8xOFgwWS15ZTlpRUYyU1BWZFdyNUJtRnVhZGhGU3FERGl0SQ?oc=5)
 
 2026-12-22
 
 來源: [焦點時報](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HLU5ia25rVjFWeEptaXNjdDgyUWtSU1hpODg1SmdZTEFyUGZXOW1EamxvSm8xOFgwWS15ZTlpRUYyU1BWZFdyNUJtRnVhZGhGU3FERGl0SQ?oc=5)
+
+---
+
+### [圓禿不是壓力大！高雄榮總揭「鬼剃頭」真相 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU01abjZHSHJyb1JmemdwMnB0Y2VQVWhBXzNKSGFLVDV5REp0NFk0MXI3ckJpdk1KMWlCNFpCOEVhaHB1U3FrcnExRlprYlp0aDhPRjFZbUppd3laTU9uYUdBdFMtOEQ3NHNMYTlxUjBnUF9uUjVVWWZwOGtUMXZ4WG5sOXhpbDdnd2w0?oc=5)
+
+2026-12-22
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU01abjZHSHJyb1JmemdwMnB0Y2VQVWhBXzNKSGFLVDV5REp0NFk0MXI3ckJpdk1KMWlCNFpCOEVhaHB1U3FrcnExRlprYlp0aDhPRjFZbUppd3laTU9uYUdBdFMtOEQ3NHNMYTlxUjBnUF9uUjVVWWZwOGtUMXZ4WG5sOXhpbDdnd2w0?oc=5)
 
 ---
 
@@ -145,14 +177,6 @@ last_modified_at: 2026-12-23
 2026-12-03
 
 來源: [U Beauty](https://news.google.com/rss/articles/CBMinwNBVV95cUxQUmthX3JUZG4xVUt2VHRFNmhUMlVna3hhOXc2YmVWQVZnYTFuamxNcUJpeFBDN2ZfZFhOZV9LWFdWeEpUS1l2cnFDYUtTdFB0LWplNVBRckJIS053ZXdmd05TRkdrcDdtQ21GS3RpT1EtU0xhUXV3ek5yc1p4UmVKdWpSTzVIS0FGdTdraXEtXzd2X3gxTTdiblRId0xPNnlhU2hhaExKbGtWU2g2bE9YeEtzSFlnMmFBaXhDUlJqelV6N2w1YUhybkJlZ05Ic19CeUpSeVpEay1fZ2ZyQnIwb09oa2dtYXk0SVBvWXhNbUJ4aWVoMnRWTXZ5bF9ZS1U3aGMzRDBxRHJnclBfQTUybWRGRjVwS21SYURQMGRTdmhWM1A4Q1owLVF3VjNqUUZEMGs1OW5fQkJseEVxWmo1NWljczdadnlWWElfSl9DVTQ1a1l3dVBBU203UERXMldFTUp3RUdYV3RxSHdSY3NmM2ZmXzFJUTNMMUhqd1BSclhJVU1WSWpuZE5qVVVPMWlmaW13cm9LQ2E0R1diZUdr?oc=5)
-
----
-
-### [量販店旁百元快剪成「鬼剃頭」 男子氣炸投訴| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEZUJVVFpBSnlwMF9UR0ZMci02Ui1rcUJBWHlaSEFkSGpzVld6bWt1NnlXLUVkNnFXanY0STh1QzY5QXJnMHc?oc=5)
-
-2026-12-03
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEZUJVVFpBSnlwMF9UR0ZMci02Ui1rcUJBWHlaSEFkSGpzVld6bWt1NnlXLUVkNnFXanY0STh1QzY5QXJnMHc?oc=5)
 
 ---
 

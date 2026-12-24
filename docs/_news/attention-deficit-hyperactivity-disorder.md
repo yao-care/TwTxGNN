@@ -3,9 +3,9 @@ layout: default
 title: "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "注意力不足過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。7 則新聞、9 個相關藥物。"
+description: "注意力不足過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。8 則新聞、9 個相關藥物。"
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # 注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="注意力不足過動症 (attention deficit-hyperactivity disorder) 有什麼相關新聞？">
-<strong>注意力不足過動症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>7 則</strong>相關新聞報導，9 個相關藥物。
+<strong>注意力不足過動症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>8 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,13 +45,21 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
 
 ### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
 
 2026-12-18
 
 來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5) · [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kR1VKV3QwOUNKWjBBSTI5aUhBRmJYeVJUUU1ERTBKUWZ5VlBvOEdBRTFWZzBUSm41ZzlNQ0k0NVFDVDk4dGpOUk0xZ2tVeGxKNGF0UkhlY2FjTGo2amlLb21EMXhTNG90bTk0Mm1rSFMyQ2JpTmd3?oc=5)
+
+---
+
+### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fcHpsRFE5c0tNV2NwQ0RMRnl6RXVYX3Q0clk2MW1DbXVzMEtWVUV6SkdRZW5pSlgzZlJjUlhMWXFZU2NSYWJPRXZMSGJCVERObXpNOWI5bzV4bGx5bDBleEk4a3RZNmpZdUItZndmLUoxVDRxRndz?oc=5)
+
+2026-12-18
+
+來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fcHpsRFE5c0tNV2NwQ0RMRnl6RXVYX3Q0clk2MW1DbXVzMEtWVUV6SkdRZW5pSlgzZlJjUlhMWXFZU2NSYWJPRXZMSGJCVERObXpNOWI5bzV4bGx5bDBleEk4a3RZNmpZdUItZndmLUoxVDRxRndz?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。25 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。27 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # 漸凍症 (amyotrophic lateral sclerosis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>25 則</strong>相關新聞報導，3 個相關藥物。
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>27 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（27 則）
+
+### [NFL》傳奇跑衛罹患漸凍症泰坦赴Johnson家中舉行入選儀式- 綜合](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBuTkczdVdSTXRyb1k1SUoyTzdZYlZnc3RiX3JlanZNdmtmTTZPSVV5alFTSXNFMVc3WFRiU1FrNDlESThoa1E?oc=5)
+
+2026-12-23
+
+來源: [TSNA體育新聞團隊](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBuTkczdVdSTXRyb1k1SUoyTzdZYlZnc3RiX3JlanZNdmtmTTZPSVV5alFTSXNFMVc3WFRiU1FrNDlESThoa1E?oc=5)
+
+---
+
+### [蔡磊團隊漸凍症新藥進Ⅱ期臨床 患者試藥後病情好轉：希望他活著](https://news.google.com/rss/articles/CBMiyANBVV95cUxOX2g0TnJwWWdXQ3RPZFZoY2tvQjZvOGxSQklpb2tGQXJhaGdvTU9hX3pOS0VwUjRfSktQMVJNVVo4OXpUN3hDQkozMFZjY0RZMS04R0dpelZMRjE4UnRFWkduLVNScDdDZ2owa2lOS244U2hFUEI2WjNEekZ6R1RGUi1xellXWXMwRERta3hNeXZrX24zS0hjN3ZhMGV0dVpTUkk3V0kxQ1pEaUtjQk1hc3FlajA5REludDZSajRZYjhkUHFyd3BIRWFSTWlRVjhiRUVzQWxlS0N2eTNoTVJrQ3NKb0FybjlBVU5QWnhSTTk0emVoWnViWkF5emFCX3MwZDVENmpMZFBrdklMbm1yLXNob3ZLTFM1b29DSWVvT2R2MTNib2FHYksyVndJSXpyYjNFY1hFaGRMRkI5YzRzUkdMc0o1MEtZelFlRVBVWUZEVUh3Tkl1VW5TMTdVM2pCTUlzS0FfWU5JV3NUamNVNEVuQjYxUlFqT0Y4X01ZaVdKdjJJUkdXdXlqdmNSTFlURXk0OTFKQ2Zzc0Jzdmt6RWpTODIzSk1ral9ncXNubkN6LTlZT3NsblZMRGZQODhrYy04Q0ZaU1o?oc=5)
+
+2026-12-23
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxOX2g0TnJwWWdXQ3RPZFZoY2tvQjZvOGxSQklpb2tGQXJhaGdvTU9hX3pOS0VwUjRfSktQMVJNVVo4OXpUN3hDQkozMFZjY0RZMS04R0dpelZMRjE4UnRFWkduLVNScDdDZ2owa2lOS244U2hFUEI2WjNEekZ6R1RGUi1xellXWXMwRERta3hNeXZrX24zS0hjN3ZhMGV0dVpTUkk3V0kxQ1pEaUtjQk1hc3FlajA5REludDZSajRZYjhkUHFyd3BIRWFSTWlRVjhiRUVzQWxlS0N2eTNoTVJrQ3NKb0FybjlBVU5QWnhSTTk0emVoWnViWkF5emFCX3MwZDVENmpMZFBrdklMbm1yLXNob3ZLTFM1b29DSWVvT2R2MTNib2FHYksyVndJSXpyYjNFY1hFaGRMRkI5YzRzUkdMc0o1MEtZelFlRVBVWUZEVUh3Tkl1VW5TMTdVM2pCTUlzS0FfWU5JV3NUamNVNEVuQjYxUlFqT0Y4X01ZaVdKdjJJUkdXdXlqdmNSTFlURXk0OTFKQ2Zzc0Jzdmt6RWpTODIzSk1ral9ncXNubkN6LTlZT3NsblZMRGZQODhrYy04Q0ZaU1o?oc=5)
+
+---
 
 ### [漸凍症患者自稱用 Neuralink 發迷因幣！開盤幾秒被狙擊、跌掉 89%](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkpIODI4Z1AydUtSUXRjZm15SnBHaDZWNDNqUXJTQ1dnSmxXQTZ1WV9NRG5fZ3R3cG52YWcwLUo3aktweG9ueDM3S05TN0tmaWhJcVZUWXFwSWlhbndZNTZTMmF5bXI2RTRLWXJudVVjOXVuNnZUc1J0aEYtbmJsbWw1MG5uQlRvNkVXTm1KMkpKQU8xT091eUJDZGlDdG9qanNqRWJn?oc=5)
 

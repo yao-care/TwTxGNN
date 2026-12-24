@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tazarotene 的相關健康新聞報導。原適應症：乾癬及尋常性痤瘡。預測適應症 3 個。"
 permalink: /news/tazarotene/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Tazarotene 相關新聞
@@ -55,6 +55,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xWi1QRTZCOG5rdnpaNkU1Rjliem1KX0Z1M0pvWUcxMnlsT0pTSHJubEdJZnp5R0piS1YzemVaUDNoQU9UdkptcURHa21GbDFMXzJTTmRZaTRlOVlmbmNSalZn0gFnQVVfeXFMUDI3UTlWelA5NUtOeWNyVlJpNFhDSGVBdjFiS1hhN3k0aTBqVTZoRWloUXpfeGJnb19tNmpvOG13UV8xbmR0Q0EyQ1NrOE1SWE9Dc2lGT0pZTFdacURnTFdqTTdLM2VCQQ?oc=5)
+
+---
+
+### [濕疹不靠搽藥戒口？專家教全套控炎飲食法！牛皮癬/鼻敏感/異位性皮膚炎都關事 - U Food](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPRzhjLTJhMHY3R05XYXBDLUo3eXJ6eHVqM2g3c0hZV3h2UzBNWDV0dmZWeG5TUDkta3FxX0R0bWRHLTRjNHdETVhBRi0xX1VuM0lxdHFxbFhfSmxVc1ZBQ2hSb1JlWG5XODE5N1E0dENoQWRlbGY5by1CN3RVbkRUN2doZ3llcE0xUUI0b3FXdnRSNFBEN1NWd3pHZXZnU3ZwRkZXNloycEtfNklNeFNMMnExbUk5TGdkQU9idXRzUEMyc3h5MFhWNkdvd2xCeldPSk1ZQWItMW5PVU9BRkh3LXNfLW1Sc1I1TWhmcU9vMGpBS3NGZ3BBRHlVdDZ6TzBNSnA1VkQtYUZONTlVQW5hRC13RXlpYkczYzNNclhIYkZOdW5JOE9NeGlrTkdpQ2tIWVNOXzFuUlpRc0tlYmhzMGpFSkRGcnVIRnhhbHN3cTNGY1BRR2k5Z2tjUHJOYTdubEdVenpfdEZGOVRVdEJsU1N1eVFqLW4tMkZpQ0pYSjdjWnpiQ09DbVdwUGluTkkxQWZjWHpsdFByQTlSTHp5RFF6UU1YamFVWG1fanp3UXdlZzBXdmJ1TndxeXVDamVxSWVnV0prOWNvdWp6X2NkcGdsNVNHc0dFandreDdpZkQ0RGVRX2pOOGR2WjFLYVVNclVnUVZSYS1tVDFKcFE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">牛皮癬</span> <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">異位性皮膚炎</span>
+
+<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPRzhjLTJhMHY3R05XYXBDLUo3eXJ6eHVqM2g3c0hZV3h2UzBNWDV0dmZWeG5TUDkta3FxX0R0bWRHLTRjNHdETVhBRi0xX1VuM0lxdHFxbFhfSmxVc1ZBQ2hSb1JlWG5XODE5N1E0dENoQWRlbGY5by1CN3RVbkRUN2doZ3llcE0xUUI0b3FXdnRSNFBEN1NWd3pHZXZnU3ZwRkZXNloycEtfNklNeFNMMnExbUk5TGdkQU9idXRzUEMyc3h5MFhWNkdvd2xCeldPSk1ZQWItMW5PVU9BRkh3LXNfLW1Sc1I1TWhmcU9vMGpBS3NGZ3BBRHlVdDZ6TzBNSnA1VkQtYUZONTlVQW5hRC13RXlpYkczYzNNclhIYkZOdW5JOE9NeGlrTkdpQ2tIWVNOXzFuUlpRc0tlYmhzMGpFSkRGcnVIRnhhbHN3cTNGY1BRR2k5Z2tjUHJOYTdubEdVenpfdEZGOVRVdEJsU1N1eVFqLW4tMkZpQ0pYSjdjWnpiQ09DbVdwUGluTkkxQWZjWHpsdFByQTlSTHp5RFF6UU1YamFVWG1fanp3UXdlZzBXdmJ1TndxeXVDamVxSWVnV0prOWNvdWp6X2NkcGdsNVNHc0dFandreDdpZkQ0RGVRX2pOOGR2WjFLYVVNclVnUVZSYS1tVDFKcFE?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wQVJPRm5OdG1USTJiWFI1b1haMDQxQWZ2bkNpUUo0elROcGtaMHlxalo3ZmJ5R1gxY2t1RFhoNHdpTVZPM0dHOHZ1d2c0cDlNdzVCTG5RaE0?oc=5)
-
----
-
-### [12/1起健保擴大7疾病用藥給付！僵直性脊椎炎放寬門檻、乾癬取消半年換藥限制 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMF8yZnFoZkVrZDVFRElqbHRBbXRzWmRqNUgycnZfNE10Smh4dE9VWlVVVjNQb3Atd3UwYlc3UllZbEhoX0ZDTnFvZHBuLW1OWHAw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">僵直性脊椎炎</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMF8yZnFoZkVrZDVFRElqbHRBbXRzWmRqNUgycnZfNE10Smh4dE9VWlVVVjNQb3Atd3UwYlc3UllZbEhoX0ZDTnFvZHBuLW1OWHAw?oc=5)
 
 ---
 

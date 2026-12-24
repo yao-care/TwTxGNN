@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cladribine 的相關健康新聞報導。原適應症：復發型多發性硬化症（臨床上有發作，且前二年有二次復發者）。預測適應症 7 個。"
 permalink: /news/cladribine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Cladribine 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-23
 </div>
 
 ## 相關新聞（50 則）
+
+### [日本年近38萬人罹癌病逝 肝癌死亡率靠公衛防治逆勢下降 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWm9tUTRRZ2FUenowX0RoZ09nNkFSa0F2NXcwVjBSdkI4enJTa3pTb3BwVnAxSGZfelVtclh6b3BOTnpPVXZ0aXpUMHUyczFDMW1ZX3c1LU1QQ1MtaFRQMlVwQ19YZlRaWUlldEZmTERVc0p5LWlLUjg1ZUpvNjRhZjZSOGYxOWY5OC0xR3RidXlMVmUwZEFpUy1WZjRhc3lpdTFNUGJhQ2RjU2VjYmx6VUNaTnpYaUxhcFFHRUZpSk9GOEtPWmxpUTlpMXZ0UlRPYnVJcTB0NnN0Mm9RdWM1SlpYR0xDcS01eGlXMnF6eE5HZ2tsX1o3SkozLV9QZ2FiTXdid19YNzd4TTM1UlpTd3NLMGw5TVVrN0txVFplMWFyZ0ZKem5TeFlDZ0p5TFZHb0JNVGV3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWm9tUTRRZ2FUenowX0RoZ09nNkFSa0F2NXcwVjBSdkI4enJTa3pTb3BwVnAxSGZfelVtclh6b3BOTnpPVXZ0aXpUMHUyczFDMW1ZX3c1LU1QQ1MtaFRQMlVwQ19YZlRaWUlldEZmTERVc0p5LWlLUjg1ZUpvNjRhZjZSOGYxOWY5OC0xR3RidXlMVmUwZEFpUy1WZjRhc3lpdTFNUGJhQ2RjU2VjYmx6VUNaTnpYaUxhcFFHRUZpSk9GOEtPWmxpUTlpMXZ0UlRPYnVJcTB0NnN0Mm9RdWM1SlpYR0xDcS01eGlXMnF6eE5HZ2tsX1o3SkozLV9QZ2FiTXdid19YNzd4TTM1UlpTd3NLMGw5TVVrN0txVFplMWFyZ0ZKem5TeFlDZ0p5TFZHb0JNVGV3?oc=5)
+
+---
 
 ### [B 肝防治最後一哩路！專家籲及早治療 對齊國際治療新目標 降低 肝癌風險](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XSXU3eGNJRVZtNWdSQnZHbG5uTVFFS3dTR2MwMy0yMXY4WW80cGg2WjBGNF9tS3V3ZjV6M1ozLVlvc0NCOGNvS1A1WGdpalRU?oc=5)
 
@@ -82,16 +92,6 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
-
----
-
 ### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOEVIWFpCUTh5aEZBc0dDQ2xQbFprMTdKT2thYmxkaHI0QzdfWGhwcUZyNG5BZ0hjZnlTblBINi0wdVViT2FMNkhiS20xVEVHbUxiMjNWOVV5YzF1cmdNLXNwS1duRHhUd2hGSm5oMXRWYWlYdWdqNnJZMzd5OUN2NFJ4TGhpV2RqQ1hjMEMyNzhlZ25xSWtfaEgyclNlU196d3lVaE41X1ZOOVdkaUZpRWZJMXlobnZIYVpVMldCRXhtTElTNXF1d2lRS1BZb0dweUM5dmxzb1JGcDg2WWNlaGU5Qmk2MWd6UkZjc1M3b3BtQUZsU3FvSy1LbGw0QkJuRFZ0X3hFaEJYWWxJV1Azai0wQk9ibnhhQmpTNFlCVkxEVC1ncjR2MHR6dlJjVXZsU2djcUpfdXowaXFxOWpzbHVFVVZOSy1rOUpxc0NLSW1iM3VtcE1SLUc3TFIzQQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
@@ -99,6 +99,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxNOEVIWFpCUTh5aEZBc0dDQ2xQbFprMTdKT2thYmxkaHI0QzdfWGhwcUZyNG5BZ0hjZnlTblBINi0wdVViT2FMNkhiS20xVEVHbUxiMjNWOVV5YzF1cmdNLXNwS1duRHhUd2hGSm5oMXRWYWlYdWdqNnJZMzd5OUN2NFJ4TGhpV2RqQ1hjMEMyNzhlZ25xSWtfaEgyclNlU196d3lVaE41X1ZOOVdkaUZpRWZJMXlobnZIYVpVMldCRXhtTElTNXF1d2lRS1BZb0dweUM5dmxzb1JGcDg2WWNlaGU5Qmk2MWd6UkZjc1M3b3BtQUZsU3FvSy1LbGw0QkJuRFZ0X3hFaEJYWWxJV1Azai0wQk9ibnhhQmpTNFlCVkxEVC1ncjR2MHR6dlJjVXZsU2djcUpfdXowaXFxOWpzbHVFVVZOSy1rOUpxc0NLSW1iM3VtcE1SLUc3TFIzQQ?oc=5)
+
+---
+
+### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQ1BQZV9xQWJVNzltU19VTjlvcGVGWDZaLUwzaEEzZE5BeGxyVjBiNm9LUERtQjdicXdwRDdwVGhwQ2l4M3FtLVNQcXU2ay1fVFEzTC1ESnZpNVhoTEdKcHphelNOUmtGTkNFUWlHeVNOa0FkVWt2aEs2NDN2ZnRZU0xBU001ay1kbzFLVFVZTWhTejFrUG1ENENtN1pVNU8yVFpxTHJ1SGstRG10LUdNX01rQS1sUXlfZFlxdjVuMGFuMi1qVXdCOENINXY1MmQ3WDBEWDlOU2kxdDRlYThtZHJlTmdWQjVCSGYxaEdJczJ6Ym4wa050Rm1OZEhCUU9fOFVTVmd5MVlQSmFlUXpCOTdwN0VzSEczMlhhbVNidHJpQXZiLWR0NWQwXzVWSWhhdzBuWkN4ZGZmRnQxM2xYTW5tODZFQUZzQWNCWVU1b2ttQUFuMm9nbFh0a1lEbzNIUnh4Rl9ZdW9ZSjhRaHZUWUlNRW5nRDhwZHFnUFpXeWJ1WXJGbV9NMk0xZG1sM09pWDNnaTZrRGdDYy1tdjROb2w4R3RaeS1DZlRJ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
 
 來源: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE9Jd3pxRVRsb0FlV1phOU41dGFEQUJTc19FVzBuLW9XeGl1djhscUNHa1VrLUFLTW1RM0c2Z3V2Zm9jR3ZDekw5NzltS3dUczA0R3BEU3J1TFM3N19GSUQ2TUN0TUF0YXMwRTBKQnRXUE5NbXk0MnpLeQ?oc=5)
-
----
-
-### [東大追蹤265萬人證實 服用低劑量避孕藥不增肝癌風險](https://news.google.com/rss/articles/CBMirgJBVV95cUxQS0tPNTNtUEViUVdQRmVUdm42bUZ1d0pfQjF2ZGkxQXU5dEtaTjhFNWVTcE1hbXNodlNPQnd0S3RPQW5aNEd1eC1iWVBUeHFvVjhENjBhdjByZ3Z0dklhbzNKQkRKOTRjUlZZNDB6Q3o1c0tQV2pHbHV0bXRhVEYtSkFkemZ1QzI5MEx5cXppQ2VDRHpHRnZmc2hRYkx0OHd5Rm8tdExxR0lOY0thTi1JZGhOQzh2RmRPdkM0NVZVTFpRbi1vdkI4TmpVQ2t2UTlta1ZzNmVVRjZleWY0Z2k5bVdPeDB3blgtdnRaNk84a2g1Z3ZROFhlcDZ3Skk2c2RBd2dHWVdiNmpQUkJITnBqRFVhaFk3QkJPRVBQdlRqeHVuakkxN1NKb1EzdVZ5Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMirgJBVV95cUxQS0tPNTNtUEViUVdQRmVUdm42bUZ1d0pfQjF2ZGkxQXU5dEtaTjhFNWVTcE1hbXNodlNPQnd0S3RPQW5aNEd1eC1iWVBUeHFvVjhENjBhdjByZ3Z0dklhbzNKQkRKOTRjUlZZNDB6Q3o1c0tQV2pHbHV0bXRhVEYtSkFkemZ1QzI5MEx5cXppQ2VDRHpHRnZmc2hRYkx0OHd5Rm8tdExxR0lOY0thTi1JZGhOQzh2RmRPdkM0NVZVTFpRbi1vdkI4TmpVQ2t2UTlta1ZzNmVVRjZleWY0Z2k5bVdPeDB3blgtdnRaNk84a2g1Z3ZROFhlcDZ3Skk2c2RBd2dHWVdiNmpQUkJITnBqRFVhaFk3QkJPRVBQdlRqeHVuakkxN1NKb1EzdVZ5Zw?oc=5)
 
 ---
 

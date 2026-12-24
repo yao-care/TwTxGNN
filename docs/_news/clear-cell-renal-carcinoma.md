@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腎細胞癌 (clear cell renal carcinoma) 相關新聞"
+title: "腎癌 (clear cell renal carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎細胞癌 (clear cell renal carcinoma) 的相關健康新聞報導。26 則新聞、6 個相關藥物。"
+description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。27 則新聞、6 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
-# 腎細胞癌 (clear cell renal carcinoma) 相關新聞
+# 腎癌 (clear cell renal carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腎細胞癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎細胞癌 (clear cell renal carcinoma)</strong> 目前有 <strong>26 則</strong>相關新聞報導，6 個相關藥物。
+<p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
+<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>27 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腎細胞癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腎癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（27 則）
+
+### [49歲男年年健檢正常「身體不痛不癢」！　醫師竟揪出早期腎癌](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySFFoT0VfdURwaFg4anBhNUYtaUJIWlZuT3JJUmMtV2F0QmRxTXRMOU0tQVVJU3Y0T2h1eWVBMXMtb2pnLXFpYUdySmpSWFBXLVAzRGRPMmlSeXBfU3fSAUtBVV95cUxPbGZYWVlqbERVZXFleUl0TnJHMm12OUdydG51LVhNWHQzZHpqV1Z2VVltZ1c5THJ6Ui1ISDBlTFVGcW9Cd1IxQUYwLUE?oc=5)
+
+2026-12-22
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySFFoT0VfdURwaFg4anBhNUYtaUJIWlZuT3JJUmMtV2F0QmRxTXRMOU0tQVVJU3Y0T2h1eWVBMXMtb2pnLXFpYUdySmpSWFBXLVAzRGRPMmlSeXBfU3fSAUtBVV95cUxPbGZYWVlqbERVZXFleUl0TnJHMm12OUdydG51LVhNWHQzZHpqV1Z2VVltZ1c5THJ6Ui1ISDBlTFVGcW9Cd1IxQUYwLUE?oc=5)
+
+---
 
 ### [腎細胞癌早期無症狀 3警訊留意](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCYlN6Q3V2SEVLcTkwYkJyNTBVTkFqMmh0WU9nalFTLW9GRnVFd0RkUHUxUlFGeTVlbm11QXpwQ3MtcjNwR2xaRWk4SldWWTYzTEZMZGFiWHJGcEJQejN5XzN30gFnQVVfeXFMTTM2QnZRdll0UGpna09zS193TmY5MHZZZFFtRWQ1VC16cmszZ0FLc2VWLXVmU0lxNklyVzZpaGJEUG5JRnBmeHI4akd1TnVvMjhtMl9tWmNCUWJSYk1CODEtWTdiaHZ3WQ?oc=5)
 

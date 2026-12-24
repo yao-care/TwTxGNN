@@ -106,6 +106,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [皮蛇好發季 抽痛伴感冒症狀勿輕忽](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ybk5KajBFQnRJTFc5RHEzb0lVaWRITVp4OGlSMHVHTGZ1Ri1qT3A4Qll5aWRPdXBDS3EtYm5ROWxpX29GMXBuVXB3NUxEcE1YaHc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ybk5KajBFQnRJTFc5RHEzb0lVaWRITVp4OGlSMHVHTGZ1Ri1qT3A4Qll5aWRPdXBDS3EtYm5ROWxpX29GMXBuVXB3NUxEcE1YaHc?oc=5)
+
+---
+
 ### [下雨天就生病、全身痠痛？中西醫解析「氣象病」5 大常見症狀與排濕解方](https://heho.com.tw/archives/60870)
 
 2026-12-20 <span class="news-indication-tag">感冒</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ05MVmJ6QWtJTThLc3NNQTNneHl3Rk52RWxhM2NNWE82ZVJ4MFl2anN2b01rc1JFU0N5X3ZBWVpVc1dEdUZMV2hwdjdoaXM2b0Y2ME1sdVVxYTItbUdDSC1wZ2dzLTBYN09HQVVXT1JkVEtQb1pqWWdEbEtxNXRTY3ZlQ01MUFhiOGZEN0xsVXB0Zw?oc=5)
-
----
-
-### [流感症狀｜流感定普通感冒點樣分？把握48小時治療黃金期一文看清檢測時機、3大應對方法| 呼吸道疾病](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNYk9xemFTclM3UUN5cTNCUEVBank3R0VId3h0NG9hSUVQRUFuUEZJM2NwNW15SE9hZ0FHUTBTOGZxNW0tRHVrWlJTX2Qtal9POWhDcEtTYURON2JxS0JFWDZMSVFuekVmbjNwRFFsYUdyVUlmcC1JOXZKcndzaVJCRmNNS3hNWi05MFZUb1dqQ0VCVUZadVBjS1NpU0lrbmx1TC1mR0ZjdGhlMnBkX0RXODVHdzA0WGdzeVpuekhCcmt5ZXFNUjFXS0pDZnMySFQycWN6SjlTNXdpUzdtLWVld1pkbHhwYWdyMHB2ZlU5Rm5xUzFSNlk1ejZVWlppdmlJMDFWdzlDcHRGT3EzRmJMWjU4TTM0Z2x2M1JoSldsOF9wX2VfQWZ6UDBaelBvdFlpNExzMl8yM2lBdnpVOGJfQ0lERjJxM1EwYnF0OGpnRmU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [東方新地](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNYk9xemFTclM3UUN5cTNCUEVBank3R0VId3h0NG9hSUVQRUFuUEZJM2NwNW15SE9hZ0FHUTBTOGZxNW0tRHVrWlJTX2Qtal9POWhDcEtTYURON2JxS0JFWDZMSVFuekVmbjNwRFFsYUdyVUlmcC1JOXZKcndzaVJCRmNNS3hNWi05MFZUb1dqQ0VCVUZadVBjS1NpU0lrbmx1TC1mR0ZjdGhlMnBkX0RXODVHdzA0WGdzeVpuekhCcmt5ZXFNUjFXS0pDZnMySFQycWN6SjlTNXdpUzdtLWVld1pkbHhwYWdyMHB2ZlU5Rm5xUzFSNlk1ejZVWlppdmlJMDFWdzlDcHRGT3EzRmJMWjU4TTM0Z2x2M1JoSldsOF9wX2VfQWZ6UDBaelBvdFlpNExzMl8yM2lBdnpVOGJfQ0lERjJxM1EwYnF0OGpnRmU?oc=5)
 
 ---
 

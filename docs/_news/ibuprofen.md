@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ibuprofen 的相關健康新聞報導。原適應症：(僅用於成人)解熱、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰...。預測適應症 7 個。"
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Ibuprofen 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Ibuprofen 有什麼相關新聞？">
-<strong>Ibuprofen</strong> 目前有 <strong>42 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Ibuprofen</strong> 目前有 <strong>47 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（42 則）
+## 相關新聞（47 則）
+
+### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+2026-12-24 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+---
+
+### [討論牆 | 軟骨磨損只能換人工關節？醫解析「退化性膝關節炎治療新觀念」 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAta1B0aGxFOFVpOTItQXlRMWNpc3RZRkNPYl94WFlGU3hmNDVWQk9pNjNwMlBXejJmUVNnZWdRaG4wNGY4WVlON1BVRWlPR2tMNzlweFhvZHNrNks5dHd6al9lSG4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAta1B0aGxFOFVpOTItQXlRMWNpc3RZRkNPYl94WFlGU3hmNDVWQk9pNjNwMlBXejJmUVNnZWdRaG4wNGY4WVlON1BVRWlPR2tMNzlweFhvZHNrNks5dHd6al9lSG4?oc=5)
+
+---
 
 ### [個股：再生醫療雙法首例！向榮生技膝關節炎新藥送件，拚明年Q2獲有附款藥證](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEVNclhrcGkwbkRzQWkxcG5adVIycE1JejlvQy1PY0RUT0NDS2k5eFBLRUlJM1pvUzNWTWo5U3kwWjZZbGlnRDFMRm5xdTgtcjFnV0NHd1AzY0FrZ3I3VkQyc0V4UnZ2NFJScXJHUHJMREVaLUFtSTNIVTRZbUxQQnlUd1VnSmJP?oc=5)
 
@@ -52,13 +72,43 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [討論牆 | 竟天帶狀疱疹後神經痛噴霧新藥三期臨床試驗 美國完成首例受試者收案 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYzczejRZZl90RFVOUGdrWnFrLXZaTDNFb0lIQlNUbTVmcHQ3VDlrVmJGNG1SUi1tb1MyMTlNWWcwQk5WOG8zQnN1b2ltalA4TGtpWEhPUjV3STJRX3h5a1l3TDM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYzczejRZZl90RFVOUGdrWnFrLXZaTDNFb0lIQlNUbTVmcHQ3VDlrVmJGNG1SUi1tb1MyMTlNWWcwQk5WOG8zQnN1b2ltalA4TGtpWEhPUjV3STJRX3h5a1l3TDM?oc=5)
+
+---
+
+### [竟天帶狀疱疹後神經痛噴霧新藥三期臨床試驗　美國完成首例受試者收案 | 財經 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SUFkM1RldTdhVnp4elM0U0gxZFlCWFpjZ1lSVHZRUjRlS3E0aS14cFdpc0t2S3dUV3h0SEx5YThKcEhxTG1oeDRjTlNuYlnSAVRBVV95cUxOUTdBek1hOVU4QUhDa3p6bXRjRGNhR1hmcklZZ01zSEZENlZ5aWh5dWprOGVreTE0NlNJekh6TmJIeGFKRlV1TkZGVzdpdGloSXdrU0k?oc=5)
+
+2026-12-22 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SUFkM1RldTdhVnp4elM0U0gxZFlCWFpjZ1lSVHZRUjRlS3E0aS14cFdpc0t2S3dUV3h0SEx5YThKcEhxTG1oeDRjTlNuYlnSAVRBVV95cUxOUTdBek1hOVU4QUhDa3p6bXRjRGNhR1hmcklZZ01zSEZENlZ5aWh5dWprOGVreTE0NlNJekh6TmJIeGFKRlV1TkZGVzdpdGloSXdrU0k?oc=5)
+
+---
+
 ### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">關節炎</span>
 
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5) · [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5lT2N1UW1IQnQ3RGFYak52VzVGdmxIWEpXNmYwT2FSWHFSMmh4ZGFlM1ZBeDFwck5yY2w1ZTYtdVJHSXk2dWd1eTJaX1NwME5tRjhNTVNEUXVqelZXMVYzMkt6Skx1RlFzSzcza1ZHQUk?oc=5)
+來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
+
+---
+
+### [皮蛇好了卻還像被電到？中醫揭疱疹後神經痛原因 掌握4大日常照護重點](https://news.google.com/rss/articles/CBMiywJBVV95cUxQVDFzanFkSmRqazNWdjN0SmpiUUMyajd5OExyc0ZQbERISGpQS2lWdHhXNFVHQzVKdU5maENmMGtBRmhsYUlLVzI1cVdOT0FHdmVDdFlDNzBiRnRWSUZaZjE3X3QwYXd6WXBzbHRqSkJDTU91YWs2blQtQW5Ualh4bHZnbnVHWmtqYm93ZklHNTROX1RWUnBLNnoyc2dUbXQxSkxLdTdDTHYzVWcwU0lDcTYwQlZzaHp4UV92SERVSlZFcXA2ZS03bEZpcUxEVHFJanF6ZThpanZFeFFlbWlGWE8yVDVtYldxRUlFNDRoa3pzSXdiV1dEWjd5eURPT2lsRXJJbFNTNUhVX0thRFNDOVdHOFJMaTNwWmw1YUhNYy1QWHZIZk1iOUx6UDJMYm5EM3ljbzlmRDBtb0l6MU12aEtRYWk4S1hVSE5Z?oc=5)
+
+2026-12-21 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [https://www.yesmedia.com.tw/](https://news.google.com/rss/articles/CBMiywJBVV95cUxQVDFzanFkSmRqazNWdjN0SmpiUUMyajd5OExyc0ZQbERISGpQS2lWdHhXNFVHQzVKdU5maENmMGtBRmhsYUlLVzI1cVdOT0FHdmVDdFlDNzBiRnRWSUZaZjE3X3QwYXd6WXBzbHRqSkJDTU91YWs2blQtQW5Ualh4bHZnbnVHWmtqYm93ZklHNTROX1RWUnBLNnoyc2dUbXQxSkxLdTdDTHYzVWcwU0lDcTYwQlZzaHp4UV92SERVSlZFcXA2ZS03bEZpcUxEVHFJanF6ZThpanZFeFFlbWlGWE8yVDVtYldxRUlFNDRoa3pzSXdiV1dEWjd5eURPT2lsRXJJbFNTNUhVX0thRFNDOVdHOFJMaTNwWmw1YUhNYy1QWHZIZk1iOUx6UDJMYm5EM3ljbzlmRDBtb0l6MU12aEtRYWk4S1hVSE5Z?oc=5)
 
 ---
 

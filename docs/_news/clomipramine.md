@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Clomipramine 的相關健康新聞報導。原適應症：憂鬱病。預測適應症 8 個。"
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Clomipramine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Clomipramine 有什麼相關新聞？">
-<strong>Clomipramine</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Clomipramine</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（23 則）
+
+### [女性ADHD平均晚男性5年確診！常先被誤診成焦慮症！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
+
+---
+
+### [憂鬱症、焦慮症會遺傳給孩子嗎？研究揭遺傳率最高43％，醫教5招降低風險](https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZzhvNmMtd2I1S3QtbHBOUktWN3dWZDVRR1gtX29GNjJSR1JrSEdUZmZuQmJEb1pNZVhiZlFKZ2hMTkRseDAxdWd2ekJReUQ2Sjgw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZzhvNmMtd2I1S3QtbHBOUktWN3dWZDVRR1gtX29GNjJSR1JrSEdUZmZuQmJEb1pNZVhiZlFKZ2hMTkRseDAxdWd2ekJReUQ2Sjgw?oc=5)
+
+---
+
+### [憂鬱症、焦慮症會遺傳給孩子嗎？研究揭遺傳率最高43％，醫教5招降低風險 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NSmxUOU9pR0dEQ2o2d2hiRGVlc0VLcmNzNUhOVWdFc1VXMHNZWWFBN05nZGRUMFpaSG5NTmxoTF9wUjFqVXR3VGNjbGlvNkZyWkZ5RVhYTVc1UjNGbmJGT3Jjd1U?oc=5)
+
+2026-12-23 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NSmxUOU9pR0dEQ2o2d2hiRGVlc0VLcmNzNUhOVWdFc1VXMHNZWWFBN05nZGRUMFpaSG5NTmxoTF9wUjFqVXR3VGNjbGlvNkZyWkZ5RVhYTVc1UjNGbmJGT3Jjd1U?oc=5)
+
+---
+
+### [告別社群健康陷阱！專家點名應淘汰的極端養生風潮與睡眠焦慮症](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KaEItak4xY1NUUU91dXY4Y0J5MlJmLWFNQUNYckpsSGZNcjd5Y0lVTXhUSWVWLURsU2lpNEhtUVY5RUwwa2plQUFhbll5bnc4VkE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KaEItak4xY1NUUU91dXY4Y0J5MlJmLWFNQUNYckpsSGZNcjd5Y0lVTXhUSWVWLURsU2lpNEhtUVY5RUwwa2plQUFhbll5bnc4VkE?oc=5)
+
+---
 
 ### [Mina確診罹患焦慮症！回歸TWICE時間JYP說話了](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nMnFDRUdNTk5yUUZ1NXc4VEdQZTBoV1BKUHZ2SGgxalFWUXYtRTUwNmlld1hrVEVEalFadDREMTJNRTh6R3Z30gFLQVVfeXFMUDN2ZXQtTWd1RXI2S3kwUzZlMDlMRkNWTTdNcU8xWFBMTG4yQ1RadVFPb2dyR2VBQzY4S21QdHZaUHpzMkNjOVdfWlJR?oc=5)
 
@@ -60,6 +100,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「注意力不足過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
 
 來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5) · [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kR1VKV3QwOUNKWjBBSTI5aUhBRmJYeVJUUU1ERTBKUWZ5VlBvOEdBRTFWZzBUSm41ZzlNQ0k0NVFDVDk4dGpOUk0xZ2tVeGxKNGF0UkhlY2FjTGo2amlLb21EMXhTNG90bTk0Mm1rSFMyQ2JpTmd3?oc=5)
+
+---
+
+### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fcHpsRFE5c0tNV2NwQ0RMRnl6RXVYX3Q0clk2MW1DbXVzMEtWVUV6SkdRZW5pSlgzZlJjUlhMWXFZU2NSYWJPRXZMSGJCVERObXpNOWI5bzV4bGx5bDBleEk4a3RZNmpZdUItZndmLUoxVDRxRndz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">注意力不足過動症</span>
+
+<span class="news-basis">對應：「注意力不足過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMid0FVX3lxTE1fcHpsRFE5c0tNV2NwQ0RMRnl6RXVYX3Q0clk2MW1DbXVzMEtWVUV6SkdRZW5pSlgzZlJjUlhMWXFZU2NSYWJPRXZMSGJCVERObXpNOWI5bzV4bGx5bDBleEk4a3RZNmpZdUItZndmLUoxVDRxRndz?oc=5)
 
 ---
 

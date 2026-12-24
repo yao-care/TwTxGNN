@@ -51,7 +51,7 @@ TxGNN 模型預測它可能對 **HIV 感染 (HIV infectious disease)** 相關族
 | TxGNN 預測分數 | 0.9974 |
 | 證據等級 | L2 |
 | 台灣上市 | 上市中（有效許可證 25 張／共 36 張） |
-| 許可證數 | 36 張（有效單方 24／有效複方 1／已過期 1／已註銷 10） |
+| 許可證數 | 36 張（有效單方 24／有效複方 1／已註銷 11） |
 | 建議決策 | Proceed with Guardrails |
 
 ## 為什麼這個預測合理？
@@ -98,9 +98,9 @@ HIV 感染者在接受蛋白酶抑制劑等抗病毒治療後，常出現血脂�
 
 ### 台灣許可證（依 TFDA 資料集自動產生）
 
-依衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）（檔案日期 2026-12-16），主成分含 Pravastatin 的不重複許可證共 **36 張**：有效單方 24 張、有效複方 1 張、已過期 1 張（未註銷但有效日期早於資料集日期）、已註銷 10 張。本表由程式依主成分比對產生，適應症為許可證原文（過長者截斷）。資料來源：[TFDA 開放資料](https://data.fda.gov.tw/data/opendata/export/36/json)。
+依衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）（檔案日期 2026-12-22），主成分含 Pravastatin 的不重複許可證共 **36 張**：有效單方 24 張、有效複方 1 張、已註銷 11 張。本表由程式依主成分比對產生，適應症為許可證原文（過長者截斷）。資料來源：[TFDA 開放資料](https://data.fda.gov.tw/data/opendata/export/36/json)。
 
-**有效・單方（截至資料集日期 2026-12-16）**（24 張）
+**有效・單方（截至資料集日期 2026-12-22）**（24 張）
 
 | 許可證字號 | 品名 | 劑型 | 申請商 | 有效日期 | 核准適應症 |
 |------|------|------|------|------|------|
@@ -129,17 +129,14 @@ HIV 感染者在接受蛋白酶抑制劑等抗病毒治療後，常出現血脂�
 | 衛部藥陸輸字第000666號 | 普伐他丁鈉 | （粉） | 誠品貿易股份有限公司 | 2029/12/18 | 降血脂劑。 |
 | 衛部藥陸輸字第000973號 | 普伐他丁鈉 | 原料藥結晶性粉末 | 宇直泰貿易股份有限公司 | 2030/12/18 | 血脂調節劑 |
 
-**有效・複方（截至資料集日期 2026-12-16；適應症屬整個複方，不是本藥單獨的適應症）**（1 張）
+**有效・複方（截至資料集日期 2026-12-22；適應症屬整個複方，不是本藥單獨的適應症）**（1 張）
 
 | 許可證字號 | 品名 | 主成分 | 劑型 | 核准適應症 |
 |------|------|------|------|------|
 | 衛部藥輸字第026169號 | 普脂芬膠囊40毫克/160毫克 | PRAVASTATIN SODIUM、FENOFIBRATE | 膠囊劑 | 適用於伴隨飲食和其他非藥物治療(例如運動、減重)作為輔助治療，用於具高心血管風險的混合性高血脂症成人病人，當其在使用pravastatin 40mg單一療法可充分控制LDL-C下，… |
 
-<details><summary><strong>已過期（未註銷但有效日期早於資料集日期 2026-12-16）</strong>（1 張，展開）</summary>
-<table><thead><tr><th>許可證字號</th><th>品名</th><th>主成分</th><th>有效日期</th></tr></thead><tbody><tr><td>衛署藥製字第043324號</td><td>"中化合成" 荼維太定鈉</td><td>PRAVASTATIN SODIUM</td><td>2024/10/25</td></tr></tbody></table></details>
-
-<details><summary><strong>已註銷</strong>（10 張，展開）</summary>
-<table><thead><tr><th>許可證字號</th><th>品名</th><th>主成分</th><th>註銷日期</th></tr></thead><tbody><tr><td>衛署藥製字第043887號</td><td>"優良" 優宛錠５毫克</td><td>PRAVASTATIN SODIUM</td><td>2023/07/24</td></tr><tr><td>衛署藥製字第044133號</td><td>美百樂鎮錠　５公絲</td><td>PRAVASTATIN SODIUM</td><td>2007/03/27</td></tr><tr><td>衛署藥製字第044139號</td><td>美百樂鎮錠１０公絲</td><td>PRAVASTATIN SODIUM</td><td>2013/10/01</td></tr><tr><td>衛署藥製字第046645號</td><td>"台灣第一三共"美百樂鎮錠20公絲</td><td>PRAVASTATIN SODIUM</td><td>2013/12/05</td></tr><tr><td>衛署藥輸字第018096號</td><td>美百樂鎮錠</td><td>PRAVASTATIN SODIUM</td><td>2004/05/11</td></tr><tr><td>衛署藥輸字第020250號</td><td>"日本第一三共" 美百樂鎮錠10公絲</td><td>PRAVASTATIN SODIUM</td><td>2010/05/31</td></tr><tr><td>衛署藥輸字第023256號</td><td>帕瓦斯德定鈉</td><td>PRAVASTATIN SODIUM</td><td>2010/08/16</td></tr><tr><td>衛署藥輸字第024297號</td><td>脂達淨錠</td><td>PRAVASTATIN SODIUM</td><td>2021/08/03</td></tr><tr><td>衛署藥陸輸字第000281號</td><td>帕瓦斯德定鈉鹽</td><td>Pravastatin Sodium</td><td>2024/05/06</td></tr><tr><td>衛部藥陸輸字第000632號</td><td>帕瓦斯德定鈉</td><td>Pravastatin Sodium</td><td>2025/03/21</td></tr></tbody></table></details>
+<details><summary><strong>已註銷</strong>（11 張，展開）</summary>
+<table><thead><tr><th>許可證字號</th><th>品名</th><th>主成分</th><th>註銷日期</th></tr></thead><tbody><tr><td>衛署藥製字第043324號</td><td>"中化合成" 荼維太定鈉</td><td>PRAVASTATIN SODIUM</td><td></td></tr><tr><td>衛署藥製字第043887號</td><td>"優良" 優宛錠５毫克</td><td>PRAVASTATIN SODIUM</td><td>2023/07/24</td></tr><tr><td>衛署藥製字第044133號</td><td>美百樂鎮錠　５公絲</td><td>PRAVASTATIN SODIUM</td><td>2007/03/27</td></tr><tr><td>衛署藥製字第044139號</td><td>美百樂鎮錠１０公絲</td><td>PRAVASTATIN SODIUM</td><td>2013/10/01</td></tr><tr><td>衛署藥製字第046645號</td><td>"台灣第一三共"美百樂鎮錠20公絲</td><td>PRAVASTATIN SODIUM</td><td>2013/12/05</td></tr><tr><td>衛署藥輸字第018096號</td><td>美百樂鎮錠</td><td>PRAVASTATIN SODIUM</td><td>2004/05/11</td></tr><tr><td>衛署藥輸字第020250號</td><td>"日本第一三共" 美百樂鎮錠10公絲</td><td>PRAVASTATIN SODIUM</td><td>2010/05/31</td></tr><tr><td>衛署藥輸字第023256號</td><td>帕瓦斯德定鈉</td><td>PRAVASTATIN SODIUM</td><td>2010/08/16</td></tr><tr><td>衛署藥輸字第024297號</td><td>脂達淨錠</td><td>PRAVASTATIN SODIUM</td><td>2021/08/03</td></tr><tr><td>衛署藥陸輸字第000281號</td><td>帕瓦斯德定鈉鹽</td><td>Pravastatin Sodium</td><td>2024/05/06</td></tr><tr><td>衛部藥陸輸字第000632號</td><td>帕瓦斯德定鈉</td><td>Pravastatin Sodium</td><td>2025/03/21</td></tr></tbody></table></details>
 
 <!-- tfda-licenses:end -->
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Acetazolamide 相關新聞
@@ -45,6 +45,16 @@ last_modified_at: 2026-12-22
 
 ## 相關新聞（50 則）
 
+### [新型瓣膜9月納健保！男罹「先天心臟病」逛街險休克 成全臺首批受惠患者](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Njk5Y0VIbi1tc05scUtfNGltNUgtOURmdGRsakpodjFkNm81d2lpeXRQbGxPTnk3Zlh4Y2txTmlXcnBiQlNVc2pmaDlLRFdMLWV5ZjZR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Njk5Y0VIbi1tc05scUtfNGltNUgtOURmdGRsakpodjFkNm81d2lpeXRQbGxPTnk3Zlh4Y2txTmlXcnBiQlNVc2pmaDlLRFdMLWV5ZjZR?oc=5)
+
+---
+
 ### [眼袋浮腫是慢性過敏？面部現9大異樣恐是中風心臟病大病前兆](https://news.google.com/rss/articles/CBMingNBVV95cUxQRHFERmRWcDN4anZkMnZtMndaR2dhZlVmbjJGSTEtaEd6Uy1hYVNBeE5PZlVQVHB4QlE3X3F2dVFUM3drYnVuRnF1Y0dneUJTLUdMYlhIMFgzSVRtRV9rOU5lbHB6cS1NSGRCT3JsWF9HY0NGQW5IbVV1VjRaZzVUX3pfeXNvRVQ1aU91TkVRbjRMSFBzVWFCMlgtdExlb01HU1lvbk1WSTlmVGdmdkZTTm13SlJQSDVmTHV2Vll4ZmYxaUtKUDhxeXhaYU8xMktrNUVjVFQ0TWk0aUdhc0NzckhzV3A4YXRTWldVaHR3UVhXUDdobFlySE9saVRVN3hSUE1odDhjZHBwM1B3ejVOdkRmMnQ3NUdzRjRMY0xmM04tU09NOFFEeXUxOG9qOTZyVEJ6YXlZaVhGT0FYNU5xRHRCX2hVUThNbDRDNk1rOGkwaXpoa2xDcWRTMlZhOGEtbWRBTmZiUUwxRUFLcTVLSzkySzVxY25rWGxTSnJkZmVBUkQ4WENtRHhPYlBLT1FlNEhMeUZVQm45RzRaRnc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">中風</span>
@@ -52,6 +62,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMingNBVV95cUxQRHFERmRWcDN4anZkMnZtMndaR2dhZlVmbjJGSTEtaEd6Uy1hYVNBeE5PZlVQVHB4QlE3X3F2dVFUM3drYnVuRnF1Y0dneUJTLUdMYlhIMFgzSVRtRV9rOU5lbHB6cS1NSGRCT3JsWF9HY0NGQW5IbVV1VjRaZzVUX3pfeXNvRVQ1aU91TkVRbjRMSFBzVWFCMlgtdExlb01HU1lvbk1WSTlmVGdmdkZTTm13SlJQSDVmTHV2Vll4ZmYxaUtKUDhxeXhaYU8xMktrNUVjVFQ0TWk0aUdhc0NzckhzV3A4YXRTWldVaHR3UVhXUDdobFlySE9saVRVN3hSUE1odDhjZHBwM1B3ejVOdkRmMnQ3NUdzRjRMY0xmM04tU09NOFFEeXUxOG9qOTZyVEJ6YXlZaVhGT0FYNU5xRHRCX2hVUThNbDRDNk1rOGkwaXpoa2xDcWRTMlZhOGEtbWRBTmZiUUwxRUFLcTVLSzkySzVxY25rWGxTSnJkZmVBUkQ4WENtRHhPYlBLT1FlNEhMeUZVQm45RzRaRnc?oc=5)
+
+---
+
+### [聖誕新年大魚大肉飲酒撞正冬天心臟病高峰期｜心臟病唔一定胸痛！節日飲酒影響降膽固醇藥、血糖藥？醫生教你護心飲食＋按時服藥](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKYlYzc19ydWs3S1JHVTNkMndrUjI3S3EtTzVEWmtiVTExc0hIbmQxdTN6RXBUVnVDQmFXTy0tclZNbWpINEptaVM1TnhQT1I5cnVsVA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [am730](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKYlYzc19ydWs3S1JHVTNkMndrUjI3S3EtTzVEWmtiVTExc0hIbmQxdTN6RXBUVnVDQmFXTy0tclZNbWpINEptaVM1TnhQT1I5cnVsVA?oc=5)
 
 ---
 
@@ -172,6 +192,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
+
+---
+
+### [逾55歲熟女為「心臟病」高危險群 95%不知](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlFPUnF0ZngtNGtWNWpqUnYyOXRhYkZsaGM5LW00SDNBOWlQUHdiUXpRREF1c1JGSEZVTWltWU1ZLWk0aExYUGlzMkZJeUdoMFdYeTdwSkFZUl9zVk5TNzlwQUN3SUVFaXFMWDlOa0lCR0xPVEJBRGJkVk80V0ZpVVIzVi1BYVg0akQ5b0RZLW1XNGZaNWFaNVZqRTMzU0dPX0Exc0lVNXhfM2s?oc=5)
+
+2026-12-16 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlFPUnF0ZngtNGtWNWpqUnYyOXRhYkZsaGM5LW00SDNBOWlQUHdiUXpRREF1c1JGSEZVTWltWU1ZLWk0aExYUGlzMkZJeUdoMFdYeTdwSkFZUl9zVk5TNzlwQUN3SUVFaXFMWDlOa0lCR0xPVEJBRGJkVk80V0ZpVVIzVi1BYVg0akQ5b0RZLW1XNGZaNWFaNVZqRTMzU0dPX0Exc0lVNXhfM2s?oc=5)
 
 ---
 
@@ -512,36 +542,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSWRNUEhMOEFJSndGNnk5WHVyWDg1dnRQR0V6ZFFIYnM3VFFSZlNtYnNXenJ3bE40ektXLXJYSFdPZlowMFdmb0MzWHpCaEk2aklwdW1mWC1idW5aME9sSTBEVkgwTUlvczZpSnNkdjVkTmNKelFIN3RscmJQVkVSdDVHMFl0YVlMRkcyWkNyOEFVdHhSd1ZCWER2bW8wdkdNN0gwbVBtcE9TazdVRzBYTjNiaEdIZTZyblpVZUZIeDM5eWhjaWxLUGt5RG5CSjdNdThNbDdoSWxScHB3WDFJVTB1Q1FyN0JFV3p4UDZTbFY3c0NvS2tzZXNEUTRWTkxXVXBwQlRPdkhya1pXSkYxZzg3cWZyRlZheW9vUW8ySGF0VnRWaV9oTw?oc=5)
-
----
-
-### [頸部與腿部動脈斑塊 醫學研究揭露隱性心臟病新線索 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNaVAtcExKYl9lN2JTWHo5TVNhMVNBUDdVT0FFSWdzcmpVNEVYV3RBWlBpUEFTT0RMbFJqc2tXYnM1OTl5U0tkajhqbWlzd1loM2J6Q1hMYWF5U2Z0akd5SUk2ZFBrYkhzQUVaZHRNdHVWWEliXzIyUkstV3JxaEJiWmM5MGZXTWNWekZOc2NIQlJtU2xnR2x5NXgzQncyeDhGc2JjZEVEQ3dDeHhLdzlVVXkyeWl2SkJmX3JVY0d1SUgzakVSWUt6TmNoMlNKZlhpZklXQ0xRNnUzNTNJbGNoTVdtUDEyYWpWT0hYTVJCUmRTaHFqVzZFN1JPRFMyQktwb3lzeUtVaGZVNW45NkVNN2ZXYnRoWk9GSTdGbkVrMWVhRE1ldUJqanBPamJHdzEwc05fX3B0eVQxYy1LWURJVFpndWNvaE5IdVYzV3BlSzZpU05YY0swanBXTkc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNaVAtcExKYl9lN2JTWHo5TVNhMVNBUDdVT0FFSWdzcmpVNEVYV3RBWlBpUEFTT0RMbFJqc2tXYnM1OTl5U0tkajhqbWlzd1loM2J6Q1hMYWF5U2Z0akd5SUk2ZFBrYkhzQUVaZHRNdHVWWEliXzIyUkstV3JxaEJiWmM5MGZXTWNWekZOc2NIQlJtU2xnR2x5NXgzQncyeDhGc2JjZEVEQ3dDeHhLdzlVVXkyeWl2SkJmX3JVY0d1SUgzakVSWUt6TmNoMlNKZlhpZklXQ0xRNnUzNTNJbGNoTVdtUDEyYWpWT0hYTVJCUmRTaHFqVzZFN1JPRFMyQktwb3lzeUtVaGZVNW45NkVNN2ZXYnRoWk9GSTdGbkVrMWVhRE1ldUJqanBPamJHdzEwc05fX3B0eVQxYy1LWURJVFpndWNvaE5IdVYzV3BlSzZpU05YY0swanBXTkc?oc=5)
-
----
-
-### [維生素D驚見抗癲癇藥混入 美國FDA急令下架多款藥品補品](https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVkhyNEUzMHJnQ2hGajhlUm5wM292M2lzU2FwOUhkMHh6Z2IwSDhqUk5QZXV2d3A0MVlUYzN0WG1nTzY1elpCZXBjWGc4SUFTRTZRVk5uV3ZFZE4tZzBqbk9oQXhaRVZRUlI5bEVzYw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">癲癇</span>
-
-<span class="news-basis">對應：「癲癇」→ 原適應症</span>
-
-來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVkhyNEUzMHJnQ2hGajhlUm5wM292M2lzU2FwOUhkMHh6Z2IwSDhqUk5QZXV2d3A0MVlUYzN0WG1nTzY1elpCZXBjWGc4SUFTRTZRVk5uV3ZFZE4tZzBqbk9oQXhaRVZRUlI5bEVzYw?oc=5)
-
----
-
-### [不只是功能受損，研究發現蛋白「站錯位」恐引發嚴重兒童癲癇 - TechNews 科技新報](https://news.google.com/rss/articles/CBMiggFBVV95cUxQcXRiVTRxZjQwdGFTQ09qd0FWaUN1Q3QzWFB6d0xzQ3VMc3JxQndGdzVaRnRUY25MbXNUU2d3TERmazNpN0FrRjJqaFJyUDBnSnVzMTl2RWZ5dDZsZHpfdTc2VTdrcndlOGdBUmZBRExwUnNfXzRuQWtnbTF0eWdyOXRR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">癲癇</span>
-
-<span class="news-basis">對應：「癲癇」→ 原適應症</span>
-
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMiggFBVV95cUxQcXRiVTRxZjQwdGFTQ09qd0FWaUN1Q3QzWFB6d0xzQ3VMc3JxQndGdzVaRnRUY25MbXNUU2d3TERmazNpN0FrRjJqaFJyUDBnSnVzMTl2RWZ5dDZsZHpfdTc2VTdrcndlOGdBUmZBRExwUnNfXzRuQWtnbTF0eWdyOXRR?oc=5)
 
 ---
 

@@ -709,7 +709,7 @@
     "l": "L5",
     "i": "頭皮單純性毛髮稀疏症",
     "lt": 54,
-    "lv": 38,
+    "lv": 37,
     "r": 0,
     "rs": "",
     "x": 0
@@ -1507,17 +1507,6 @@
     "x": 10
    },
    {
-    "t": "Rocuronium",
-    "u": "/drugs/rocuronium/",
-    "l": "L5",
-    "i": "migraine disorder",
-    "lt": 8,
-    "lv": 7,
-    "r": 4,
-    "rs": "「原適應症」寫成 sugammadex 的適應症",
-    "x": 0
-   },
-   {
     "t": "Sacubitril",
     "u": "/drugs/sacubitril/",
     "l": "L5",
@@ -1606,14 +1595,14 @@
     "x": 0
    },
    {
-    "t": "Teriparatide",
-    "u": "/drugs/teriparatide/",
+    "t": "Rocuronium",
+    "u": "/drugs/rocuronium/",
     "l": "L5",
-    "i": "duodenal ulcer (disease)",
-    "lt": 6,
+    "i": "migraine disorder",
+    "lt": 8,
     "lv": 6,
-    "r": 6,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+    "r": 4,
+    "rs": "「原適應症」寫成 sugammadex 的適應症",
     "x": 0
    },
    {
@@ -1683,17 +1672,6 @@
     "x": 0
    },
    {
-    "t": "Etanercept",
-    "u": "/drugs/etanercept/",
-    "l": "L5",
-    "i": "尾骨過度活動",
-    "lt": 8,
-    "lv": 5,
-    "r": 2,
-    "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
-    "x": 0
-   },
-   {
     "t": "Gefitinib",
     "u": "/drugs/gefitinib/",
     "l": "L5",
@@ -1734,6 +1712,17 @@
     "lt": 5,
     "lv": 5,
     "r": 1,
+    "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
+    "x": 0
+   },
+   {
+    "t": "Teriparatide",
+    "u": "/drugs/teriparatide/",
+    "l": "L5",
+    "i": "duodenal ulcer (disease)",
+    "lt": 6,
+    "lv": 5,
+    "r": 6,
     "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
     "x": 0
    },
@@ -1779,6 +1768,17 @@
     "lv": 4,
     "r": 7,
     "rs": "預測理由稱原本用於溶解膽固醇性膽結石",
+    "x": 0
+   },
+   {
+    "t": "Etanercept",
+    "u": "/drugs/etanercept/",
+    "l": "L5",
+    "i": "尾骨過度活動",
+    "lt": 8,
+    "lv": 4,
+    "r": 2,
+    "rs": "「目前缺乏詳細的作用機轉資料」改為美國仿單節錄",
     "x": 0
    },
    {
