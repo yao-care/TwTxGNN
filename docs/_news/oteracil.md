@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Oteracil 有什麼相關新聞？">
-<strong>Oteracil</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Oteracil</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/oteracil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [最暖聖誕禮！她胃癌康復捐5年長髮送癌友 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVbDNWOEVQNFNnTTg0MDZRaFBCbDNKV2NYekxWVUIwWXBXeGphaktQejk0bldnQjFBNmJuUnJzOUxvWUw3OEVvX1c1NzFUY1hQaXVmOGx3TjNyVGln?oc=5)
+
+2026-12-25 <span class="news-indication-tag">胃癌</span>
+
+<span class="news-basis">對應：「胃癌」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVbDNWOEVQNFNnTTg0MDZRaFBCbDNKV2NYekxWVUIwWXBXeGphaktQejk0bldnQjFBNmJuUnJzOUxvWUw3OEVvX1c1NzFUY1hQaXVmOGx3TjNyVGln?oc=5)
+
+---
 
 ### [腸化生是甚麼？癌前病變＝胃癌？拆解腸化生成因、症狀及胃鏡覆檢頻率｜黃麗賢外科專科醫生｜健康730](https://news.google.com/rss/articles/CBMiVEFVX3lxTE12RFBvS0F3MzBnZnVFc1pNOW96cld5UUtadld2WEdkVlFQeHEyeW1Cd24yM29RN2ZsUUJCYmhxNUFrU1FieW9Rc2lBbFB5VjJWYVBaaw?oc=5)
 

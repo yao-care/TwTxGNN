@@ -3,9 +3,9 @@ layout: default
 title: "強迫症 (obsessive-compulsive disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "強迫症 (obsessive-compulsive disorder) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
+description: "強迫症 (obsessive-compulsive disorder) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-25
 ---
 
 # 強迫症 (obsessive-compulsive disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="強迫症 (obsessive-compulsive disorder) 有什麼相關新聞？">
-<strong>強迫症 (obsessive-compulsive disorder)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
+<strong>強迫症 (obsessive-compulsive disorder)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（4 則）
 
 ### [一直擔心犯罪、做得不夠？小心「宗教型強迫症」](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRmF5T29kczlzVWpsejMxelFNcXY0N1BNWVlfVHB1NzlaNWRGaTVEdVVyN0hBbnFiNGt0YVpzSmZkaGtRTzJYNnhGNTJpV1YyeTVpOHF2MTdjQlo2LXdTZERkNmlVcDBieVRKX2UxMC1KM3cxOVpTQ2xjRnptRmJydmRLYWlEWmVvOUVRMTN2bnl1a1FuZWo1ZDBpYU4?oc=5)
 
@@ -61,14 +61,6 @@ last_modified_at: 2026-12-06
 2026-11-26
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMipgRBVV95cUxNaUM5TXJvSE5OUVdIMTM3LUVEMm8xenJhOGNoYUNOOGdhYWprbEpBeUZYaG5KcGY5RmpjZTJlckdCZ2o5SlkwdDZEQ2Q0Q0pRMkQxWkhHenNvakIySHE4OFpqM1RibXlhcnMtSm5DTmFDU2V4ZGg2OUdPYkxLRUFYNEY2RDNYNFV4ZVFPcmtULUNZVnhabHZuYi1GQVNtOEhhem04dTU5M3FkbVRLRWY2bEZaRnRrOTRBaS1URnNySnBmRzBxZnlaMTl1dWtVQURpV1hsbjVidkdxWHNjMW90ZmhKMHo5N1dfSm50S3VYYU9JSVAxS2txRU40UU9qU3YybmZJSDl4RUFUWDdrN3BuUFh0N2RfQlpnV2xuMzh1QlBVZHFsZEgtSjdpSGpGbVUxVDVUZjQ0N3FERG1kSUVFX0ZTc290RjQxV3pLbWtxZTRLTmtDUk1uZ3QwbDkyM0lPLS1ONzcycjBQNjhaczBFSG1hekhWaWhMVHNHcWd2d2dvUk5QNXdISHlEM2gwVmNfSUNhNnVyay14NGNtc2tEYTQ4MWU2WHlVd2dNQmhNQndncjdtTkhOUlg1ZXJGZktWSUFMc0FNLTIyT1AyZUptdDcwYUNQczloVUJwOUlkTmgtMV9CNnRnME9VTmJiNTRpRXcxUjctc0dKQTVmX3lkMGE3NVFYTWRyaWdBZkM4SG5IaWhFeUVHak1feUU5RjNEeWIxUmZB?oc=5)
-
----
-
-### [討論牆 | 中國電動車有強迫症？ 無駕駛自動停車竟達868次！ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5USkZtOGVCVWJUdUVIQXo5SzV6bWdhenZRaF9TeVVkRzdpekZaNW5nV2RRRFl3V3V6bThuNEZjNkk0bUVkVUdLV1M1QXZYcFJnbTNmRjk2LXJKSEQ0cUNweGwwb24?oc=5)
-
-2026-11-25
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5USkZtOGVCVWJUdUVIQXo5SzV6bWdhenZRaF9TeVVkRzdpekZaNW5nV2RRRFl3V3V6bThuNEZjNkk0bUVkVUdLV1M1QXZYcFJnbTNmRjk2LXJKSEQ0cUNweGwwb24?oc=5)
 
 ---
 

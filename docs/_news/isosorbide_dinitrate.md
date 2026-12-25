@@ -155,6 +155,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [歌手Lizzo公開植髮手術，直指出道初期造型釀成牽引性禿髮 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTjNBeWNndW9JR09KQTJSNVl1RGU5TWdJa2h0c1JKdk1uMWJ6V2J3M2RkT29NRFNHMFp6ZVNSc19jRHVNbEtNb3lNUHJMQ3VNa2gtVG1DY0tRQmx2Ym52eGFad19yZnNucWVLZzdpa1RkMTRRSnVvdVF3cUktNGhPM2RySW5FVHpybFZMY1YxZFpUTkRpVWl3bE9DZk9sSXFtUGVqR0hjMnVvS2NlNi1RQ0d5NXhUZUQtREt6bmw0QndLRzhyenVFU1NWSnFZSGladVczaV94RmU2cmlkZWxfRmRQR0V6WGlhUG9BUjE4dnFJWE9UNVRMenZhZGpHWkhuNWhuQ3hXbUg1SlVBWlpGOXA3NA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">禿髮</span>
+
+<span class="news-basis">對應：「禿髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTjNBeWNndW9JR09KQTJSNVl1RGU5TWdJa2h0c1JKdk1uMWJ6V2J3M2RkT29NRFNHMFp6ZVNSc19jRHVNbEtNb3lNUHJMQ3VNa2gtVG1DY0tRQmx2Ym52eGFad19yZnNucWVLZzdpa1RkMTRRSnVvdVF3cUktNGhPM2RySW5FVHpybFZMY1YxZFpUTkRpVWl3bE9DZk9sSXFtUGVqR0hjMnVvS2NlNi1RQ0d5NXhUZUQtREt6bmw0QndLRzhyenVFU1NWSnFZSGladVczaV94RmU2cmlkZWxfRmRQR0V6WGlhUG9BUjE4dnFJWE9UNVRMenZhZGpHWkhuNWhuQ3hXbUg1SlVBWlpGOXA3NA?oc=5)
+
+---
+
 ### [走路也能狂掉體脂！「日本式走路法」燃脂＋抗肌少、還能讓心血管變強 - Women's Health](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zd09wT04ydkJUSjhLYXptM1BMNFRuc0ZybWtqR0F0TWdDSkxWbWVMb282cW10X1pDUU1uM0F3UHZ1OUY1RER6V2tiNkF4ZG5HQUJLYmNvQWNvY1FaRmRUUWNmUV9hc0hHM0JGWXQ4NGNjTXJXREVsNzRTOFh1cUU?oc=5)
 
 2026-12-24 <span class="news-indication-tag">心血管</span>
@@ -162,6 +172,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [Women's Health](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zd09wT04ydkJUSjhLYXptM1BMNFRuc0ZybWtqR0F0TWdDSkxWbWVMb282cW10X1pDUU1uM0F3UHZ1OUY1RER6V2tiNkF4ZG5HQUJLYmNvQWNvY1FaRmRUUWNmUV9hc0hHM0JGWXQ4NGNjTXJXREVsNzRTOFh1cUU?oc=5)
+
+---
+
+### [討論牆| 防掉髮方法排行榜公開！不只吃黑芝麻，正確洗髮方法居然也是關鍵、這點超多人忽略！ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GcEJscGFlZWpkaHdHem9EcGlxVDFocTBOY216Y1I5Wnp1VWxrSUhFNk5GOEwtQ2QwYWVESkowcVdUZTY3cmg3Y0VGcENISlFtWUFmMGJ6SE1xekZTblQyV3o5aFQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GcEJscGFlZWpkaHdHem9EcGlxVDFocTBOY216Y1I5Wnp1VWxrSUhFNk5GOEwtQ2QwYWVESkowcVdUZTY3cmg3Y0VGcENISlFtWUFmMGJ6SE1xekZTblQyV3o5aFQ?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FaWoxeDFMVlNLWTNPTkN4bE12OGtYR3B0Q3J5dndXWFNzblo2b1N6eWJ0NVhycm5GYVF1MmRaTlVYZFF4d1RUSzVJYmFqRWdCckJDTXhWOHY?oc=5)
-
----
-
-### [心臟專科學院：高危人士應盡早接種疫苗防止併發症](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [Yahoo](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
-
----
-
-### [勃起障礙恐是心臟病警訊 研究指心血管急症恐在2至5年內發生 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
 
 ---
 

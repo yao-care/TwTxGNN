@@ -125,7 +125,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     }
   ],
   "/drugs/alpelisib/": [
@@ -166,7 +166,7 @@
     {
       "url": "/news/aluminum_chloride/",
       "title": "Aluminum chloride 相關新聞",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -176,11 +176,6 @@
     {
       "url": "/news/seborrheic-dermatitis/",
       "title": "脂漏性皮膚炎 (seborrheic dermatitis) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/skin-disease/",
-      "title": "皮膚疾病 (skin disease) 相關新聞",
       "count": 1
     }
   ],
@@ -452,7 +447,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -792,7 +787,7 @@
     {
       "url": "/news/子宮頸癌/",
       "title": "子宮頸癌 相關新聞",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/卵巢癌/",
@@ -866,7 +861,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -1061,7 +1056,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1122,7 +1117,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/風濕/",
@@ -1315,12 +1310,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide 相關新聞",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/alopecia/",
-      "title": "掉髮 (alopecia) 相關新聞",
-      "count": 26
+      "title": "禿髮 (alopecia) 相關新聞",
+      "count": 28
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1788,7 +1783,7 @@
     {
       "url": "/news/胃癌/",
       "title": "胃癌 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/skin-cancer/",
@@ -1978,8 +1973,8 @@
   "/drugs/glycerin/": [
     {
       "url": "/news/alopecia/",
-      "title": "掉髮 (alopecia) 相關新聞",
-      "count": 26
+      "title": "禿髮 (alopecia) 相關新聞",
+      "count": 28
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2006,13 +2001,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/common-cold/",
+      "title": "感冒 (common cold) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/common-cold/",
-      "title": "感冒 (common cold) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2050,11 +2045,6 @@
     {
       "url": "/news/seborrheic-dermatitis/",
       "title": "脂漏性皮膚炎 (seborrheic dermatitis) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/skin-disease/",
-      "title": "皮膚疾病 (skin disease) 相關新聞",
       "count": 1
     }
   ],
@@ -2189,7 +2179,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/bronchitis/",
@@ -2359,8 +2349,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "掉髮 (alopecia) 相關新聞",
-      "count": 26
+      "title": "禿髮 (alopecia) 相關新聞",
+      "count": 28
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2381,8 +2371,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "掉髮 (alopecia) 相關新聞",
-      "count": 26
+      "title": "禿髮 (alopecia) 相關新聞",
+      "count": 28
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2504,8 +2494,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "掉髮 (alopecia) 相關新聞",
-      "count": 26
+      "title": "禿髮 (alopecia) 相關新聞",
+      "count": 28
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2521,8 +2511,8 @@
   "/drugs/isosorbide-mononitrate/": [
     {
       "url": "/news/alopecia/",
-      "title": "掉髮 (alopecia) 相關新聞",
-      "count": 26
+      "title": "禿髮 (alopecia) 相關新聞",
+      "count": 28
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2551,7 +2541,7 @@
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "強迫症 (obsessive-compulsive disorder) 相關新聞",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/lactic-acid/": [
@@ -2814,8 +2804,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "掉髮 (alopecia) 相關新聞",
-      "count": 26
+      "title": "禿髮 (alopecia) 相關新聞",
+      "count": 28
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2842,7 +2832,7 @@
     {
       "url": "/news/胃癌/",
       "title": "胃癌 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/肺癌/",
@@ -2876,12 +2866,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Naphazoline 相關新聞",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/alopecia/",
-      "title": "掉髮 (alopecia) 相關新聞",
-      "count": 26
+      "title": "禿髮 (alopecia) 相關新聞",
+      "count": 28
     }
   ],
   "/drugs/naproxen/": [
@@ -2903,7 +2893,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/風濕/",
@@ -2971,7 +2961,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -3027,12 +3017,12 @@
     {
       "url": "/news/oteracil/",
       "title": "Oteracil 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/胃癌/",
       "title": "胃癌 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ouabain/": [
@@ -3111,13 +3101,13 @@
       "count": 2
     },
     {
-      "url": "/news/腸炎/",
-      "title": "腸炎 相關新聞",
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "慢性鼻竇炎 (chronic rhinosinusitis) 相關新聞",
       "count": 1
     },
     {
-      "url": "/news/chronic-rhinosinusitis/",
-      "title": "慢性鼻竇炎 (chronic rhinosinusitis) 相關新聞",
+      "url": "/news/腸炎/",
+      "title": "腸炎 相關新聞",
       "count": 1
     }
   ],
@@ -3481,7 +3471,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     }
   ],
   "/drugs/prednisolone/": [
@@ -3579,7 +3569,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     }
   ],
   "/drugs/procaine/": [
@@ -3662,12 +3652,12 @@
     {
       "url": "/news/ramucirumab/",
       "title": "Ramucirumab 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/胃癌/",
       "title": "胃癌 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ravulizumab/": [
@@ -3798,12 +3788,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Ropinirole 相關新聞",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調症 (schizophrenia) 相關新聞",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3815,12 +3805,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine 相關新聞",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/schizophrenia/",
       "title": "思覺失調症 (schizophrenia) 相關新聞",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3921,8 +3911,8 @@
   "/drugs/sennosides/": [
     {
       "url": "/news/alopecia/",
-      "title": "掉髮 (alopecia) 相關新聞",
-      "count": 26
+      "title": "禿髮 (alopecia) 相關新聞",
+      "count": 28
     }
   ],
   "/drugs/simoctocog-alfa/": [
@@ -4026,12 +4016,12 @@
     {
       "url": "/news/sulfamerazine/",
       "title": "Sulfamerazine 相關新聞",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/conjunctivitis/",
@@ -4043,12 +4033,12 @@
     {
       "url": "/news/sulfamethazine/",
       "title": "Sulfamethazine 相關新聞",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/conjunctivitis/",
@@ -4206,7 +4196,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -4287,7 +4277,7 @@
     {
       "url": "/news/胃癌/",
       "title": "胃癌 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/非小細胞肺癌/",

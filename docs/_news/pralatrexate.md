@@ -515,6 +515,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [權威期刊《自然》盤點2027年重大突破 癌症疫苗與核融合受矚目 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxNYnlVSnV6bEZCamVUbUNiamdLQW12NlE0T1JZaW1GZWV2VGc5UnJMQUtycE9FMGV4UF8xRXdGUWlPeXVXR1lYS1ZvQ2JtOTZ6cnNwTVhOSGsxd2pHNXlpbEpYa0lFcDdIUTV3MmxqZEJCRG82RUcyZXNqeGtiWmxuNF9iVF9KdFZvV3N6UjIzMG9VZ3NHU3dNLWVnRk15aUVkSjZ2Q2Mzdk9pVC01OEoyUXVwYnRoaG90WnJva0YxcVpvSmJtYjVyRkliQzczUmNMTWFtZE5FME5GT1JKbmpTa0FoancwMUl4SHB0b3Z3STZRTTNTWkhEOE80OElHRVpNUjAzX0NaTzVPMm9wNFdMZVcwQ3kyYmNoOGMyOXFLdnVNTHpKUnV5Mm53RDBlTklNZ2xmVWFLQlUyd29BM1E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxNYnlVSnV6bEZCamVUbUNiamdLQW12NlE0T1JZaW1GZWV2VGc5UnJMQUtycE9FMGV4UF8xRXdGUWlPeXVXR1lYS1ZvQ2JtOTZ6cnNwTVhOSGsxd2pHNXlpbEpYa0lFcDdIUTV3MmxqZEJCRG82RUcyZXNqeGtiWmxuNF9iVF9KdFZvV3N6UjIzMG9VZ3NHU3dNLWVnRk15aUVkSjZ2Q2Mzdk9pVC01OEoyUXVwYnRoaG90WnJva0YxcVpvSmJtYjVyRkliQzczUmNMTWFtZE5FME5GT1JKbmpTa0FoancwMUl4SHB0b3Z3STZRTTNTWkhEOE80OElHRVpNUjAzX0NaTzVPMm9wNFdMZVcwQ3kyYmNoOGMyOXFLdnVNTHpKUnV5Mm53RDBlTklNZ2xmVWFLQlUyd29BM1E?oc=5)
+
+---
+
 ### [聊出心的路／癌友最怕的不只是癌症！想擺脫焦慮、失眠，心理求助第一步怎麼走？](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UHBlbzRrMXlGZnBsWldMZk55eTN2MVJaNFVIZk9IaVhiQm5ETXdHZGZwOWs0TnVMbVRGbnoxN1hOT2Uwei1xd1NaZkFIX3VaNVktWG9vZEdDLXpsOEdfWDJn0gFiQVVfeXFMUDhQcGVvNGsxeUZmcGxaV0xmTnl5M3YxUlo0VUhmT0hpWGJCbkRNd0dkZnA5azROdUxtVEZuejE3WE5PZTB6LXF3U1pmQUhfdVo1WS1Yb29kR0Mtemw4R19YMmc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">焦慮</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3wJBVV95cUxORmU0NXp2N011RU9FcFc5cWRRUGQ0MWhPWC1OeUFTN3FpLXNxSmtucUE1M29sdFVUSjFnZWtGRnpzN3BxdE5iaXZQRnByMjU1bjYzb2FlVFZrYVpyZ21Ub3ZyR3JVVm5sUEk5ajRSSkZyNDBoMHlfcjNnRkVtWWJGUlhVNzQyNVE3UzQ4YTVxX1hWb0xMd0NEMGRINW5mdTh0ZGNHTG1ybXMwbzFUWGJUVzZNQXcxYmw2VnJIR2RRVWtoMGxXanVHV2tQLW9mN2RBY0w2ZzFhYk1tSGhOc201MnlncVRkSExnYWNtYmlDekkzbEU3ZG5wNUVkZWFlVEdYRzJ2TnZKWU1jR1JCVF9FUkhnUkliMjd2NlVLMjhIajdTZXhRa1o2VDRXZVFBenB0TXlkYWpENXFkSUdzTDVNZHhFVGtKNmpHZ0lrdnFxWnJBYmswZ2xMWGhMOXZNUU0?oc=5)
-
----
-
-### [對癌末腫瘤注射漂白水 美FDA竟准臨床試驗 | NOWNEWS今日新聞 - LINE TODAY](https://news.google.com/rss/articles/CBMicEFVX3lxTE1GOF9fSkxfRWp6QXFFVWMxYUktV1hsYnFuOGxkZ0Z4bGFPamo5MHF3WVZYNUMyZXA4cWJ6dDFJbWlBLUhGMHpZV2cxYXk5M2lqX0lmaUFDVVVOaVp4M0dxdW5PSEZVNDJQQVE1ZFR4TXg?oc=5)
-
-2026-12-20 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMicEFVX3lxTE1GOF9fSkxfRWp6QXFFVWMxYUktV1hsYnFuOGxkZ0Z4bGFPamo5MHF3WVZYNUMyZXA4cWJ6dDFJbWlBLUhGMHpZV2cxYXk5M2lqX0lmaUFDVVVOaVp4M0dxdW5PSEZVNDJQQVE1ZFR4TXg?oc=5)
 
 ---
 
