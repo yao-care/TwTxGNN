@@ -112,6 +112,29 @@ TxGNN 模型預測它可能對**直腸黏液腺癌 (rectum mucinous adenocarcino
 
 詳細警語請參考原廠仿單。
 
+<!-- review:begin tw-lf-20261225-gemcitabine-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Gemcitabine 的資料共有 20 張許可證，其中現行有效 9 張、已註銷 10 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 凍晶注射劑 | 5 |
+| 劑型 | 注射劑 | 2 |
+| 劑型 | （粉） | 2 |
+| 許可證持有藥商 | 台灣東洋藥品工業股份有限公司 | 1 |
+| 許可證持有藥商 | 台灣神隆股份有限公司 | 1 |
+| 許可證持有藥商 | 台灣費森尤斯卡比股份有限公司 | 1 |
+| 許可證持有藥商 | 台灣山德士藥業股份有限公司 | 1 |
+| 許可證持有藥商 | 南光化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 4 種 | 4 |
+| 單複方 | 單方 | 9 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 9 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-gemcitabine-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共記錄 339 筆交互作用。其中較明確分級者包括 Naltrexone（中度）與 Levofloxacin（輕度）。Calcitriol、Doxycycline、Pantoprazole、Metformin、Morphine 等多筆交互作用的分級為未知。
@@ -147,6 +170,7 @@ TxGNN 模型預測它可能對**直腸黏液腺癌 (rectum mucinous adenocarcino
 | 2026-10-03 | 女性乳腺癌預測標記待重審 | 標記待重審 → 已重審（見下列重審結果） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-03 | 女性乳腺癌預測重審結果 | 報告重生後已無此錯誤（2026-10-16：2026-10-15 重生的報告依已完成的第三期試驗評為 L1（重審時已註明達 L1 門檻），並寫明乳癌（併用 paclitaxel）已列入台灣核准適應症，重審意見兩點都已反映；原為重審：維持，證據等級 L2 不變（2026-10-16 修訂，前版保留於紀錄）） | [PubMed：Gemcitabine plus Paclitaxel versus Paclitaxel monotherapy in patients with metastatic breast cancer and prior anthracycline treatment（PMID 18711184）](https://pubmed.ncbi.nlm.nih.gov/18711184/)；[PubMed：Biomarker assessment of the CBCSG006 trial: a randomized phase III trial of cisplatin plus gemcitabine compared with paclitaxel plus gemcitabine as first-line therapy for patients with metastatic triple-negative breast cancer（PMID 29905759）](https://pubmed.ncbi.nlm.nih.gov/29905759/)；[PubMed：Addition of gemcitabine to paclitaxel, epirubicin, and cyclophosphamide adjuvant chemotherapy for women with early-stage breast cancer (tAnGo): final 10-year follow-up of an open-label, randomised, phase 3 trial（PMID 28479233）](https://pubmed.ncbi.nlm.nih.gov/28479233/)；[ClinicalTrials.gov：Paclitaxel With or Without Gemcitabine in Treating Women With Advanced Breast Cancer（NCT00006459）](https://clinicaltrials.gov/study/NCT00006459) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 9 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

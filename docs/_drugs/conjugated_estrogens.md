@@ -112,6 +112,29 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-conjugated_estrogens-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Conjugated Estrogens 的資料共有 57 張許可證，其中現行有效 10 張、已註銷 47 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膜衣錠 | 5 |
+| 劑型 | 糖衣錠 | 4 |
+| 劑型 | 陰道用乳膏劑 | 1 |
+| 許可證持有藥商 | 約克製藥股份有限公司 | 2 |
+| 許可證持有藥商 | 新喜國際企業股份有限公司 | 1 |
+| 許可證持有藥商 | 皇佳化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 井田國際醫藥廠股份有限公司 | 1 |
+| 許可證持有藥商 | 生達化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 4 種 | 4 |
+| 單複方 | 單方 | 10 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 10 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-conjugated_estrogens-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：共有 109 筆交互作用紀錄，以下為部分例子：
@@ -151,6 +174,7 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，
 | 2026-11-04 | 頁首證據等級 | 頁首等級依總覽表重算（原 L3→L5） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-04 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L3」改為「證據等級 L5」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Premarin Vaginal (conjugated estrogens) prescribing information, Wyeth Pharmaceuticals LLC, a subsidiary of Pfizer Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96609623-528e-4aba-cabe-7254aed816d5) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 10 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

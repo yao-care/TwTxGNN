@@ -105,6 +105,22 @@ ChEMBL（EMBL-EBI）收錄的 Ethynodiol Diacetate 作用機轉（非官方翻�
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-ethynodiol_diacetate-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Ethynodiol Diacetate 的資料共有 8 張許可證，其中現行有效 2 張、已註銷 6 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 2 |
+| 許可證持有藥商 | 臺灣汎生製藥廠股份有限公司 | 2 |
+| 單複方 | 複方 | 2 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 2 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-ethynodiol_diacetate-1 -->
+
 ## 安全性考量
 
 TxGNN 知識圖譜中，有下列疾病與本藥存在禁忌關聯（此為圖譜資料，並非仿單原文）：
@@ -148,6 +164,7 @@ TxGNN 知識圖譜中，有下列疾病與本藥存在禁忌關聯（此為圖�
 | 2026-10-03 | 「其他上市產品」原料藥字號不符 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-04 | 頁首證據等級 | 頁首等級依總覽表重算（原 L5→L3） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1200624 (ethynodiol diacetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200624) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

@@ -114,6 +114,30 @@ TxGNN 模型預測分數最高的新適應症是**毛髮過多症 (Hypertrichosi
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-isosorbide_mononitrate-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Isosorbide Mononitrate 的資料共有 30 張許可證，其中現行有效 10 張、已註銷 19 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 持續性藥效錠 | 4 |
+| 劑型 | 錠劑 | 3 |
+| 劑型 | 持續性藥效膜衣錠 | 2 |
+| 劑型 | （粉） | 1 |
+| 許可證持有藥商 | 健喬信元醫藥生技股份有限公司 | 3 |
+| 許可證持有藥商 | 東生華製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 優良化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 瑩碩生技醫藥股份有限公司 | 1 |
+| 許可證持有藥商 | 十全實業股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 3 種 | 3 |
+| 單複方 | 單方 | 10 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 10 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-isosorbide_mononitrate-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的疾病禁忌關聯**（來自 TxGNN 知識圖譜，非仿單內容）：低血壓、肥厚性心肌病變、心肌梗塞、冠狀動脈血栓、血紅素病變、貧血（含大球性貧血）、甲狀腺機能亢進（含 Graves 病、甲狀腺毒症）、腦內出血。
@@ -147,6 +171,7 @@ TxGNN 模型預測分數最高的新適應症是**毛髮過多症 (Hypertrichosi
 | 2026-10-03 | 多毛症預測標記待重審 | 標記待重審 → 已重審（見下列重審結果） | [emc：Regaine for Men Extra Strength Scalp Solution 5% w/v SmPC §5.1](https://www.medicines.org.uk/emc/product/5765/smpc) |
 | 2026-10-03 | 多毛症預測重審結果 | 重審：維持，證據等級 L5 不變（2026-10-16 修訂，前版保留於紀錄） | [PubMed：Novel and established potassium channel openers stimulate hair growth in vitro: implications for their modes of action in hair follicles（PMID 15816824）](https://pubmed.ncbi.nlm.nih.gov/15816824/)；[PubMed：Human hair follicles contain two forms of ATP-sensitive potassium channels, only one of which is sensitive to minoxidil（PMID 18258787）](https://pubmed.ncbi.nlm.nih.gov/18258787/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: isosorbide mononitrate prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=86be0e85-5337-bee4-e053-2a91aa0a8158) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 10 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

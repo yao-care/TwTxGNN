@@ -111,6 +111,36 @@ TxGNN 模型預測它可能對**圓形禿 (Alopecia Areata)** 有效，
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-dexamethasone-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Dexamethasone 的資料共有 566 張許可證，其中現行有效 174 張、已註銷 387 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 53 |
+| 劑型 | 注射劑 | 32 |
+| 劑型 | 口內膏 | 24 |
+| 劑型 | 點眼液劑 | 18 |
+| 劑型 | 乳膏劑 | 12 |
+| 劑型 | 軟膏劑 | 10 |
+| 劑型 | （粉） | 9 |
+| 劑型 | 點眼膏劑 | 4 |
+| 劑型 | 其餘 8 種 | 12 |
+| 許可證持有藥商 | 應元化學製藥股份有限公司 | 6 |
+| 許可證持有藥商 | 壽元化學工業股份有限公司 | 6 |
+| 許可證持有藥商 | 明德製藥股份有限公司 | 5 |
+| 許可證持有藥商 | 溫士頓醫藥股份有限公司 | 5 |
+| 許可證持有藥商 | 生達化學製藥股份有限公司 | 4 |
+| 許可證持有藥商 | 其餘 87 種 | 148 |
+| 單複方 | 單方 | 128 |
+| 單複方 | 複方 | 46 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 174 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-dexamethasone-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共收錄 913 項交互作用，主要包括：
@@ -157,6 +187,7 @@ TxGNN 模型預測它可能對**圓形禿 (Alopecia Areata)** 有效，
 | 2026-11-03 | 「結論與下一步」的決策（主預測「圓形禿 (Alopecia Areata)」已重審撤回） | 加註 | [US FDA label (DailyMed)：DEXAMETHASONE SODIUM PHOSPHATE INJECTION [HENRY SCHEIN, INC.]](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d9b935d5-1b4f-4a08-8d40-57f397368fef) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L2」改為「僅已知用途」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 174 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

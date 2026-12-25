@@ -94,6 +94,22 @@ TxGNN 模型預測它可能對**腎肝胰發育不良 (renal-hepatic-pancreatic 
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-tolvaptan-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Tolvaptan 的資料共有 7 張許可證，其中現行有效 7 張、已註銷 0 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 7 |
+| 許可證持有藥商 | 台灣大塚製藥股份有限公司 | 7 |
+| 單複方 | 單方 | 7 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 7 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-tolvaptan-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：本報告彙整的資料顯示共 128 筆交互作用紀錄。
@@ -129,6 +145,7 @@ TxGNN 模型預測它可能對**腎肝胰發育不良 (renal-hepatic-pancreatic 
 | 2026-10-03 | 「PKD3 由 GANAB 或 DNAJB11 基因突變引起」 | 報告重生後已無此錯誤（2026-10-15：新報告寫 PKD3 為 GANAB 基因相關，未再列 DNAJB11；原為加註） | [NCBI MedGen：Polycystic kidney disease 3 with or without polycystic liver disease（C3887964）](https://www.ncbi.nlm.nih.gov/medgen/854672)；[NCBI MedGen：Polycystic kidney disease 6 with or without polycystic liver disease（C4748044）](https://www.ncbi.nlm.nih.gov/medgen/1648469) |
 | 2026-10-04 | 頁首證據等級 | 頁首等級依總覽表重算（原 L5→L1） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 7 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

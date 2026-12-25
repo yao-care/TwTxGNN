@@ -102,6 +102,22 @@ TxGNN 模型預測它可能對**痲瘋病 (leprosy)** 有效，但目前**沒有
 | 監測項目 | 請參考原廠仿單；一般建議監測全血球計數 (CBC)、肝腎功能與血糖 |
 | 處置防護 | 含細胞毒性成分，應依細胞毒性藥物處置規範操作 |
 
+<!-- review:begin tw-lf-20261225-enfortumab_vedotin-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Enfortumab Vedotin 的資料共有 2 張許可證，其中現行有效 2 張、已註銷 0 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 凍晶注射劑 | 2 |
+| 許可證持有藥商 | 台灣安斯泰來製藥股份有限公司 | 2 |
+| 單複方 | 單方 | 2 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 2 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-enfortumab_vedotin-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：本報告彙整的資料顯示共有 147 筆交互作用紀錄。其中 Clarithromycin 為嚴重 (Major) 等級；其餘多為中度 (Moderate)，包括降血糖藥物（如 Metformin、Pioglitazone、Glimepiride、Glipizide、Glyburide、Dapagliflozin、Empagliflozin 等）以及 Aprepitant。
@@ -134,6 +150,7 @@ TxGNN 模型預測它可能對**痲瘋病 (leprosy)** 有效，但目前**沒有
 | 2026-10-16 | 稱 EV-202 有 HER2 陽性乳癌依據 | 報告重生後已無此錯誤（2026-10-28：報告重產與事實層改寫後，本紀錄指出的錯誤原文已不在正文（僅見於本頁查核紀錄表或程式產生的許可證表）（2026-10-28 用戶核准的處理方案）；原為加註） | [ClinicalTrials.gov：NCT04225117（EV-202）](https://clinicaltrials.gov/study/NCT04225117) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Padcev Ejfv (enfortumab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5631d3e-4604-4363-8f20-11dfc5a4a8ed) |
 | 2026-11-25 | 「原適應症」混入 pembrolizumab（吉舒達）的黑色素瘤適應症 | 更正 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-11-24；2026-11-25 程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

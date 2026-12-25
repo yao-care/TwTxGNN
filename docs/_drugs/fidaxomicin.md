@@ -88,6 +88,22 @@ TxGNN 模型預測它可能對**葡萄球菌燙傷樣皮膚症候群 (Staphyloco
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-fidaxomicin-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Fidaxomicin 的資料共有 1 張許可證，其中現行有效 1 張、已註銷 0 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膜衣錠 | 1 |
+| 許可證持有藥商 | 美商默沙東藥廠股份有限公司台灣分公司 | 1 |
+| 單複方 | 單方 | 1 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 1 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-fidaxomicin-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共記錄 79 筆交互作用，其中須特別注意者：
@@ -122,6 +138,7 @@ TxGNN 模型預測它可能對**葡萄球菌燙傷樣皮膚症候群 (Staphyloco
 | 2026-10-03 | 作用機轉寫成「σ 因子釋放步驟」 | 報告重生後已無此錯誤（2026-10-15：新報告機轉只寫抑制細菌 RNA 聚合酶，未再寫 σ 因子釋放步驟；新報告另寫對金黃色葡萄球菌在體外有活性，有體外研究支持（Biedenbach 等，Antimicrob Agents Chemother 2010，PMC2863674）；原為加註（2026-10-16 修訂，前版保留於紀錄）） | [DailyMed：DIFICID（fidaxomicin）仿單（Merck），12.4 Microbiology／12.3 Pharmacokinetics](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd966338-c820-4270-b704-09ef75fa3ceb)；[EMA：DIFICLIR（fidaxomicin）產品資訊（SmPC）§5.1、§5.2](https://www.ema.europa.eu/en/documents/product-information/dificlir-epar-product-information_en.pdf)；[PubChem：Fidaxomicin（CID 10034073），Pharmacology and Biochemistry › Mechanism of Action（DrugBank 提供）](https://pubchem.ncbi.nlm.nih.gov/compound/10034073) |
 | 2026-10-03 | 口服生體可用率寫「< 1%」 | 報告重生後已無此錯誤（2026-10-15：新報告只寫幾乎不被全身吸收，未再寫生體可用率 < 1%；原為加註） | [EMA：DIFICLIR（fidaxomicin）產品資訊（SmPC）§5.1、§5.2](https://www.ema.europa.eu/en/documents/product-information/dificlir-epar-product-information_en.pdf)；[DailyMed：DIFICID（fidaxomicin）仿單（Merck），12.4 Microbiology／12.3 Pharmacokinetics](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd966338-c820-4270-b704-09ef75fa3ceb) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Dificid (fidaxomicin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd966338-c820-4270-b704-09ef75fa3ceb) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

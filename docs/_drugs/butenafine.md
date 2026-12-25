@@ -108,6 +108,28 @@ ChEMBL（EMBL-EBI）收錄的 Butenafine 作用機轉（非官方翻譯）：「
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-butenafine-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Butenafine 的資料共有 17 張許可證，其中現行有效 15 張、已註銷 1 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 乳膏劑 | 14 |
+| 劑型 | （粉） | 1 |
+| 許可證持有藥商 | 杏輝藥品工業股份有限公司 | 1 |
+| 許可證持有藥商 | 健康化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 應元化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 黃氏製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 明大化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 10 種 | 10 |
+| 單複方 | 單方 | 15 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 15 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-butenafine-1 -->
+
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -138,6 +160,7 @@ ChEMBL（EMBL-EBI）收錄的 Butenafine 作用機轉（非官方翻譯）：「
 | 2026-10-03 | 文獻摘要中 benzylamine 譯成「苯胺類」 | 報告重生後已無此錯誤（2026-10-15：新報告文獻表未再把 butenafine 歸為苯胺類；原為更正） | [PubChem：Butenafine（CID 2484），Pharmacology and Biochemistry（FDA Pharmacology Summary／Pharmacological Classes）](https://pubchem.ncbi.nlm.nih.gov/compound/2484)；[環境部化學物質管理署：毒性及關注化學物質快速查詢「苯胺 Aniline」](https://www.cha.gov.tw/sp-toch-form-1768-e4c54ce8734c4b669b9734f873c315e7-1.html) |
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L4，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L3）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 15 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

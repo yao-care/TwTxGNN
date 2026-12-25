@@ -148,6 +148,33 @@ TxGNN 模型預測它可能對**血栓性疾病 (Thrombotic Disease)** 有效，
 
 ---
 
+<!-- review:begin tw-lf-20261225-theophylline-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Theophylline 的資料共有 157 張許可證，其中現行有效 28 張、已註銷 125 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 11 |
+| 劑型 | 持續性藥效膠囊劑 | 7 |
+| 劑型 | 內服液劑 | 4 |
+| 劑型 | （粉） | 3 |
+| 劑型 | 持續性藥效錠 | 2 |
+| 劑型 | 注射劑 | 1 |
+| 許可證持有藥商 | 培力藥品工業股份有限公司 | 2 |
+| 許可證持有藥商 | 永勝藥品工業股份有限公司 | 2 |
+| 許可證持有藥商 | 惠勝藥品股份有限公司 | 2 |
+| 許可證持有藥商 | 榮民製藥股份有限公司 | 2 |
+| 許可證持有藥商 | 天義企業股份有限公司 | 2 |
+| 許可證持有藥商 | 其餘 14 種 | 18 |
+| 單複方 | 單方 | 18 |
+| 單複方 | 複方 | 10 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 28 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-theophylline-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：共 371 筆交互作用紀錄。其中 **Bupropion** 為嚴重（Major）等級；多數為中度，例如 famotidine、ranitidine、cimetidine、omeprazole、rabeprazole、clarithromycin、doxycycline、tetracycline、minocycline，以及多種皮質類固醇（hydrocortisone、dexamethasone、betamethasone、triamcinolone、budesonide）。Ephedrine 為輕微等級。
@@ -184,6 +211,7 @@ TxGNN 模型預測它可能對**血栓性疾病 (Thrombotic Disease)** 有效，
 | 2026-10-03 | 台灣上市資訊表許可證 衛署藥製字第045678號 與品名不符 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-03 | 快速總覽「台灣商品名」三個品名 | 報告重生後已無此錯誤（2026-10-15：新報告未再出現「氣舒錠」「泰乙乳甘液」；原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Theo-24 (theophylline anhydrous) prescribing information, ENDO USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a108fa0-c230-475f-be93-6f864b98a410) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 28 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

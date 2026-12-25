@@ -104,6 +104,36 @@ TxGNN 模型預測它可能對**圓形禿 (Alopecia Areata)** 有效，
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-hydrocortisone-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Hydrocortisone 的資料共有 442 張許可證，其中現行有效 140 張、已註銷 294 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 乳膏劑 | 57 |
+| 劑型 | 軟膏劑 | 43 |
+| 劑型 | （粉） | 15 |
+| 劑型 | 凍晶注射劑 | 4 |
+| 劑型 | 點眼液劑 | 4 |
+| 劑型 | 洗劑 | 3 |
+| 劑型 | 栓劑 | 3 |
+| 劑型 | 外用液劑 | 2 |
+| 劑型 | 其餘 7 種 | 9 |
+| 許可證持有藥商 | 寶齡富錦生技股份有限公司 | 8 |
+| 許可證持有藥商 | 杏輝藥品工業股份有限公司 | 7 |
+| 許可證持有藥商 | 菩鏹股份有限公司 | 6 |
+| 許可證持有藥商 | 井田國際醫藥廠股份有限公司 | 5 |
+| 許可證持有藥商 | 臺灣派頓化學製藥股份有限公司 | 5 |
+| 許可證持有藥商 | 其餘 66 種 | 109 |
+| 單複方 | 複方 | 102 |
+| 單複方 | 單方 | 38 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 140 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-hydrocortisone-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共記錄 722 筆交互作用，其中較需留意的包括 Adalimumab（Major），以及 Zidovudine、Isotretinoin、Acarbose、Acebutolol、Acetazolamide、Ketorolac、Nifedipine、Ibuprofen、Ethinylestradiol、Aldesleukin、Alemtuzumab 等（Moderate）。
@@ -135,6 +165,7 @@ TxGNN 模型預測它可能對**圓形禿 (Alopecia Areata)** 有效，
 |---------|------|------|------|
 | 2026-10-03 | 許可證表「敷疾聖眼膏」「敷疾聖軟膏」兩列 | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 140 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

@@ -110,6 +110,29 @@ TxGNN 模型預測它可能對**馬尾症候群 (Cauda Equina Syndrome)** 有效
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-methocarbamol-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Methocarbamol 的資料共有 39 張許可證，其中現行有效 6 張、已註銷 33 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 3 |
+| 劑型 | （粉） | 2 |
+| 劑型 | 膜衣錠 | 1 |
+| 許可證持有藥商 | 豐田藥品股份有限公司 | 1 |
+| 許可證持有藥商 | 榮民製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 七星化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 健喬信元醫藥生技股份有限公司 | 1 |
+| 許可證持有藥商 | 龍大生技股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 1 種 | 1 |
+| 單複方 | 單方 | 6 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 6 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-methocarbamol-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的疾病禁忌（非仿單內容）**：TxGNN 知識圖譜（PrimeKG）列出的藥物與疾病禁忌關聯包括癲癇、腎臟疾病、肝臟疾病、膽囊疾病、血小板低下、貧血、消化性潰瘍、胃炎、痛風、物質濫用/依賴、血友病、血管性血友病 (von Willebrand disease)、維生素 K 缺乏出血症、Reye 症候群、阿茲海默症、Pick 病與小腦退化等。這些來自圖譜資料，並非仿單文字，臨床使用前須對照原廠仿單確認。
@@ -145,6 +168,7 @@ TxGNN 模型預測它可能對**馬尾症候群 (Cauda Equina Syndrome)** 有效
 | 2026-10-03 | 新增「作用機轉」段（每點附仿單來源） | 新增附來源段落 | [DailyMed：Methocarbamol Tablets, USP 仿單（Granules）](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f0d3966-962d-fa7c-e053-2a91aa0a8e3c) |
 | 2026-10-03 | 把抑制多突觸反射弧寫成確定的主要機轉 | 報告重生後已無此錯誤（2026-10-15：新報告寫機轉尚未完全釐清、與中樞神經抑制有關，未再寫抑制多突觸反射弧；原為加註） | [DailyMed：Methocarbamol Tablets, USP 仿單（Granules），Clinical Pharmacology](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f0d3966-962d-fa7c-e053-2a91aa0a8e3c) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Methocarbamol Tablets, Usp, 500 Mg (methocarbamol) prescribing information, Marlex Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2e38ac9-1cf3-14ca-e053-2a95a90a8522) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 6 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

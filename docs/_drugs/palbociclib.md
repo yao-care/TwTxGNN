@@ -111,6 +111,23 @@ Palbociclib 是 CDK4/6 抑制劑，作用是阻斷 Rb 蛋白磷酸化，使細�
 | 監測項目 | 血液學參數（CBC）等，請依原廠仿單 |
 | 處置防護 | 請參考原廠仿單的警語與注意事項 |
 
+<!-- review:begin tw-lf-20261225-palbociclib-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Palbociclib 的資料共有 6 張許可證，其中現行有效 6 張、已註銷 0 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膠囊劑 | 3 |
+| 劑型 | 膜衣錠 | 3 |
+| 許可證持有藥商 | 輝瑞大藥廠股份有限公司 | 6 |
+| 單複方 | 單方 | 6 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 6 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-palbociclib-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查詢到 305 筆交互作用。主要（Major）等級包括 Clarithromycin、Cobicistat、Deferiprone、Samarium (153Sm) lexidronam；常見中度（Moderate）等級包括 Aprepitant、Dexamethasone、Cimetidine、Simvastatin、Miconazole 等。
@@ -144,6 +161,7 @@ Palbociclib 是 CDK4/6 抑制劑，作用是阻斷 Rb 蛋白磷酸化，使細�
 | 2026-10-03 | 許可證數寫 18 張 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-03 | 「總計 18 張許可證（另包含膠囊劑及注射劑劑型）」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Ibrance (palbociclib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 6 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

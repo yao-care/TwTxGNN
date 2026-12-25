@@ -140,6 +140,32 @@ TxGNN 模型預測它可能對**因肺部疾病和/或缺氧引起的肺高壓 (
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-felodipine-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Felodipine 的資料共有 26 張許可證，其中現行有效 15 張、已註銷 11 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 持續性釋放錠 | 9 |
+| 劑型 | （粉） | 2 |
+| 劑型 | 持續釋放膜衣錠 | 2 |
+| 劑型 | 持續性藥效錠 | 1 |
+| 劑型 | 持續性藥效膜衣錠 | 1 |
+| 許可證持有藥商 | 永勝藥品工業股份有限公司 | 3 |
+| 許可證持有藥商 | 健喬信元醫藥生技股份有限公司 | 2 |
+| 許可證持有藥商 | 裕利股份有限公司 | 2 |
+| 許可證持有藥商 | 臺灣永光化學工業股份有限公司第二廠 | 1 |
+| 許可證持有藥商 | 十全實業股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 6 種 | 6 |
+| 單複方 | 單方 | 14 |
+| 單複方 | 複方 | 1 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 15 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-felodipine-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共收錄 246 筆交互作用。其中列為嚴重（Major）的有 Dolasetron；中度（Moderate）者包括 Hydrocortisone、Bupropion、Aprepitant、Cimetidine、Clarithromycin、Acetylsalicylic acid、Morphine，以及 Dexamethasone 等類固醇。
@@ -178,6 +204,7 @@ TxGNN 模型預測它可能對**因肺部疾病和/或缺氧引起的肺高壓 (
 | 2026-10-04 | 頁首證據等級 | 頁首等級依總覽表重算（原 L5→L4） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L4」改為「證據等級 L5」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Felopdipine (felodipine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=129c48eb-29f2-462b-ad8a-b3bf1b193115) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 15 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

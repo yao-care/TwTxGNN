@@ -100,6 +100,22 @@ TxGNN 模型預測它可能對**胸膜腺瘤樣瘤 (pleural adenomatoid tumor)**
 
 細部警語請參考原廠仿單的警語與注意事項。
 
+<!-- review:begin tw-lf-20261225-pralatrexate-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Pralatrexate 的資料共有 1 張許可證，其中現行有效 1 張、已註銷 0 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 注射劑 | 1 |
+| 許可證持有藥商 | 健喬信元醫藥生技股份有限公司 | 1 |
+| 單複方 | 單方 | 1 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 1 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-pralatrexate-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：共查得 136 筆交互作用紀錄，其中包含嚴重等級者，例如 Deferiprone、Samarium (153Sm) lexidronam；中度等級者包含 Acetylsalicylic acid、Ibuprofen、Diclofenac、Ketorolac、Flurbiprofen、Pyrimethamine、Zidovudine、Chloramphenicol 等（NSAID 類藥物可能影響腎臟排除，需特別留意）。
@@ -129,6 +145,7 @@ TxGNN 模型預測它可能對**胸膜腺瘤樣瘤 (pleural adenomatoid tumor)**
 |---------|------|------|------|
 | 2026-10-03 | 許可證數寫 2 張 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Folotyn (pralatrexate) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f3d9c4d-9386-4451-b712-0fbdc5478d8f) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

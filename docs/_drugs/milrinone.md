@@ -99,6 +99,23 @@ Milrinone 透過抑制 PDE3（磷酸二酯酶 3）提高細胞內 cAMP，在心�
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-milrinone-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Milrinone 的資料共有 3 張許可證，其中現行有效 2 張、已註銷 1 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 注射劑 | 2 |
+| 許可證持有藥商 | 賽諾菲股份有限公司 | 1 |
+| 許可證持有藥商 | 歐舒邁克有限公司 | 1 |
+| 單複方 | 單方 | 2 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 2 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-milrinone-1 -->
+
 ## 安全性考量
 
 - **知識圖譜顯示的禁忌疾病**（來自 TxGNN 知識圖譜的藥物—疾病關聯，並非仿單內容）：腎臟病、心肌梗塞、冠狀動脈血栓、低血壓、心臟傳導疾病、肥厚性心肌病變（含家族性）、肺動脈瓣狹窄、猝死性心臟驟停、血紅素病變、輸尿管積膿。
@@ -132,6 +149,7 @@ Milrinone 透過抑制 PDE3（磷酸二酯酶 3）提高細胞內 cAMP，在心�
 | 2026-10-03 | 預測理由「PDE 抑制劑（如 minoxidil）已知可促進毛髮生長」 | 報告重生後已無此錯誤（2026-10-15：新報告未再把 minoxidil 稱為 PDE 抑制劑；原為加註） | [DailyMed：Minoxidil Tablets USP 仿單（American Health Packaging），Clinical Pharmacology](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b4fc036-9497-442b-b629-c4b386932789)；[NLM MeSH：Minoxidil（D008914）](https://meshb.nlm.nih.gov/record/ui?ui=D008914)；[emc：Regaine for Men Extra Strength Scalp Solution 5% w/v SmPC §5.1](https://www.medicines.org.uk/emc/product/5765/smpc) |
 | 2026-10-03 | 禿髮症／毛髮稀疏症預測標記待重審 | 標記待重審 → 已重審（見下列重審結果） | [DailyMed：Minoxidil Tablets USP 仿單（American Health Packaging），Clinical Pharmacology](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b4fc036-9497-442b-b629-c4b386932789) |
 | 2026-10-03 | 禿髮症／毛髮稀疏症預測重審結果 | 重審：撤回，證據等級 L5 不變（2026-10-16 修訂，前版保留於紀錄） | [PubMed：The effect of cilostazol, a phosphodiesterase 3 (PDE3) inhibitor, on human hair growth with the dual promoting mechanisms（PMID 29678305）](https://pubmed.ncbi.nlm.nih.gov/29678305/) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

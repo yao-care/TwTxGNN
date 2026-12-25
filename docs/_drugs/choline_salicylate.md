@@ -101,6 +101,23 @@ ChEMBL（EMBL-EBI）收錄的 Choline Salicylate 作用機轉（非官方翻譯�
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-choline_salicylate-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Choline Salicylate 的資料共有 6 張許可證，其中現行有效 2 張、已註銷 3 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 外用凝膠劑 | 2 |
+| 許可證持有藥商 | 寶齡富錦生技股份有限公司 | 1 |
+| 許可證持有藥商 | 永信藥品工業股份有限公司 | 1 |
+| 單複方 | 複方 | 2 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 2 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-choline_salicylate-1 -->
+
 ## 安全性考量
 
 **藥物交互作用：** 資料庫共記錄 107 筆交互作用，以下為部分範例：
@@ -138,6 +155,7 @@ ChEMBL（EMBL-EBI）收錄的 Choline Salicylate 作用機轉（非官方翻譯�
 | 2026-11-03 | rheumatoid arthritis（類風濕性關節炎）：疑為已核准用途，標記待重審 | 標記待重審 → 已重審（見下列重審結果） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-03 | rheumatoid arthritis（類風濕性關節炎）預測重審結果（已核准用途，撤回） | 重審：撤回，證據等級 本頁未列等級（僅在預測清單）→撤回（已核准用途，不列新適應症等級） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

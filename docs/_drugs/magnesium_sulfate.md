@@ -178,6 +178,33 @@ TxGNN 模型預測它可能對**妊娠毒血症 (toxemia of pregnancy)** 有效�
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-magnesium_sulfate-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Magnesium Sulfate 的資料共有 117 張許可證，其中現行有效 18 張、已註銷 98 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 注射劑 | 13 |
+| 劑型 | （粉） | 1 |
+| 劑型 | 原料藥結晶性粉末 | 1 |
+| 劑型 | 糖衣錠 | 1 |
+| 劑型 | 外用液劑 | 1 |
+| 劑型 | 點眼液劑 | 1 |
+| 許可證持有藥商 | 台灣大塚製藥股份有限公司 | 4 |
+| 許可證持有藥商 | 信東生技股份有限公司 | 3 |
+| 許可證持有藥商 | 中國化學製藥股份有限公司新豐工廠 | 3 |
+| 許可證持有藥商 | 台灣費森尤斯卡比股份有限公司 | 2 |
+| 許可證持有藥商 | 南光化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 5 種 | 5 |
+| 單複方 | 複方 | 13 |
+| 單複方 | 單方 | 5 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 18 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-magnesium_sulfate-1 -->
+
 ## 安全性考量
 
 - **禁忌症（知識圖譜關聯，非仿單內容）**：知識圖譜記錄的相關疾病包括腎臟疾病、高鈣血症、腎鈣質沉著症、磷代謝疾病、慢性腹瀉、闌尾炎、房室傳導阻滯、高血鉀性週期性麻痺、先天性肌強直、胃輕癱等，實際禁忌請以仿單為準。
@@ -250,6 +277,7 @@ TxGNN 模型預測它可能對**妊娠毒血症 (toxemia of pregnancy)** 有效�
 | 2026-11-03 | 頁首證據等級 | 主預測重審撤回，頁首等級重算（原 L1→L2） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-03 | 「結論與下一步」的決策（主預測「妊娠毒血症 (toxemia of pregnancy)」已重審撤回） | 加註 | [US FDA label (DailyMed)：MAGNESIUM SULFATE (MAGNESIUM SULFATE HEPTAHYDRATE) INJECTION, SOLUTION [SQUARE PHARMACEUTICALS PLC.]](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a18118e-6370-4473-adb2-084d66667ebc)；[衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L1」改為「證據等級 L2」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 18 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

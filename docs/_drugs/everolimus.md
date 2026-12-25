@@ -118,6 +118,24 @@ Everolimus 抑制 mTORC1，進而壓抑 PI3K/AKT/mTOR 路徑驅動的細胞增�
 | 監測項目 | 血液學參數（CBC）、肝腎功能、血糖與血脂（依一般 mTOR 抑制劑監測原則） |
 | 處置防護 | 請參考原廠仿單的警語與注意事項 |
 
+<!-- review:begin tw-lf-20261225-everolimus-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Everolimus 的資料共有 12 張許可證，其中現行有效 7 張、已註銷 5 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 5 |
+| 劑型 | 粉劑 | 2 |
+| 許可證持有藥商 | 台灣諾華股份有限公司 | 5 |
+| 許可證持有藥商 | 中化合成生技股份有限公司山佳工廠 | 2 |
+| 單複方 | 單方 | 7 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 7 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-everolimus-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：本次彙整共記錄 383 筆交互作用。較重要的 Major 等級包括 amphotericin B、aprepitant、dexamethasone、clarithromycin；另有多種降血糖藥（如 metformin、acarbose、dapagliflozin、glimepiride 等）為 Moderate 等級。
@@ -146,6 +164,7 @@ Everolimus 抑制 mTORC1，進而壓抑 PI3K/AKT/mTOR 路徑驅動的細胞增�
 |---------|------|------|------|
 | 2026-10-03 | 許可證表列入 lenvatinib 製劑「樂衛瑪膠囊」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 7 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

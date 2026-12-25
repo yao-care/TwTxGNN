@@ -134,6 +134,13 @@ def main():
             changed += 1
             p.write_text(new, encoding="utf-8")
     T.write_snapshot(snap, args.data_date)
+    # 2026-12-25：在地事實表（scripts/build_local_facts_table.py）用的分布寫進快照的 drugs[<頁>].local，
+    # 再依新快照重算事實表的紀錄；本站的 local 直接從快照自己的 licenses 算，不需要 data/bundles（說明見那支薄殼的檔頭）。
+    import subprocess as _sp
+    for _args in (["--snapshot-local"], ["--refresh"]):
+        _r = _sp.run([sys.executable, str(ROOT / "scripts" / "build_local_facts_table.py")] + _args)
+        if _r.returncode:
+            sys.exit(f"✗ scripts/build_local_facts_table.py {' '.join(_args)} 失敗（exit {_r.returncode}）")
 
     problems, applied = A.run()
     print(f"頁面改動 {changed} 頁；本次新標 superseded {sup} 筆；全站重套後仍變動 {len(applied)} 頁（應為 0）、問題 {len(problems)} 項")

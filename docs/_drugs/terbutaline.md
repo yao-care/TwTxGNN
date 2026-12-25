@@ -152,6 +152,31 @@ TxGNN 模型預測它可能對**阻塞性肺病 (Obstructive Lung Disease)** 有
 
 ---
 
+<!-- review:begin tw-lf-20261225-terbutaline-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Terbutaline 的資料共有 52 張許可證，其中現行有效 16 張、已註銷 34 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 10 |
+| 劑型 | 口腔吸入劑 | 3 |
+| 劑型 | 吸入用液劑 | 1 |
+| 劑型 | 注射劑 | 1 |
+| 劑型 | （粉） | 1 |
+| 許可證持有藥商 | 元宙化學製藥股份有限公司 | 2 |
+| 許可證持有藥商 | 臺灣汎生製藥廠股份有限公司 | 2 |
+| 許可證持有藥商 | 衛肯生技製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 永信藥品工業股份有限公司 | 1 |
+| 許可證持有藥商 | 盛雲藥品股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 9 種 | 9 |
+| 單複方 | 單方 | 16 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 16 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-terbutaline-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的潛在禁忌疾病**（來自藥物－疾病關聯資料，非仿單文字）：高血壓、癲癇、高血糖、缺鉀症、糖尿病、糖尿病酮酸中毒、心因性猝死、心臟傳導疾病、呼吸衰竭、甲狀腺機能亢進（含葛瑞夫茲氏病）、肺水腫、心肌缺血、冠狀動脈疾病、胎盤早期剝離。
@@ -200,6 +225,7 @@ TxGNN 模型預測它可能對**阻塞性肺病 (Obstructive Lung Disease)** 有
 | 2026-11-03 | 「結論與下一步」的決策（主預測「阻塞性肺病 (Obstructive Lung Disease)」已重審撤回） | 加註 | [US FDA label (DailyMed)：TERBUTALINE SULFATE TABLET [CHARTWELL RX, LLC.]](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=859267c6-3d14-4123-9b9d-4fc248f09726)；[衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L1」改為「僅已知用途」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: terbutaline sulfate prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=859267c6-3d14-4123-9b9d-4fc248f09726) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 16 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

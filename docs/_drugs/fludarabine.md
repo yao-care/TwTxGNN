@@ -142,6 +142,22 @@ fludarabine 在骨髓瘤中的角色，主要是作為異體幹細胞移植的�
 
 此外，文獻顯示 fludarabine 合併化療後有發生治療相關 MDS／AML 的報告。
 
+<!-- review:begin tw-lf-20261225-fludarabine-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Fludarabine 的資料共有 3 張許可證，其中現行有效 1 張、已註銷 2 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 凍晶注射劑 | 1 |
+| 許可證持有藥商 | 賽諾菲股份有限公司 | 1 |
+| 單複方 | 單方 | 1 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 1 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-fludarabine-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共記錄 369 筆交互作用。其中中度者包括 metronidazole、rosuvastatin、simvastatin、tinidazole；輕度者包括 levofloxacin；其餘（如 doxycycline、amphotericin B、metformin、morphine、omeprazole 等）分級未明。
@@ -186,6 +202,7 @@ fludarabine 在骨髓瘤中的角色，主要是作為異體幹細胞移植的�
 | 2026-10-16 | 下一步稱取得的單方適應症多屬 CD20 抗體 | 加註 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-16 | 一句話總結把「癌即瓦」當成本藥品名 | 更正（2026-10-16 修訂，前版保留於紀錄） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-09-29；2026-10-16 逐號程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

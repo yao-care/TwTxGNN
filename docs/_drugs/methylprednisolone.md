@@ -110,6 +110,32 @@ TxGNN 模型預測它可能對**圓形禿 (Alopecia Areata)** 有效，
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-methylprednisolone-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Methylprednisolone 的資料共有 86 張許可證，其中現行有效 35 張、已註銷 50 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 21 |
+| 劑型 | （粉） | 6 |
+| 劑型 | 乾粉注射劑 | 5 |
+| 劑型 | 膜衣錠 | 1 |
+| 劑型 | 凍晶注射劑 | 1 |
+| 劑型 | 原料藥粉末 | 1 |
+| 許可證持有藥商 | 元宙化學製藥股份有限公司 | 3 |
+| 許可證持有藥商 | 成大藥品股份有限公司 | 2 |
+| 許可證持有藥商 | 華興化學製藥廠股份有限公司 | 2 |
+| 許可證持有藥商 | 永信藥品工業股份有限公司 | 2 |
+| 許可證持有藥商 | 培力藥品工業股份有限公司 | 2 |
+| 許可證持有藥商 | 其餘 21 種 | 24 |
+| 單複方 | 單方 | 35 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 35 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-methylprednisolone-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：共查得 688 筆交互作用紀錄，主要包括：
@@ -154,6 +180,7 @@ TxGNN 模型預測它可能對**圓形禿 (Alopecia Areata)** 有效，
 | 2026-11-03 | 「結論與下一步」的決策（主預測「圓形禿 (Alopecia Areata)」已重審撤回） | 加註 | [US FDA label (DailyMed)：DEPO-MEDROL (METHYLPREDNISOLONE ACETATE) INJECTION, SUSPENSION [SPORTPHARM LLC]](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95ec0e75-6b5d-4320-8f23-3d6229216ca8) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L3」改為「僅已知用途」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: methylprednisolone prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 35 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

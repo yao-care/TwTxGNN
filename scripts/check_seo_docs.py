@@ -677,6 +677,18 @@ _lf = _lf_sp.run([sys.executable, str(DOCS.parent / "scripts/local_facts.py"), "
 if _lf.returncode:
     errors.append("說明頁／證據等級頁資料檔：" + (_lf.stdout + _lf.stderr).strip()[:400])
 
+
+# 在地試驗表（2026-12-25；說明見 scripts/build_local_trials.py 與母 repo .claude/local_trials_lib.py）：
+# 每一列的試驗機構都要在本站國別、表格＝依紀錄重算、索引說有試驗的頁一定要有表（或相反）、同頁不得兩個同名標題
+import build_local_trials as _blt  # noqa: E402
+import local_trials_lib as _ltl  # noqa: E402
+errors += _ltl.gate_errors(_blt.CFG)
+# 在地事實表（2026-12-25；說明見 scripts/build_local_facts_table.py 與母 repo .claude/local_facts_table_lib.py）：
+# 表格＝依紀錄重算、紀錄的 local 區塊＝依許可證快照重算、快照有事實的公開頁一定要有表
+import build_local_facts_table as _blf  # noqa: E402
+import local_facts_table_lib as _lftl  # noqa: E402
+errors += _lftl.gate_errors(_blf.CFG)
+
 if errors:
     print(f"docs SEO 守門：✗ {len(errors)} 項")
     for e in errors:

@@ -132,6 +132,23 @@ TxGNN 模型預測它可能對**女性乳癌 (Female Breast Carcinoma)** 有效�
 
 ---
 
+<!-- review:begin tw-lf-20261225-hydroxyurea-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Hydroxyurea 的資料共有 5 張許可證，其中現行有效 2 張、已註銷 3 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膠囊劑 | 2 |
+| 許可證持有藥商 | 台灣大昌華嘉股份有限公司 | 1 |
+| 許可證持有藥商 | 韋淳貿易股份有限公司 | 1 |
+| 單複方 | 單方 | 2 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 2 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-hydroxyurea-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的相關禁忌疾病**（非仿單文字）：腎臟疾病、輸尿管積膿、血小板減少、貧血、巨球性貧血、白血球減少、皮膚血管炎。
@@ -178,6 +195,7 @@ TxGNN 模型預測它可能對**女性乳癌 (Female Breast Carcinoma)** 有效�
 | 2026-11-03 | 鐮狀細胞-血紅素 C 病 (HbSC)、sickle cell-beta-thalassemia、sickle cell-hemoglobin D disease預測重審結果（已核准用途，撤回） | 重審：撤回，證據等級 HbSC L2（本頁「其他預測的參考」段的敘述）；另兩項本頁未列等級→撤回（已核准用途，不列新適應症等級） | [EMA EPAR：EMA EPAR siklos](https://www.ema.europa.eu/en/medicines/human/EPAR/siklos) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L4」改為「證據等級 L5」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Xromi (hydroxyurea) prescribing information, Nova Laboratories, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b37d336-86da-4363-aef1-34a7d3ba973b) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

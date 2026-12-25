@@ -120,6 +120,28 @@ Letrozole 為荷爾蒙類抗腫瘤藥物，並非傳統細胞毒性化療藥物�
 | 監測項目 | 請參考原廠仿單的警語與注意事項 |
 | 處置防護 | 請參考原廠仿單的警語與注意事項 |
 
+<!-- review:begin tw-lf-20261225-letrozole-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Letrozole 的資料共有 16 張許可證，其中現行有效 9 張、已註銷 7 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膜衣錠 | 7 |
+| 劑型 | （粉） | 2 |
+| 許可證持有藥商 | 台灣神隆股份有限公司 | 1 |
+| 許可證持有藥商 | 培力藥品工業股份有限公司 | 1 |
+| 許可證持有藥商 | 台灣諾華股份有限公司 | 1 |
+| 許可證持有藥商 | 中國化學製藥股份有限公司新豐工廠 | 1 |
+| 許可證持有藥商 | 美時化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 4 種 | 4 |
+| 單複方 | 單方 | 9 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 9 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-letrozole-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：本報告彙整的資料顯示共 259 筆交互作用紀錄，其中被標為中度者包括 Aprepitant；其餘多數嚴重度未知，例如 Calcitriol、Glimepiride、Lansoprazole、Omeprazole、Metformin、Simvastatin 等。
@@ -150,6 +172,7 @@ Letrozole 為荷爾蒙類抗腫瘤藥物，並非傳統細胞毒性化療藥物�
 |---------|------|------|------|
 | 2026-10-03 | 「雌激素降幅超過 95%」 | 報告重生後已無此錯誤（2026-10-15：新報告未再寫雌激素降幅超過 95%；原為更正） | [DailyMed：Femara (letrozole) tablets 仿單（Novartis），Pharmacodynamics](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 9 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

@@ -111,6 +111,22 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-lornoxicam-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Lornoxicam 的資料共有 5 張許可證，其中現行有效 2 張、已註銷 3 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膜衣錠 | 2 |
+| 許可證持有藥商 | 瑩碩生技醫藥股份有限公司 | 2 |
+| 單複方 | 單方 | 2 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 2 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-lornoxicam-1 -->
+
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -144,6 +160,7 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，
 | 2026-11-04 | 偏頭痛 (Migraine Disorder)（主預測）證據等級重審結果 | 重審：維持，證據等級 L5 不變（2026-11-04 修訂，前版保留於紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/)；[ClinicalTrials.gov：Study of Lornoxicam or Placebo for Acute Treatment of the Headache of Migraine（NCT00293657）](https://clinicaltrials.gov/study/NCT00293657) |
 | 2026-11-04 | 頁首證據等級 | 查核撤回（2026-11-04：同日改判：NCT00293657 沒有公布結果、不算證據，主預測維持 L5，這筆頁首／描述的 L5→L2 變更撤回。；原為頁首等級依總覽表重算（原 L5→L2）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-04 | 頁面描述（description）的證據等級 | 查核撤回（2026-11-04：同日改判：NCT00293657 沒有公布結果、不算證據，主預測維持 L5，這筆頁首／描述的 L5→L2 變更撤回。；原為頁面描述（description）的「證據等級 L5」改為「證據等級 L2」（依頁首等級；其他文字未改，原文留在紀錄）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

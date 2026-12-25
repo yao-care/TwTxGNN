@@ -111,6 +111,27 @@ ChEMBL（EMBL-EBI）收錄的 Riluzole 作用機轉（非官方翻譯）：「�
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-riluzole-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Riluzole 的資料共有 5 張許可證，其中現行有效 4 張、已註銷 1 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膜衣錠 | 2 |
+| 劑型 | （粉） | 1 |
+| 劑型 | 口服懸液劑 | 1 |
+| 許可證持有藥商 | 吉帝藥品股份有限公司 | 1 |
+| 許可證持有藥商 | 台灣神隆股份有限公司 | 1 |
+| 許可證持有藥商 | 賽諾菲股份有限公司 | 1 |
+| 許可證持有藥商 | 台灣李氏藥業有限公司 | 1 |
+| 單複方 | 單方 | 4 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 4 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-riluzole-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查得 44 筆交互作用紀錄，以下為部分中度等級項目：Obeticholic acid、Naltrexone、Deferasirox、Osilodrostat、Anagrelide、Asparaginase、Brentuximab vedotin、Clofarabine、Methotrexate、Epirubicin。
@@ -146,6 +167,7 @@ ChEMBL（EMBL-EBI）收錄的 Riluzole 作用機轉（非官方翻譯）：「�
 | 2026-11-03 | ALS 第 22 型 (amyotrophic lateral sclerosis type 22)：疑為已核准用途，標記待重審 | 標記待重審 → 已重審（見下列重審結果） | [US FDA label (DailyMed)：RILUZOLE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccead445-970c-46a1-9532-2848cc2aa3b6)；[衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-03 | ALS 第 22 型 (amyotrophic lateral sclerosis type 22)預測重審結果（已核准用途，撤回） | 重審：撤回，證據等級 本頁未列等級（「為什麼這個預測合理」段的敘述）→撤回（已核准用途，不列新適應症等級） | [US FDA label (DailyMed)：RILUZOLE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccead445-970c-46a1-9532-2848cc2aa3b6)；[衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-12-01 修訂，前版保留於紀錄） | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 4 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

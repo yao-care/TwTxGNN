@@ -91,6 +91,23 @@ TxGNN 模型預測它可能對**妥瑞氏症 (Tourette syndrome)** 有效，但�
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-disopyramide-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Disopyramide 的資料共有 28 張許可證，其中現行有效 2 張、已註銷 26 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膠囊劑 | 2 |
+| 許可證持有藥商 | 福元化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 應元化學製藥股份有限公司 | 1 |
+| 單複方 | 單方 | 2 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 2 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-disopyramide-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自 TxGNN 知識圖譜的藥物-疾病禁忌關聯，並非仿單內容）：
@@ -130,6 +147,7 @@ TxGNN 模型預測它可能對**妥瑞氏症 (Tourette syndrome)** 有效，但�
 |---------|------|------|------|
 | 2026-10-03 | 「台灣僅剩一項有效許可證」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Norpace (disopyramide phosphate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2aa1642-d262-4520-bc6a-9fd3ad795677) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

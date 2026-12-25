@@ -111,6 +111,29 @@ TxGNN 模型預測它可能對**脂漏性皮膚炎 (Seborrheic Dermatitis)** 有
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-tazarotene-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Tazarotene 的資料共有 18 張許可證，其中現行有效 10 張、已註銷 8 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 乳膏劑 | 7 |
+| 劑型 | 外用凝膠劑 | 2 |
+| 劑型 | （粉） | 1 |
+| 許可證持有藥商 | 瑩碩生技醫藥股份有限公司 | 2 |
+| 許可證持有藥商 | 瑞安大藥廠股份有限公司 | 2 |
+| 許可證持有藥商 | 華盛頓製藥廠股份有限公司 | 1 |
+| 許可證持有藥商 | 黃氏製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 井田國際醫藥廠股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 3 種 | 3 |
+| 單複方 | 單方 | 10 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 10 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-tazarotene-1 -->
+
 ## 安全性考量
 
 - **知識圖譜標示的禁忌疾病**（來自 TxGNN 知識圖譜關聯，非仿單內容）：光反應性癲癇反應 (photoparoxysmal response)、光敏感性疾病 (photosensitivity disease)、曬傷 (sunburn)。
@@ -143,6 +166,7 @@ TxGNN 模型預測它可能對**脂漏性皮膚炎 (Seborrheic Dermatitis)** 有
 |---------|------|------|------|
 | 2026-10-03 | 「對 RARB 具有最高親和力」 | 報告重生後已無此錯誤（2026-10-15：新報告寫 tazarotenic acid 選擇性結合 RAR-beta/gamma，未再寫對 RARβ 親和力最高；原為加註） | [DailyMed：TAZORAC (tazarotene) Cream 仿單 §12.1（Almirall）](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=021744d1-a6d7-4ad6-99c2-7187c24e64c6) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tazorac (tazarotene) prescribing information, Almirall, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e4e4b81-420e-4492-8a74-80b692a80057) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 10 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

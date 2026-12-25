@@ -138,6 +138,30 @@ TxGNN 模型預測它可能對**失眠 (Insomnia)** 有效，
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-carisoprodol-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Carisoprodol 的資料共有 37 張許可證，其中現行有效 20 張、已註銷 16 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 13 |
+| 劑型 | 膠囊劑 | 4 |
+| 劑型 | （粉） | 3 |
+| 許可證持有藥商 | 新雙隆生技股份有限公司 | 3 |
+| 許可證持有藥商 | 元宙化學製藥股份有限公司 | 3 |
+| 許可證持有藥商 | 健亞生物科技股份有限公司 | 2 |
+| 許可證持有藥商 | 太田藥品股份有限公司 | 1 |
+| 許可證持有藥商 | 黃氏製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 10 種 | 10 |
+| 單複方 | 單方 | 11 |
+| 單複方 | 複方 | 9 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 20 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-carisoprodol-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：共有 158 筆已知交互作用。主要包括：
@@ -173,6 +197,7 @@ TxGNN 模型預測它可能對**失眠 (Insomnia)** 有效，
 | 2026-10-03 | 新增「作用機轉」段（每點附仿單來源） | 新增附來源段落 | [DailyMed：SOMA 美國仿單 §12.1](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6297cf20-830a-11dc-94c8-0002a5d5c51b) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L4」改為「證據等級 L5」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Carisoprodol Tablets, Usp, 350 Mg (carisoprodol) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f08f4af-37c2-49b5-a4e3-284414f866fa) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 20 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

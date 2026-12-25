@@ -94,6 +94,23 @@ TxGNN 模型預測它可能對**糖尿病腎病變 (Diabetic Nephropathy)** 有�
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-hymecromone-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Hymecromone 的資料共有 14 張許可證，其中現行有效 2 張、已註銷 12 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膠囊劑 | 2 |
+| 許可證持有藥商 | 瑩碩生技醫藥股份有限公司 | 1 |
+| 許可證持有藥商 | 元宙化學製藥股份有限公司 | 1 |
+| 單複方 | 單方 | 2 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 2 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-hymecromone-1 -->
+
 ## 安全性考量
 
 安全性資訊請參考原廠仿單。
@@ -121,6 +138,7 @@ TxGNN 模型預測它可能對**糖尿病腎病變 (Diabetic Nephropathy)** 有�
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-10-03 | 說代謝物 4-MUG 耗竭 UDP-葡萄糖醛酸 | 報告重生後已無此錯誤（2026-10-15：新報告只寫可抑制玻尿酸合成，未再寫 4-MUG 耗竭 UDP-葡萄糖醛酸；原為加註） | [Nagy N, et al. 4-methylumbelliferone treatment and hyaluronan inhibition as a therapeutic strategy in inflammation, autoimmunity, and cancer. Front Immunol. 2015;6:123（Europe PMC 全文，PMC4369655）](https://europepmc.org/article/PMC/PMC4369655) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

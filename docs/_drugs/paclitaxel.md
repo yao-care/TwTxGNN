@@ -113,6 +113,30 @@ TxGNN 模型預測它可能對**腦膜旁胚胎型橫紋肌肉瘤 (parameningeal
 
 詳細警語與注意事項請參考原廠仿單。
 
+<!-- review:begin tw-lf-20261225-paclitaxel-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Paclitaxel 的資料共有 25 張許可證，其中現行有效 14 張、已註銷 11 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 注射劑 | 7 |
+| 劑型 | （粉） | 5 |
+| 劑型 | 原料藥結晶性粉末 | 1 |
+| 劑型 | 凍晶注射劑 | 1 |
+| 許可證持有藥商 | 永信藥品工業股份有限公司 | 2 |
+| 許可證持有藥商 | 台灣神隆股份有限公司 | 2 |
+| 許可證持有藥商 | 杏輝藥品工業股份有限公司 | 1 |
+| 許可證持有藥商 | 政德製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 健亞生物科技股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 7 種 | 7 |
+| 單複方 | 單方 | 14 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 14 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-paclitaxel-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：共彙整 553 筆交互作用資料。中度交互作用包括 aprepitant、cimetidine、clarithromycin、clotrimazole、dexamethasone、eliglustat、metronidazole、miconazole、rolapitant、rosuvastatin、simvastatin、tinidazole、troglitazone 等；輕度者包括 ascorbic acid、levofloxacin。
@@ -150,6 +174,7 @@ TxGNN 模型預測它可能對**腦膜旁胚胎型橫紋肌肉瘤 (parameningeal
 | 2026-10-16 | 下一步建議另行釐清 paclitaxel 單方許可證 | 報告重生後已無此錯誤（2026-10-28：報告重產與事實層改寫後，本紀錄指出的錯誤原文已不在正文（僅見於本頁查核紀錄表或程式產生的許可證表）（2026-10-28 用戶核准的處理方案）；原為加註（2026-10-16 修訂，前版保留於紀錄）） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-09-29；2026-10-16 逐號程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-16 | 資料說明稱原適應症欄反映併用情境 | 報告重生後已無此錯誤（2026-10-28：報告重產與事實層改寫後，本紀錄指出的錯誤原文已不在正文（僅見於本頁查核紀錄表或程式產生的許可證表）（2026-10-28 用戶核准的處理方案）；原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Paclitaxel Protein-Bound Particles For Injectable Suspension (Albumin-Bound) (paclitaxel) prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 14 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

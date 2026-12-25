@@ -138,6 +138,32 @@ TxGNN 模型預測它可能對**躁症型雙相情感障礙 (Manic Bipolar Affec
 
 ---
 
+<!-- review:begin tw-lf-20261225-lacosamide-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Lacosamide 的資料共有 20 張許可證，其中現行有效 20 張、已註銷 0 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膜衣錠 | 11 |
+| 劑型 | （粉） | 4 |
+| 劑型 | 糖漿劑 | 2 |
+| 劑型 | 注射液劑 | 1 |
+| 劑型 | 注射劑 | 1 |
+| 劑型 | 注射液 | 1 |
+| 許可證持有藥商 | 台灣優時比貿易有限公司 | 6 |
+| 許可證持有藥商 | 凱沛爾藥品有限公司 | 4 |
+| 許可證持有藥商 | 毅有生技醫藥股份有限公司 | 2 |
+| 許可證持有藥商 | 友杏生技醫藥股份有限公司中科分公司 | 1 |
+| 許可證持有藥商 | 國嘉製藥工業股份有限公司幼獅三廠 | 1 |
+| 許可證持有藥商 | 其餘 6 種 | 6 |
+| 單複方 | 單方 | 20 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 20 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-lacosamide-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：共查得 25 筆交互作用，其中列為 **Major** 的有 Dolasetron、Ceritinib、Siponimod；其餘多為 Moderate，例如 Clarithromycin、Ethanol、Cobicistat、Chloroquine、Hydroxychloroquine、Mefloquine、Lidocaine、Ketoconazole、Fingolimod、Imatinib、Sunitinib 等。多數與可能影響心臟傳導（QT 或心律）的藥物有關。
@@ -178,6 +204,7 @@ TxGNN 模型預測它可能對**躁症型雙相情感障礙 (Manic Bipolar Affec
 | 2026-11-04 | 頁首證據等級 | 查核撤回（2026-11-04：同日改判：PMID 30251375 收的是急性雙相情感障礙發作的病人（不限躁症），屬上層病的研究，主預測維持 L5（lacosamide-manic-bipolar-level-rereview-result-2026-11-04 改為 maintain），這筆頁首／描述的 L5→L3 變更撤回。；原為頁首等級依總覽表重算（原 L5→L3）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-04 | 頁面描述（description）的證據等級 | 查核撤回（2026-11-04：同日改判：PMID 30251375 收的是急性雙相情感障礙發作的病人（不限躁症），屬上層病的研究，主預測維持 L5（lacosamide-manic-bipolar-level-rereview-result-2026-11-04 改為 maintain），這筆頁首／描述的 L5→L3 變更撤回。；原為頁面描述（description）的「證據等級 L5」改為「證據等級 L3」（依頁首等級；其他文字未改，原文留在紀錄）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Lacosamide Oral Solution (lacosamide) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b10986e-0809-b6d1-e063-6394a90a5738) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 20 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

@@ -124,6 +124,27 @@ TxGNN 模型預測它可能對**會厭腫瘤 (Epiglottis Neoplasm)** 有效，�
 
 ---
 
+<!-- review:begin tw-lf-20261225-bevacizumab-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Bevacizumab 的資料共有 8 張許可證，其中現行有效 5 張、已註銷 3 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 注射液劑 | 3 |
+| 劑型 | 注射劑 | 2 |
+| 許可證持有藥商 | 羅氏大藥廠股份有限公司 | 1 |
+| 許可證持有藥商 | 台灣安進藥品有限公司 | 1 |
+| 許可證持有藥商 | 台灣生資科技股份有限公司 | 1 |
+| 許可證持有藥商 | 美時化學製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 台灣賽特瑞恩有限公司 | 1 |
+| 單複方 | 單方 | 5 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 5 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-bevacizumab-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共記錄 22 項交互作用。屬於**嚴重（Major）**等級者包括 Deferiprone、Samarium (153Sm) lexidronam、Panitumumab、Sunitinib、Thalidomide。其餘多為中度（Moderate），例如雙磷酸鹽類（Alendronic acid、Risedronic acid、Pamidronic acid 等）、Filgrastim、Pegfilgrastim、Sargramostim 等。
@@ -160,6 +181,7 @@ TxGNN 模型預測它可能對**會厭腫瘤 (Epiglottis Neoplasm)** 有效，�
 | 2026-10-03 | 「ABEVMY - 三星生技」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-03 | 會厭腫瘤預測重審結果 | 重審：撤回，證據等級 L5 不變（2026-10-16 修訂，前版保留於紀錄） | [PubMed：Phase III Randomized Trial of Chemotherapy With or Without Bevacizumab in Patients With Recurrent or Metastatic Head and Neck Cancer（PMID 31618129）](https://pubmed.ncbi.nlm.nih.gov/31618129/)；[ClinicalTrials.gov：Chemotherapy With or Without Bevacizumab in Treating Patients With Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma（NCT00588770）](https://clinicaltrials.gov/study/NCT00588770)；[PubMed：Phase II randomized trial of radiation therapy, cetuximab, and pemetrexed with or without bevacizumab in patients with locally advanced head and neck cancer（PMID 27177865）](https://pubmed.ncbi.nlm.nih.gov/27177865/)；[ClinicalTrials.gov：Testing the Use of Investigational Drugs Atezolizumab and/or Bevacizumab With or Without Standard Chemotherapy in the Second-Line Treatment of Advanced-Stage Head and Neck Cancers（NCT05063552）](https://clinicaltrials.gov/study/NCT05063552) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 5 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

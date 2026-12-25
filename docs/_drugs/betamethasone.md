@@ -118,6 +118,36 @@ TxGNN 模型預測它可能對**斑禿 (Alopecia Areata)** 有效，
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-betamethasone-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Betamethasone 的資料共有 605 張許可證，其中現行有效 279 張、已註銷 316 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 乳膏劑 | 109 |
+| 劑型 | 軟膏劑 | 62 |
+| 劑型 | 錠劑 | 33 |
+| 劑型 | 點眼液劑 | 21 |
+| 劑型 | （粉） | 21 |
+| 劑型 | 注射劑 | 10 |
+| 劑型 | 外用液劑 | 8 |
+| 劑型 | 外用凝膠劑 | 3 |
+| 劑型 | 其餘 7 種 | 12 |
+| 許可證持有藥商 | 長安化學工業股份有限公司 | 12 |
+| 許可證持有藥商 | 人人化學製藥股份有限公司 | 11 |
+| 許可證持有藥商 | 杏輝藥品工業股份有限公司 | 11 |
+| 許可證持有藥商 | 壽元化學工業股份有限公司 | 9 |
+| 許可證持有藥商 | 溫士頓醫藥股份有限公司 | 9 |
+| 許可證持有藥商 | 其餘 102 種 | 227 |
+| 單複方 | 複方 | 173 |
+| 單複方 | 單方 | 106 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 279 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-betamethasone-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共收錄 451 筆交互作用，以下為部分主要項目：
@@ -164,6 +194,7 @@ TxGNN 模型預測它可能對**斑禿 (Alopecia Areata)** 有效，
 | 2026-11-03 | 「結論與下一步」的決策（主預測「斑禿 (Alopecia Areata)」已重審撤回） | 加註 | [US FDA label (DailyMed)：CELESTONE SOLUSPAN (BETAMETHASONE ACETATE AND BETAMETHASONE SODIUM PHOSPHATE) INJECTION, SUSPENSION [SPORTPHARM LLC]](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95a19c2f-c329-4ce1-a0a7-174814aac3ad) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L2」改為「僅已知用途」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 279 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

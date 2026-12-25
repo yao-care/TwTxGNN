@@ -96,6 +96,30 @@ TxGNN 模型預測它可能對**惡性高血壓性腎病 (malignant hypertensive
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-metoprolol-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Metoprolol 的資料共有 46 張許可證，其中現行有效 8 張、已註銷 38 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 4 |
+| 劑型 | （粉） | 2 |
+| 劑型 | 原料藥結晶性粉末 | 1 |
+| 劑型 | 原料藥粉末 | 1 |
+| 許可證持有藥商 | 新雙隆生技股份有限公司 | 2 |
+| 許可證持有藥商 | 明德製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 成大藥品股份有限公司 | 1 |
+| 許可證持有藥商 | 健喬信元醫藥生技股份有限公司 | 1 |
+| 許可證持有藥商 | 約克製藥股份有限公司 | 1 |
+| 許可證持有藥商 | 其餘 2 種 | 2 |
+| 單複方 | 單方 | 8 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 8 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-metoprolol-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料庫共收錄 337 筆交互作用。列出的主要項目多為中度，包括 epinephrine、hydrocortisone、hyoscyamine、bupropion、triamcinolone、morphine、atropine、dexamethasone、lorcaserin、cimetidine、canagliflozin、dapagliflozin、chlorpropamide 等；acetylsalicylic acid、magnesium oxide 為輕度。
@@ -120,12 +144,13 @@ TxGNN 模型預測它可能對**惡性高血壓性腎病 (malignant hypertensive
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L5，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L2）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Toprol Xl (metoprolol succinate) prescribing information, Melinta Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=496ddfaa-7c9c-4888-b747-a210249b367a) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 8 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

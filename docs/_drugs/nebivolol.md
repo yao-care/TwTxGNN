@@ -110,6 +110,27 @@ TxGNN 模型預測它可能對**惡性高血壓腎病 (malignant hypertensive re
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-nebivolol-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Nebivolol 的資料共有 5 張許可證，其中現行有效 5 張、已註銷 0 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 錠劑 | 4 |
+| 劑型 | （粉） | 1 |
+| 許可證持有藥商 | 健喬信元醫藥生技股份有限公司 | 1 |
+| 許可證持有藥商 | 生達化學製藥股份有限公司二廠 | 1 |
+| 許可證持有藥商 | 永信藥品工業股份有限公司 | 1 |
+| 許可證持有藥商 | 新加坡商美納里尼醫藥有限公司台灣分公司 | 1 |
+| 許可證持有藥商 | 盛佳國際股份有限公司 | 1 |
+| 單複方 | 單方 | 5 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 5 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-nebivolol-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：已查得 174 筆交互作用紀錄，其中多數為中度。例如：Epinephrine、Hydrocortisone、Bupropion、Morphine、Dexamethasone、Canagliflozin、Dapagliflozin、Chlorpropamide 等為中度；Acetylsalicylic acid、Magnesium oxide 為輕度。與降血糖藥併用時需留意低血糖症狀可能被掩蓋。
@@ -141,6 +162,7 @@ TxGNN 模型預測它可能對**惡性高血壓腎病 (malignant hypertensive re
 | 2026-10-03 | 新增「作用機轉」段（每點附仿單來源） | 新增附來源段落 | [DailyMed：BYSTOLIC 美國仿單 §12](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8b8ad213-1dc8-454e-a524-075685c0e1a8) |
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L5，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L3）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Bystolic (nebivolol hydrochloride) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8b8ad213-1dc8-454e-a524-075685c0e1a8) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 5 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 

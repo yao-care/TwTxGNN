@@ -91,6 +91,32 @@ TxGNN 模型預測它可能對**十二指腸阻塞 (duodenal obstruction)** 有�
 
 <!-- TFDA_LICENSE_TABLE -->
 
+<!-- review:begin tw-lf-20261225-famotidine-1 -->
+
+## 台灣許可證事實摘要
+
+這張表由程式依本報告所用的食藥署「全部藥品許可證資料集」統計。Famotidine 的資料共有 102 張許可證，其中現行有效 58 張、已註銷 44 張。表中的數字只數現行有效的許可證，項目欄的文字照 TFDA 原文，未翻譯。
+
+| 類別 | 項目（TFDA 原文） | 現行有效許可證數 |
+|------|------|------|
+| 劑型 | 膜衣錠 | 36 |
+| 劑型 | （粉） | 10 |
+| 劑型 | 注射劑 | 6 |
+| 劑型 | 凍晶注射劑 | 2 |
+| 劑型 | 顆粒劑 | 2 |
+| 劑型 | 原料藥結晶性粉末 | 2 |
+| 許可證持有藥商 | 新雙隆生技股份有限公司 | 4 |
+| 許可證持有藥商 | 南光化學製藥股份有限公司 | 3 |
+| 許可證持有藥商 | 永信藥品工業股份有限公司 | 3 |
+| 許可證持有藥商 | 中國化學製藥股份有限公司新豐工廠 | 3 |
+| 許可證持有藥商 | 永勝藥品工業股份有限公司 | 3 |
+| 許可證持有藥商 | 其餘 28 種 | 42 |
+| 單複方 | 單方 | 58 |
+
+資料來源：衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36），依本報告所用的資料，就現行有效的 58 張許可證統計；許可證資料一變，程式會重新統計。查詢日期 2026-12-25。
+
+<!-- review:end tw-lf-20261225-famotidine-1 -->
+
 ## 安全性考量
 
 - **藥物交互作用**：資料中共有 639 筆交互作用紀錄，列出的項目多為中度，例如 abiraterone、acalabrutinib、tramadol、amiodarone、amitriptyline、aripiprazole 等；與 alendronic acid、aluminum hydroxide 之交互作用為輕度。
@@ -121,6 +147,7 @@ TxGNN 模型預測它可能對**十二指腸阻塞 (duodenal obstruction)** 有�
 | 2026-10-03 | 許可證表三列字號與品名不符 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L3，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L2）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Pepcid (famotidine) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a06502d9-7903-4f37-833e-e5763d502def) |
+| 2026-12-25 | 台灣許可證事實摘要（就現行有效的 58 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 
 <!-- review:end log -->
 
