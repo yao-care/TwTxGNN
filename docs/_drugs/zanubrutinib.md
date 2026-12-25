@@ -82,6 +82,24 @@ BTK 在骨髓系細胞中也有表現，因此在機轉上對骨髓性白血病�
 
 以上文獻皆以 B 細胞惡性腫瘤為主，並無直接針對骨髓性白血病的研究。
 
+<!-- review:begin tw-lt-20261225-zanubrutinib-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Zanubrutinib 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04170283](https://clinicaltrials.gov/study/NCT04170283) | A Study to Evaluate Long-term Safety of Zanubrutinib Regimens in Participants With B-Cell Malignancies Who Participated in BeiGene Parent Studies of Z… | Phase 3 | Active Not Recruiting | 955 | Taipei Medical University Shuang Ho Hospital | 2020-01-16 – 2026-12-31 |
+| [NCT03336333](https://clinicaltrials.gov/study/NCT03336333) | A Study Comparing Zanubrutinib With Bendamustine Plus Rituximab in Participants With Previously Untreated CLL or SLL | Phase 3 | Active Not Recruiting | 590 | Hualien Tzu Chi Hospital · Taipei Medical University Shuang Ho Hospital · National Taiwan University Hospital East Campus | 2017-10-31 – 2027-10-31 |
+| [NCT04002297](https://clinicaltrials.gov/study/NCT04002297) | A Study to Investigate the Efficacy of Zanubrutinib Plus Rituximab Compared With Bendamustine Plus Rituximab in Adults With Previously Untreated Mantl… | Phase 3 | Active Not Recruiting | 510 | National Cheng Kung University Hospital · Chi Mei Hospital Liouying · Tri Service General Hospital | 2019-08-20 – 2031-09-30 |
+| [NCT04662255](https://clinicaltrials.gov/study/NCT04662255) | Study of BTK Inhibitor LOXO-305 Versus Approved BTK Inhibitor Drugs in Patients With Mantle Cell Lymphoma (MCL) | Phase 3 | Active Not Recruiting | 500 | Tri-Service General Hospital · Chang Gung Memorial Hospital - Chiayi · Kaohsiung Medical University Chung-Ho Memorial Hospital 等 5 家 | 2021-04-08 – 2030-06 |
+| [NCT03332017](https://clinicaltrials.gov/study/NCT03332017) | A Study Comparing Obinutuzumab and BGB-3111 Versus Obinutuzumab Alone in Treating R/R Follicular Lymphoma | Phase 2 | Completed | 217 | Kaohsiung Medical University Chung Ho Memorial Hospital · National Cheng Kung University Hospital · Taipei Medical University Shuang Ho Hospital 等 1 家 | 2017-11-14 – 2024-12-27 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 5 筆，表上列出 5 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-zanubrutinib-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -163,6 +181,7 @@ BTK 在骨髓系細胞中也有表現，因此在機轉上對骨髓性白血病�
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L4」改為「證據等級 L5」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 5 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

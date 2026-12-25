@@ -105,6 +105,21 @@ TxGNN 模型預測它可能對**十二指腸潰瘍 (duodenal ulcer)** 有效，�
 
 ---
 
+<!-- review:begin tw-lt-20261225-teriparatide-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Teriparatide 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01473589](https://clinicaltrials.gov/study/NCT01473589) | Effect of Teriparatide on Hip Fracture Healing | Phase 3 | Completed | 122 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-02 – 2013-12 |
+| [NCT00543218](https://clinicaltrials.gov/study/NCT00543218) | PTH Comparison in Post Menopausal Women | Phase 3 | Completed | 63 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559) Mon-Fri from 9 am - 5 pm Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician | 2002-12 – 2004-06 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 2 筆，表上列出 2 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-teriparatide-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -200,6 +215,7 @@ TxGNN 模型預測它可能對**十二指腸潰瘍 (duodenal ulcer)** 有效，�
 | 2026-10-03 | 「已核准產品（共 12 項）」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 5 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

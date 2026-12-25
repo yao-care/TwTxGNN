@@ -67,6 +67,31 @@ TxGNN 模型預測它可能對**腦膜旁胚胎型橫紋肌肉瘤 (parameningeal
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-paclitaxel-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Paclitaxel 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00686322](https://clinicaltrials.gov/study/NCT00686322) | Concurrent Chemoradiotherapy (CCRT) With Paclitaxel Plus Cisplatin in LA Non-small-cell Lung Cancer (NSCLC) | Phase 4 | Completed | 6 | Taipei VGH | 2008-04 – 2009-10 |
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Changhua Christian Hospital · Kaohsiung Medical Uni Chung-Ho Hospital · Taichung Veterans General Hospital 等 4 家 | 2011-11-08 – 2024-11-28 |
+| [NCT02477826](https://clinicaltrials.gov/study/NCT02477826) | An Investigational Immuno-therapy Trial of Nivolumab, or Nivolumab Plus Ipilimumab, or Nivolumab Plus Platinum-doublet Chemotherapy, Compared to Plati… | Phase 3 | Completed | 2747 | Local Institution - 0139 · Local Institution - 0138 · Local Institution - 0140 等 2 家 | 2015-08-05 – 2024-10-25 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | Taichung Veterans General Hospital ( Site 1904) · National Taiwan University Hospital ( Site 1900) · MacKay Memorial Hospital ( Site 1903) 等 2 家 | 2025-06-30 – 2034-12-29 |
+| [NCT03498716](https://clinicaltrials.gov/study/NCT03498716) | A Study Comparing Atezolizumab (Anti PD-L1 Antibody) In Combination With Adjuvant Anthracycline/Taxane-Based Chemotherapy Versus Chemotherapy Alone In… | Phase 3 | Terminated | 2199 | Chunghua Christian hospital · Kaohsiung Medical University Hospital; Chung-Ho Memorial Hospital · E-Da Cancer Hospital; Hematology- Oncology Department 等 7 家 | 2018-08-02 – 2023-08-14 |
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Changhua Christian Hospital; Dept of Surgery · Kaohsiung Medical Uni Chung-Ho Hospital; Dept of Surgery · Taichung Veterans General Hospital; Dept of Surgery 等 3 家 | 2014-01-31 – 2021-06-04 |
+| [NCT03740165](https://clinicaltrials.gov/study/NCT03740165) | Study of Chemotherapy With Pembrolizumab (MK-3475) Followed by Maintenance With Olaparib (MK-7339) for the First-Line Treatment of Women With BRCA Non… | Phase 3 | Completed | 1367 | Changhua Christian Hospital ( Site 2507) · China Medical University Hospital ( Site 2506) · Taichung Veterans General Hospital ( Site 2510) 等 5 家 | 2018-12-18 – 2026-06-16 |
+| [NCT05687266](https://clinicaltrials.gov/study/NCT05687266) | Phase III, Open-label, First-line Study of Dato-DXd in Combination With Durvalumab and Carboplatin for Advanced NSCLC Without Actionable Genomic Alter… | Phase 3 | Active Not Recruiting | 1350 | Research Site | 2022-12-29 – 2027-11-01 |
+| [NCT06312176](https://clinicaltrials.gov/study/NCT06312176) | A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice… | Phase 3 | Active Not Recruiting | 1320 | Changhua Christian Hospital ( Site 2410) · Chang Gung Memorial Hospital at Kaohsiung-Oncology and Hematology ( Site 2413) · National Cheng Kung University Hospital-Surgery ( Site 2411) 等 3 家 | 2024-04-14 – 2032-06-11 |
+| [NCT01285609](https://clinicaltrials.gov/study/NCT01285609) | Phase 3 Trial in Squamous Non Small Cell Lung Cancer Subjects Comparing Ipilimumab Versus Placebo in Addition to Paclitaxel and Carboplatin | Phase 3 | Completed | 1289 | Local Institution | 2011-01-16 – 2017-08-22 |
+| [NCT03725059](https://clinicaltrials.gov/study/NCT03725059) | Study of Pembrolizumab (MK-3475) Versus Placebo in Combination With Neoadjuvant Chemotherapy & Adjuvant Endocrine Therapy in the Treatment of Early-St… | Phase 3 | Active Not Recruiting | 1240 | China Medical University Hospital ( Site 2401) · National Cheng Kung University Hospital ( Site 2400) · National Taiwan University Hospital ( Site 2404) 等 2 家 | 2018-12-27 – 2031-01-24 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 199 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-paclitaxel-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -175,6 +200,7 @@ TxGNN 模型預測它可能對**腦膜旁胚胎型橫紋肌肉瘤 (parameningeal
 | 2026-10-16 | 資料說明稱原適應症欄反映併用情境 | 報告重生後已無此錯誤（2026-10-28：報告重產與事實層改寫後，本紀錄指出的錯誤原文已不在正文（僅見於本頁查核紀錄表或程式產生的許可證表）（2026-10-28 用戶核准的處理方案）；原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Paclitaxel Protein-Bound Particles For Injectable Suspension (Albumin-Bound) (paclitaxel) prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 14 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

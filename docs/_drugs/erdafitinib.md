@@ -71,6 +71,26 @@ Erdafitinib 是 pan-FGFR 酪胺酸激酶抑制劑，可阻斷 FGFR 訊號傳遞�
 
 （針對肺動脈高壓這項預測，沒有檢索到任何文獻。）
 
+<!-- review:begin tw-lt-20261225-erdafitinib-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Erdafitinib 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03390504](https://clinicaltrials.gov/study/NCT03390504) | A Study of Erdafitinib Compared With Vinflunine or Docetaxel or Pembrolizumab in Participants With Advanced Urothelial Cancer and Selected Fibroblast… | Phase 3 | Active Not Recruiting | 629 | Kaohsiung Medical University Chung Ho Memorial Hospital · Chang Gung Medical Foundation · China Medical University Hospital 等 8 家 | 2018-03-23 – 2027-12-31 |
+| [NCT04083976](https://clinicaltrials.gov/study/NCT04083976) | A Study of Erdafitinib in Participants With Advanced Solid Tumors and Fibroblast Growth Factor Receptor (FGFR) Gene Alterations | Phase 2 | Completed | 316 | Changhua Christian Hospital · Kaohsiung Medical University Chung Ho Memorial Hospital · E-Da Cancer Hospital 等 9 家 | 2019-11-20 – 2026-02-28 |
+| [NCT02365597](https://clinicaltrials.gov/study/NCT02365597) | An Efficacy and Safety Study of Erdafitinib (JNJ-42756493) in Participants With Urothelial Cancer | Phase 2 | Active Not Recruiting | 239 | Taichung · Tainan · Taipei 等 1 家 | 2015-04-22 – 2027-12-31 |
+| [NCT03473743](https://clinicaltrials.gov/study/NCT03473743) | A Study of Erdafitinib in Participants With Metastatic or Locally Advanced Urothelial Cancer | Phase 1/2 | Active Not Recruiting | 125 | Kaohsiung Medical University Chung Ho Memorial Hospital · Kaohsiung Chang Gung Memorial Hospital · China Medical University Hospital 等 3 家 | 2018-04-05 – 2026-12-31 |
+| [NCT04172675](https://clinicaltrials.gov/study/NCT04172675) | A Study of Erdafitinib Versus Investigator Choice of Intravesical Chemotherapy in Participants Who Received Bacillus Calmette-Guérin (BCG) and Recurre… | Phase 2 | Completed | 107 | Kaohsiung Medical University Chung Ho Memorial Hospital · China Medical University Hospital · Taichung Veterans General Hospital 等 3 家 | 2020-02-28 – 2025-02-27 |
+| [NCT02421185](https://clinicaltrials.gov/study/NCT02421185) | Study to Evaluate the Safety, Pharmacokinetics, and Pharmacodynamics of JNJ-42756493 (Erdafitinib) in Participants With Advanced Hepatocellular Carcin… | Phase 1/2 | Completed | 53 | Kaohsiung City · Tainan · Taipei | 2015-05-25 – 2019-05-16 |
+| [NCT02699606](https://clinicaltrials.gov/study/NCT02699606) | A Study to Evaluate the Clinical Efficacy of JNJ-42756493 (Erdafitinib), A Pan-Fibroblast Growth Factor Receptor (FGFR) Tyrosine Kinase Inhibitor, In… | Phase 2 | Completed | 35 | Kaohsiung City · Tainan | 2016-07-08 – 2024-03-15 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 7 筆，表上列出 7 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-erdafitinib-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -149,6 +169,7 @@ Erdafitinib 是 pan-FGFR 酪胺酸激酶抑制劑，可阻斷 FGFR 訊號傳遞�
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Balversa (erdafitinib) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 3 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 7 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

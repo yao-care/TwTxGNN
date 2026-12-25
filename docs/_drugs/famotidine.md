@@ -73,6 +73,22 @@ TxGNN 模型預測它可能對**十二指腸阻塞 (duodenal obstruction)** 有�
 | [8165479](https://pubmed.ncbi.nlm.nih.gov/8165479/) | 1994 | Case series | Surgical Endoscopy | 巨大吻合部潰瘍的描述，這是胃腸吻合術後的併發症，可造成疼痛、出血、阻塞、穿孔與瘻管；未涉及 famotidine |
 | [9306611](https://pubmed.ncbi.nlm.nih.gov/9306611/) | 1997 | Case series | Surgery Today | 十二指腸克隆氏症造成幽門區狹窄與胃出口阻塞的手術治療個案；未涉及 famotidine |
 
+<!-- review:begin tw-lt-20261225-famotidine-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Famotidine 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00633035](https://clinicaltrials.gov/study/NCT00633035) | Comparison of Esomeprazole and Famotidine for Stress Ulcer Prophylaxis in Neurosurgical Intensive Care Unit | Phase 4 | Completed | 60 | Far Eastern Memorial Hospital | 2007-09 – 2010-04 |
+| [NCT00839488](https://clinicaltrials.gov/study/NCT00839488) | Comparison of Intravenous Pantoprazole and Famotidine for Stress Ulcer Prophylaxis | Phase 4 | Terminated | 6 | Far Eastern Memorial Hospital | 2008-04 – 2009-04 |
+| [NCT07857941](https://clinicaltrials.gov/study/NCT07857941) | Exploring Novel Therapeutic Approaches for Disorders of Gut-Liver-Brain Interaction-H1/H2 | Phase 2 | Recruiting | 45 | Hualien Tzu Chi Hospital | 2025-01-01 – 2026-12-31 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 3 筆，表上列出 3 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-famotidine-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -148,6 +164,7 @@ TxGNN 模型預測它可能對**十二指腸阻塞 (duodenal obstruction)** 有�
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L3，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L2）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Pepcid (famotidine) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a06502d9-7903-4f37-833e-e5763d502def) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 58 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 3 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

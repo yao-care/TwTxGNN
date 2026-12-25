@@ -21,7 +21,7 @@
   "items_current": 5207
  },
  "reviews": {
-  "records": 1171,
+  "records": 1318,
   "pages": 302,
   "public_pages_with_records": 291,
   "by_action": {
@@ -32,7 +32,7 @@
    "mechanism": 229,
    "rereview": 41,
    "rereview_result": 41,
-   "section": 289
+   "section": 436
   }
  },
  "fhir": {
@@ -46,7 +46,7 @@
    "l": "L5",
    "lt": 2282,
    "lv": 390,
-   "r": 1,
+   "r": 2,
    "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta"
   },
   {
@@ -64,7 +64,7 @@
    "l": "N/A",
    "lt": 850,
    "lv": 219,
-   "r": 7,
+   "r": 8,
    "i": ""
   },
   {
@@ -73,7 +73,7 @@
    "l": "L4",
    "lt": 463,
    "lv": 199,
-   "r": 5,
+   "r": 6,
    "i": "alopecia mucinosa"
   },
   {
@@ -82,7 +82,7 @@
    "l": "L5",
    "lt": 421,
    "lv": 187,
-   "r": 2,
+   "r": 3,
    "i": "acromesomelic dysplasia, Hunter-Thompson type"
   },
   {
@@ -91,7 +91,7 @@
    "l": "N/A",
    "lt": 566,
    "lv": 174,
-   "r": 8,
+   "r": 9,
    "i": "alopecia areata"
   },
   {
@@ -109,7 +109,7 @@
    "l": "L2",
    "lt": 442,
    "lv": 152,
-   "r": 3,
+   "r": 4,
    "i": "alopecia areata"
   }
  ],
@@ -120,7 +120,7 @@
    "l": "L5",
    "lt": 15,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "pulmonary hypertension owing to lung disease and/or hypoxia"
   },
   {
@@ -192,7 +192,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "HER2 陽性乳癌"
   },
   {
@@ -240,8 +240,17 @@
    "l": "L5",
    "lt": 16,
    "lv": 3,
-   "r": 14,
+   "r": 15,
    "i": "直腸黏液腺癌"
+  },
+  {
+   "t": "Uracil",
+   "u": "/drugs/uracil/",
+   "l": "N/A",
+   "lt": 7,
+   "lv": 5,
+   "r": 15,
+   "i": "colonic neoplasm"
   },
   {
    "t": "Ergometrine",
@@ -251,15 +260,6 @@
    "lv": 18,
    "r": 14,
    "i": "hypertrichosis (disease)"
-  },
-  {
-   "t": "Uracil",
-   "u": "/drugs/uracil/",
-   "l": "N/A",
-   "lt": 7,
-   "lv": 5,
-   "r": 14,
-   "i": "colonic neoplasm"
   },
   {
    "t": "Cyclizine",
@@ -286,152 +286,152 @@
   "l": "L1",
   "lt": 28,
   "lv": 7,
-  "r": 7,
+  "r": 8,
   "i": "尤文氏肉瘤"
  },
  "recent_reviews": [
   {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
-   "s": "台灣許可證事實摘要（就現行有效的 1 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Zanubrutinib",
    "u": "/drugs/zanubrutinib/",
-   "s": "台灣許可證事實摘要（就現行有效的 2 張許可證統計）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Xylometazoline",
-   "u": "/drugs/xylometazoline/",
-   "s": "台灣許可證事實摘要（就現行有效的 19 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 5 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Xylitol",
    "u": "/drugs/xylitol/",
-   "s": "台灣許可證事實摘要（就現行有效的 13 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 1 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Warfarin",
    "u": "/drugs/warfarin/",
-   "s": "台灣許可證事實摘要（就現行有效的 14 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Vonoprazan",
    "u": "/drugs/vonoprazan/",
-   "s": "台灣許可證事實摘要（就現行有效的 3 張許可證統計）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vitamin E",
-   "u": "/drugs/vitamin-e/",
-   "s": "台灣許可證事實摘要（就現行有效的 18 張許可證統計）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vismodegib",
-   "u": "/drugs/vismodegib/",
-   "s": "台灣許可證事實摘要（就現行有效的 1 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 11 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Vinorelbine",
    "u": "/drugs/vinorelbine/",
-   "s": "台灣許可證事實摘要（就現行有效的 7 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Verteporfin",
    "u": "/drugs/verteporfin/",
-   "s": "台灣許可證事實摘要（就現行有效的 1 張許可證統計）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Urofollitropin",
-   "u": "/drugs/urofollitropin/",
-   "s": "台灣許可證事實摘要（就現行有效的 1 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 3 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Uracil",
    "u": "/drugs/uracil/",
-   "s": "台灣許可證事實摘要（就現行有效的 5 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 10 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Tyrosine",
    "u": "/drugs/tyrosine/",
-   "s": "台灣許可證事實摘要（就現行有效的 37 張許可證統計）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Trihexyphenidyl",
-   "u": "/drugs/trihexyphenidyl/",
-   "s": "台灣許可證事實摘要（就現行有效的 12 張許可證統計）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Trifluoperazine",
-   "u": "/drugs/trifluoperazine/",
-   "s": "台灣許可證事實摘要（就現行有效的 6 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 3 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Triamcinolone",
    "u": "/drugs/triamcinolone/",
-   "s": "台灣許可證事實摘要（就現行有效的 199 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Treprostinil",
    "u": "/drugs/treprostinil/",
-   "s": "台灣許可證事實摘要（就現行有效的 9 張許可證統計）",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Travoprost",
-   "u": "/drugs/travoprost/",
-   "s": "台灣許可證事實摘要（就現行有效的 7 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 7 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Trastuzumab Deruxtecan",
    "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "台灣許可證事實摘要（就現行有效的 1 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Tranexamic Acid",
    "u": "/drugs/tranexamic-acid/",
-   "s": "台灣許可證事實摘要（就現行有效的 64 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Trabectedin",
    "u": "/drugs/trabectedin/",
-   "s": "台灣許可證事實摘要（就現行有效的 1 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
    "t": "Tolvaptan",
    "u": "/drugs/tolvaptan/",
-   "s": "台灣許可證事實摘要（就現行有效的 7 張許可證統計）",
+   "s": "在台灣登記的臨床試驗 1 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
-   "t": "Tolmetin",
-   "u": "/drugs/tolmetin/",
-   "s": "台灣許可證事實摘要（就現行有效的 3 張許可證統計）",
+   "t": "Thiamine",
+   "u": "/drugs/thiamine/",
+   "s": "在台灣登記的臨床試驗 1 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   },
   {
-   "t": "Tizanidine",
-   "u": "/drugs/tizanidine/",
-   "s": "台灣許可證事實摘要（就現行有效的 8 張許可證統計）",
+   "t": "Theophylline",
+   "u": "/drugs/theophylline/",
+   "s": "在台灣登記的臨床試驗 1 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Teriparatide",
+   "u": "/drugs/teriparatide/",
+   "s": "在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tenofovir Alafenamide",
+   "u": "/drugs/tenofovir-alafenamide/",
+   "s": "在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Temozolomide",
+   "u": "/drugs/temozolomide/",
+   "s": "在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Sotatercept",
+   "u": "/drugs/sotatercept/",
+   "s": "在台灣登記的臨床試驗 4 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Sorafenib",
+   "u": "/drugs/sorafenib/",
+   "s": "在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Sodium Citrate",
+   "u": "/drugs/sodium-citrate/",
+   "s": "在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Sacubitril",
+   "u": "/drugs/sacubitril/",
+   "s": "在台灣登記的臨床試驗 5 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選）",
    "d": "2026-12-25"
   }
  ],

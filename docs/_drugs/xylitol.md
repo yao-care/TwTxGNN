@@ -69,6 +69,20 @@ TxGNN 分數雖高（0.9966），但這只是模型預測，沒有臨床試驗�
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-xylitol-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Xylitol 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06108921](https://clinicaltrials.gov/study/NCT06108921) | Efficacy and Safety of Xylitol Nasal Irrigation After Functional Endoscopic Sinus Surgery | N/A | Completed | 79 | Taichung Veterans General Hospital | 2020-02-01 – 2023-09-30 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 1 筆，表上列出 1 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-xylitol-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -160,6 +174,7 @@ TxGNN 分數雖高（0.9966），但這只是模型預測，沒有臨床試驗�
 | 2026-10-03 | 快速總覽「僅 1 張有效許可證」 | 報告重生後已無此錯誤（2026-10-15：新報告「台灣上市」列為已上市，許可證數由程式依 TFDA 資料集產生；原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-03 | 台灣上市資訊「僅剩 1 張仍有效」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 13 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 1 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

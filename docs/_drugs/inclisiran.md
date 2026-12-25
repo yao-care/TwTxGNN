@@ -81,6 +81,27 @@ TxGNN 模型預測它可能對**鉀缺乏症 (Potassium Deficiency Disease)** �
 
 ---
 
+<!-- review:begin tw-lt-20261225-inclisiran-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Inclisiran 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05030428](https://clinicaltrials.gov/study/NCT05030428) | Study of Inclisiran to Prevent Cardiovascular (CV) Events in Participants With Established Cardiovascular Disease | Phase 3 | Active Not Recruiting | 17004 | Novartis Investigative Site | 2021-11-23 – 2027-05-10 |
+| [NCT05739383](https://clinicaltrials.gov/study/NCT05739383) | A Study of Inclisiran to Prevent Cardiovascular Events in High-risk Primary Prevention Patients. | Phase 3 | Active Not Recruiting | 14012 | Novartis Investigative Site | 2023-03-09 – 2029-04-16 |
+| [NCT04765657](https://clinicaltrials.gov/study/NCT04765657) | Study of Efficacy and Safety of Inclisiran in Asian Participants With Atherosclerotic Cardiovascular Disease (ASCVD) or ASCVD High Risk and Elevated L… | Phase 3 | Active Not Recruiting | 345 | Novartis Investigative Site | 2021-03-01 – 2026-12-28 |
+| [NCT06813911](https://clinicaltrials.gov/study/NCT06813911) | Lp(a) Lowering Study of Pelacarsen (TQJ230) With Background Inclisiran in Participants With Elevated Lp(a) and Established ASCVD | Phase 3 | Terminated | 246 | Novartis Investigative Site | 2025-04-30 – 2026-10-25 |
+| [NCT05682378](https://clinicaltrials.gov/study/NCT05682378) | Long-term Safety and Tolerability of Inclisiran in Participants With HeFH or HoFH Who Have Completed the Pediatric ORION-16, ORION-13, ORION-20, or OR… | Phase 3 | Recruiting | 195 | Novartis Investigative Site | 2023-02-10 – 2032-03-28 |
+| [NCT04652726](https://clinicaltrials.gov/study/NCT04652726) | Study to Evaluate Efficacy and Safety of Inclisiran in Adolescents With Heterozygous Familial Hypercholesterolemia | Phase 3 | Completed | 141 | Far Eastern Memorial Hospital · Taipei Veterans General Hospital | 2021-01-27 – 2024-11-27 |
+| [NCT06597019](https://clinicaltrials.gov/study/NCT06597019) | Study to Evaluate Efficacy and Safety of Inclisiran in Children With Heterozygous Familial Hypercholesterolemia | Phase 3 | Active Not Recruiting | 61 | Novartis Investigative Site | 2024-12-09 – 2029-04-15 |
+| [NCT03851705](https://clinicaltrials.gov/study/NCT03851705) | A Study of Inclisiran in Participants With Homozygous Familial Hypercholesterolemia (HoFH) | Phase 3 | Completed | 56 | (50886-001) Taipei Veterans General Hospital | 2019-02-06 – 2021-09-09 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 8 筆，表上列出 8 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-inclisiran-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -147,6 +168,7 @@ TxGNN 模型預測它可能對**鉀缺乏症 (Potassium Deficiency Disease)** �
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Leqvio (inclisiran) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 8 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

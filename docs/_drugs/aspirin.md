@@ -69,6 +69,31 @@ TxGNN 的高分預測只代表模型從資料關聯中推得的訊號，沒有�
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-aspirin-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Aspirin 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04685642](https://clinicaltrials.gov/study/NCT04685642) | Anti-inflmmation Treatment in Mood Disorder and Deep Learning Prediction Model | Phase 4 | Unknown | 180 | Taipei Veterans General Hospital | 2020-08-24 – 2023-07-31 |
+| [NCT01353144](https://clinicaltrials.gov/study/NCT01353144) | A Comparison of Two Therapeutic Strategies for the Treatment of Aspirin-associated Peptic Ulcers | Phase 4 | Completed | 178 | Chung-Ho Hospital · Kaohsiung Veterans General Hospital | 2007-06 – 2008-05 |
+| [NCT07622056](https://clinicaltrials.gov/study/NCT07622056) | Pharmacodynamic and Short-term Effects of Half-dose Ticagrelor With or Without Aspirin vs DAPT From Day of PCI in CCS | Phase 4 | Completed | 54 | Kaohsiung Veterans General Hospital | 2024-01-03 – 2024-12-31 |
+| [NCT01198379](https://clinicaltrials.gov/study/NCT01198379) | Aspirin in the Prevention of Cardiovascular Events in Hemodialysis Patients | Phase 4 | Withdrawn | 0 | Taipei Veterans General Hospital | 2010-02 – 2018-01-15 |
+| [NCT01994720](https://clinicaltrials.gov/study/NCT01994720) | [SOCRATES -Acute Stroke Or Transient IsChaemic Attack TReated With Aspirin or Ticagrelor and Patient OutcomES] | Phase 3 | Completed | 13307 | Research Site | 2014-01-07 – 2016-03-02 |
+| [NCT00699998](https://clinicaltrials.gov/study/NCT00699998) | A Comparison of Prasugrel and Clopidogrel in Acute Coronary Syndrome Subjects | Phase 3 | Completed | 9326 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-06 – 2012-04 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Chang-Hua Christian Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital · E-Da Hospital 等 5 家 | 2014-07-22 – 2017-06-05 |
+| [NCT01830543](https://clinicaltrials.gov/study/NCT01830543) | A Study Exploring Two Strategies of Rivaroxaban (JNJ39039039; BAY-59-7939) and One of Oral Vitamin K Antagonist in Patients With Atrial Fibrillation W… | Phase 3 | Completed | 2124 | Kaohsiung City · Taichung · Tainan 等 2 家 | 2013-05-10 – 2016-07-28 |
+| [NCT01675115](https://clinicaltrials.gov/study/NCT01675115) | Efficacy of BNG-1 to Treat Acute Ischemic Stroke | Phase 3 | Completed | 129 | Stroke center, Department of Neurology, Linkou Chang Gung Memorial Hospital | 2012-08 – 2014-11 |
+| [NCT04824911](https://clinicaltrials.gov/study/NCT04824911) | Statin and Dual Antiplatelet Therapy to Prevent Early Neurological Deterioration in Branch Atheromatous Disease | Phase 2 | Completed | 376 | Yenchu Huang | 2021-03-23 – 2025-02-28 |
+| [NCT06935994](https://clinicaltrials.gov/study/NCT06935994) | Aspirin for Patients With Metabolic Dysfunction-Associated Steatotic Liver Disease | Phase 2 | Recruiting | 120 | Taichung Veterans General Hospital | 2025-05-05 – 2032-12-31 |
+| [NCT03941886](https://clinicaltrials.gov/study/NCT03941886) | Implementation of First-trimester Screening and preventiOn of pREeClAmpSia Trial (FORECAST) | N/A | Completed | 42454 | Chang Gung Hospital · Taiji Clinic | 2019-07-31 – 2023-08-15 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 15 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-aspirin-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -168,6 +193,7 @@ TxGNN 的高分預測只代表模型從資料關聯中推得的訊號，沒有�
 | 2026-10-03 | 許可證表所列 5 張許可證皆已註銷，其中「彼施必寧」為複方 | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Aspirin And Extended - Release Dipyridamole Capsules, 25 Mg / 200 Mg (aspirin and extended - release dipyridamole) prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6e652e1-b2e4-47ba-bed2-c5e902f8b8f1) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 63 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

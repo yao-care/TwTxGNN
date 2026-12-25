@@ -87,6 +87,31 @@ TxGNN 模型預測它可能對**圓禿 (alopecia areata)** 有效，
 | [1444500](https://pubmed.ncbi.nlm.nih.gov/1444500/) | 1992 | 臨床試驗 | Archives of Dermatology | 32 例隨機對照試驗：6 週 prednisone 減量後，接續 2% minoxidil 或安慰劑外用 |
 | [8996277](https://pubmed.ncbi.nlm.nih.gov/8996277/) | 1997 | 臨床研究 | J Am Acad Dermatol | 全身性 cyclosporine 合併低劑量 prednisone 治療慢性嚴重圓禿 |
 
+<!-- review:begin tw-lt-20261225-prednisone-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Prednisone 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00689936](https://clinicaltrials.gov/study/NCT00689936) | Study to Determine Efficacy and Safety of Lenalidomide Plus Low-dose Dexamethasone Versus Melphalan, Prednisone, Thalidomide in Patients With Previous… | Phase 3 | Completed | 1623 | China Medical University Hospital · Veteran General Hospital - Taipei · National Taiwan University Hospital | 2008-08-21 – 2016-07-14 |
+| [NCT01193244](https://clinicaltrials.gov/study/NCT01193244) | Study Comparing Orteronel Plus Prednisone in Participants With Chemotherapy-Naive Metastatic Castration-Resistant Prostate Cancer | Phase 3 | Completed | 1560 | Taichung · Taipei | 2010-10-01 – 2016-04-07 |
+| [NCT06925737](https://clinicaltrials.gov/study/NCT06925737) | A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001) | Phase 3 | Recruiting | 1440 | National Taiwan University Hospital ( Site 0870) · Chang Gung Medical Foundation - Kaohsiung ( Site 0872) · Taichung Veterans General Hospital ( Site 0873) 等 1 家 | 2025-05-13 – 2031-01-06 |
+| [NCT01287741](https://clinicaltrials.gov/study/NCT01287741) | A Study of Obinutuzumab in Combination With CHOP Chemotherapy Versus Rituximab With CHOP in Participants With CD20-Positive Diffuse Large B-Cell Lymph… | Phase 3 | Terminated | 1418 | Veterans General Hospital; Division of Oncology · National Taiwan Universtiy Hospital; Division of Hematology · Koo Foundation Sun Yat-Sen Cancer Center; Hemato-Oncology 等 1 家 | 2011-07-26 – 2018-01-31 |
+| [NCT01332968](https://clinicaltrials.gov/study/NCT01332968) | A Study of Obinutuzumab (RO5072759) Plus Chemotherapy in Comparison With Rituximab Plus Chemotherapy Followed by Obinutuzumab or Rituximab Maintenance… | Phase 3 | Completed | 1401 | National Taiwan Universtiy Hospital; Division of Hematology · Koo Foundation Sun Yat-Sen Cancer Center; Hemato-Oncology · Chang Gung Medical Foundation - Linkou; Division of Hematology- Oncology | 2011-07-06 – 2021-07-30 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Chi Mei Medical Center ( Site 1336) · Kaohsiung Veterans General Hospital ( Site 1337) · Chang Gung Memorial Hospital at Kaohsiung-Oncology and Hematology ( Site 1331) 等 4 家 | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | China Medical University Hospital-Department of Urology ( Site 1503) · National Cheng Kung University Hospital-Urology ( Site 1502) · National Taiwan University Hospital-Urology ( Site 1506) 等 2 家 | 2023-12-31 – 2030-03-29 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT01308580](https://clinicaltrials.gov/study/NCT01308580) | Cabazitaxel at 20 mg/m² Compared to 25 mg/m² With Prednisone for the Treatment of Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1200 | Investigational Site Number 158002 · Investigational Site Number 158003 · Investigational Site Number 158001 | 2011-04 – 2015-08 |
+| [NCT01308567](https://clinicaltrials.gov/study/NCT01308567) | Cabazitaxel Versus Docetaxel Both With Prednisone in Patients With Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1168 | Investigational Site Number 158004 · Investigational Site Number 158002 · Investigational Site Number 158001 等 1 家 | 2011-05-05 – 2018-05 |
+| [NCT06047080](https://clinicaltrials.gov/study/NCT06047080) | An Open-Label Study Comparing Glofitamab and Polatuzumab Vedotin + Rituximab, Cyclophosphamide, Doxorubicin, and Prednisone Versus Pola-R-CHP in Previ… | Phase 3 | Active Not Recruiting | 1130 | Chang Gung Medical Foundation - Chai Yi · Chang Gung Medical Foundation - Kaohsiung;Oncology · E-Da Cancer Hospital 等 3 家 | 2023-09-18 – 2030-10-30 |
+| [NCT03072238](https://clinicaltrials.gov/study/NCT03072238) | Ipatasertib Plus Abiraterone Plus Prednisone/Prednisolone, Relative to Placebo Plus Abiraterone Plus Prednisone/Prednisolone in Adult Male Patients Wi… | Phase 3 | Completed | 1101 | Kaohsiung Medical Uni Chung-Ho Hospital · Taichung Veterans General Hospital · Chang Gung Memorial Hospital-LinKou | 2017-06-30 – 2024-04-24 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 63 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-prednisone-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -161,6 +186,7 @@ TxGNN 模型預測它可能對**圓禿 (alopecia areata)** 有效，
 | 2026-11-03 | tenosynovitis（腱鞘炎）預測重審結果（已核准用途，撤回） | 重審：撤回，證據等級 本頁未列等級（僅在預測清單）→撤回（已核准用途，不列新適應症等級） | [US FDA label (DailyMed)：PREDNISONE TABLETS, USP, 20 MG (PREDNISONE) TABLET [PD-RX PHARMACEUTICALS, INC.]](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b360c1f-c862-47ee-a40e-3903c2d6162f) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -81,6 +81,31 @@ Everolimus 抑制 mTORC1，進而壓抑 PI3K/AKT/mTOR 路徑驅動的細胞增�
 | [41991999](https://pubmed.ncbi.nlm.nih.gov/41991999/) | 2026 | 體外研究 | Oncogene | XPO1 抑制劑 KPT-330 破壞去分化脂肪肉瘤的核心轉錄調控迴路（未涉及 everolimus） |
 | [29848686](https://pubmed.ncbi.nlm.nih.gov/29848686/) | 2018 | 體外研究 | Anticancer Res | Eribulin 與不同機轉抗癌藥物合併的廣譜前臨床抗腫瘤活性（未涉及 everolimus） |
 
+<!-- review:begin tw-lt-20261225-everolimus-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Everolimus 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02077556](https://clinicaltrials.gov/study/NCT02077556) | Effect of Everolimus on the Pharmacokinetics of Tacrolimus in Renal Transplant Patients | Phase 4 | Completed | 14 | National Taiwan University Hospital | 2014-04 – 2019-01-15 |
+| [NCT03256864](https://clinicaltrials.gov/study/NCT03256864) | Twice-daily Tacrolimus and Everolimus Convert to Once-daily Tacrolimus and Everolimus in Liver Transplant Recipient | Phase 4 | Completed | 10 | Chang Gung Memorial Hospital | 2016-01 – 2020-05-30 |
+| [NCT05252585](https://clinicaltrials.gov/study/NCT05252585) | A Phase IV Study of Safety and Efficacy of Everolimus in Taiwanese Patients With Tuberous Sclerosis Complex Who Have Renal Angiomyolipoma (TSC-AML) | Phase 4 | Completed | 10 | Novartis Investigative Site | 2023-05-01 – 2026-10-13 |
+| [NCT01312064](https://clinicaltrials.gov/study/NCT01312064) | De Novo Everolimus-based Therapy for Renal Transplantation Using Rituximab Induction | Phase 4 | Terminated | 2 | National Taiwan University Hospital | 2011-04 – 2012-04 |
+| [NCT04195750](https://clinicaltrials.gov/study/NCT04195750) | A Study of Belzutifan (MK-6482) Versus Everolimus in Participants With Advanced Renal Cell Carcinoma (MK-6482-005) | Phase 3 | Active Not Recruiting | 755 | Chang Gung Medical Foundation - Kaohsiung ( Site 1104) · Taichung Veterans General Hospital ( Site 1105) · National Cheng Kung University Hospital ( Site 1103) 等 3 家 | 2020-02-27 – 2026-11-11 |
+| [NCT00300274](https://clinicaltrials.gov/study/NCT00300274) | Efficacy and Safety of Everolimus in Recipients of Heart Transplants to Prevent Acute and Chronic Rejection | Phase 3 | Completed | 721 | National Taiwan University Hospital | 2006-01 – 2011-07 |
+| [NCT00876395](https://clinicaltrials.gov/study/NCT00876395) | Everolimus in Combination With Trastuzumab and Paclitaxel in the Treatment of HER2 Positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 719 | Novartis Investigative Site | 2009-09-10 – 2017-10-23 |
+| [NCT01865747](https://clinicaltrials.gov/study/NCT01865747) | A Study of Cabozantinib (XL184) vs Everolimus in Subjects With Metastatic Renal Cell Carcinoma | Phase 3 | Completed | 658 | Taichung · Taipei | 2013-06 – 2021-01-15 |
+| [NCT00879333](https://clinicaltrials.gov/study/NCT00879333) | Safety and Efficacy of RAD001 (Everolimus) Monotherapy Plus Best Supportive Care in Patients With Advanced Gastric Cancer (AGC) | Phase 3 | Completed | 656 | Novartis Investigative Site | 2009-07 – 2014-01 |
+| [NCT01035229](https://clinicaltrials.gov/study/NCT01035229) | Global Study Looking at the Combination of RAD001 Plus Best Supportive Care (BSC) and Placebo Plus BSC to Treat Patients With Advanced Hepatocellular… | Phase 3 | Completed | 546 | Novartis Investigative Site | 2010-04 – 2013-10 |
+| [NCT06943755](https://clinicaltrials.gov/study/NCT06943755) | Zanzalintinib Versus Everolimus in Participants With Locally Advanced or Metastatic Neuroendocrine Tumors | Phase 2/3 | Recruiting | 440 | National Cheng Kung University Hospital · Taipei Veterans General Hospital · Linkou Chang Gung Memorial Hospital | 2025-07-21 – 2029-06-30 |
+| [NCT00510068](https://clinicaltrials.gov/study/NCT00510068) | Efficacy and Safety of Everolimus (RAD001) Compared to Placebo in Patients With Advanced Neuroendocrine Tumors | Phase 3 | Completed | 410 | Novartis Investigative Site | 2007-07 – 2014-03 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 34 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-everolimus-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -165,6 +190,7 @@ Everolimus 抑制 mTORC1，進而壓抑 PI3K/AKT/mTOR 路徑驅動的細胞增�
 | 2026-10-03 | 許可證表列入 lenvatinib 製劑「樂衛瑪膠囊」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 7 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

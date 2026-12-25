@@ -83,6 +83,31 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，但目�
 
 ---
 
+<!-- review:begin tw-lt-20261225-fluticasone-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Fluticasone 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01475721](https://clinicaltrials.gov/study/NCT01475721) | SAS115359: A 6-month Study to Assess the Safety and Benefit of Inhaled Fluticasone Propionate/Salmeterol Combination Compared With Inhaled Fluticasone… | Phase 4 | Completed | 11751 | GSK Investigational Site | 2011-11-18 – 2015-06-23 |
+| [NCT01462344](https://clinicaltrials.gov/study/NCT01462344) | 6-month Safety and Benefit Study of ADVAIR in Children 4-11 Years Old | Phase 4 | Completed | 6250 | GSK Investigational Site | 2011-11-17 – 2015-11-03 |
+| [NCT00975195](https://clinicaltrials.gov/study/NCT00975195) | Inhaled Corticosteroid Withdrawal in Patients With Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 2488 | 352.2046.88607 Boehringer Ingelheim Investigational Site · 352.2046.88608 Boehringer Ingelheim Investigational Site · 352.2046.88606 Boehringer Ingelheim Investigational Site 等 3 家 | 2009-02 – 2013-07 |
+| [NCT06372496](https://clinicaltrials.gov/study/NCT06372496) | Pragmatic Open - Label Randomized Clinical Trial of FF/UMEC/VI vs Non-ellipta Usual Care ICS-LABA for Adult Participants With Uncontrolled Asthma | Phase 4 | Active Not Recruiting | 1358 | GSK Investigational Site | 2024-04-16 – 2027-06-14 |
+| [NCT02516592](https://clinicaltrials.gov/study/NCT02516592) | Assessment of Switching From Salmeterol/Fluticasone to Indacaterol/Glycopyrronium in a symtomaticCOPD Patient Cohort | Phase 4 | Completed | 500 | Novartis Investigative Site | 2015-10-13 – 2017-05-04 |
+| [NCT02546349](https://clinicaltrials.gov/study/NCT02546349) | Exhaled NO Based Treatment of Chronic Obstructive Pulmonary Disease (COPD), ICS/LABA Versus LAMA | Phase 4 | Unknown | 143 | Taipei Veterans General Hospital | 2014-07 – 2016-01 |
+| [NCT01131806](https://clinicaltrials.gov/study/NCT01131806) | Comparing Treatment Efficacy With HD/MD Flu Plus Sal in Chronic Obstructive Pulmonary Disease (COPD) Patients | Phase 4 | Unknown | 124 | Chest department, Veteran General Hospital-TAIPEI | 2009-12 – 2011-04 |
+| [NCT01657487](https://clinicaltrials.gov/study/NCT01657487) | Comparing Treatment Efficacy With High and Medium Dose of Fluticasone in Combination With Salmeterol in COPD Patients | Phase 4 | Unknown | 120 | Far Eastern Memorial Hospital | 2010-04 – 2012-12 |
+| [NCT01313676](https://clinicaltrials.gov/study/NCT01313676) | Study to Evaluate the Effect of Fluticasone Furoate/Vilanterol on Survival in Subjects With Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 16568 | GSK Investigational Site | 2011-01-25 – 2015-07-15 |
+| [NCT00268216](https://clinicaltrials.gov/study/NCT00268216) | Survival Of Subjects With Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 6228 | GSK Investigational Site | 2000-09 – 2005-11 |
+| [NCT02105974](https://clinicaltrials.gov/study/NCT02105974) | Study Evaluating the Efficacy and Safety of Fluticasone Furoate/Vilanterol Inhalation Powder (FF/VI) Compared With Vilanterol Inhalation Powder (VI) i… | Phase 3 | Completed | 1621 | GSK Investigational Site | 2014-04-07 – 2015-07-08 |
+| [NCT03158311](https://clinicaltrials.gov/study/NCT03158311) | Study to Compare QVM149 and Free Triple Combination of Salmeterol/Fluticasone + Tiotropium | Phase 3 | Completed | 1426 | Novartis Investigative Site | 2018-02-05 – 2019-07-19 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 20 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-fluticasone-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -214,6 +239,7 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，但目�
 | 2026-10-03 | 「肺服欣乾粉吸入劑」為複方且已註銷 | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Xhance (fluticasone propionate) prescribing information, Paratek Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44fcea33-8cfa-3a5c-e063-6394a90aafb2) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 35 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

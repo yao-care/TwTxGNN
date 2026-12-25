@@ -92,6 +92,31 @@ TxGNN 模型預測它可能對**小細胞肺癌 (Small Cell Lung Carcinoma)** �
 | [1360876](https://pubmed.ncbi.nlm.nih.gov/1360876/) | 1992 | 體外研究 | Cancer Chemother Pharmacol | 小細胞肺癌細胞株的多重抗藥性與藥物敏感性型態 |
 | [1332622](https://pubmed.ncbi.nlm.nih.gov/1332622/) | 1992 | Review | Gan To Kagaku Ryoho | 指出 cytarabine 對多數實體腫瘤不敏感，並介紹 gemcitabine 等結構相關新藥 |
 
+<!-- review:begin tw-lt-20261225-cytarabine-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Cytarabine 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT07007312](https://clinicaltrials.gov/study/NCT07007312) | Studies to Assess Ziftomenib in Combination With Ven+Aza or 7+3 in Patients With Untreated NPM1-m or KMT2A-r AML | Phase 3 | Recruiting | 1300 | Chang Bing Show Chwan Memorial Hospital · Taichung Veterans General Hospital · National Taiwan University Hospital 等 2 家 | 2025-09-26 – 2031-11 |
+| [NCT03416179](https://clinicaltrials.gov/study/NCT03416179) | A Study Evaluating Intensive Chemotherapy With or Without Glasdegib or Azacitidine With or Without Glasdegib In Patients With Previously Untreated Acu… | Phase 3 | Completed | 730 | National Cheng Kung University Hospital · National Taiwan University Hospital · Taipei Veterans General Hospital 等 2 家 | 2018-04-20 – 2022-01-17 |
+| [NCT01721876](https://clinicaltrials.gov/study/NCT01721876) | Volasertib in Combination With Low-dose Cytarabine in Patients Aged 65 Years and Above With Previously Untreated Acute Myeloid Leukaemia, Who Are Inel… | Phase 3 | Completed | 666 | Chang-Hua Christian Hospital · National Taiwan University Hospital · Mackay Memorial Hospital | 2013-01-29 – 2021-05-28 |
+| [NCT00260832](https://clinicaltrials.gov/study/NCT00260832) | Trial of Decitabine in Patients With Acute Myeloid Leukemia | Phase 3 | Completed | 485 | Changhua · Kaohsiung City · Tainan 等 1 家 | 2005-11 – 2010-12 |
+| [NCT00715637](https://clinicaltrials.gov/study/NCT00715637) | Phase III Randomized Study of Amonafide (AS1413) and Cytarabine Versus Daunorubicin and Cytarabine in Patients With Secondary Acute Myeloid Leukemia (… | Phase 3 | Unknown | 420 | Chang Gung Memorial Hospital Kao Hsiung Branch · Changhua Christian Hospital (CCH) · Chinese Medical University Hospital (CMUH) 等 4 家 | 2007-06 |
+| [NCT02421939](https://clinicaltrials.gov/study/NCT02421939) | A Study of ASP2215 Versus Salvage Chemotherapy in Patients With Relapsed or Refractory Acute Myeloid Leukemia (AML) With FMS-like Tyrosine Kinase (FLT… | Phase 3 | Completed | 371 | Site TW88606 · Site TW88604 · Site TW88608 等 7 家 | 2015-10-20 – 2025-02-25 |
+| [NCT01564784](https://clinicaltrials.gov/study/NCT01564784) | A Study Of Inotuzumab Ozogamicin Versus Investigator's Choice Of Chemotherapy In Patients With Relapsed Or Refractory Acute Lymphoblastic Leukemia | Phase 3 | Completed | 326 | Chang Gung Medical Foundation, Kaohsiung Branch · National Taiwan University Hospital | 2012-08-02 – 2017-01-04 |
+| [NCT02577406](https://clinicaltrials.gov/study/NCT02577406) | An Efficacy and Safety Study of AG-221 (CC-90007) Versus Conventional Care Regimens in Older Subjects With Late Stage Acute Myeloid Leukemia Harboring… | Phase 3 | Completed | 319 | Local Institution - 942 · Local Institution - 940 · Local Institution - 941 | 2015-12-30 – 2024-03-25 |
+| [NCT03589326](https://clinicaltrials.gov/study/NCT03589326) | A Study of Ponatinib Versus Imatinib in Adults With Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 245 | Hualien Tzu Chi Hospital · China Medical University Hospital · National Cheng Kung University Hospital | 2018-10-04 – 2030-06-30 |
+| [NCT06230224](https://clinicaltrials.gov/study/NCT06230224) | A Trial to Learn How Effective and Safe Odronextamab is Compared to Standard of Care for Adult Participants With Previously Treated Aggressive B-cell… | Phase 3 | Active Not Recruiting | 216 | Chang Gung Memorial Hospital - Linkou Branch · Changhua Christian Hospital · Show Chwan Memorial Hospital 等 6 家 | 2024-02-15 – 2028-05-29 |
+| [NCT03069352](https://clinicaltrials.gov/study/NCT03069352) | A Study of Venetoclax in Combination With Low Dose Cytarabine Versus Low Dose Cytarabine Alone in Treatment Naive Patients With Acute Myeloid Leukemia… | Phase 3 | Completed | 211 | National Taiwan Univ Hosp /ID# 162781 · Tri-Service General Hospital /ID# 161683 · Kaohsiung Medical University /ID# 161693 | 2017-05-29 – 2025-08-21 |
+| [NCT04229979](https://clinicaltrials.gov/study/NCT04229979) | Galinpepimut-S Versus Investigator's Choice of Best Available Therapy for Maintenance in AML CR2/CRp2 | Phase 3 | Active Not Recruiting | 127 | Changhua Christian Hospital · Kaohsiung Medical University Hospital · Taichung Veterans General Hospital 等 2 家 | 2021-02-08 – 2026-12 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 19 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-cytarabine-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -181,6 +206,7 @@ TxGNN 模型預測它可能對**小細胞肺癌 (Small Cell Lung Carcinoma)** �
 | 2026-10-16 | 一句話總結以併用藥物許可證呈現原適應症 | 更正 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: cytarabine prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3a8c0e9-19ed-49b7-8464-11e8806f47fd) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 3 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

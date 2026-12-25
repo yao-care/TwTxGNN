@@ -93,6 +93,23 @@ TxGNN 模型預測它可能對**支氣管炎 (Bronchitis)** 有效，目前有 *
 | [26466493](https://pubmed.ncbi.nlm.nih.gov/26466493/) | 2015 | Review | Masui | 氣喘或慢性支氣管炎病人的術前管理，提及 Omalizumab 可用於重度過敏性氣喘 |
 | [31478531](https://pubmed.ncbi.nlm.nih.gov/31478531/) | 2019 | 病例系列 | J Investig Allergol Clin Immunol | 支氣管熱成形術後罕見的塑型性支氣管炎病例 |
 
+<!-- review:begin tw-lt-20261225-omalizumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Omalizumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03580356](https://clinicaltrials.gov/study/NCT03580356) | A Phase III Study of and Efficacy of Ligelizumab in the Treatment of CSU in Adolescents and Adults Inadequately Controlled With H1-antihistamines. | Phase 3 | Completed | 1078 | Novartis Investigative Site | 2018-10-20 – 2022-06-14 |
+| [NCT06042478](https://clinicaltrials.gov/study/NCT06042478) | Phase 3b Study to Assess the Efficacy, Safety, and Tolerability of Remibrutinib in Comparison to Placebo, With Omalizumab as Active Control, in Adult… | Phase 3 | Active Not Recruiting | 470 | Novartis Investigative Site | 2023-11-15 – 2027-07-20 |
+| [NCT02477332](https://clinicaltrials.gov/study/NCT02477332) | Dose-finding Study of QGE031 as add-on Therapy to Evaluate Efficacy and Safety in Patients With CSU | Phase 2 | Completed | 382 | Novartis Investigative Site | 2015-07-15 – 2017-06-12 |
+| [NCT02191072](https://clinicaltrials.gov/study/NCT02191072) | Efficacy and Safety of Omalizumab in Patients With Severe Acute Urticaria | N/A | Unknown | 20 | National Taiwan University Hospital | 2014-07 – 2016-05 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 4 筆，表上列出 4 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-omalizumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -168,6 +185,7 @@ TxGNN 模型預測它可能對**支氣管炎 (Bronchitis)** 有效，目前有 *
 | 2026-11-04 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L4」改為「證據等級 L5」（依頁首等級；其他文字未改，原文留在紀錄）（2026-11-04 修訂，前版保留於紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Omlyclo (omalizumab-igec) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbd8709f-1636-45d9-ba94-5a3bc5f22f84) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 3 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 4 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

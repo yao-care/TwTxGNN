@@ -81,6 +81,31 @@ SIV 與 HIV 同為靈長類慢病毒，蛋白酶結構相近。體外研究顯�
 | [12186895](https://pubmed.ncbi.nlm.nih.gov/12186895/) | 2002 | 體外研究 | J Virol | HIV-1 Vif 蛋白可被病毒蛋白酶切割（與 ritonavir 關聯間接） |
 | [9875393](https://pubmed.ncbi.nlm.nih.gov/9875393/) | 1998 | 體外研究 | Antivir Chem Chemother | 氟喹諾酮衍生物 K-12 具廣效抗病毒活性，對 ritonavir 抗藥 HIV-1 株亦有效（與 ritonavir 間接相關） |
 
+<!-- review:begin tw-lt-20261225-ritonavir-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Ritonavir 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00931463](https://clinicaltrials.gov/study/NCT00931463) | A Trial of 2 Options for Second Line Combination Antiretroviral Therapy Following Virological Failure of a Standard Non-nucleoside Reverse Transcripta… | Phase 4 | Completed | 558 | National Taiwan University Hospital | 2009-09 – 2013-08 |
+| [NCT01702090](https://clinicaltrials.gov/study/NCT01702090) | Early Access to Low-dose Ritonavir (TMC114/r) and Other Antiretrovirals (ARVs) for Treatment-naive or Early Treatment Experienced in HIV-1 Patients | Phase 4 | Completed | 10 | Taipei | 2012-02 – 2012-06 |
+| [NCT01003990](https://clinicaltrials.gov/study/NCT01003990) | Roll-Over Protocol To Provide Atv And/Or Truvada For Extended Access | Phase 3 | Completed | 710 | Local Institution | 2002-10 – 2016-02 |
+| [NCT00262522](https://clinicaltrials.gov/study/NCT00262522) | Study of Lopinavir/Ritonavir Tablets Versus Soft Gel Capsules and Once Daily Versus Twice Daily Administration, When Coadministered With Nucleoside Re… | Phase 3 | Completed | 664 | Site Reference ID/Investigator# 241 | 2005-11 – 2008-07 |
+| [NCT00524368](https://clinicaltrials.gov/study/NCT00524368) | A Study to Compare Effectiveness and Safety of Darunavir/Ritonavir (DRV/Rtv) 800mg/100mg Once Daily Versus DRV/Rtv 600mg/100mg Twice Daily in Early Tr… | Phase 3 | Completed | 590 | Kaohsiung County · Taichung · Taipei | 2007-10 – 2011-10 |
+| [NCT03719313](https://clinicaltrials.gov/study/NCT03719313) | Study of the Efficacy and Safety of Lonafarnib / Ritonavir With and Without Pegylated Interferon -Alfa-2a | Phase 3 | Completed | 407 | Changhua Christian Hospital · Chia-Yi Christian Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital 等 3 家 | 2018-12-01 – 2023-03-24 |
+| [NCT05914116](https://clinicaltrials.gov/study/NCT05914116) | A Phase 1/2a Study of DB-1311/BNT324 in Advanced/Metastatic Solid Tumors | Phase 1/2 | Recruiting | 862 | Research Site 408 · Research Site 405 · Research Site 406 等 6 家 | 2023-08-17 – 2028-05 |
+| [NCT05150691](https://clinicaltrials.gov/study/NCT05150691) | A Phase 1/2a Study of DB-1303/BNT323 in Advanced/Metastatic Solid Tumors | Phase 1/2 | Recruiting | 796 | Taipei Veterans General Hospital · Changhua Christian Hospital · Taipei Medical University Hospital 等 4 家 | 2022-01-31 – 2027-10 |
+| [NCT05567952](https://clinicaltrials.gov/study/NCT05567952) | A Study to Learn About a Repeat 5-Day Treatment With the Study Medicines (Called Nirmatrelvir/Ritonavir) in People 12 Years Old or Older With Return o… | Phase 2 | Completed | 436 | Far Eastern Memorial Hospital · Taichung Veterans General Hospital · National Taiwan University Hospital 等 1 家 | 2022-10-19 – 2024-02-09 |
+| [NCT02386098](https://clinicaltrials.gov/study/NCT02386098) | Strategy-confirming Study of BMS-955176 to Treat HIV-1 Infected Treatment-experienced Adults | Phase 2 | Terminated | 86 | GSK Investigational Site | 2015-07-08 – 2017-06-07 |
+| [NCT01749150](https://clinicaltrials.gov/study/NCT01749150) | A Study of Ritonavir-Boosted Danoprevir in Combination With Pegasys (Peginterferon Alfa-2a) and Copegus (Ribavirin) in Patients of Asian Origin With C… | Phase 2 | Completed | 61 | Chiayi County · Kaohsiung City · Taichung 等 3 家 | 2013-04 – 2015-02 |
+| [NCT03383692](https://clinicaltrials.gov/study/NCT03383692) | Study of DS-8201a for Participants With Advanced Solid Malignant Tumors | Phase 1 | Completed | 40 | National Taiwan University Hospital | 2018-01-12 – 2023-09-11 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 12 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-ritonavir-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -152,6 +177,7 @@ SIV 與 HIV 同為靈長類慢病毒，蛋白酶結構相近。體外研究顯�
 | 2026-10-03 | 許可證表「普利他膜衣錠150毫克」列（darunavir，非 ritonavir） | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

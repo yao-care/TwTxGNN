@@ -87,6 +87,28 @@ TxGNN 模型預測它可能對**嚴重非增殖性糖尿病視網膜病變 (Seve
 
 ---
 
+<!-- review:begin tw-lt-20261225-denosumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Denosumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03868033](https://clinicaltrials.gov/study/NCT03868033) | Denosumab Sequential Therapy | Phase 4 | Completed | 101 | Department of Orthopedics, National Taiwan University Hospital | 2019-04-12 – 2023-12-31 |
+| [NCT07283887](https://clinicaltrials.gov/study/NCT07283887) | Romosozumab and Denosumab, Alone or Combined, in Postmenopausal Osteoporosis | Phase 4 | Recruiting | 90 | National Taiwan University Hospital Yunlin Branch | 2025-12-03 – 2026-07-31 |
+| [NCT06938152](https://clinicaltrials.gov/study/NCT06938152) | Effects of Cycle Therapy vs Sequential Therapy With Romosozumab and Denosumab in Postmenopausal Osteoporosis Patients | Phase 4 | Recruiting | 70 | National Taiwan University Hospital | 2025-04-08 – 2029-12-31 |
+| [NCT05091086](https://clinicaltrials.gov/study/NCT05091086) | The Optimal Long Term Treatment Strategy of Anti-resorptive Medications | Phase 4 | Active Not Recruiting | 60 | National Taiwan University Hospital, Yunlin branch | 2021-11-20 – 2030-12-31 |
+| [NCT07281586](https://clinicaltrials.gov/study/NCT07281586) | Step-down Therapy After Long-term Osteoporosis Treatment | Phase 4 | Recruiting | 44 | National Taiwan University Hospital Yunlin Branch | 2026-01-01 – 2028-12-31 |
+| [NCT04586660](https://clinicaltrials.gov/study/NCT04586660) | Study of XGEVA® (Denosumab) in Chinese Adults and Skeletally Mature Adolescents With Giant Cell Tumor of the Bone | Phase 4 | Active Not Recruiting | 36 | National Taiwan University Hospital · Taipei Veterans General Hospital | 2023-08-17 – 2028-03-07 |
+| [NCT01077154](https://clinicaltrials.gov/study/NCT01077154) | Study of Denosumab as Adjuvant Treatment for Women With High Risk Early Breast Cancer Receiving Neoadjuvant or Adjuvant Therapy (D-CARE) | Phase 3 | Terminated | 4509 | Research Site | 2010-06-02 – 2018-03-26 |
+| [NCT01345019](https://clinicaltrials.gov/study/NCT01345019) | Denosumab Compared to Zoledronic Acid in the Treatment of Bone Disease in Patients With Multiple Myeloma | Phase 3 | Completed | 1718 | Research Site | 2012-05-17 – 2019-03-29 |
+| [NCT01920568](https://clinicaltrials.gov/study/NCT01920568) | A Study to Compare Denosumab With Zoledronic Acid in Subjects With Bone Metastases From Solid Tumors | Phase 3 | Completed | 487 | GSK Investigational Site | 2013-08 – 2016-04 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 9 筆，表上列出 9 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-denosumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -178,6 +200,7 @@ TxGNN 模型預測它可能對**嚴重非增殖性糖尿病視網膜病變 (Seve
 | 2026-10-03 | 保骼麗許可證效期 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 13 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 9 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

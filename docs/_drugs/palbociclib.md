@@ -79,6 +79,31 @@ Palbociclib 是 CDK4/6 抑制劑，作用是阻斷 Rb 蛋白磷酸化，使細�
 
 其餘預測（甲狀腺素抵抗）均無支持證據或機轉。
 
+<!-- review:begin tw-lt-20261225-palbociclib-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Palbociclib 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02513394](https://clinicaltrials.gov/study/NCT02513394) | PALbociclib CoLlaborative Adjuvant Study | Phase 3 | Active Not Recruiting | 5796 | Changhua Christian Hospital/General Surgery · Kaohsiung Medical University Hospital · National Cheng Kung University Hospital, Division of Hemato-Oncology, Dept. Internal Medicine 等 2 家 | 2015-08 – 2028-12 |
+| [NCT04711252](https://clinicaltrials.gov/study/NCT04711252) | A Comparative Study of AZD9833 Plus Palbociclib Versus Anastrozole Plus Palbociclib in Patients With ER-Positive HER2 Negative Breast Cancer Who Have… | Phase 3 | Active Not Recruiting | 1371 | Research Site | 2021-01-28 – 2029-02-01 |
+| [NCT07492641](https://clinicaltrials.gov/study/NCT07492641) | BGB-43395 Plus Letrozole Versus CDK4/6i Plus Letrozole for Patients With Advanced or Metastatic HR+/HER2- Breast Cancer Who Have Not Received Prior Tr… | Phase 3 | Recruiting | 1200 | Taipei Veterans General Hospital · China Medical University Hospital · National Cheng Kung University Hospital 等 1 家 | 2026-05-22 – 2035-01 |
+| [NCT06757634](https://clinicaltrials.gov/study/NCT06757634) | Phase 3 Study of Gedatolisib as First-Line Treatment for Patients With HR-Positive, HER2-Negative Advanced Breast Cancer (VIKTORIA-2) | Phase 3 | Recruiting | 1180 | Changhua Christian Medical Foundation - Changhua Christian Hospital - Neurology · National Taiwan University Hospital - Yunlin Branch - Oncology · Kaohsiung Medical University - Chung-Ho Memorial Hospital - Breast Surgery 等 9 家 | 2025-07-24 – 2033-07-30 |
+| [NCT04478266](https://clinicaltrials.gov/study/NCT04478266) | Amcenestrant (SAR439859) Plus Palbociclib as First Line Therapy for Patients With ER (+) HER2(-) Advanced Breast Cancer | Phase 3 | Terminated | 1068 | Investigational Site Number :1580007 · Investigational Site Number :1580002 · Investigational Site Number :1580001 等 1 家 | 2020-10-14 – 2023-05-26 |
+| [NCT06065748](https://clinicaltrials.gov/study/NCT06065748) | A Study to Evaluate Efficacy and Safety of Giredestrant Compared With Fulvestrant (Plus a CDK4/6 Inhibitor), in Participants With ER-Positive, HER2-Ne… | Phase 3 | Active Not Recruiting | 1050 | Hsin-Chu Branch of National Taiwan University Hospital · China Medical University Hospital · Veterans General Hospital 等 3 家 | 2023-12-11 – 2029-02-12 |
+| [NCT06760637](https://clinicaltrials.gov/study/NCT06760637) | Study of PF-07220060 With Letrozole in Adults With HR-positive HER2-negative Breast Cancer Who Have Not Received Anticancer Treatment for Advanced/Met… | Phase 3 | Active Not Recruiting | 1037 | National Taiwan University Hospital - Hsinchu branch · Taichung Veterans General Hospital · National Cheng Kung University Hospital 等 5 家 | 2025-01-06 – 2037-12-29 |
+| [NCT04546009](https://clinicaltrials.gov/study/NCT04546009) | A Study Evaluating the Efficacy and Safety of Giredestrant Combined With Palbociclib Compared With Letrozole Combined With Palbociclib in Participants… | Phase 3 | Active Not Recruiting | 992 | China Medical University Hospital · National Cheng Kung Uni Hospital · Veterans General Hospital 等 3 家 | 2020-10-09 – 2028-07-28 |
+| [NCT04862663](https://clinicaltrials.gov/study/NCT04862663) | Capivasertib + CDK4/6i + Fulvestrant for Advanced/Metastatic HR+/HER2- Breast Cancer (CAPItello-292) | Phase 3 | Active Not Recruiting | 893 | Research Site | 2021-05-10 – 2029-08-14 |
+| [NCT07174336](https://clinicaltrials.gov/study/NCT07174336) | A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in Participants With Advanced Breast Cancer With a Genetic Change (PIK3CA) | Phase 3 | Recruiting | 800 | Taichung Veterans General Hospital · National Cheng Kung University Hospital · Chi Mei Medical Center 等 4 家 | 2025-12-22 – 2033-05 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT05501886](https://clinicaltrials.gov/study/NCT05501886) | Gedatolisib Plus Fulvestrant With or Without Palbociclib vs Standard-of-Care for the Treatment of Patients With Advanced or Metastatic HR+/HER2- Breas… | Phase 3 | Active Not Recruiting | 701 | Changhua Christian Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital · Taipei Medical University - Shuang Ho Hospital 等 5 家 | 2022-12-08 – 2026-12-31 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 25 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-palbociclib-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -162,6 +187,7 @@ Palbociclib 是 CDK4/6 抑制劑，作用是阻斷 Rb 蛋白磷酸化，使細�
 | 2026-10-03 | 「總計 18 張許可證（另包含膠囊劑及注射劑劑型）」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Ibrance (palbociclib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 6 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

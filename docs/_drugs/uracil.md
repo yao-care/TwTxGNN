@@ -87,6 +87,29 @@ TxGNN 模型預測它可能對**大腸腫瘤 (Colonic Neoplasm)** 有效。
 | [25209093](https://pubmed.ncbi.nlm.nih.gov/25209093/) | 2014 | Review | Clin Colorectal Cancer | 亞洲轉移性大腸直腸癌治療指引共識 |
 | [11320674](https://pubmed.ncbi.nlm.nih.gov/11320674/) | 2001 | 病例報告 | Cancer Chemother Pharmacol | 轉移性結腸癌患者使用 UFT 後出現溶血性貧血 |
 
+<!-- review:begin tw-lt-20261225-uracil-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Uracil 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02887365](https://clinicaltrials.gov/study/NCT02887365) | A Phase II Study of Tegafur-Uracil as Maintenance Chemotherapy in Patients With Stage II of Colon Cancer | Phase 4 | Unknown | 300 | National Taiwan University Hospital | 2014-09 – 2017-08 |
+| [NCT00855881](https://clinicaltrials.gov/study/NCT00855881) | Metronomic Chemotherapy With Tegafur/Uracil for Head and Neck Squamous Cell Carcinoma | Phase 2 | Unknown | 115 | Mackay Memorial Hospital | 2008-12 – 2016-12 |
+| [NCT03121313](https://clinicaltrials.gov/study/NCT03121313) | Maintenance Tegafur-uracil in Resected Oral Cavity Cancer With ECS+ | Phase 2 | Unknown | 68 | Chang-Gung Memorial Hospital-LinKou | 2015-02-26 – 2020-05-11 |
+| [NCT00464919](https://clinicaltrials.gov/study/NCT00464919) | Sorafenib Plus Tegafur/Uracil (UFUR®) for Hepatocellular Carcinoma (HCC) | Phase 2 | Completed | 50 | National Taiwan University Hospital | 2007-04 – 2009-03 |
+| [NCT00519688](https://clinicaltrials.gov/study/NCT00519688) | UFUR Plus Thalidomide for Advanced Hepatocellular Carcinoma | Phase 2 | Completed | 44 | Department of Oncology , National Taiwan University Hospital | 2006-07 – 2010-08 |
+| [NCT00384800](https://clinicaltrials.gov/study/NCT00384800) | A Phase II Study of Tegafur/Uracil (UFUR®)Plus Thalidomide for the Treatment of Advanced or Metastatic Hepatocellular Carcinoma (HCC) | Phase 2 | Unknown | 41 | Far Eastern Memorial Hospital | 2006-09 |
+| [NCT02447679](https://clinicaltrials.gov/study/NCT02447679) | Oral Thalidomide and Tegafur-uracil to Decrease Hepatocellular Carcinoma Recurrence | Phase 2 | Completed | 40 | Chang Gung Memorial Hospital | 2010-08 – 2017-02-02 |
+| [NCT07956286](https://clinicaltrials.gov/study/NCT07956286) | Oral Tegafur-Uracil Versus Intravenous 5-Fluorouracil in Recurrent or Metastatic Head and Neck Cancer | Phase 2 | Not Yet Recruiting | 30 | Tungs' Taichung MetroHarbor Hospital | 2026-12 – 2028-06 |
+| [NCT01720563](https://clinicaltrials.gov/study/NCT01720563) | A Phase II Trial of PG2 in Patients With Advanced Pharyngeal or Laryngeal Squamous Cell Carcinoma Under Concurrent Chemoradiotherapy | Phase 2 | Terminated | 17 | Chang Gung Memorial Hospital | 2012-12 – 2014-04 |
+| [NCT02836977](https://clinicaltrials.gov/study/NCT02836977) | Maintenance Tegafur-uracil Versus Observation Following Adjuvant Oxaliplatin-based Regimen in Patients With Stage III Colon Cancer After Radical Resec… | N/A | Unknown | 400 | Chung-Ho Memorial Hospital, Kaohsiung Medical University: | 2016-03 – 2024-02-29 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 10 筆，表上列出 10 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-uracil-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -196,6 +219,7 @@ TxGNN 模型預測它可能對**大腸腫瘤 (Colonic Neoplasm)** 有效。
 | 2026-11-03 | 「結論與下一步」的決策（主預測「大腸腫瘤 (Colonic Neoplasm)、gastric carcinoma（胃癌）、rectosigmoid junction neoplasm（直腸乙狀結腸交界腫瘤）」已重審撤回） | 加註 | [日本添付文書（KEGG MEDICUS／JAPIC）：JAPIC 添付文書 ユーエフティ](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057368)；[衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L5」改為「僅已知用途」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 5 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 10 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

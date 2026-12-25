@@ -89,6 +89,31 @@ TxGNN 模型預測它可能對 **HIV 感染 (HIV infectious disease)** 有效，
 | [19112763](https://pubmed.ncbi.nlm.nih.gov/19112763/) | 2008 | 病例報告 | J Drugs Dermatol | HIV 患者的乾癬與乾癬性關節炎使用 MMF，治療安全且有效 |
 | [39396546](https://pubmed.ncbi.nlm.nih.gov/39396546/) | 2025 | 病例報告 | Trop Doct | HIV 成人 IgA 血管炎，以類固醇加 MMF 達到完全腎臟緩解 |
 
+<!-- review:begin tw-lt-20261225-mycophenolate_mofetil-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Mycophenolate Mofetil 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00166244](https://clinicaltrials.gov/study/NCT00166244) | Fixed Dose MMF vs Concentration Controlled MMF After Renal Transplantation | Phase 4 | Completed | 901 | National Taiwan University Hospital | 2003-05 – 2006-04 |
+| [NCT01363752](https://clinicaltrials.gov/study/NCT01363752) | A Study Looking at Kidney Function in Kidney Transplant Recipients Who Are Taking Anti-rejection Medication Including Tacrolimus and With or Without S… | Phase 4 | Completed | 853 | 5343 · 5342 | 2011-03-08 – 2013-09-18 |
+| [NCT01018914](https://clinicaltrials.gov/study/NCT01018914) | A Study to Compare Safety and Efficacy of Prograf + Myfortic and Advagraf + Myfortic in Liver Transplantation Patients | Phase 4 | Completed | 44 | Taichung · Tainan · Taipei | 2009-04 – 2010-12 |
+| [NCT00166829](https://clinicaltrials.gov/study/NCT00166829) | The Effect of Sirolimus on the Pharmacokinetics of Tacrolimus | Phase 4 | Unknown | 40 | National Taiwan University Hospital | 2004-05 |
+| [NCT02077556](https://clinicaltrials.gov/study/NCT02077556) | Effect of Everolimus on the Pharmacokinetics of Tacrolimus in Renal Transplant Patients | Phase 4 | Completed | 14 | National Taiwan University Hospital | 2014-04 – 2019-01-15 |
+| [NCT00300274](https://clinicaltrials.gov/study/NCT00300274) | Efficacy and Safety of Everolimus in Recipients of Heart Transplants to Prevent Acute and Chronic Rejection | Phase 3 | Completed | 721 | National Taiwan University Hospital | 2006-01 – 2011-07 |
+| [NCT01714817](https://clinicaltrials.gov/study/NCT01714817) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 3 | Terminated | 695 | Local Institution | 2013-01-22 – 2018-05-30 |
+| [NCT00430677](https://clinicaltrials.gov/study/NCT00430677) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 2/3 | Terminated | 423 | Local Institution | 2007-06 – 2011-08 |
+| [NCT00296348](https://clinicaltrials.gov/study/NCT00296348) | Comparing Efficacy and Safety of Steroid Withdrawal With Tacrolimus and MMF With Induction in Children After Kidney Transplantation | Phase 3 | Completed | 198 | Taipei | 2005-11 – 2008-02 |
+| [NCT04660539](https://clinicaltrials.gov/study/NCT04660539) | A Study to Evaluate the Safety and Efficacy of Satralizumab in Participants With Neuromyelitis Optica Spectrum Disorder (NMOSD) | Phase 3 | Completed | 119 | China Medical University Hospital · National Cheng Kung University Hospital · National Taiwan University Hospital 等 1 家 | 2021-03-02 – 2024-05-28 |
+| [NCT00573157](https://clinicaltrials.gov/study/NCT00573157) | The Efficacy and Safety of Atacicept in Combination With Mycophenolate Mofetil Used to Treat Lupus Nephritis | Phase 2/3 | Terminated | 6 | Kaohsiung Veterans General Hospital | 2007-12 – 2009-04 |
+| [NCT00423098](https://clinicaltrials.gov/study/NCT00423098) | Efficacy and Safety of Enteric-coated Mycophenolate Sodium in Combination With Two Corticosteroid Regimens for the Treatment of Lupus Nephritis Flare | Phase 2 | Completed | 81 | Novartis | 2007-02 – 2009-11 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 13 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-mycophenolate_mofetil-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -170,6 +195,7 @@ TxGNN 模型預測它可能對 **HIV 感染 (HIV infectious disease)** 有效，
 | 2026-10-03 | 許可證表「新睦樂凍晶注射劑」一列 | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 5 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -98,6 +98,31 @@ TxGNN 模型預測它可能對**乾眼症 (Dry Eye Syndrome)** 有效，目前�
 | [37117131](https://pubmed.ncbi.nlm.nih.gov/37117131/) | 2023 | 臨床研究 | Contact Lens & Anterior Eye | 含海藻糖與玻尿酸的人工淚液，用於不同年齡層女性乾眼症的 3 個月療效 |
 | [28557655](https://pubmed.ncbi.nlm.nih.gov/28557655/) | 2017 | Cohort | J Ocul Pharmacol Ther | 玻尿酸與交聯玻尿酸滴眼液對 Sjögren 相關乾眼症淚膜穩定性的比較 |
 
+<!-- review:begin tw-lt-20261225-hyaluronic_acid-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Hyaluronic Acid 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04586361](https://clinicaltrials.gov/study/NCT04586361) | Prospective Analysis of Introperative RegenLab PRP and Hyaluronic Acid in Patients With Knee ACL Tear | Phase 4 | Unknown | 150 | Kaohsiung Veterans General Hospital | 2020-10-15 – 2022-09-15 |
+| [NCT03238183](https://clinicaltrials.gov/study/NCT03238183) | Effects of Dextrose on Knee Osteoarthritis | Phase 4 | Unknown | 106 | Shin Kong Wu Ho-Su Memorial Hospital | 2017-08 – 2019-07 |
+| [NCT02625727](https://clinicaltrials.gov/study/NCT02625727) | Effects of Hyaluronic Acid vs. Hyaluronic Acid on Knee Osteoarthritis | Phase 4 | Unknown | 76 | Shin Kong Wu Ho-Su Memorial Hospital | 2015-08 – 2016-07 |
+| [NCT04165902](https://clinicaltrials.gov/study/NCT04165902) | Additional Effects of Steroid and Dextrose to Hyaluronic Acid on Knee Osteoarthritis | Phase 4 | Unknown | 60 | Shin Kong Wu Ho-Su Memorial Hospital | 2019-11-11 – 2020-07-31 |
+| [NCT02949466](https://clinicaltrials.gov/study/NCT02949466) | Additional Effects of Triamcinolone to Hyaluronic Acid on Knee Osteoarthritis | Phase 4 | Unknown | 56 | Shin Kong Wu Ho-Su Memorial Hospital | 2016-10 – 2017-07 |
+| [NCT06508125](https://clinicaltrials.gov/study/NCT06508125) | Cross-linked and Non-cross-linked Hyaluronic Acid in Subdeltoid Bursitis | Phase 4 | Unknown | 52 | Shin Kong Wu Ho-Su Memorial Hospital | 2024-07-25 – 2024-12-31 |
+| [NCT04972383](https://clinicaltrials.gov/study/NCT04972383) | Comparing Effect of Autologous Platelet-Rich Plasma Versus Hyaluronic Acid Treatment on Knee Osteoarthritis | Phase 3 | Completed | 116 | Kaohsiung Medical University Hospital | 2017-11-07 – 2019-10-16 |
+| [NCT06290219](https://clinicaltrials.gov/study/NCT06290219) | The Effect of Platelet-rich Plasma Nasal Injection in the Treatment of Traumatic Olfactory Dysfunction | Phase 3 | Unknown | 80 | Taichung Veterans General Hospital | 2024-03-20 – 2024-12-31 |
+| [NCT05027581](https://clinicaltrials.gov/study/NCT05027581) | Chondrochymal® for Subjects With Knee Osteoarthritis (Knee OA) | Phase 2 | Completed | 72 | Taipei Veterans General Hospital · Taipei Municipal Wangfang Hospital (Managed by Taipei Medical University) | 2021-10-13 – 2025-06-04 |
+| [NCT02702206](https://clinicaltrials.gov/study/NCT02702206) | Effect of Ultrasound-guided Hyaluronic or Corticosteroid Injections in Patients With Chronic Subacromial Bursitis | N/A | Completed | 207 | Shin Kong Wu Ho-Su Memorial Hospital | 2014-08 – 2016-12 |
+| [NCT03677895](https://clinicaltrials.gov/study/NCT03677895) | What Factors Are Associated With Prognosis of Rotator Cuff Disorder After Subacromial Hyaluronic Acid Injection | N/A | Unknown | 200 | Taipei Veterans General Hospital | 2018-10-08 – 2019-03-01 |
+| [NCT03167333](https://clinicaltrials.gov/study/NCT03167333) | The Role of Synovitis in Osteoarthritis | N/A | Unknown | 100 | Taipei veteran general hospital yuli branch | 2020-03-01 – 2020-03-01 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 32 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-hyaluronic_acid-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -189,6 +214,7 @@ TxGNN 模型預測它可能對**乾眼症 (Dry Eye Syndrome)** 有效，目前�
 | 2026-11-03 | 「結論與下一步」的決策（主預測「乾眼症 (Dry Eye Syndrome)」已重審撤回） | 加註 | [日本添付文書（KEGG MEDICUS／JAPIC）：JAPIC 添付文書 ヒアレイン](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059034) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L2」改為「僅已知用途」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

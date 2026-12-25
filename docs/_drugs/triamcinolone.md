@@ -83,6 +83,31 @@ TxGNN 模型預測它可能對**黏蛋白性禿髮 (Alopecia Mucinosa)** 有效�
 
 ---
 
+<!-- review:begin tw-lt-20261225-triamcinolone-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Triamcinolone 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05220527](https://clinicaltrials.gov/study/NCT05220527) | Effects of Knee Injections on Patients With Knee Osteoarthritis | Phase 4 | Unknown | 60 | Shin Kong Wu Ho-Su Memorial Hospital | 2020-08-01 – 2022-07-31 |
+| [NCT02949466](https://clinicaltrials.gov/study/NCT02949466) | Additional Effects of Triamcinolone to Hyaluronic Acid on Knee Osteoarthritis | Phase 4 | Unknown | 56 | Shin Kong Wu Ho-Su Memorial Hospital | 2016-10 – 2017-07 |
+| [NCT03982862](https://clinicaltrials.gov/study/NCT03982862) | Botulinum Toxins Intralesional Injection for Scar Pain | Phase 4 | Unknown | 20 | Kaohsiung Medical University Hospital | 2018-07-30 – 2019-06-30 |
+| [NCT05648032](https://clinicaltrials.gov/study/NCT05648032) | PLT and Steroid in Lateral Epicondylopathy and Supraspinatus Calcific Tendinopathy | Phase 3 | Unknown | 180 | National Taiwan University Hospital | 2022-10-06 – 2025-04-30 |
+| [NCT02767635](https://clinicaltrials.gov/study/NCT02767635) | Comparison Between Steroid and Different Sites of Botulinum Toxin Injection in the Treatment of Lateral Epicondylalgia | Phase 3 | Unknown | 90 | Department of Physical Medicine and Rehabilitation, National Cheng Kung University Hospital | 2012-01 – 2016-12 |
+| [NCT04117919](https://clinicaltrials.gov/study/NCT04117919) | Psoriasis、Indigo Naturalis、Chinese Medicine Medicated Bath | Phase 2 | Unknown | 30 | No. 91, Xueshi Rd., North Dist., Taichung City 404, Taiwan (R.O.C.) | 2019-10-05 – 2020-03-03 |
+| [NCT03871465](https://clinicaltrials.gov/study/NCT03871465) | Effect of Combined Ultrasound-guided Subdeltoid Corticosteroid Injections and Physiotherapy in Treatment of Patients With Chronic Subacromial Bursitis | N/A | Completed | 111 | Shin Kong Wu Ho-Su Memorial Hospital | 2018-08-01 – 2020-07-31 |
+| [NCT05861570](https://clinicaltrials.gov/study/NCT05861570) | Is Combined Steroid and Sodium Hyaluronate Hydrodilatation More Effective Than Isolated Steroid Hydrodilatation in Treating Patients With Adhesive Cap… | N/A | Unknown | 84 | Taipei Veterans General Hospital | 2023-05-18 – 2024-04-06 |
+| [NCT04364425](https://clinicaltrials.gov/study/NCT04364425) | Steroid Injection for Adhesive Capsulitis | N/A | Unknown | 80 | Taipei veteran general hospital | 2020-05-04 – 2021-09 |
+| [NCT03678038](https://clinicaltrials.gov/study/NCT03678038) | Comparison of Rotator Interval Injection Versus Intraarticular Hydrodilatation in Frozen Shoulder | N/A | Completed | 64 | Taipei Veterans General Hospital | 2018-09-28 – 2021-03-15 |
+| [NCT03013205](https://clinicaltrials.gov/study/NCT03013205) | Efficacy of Corticosteroid Injection Into Coracohumeral Ligament in Patients With Adhesive Capsulitis of the Shoulder | N/A | Unknown | 60 | National Taiwan University Hospital | 2017-02 – 2018-10 |
+| [NCT04346030](https://clinicaltrials.gov/study/NCT04346030) | Comparison of Ultrasound-guided Corticosteroid Injection Versus Corticosteroid Injection and Hydrodissection for Carpal Tunnel Syndrome | N/A | Unknown | 60 | Taipei veteran general hospital | 2020-04-17 – 2021-07 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 20 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-triamcinolone-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -178,6 +203,7 @@ TxGNN 模型預測它可能對**黏蛋白性禿髮 (Alopecia Mucinosa)** 有效�
 | 2026-10-03 | 台灣上市資訊表所列 5 張均已註銷 | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 199 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

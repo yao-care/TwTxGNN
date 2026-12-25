@@ -70,6 +70,31 @@ TxGNN 模型預測它可能對**子宮韌帶腺癌 (Uterine Ligament Adenocarcin
 
 目前無相關文獻
 
+<!-- review:begin tw-lt-20261225-ramucirumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Ramucirumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01168973](https://clinicaltrials.gov/study/NCT01168973) | A Study of Chemotherapy and Ramucirumab Versus Chemotherapy Alone in Second Line Non-Small Cell Lung Cancer (NSCLC) Participants Who Received Prior Fi… | Phase 3 | Completed | 1253 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12 – 2016-08 |
+| [NCT00703326](https://clinicaltrials.gov/study/NCT00703326) | Phase III Study of Docetaxel + Ramucirumab or Placebo in Breast Cancer | Phase 3 | Completed | 1144 | ImClone Investigational Site | 2008-08-06 – 2020-11-19 |
+| [NCT01183780](https://clinicaltrials.gov/study/NCT01183780) | A Study in Second Line Metastatic Colorectal Cancer | Phase 3 | Completed | 1072 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12-02 – 2016-06-20 |
+| [NCT01170663](https://clinicaltrials.gov/study/NCT01170663) | A Study of Paclitaxel With or Without Ramucirumab (IMC-1211B) in Metastatic Gastric Adenocarcinoma | Phase 3 | Completed | 665 | ImClone Investigational Site | 2010-12 – 2017-02 |
+| [NCT06346392](https://clinicaltrials.gov/study/NCT06346392) | AZD0901 Compared With Investigator's Choice of Therapy in Participants With Second- or Later-line Advanced or Metastatic Gastric or Gastroesophageal J… | Phase 3 | Active Not Recruiting | 594 | Research Site | 2024-03-04 – 2026-10-14 |
+| [NCT01140347](https://clinicaltrials.gov/study/NCT01140347) | A Study of Ramucirumab (IMC-1121B) Drug Product (DP) and Best Supportive Care (BSC) Versus Placebo and BSC as 2nd-Line Treatment in Participants With… | Phase 3 | Completed | 565 | ImClone Investigational Site | 2010-10 – 2015-03 |
+| [NCT02411448](https://clinicaltrials.gov/study/NCT02411448) | A Study of Ramucirumab (LY3009806) in Combination With Erlotinib in Previously Untreated Participants With EGFR Mutation-Positive Metastatic NSCLC (RE… | Phase 3 | Active Not Recruiting | 545 | Chang Gung Memorial Hospital at Kaohsiung · E-DA Hospital · China Medical University Hospital 等 5 家 | 2015-05-06 – 2026-12 |
+| [NCT02426125](https://clinicaltrials.gov/study/NCT02426125) | A Study of Ramucirumab (LY3009806) Plus Docetaxel in Participants With Urothelial Cancer | Phase 3 | Completed | 530 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2015-07-13 – 2022-07-26 |
+| [NCT04704934](https://clinicaltrials.gov/study/NCT04704934) | Trastuzumab Deruxtecan for Subjects With HER2-Positive Gastric Cancer or Gastro-Esophageal Junction Adenocarcinoma After Progression on or After a Tra… | Phase 3 | Active Not Recruiting | 490 | KMUH · CGMF-Kaohsiung Branch · China Medical Univ Hosp 等 5 家 | 2021-05-21 – 2026-08-31 |
+| [NCT02435433](https://clinicaltrials.gov/study/NCT02435433) | A Study of Ramucirumab (LY3009806) Versus Placebo in Participants With Hepatocellular Carcinoma and Elevated Baseline Alpha-Fetoprotein | Phase 3 | Completed | 399 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. · "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician." · For additional information regarding investigative sites for this trial, contact 1-888-545-5972 Mon - Fri, 9 AM to 4 PM or 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time or speak with your personal physician. | 2015-07-20 – 2021-11-19 |
+| [NCT00917384](https://clinicaltrials.gov/study/NCT00917384) | Study of IMC-1121B (Ramucirumab) With Best Supportive Care in Participants With Gastric Cancer and Adenocarcinoma | Phase 3 | Completed | 355 | ImClone Investigational Site | 2009-08 – 2015-12 |
+| [NCT05002127](https://clinicaltrials.gov/study/NCT05002127) | A Study of Evorpacept (ALX148) in Patients With Advanced HER2+ Gastric Cancer (ASPEN-06) | Phase 2/3 | Completed | 127 | Koo Foundation Sun Yat-Sen Cancer Center · Kaohsiung Medical University Chung-Ho Memorial Hospital · China Medical University Hospital 等 4 家 | 2022-01-15 – 2026-06-30 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 28 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-ramucirumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -148,6 +173,7 @@ TxGNN 模型預測它可能對**子宮韌帶腺癌 (Uterine Ligament Adenocarcin
 | 2026-10-03 | 許可證數寫 4 張 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Cyramza (ramucirumab) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6080942-dee6-423e-b688-1272c2ae90d4) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

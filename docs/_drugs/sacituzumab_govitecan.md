@@ -70,6 +70,31 @@ TxGNN 模型預測它可能對**藥物誘發性骨質疏鬆 (Drug-induced Osteop
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-sacituzumab_govitecan-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Sacituzumab Govitecan 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04527991](https://clinicaltrials.gov/study/NCT04527991) | Study of Sacituzumab Govitecan Versus Physician's Choice of Treatment in Participants With Urothelial Cancer That Cannot Be Removed or Has Spread | Phase 3 | Completed | 711 | Chiayi Chang Gung Memorial Hospital · Kaohsiung Veterans General Hospital · Kaohsiung Chang Gung Memorial Hospital 等 7 家 | 2021-01-13 – 2025-07-04 |
+| [NCT06801834](https://clinicaltrials.gov/study/NCT06801834) | Study of Sacituzumab Govitecan Versus Standard of Care in Participants With Previously Treated Extensive Stage Small Cell Lung Cancer | Phase 3 | Recruiting | 695 | Changhua Christian Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital · Taichung Veterans General Hospital 等 5 家 | 2025-04-04 – 2029-10 |
+| [NCT05840211](https://clinicaltrials.gov/study/NCT05840211) | Study of Sacituzumab Govitecan Versus Treatment of Physician's Choice in Patients With Hormone Receptor-positive/Human Epidermal Growth Factor Recepto… | Phase 3 | Active Not Recruiting | 654 | Kaohsiung Medical University Chung-Ho Memorial Hospital · Kaohsiung Chang Gung Memorial Hospital · Taipei Medical University - Shuang Ho Hospital, Ministry of Health and Welfare 等 7 家 | 2023-05-08 – 2028-04 |
+| [NCT06486441](https://clinicaltrials.gov/study/NCT06486441) | Study of Sacituzumab Govitecan Versus Treatment of Physician's Choice in Participants With Endometrial Cancer After Platinum-Based Chemotherapy and Im… | Phase 3 | Active Not Recruiting | 640 | Kaohsiung Veterans General Hospital · Taichung Veterans General Hospital · National Cheng Kung University Hospital 等 3 家 | 2024-08-28 – 2029-06 |
+| [NCT05382299](https://clinicaltrials.gov/study/NCT05382299) | Study of Sacituzumab Govitecan-hziy Versus Treatment of Physician's Choice in Patients With Previously Untreated Locally Advanced Inoperable or Metast… | Phase 3 | Active Not Recruiting | 623 | Hualien Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation · Taichung Veterans General Hospital · National Cheng Kung University Hospital 等 4 家 | 2022-07-20 – 2028-07 |
+| [NCT05609968](https://clinicaltrials.gov/study/NCT05609968) | Study of Pembrolizumab (MK-3475) Monotherapy Versus Sacituzumab Govitecan in Combination With Pembrolizumab for Participants With Metastatic Non-small… | Phase 3 | Active Not Recruiting | 614 | Chung Shan Medical University Hospital ( Site 0078) · National Taiwan University Cancer Center (NTUCC) ( Site 0079) · E-Da hospital ( Site 0075) 等 4 家 | 2023-02-06 – 2028-08-23 |
+| [NCT05382286](https://clinicaltrials.gov/study/NCT05382286) | Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice and Pembrolizumab in Patients With Previously Untreated,… | Phase 3 | Active Not Recruiting | 443 | Changhua Christian Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital · Taipei Medical University-Shuang Ho Hospital 等 5 家 | 2022-07-25 – 2027-02 |
+| [NCT04639986](https://clinicaltrials.gov/study/NCT04639986) | Asian Study of Sacituzumab Govitecan (IMMU-132) in HR+/HER2- Metastatic Breast Cancer (MBC) | Phase 3 | Active Not Recruiting | 331 | Changhua Christian Medical Foundation Changhua Christian Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital · China Medical University Hospital 等 5 家 | 2020-11-23 – 2026-12 |
+| [NCT03424005](https://clinicaltrials.gov/study/NCT03424005) | A Study Evaluating the Efficacy and Safety of Multiple Treatment Combinations in Patients With Metastatic or Locally Advanced Breast Cancer | Phase 1/2 | Recruiting | 1132 | National Cheng Kung University Hospital · National Taiwan University Hospital | 2018-03-30 – 2030-09-30 |
+| [NCT03869190](https://clinicaltrials.gov/study/NCT03869190) | Study Evaluating the Efficacy and Safety of Multiple Immunotherapy-Based Treatments and Combinations in Patients With Urothelial Carcinoma (MORPHEUS-U… | Phase 1/2 | Terminated | 272 | Kaohsiung Medical University Chung-Ho Memorial Hospital | 2019-06-01 – 2025-12-22 |
+| [NCT05327530](https://clinicaltrials.gov/study/NCT05327530) | A Study of the Safety and Efficacy of Various Combinations of Avelumab as Therapy in Locally Advanced or Metastatic Urothelial Carcinoma (JAVELIN Blad… | Phase 2 | Active Not Recruiting | 256 | Kaohsiung Chang Gung Memorial Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital · China Medical University Hospital 等 4 家 | 2022-08-17 – 2027-01-22 |
+| [NCT03964727](https://clinicaltrials.gov/study/NCT03964727) | Study of Sacituzumab Govitecan in Participants With Metastatic Solid Tumors | Phase 2 | Active Not Recruiting | 227 | Changhua Christian Hospital · Taipei TzuChi Hospital · Chi Mei Medical Center 等 2 家 | 2019-10-15 – 2027-12 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 17 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-sacituzumab_govitecan-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -150,6 +175,7 @@ TxGNN 模型預測它可能對**藥物誘發性骨質疏鬆 (Drug-induced Osteop
 | 2026-10-03 | 許可證數寫 3 張 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Trodelvy (sacituzumab govitecan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

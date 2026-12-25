@@ -69,6 +69,21 @@ IL-17 訊號對黏膜免疫與抗寄生蟲（含蠕蟲）的宿主防禦有貢�
 
 （備註：此預測排名第 2 的「眼部疾病」雖有 3 篇文獻，但皆為動物牙周炎研究、白塞氏病的矛盾反應個案，以及藥物相關葡萄膜炎的藥物警訊分析，提示的是潛在風險而非療效，與本預測的新適應症無關。）
 
+<!-- review:begin tw-lt-20261225-brodalumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Brodalumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02985983](https://clinicaltrials.gov/study/NCT02985983) | A Study of Brodalumab in Subjects With Axial Spondyloarthritis (axSpA) | Phase 3 | Completed | 159 | Chang Gung Medical Foundation, Kaohsiung Chang Gung Memorial Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital · Kaohsiung Veterans General Hospital 等 8 家 | 2017-03-07 – 2019-09-23 |
+| [NCT01902290](https://clinicaltrials.gov/study/NCT01902290) | Study of Efficacy and Safety of Brodalumab Compared With Placebo in Adults With Inadequately Controlled Asthma With High Bronchodilator Reversibility | Phase 2 | Terminated | 421 | Research Site | 2013-05-22 – 2015-05-15 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 2 筆，表上列出 2 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-brodalumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -136,6 +151,7 @@ IL-17 訊號對黏膜免疫與抗寄生蟲（含蠕蟲）的宿主防禦有貢�
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Siliq (brodalumab) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a550c33-456a-4833-814e-8591aea7c688) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

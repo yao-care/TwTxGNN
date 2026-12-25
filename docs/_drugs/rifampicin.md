@@ -83,6 +83,21 @@ TxGNN 模型預測它可能對**結膜炎 (Conjunctivitis)** 有效，
 | [39336466](https://pubmed.ncbi.nlm.nih.gov/39336466/) | 2024 | Case series | Medicina (Kaunas) | Parinaud 眼腺症候群病例，角膜與結膜檢出 Bartonella DNA |
 | [1247775](https://pubmed.ncbi.nlm.nih.gov/1247775/) | 1976 | 通訊／報告 | Br Med J | Rifampicin 的眼部毒性（無摘要） |
 
+<!-- review:begin tw-lt-20261225-rifampicin-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Rifampicin 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04630145](https://clinicaltrials.gov/study/NCT04630145) | A Study of Bedaquiline Administered as Part of a Treatment Regimen With Clarithromycin and Ethambutol in Adult Patients With Treatment-refractory Myco… | Phase 2/3 | Completed | 129 | Kaohsiung Medical University Chung Ho Memorial Hospital · Taichung Veterans General Hospital · National Taiwan University Hospital 等 1 家 | 2021-01-08 – 2025-11-14 |
+| [NCT02197247](https://clinicaltrials.gov/study/NCT02197247) | Study to Assess the Effect of Rifampicin on Blood Levels and Safety of AZD9291, in Patients With EGFRm+ NSCLC | Phase 1 | Completed | 41 | Research Site | 2014-12-04 – 2021-05-26 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 2 筆，表上列出 2 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-rifampicin-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -184,6 +199,7 @@ TxGNN 模型預測它可能對**結膜炎 (Conjunctivitis)** 有效，
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: rifampin prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8be91604-d7cd-4f2b-997d-e3364e4092e5) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 17 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

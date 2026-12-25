@@ -76,6 +76,31 @@ TxGNN 模型預測它可能對**肝素輔因子 II 缺乏症 (Heparin Cofactor 2
 | [2033902](https://pubmed.ncbi.nlm.nih.gov/2033902/) | 1991 | 個案報告 | Nihon Kyobu Shikkan Gakkai Zasshi | 先天性抗凝血酶缺乏、反覆血栓之病患曾以 warfarin 治療 7 年，後改用低劑量肝素 |
 | [11570053](https://pubmed.ncbi.nlm.nih.gov/11570053/) | 2001 | 個案報告 | Journal of UOEH | 多發性血栓家族，已知遺傳性血栓症均被排除；一名病童使用 warfarin 後仍再發深部靜脈血栓 |
 
+<!-- review:begin tw-lt-20261225-warfarin-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Warfarin 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00781391](https://clinicaltrials.gov/study/NCT00781391) | Global Study to Assess the Safety and Effectiveness of Edoxaban (DU-176b) vs Standard Practice of Dosing With Warfarin in Patients With Atrial Fibrill… | Phase 3 | Completed | 21105 | Changhua · Hualien City · Kaohsiung City 等 4 家 | 2008-11 – 2013-05 |
+| [NCT00412984](https://clinicaltrials.gov/study/NCT00412984) | Apixaban for the Prevention of Stroke in Subjects With Atrial Fibrillation | Phase 3 | Completed | 20976 | Local Institution | 2006-12-31 – 2011-05-25 |
+| [NCT00262600](https://clinicaltrials.gov/study/NCT00262600) | Randomized Evaluation of Long Term Anticoagulant Therapy (RE-LY) With Dabigatran Etexilate | Phase 3 | Completed | 18113 | 1160.26.1680 Boehringer Ingelheim Investigational Site · 1160.26.1683 Boehringer Ingelheim Investigational Site · 1160.26.1682 Boehringer Ingelheim Investigational Site 等 10 家 | 2005-12 |
+| [NCT00403767](https://clinicaltrials.gov/study/NCT00403767) | An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients Wi… | Phase 3 | Completed | 14269 | Changhua · Kaohsiung City · Taichung 等 4 家 | 2006-12 – 2010-09 |
+| [NCT00986154](https://clinicaltrials.gov/study/NCT00986154) | Comparative Investigation of Low Molecular Weight (LMW) Heparin/Edoxaban Tosylate (DU176b) Versus (LMW) Heparin/Warfarin in the Treatment of Symptomat… | Phase 3 | Completed | 8292 | Hualien City · Investigational Site 5104 · Investigational Site 5105 等 2 家 | 2009-10 – 2013-04 |
+| [NCT00580216](https://clinicaltrials.gov/study/NCT00580216) | Evaluation of Weekly Idrabiotaparinux Sodium Versus Oral Adjusted-dose Warfarin to Prevent Stroke and Systemic Thromboembolic Events in Patients With… | Phase 3 | Terminated | 3773 | Sanofi-Aventis Investigational Site Number 158003 · Sanofi-Aventis Investigational Site Number 158002 · Sanofi-Aventis Investigational Site Number 158004 等 2 家 | 2007-12 – 2010-10 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Chang-Hua Christian Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital · E-Da Hospital 等 5 家 | 2014-07-22 – 2017-06-05 |
+| [NCT00680186](https://clinicaltrials.gov/study/NCT00680186) | Phase III Study Testing Efficacy & Safety of Oral Dabigatran Etexilate vs Warfarin for 6 m Treatment for Acute Symp Venous Thromboembolism (VTE) | Phase 3 | Completed | 2589 | 1160.46.88607 Boehringer Ingelheim Investigational Site · 1160.46.88604 Boehringer Ingelheim Investigational Site · 1160.46.88606 Boehringer Ingelheim Investigational Site 等 2 家 | 2008-04 |
+| [NCT02065388](https://clinicaltrials.gov/study/NCT02065388) | Pharmacogenetic Dosing of Warfarin | Phase 3 | Completed | 300 | Kaohsiung Medical University · China Medical University Hospital · Chang Gung Memorial Hospital | 2009-09 – 2013-12 |
+| [NCT00448214](https://clinicaltrials.gov/study/NCT00448214) | Direct Factor Xa Inhibitor YM150 for Prevention of Stroke in Subjects With Non-Valvular Atrial Fibrillation | Phase 2 | Completed | 448 | Taipei | 2007-03 – 2008-10 |
+| [NCT00806624](https://clinicaltrials.gov/study/NCT00806624) | DU-176b Phase 2 Dose Finding Study in Subjects With Non-valvular Atrial Fibrillation | Phase 2 | Completed | 234 | Taipei | 2007-10 – 2009-11 |
+| [NCT00247702](https://clinicaltrials.gov/study/NCT00247702) | The Association of Warfarin Dosage and Plasma Enantiomer Concentration With the Gene Polymorphisms of CYP and VKOR | N/A | Unknown | 120 | National Taiwan University Hospital | 2005-07 – 2006-06 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 12 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-warfarin-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -164,6 +189,7 @@ TxGNN 模型預測它可能對**肝素輔因子 II 缺乏症 (Heparin Cofactor 2
 | 2026-10-03 | 快速總覽「許可證數：20 張」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Jantoven (warfarin sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 14 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -239,7 +239,13 @@ def build_block(cfg, name, rows, accessed, total):
         body.append("| [{}](https://clinicaltrials.gov/study/{}) | {} | {} | {} | {} | {} | {} |".format(
             r["id"], r["id"], _title_cell(r), _cell(r["phase"]), _cell(r["status"]),
             _cell(r["enrollment"]), _fac_cell(cfg, r), _cell(span)))
-    tail = T["tail"].format(country=T["country"], total=total, shown=len(rows), accessed=accessed)
+    kw = dict(country=T["country"], total=total, shown=len(rows), accessed=accessed)
+    # 有單複數變化的語言（英文、葡萄牙文…）：T["units"] 給單數／複數寫法，模板用 {total_w}、{shown_w}
+    for key, n in (("total", total), ("shown", len(rows))):
+        forms = (T.get("units") or {}).get(key)
+        if forms:
+            kw[key + "_w"] = "{} {}".format(n, forms[0] if n == 1 else forms[1])
+    tail = T["tail"].format(**kw)
     return f"{cfg.heading}\n\n{lead}\n\n" + "\n".join([head, sep] + body) + f"\n\n{tail}\n"
 
 
@@ -360,6 +366,19 @@ def gate_errors(cfg):
     return errs
 
 
+FLUSH_EVERY = 20     # 每查幾頁就把索引與紀錄寫檔一次（中斷後 --resume 不會把已查到的結果丟掉）
+
+
+def flush(cfg, idx, added):
+    """把索引與這批新紀錄寫檔（可重複呼叫）。回傳已寫出的紀錄檔名集合。"""
+    dump_json(cfg.index_path, idx)
+    if added:
+        d = load_json(cfg.reviews_path, {"records": []})
+        (d["records"] if isinstance(d, dict) else d).extend(added)
+        dump_json(cfg.reviews_path, d)
+    return {r["file"] for r in added}
+
+
 def run(cfg, argv=None):
     """薄殼的 main：建索引、寫紀錄、--check（不連網）、--check-online（重查 CTG 比對索引）。"""
     import argparse
@@ -368,6 +387,8 @@ def run(cfg, argv=None):
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--check-online", action="store_true", help="重查 CTG，確認索引（含「沒有試驗」的頁）仍然成立")
     ap.add_argument("--refresh", action="store_true", help="不連網：依現有紀錄裡的試驗重算表格文字（改字樣或欄位寫法後用）")
+    ap.add_argument("--resume", action="store_true",
+                    help="中斷後續跑：索引已經查過、而且不需要新紀錄的頁不重查（藥物頁多的站用）")
     ap.add_argument("--sleep", type=float, default=SLEEP)
     ap.add_argument("--date", default=dt.date.today().isoformat())
     ap.add_argument("drugs", nargs="*")
@@ -400,7 +421,18 @@ def run(cfg, argv=None):
     idx = load_json(cfg.index_path, {"meta": {}, "pages": {}})
     have = {r["file"] for r in live_records(cfg)}
     added, with_trials, without, rows_total, mismatch = [], 0, 0, 0, []
+    done = 0
     for p, text, fm in pages:
+        if a.resume and not a.check_online:
+            ids = (idx.get("pages") or {}).get(p.stem, {}).get("trials")
+            # 已查過、而且不必再寫紀錄（本國沒有試驗，或紀錄已經寫好）就不重查
+            if ids is not None and (not ids or p.name in have):
+                if ids:
+                    with_trials += 1
+                    rows_total += len(ids[:cfg.max_rows])
+                else:
+                    without += 1
+                continue
         name = front(fm, "title") or p.stem.replace("_", " ")
         drug = front(fm, "monitor_inn") or cfg.aliases.get(p.stem) or name
         rows = rows_for(cfg, fetch(cfg, drug, a.sleep), drug)
@@ -411,6 +443,10 @@ def run(cfg, argv=None):
                 mismatch.append(f"{p.stem}（索引 {len(old)} 筆 → CTG 現在 {len(ids)} 筆）")
             continue
         idx.setdefault("pages", {})[p.stem] = {"drug": drug, "trials": ids, "checked": a.date}
+        done += 1
+        if not a.dry_run and done % FLUSH_EVERY == 0:
+            have |= flush(cfg, idx, added)
+            added = []
         if not rows:
             without += 1
             continue
@@ -437,8 +473,5 @@ def run(cfg, argv=None):
     idx["meta"] = {"country": cfg.country, "query": query_string(cfg, "<drug>"),
                    "source": "ClinicalTrials.gov API v2", "built": a.date,
                    "note": "每頁依 front matter monitor_inn 查 CTG 國別篩選；trials＝本國有試驗機構的 NCT 清單（空＝本國沒有登記試驗）"}
-    dump_json(cfg.index_path, idx)
-    d = load_json(cfg.reviews_path, {"records": []})
-    (d["records"] if isinstance(d, dict) else d).extend(added)
-    dump_json(cfg.reviews_path, d)
+    flush(cfg, idx, added)
     return 0

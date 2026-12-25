@@ -79,6 +79,31 @@ TxGNN 的 0.9931 分數僅是模型預測結果，在缺乏機轉資料與實際
 
 ---
 
+<!-- review:begin tw-lt-20261225-trastuzumab_deruxtecan-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Trastuzumab Deruxtecan 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04784715](https://clinicaltrials.gov/study/NCT04784715) | Trastuzumab Deruxtecan (T-DXd) With or Without Pertuzumab Versus Taxane, Trastuzumab and Pertuzumab in HER2-positive Metastatic Breast Cancer (DESTINY… | Phase 3 | Active Not Recruiting | 1157 | Research Site | 2021-04-26 – 2029-12-31 |
+| [NCT07060807](https://clinicaltrials.gov/study/NCT07060807) | A Clinical Study of Patritumab Deruxtecan to Treat Breast Cancer (MK-1022-016) | Phase 3 | Recruiting | 1000 | Ditmanson Medical Foundation Chia-Yi Christian Hospital ( Site 2806) · Taichung Veterans General Hospital ( Site 2803) · National Cheng Kung University Hospital ( Site 2804) 等 4 家 | 2025-07-21 – 2033-07-14 |
+| [NCT05113251](https://clinicaltrials.gov/study/NCT05113251) | Trastuzumab Deruxtecan (T-DXd) Alone or in Sequence With THP, Versus Standard Treatment (ddAC-THP), in HER2-positive Early Breast Cancer | Phase 3 | Active Not Recruiting | 927 | Research Site | 2021-10-25 – 2027-04-30 |
+| [NCT04494425](https://clinicaltrials.gov/study/NCT04494425) | Study of Trastuzumab Deruxtecan (T-DXd) vs Investigator's Choice Chemotherapy in HER2-low, Hormone Receptor Positive, Metastatic Breast Cancer | Phase 3 | Active Not Recruiting | 866 | Research Site | 2020-07-24 – 2026-06-19 |
+| [NCT06764875](https://clinicaltrials.gov/study/NCT06764875) | A Phase Ⅲ Study of Rilvegostomig in Combination With Fluoropyrimidine and Trastuzumab Deruxtecan as the First-line Treatment for HER2-positive Gastric… | Phase 3 | Recruiting | 840 | Research Site | 2025-03-01 – 2030-12-09 |
+| [NCT06731478](https://clinicaltrials.gov/study/NCT06731478) | Study of TDXd, Chemotherapy, Pembrolizumab, and Trastuzumab in First-Line Metastatic HER2-Positive Gastric or Gastroesophageal Junction Cancer | Phase 3 | Recruiting | 726 | Kaohsiung Chang Gung Memorial Hospital · National Cheng Kung University Hospital · Taipei Veterans General Hospital 等 2 家 | 2025-02-27 – 2030-02-01 |
+| [NCT07022483](https://clinicaltrials.gov/study/NCT07022483) | A Study of Trastuzumab Deruxtecan Versus Standard of Care Chemotherapy for HER2-Expressing (IHC 3+/2+) Endometrial Cancer in Adjuvant Setting | Phase 3 | Recruiting | 710 | Taichung Veterans General Hospital · National Cheng Kung University Hospital · MacKay Memorial Hospital_ Taipei Branch 等 2 家 | 2025-09-30 – 2032-03-23 |
+| [NCT06899126](https://clinicaltrials.gov/study/NCT06899126) | Study of Trastuzumab Deruxtecan, Pembrolizumab, and Platinum-based Chemotherapy in First-line HER2 Overexpressing Non-small Cell Lung Cancer | Phase 3 | Recruiting | 686 | Kaohsiung Medical University Chung-Ho Memorial Hospital · Taichung Veterans General Hospital · Chi Mei Hospital, Liouying 等 6 家 | 2025-10-24 – 2032-11-24 |
+| [NCT06467357](https://clinicaltrials.gov/study/NCT06467357) | Phase 3 Study of T-DXd and Rilvegostomig Versus SoC in Advanced HER2-expressing Biliary Tract Cancer | Phase 3 | Recruiting | 620 | Research Site | 2024-08-12 – 2029-05-16 |
+| [NCT06989112](https://clinicaltrials.gov/study/NCT06989112) | DESTINY-Endometrial01: A Phase III Study of Trastuzumab Deruxtecan Plus Rilvegostomig or Pembrolizumab as First-Line Treatment of HER2-Expressing (IHC… | Phase 3 | Recruiting | 600 | Research Site | 2025-03-27 – 2031-02-19 |
+| [NCT06819007](https://clinicaltrials.gov/study/NCT06819007) | Study of Trastuzumab Deruxtecan With Bevacizumab Versus Bevacizumab Monotherapy for First-line Maintenance in HER2-Expressing Ovarian Cancer (DESTINY-… | Phase 3 | Recruiting | 582 | Kaohsiung Chang Gung Memorial Hospital · Taichung Veterans General Hospital · National Cheng Kung University Hospital 等 4 家 | 2025-03-19 – 2032-01-31 |
+| [NCT03734029](https://clinicaltrials.gov/study/NCT03734029) | Trastuzumab Deruxtecan (DS-8201a) Versus Investigator's Choice for HER2-low Breast Cancer That Has Spread or Cannot be Surgically Removed [DESTINY-Bre… | Phase 3 | Completed | 557 | Kaohsiung Medical University Chung-Ho Memorial Hospital · National Cheng Kung University Hospital · National Taiwan University Hospital | 2018-12-27 – 2026-05-19 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 26 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-trastuzumab_deruxtecan-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -163,6 +188,7 @@ TxGNN 的 0.9931 分數僅是模型預測結果，在缺乏機轉資料與實際
 | 2026-10-03 | 快速總覽「許可證數：6 張」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -87,6 +87,31 @@ TxGNN 模型預測它可能對**圓形禿 (Alopecia Areata)** 有效，
 | [23960401](https://pubmed.ncbi.nlm.nih.gov/23960401/) | 2013 | 病例系列 | Int J Trichology | 酚化療法合併靜脈 Dexamethasone 脈衝治療圓形禿 |
 | [31579982](https://pubmed.ncbi.nlm.nih.gov/31579982/) | 2019 | 前瞻性研究 | Dermatologic Therapy | 73 位兒童，比較 1 日與 3 日靜脈 Dexamethasone 脈衝合併外用 clobetasol |
 
+<!-- review:begin tw-lt-20261225-dexamethasone-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Dexamethasone 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06811675](https://clinicaltrials.gov/study/NCT06811675) | The Efficacy of Dexamethasone in Combination With N-acetylcysteine in Preventing Neurocognitive Sequelae Due to Carbon Monoxide Poisoning | Phase 4 | Recruiting | 128 | China Medical University Hospital | 2025-03-23 – 2027-09-30 |
+| [NCT01431014](https://clinicaltrials.gov/study/NCT01431014) | Effect of Steroid for the Postoperative Swelling After Orthognathic Surgery | Phase 4 | Completed | 56 | Chang Gung Memorial Hospital | 2011-08 – 2013-01 |
+| [NCT04089605](https://clinicaltrials.gov/study/NCT04089605) | Ranibizumab vs Dexamethasone Implant in Vitrectomized Eyes With Diabetic Macular Edema | Phase 4 | Completed | 48 | Far Eastern Memorial Hospital | 2017-06-01 – 2019-04-30 |
+| [NCT00366834](https://clinicaltrials.gov/study/NCT00366834) | Intravenous And Oral Casopitant (GW679769) For The Prevention Of Chemotherapy Induced Nausea And Vomiting | Phase 3 | Completed | 1840 | GSK Investigational Site | 2006-07 – 2009-10 |
+| [NCT00689936](https://clinicaltrials.gov/study/NCT00689936) | Study to Determine Efficacy and Safety of Lenalidomide Plus Low-dose Dexamethasone Versus Melphalan, Prednisone, Thalidomide in Patients With Previous… | Phase 3 | Completed | 1623 | China Medical University Hospital · Veteran General Hospital - Taipei · National Taiwan University Hospital | 2008-08-21 – 2016-07-14 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Chi Mei Medical Center ( Site 1336) · Kaohsiung Veterans General Hospital ( Site 1337) · Chang Gung Memorial Hospital at Kaohsiung-Oncology and Hematology ( Site 1331) 等 4 家 | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | China Medical University Hospital-Department of Urology ( Site 1503) · National Cheng Kung University Hospital-Urology ( Site 1502) · National Taiwan University Hospital-Urology ( Site 1506) 等 2 家 | 2023-12-31 – 2030-03-29 |
+| [NCT05623020](https://clinicaltrials.gov/study/NCT05623020) | A Study to Learn About the Effects of the Combination of Elranatamab, Daratumumab and Lenalidomide Compared With Daratumumab, Bortezomib, Lenalidomide… | Phase 3 | Recruiting | 1060 | China Medical University Hospital · Taichung Veterans General Hospital · National Taiwan University Hospital 等 1 家 | 2022-11-10 – 2033-10-03 |
+| [NCT03834506](https://clinicaltrials.gov/study/NCT03834506) | Study of Pembrolizumab (MK-3475) Plus Docetaxel Versus Placebo Plus Docetaxel in Chemotherapy-naïve Metastatic Castration-resistant Prostate Cancer (m… | Phase 3 | Completed | 1030 | National Cheng Kung University Hospital ( Site 0134) · China Medical University Hospital ( Site 0132) · Taichung Veterans General Hospital ( Site 0133) 等 2 家 | 2019-05-02 – 2023-07-18 |
+| [NCT04975997](https://clinicaltrials.gov/study/NCT04975997) | Open-label Study Comparing Iberdomide, Daratumumab and Dexamethasone (IberDd) Versus Daratumumab, Bortezomib, and Dexamethasone (DVd) in Participants… | Phase 3 | Active Not Recruiting | 939 | Local Institution - 955 · Local Institution - 952 · Local Institution - 954 等 4 家 | 2022-06-23 – 2032-06-25 |
+| [NCT01568866](https://clinicaltrials.gov/study/NCT01568866) | Phase 3 Study With Carfilzomib and Dexamethasone Versus Bortezomib and Dexamethasone for Relapsed Multiple Myeloma Patients | Phase 3 | Completed | 929 | Chang Gung Memorial Hospital · China Medical University Hospital · National Cheng-Kung University Hospital 等 3 家 | 2012-06-20 – 2018-02-05 |
+| [NCT07222761](https://clinicaltrials.gov/study/NCT07222761) | A Study to Compare Linvoseltamab Monotherapy and Linvoseltamab + Carfilzomib Combination Therapy With Standard-of-Care Combination Regimens in Adult P… | Phase 3 | Recruiting | 915 | Chang Gung Memorial Hospital - Linkou Branch · Kaohsiung Medical University Hospital · Taichung Veterans General Hospital 等 3 家 | 2026-01-02 – 2034-08-23 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 77 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-dexamethasone-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -188,6 +213,7 @@ TxGNN 模型預測它可能對**圓形禿 (Alopecia Areata)** 有效，
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L2」改為「僅已知用途」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 174 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

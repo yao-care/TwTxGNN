@@ -69,6 +69,21 @@ TxGNN 模型預測它可能對**乳突性結膜炎 (Papillary Conjunctivitis)** 
 
 目前無相關文獻
 
+<!-- review:begin tw-lt-20261225-sodium_citrate-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Sodium Citrate 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01984008](https://clinicaltrials.gov/study/NCT01984008) | A Study of the Efficacy and Safety of Bowklean and Klean-Prep With Dulcolax for the Bowel Preparation Prior Colonoscopy | Phase 3 | Completed | 631 | China Medical University Hospital | 2013-10-23 – 2014-06-17 |
+| [NCT05188339](https://clinicaltrials.gov/study/NCT05188339) | The Effectiveness and Safety of 4% Sodium Citrate as a Lock Solution in Central Venous Hemodialysis Catheter | Phase 2/3 | Unknown | 120 | Chang Gung Memorial Hospital | 2022-07-20 – 2022-12-31 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 2 筆，表上列出 2 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-sodium_citrate-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -177,6 +192,7 @@ TxGNN 模型預測它可能對**乳突性結膜炎 (Papillary Conjunctivitis)** 
 |---------|------|------|------|
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L5，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L3）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 20 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

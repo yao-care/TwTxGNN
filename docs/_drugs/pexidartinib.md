@@ -72,6 +72,23 @@ TxGNN 模型預測它可能對 **HER2 陽性乳癌 (HER2 positive breast carcino
 |------|-----|------|------|---------|
 | [41986650](https://pubmed.ncbi.nlm.nih.gov/41986650/) | 2026 | 動物研究 | Oncogene | CSF1R 抑制劑可減輕 CDK4/6 抑制劑引起的免疫抑制，提升 HR+/HER2- 乳癌的抗腫瘤免疫（研究對象並非 HER2 陽性乳癌） |
 
+<!-- review:begin tw-lt-20261225-pexidartinib-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Pexidartinib 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04526704](https://clinicaltrials.gov/study/NCT04526704) | Study to Evaluate Discontinuation and Re-Treatment in Participants With Tenosynovial Giant Cell Tumor (TGCT) Previously Treated With Pexidartinib | Phase 4 | Completed | 32 | National Taiwan University Hospital | 2020-10-20 – 2023-07-07 |
+| [NCT04488822](https://clinicaltrials.gov/study/NCT04488822) | A Study of the Efficacy and Safety of Pexidartinib in Adult Subjects With TGCT | Phase 3 | Active Not Recruiting | 40 | National Taiwan University Hospital · Taipei Veterans General Hospital | 2020-09-25 – 2027-03-31 |
+| [NCT03291288](https://clinicaltrials.gov/study/NCT03291288) | Effect of Pexidartinib on the Way the Body Processes CYP3A4 and CYP2C9 Substrates (Pharmacokinetics) | Phase 1 | Completed | 32 | National Taiwan University Hospital | 2018-02-26 – 2021-04-16 |
+| [NCT02734433](https://clinicaltrials.gov/study/NCT02734433) | Study of Pexidartinib in Asian Subjects With Advanced Solid Tumors | Phase 1 | Completed | 12 | Taipei | 2016-06 – 2021-05-28 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 4 筆，表上列出 4 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-pexidartinib-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -132,6 +149,7 @@ TxGNN 模型預測它可能對 **HER2 陽性乳癌 (HER2 positive breast carcino
 | 2026-10-03 | 「台灣上市 ✓ 已上市」（唯一許可證已註銷） | 報告重生後已無此錯誤（2026-10-28：報告重產與事實層改寫後，本紀錄指出的錯誤原文已不在正文（僅見於本頁查核紀錄表或程式產生的許可證表）（2026-10-28 用戶核准的處理方案）；原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-03 | 許可證數寫 2 張 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Turalio (pexidartinib hydrochloride) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b0ec4bf-b2ac-49ee-96af-7740ad3f2e16) |
+| 2026-12-25 | 在台灣登記的臨床試驗 4 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

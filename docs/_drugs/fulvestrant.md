@@ -73,6 +73,31 @@ TxGNN 模型預測它可能對**人類免疫缺乏病毒感染 (HIV infectious d
 | [42430506](https://pubmed.ncbi.nlm.nih.gov/42430506/) | 2026 | 體外研究 | JCI Insight | 評估雌激素與 fulvestrant 對 CD4+ T 細胞中雌激素受體 α 核轉位的影響，並探討 HIV 潛伏反轉劑對 ER 路徑的作用 |
 | [40343334](https://pubmed.ncbi.nlm.nih.gov/40343334/) | 2025 | 世代研究 | Research Square | 針對 HTLV-1 相關脊髓病變的多世代跨組學分析，探討疾病機轉與治療標的（疾病為 HTLV-1，並非 HIV） |
 
+<!-- review:begin tw-lt-20261225-fulvestrant-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Fulvestrant 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT06757634](https://clinicaltrials.gov/study/NCT06757634) | Phase 3 Study of Gedatolisib as First-Line Treatment for Patients With HR-Positive, HER2-Negative Advanced Breast Cancer (VIKTORIA-2) | Phase 3 | Recruiting | 1180 | Changhua Christian Medical Foundation - Changhua Christian Hospital - Neurology · National Taiwan University Hospital - Yunlin Branch - Oncology · Kaohsiung Medical University - Chung-Ho Memorial Hospital - Breast Surgery 等 9 家 | 2025-07-24 – 2033-07-30 |
+| [NCT01610284](https://clinicaltrials.gov/study/NCT01610284) | Phase III Study of BKM120/Placebo With Fulvestrant in Postmenopausal Patients With Hormone Receptor Positive HER2-negative Locally Advanced or Metasta… | Phase 3 | Completed | 1147 | Novartis Investigative Site | 2012-08-07 – 2019-04-19 |
+| [NCT06065748](https://clinicaltrials.gov/study/NCT06065748) | A Study to Evaluate Efficacy and Safety of Giredestrant Compared With Fulvestrant (Plus a CDK4/6 Inhibitor), in Participants With ER-Positive, HER2-Ne… | Phase 3 | Active Not Recruiting | 1050 | Hsin-Chu Branch of National Taiwan University Hospital · China Medical University Hospital · Veterans General Hospital 等 3 家 | 2023-12-11 – 2029-02-12 |
+| [NCT04862663](https://clinicaltrials.gov/study/NCT04862663) | Capivasertib + CDK4/6i + Fulvestrant for Advanced/Metastatic HR+/HER2- Breast Cancer (CAPItello-292) | Phase 3 | Active Not Recruiting | 893 | Research Site | 2021-05-10 – 2029-08-14 |
+| [NCT04975308](https://clinicaltrials.gov/study/NCT04975308) | A Study of Imlunestrant, Investigator's Choice of Endocrine Therapy, and Imlunestrant Plus Abemaciclib in Participants With ER+, HER2- Advanced Breast… | Phase 3 | Active Not Recruiting | 874 | Chi Mei Hospital - Liouying Branch · Taichung Veterans General Hospital · National Cheng Kung University Hospital 等 2 家 | 2021-10-04 – 2027-08 |
+| [NCT04305496](https://clinicaltrials.gov/study/NCT04305496) | Capivasertib+Fulvestrant vs Placebo+Fulvestrant as Treatment for Locally Advanced (Inoperable) or Metastatic HR+/HER2- Breast Cancer | Phase 3 | Active Not Recruiting | 818 | Research Site | 2020-04-16 – 2026-06-22 |
+| [NCT07174336](https://clinicaltrials.gov/study/NCT07174336) | A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in Participants With Advanced Breast Cancer With a Genetic Change (PIK3CA) | Phase 3 | Recruiting | 800 | Taichung Veterans General Hospital · National Cheng Kung University Hospital · Chi Mei Medical Center 等 4 家 | 2025-12-22 – 2033-05 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT05501886](https://clinicaltrials.gov/study/NCT05501886) | Gedatolisib Plus Fulvestrant With or Without Palbociclib vs Standard-of-Care for the Treatment of Patients With Advanced or Metastatic HR+/HER2- Breas… | Phase 3 | Active Not Recruiting | 701 | Changhua Christian Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital · Taipei Medical University - Shuang Ho Hospital 等 5 家 | 2022-12-08 – 2026-12-31 |
+| [NCT02107703](https://clinicaltrials.gov/study/NCT02107703) | A Study of Abemaciclib (LY2835219) Combined With Fulvestrant in Women With Hormone Receptor Positive HER2 Negative Breast Cancer | Phase 3 | Active Not Recruiting | 669 | Chang Gung Memorial Hospital at Kaohsiung · Kaohsiung Medical University Hospital · Kaohsiung Veterans General Hospital 等 5 家 | 2014-07-22 – 2027-12 |
+| [NCT02340221](https://clinicaltrials.gov/study/NCT02340221) | A Study of Taselisib + Fulvestrant Versus Placebo + Fulvestrant in Participants With Advanced or Metastatic Breast Cancer Who Have Disease Recurrence… | Phase 3 | Terminated | 631 | VETERANS GENERAL HOSPITAL; Department of General Surgery · National Taiwan Uni Hospital; General Surgery · Mackay Memorial Hospital; Dept of Surgery 等 1 家 | 2015-04-09 – 2021-06-29 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 39 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-fulvestrant-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -166,6 +191,7 @@ TxGNN 模型預測它可能對**人類免疫缺乏病毒感染 (HIV infectious d
 | 2026-10-03 | 許可證表列入 abemaciclib 製劑「捷癌寧膜衣錠」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 11 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

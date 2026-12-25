@@ -70,6 +70,28 @@ TxGNN 模型預測它可能對**惡性高血壓腎病變 (malignant hypertensive
 
 目前無相關文獻
 
+<!-- review:begin tw-lt-20261225-irbesartan-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Irbesartan 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00500604](https://clinicaltrials.gov/study/NCT00500604) | Efficacy of Irbesartan/Hydrochlorothiazide Versus Valsartan/Hydrochlorothiazide in Mild to Moderate Hypertension | Phase 4 | Completed | 1617 | Sanofi-Aventis Administrative Office | 2007-07 – 2010-01 |
+| [NCT00264212](https://clinicaltrials.gov/study/NCT00264212) | AMISH : Aprovel for Management of Isolated Systolic Hypertension | Phase 4 | Completed | 436 | Sanofi-Aventis | 2004-08 |
+| [NCT00443612](https://clinicaltrials.gov/study/NCT00443612) | Irbesartan/Hydrochlorothiazide National Taiwan University Hospital Listing | Phase 4 | Completed | 60 | Sanofi-Aventis | 2006-09 |
+| [NCT00249795](https://clinicaltrials.gov/study/NCT00249795) | Atrial Fibrillation Clopidogrel Trial With Irbesartan for Prevention of Vascular Events (ACTIVE I) | Phase 3 | Completed | 9016 | Sanofi-Aventis Administrative Office | 2003-06 – 2009-08 |
+| [NCT05056727](https://clinicaltrials.gov/study/NCT05056727) | A Study to Evaluate the Effect of Sodium Zirconium Cyclosilicate on Chronic Kidney Disease (CKD) Progression in Participants With CKD and Hyperkalaemi… | Phase 3 | Terminated | 1112 | Research Site | 2021-09-30 – 2024-02-07 |
+| [NCT03762850](https://clinicaltrials.gov/study/NCT03762850) | A Study of the Effect and Safety of Sparsentan in the Treatment of Patients With IgA Nephropathy | Phase 3 | Completed | 406 | Travere Investigational Site | 2018-12-11 – 2026-08-19 |
+| [NCT03493685](https://clinicaltrials.gov/study/NCT03493685) | Study of Sparsentan in Patients With Primary Focal Segmental Glomerulosclerosis (FSGS) | Phase 3 | Completed | 371 | Travere Investigational Site | 2018-04-17 – 2026-03-19 |
+| [NCT00263003](https://clinicaltrials.gov/study/NCT00263003) | Irbesartan/Hydrochlorothiazide and Irbesartan in the Treatment of Mild to Moderate Hypertension | Phase 3 | Completed | 40 | Sanofi-Aventis | 2005-06 |
+| [NCT00950066](https://clinicaltrials.gov/study/NCT00950066) | Irbesartan and Amlodipine Combination in Controlling Blood Pressure | Phase 2 | Completed | 270 | Sanofi-Aventis Administrative Office | 2009-07 – 2010-01 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 9 筆，表上列出 9 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-irbesartan-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -188,6 +210,7 @@ TxGNN 模型預測它可能對**惡性高血壓腎病變 (malignant hypertensive
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 32 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 9 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

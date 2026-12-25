@@ -68,6 +68,31 @@ TxGNN 模型預測它可能對**子宮韌帶腺癌 (uterine ligament adenocarcin
 
 目前無相關文獻
 
+<!-- review:begin tw-lt-20261225-atezolizumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Atezolizumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03498716](https://clinicaltrials.gov/study/NCT03498716) | A Study Comparing Atezolizumab (Anti PD-L1 Antibody) In Combination With Adjuvant Anthracycline/Taxane-Based Chemotherapy Versus Chemotherapy Alone In… | Phase 3 | Terminated | 2199 | Chunghua Christian hospital · Kaohsiung Medical University Hospital; Chung-Ho Memorial Hospital · E-Da Cancer Hospital; Hematology- Oncology Department 等 7 家 | 2018-08-02 – 2023-08-14 |
+| [NCT02486718](https://clinicaltrials.gov/study/NCT02486718) | Study to Assess Safety and Efficacy of Atezolizumab (MPDL3280A) Compared to Best Supportive Care Following Chemotherapy in Patients With Lung Cancer [… | Phase 3 | Completed | 1280 | Changhua Christian Hospital · Kaohsiung Medical University Hospital · Chang Gung Memorial Hospital Chiayi 等 6 家 | 2015-10-31 – 2026-08-26 |
+| [NCT02008227](https://clinicaltrials.gov/study/NCT02008227) | A Study of Atezolizumab Compared With Docetaxel in Participants With Locally Advanced or Metastatic Non-Small Cell Lung Cancer Who Have Failed Platinu… | Phase 3 | Completed | 1225 | China Medical University Hospital · National Taiwan Uni Hospital; Internal Medicine · Taipei Veterans General Hospital; Chest Dept , Section of Thoracic Oncology 等 1 家 | 2014-03-11 – 2019-01-09 |
+| [NCT06921785](https://clinicaltrials.gov/study/NCT06921785) | Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma | Phase 3 | Recruiting | 1220 | Research Site | 2025-05-06 – 2030-09-30 |
+| [NCT02807636](https://clinicaltrials.gov/study/NCT02807636) | Study of Atezolizumab as Monotherapy and in Combination With Platinum-Based Chemotherapy in Participants With Untreated Locally Advanced or Metastatic… | Phase 3 | Completed | 1213 | Chang Gung Medical Foundation - Kaohsiung · China Medical University Hospital · Taichung Veterans General Hospital 等 3 家 | 2016-06-30 – 2024-02-12 |
+| [NCT02366143](https://clinicaltrials.gov/study/NCT02366143) | A Study of Atezolizumab in Combination With Carboplatin Plus (+) Paclitaxel With or Without Bevacizumab Compared With Carboplatin+Paclitaxel+Bevacizum… | Phase 3 | Completed | 1202 | Changhua Christian Hospital; Hematology-Oncology · Kaohsiung Medical University Hospital; Department of Urology · Chi Mei Medical Center Liou Ying Campus 等 7 家 | 2015-03-31 – 2020-12-07 |
+| [NCT04873362](https://clinicaltrials.gov/study/NCT04873362) | A Study Evaluating the Efficacy and Safety of Adjuvant Atezolizumab or Placebo and Trastuzumab Emtansine for Participants With HER2-Positive Breast Ca… | Phase 3 | Active Not Recruiting | 1188 | China Medical University Hospital · National Cheng Kung Uni Hospital · Taipei Veterans General Hospital 等 2 家 | 2021-05-04 – 2034-10-02 |
+| [NCT02367794](https://clinicaltrials.gov/study/NCT02367794) | A Study of Atezolizumab in Combination With Carboplatin + Paclitaxel or Carboplatin + Nab-Paclitaxel Compared With Carboplatin + Nab-Paclitaxel in Par… | Phase 3 | Completed | 1021 | Changhua Christian Hospital; Hematology-Oncology · Kaohsiung Medical University Hospital; Department of Urology · Chi Mei Medical Center Liou Ying Campus 等 4 家 | 2015-06-11 – 2021-02-17 |
+| [NCT02928406](https://clinicaltrials.gov/study/NCT02928406) | A Study of Atezolizumab in Locally Advanced or Metastatic Urothelial or Non-Urothelial Carcinoma of the Urinary Tract | Phase 3 | Completed | 1004 | National Cheng Kung Uni Hospital; Dept of Hematology and Oncology · Chang Gung Medical Foundation-Linkou, Urinary Oncology | 2016-11-30 – 2022-12-12 |
+| [NCT03178552](https://clinicaltrials.gov/study/NCT03178552) | A Study to Evaluate the Efficacy and Safety of Multiple Targeted Therapies as Treatments for Participants With Non-Small Cell Lung Cancer (NSCLC) | Phase 2/3 | Active Not Recruiting | 1000 | Kaohsiung Chang Gung Memorial Hospital · National Taiwan Uni Hospital · Taipei Veterans General Hospital 等 1 家 | 2017-09-22 – 2027-06-30 |
+| [NCT02302807](https://clinicaltrials.gov/study/NCT02302807) | A Study of Atezolizumab Compared With Chemotherapy in Participants With Locally Advanced or Metastatic Urothelial Bladder Cancer [IMvigor211] | Phase 3 | Completed | 931 | China Medical University Hospital; Urology · Taichung Veterans General Hospital; Division of Urology · National Taiwan Uni Hospital; Dept of Oncology 等 1 家 | 2015-01-13 – 2018-11-08 |
+| [NCT02420821](https://clinicaltrials.gov/study/NCT02420821) | A Study of Atezolizumab in Combination With Bevacizumab Versus Sunitinib in Participants With Untreated Advanced Renal Cell Carcinoma (RCC) | Phase 3 | Completed | 915 | Taichung Veterans General Hospital; Division of Urology · National Taiwan Uni Hospital; Dept of Oncology · Chang Gung Medical Foundation-Linkou, Urinary Oncology | 2015-05-20 – 2021-12-13 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 80 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-atezolizumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -146,6 +171,7 @@ TxGNN 模型預測它可能對**子宮韌帶腺癌 (uterine ligament adenocarcin
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L4，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L2）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

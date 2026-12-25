@@ -98,6 +98,31 @@ C 型與 B 型肝炎同為慢性病毒性肝炎，臨床上常以干擾素為治
 
 上述文獻均為綜述或回顧，未見針對 ribavirin 治療 B 型肝炎的獨立隨機對照試驗報告。
 
+<!-- review:begin tw-lt-20261225-ribavirin-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Ribavirin 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01937728](https://clinicaltrials.gov/study/NCT01937728) | Tailored Regimens of PEGASYS® and Ribavirin for Genotype 1 Chronic Hepatitis C Patients Trial (TARGET-1) | Phase 4 | Completed | 542 | Kaohsiung Medical University Hospital | 2010-03 – 2016-12 |
+| [NCT00491244](https://clinicaltrials.gov/study/NCT00491244) | Pegylated Interferon Alfa-2a Plus Low Dose Ribavirin for Treatment-Naïve Hemodialysis Patients With Chronic Hepatitis C | Phase 4 | Completed | 377 | National Taiwan University Hospital | 2007-06 – 2013-09 |
+| [NCT00495131](https://clinicaltrials.gov/study/NCT00495131) | Randomized Trial of 24 or 48 Weeks of Peginterferon Alfa-2a Plus Ribavirin for HCV Genotype 1-infected Patients | Phase 4 | Completed | 308 | National Taiwan University Hospital, Yun-Lin Branch · Taichung Veterans General Hospital · National Taiwan University Hospital 等 3 家 | 2006-06 – 2008-07 |
+| [NCT00540345](https://clinicaltrials.gov/study/NCT00540345) | Four Arms, Multicenter Study of Tailored Regimens With Peginterferon Plus Ribavirin for Genotype 2 Chronic Hepatitis C | Phase 4 | Completed | 300 | Kaohsiung Medical University Hospital | 2006-10 – 2013-12 |
+| [NCT00629824](https://clinicaltrials.gov/study/NCT00629824) | Pegylated Interferon Plus Ribavirin in Treating Older Patients With Chronic Hepatitis C | Phase 4 | Completed | 250 | Kaohsiung Medical University Hospital | 2007-02 – 2009-04 |
+| [NCT03250910](https://clinicaltrials.gov/study/NCT03250910) | Generic VEL/SOF With or Without RBV for HIV/HCV Coinfected Patients | Phase 4 | Completed | 228 | National Taiwan University Hospital, Yun-Lin Branch · National Taiwan University Hospital | 2016-08-01 – 2017-10-31 |
+| [NCT00629967](https://clinicaltrials.gov/study/NCT00629967) | A Randomized Trial of 24-Week Versus 48-Week Courses of Peginterferon Plus Ribavirin for HCV Genotype-1 Patients | Phase 4 | Completed | 200 | Kaohsiung Medical University Hospital | 2005-04 – 2007-05 |
+| [NCT00834860](https://clinicaltrials.gov/study/NCT00834860) | Peginterferon Plus Ribavirin for Hepatitis C Patients Concomitant With Hepatocellular Carcinoma | Phase 4 | Unknown | 179 | Kaohsiung Medical University Hospital | 2007-01 – 2010-02 |
+| [NCT00630084](https://clinicaltrials.gov/study/NCT00630084) | Peginterferon Plus Ribavirin for Hepatitis C Patients Concomitant With Malignancy Other Than Hepatocellular Carcinoma | Phase 4 | Completed | 120 | Kaohsiung Medical University Hospital | 2006-08 – 2008-10 |
+| [NCT00491179](https://clinicaltrials.gov/study/NCT00491179) | Retreatment of Dialysis Patients With Chronic Hepatitis C With Pegylated Interferon Alfa-2a Plus Low Dose Ribavirin | Phase 4 | Completed | 35 | National Taiwan University Hospital | 2006-06 – 2008-07 |
+| [NCT00680173](https://clinicaltrials.gov/study/NCT00680173) | Peripheral Blood Mononuclear Cell (PBMC) Gene Expression in HCV Genotype 1 Patients | Phase 4 | Completed | 30 | Kaohsiung Medical University Hospital | 2006-08 – 2016-03 |
+| [NCT00117533](https://clinicaltrials.gov/study/NCT00117533) | Pegylated Interferon Alfa-2b Plus Ribavirin in Chronic Hepatitis B and Delta | Phase 4 | Unknown | 20 | National Taiwan University Hospital · National Taiwan University | 2005-09 – 2007-06 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 36 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-ribavirin-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -176,6 +201,7 @@ Ribavirin 屬抗病毒藥物，非典型的抗腫瘤藥物，故不列細胞毒�
 | 2026-10-03 | 許可證表「速威干軟膠囊100毫克等」列 | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: ribavirin prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee304d0-c2ea-44f4-97d9-92a414d31b6c) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

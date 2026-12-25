@@ -72,6 +72,30 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效。
 |------|-----|------|------|---------|
 | [27822137](https://pubmed.ncbi.nlm.nih.gov/27822137/) | 2016 | 體外研究 | Sarcoma | 在黏液性脂肪肉瘤細胞株中，Axitinib 顯示抗血管新生與抗腫瘤活性 |
 
+<!-- review:begin tw-lt-20261225-axitinib-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Axitinib 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01599754](https://clinicaltrials.gov/study/NCT01599754) | Adjuvant Axitinib Therapy of Renal Cell Cancer in High Risk Patients | Phase 3 | Terminated | 724 | Taichung · Taipei · Taoyuan | 2012-04 – 2018-05 |
+| [NCT00678392](https://clinicaltrials.gov/study/NCT00678392) | Axitinib (AG 013736) As Second Line Therapy For Metastatic Renal Cell Cancer | Phase 3 | Completed | 723 | Chang Gung Medical Foundation-Kaohsiung Branch · Taichung Veterans General Hospital, Department of Surgery · Department of Oncology, National Taiwan University Hospital 等 1 家 | 2008-09-03 – 2016-02-25 |
+| [NCT00920816](https://clinicaltrials.gov/study/NCT00920816) | Axitinib (AG-013736) For the Treatment of Metastatic Renal Cell Cancer | Phase 3 | Completed | 492 | Taichung Veterans General Hospital · Taipei Veterans General Hospital | 2009-08-25 – 2021-04-29 |
+| [NCT05059522](https://clinicaltrials.gov/study/NCT05059522) | Continued Access Study for Participants Deriving Benefit in Pfizer-Sponsored Avelumab Parent Studies That Are Closing | Phase 3 | Active Not Recruiting | 77 | National Cheng Kung University Hospital · National Taiwan University Hospital · Chang Gung Medical Foundation-Linkou Branch | 2021-09-29 – 2026-12-31 |
+| [NCT01210495](https://clinicaltrials.gov/study/NCT01210495) | Axitinib For The Treatment Of Advanced Hepatocellular Carcinoma | Phase 2 | Completed | 224 | Changhua Christian Hospital · Chang Gung Medical Foundation - Kaohsiung Chang Gung Memorial Hospital · Taichung Veterans General Hospital 等 4 家 | 2010-12-06 – 2016-12-20 |
+| [NCT00768755](https://clinicaltrials.gov/study/NCT00768755) | Evaluation Of The Efficacy Of The Combination Of Axitinib With Pemetrexed And Cisplatin In The Treatment Of Non-Squamous Non-Small Cell Lung Cancer | Phase 1/2 | Completed | 180 | Pfizer Investigational Site | 2009-01 – 2012-03 |
+| [NCT03472560](https://clinicaltrials.gov/study/NCT03472560) | A Study of Avelumab in Combination With Axitinib In Non-Small Cell Lung Cancer (NSCLC) or Urothelial Cancer (Javelin Medley VEGF) | Phase 2 | Terminated | 61 | Chi Mei Hospital, Liouying · National Cheng Kung University Hospital | 2018-05-02 – 2023-02-09 |
+| [NCT01273662](https://clinicaltrials.gov/study/NCT01273662) | Axitinib as Second-line Treatment for Advanced Hepatocellular Carcinoma | Phase 2 | Completed | 45 | National Taiwan University Hospital · Taipei Veterans General Hospital · Tri-Service General Hospital | 2011-04 – 2016-12 |
+| [NCT04585815](https://clinicaltrials.gov/study/NCT04585815) | Study of Immunotherapy (Sasanlimab) in Combination With Targeted Therapies in People With Advanced Non-small Cell Lung Cancer (NSCLC) (Landscape 1011… | Phase 1/2 | Terminated | 34 | Chung Shan Medical University Hospital · National Taiwan University Hospital · Koo Foundation Sun Yat -Sen Cancer Center 等 1 家 | 2020-11-10 – 2024-10-29 |
+| [NCT00828919](https://clinicaltrials.gov/study/NCT00828919) | Continuing Access to Axitinib (A406- AG- 013736 ) For Patients Previously Receiving AG 013736 In Clinical Trials | N/A | Completed | 52 | Taichung Veterans General Hospital | 2003-03-07 – 2023-08-14 |
+| [NCT02814461](https://clinicaltrials.gov/study/NCT02814461) | The Safety and Maximum Tolerated Dose of Axitinib in Combination With Radiotherapy for HCC | Phase 1 | Completed | 9 | Shin Kong Wu Ho-Su Memorial Hospital | 2015-11 – 2018-11 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 11 筆，表上列出 11 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-axitinib-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -154,6 +178,7 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效。
 | 2026-10-03 | 許可證表只列出 pembrolizumab（吉舒達）的許可證 | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Inlyta (axitinib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8a903e31-936e-4ed7-8a59-59f32374f338) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 11 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

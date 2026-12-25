@@ -70,6 +70,21 @@ TxGNN 模型預測它可能對**副腦膜胚胎型橫紋肌肉瘤 (Parameningeal
 
 目前無與副腦膜胚胎型橫紋肌肉瘤直接相關的文獻。
 
+<!-- review:begin tw-lt-20261225-cladribine-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Cladribine 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00725985](https://clinicaltrials.gov/study/NCT00725985) | Oral Cladribine in Early Multiple Sclerosis (MS) | Phase 3 | Completed | 617 | Taipei Veterans · Chang Gung Medical Foundation- Linkou Branch No5 | 2008-12-31 – 2012-04-30 |
+| [NCT06463587](https://clinicaltrials.gov/study/NCT06463587) | Efficacy and Safety of a New Formulation of Oral Cladribine Compared With Placebo in Participants With Generalized Myasthenia Gravis (MyClad) | Phase 3 | Recruiting | 264 | Kaohsiung Chang Gung Memorial Hospital · China Medical University Hospital · Shin Kong Wu Ho-Su Memorial Hospital 等 1 家 | 2024-06-25 – 2030-11-12 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 2 筆，表上列出 2 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-cladribine-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -156,6 +171,7 @@ TxGNN 模型預測它可能對**副腦膜胚胎型橫紋肌肉瘤 (Parameningeal
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Mavenclad (cladribine) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9c75e30a-a410-40f1-b653-04d532bd9144) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 3 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -92,6 +92,31 @@ HHV-8 相關腫瘤（例如卡波西氏肉瘤）由病毒驅動，且可能表�
 
 ---
 
+<!-- review:begin tw-lt-20261225-avelumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Avelumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02576574](https://clinicaltrials.gov/study/NCT02576574) | Avelumab in First-line NSCLC (JAVELIN Lung 100) | Phase 3 | Completed | 1214 | Kaohsiung Chang Gung Memorial Hospital · China Medical University Hospital · Taichung Veterans General Hospital 等 4 家 | 2015-10-29 – 2024-01-29 |
+| [NCT02718417](https://clinicaltrials.gov/study/NCT02718417) | Avelumab in Previously Untreated Patients With Epithelial Ovarian Cancer (JAVELIN OVARIAN 100) | Phase 3 | Terminated | 998 | Taichung Veterans General Hospital · National Taiwan University Hospital · Clinical Trial Pharmacy, MacKay Memorial Hospital 等 8 家 | 2016-05-19 – 2019-05-16 |
+| [NCT02395172](https://clinicaltrials.gov/study/NCT02395172) | Avelumab in Non-Small Cell Lung Cancer (JAVELIN Lung 200) | Phase 3 | Completed | 792 | Taichung Veterans General Hospital · National Cheng Kung University Hospital · National Taiwan University Hospital 等 3 家 | 2015-03-24 – 2019-12-03 |
+| [NCT02603432](https://clinicaltrials.gov/study/NCT02603432) | A Study Of Avelumab In Patients With Locally Advanced Or Metastatic Urothelial Cancer (JAVELIN Bladder 100) | Phase 3 | Completed | 700 | Clinical Trial Pharmacy, China Medical University Hospital · China Medical University Hospital · Department of Pharmacy, National Cheng Kung University Hospital 等 7 家 | 2016-04-25 – 2023-03-28 |
+| [NCT02952586](https://clinicaltrials.gov/study/NCT02952586) | Study To Compare Avelumab In Combination With Standard of Care Chemoradiotherapy (SoC CRT) Versus SoC CRT for Definitive Treatment In Patients With Lo… | Phase 3 | Terminated | 697 | China Medical University Hospital · Taichung Veterans General Hospital · National Cheng Kung University Hospital 等 4 家 | 2016-11-28 – 2020-08-25 |
+| [NCT02580058](https://clinicaltrials.gov/study/NCT02580058) | A Study Of Avelumab Alone Or In Combination With Pegylated Liposomal Doxorubicin Versus Pegylated Liposomal Doxorubicin Alone In Patients With Platinu… | Phase 3 | Completed | 566 | Clinical Trial Pharmacy, National Cheng Kung University Hospital · National Cheng Kung University Hospital · National Taiwan University Hospital 等 8 家 | 2015-12-21 – 2022-07-12 |
+| [NCT02625610](https://clinicaltrials.gov/study/NCT02625610) | Avelumab in First-Line Maintenance Gastric Cancer (JAVELIN Gastric 100) | Phase 3 | Completed | 499 | Kaohsiung Chang Gung Memorial Hospital · China Medical University Hospital · Taichung Veterans General Hospital 等 5 家 | 2015-12-24 – 2021-06-03 |
+| [NCT03642132](https://clinicaltrials.gov/study/NCT03642132) | Avelumab and Talazoparib in Untreated Advanced Ovarian Cancer (JAVELIN OVARIAN PARP 100) | Phase 3 | Terminated | 79 | Taipei Veterans General Hospital · Department of Radiology, Koo Foundation Sun Yat-Sen Cancer Center · Division of Pharmacy, Koo Foundation Sun Yat-Sen Cancer Center 等 1 家 | 2018-07-19 – 2021-12-22 |
+| [NCT05059522](https://clinicaltrials.gov/study/NCT05059522) | Continued Access Study for Participants Deriving Benefit in Pfizer-Sponsored Avelumab Parent Studies That Are Closing | Phase 3 | Active Not Recruiting | 77 | National Cheng Kung University Hospital · National Taiwan University Hospital · Chang Gung Medical Foundation-Linkou Branch | 2021-09-29 – 2026-12-31 |
+| [NCT02554812](https://clinicaltrials.gov/study/NCT02554812) | A Study Of Avelumab In Combination With Other Cancer Immunotherapies In Advanced Malignancies (JAVELIN Medley) | Phase 1/2 | Terminated | 409 | Investigational Drug Services, National Taiwan University Hospital · National Taiwan University Hospital | 2015-11-09 – 2023-03-23 |
+| [NCT06225596](https://clinicaltrials.gov/study/NCT06225596) | Study BT8009-230 in Participants With Locally Advanced or Metastatic Urothelial Cancer (Duravelo-2) | Phase 2 | Active Not Recruiting | 375 | Kaohsiung Medical University Chung-Ho Memorial Hospital · China Medical University Hospital · National Cheng Kung University Hospital 等 3 家 | 2024-01-24 – 2028-03 |
+| [NCT05327530](https://clinicaltrials.gov/study/NCT05327530) | A Study of the Safety and Efficacy of Various Combinations of Avelumab as Therapy in Locally Advanced or Metastatic Urothelial Carcinoma (JAVELIN Blad… | Phase 2 | Active Not Recruiting | 256 | Kaohsiung Chang Gung Memorial Hospital · Kaohsiung Medical University Chung-Ho Memorial Hospital · China Medical University Hospital 等 4 家 | 2022-08-17 – 2027-01-22 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 15 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-avelumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -163,6 +188,7 @@ HHV-8 相關腫瘤（例如卡波西氏肉瘤）由病毒驅動，且可能表�
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Bavencio (avelumab) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5cd725a1-2fa4-408a-a651-57a7b84b2118) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

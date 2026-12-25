@@ -85,6 +85,31 @@ TxGNN 模型預測它可能對**會厭腫瘤 (Epiglottis Neoplasm)** 有效，�
 
 ---
 
+<!-- review:begin tw-lt-20261225-bevacizumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Bevacizumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00451906](https://clinicaltrials.gov/study/NCT00451906) | A Study of Avastin (Bevacizumab) in Combination With Platinum-Containing Chemotherapy in Patients With Advanced or Recurrent Non-Squamous Cell Lung Ca… | Phase 4 | Completed | 2252 | Taichung · Tainan · Taipei 等 1 家 | 2006-08 – 2009-06 |
+| [NCT02582970](https://clinicaltrials.gov/study/NCT02582970) | A Study of Bevacizumab (Avastin) in Combination With Chemotherapy in Participants With Metastatic Cancer of the Colon or Rectum | Phase 4 | Completed | 40 | Chai Yi · Kaohsiung City · Taichung 等 2 家 | 2005-05 – 2008-04 |
+| [NCT00625898](https://clinicaltrials.gov/study/NCT00625898) | BETH Study: Treatment of HER2 Positive Breast Cancer With Chemotherapy Plus Trastuzumab vs Chemotherapy Plus Trastuzumab Plus Bevacizumab | Phase 3 | Terminated | 3509 | Changhua Christian Hospital · Kaohsiung Medical University Chung · National Cheng Kung University 等 3 家 | 2008-04 – 2014-07 |
+| [NCT00528567](https://clinicaltrials.gov/study/NCT00528567) | BEATRICE Study: A Study of Bevacizumab (Avastin) Adjuvant Therapy in Triple Negative Breast Cancer | Phase 3 | Completed | 2591 | Changhua · Kaohsiung City · Tainan 等 2 家 | 2007-12 – 2014-06 |
+| [NCT00069095](https://clinicaltrials.gov/study/NCT00069095) | A Study of Capecitabine (Xeloda) and Bevacizumab as a First-line Therapy in Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 2035 | Kueishan · Taipei | 2003-07 – 2009-04 |
+| [NCT00384176](https://clinicaltrials.gov/study/NCT00384176) | First Line Metastatic Colorectal Cancer Therapy in Combination With FOLFOX | Phase 2/3 | Completed | 1814 | Research Site | 2006-08-30 – 2015-08-19 |
+| [NCT07213804](https://clinicaltrials.gov/study/NCT07213804) | A Three-Part Phase 3 Study of Sofetabart Mipitecan in Participants With Platinum-Resistant (Part A) and Platinum-Sensitive (Parts B and C) Ovarian Can… | Phase 3 | Recruiting | 1630 | Chang Gung Memorial Hospital at Kaohsiung · China Medical University Hospital · Taichung Veterans General Hospital 等 5 家 | 2025-10-22 – 2031-08 |
+| [NCT03740165](https://clinicaltrials.gov/study/NCT03740165) | Study of Chemotherapy With Pembrolizumab (MK-3475) Followed by Maintenance With Olaparib (MK-7339) for the First-Line Treatment of Women With BRCA Non… | Phase 3 | Completed | 1367 | Changhua Christian Hospital ( Site 2507) · China Medical University Hospital ( Site 2506) · Taichung Veterans General Hospital ( Site 2510) 等 5 家 | 2018-12-18 – 2026-06-16 |
+| [NCT00262067](https://clinicaltrials.gov/study/NCT00262067) | A Study Evaluating the Efficacy and Safety of Bevacizumab in Combination With Chemotherapy in Untreated Metastatic Breast Cancer (RIBBON 1) | Phase 3 | Unknown | 1237 | Tainan · Taoyuan | 2005-12 – 2013-12 |
+| [NCT06921785](https://clinicaltrials.gov/study/NCT06921785) | Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma | Phase 3 | Recruiting | 1220 | Research Site | 2025-05-06 – 2030-09-30 |
+| [NCT02366143](https://clinicaltrials.gov/study/NCT02366143) | A Study of Atezolizumab in Combination With Carboplatin Plus (+) Paclitaxel With or Without Bevacizumab Compared With Carboplatin+Paclitaxel+Bevacizum… | Phase 3 | Completed | 1202 | Changhua Christian Hospital; Hematology-Oncology · Kaohsiung Medical University Hospital; Department of Urology · Chi Mei Medical Center Liou Ying Campus 等 7 家 | 2015-03-31 – 2020-12-07 |
+| [NCT00257608](https://clinicaltrials.gov/study/NCT00257608) | A Study Comparing Bevacizumab Therapy With or Without Erlotinib for First-Line Treatment of Non-Small Cell Lung Cancer (ATLAS) | Phase 3 | Completed | 1145 | Taichung Veterans Gen Hosp · China Medical Univ Hosp · National Taiwan University | 2006-01 – 2014-11 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 120 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-bevacizumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -182,6 +207,7 @@ TxGNN 模型預測它可能對**會厭腫瘤 (Epiglottis Neoplasm)** 有效，�
 | 2026-10-03 | 會厭腫瘤預測重審結果 | 重審：撤回，證據等級 L5 不變（2026-10-16 修訂，前版保留於紀錄） | [PubMed：Phase III Randomized Trial of Chemotherapy With or Without Bevacizumab in Patients With Recurrent or Metastatic Head and Neck Cancer（PMID 31618129）](https://pubmed.ncbi.nlm.nih.gov/31618129/)；[ClinicalTrials.gov：Chemotherapy With or Without Bevacizumab in Treating Patients With Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma（NCT00588770）](https://clinicaltrials.gov/study/NCT00588770)；[PubMed：Phase II randomized trial of radiation therapy, cetuximab, and pemetrexed with or without bevacizumab in patients with locally advanced head and neck cancer（PMID 27177865）](https://pubmed.ncbi.nlm.nih.gov/27177865/)；[ClinicalTrials.gov：Testing the Use of Investigational Drugs Atezolizumab and/or Bevacizumab With or Without Standard Chemotherapy in the Second-Line Treatment of Advanced-Stage Head and Neck Cancers（NCT05063552）](https://clinicaltrials.gov/study/NCT05063552) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 5 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

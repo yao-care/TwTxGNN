@@ -94,6 +94,23 @@ TxGNN 模型預測它可能對**胰臟實體假乳突癌 (Solid Pseudopapillary 
 
 ---
 
+<!-- review:begin tw-lt-20261225-mitomycin-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Mitomycin 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04241185](https://clinicaltrials.gov/study/NCT04241185) | Efficacy and Safety of Pembrolizumab (MK-3475) in Combination With Chemoradiotherapy (CRT) Versus CRT Alone in Muscle-invasive Bladder Cancer (MIBC) (… | Phase 3 | Active Not Recruiting | 520 | Chi Mei Medical Center ( Site 0215) · Kaohsiung Chang Gung Memorial Hospital ( Site 0209) · Taichung Veterans General Hospital ( Site 0213) 等 4 家 | 2020-05-19 – 2031-11-01 |
+| [NCT00201396](https://clinicaltrials.gov/study/NCT00201396) | A Multicenter Trial Comparing Induction C/T Followed by CCRT v.s. CCRT Alone in Stage IV Nasopharyngeal Carcinoma | Phase 3 | Completed | 480 | Kaohsiung Medical University Hospital · China Medical University Hospital · National Taiwan University Hospital 等 1 家 | 2003-08 – 2011-12 |
+| [NCT07566156](https://clinicaltrials.gov/study/NCT07566156) | Enfortumab Vedotin in Combination With Pembrolizumab vs. Concurrent Chemoradiotherapy (cCRT) in People With Muscle Invasive Bladder Cancer (EV-309) | Phase 3 | Recruiting | 390 | Site TW01117 · Site TW01136 | 2026-05-11 – 2032-02-29 |
+| [NCT04172675](https://clinicaltrials.gov/study/NCT04172675) | A Study of Erdafitinib Versus Investigator Choice of Intravesical Chemotherapy in Participants Who Received Bacillus Calmette-Guérin (BCG) and Recurre… | Phase 2 | Completed | 107 | Kaohsiung Medical University Chung Ho Memorial Hospital · China Medical University Hospital · Taichung Veterans General Hospital 等 3 家 | 2020-02-28 – 2025-02-27 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 4 筆，表上列出 4 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-mitomycin-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -187,6 +204,7 @@ TxGNN 模型預測它可能對**胰臟實體假乳突癌 (Solid Pseudopapillary 
 | 2026-11-03 | pancreatic intraductal papillary-mucinous carcinoma、胰臟印戒細胞腺癌 (pancreatic signet ring cell adenocarcinoma)、malignant exocrine pancreas neoplasm預測重審結果（已核准用途，撤回） | 重審：撤回，證據等級 本頁未列等級（僅在預測清單）→撤回（已核准用途，不列新適應症等級） | [US FDA label (DailyMed)：MITOMYCIN INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [MEITHEAL PHARMACEUTICALS INC.]](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9dd0e3f2-0938-4c57-8d09-040b5405b44f) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Mutamycin (mitomycin) prescribing information, Accord BioPharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbf0f6ba-3a53-4791-9a85-5c6b271eeb8e) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 4 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

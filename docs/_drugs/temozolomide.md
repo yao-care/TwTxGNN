@@ -74,6 +74,31 @@ TxGNN 模型預測它可能對**馬尾腫瘤 (Cauda Equina Neoplasm)** 有效。
 | [42760727](https://pubmed.ncbi.nlm.nih.gov/42760727/) | 2026 | 個案報告 | Medicine | 鼻腔 NUT 癌合併放射治療的多模式治療，反覆出現反應；與馬尾腫瘤無直接關聯 |
 | [18706663](https://pubmed.ncbi.nlm.nih.gov/18706663/) | 2009 | 個案報告（附文獻回顧） | Neuro-Chirurgie | 腦橋膠質瘤兒童的非典型神經腦膜隱球菌症；與馬尾腫瘤無直接關聯 |
 
+<!-- review:begin tw-lt-20261225-temozolomide-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Temozolomide 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01480479](https://clinicaltrials.gov/study/NCT01480479) | Phase III Study of Rindopepimut/GM-CSF in Patients With Newly Diagnosed Glioblastoma | Phase 3 | Completed | 745 | National Cheng Kung University Hospital · Kaohsiung Chang Gung Memorial Hospital · Chang Gung Memorial Hospital Linkou Branch 等 3 家 | 2011-11 – 2016-11 |
+| [NCT02573324](https://clinicaltrials.gov/study/NCT02573324) | A Study of ABT-414 in Participants With Newly Diagnosed Glioblastoma (GBM) With Epidermal Growth Factor Receptor (EGFR) Amplification | Phase 3 | Completed | 691 | National Taiwan University Hospital /ID# 143940 · Taipei Veterans General Hosp /ID# 143955 · Linkou Chang Gung Memorial Hospital /ID# 143941 | 2015-01-04 – 2022-04-04 |
+| [NCT04164199](https://clinicaltrials.gov/study/NCT04164199) | Study of Tislelizumab, Pamiparib, and Other Investigational Agents in Participants With Advanced Malignancies | Phase 3 | Completed | 404 | Chiayi Chang Gung Memorial Hospital · Linkou Chang Gung Memorial Hospital · Kaohsiung Chang Gung Memorial Hospital 等 4 家 | 2019-12-19 – 2026-05-23 |
+| [NCT03008148](https://clinicaltrials.gov/study/NCT03008148) | Phase II/III Trial of CCRT With or Without JP001 for Newly Diagnosed GBM | Phase 2/3 | Unknown | 288 | Taipei Veterans General Hospital · Tri-Service General Hospital | 2018-10-11 – 2025-04 |
+| [NCT00761280](https://clinicaltrials.gov/study/NCT00761280) | Efficacy and Safety of AP 12009 in Patients With Recurrent or Refractory Anaplastic Astrocytoma or Secondary Glioblastoma | Phase 3 | Terminated | 27 | China Medical University Hospital · Taichung Veterans General Hospital · Tri-Service General Hospital | 2008-12 – 2012-06 |
+| [NCT03899155](https://clinicaltrials.gov/study/NCT03899155) | Pan Tumor Rollover Study | Phase 2 | Recruiting | 1500 | Taichung Veterans General Hospital · Local Institution - 0197 · Local Institution - 0412 等 1 家 | 2019-08-09 – 2029-08-25 |
+| [NCT02343406](https://clinicaltrials.gov/study/NCT02343406) | Adult Study: ABT-414 Alone or ABT-414 Plus Temozolomide vs. Lomustine or Temozolomide for Recurrent Glioblastoma Pediatric Study: Evaluation of ABT-41… | Phase 2 | Completed | 266 | China Medical University Hosp /ID# 136976 · National Taiwan Univ Hosp /ID# 136975 · Taichung Veterans General Hosp /ID# 136977 等 2 家 | 2015-02-17 – 2019-06-24 |
+| [NCT04587830](https://clinicaltrials.gov/study/NCT04587830) | ADI-PEG 20 Plus Radiotherapy and Temozolomide in Subjects With Glioblastoma Multiforme | Phase 2 | Active Not Recruiting | 100 | Chang Gung-Medical Foundation-Keelung (CGMF-KL) · Chang Gung Memorial Hospital, Linkou Branch · Chang Gung Medical Foundation-Kaohsiung 等 2 家 | 2020-09-14 – 2027-12-31 |
+| [NCT06012695](https://clinicaltrials.gov/study/NCT06012695) | NBM-BMX Administered Orally to Patients With Solid Tumors or Newly Diagnosed Glioblastoma | Phase 1/2 | Recruiting | 79 | Kaohsiung Medical University Chung-Ho Memorial Hospital · Taichung Veterans General Hospital · Koo Foundation Sun Yat-Sen Cancer Center 等 1 家 | 2023-08-11 – 2029-09-30 |
+| [NCT04566380](https://clinicaltrials.gov/study/NCT04566380) | ONO-4538 Phase II Rollover Study (ONO-4538-98) | Phase 2 | Recruiting | 70 | Taoyuan Clinical Site1 · Kaohsiung Clinical Site1 · Kaohsiung Clinical Site2 等 5 家 | 2020-09-10 – 2027-12-31 |
+| [NCT00455286](https://clinicaltrials.gov/study/NCT00455286) | a Phase II Study in Primary Central Nervous System Lymphoma | Phase 2 | Unknown | 25 | Changhua Christian Hospital · China Medical University Hospital · National Cheng Kung University Hospital 等 1 家 | 2006-11 – 2011-11 |
+| [NCT02133677](https://clinicaltrials.gov/study/NCT02133677) | A Phase II Multi-center Pilot Study of Concurrent Temozolomide and Whole Brain Irradiation in Lung Cancer and Breast Cancer Patients With Brain Metast… | Phase 2 | Unknown | 24 | Far Eastern Memorial Hospital | 2014-05 – 2016-05 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 14 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-temozolomide-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -169,6 +194,7 @@ TxGNN 模型預測它可能對**馬尾腫瘤 (Cauda Equina Neoplasm)** 有效。
 | 2026-10-03 | 台灣上市資訊表把 bevacizumab（艾法施）列為 temozolomide 製劑 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 11 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

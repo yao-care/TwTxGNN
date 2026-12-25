@@ -100,6 +100,31 @@ TxGNN 模型預測分數最高的新適應症是**點狀上皮角結膜炎 (Punc
 
 ---
 
+<!-- review:begin tw-lt-20261225-lidocaine-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Lidocaine 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06785987](https://clinicaltrials.gov/study/NCT06785987) | Continuous Lidocaine Infusion in Thyroid Surgery Using Intraoperative Neurophysiological Monitoring | Phase 4 | Enrolling By Invitation | 100 | Kaohsiung veterans general hospital | 2024-02-07 – 2027-03-31 |
+| [NCT05103215](https://clinicaltrials.gov/study/NCT05103215) | Lidocaine Infusion With ANI Monitoring in Spine Surgery. | Phase 4 | Unknown | 90 | Kaohsiung Medical University Chung-Ho Memorial Hospital | 2023-04-25 – 2025-03-31 |
+| [NCT03171987](https://clinicaltrials.gov/study/NCT03171987) | The Safety and Efficacy of 5% Lidocaine Patch and Flurbiprofen Patch for Relieving Acute Low Back Pain | Phase 4 | Completed | 85 | Postal Hospital · Taipei Medical University Hospital | 2017-06-14 – 2021-06-30 |
+| [NCT05706987](https://clinicaltrials.gov/study/NCT05706987) | Lidocaine Improves Satisfaction in Labiaplasty | Phase 4 | Unknown | 80 | Kaohsiung Medical University Chung-Ho Memorial Hospital | 2023-02-15 – 2023-12-31 |
+| [NCT07154628](https://clinicaltrials.gov/study/NCT07154628) | Effect of Topical Lidocaine Spraying on the Vocal Cords Before Intubation During Robotic Surgery: a Randomized Controlled Trial | Phase 4 | Not Yet Recruiting | 80 | Kaohsiung Medical University Chung-Ho Memorial Hospital | 2025-09-01 – 2028-12-31 |
+| [NCT07354217](https://clinicaltrials.gov/study/NCT07354217) | Workflow Optimization During Pulse Field Ablation for Atrial Fibrillation | Phase 4 | Not Yet Recruiting | 60 | National Taiwan University Hospita | 2026-06-01 – 2030-12-31 |
+| [NCT03982862](https://clinicaltrials.gov/study/NCT03982862) | Botulinum Toxins Intralesional Injection for Scar Pain | Phase 4 | Unknown | 20 | Kaohsiung Medical University Hospital | 2018-07-30 – 2019-06-30 |
+| [NCT06420388](https://clinicaltrials.gov/study/NCT06420388) | 2% Lidocaine Gel in Reducing Postoperative Pain Following Haemorrhoidectomy | N/A | Unknown | 400 | E-Da hospital | 2023-05-01 – 2024-10-01 |
+| [NCT03844529](https://clinicaltrials.gov/study/NCT03844529) | Evaluation of Collagen Dermal Filler With Lidocaine for the Correction of Nasolabial Folds | N/A | Unknown | 240 | National Taiwan University Hospital | 2019-03-01 – 2020-08-31 |
+| [NCT06497296](https://clinicaltrials.gov/study/NCT06497296) | The Optimal Timing of the Initiation of Esophagogastroduodenoscopy After Oral Lidocaine Spray | N/A | Unknown | 160 | Hsueh-Chien Chiang | 2023-01-01 – 2024-12-31 |
+| [NCT05732181](https://clinicaltrials.gov/study/NCT05732181) | The Role of 5% Lidocaine Patches in the Pain Control of Hepatocellular Carcinoma Patients Receiving Radiofrequency Ablation | N/A | Completed | 154 | National Cheng Kung University Hospital | 2017-05-09 – 2018-04-30 |
+| [NCT07694271](https://clinicaltrials.gov/study/NCT07694271) | Cryotherapy for Reducing Fistula Puncture Pain in Hemodialysis Patients | N/A | Active Not Recruiting | 150 | Taipei Municipal Wanfang Hospital | 2025-02-25 – 2026-07-24 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 36 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-lidocaine-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -194,6 +219,7 @@ TxGNN 模型預測分數最高的新適應症是**點狀上皮角結膜炎 (Punc
 | 2026-10-03 | 「原適應症」寫牙科麻醉 | 報告重生後已無此錯誤（2026-10-15：新報告「原適應症」列為 lidocaine 單方許可證的「局部麻醉」；原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 148 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

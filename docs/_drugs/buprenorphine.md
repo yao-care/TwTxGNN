@@ -69,6 +69,21 @@ TxGNN 模型預測它可能對**急性間歇性紫質症 (Acute Intermittent Por
 |------|-----|------|------|---------|
 | [8301837](https://pubmed.ncbi.nlm.nih.gov/8301837/) | 1993 | 病例系列 | Masui | 一名疑似急性間歇性紫質症的患者接受婦科腫瘤手術，文中討論麻醉處置；內容為圍手術期安全，並非治療效果 |
 
+<!-- review:begin tw-lt-20261225-buprenorphine-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Buprenorphine 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00901875](https://clinicaltrials.gov/study/NCT00901875) | Multicentre Trial of Suboxone in Opiate-dependent Subjects in Taiwan | Phase 4 | Completed | 127 | Jianan Mental Hospital · Taoyuan Mental Hospital · Chang-Gung Memorial Hospital, Linkou Branch 等 5 家 | 2009-03 – 2010-01 |
+| [NCT02672111](https://clinicaltrials.gov/study/NCT02672111) | Long-Term Safety Study of Buprenorphine (CAM2038) in Adult Outpatients With Opioid Use Disorder | Phase 3 | Completed | 228 | Jinan Psychiatric Center, Ministry of Health and Welfa · China Medical University Hospita · Taipei City Hospital | 2015-11 – 2017-05 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 2 筆，表上列出 2 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-buprenorphine-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -157,6 +172,7 @@ TxGNN 模型預測它可能對**急性間歇性紫質症 (Acute Intermittent Por
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L5，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L4）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 8 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

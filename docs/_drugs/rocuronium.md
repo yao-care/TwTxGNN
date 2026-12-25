@@ -74,6 +74,23 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，
 
 （在較廣泛的「頭痛」預測項目下，檢索到的 2 篇文獻皆為病例系列，且頭痛是術後不良反應的背景，並非治療適應症，不具支持性。）
 
+<!-- review:begin tw-lt-20261225-rocuronium-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Rocuronium 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02393664](https://clinicaltrials.gov/study/NCT02393664) | Effects of Nonintubated Versus Intubated General Anesthesia on Recovery After Thoracoscopic Lung Resection | Phase 2/3 | Unknown | 300 | National Taiwan University Hospital | 2015-03 – 2016-10 |
+| [NCT05294523](https://clinicaltrials.gov/study/NCT05294523) | Rocuronium and Supramaximal Stimulation | N/A | Unknown | 300 | Taipei Medical University Hospital | 2021-12-20 – 2024-12-31 |
+| [NCT01532466](https://clinicaltrials.gov/study/NCT01532466) | The Effect of Priming Intravenous Rocuronium on Fentanyl-Induced Coughing | N/A | Completed | 260 | Taichung Armed Forces General Hospital | 2011-03 – 2011-11 |
+| [NCT06150001](https://clinicaltrials.gov/study/NCT06150001) | Reduction of Rocuronium-induced Injection Pain With Aspiration of Blood | N/A | Completed | 102 | ChangGung MH | 2023-12-01 – 2024-07-31 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 4 筆，表上列出 4 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-rocuronium-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -160,6 +177,7 @@ TxGNN 模型預測它可能對**偏頭痛 (Migraine Disorder)** 有效，
 | 2026-10-03 | 許可證表全為 sugammadex | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: rocuronium bromide prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a18fce42-0f3d-4354-845e-57c37ac3a147) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 6 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 4 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

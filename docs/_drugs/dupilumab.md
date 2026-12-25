@@ -84,6 +84,31 @@ TxGNN 模型預測它可能對**支氣管炎 (bronchitis)** 有效。
 | [32428511](https://pubmed.ncbi.nlm.nih.gov/32428511/) | 2020 | 世代研究 | Chest | 以 MRI 評估抗第 2 型生物製劑對類固醇依賴型氣喘肺通氣的影響 |
 | [41672525](https://pubmed.ncbi.nlm.nih.gov/41672525/) | 2026 | 病例報告 | Intern Med | 兩例嗜伊紅性細支氣管炎經 dupilumab 等生物製劑成功治療 |
 
+<!-- review:begin tw-lt-20261225-dupilumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Dupilumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05097287](https://clinicaltrials.gov/study/NCT05097287) | Study Assessing the Long-term Effect of Dupilumab on Prevention of Lung Function Decline in Adult Patients With Uncontrolled Moderate to Severe Asthma | Phase 4 | Active Not Recruiting | 1339 | Investigational Site Number : 1580003 · Investigational Site Number : 1580001 · Investigational Site Number : 1580004 等 1 家 | 2021-12-16 – 2029-06-08 |
+| [NCT07053423](https://clinicaltrials.gov/study/NCT07053423) | A Study to Investigate Airway Inflammation With Dupilumab Subcutaneously in Participants Aged ≥40 to ≤85 Years With Chronic Obstructive Pulmonary Dise… | Phase 4 | Recruiting | 218 | Investigational Site Number : 1580001 · Investigational Site Number : 1580002 | 2025-09-22 – 2029-02-02 |
+| [NCT04400318](https://clinicaltrials.gov/study/NCT04400318) | The Effect of Dupilumab on Lung Inflammation and Related Changes in Airway Volumes Detectable by Functional Respiratory Imaging in Patients With Moder… | Phase 4 | Completed | 109 | Investigational Site Number : 1580004 · Investigational Site Number : 1580002 · Investigational Site Number : 1580003 等 1 家 | 2020-06-20 – 2023-08-21 |
+| [NCT02134028](https://clinicaltrials.gov/study/NCT02134028) | Long-Term Safety Evaluation of Dupilumab in Patients With Asthma (LIBERTY ASTHMA TRAVERSE) | Phase 3 | Completed | 2282 | Investigational Site Number 158008 · Investigational Site Number 158007 · Investigational Site Number 158009 | 2014-08-05 – 2019-10-11 |
+| [NCT02414854](https://clinicaltrials.gov/study/NCT02414854) | Evaluation of Dupilumab in Patients With Persistent Asthma (Liberty Asthma Quest) | Phase 3 | Completed | 1902 | Investigational Site Number 158004 · Investigational Site Number 158002 · Investigational Site Number 158008 等 5 家 | 2015-04-27 – 2017-11-23 |
+| [NCT07783425](https://clinicaltrials.gov/study/NCT07783425) | A Study to Learn About the Study Medicine Called Tilrekimig in People With Moderate-to Severe Eczema | Phase 3 | Recruiting | 1375 | China Medical University Hospital | 2026-08-24 – 2029-06-15 |
+| [NCT05601882](https://clinicaltrials.gov/study/NCT05601882) | A Study to Evaluate Adverse Events and Change in Disease Activity Comparing Oral Upadacitinib to Subcutaneous Dupilumab in Adolescent and Adult Partic… | Phase 3 | Completed | 920 | Kaohsiung Chang Gung Memorial Hospital /ID# 249260 · Taichung Veterans General Hospital /ID# 249261 · National Taiwan University Hospital /ID# 249258 等 6 家 | 2022-11-28 – 2024-08-08 |
+| [NCT03720470](https://clinicaltrials.gov/study/NCT03720470) | Study Evaluating Efficacy and Safety of PF-04965842 and Dupilumab in Adult Subjects With Moderate to Severe Atopic Dermatitis on Background Topical Th… | Phase 3 | Completed | 838 | Taipei Veterans General Hospital · Chung Shan Medical University Hospital (CSMUH) · Taichung Veterans General Hospital 等 3 家 | 2018-10-29 – 2020-03-06 |
+| [NCT04345367](https://clinicaltrials.gov/study/NCT04345367) | Study of Abrocitinib Compared With Dupilumab in Adults With Moderate to Severe Atopic Dermatitis on Background Topical Therapy | Phase 3 | Completed | 727 | Taipei Veterans General Hospital · Taipei Medical University-Shuang Ho Hospital · National Taiwan University Hospital | 2020-06-11 – 2021-07-13 |
+| [NCT06461897](https://clinicaltrials.gov/study/NCT06461897) | A Study to Assess Adverse Events and Change in Disease Activity Comparing Oral Upadacitinib to Subcutaneous Dupilumab in Children From 2 to Less Than… | Phase 3 | Active Not Recruiting | 699 | Kaohsiung Chang Gung Memorial Hospital /ID# 267791 · New Taipei Municipal TuCheng Hospital (Built and Operated by Chang Gung Medical /ID# 266349 · National Taiwan University Hospital /ID# 265510 等 2 家 | 2024-08-19 – 2029-11 |
+| [NCT03738397](https://clinicaltrials.gov/study/NCT03738397) | A Study to Compare Safety and Efficacy of Upadacitinib to Dupilumab in Adult Participants With Moderate to Severe Atopic Dermatitis | Phase 3 | Completed | 673 | China Medical University Hosp /ID# 209770 · National Taiwan University Hospital /ID# 208309 · Chung Shan Medical University /ID# 208311 等 1 家 | 2019-02-21 – 2020-12-09 |
+| [NCT05263206](https://clinicaltrials.gov/study/NCT05263206) | Efficacy and Safety of Subcutaneous Dupilumab for the Treatment of Adult Participants With Chronic Pruritus of Unknown Origin (CPUO) (LIBERTY-CPUO-CHI… | Phase 3 | Recruiting | 284 | Investigational Site Number : 1580003 · Investigational Site Number : 1580004 · Investigational Site Number : 1580001 等 1 家 | 2022-02-15 – 2027-08-25 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 17 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-dupilumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -150,6 +175,7 @@ TxGNN 模型預測它可能對**支氣管炎 (bronchitis)** 有效。
 | 2026-10-03 | 「Dupilumab 是一種人源化單株抗體」 | 報告重生後已無此錯誤（2026-10-15：新報告未再稱 dupilumab 為人源化抗體；原為更正） | [DailyMed：DUPIXENT（dupilumab）injection 美國仿單 §12.1](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Dupixent (dupilumab) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

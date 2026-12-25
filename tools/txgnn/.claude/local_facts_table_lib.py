@@ -128,14 +128,24 @@ def rows_of(cfg, local):
     return rows
 
 
+def _counts(T, local):
+    """給模板用的數字；有單複數變化的語言用 T["units"] 另給 {valid_w} 等寫法。"""
+    kw = {k: f'{local[k]:,}' for k in ("total", "valid", "cancelled")}
+    for key in ("total", "valid", "cancelled"):
+        forms = (T.get("units") or {}).get(key)
+        if forms:
+            kw[key + "_w"] = "{} {}".format(kw[key], forms[0] if local[key] == 1 else forms[1])
+    return kw
+
+
 def build_block(cfg, name, local, accessed):
     T = cfg.text
-    lead = T["lead"].format(drug=name, country=T["country"], total=f'{local["total"]:,}',
-                            valid=f'{local["valid"]:,}', cancelled=f'{local["cancelled"]:,}')
+    cnt = _counts(T, local)
+    lead = T["lead"].format(drug=name, country=T["country"], **cnt)
     head = "| " + " | ".join(T["cols"]) + " |"
     sep = "|" + "------|" * len(T["cols"])
     body = [f"| {md_safe(a)} | {md_safe(b)} | {c:,} |" for a, b, c in rows_of(cfg, local)]
-    tail = T["tail"].format(country=T["country"], valid=f'{local["valid"]:,}', accessed=accessed)
+    tail = T["tail"].format(country=T["country"], accessed=accessed, **cnt)
     return f"{cfg.heading}\n\n{lead}\n\n" + "\n".join([head, sep] + body) + f"\n\n{tail}\n"
 
 
@@ -150,7 +160,7 @@ def make_record(cfg, stem, fname, name, local, before, date):
         "id": f"{cfg.prefix}-{date.replace('-', '')}-{stem}-1",
         "drug": stem, "file": fname, "action": "section", "before": before,
         "markdown": build_block(cfg, name, local, date),
-        "summary": T["summary"].format(country=T["country"], valid=f'{local["valid"]:,}'),
+        "summary": T["summary"].format(country=T["country"], **_counts(T, local)),
         "finding": T["finding"],
         "note": T["note"],
         "sources": [dict(T["source"], drug_name=name, accessed=date, local=local,
@@ -200,10 +210,13 @@ def records(cfg):
     return d["records"] if isinstance(d, dict) else d
 
 
+def is_live(cfg, r):
+    return (r.get("action") == "section" and r.get("id", "").startswith(cfg.prefix + "-")
+            and r.get("status") not in ("withdrawn", "superseded", "resolved_by_regeneration", "resolved_by_program"))
+
+
 def live_records(cfg):
-    return [r for r in records(cfg)
-            if r.get("action") == "section" and r.get("id", "").startswith(cfg.prefix + "-")
-            and r.get("status") not in ("withdrawn", "superseded", "resolved_by_regeneration", "resolved_by_program")]
+    return [r for r in records(cfg) if is_live(cfg, r)]
 
 
 def gate_errors(cfg):
@@ -274,8 +287,12 @@ def run(cfg, argv=None):
         sys.exit(f"找不到 {cfg.snapshot_path}（跑 scripts/build_license_snapshot.py）")
     if not any("local" in v for v in snap.values()):
         sys.exit("快照裡沒有 local 區塊：先用 --ws 重建快照（scripts/build_license_snapshot.py）")
-    recs = records(cfg)
-    by_file = {r["file"]: r for r in live_records(cfg)}
+    # 2026-12-25 修：--refresh 以前改的是另一份載入的紀錄，最後存檔時又重讀一次檔案，更新會整批丟掉
+    # （Th 試點時 refresh 剛好 0 筆沒發現；每週排程 build_license_snapshot → --refresh 等於沒作用，
+    # 只會讓 gate 擋「在地事實表跟許可證快照不一致」）。改成從頭到尾用同一份 d。
+    d = load_json(cfg.reviews_path, {"records": []})
+    recs = d["records"] if isinstance(d, dict) else d
+    by_file = {r["file"]: r for r in recs if is_live(cfg, r)}
     pages = [(p, t, fm) for p, t, fm in public_pages(cfg.root) if not a.drugs or p.stem in a.drugs]
     added, updated, skipped = [], 0, 0
     for p, text, fm in pages:
@@ -286,10 +303,13 @@ def run(cfg, argv=None):
         name = front(fm, "title") or p.stem.replace("_", " ")
         old = by_file.get(p.name)
         if old is not None:
-            if a.refresh and old["sources"][0].get("local") != local:
+            # --refresh：快照的 local 變了、或字樣／欄位寫法改過（markdown 不等於依現行設定重算）就重寫這筆
+            if a.refresh:
                 new = make_record(cfg, p.stem, p.name, name, local, old["before"], a.date)
-                old.update({k: new[k] for k in ("markdown", "summary", "sources", "checked")})
-                updated += 1
+                if (old["sources"][0].get("local") != local
+                        or old["markdown"].strip() != new["markdown"].strip()):
+                    old.update({k: new[k] for k in ("markdown", "summary", "sources", "checked")})
+                    updated += 1
             continue
         before = next((b for b in cfg.before if re.search(b, text, re.M)), None)
         if not before:
@@ -299,7 +319,6 @@ def run(cfg, argv=None):
     print(f"公開頁 {len(pages)}；新區塊 {len(added)}；依快照更新 {updated}；沒有可列的在地事實 {skipped}")
     if a.dry_run:
         return 0
-    d = load_json(cfg.reviews_path, {"records": []})
-    (d["records"] if isinstance(d, dict) else d).extend(added)
+    recs.extend(added)
     dump_json(cfg.reviews_path, d)
     return 0

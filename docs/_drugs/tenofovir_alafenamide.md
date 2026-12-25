@@ -68,6 +68,31 @@ TxGNN 模型預測它可能對**貓後天免疫缺乏症候群 (feline acquired 
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-tenofovir_alafenamide-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Tenofovir Alafenamide 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04290936](https://clinicaltrials.gov/study/NCT04290936) | Tenofovir Alafenamide(TAF) Reduces the Risk of Hepatocellular Carcinoma(HCC) Recurrence | Phase 4 | Unknown | 402 | Kaohsiung Medical University Chung-Ho Memorial Hospital · National Taiwan University Hospital · Tri-Service General Hospital 等 1 家 | 2020-10-16 – 2024-12-31 |
+| [NCT03471624](https://clinicaltrials.gov/study/NCT03471624) | Treatment Outcomes in Chronic Hepatitis B Patients on Sequential Therapy With Tenofovir Alafenamide (TAF) | Phase 4 | Completed | 270 | Kaohsiung Medical University Hospital · E-Da Hospital · China Medical University Hospital | 2018-05-01 – 2022-04-19 |
+| [NCT04496882](https://clinicaltrials.gov/study/NCT04496882) | Chronic Hepatitis b Patients Switch to tAf After Discontinuation of Nucleoside Analogue | Phase 4 | Active Not Recruiting | 260 | Buddhist Tzu Chi General Hospital, Da-Lin Branch · Chia-Yi Christian Hospital · National Taiwan University Hospital, Yun-Lin branch 等 5 家 | 2020-09-09 – 2026-12-31 |
+| [NCT03933384](https://clinicaltrials.gov/study/NCT03933384) | Tenofovir Alafenamide Versus Entecavir for the Treatment of Chronic Hepatitis B | Phase 4 | Recruiting | 140 | Taichung Veterans General Hospital | 2019-08-19 – 2030-12-31 |
+| [NCT03695029](https://clinicaltrials.gov/study/NCT03695029) | Maternal Screening and Antiviral Therapy in Pregnant Women to Reduce Mother-to-infant Transmission of Hepatitis B Virus | Phase 4 | Unknown | 120 | National Taiwan University Hospital | 2010-12-29 – 2021-12-31 |
+| [NCT04619082](https://clinicaltrials.gov/study/NCT04619082) | TAF to Prevent HBV Reactivation in Cancer Patients | Phase 4 | Unknown | 102 | Dalin Tzu Chi General Hospital · Ditmanson Medical Foundation Chiayi Christian Hospital · St. Martin De Porress Hospital 等 2 家 | 2021-07-01 – 2024-12-31 |
+| [NCT04683341](https://clinicaltrials.gov/study/NCT04683341) | Tenofovir Alafenamide in HBV Related Decompensated Liver | Phase 4 | Unknown | 100 | Kaohsiung Medical University Hospital | 2020-09-01 – 2025-04-01 |
+| [NCT03798119](https://clinicaltrials.gov/study/NCT03798119) | TAF Switch in F3/4 CHB pt With Partial Response to NUC (ESTAB-AFPVR) | Phase 4 | Unknown | 80 | Kaohsiung Medical University Hospital | 2019-02-25 – 2021-08-31 |
+| [NCT05410496](https://clinicaltrials.gov/study/NCT05410496) | Tenofovir Alafenamide Switching Therapy in Kidney or Liver Transplant Recipients With Chronic HBV Infection | Phase 4 | Active Not Recruiting | 52 | Taichung Veterans General Hospital · China Medical University Hospital | 2021-06-22 – 2027-07-30 |
+| [NCT04674423](https://clinicaltrials.gov/study/NCT04674423) | The Effectiveness and Safety of Tenofovir Alafenamide in the Treatment of Chronic Hepatitis B Patients With Mildly Elevated Alanine Aminotransferase a… | Phase 4 | Unknown | 40 | National Cheng-Kung University Hospital | 2020-05-14 – 2025-12-31 |
+| [NCT07202546](https://clinicaltrials.gov/study/NCT07202546) | A Phase 2b Study Evaluating Oral VH4524184 Regimens in Treatment Naïve Persons With HIV-1 (INNOVATE Study) | Phase 2 | Recruiting | 186 | GSK Investigational Site | 2026-02-11 – 2032-07-09 |
+| [NCT04439539](https://clinicaltrials.gov/study/NCT04439539) | A Study of JNJ-73763989, Pegylated Interferon Alpha-2a, Nucleos(t)Ide Analog (NA) With or Without JNJ-56136379 in Treatment-naive Participants With He… | Phase 2 | Completed | 54 | Kaohsiung Medical University Chung Ho Memorial Hospital · China Medical University Hospital · National Cheng Kung University Hospital 等 1 家 | 2020-09-14 – 2024-02-13 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 17 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-tenofovir_alafenamide-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -153,6 +178,7 @@ TxGNN 模型預測它可能對**貓後天免疫缺乏症候群 (feline acquired 
 | 2026-10-03 | 快速總覽「必克達膜衣錠」 | 報告重生後已無此錯誤（2026-10-15：新報告未再出現「必克達膜衣錠」；原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 8 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

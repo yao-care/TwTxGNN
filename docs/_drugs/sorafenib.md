@@ -82,6 +82,31 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (liposarcoma)** 有效。
 | [23416162](https://pubmed.ncbi.nlm.nih.gov/23416162/) | 2013 | 動物研究 | Am J Pathol | 去分化脂肪肉瘤異種移植模型，顯示 PTEN 下調及對 PI3K 抑制的反應 |
 | [25075796](https://pubmed.ncbi.nlm.nih.gov/25075796/) | 2014 | 病例系列 | Anti-Cancer Drugs | Trabectedin 用於滑膜肉瘤肺轉移（與 sorafenib 無直接關聯） |
 
+<!-- review:begin tw-lt-20261225-sorafenib-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Sorafenib 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02504983](https://clinicaltrials.gov/study/NCT02504983) | Clinical Trial for GALNT14 Genotype - Guided, Sorafenib in Combination With TACE in Hepatocellular Carcinoma | Phase 4 | Unknown | 200 | Chang Gung Memorial Hospital | 2015-08 – 2021-07 |
+| [NCT01098760](https://clinicaltrials.gov/study/NCT01098760) | Hepatocellular Carcinoma - Advanced Stage - Sorafenib Trial in Taiwanese Patients | Phase 4 | Completed | 151 | Chiayi City · Hualien County · Kaohsiung City 等 3 家 | 2010-08 – 2013-10 |
+| [NCT00858871](https://clinicaltrials.gov/study/NCT00858871) | First Line Hepato Cellular Carcinoma (HCC) | Phase 3 | Completed | 1714 | Local Institution | 2009-05 – 2013-09 |
+| [NCT03298451](https://clinicaltrials.gov/study/NCT03298451) | Study of Durvalumab and Tremelimumab as First-line Treatment in Patients With Advanced Hepatocellular Carcinoma | Phase 3 | Active Not Recruiting | 1324 | Research Site | 2017-10-11 – 2027-12-31 |
+| [NCT00692770](https://clinicaltrials.gov/study/NCT00692770) | Sorafenib as Adjuvant Treatment in the Prevention Of Recurrence of Hepatocellular Carcinoma (STORM) | Phase 3 | Completed | 1114 | Changhua · Kaohsiung City · Kaohsung 等 3 家 | 2008-08-15 – 2014-11-28 |
+| [NCT00699374](https://clinicaltrials.gov/study/NCT00699374) | Study Of Sunitinib Malate Versus Sorafenib In Patients With Inoperable Liver Cancer | Phase 3 | Terminated | 1075 | Pfizer Investigational Site | 2008-07 – 2011-12 |
+| [NCT01009593](https://clinicaltrials.gov/study/NCT01009593) | Efficacy and Tolerability of ABT-869 Versus Sorafenib in Advanced Hepatocellular Carcinoma (HCC) | Phase 3 | Terminated | 1035 | Site Reference ID/Investigator# 23475 · Site Reference ID/Investigator# 23472 · Site Reference ID/Investigator# 25262 等 9 家 | 2010-01 – 2012-07 |
+| [NCT01761266](https://clinicaltrials.gov/study/NCT01761266) | A Multicenter, Open-Label, Phase 3 Trial to Compare the Efficacy and Safety of Lenvatinib (E7080) Versus Sorafenib in First-line Treatment of Particip… | Phase 3 | Completed | 954 | Facility # 1 · Facility # 2 · Facility # 3 等 2 家 | 2013-03-01 – 2021-03-10 |
+| [NCT00300885](https://clinicaltrials.gov/study/NCT00300885) | A Randomized Controlled Trial Comparing Safety and Efficacy of Carboplatin and Paclitaxel Plus or Minus Sorafenib (BAY 43-9006) in Chemonaive Patients… | Phase 3 | Terminated | 926 | Taichung · Taipei · Taoyuan | 2006-02 – 2009-02 |
+| [NCT03755791](https://clinicaltrials.gov/study/NCT03755791) | Study of Cabozantinib in Combination With Atezolizumab Versus Sorafenib in Participants With Advanced Hepatocellular Carcinoma (HCC) Who Have Not Rece… | Phase 3 | Active Not Recruiting | 837 | Exelixis Clinical Site #119 · Exelixis Clinical Site #162 · Exelixis Clinical Site #161 等 6 家 | 2018-06-10 – 2026-07-31 |
+| [NCT02576509](https://clinicaltrials.gov/study/NCT02576509) | An Investigational Immuno-therapy Study of Nivolumab Compared to Sorafenib as a First Treatment in Patients With Advanced Hepatocellular Carcinoma | Phase 3 | Completed | 743 | Local Institution - 0129 · Local Institution - 0133 · Local Institution - 0121 等 4 家 | 2015-12-07 – 2024-02-07 |
+| [NCT00901901](https://clinicaltrials.gov/study/NCT00901901) | Nexavar-Tarceva Combination Therapy for First Line Treatment of Patients Diagnosed With Hepatocellular Carcinoma | Phase 3 | Completed | 732 | Tainan · Taipei · Taoyuan | 2009-05-21 – 2018-05-23 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 48 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-sorafenib-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -170,6 +195,7 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (liposarcoma)** 有效。
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 7 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -96,6 +96,31 @@ TxGNN 模型預測排名第一的新適應症為**結膜濾泡增生 (conjunctiv
 
 ---
 
+<!-- review:begin tw-lt-20261225-prednisolone_acetate-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Prednisolone Acetate 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00778596](https://clinicaltrials.gov/study/NCT00778596) | Prednisolone Priming Study in Patients With Chronic Hepatitis B | Phase 4 | Unknown | 160 | Chang Gung Memorial Hospital - Chiayi · Chang Gung Memorial Hospital - Kaohsiung · Chang Gung Memorial Hospital - Keelung 等 1 家 | 2009-02 – 2013-12 |
+| [NCT05768282](https://clinicaltrials.gov/study/NCT05768282) | Oral Prednisolone to Prevent Esophageal Stricture After RFA for Long-segment Esophageal Neoplasia | Phase 4 | Unknown | 50 | EDA Hospital | 2016-01-01 – 2025-12-31 |
+| [NCT02077556](https://clinicaltrials.gov/study/NCT02077556) | Effect of Everolimus on the Pharmacokinetics of Tacrolimus in Renal Transplant Patients | Phase 4 | Completed | 14 | National Taiwan University Hospital | 2014-04 – 2019-01-15 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT01308580](https://clinicaltrials.gov/study/NCT01308580) | Cabazitaxel at 20 mg/m² Compared to 25 mg/m² With Prednisone for the Treatment of Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1200 | Investigational Site Number 158002 · Investigational Site Number 158003 · Investigational Site Number 158001 | 2011-04 – 2015-08 |
+| [NCT03072238](https://clinicaltrials.gov/study/NCT03072238) | Ipatasertib Plus Abiraterone Plus Prednisone/Prednisolone, Relative to Placebo Plus Abiraterone Plus Prednisone/Prednisolone in Adult Male Patients Wi… | Phase 3 | Completed | 1101 | Kaohsiung Medical Uni Chung-Ho Hospital · Taichung Veterans General Hospital · Chang Gung Memorial Hospital-LinKou | 2017-06-30 – 2024-04-24 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Chang Gung Memorial Hospital - Linkou Branch ( Site 3903) · Chang Gung Memorial Hospital at Kaohsiung ( Site 3905) · National Cheng Kung University Hospital ( Site 3902) 等 3 家 | 2025-01-27 – 2032-03-29 |
+| [NCT06764485](https://clinicaltrials.gov/study/NCT06764485) | A Study to Compare the Efficacy and Safety of BMS-986365 Versus the Investigator's Choice of Therapy in Participants With Metastatic Castration-resist… | Phase 3 | Active Not Recruiting | 960 | Local Institution - 0398 · Local Institution - 0399 · Local Institution - 0397 等 1 家 | 2025-03-13 – 2029-01-19 |
+| [NCT07634471](https://clinicaltrials.gov/study/NCT07634471) | A Clinical Trial of MK-1045 and Rituximab in People With Follicular Lymphoma (MK-1045-007) | Phase 2/3 | Recruiting | 960 | National Taiwan University Hospital ( Site 1001) · Chang Gung Medical Foundation-Linkou Branch ( Site 1002) | 2026-06-22 – 2035-07-23 |
+| [NCT05288166](https://clinicaltrials.gov/study/NCT05288166) | A Study of Abemaciclib (LY2835219) With Abiraterone in Men With Prostate Cancer That Has Spread to Other Parts of the Body and is Expected to Respond… | Phase 3 | Active Not Recruiting | 925 | National Taiwan University Hospital · Taipei Veterans General Hospital · China Medical University Hospital 等 3 家 | 2022-04-14 – 2027-10 |
+| [NCT06091865](https://clinicaltrials.gov/study/NCT06091865) | A Study to Compare How Well Odronextamab Combined With Chemotherapy Works and How Safe it is Against Rituximab Combined With Chemotherapy, in Adult Pa… | Phase 3 | Recruiting | 904 | Chang Gung Medical Foundation Chia Yi Branch · Chang Gung Memorial Hospital - Linkou Branch · Chang Gung Medical Foundation Kaohsiung Branch 等 6 家 | 2023-12-13 – 2029-09-12 |
+| [NCT06091254](https://clinicaltrials.gov/study/NCT06091254) | A Trial to Learn if Odronextamab is Safe and Well-Tolerated and How Well it Works Compared to Rituximab Combined With Different Types of Chemotherapy… | Phase 3 | Recruiting | 822 | Chang Gung Medical Foundation Chia Yi Branch · Chang Gung Memorial Hospital Linkou · Changhua Christian Hospital 等 9 家 | 2023-12-12 – 2029-11-30 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 39 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-prednisolone_acetate-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -205,6 +230,7 @@ TxGNN 模型預測排名第一的新適應症為**結膜濾泡增生 (conjunctiv
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 20 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

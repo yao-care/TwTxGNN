@@ -82,6 +82,31 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效，目前有 
 | [33290314](https://pubmed.ncbi.nlm.nih.gov/33290314/) | 2021 | Cohort | Anti-Cancer Drugs | 以 Anlotinib（另一種 TKI）治療高分化／去分化脂肪肉瘤的單中心回顧性研究 |
 | [26266019](https://pubmed.ncbi.nlm.nih.gov/26266019/) | 2015 | Case series | Rare Tumors | Pazopanib 用於轉移性骨外尤文氏肉瘤；為 SARC024 增設尤文氏肉瘤組提供依據 |
 
+<!-- review:begin tw-lt-20261225-regorafenib-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Regorafenib 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05425940](https://clinicaltrials.gov/study/NCT05425940) | Study of XL092 + Atezolizumab vs Regorafenib in Participants With Metastatic Colorectal Cancer | Phase 3 | Active Not Recruiting | 901 | Exelixis Clinical Site #119 · Exelixis Clinical Site #85 · Exelixis Clinical Site #107 等 3 家 | 2022-09-07 – 2027-01-31 |
+| [NCT05328908](https://clinicaltrials.gov/study/NCT05328908) | A Study of Nivolumab-relatlimab Fixed-dose Combination Versus Regorafenib or TAS-102 in Participants With Later-lines of Metastatic Colorectal Cancer | Phase 3 | Terminated | 769 | Local Institution - 0128 · Local Institution - 0111 · Local Institution - 0076 等 2 家 | 2022-04-28 – 2025-07-14 |
+| [NCT01774344](https://clinicaltrials.gov/study/NCT01774344) | Study of Regorafenib After Sorafenib in Patients With Hepatocellular Carcinoma | Phase 3 | Completed | 573 | Kaohsiung City · Taipei · Taoyuan | 2013-05-14 – 2019-07-05 |
+| [NCT04776148](https://clinicaltrials.gov/study/NCT04776148) | Study of Lenvatinib (MK-7902/E7080) in Combination With Pembrolizumab (MK-3475) Versus Standard of Care in Participants With Metastatic Colorectal Can… | Phase 3 | Completed | 563 | China Medical University Hospital-Surgical Department ( Site 1903) · NATIONAL CHENG-KUNG UNI. HOSP. ( Site 1904) · National Taiwan University Hospital ( Site 1900) 等 2 家 | 2021-03-29 – 2024-09-27 |
+| [NCT04879368](https://clinicaltrials.gov/study/NCT04879368) | RegoNivo vs Standard of Care Chemotherapy in AGOC | Phase 3 | Completed | 462 | Kaohsiung Medical University Chung-Ho Memorial Hospital · China Medical University Hospital (CMUH) · National Cheng Kung University Hospital 等 2 家 | 2021-05-05 – 2025-04-30 |
+| [NCT05064059](https://clinicaltrials.gov/study/NCT05064059) | A Study of Coformulated Favezelimab/Pembrolizumab (MK-4280A) Versus Standard of Care in Subjects With Previously Treated Metastatic PD-L1 Positive Col… | Phase 3 | Completed | 441 | Chang Gung Medical Foundation - Kaohsiung ( Site 0956) · China Medical University Hospital ( Site 0953) · National Cheng Kung University Hospital ( Site 0955) 等 3 家 | 2021-11-10 – 2025-02-21 |
+| [NCT02773524](https://clinicaltrials.gov/study/NCT02773524) | A Study of Regorafenib in Refractory Advanced Gastro-Oesophageal Cancer | Phase 3 | Unknown | 250 | Kaohsiung Medical University Chung-Ho Memorial Hospital · China Medical University Hospital · National Cheng Kung University Hospital 等 2 家 | 2016-11 – 2022-12 |
+| [NCT01584830](https://clinicaltrials.gov/study/NCT01584830) | Asian Subjects With Metastatic Colorectal Cancer Treated With Regorafenib or Placebo After Failure of Standard Therapy | Phase 3 | Completed | 204 | Taipei · Taoyuan | 2012-04 – 2016-01 |
+| [NCT05198934](https://clinicaltrials.gov/study/NCT05198934) | Sotorasib and Panitumumab Versus Investigator's Choice for Participants With Kirsten Rat Sarcoma (KRAS) p.G12C Mutation | Phase 3 | Completed | 160 | Kaohsiung Medical University Chung-Ho Memorial Hospital · National Cheng Kung University Hospital · National Taiwan University Hospital 等 2 家 | 2022-04-19 – 2026-04-14 |
+| [NCT04777851](https://clinicaltrials.gov/study/NCT04777851) | Regorafenib-pembrolizumab vs. TACE/TARE in Intermediate Stage HCC Beyond Up-to-7 | Phase 3 | Terminated | 45 | National Taiwan University Hospital · Chang Gung Memorial Hospital - Linkou | 2023-10-11 – 2026-02-26 |
+| [NCT04704154](https://clinicaltrials.gov/study/NCT04704154) | A Trial to Learn Whether Regorafenib in Combination With Nivolumab Can Improve Tumor Responses and How Safe it is for Participants With Solid Tumors | Phase 2 | Completed | 175 | Chi Mei Medical Center · China Medical University Hospital · Taipei Veterans General Hospital | 2021-02-03 – 2024-03-29 |
+| [NCT03880877](https://clinicaltrials.gov/study/NCT03880877) | Regorafenib Plus FOLFIRI With Irinotecan Dose Escalated in Patients With Previously Treated Metastatic Colorectal Cancer | Phase 2 | Unknown | 153 | Chung-Ho Memorial Hospital, Kaohsiung Medical University: | 2019-02-26 – 2021-12-31 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 18 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-regorafenib-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -160,6 +185,7 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效，目前有 
 | 2026-10-03 | 許可證字號寫成「衛部藥輸字第XXXXXX號」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Stivarga (regorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

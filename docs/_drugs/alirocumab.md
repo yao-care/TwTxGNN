@@ -81,6 +81,25 @@ X 染色體性聯魚鱗癬與膽固醇硫酸鹽代謝異常有關，因此與膽
 
 其餘排名（2、4、6–10）皆為 L5，僅有模型分數，且機轉上無明確關聯，建議維持 Hold。
 
+<!-- review:begin tw-lt-20261225-alirocumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Alirocumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01663402](https://clinicaltrials.gov/study/NCT01663402) | ODYSSEY Outcomes: Evaluation of Cardiovascular Outcomes After an Acute Coronary Syndrome During Treatment With Alirocumab | Phase 3 | Completed | 18924 | Investigational Site Number 158003 · Investigational Site Number 158008 · Investigational Site Number 158014 等 10 家 | 2012-10 – 2018-01-23 |
+| [NCT02289963](https://clinicaltrials.gov/study/NCT02289963) | Evaluation of Alirocumab in Addition to Lipid-Modifying Therapy in Patients With High Cardiovascular Risk and Hypercholesterolemia in South Korea and… | Phase 3 | Completed | 199 | Investigational Site Number 158007 · Investigational Site Number 158005 · Investigational Site Number 158011 等 8 家 | 2015-01 – 2016-04 |
+| [NCT03510884](https://clinicaltrials.gov/study/NCT03510884) | An Efficacy and Safety Study of Alirocumab in Children and Adolescents With Heterozygous Familial Hypercholesterolemia | Phase 3 | Completed | 153 | Investigational Site Number :1580001 | 2018-05-31 – 2022-08-05 |
+| [NCT03156621](https://clinicaltrials.gov/study/NCT03156621) | Study in Participants With Homozygous Familial Hypercholesterolemia (HoFH) | Phase 3 | Completed | 69 | Regeneron Study Site | 2017-10-03 – 2020-02-13 |
+| [NCT03510715](https://clinicaltrials.gov/study/NCT03510715) | An Efficacy and Safety Study of Alirocumab in Children and Adolescents With Homozygous Familial Hypercholesterolemia | Phase 3 | Completed | 18 | Investigational Site Number 1580001 | 2018-08-31 – 2020-02-17 |
+| [NCT05001984](https://clinicaltrials.gov/study/NCT05001984) | Trial of PCSK9 Inhibition in Patients with Acute Stroke and Symptomatic Intracranial Atherosclerosis | Phase 2 | Active Not Recruiting | 60 | Yenchu Huang | 2021-08-01 – 2025-04-15 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 6 筆，表上列出 6 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-alirocumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -145,6 +164,7 @@ X 染色體性聯魚鱗癬與膽固醇硫酸鹽代謝異常有關，因此與膽
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L5，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L3）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Praluent (alirocumab) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7bcfbac2-e8ac-4569-8edc-bcde3b1fd172) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 6 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

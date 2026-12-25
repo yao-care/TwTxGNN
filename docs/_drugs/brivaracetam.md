@@ -69,6 +69,24 @@ TxGNN 模型預測它可能對 **β-酮硫解酶缺乏症 (beta-ketothiolase def
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-brivaracetam-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Brivaracetam 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00175916](https://clinicaltrials.gov/study/NCT00175916) | Follow-up Trial to Evaluate Long-term Safety and Efficacy of Brivaracetam in Subjects Suffering From Epilepsy | Phase 3 | Completed | 853 | 671 · 672 · 669 等 1 家 | 2005-09 – 2019-05 |
+| [NCT01261325](https://clinicaltrials.gov/study/NCT01261325) | Brivaracetam Efficacy and Safety Study in Subjects With Partial Onset Seizures | Phase 3 | Completed | 768 | 806 · 801 · 800 等 1 家 | 2010-12 – 2014-05 |
+| [NCT01339559](https://clinicaltrials.gov/study/NCT01339559) | Brivaracetam Safety and Efficacy Follow-up Study in Subjects With Epilepsy | Phase 3 | Completed | 767 | 806 · 801 · 800 等 1 家 | 2011-05-11 – 2019-04-18 |
+| [NCT00504881](https://clinicaltrials.gov/study/NCT00504881) | Brivaracetam as add-on Treatment in Adolescents and Adults Suffering From Epilepsy | Phase 3 | Completed | 480 | Taichung · Tainan · Taoyuan Hsien | 2007-10 – 2008-12 |
+| [NCT03083665](https://clinicaltrials.gov/study/NCT03083665) | A Study to Evaluate the Efficacy and Safety of Brivaracetam in Study Participants (>=16 to 80 Years of Age) With Epilepsy | Phase 3 | Completed | 449 | Ep0083 502 · Ep0083 505 · Ep0083 503 等 2 家 | 2017-08-22 – 2022-06-30 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 5 筆，表上列出 5 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-brivaracetam-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -148,6 +166,7 @@ TxGNN 模型預測它可能對 **β-酮硫解酶缺乏症 (beta-ketothiolase def
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L4，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L3）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Briviact (brivaracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cf2f439-0e97-443e-8e33-25ecef616f6c) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 9 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 5 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -77,6 +77,31 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效，
 | [39103896](https://pubmed.ncbi.nlm.nih.gov/39103896/) | 2024 | In vitro | Exp Hematol Oncol | 探討 CDK4 作為軟組織肉瘤預後標記，及其抑制在去分化脂肪肉瘤的協同效果（非 lenvatinib 直接研究） |
 | [29848686](https://pubmed.ncbi.nlm.nih.gov/29848686/) | 2018 | Animal | Anticancer Res | Eribulin 與不同機轉抗癌藥併用的廣譜前臨床抗腫瘤活性 |
 
+<!-- review:begin tw-lt-20261225-lenvatinib-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Lenvatinib 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03486873](https://clinicaltrials.gov/study/NCT03486873) | Long-term Safety and Efficacy Extension Study for Participants With Advanced Tumors Who Are Currently on Treatment or in Follow-up in a Pembrolizumab… | Phase 3 | Recruiting | 3500 | Changhua Christian Hospital ( Site 3210) · National Taiwan University Hospital - Hsinchu branch ( Site 3208) · Kaohsiung Chang Gung Memorial Hospital ( Site 3203) 等 9 家 | 2018-08-21 – 2043-08-04 |
+| [NCT04736706](https://clinicaltrials.gov/study/NCT04736706) | A Study of Pembrolizumab (MK-3475) in Combination With Belzutifan (MK-6482) and Lenvatinib (MK-7902), or Pembrolizumab/Quavonlimab (MK-1308A) in Combi… | Phase 3 | Active Not Recruiting | 1688 | Chang Gung Medical Foundation. Kaohsiung Branch ( Site 4405) · Taichung Veterans General Hospital ( Site 4403) · National Cheng Kung University Hospital ( Site 4404) 等 3 家 | 2021-04-14 – 2027-04-22 |
+| [NCT01761266](https://clinicaltrials.gov/study/NCT01761266) | A Multicenter, Open-Label, Phase 3 Trial to Compare the Efficacy and Safety of Lenvatinib (E7080) Versus Sorafenib in First-line Treatment of Particip… | Phase 3 | Completed | 954 | Facility # 1 · Facility # 2 · Facility # 3 等 2 家 | 2013-03-01 – 2021-03-10 |
+| [NCT04662710](https://clinicaltrials.gov/study/NCT04662710) | Efficacy and Safety of Lenvatinib (E7080/MK-7902) Plus Pembrolizumab (MK-3475) Plus Chemotherapy in Participants With Advanced/Metastatic Gastroesopha… | Phase 3 | Completed | 895 | China Medical University Hospital ( Site 2903) · National Cheng Kung University Hospital ( Site 2904) · National Taiwan University Hospital ( Site 2901) 等 1 家 | 2020-12-30 – 2026-03-30 |
+| [NCT04949256](https://clinicaltrials.gov/study/NCT04949256) | Efficacy and Safety of Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Plus Chemotherapy in Participants With Metastatic Esophageal Carcinoma… | Phase 3 | Terminated | 863 | Chi Mei Hospital - Liouying Branch-Clinical Trial Center ( Site 6007) · Chang Gung Med Foundation. Kaohsiung Branch ( Site 6005) · China Medical University Hospital ( Site 6003) 等 3 家 | 2021-07-28 – 2026-05-20 |
+| [NCT03884101](https://clinicaltrials.gov/study/NCT03884101) | Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Versus Chemotherapy for Endometrial Carcinoma (ENGOT-en9 / MK-7902-001) | Phase 3 | Completed | 842 | China Medical University Hospital ( Site 1903) · Taichung Veterans General Hospital ( Site 1902) · National Taiwan University Hospital ( Site 1904) 等 2 家 | 2019-04-11 – 2025-02-05 |
+| [NCT03517449](https://clinicaltrials.gov/study/NCT03517449) | Lenvatinib in Combination With Pembrolizumab Versus Treatment of Physician's Choice in Participants With Advanced Endometrial Cancer (MK-3475-775/E708… | Phase 3 | Completed | 827 | Taipei Veterans General Hospital · Kaohsiung Veterans General Hospital · Kaohsiung Chang Gung Memorial Hospital of the C.G.M.F. 等 3 家 | 2018-06-11 – 2025-02-26 |
+| [NCT03713593](https://clinicaltrials.gov/study/NCT03713593) | Safety and Efficacy of Lenvatinib (E7080/MK-7902) in Combination With Pembrolizumab (MK-3475) Versus Lenvatinib as First-line Therapy in Participants… | Phase 3 | Completed | 794 | Kaohsiung Medical University Chung-Ho Memorial Hospital ( Site 0529) · China Medical University Hospital ( Site 0527) · Taichung Veterans General Hospital ( Site 0526) 等 4 家 | 2018-12-31 – 2024-09-24 |
+| [NCT05301842](https://clinicaltrials.gov/study/NCT05301842) | Evaluate Durvalumab and Tremelimumab +/- Lenvatinib in Combination With TACE in Patients With Locoregional HCC | Phase 3 | Active Not Recruiting | 760 | Research Site | 2022-03-28 – 2027-09-03 |
+| [NCT04039607](https://clinicaltrials.gov/study/NCT04039607) | A Study of Nivolumab in Combination With Ipilimumab in Participants With Advanced Hepatocellular Carcinoma | Phase 3 | Completed | 732 | Local Institution - 0272 · Local Institution - 0096 · Local Institution - 0105 等 6 家 | 2019-09-30 – 2026-07-09 |
+| [NCT03829332](https://clinicaltrials.gov/study/NCT03829332) | Efficacy and Safety Study of Pembrolizumab (MK-3475) With or Without Lenvatinib (MK-7902/E7080) in Adults With Programmed Cell Death-Ligand 1 (PD-L1)-… | Phase 3 | Completed | 623 | National Taiwan University Hospital Hsin-Chu Branch ( Site 0087) · Taipei Medical University Shuang Ho Hospital ( Site 0090) · National Cheng Kung University Hospital ( Site 0086) 等 3 家 | 2019-03-13 – 2024-04-24 |
+| [NCT04776148](https://clinicaltrials.gov/study/NCT04776148) | Study of Lenvatinib (MK-7902/E7080) in Combination With Pembrolizumab (MK-3475) Versus Standard of Care in Participants With Metastatic Colorectal Can… | Phase 3 | Completed | 563 | China Medical University Hospital-Surgical Department ( Site 1903) · NATIONAL CHENG-KUNG UNI. HOSP. ( Site 1904) · National Taiwan University Hospital ( Site 1900) 等 2 家 | 2021-03-29 – 2024-09-27 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 40 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-lenvatinib-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -168,6 +193,7 @@ TxGNN 模型預測它可能對**脂肪肉瘤 (Liposarcoma)** 有效，
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Lenvima (lenvatinib) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 3 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

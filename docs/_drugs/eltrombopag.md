@@ -83,6 +83,31 @@ HIV 感染常合併血小板減少（包括 HIV 相關 ITP）。因此，TxGNN �
 | [28043314](https://pubmed.ncbi.nlm.nih.gov/28043314/) | 2016 | Case series | J Coll Physicians Surg Pak | B 型肝炎導致巨球性貧血與嚴重血小板減少的罕見病例（與 eltrombopag 關聯較弱） |
 | [32977702](https://pubmed.ncbi.nlm.nih.gov/32977702/) | 2020 | In vitro | Viruses | 從 FDA 核准藥物庫篩選 HIV-1 前病毒轉錄的調節劑（前臨床） |
 
+<!-- review:begin tw-lt-20261225-eltrombopag-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Eltrombopag 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00529568](https://clinicaltrials.gov/study/NCT00529568) | Eltrombopag To Initiate And Maintain Interferon Antiviral Treatment To Benefit Subjects With Hepatitis C Liver Disease | Phase 3 | Completed | 759 | GSK Investigational Site | 2007-10 – 2011-08 |
+| [NCT00516321](https://clinicaltrials.gov/study/NCT00516321) | Eltrombopag To Initiate And Maintain Interferon Antiviral Treatment To Subjects With Hepatitis C Related Liver Disease | Phase 3 | Completed | 687 | GSK Investigational Site | 2007-10 – 2011-05 |
+| [NCT02158936](https://clinicaltrials.gov/study/NCT02158936) | A Study of Eltrombopag or Placebo in Combination With Azacitidine in Subjects With International Prognostic Scoring System (IPSS) Intermediate-1, Inte… | Phase 3 | Terminated | 356 | Novartis Investigative Site | 2014-06-10 – 2016-04-30 |
+| [NCT00351468](https://clinicaltrials.gov/study/NCT00351468) | EXTEND (Eltrombopag Extended Dosing Study) | Phase 3 | Completed | 302 | Novartis Investigative Site | 2006-06 – 2015-07 |
+| [NCT00678587](https://clinicaltrials.gov/study/NCT00678587) | Eltrombopag To Reduce The Need For Platelet Transfusion In Subjects With Chronic Liver Disease And Thrombocytopenia Undergoing Elective Invasive Proce… | Phase 3 | Terminated | 292 | GSK Investigational Site | 2008-06 – 2009-10 |
+| [NCT00370331](https://clinicaltrials.gov/study/NCT00370331) | RAISE: Randomized Placebo-Controlled Idiopathic Thrombocytopenic Purpura (ITP) Study With Eltrombopag | Phase 3 | Completed | 197 | GSK Investigational Site | 2006-11 – 2008-07 |
+| [NCT05653219](https://clinicaltrials.gov/study/NCT05653219) | A Study of Efficacy and Safety of Ianalumab Versus Placebo in Addition to Eltrombopag in Primary Immune Thrombocytopenia Patients Who Failed Steroids | Phase 3 | Active Not Recruiting | 152 | Novartis Investigative Site | 2023-02-02 – 2028-04-08 |
+| [NCT01520909](https://clinicaltrials.gov/study/NCT01520909) | Study of a New Medication for Childhood Chronic Immune Thrombocytopenia (ITP), a Blood Disorder of Low Platelet Counts That Can Lead to Bruising Easil… | Phase 3 | Completed | 92 | GSK Investigational Site | 2012-03 – 2014-01 |
+| [NCT02093325](https://clinicaltrials.gov/study/NCT02093325) | A Study to Assess the Efficacy and Safety of Eltrombopag as a Rescue of Isolated Chemotherapy-induced Thrombocytopenia | Phase 3 | Unknown | 83 | Department of Obstetrics & Gynecology and Department of Oncology Chang Gung Memorial Hospital · Department of Obstetrics & Gynecology Chang Gung Memorial Hospital · Division of Gynecologic Oncology, Department of Obstetrics & Gynecology and Division of Oncology Chang Gung Memorial Hospital | 2014-03 – 2019-08 |
+| [NCT01440374](https://clinicaltrials.gov/study/NCT01440374) | A Three-part Study of Eltrombopag in Thrombocytopenic Subjects With Myelodysplastic Syndromes or Acute Myeloid Leukemia | Phase 2 | Completed | 162 | Novartis Investigative Site | 2011-09 – 2015-12 |
+| [NCT05961410](https://clinicaltrials.gov/study/NCT05961410) | Eltrombopag for Peripheral Blood Stem Cell Harvest | Phase 2 | Unknown | 46 | National Taiwan University Hospital | 2023-08-15 – 2026-03-01 |
+| [NCT04328727](https://clinicaltrials.gov/study/NCT04328727) | Combination of Eltrombopag With Immunosuppressive Therapy in East-Asian Patients With Severe Aplastic Anemia | Phase 2 | Completed | 36 | Novartis Investigative Site | 2020-11-04 – 2024-12-06 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 13 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-eltrombopag-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -158,6 +183,7 @@ HIV 感染常合併血小板減少（包括 HIV 相關 ITP）。因此，TxGNN �
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

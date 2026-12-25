@@ -77,6 +77,22 @@ TxGNN 模型預測它可能對**馬尾症候群 (Cauda Equina Syndrome)** 有效
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-tyrosine-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Tyrosine 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT07698457](https://clinicaltrials.gov/study/NCT07698457) | Clinical Benefit of 18F-FET in Glioma. | Phase 3 | Not Yet Recruiting | 36 | Linkou Chang Gung Memorial Hospital · Keelung Chang Gung Memorial Hospital · Chiayi Chang Gung Memorial Hospital 等 1 家 | 2027-02-01 – 2028-01-31 |
+| [NCT05497453](https://clinicaltrials.gov/study/NCT05497453) | A Phase 1/2 Study to Evaluate OTX-2002 in Patients with Hepatocellular Carcinoma and Other Solid Tumor Types Known for Association with the MYC Oncoge… | Phase 1/2 | Terminated | 24 | National Cheng Kung University Hospital · National Taiwan University Hospital | 2022-08-19 – 2024-11-21 |
+| [NCT04204174](https://clinicaltrials.gov/study/NCT04204174) | Identification of P-cresyl Sulfate Producer Phenotype by Oral Tyrosine Challenge Test: Interactions Among Diet, Gut Microbiota, and Host Genome | N/A | Unknown | 80 | Taipei Tzu Chi Hospital | 2019-12-16 – 2020-02-28 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 3 筆，表上列出 3 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-tyrosine-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -149,6 +165,7 @@ TxGNN 模型預測它可能對**馬尾症候群 (Cauda Equina Syndrome)** 有效
 |---------|------|------|------|
 | 2026-11-25 | 備註裡的許可證張數是舊資料集的數字 | 更正 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-11-24；2026-11-25 程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 37 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 3 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

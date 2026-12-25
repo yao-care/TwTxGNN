@@ -70,6 +70,24 @@ TxGNN 模型預測它可能對**原發性血小板釋放障礙 (primary release 
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-belimumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Belimumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01705977](https://clinicaltrials.gov/study/NCT01705977) | Belimumab Assessment of Safety in SLE | Phase 4 | Completed | 4019 | GSK Investigational Site | 2012-11-27 – 2022-08-10 |
+| [NCT00424476](https://clinicaltrials.gov/study/NCT00424476) | A Study of Belimumab in Subjects With Systemic Lupus Erythematosus (SLE) | Phase 3 | Completed | 865 | Buddhist Tzu Chi General Hospital, Dalin · Buddhist Tzu Chi General Hospital - Hualien · Chung-Ho Memorial Hospital, Kaohsiung Medical University 等 8 家 | 2007-05 – 2010-03 |
+| [NCT01484496](https://clinicaltrials.gov/study/NCT01484496) | A Study of Belimumab Administered Subcutaneously in Subjects With Systemic Lupus Erythematosus (SLE) | Phase 3 | Completed | 839 | GSK Investigational Site | 2011-11-16 – 2015-10-01 |
+| [NCT00712933](https://clinicaltrials.gov/study/NCT00712933) | A Continuation Trial for Subjects With Lupus That Completed Protocol HGS1006-C1056 or HGS1006-C1057 | Phase 3 | Completed | 738 | GSK Investigational Site | 2008-05-30 – 2016-12-09 |
+| [NCT01639339](https://clinicaltrials.gov/study/NCT01639339) | Efficacy and Safety of Belimumab in Patients With Active Lupus Nephritis | Phase 3 | Completed | 448 | GSK Investigational Site | 2012-07-12 – 2020-03-12 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 5 筆，表上列出 5 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-belimumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -139,6 +157,7 @@ TxGNN 模型預測它可能對**原發性血小板釋放障礙 (primary release 
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L5，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L3）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Benlysta (belimumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2fa3c528-1777-4628-8a55-a69dae2381a3) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 5 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

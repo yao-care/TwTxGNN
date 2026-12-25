@@ -75,6 +75,27 @@ TxGNN 模型預測它可能對**肺疾病及（或）缺氧所致的肺高壓 (p
 | [39133776](https://pubmed.ncbi.nlm.nih.gov/39133776/) | 2024 | 體外研究 | Am J Physiol Regul Integr Comp Physiol | 探討腦部血管收縮素 II 的釋放，與肺高壓關聯較遠 |
 | [26502369](https://pubmed.ncbi.nlm.nih.gov/26502369/) | 2016 | 體外研究 | Transplantation | 鈣調神經磷酸酶抑制劑使腎集合管局部腎素上調，與肺高壓關聯較遠 |
 
+<!-- review:begin tw-lt-20261225-aliskiren-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Aliskiren 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01570686](https://clinicaltrials.gov/study/NCT01570686) | 8-week Randomized, Open-label Study to Evaluate Food Effect on Efficacy and Safety of Oral Aliskiren 300 mg in Patients With Hypertension | Phase 4 | Completed | 589 | Novartis Investigative Site | 2012-04 – 2012-11 |
+| [NCT01156207](https://clinicaltrials.gov/study/NCT01156207) | Significance of Regional Ventriculo-arterial Coupling in Patients With Chronic Heart Failure | Phase 4 | Unknown | 120 | National Taiwan University Hospital · Taipei Veterans General Hospital | 2010-07 |
+| [NCT01040494](https://clinicaltrials.gov/study/NCT01040494) | Add-on Aliskiren Treatment in Patients With Chronic Congestive Heart Failure | Phase 4 | Unknown | 60 | National Taiwan University Hospital · Taipei Veteral General Hospital | 2010-01 – 2011-01 |
+| [NCT00549757](https://clinicaltrials.gov/study/NCT00549757) | Aliskiren Trial in Type 2 Diabetes Using Cardiovascular and Renal Disease Endpoints (Core and Extension Phases) | Phase 3 | Terminated | 8606 | Novartis Investigative Site | 2007-10 – 2013-02 |
+| [NCT00853658](https://clinicaltrials.gov/study/NCT00853658) | Efficacy and Safety of Aliskiren and Aliskiren/Enalapril Combination on Morbidity-mortality in Patients With Chronic Heart Failure | Phase 3 | Completed | 7064 | Novartis Investigative Site | 2009-03 – 2015-10 |
+| [NCT00739973](https://clinicaltrials.gov/study/NCT00739973) | Study to Evaluate the Efficacy and Safety of Aliskiren Alone and in Combination With Amlodipine in Essential Hypertension | Phase 3 | Completed | 2694 | Investigative Site | 2008-09 – 2009-05 |
+| [NCT00894387](https://clinicaltrials.gov/study/NCT00894387) | Six Months Efficacy and Safety of Aliskiren Therapy on Top of Standard Therapy, on Morbidity and Mortality in Patients With Acute Decompensated Heart… | Phase 3 | Completed | 1639 | Novartis Investigative Site | 2009-05 – 2012-08 |
+| [NCT01298258](https://clinicaltrials.gov/study/NCT01298258) | Significance of Regional Ventriculo-arterial Coupling in Patients With Chronic Heart Failure | N/A | Unknown | 120 | Taipei Veterans General Hospital | 2010-07 – 2013-07 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 8 筆，表上列出 8 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-aliskiren-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -130,12 +151,13 @@ TxGNN 模型預測它可能對**肺疾病及（或）缺氧所致的肺高壓 (p
 
 ## 查核紀錄
 
-以下是本頁的查核紀錄。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）；模型預測、證據等級與結論都沒有改寫。
+以下是本頁經人工對照官方仿單或衛福部食藥署許可證的查核紀錄；更正只限基本藥理事實，模型預測、證據等級與結論未改寫。「缺乏作用機轉資料」的句子已改為所列官方仿單或資料庫的節錄（附非官方翻譯與英文原文）。
 
 | 查核日期 | 項目 | 處理 | 依據 |
 |---------|------|------|------|
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L4」改為「證據等級 L5」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: aliskiren prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3fd2503-25ef-4660-a29a-f62c491e28fb) |
+| 2026-12-25 | 在台灣登記的臨床試驗 8 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

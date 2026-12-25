@@ -77,6 +77,30 @@ TxGNN 模型預測它可能對**消化性潰瘍穿孔 (peptic ulcer perforation)
 
 以上文獻均未直接評估 Vonoprazan 對消化性潰瘍穿孔的效果。
 
+<!-- review:begin tw-lt-20261225-vonoprazan-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Vonoprazan 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05191888](https://clinicaltrials.gov/study/NCT05191888) | 14-day PCAB-based High-dose Dual Therapy and14-day PCAB-based Triple Therapy vs 14-day PPI-based Reverse Hybrid Therapy | Phase 4 | Unknown | 906 | Kaohsiung Medical University Hospital | 2021-08-06 – 2024-12-31 |
+| [NCT05371249](https://clinicaltrials.gov/study/NCT05371249) | Vonoprazan-Based Triple Therapy in Comparison With Extended Sequential Therapy | Phase 4 | Completed | 628 | Fu Jen Catholic University Hospital | 2021-12-01 – 2024-02-28 |
+| [NCT06156085](https://clinicaltrials.gov/study/NCT06156085) | Fourteen-Day Vonoprazan-Based Dual Therapy With Amoxicillin as First-Line Helicobacter Pylori Treatment in Comparison With Extended Sequential Therapy | Phase 4 | Completed | 337 | Fu Jen Catholic University Hospital, Fu Jen Catholic University | 2023-11-14 – 2024-12-03 |
+| [NCT07576959](https://clinicaltrials.gov/study/NCT07576959) | Effect of Bismuth Add-on to Dual Therapy for Helicobacter Pylori Eradication | Phase 3 | Recruiting | 990 | National Taiwan University Hospital | 2026-04-08 – 2032-12-31 |
+| [NCT02388737](https://clinicaltrials.gov/study/NCT02388737) | Efficacy and Safety of Vonoprazan Compared to Lansoprazole in the Maintenance Treatment of Erosive Esophagitis | Phase 3 | Completed | 703 | Kaohsiung Medical University Chung-Ho Memorial Hospital · E-Da Hospital · Kaohsiung Chang Gung Memorial Hospital 等 8 家 | 2015-04-01 – 2018-12-31 |
+| [NCT02388724](https://clinicaltrials.gov/study/NCT02388724) | Efficacy and Safety of Oral Once-Daily Vonoprazan (TAK-438) in Participants With Erosive Esophagitis | Phase 3 | Completed | 481 | Kaohsiung Medical University Chung-Ho Memorial Hospital · E-Da Hospital · Kaohsiung Chang Gung Memorial Hospital 等 9 家 | 2015-03-24 – 2017-07-27 |
+| [NCT06811207](https://clinicaltrials.gov/study/NCT06811207) | Comparison of the Efficacies of Two Novel Dose Dual Therapies in the First-line Helicobacter Pylori Eradication | Phase 3 | Unknown | 300 | Kaohsiung Chang Gung Memorial Hospital | 2025-02-01 – 2025-02-28 |
+| [NCT07358130](https://clinicaltrials.gov/study/NCT07358130) | Efficacies of Bismuth-amoxicillin-vonoprazan Triple Therapy and Bismuth Quadruple Therapy | N/A | Recruiting | 552 | Kaohsiung Medical University Hospital | 2025-10-21 – 2027-12-31 |
+| [NCT06349486](https://clinicaltrials.gov/study/NCT06349486) | Efficacies of Bismuth-amoxicillin-vonoprazan Triple Therapy, Vonoprazan-amoxicillin Dual Therapy and Proton Pump Inhibitor-based Standard Triple Thera… | N/A | Recruiting | 390 | Kaohsiung Medical University Hospital | 2023-11-28 – 2026-12-31 |
+| [NCT07130253](https://clinicaltrials.gov/study/NCT07130253) | Efficacy of Vonoprazan-based Rescue Therapy for H. Pylori Eradication | N/A | Not Yet Recruiting | 220 | National Taiwan University Hospital | 2025-08-18 – 2030-06-30 |
+| [NCT07437768](https://clinicaltrials.gov/study/NCT07437768) | Vonoprazan Test for PPI Refractory GERD | N/A | Enrolling By Invitation | 100 | Fu Jen Catholic University Hospital | 2025-12-24 – 2026-10-28 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 11 筆，表上列出 11 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-vonoprazan-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -150,6 +174,7 @@ TxGNN 模型預測它可能對**消化性潰瘍穿孔 (peptic ulcer perforation)
 | 2026-10-03 | 快速總覽「許可證數：1 張」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Voquezna (vonoprazan fumarate) prescribing information, Phathom Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0cc52ac5-77ec-4d66-a770-762a1a960914) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 3 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 11 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

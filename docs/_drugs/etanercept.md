@@ -69,6 +69,31 @@ TxGNN 模型預測它可能對**尾骨過度活動 (hypermobility of coccyx)** �
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-etanercept-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Etanercept 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02092467](https://clinicaltrials.gov/study/NCT02092467) | Safety Study Of Tofacitinib Versus Tumor Necrosis Factor (TNF) Inhibitor In Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 4372 | China Medical University Hospital · Changhua Christian Hospital · Buddhist Dalin Tzu Chi General Hospital 等 4 家 | 2014-03-14 – 2020-07-22 |
+| [NCT00565409](https://clinicaltrials.gov/study/NCT00565409) | Study Comparing Etanercept in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 834 | Pfizer Investigational Site | 2008-03 – 2011-05 |
+| [NCT00245960](https://clinicaltrials.gov/study/NCT00245960) | Study Evaluating Etanercept on Skin and Joint Disease in Psoriatic Arthritis | Phase 4 | Completed | 752 | Chang Gung Memorial Hospital-Kaohsiung · National Taiwan University Hospital | 2005-12-27 – 2008-03-29 |
+| [NCT01578850](https://clinicaltrials.gov/study/NCT01578850) | Study Conducted in Subjects With Rheumatoid Arthritis Who Have Moderate to Severe Disease Activity Despite Methotrexate Therapy With or Without Other… | Phase 4 | Completed | 491 | Cathay General Hospital · Buddhist Tzu Chi General Hospital - Dalin Branch · China Medical University Hospital, Division of Rheumatology, Allergy and Immunology 等 1 家 | 2012-07 – 2015-03 |
+| [NCT00422227](https://clinicaltrials.gov/study/NCT00422227) | Study Comparing Etanercept With Usual DMARD Therapy in Subjects With Rheumatoid Arthritis in the Asia Pacific Region | Phase 4 | Completed | 300 | Kaohsiung City · Taipei | 2007-06 – 2009-03 |
+| [NCT00663052](https://clinicaltrials.gov/study/NCT00663052) | Study Evaluating Etanercept for the Treatment of Moderate to Severe Psoriasis | Phase 4 | Completed | 273 | Pfizer Investigational Site | 2008-06 – 2010-01 |
+| [NCT02509026](https://clinicaltrials.gov/study/NCT02509026) | Etanercept Withdrawal And Retreament Study In Subjects With Nr-ax SpA | Phase 4 | Completed | 210 | Kaohsiung Medical University Hospital · Chung Shan Medical University Hospital · Chung Shan Medical University 等 1 家 | 2015-09-24 – 2019-09-06 |
+| [NCT02489760](https://clinicaltrials.gov/study/NCT02489760) | Etanercept Versus Adalimumab in the Treatment of Patients With Ankylosing Spondylitis. A Switch Study | Phase 4 | Unknown | 30 | Chung Shan Medical University Hospital | 2008-07 – 2016-10 |
+| [NCT01764997](https://clinicaltrials.gov/study/NCT01764997) | An Evaluation of Sarilumab Plus Methotrexate Compared to Etanercept Plus Methotrexate in RA Patients Not Responding to Adalimumab Plus Methotrexate | Phase 3 | Terminated | 776 | Investigational Site Number 158010 · Investigational Site Number 158004 · Investigational Site Number 158012 等 2 家 | 2013-04 – 2015-01 |
+| [NCT02308163](https://clinicaltrials.gov/study/NCT02308163) | A Study to Evaluate Safety and Efficacy of ASP015K in Patients With Rheumatoid Arthritis (RA) Who Had an Inadequate Response to DMARDs | Phase 3 | Completed | 509 | TW00708 · TW00709 · TW00704 等 7 家 | 2014-08-08 – 2017-11-22 |
+| [NCT01258738](https://clinicaltrials.gov/study/NCT01258738) | Study Comparing Etanercept (ETN) Against a Placebo for Etanercept on a Background Nonsteroidal Anti Inflammatory Drug (NSAIDs) in the Treatment of Ear… | Phase 3 | Completed | 225 | Chung-Ho Memorial Hospital, Kaohsiung Medical University · Chung Shan Medical University Hospital · Taipei Veterans General Hospital | 2011-02 – 2014-10 |
+| [NCT03792841](https://clinicaltrials.gov/study/NCT03792841) | Safety, Tolerability, Pharmacokinetics, and Efficacy of Acapatamab in Subjects With mCRPC | Phase 1 | Terminated | 212 | Linkou Chang Gung Memorial Hospital of Chang Gung Medical Foundation | 2019-02-05 – 2023-06-29 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 12 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-etanercept-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -148,6 +173,7 @@ TxGNN 模型預測它可能對**尾骨過度活動 (hypermobility of coccyx)** �
 | 2026-10-03 | 許可證字號、英文品名、持有者、日期不符 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 4 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

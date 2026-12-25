@@ -70,6 +70,31 @@ TxGNN 模型預測它可能對**體染色體隱性嚴重先天性嗜中性白血
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-ravulizumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Ravulizumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06291376](https://clinicaltrials.gov/study/NCT06291376) | Study of Ravulizumab in Immunoglobulin A Nephropathy (IgAN) | Phase 3 | Active Not Recruiting | 584 | Research Site | 2024-03-29 – 2030-07-18 |
+| [NCT05746559](https://clinicaltrials.gov/study/NCT05746559) | ARTEMIS: Ravulizumab to Protect Patients With CKD From CSA-AKI and MAKE | Phase 3 | Terminated | 555 | Research Site | 2023-04-06 – 2026-05-07 |
+| [NCT06830798](https://clinicaltrials.gov/study/NCT06830798) | Double-blind, Randomized, Placebo-controlled, Multicenter Study to Evaluate the Efficacy and Safety of Ravulizumab Administered Intravenously in Adult… | Phase 3 | Terminated | 279 | Research Site | 2025-05-19 – 2026-10-30 |
+| [NCT02946463](https://clinicaltrials.gov/study/NCT02946463) | ALXN1210 (Ravulizumab) Versus Eculizumab in Complement Inhibitor Treatment-Naïve Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) | Phase 3 | Completed | 272 | Research Site | 2016-12-12 – 2023-02-28 |
+| [NCT05133531](https://clinicaltrials.gov/study/NCT05133531) | A Study to Evaluate How Safe Pozelimab + Cemdisiran Combination Therapy is and How Well it Works in Adult Patients With Paroxysmal Nocturnal Hemoglobi… | Phase 3 | Completed | 202 | China Medical University Hospital · Chang Gung Memorial Hospital - Linkou Branch · Changhua Christian Hospital 等 6 家 | 2022-08-01 – 2026-10-29 |
+| [NCT04558918](https://clinicaltrials.gov/study/NCT04558918) | Study of Efficacy and Safety of Twice Daily Oral LNP023 in Adult PNH Patients With Residual Anemia Despite Anti-C5 Antibody Treatment | Phase 3 | Completed | 97 | Novartis Investigative Site | 2021-01-25 – 2023-03-06 |
+| [NCT02949128](https://clinicaltrials.gov/study/NCT02949128) | Study of ALXN1210 in Complement Inhibitor Treatment-Naïve Adult and Adolescent Participants With Atypical Hemolytic Uremic Syndrome (aHUS) | Phase 3 | Completed | 58 | Clinical Trial Site | 2017-01-11 – 2023-01-24 |
+| [NCT04999020](https://clinicaltrials.gov/study/NCT04999020) | Ravulizumab Versus Placebo in Adult Participants With Dermatomyositis | Phase 2/3 | Terminated | 38 | Research Site | 2021-11-19 – 2024-05-08 |
+| [NCT07024563](https://clinicaltrials.gov/study/NCT07024563) | Study of Ravulizumab in Pediatric Participants With Primary IgAN | Phase 3 | Recruiting | 36 | Research Site | 2025-06-14 – 2030-04-19 |
+| [NCT04743804](https://clinicaltrials.gov/study/NCT04743804) | Ravulizumab in Thrombotic Microangiopathy Associated With a Trigger | Phase 3 | Terminated | 16 | Research Site | 2021-06-29 – 2022-12-22 |
+| [NCT04564339](https://clinicaltrials.gov/study/NCT04564339) | Study of Ravulizumab in Proliferative Lupus Nephritis (LN) or Immunoglobulin A Nephropathy (IgAN) | Phase 2 | Terminated | 123 | Research Site | 2021-01-19 – 2025-08-18 |
+| [NCT02605993](https://clinicaltrials.gov/study/NCT02605993) | Open-label, Multiple Ascending Dose Study of Ravulizumab (ALXN1210) in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) | Phase 2 | Completed | 26 | Clinical Trial Site | 2016-01-04 – 2022-01-12 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 12 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-ravulizumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -141,6 +166,7 @@ TxGNN 模型預測它可能對**體染色體隱性嚴重先天性嗜中性白血
 | 2026-10-03 | 許可證數寫 15 張 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Ultomiris (ravulizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

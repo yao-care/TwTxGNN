@@ -84,6 +84,25 @@ TxGNN 模型預測它可能對**肝性紫質症 (Hepatic Porphyria)** 有效，�
 
 ---
 
+<!-- review:begin tw-lt-20261225-allopurinol-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Allopurinol 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT05586971](https://clinicaltrials.gov/study/NCT05586971) | Tigulixostat, Phase 3 Study, Allopurinol Controlled in Gout Patients | Phase 3 | Completed | 2202 | Chang Gung Medical Foundation - Kaohsiung Chang Gung Memorial Hospital · Chung Shan Medical University Hospital · China Medical University Hospital 等 3 家 | 2023-03-30 – 2025-05-06 |
+| [NCT05818085](https://clinicaltrials.gov/study/NCT05818085) | Phase 2b/3 Study to Assess ABP-671 a Novel URAT1 Inhibitor in Participants With Gout | Phase 2/3 | Completed | 300 | Buddhist Dalin Tzu Chi General Hospital · Chang Gung Memorial Hospital CGMH · Chung Shan Medical Univ. Hospital 等 2 家 | 2023-08-11 – 2025-03-30 |
+| [NCT01736514](https://clinicaltrials.gov/study/NCT01736514) | A Study to Evaluate Safety and Efficacy of Oral Febuxostat in Patients With Gout | Phase 3 | Completed | 109 | Kaohsiung City · Linkou District · Taichung 等 1 家 | 2011-03 – 2012-02 |
+| [NCT06276556](https://clinicaltrials.gov/study/NCT06276556) | Extension Study of ABP-671 in Participants With Gout | Phase 2/3 | Terminated | 43 | Buddhist Dalin Tzu Chi General Hospital · Chang Gung Memorial Hospital CGMH · Chung Shan Medical Univ. Hospital 等 2 家 | 2024-04-22 – 2024-09-05 |
+| [NCT00819585](https://clinicaltrials.gov/study/NCT00819585) | A Study of the Efficacy of Canakinumab in Prevention of Acute Flares in Chronic Gout Patients Initiating Allopurinol Therapy (Core Study) and a Long-t… | Phase 2 | Completed | 432 | Novartis Investigative site | 2008-12 – 2010-08 |
+| [NCT05253833](https://clinicaltrials.gov/study/NCT05253833) | Phase 2 to Assess Efficacy and Safety in AR882 Alone or in Combination With Allopurinol in Patients With Tophaceous Gout | Phase 2 | Completed | 42 | Arthrosi Investigative Site (303) | 2022-08-12 – 2024-10-28 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 6 筆，表上列出 6 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-allopurinol-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -164,6 +183,7 @@ TxGNN 模型預測它可能對**肝性紫質症 (Hepatic Porphyria)** 有效，�
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L5，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L3）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Aloprim (allopurinol) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10cc918f-aa44-415b-932d-2404695ac449) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 42 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 6 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

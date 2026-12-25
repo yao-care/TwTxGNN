@@ -93,6 +93,30 @@ TxGNN 模型預測它可能對**支氣管炎 (Bronchitis)** 有效，但目前**
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-polyethylene_glycol_400-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Polyethylene Glycol 400 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00773513](https://clinicaltrials.gov/study/NCT00773513) | A Study to Assess All-Cause Mortality and Cardiovascular Morbidity in Participants With Chronic Kidney Disease (CKD) on Dialysis and Those Not on Rena… | Phase 4 | Completed | 2825 | Chang Gung Medical Fundation Kaohsiung Branch; Nephrology · National Taiwan Uni Hospital; Nephrology Dept | 2008-12-12 – 2017-07-27 |
+| [NCT01156363](https://clinicaltrials.gov/study/NCT01156363) | A Study of Monthly Subcutaneous or Intravenous Mircera in Dialysis Patients With Chronic Renal Anaemia | Phase 4 | Completed | 86 | Kaohsiung City · New Taiepei City · Taichung | 2010-10 – 2013-01 |
+| [NCT00090753](https://clinicaltrials.gov/study/NCT00090753) | A Study of Intravenous or Subcutaneous Methoxy Polyethylene Glycol-Epoetin Beta (RO0503821, Mircera) in Chronic Kidney Disease Patients With Renal Ane… | Phase 3 | Completed | 1228 | Taichung · Taipei | 2004-10 – 2009-12 |
+| [NCT01287585](https://clinicaltrials.gov/study/NCT01287585) | Ph 3 ADI-PEG 20 Versus Placebo in Subjects With Advanced Hepatocellular Carcinoma Who Have Failed Prior Systemic Therapy | Phase 3 | Completed | 636 | CGMHCY · Kaohsiung Medical University Chung-Ho Memorial Hospital · Chang Gung Medical Foundation-Kaohsiung 等 8 家 | 2011-07 – 2015-07 |
+| [NCT00077623](https://clinicaltrials.gov/study/NCT00077623) | A Study of Subcutaneous Mircera for the Treatment of Anemia in Dialysis Patients. | Phase 3 | Completed | 572 | Taichung · Taipei | 2004-03 – 2005-09 |
+| [NCT03992365](https://clinicaltrials.gov/study/NCT03992365) | Study of the Efficacy and Safety of Quiklean® and Klean-Prep With Dulcolax® for the Bowel Preparation Prior to Colonoscopy | Phase 3 | Completed | 472 | China Medical University Hospital | 2019-06-10 – 2020-01-15 |
+| [NCT00081484](https://clinicaltrials.gov/study/NCT00081484) | A Study of Intravenous or Subcutaneous Mircera for the Treatment of Anemia in Dialysis Patients | Phase 3 | Completed | 336 | Kaohsiung City · Taichung · Taipei | 2004-06 – 2006-03 |
+| [NCT00559273](https://clinicaltrials.gov/study/NCT00559273) | A Study of Subcutaneous Mircera Once Monthly in the Treatment of Anemia in Participants With Chronic Kidney Disease Not on Dialysis | Phase 3 | Completed | 307 | Taichung · Taipei | 2007-12 – 2009-10 |
+| [NCT02657564](https://clinicaltrials.gov/study/NCT02657564) | Renal Safety of Bowel Preparation With Polyethylene Glycol | N/A | Completed | 1237 | Evergreen General Hospital | 2016-01-01 – 2017-06-30 |
+| [NCT03248726](https://clinicaltrials.gov/study/NCT03248726) | Comparing Single-dose Low-volume PEG Plus Bisacodyl vs. Split-dose PEG for Bowel Preparation in Morning Colonoscopy | N/A | Completed | 122 | Wanfang Hospital | 2017-07-14 – 2019-09-30 |
+| [NCT00155415](https://clinicaltrials.gov/study/NCT00155415) | A Prospective Single-Blinded Randomized Trial Comparing Colonoscopic Preparation at Different Time | N/A | Completed | 120 | National Taiwan University Hospital | 2005-04 – 2005-09 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 11 筆，表上列出 11 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-polyethylene_glycol_400-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -175,6 +199,7 @@ TxGNN 模型預測它可能對**支氣管炎 (Bronchitis)** 有效，但目前**
 | 2026-11-25 | description 的原適應症取自 PEG 4000 許可證 | 頁面描述（description）更正：原「原適應症：成人和八歲及以上兒童便秘的症狀治療」→「原適應症：暫時緩解因眼睛乾澀所引起之灼熱感與刺激感（人工淚液複方）」 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-11-24；2026-11-25 程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-25 | 推論以便秘為本藥的適應症 | 加註 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-11-24；2026-11-25 程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 3 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 11 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

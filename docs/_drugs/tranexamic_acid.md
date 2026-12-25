@@ -82,6 +82,31 @@ TxGNN 模型預測它可能與**無月經 (Amenorrhea)** 相關，但目前**沒
 
 ---
 
+<!-- review:begin tw-lt-20261225-tranexamic_acid-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Tranexamic Acid 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02458729](https://clinicaltrials.gov/study/NCT02458729) | The Blood Saving Effect of Tranexamic Acid in Total Knee Arthroplasty With Rivaroxaban as Thromboprophylaxis | Phase 4 | Completed | 294 | Kaohsiung Chang Gung Memorial Hospital | 2012-08 – 2014-07 |
+| [NCT06109155](https://clinicaltrials.gov/study/NCT06109155) | The Effect of ACT and Tranexamic Acid on Bleeding in Cardiac Surgery | Phase 4 | Recruiting | 150 | Taichung Veterans General Hospital | 2024-02-08 – 2026-12-31 |
+| [NCT05504577](https://clinicaltrials.gov/study/NCT05504577) | Kaolin-based Hemostatic Gauze in Total Knee Arthroplasty | Phase 4 | Completed | 140 | Kaohsiung Chang Gung Memorial Hospital | 2022-03-16 – 2023-10-31 |
+| [NCT02453802](https://clinicaltrials.gov/study/NCT02453802) | Comparison of Topical and Infusion Tranexamic Acid After Total Knee Arthroplasty | Phase 4 | Unknown | 90 | Kaohsiung Chang Gung Memorial Hospital | 2015-06 – 2016-05 |
+| [NCT02865174](https://clinicaltrials.gov/study/NCT02865174) | Topical Tranexamic Acid and Floseal® in Total Knee Arthroplasty | Phase 4 | Unknown | 90 | Kaohsiung Chang Gung Memorial Hospital | 2016-09 – 2017-08 |
+| [NCT03623789](https://clinicaltrials.gov/study/NCT03623789) | Blood-saving Effect of Combined Intravenous Tranexamic Acid With Topical Floseal® Application Total Hip Arthroplasty | Phase 4 | Unknown | 90 | Kaohsiung Chang Gung Memorial Hospital | 2018-08-15 – 2020-07-31 |
+| [NCT03328832](https://clinicaltrials.gov/study/NCT03328832) | Combined Topical Tranexamic Acid With Floseal® in Total Knee Arthroplasty | Phase 4 | Completed | 70 | Kaohsiung Chang Gung Memorial Hospital | 2017-09-12 – 2018-12-30 |
+| [NCT00308880](https://clinicaltrials.gov/study/NCT00308880) | Tranexamic Acid and Head and Neck Surgery Patients | Phase 3 | Unknown | 80 | Taichung Veterans General Hospital | 2006-03 – 2007-03 |
+| [NCT03385928](https://clinicaltrials.gov/study/NCT03385928) | STOP-MSU: Stopping Haemorrhage With Tranexamic Acid for Hyperacute Onset Presentation Including Mobile Stroke Units | Phase 2 | Completed | 201 | E-DA Hospital · China Medical University Hospital · National Taiwan University Hospital | 2018-03-19 – 2023-05-28 |
+| [NCT03580018](https://clinicaltrials.gov/study/NCT03580018) | Intraarticular Injection of Tranexamic Acid Reduced Postoperative Hemarthrosis in Arthroscopic Anterior Cruciate Ligament Reconstruction | N/A | Completed | 320 | Hsiao-Li | 2017-06-01 – 2018-05-31 |
+| [NCT06280456](https://clinicaltrials.gov/study/NCT06280456) | Tranexamic Acid Injection With Different Drainage Clamping Time After Anterior Cruciate Ligament Reconstruction | N/A | Completed | 150 | Taipei Veterans General Hospital | 2022-09-05 – 2023-02-05 |
+| [NCT04025736](https://clinicaltrials.gov/study/NCT04025736) | Arthroscopic Shoulder Surgery With Administration of Intravenous Tranexamic Acid | N/A | Completed | 72 | National Cheng Kung University Hospital | 2017-06-07 – 2018-02-28 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 15 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-tranexamic_acid-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -166,6 +191,7 @@ TxGNN 模型預測它可能與**無月經 (Amenorrhea)** 相關，但目前**沒
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L4」改為「證據等級 L5」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Cyklokapron (tranexamic acid) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 64 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

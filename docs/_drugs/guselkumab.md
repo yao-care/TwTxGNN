@@ -70,6 +70,31 @@ IL-23/IL-17 訊號可能影響破骨細胞生成，所以理論上可能與骨�
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-guselkumab-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Guselkumab 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04929210](https://clinicaltrials.gov/study/NCT04929210) | A Study of Guselkumab Administered Subcutaneously in Bio-naive Participants With Active Psoriatic Arthritis Axial Disease | Phase 4 | Active Not Recruiting | 411 | National Taiwan University Hospital · National Cheng Kung University Hospital · Linkou Chang Gung Memorial Hospital | 2021-08-30 – 2027-04-13 |
+| [NCT03466411](https://clinicaltrials.gov/study/NCT03466411) | A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2/3 | Active Not Recruiting | 1409 | Chang-Hua Christian Hospital · China Medical University Hospital · National Taiwan University Hospital 等 1 家 | 2018-04-13 – 2028-01-28 |
+| [NCT04033445](https://clinicaltrials.gov/study/NCT04033445) | A Study of Guselkumab in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 2/3 | Active Not Recruiting | 1064 | Chang-Hua Christian Hospital · Taichung Veterans General Hospital · National Taiwan University Hospital 等 1 家 | 2019-09-26 – 2027-07-16 |
+| [NCT04882098](https://clinicaltrials.gov/study/NCT04882098) | A Study of Guselkumab in Participants With Active Psoriatic Arthritis | Phase 3 | Active Not Recruiting | 1054 | National Taiwan University Hospital 1 · Kaohsiung Veterans General Hospital · Chang Gung Medical Foundation 等 5 家 | 2021-06-17 – 2027-10-06 |
+| [NCT02203032](https://clinicaltrials.gov/study/NCT02203032) | A Study of Guselkumab in Participants With Moderate to Severe Plaque-type Psoriasis and an Inadequate Response to Ustekinumab | Phase 3 | Completed | 872 | Taichung · Tainan · Taipei 等 1 家 | 2014-10-07 – 2016-05-24 |
+| [NCT02207231](https://clinicaltrials.gov/study/NCT02207231) | A Study of Guselkumab in the Treatment of Participants With Moderate to Severe Plaque-Type Psoriasis | Phase 3 | Completed | 837 | Kaohsiung City · Taichung · Tainan 等 2 家 | 2014-11-26 – 2020-06-17 |
+| [NCT03158285](https://clinicaltrials.gov/study/NCT03158285) | A Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Participants With Active Psoriatic Arthritis | Phase 3 | Completed | 741 | Hualien Tzu Chi Hospital · Chang Gung Memorial Hospital Kaohsiung Branch · National Cheng Kung University Medical Center 等 2 家 | 2017-07-12 – 2020-11-10 |
+| [NCT07577856](https://clinicaltrials.gov/study/NCT07577856) | A Study of JNJ-78934804 in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Recruiting | 644 | Taichung Veterans General Hospital · National Cheng Kung University Hospital · National Taiwan University Hospital 等 2 家 | 2026-05-23 – 2030-10-16 |
+| [NCT07577843](https://clinicaltrials.gov/study/NCT07577843) | A Study of JNJ-78934804 in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Recruiting | 460 | National Cheng Kung University Hospital · National Taiwan University Hospital · Linkou Chang Gung Memorial Hospital 等 1 家 | 2026-05-22 – 2030-07-12 |
+| [NCT05528510](https://clinicaltrials.gov/study/NCT05528510) | A Study of Guselkumab Therapy in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Active Not Recruiting | 418 | China Medical University Hospital · Taichung Veterans General Hospital · National Taiwan University Hospital 等 1 家 | 2022-09-13 – 2028-10-06 |
+| [NCT03162796](https://clinicaltrials.gov/study/NCT03162796) | A Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Participants With Active Psoriatic Arthritis Including Those P… | Phase 3 | Completed | 383 | Hualien Tzu Chi Hospital · Kaohsiung Veterans General Hospital · Chang Gung Memorial Hospital Kaohsiung Branch 等 5 家 | 2017-08-24 – 2019-11-18 |
+| [NCT05197049](https://clinicaltrials.gov/study/NCT05197049) | A Study of Guselkumab Subcutaneous Therapy in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Active Not Recruiting | 350 | Kaohsiung Medical University Chung Ho Memorial Hospital · China Medical University Hospital · National Taiwan University Hospital, Division of Infectious Diseases 等 2 家 | 2022-01-19 – 2028-03-27 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 17 筆，表上列出 12 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-guselkumab-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -142,6 +167,7 @@ IL-23/IL-17 訊號可能影響破骨細胞生成，所以理論上可能與骨�
 | 2026-10-03 | 許可證數「8 張」 | 已由程式化許可證表取代（原為更正） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案 36_5.json，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tremfya (guselkumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6dc9ae-1c4c-42d9-87aa-c315ecc51b56) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 12 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

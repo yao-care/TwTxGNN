@@ -73,6 +73,28 @@ TxGNN 模型預測它可能對**痲瘋病 (leprosy)** 有效，但目前**沒有
 
 目前無相關文獻
 
+<!-- review:begin tw-lt-20261225-enfortumab_vedotin-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Enfortumab Vedotin 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT07720284](https://clinicaltrials.gov/study/NCT07720284) | An Open-label Study to Investigate the Efficacy and Safety of Dato-DXd + Rilvegostomig vs SoC in Adult Participants With High-risk MIUC | Phase 3 | Recruiting | 915 | Research Site | 2026-07-16 – 2032-11-23 |
+| [NCT04223856](https://clinicaltrials.gov/study/NCT04223856) | Enfortumab Vedotin and Pembrolizumab vs. Chemotherapy Alone in Untreated Locally Advanced or Metastatic Urothelial Cancer | Phase 3 | Active Not Recruiting | 886 | Site TW88603 · Site TW88602 · Site TW88607 等 4 家 | 2020-03-30 – 2028-03-01 |
+| [NCT04700124](https://clinicaltrials.gov/study/NCT04700124) | Perioperative Enfortumab Vedotin (EV) Plus Pembrolizumab (MK-3475) Versus Neoadjuvant Chemotherapy for Cisplatin-Eligible Muscle Invasive Bladder Canc… | Phase 3 | Active Not Recruiting | 808 | Chang Gung Memorial Hospital at Kaohsiung ( Site 1203) · China Medical University Hospital ( Site 1202) · Taipei Veterans General Hospital ( Site 1201) | 2021-04-21 – 2028-05-18 |
+| [NCT04960709](https://clinicaltrials.gov/study/NCT04960709) | Treatment Combination of Durvalumab, Tremelimumab and Enfortumab Vedotin or Durvalumab and Enfortumab Vedotin in Patients With Muscle Invasive Bladder… | Phase 3 | Active Not Recruiting | 712 | Research Site | 2021-08-05 – 2028-09-08 |
+| [NCT03474107](https://clinicaltrials.gov/study/NCT03474107) | A Study to Evaluate Enfortumab Vedotin Versus (vs) Chemotherapy in Subjects With Previously Treated Locally Advanced or Metastatic Urothelial Cancer (… | Phase 3 | Completed | 608 | Site TW88602 · Site TW88605 · Site TW88606 等 3 家 | 2018-06-27 – 2025-11-27 |
+| [NCT07566156](https://clinicaltrials.gov/study/NCT07566156) | Enfortumab Vedotin in Combination With Pembrolizumab vs. Concurrent Chemoradiotherapy (cCRT) in People With Muscle Invasive Bladder Cancer (EV-309) | Phase 3 | Recruiting | 390 | Site TW01117 · Site TW01136 | 2026-05-11 – 2032-02-29 |
+| [NCT03869190](https://clinicaltrials.gov/study/NCT03869190) | Study Evaluating the Efficacy and Safety of Multiple Immunotherapy-Based Treatments and Combinations in Patients With Urothelial Carcinoma (MORPHEUS-U… | Phase 1/2 | Terminated | 272 | Kaohsiung Medical University Chung-Ho Memorial Hospital | 2019-06-01 – 2025-12-22 |
+| [NCT07890714](https://clinicaltrials.gov/study/NCT07890714) | A Study of Dato-DXd in Participants With Solid Tumors [TROPION-PanTumor04 (TP04)] | Phase 1/2 | Recruiting | 268 | TCVGH (Taichung Veterans General Hospital) | 2026-10-16 – 2030-01-31 |
+| [NCT06483334](https://clinicaltrials.gov/study/NCT06483334) | A Study of Efficacy and Safety of Sacituzumab Tirumotecan (MK-2870) Plus Enfortumab Vedotin (EV) With and Without Pembrolizumab in Advanced Urothelial… | Phase 1/2 | Active Not Recruiting | 38 | National Cheng Kung University Hospital-Clinical Trial Center ( Site 4803) | 2024-07-17 – 2028-03-31 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 9 筆，表上列出 9 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-enfortumab_vedotin-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -151,6 +173,7 @@ TxGNN 模型預測它可能對**痲瘋病 (leprosy)** 有效，但目前**沒有
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Padcev Ejfv (enfortumab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5631d3e-4604-4363-8f20-11dfc5a4a8ed) |
 | 2026-11-25 | 「原適應症」混入 pembrolizumab（吉舒達）的黑色素瘤適應症 | 更正 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-11-24；2026-11-25 程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 9 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

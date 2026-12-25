@@ -94,6 +94,23 @@ TxGNN 模型預測它可能對**先天性魚鱗癬樣紅皮症 (Congenital Ichth
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-povidone-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Povidone 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT06880445](https://clinicaltrials.gov/study/NCT06880445) | Different Perineal Preparations Before Vaginal Birth to Maternal/Neonatal Infections and Cost Effectiveness | N/A | Completed | 320 | Far Eastern Memorial Hospital | 2024-11-30 – 2025-07-01 |
+| [NCT07887074](https://clinicaltrials.gov/study/NCT07887074) | Essential Oil Mouthwash - Oral Hygiene | N/A | Completed | 150 | An Nan Hospital, China Medical University, Tainan, Taiwan. | 2025-04-12 – 2026-10-12 |
+| [NCT06284174](https://clinicaltrials.gov/study/NCT06284174) | Effectiveness of Povidone-Iodine Versus Chlorhexidine Gluconate Solutions in Reducing Microbial Contamination in Spinal Surgery Wounds During Intraope… | N/A | Recruiting | 105 | National Cheng Kung University Hospital | 2021-01-01 – 2025-05-31 |
+| [NCT04249570](https://clinicaltrials.gov/study/NCT04249570) | Efficacy of Gastrostomy Tube Coated With Povidone-iodine for Reducing Peristomal Infection Rate After PEG Insertion | N/A | Unknown | 90 | Taipei Veterans General Hospital, Taiwan | 2014-04 – 2020-07 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 4 筆，表上列出 4 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-povidone-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -179,6 +196,7 @@ TxGNN 模型預測它可能對**先天性魚鱗癬樣紅皮症 (Congenital Ichth
 | 2026-10-16 | 安全性把碘吸收與甲狀腺風險算給 povidone | 加註 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-16 | 推論以消毒殺菌為前提 | 加註 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-09-29；2026-10-16 逐號程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 4 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

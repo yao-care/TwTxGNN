@@ -68,6 +68,23 @@ TxGNN 模型預測它可能對**會厭腫瘤 (epiglottis neoplasm)** 有效，�
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-niraparib-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Niraparib 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03748641](https://clinicaltrials.gov/study/NCT03748641) | A Study of Niraparib in Combination With Abiraterone Acetate and Prednisone Versus Abiraterone Acetate and Prednisone for Treatment of Participants Wi… | Phase 3 | Active Not Recruiting | 765 | Kaohsiung Medical University Chung Ho Memorial Hospital · China Medical University Hospital · Taichung Veterans General Hospital 等 5 家 | 2019-01-25 – 2027-12-31 |
+| [NCT04497844](https://clinicaltrials.gov/study/NCT04497844) | A Study of Niraparib in Combination With Abiraterone Acetate and Prednisone Versus Abiraterone Acetate and Prednisone for the Treatment of Participant… | Phase 3 | Active Not Recruiting | 696 | Kaohsiung Medical University Chung Ho Memorial Hospital · Kaohsiung Chang Gung Memorial Hospital · China Medical University Hospital 等 5 家 | 2020-09-23 – 2027-11-01 |
+| [NCT02854436](https://clinicaltrials.gov/study/NCT02854436) | An Efficacy and Safety Study of Niraparib in Men With Metastatic Castration-Resistant Prostate Cancer and DNA-Repair Anomalies | Phase 2 | Completed | 289 | Kaohsiung City · Taichung · Tainan 等 2 家 | 2016-08-31 – 2023-08-16 |
+| [NCT03869190](https://clinicaltrials.gov/study/NCT03869190) | Study Evaluating the Efficacy and Safety of Multiple Immunotherapy-Based Treatments and Combinations in Patients With Urothelial Carcinoma (MORPHEUS-U… | Phase 1/2 | Terminated | 272 | Kaohsiung Medical University Chung-Ho Memorial Hospital | 2019-06-01 – 2025-12-22 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 4 筆，表上列出 4 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-niraparib-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -159,6 +176,7 @@ Niraparib 為抗腫瘤藥物（PARP 抑制劑，屬標靶藥物）。
 | 2026-10-03 | 「原適應症」只寫 mCRPC | 報告重生後已無此錯誤（2026-10-15：新報告「原適應症」列為 niraparib 單方許可證的卵巢癌維持治療；原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 3 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 4 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

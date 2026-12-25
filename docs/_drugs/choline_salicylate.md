@@ -76,6 +76,21 @@ ChEMBL（EMBL-EBI）收錄的 Choline Salicylate 作用機轉（非官方翻譯�
 
 目前無相關文獻。
 
+<!-- review:begin tw-lt-20261225-choline_salicylate-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Choline Salicylate 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03555487](https://clinicaltrials.gov/study/NCT03555487) | Clinical Value of 18F-FCH PET in Localizing Parathyroid Lesions: Comparison With MIBI Scan. | Phase 3 | Completed | 103 | National Taiwan Univeristy Hospital | 2015-05-05 – 2018-10-01 |
+| [NCT05291104](https://clinicaltrials.gov/study/NCT05291104) | Dietary Allowance of Methyl Donor Nutrients to Minimize Risks of Non-alcoholic Fatty Liver Progression | N/A | Completed | 51 | Taipei Hospital, Ministry of Health and Welfare | 2022-04-25 – 2024-07-31 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 2 筆，表上列出 2 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-choline_salicylate-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -156,6 +171,7 @@ ChEMBL（EMBL-EBI）收錄的 Choline Salicylate 作用機轉（非官方翻譯�
 | 2026-11-03 | rheumatoid arthritis（類風濕性關節炎）預測重審結果（已核准用途，撤回） | 重審：撤回，證據等級 本頁未列等級（僅在預測清單）→撤回（已核准用途，不列新適應症等級） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-12-01 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 2 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

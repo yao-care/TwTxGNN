@@ -109,6 +109,29 @@ fludarabine 在骨髓瘤中的角色，主要是作為異體幹細胞移植的�
 | [1415309](https://pubmed.ncbi.nlm.nih.gov/1415309/) | 1992 | 回顧 | Am J Med | 骨髓瘤與 CLL 的異同 |
 | [31058154](https://pubmed.ncbi.nlm.nih.gov/31058154/) | 2019 | 回顧 | Front Med | [18F]-Fludarabine 用於血液惡性腫瘤的 PET 影像 |
 
+<!-- review:begin tw-lt-20261225-fludarabine-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Fludarabine 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT07764978](https://clinicaltrials.gov/study/NCT07764978) | Study of AZD0120 in Newly Diagnosed Multiple Myeloma Ineligible for ASCT | Phase 3 | Recruiting | 750 | Research Site | 2026-06-26 – 2034-05-12 |
+| [NCT06615479](https://clinicaltrials.gov/study/NCT06615479) | A Study to Compare the Efficacy and Safety of BMS-986393 Versus Standard Regimens in Adult Participants With Relapsed or Refractory and Lenalidomide-e… | Phase 3 | Recruiting | 440 | National Taiwan University Cancer Center (NTUCC) · China Medical University Hospital · National Taiwan University Hospital 等 1 家 | 2025-03-12 – 2032-06-22 |
+| [NCT02421939](https://clinicaltrials.gov/study/NCT02421939) | A Study of ASP2215 Versus Salvage Chemotherapy in Patients With Relapsed or Refractory Acute Myeloid Leukemia (AML) With FMS-like Tyrosine Kinase (FLT… | Phase 3 | Completed | 371 | Site TW88606 · Site TW88604 · Site TW88608 等 7 家 | 2015-10-20 – 2025-02-25 |
+| [NCT01564784](https://clinicaltrials.gov/study/NCT01564784) | A Study Of Inotuzumab Ozogamicin Versus Investigator's Choice Of Chemotherapy In Patients With Relapsed Or Refractory Acute Lymphoblastic Leukemia | Phase 3 | Completed | 326 | Chang Gung Medical Foundation, Kaohsiung Branch · National Taiwan University Hospital | 2012-08-02 – 2017-01-04 |
+| [NCT05624554](https://clinicaltrials.gov/study/NCT05624554) | A Study of Nemtabrutinib vs Chemoimmunotherapy for Participants With Previously Untreated Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL… | Phase 3 | Active Not Recruiting | 300 | Chang Gung Memorial Hospital at Kaohsiung-Division of Hematology and Oncology ( Site 4700) · National Cheng Kung University Hospital ( Site 4701) · National Taiwan University Hospital ( Site 4704) | 2023-03-16 – 2031-03-17 |
+| [NCT06415487](https://clinicaltrials.gov/study/NCT06415487) | ACE2016 in Adult Subjects With Locally Advanced or Metastatic Solid Tumors Expressing Epidermal Growth Factor Receptor (EGFR) | Phase 1 | Recruiting | 30 | Taipei Veterans General Hospital · Chang Gung Medical Foundation Linkou · Taipei Medical University-Shuang Ho Hospital 等 2 家 | 2024-08-22 – 2027-03-27 |
+| [NCT05653271](https://clinicaltrials.gov/study/NCT05653271) | ACE1831 in Adult Subjects With Relapsed/ Refractory CD20-expressing B-cell Malignancies | Phase 1 | Completed | 16 | Kaohsiung Chang-Gung Memorial Hospital · National Cheng Kung University Hospital · National Taiwan University Hospital 等 4 家 | 2023-01-21 – 2026-03-31 |
+| [NCT04319757](https://clinicaltrials.gov/study/NCT04319757) | ACE1702 in Subjects With Advanced or Metastatic HER2-expressing Solid Tumors | Phase 1 | Completed | 12 | Taipei Veteran General Hospital | 2020-06-24 – 2024-07-15 |
+| [NCT07066397](https://clinicaltrials.gov/study/NCT07066397) | A Phase 1 Study of FIT-CD19-CAR-T Cells in R/R B-ALL | Phase 1 | Recruiting | 12 | National Taiwan University Hospital | 2025-07-15 – 2041-04-01 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 10 筆，表上列出 10 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-fludarabine-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -203,6 +226,7 @@ fludarabine 在骨髓瘤中的角色，主要是作為異體幹細胞移植的�
 | 2026-10-16 | 一句話總結把「癌即瓦」當成本藥品名 | 更正（2026-10-16 修訂，前版保留於紀錄） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-09-29；2026-10-16 逐號程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 1 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 10 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

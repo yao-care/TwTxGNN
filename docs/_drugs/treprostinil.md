@@ -70,6 +70,26 @@ TxGNN 模型預測它可能對**肺動靜脈畸形 (pulmonary arteriovenous malf
 
 目前無相關文獻
 
+<!-- review:begin tw-lt-20261225-treprostinil-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Treprostinil 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT04905693](https://clinicaltrials.gov/study/NCT04905693) | Extension Study of Inhaled Treprostinil in Subjects With Fibrotic Lung Disease | Phase 3 | Enrolling By Invitation | 1850 | Kaohsiung Medical University - Chung-Ho Memorial Hospital · E-DA hospital · Chang Gung Medical Foundation Kaohsiung Chang Gung Memorial Hospital 等 2 家 | 2022-09-06 – 2029-12 |
+| [NCT05943535](https://clinicaltrials.gov/study/NCT05943535) | Study of the Efficacy and Safety of Inhaled Treprostinil in Subjects With Progressive Pulmonary Fibrosis (TETON-PPF) | Phase 3 | Recruiting | 698 | Kaohsiung Medical University Chung-Ho Memorial Hospital · Chang Gung Medical Foundation Kaohsiung Chang Gung Memorial Hospital · Taichung Veterans General Hospital | 2023-10-30 – 2027-11 |
+| [NCT01560624](https://clinicaltrials.gov/study/NCT01560624) | Phase III Clinical Worsening Study of UT-15C in Subjects With PAH Receiving Background Oral Monotherapy | Phase 3 | Completed | 690 | National Cheng Kung University Hospital · Veterans General Hospital-Kaohsiung · Taichung Veterans General Hospital 等 1 家 | 2012-06-26 – 2018-06-24 |
+| [NCT05255991](https://clinicaltrials.gov/study/NCT05255991) | Multinational Study of Efficacy and Safety of Inhaled Treprostinil in Subjects With Idiopathic Pulmonary Fibrosis | Phase 3 | Completed | 597 | Kaohsiung Medical University - Chung-Ho Memorial Hospital · E-DA hospital · Far Eastern Memorial Hospital 等 1 家 | 2022-09-12 – 2025-06-30 |
+| [NCT01560637](https://clinicaltrials.gov/study/NCT01560637) | An Open-Label, Long-Term Study of Oral Treprostinil in Subjects With Pulmonary Arterial Hypertension | Phase 3 | Completed | 471 | National Cheng Kung University Hospital · Veterans General Hospital-Kaohsiung · Taichung Veterans General Hospital 等 1 家 | 2013-09-11 – 2021-08-12 |
+| [NCT07179380](https://clinicaltrials.gov/study/NCT07179380) | Efficacy and Safety Study of Treprostinil Palmitil Inhalation Powder (TPIP) in Participants With Pulmonary Hypertension Associated With Interstitial L… | Phase 3 | Recruiting | 344 | TWN004 · TWN003 · TWN001 等 3 家 | 2026-01-07 – 2028-12-30 |
+| [NCT07481981](https://clinicaltrials.gov/study/NCT07481981) | A Study to Evaluate the Efficacy and Safety of Once Daily Treprostinil Palmitil Inhalation Powder (TPIP) in Participants With Pulmonary Arterial Hyper… | Phase 3 | Recruiting | 344 | TWN002 | 2026-07-21 – 2029-01-28 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 7 筆，表上列出 7 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-treprostinil-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -159,6 +179,7 @@ TxGNN 模型預測它可能對**肺動靜脈畸形 (pulmonary arteriovenous malf
 | 2026-10-04 | 頁首證據等級 | 報告重生後已無此錯誤（2026-10-16：報告重生後頁首依新報告為 L3，此筆記的是舊版報告的重算；原為頁首等級依總覽表重算（原 L5→L2）） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Tyvaso (treprostinil) prescribing information, United Therapeutics Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbc31ab1-a80f-4b50-a3b1-39910b0fb609) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 9 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 7 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

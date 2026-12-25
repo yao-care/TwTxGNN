@@ -70,6 +70,20 @@ TxGNN 深度學習模型（分數 ≥ 0.99）針對 Aluminum Hydroxide 產生的
 | 消化性潰瘍穿孔 (peptic ulcer perforation) |
 | 胃空腸潰瘍 (gastrojejunal ulcer) |
 
+<!-- review:begin tw-lt-20261225-aluminum_hydroxide-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Aluminum Hydroxide 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00854776](https://clinicaltrials.gov/study/NCT00854776) | Peptic Ulcer Disease in Ischemic Heart Patients Taking Aspirin and Clopidogrel With or Without Proton Pump Inhibitor | N/A | Unknown | 300 | Taipei Veterans General Hospital | 2009-01 – 2010-12 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 1 筆，表上列出 1 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-aluminum_hydroxide-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -171,6 +185,7 @@ TxGNN 深度學習模型（分數 ≥ 0.99）針對 Aluminum Hydroxide 產生的
 | 2026-10-16 | 標題以消化性潰瘍為原用途 | 報告重生後已無此錯誤（2026-10-23：2026-10-22 本頁改寫為已知用途頁（模型候選全部屬已知用途，無新預測），原句與原等級已不存在。；原為更正（2026-10-16 修訂，前版保留於紀錄）） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-09-29；2026-10-16 逐號程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-10-16 | 結論稱與台灣既有的潰瘍適應症重疊 | 報告重生後已無此錯誤（2026-10-23：2026-10-22 本頁改寫為已知用途頁（模型候選全部屬已知用途，無新預測），原句與原等級已不存在。；原為加註（2026-10-16 修訂，前版保留於紀錄）） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，檔案日期 2026-09-29；2026-10-16 逐號程式核對）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 219 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 1 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

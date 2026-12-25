@@ -89,6 +89,29 @@ TxGNN 模型預測它可能對**圓形禿 (Alopecia Areata)** 有效，
 | [8274789](https://pubmed.ncbi.nlm.nih.gov/8274789/) | 1993 | Case series | Dermatology | 9 位近期發病的嚴重圓形禿患者，其中 8 位病程進展被阻止 |
 | [25872976](https://pubmed.ncbi.nlm.nih.gov/25872976/) | 2015 | 回溯性研究 | Pediatr Dermatol | 兒童嚴重圓形禿即使早期介入，復發率仍高 |
 
+<!-- review:begin tw-lt-20261225-methylprednisolone-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Methylprednisolone 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT02077556](https://clinicaltrials.gov/study/NCT02077556) | Effect of Everolimus on the Pharmacokinetics of Tacrolimus in Renal Transplant Patients | Phase 4 | Completed | 14 | National Taiwan University Hospital | 2014-04 – 2019-01-15 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Chang Gung Memorial Hospital - Linkou Branch ( Site 3903) · Chang Gung Memorial Hospital at Kaohsiung ( Site 3905) · National Cheng Kung University Hospital ( Site 3902) 等 3 家 | 2025-01-27 – 2032-03-29 |
+| [NCT05405166](https://clinicaltrials.gov/study/NCT05405166) | SC Versus IV Isatuximab in Combination With Pomalidomide and Dexamethasone in RRMM | Phase 3 | Active Not Recruiting | 531 | Investigational Site Number : 1580001 · Investigational Site Number : 1580005 · Investigational Site Number : 1580002 | 2022-06-23 – 2027-10-22 |
+| [NCT03139604](https://clinicaltrials.gov/study/NCT03139604) | GRAVITAS-301: A Study of Itacitinib or Placebo in Combination With Corticosteroids for Treatment of Acute Graft-Versus-Host Disease | Phase 3 | Completed | 439 | China Medical University Hospital | 2017-07-19 – 2020-07-13 |
+| [NCT04007328](https://clinicaltrials.gov/study/NCT04007328) | Sphingosine-1-phosphate and Pneumonia | Phase 2/3 | Unknown | 400 | Wan Fang Hospital | 2019-06-15 – 2025-11 |
+| [NCT06970743](https://clinicaltrials.gov/study/NCT06970743) | A Study of BGB-16673 Compared to Investigator's Choice in Participants With Relapsed/Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymp… | Phase 3 | Active Not Recruiting | 153 | Chang Bing Show Chwan Memorial Hospital · China Medical University Hospital · National Cheng Kung University Hospital | 2025-05-29 – 2029-11-30 |
+| [NCT00423098](https://clinicaltrials.gov/study/NCT00423098) | Efficacy and Safety of Enteric-coated Mycophenolate Sodium in Combination With Two Corticosteroid Regimens for the Treatment of Lupus Nephritis Flare | Phase 2 | Completed | 81 | Novartis | 2007-02 – 2009-11 |
+| [NCT01423864](https://clinicaltrials.gov/study/NCT01423864) | Intrapleural Methylprednisolone Injection for Multiple Organ Failure With Acute Respiratory Distress Syndrome | Phase 2 | Completed | 29 | Department of Surgery, National Taiwan University Hospital | 2005-06 – 2009-06 |
+| [NCT00455286](https://clinicaltrials.gov/study/NCT00455286) | a Phase II Study in Primary Central Nervous System Lymphoma | Phase 2 | Unknown | 25 | Changhua Christian Hospital · China Medical University Hospital · National Cheng Kung University Hospital 等 1 家 | 2006-11 – 2011-11 |
+| [NCT04509219](https://clinicaltrials.gov/study/NCT04509219) | Methylprednisolone Pulse Therapy for Coronary Artery Dilatation or Aneurysm Formation in Kawasaki Disease | Phase 1 | Unknown | 10 | Kaohsiung Chang Gung Memorial Hospital | 2020-04-15 – 2023-08-31 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 10 筆，表上列出 10 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-methylprednisolone-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -181,6 +204,7 @@ TxGNN 模型預測它可能對**圓形禿 (Alopecia Areata)** 有效，
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L3」改為「僅已知用途」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: methylprednisolone prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 35 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 10 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -77,6 +77,21 @@ TxGNN 模型預測它可能對**短指併指症候群 (Brachydactyly-syndactyly 
 
 目前無相關文獻
 
+<!-- review:begin tw-lt-20261225-naproxen-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Naproxen 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT00346216](https://clinicaltrials.gov/study/NCT00346216) | Prospective Randomized Evaluation Of Celecoxib Integrated Safety Vs Ibuprofen Or Naproxen | Phase 4 | Completed | 24081 | Chang Gung Memorial Hospital-Kaohsiung branch, Section of Allergy, Immunology · Tri-Service General Hospital · Buddhist Tzu Chi Dailin General Hospital 等 7 家 | 2006-10-04 – 2016-04-12 |
+| [NCT00648258](https://clinicaltrials.gov/study/NCT00648258) | A Double-Blind, Double Dummy, Randomized Comparison Study Of The Efficacy And Safety Of Valdecoxib 10mg Once Daily And Naproxen 500mg Twice Daily In T… | Phase 3 | Completed | 130 | Pfizer Investigational Site | 2003-07 – 2004-04 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 2 筆，表上列出 2 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-naproxen-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -163,6 +178,7 @@ TxGNN 模型預測它可能對**短指併指症候群 (Brachydactyly-syndactyly 
 |---------|------|------|------|
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為美國仿單節錄 | 「缺乏作用機轉資料」句改為附出處的節錄 | [DailyMed: Naprelan (naproxen sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b8a51c9a-488e-4377-a041-436f6a2f8893) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 59 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 2 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

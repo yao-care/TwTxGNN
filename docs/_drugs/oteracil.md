@@ -96,6 +96,22 @@ Oteracil 是 S-1 中負責保護腸胃道的成分。它會抑制腸道黏膜中
 
 目前沒有 RCT 發表文獻，文獻以病例報告為主，直接支持療效的證據有限。
 
+<!-- review:begin tw-lt-20261225-oteracil-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Oteracil 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT03006705](https://clinicaltrials.gov/study/NCT03006705) | Study of Adjuvant ONO-4538 With Resected Gastric Cancer | Phase 3 | Completed | 800 | Kaohsiung Clinical Site2 · Kaohsiung Clinical Site · New Taipei Clinical Site 等 5 家 | 2017-01-31 – 2023-03-31 |
+| [NCT06109779](https://clinicaltrials.gov/study/NCT06109779) | Rilvegostomig + Chemotherapy as Adjuvant Therapy for Biliary Tract Cancer After Resection (ARTEMIDE-Biliary01) | Phase 3 | Active Not Recruiting | 760 | Research Site | 2023-12-04 – 2030-05-03 |
+| [NCT02746796](https://clinicaltrials.gov/study/NCT02746796) | Study of ONO-4538 in Gastric Cancer | Phase 2/3 | Completed | 680 | Kaohsiung Clinical Site1 · Kaohsiung Clinical Site2 · New Taipei Clinical Site 1 等 7 家 | 2016-03 – 2022-11-17 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 3 筆，表上列出 3 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-oteracil-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -198,6 +214,7 @@ Oteracil 本身無抗腫瘤活性，但它是抗腫瘤複方 S-1（氟化嘧啶�
 | 2026-11-03 | 「結論與下一步」的決策（主預測「大腸腫瘤 (Colonic Neoplasm)」已重審撤回） | 加註 | [日本添付文書（KEGG MEDICUS／JAPIC）：JAPIC 添付文書 ティーエスワン](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061730)；[衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-03 | 頁面描述（description）的證據等級 | 頁面描述（description）的「證據等級 L2」改為「僅已知用途」（依頁首等級；其他文字未改，原文留在紀錄） | [TwTxGNN 研究方法：證據等級判定](https://twtxgnn.yao.care/methodology/) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 6 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 3 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

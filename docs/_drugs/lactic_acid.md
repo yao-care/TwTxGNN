@@ -90,6 +90,22 @@ ChEMBL（EMBL-EBI）收錄的 Lactic Acid 作用機轉（非官方翻譯）：�
 | [25157439](https://pubmed.ncbi.nlm.nih.gov/25157439/) | 2015 | 動物研究 | Catheter Cardiovasc Interv | 聚乳酸可降解支架用於兔降主動脈，屬材料研究 |
 | [32382764](https://pubmed.ncbi.nlm.nih.gov/32382764/) | 2020 | 病例系列 | Pediatr Cardiol | 聚乳酸材料微板用於先天性心臟病嬰兒支氣管軟化，屬材料應用 |
 
+<!-- review:begin tw-lt-20261225-lactic_acid-1 -->
+
+## 在台灣登記的臨床試驗
+
+這張表列出 ClinicalTrials.gov 上以 Lactic Acid 為試驗介入、而且至少有一個試驗機構在台灣的介入性臨床試驗。它跟本頁的「臨床試驗證據」不同：那一節講的是模型預測適應症的試驗、不分國別，這張表回答的是本藥在台灣有沒有登記試驗。試驗名稱與試驗機構名照登錄原文，未翻譯。試驗登記不等於本藥對該適應症有效，也不改變本頁的證據等級與建議。
+
+| 登錄號 | 試驗名稱 | 試驗階段 | 狀態 | 收案人數 | 台灣試驗機構 | 起訖 |
+|------|------|------|------|------|------|------|
+| [NCT01779193](https://clinicaltrials.gov/study/NCT01779193) | Probiotics Capsule as Supplemental Therapy for Group B Streptococci Infection and Vaginitis During Pregnancy | Phase 4 | Unknown | 200 | Department of Obstetrics and Gynecology, College of Medicine, National Cheng Kung University | 2012-06 – 2015-07 |
+| [NCT07343141](https://clinicaltrials.gov/study/NCT07343141) | To Evaluate the Safety and Efficacy of Poly-L-lactic Acid Implants for the Correction of Nasolabial Folds | N/A | Recruiting | 121 | Kaohsiung Chang Gung Memorial Hospital | 2026-12-17 – 2030-01-31 |
+| [NCT06013332](https://clinicaltrials.gov/study/NCT06013332) | Polymeric Microspheres vs Sculptra® in the Treatment of Moderate to Severe Nasolabial Folds | N/A | Unknown | 50 | Taipei Medical University Hospital · Taipei Municipal Wanfang Hospital | 2024-04-15 – 2025-12 |
+
+來源：ClinicalTrials.gov（篩選 AREA[LocationCountry]Taiwan AND AREA[StudyType]INTERVENTIONAL），共 3 筆，表上列出 3 筆，依試驗階段與收案人數排序。查詢日期 2026-12-25。
+
+<!-- review:end tw-lt-20261225-lactic_acid-1 -->
+
 ## 台灣上市資訊
 
 <!-- tfda-licenses:begin（程式產生，勿手改；scripts/regenerate_tfda_tables.py） -->
@@ -193,6 +209,7 @@ ChEMBL（EMBL-EBI）收錄的 Lactic Acid 作用機轉（非官方翻譯）：�
 | 2026-10-03 | 許可證表「蓋寧妥滴劑」一列 | 已由程式化許可證表取代（原為加註） | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36，2026-09-29）](https://data.fda.gov.tw/data/opendata/export/36/json) |
 | 2026-11-19 | 「目前缺乏詳細的作用機轉資料」改為 ChEMBL 資料庫節錄 | 「缺乏作用機轉資料」句改為附出處的節錄（2026-11-20 修訂，前版保留於紀錄） | [ChEMBL CHEMBL1200559 (lactic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200559) |
 | 2026-12-25 | 台灣許可證事實摘要（就現行有效的 16 張許可證統計） | 新增附來源段落 | [衛福部食藥署開放資料「全部藥品許可證資料集」（資料集 36）](https://data.fda.gov.tw/data/opendata/export/36/json) |
+| 2026-12-25 | 在台灣登記的臨床試驗 3 筆（依試驗機構所在國從 ClinicalTrials.gov 篩選） | 新增附來源段落 | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
