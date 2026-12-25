@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Anastrozole 的相關健康新聞報導。原適應症：治療停經後婦女晚期乳癌。其療效對於雌激素接受器陰性之病患尚未被證實，除非這些病患曾經對TAMOXIF...。預測適應症 5 個。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Anastrozole 相關新聞
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 相關新聞（50 則）
+
+### [台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93a0pSQ2JGbDllcTdwQ1o4MVFBcHV3MlVfZWxFVEp1SDdaandINHF5cUYxSGNrZzMtdTFxV1NkRnAxTk56RS1wSHhTWHZESjQ3c2c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93a0pSQ2JGbDllcTdwQ1o4MVFBcHV3MlVfZWxFVEp1SDdaandINHF5cUYxSGNrZzMtdTFxV1NkRnAxTk56RS1wSHhTWHZESjQ3c2c?oc=5)
+
+---
 
 ### [每晚睡12小時仍極疲倦！27歲女發現乳房小腫塊7年多次求醫被拒 確診末期乳癌擴散全身](https://news.google.com/rss/articles/CBMihgRBVV95cUxOYUdudElBZ3hjazBWeTFGZnVUd05nZElrUzZmXzRqSWhRX1JKY3VSY1RfVXhNZXRwcWk0NEFmNTBYcDhxMGl2OVBhZk9nWHdka3ZVREY1Qm5ETF9oN0kyZ0pHTVRHMGNNVFZvYVNQZGx4eHpzTUdKY1d4VGlkLXZoeGVnemdpMmFVSThCQkJGMTF3a0Q1TllPaldpRTItM05IXy1iTFlRRmExOWZoMGtMRjNlYVVrV0N3STJVc045TXlJa1owdDFlMDNnR2NSNV9VaDJDbGtYeU9UZUNjT1RDR0tGejBPQWFJM0Q4S0tJYUk4d1MwcTdzMlFLeDBxZUtEbFVycFEtaHVtYWJRU2JfSm1ackF6cGhwMXlzbG9GNmpsYVNidzdkbkFJbUFoTVgxa3N0akdGZWNmR2gyRGVMN1FtbjM1VjdiMGJlaHc1R3dob1JKS3JmcUQ3YUpxZUp3UVI3emVuS3U4cVdJSERhVkkzbDBTekFickZkaWNEakpINE5lMURJNXEyeFIwdlZpS0c1bUdQTWIzUUxQekhaTl8ydUZZdlo3dWwyMU9PWDJ4TW5VYXZfTUo3aUg1QTB2QUF1SXo3TFFRTDZxdDJMcTQ1YnlzTmJxQWNlQ3Z2WGhUT3VCNlF5NUhxUWxndU85SFM4VDUzZXQ5eWtjWGhRZ2RvX3N1Zw?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZdjdOQTljbGVJMkVfSy1oQ3ljZWZjaW0wWXNweUZwWWtpU0xjcmtVczBocFRKS0VVbkdVOHUxMFU3WjlUTTVzRlljb1ZYRDEz0gFPQVVfeXFMTkVXenJMa3pJeC1KSGZ2RHJoOWhXTElKVmZMOUNMcXh2eG9mRDhkbGg2YTltWkdFa1Jhc1JwR3prMEJ5TWJONDYyeGxZWThPTQ?oc=5)
-
----
-
-### [精準醫療抗乳癌！花蓮慈院分享最新資訊　為晚期患者帶來新希望](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vcF9Ed1MtT2tXYkZJd1Y2ZWVwN2UtZ3I2WjVhTW9UNzcwZkR6YUxCMVZqVFhMNk52NEd0akhPQ2IzT0hjVldfV1FPQ0hDa2Mxd3docjBpR2NJeVloeVHSAU9BVV95cUxORVd6ckxrekl4LUpIZnZEcmg5aFdMSUpWZkw5Q0xxeHZ4b2ZEOGRsaDZhOW1aR0VrUmFzUnBHemswQnlNYk40NjJ4bFlZOE9N?oc=5)
-
-2026-12-20 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vcF9Ed1MtT2tXYkZJd1Y2ZWVwN2UtZ3I2WjVhTW9UNzcwZkR6YUxCMVZqVFhMNk52NEd0akhPQ2IzT0hjVldfV1FPQ0hDa2Mxd3docjBpR2NJeVloeVHSAU9BVV95cUxORVd6ckxrekl4LUpIZnZEcmg5aFdMSUpWZkw5Q0xxeHZ4b2ZEOGRsaDZhOW1aR0VrUmFzUnBHemswQnlNYk40NjJ4bFlZOE9N?oc=5)
 
 ---
 

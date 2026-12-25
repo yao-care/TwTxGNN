@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。原適應症：慢性阻塞性支氣管炎、支氣管氣喘。; 慢性阻塞性支氣管炎、支氣管氣喘; 慢性阻塞性肺疾、支氣管氣喘; ...。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Ipratropium 相關新聞
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 相關新聞（50 則）
+
+### [鼻炎、鼻竇炎別輕忽 耳鼻喉醫示警「恐連動氣喘」：增加重症、住院風險](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQekpEbzJWajJGUGkzU0VMZVIzcGhWT2VtbkdKTUVMQnhMa1dITFJObHNNcjlpaktPUE5NdERiSlg2Y0k3VWZkQ2ZnaUlEUVhtVl81ZUhtV3U2Vk9JV0xRSkhUaWd4SjVxUjRQUXdRLW9Ld3lMT21BMlFxd2JDcktlTkdHOC1xR2h6U0lVZlZqQjBlcGZlY29aZ3lJeWlSUGhaemZxZ3JyNURPWUcyVVNHOXBjcFllMkJvQ25oSk8wY1E5NVNBdk9xTWE0NjlmZ1dhTmgyc3dEYnBiRFRZa0hIZ21mVENmRERHcm1PSEx6QjdoaDZTbFgxZ1hCQzFvcUI4R3RQZkhNejJ2WEE3RjRCTkJJWFJ0Y2x6cExoLUhMOHlRY3cxOHdjMERvR1paN19ZVmxqQmpBcUNHc1E3d0QweHgtbExsMk9fU09GdzRtenJ3SElXVmdDa3UtaFMzaEJVRlFqLXRkOE9ySld3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQekpEbzJWajJGUGkzU0VMZVIzcGhWT2VtbkdKTUVMQnhMa1dITFJObHNNcjlpaktPUE5NdERiSlg2Y0k3VWZkQ2ZnaUlEUVhtVl81ZUhtV3U2Vk9JV0xRSkhUaWd4SjVxUjRQUXdRLW9Ld3lMT21BMlFxd2JDcktlTkdHOC1xR2h6U0lVZlZqQjBlcGZlY29aZ3lJeWlSUGhaemZxZ3JyNURPWUcyVVNHOXBjcFllMkJvQ25oSk8wY1E5NVNBdk9xTWE0NjlmZ1dhTmgyc3dEYnBiRFRZa0hIZ21mVENmRERHcm1PSEx6QjdoaDZTbFgxZ1hCQzFvcUI4R3RQZkhNejJ2WEE3RjRCTkJJWFJ0Y2x6cExoLUhMOHlRY3cxOHdjMERvR1paN19ZVmxqQmpBcUNHc1E3d0QweHgtbExsMk9fU09GdzRtenJ3SElXVmdDa3UtaFMzaEJVRlFqLXRkOE9ySld3?oc=5)
+
+---
+
+### [寒流急凍下探9℃！鼻塞逾3個月別只當過敏 連氣喘也易發作快這樣治 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYnpVWXFMeHFJdDJTOTdiZDdKcS1EMlJKTnFYN0FiTGhQZWZUS2RHdzVQTTZkdVVuempwTUxhNVdSbFR3TENaM2JSWlJaYWFqZkFz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症；「鼻塞」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYnpVWXFMeHFJdDJTOTdiZDdKcS1EMlJKTnFYN0FiTGhQZWZUS2RHdzVQTTZkdVVuempwTUxhNVdSbFR3TENaM2JSWlJaYWFqZkFz?oc=5)
+
+---
 
 ### [嚴重鼻塞 + 微整後寬塌大鼻！醫用 1 手術重拾自然美鼻與順暢呼吸](https://heho.com.tw/archives/390793)
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/163907)
-
----
-
-### [鼻水關不住、鼻塞睡不好 複合手術住院一晚終結多年鼻炎](https://news.google.com/rss/articles/CBMiOkFVX3lxTE9mSm1fWnBFMnpiVGZCYXNvcklUX3VoR1A2MDdTR1VnRTlNcUZEMFBiSzZIeTI4cHM3NHc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">鼻炎</span> <span class="news-indication-tag">鼻塞</span>
-
-<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
-
-來源: [ENN台灣電報](https://news.google.com/rss/articles/CBMiOkFVX3lxTE9mSm1fWnBFMnpiVGZCYXNvcklUX3VoR1A2MDdTR1VnRTlNcUZEMFBiSzZIeTI4cHM3NHc?oc=5)
-
----
-
-### [討論牆 | 腹部遭蜂螫釀「過敏性休克」 雲林基督教醫院急診及時搶救脫險 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KdlN4NHBiYkxrbFFfRk16cWJzd3JrVHh3STljWldYSXJ2MkVTM3hQZVBRTmhDRENlU1lOdF9UbVA4TTRNM19OTGlWNWJyclZoRVhwRTdpcjZiYVpOaDhXeE9FYm4?oc=5)
-
-2026-12-07 <span class="news-indication-tag">過敏性休克</span>
-
-<span class="news-basis">對應：「過敏性休克」→ 預測適應症「過敏性休克 (anaphylaxis)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KdlN4NHBiYkxrbFFfRk16cWJzd3JrVHh3STljWldYSXJ2MkVTM3hQZVBRTmhDRENlU1lOdF9UbVA4TTRNM19OTGlWNWJyclZoRVhwRTdpcjZiYVpOaDhXeE9FYm4?oc=5)
 
 ---
 

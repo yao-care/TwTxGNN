@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sacituzumab govitecan 的相關健康新聞報導。原適應症：1. 先前已接受兩次以上全身性治療無效（其中一次需為治療晚期疾病）之無法切除的局部晚期或轉移性三陰性...。預測適應症 4 個。"
 permalink: /news/sacituzumab_govitecan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Sacituzumab govitecan 相關新聞
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 相關新聞（50 則）
+
+### [台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93a0pSQ2JGbDllcTdwQ1o4MVFBcHV3MlVfZWxFVEp1SDdaandINHF5cUYxSGNrZzMtdTFxV1NkRnAxTk56RS1wSHhTWHZESjQ3c2c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93a0pSQ2JGbDllcTdwQ1o4MVFBcHV3MlVfZWxFVEp1SDdaandINHF5cUYxSGNrZzMtdTFxV1NkRnAxTk56RS1wSHhTWHZESjQ3c2c?oc=5)
+
+---
 
 ### [每晚睡12小時仍極疲倦！27歲女發現乳房小腫塊7年多次求醫被拒 確診末期乳癌擴散全身](https://news.google.com/rss/articles/CBMihgRBVV95cUxOYUdudElBZ3hjazBWeTFGZnVUd05nZElrUzZmXzRqSWhRX1JKY3VSY1RfVXhNZXRwcWk0NEFmNTBYcDhxMGl2OVBhZk9nWHdka3ZVREY1Qm5ETF9oN0kyZ0pHTVRHMGNNVFZvYVNQZGx4eHpzTUdKY1d4VGlkLXZoeGVnemdpMmFVSThCQkJGMTF3a0Q1TllPaldpRTItM05IXy1iTFlRRmExOWZoMGtMRjNlYVVrV0N3STJVc045TXlJa1owdDFlMDNnR2NSNV9VaDJDbGtYeU9UZUNjT1RDR0tGejBPQWFJM0Q4S0tJYUk4d1MwcTdzMlFLeDBxZUtEbFVycFEtaHVtYWJRU2JfSm1ackF6cGhwMXlzbG9GNmpsYVNidzdkbkFJbUFoTVgxa3N0akdGZWNmR2gyRGVMN1FtbjM1VjdiMGJlaHc1R3dob1JKS3JmcUQ3YUpxZUp3UVI3emVuS3U4cVdJSERhVkkzbDBTekFickZkaWNEakpINE5lMURJNXEyeFIwdlZpS0c1bUdQTWIzUUxQekhaTl8ydUZZdlo3dWwyMU9PWDJ4TW5VYXZfTUo3aUg1QTB2QUF1SXo3TFFRTDZxdDJMcTQ1YnlzTmJxQWNlQ3Z2WGhUT3VCNlF5NUhxUWxndU85SFM4VDUzZXQ5eWtjWGhRZ2RvX3N1Zw?oc=5)
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE95Nkpja0dKbzlPRU5STGJLeDN5b2dlNjl4N05wQ3NjNFpRb0RPekQ4dTJtSHJIY2gxeFVlUFhHcnYxdUNUdnhiQ3dITzBtc25X?oc=5)
-
----
-
-### [博田國際醫院乳癌篩檢成長組奪冠 高市「粉紅十月．乳力全開」獲第一名](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tM2h4ZUNVNXdnUVk3b2gyQkZVdjU1QmlwelNBR2NQSWNDQ1NYMDd0RjFRNFhnekNGczdYaGlpb1JQejBET1NQRmk0Qzd6VTVRcUE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tM2h4ZUNVNXdnUVk3b2gyQkZVdjU1QmlwelNBR2NQSWNDQ1NYMDd0RjFRNFhnekNGczdYaGlpb1JQejBET1NQRmk0Qzd6VTVRcUE?oc=5)
 
 ---
 

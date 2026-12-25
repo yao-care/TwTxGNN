@@ -3,9 +3,9 @@ layout: default
 title: "腦血管疾病 (cerebrovascular disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腦血管疾病 (cerebrovascular disorder) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
+description: "腦血管疾病 (cerebrovascular disorder) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
 permalink: /news/cerebrovascular-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # 腦血管疾病 (cerebrovascular disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="腦血管疾病 (cerebrovascular disorder) 有什麼相關新聞？">
-<strong>腦血管疾病 (cerebrovascular disorder)</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
+<strong>腦血管疾病 (cerebrovascular disorder)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（5 則）
+
+### [低溫慎防心血管疾病 謹記「護心4招」抗寒保健康](https://www.mohw.gov.tw/cp-16-88895-1.html)
+
+2026-12-25
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88895-1.html)
+
+---
 
 ### [脂肪肝患者每天喝1至2杯茶 死亡風險低15%、腦血管疾病風險低17%](https://news.google.com/rss/articles/CBMiPEFVX3lxTFBvcGRMYkhPckNBbWJyXzNMSkpVWlMxTko4VkQ0TGZnaXlFWjlDZWYwdkl2TzV3dzJmOUZFOA?oc=5)
 

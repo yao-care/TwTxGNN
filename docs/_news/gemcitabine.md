@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Gemcitabine 的相關健康新聞報導。原適應症：1.非小細胞肺癌2.胰臟癌3.膀胱癌4.Gemcitabine與paclitaxel併用，可使用於曾...。預測適應症 8 個。"
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Gemcitabine 相關新聞
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [腸道菌毒素導致 DNA 損傷，可能童年就種下大腸癌的病因 - TechNews 科技新報](https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0NoaGcyNG96MjktRUc2QjJTRHlSaTdWR3huNkY5MXFEa0JJaUhkY0JTVUk5TnFHb2Npc3Vmd2JYMFgxTURDOG5tWkI4STktc3Vtc3hKbDF2WUtzak1TNXYtdUxpUUZSQnpnMG1hUERmV2hkSFpsS1RiSFA4cDBNLVltQWJNX3diZkhBcURkRG50S2Y3UnQ5OUdIX0pETmk5?oc=5)
+
+2026-12-25 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0NoaGcyNG96MjktRUc2QjJTRHlSaTdWR3huNkY5MXFEa0JJaUhkY0JTVUk5TnFHb2Npc3Vmd2JYMFgxTURDOG5tWkI4STktc3Vtc3hKbDF2WUtzak1TNXYtdUxpUUZSQnpnMG1hUERmV2hkSFpsS1RiSFA4cDBNLVltQWJNX3diZkhBcURkRG50S2Y3UnQ5OUdIX0pETmk5?oc=5)
+
+---
+
+### [台大公衛研究 女患思覺失調 乳癌子宮頸癌篩檢率低](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93a0pSQ2JGbDllcTdwQ1o4MVFBcHV3MlVfZWxFVEp1SDdaandINHF5cUYxSGNrZzMtdTFxV1NkRnAxTk56RS1wSHhTWHZESjQ3c2c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93a0pSQ2JGbDllcTdwQ1o4MVFBcHV3MlVfZWxFVEp1SDdaandINHF5cUYxSGNrZzMtdTFxV1NkRnAxTk56RS1wSHhTWHZESjQ3c2c?oc=5)
+
+---
+
 ### [肚子突大一圈！40歲女就醫「竟是卵巢癌末期」 4隱藏警訊曝光](https://news.google.com/rss/articles/CBMiTEFVX3lxTE10WmVaZks2M2pKSW5CUTR2d3VTaW1CTGE0eFFjSG9wbldWWEJBSEFyamlNWE1hNDNVMklYN1JfbVFCc2k3Nl9XaW4tR2Y?oc=5)
 
 2026-12-24 <span class="news-indication-tag">卵巢癌</span>
@@ -70,6 +90,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNUZ4T1hEWVY1M1ZMQ3ZxNE4tblpYa2h1bm5WRWRrTU13aTlBbFFFdFlsaFRHSWgyVzdWbjUyQlBkR3lWc2V0TThLQ2k4LUNOWVVYOFpHbEZEX01WcmhONTQ5MnctWTZVd1IxamJn?oc=5)
+
+---
+
+### [男子克隆氏症手術意外揪出大腸癌 歷經逾13小時骨盆腔廓清手術成功抗癌 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxOczk2dzEzMHJRTk5vWlpIWFc2Z0o1WXpXRFdZdkNncWtpUTQ5dGY4X3NBaTc3US1xMTdkUGh5N1hsRzduN1hSM01jdlN6X1dSNTZ1Qy1VdUVGMm5vWEdxME5feW9qeHpQTjRiZ3BZd1loWFhBUl9wal90QnJnYVpzZzMyVnVaLTlYcnJoaUs3bGlaTFV0eF9jSzJ6RjdaeDE5WWNkS1NIU1JVeEUxNUM4NU0taXlFLTZpc245VndtSm50TEpoTlZEbXBma0JlaFNWQ3JFekx3ZEpvOUF1a0E1UDItdkJ3RUhyS0lpdzQ5TzZPZjlrTXRHcTJsUl90U3VxRFpkdzBPd0RyLTgwNTB4X0FtMGNJeHMyMV9iUEtPV3d4eHFUNHN2cllHbGpPdXdkQXN3dG9sMUNIdXY2WGljaUhReVU4bzAzdndkRDNPWTU2TEUzN1ZrcnRRNlFybVBuWW5Za3JrQ3NpYmxaZEhaU21ubnBLQzMxMkdrRGo1akRCSkxLTGpvZmpKcjFDazg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxOczk2dzEzMHJRTk5vWlpIWFc2Z0o1WXpXRFdZdkNncWtpUTQ5dGY4X3NBaTc3US1xMTdkUGh5N1hsRzduN1hSM01jdlN6X1dSNTZ1Qy1VdUVGMm5vWEdxME5feW9qeHpQTjRiZ3BZd1loWFhBUl9wal90QnJnYVpzZzMyVnVaLTlYcnJoaUs3bGlaTFV0eF9jSzJ6RjdaeDE5WWNkS1NIU1JVeEUxNUM4NU0taXlFLTZpc245VndtSm50TEpoTlZEbXBma0JlaFNWQ3JFekx3ZEpvOUF1a0E1UDItdkJ3RUhyS0lpdzQ5TzZPZjlrTXRHcTJsUl90U3VxRFpkdzBPd0RyLTgwNTB4X0FtMGNJeHMyMV9iUEtPV3d4eHFUNHN2cllHbGpPdXdkQXN3dG9sMUNIdXY2WGljaUhReVU4bzAzdndkRDNPWTU2TEUzN1ZrcnRRNlFybVBuWW5Za3JrQ3NpYmxaZEhaU21ubnBLQzMxMkdrRGo1akRCSkxLTGpvZmpKcjFDazg?oc=5)
 
 ---
 
@@ -133,7 +163,7 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkelY1cjloSjJTT044R0ZOdEFnTy1ZUjdvXzNxSW1UZ2dJeC01dWhwQ01kTnQ3Y0pGWUE4QlR0cnlCdm05ME9sQkNqdk9kWTA?oc=5)
+### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究揭家族史與飲食關聯](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkelY1cjloSjJTT044R0ZOdEFnTy1ZUjdvXzNxSW1UZ2dJeC01dWhwQ01kTnQ3Y0pGWUE4QlR0cnlCdm05ME9sQkNqdk9kWTA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iTExtbVpoRzdxSXNKNk1JZHpiLW5OSVl6Y2p5MGszTGlUOXg4WlgxLTBtVHRwU3ZHR2Q4aEZILVdDdGhKcnU4WVl0ZXA?oc=5)
-
----
-
-### [糞便潛血陽性就是大腸癌嗎？腸胃科醫師破解大腸癌檢查4大迷思](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBteVFZdHZwcC1jWlpXbXk3MkFLQzBJM21vMjhfNzlNenlMX3J3STQ2SjFHUTllUkl5aDUtSnRGd1hYalZVS0E?oc=5)
-
-2026-12-21 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBteVFZdHZwcC1jWlpXbXk3MkFLQzBJM21vMjhfNzlNenlMX3J3STQ2SjFHUTllUkl5aDUtSnRGd1hYalZVS0E?oc=5)
-
----
-
-### [《紅樓夢》女星乳腺癌逝！昔替尪扛千萬債務 享年58歲](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1INzE1OHQxZUViWXRWTFMtZWg1dFZvblVDM3JFWFNMa0E3VUhBWjRPcV93RnR1OVlwUnBrb08xeU1oRHExUThr?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [東森電視](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1INzE1OHQxZUViWXRWTFMtZWg1dFZvblVDM3JFWFNMa0E3VUhBWjRPcV93RnR1OVlwUnBrb08xeU1oRHExUThr?oc=5)
-
----
-
-### [58歲生日才喊「好好愛自己」！《紅樓夢》女星乳癌病逝　曾替尪還千萬債](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qc2IzYllvSC15enJXellNam93RkNjOHlOWl9hV2hSeFRwSkd0QVNPX1BxeS1GNm9LdE9HWTg2Nmk5X1dtNVFRS3d30gFfQVVfeXFMT0xPNi1DZjVPRG1qdXRCOFI0Q25xaFZ6NTdrZWpFRlIyQlo2Rkh4bFNQWTVVVnRpOThEUzVpeFY4RmRydkhBZklkV25XLXk3SFdSTEZYMGZJbzlUTlZNYVk?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qc2IzYllvSC15enJXellNam93RkNjOHlOWl9hV2hSeFRwSkd0QVNPX1BxeS1GNm9LdE9HWTg2Nmk5X1dtNVFRS3d30gFfQVVfeXFMT0xPNi1DZjVPRG1qdXRCOFI0Q25xaFZ6NTdrZWpFRlIyQlo2Rkh4bFNQWTVVVnRpOThEUzVpeFY4RmRydkhBZklkV25XLXk3SFdSTEZYMGZJbzlUTlZNYVk?oc=5)
 
 ---
 

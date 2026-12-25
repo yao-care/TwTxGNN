@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dupilumab 的相關健康新聞報導。原適應症：1. 異位性皮膚炎：可用於治療患有中度至重度異位性皮膚炎且對局部處方治療控制不佳或不適合使用該療法的...。預測適應症 9 個。"
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Dupilumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Dupilumab 有什麼相關新聞？">
-<strong>Dupilumab</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Dupilumab</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（19 則）
+
+### [鼻炎、鼻竇炎別輕忽 耳鼻喉醫示警「恐連動氣喘」：增加重症、住院風險](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQekpEbzJWajJGUGkzU0VMZVIzcGhWT2VtbkdKTUVMQnhMa1dITFJObHNNcjlpaktPUE5NdERiSlg2Y0k3VWZkQ2ZnaUlEUVhtVl81ZUhtV3U2Vk9JV0xRSkhUaWd4SjVxUjRQUXdRLW9Ld3lMT21BMlFxd2JDcktlTkdHOC1xR2h6U0lVZlZqQjBlcGZlY29aZ3lJeWlSUGhaemZxZ3JyNURPWUcyVVNHOXBjcFllMkJvQ25oSk8wY1E5NVNBdk9xTWE0NjlmZ1dhTmgyc3dEYnBiRFRZa0hIZ21mVENmRERHcm1PSEx6QjdoaDZTbFgxZ1hCQzFvcUI4R3RQZkhNejJ2WEE3RjRCTkJJWFJ0Y2x6cExoLUhMOHlRY3cxOHdjMERvR1paN19ZVmxqQmpBcUNHc1E3d0QweHgtbExsMk9fU09GdzRtenJ3SElXVmdDa3UtaFMzaEJVRlFqLXRkOE9ySld3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQekpEbzJWajJGUGkzU0VMZVIzcGhWT2VtbkdKTUVMQnhMa1dITFJObHNNcjlpaktPUE5NdERiSlg2Y0k3VWZkQ2ZnaUlEUVhtVl81ZUhtV3U2Vk9JV0xRSkhUaWd4SjVxUjRQUXdRLW9Ld3lMT21BMlFxd2JDcktlTkdHOC1xR2h6U0lVZlZqQjBlcGZlY29aZ3lJeWlSUGhaemZxZ3JyNURPWUcyVVNHOXBjcFllMkJvQ25oSk8wY1E5NVNBdk9xTWE0NjlmZ1dhTmgyc3dEYnBiRFRZa0hIZ21mVENmRERHcm1PSEx6QjdoaDZTbFgxZ1hCQzFvcUI4R3RQZkhNejJ2WEE3RjRCTkJJWFJ0Y2x6cExoLUhMOHlRY3cxOHdjMERvR1paN19ZVmxqQmpBcUNHc1E3d0QweHgtbExsMk9fU09GdzRtenJ3SElXVmdDa3UtaFMzaEJVRlFqLXRkOE9ySld3?oc=5)
+
+---
+
+### [寒流急凍下探9℃！鼻塞逾3個月別只當過敏 連氣喘也易發作快這樣治 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYnpVWXFMeHFJdDJTOTdiZDdKcS1EMlJKTnFYN0FiTGhQZWZUS2RHdzVQTTZkdVVuempwTUxhNVdSbFR3TENaM2JSWlJaYWFqZkFz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYnpVWXFMeHFJdDJTOTdiZDdKcS1EMlJKTnFYN0FiTGhQZWZUS2RHdzVQTTZkdVVuempwTUxhNVdSbFR3TENaM2JSWlJaYWFqZkFz?oc=5)
+
+---
 
 ### [沒出門也中標！嬰兒染RSV氣喘增4倍，全台近60家產後護理之家築防線守護](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLN016U0w0bkw0VHVVTnlXQTdMejJwSVA5WHpfTkEwTXI0bFctVDlYQkpPcVRvSTZudmlVZng2RzVkUWVHUE5jd1c3NXd0TGl0MXc0?oc=5)
 
@@ -60,7 +80,7 @@ last_modified_at: 2026-12-23
 
 <span class="news-basis">對應：「慢性鼻竇炎」→ 原適應症</span>
 
-來源: [AAstocks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhNMVp4N0oyN3F1LXdzT3dXYXJ2TVppalpFQjkyaTN6U1JhZGtHWGZCSFcteDE4d0pfRlAydDFvQmNWYW40NVlEZG9qYkxzSllHN29ORWIteG90RElGU292SWlVSEpzdXlQOVZ5TlJqa1BTakR6bDZqQjMxY3ZqbTY4dDNJRHB2bnpUSnFyalp3TlVMZC1PSTU0WWJEcVJzQnlydjFHNG4?oc=5)
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhNMVp4N0oyN3F1LXdzT3dXYXJ2TVppalpFQjkyaTN6U1JhZGtHWGZCSFcteDE4d0pfRlAydDFvQmNWYW40NVlEZG9qYkxzSllHN29ORWIteG90RElGU292SWlVSEpzdXlQOVZ5TlJqa1BTakR6bDZqQjMxY3ZqbTY4dDNJRHB2bnpUSnFyalp3TlVMZC1PSTU0WWJEcVJzQnlydjFHNG4?oc=5)
 
 ---
 

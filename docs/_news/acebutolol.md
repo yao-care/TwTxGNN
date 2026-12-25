@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acebutolol 的相關健康新聞報導。原適應症：高血壓、狹心症、心律不整（心室性心律不整、上心室性心律不整）。預測適應症 1 個。"
 permalink: /news/acebutolol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Acebutolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Acebutolol 有什麼相關新聞？">
-<strong>Acebutolol</strong> 目前有 <strong>38 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Acebutolol</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/acebutolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（38 則）
+## 相關新聞（39 則）
+
+### [低溫慎防心血管疾病 謹記「護心4招」抗寒保健康](https://www.mohw.gov.tw/cp-16-88895-1.html)
+
+2026-12-25 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">腦血管疾病</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88895-1.html)
+
+---
 
 ### [突發四肢無力不一定是中風！醫揭甲狀腺毒性週期性麻痺警訊，嚴重恐引發致命心律不整](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
 

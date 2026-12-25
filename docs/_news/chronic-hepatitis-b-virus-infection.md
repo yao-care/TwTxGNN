@@ -3,9 +3,9 @@ layout: default
 title: "慢性B肝 (chronic hepatitis B virus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "慢性B肝 (chronic hepatitis B virus infection) 的相關健康新聞報導。1 則新聞、2 個相關藥物。"
+description: "慢性B肝 (chronic hepatitis B virus infection) 的相關健康新聞報導。3 則新聞、2 個相關藥物。"
 permalink: /news/chronic-hepatitis-b-virus-infection/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-25
 ---
 
 # 慢性B肝 (chronic hepatitis B virus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="慢性B肝 (chronic hepatitis B virus infection) 有什麼相關新聞？">
-<strong>慢性B肝 (chronic hepatitis B virus infection)</strong> 目前有 <strong>1 則</strong>相關新聞報導，2 個相關藥物。
+<strong>慢性B肝 (chronic hepatitis B virus infection)</strong> 目前有 <strong>3 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-02
 </ul>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（3 則）
+
+### [討論牆 | 慢性B肝暗藏危機 69歲婦人確診肝硬化 獲大愛器捐重啟新生 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jRDFEcERUMkZpZWQ5YWdwcHNEN3JFekVrU1NIUlQwQkJwMDl6TktDSmM4RWZqSlRlQmt2eUd4VlY0MkdtOVBnaXBnamtVUVF4YmpTSlBsQ3ZrbTlYX2FYblFvSmM?oc=5)
+
+2026-12-24
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jRDFEcERUMkZpZWQ5YWdwcHNEN3JFekVrU1NIUlQwQkJwMDl6TktDSmM4RWZqSlRlQmt2eUd4VlY0MkdtOVBnaXBnamtVUVF4YmpTSlBsQ3ZrbTlYX2FYblFvSmM?oc=5)
+
+---
+
+### [慢性B肝暗藏危機 69歲婦人確診肝硬化 獲大愛器捐重啟新生](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HYUp1dk80dXBjSVdVV3l2dnh0VUpPYnlZUExSMHVTdVRXNVUxZ2ptLTAzRlRrdU13clM0Y1pzeDEtTnRRUWd1WW4yQjF2ZVA3WUxVMVhTUQ?oc=5)
+
+2026-12-24
+
+來源: [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HYUp1dk80dXBjSVdVV3l2dnh0VUpPYnlZUExSMHVTdVRXNVUxZ2ptLTAzRlRrdU13clM0Y1pzeDEtTnRRUWd1WW4yQjF2ZVA3WUxVMVhTUQ?oc=5)
+
+---
 
 ### [GSK B肝新藥Hibsago獲中國核准！有望成首個功能性治癒慢性B肝療法](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ldW43RVQ0bXdjLUlCXzc3VTVnb2JjaWN4VGMzNmF2LU9KcEtPcHk0U3I4czhyQ2pOVHJwUGlqM3lTRk8zbnNqUlB4bjNHVGs5TFNVbXNMLUxhMWhHRWoyZUpPLWVYWm45?oc=5)
 

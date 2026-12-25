@@ -3,9 +3,9 @@ layout: default
 title: "腎癌 (clear cell renal carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。27 則新聞、6 個相關藥物。"
+description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。28 則新聞、6 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # 腎癌 (clear cell renal carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>27 則</strong>相關新聞報導，6 個相關藥物。
+<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>28 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（28 則）
+
+### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
+
+2026-12-22
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
+
+---
 
 ### [49歲男年年健檢正常「身體不痛不癢」！　醫師竟揪出早期腎癌](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySFFoT0VfdURwaFg4anBhNUYtaUJIWlZuT3JJUmMtV2F0QmRxTXRMOU0tQVVJU3Y0T2h1eWVBMXMtb2pnLXFpYUdySmpSWFBXLVAzRGRPMmlSeXBfU3fSAUtBVV95cUxPbGZYWVlqbERVZXFleUl0TnJHMm12OUdydG51LVhNWHQzZHpqV1Z2VVltZ1c5THJ6Ui1ISDBlTFVGcW9Cd1IxQUYwLUE?oc=5)
 

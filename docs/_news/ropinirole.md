@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ropinirole 的相關健康新聞報導。原適應症：治療帕金森氏症。預測適應症 10 個。"
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Ropinirole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Ropinirole 有什麼相關新聞？">
-<strong>Ropinirole</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ropinirole</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,47 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（22 則）
+
+### [台大研究發現，沒有三高慢性病的思覺失調症女性，子宮頸抹片篩檢率只有34%！恐被醫療體系漏接 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10MHJXbmxHak9RdUc5Q3MzUkhhbUoxbUM5dHN5ekROcUQ4dC03b09pNDIxeHB6SmxvYTlFeE5aT09oTXVwdmpXUmZDRm1jM1I4dGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">思覺失調症</span>
+
+<span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10MHJXbmxHak9RdUc5Q3MzUkhhbUoxbUM5dHN5ekROcUQ4dC03b09pNDIxeHB6SmxvYTlFeE5aT09oTXVwdmpXUmZDRm1jM1I4dGc?oc=5)
+
+---
+
+### [癌症篩檢漏掉了誰？台大研究：思覺失調症女性子宮頸抹片率僅3成4](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TY3VybzdzLXU0amhTbXVaNjg0aC1qRHhSX2lZUFc1OENzclZEdnhzYzhFcnIzZndvaE83MlZwa3ZpUnRsMWRIalk2dkEtSEk0UFBrUEJOS3k?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">思覺失調症</span>
+
+<span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
+
+來源: [康健雜誌](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TY3VybzdzLXU0amhTbXVaNjg0aC1qRHhSX2lZUFc1OENzclZEdnhzYzhFcnIzZndvaE83MlZwa3ZpUnRsMWRIalk2dkEtSEk0UFBrUEJOS3k?oc=5)
+
+---
+
+### [思覺失調症女性癌篩率明顯落後！台大研究揭多重共病效應 籲善用「大家醫計畫」](https://news.google.com/rss/articles/CBMi4wNBVV95cUxPZTJHNFhsOHFSQ01mTExWWnluNm9tcFZ2SlBpdVB2YU9GRE9Zdm5mVUljSlNfWXg5OTFNUmFqdGZwQWR1VlVxcGgwM2tCcFVOeVJObjFPZmhobnEzUXFyZ0YzakZJS1BHUEFPYlhxczhSQ1BESmtMV3V1Q3JTTUZPWDdnTGU1VzYwR0tkMGZ2a3JJNjc1WkRaZWgyeHdLeHBkR0hqODQ1YUJ0aVdYS2NNTDZveGRXR3pqV2x6eUdYUVZJQjJ5NDhlckJFck1iVWg1SU44RXVRYWJwU25yOFdGblZaNmN6ZThqOXhfWXpmYVVCb2ZDLWc1ZWxZMzJwdTY4eWJEMzN1YmxlZUctOHVxeGxjSWozMWNzU04xV3JiZVFaRWNUQ1NMVGdFMVkweWtWSE5HUkZ5cjcxc19LMXVhamMwdmhtb0MxTUJOT0ZmVFRRNmYwQ2htTmZ1OGtNcDFWWnA1UE8xT2stNi0xLXFNXzBtdTFTSlM2U0NsZEFJOE12dHhKQ0luUGFKWlhmZ2ZyYk9FaU13bEpHaEpjd1hRMkVtc2xzdjB0cFYzMHhScDI2RTV6R2JJa3FCNXdRNUZNMlZVVGM5RXZWRi1jNDljY3JWMi1HX2pvSWNkeVpWTDI1XzQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">思覺失調症</span>
+
+<span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4wNBVV95cUxPZTJHNFhsOHFSQ01mTExWWnluNm9tcFZ2SlBpdVB2YU9GRE9Zdm5mVUljSlNfWXg5OTFNUmFqdGZwQWR1VlVxcGgwM2tCcFVOeVJObjFPZmhobnEzUXFyZ0YzakZJS1BHUEFPYlhxczhSQ1BESmtMV3V1Q3JTTUZPWDdnTGU1VzYwR0tkMGZ2a3JJNjc1WkRaZWgyeHdLeHBkR0hqODQ1YUJ0aVdYS2NNTDZveGRXR3pqV2x6eUdYUVZJQjJ5NDhlckJFck1iVWg1SU44RXVRYWJwU25yOFdGblZaNmN6ZThqOXhfWXpmYVVCb2ZDLWc1ZWxZMzJwdTY4eWJEMzN1YmxlZUctOHVxeGxjSWozMWNzU04xV3JiZVFaRWNUQ1NMVGdFMVkweWtWSE5HUkZ5cjcxc19LMXVhamMwdmhtb0MxTUJOT0ZmVFRRNmYwQ2htTmZ1OGtNcDFWWnA1UE8xT2stNi0xLXFNXzBtdTFTSlM2U0NsZEFJOE12dHhKQ0luUGFKWlhmZ2ZyYk9FaU13bEpHaEpjd1hRMkVtc2xzdjB0cFYzMHhScDI2RTV6R2JJa3FCNXdRNUZNMlZVVGM5RXZWRi1jNDljY3JWMi1HX2pvSWNkeVpWTDI1XzQ?oc=5)
+
+---
+
+### [NBA／前湖人冠軍後衛Shannon Brown 直播發瘋後下落不明！前妻莫妮卡揭多年罹患思覺失調症！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQUGZ5SXg4Qi1ja1QyaWJiQVIzZzJpTjN1ZXBiOExreXJCWGR6cUFndDZUVTBZSmtIeWh1NkNsTzFFREw0MDEzVG1TUkk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">思覺失調症</span>
+
+<span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQUGZ5SXg4Qi1ja1QyaWJiQVIzZzJpTjN1ZXBiOExreXJCWGR6cUFndDZUVTBZSmtIeWh1NkNsTzFFREw0MDEzVG1TUkk?oc=5)
+
+---
 
 ### [幻聽，是「卡到陰」嗎？真相其實是「思覺失調症」](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFdXpzWG5aM1lnUmhVYnVmeEJLWGdPQWN0SUw3RkF3NmI5R1FrVVpmZzZyNDVHYXhjekJpUldJbVNKRjF5elE?oc=5)
 

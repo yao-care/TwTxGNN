@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。原適應症：暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水症狀。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Xylometazoline 相關新聞
@@ -35,6 +35,26 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 相關新聞（50 則）
+
+### [鼻炎、鼻竇炎別輕忽 耳鼻喉醫示警「恐連動氣喘」：增加重症、住院風險](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQekpEbzJWajJGUGkzU0VMZVIzcGhWT2VtbkdKTUVMQnhMa1dITFJObHNNcjlpaktPUE5NdERiSlg2Y0k3VWZkQ2ZnaUlEUVhtVl81ZUhtV3U2Vk9JV0xRSkhUaWd4SjVxUjRQUXdRLW9Ld3lMT21BMlFxd2JDcktlTkdHOC1xR2h6U0lVZlZqQjBlcGZlY29aZ3lJeWlSUGhaemZxZ3JyNURPWUcyVVNHOXBjcFllMkJvQ25oSk8wY1E5NVNBdk9xTWE0NjlmZ1dhTmgyc3dEYnBiRFRZa0hIZ21mVENmRERHcm1PSEx6QjdoaDZTbFgxZ1hCQzFvcUI4R3RQZkhNejJ2WEE3RjRCTkJJWFJ0Y2x6cExoLUhMOHlRY3cxOHdjMERvR1paN19ZVmxqQmpBcUNHc1E3d0QweHgtbExsMk9fU09GdzRtenJ3SElXVmdDa3UtaFMzaEJVRlFqLXRkOE9ySld3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「鼻炎」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQekpEbzJWajJGUGkzU0VMZVIzcGhWT2VtbkdKTUVMQnhMa1dITFJObHNNcjlpaktPUE5NdERiSlg2Y0k3VWZkQ2ZnaUlEUVhtVl81ZUhtV3U2Vk9JV0xRSkhUaWd4SjVxUjRQUXdRLW9Ld3lMT21BMlFxd2JDcktlTkdHOC1xR2h6U0lVZlZqQjBlcGZlY29aZ3lJeWlSUGhaemZxZ3JyNURPWUcyVVNHOXBjcFllMkJvQ25oSk8wY1E5NVNBdk9xTWE0NjlmZ1dhTmgyc3dEYnBiRFRZa0hIZ21mVENmRERHcm1PSEx6QjdoaDZTbFgxZ1hCQzFvcUI4R3RQZkhNejJ2WEE3RjRCTkJJWFJ0Y2x6cExoLUhMOHlRY3cxOHdjMERvR1paN19ZVmxqQmpBcUNHc1E3d0QweHgtbExsMk9fU09GdzRtenJ3SElXVmdDa3UtaFMzaEJVRlFqLXRkOE9ySld3?oc=5)
+
+---
+
+### [寒流急凍下探9℃！鼻塞逾3個月別只當過敏 連氣喘也易發作快這樣治 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYnpVWXFMeHFJdDJTOTdiZDdKcS1EMlJKTnFYN0FiTGhQZWZUS2RHdzVQTTZkdVVuempwTUxhNVdSbFR3TENaM2JSWlJaYWFqZkFz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻塞</span>
+
+<span class="news-basis">對應：「鼻塞」→ 原適應症</span>
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYnpVWXFMeHFJdDJTOTdiZDdKcS1EMlJKTnFYN0FiTGhQZWZUS2RHdzVQTTZkdVVuempwTUxhNVdSbFR3TENaM2JSWlJaYWFqZkFz?oc=5)
+
+---
 
 ### [嚴重鼻塞 + 微整後寬塌大鼻！醫用 1 手術重拾自然美鼻與順暢呼吸](https://heho.com.tw/archives/390793)
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRjhjR0prZ2xCOUh6Z0dONk5vdFF2VTE2QkNuYTh3WE9VbmNhUVV1V1RmeXZ1dXVKbmtLVWhfRVg5aUxBQlp5STlJODUtaDBfSXNKZEdoNWhud01tTnM1dG1fMGE?oc=5)
-
----
-
-### [感冒發燒、咳嗽、流鼻水都不是壞事！專家揭免疫系統6大防禦機制](https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VnlhOVR6eDRXUzQ5eUNLT1B3c0pnRVBmZFFORnNrVFlYWmRSckktNkdvSnhTQmpxUHhEdHByUlphZ192ZEI1WnlfYzdoMmdodlVteVNLTmxGb1hG0gFiQVVfeXFMT3ZkaVUtMG51eUVrUzlYX3ZKdG5fM0ZrV2tudzV1b19EeWZSSGNzODN3TUJ3M2plcG5tZzNkWVF0LXlnR1I3MGw0TDRwbnJ6bm1zZkZuczJIUndsN1FZZkdhUWc?oc=5)
-
----
-
-### [感冒和流感怎麼分？症狀差別、傳染期與什麼時候該就醫- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5)
-
-2026-12-06 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEt4ZWtHS0xpNnBvVkwtb1dkUWZteXpMc3dzaFJpc2I4dDZMSm84X0RBRlBGQVlTOEhBNGhkbEJWR240LW9qWXZKLWYySUFVMnFIVERPS0FFX21vYWFranh6aXdzOVBUcEVqdjdQUXhXdjJJcldXdnlDWmdPZG9NbnlBWVVQTGR1clRoLXZnbFY0LUU?oc=5)
 
 ---
 

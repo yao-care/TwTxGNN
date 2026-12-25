@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "慢性鼻竇炎 (chronic rhinosinusitis) 的相關健康新聞報導。1 則新聞、3 個相關藥物。"
 permalink: /news/chronic-rhinosinusitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # 慢性鼻竇炎 (chronic rhinosinusitis) 相關新聞
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-23
 
 2026-12-21
 
-來源: [AAstocks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhNMVp4N0oyN3F1LXdzT3dXYXJ2TVppalpFQjkyaTN6U1JhZGtHWGZCSFcteDE4d0pfRlAydDFvQmNWYW40NVlEZG9qYkxzSllHN29ORWIteG90RElGU292SWlVSEpzdXlQOVZ5TlJqa1BTakR6bDZqQjMxY3ZqbTY4dDNJRHB2bnpUSnFyalp3TlVMZC1PSTU0WWJEcVJzQnlydjFHNG4?oc=5)
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhNMVp4N0oyN3F1LXdzT3dXYXJ2TVppalpFQjkyaTN6U1JhZGtHWGZCSFcteDE4d0pfRlAydDFvQmNWYW40NVlEZG9qYkxzSllHN29ORWIteG90RElGU292SWlVSEpzdXlQOVZ5TlJqa1BTakR6bDZqQjMxY3ZqbTY4dDNJRHB2bnpUSnFyalp3TlVMZC1PSTU0WWJEcVJzQnlydjFHNG4?oc=5)
 
 ---
 

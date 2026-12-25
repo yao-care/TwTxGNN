@@ -3,9 +3,9 @@ layout: default
 title: "胃病 (stomach disease) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "胃病 (stomach disease) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
+description: "胃病 (stomach disease) 的相關健康新聞報導。6 則新聞、1 個相關藥物。"
 permalink: /news/stomach-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # 胃病 (stomach disease) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="胃病 (stomach disease) 有什麼相關新聞？">
-<strong>胃病 (stomach disease)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
+<strong>胃病 (stomach disease)</strong> 目前有 <strong>6 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [碰上這 8 種肚子痛，別以為忍忍就沒事了，很可能是大病徵兆](https://heho.com.tw/archives/40621)
+
+2026-12-25
+
+來源: [Heho健康](https://heho.com.tw/archives/40621)
+
+---
 
 ### [一直打嗝不是胃病？醫揭恐是自律神經失調 2招快速止嗝](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbkp3dEJkNWNfOHhOUzdTbFdoY1JIMFc1LXA4MmRBVC1nX1JuTzNHMUdic0M2bVdsYmNReFB3Vjc4cWlYclZYYTMyWFpyVC1HWU14dDZfNFlEU2NRaDVxT3E5Q0ZkUVRYUHpTRW4tMEtTeHVKNTdHWldKVjhGcXZURnJVLXZFYXo2VUlsYmlfR3hUMGRFSGJTaTJid3FZM2ZDdTdYbXFaM3R3bXFhc2lHbTNnOWpxNllxQ1NNdm9PemlQMmxvTXBpcGFnSGUyLUxFUWhKNXR6RVVqOEU2MW5oTEMzYTAyekhZNS1Zbi1Sd3l3Sm5BVDI0MzczQkxHdFpROGlrRGhtZGVyam1vQVVvcFpZTGhmcW0yYy1id2psUkJoRFhxNHdCcjdMa0ttLXlzTnpVZjNyMEVLeG9RUXNXcDhFemt1VXBaRmlFYkF0QjlhMS0yam1DMmQyRHJtdG8?oc=5)
 

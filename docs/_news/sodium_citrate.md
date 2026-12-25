@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sodium citrate 的相關健康新聞報導。原適應症：輸血用抗凝結劑。預測適應症 8 個。"
 permalink: /news/sodium_citrate/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Sodium citrate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Sodium citrate 有什麼相關新聞？">
-<strong>Sodium citrate</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Sodium citrate</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/sodium-citrate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [碰上這 8 種肚子痛，別以為忍忍就沒事了，很可能是大病徵兆](https://heho.com.tw/archives/40621)
+
+2026-12-25 <span class="news-indication-tag">胃病</span>
+
+<span class="news-basis">對應：「胃病」→ 預測適應症「stomach disease」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/40621)
+
+---
 
 ### [一直打嗝不是胃病？醫揭恐是自律神經失調 2招快速止嗝](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbkp3dEJkNWNfOHhOUzdTbFdoY1JIMFc1LXA4MmRBVC1nX1JuTzNHMUdic0M2bVdsYmNReFB3Vjc4cWlYclZYYTMyWFpyVC1HWU14dDZfNFlEU2NRaDVxT3E5Q0ZkUVRYUHpTRW4tMEtTeHVKNTdHWldKVjhGcXZURnJVLXZFYXo2VUlsYmlfR3hUMGRFSGJTaTJid3FZM2ZDdTdYbXFaM3R3bXFhc2lHbTNnOWpxNllxQ1NNdm9PemlQMmxvTXBpcGFnSGUyLUxFUWhKNXR6RVVqOEU2MW5oTEMzYTAyekhZNS1Zbi1Sd3l3Sm5BVDI0MzczQkxHdFpROGlrRGhtZGVyam1vQVVvcFpZTGhmcW0yYy1id2psUkJoRFhxNHdCcjdMa0ttLXlzTnpVZjNyMEVLeG9RUXNXcDhFemt1VXBaRmlFYkF0QjlhMS0yam1DMmQyRHJtdG8?oc=5)
 

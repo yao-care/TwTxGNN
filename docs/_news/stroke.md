@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "中風 (stroke) 相關新聞"
+title: "腦中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "腦中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# 中風 (stroke) 相關新聞
+# 腦中風 (stroke) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="腦中風 (stroke) 有什麼相關新聞？">
+<strong>腦中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腦中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,30 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 相關新聞（50 則）
+
+### [低溫慎防心血管疾病 謹記「護心4招」抗寒保健康](https://www.mohw.gov.tw/cp-16-88895-1.html)
+
+2026-12-25
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88895-1.html)
+
+---
+
+### [17歲少女凌晨3點起床如廁竟中風！醫曝獨自在家突然倒下怎麼辦？](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlSkhTd0NHQndmSERUcEZZZWduUGZpU09iRFdyOG5JM1BzOHY0NlVKS0NBV2ZRbE1KY19ycTlSX1pCNEhON0NuREpXTHpTY0pSeFhJYVBXdnFncE1fRWw2UmJB0gFiQVVfeXFMUGVKSFN3Q0dCd2ZIRFRwRlllZ25QZmlTT2JEV3I4bkkzUHM4djQ2VUpLQ0FXZlFsTUpjX3JxOVJfWkI0SE43Q25ESldMelNjSlJ4WElhUFd2cWdwTV9FbDZSYkE?oc=5)
+
+2026-12-25
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlSkhTd0NHQndmSERUcEZZZWduUGZpU09iRFdyOG5JM1BzOHY0NlVKS0NBV2ZRbE1KY19ycTlSX1pCNEhON0NuREpXTHpTY0pSeFhJYVBXdnFncE1fRWw2UmJB0gFiQVVfeXFMUGVKSFN3Q0dCd2ZIRFRwRlllZ25QZmlTT2JEV3I4bkkzUHM4djQ2VUpLQ0FXZlFsTUpjX3JxOVJfWkI0SE43Q25ESldMelNjSlJ4WElhUFd2cWdwTV9FbDZSYkE?oc=5)
+
+---
+
+### [冷氣團明起南下！三高族群小心心肌梗塞、腦中風 保命3招快記](https://news.google.com/rss/articles/CBMifkFVX3lxTE9NVGRqN1VmMXEzQjJGaUw5dUpnbEJrN29QaERwZE1FcmpKRENGT0ROTVJQS0x2VGw0VC1FQ1Z4RkM1RFFaTV9lZVU4aXk1SWdJaUZPUjctcDMwZXJlcnhoM1ExX2tRV0VTczcydWFBRnU0TEdEWlJnX3JDX3h2QQ?oc=5)
+
+2026-12-24
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE9NVGRqN1VmMXEzQjJGaUw5dUpnbEJrN29QaERwZE1FcmpKRENGT0ROTVJQS0x2VGw0VC1FQ1Z4RkM1RFFaTV9lZVU4aXk1SWdJaUZPUjctcDMwZXJlcnhoM1ExX2tRV0VTczcydWFBRnU0TEdEWlJnX3JDX3h2QQ?oc=5)
+
+---
 
 ### [眼中風不只是眼睛的問題！研究揭腦中風風險高出36％...「9大高風險族群」要當心](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuR01xSVp3R0VJTG5yeGdYSC1xYjFycWZpcVJ5MHBId1JzbkRfN0lLX0RjNDQyblJyTHNRSDRKRXBGY2oxODVudnFIZ1NsS0MtSTZWV3A2b1R3alRiTzg5aFVaWTRMeFh5WkE?oc=5)
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-24
 2026-12-17
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkOG1YOFM1R2FhZ3BmX1BGY2xzOWVyUU5hMGJkM016NHdpcUY0MUFQeTRlaGF0M2tRbDdwa1dyOUZ0ZGZWaTFsUlNONXVLYkJ5SENEZS1UVHJRcHlNT3RjelQ5bVA?oc=5)
-
----
-
-### [天氣忽冷忽熱當心腦中風！8個生活習慣恐讓血壓飆升| ET Fashion](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtbFZOVjQ5QVBWdnUyN0xTUXp5eC01MkFSMFF5Zl9rTjNjSG9JdzFLaDM0LWF1YWdTYmZxdlZqZUlUMEJheDhQdmJ6VlN4LUd0dk1oYkh5Q3ExRWREX2c?oc=5)
-
-2026-12-17
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtbFZOVjQ5QVBWdnUyN0xTUXp5eC01MkFSMFF5Zl9rTjNjSG9JdzFLaDM0LWF1YWdTYmZxdlZqZUlUMEJheDhQdmJ6VlN4LUd0dk1oYkh5Q3ExRWREX2c?oc=5)
-
----
-
-### [精實熟男天天運動仍突發中風 彰基遠距會診 48分鐘內接力取栓 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlhDT2Zjd2d5UzJIRWR2VTdfUG91M0wyZC0zWVJWZ1hFRWdoeHd4QWVKUmFkblJUemV6TVByaTlGOGdKXzNGMjJmWFM2dnU4VE9xSWdpQ3p5S0VmTUc4WXFHRFR5Q2p0LW1iak9pR2N1ek5xelFQVzlWX3Vxc1NHR05pVG9EdjdrWHlwYmg2SQ?oc=5)
-
-2026-12-17
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlhDT2Zjd2d5UzJIRWR2VTdfUG91M0wyZC0zWVJWZ1hFRWdoeHd4QWVKUmFkblJUemV6TVByaTlGOGdKXzNGMjJmWFM2dnU4VE9xSWdpQ3p5S0VmTUc4WXFHRFR5Q2p0LW1iak9pR2N1ek5xelFQVzlWX3Vxc1NHR05pVG9EdjdrWHlwYmg2SQ?oc=5)
-
----
-
-### [精實熟男天天運動仍突發中風 員基、彰基遠距視訊及時救治 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQQUp6aGlJVlJZdkFGMFVuMTR3bWJvc0I5ZTd1NjBFMTAtV0tQSWFkak9FUlZRUnRCR3FVcnpWcF9zeFBWVjNqTGo2aVl0RF9vQ2xXVzVLU0tKbXE4WTg1WWk1VkJoN2c4YmtLWENGMGltbzFydlZhbng4M1B0LTN4c3o5UDJWdHhwcEJ0c1p0cnJPdHJmX2ZZVEgtUlFNcUx0ZFRYbl92NlZncWtiSlh3OGRyZUpwd1JxRzBuS3Q1d2s1LWZYRzNnTVZ4NzdqYVBIdlpPLWhDTGZaYzV4cXVSUlFKNWR6M2F3Njhlek9xQTVyQ3N2YW5qSDFlV0JneTRBQWJ3RXE0SllMTXVBWGlwVGVFOVVSTTNSZnVfcXhoNE45SkZhUWRUZU9FUU5FY3F6bDdjS2Z3ZkJSaDhIQXN0LUNhZW8wNkN1cDFkazJ1a3FYRjIyR1ZQQWZKajU3Qmc3UlF1bkVfbkw1dFdibkZfOWt2RjZBQQ?oc=5)
-
-2026-12-17
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQQUp6aGlJVlJZdkFGMFVuMTR3bWJvc0I5ZTd1NjBFMTAtV0tQSWFkak9FUlZRUnRCR3FVcnpWcF9zeFBWVjNqTGo2aVl0RF9vQ2xXVzVLU0tKbXE4WTg1WWk1VkJoN2c4YmtLWENGMGltbzFydlZhbng4M1B0LTN4c3o5UDJWdHhwcEJ0c1p0cnJPdHJmX2ZZVEgtUlFNcUx0ZFRYbl92NlZncWtiSlh3OGRyZUpwd1JxRzBuS3Q1d2s1LWZYRzNnTVZ4NzdqYVBIdlpPLWhDTGZaYzV4cXVSUlFKNWR6M2F3Njhlek9xQTVyQ3N2YW5qSDFlV0JneTRBQWJ3RXE0SllMTXVBWGlwVGVFOVVSTTNSZnVfcXhoNE45SkZhUWRUZU9FUU5FY3F6bDdjS2Z3ZkJSaDhIQXN0LUNhZW8wNkN1cDFkazJ1a3FYRjIyR1ZQQWZKajU3Qmc3UlF1bkVfbkw1dFdibkZfOWt2RjZBQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tenofovir alafenamide 的相關健康新聞報導。原適應症：適用於治療6歲以上且體重至少25公斤之慢性B型肝炎病人。; 先前未曾使用過抗病毒藥物治療之愛滋病毒(...。預測適應症 3 個。"
 permalink: /news/tenofovir_alafenamide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-25
 ---
 
 # Tenofovir alafenamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Tenofovir alafenamide 有什麼相關新聞？">
-<strong>Tenofovir alafenamide</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Tenofovir alafenamide</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/tenofovir-alafenamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（12 則）
+
+### [討論牆 | 慢性B肝暗藏危機 69歲婦人確診肝硬化 獲大愛器捐重啟新生 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jRDFEcERUMkZpZWQ5YWdwcHNEN3JFekVrU1NIUlQwQkJwMDl6TktDSmM4RWZqSlRlQmt2eUd4VlY0MkdtOVBnaXBnamtVUVF4YmpTSlBsQ3ZrbTlYX2FYblFvSmM?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肝硬化</span> <span class="news-indication-tag">慢性B肝</span>
+
+<span class="news-basis">對應：「慢性B肝」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jRDFEcERUMkZpZWQ5YWdwcHNEN3JFekVrU1NIUlQwQkJwMDl6TktDSmM4RWZqSlRlQmt2eUd4VlY0MkdtOVBnaXBnamtVUVF4YmpTSlBsQ3ZrbTlYX2FYblFvSmM?oc=5)
+
+---
+
+### [慢性B肝暗藏危機 69歲婦人確診肝硬化 獲大愛器捐重啟新生](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HYUp1dk80dXBjSVdVV3l2dnh0VUpPYnlZUExSMHVTdVRXNVUxZ2ptLTAzRlRrdU13clM0Y1pzeDEtTnRRUWd1WW4yQjF2ZVA3WUxVMVhTUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">肝硬化</span> <span class="news-indication-tag">慢性B肝</span>
+
+<span class="news-basis">對應：「慢性B肝」→ 原適應症</span>
+
+來源: [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HYUp1dk80dXBjSVdVV3l2dnh0VUpPYnlZUExSMHVTdVRXNVUxZ2ptLTAzRlRrdU13clM0Y1pzeDEtTnRRUWd1WW4yQjF2ZVA3WUxVMVhTUQ?oc=5)
+
+---
 
 ### [「旺來」染貓愛滋等不到家！ 新北市動保處曝「不會傳染給人類」：別被病名嚇退 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSl82ejdDU2JKd2RGMWVtS0VmbmlDZ2V1MmJVMGI1eUZxTFRzc1pVanFWWl9jbkJTbGpCTENremItM3pSLXhFRklhNTZGYXFZZTItTW5KYmdLTmVhNmktT1hsVlY?oc=5)
 
