@@ -126,6 +126,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [亞太新聞網](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
+
+---
+
 ### [首款個人化mRNA癌症疫苗上市有望！默沙東、莫德納黑色素瘤合併療法獲FDA優先審查](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lbkdUajc2WnVOdXBkXzZPbnhxVE5DNzdHTllJX3c1S19IdWtsRU1GVXNCRnNabVRQZU13S1FZRmRhUk9mM19oRWd4OXI1Nlc3dnJnSHVQSldhejZxUEZZTFJ2MGVCcGQ2?oc=5)
 
 2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">黑色素瘤</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「直腸癌」→ 原適應症</span>
 
 來源: [AAstocks](https://news.google.com/rss/articles/CBMihgFBVV95cUxNZy1qZ2xyRVo1bHlzSkl5RXBaZFFDVUJyWlhxTnpJOG5JQUk0dzRfanpHWnk4VXdsQ0U4amtVZEM0cFo4dl9qeDhLLWNrUjBnVVhsWnRiX1ZsQ0xhV3V0c3NKUDRMbVMwLVpHMHl6V3RyVzM1VmkxTEJVQlhPQ3BZZVFrQ25NZw?oc=5)
-
----
-
-### [肺癌微創手術怎麼選？胸腔鏡與機器手臂差在哪？醫揭術前必知重點](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWNkN2amx2SjNMWFpXMHlBemhOTUtmNHBkZjl4WEMzcVo5T09vazR5Y3FPZnVzWGxSYmJBM1YyNWN4cmpVMEpTN3R4dldTclVpWm1MV2RR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWNkN2amx2SjNMWFpXMHlBemhOTUtmNHBkZjl4WEMzcVo5T09vazR5Y3FPZnVzWGxSYmJBM1YyNWN4cmpVMEpTN3R4dldTclVpWm1MV2RR?oc=5)
 
 ---
 

@@ -125,11 +125,11 @@ last_modified_at: 2026-12-25
 
 ---
 
-### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ObG51U3hleVJFRzdpejR6S2lrRkVEY21GVkpfdXdmQ01lUFRRWjVRUWRmT1AwVzQ5Q0wtN19WMndEMHNMTDRIWk11ZW9zOUEzeGc?oc=5)
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
 
 2026-12-24
 
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ObG51U3hleVJFRzdpejR6S2lrRkVEY21GVkpfdXdmQ01lUFRRWjVRUWRmT1AwVzQ5Q0wtN19WMndEMHNMTDRIWk11ZW9zOUEzeGc?oc=5) · [Heho健康](https://heho.com.tw/archives/390842)
+來源: [Heho健康](https://heho.com.tw/archives/390842)
 
 ---
 

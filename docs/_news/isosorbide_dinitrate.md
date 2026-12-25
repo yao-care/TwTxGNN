@@ -105,16 +105,6 @@ last_modified_at: 2026-12-25
 
 ---
 
-### [寒流來襲！5大心血管警訊：手臂痛也中 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ndmhzSUNvV0Izc3lzOHkySDVUZDFJWHZHT1dBcUtsREVDb1pKVEZ5bEw1TlpMMUFpYUJsUUc4Q0N2cDRqczJqdUItSVdaeldZUE9WSlhoVWNONXRK?oc=5)
-
-2026-12-25 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ndmhzSUNvV0Izc3lzOHkySDVUZDFJWHZHT1dBcUtsREVDb1pKVEZ5bEw1TlpMMUFpYUJsUUc4Q0N2cDRqczJqdUItSVdaeldZUE9WSlhoVWNONXRK?oc=5)
-
----
-
 ### [低溫慎防心血管疾病 謹記「護心4招」抗寒保健康](https://www.mohw.gov.tw/cp-16-88895-1.html)
 
 2026-12-25 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">腦血管疾病</span>
@@ -122,6 +112,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88895-1.html)
+
+---
+
+### [寒流來襲！5大心血管警訊：手臂痛也中 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ndmhzSUNvV0Izc3lzOHkySDVUZDFJWHZHT1dBcUtsREVDb1pKVEZ5bEw1TlpMMUFpYUJsUUc4Q0N2cDRqczJqdUItSVdaeldZUE9WSlhoVWNONXRK?oc=5)
+
+2026-12-25 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ndmhzSUNvV0Izc3lzOHkySDVUZDFJWHZHT1dBcUtsREVDb1pKVEZ5bEw1TlpMMUFpYUJsUUc4Q0N2cDRqczJqdUItSVdaeldZUE9WSlhoVWNONXRK?oc=5)
 
 ---
 
@@ -182,6 +182,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRGxpRzdrbVhteGlWc081YkcwWVEwRmdZNXdqY3Z6QUlqREJla09mM2pYMzZ5SllGaUlCeW9pQnRYcE45dmVWUWxabmx5cEJCY1lhX2llNXVpM1BmNTA5VVJOQXJ4SVJZVklpNlRzQ1YtdUJmNk1RWFk2c3pjZWRSNWJXdl9pUEtuaEJFemZ6TkxyRkxLeV9Ic3VLRW1WTmVWTFR1eW1kSnVaLWx2UEFBbHVYbkdRekZTbTNaWUdWbHZpalVPMGMwdXF4SWRiM042T1lDTUtqaEJZUXRjeExkUDIwQ0NJM19jaXlsUVhvR2s0Q1g3TW42ZHVrSGhoWkxLM2lqWEtCd2xJUWpZbkpmV2dydGE4VFM5QWx5RXVnSVJvYlZoaHR6ZExVQnBGZzlZTVNzbGJadFNaLWs3RkZtR21KcW1Ia1FnOEIya1RuNHdIWWw2cm5ZQ2VnaTBkcHBFZW8xRTJBdGI?oc=5)
+
+---
+
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+
+2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390842)
 
 ---
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
-
----
-
-### [拜耳攜手瑞博投入十億美元開發心血管疾病核酸藥物](https://news.google.com/rss/articles/CBMixgJBVV95cUxPeU13NV9lRDQ2dlZzR09hV1ZUSEpicWRtUWd0dEpzeFBHRjJuRFhvdEd0OGtLQi0tZjdxTTlQdmxGVkRnMWxmMGNlU3hDblNNQzhOajNPTFBvam43TjlJWnlrV3pVQ2I4dUl3M2FhTHIySGp1ei13WXk1c0g5Ry05YUdmeWo1TkZaWkMteEQyWnJGN3NmYmJqNmhOWEhiUUFVUV85YzhuTjlTT2kyOVVqcTVfRk9JSWNvbmdBQW93MDJkTXFTUjFnTTczQ3VJd2JlSnktdGNNX21XMjBGLVdhcnAtMVBiMmhza0tqeFFjMUNPRHhPQWY1Y0RoeEFpeHZxWk1UMDJoZ2s1bGRnbDhvUXAxZnhGaG52X1V0aEo5RVFVWEk0Z0s4NVBBWFFpcmkwRFpHSEVhTGNuRzNwQlROc0psSUdVQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">心血管疾病</span>
-
-<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxPeU13NV9lRDQ2dlZzR09hV1ZUSEpicWRtUWd0dEpzeFBHRjJuRFhvdEd0OGtLQi0tZjdxTTlQdmxGVkRnMWxmMGNlU3hDblNNQzhOajNPTFBvam43TjlJWnlrV3pVQ2I4dUl3M2FhTHIySGp1ei13WXk1c0g5Ry05YUdmeWo1TkZaWkMteEQyWnJGN3NmYmJqNmhOWEhiUUFVUV85YzhuTjlTT2kyOVVqcTVfRk9JSWNvbmdBQW93MDJkTXFTUjFnTTczQ3VJd2JlSnktdGNNX21XMjBGLVdhcnAtMVBiMmhza0tqeFFjMUNPRHhPQWY1Y0RoeEFpeHZxWk1UMDJoZ2s1bGRnbDhvUXAxZnhGaG52X1V0aEo5RVFVWEk0Z0s4NVBBWFFpcmkwRFpHSEVhTGNuRzNwQlROc0psSUdVQQ?oc=5)
 
 ---
 

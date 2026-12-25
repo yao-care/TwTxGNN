@@ -3,9 +3,9 @@ layout: default
 title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。33 則新聞、4 個相關藥物。"
+description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。36 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # 多發性骨髓瘤 (plasma cell myeloma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>33 則</strong>相關新聞報導，4 個相關藥物。
+<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>36 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,31 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（33 則）
+## 相關新聞（36 則）
+
+### [吉立亞多發性骨髓瘤BCMA CAR-T獲FDA加速核准！挑戰嬌生、傳奇生物領先地位](https://news.google.com/rss/articles/CBMickFVX3lxTFBIZ2FCYzJBM0lvV2dja0pKaWVDclFxeFpnTmh0NnVmXzVlSFIyd01wUTN5NU5FTzJyTWpLQ19xbU1tWDBsYVZxVEVkOU9PUmxhWjQ0c05HRzRiZVNuWDNjWFBlV2NJOTVxWTNOSVR5QVNmUQ?oc=5)
+
+2026-12-24
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMickFVX3lxTFBIZ2FCYzJBM0lvV2dja0pKaWVDclFxeFpnTmh0NnVmXzVlSFIyd01wUTN5NU5FTzJyTWpLQ19xbU1tWDBsYVZxVEVkOU9PUmxhWjQ0c05HRzRiZVNuWDNjWFBlV2NJOTVxWTNOSVR5QVNmUQ?oc=5)
+
+---
+
+### [美FDA加速核准多發性骨髓瘤CAR-T新療法 臨床試驗緩解率達96% - LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxPTFFPNlROTFd2VVBwZk1MQTdHS1EzWVpaRkJRSlp6U0pobGhyWVdkSTNXTTBFcE1BSWxLTkJxVVo0OS1jSThMS3BzN1JmaExtZV9udklQdnBJZXRYdU1heHpqbm5qXzZsS280Qkdxby0tZjZpVk1TckExMnhFQnhOeWlzR2dVdDhBQzZWU2FnZjVBeVF6NTg2Um5KbTlXZmxnS0ZiVEtxZ2IyTmQ4V0pMVWFyUWNhdXlsLXlOb2U0VFI2amRVNjY3OHl0Qi1qajFxNE9NbnBlYXdTSTlwNWpwQk8xV2dQLTZ5YW5CbkJEZmFjUHp2cm15NEZjTDcwRUl0T0NkRXJ6MWZTWDlLbVhrM3dFUEpVek9vMENMVmNhWnc4Uk40Ql9nNnNMRmNLeGNCZG41Rjl6Szk2SmppVGpVOEhqdXZocmdTX3QxWjdGVQ?oc=5)
+
+2026-12-24
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxPTFFPNlROTFd2VVBwZk1MQTdHS1EzWVpaRkJRSlp6U0pobGhyWVdkSTNXTTBFcE1BSWxLTkJxVVo0OS1jSThMS3BzN1JmaExtZV9udklQdnBJZXRYdU1heHpqbm5qXzZsS280Qkdxby0tZjZpVk1TckExMnhFQnhOeWlzR2dVdDhBQzZWU2FnZjVBeVF6NTg2Um5KbTlXZmxnS0ZiVEtxZ2IyTmQ4V0pMVWFyUWNhdXlsLXlOb2U0VFI2amRVNjY3OHl0Qi1qajFxNE9NbnBlYXdTSTlwNWpwQk8xV2dQLTZ5YW5CbkJEZmFjUHp2cm15NEZjTDcwRUl0T0NkRXJ6MWZTWDlLbVhrM3dFUEpVek9vMENMVmNhWnc4Uk40Ql9nNnNMRmNLeGNCZG41Rjl6Szk2SmppVGpVOEhqdXZocmdTX3QxWjdGVQ?oc=5)
+
+---
+
+### [《CAR-T》第四線治療!! FDA加速核准吉立亞(Gilead)治療多發性骨髓瘤自體CAR-T療法ZENDDMYA(anito-cel ) 年銷售高峰將達46億美元 公司12/22日股價大漲3.75% 競爭對手南京傳奇生物大跌12.14%](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SM3M1aW1Vb2dtSHJVT1VldjBUU3NmcmVfX3JXcU1WbFo1UXRvNW1xX015T1h0TDIwVUhFUlhHZlJEOTZ5ZjVHRE5JTFBTTS1mTnJUTXBJaHNUQ2FC?oc=5)
+
+2026-12-23
+
+來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SM3M1aW1Vb2dtSHJVT1VldjBUU3NmcmVfX3JXcU1WbFo1UXRvNW1xX015T1h0TDIwVUhFUlhHZlJEOTZ5ZjVHRE5JTFBTTS1mTnJUTXBJaHNUQ2FC?oc=5)
+
+---
 
 ### [長期疲倦、腰背痛不只是老化！小心多發性骨髓瘤 醫揭高齡治療關鍵](https://news.google.com/rss/articles/CBMiV0FVX3lxTE54TnhqNno4MzkyMG90LXZubVdLdGdxQ2FsYXF4VFA5RWVWOWVSbUc0ZDZ3RHFCYlZYako0MEdJMjRydGhsSGpsV19hRTY3NU1EUmNPQUtFdw?oc=5)
 

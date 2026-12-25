@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carisoprodol 的相關健康新聞報導。原適應症：焦慮緊張症、經常緊張、肌炎、椎間神經痛、坐骨神經痛、頸痛、風濕性關節炎、骨關節炎、肌肉僵硬、肌肉痛。預測適應症 1 個。"
 permalink: /news/carisoprodol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Carisoprodol 相關新聞
@@ -36,6 +36,26 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [耶誕聚餐恐成心理重擔 英國慈善團體示警節慶飲食焦慮 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPakZpQW1WenBwcmUxal9CdzBnbVNIZTFod3hBN3A5eWsxNTI5U1N0cGpSbjRrX09LQWZMU25GSWp1cXR1YnlOdzZUekJuR3ZVdkkzU0RJUXdfcFlmZ0tOMEM0MW5feHBvSnB6RHZKclZ6dlpwR1pUcURoMTZDSnBzUWtaNVRwMGRySjhyTzFKa2ZCQ3R4cGw5V3k5VjhMVjVCRHRXTTdyS3dfTFpvX1hCdW9jeHdQTWxFQnRac2ZBSXJ2TGRMSjY5WENVcEFkMTlyVmhKb1pubzZPNFlOQmhnc1BkZ0FROEJmZ2tQeUkyVVRJdkZzYzNZejV1bS1UVHdnNk9TSDJ4THQ4YXF3OUhiZDVGUkhuV3JuSFN6ZkVrdEdTSFQ2dDN0V1VIbG56LXpwU3ZQREx0YzhnOFZiQXM2QW1mbUxVMjR0a092aEpMMGRoSHZUVWR4YXJJVVI2TlhOaEdZWV9UWmw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPakZpQW1WenBwcmUxal9CdzBnbVNIZTFod3hBN3A5eWsxNTI5U1N0cGpSbjRrX09LQWZMU25GSWp1cXR1YnlOdzZUekJuR3ZVdkkzU0RJUXdfcFlmZ0tOMEM0MW5feHBvSnB6RHZKclZ6dlpwR1pUcURoMTZDSnBzUWtaNVRwMGRySjhyTzFKa2ZCQ3R4cGw5V3k5VjhMVjVCRHRXTTdyS3dfTFpvX1hCdW9jeHdQTWxFQnRac2ZBSXJ2TGRMSjY5WENVcEFkMTlyVmhKb1pubzZPNFlOQmhnc1BkZ0FROEJmZ2tQeUkyVVRJdkZzYzNZejV1bS1UVHdnNk9TSDJ4THQ4YXF3OUhiZDVGUkhuV3JuSFN6ZkVrdEdTSFQ2dDN0V1VIbG56LXpwU3ZQREx0YzhnOFZiQXM2QW1mbUxVMjR0a092aEpMMGRoSHZUVWR4YXJJVVI2TlhOaEdZWV9UWmw?oc=5)
+
+---
+
+### [健康網》起床手指僵硬逾30分鐘≠正常老化 醫揭類風濕關節炎4徵兆](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">類風濕關節炎</span>
+
+<span class="news-basis">對應：「類風濕關節炎」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
+
+---
+
 ### [年底越忙越焦慮？其實「大笑與被愛」就能啟動催產素，反而比硬撐更能幫大腦降壓](https://heho.com.tw/archives/390620)
 
 2026-12-24 <span class="news-indication-tag">焦慮</span>
@@ -63,6 +83,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
+
+---
+
+### [討論牆 | 向榮退化性膝骨關節炎產品送件申請臨時藥證 拚加速臨床落地 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE03emVQT3ljcUFfeXpCSF9iYlhWeXFwR1pNcWJWWWVCU3JhN1pLYWpUM1hNWXF3N2dqRUxoZGlxRkhEVjdBbWRBYVJvYzBYd2ZqYjl0eDFYbWRvZ2dRbkpQWXFnTk8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">骨關節炎</span>
+
+<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE03emVQT3ljcUFfeXpCSF9iYlhWeXFwR1pNcWJWWWVCU3JhN1pLYWpUM1hNWXF3N2dqRUxoZGlxRkhEVjdBbWRBYVJvYzBYd2ZqYjl0eDFYbWRvZ2dRbkpQWXFnTk8?oc=5)
 
 ---
 
@@ -182,17 +212,7 @@ last_modified_at: 2026-12-24
 
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
-來源: [鉅亨網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zZzA0b1BGWnpFZkRFY2JmNUMzSEZ6WE01WUdQRjF3SF9yRGxFNjNueERhbl9BZVJMZmN5UGJ5dmRxQ0s1enVDUF92eEloUHc1R09r?oc=5) · [Yahoo 財經](https://news.google.com/rss/articles/CBMiowNBVV95cUxPckNQUkVJZEZXdUtLWDl3dmdsMURqWmhza2p3NENTSjdDLUdUU1FqZ1hOMWdXa2FyN1RXYllMejdaX3EtVml0b1g3eHNzTGF1b3B0eVNKOWF4Qmo2YXBqbGp3UlQ1bC1VNXZJV0RINU1LcDdjRWl2el90ZmVYMlNiUnllSzJRWWoxV1dQVml0UlpTcDEwNlhhaHpid1ljcnFlOVFsXzF6NGNzRnlIb1NSd1lPckRUaDM0VE9hRTI5WTd6bjEzd1laMDR5THZYVm1vM1BzSzVxcmtUZjJ0dXBrZVRqb3hyMTk4cUVvZnhHUEJPX0N5Q19mVzB2R3g1ZkQ1dmdfQldHZ3gzNFBYajBHTlR1QnFDQXJtSFlNcF9WTHRrRUFZT0JBNWZlb0hyTnlBYUpzbU12M0NqSC1DUllDN0htM2NsUno2TXZmX1BIX3diZEVwZnNzVGpNcl9paFVnZU1JWmhwcURDX2Jkd0R5cVlvM2wzb3E0a1hPZm9PaHNpUXowSm9hMnhqS3d0RkdqSExZclJqWk1XQWQ2RjI5bFpZNA?oc=5)
-
----
-
-### [向榮退化性膝骨關節炎產品送件申請臨時藥證 拚加速臨床落地](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hb0w3TXh1Z1gtanduUWJUX0s0amcwY2pBTGNSWTFSazhZcEVzYTR2WWNzOFhENkNNM1ZobXM1LUhRZjdQaDMzUkg0MmJ6VzQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">骨關節炎</span>
-
-<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
-
-來源: [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hb0w3TXh1Z1gtanduUWJUX0s0amcwY2pBTGNSWTFSazhZcEVzYTR2WWNzOFhENkNNM1ZobXM1LUhRZjdQaDMzUkg0MmJ6VzQ?oc=5)
+來源: [鉅亨網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zZzA0b1BGWnpFZkRFY2JmNUMzSEZ6WE01WUdQRjF3SF9yRGxFNjNueERhbl9BZVJMZmN5UGJ5dmRxQ0s1enVDUF92eEloUHc1R09r?oc=5) · [Yahoo 財經](https://news.google.com/rss/articles/CBMiowNBVV95cUxPckNQUkVJZEZXdUtLWDl3dmdsMURqWmhza2p3NENTSjdDLUdUU1FqZ1hOMWdXa2FyN1RXYllMejdaX3EtVml0b1g3eHNzTGF1b3B0eVNKOWF4Qmo2YXBqbGp3UlQ1bC1VNXZJV0RINU1LcDdjRWl2el90ZmVYMlNiUnllSzJRWWoxV1dQVml0UlpTcDEwNlhhaHpid1ljcnFlOVFsXzF6NGNzRnlIb1NSd1lPckRUaDM0VE9hRTI5WTd6bjEzd1laMDR5THZYVm1vM1BzSzVxcmtUZjJ0dXBrZVRqb3hyMTk4cUVvZnhHUEJPX0N5Q19mVzB2R3g1ZkQ1dmdfQldHZ3gzNFBYajBHTlR1QnFDQXJtSFlNcF9WTHRrRUFZT0JBNWZlb0hyTnlBYUpzbU12M0NqSC1DUllDN0htM2NsUno2TXZmX1BIX3diZEVwZnNzVGpNcl9paFVnZU1JWmhwcURDX2Jkd0R5cVlvM2wzb3E0a1hPZm9PaHNpUXowSm9hMnhqS3d0RkdqSExZclJqWk1XQWQ2RjI5bFpZNA?oc=5) · [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hb0w3TXh1Z1gtanduUWJUX0s0amcwY2pBTGNSWTFSazhZcEVzYTR2WWNzOFhENkNNM1ZobXM1LUhRZjdQaDMzUkg0MmJ6VzQ?oc=5)
 
 ---
 
@@ -246,6 +266,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [高雄民生醫院增開台大醫師門診，風濕免疫、腎臟內科哪天看診？](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WT01LY2pFS2tmZXZzQ285TXh0Z2dpcGQtOWRDNFNmekRnT0JoS25XUjhJcWpLZ0JJRldSZG1rVDJsRVBCSjBGY1ZGOGhIYlNSd2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WT01LY2pFS2tmZXZzQ285TXh0Z2dpcGQtOWRDNFNmekRnT0JoS25XUjhJcWpLZ0JJRldSZG1rVDJsRVBCSjBGY1ZGOGhIYlNSd2c?oc=5)
+
+---
+
 ### [清明夢有助於緩解焦慮，背後的科學原理是什麼？](https://news.google.com/rss/articles/CBMib0FVX3lxTE04TC15MnJ4OXB6U0M2d0dzb0JUOVB2SXU1T0JMU1RIc2pZVTBhb1lhdk9LM3RWMVZtUlBiWllFZEhXdE9HV2thekc2MzlFNnV0OW0temdYYWpTY056cDZ5RjdraDZhOG42RldSVDV4dw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">焦慮</span>
@@ -253,6 +283,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [國家地理雜誌](https://news.google.com/rss/articles/CBMib0FVX3lxTE04TC15MnJ4OXB6U0M2d0dzb0JUOVB2SXU1T0JMU1RIc2pZVTBhb1lhdk9LM3RWMVZtUlBiWllFZEhXdE9HV2thekc2MzlFNnV0OW0temdYYWpTY056cDZ5RjdraDZhOG42RldSVDV4dw?oc=5)
+
+---
+
+### [美國Cullinan自體免疫新藥早期資料包捷，狼瘡與關節炎緩解持久，股價仍重挫15% - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE82YnNUWmFBQm4yNENXZ1huNWR3VUNOQTY5ODNmTzZrNmkxSmVvRlA0ak10T1c2OEtYVFRadDdyaEFwbG82R3dfVkR5WS1qM0VWRzRBNUl5ZHlhRDhTd3RMQWVpQVNCTEl3ejJFN2xkWUlCZ0dzTTZmZUx3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE82YnNUWmFBQm4yNENXZ1huNWR3VUNOQTY5ODNmTzZrNmkxSmVvRlA0ak10T1c2OEtYVFRadDdyaEFwbG82R3dfVkR5WS1qM0VWRzRBNUl5ZHlhRDhTd3RMQWVpQVNCTEl3ejJFN2xkWUlCZ0dzTTZmZUx3?oc=5)
 
 ---
 
@@ -493,46 +533,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hWnFGS09GOF9VZ3NpOUFWY2NFWUpkaE5FOVJKcnNXbXZxVENRdjRKTVlmcE8wZjZITktPZE1pR3lCUkJMb3lfWGs0ZGhRZkI3N2RNU1g0MlZvWUZzOTUzbFJyWEo?oc=5)
-
----
-
-### [股市震盪也影響食慾！台中醫院揭焦慮族增1成 營養師推「五招舒壓飲食」](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5XLVNSNDFoYmJweElNc1Bic1ZTdHN6YzB2a0p0emNVdC1Ed3M1aEhKcDNSWGtuaGhfT0ZWV21XNjZEOC1hZnc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [暢NEWS](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5XLVNSNDFoYmJweElNc1Bic1ZTdHN6YzB2a0p0emNVdC1Ed3M1aEhKcDNSWGtuaGhfT0ZWV21XNjZEOC1hZnc?oc=5)
-
----
-
-### [江美琪走過焦慮低潮　罕見吐露私下真實狀態 | 娛樂 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Mb24zeWRWaVV1dkM5czIza3NsTlZCdHlMVUNhMVMwRWt4aVJaZENGX2ltQ09jQXBIdDRzZE5KaUxpVzZFV2thZXBuTkQxNzTSAVRBVV95cUxOcFYyRFAxTnVlODBacURkenRWR2FOZmNsaUhMY3Z6YVNhR1ZxRmd2VW16QkJpQkZjdVlRMmlRd0g5d29vdmgtUG02bHREdnUyMEFvcEo?oc=5)
-
-2026-12-18 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Mb24zeWRWaVV1dkM5czIza3NsTlZCdHlMVUNhMVMwRWt4aVJaZENGX2ltQ09jQXBIdDRzZE5KaUxpVzZFV2thZXBuTkQxNzTSAVRBVV95cUxOcFYyRFAxTnVlODBacURkenRWR2FOZmNsaUhMY3Z6YVNhR1ZxRmd2VW16QkJpQkZjdVlRMmlRd0g5d29vdmgtUG02bHREdnUyMEFvcEo?oc=5)
-
----
-
-### [高哲翰：華府決策圈焦慮化為「矽盾掏空」堅守「根留台灣、先進製程領先」底線](https://news.google.com/rss/articles/CBMia0FVX3lxTFBONFp5cWFXZHRRQ1RSUHhSbEtQdlNzZThIN0QwZ1ZFR1ZPSG9wdXlLbEpxSVNPRnA4UFRUUENkN2U2WEdqc3ZqdExIUlJLVlNOUndsSlNrTWp6Qk9zckhySjNxX0hTV2Q5TFpF?oc=5)
-
-2026-12-18 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [台灣華報](https://news.google.com/rss/articles/CBMia0FVX3lxTFBONFp5cWFXZHRRQ1RSUHhSbEtQdlNzZThIN0QwZ1ZFR1ZPSG9wdXlLbEpxSVNPRnA4UFRUUENkN2U2WEdqc3ZqdExIUlJLVlNOUndsSlNrTWp6Qk9zckhySjNxX0hTV2Q5TFpF?oc=5)
-
----
-
-### [流感恐引發肺炎、心肌炎併發症 醫籲及早接種疫苗防範 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOd0Rwc2VyN1hxdjlaU24xUkdteVlvcUtxSmhjZkRYYnRJZXZsUGVVZ2V6N2hpXzE3ZkFLbUFMd2lsVDZsR3dBQkxVUGZ1UTIyWm1RYnBYZEFSdUk0NkFfLXRLd1hWVkFub3VxTDV3YW95Tm5OaFd2RVAydm9USTFnZU04WktSZFUyUVprZWlnbGZQeHZLOVdSRUtmbDFLRTE2dzJ3NGN1czJ1U05PbS1RNU5VNl9LWkdCTzY5R09fUU8zTXEtZE5XbGZ5MW9DM2tENDMzamxMSjlFRENjaW55SE5hQVpXY2F3VV9Gc0Y2V0FIVGxvUkowVHF1OXlmR2J3SXdyNnpfSXlxd1BJNnJtdlJLRnpSNnN5UlRxTV9SZW15cFdEYUpOSXJVQWFEZEVTb0dUN3ZhZkhSNkZDTGJrbFFYODRHNmxRLVVtXzZtZE1Zckd2azljdktRX2pvUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">肌炎</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「肌炎」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOd0Rwc2VyN1hxdjlaU24xUkdteVlvcUtxSmhjZkRYYnRJZXZsUGVVZ2V6N2hpXzE3ZkFLbUFMd2lsVDZsR3dBQkxVUGZ1UTIyWm1RYnBYZEFSdUk0NkFfLXRLd1hWVkFub3VxTDV3YW95Tm5OaFd2RVAydm9USTFnZU04WktSZFUyUVprZWlnbGZQeHZLOVdSRUtmbDFLRTE2dzJ3NGN1czJ1U05PbS1RNU5VNl9LWkdCTzY5R09fUU8zTXEtZE5XbGZ5MW9DM2tENDMzamxMSjlFRENjaW55SE5hQVpXY2F3VV9Gc0Y2V0FIVGxvUkowVHF1OXlmR2J3SXdyNnpfSXlxd1BJNnJtdlJLRnpSNnN5UlRxTV9SZW15cFdEYUpOSXJVQWFEZEVTb0dUN3ZhZkhSNkZDTGJrbFFYODRHNmxRLVVtXzZtZE1Zckd2azljdktRX2pvUQ?oc=5)
 
 ---
 

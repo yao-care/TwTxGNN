@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "焦慮 (anxiety) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -40,6 +40,14 @@ last_modified_at: 2026-12-24
 </div>
 
 ## 相關新聞（50 則）
+
+### [耶誕聚餐恐成心理重擔 英國慈善團體示警節慶飲食焦慮 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPakZpQW1WenBwcmUxal9CdzBnbVNIZTFod3hBN3A5eWsxNTI5U1N0cGpSbjRrX09LQWZMU25GSWp1cXR1YnlOdzZUekJuR3ZVdkkzU0RJUXdfcFlmZ0tOMEM0MW5feHBvSnB6RHZKclZ6dlpwR1pUcURoMTZDSnBzUWtaNVRwMGRySjhyTzFKa2ZCQ3R4cGw5V3k5VjhMVjVCRHRXTTdyS3dfTFpvX1hCdW9jeHdQTWxFQnRac2ZBSXJ2TGRMSjY5WENVcEFkMTlyVmhKb1pubzZPNFlOQmhnc1BkZ0FROEJmZ2tQeUkyVVRJdkZzYzNZejV1bS1UVHdnNk9TSDJ4THQ4YXF3OUhiZDVGUkhuV3JuSFN6ZkVrdEdTSFQ2dDN0V1VIbG56LXpwU3ZQREx0YzhnOFZiQXM2QW1mbUxVMjR0a092aEpMMGRoSHZUVWR4YXJJVVI2TlhOaEdZWV9UWmw?oc=5)
+
+2026-12-25
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPakZpQW1WenBwcmUxal9CdzBnbVNIZTFod3hBN3A5eWsxNTI5U1N0cGpSbjRrX09LQWZMU25GSWp1cXR1YnlOdzZUekJuR3ZVdkkzU0RJUXdfcFlmZ0tOMEM0MW5feHBvSnB6RHZKclZ6dlpwR1pUcURoMTZDSnBzUWtaNVRwMGRySjhyTzFKa2ZCQ3R4cGw5V3k5VjhMVjVCRHRXTTdyS3dfTFpvX1hCdW9jeHdQTWxFQnRac2ZBSXJ2TGRMSjY5WENVcEFkMTlyVmhKb1pubzZPNFlOQmhnc1BkZ0FROEJmZ2tQeUkyVVRJdkZzYzNZejV1bS1UVHdnNk9TSDJ4THQ4YXF3OUhiZDVGUkhuV3JuSFN6ZkVrdEdTSFQ2dDN0V1VIbG56LXpwU3ZQREx0YzhnOFZiQXM2QW1mbUxVMjR0a092aEpMMGRoSHZUVWR4YXJJVVI2TlhOaEdZWV9UWmw?oc=5)
+
+---
 
 ### [年底越忙越焦慮？其實「大笑與被愛」就能啟動催產素，反而比硬撐更能幫大腦降壓](https://heho.com.tw/archives/390620)
 
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-24
 2026-12-05
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMikgNBVV95cUxNMzhmSWdkZHNxSEJBLU1sZXVOamMxS2htTUxKTDZNaHZIRC04UWZiQWZKR0xOcG1IWHY5aGpwaUJwNVROTGY2UzIzSEVyWWFqMFFkTlBCNm5fZ2NERXZoeGJsUlpIOGJ2Y0ZJS3VoMHJ5QjByV19wRGFQSGhiZElGa3hxVGN1Y25yNEdsM3h2VVNqWDh5YzJvbkNuNHRzMDdiODV4WnVZN1lDYVZuQU44dDduU1E4a1U0MTVGOVM2RnE5M2d6bnZJbU9nbklZamV2U1pOS2tPWndYOWRyWEg5UHc4RWNfejFMQXFJM01JM1RlU0EybS12N25FY3Npd1pTRHg1WFJPbGNZQU96RW04bmhhSnF5czlpQl9KdTlOZm03M1pZZHRqbFNwcnRXNTAzRUtlckZIQnVMYU5FNkNZMHd3U0xnNFF1Qjk3Q0NMQk45WjAtcUhOZHkzU0hNUWNLNVY5b2lmb0NzdkN5Rjk5ZzhuZ3VGY3FVNW5PbnBjSGRHeUd6eEhYeFAxajF3YTZieXc?oc=5)
-
----
-
-### [吳芳銘觀點：西班牙向右轉：一面照出民意、焦慮與權力重組的鏡子 | 吳芳銘 | 評論](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BZHJPanNKVk4tMTJra21ZT3AtR2JSRnJpSE9UUjRITnZZV0pYRmxHc0ZuOTJVQUZ5ZHhOaUVxVHUzbmM4VFpVdElZaDVxZw?oc=5)
-
-2026-12-04
-
-來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BZHJPanNKVk4tMTJra21ZT3AtR2JSRnJpSE9UUjRITnZZV0pYRmxHc0ZuOTJVQUZ5ZHhOaUVxVHUzbmM4VFpVdElZaDVxZw?oc=5)
 
 ---
 
