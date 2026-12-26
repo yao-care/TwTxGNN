@@ -3,7 +3,7 @@ layout: default
 title: "圓形禿 (alopecia areata) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "圓形禿 (alopecia areata) 的相關健康新聞報導。23 則新聞、5 個相關藥物。"
+description: "圓形禿 (alopecia areata) 的相關健康新聞報導。22 則新聞、5 個相關藥物。"
 permalink: /news/alopecia-areata/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="圓形禿 (alopecia areata) 有什麼相關新聞？">
-<strong>圓形禿 (alopecia areata)</strong> 目前有 <strong>23 則</strong>相關新聞報導，5 個相關藥物。
+<strong>圓形禿 (alopecia areata)</strong> 目前有 <strong>22 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（22 則）
 
 ### [頭皮突然出現圓形禿斑別只怪壓力！免疫系統恐攻擊毛囊 眉毛、睫毛掉落也須留意 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
 
@@ -209,14 +209,6 @@ last_modified_at: 2026-12-26
 2026-12-02
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE90cW9TVzFZcGppa1A4VUlpV1VxdjZKTHlWZW5lLThNajVaOU1wQlRNbndpM2o5QmFxU1BIaVVzeUtmalRHSk5FV2w4V2E4cEhkWEFNWmZnWUh6MFhUckxsbWszZzJ4elV1eU8wYXVVc1VuVDJrWl9DRjhR?oc=5)
-
----
-
-### [討論牆 | 搞笑諾貝爾獎研究證實：「鬼剃頭」會影響到鼻毛數量 讓人更容易過敏！ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV0RtUV9QZ09OVXR0ZnpiM2tRZEJfOTZQQkE1NlJUVWVZYWtRbTQ5V21NQzR3bHRkUFBrWE5Lal9icU05Q1pobzAtQXBWampKeVBCWW9ORzlmV215Rnl5ZEEzcTI?oc=5)
-
-2026-11-26
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV0RtUV9QZ09OVXR0ZnpiM2tRZEJfOTZQQkE1NlJUVWVZYWtRbTQ5V21NQzR3bHRkUFBrWE5Lal9icU05Q1pobzAtQXBWampKeVBCWW9ORzlmV215Rnl5ZEEzcTI?oc=5)
 
 ---
 

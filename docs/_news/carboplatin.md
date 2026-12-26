@@ -54,13 +54,13 @@ last_modified_at: 2026-12-26
 
 ---
 
-### [大腸癌篩檢現突破 新技術有望在癌前階段提早揪出病變 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxNS2tRRkJBWFZoVmhTcUxWUUlpUUZGazhPeHdoM0pCM19oeks4Y2xnMEJnX1dBMXhZMVNoZHhRRXVnUmdsSFdDZzlDWFhlbk9CVC04ejIyLWpvLXRzMzF2QmFxVV9ybUxMcHMyUWZuTWVLY0FkQTVHWGVnMVhTbVNnSHZPNVFtRWxidTRZS3VYelFEa2U1QmI0SnJWRzFpX1g0WWZNOXVDNW12UHhVcWcyZF84TzktcmJiRklZak50cEpsUGJkNDZ6TTNCRXB1NzQwQmdUc0VfZGl6MzZkOWtrbWxqSXdaX1JDUGlKUG1ra1pnVHN6YjlrU0ZvdGN6dWdxcmVFMlUzSkhqTTFOQ1E1UHc5YXVrc2ZWU1U3Z1h3V2VOSktVNW9EUEVJaFZGYm80UHdZ?oc=5)
+### [健檢別只看膽固醇！40歲壯男發現「這數值」略低，竟是大腸癌3期](https://news.google.com/rss/articles/CBMi_AJBVV95cUxNSUxfTzFqTHF2VkhfWW1OVjNVSmJUdmlGc1hZOFdTMmN3TGFiTDBfS0M5M2piYlRnN0FBM3dwYnJBWmdVSXJJUjZVRWhsSkotT1paLXdIeXdrYXVRN1lROHZwUUE2SWtJWlB1ckVqNFRkazh1bXFTMEJzeGczTEcxcjI1NFFmemFaZDhKQ3g1SGl0ZFl4OVFTMTBuZjl2dXpheGxKeUpRamJoSWMyMlYzcFd0RUg3QWttM2gtT1YwQ2dzVEVNMGs4T1g1MTJ1YXQzNlhobHpBd2FFTDdQZGRJM0l5aUF0dW12VENqcU51clhsWWN6VnNTTU9wZmFsZzhNOEZWNGxseVFlMFd4bHF0QW1DTV8wVjNTT3pDaFNqTnNmQjRIMlhBUXU3VldHcXdiX2JuUnZRUHJES2JjRlVLSXAxOXdwaUZkS3hlajJZbjczcDFfU2tjZ01VNFd5R1FnV24wRmF1eTVUdUY0VVUxYlZQSklidVQwbTREeQ?oc=5)
 
-2026-12-25 <span class="news-indication-tag">大腸癌</span>
+2026-12-26 <span class="news-indication-tag">大腸癌</span>
 
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxNS2tRRkJBWFZoVmhTcUxWUUlpUUZGazhPeHdoM0pCM19oeks4Y2xnMEJnX1dBMXhZMVNoZHhRRXVnUmdsSFdDZzlDWFhlbk9CVC04ejIyLWpvLXRzMzF2QmFxVV9ybUxMcHMyUWZuTWVLY0FkQTVHWGVnMVhTbVNnSHZPNVFtRWxidTRZS3VYelFEa2U1QmI0SnJWRzFpX1g0WWZNOXVDNW12UHhVcWcyZF84TzktcmJiRklZak50cEpsUGJkNDZ6TTNCRXB1NzQwQmdUc0VfZGl6MzZkOWtrbWxqSXdaX1JDUGlKUG1ra1pnVHN6YjlrU0ZvdGN6dWdxcmVFMlUzSkhqTTFOQ1E1UHc5YXVrc2ZWU1U3Z1h3V2VOSktVNW9EUEVJaFZGYm80UHdZ?oc=5)
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_AJBVV95cUxNSUxfTzFqTHF2VkhfWW1OVjNVSmJUdmlGc1hZOFdTMmN3TGFiTDBfS0M5M2piYlRnN0FBM3dwYnJBWmdVSXJJUjZVRWhsSkotT1paLXdIeXdrYXVRN1lROHZwUUE2SWtJWlB1ckVqNFRkazh1bXFTMEJzeGczTEcxcjI1NFFmemFaZDhKQ3g1SGl0ZFl4OVFTMTBuZjl2dXpheGxKeUpRamJoSWMyMlYzcFd0RUg3QWttM2gtT1YwQ2dzVEVNMGs4T1g1MTJ1YXQzNlhobHpBd2FFTDdQZGRJM0l5aUF0dW12VENqcU51clhsWWN6VnNTTU9wZmFsZzhNOEZWNGxseVFlMFd4bHF0QW1DTV8wVjNTT3pDaFNqTnNmQjRIMlhBUXU3VldHcXdiX2JuUnZRUHJES2JjRlVLSXAxOXdwaUZkS3hlajJZbjczcDFfU2tjZ01VNFd5R1FnV24wRmF1eTVUdUY0VVUxYlZQSklidVQwbTREeQ?oc=5)
 
 ---
 
@@ -74,6 +74,36 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [大腸癌篩檢現突破 新技術有望在癌前階段提早揪出病變 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxNS2tRRkJBWFZoVmhTcUxWUUlpUUZGazhPeHdoM0pCM19oeks4Y2xnMEJnX1dBMXhZMVNoZHhRRXVnUmdsSFdDZzlDWFhlbk9CVC04ejIyLWpvLXRzMzF2QmFxVV9ybUxMcHMyUWZuTWVLY0FkQTVHWGVnMVhTbVNnSHZPNVFtRWxidTRZS3VYelFEa2U1QmI0SnJWRzFpX1g0WWZNOXVDNW12UHhVcWcyZF84TzktcmJiRklZak50cEpsUGJkNDZ6TTNCRXB1NzQwQmdUc0VfZGl6MzZkOWtrbWxqSXdaX1JDUGlKUG1ra1pnVHN6YjlrU0ZvdGN6dWdxcmVFMlUzSkhqTTFOQ1E1UHc5YXVrc2ZWU1U3Z1h3V2VOSktVNW9EUEVJaFZGYm80UHdZ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxNS2tRRkJBWFZoVmhTcUxWUUlpUUZGazhPeHdoM0pCM19oeks4Y2xnMEJnX1dBMXhZMVNoZHhRRXVnUmdsSFdDZzlDWFhlbk9CVC04ejIyLWpvLXRzMzF2QmFxVV9ybUxMcHMyUWZuTWVLY0FkQTVHWGVnMVhTbVNnSHZPNVFtRWxidTRZS3VYelFEa2U1QmI0SnJWRzFpX1g0WWZNOXVDNW12UHhVcWcyZF84TzktcmJiRklZak50cEpsUGJkNDZ6TTNCRXB1NzQwQmdUc0VfZGl6MzZkOWtrbWxqSXdaX1JDUGlKUG1ra1pnVHN6YjlrU0ZvdGN6dWdxcmVFMlUzSkhqTTFOQ1E1UHc5YXVrc2ZWU1U3Z1h3V2VOSktVNW9EUEVJaFZGYm80UHdZ?oc=5)
+
+---
+
+### [腸道菌毒素導致 DNA 損傷，可能童年就種下大腸癌的病因 | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4VDE4c0pyUzVoTDZjZ0JzTDNZdlcybUc4ZjNOUk9KMDZQbktQS2x5WDZUVHJDZ0I1SWotOC1Qc0J6cG1WYkV3d0t0UFo4ZktQc1hCellR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4VDE4c0pyUzVoTDZjZ0JzTDNZdlcybUc4ZjNOUk9KMDZQbktQS2x5WDZUVHJDZ0I1SWotOC1Qc0J6cG1WYkV3d0t0UFo4ZktQc1hCellR?oc=5)
+
+---
+
+### [放屁放得越多不一定健康，是大腸癌前兆？醫師完整解析：放屁頻率增加的原因](https://news.google.com/rss/articles/CBMizANBVV95cUxQQXFyMzZ4a0JtMWdHNlkxVUdNX1FPNXpJXzFuMEc4T0ZQWmlrdWRJdjNDdnd4RUxsR0ltTUV6QmFnRWgxenpBYUNaR3VyYkJiMFhYVktSeEc5ZlB2WmE2d3FVQUgyZUY5clRQS0Q3bjUwc1R5aFlKdzJRLWpIcC01dW83aE5hZTFXUmlEWWt5Ulc1TjFpcDBBbWl0SEtkMzdndWpaeUFRM3lHM1Nvb09zS0FfODZfWXJNdXlPMlU1dzJhMmJBbFRHVXdZNnlJT09VanRod0R4QTJQaGtvMGMxQzBsT2ZOcDBXLU4ydE96N3JqcENqSjl4eEZldm8zTG9Ucmh3Q0c3akJocHpRaHFoclpnU1RvT3VDUU1qM0xUenAwTW1XUmhKNjlXMFV3elZjVWhEQjEzWjJST0NENnR5VW9XdVc5VU1wRlRZYzNjMHVFUHVEQnpHNFVoSFQzNk5PQ2FvU1NCRFV3X0t1VHp5YnBLQUlHQ3Y0MzU0YkJVbElRamFjRXd4SFVfUHBoZjh6MXktVkFGR29pVm1palBfb3RkQ25QYUdtOURwbG5jTWRMcjhSdjNWSzE0NUtZR3VZZHI2d0RFRjB3QXdJ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMizANBVV95cUxQQXFyMzZ4a0JtMWdHNlkxVUdNX1FPNXpJXzFuMEc4T0ZQWmlrdWRJdjNDdnd4RUxsR0ltTUV6QmFnRWgxenpBYUNaR3VyYkJiMFhYVktSeEc5ZlB2WmE2d3FVQUgyZUY5clRQS0Q3bjUwc1R5aFlKdzJRLWpIcC01dW83aE5hZTFXUmlEWWt5Ulc1TjFpcDBBbWl0SEtkMzdndWpaeUFRM3lHM1Nvb09zS0FfODZfWXJNdXlPMlU1dzJhMmJBbFRHVXdZNnlJT09VanRod0R4QTJQaGtvMGMxQzBsT2ZOcDBXLU4ydE96N3JqcENqSjl4eEZldm8zTG9Ucmh3Q0c3akJocHpRaHFoclpnU1RvT3VDUU1qM0xUenAwTW1XUmhKNjlXMFV3elZjVWhEQjEzWjJST0NENnR5VW9XdVc5VU1wRlRZYzNjMHVFUHVEQnpHNFVoSFQzNk5PQ2FvU1NCRFV3X0t1VHp5YnBLQUlHQ3Y0MzU0YkJVbElRamFjRXd4SFVfUHBoZjh6MXktVkFGR29pVm1palBfb3RkQ25QYUdtOURwbG5jTWRMcjhSdjNWSzE0NUtZR3VZZHI2d0RFRjB3QXdJ?oc=5)
+
+---
+
 ### [腸道菌毒素導致 DNA 損傷，可能童年就種下大腸癌的病因 - TechNews 科技新報](https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0NoaGcyNG96MjktRUc2QjJTRHlSaTdWR3huNkY5MXFEa0JJaUhkY0JTVUk5TnFHb2Npc3Vmd2JYMFgxTURDOG5tWkI4STktc3Vtc3hKbDF2WUtzak1TNXYtdUxpUUZSQnpnMG1hUERmV2hkSFpsS1RiSFA4cDBNLVltQWJNX3diZkhBcURkRG50S2Y3UnQ5OUdIX0pETmk5?oc=5)
 
 2026-12-25 <span class="news-indication-tag">大腸癌</span>
@@ -81,6 +111,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0NoaGcyNG96MjktRUc2QjJTRHlSaTdWR3huNkY5MXFEa0JJaUhkY0JTVUk5TnFHb2Npc3Vmd2JYMFgxTURDOG5tWkI4STktc3Vtc3hKbDF2WUtzak1TNXYtdUxpUUZSQnpnMG1hUERmV2hkSFpsS1RiSFA4cDBNLVltQWJNX3diZkhBcURkRG50S2Y3UnQ5OUdIX0pETmk5?oc=5)
+
+---
+
+### [健康不平等 特定族群女性乳癌、子宮頸癌篩檢率低](https://news.google.com/rss/articles/CBMiXEFVX3lxTE16UEd0clNjMS1ldmJmTmNZS0dIUDFmeVRfb1dSZkZpT01tamFhUVJjQ0dKZkZBZFZfRjdjRzhSbmw2UzVodlR0X2xwT2tiWU4yOUJxYUtVcER6NzFB0gFiQVVfeXFMTnU3NktMcTZ4TmhwMFdOSXRwdWttc1RQTjNvaXpBUGxPNjY3SUlvd1ZMZ3lIdjctSDRaYnQyc0RDWFVBdWdnUVlObEMxNkVVN1h5ajdOWGFwcW9Sb3E2RjNWVXc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">女性乳癌</span>
+
+<span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE16UEd0clNjMS1ldmJmTmNZS0dIUDFmeVRfb1dSZkZpT01tamFhUVJjQ0dKZkZBZFZfRjdjRzhSbmw2UzVodlR0X2xwT2tiWU4yOUJxYUtVcER6NzFB0gFiQVVfeXFMTnU3NktMcTZ4TmhwMFdOSXRwdWttc1RQTjNvaXpBUGxPNjY3SUlvd1ZMZ3lIdjctSDRaYnQyc0RDWFVBdWdnUVlObEMxNkVVN1h5ajdOWGFwcW9Sb3E2RjNWVXc?oc=5)
 
 ---
 
@@ -114,6 +154,26 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [酒駕累犯求大腸癌診斷書躲獄 醫怒寫「不需特別治療」](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBueFRNQkVHVXNzQkdSNE9xTnRPOTZOR3FYdFJBaTRDV2dHcUpzY20xMG82ZGVCQ3Y2ZmVFTTZ5U2ZTaFltWS1MbERnb3k3elozR1U0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBueFRNQkVHVXNzQkdSNE9xTnRPOTZOR3FYdFJBaTRDV2dHcUpzY20xMG82ZGVCQ3Y2ZmVFTTZ5U2ZTaFltWS1MbERnb3k3elozR1U0?oc=5)
+
+---
+
+### [思覺失調女性乳癌、子宮頸癌篩檢率低於平均15% 台大學者籲客製化篩檢](https://news.google.com/rss/articles/CBMiUEFVX3lxTE55TmRCeVJ5RUxQVXktYjBTTENaQ2NucjNMMDVPUmZNY2lxU0l0d0xOVXhETnV4V1ExZzhVMjdFY3BEMzJEM3l6OXJDRkNaa0Iz0gFWQVVfeXFMT1VYTWN5bURuTktJSlR2TUZlWGY2OU1CSUR4UEFTVlUtRzBPeGNlS0RoR2trRmdWUHBfaGFCQTRDd2hQUXBrdGhHWHVLRXR0MDlQVEI0aEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">女性乳癌</span>
+
+<span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE55TmRCeVJ5RUxQVXktYjBTTENaQ2NucjNMMDVPUmZNY2lxU0l0d0xOVXhETnV4V1ExZzhVMjdFY3BEMzJEM3l6OXJDRkNaa0Iz0gFWQVVfeXFMT1VYTWN5bURuTktJSlR2TUZlWGY2OU1CSUR4UEFTVlUtRzBPeGNlS0RoR2trRmdWUHBfaGFCQTRDd2hQUXBrdGhHWHVLRXR0MDlQVEI0aEE?oc=5)
+
+---
+
 ### [50歲後突便祕、腸躁症醫：卵巢癌重大警訊- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNUZ4T1hEWVY1M1ZMQ3ZxNE4tblpYa2h1bm5WRWRrTU13aTlBbFFFdFlsaFRHSWgyVzdWbjUyQlBkR3lWc2V0TThLQ2k4LUNOWVVYOFpHbEZEX01WcmhONTQ5MnctWTZVd1IxamJn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">腸躁症</span>
@@ -121,6 +181,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNUZ4T1hEWVY1M1ZMQ3ZxNE4tblpYa2h1bm5WRWRrTU13aTlBbFFFdFlsaFRHSWgyVzdWbjUyQlBkR3lWc2V0TThLQ2k4LUNOWVVYOFpHbEZEX01WcmhONTQ5MnctWTZVd1IxamJn?oc=5)
+
+---
+
+### [酒駕想躲入監！大腸癌男求開診斷證明 醫氣炸標註「不需特別治療」](https://news.google.com/rss/articles/CBMibkFVX3lxTFByLVAxQmZxNGZWc1Z3RTdVYUEwUEFzclV1NFkyUXNpR29lZjRzdVppYUNlRFgxQXVIdkZxcEN1a1dYYXNCdUl0NHI5NUluRmg2blhvMFhIRmY5MVh5WXlnYWdqN3JjVkRzMVoyZEp3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFByLVAxQmZxNGZWc1Z3RTdVYUEwUEFzclV1NFkyUXNpR29lZjRzdVppYUNlRFgxQXVIdkZxcEN1a1dYYXNCdUl0NHI5NUluRmg2blhvMFhIRmY5MVh5WXlnYWdqN3JjVkRzMVoyZEp3?oc=5)
 
 ---
 
@@ -151,6 +221,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNbnBVNjVYVzRCbmtjUGMzSHl5a3FWX2dNSXFWaVVNRDFJNnBzcE5nazl1VlFTbkItWUdyNTlyUWV4eG9wMlJOQzJLT2MzSDRISXhVd1RsMjBWUjVYT3lka2NSaExjZWVLVmo5a0FrQnFLSzV2NlByd2JPcWJkSXpKbUVNSUZIM09iRjJyTmJYV09QR29yM2Q1MngzUDJuWHJST2pSNjlVbTI0ZjRVcE53S0RqamRITVlQc01JX29GZnplQVRlS2Fta3hicVNSVDVVeTdMTnI4Nk10VXVseGhlajZZWkl1bjJUS0pwTXpaOVB5cDU3OEtLWmVZMTZOYW11ajdOd1JHRGxRbFRHQXkweWx2S1BHbUdmN2UwTURyVG1yV0ZnaGctRTZfb0ZxcThjQVlxVjQ4T194dkd6TkRiQmRtNEl1MWN3MlJpLUI1Unl0dWs0QjZpMHBSOEpnaW9JcmZJT2NKQnhoT0hZRXdDaXVpemRwQTF2TkdpSEozdldPVFdqSXgyY3ZfLXRSdkE?oc=5)
+
+---
+
+### [太催淚！女友21歲大腸癌4期 他不離不棄陪抗癌喊「永遠不放開」](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqUEE0VUJhdUNJY0MwdE44LXc5UUhhc2ljYW96cGFSSVhKeXBvUGNHSm4ySnFzaTdlZUFTeEs5MEpCUUQ5QVJFWGgzVlhvaG9CVGZmMGxPMkxfX2RQUWs1Y05EWndmZ0xzMDJ0NGdn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqUEE0VUJhdUNJY0MwdE44LXc5UUhhc2ljYW96cGFSSVhKeXBvUGNHSm4ySnFzaTdlZUFTeEs5MEpCUUQ5QVJFWGgzVlhvaG9CVGZmMGxPMkxfX2RQUWs1Y05EWndmZ0xzMDJ0NGdn?oc=5)
 
 ---
 
@@ -461,86 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zdWdYYW83Vzc1TjlERnRlRW1fMFdad2llZ1VkeWpDRUhBWlQ4SVNzb21CX2d3M2EwNEZUWVpNRWVEaG90aVozamZsOFN3bjJ1Q2tMYw?oc=5)
-
----
-
-### [日本營養師推薦5種長壽水果！蘋果1吃法降大腸癌風險50％](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTU5mZ1FNVDJGX3ZISlFISzFUS3JBQUUzWVR2Z3hJeE1DZHh6YUtKNFI1WHJRZEZURUVGal9UUlVPR0MxbWpTWGJfUUgtMVl2NlQxNzhSQWJYS2ItZmo0TFQ4NmJ1amRuZWV4WVVrQXh6NkY0Zm5VZEcwWnRtdkp4MWpyX3dYNzY4aVZuWi1HTzZmQWlORmpndHhzbElmVmZnQURLLWtPb1E5NWZjMkd4UXNFNFBGYm1WMlNkbnNsc2hSTkxnRXVWaWprcUJJaVdRSXljT2ZmVDMzNGxXUDJVWVhfakxoYWZKSDYzSkd1SUJQaVQ3Vl9DdzUxQ2lVZVA5N0lWLTh6RU8tLXJDLVZKdGdtNjhibk5reTM4VFBXZFZyQV9FVk93bWZWazM0R0g3eG1XOER0Q1VGQ215dV9wOFJKTFJERnlocjhSaWtwZktvdWVlWGV1UDZpamZlYnlMU1E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTU5mZ1FNVDJGX3ZISlFISzFUS3JBQUUzWVR2Z3hJeE1DZHh6YUtKNFI1WHJRZEZURUVGal9UUlVPR0MxbWpTWGJfUUgtMVl2NlQxNzhSQWJYS2ItZmo0TFQ4NmJ1amRuZWV4WVVrQXh6NkY0Zm5VZEcwWnRtdkp4MWpyX3dYNzY4aVZuWi1HTzZmQWlORmpndHhzbElmVmZnQURLLWtPb1E5NWZjMkd4UXNFNFBGYm1WMlNkbnNsc2hSTkxnRXVWaWprcUJJaVdRSXljT2ZmVDMzNGxXUDJVWVhfakxoYWZKSDYzSkd1SUJQaVQ3Vl9DdzUxQ2lVZVA5N0lWLTh6RU8tLXJDLVZKdGdtNjhibk5reTM4VFBXZFZyQV9FVk93bWZWazM0R0g3eG1XOER0Q1VGQ215dV9wOFJKTFJERnlocjhSaWtwZktvdWVlWGV1UDZpamZlYnlMU1E?oc=5)
-
----
-
-### [他便秘3天「屁都放不出來」竟罹大腸癌！醫曝6大警訊：疲勞也算](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDeE9VZi1SaGJsTVF4bG9UVlFrTU5oUVgwbHJxZXlkVm1TT09pYjdvRzZoQzJjN1dDYWpIWThFc281UHlxTTVDaE1NSWM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDeE9VZi1SaGJsTVF4bG9UVlFrTU5oUVgwbHJxZXlkVm1TT09pYjdvRzZoQzJjN1dDYWpIWThFc281UHlxTTVDaE1NSWM?oc=5)
-
----
-
-### [以為是便祕！男卡3天「連屁都放不了」檢查驚罹大腸癌 醫曝6警訊 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zUG1kRXBHQ3ljYURaTkdxeUNNRzJseDZRWmhqcnVENmRxTlNMNXljQ3BOSXBKZ0ZqTl9ScW9rQjNOclBibURDVW9tdEZrRDlkMkFvXzJROWVnYmJuN3ktOTdsY2diUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zUG1kRXBHQ3ljYURaTkdxeUNNRzJseDZRWmhqcnVENmRxTlNMNXljQ3BOSXBKZ0ZqTl9ScW9rQjNOclBibURDVW9tdEZrRDlkMkFvXzJROWVnYmJuN3ktOTdsY2diUQ?oc=5)
-
----
-
-### [連3天便祕還放不出屁？45歲男一查竟罹5公分大腸癌](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpd01WU2JTTFQ0dlhER3V1VWk4ME9ua2NzMDVVYzZmdzg0b2lreFdDNjRqYm9NTHB1Y0hZU3pOMVJmNG0yMW5UYzVaQzNCc3hnb0s0?oc=5)
-
-2026-12-16 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpd01WU2JTTFQ0dlhER3V1VWk4ME9ua2NzMDVVYzZmdzg0b2lreFdDNjRqYm9NTHB1Y0hZU3pOMVJmNG0yMW5UYzVaQzNCc3hnb0s0?oc=5)
-
----
-
-### [他便秘3天「連屁都放不出」！竟確診大腸癌　醫揭6大警訊](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nY2hlSTBJVjhlM25KQnpqMFRnOTM0RmNnNmZOdWJRcTJzWWZLREwzRHV3Wlk5VWlyaTdDRGkyc0FycjlKdmZLbXZyd1BldS110gFPQVVfeXFMUFpkRzVINFZ3NWg4S0xPaERqdUY1YlN6eUpONDFBZV9kQ1ZjenhqTW9wQXJjN3VydG45Z0pQbHJqT0wzOEdQbUs2bVdfbWc5WQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nY2hlSTBJVjhlM25KQnpqMFRnOTM0RmNnNmZOdWJRcTJzWWZLREwzRHV3Wlk5VWlyaTdDRGkyc0FycjlKdmZLbXZyd1BldS110gFPQVVfeXFMUFpkRzVINFZ3NWg4S0xPaERqdUY1YlN6eUpONDFBZV9kQ1ZjenhqTW9wQXJjN3VydG45Z0pQbHJqT0wzOEdQbUs2bVdfbWc5WQ?oc=5) · [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1INjNKcGliZjVHV25lbUdjWEZEa0JnUXRNRk9wbFB0UHl5RDNWLWtEVUJQVFNaS3N3dXRqX19EaFpFVnBSSmlDRmFpR3JqRk5PcmxVXzhQd0tkbm5FcEE?oc=5)
-
----
-
-### [便祕3天連屁都放不出！檢查驚見「5公分腫瘤」 醫揭大腸癌6警訊](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTllIbXNmc01iR0t6R09mazhqQVRkS203U3I1TFZQdzdhUGdKVEJWcmt4dUk0Ri1uN0h4UmJ2TFRLZXB4b2QtYzVJMEdXdXgx?oc=5)
-
-2026-12-16 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTllIbXNmc01iR0t6R09mazhqQVRkS203U3I1TFZQdzdhUGdKVEJWcmt4dUk0Ri1uN0h4UmJ2TFRLZXB4b2QtYzVJMEdXdXgx?oc=5)
-
----
-
-### [便祕3天「屁都放不出來」 他一查驚見5cm大腸癌- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkVE1tNDlmRngzUjhTdVI1cXBCWWZVcXZIZV9uU0xzQVdtc2lwSDlSTzF0UnJUdmNBWjdXSFc1dl9CcXdYYl9KUXhRSGNiQ2xrdTZJUXpnbUVsam4xT1IwUS1VSjhiTTRGQUxrbzFB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkVE1tNDlmRngzUjhTdVI1cXBCWWZVcXZIZV9uU0xzQVdtc2lwSDlSTzF0UnJUdmNBWjdXSFc1dl9CcXdYYl9KUXhRSGNiQ2xrdTZJUXpnbUVsam4xT1IwUS1VSjhiTTRGQUxrbzFB?oc=5)
-
----
-
-### [38歲罹大腸癌！年輕爸飲食習慣曝光 營養師：顏色不能永遠一樣](https://news.google.com/rss/articles/CBMi-wJBVV95cUxOUlVfUW5HR0NHSTZ1M2FKWG11eFAtQVVKQ1d3c0dGLVVZVldkMGRWT3VERmZHU1g3eXBKTG9SSG9pd1BOOGZFaG1ZMUpXa3RVak9LOS1kOXRLZXhVYUFPWS1kd0JZYXVrUXZPWFEzWmppX3VtNzM4TnBSX21tUkVhM0ZnWDRJWGwzLW91NEMxOXBwRnNjRVBCelFta0cybXd3NU9RZ2o3cFYyVlRoODFQZXlsOTRSVUZncEtjbjZmYWdVaUl3SDVhcktJTHBCX0o0Q2FPQzlWbnV2NkZXM1BGalhqMnBJREU5aUpsdTU3alREejJFald2WU9acUFHVTJ6OUk1ZXVOWWVIZHk0OHNXN2x6Sm5xSUF5Q1JlZFd3OG1ZUnpjbU1yamNJd0ViS3RheFNvbnVndnVWaG04U0c5VXdQTEdLWnh1NWhTdDBQU1NabnBWczRPQ2NmekNWWVRvdm9rR1k3MDEwanl3WGdJTWJuczhKSXo5TW13?oc=5)
-
-2026-12-16 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi-wJBVV95cUxOUlVfUW5HR0NHSTZ1M2FKWG11eFAtQVVKQ1d3c0dGLVVZVldkMGRWT3VERmZHU1g3eXBKTG9SSG9pd1BOOGZFaG1ZMUpXa3RVak9LOS1kOXRLZXhVYUFPWS1kd0JZYXVrUXZPWFEzWmppX3VtNzM4TnBSX21tUkVhM0ZnWDRJWGwzLW91NEMxOXBwRnNjRVBCelFta0cybXd3NU9RZ2o3cFYyVlRoODFQZXlsOTRSVUZncEtjbjZmYWdVaUl3SDVhcktJTHBCX0o0Q2FPQzlWbnV2NkZXM1BGalhqMnBJREU5aUpsdTU3alREejJFald2WU9acUFHVTJ6OUk1ZXVOWWVIZHk0OHNXN2x6Sm5xSUF5Q1JlZFd3OG1ZUnpjbU1yamNJd0ViS3RheFNvbnVndnVWaG04U0c5VXdQTEdLWnh1NWhTdDBQU1NabnBWczRPQ2NmekNWWVRvdm9rR1k3MDEwanl3WGdJTWJuczhKSXo5TW13?oc=5)
 
 ---
 

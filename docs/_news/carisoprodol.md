@@ -46,6 +46,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [臉部突發電擊般劇痛？醫提醒「三叉神經痛」易被誤為牙痛](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XcVFyRFpXRXVaWnNEOGE1UkgxNGpKRTFvXzRqQmIwaXdlbjlUV0RMT1pxR1lwV1haU3BzUm9qTDlEM2VyNWFKVlFpVzg1NHBuNmNv?oc=5)
+
+2026-12-25 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XcVFyRFpXRXVaWnNEOGE1UkgxNGpKRTFvXzRqQmIwaXdlbjlUV0RMT1pxR1lwV1haU3BzUm9qTDlEM2VyNWFKVlFpVzg1NHBuNmNv?oc=5)
+
+---
+
 ### [耶誕聚餐恐成心理重擔 英國慈善團體示警節慶飲食焦慮 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPakZpQW1WenBwcmUxal9CdzBnbVNIZTFod3hBN3A5eWsxNTI5U1N0cGpSbjRrX09LQWZMU25GSWp1cXR1YnlOdzZUekJuR3ZVdkkzU0RJUXdfcFlmZ0tOMEM0MW5feHBvSnB6RHZKclZ6dlpwR1pUcURoMTZDSnBzUWtaNVRwMGRySjhyTzFKa2ZCQ3R4cGw5V3k5VjhMVjVCRHRXTTdyS3dfTFpvX1hCdW9jeHdQTWxFQnRac2ZBSXJ2TGRMSjY5WENVcEFkMTlyVmhKb1pubzZPNFlOQmhnc1BkZ0FROEJmZ2tQeUkyVVRJdkZzYzNZejV1bS1UVHdnNk9TSDJ4THQ4YXF3OUhiZDVGUkhuV3JuSFN6ZkVrdEdTSFQ2dDN0V1VIbG56LXpwU3ZQREx0YzhnOFZiQXM2QW1mbUxVMjR0a092aEpMMGRoSHZUVWR4YXJJVVI2TlhOaEdZWV9UWmw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">焦慮</span>
@@ -73,6 +83,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/390620)
+
+---
+
+### [學測倒數！考生失眠、讀不下書恐是焦慮警訊 家長四大陪伴原則 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQml0WXhreDVpcWlRTDRhX1JUT2FtUHdzenhLcGd1Sno2MURUcnZwMzRwamdDcVlfRjRSNUpDREVRQklYQkg3YXIxQXNzYzVJVndxZnNBNjZiXzlDSjhoNUhIeWFEZkFvMEd4TExHZkhPWnRmSkJvd09zbF95aHk4c1ZQNl9mano0TGNZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQml0WXhreDVpcWlRTDRhX1JUT2FtUHdzenhLcGd1Sno2MURUcnZwMzRwamdDcVlfRjRSNUpDREVRQklYQkg3YXIxQXNzYzVJVndxZnNBNjZiXzlDSjhoNUhIeWFEZkFvMEd4TExHZkhPWnRmSkJvd09zbF95aHk4c1ZQNl9mano0TGNZ?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [Yahoo股市](https://news.google.com/rss/articles/CBMizAJBVV95cUxQUkd4V2MyRDFsX2lPWnBlY2h3Wl8wa2hlTWxKRWktR21OSDlkUmxuZmFlOEJBLUhxZkY4aGw0NWU3ZncwTEtOelRaM2R2OUhUR0ZfbEdhb25Kdnlic0hiZEJ3cHBua3ExdzdhdkRIR2tJaUNXNENMS2ExM1doaWtFR2ZYTWo5cExMV3FiTzltcWl0MHotRmZUaDJHTTdmU256WV9YRDA4WHRXYnlhbk1Lay1sVDlmVVFkZkVsY0NIU2w2SUZDZ194UFd5SXR0dWtUUGpkQlZlTFVYa0t2UjV0ZUxDb295ZGZiMlctUTQ0QmMzQjFIQklIdjBoQWQ3cmZWOWVLdEJsWVNHNUFwb3NWMnRIUVoxWTVDQ3dqQmxsUU1RVmRFWjF0NXdnYThnWlM3XzVLOW90UVNrZk1vSTJrM1M5ZGZrQ3ZudG1OVA?oc=5)
-
----
-
-### [過節不再焦慮，先從拒絕不喜歡的聚會開始](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ieUJfUkpDSTdjdW4wYVZzUXhfY0RBcHlqN05xOHlmeUxPNWJEWG5xaE9rVzVia3BaSkRJV2xHV1ZTeDVZYW1YSmx3?oc=5)
-
-2026-12-19 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [草根影響力新視野](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ieUJfUkpDSTdjdW4wYVZzUXhfY0RBcHlqN05xOHlmeUxPNWJEWG5xaE9rVzVia3BaSkRJV2xHV1ZTeDVZYW1YSmx3?oc=5)
-
----
-
-### [股市震盪焦慮睡不著？「5招舒壓飲食」找回好眠](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXbGFHdzhqUmVlTVhDMzRJYVZ3LW9jUlVuRzVqckxxTVpyaV82UHA0Ym9KWFY2a2sxeTQ0NFpTTVpOdjRfckptMGI5Nkt0LTlscWp0dXVpejc3a2s?oc=5)
-
-2026-12-18 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXbGFHdzhqUmVlTVhDMzRJYVZ3LW9jUlVuRzVqckxxTVpyaV82UHA0Ym9KWFY2a2sxeTQ0NFpTTVpOdjRfckptMGI5Nkt0LTlscWp0dXVpejc3a2s?oc=5)
 
 ---
 

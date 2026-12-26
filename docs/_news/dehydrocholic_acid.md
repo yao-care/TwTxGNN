@@ -29,7 +29,7 @@ last_modified_at: 2026-12-26
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>acute urate nephropathy</li>
-<li>nephrolithiasis</li>
+<li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 腎結石</span></li>
 <li>bile duct disease</li>
 <li>bile duct neoplasm</li>
 <li>apical periodontitis</li>
@@ -445,6 +445,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [温嵐因腎結石感染住進ICU！ 31萬人研究：延遲引流僅2天，死亡風險增近3成](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">腎結石</span>
+
+<span class="news-basis">對應：「腎結石」→ 預測適應症「nephrolithiasis」（L4）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
+
+---
+
 ### [破解胰臟癌治療異質性 跨國團隊發表自適應精準腫瘤學綜述 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQS1JGRWVWY1d2WFJycXdUejdrR1ZnWHF2YkU1RXkyaXduMHVQQmstVWdOZ2hMUVZLdE9pRlZORXVQV0gteUR5ZFVPRGFHS3YweVFxQ19WMUdXT0x1MWdaRDRIZ1BIR2pXY1cwTjhhTWowWHJYWHZQaERvVTRucVB3elBBZWdaN0ZEOGgxQU9ZZ1hHMUl3ZU05WU1GcHItWUoxOVNyWnFWNUJvQ1V1bzlpRENLSXJmLWRGQmw2Q2hia2pMRG8tWFBxcnNISXR6ZUVsbG5jLWhtZjRlMkNXS2gzVlI3SGVoSUxfdy1YaUNnYjAzSmJVLXFTeHNZNEcxRzZDREwtSFB2bW5USktxRGlER3NtZWpOMjFFRV9rR0xPdkVBQnFGbjdNc0lxdm5ZSy1uSEZSS3lpazNhay14X0FQSFFTLTV3VVBSMThfbXZDbEpXQ2RuYk1saDNYOWhhVUY3REhHVkhCbU42ZEpReDlSbi1SeWFMb3Y5NlJwb1JuOFo?oc=5)
 
 2026-12-22 <span class="news-indication-tag">腫瘤</span>
@@ -505,6 +515,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [GLP-1 減重藥掀熱潮 停藥恐復胖且伴隨甲狀腺腫瘤風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMizAJBVV95cUxNOUs4RHhHeV9YSkFNa2VkOVA2QkpSQzUyTHBDYTZFd2JYN1F1TnNjTHphc0Qtc0NFMGhnWjlPMzF2R2MtazdHckVYWlRHNWdVSERCaTRPMUVka3M4SUZZQVUyb3pXeUtGSkRoeWRpM2JlM2YwemhWMWE3TUFOay1GVUFIRDl2VnZXdV9JejJfdXpjQUhiOVZhZi1FYWp4UzhwSDBhcnRMcUJhSmYzNzRPbUVZRlVOdjBBdXBrMG1uQzAwR0FfRWk3REVZVlAxYk9feGQ2NG1BZnA0OGRaTjlMekJfc3h0TmM1U0VoajM2Z1c2eVdtVFAxQ1pud3psUm10dUh0aHB0THp3OGhJdG5HWGd1OVBfV3BRLVMzQk9jZkxEVTdVbGZ0WFp6aXQzTE55blNWX3dBV3U4aXlTUWdoQzFCWUpoVk14UHpfYg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMizAJBVV95cUxNOUs4RHhHeV9YSkFNa2VkOVA2QkpSQzUyTHBDYTZFd2JYN1F1TnNjTHphc0Qtc0NFMGhnWjlPMzF2R2MtazdHckVYWlRHNWdVSERCaTRPMUVka3M4SUZZQVUyb3pXeUtGSkRoeWRpM2JlM2YwemhWMWE3TUFOay1GVUFIRDl2VnZXdV9JejJfdXpjQUhiOVZhZi1FYWp4UzhwSDBhcnRMcUJhSmYzNzRPbUVZRlVOdjBBdXBrMG1uQzAwR0FfRWk3REVZVlAxYk9feGQ2NG1BZnA0OGRaTjlMekJfc3h0TmM1U0VoajM2Z1c2eVdtVFAxQ1pud3psUm10dUh0aHB0THp3OGhJdG5HWGd1OVBfV3BRLVMzQk9jZkxEVTdVbGZ0WFp6aXQzTE55blNWX3dBV3U4aXlTUWdoQzFCWUpoVk14UHpfYg?oc=5)
+
+---
+
 ### [City of Hope將參與2027 年玫瑰花車巡游致敬癌症及糖尿病患者](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPSk0wblNJRHNDTTNGX2FUVEtiSkhocUJPR3BVRktlMkVmNVFGTm93TTkxdmgzTjAyMEZfNVk3RWhxQUtDb2t3d2RUXy1hUFFCQ3I3SFA4OU5zaU9PZHRIWWdYSEx5Um55U0I1Wl9zQkp5Z0ZITEZ4TzdZLVVzRXlmbGwtLWdVQ0NBalNhczdvRnRLdjM3VEVmZWlwX3ZSZFQyUDRkR0NHTTBGWEFweXdUQk5pLTVic1dTTGxqdUJxOXdROTRNbGtJTzBCUmhMdHgzbVlQNTBwZTRDNEhWUzZvQ3pFZnZYdWRJQzRLYXdrUnN2aDFPbWQ0aXpPSVgwdEk0WC1Fd19ZcDN3NDY4MTZGbEdGcDNzeVhQQUJ1d0UwOUkwSmJDZnpya2dLZmx1Q01ONk9EQW9va1VUNHdSQ3BKemd5RDFoelo4VjJWTlNEMG1oMTRpOVh3eFVDUWRySzFBODhwY01pcl9tU1U?oc=5)
 
 2026-12-21 <span class="news-indication-tag">癌症</span>
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
 
 來源: [www.5news.com.hk](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYXUwMDQ0ZmNkem1Fd3VvZlRkRjJUZ3kxNkM2OEJNczVmQzNpQVc5YVpmZU5RaWtHdWR5U3M3WUVXTXNxMUgxSEF2MlUzTUhTZVJldkxyc01WTUliWmZXZ1hYTmlOTmFoQ3RvYTFhYU9mWkpSSGF5T292c0lxVkdyMkpkNVBGLWJXRjhZ?oc=5)
-
----
-
-### [51歲男患晚期肝癌腫瘤13cm大 靠治療兼吃1種平民蔬菜 隔年腫瘤全消失](https://news.google.com/rss/articles/CBMirANBVV95cUxQcENfQ1RlMF8yT2szNkdLNkpaWTJLcG0tTDZKRXdKN2d3bjN1anE1dEpLVEx5dkFxWGtkQm9zbUJoV3lzNUhqWlJIc0Z6NUU3cENUNHRDaXYtcG4wQl9LRGJhU3VOSi0tTjdSLVMxWUFIR2JZeDktbWs2VmtNWGZjMUxlZ1ZBcENUN0pZVGpyVnhxOWkyMmtFb1lzTHNkZGdqNkFWclZyLWw4enlVc2NHY09SOXVNVUdGTmw4TG5ta3l0VFBVRlRRaElfaFBMYi1jNFNGLVZmWFB0bkpvT1hOSGRUc1NkcXUyU0x2QWRobDd1NktFVzVYdjRxS0pjMHVTeklFNERlY2xmcEJqaHNHLTBQeEVHZ2p5eVlJMDVwd2s1enpoeXlBNnFQQm1EeDdrcFA4NnY4QndRelo1enVZTkQ5eVprNTNHY0xJTDJOUmg0Vm1LR183ZHRqdnJhVmlyaDNYY1ZYM0psRzNaNFdjWFBKeHFFVXIzRmUxT3lCU0xJWk1JTktqN3Vubkg4akUycFFPR05MNDVYeExYOHU0NlFxZnkyRFdMc0NoddIBkgFBVV95cUxOVE01R0Q1ckxjTzRLcUwzZEN4YlhWeFZ4aEFYQm5feUlmWkZULWFtRkgta0t5VjRzX0E2ZE5Vbm1NX2JYRTFRaFlwamJKV25Xa2RGREpHTy12OGZHa2ZsWTZxeVZJY2RXZ1NIb3pCMjZVNnZ5TUg5ZFZNd1RFRE5TUlAtSkRIT2cyRndXOVdyVzF4dw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [singtao.ca](https://news.google.com/rss/articles/CBMirANBVV95cUxQcENfQ1RlMF8yT2szNkdLNkpaWTJLcG0tTDZKRXdKN2d3bjN1anE1dEpLVEx5dkFxWGtkQm9zbUJoV3lzNUhqWlJIc0Z6NUU3cENUNHRDaXYtcG4wQl9LRGJhU3VOSi0tTjdSLVMxWUFIR2JZeDktbWs2VmtNWGZjMUxlZ1ZBcENUN0pZVGpyVnhxOWkyMmtFb1lzTHNkZGdqNkFWclZyLWw4enlVc2NHY09SOXVNVUdGTmw4TG5ta3l0VFBVRlRRaElfaFBMYi1jNFNGLVZmWFB0bkpvT1hOSGRUc1NkcXUyU0x2QWRobDd1NktFVzVYdjRxS0pjMHVTeklFNERlY2xmcEJqaHNHLTBQeEVHZ2p5eVlJMDVwd2s1enpoeXlBNnFQQm1EeDdrcFA4NnY4QndRelo1enVZTkQ5eVprNTNHY0xJTDJOUmg0Vm1LR183ZHRqdnJhVmlyaDNYY1ZYM0psRzNaNFdjWFBKeHFFVXIzRmUxT3lCU0xJWk1JTktqN3Vubkg4akUycFFPR05MNDVYeExYOHU0NlFxZnkyRFdMc0NoddIBkgFBVV95cUxOVE01R0Q1ckxjTzRLcUwzZEN4YlhWeFZ4aEFYQm5feUlmWkZULWFtRkgta0t5VjRzX0E2ZE5Vbm1NX2JYRTFRaFlwamJKV25Xa2RGREpHTy12OGZHa2ZsWTZxeVZJY2RXZ1NIb3pCMjZVNnZ5TUg5ZFZNd1RFRE5TUlAtSkRIT2cyRndXOVdyVzF4dw?oc=5)
-
----
-
-### [藥華藥取得全人源奈米抗體全球授權 搶攻實體腫瘤市場](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fRXlzcHBLR2ZvTGUyZ1NrV0F2V0JOZWh4ZUpnUTNoUlFlN1hERkpYVW45SmtXc0VqX003WGJVZl9sNGUwSDBBXzhDQ2lmT0pQMldiQ0NfTHM?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fRXlzcHBLR2ZvTGUyZ1NrV0F2V0JOZWh4ZUpnUTNoUlFlN1hERkpYVW45SmtXc0VqX003WGJVZl9sNGUwSDBBXzhDQ2lmT0pQMldiQ0NfTHM?oc=5)
 
 ---
 

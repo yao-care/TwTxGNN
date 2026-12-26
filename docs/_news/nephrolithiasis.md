@@ -3,9 +3,9 @@ layout: default
 title: "腎結石 (nephrolithiasis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。21 則新聞、1 個相關藥物。"
+description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。22 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # 腎結石 (nephrolithiasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>21 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>22 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（22 則）
+
+### [温嵐因腎結石感染住進ICU！ 31萬人研究：延遲引流僅2天，死亡風險增近3成](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
+
+2026-12-22
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
+
+---
 
 ### [網傳喝檸檬水可排腎結石？醫生打臉：喝水還比較有效| 生活](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Femo2azNUV3Y4VGdDYXpIT2NxMzFaNGo2Q1EySW5PcHQ3N0lpeDNNcUpzR1Q1SDY4cDJvN0lsalZ0QzBKWmc?oc=5)
 

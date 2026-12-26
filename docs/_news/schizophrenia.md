@@ -57,6 +57,14 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [思覺失調症女性癌篩率明顯落後！台大研究揭多重共病效應 籲善用「大家醫計畫」 | 黃天如 | 新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qeG01eUZaaW1mX2NmUjhseDFfdmpZUkl6bHFEX1AydmQ5aWZvR21NUThKOEppT2U1djVtWHVtRUFEMW5NdXVEZHJNWktFZw?oc=5)
+
+2026-12-24
+
+來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qeG01eUZaaW1mX2NmUjhseDFfdmpZUkl6bHFEX1AydmQ5aWZvR21NUThKOEppT2U1djVtWHVtRUFEMW5NdXVEZHJNWktFZw?oc=5)
+
+---
+
 ### [NBA／前湖人冠軍後衛Shannon Brown 直播發瘋後下落不明！前妻莫妮卡揭多年罹患思覺失調症！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQUGZ5SXg4Qi1ja1QyaWJiQVIzZzJpTjN1ZXBiOExreXJCWGR6cUFndDZUVTBZSmtIeWh1NkNsTzFFREw0MDEzVG1TUkk?oc=5)
 
 2026-12-24
@@ -118,14 +126,6 @@ last_modified_at: 2026-12-26
 2026-12-02
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X2Z2V25NaTR4TDlZTF9pU1pKVEgxYXVQWDZwTlVEYlg2Z0cwZ0ZSSlY5OGFwTE1fTVE4cHYtQWc0Vk5VMkt3WTJIRnpwSkc0Rk50cG13?oc=5)
-
----
-
-### [討論牆 | 思覺失調症藏遺傳密碼！東亞人4處基因變異風險較高 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DeVJBNlpRc1ZNTGdBc2taQmhlcm9RLUVXelN2eFYtM18zRl95dnFyY3c3OXlNdG9GMElGX2FoVWZMZmI4dF9CTi1CdnJ4Yy1wNkVMVmp6UzBiN0hncGFTUXN6ZjA?oc=5)
-
-2026-11-26
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DeVJBNlpRc1ZNTGdBc2taQmhlcm9RLUVXelN2eFYtM18zRl95dnFyY3c3OXlNdG9GMElGX2FoVWZMZmI4dF9CTi1CdnJ4Yy1wNkVMVmp6UzBiN0hncGFTUXN6ZjA?oc=5)
 
 ---
 

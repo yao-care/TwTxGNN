@@ -65,6 +65,14 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [學測倒數！考生失眠、讀不下書恐是焦慮警訊 家長四大陪伴原則 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQml0WXhreDVpcWlRTDRhX1JUT2FtUHdzenhLcGd1Sno2MURUcnZwMzRwamdDcVlfRjRSNUpDREVRQklYQkg3YXIxQXNzYzVJVndxZnNBNjZiXzlDSjhoNUhIeWFEZkFvMEd4TExHZkhPWnRmSkJvd09zbF95aHk4c1ZQNl9mano0TGNZ?oc=5)
+
+2026-12-24
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQml0WXhreDVpcWlRTDRhX1JUT2FtUHdzenhLcGd1Sno2MURUcnZwMzRwamdDcVlfRjRSNUpDREVRQklYQkg3YXIxQXNzYzVJVndxZnNBNjZiXzlDSjhoNUhIeWFEZkFvMEd4TExHZkhPWnRmSkJvd09zbF95aHk4c1ZQNl9mano0TGNZ?oc=5)
+
+---
+
 ### [陳彥勛平安夜發片自爆容貌焦慮！寫歌悼念失智外婆超催淚 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
 
 2026-12-24
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-26
 2026-12-05
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE13U21BR3djbThBNFQzVW5LOWxrci1BMmdFTVVuMWNmQUlVWWhpbHFoZUplSW14MUFIYl9VcGNOeEtlM05LQ2owOEVEZWZFakFSWUw1MmJXMUxQSjRuQUNwcVBWd0xvT3FIQVN1WjhOWkI?oc=5)
-
----
-
-### [為暗戀男孩偷偷弄直頭髮！《自然捲》揭女孩心事 容貌焦慮從小悄悄扎根 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95dkVCM3BDWDlsb290UkZUaXZLamZXUEs1X2h6Q3duR2JTZFN2UXRmVHY5U3NWYmlBWWVTZHl2dUF5NmM5S3dXY0p5aDlxbXNLajJ6alZXVHVZR1BqMVI5LXpHeGQ?oc=5)
-
-2026-12-05
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95dkVCM3BDWDlsb290UkZUaXZLamZXUEs1X2h6Q3duR2JTZFN2UXRmVHY5U3NWYmlBWWVTZHl2dUF5NmM5S3dXY0p5aDlxbXNLajJ6alZXVHVZR1BqMVI5LXpHeGQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Dupilumab 有什麼相關新聞？">
-<strong>Dupilumab</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Dupilumab</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（18 則）
 
 ### [8歲兒氣喘停2年突發作！媽認「從沒洗過」　打開驚見都發霉了](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BQ3h2Zjk3SjhKYl9TbDJqRjNZdUtGdEVWbENRNXRJSWx0RWRhOXdZd0JtenFiYUo5VVVWU1NCYTBfekc2d1ZHdDItcXozSElM0gFPQVVfeXFMTWlhS0g1OHNBYjRRRkpVc0syTXNfVnRDZ0lfLTBYVXJFV20yN2NWcDU3MkFHUGI2ZHZlMU04dEdocExaTU1TUVVNSlBmUlZvcw?oc=5)
 
@@ -221,16 +221,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
-
----
-
-### [不喘不代表痊癒…40歲女氣喘未治療 急性發作險喪命](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbFRvOTlLSENnempnRDJIOUdHMmYzX1p1UUhqeGVnV1lqQ0pyNzZsMGgzQlA3MFJfZkhfRE9qT1NXRW0taWwxNUJEMEpVTGxM0gFWQVVfeXFMT3pkSkhyQ3dmY0JLdVUySnRXbjI5Um5SSGtaVjhKM2JIenRzZjRrTUxiRXptUTFoV0NXS1NLekdjYW9ucnZGbVhvanVKeW1VTlpPVUpZdXc?oc=5)
-
-2026-11-26 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbFRvOTlLSENnempnRDJIOUdHMmYzX1p1UUhqeGVnV1lqQ0pyNzZsMGgzQlA3MFJfZkhfRE9qT1NXRW0taWwxNUJEMEpVTGxM0gFWQVVfeXFMT3pkSkhyQ3dmY0JLdVUySnRXbjI5Um5SSGtaVjhKM2JIenRzZjRrTUxiRXptUTFoV0NXS1NLekdjYW9ucnZGbVhvanVKeW1VTlpPVUpZdXc?oc=5)
 
 ---
 

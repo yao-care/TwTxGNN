@@ -52,6 +52,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [臉部突發電擊般劇痛？醫提醒「三叉神經痛」易被誤為牙痛](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XcVFyRFpXRXVaWnNEOGE1UkgxNGpKRTFvXzRqQmIwaXdlbjlUV0RMT1pxR1lwV1haU3BzUm9qTDlEM2VyNWFKVlFpVzg1NHBuNmNv?oc=5)
+
+2026-12-25 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XcVFyRFpXRXVaWnNEOGE1UkgxNGpKRTFvXzRqQmIwaXdlbjlUV0RMT1pxR1lwV1haU3BzUm9qTDlEM2VyNWFKVlFpVzg1NHBuNmNv?oc=5)
+
+---
+
 ### [心肌梗塞不是老年人專利！胸悶、上腹不適也可能是警訊](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuMmVPbWNlTTBxTTFrR1JJR2pLTjZMNkY3Y2REUTBwM2x4NEJSeUMxOEh5dG8yV2xnVVFKbi12YVJEZ0x5N3NCSmh2YlU4NUwyRGZF?oc=5)
 
 2026-12-25 <span class="news-indication-tag">心肌梗塞</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「心梗」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WbkMwdGNYc2tPSHd6alg0dHdDenJoS1Y2WWtMU2pIdFQxU2hqT3RGOVRDMkYyNGdmQk9PdmRjaTZQek0xaUw1YXNfNlV5QWlFVEZn?oc=5)
-
----
-
-### [57歲導遊爬知本「好漢坡」猝逝！帶團走600階突倒地…熟齡族登山別輕忽心肌梗塞7大警訊：胸悶逾5分鐘快就醫](https://news.google.com/rss/articles/CBMie0FVX3lxTE16Zk1HWC1fUUNqVTZjMTlPOV8wdG1hLXNsS1Y3R2xQOUNQUzI4elJpZVgzZC1ZcVZNV2E2SGljektRbkRWbEpRekxsVDFMZEtwXzV4dmZyd1Z5d1ZFUlVKTTZkcEpkRWxGNjlmZFVKVGJ1eW12eUFZc21ldw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [幸福熟齡](https://news.google.com/rss/articles/CBMie0FVX3lxTE16Zk1HWC1fUUNqVTZjMTlPOV8wdG1hLXNsS1Y3R2xQOUNQUzI4elJpZVgzZC1ZcVZNV2E2SGljektRbkRWbEpRekxsVDFMZEtwXzV4dmZyd1Z5d1ZFUlVKTTZkcEpkRWxGNjlmZFVKVGJ1eW12eUFZc21ldw?oc=5)
 
 ---
 

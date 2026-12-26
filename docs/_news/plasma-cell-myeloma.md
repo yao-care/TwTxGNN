@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
+title: "骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。36 則新聞、4 個相關藥物。"
+description: "骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。38 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# 多發性骨髓瘤 (plasma cell myeloma) 相關新聞
+# 骨髓瘤 (plasma cell myeloma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>36 則</strong>相關新聞報導，4 個相關藥物。
+<p class="key-answer" data-question="骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
+<strong>骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>38 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「多發性骨髓瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「骨髓瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,23 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 相關新聞（36 則）
+## 相關新聞（38 則）
+
+### [美國FDA加速核准新型CAR-T療法 骨髓瘤復發患者迎第三款新藥 - LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxNczdKUnZGb0tWd19KLTdyTXN2OFpOWnRodkZXYXBUTzhHeE13c2VRTWhtVklOY2t6aFhRY3NqVlpfY3FsdmtxVFZJWlpMLXdMb3k1WGVCXzNNYmFsZFBFdzV2RFdublVLcUhCMGxpaEVBbHRTZUZNMl9tNUJZQ0V4cHFZRDFQNVFPdDl0TVk2Tk9zSl9XbF81akRkQ1lYckswTVlKc2VvS0UxdERITUhkQUJTSDZuRXFPSUFEdnZEWWlvckp2dm9Hd3dnOXJIc0F1VXZlbkRxVkJ4QVNkeFhvREN0ZVd5MFNwM0RhbW9JQnRJRTRJMWxtVW90TDZ1S2pIX1d5WnBobXc4NUFQcW8tanZhVmY2Zm1pUEtyVXQ0Y0RydWppR0hhYnZod3lJVVJocFJranZXcGFjSXo1anhtY1VVdWNrci16RXV1QVpJTQ?oc=5)
+
+2026-12-26
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxNczdKUnZGb0tWd19KLTdyTXN2OFpOWnRodkZXYXBUTzhHeE13c2VRTWhtVklOY2t6aFhRY3NqVlpfY3FsdmtxVFZJWlpMLXdMb3k1WGVCXzNNYmFsZFBFdzV2RFdublVLcUhCMGxpaEVBbHRTZUZNMl9tNUJZQ0V4cHFZRDFQNVFPdDl0TVk2Tk9zSl9XbF81akRkQ1lYckswTVlKc2VvS0UxdERITUhkQUJTSDZuRXFPSUFEdnZEWWlvckp2dm9Hd3dnOXJIc0F1VXZlbkRxVkJ4QVNkeFhvREN0ZVd5MFNwM0RhbW9JQnRJRTRJMWxtVW90TDZ1S2pIX1d5WnBobXc4NUFQcW8tanZhVmY2Zm1pUEtyVXQ0Y0RydWppR0hhYnZod3lJVVJocFJranZXcGFjSXo1anhtY1VVdWNrci16RXV1QVpJTQ?oc=5)
+
+---
+
+### [吉立亞多發性骨髓瘤BCMA CAR-T獲FDA加速核准！挑戰嬌生、傳奇生物領先地位](https://news.google.com/rss/articles/CBMiaEFVX3lxTE12bWZ2ZWwxMHFYZ2hIbmxIZU9BTzYwb2dHZXBMTEJsOElLV3FIMURyc3ZJakgwUTFWV3pDYkUyNGxGOTd6bk1XVE90N2lsUmRNSWw3bnhJZ2dmb3JiOFFSNnRIcDg4OTli?oc=5)
+
+2026-12-24
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTE12bWZ2ZWwxMHFYZ2hIbmxIZU9BTzYwb2dHZXBMTEJsOElLV3FIMURyc3ZJakgwUTFWV3pDYkUyNGxGOTd6bk1XVE90N2lsUmRNSWw3bnhJZ2dmb3JiOFFSNnRIcDg4OTli?oc=5)
+
+---
 
 ### [吉立亞多發性骨髓瘤BCMA CAR-T獲FDA加速核准！挑戰嬌生、傳奇生物領先地位](https://news.google.com/rss/articles/CBMickFVX3lxTFBIZ2FCYzJBM0lvV2dja0pKaWVDclFxeFpnTmh0NnVmXzVlSFIyd01wUTN5NU5FTzJyTWpLQ19xbU1tWDBsYVZxVEVkOU9PUmxhWjQ0c05HRzRiZVNuWDNjWFBlV2NJOTVxWTNOSVR5QVNmUQ?oc=5)
 

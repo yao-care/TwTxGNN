@@ -3,7 +3,7 @@ layout: default
 title: "失眠 (insomnia (disease)) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia (disease)) 的相關健康新聞報導。46 則新聞、2 個相關藥物。"
+description: "失眠 (insomnia (disease)) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia (disease)) 有什麼相關新聞？">
-<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>46 則</strong>相關新聞報導，2 個相關藥物。
+<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>50 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,63 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（46 則）
+## 相關新聞（50 則）
+
+### [衛采失眠藥物DAYVIGO更新臨床用藥指引與安全規範](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRXRCUHRMdHk1S2lHT0o5aS1TSVJqbDlIWTR0ZGgwWU5GNnRaSV8yTlA1bFYzQWt0NGpVYXhFclIwLVNiX2JXVmZCcFFPRjRyWFQ1a05Db0hOS2wxeGpHeGRETy1SWkVkY25BdXRST3oyYmYzU3U2Y2Y0RE96eGdJdVZyd1N6dFNrN0xLNHN3aHlTTFZuMHJCWlZaNE41OTdmQktnaG52Rmw1bzZQWHRDTFc4cWFBeVJXaFdCRXN4aGtGcThUTGJrUll6MDEyU01qZGJ6R1NNLXFGZ1NHSlRPaEV6cUM0ZTZhYmUydHdaejdNTnJMcGhyWDlnRFY2WEJFYk5xTUZfMEtKWnltTkd1YnJ3ZDZyNFpOWHdvRkpCbnJ5OGJoSzBYeGhjQQ?oc=5)
+
+2026-12-26
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRXRCUHRMdHk1S2lHT0o5aS1TSVJqbDlIWTR0ZGgwWU5GNnRaSV8yTlA1bFYzQWt0NGpVYXhFclIwLVNiX2JXVmZCcFFPRjRyWFQ1a05Db0hOS2wxeGpHeGRETy1SWkVkY25BdXRST3oyYmYzU3U2Y2Y0RE96eGdJdVZyd1N6dFNrN0xLNHN3aHlTTFZuMHJCWlZaNE41OTdmQktnaG52Rmw1bzZQWHRDTFc4cWFBeVJXaFdCRXN4aGtGcThUTGJrUll6MDEyU01qZGJ6R1NNLXFGZ1NHSlRPaEV6cUM0ZTZhYmUydHdaejdNTnJMcGhyWDlnRFY2WEJFYk5xTUZfMEtKWnltTkd1YnJ3ZDZyNFpOWHdvRkpCbnJ5OGJoSzBYeGhjQQ?oc=5)
+
+---
+
+### [腦袋停不下來？試試478呼吸法| 失眠 | 腦袋 | 現代人](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRzVBSnpDbURVanhla2pBSzZoNmN6RHR1TjdXZlNUb1NQc1RWOWowVTF4TEF1cWUzcXhUbjFBN1JLRUx3OHUzZDI5ZzBTUUEweVFuZlBYa3dWT0VWUGd6SktmVzdSZ2tHUjBqc0xuUm03Yjl1YjI2T2FlbVpqRGtReS0tbHk4M3hZUlpIRzYwVVEzZjRwRlJvVjh5VVdPVk9RbmtuWFAwc1NxbmhGUmd1emUzWkJkV3hnN2JGekttSExDcTlQR21ENGYwNzN4RlJ5ajlVNEk1NXRzSEZMSzA4?oc=5)
+
+2026-12-25
+
+來源: [台灣大紀元](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRzVBSnpDbURVanhla2pBSzZoNmN6RHR1TjdXZlNUb1NQc1RWOWowVTF4TEF1cWUzcXhUbjFBN1JLRUx3OHUzZDI5ZzBTUUEweVFuZlBYa3dWT0VWUGd6SktmVzdSZ2tHUjBqc0xuUm03Yjl1YjI2T2FlbVpqRGtReS0tbHk4M3hZUlpIRzYwVVEzZjRwRlJvVjh5VVdPVk9RbmtuWFAwc1NxbmhGUmd1emUzWkJkV3hnN2JGekttSExDcTlQR21ENGYwNzN4RlJ5ajlVNEk1NXRzSEZMSzA4?oc=5)
+
+---
+
+### [失眠吃鎂真有效？研究揭入睡快17分鐘但無法根治 - LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxPcGxWN0I3RkN3Wk93ZEpMbURXLS1YSGRKall0V214N2ZpS2VjT2xFdTl3RFR5REI1bHlqWUJ1WER0ei1ONFhqWGJmR0VxbFdVN3FCQlZiamVWUlR6WERyTk41cGV5ZUJoaUNCVGpUcTdDbXdLQ09wSThiWEdtbW9KSUhReFRPZ1UtYk1McWVxNjhLLWpsX3o0OFZOc3BYb0tyUWlXQ1hJdDBJY194ZjBpSXRka3dSQmtNYkt1c214YTYya2c2eTQtdTdqX3JOTWFtbmU0T1NmT18yQ19zbnlpOEp3ME9nMWxWcmJaVktRQUh6MFdPTWhVanYzU19IVDlid1J1Qng3OTFKQXoyb194amJkeFBLNmtOLUc3Yk1GY1duTG1rWVk1RXNTUlJGLVBxQVpoS2dmQlBkTEE?oc=5)
+
+2026-12-25
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuwJBVV95cUxPcGxWN0I3RkN3Wk93ZEpMbURXLS1YSGRKall0V214N2ZpS2VjT2xFdTl3RFR5REI1bHlqWUJ1WER0ei1ONFhqWGJmR0VxbFdVN3FCQlZiamVWUlR6WERyTk41cGV5ZUJoaUNCVGpUcTdDbXdLQ09wSThiWEdtbW9KSUhReFRPZ1UtYk1McWVxNjhLLWpsX3o0OFZOc3BYb0tyUWlXQ1hJdDBJY194ZjBpSXRka3dSQmtNYkt1c214YTYya2c2eTQtdTdqX3JOTWFtbmU0T1NmT18yQ19zbnlpOEp3ME9nMWxWcmJaVktRQUh6MFdPTWhVanYzU19IVDlid1J1Qng3OTFKQXoyb194amJkeFBLNmtOLUc3Yk1GY1duTG1rWVk1RXNTUlJGLVBxQVpoS2dmQlBkTEE?oc=5)
+
+---
+
+### [化療失眠](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YSmIzamI2bU90WlJFN3o2TGlOVi1XTllpeGRkNF9JeVJFZ2ttMGVyU00tQ3V5UU1KVUhmUENJa3ZZLUFXRFdidTJsNnBBQjd4S29jZ0k5b0R3TjE2cFRpeUNCRUdSUnNWY2JBZ2hqU3JheVJuN2JsOTZnMi0?oc=5)
+
+2026-12-24
+
+來源: [宜蘭新聞網](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YSmIzamI2bU90WlJFN3o2TGlOVi1XTllpeGRkNF9JeVJFZ2ttMGVyU00tQ3V5UU1KVUhmUENJa3ZZLUFXRFdidTJsNnBBQjd4S29jZ0k5b0R3TjE2cFRpeUNCRUdSUnNWY2JBZ2hqU3JheVJuN2JsOTZnMi0?oc=5)
+
+---
+
+### [學測倒數！考生失眠、讀不下書恐是焦慮警訊 家長四大陪伴原則 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQml0WXhreDVpcWlRTDRhX1JUT2FtUHdzenhLcGd1Sno2MURUcnZwMzRwamdDcVlfRjRSNUpDREVRQklYQkg3YXIxQXNzYzVJVndxZnNBNjZiXzlDSjhoNUhIeWFEZkFvMEd4TExHZkhPWnRmSkJvd09zbF95aHk4c1ZQNl9mano0TGNZ?oc=5)
+
+2026-12-24
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQml0WXhreDVpcWlRTDRhX1JUT2FtUHdzenhLcGd1Sno2MURUcnZwMzRwamdDcVlfRjRSNUpDREVRQklYQkg3YXIxQXNzYzVJVndxZnNBNjZiXzlDSjhoNUhIeWFEZkFvMEd4TExHZkhPWnRmSkJvd09zbF95aHk4c1ZQNl9mano0TGNZ?oc=5)
+
+---
+
+### [棕熊同伴全冬眠 科索沃2歲「失眠小熊」獨享耶誕大禮](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TaVhKYVhVamRqOS1LaXc3SmNNNFRMdWZKaU1kMXRDVHBrZU5mOVNEa2ZabE9rSF83SGhDVnFXeFBLSjJxYkcwS2VGN2FnUFN0VlB3N1dZMHFVODU1TlBVeA?oc=5)
+
+2026-12-24
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TaVhKYVhVamRqOS1LaXc3SmNNNFRMdWZKaU1kMXRDVHBrZU5mOVNEa2ZabE9rSF83SGhDVnFXeFBLSjJxYkcwS2VGN2FnUFN0VlB3N1dZMHFVODU1TlBVeA?oc=5)
+
+---
+
+### [達斯汀·湯瑪森：把自己的失眠寫成末日驚悚的小說家，另一個身分是影集推手– 馬丁西德雜誌 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMixAJBVV95cUxOVUFkRl9DLS1BOW9CTm82R2VKbVM0RnhtOEhjT0VOZ1VqOFZsZDA3aXpkODI3RXhsUVRJcUowUk5HTm1maHc1ZEJHSkY2TU5fT1FXYk5WNXdSd2RJeWJMMkI3MExldVR1eUdRZWNPNDlvOHUtMXktV0FqLWhxNmtuX3BFbnNHVDMxNXhzZDVUVFhUOVFySUktU1N2Nk5FLUpOV0U5c2tZM1ptU2tocFpITFVLaGU3QnFFbzJxNHUweGN1VDNFR1RlQXhjUkRmT0F3bmoyRF9McThXcGVabElrVDJjWVU2RGwtTWdzeElaRUZac000aF9JdHpRU2tVT1UxWHdEU0lQcFUwMzh3TjNFc3JWLVctZ25LUjB2YXFXNmI1TXpSN3dsRTV0c1M0Z3VJeE9aMnpWQzhUdXdsbm4wVEhXeXA?oc=5)
+
+2026-12-22
+
+來源: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMixAJBVV95cUxOVUFkRl9DLS1BOW9CTm82R2VKbVM0RnhtOEhjT0VOZ1VqOFZsZDA3aXpkODI3RXhsUVRJcUowUk5HTm1maHc1ZEJHSkY2TU5fT1FXYk5WNXdSd2RJeWJMMkI3MExldVR1eUdRZWNPNDlvOHUtMXktV0FqLWhxNmtuX3BFbnNHVDMxNXhzZDVUVFhUOVFySUktU1N2Nk5FLUpOV0U5c2tZM1ptU2tocFpITFVLaGU3QnFFbzJxNHUweGN1VDNFR1RlQXhjUkRmT0F3bmoyRF9McThXcGVabElrVDJjWVU2RGwtTWdzeElaRUZac000aF9JdHpRU2tVT1UxWHdEU0lQcFUwMzh3TjNFc3JWLVctZ25LUjB2YXFXNmI1TXpSN3dsRTV0c1M0Z3VJeE9aMnpWQzhUdXdsbm4wVEhXeXA?oc=5)
+
+---
 
 ### [聊出心的路／癌友最怕的不只是癌症！想擺脫焦慮、失眠，心理求助第一步怎麼走？](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UHBlbzRrMXlGZnBsWldMZk55eTN2MVJaNFVIZk9IaVhiQm5ETXdHZGZwOWs0TnVMbVRGbnoxN1hOT2Uwei1xd1NaZkFIX3VaNVktWG9vZEdDLXpsOEdfWDJn0gFiQVVfeXFMUDhQcGVvNGsxeUZmcGxaV0xmTnl5M3YxUlo0VUhmT0hpWGJCbkRNd0dkZnA5azROdUxtVEZuejE3WE5PZTB6LXF3U1pmQUhfdVo1WS1Yb29kR0Mtemw4R19YMmc?oc=5)
 
@@ -381,30 +437,6 @@ last_modified_at: 2026-12-26
 2026-12-01
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
-
----
-
-### [躺下腿痠麻像蟲爬別當失眠！冬天易誘發「不寧腿症候群」 醫教改善法](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
-
-2026-12-01
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9YelpKSTFMTDZaM2o3ZC1VVkcxeXBaY0hsYnJGX25zbThUbjFVeWxUWWhxaUxVY25OS3ZaVTBZYzQwcDZBaDE3cmtqdU9sN2pxTkE5LUFBV05rRFdLbjdIMGg2cmlVNHF2SnQ5ZV9B?oc=5)
-
----
-
-### [躺下腿痠麻像蟲爬別當失眠！冬天易誘發「不寧腿症候群」 醫教改善法](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTA1UUhwWTRqXy01bEFXY0xmd1lrU2JMVzB6QVdwR0M0OXE5eFFOS2I3X2FQWm5XT1ROWm9kdm1INl9qV1h2VWhhVUZIczRnRW9uZk83cGVyWERhcEswQURQcmZSd2tUVDkyNlNSRzVqd3hhOXdjZGItLUJnR0pQRDRDbHQtbmo2UWowOFJkVQ?oc=5)
-
-2026-12-01
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTA1UUhwWTRqXy01bEFXY0xmd1lrU2JMVzB6QVdwR0M0OXE5eFFOS2I3X2FQWm5XT1ROWm9kdm1INl9qV1h2VWhhVUZIczRnRW9uZk83cGVyWERhcEswQURQcmZSd2tUVDkyNlNSRzVqd3hhOXdjZGItLUJnR0pQRDRDbHQtbmo2UWowOFJkVQ?oc=5)
-
----
-
-### [選後失眠、易怒小心了！醫揭「選舉症候群」13症狀　7招破解](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBka1I0Y2hCUWl1ZVpIQ0NnWmtyUmhaU2ZxNzVGTWU1VHcwc3lyYXpjQTNpZGJMN1VfVWF2czF6aW4xRnBzbDN6dVBvWjNHWjRs0gFPQVVfeXFMT2VfbTR4QnJCSk5KVnpPMHNWeFZOaXFPMVJxckZVbjhCMzA5VTVJTHY4eXhlMlpRT1pnSjZJTDJOTTdJSjhwaXhTTmo5Mktzaw?oc=5)
-
-2026-11-30
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBka1I0Y2hCUWl1ZVpIQ0NnWmtyUmhaU2ZxNzVGTWU1VHcwc3lyYXpjQTNpZGJMN1VfVWF2czF6aW4xRnBzbDN6dVBvWjNHWjRs0gFPQVVfeXFMT2VfbTR4QnJCSk5KVnpPMHNWeFZOaXFPMVJxckZVbjhCMzA5VTVJTHY4eXhlMlpRT1pnSjZJTDJOTTdJSjhwaXhTTmo5Mktzaw?oc=5)
 
 ---
 
