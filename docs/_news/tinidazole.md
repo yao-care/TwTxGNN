@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tinidazole 的相關健康新聞報導。原適應症：男女兩性生殖泌尿系的陰道毛滴蟲症、變形蟲症及賈第鞭毛蟲痢疾症、婦女白帶膣炎。預測適應症 10 個。"
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Tinidazole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Tinidazole 有什麼相關新聞？">
-<strong>Tinidazole</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Tinidazole</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（3 則）
 
 ### [疾管署響應世界愛滋日「為愛應援，勇往直前」攜手沈玉琳、變裝皇后及宇宙啦啦隊傳遞愛滋防治正確觀念](https://www.mohw.gov.tw/cp-16-88671-1.html)
 
@@ -72,16 +72,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「AIDS」→ 預測適應症「AIDS」（L3）</span>
 
 來源: [臺北市政府全球資訊網](https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2ZWaUZnRnhvbWFQR1AzTTJybEtRT0FrVXdtdUgwR2hMWDJpVXFnOTBNSkMwLU5RUmg1Q3FDWDNpVUhaTHd5RVE5azdoQ0dKVGRSNVBDTXhDVWtCZDZzUkxtU1UzQVBmTzQzSnZhN3hXenRrQXlUU2doVHlCUGZyeEstalJSWTFVUHZUUEVQNDFxMTZlRHN0TXlmaGpmbnRI?oc=5)
-
----
-
-### [甘肅省艾滋病感染者連續兩年保持下降態勢](https://news.google.com/rss/articles/CBMicEFVX3lxTE1IUklHa3RVQnJhVkF3eTN0WGdMXzZSR1hMaklWTFI0MncxTXJtb08wVTJ3RDBkVTBTX3NEaWpaYWdmRzNuTjBVQkU2blhSSFQ2aW5jNDNTUjdZWkZFcDhMUXlKNUxBcU9fV29Kb2otSTk?oc=5)
-
-2026-11-26 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">對應：「AIDS」→ 預測適應症「AIDS」（L3）</span>
-
-來源: [人民网](https://news.google.com/rss/articles/CBMicEFVX3lxTE1IUklHa3RVQnJhVkF3eTN0WGdMXzZSR1hMaklWTFI0MncxTXJtb08wVTJ3RDBkVTBTX3NEaWpaYWdmRzNuTjBVQkU2blhSSFQ2aW5jNDNTUjdZWkZFcDhMUXlKNUxBcU9fV29Kb2otSTk?oc=5)
 
 ---
 

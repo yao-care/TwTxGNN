@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Naphazoline 的相關健康新聞報導。原適應症：交感神經藥（血管收縮藥）。預測適應症 10 個。"
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Naphazoline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Naphazoline 有什麼相關新聞？">
-<strong>Naphazoline</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Naphazoline</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（27 則）
 
 ### [歌手Lizzo公開植髮手術，直指出道初期造型釀成牽引性禿髮 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTjNBeWNndW9JR09KQTJSNVl1RGU5TWdJa2h0c1JKdk1uMWJ6V2J3M2RkT29NRFNHMFp6ZVNSc19jRHVNbEtNb3lNUHJMQ3VNa2gtVG1DY0tRQmx2Ym52eGFad19yZnNucWVLZzdpa1RkMTRRSnVvdVF3cUktNGhPM2RySW5FVHpybFZMY1YxZFpUTkRpVWl3bE9DZk9sSXFtUGVqR0hjMnVvS2NlNi1RQ0d5NXhUZUQtREt6bmw0QndLRzhyenVFU1NWSnFZSGladVczaV94RmU2cmlkZWxfRmRQR0V6WGlhUG9BUjE4dnFJWE9UNVRMenZhZGpHWkhuNWhuQ3hXbUg1SlVBWlpGOXA3NA?oc=5)
 
@@ -312,16 +312,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMibEFVX3lxTE5FOG03bDNYamQ2WUpwTkhVNjhZemczYjVUWnFkV3JpX2FXSUd3TXhKZWo5MmR2QjVtUlp5YWFuWFhrYU1peFpEa0d3MG1QUGtCV3o1b05NQjFnQzBMZmFPa3FScm1iOVJCc2V3Mw?oc=5)
-
----
-
-### [健康網》減重成功卻掉髮一大把！ 醫揭毛囊提前休息原因](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIRWhCRllEaWpqUzBPUnlYWjZOQWJhN2Zjal95ZGNTYlZQdjZkTXMtR1Rlbk93X1BzRzJnWWFvZ19TNXZlb3dNWWdKcVQ5cjlRcngwcElIOXd5R05Qc1BodnlyZTE?oc=5)
-
-2026-11-26 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIRWhCRllEaWpqUzBPUnlYWjZOQWJhN2Zjal95ZGNTYlZQdjZkTXMtR1Rlbk93X1BzRzJnWWFvZ19TNXZlb3dNWWdKcVQ5cjlRcngwcElIOXd5R05Qc1BodnlyZTE?oc=5)
 
 ---
 

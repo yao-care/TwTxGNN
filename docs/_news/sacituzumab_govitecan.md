@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sacituzumab govitecan 的相關健康新聞報導。原適應症：1. 先前已接受兩次以上全身性治療無效（其中一次需為治療晚期疾病）之無法切除的局部晚期或轉移性三陰性...。預測適應症 4 個。"
 permalink: /news/sacituzumab_govitecan/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Sacituzumab govitecan 相關新聞
@@ -399,6 +399,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [日本改版乳癌患者生殖醫療指引 主打醫病共同決策 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQeVI0REJmMFFwOTlQcFlCRVRpSGZIbnlQaVpsQVNGNDIxdmhZWWVxRXR0X0oyWmhQd2NJZ05KcXZhNXBiSUZpSUEzREw0WFRKOEdUS2lDQ0JfSlppUmItSi1vODhRZjNTOUdZeHB2UkR4bXFPb3JIbndyeHFaX085NFo2enRQMnlKVHpOVzl6OWhSVUpRLWNBYnU5LVIzWWxGcURBczQyLXVONmdtQXlWVHFYMGpKWTI0UXVUTXd0MW1jeEp0cDZCZm1HQWlWYzJ6cHA0N3VUcXJjTVF6VXowd1BDUlJEbmw2UjZ0dm9pWlFRb01JNXl1X0NWUE1aZlVuUnN4Y0NDT0laeklwRnNNUVBFR1FVVmZrVTRfNXU2Q1NyUkpaaTdMYkppVU9meG5HbVV6Q010cExMcEFhdzhoRTEtZGRMQk9vc2otelkwX1c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQeVI0REJmMFFwOTlQcFlCRVRpSGZIbnlQaVpsQVNGNDIxdmhZWWVxRXR0X0oyWmhQd2NJZ05KcXZhNXBiSUZpSUEzREw0WFRKOEdUS2lDQ0JfSlppUmItSi1vODhRZjNTOUdZeHB2UkR4bXFPb3JIbndyeHFaX085NFo2enRQMnlKVHpOVzl6OWhSVUpRLWNBYnU5LVIzWWxGcURBczQyLXVONmdtQXlWVHFYMGpKWTI0UXVUTXd0MW1jeEp0cDZCZm1HQWlWYzJ6cHA0N3VUcXJjTVF6VXowd1BDUlJEbmw2UjZ0dm9pWlFRb01JNXl1X0NWUE1aZlVuUnN4Y0NDT0laeklwRnNNUVBFR1FVVmZrVTRfNXU2Q1NyUkpaaTdMYkppVU9meG5HbVV6Q010cExMcEFhdzhoRTEtZGRMQk9vc2otelkwX1c?oc=5)
+
+---
+
 ### [化療恐加速細胞老化15年 腫瘤專家籲納入乳癌術前評估 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3wJBVV95cUxORmU0NXp2N011RU9FcFc5cWRRUGQ0MWhPWC1OeUFTN3FpLXNxSmtucUE1M29sdFVUSjFnZWtGRnpzN3BxdE5iaXZQRnByMjU1bjYzb2FlVFZrYVpyZ21Ub3ZyR3JVVm5sUEk5ajRSSkZyNDBoMHlfcjNnRkVtWWJGUlhVNzQyNVE3UzQ4YTVxX1hWb0xMd0NEMGRINW5mdTh0ZGNHTG1ybXMwbzFUWGJUVzZNQXcxYmw2VnJIR2RRVWtoMGxXanVHV2tQLW9mN2RBY0w2ZzFhYk1tSGhOc201MnlncVRkSExnYWNtYmlDekkzbEU3ZG5wNUVkZWFlVEdYRzJ2TnZKWU1jR1JCVF9FUkhnUkliMjd2NlVLMjhIajdTZXhRa1o2VDRXZVFBenB0TXlkYWpENXFkSUdzTDVNZHhFVGtKNmpHZ0lrdnFxWnJBYmswZ2xMWGhMOXZNUU0?oc=5)
 
 2026-12-21 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
@@ -465,7 +475,7 @@ last_modified_at: 2026-12-25
 
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5) · [Yahoo新聞](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQN000Z3otM1ptTlZrcHlEc3ZwYUdtMHdkSE5QOWwtaUdzaXo3TUh6bDJybDlTMTlSUTNCYVlHQzFZeWkzZ1RBMjVvdmE0d3RTeERnRXA3Vk5RQ2pLUkE1RlpaaDh5OHI5WFhEVWd1V3J6VGN2ZmF3RXNjN0VObkpQMmhhQ1NvRG1ibDRYX0VnTTZUeTA3QXVuYWljLXNuaGxXT0J4a1dNRHVrN3dUZUdyb1NPc1M5bkNBQ3U3cjBJQU5xVm0wUi0tdjk1MlZfMGp1QndqSTBGc3p4N0ZSem5FbGkxVFdaNXpCSTFZM1NJWV83a2xnblRMVXJYaUJlRzZoMUp6WGJtdVBRRTRCaXZ3V3NlRTMzeUU5ZWVLbGVuOF9WZEQwWmp1ZXhial9KU0Z4NDhHQV9PSmx3WWM5dlRSRW5GZDNNeFF0NEtWNzNjZ0k?oc=5)
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95OFF6UVdtV1k1S2Exdk84TTd4VU9kTlYtLXFfUUppRXBBMmZpbkczVmsyT1J2ZXl3Nl9SVWt0U1pOUnNLWFlWdnpPRkFNNGJzQ0E?oc=5) · [青年日報](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pX29KVG9NcEF1ZWg5WDZCa291cUlBalBkZllLME52emt1b2ItekpfbkV5RUpEVWhYNWpsUFBpam01cmthUmF5WnhsaW1kZ3F4VWNmTEZFUHpRYlVtLThjMlAzMEppeXZBS3VXSFF3?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTE00YTlOXzlfWEVXS1ZKd0JXeEwzUzByS3l3dWhNa0RBYUZPaHBpNTRjZmFrVjF5ZnE5QzZKYk9ZdFVEdUVVNXhOMy1iQ2Jqc1d6MXVRLWc2Q1BOazBWdHUzcg?oc=5)
-
----
-
-### [討論牆 | 她確診乳癌須全切！達文西微創縮小傷口約5公分 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdGM5SnFKbFh5RTcxQll4ZlBTN2pyQUQzdGpyQVJzbm0wR21kbk9vMzdnMkJJWDE5ajBXVDhLZHJtb2JhMmx2QzFlRUZ3bGN2d1pWdlFLSHFQTEZBQ2lhZWtPS3M?oc=5)
-
-2026-12-18 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdGM5SnFKbFh5RTcxQll4ZlBTN2pyQUQzdGpyQVJzbm0wR21kbk9vMzdnMkJJWDE5ajBXVDhLZHJtb2JhMmx2QzFlRUZ3bGN2d1pWdlFLSHFQTEZBQ2lhZWtPS3M?oc=5)
 
 ---
 

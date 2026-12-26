@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Metoprolol 的相關健康新聞報導。原適應症：高血壓、狹心症; 高血壓、狹心症。; 降血壓劑。; 降壓劑; 降血壓劑; 高血壓; 心室上部心律不整...。預測適應症 6 個。"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Metoprolol 相關新聞
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 相關新聞（50 則）
+
+### [氣溫急降誘發高血壓、心血管病死亡率飆32%！4招冬季護心防中風](https://news.google.com/rss/articles/CBMilgNBVV95cUxPZG1DSEFfUzkxYXlfQXpTX3NQSmdPd19Tc1pFTkFJZXZZaWt3SlhLZ0E2eG81Mms0OWo4VUN3MWw4Q1g4R0RjSFZRblgwRnJvOXFpTEpSaFJ1bUFTUXV5TG1mUWxtM2tDdWZjaV95ZldQRHB5Y1dRbUdhMnVaMnVydmV1V1Q2R0ZTeFA3WFcyQVhaM0xYVGJpUXdndVkyQ1hyekQ4ekdZbXJtQlFpTUM1SFoxZXdqZjVIME5NRTFyZVhNYm0ybWJjMlVEOU1Tdl8wNExDR3I5bnZBN1JoeDVoTFExaVNxdnBjRTBsdU1PRHR3eTk2MFlRRGtYZDg4NHVxcGhEMDlBMF94djl2TnRhZGJKU0o4U0FMaDNteno5d1lfSE12b1BHN2pCV0dpZjQycTluZmNkbkk4NkVXS2dRVXhYczhYeW1acE9raTU4Mkt0TWZ6aTdKeFp2VUN5M1FQMktsYWFCQl9KZm8xZUxReXBpdFhpbGFZeThnRkpvV2lVbUJzUWFVSWg1M2w5YmltVTkydjJ3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMilgNBVV95cUxPZG1DSEFfUzkxYXlfQXpTX3NQSmdPd19Tc1pFTkFJZXZZaWt3SlhLZ0E2eG81Mms0OWo4VUN3MWw4Q1g4R0RjSFZRblgwRnJvOXFpTEpSaFJ1bUFTUXV5TG1mUWxtM2tDdWZjaV95ZldQRHB5Y1dRbUdhMnVaMnVydmV1V1Q2R0ZTeFA3WFcyQVhaM0xYVGJpUXdndVkyQ1hyekQ4ekdZbXJtQlFpTUM1SFoxZXdqZjVIME5NRTFyZVhNYm0ybWJjMlVEOU1Tdl8wNExDR3I5bnZBN1JoeDVoTFExaVNxdnBjRTBsdU1PRHR3eTk2MFlRRGtYZDg4NHVxcGhEMDlBMF94djl2TnRhZGJKU0o4U0FMaDNteno5d1lfSE12b1BHN2pCV0dpZjQycTluZmNkbkk4NkVXS2dRVXhYczhYeW1acE9raTU4Mkt0TWZ6aTdKeFp2VUN5M1FQMktsYWFCQl9KZm8xZUxReXBpdFhpbGFZeThnRkpvV2lVbUJzUWFVSWg1M2w5YmltVTkydjJ3?oc=5)
+
+---
 
 ### [心肌梗塞不是老年人專利！胸悶、上腹不適也可能是警訊](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQUFI0UXNaMm1zSU4xYW1iMGJKVG1CdjM1WmlFb2VpR19FTTdQX2JDRkQ3aktFbTRQeXJOdm9rdXAzRmxpNXlKX1lHLXpZX0o1cnlOaE9TOHNEdWRvbU8tRlhTaERrUVZkTkI5RW9BTWEwS2RkR2pqQ3FxMHlZcGtBTE80alJQVHNKaVBQSlJ6cndVcUU3Y2JBZERUU1ZSVmFJYVJnRGhfM1RJTDlqeWlXQk03VmtCc0hfYm94bDlLb1BJc2FuZ3Y4NC1LZzV1cklGd0VnRExWZWRjWmctMjVDVVczRTRwWlN5NDV0cF9ZM1llUlczOEVTbFFTR3g2ZVo2Y1ZQajdiSG9YbzhCaDZoRmExMGVrMjhxNE5OdjM0UEplR2ZZSjA5U2VzcWI3bXJKdXdoeFpoTW15dnExYUpwOVRsa0FfbHlWSVZvSENoejEwLWRTN2JyUUY4NHMwNnVpeVFneXpOREVsQQ?oc=5)
 
@@ -141,13 +151,13 @@ last_modified_at: 2026-12-25
 
 ---
 
-### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ObG51U3hleVJFRzdpejR6S2lrRkVEY21GVkpfdXdmQ01lUFRRWjVRUWRmT1AwVzQ5Q0wtN19WMndEMHNMTDRIWk11ZW9zOUEzeGc?oc=5)
 
-2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心肌梗塞</span>
+2026-12-24 <span class="news-indication-tag">心肌梗塞</span>
 
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
-來源: [Heho健康](https://heho.com.tw/archives/390842)
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ObG51U3hleVJFRzdpejR6S2lrRkVEY21GVkpfdXdmQ01lUFRRWjVRUWRmT1AwVzQ5Q0wtN19WMndEMHNMTDRIWk11ZW9zOUEzeGc?oc=5) · [Heho健康](https://heho.com.tw/archives/390842)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「高血壓」→ 原適應症；「心梗」→ 原適應症</span>
 
 來源: [Yahoo](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPODdSMW1WSG81VHdTRjA0Wnh6QXJNTWxmMWhqbUtlTkp4b192VVY2X0JLdFJvOW9LSS1NZ3lyYjF3RGdLOHhSQTBoWW5BeDhtazlfWjJ0a2dEanpBek1YZ28yRzZmMk8xaE9IUGU4akltT1JrLWF6eUdjS3dwdV9iM0V5NjdsOXJrX0JUVDhYZmp1Q0RnejRYUklGVXBBR2xfWDJlZHU1ZkNJNU5JVTdKR3NVOXZ2ajItRlIwbE9MSElBWVc1czRHSTRERUZwX0FIUHo3c0s2ZkxMVUwwZm05NUdmQnc5dnNhZ20tVmg5TnkwWC0tN3RzT3hNbjdTN2lsNnRfcEdfQ0JqN3lJbTRWOWExaDBkU1otekxVVFA3NW9mb2ZreGlYdmg5eXVZR051ME1ESGFFalA2dXBBRFcyOXJmRk10dFY2SGdTcHo0NzBxR1RJQXhTZW1fdzc?oc=5)
-
----
-
-### [失眠、淺眠怎麼辦？睡前 6 招溫和伸展幫身體關機，避開 2 類地雷動作更好睡](https://heho.com.tw/archives/66567)
-
-2026-12-17 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/66567)
 
 ---
 

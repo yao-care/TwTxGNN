@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 流感 (influenza) 相關新聞
@@ -156,7 +156,7 @@ last_modified_at: 2026-12-25
 
 2026-12-23
 
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mb3RMdUY1VEsyU1R2Q2ZjYl8tM2owS0JrRTVmaVBpVWliVXQwRnhib2pMN1VJOWVLYm1XSHFfUlRMa2lQdEhRNzdrM3hSYWRu?oc=5)
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mb3RMdUY1VEsyU1R2Q2ZjYl8tM2owS0JrRTVmaVBpVWliVXQwRnhib2pMN1VJOWVLYm1XSHFfUlRMa2lQdEhRNzdrM3hSYWRu?oc=5)
 
 ---
 

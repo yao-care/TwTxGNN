@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Vinorelbine 的相關健康新聞報導。原適應症：非小細胞肺癌，移轉性乳癌。; 1.非小細胞肺癌。2.轉移性乳癌。; 非小細胞肺癌、轉移性乳癌; 非小...。預測適應症 8 個。"
 permalink: /news/vinorelbine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Vinorelbine 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 相關新聞（50 則）
+
+### [研究：補充維生素 D 有望降 13% 癌症死亡率，但僅對「缺乏者」有效 | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03VDRQaEpxZXFsVnhxNXRVVFhDMUQzVm81eldGclo3QW1RdUt3eUpTTVRQdkxlWmFIdDRFQ2xfMmxNa3VTa0V5ZURCU05PQkkxeUl6T0J3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03VDRQaEpxZXFsVnhxNXRVVFhDMUQzVm81eldGclo3QW1RdUt3eUpTTVRQdkxlWmFIdDRFQ2xfMmxNa3VTa0V5ZURCU05PQkkxeUl6T0J3?oc=5)
+
+---
 
 ### [研究：補充維生素 D 有望降 13% 癌症死亡率，但僅對「缺乏者」有效 - TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOX212Z0xHTXNoaFRfUDZremlTeGhnNDA3UVFUT0ppOEV4WFNPN3BDMW9MVjRTX3RMRXdveldYMWZGeDJlelN2d2FuV3ZyY3RlMW9aVVVLM2JCZy1tbThpZzFfSUd3RmxzRkFUN0FFaVMtUjZ4QmthejVFS0tBTC1NWjc1SzlLSEVVZXFGc09EUEN1SWs?oc=5)
 
@@ -463,6 +473,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [癌症原來真係有樣睇！醫生搭𨋢察覺同事面色異常暗沉勸做腸鏡驚揭患大腸癌3大典型癌症面相公開 - UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
+
+---
+
 ### [澳洲研究發現現有乳癌藥新用途 可望抑制三陰性乳癌擴散 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWGJCS3AwQjF6YmpLVDRhN0F5OElYWW5yUC1rd2k3ZVNsdXk4YW5GWjZocGtUdGZQempEblU1SXhPRTltQ0xNdWFnOEhybW1zSU1kT0lna3JIMU5VZzNNblRlc1VfV2tmMUoxc0huNnZKNFJmZ200SmwxNmtmODcza2ljbnpIdVl4cEliTzN1RU9zeE1teERrUnFqMjM2SjcxZGR0Znlna1g3TjRTZVdKczY0RnNJTDFJS1B1QU5tb2w4TFQzbWxuWmxaT0E3WnJOQzN6UVprUTRidWtNVzBXNXhtZ0lyc3B0ZXpfWFZ1MWt0eS1abGdqYUhyZHgySEN0R0gweFY2bXZwN3V3RmlnUkhCcHNkY2ZqSWlOb19wT2dMblp0a1M2VGU0Q08wb2w2WnlOWUVYdjVBaGNQZlBLTklnSEpBbFpxTExEbFU0VEtpLXppcldLMHJoNFVUTWFvNXkxa2dmVDk5OVlqdm9rUW0yQTg?oc=5)
 
 2026-12-23 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">三陰性乳癌</span>
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE53MnJZSXBTYWhxRG8ybkRDYUxISEtyUjdDazF6WTl1SW53d2NNQl8tTmVraE5VSTlEZVBHOEJyV2ppMEl3TXpZalpzR3p6RlZTeXNMOGhXRjZsaFp6aDY4UzQwWkxyNk03M3podUVHdWRFd3hjNFRnTkJB?oc=5)
-
----
-
-### [癌友最愛問／晚期肺癌驗出HER2基因突變，跟乳癌HER2一樣嗎？](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DYTYtaFNjbVdQcVRNYXJxU1ZBWHVNdnZhRmJyZlAwby1RZ0hFUnlsZ2dvWnBNdEtiTnMzRzVONEcxVUx6SktId1dmcEQyaFRRTlpVSDdyR3p2VG16TE9RWkx30gFiQVVfeXFMT0NhNi1oU2NtV1BxVE1hcnFTVkFYdU12dmFGYnJmUDBvLVFnSEVSeWxnZ29acE10S2JOczNHNU40RzFVTHpKS0h3V2ZwRDJoVFFOWlVIN3JHenZUbXpMT1FaTHc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DYTYtaFNjbVdQcVRNYXJxU1ZBWHVNdnZhRmJyZlAwby1RZ0hFUnlsZ2dvWnBNdEtiTnMzRzVONEcxVUx6SktId1dmcEQyaFRRTlpVSDdyR3p2VG16TE9RWkx30gFiQVVfeXFMT0NhNi1oU2NtV1BxVE1hcnFTVkFYdU12dmFGYnJmUDBvLVFnSEVSeWxnZ29acE10S2JOczNHNU40RzFVTHpKS0h3V2ZwRDJoVFFOWlVIN3JHenZUbXpMT1FaTHc?oc=5)
-
----
-
-### [華上生醫以藥養藥 明年1月下旬轉上櫃 乳癌新藥調漲明年營收翻3倍 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xaEZGOEdWcVB6ek1BUDRFcUJkTXV1WEM0N0RWcmktUW85UE9nNWxVWGt2RWktZUVwUHFHZ3ZGVFVIVmw4VUpWWl8yTnBqOUZIU21TSnBpRGJvRC1YS2FLZ0VrM0U?oc=5)
-
-2026-12-22 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xaEZGOEdWcVB6ek1BUDRFcUJkTXV1WEM0N0RWcmktUW85UE9nNWxVWGt2RWktZUVwUHFHZ3ZGVFVIVmw4VUpWWl8yTnBqOUZIU21TSnBpRGJvRC1YS2FLZ0VrM0U?oc=5)
 
 ---
 

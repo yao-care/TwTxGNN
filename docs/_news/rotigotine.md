@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Rotigotine 的相關健康新聞報導。原適應症：原發性帕金森氏症。預測適應症 10 個。"
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Rotigotine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Rotigotine 有什麼相關新聞？">
-<strong>Rotigotine</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Rotigotine</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（20 則）
 
 ### [台大研究發現，沒有三高慢性病的思覺失調症女性，子宮頸抹片篩檢率只有34%！恐被醫療體系漏接 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10MHJXbmxHak9RdUc5Q3MzUkhhbUoxbUM5dHN5ekROcUQ4dC03b09pNDIxeHB6SmxvYTlFeE5aT09oTXVwdmpXUmZDRm1jM1I4dGc?oc=5)
 
@@ -242,16 +242,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L5）</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aci1rOGNaLUQxOVl1cWVSZkFWaGIzX2gzMzRXV2NDLUwtZW8yclh6VTFZNHhnS0xzRm9FQzgxLWRsSTFxVk4zNDR6T2NpblFmTXF3?oc=5)
-
----
-
-### [亞洲人比較容易思覺失調症？國衛院分析8萬人找出關鍵](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZkdoSjdieS1BNVY2Nk5kLVdCMVZoS0FjS3Q2ZEVDc1BZaWdqYWJKcWtNVGV1OG9LRG1VdG9vNmdhOHFEUmo4TWdHZkhkdzJ0SWh6OEJTTWNLZnFJWG5vMWhnVHlPQVRNQjBvSzI1V0FQTXlTS3NvX2RjV3pMN3JoRHQxZ2JQNkJQY3ExR0hIMXNBMDVmd3BtLTZsTnBiVnVXU3dEc0F1Mm9hbGpnMnJVY04tMklROVYwNFRob1QwX0hpU1k3UHFZLUhpdno2b2hpUGc0N2NZb0F4WmVUbmFaMm96NTZaMUZzMmpNdTA5bVZsM2lPRFlFVGFpLTVQOW9nUHV3TEpTbHhBTkp4cF96RlNMSVFTZ3ZzYm0xdVFSLWxTbXB4X3BuaHkzUVBpY25iYzBjRkw5YUljUTh2eDdDVlRBc3Y1aVo4a243R0VJQ3JhV0g4V2tyR1ZiY2czNE5zMk5RcUdPM2xiQQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">思覺失調症</span>
-
-<span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZkdoSjdieS1BNVY2Nk5kLVdCMVZoS0FjS3Q2ZEVDc1BZaWdqYWJKcWtNVGV1OG9LRG1VdG9vNmdhOHFEUmo4TWdHZkhkdzJ0SWh6OEJTTWNLZnFJWG5vMWhnVHlPQVRNQjBvSzI1V0FQTXlTS3NvX2RjV3pMN3JoRHQxZ2JQNkJQY3ExR0hIMXNBMDVmd3BtLTZsTnBiVnVXU3dEc0F1Mm9hbGpnMnJVY04tMklROVYwNFRob1QwX0hpU1k3UHFZLUhpdno2b2hpUGc0N2NZb0F4WmVUbmFaMm96NTZaMUZzMmpNdTA5bVZsM2lPRFlFVGFpLTVQOW9nUHV3TEpTbHhBTkp4cF96RlNMSVFTZ3ZzYm0xdVFSLWxTbXB4X3BuaHkzUVBpY25iYzBjRkw5YUljUTh2eDdDVlRBc3Y1aVo4a243R0VJQ3JhV0g4V2tyR1ZiY2czNE5zMk5RcUdPM2xiQQ?oc=5)
 
 ---
 

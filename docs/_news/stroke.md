@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腦中風 (stroke) 相關新聞"
+title: "中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腦中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# 腦中風 (stroke) 相關新聞
+# 中風 (stroke) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腦中風 (stroke) 有什麼相關新聞？">
-<strong>腦中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
+<strong>中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腦中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 相關新聞（50 則）
+
+### [氣溫急降誘發高血壓、心血管病死亡率飆32%！4招冬季護心防中風](https://news.google.com/rss/articles/CBMilgNBVV95cUxPZG1DSEFfUzkxYXlfQXpTX3NQSmdPd19Tc1pFTkFJZXZZaWt3SlhLZ0E2eG81Mms0OWo4VUN3MWw4Q1g4R0RjSFZRblgwRnJvOXFpTEpSaFJ1bUFTUXV5TG1mUWxtM2tDdWZjaV95ZldQRHB5Y1dRbUdhMnVaMnVydmV1V1Q2R0ZTeFA3WFcyQVhaM0xYVGJpUXdndVkyQ1hyekQ4ekdZbXJtQlFpTUM1SFoxZXdqZjVIME5NRTFyZVhNYm0ybWJjMlVEOU1Tdl8wNExDR3I5bnZBN1JoeDVoTFExaVNxdnBjRTBsdU1PRHR3eTk2MFlRRGtYZDg4NHVxcGhEMDlBMF94djl2TnRhZGJKU0o4U0FMaDNteno5d1lfSE12b1BHN2pCV0dpZjQycTluZmNkbkk4NkVXS2dRVXhYczhYeW1acE9raTU4Mkt0TWZ6aTdKeFp2VUN5M1FQMktsYWFCQl9KZm8xZUxReXBpdFhpbGFZeThnRkpvV2lVbUJzUWFVSWg1M2w5YmltVTkydjJ3?oc=5)
+
+2026-12-26
+
+來源: [香港01](https://news.google.com/rss/articles/CBMilgNBVV95cUxPZG1DSEFfUzkxYXlfQXpTX3NQSmdPd19Tc1pFTkFJZXZZaWt3SlhLZ0E2eG81Mms0OWo4VUN3MWw4Q1g4R0RjSFZRblgwRnJvOXFpTEpSaFJ1bUFTUXV5TG1mUWxtM2tDdWZjaV95ZldQRHB5Y1dRbUdhMnVaMnVydmV1V1Q2R0ZTeFA3WFcyQVhaM0xYVGJpUXdndVkyQ1hyekQ4ekdZbXJtQlFpTUM1SFoxZXdqZjVIME5NRTFyZVhNYm0ybWJjMlVEOU1Tdl8wNExDR3I5bnZBN1JoeDVoTFExaVNxdnBjRTBsdU1PRHR3eTk2MFlRRGtYZDg4NHVxcGhEMDlBMF94djl2TnRhZGJKU0o4U0FMaDNteno5d1lfSE12b1BHN2pCV0dpZjQycTluZmNkbkk4NkVXS2dRVXhYczhYeW1acE9raTU4Mkt0TWZ6aTdKeFp2VUN5M1FQMktsYWFCQl9KZm8xZUxReXBpdFhpbGFZeThnRkpvV2lVbUJzUWFVSWg1M2w5YmltVTkydjJ3?oc=5)
+
+---
 
 ### [低溫慎防心血管疾病 謹記「護心4招」抗寒保健康](https://www.mohw.gov.tw/cp-16-88895-1.html)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-25
 2026-12-17
 
 來源: [觀傳媒](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuRFdsZGEzMFhCYnhoV0RqZnNIWml2Rkt6SmFmcGk4LW1JaFE0aE5YbWdKMGlVckVIcnBiX1Z2X2xOeUhxc3lFV3dkTnR6NHJnWURfSWw1cw?oc=5)
-
----
-
-### [健康網》天冷不只要保暖！ 營養師揭8大中風風險](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkOG1YOFM1R2FhZ3BmX1BGY2xzOWVyUU5hMGJkM016NHdpcUY0MUFQeTRlaGF0M2tRbDdwa1dyOUZ0ZGZWaTFsUlNONXVLYkJ5SENEZS1UVHJRcHlNT3RjelQ5bVA?oc=5)
-
-2026-12-17
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkOG1YOFM1R2FhZ3BmX1BGY2xzOWVyUU5hMGJkM016NHdpcUY0MUFQeTRlaGF0M2tRbDdwa1dyOUZ0ZGZWaTFsUlNONXVLYkJ5SENEZS1UVHJRcHlNT3RjelQ5bVA?oc=5)
 
 ---
 

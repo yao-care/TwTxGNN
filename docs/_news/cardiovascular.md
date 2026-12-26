@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心血管疾病 (cardiovascular) 相關新聞"
+title: "心血管 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管疾病 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "心血管 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# 心血管疾病 (cardiovascular) 相關新聞
+# 心血管 (cardiovascular) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心血管疾病 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管疾病 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
+<strong>心血管 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心血管疾病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心血管」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,54 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 相關新聞（50 則）
+
+### [氣溫急降誘發高血壓、心血管病死亡率飆32%！4招冬季護心防中風](https://news.google.com/rss/articles/CBMilgNBVV95cUxPZG1DSEFfUzkxYXlfQXpTX3NQSmdPd19Tc1pFTkFJZXZZaWt3SlhLZ0E2eG81Mms0OWo4VUN3MWw4Q1g4R0RjSFZRblgwRnJvOXFpTEpSaFJ1bUFTUXV5TG1mUWxtM2tDdWZjaV95ZldQRHB5Y1dRbUdhMnVaMnVydmV1V1Q2R0ZTeFA3WFcyQVhaM0xYVGJpUXdndVkyQ1hyekQ4ekdZbXJtQlFpTUM1SFoxZXdqZjVIME5NRTFyZVhNYm0ybWJjMlVEOU1Tdl8wNExDR3I5bnZBN1JoeDVoTFExaVNxdnBjRTBsdU1PRHR3eTk2MFlRRGtYZDg4NHVxcGhEMDlBMF94djl2TnRhZGJKU0o4U0FMaDNteno5d1lfSE12b1BHN2pCV0dpZjQycTluZmNkbkk4NkVXS2dRVXhYczhYeW1acE9raTU4Mkt0TWZ6aTdKeFp2VUN5M1FQMktsYWFCQl9KZm8xZUxReXBpdFhpbGFZeThnRkpvV2lVbUJzUWFVSWg1M2w5YmltVTkydjJ3?oc=5)
+
+2026-12-26
+
+來源: [香港01](https://news.google.com/rss/articles/CBMilgNBVV95cUxPZG1DSEFfUzkxYXlfQXpTX3NQSmdPd19Tc1pFTkFJZXZZaWt3SlhLZ0E2eG81Mms0OWo4VUN3MWw4Q1g4R0RjSFZRblgwRnJvOXFpTEpSaFJ1bUFTUXV5TG1mUWxtM2tDdWZjaV95ZldQRHB5Y1dRbUdhMnVaMnVydmV1V1Q2R0ZTeFA3WFcyQVhaM0xYVGJpUXdndVkyQ1hyekQ4ekdZbXJtQlFpTUM1SFoxZXdqZjVIME5NRTFyZVhNYm0ybWJjMlVEOU1Tdl8wNExDR3I5bnZBN1JoeDVoTFExaVNxdnBjRTBsdU1PRHR3eTk2MFlRRGtYZDg4NHVxcGhEMDlBMF94djl2TnRhZGJKU0o4U0FMaDNteno5d1lfSE12b1BHN2pCV0dpZjQycTluZmNkbkk4NkVXS2dRVXhYczhYeW1acE9raTU4Mkt0TWZ6aTdKeFp2VUN5M1FQMktsYWFCQl9KZm8xZUxReXBpdFhpbGFZeThnRkpvV2lVbUJzUWFVSWg1M2w5YmltVTkydjJ3?oc=5)
+
+---
+
+### [冷氣團南下氣溫驟降！心血管疾病發作率增 國健署籲：早晚盡量待室內](https://news.google.com/rss/articles/CBMiswNBVV95cUxOZUg4Q2I5WnRQZU5NNzNLc28ybDZSUWNKM1dqYml2MGFFOVdibXMwVzUtaVVUcmNfZW5rdk1QZzUxWjdSOW4ydGN3ZzJDZ2FZdUZsUWN5MjNkaEU4MktuT0NWMmtMOTlqMGs1dTlrTkk0cl84Z2ttY3dHVzkzYXQzNEF0Z2ZvYTBSTjB1SXp0UlVSTElVMy1hZVBoQnRLRXdvUGg0eXhrMS16UlYwRDNBV2U1WXpUVGZ6REUzeXVvMVRUSmtzN3Z0eG5uWm9FM25fTmp1UWRFQkdoc0ExaTVIZldzSE43eTZUbHVmWVRYOGg4QzRiRl9LSzZmRU9LdkNrUkJZZXU0TlM4VEFCRzNOeEw3T2tzZWJfZVk0WFkyWi03WDZJcHAxQlJBdTdqUndQb3IyTFFRXzlHR05PX2FmMVhQdTY2UnI3X0NhUVdfQ0E0dld3WHZreHlQUGJvUTI5SkR2ekhpXzZ6ZVUzSHhrbzdiemdNb2UwaUlTcnluNkVKd29pS3JvcTZITW5NdlNHQWZFVzAzZ3pzMnBiVzZXSjlYMVY1X2VWcWhlbWhaNDBLTDQ?oc=5)
+
+2026-12-25
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiswNBVV95cUxOZUg4Q2I5WnRQZU5NNzNLc28ybDZSUWNKM1dqYml2MGFFOVdibXMwVzUtaVVUcmNfZW5rdk1QZzUxWjdSOW4ydGN3ZzJDZ2FZdUZsUWN5MjNkaEU4MktuT0NWMmtMOTlqMGs1dTlrTkk0cl84Z2ttY3dHVzkzYXQzNEF0Z2ZvYTBSTjB1SXp0UlVSTElVMy1hZVBoQnRLRXdvUGg0eXhrMS16UlYwRDNBV2U1WXpUVGZ6REUzeXVvMVRUSmtzN3Z0eG5uWm9FM25fTmp1UWRFQkdoc0ExaTVIZldzSE43eTZUbHVmWVRYOGg4QzRiRl9LSzZmRU9LdkNrUkJZZXU0TlM4VEFCRzNOeEw3T2tzZWJfZVk0WFkyWi03WDZJcHAxQlJBdTdqUndQb3IyTFFRXzlHR05PX2FmMVhQdTY2UnI3X0NhUVdfQ0E0dld3WHZreHlQUGJvUTI5SkR2ekhpXzZ6ZVUzSHhrbzdiemdNb2UwaUlTcnluNkVKd29pS3JvcTZITW5NdlNHQWZFVzAzZ3pzMnBiVzZXSjlYMVY1X2VWcWhlbWhaNDBLTDQ?oc=5)
+
+---
+
+### [冷氣團南下氣溫驟降心血管疾病發作率增國健署提醒早晚盡量待室內- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwZld3a29ZYnVnSjBuQ0VrSzQzenc4OFpsLXlLY0dVVG9SM2RFWF9jVndpc2dtR0lEQnRjb1N3Rkl6QkdSX0doLVctRk8zSFBRd2hGYmFoRm4?oc=5)
+
+2026-12-25
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwZld3a29ZYnVnSjBuQ0VrSzQzenc4OFpsLXlLY0dVVG9SM2RFWF9jVndpc2dtR0lEQnRjb1N3Rkl6QkdSX0doLVctRk8zSFBRd2hGYmFoRm4?oc=5)
+
+---
+
+### [低溫來襲！高雄加強急診醫療整備 呼籲慎防心血管疾病](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KdHA0SU1EZFNGSTE1RjE0Y19aSGc4Z1Y4cVlrWTYxSnEyMDUza2dRaXFpSVFqeUhvTUxJRjN2cXhsTkxHcmRyOVBzSGZQS2tndUVUR3VDVkE0NFI5WFl2cV9hNEc?oc=5)
+
+2026-12-25
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KdHA0SU1EZFNGSTE1RjE0Y19aSGc4Z1Y4cVlrWTYxSnEyMDUza2dRaXFpSVFqeUhvTUxJRjN2cXhsTkxHcmRyOVBzSGZQS2tndUVUR3VDVkE0NFI5WFl2cV9hNEc?oc=5)
+
+---
+
+### [連假氣溫驟降別大意 心血管疾病年奪3.5萬命 - Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UUmpjYVFzOVlDNXU4YWZzd0RDWmhOYXNpTFp1NndLcWQ5Z00zcEZ1RkhOVTFMa0p6NFVyeF94WU1waHBDTXE0M2ZLMU5fU1dyRkhZZlZoMEg?oc=5)
+
+2026-12-25
+
+來源: [Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UUmpjYVFzOVlDNXU4YWZzd0RDWmhOYXNpTFp1NndLcWQ5Z00zcEZ1RkhOVTFMa0p6NFVyeF94WU1waHBDTXE0M2ZLMU5fU1dyRkhZZlZoMEg?oc=5)
+
+---
+
+### [連假低探6度！心血管疾病「年奪3.5萬命」 國健署曝保命3招](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfWnRnRklvak1zb01rS1NYVXQxYjdBZk5GQjlTbXhUeDJ1WC1ZV1VFMXNidUkza1AzWlBRNUhMc2N5U0pveTJzMXgxMnpkS0VH?oc=5)
+
+2026-12-25
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfWnRnRklvak1zb01rS1NYVXQxYjdBZk5GQjlTbXhUeDJ1WC1ZV1VFMXNidUkza1AzWlBRNUhMc2N5U0pveTJzMXgxMnpkS0VH?oc=5)
+
+---
 
 ### [連假氣溫驟降別大意　心血管疾病年奪3.5萬命](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHb0F4cnlSX0N4d3Q3eTZ5QVZXMWxXc3o0VWlYQTREdGptUDlJRVB2VTRBWkNPajQ4bXQwUkxoMFh4QjVzdlEtQ0IyU1BpRVhBUmZ3SHliWElPRHR1UzRSOXJHamXSAWpBVV95cUxPWHFCRmwzcGEzQ2J3WDliZ2xkV202OEM2V0JSazh0VVdOQ0JQa2g4NXEwaGstYlF3NVpsRU5NMjJBSjFKUmZlZ1FYNlp1d29uUEVDdFdzb1lMcFEydzdQaDhYWWZWUjNtQWxB?oc=5)
 
@@ -141,14 +189,6 @@ last_modified_at: 2026-12-25
 2026-12-24
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRGxpRzdrbVhteGlWc081YkcwWVEwRmdZNXdqY3Z6QUlqREJla09mM2pYMzZ5SllGaUlCeW9pQnRYcE45dmVWUWxabmx5cEJCY1lhX2llNXVpM1BmNTA5VVJOQXJ4SVJZVklpNlRzQ1YtdUJmNk1RWFk2c3pjZWRSNWJXdl9pUEtuaEJFemZ6TkxyRkxLeV9Ic3VLRW1WTmVWTFR1eW1kSnVaLWx2UEFBbHVYbkdRekZTbTNaWUdWbHZpalVPMGMwdXF4SWRiM042T1lDTUtqaEJZUXRjeExkUDIwQ0NJM19jaXlsUVhvR2s0Q1g3TW42ZHVrSGhoWkxLM2lqWEtCd2xJUWpZbkpmV2dydGE4VFM5QWx5RXVnSVJvYlZoaHR6ZExVQnBGZzlZTVNzbGJadFNaLWs3RkZtR21KcW1Ia1FnOEIya1RuNHdIWWw2cm5ZQ2VnaTBkcHBFZW8xRTJBdGI?oc=5)
-
----
-
-### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
-
-2026-12-24
-
-來源: [Heho健康](https://heho.com.tw/archives/390842)
 
 ---
 
@@ -389,46 +429,6 @@ last_modified_at: 2026-12-25
 2026-12-16
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSmlhTFF0cGMzYmktaGNqTndGMGRNWlNEaUpLV1BQenpoRlgwQWdKaW5BdDJZS2VEVEVpRExuZklmVUVZNHZ3ZngzdlJzdjBkN0tDZFBR?oc=5)
-
----
-
-### [乾癬不只影響皮膚！心血管疾病風險約為常人2倍，醫提醒這5大危險因子也要管控](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ1Q3dEltV1U1YjljVEF6OERqM0VLR1hCZVg2UEdCOU03end0M19GalU1NFd5MWQ1amp4YzNrLWx1d3BUaXI2d2lXd0VyYks5blNFcGJvSDhvNXZDN09WcEtCOVBGR2hnTWc?oc=5)
-
-2026-12-16
-
-來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ1Q3dEltV1U1YjljVEF6OERqM0VLR1hCZVg2UEdCOU03end0M19GalU1NFd5MWQ1amp4YzNrLWx1d3BUaXI2d2lXd0VyYks5blNFcGJvSDhvNXZDN09WcEtCOVBGR2hnTWc?oc=5)
-
----
-
-### [慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵| TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5)
-
-2026-12-15
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVZpdDdUT1l4MzlXZU9QelIzY2x3Unkzd0JCQ1gxYmtheWJfZUtqRlhybnNST2pJOFdxd2EtX0VKQ2VtYnZVMkpkY2lZTEpONk91VTFwLTFUMFI2dTU4Mi13SDhQTzM5OXdBbUlaNFdlMU1QX05kTGJqWTNXUGlDekd6V0ZTemplUzVv?oc=5)
-
----
-
-### [影音／慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵 | TVBS - LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1VRRG9aYURfMUJsMUdNck45N0lTSHpUV2lFMTJZNDdxNWdPeTl6ZmJ4M3d5UUc1QkpMU1BUbW1qZTVvNWdVa0xBYWFRUTBwQTlFRXFXTk1XQXFzSUc5UFdSUzJ3VExvLVp0QVZkSGRGZ2w3UFlsS0dwR3EtcUt2anBNNA?oc=5)
-
-2026-12-15
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1VRRG9aYURfMUJsMUdNck45N0lTSHpUV2lFMTJZNDdxNWdPeTl6ZmJ4M3d5UUc1QkpMU1BUbW1qZTVvNWdVa0xBYWFRUTBwQTlFRXFXTk1XQXFzSUc5UFdSUzJ3VExvLVp0QVZkSGRGZ2w3UFlsS0dwR3EtcUt2anBNNA?oc=5)
-
----
-
-### [影音／慢性發炎恐增罹癌、心血管疾病風險！醫揭地中海飲食抗發炎關鍵](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yT1lxdU51alFuWVI5QXRIdWlSRFJoMXd3WVplY29vXzJKUnJicVBzR0hkM1liY2dGWWVzbHoyNXFQMzNYVm4wc3NKeUJIUGN6?oc=5)
-
-2026-12-15
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yT1lxdU51alFuWVI5QXRIdWlSRFJoMXd3WVplY29vXzJKUnJicVBzR0hkM1liY2dGWWVzbHoyNXFQMzNYVm4wc3NKeUJIUGN6?oc=5)
-
----
-
-### [食品化學污染物增心血管風險大型研究揭日常飲食隱形危害- LIFE 生活網- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
-
-2026-12-15
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
 
 ---
 
