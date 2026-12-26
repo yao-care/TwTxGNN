@@ -3,7 +3,7 @@ layout: default
 title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。21 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。26 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>21 則</strong>相關新聞報導，3 個相關藥物。
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>26 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,47 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（26 則）
+
+### [馬斯克Neuralink完成關鍵研究首例植入 探索漸凍症患者意念操控](https://news.google.com/rss/articles/CBMiowNBVV95cUxNdENuWFRIdWlabFRDWDJPeWxwaWlXYnJkU1U1ejBXZVBrMFNHMWVKN1JHT001ZlNncFNGUms5Z1BLWUs0N1RidGJyeHd0OHl3cEp3bzFiam9ad015TnlTeHJ0UzlDcXZHZGs4TVNOZmYwNDd3NjhBTkhWS1hiS2U5aDZhaWczTURNc1RsUU44T2FUZ3hYZ2dqc192aXJzbDJna2MyVHprTW9pS213bjVHd1dWOE4tQmwtV0dsRFJIZjRjZ0o3YUxXOWowekk5QVctY3VHb2YxcnduaXFOZXZqcFdEYkF0Rjdrd3dzVVo3MXpmdk9nUnlWd255U3F1S1VBb0JQaEtVMGZwWHNHeS03YnpoQ2QyOWx6VFZCa3c4Y0VmaVNFOFBjbFV5aC0zcHhHSW9lZEdFZ2F5YW1FOWthazBJTjgxNUI2QURMRnZCZHprX0hlUWZobjdscW45cDBHWWE3UDNfblBtMUJGMjdRYW90aVFjMG94WFUxREJnUlNIbGx3X2d6dGJuRFhqcEtzaVR3Njl0dFVTREdWNHFiRFlyaw?oc=5)
+
+2026-12-26
+
+來源: [HK01](https://news.google.com/rss/articles/CBMiowNBVV95cUxNdENuWFRIdWlabFRDWDJPeWxwaWlXYnJkU1U1ejBXZVBrMFNHMWVKN1JHT001ZlNncFNGUms5Z1BLWUs0N1RidGJyeHd0OHl3cEp3bzFiam9ad015TnlTeHJ0UzlDcXZHZGs4TVNOZmYwNDd3NjhBTkhWS1hiS2U5aDZhaWczTURNc1RsUU44T2FUZ3hYZ2dqc192aXJzbDJna2MyVHprTW9pS213bjVHd1dWOE4tQmwtV0dsRFJIZjRjZ0o3YUxXOWowekk5QVctY3VHb2YxcnduaXFOZXZqcFdEYkF0Rjdrd3dzVVo3MXpmdk9nUnlWd255U3F1S1VBb0JQaEtVMGZwWHNHeS03YnpoQ2QyOWx6VFZCa3c4Y0VmaVNFOFBjbFV5aC0zcHhHSW9lZEdFZ2F5YW1FOWthazBJTjgxNUI2QURMRnZCZHprX0hlUWZobjdscW45cDBHWWE3UDNfblBtMUJGMjdRYW90aVFjMG94WFUxREJnUlNIbGx3X2d6dGJuRFhqcEtzaVR3Njl0dFVTREdWNHFiRFlyaw?oc=5)
+
+---
+
+### [Neuralink首例關鍵臨床試驗植入 助漸凍症患者重建溝通 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPaGdoRUswWlZ3SE5IcTRucEMzZTltNmlIUE9tSGxRY2E0cFhUeGVoeDNKb0hKcGJUcXYtSHYtUW92RzZ3UGcwaFNFSnN3c3VFVlFHcFRaU3gtbWtXWFRYbDdOeUJMa1JCeXdQNHk1OGZJOXdtVEdCVkgtbjNEUE9Ia0ZJR0U4Yi1QaDhOaTlhN2FIZml5NmM0bERnNlY1YlZrb0VoZU1XR0kwTWRJbkEyTmh6R1c5R3hpNWVqZ2hhLTd6RzFocks3V0U5cnNDMHZYbDlqemU0cm11YnR1SkhEVDdfbFpUVzdodDE2YWlMVmhib2h1OUdIbFU1Qi0xZ0xPUDVYRDhRZW41WU5HX2dGZWhKemExVjV0NGltaFJraXVfQzBDUnFEby1lbllyNGNzZkJzdjhqSWtTb280NnZoM2xOMVVpbm5xN0RmYURjWHl6bXctRkxSeTJtbEM4QQ?oc=5)
+
+2026-12-26
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPaGdoRUswWlZ3SE5IcTRucEMzZTltNmlIUE9tSGxRY2E0cFhUeGVoeDNKb0hKcGJUcXYtSHYtUW92RzZ3UGcwaFNFSnN3c3VFVlFHcFRaU3gtbWtXWFRYbDdOeUJMa1JCeXdQNHk1OGZJOXdtVEdCVkgtbjNEUE9Ia0ZJR0U4Yi1QaDhOaTlhN2FIZml5NmM0bERnNlY1YlZrb0VoZU1XR0kwTWRJbkEyTmh6R1c5R3hpNWVqZ2hhLTd6RzFocks3V0U5cnNDMHZYbDlqemU0cm11YnR1SkhEVDdfbFpUVzdodDE2YWlMVmhib2h1OUdIbFU1Qi0xZ0xPUDVYRDhRZW41WU5HX2dGZWhKemExVjV0NGltaFJraXVfQzBDUnFEby1lbllyNGNzZkJzdjhqSWtTb280NnZoM2xOMVVpbm5xN0RmYURjWHl6bXctRkxSeTJtbEM4QQ?oc=5)
+
+---
+
+### [Neuralink首例關鍵臨床試驗植入 助漸凍症患者重建溝通](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sVnBSWWo3T29GMVpKekFucXZnNmRpVlhMa3RGNXJXU1FaNmN3OEJBY1cyME1nV1JuLXhyaUZlS25hX2l4NVVlRDhaOTFqUjg?oc=5)
+
+2026-12-26
+
+來源: [品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sVnBSWWo3T29GMVpKekFucXZnNmRpVlhMa3RGNXJXU1FaNmN3OEJBY1cyME1nV1JuLXhyaUZlS25hX2l4NVVlRDhaOTFqUjg?oc=5)
+
+---
+
+### [Neuralink完成首例漸凍症關鍵性研究手術，腦機接口的「初代iPhone時刻」已至？](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWHZHUUlHMVRsX1IwYVJiTnhMWGlWb3JqcTQ4QkE5UGJkV2NtVWR1R2d6YzctNGI3SUVQT1YtdEpabnZfWFFINjYwR0p6WVR4c1J2VEhYWFMxb2kyLUhzWi1GRmRwOEJubFMtQUdnT3hUS2kzV1BDRlFXQlpjQThubk11Y0lnQWlEcGJiamRyX1BsZm5WWGFNZE5FdkNtVGVhUUNzWlp5ZFhBYnc?oc=5)
+
+2026-12-25
+
+來源: [富途牛牛](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWHZHUUlHMVRsX1IwYVJiTnhMWGlWb3JqcTQ4QkE5UGJkV2NtVWR1R2d6YzctNGI3SUVQT1YtdEpabnZfWFFINjYwR0p6WVR4c1J2VEhYWFMxb2kyLUhzWi1GRmRwOEJubFMtQUdnT3hUS2kzV1BDRlFXQlpjQThubk11Y0lnQWlEcGJiamRyX1BsZm5WWGFNZE5FdkNtVGVhUUNzWlp5ZFhBYnc?oc=5)
+
+---
+
+### [Neuralink漸凍症關鍵性研究完成首例植入手術，腦機介面邁入上市前驗證階段 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5WMTZ0LUU4WE4yQ1BOMHhCZjl3Z3RwUENycnh1cFZhS2FSbFB1SXUzS0tfYW5pdkNHQ2Iya2huZ21wMzdTS0dCRHcwaEJzX1FyZGNOZnRNdTdFZHA5Rjh6dTQ4bmFyZU9KZkdWdXFKOUhfaldEM0tKc3VR?oc=5)
+
+2026-12-25
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5WMTZ0LUU4WE4yQ1BOMHhCZjl3Z3RwUENycnh1cFZhS2FSbFB1SXUzS0tfYW5pdkNHQ2Iya2huZ21wMzdTS0dCRHcwaEJzX1FyZGNOZnRNdTdFZHA5Rjh6dTQ4bmFyZU9KZkdWdXFKOUhfaldEM0tKc3VR?oc=5)
+
+---
 
 ### [NFL》傳奇跑衛罹患漸凍症泰坦赴Johnson家中舉行入選儀式- 綜合](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBuTkczdVdSTXRyb1k1SUoyTzdZYlZnc3RiX3JlanZNdmtmTTZPSVV5alFTSXNFMVc3WFRiU1FrNDlESThoa1E?oc=5)
 

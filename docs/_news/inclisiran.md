@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Inclisiran 的相關健康新聞報導。原適應症：原發性高血脂症（家族性高膽固醇血症僅適用於異合子型 HeFH）：作為飲食及其他降血脂藥品（例如最大耐...。預測適應症 9 個。"
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Inclisiran 相關新聞
@@ -44,13 +44,13 @@ last_modified_at: 2026-12-23
 
 ## 相關新聞（9 則）
 
-### [男子一覺醒來四肢無力，急診查出低血鉀 醫師為何提醒別自行補鉀？](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CVF9aeHFCMEhiZWRMWVBZLXd1SjNUNjJFWDJCRktaSG51OWpfaU00TTRZbFRHeVRMaTVQZGI5bXNEVzJhb2xWS3BHQXJoN1V5clE?oc=5)
+### [男子一覺醒來四肢無力，急診查出低血鉀 醫師為何提醒別自行補鉀？](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wNGJJQW85MjFTM3YwWnVuMXZXZDloZUpJajJ2WUwzcmxPM2JiR2plOHRzN0VNY2JIa3VzRDFxc2dJM0hkcGl3UFF0TQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">低血鉀</span>
 
 <span class="news-basis">對應：「低血鉀」→ 預測適應症「鉀缺乏症 (potassium deficiency disease)」（L5）</span>
 
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CVF9aeHFCMEhiZWRMWVBZLXd1SjNUNjJFWDJCRktaSG51OWpfaU00TTRZbFRHeVRMaTVQZGI5bXNEVzJhb2xWS3BHQXJoN1V5clE?oc=5)
+來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wNGJJQW85MjFTM3YwWnVuMXZXZDloZUpJajJ2WUwzcmxPM2JiR2plOHRzN0VNY2JIa3VzRDFxc2dJM0hkcGl3UFF0TQ?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CVF9aeHFCMEhiZWRMWVBZLXd1SjNUNjJFWDJCRktaSG51OWpfaU00TTRZbFRHeVRMaTVQZGI5bXNEVzJhb2xWS3BHQXJoN1V5clE?oc=5) · [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMie0FVX3lxTE5KcUdPTXF1bEFXNWllWVpIUnNTaVpUVVNhdkZDQjh1X0QyZ1pFaHUwbjhuT2dWMWd2RVJEcHd5aWhhVXNiaUxxdFY0aGkweE1JZWZ3UXdkX3VJQ091UHRVc3BBZV9PX2c2U3lnQmp2ZHVQd2FZRUlVWDlFbw?oc=5)
 
 ---
 

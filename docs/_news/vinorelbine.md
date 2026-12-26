@@ -43,6 +43,16 @@ last_modified_at: 2026-12-26
 
 ## 相關新聞（50 則）
 
+### [停經後出血不是回春！女性癌症一年新增逾6萬例 醫揭更年期必防4大癌症警訊](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZEpObmVrMDBjd2g1ekY4RGsxbXB0ajMyR3ZidmFyd0Vqc2tfRXpJQUZxMENUN1BtcGpNalRLdUpzSUJ3aHhCVG1oU3BqUUhxM2FnakMzQW5qd9IBX0FVX3lxTFA2eGpmOVQtWlhpNEVGZFNOa0kxQ0x2OGcxb09UZ0dKeFY1RUJnaXdKRDk2R1VLVVd3Q0RrRldKSUp5MUdKUEpONnBqZ3ZPNGdMODJMdXMyRG50QzNjeDVV?oc=5)
+
+2026-12-26 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [udnSTYLE](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZEpObmVrMDBjd2g1ekY4RGsxbXB0ajMyR3ZidmFyd0Vqc2tfRXpJQUZxMENUN1BtcGpNalRLdUpzSUJ3aHhCVG1oU3BqUUhxM2FnakMzQW5qd9IBX0FVX3lxTFA2eGpmOVQtWlhpNEVGZFNOa0kxQ0x2OGcxb09UZ0dKeFY1RUJnaXdKRDk2R1VLVVd3Q0RrRldKSUp5MUdKUEpONnBqZ3ZPNGdMODJMdXMyRG50QzNjeDVV?oc=5)
+
+---
+
 ### [鎖定腫瘤黑暗抗原 美國生技團隊獲30萬美元研發廣譜癌症疫苗 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOUkpmNlhWblZxV09NNDFaTm1PX0RhekJlZGptX05uVW5YU1dxLVVKSmxIbWt0a21wNWJtc1BGelRScDlOZk9MYUZodkctVGhFVmdlcXljMlQ3RElJUXZPS1dLdlBISDBtNFpEN05SVHZFTzU0cEpOdEJhVjJqQkFuZU94LUlVSXp5SGlhUzE0WnAwbTBQOExlZ25zN1BGUHdzZXU2V21NNVlOc3g3VzZIcVF3Um1DM3IxcW4xUVg0TjVOYjl3S0F5Vi1hcUpseTJWRlpZc3RJU1lmX3A5R29YTDROSWluZ0szeTlMUGgyMDJwUjBDanVDSnlEb3hsOF95eTcyZUx1dHdXMGZFam85OE55czl5c0wxekdzZkRBdl9VMVo2bTNHQkdTR0JBbVl2WGhvOHEzVUZpbzJiaGpLWFhWbkw5VVFhb2t2X3BSSjZtSkdmWUJ1cnpHOWdNQ3Qxa1ZrRFFMQ1hPR0tGM1ZqOU9uQ2pUUk9EMmp4eVhTSWZWMkk?oc=5)
 
 2026-12-26 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span>
@@ -60,6 +70,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxPNUpnMXI1NzlyZTFXb09FWm0tbFJ1ekNYNnlfdlJCYkszQTZqdlJINi1lMzAwYlR5NmhnUGRwQmlhMkhkcURzeGQwMTZrRWZ2bTU2ZkNmQ3FSZTUzVEVoSjEydWx5WEplTlozRy1VdUM5VVAxdEpmRXBoUEJsT0lRci1rQUpxSHdKSHF6NUtOX0lvLXdMR3IxQzN3ai1DU3ZKQ0xBVl94TDljbjN6TlNWMkRNRHg3bEgwUWU1dVRqUVprUHN6NnFsc2lpS21PQlRHRlA1NEVYTXlka1JHdlplV1ladG0xX0NWQkF6TkZleUNhc0pLbkhUdFV5UDBNa2pkZ0NwR3pvcjQ1Ny1oTGhaNk9CRTQ5WV9RbjlVTEJSWnBsTDhxdi1FX1BQTzMwR3Y2TnhsWVFQSzhwTU5DVVBIR1NrSVN6NHVfTFpvMl9xaDFTdkJlbThoWjAtT1lLWkk0NjlDOE1McGpWa3hGeU9QRG4ydWJrOHlUZl9xVWpkYl8?oc=5)
+
+---
+
+### [美研發胰臟癌新藥組合療法 阻斷細胞自噬助化療藥消滅腫瘤](https://news.google.com/rss/articles/CBMib0FVX3lxTE95MkdVTExaaFVZcF9ScnVwY1BRUFN6WEVBSHpicWIwWHcta1YyOHBBMnJ0bWhVQUl0WHUwSVpsTEkyc0Q1Wi05VXduWm1hR3dZMjhuTGIxTnc4Mk1yaVJqZ2ZCRjNWWXUwTDVVMVJ6dw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
+
+來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE95MkdVTExaaFVZcF9ScnVwY1BRUFN6WEVBSHpicWIwWHcta1YyOHBBMnJ0bWhVQUl0WHUwSVpsTEkyc0Q1Wi05VXduWm1hR3dZMjhuTGIxTnc4Mk1yaVJqZ2ZCRjNWWXUwTDVVMVJ6dw?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「小細胞肺癌」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Vc1ZCVTU0MkY1Q2ZrTUxlN0haTC1pRl9NbkhNMjBzSzlLUzZxSVZXdEJSdGw0REQtZFdvZGRwSlRFNFcweEF1WFlUU1FXYkg2bDFicXBPYWRkbzNucS1vMWk2X3o?oc=5)
-
----
-
-### [癌症疫苗有望明年過關？莫德納「量身訂做」疫苗獲FDA優先審查- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1cmFiRU9ieUxTSUpsNU1uSmw1YTNWdGJISHkwRVNkUjhVNHVCNGJJYV9tdWVLQlVTUjVTODRuY0ZGY1pJU0c0TEJhM2RwcDE3MFZNc09tQnA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「尤文氏肉瘤 (Ewing sarcoma)」（L3）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1cmFiRU9ieUxTSUpsNU1uSmw1YTNWdGJISHkwRVNkUjhVNHVCNGJJYV9tdWVLQlVTUjVTODRuY0ZGY1pJU0c0TEJhM2RwcDE3MFZNc09tQnA?oc=5)
-
----
-
-### [美國偏鄉肺癌基因檢測率僅36% 恐錯失標靶治療黃金期 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQQlluZm9jdEM1VGVOTGplMmZDSVI3UXdoOFJvVEtYU3AtQUFXaVd0d3BDX0JQc1IwVWFXWk1ZTVFrNEdvY292bzBPRzN0b056QmRzMGYtMHV5eWZZMldkaGc0bk1qczJkZ09kTEJEbnVYU2NGQmJuMTdha21oblZWWFYyb2hhR3M5YVlYWGdiOW5qWV9CaUw4alhXWDNOeVNJblFYdzZlYU9XRmZ2b1lKM1JrZDlVLXJ1U2xjZTVaR243bDlia2I3M25iMElRTEk4T1ZBal9ZX3pJcnRTa05UYXlWTUR4bm9UZjBmckNpTFduMTNzT1BqZ3p6ZG1rUjB6WnU1WVJfbTE4Y0V3WWNaWU1xOXd4aGhKcDJPYzRyOVZHTXZGYkg0bEkxTUlKSEQwSGNLS2gzUUtYVHlGY2p3VkRkVEp4ZVB2Nl9PV3ROMHhFZk0?oc=5)
-
-2026-12-23 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQQlluZm9jdEM1VGVOTGplMmZDSVI3UXdoOFJvVEtYU3AtQUFXaVd0d3BDX0JQc1IwVWFXWk1ZTVFrNEdvY292bzBPRzN0b056QmRzMGYtMHV5eWZZMldkaGc0bk1qczJkZ09kTEJEbnVYU2NGQmJuMTdha21oblZWWFYyb2hhR3M5YVlYWGdiOW5qWV9CaUw4alhXWDNOeVNJblFYdzZlYU9XRmZ2b1lKM1JrZDlVLXJ1U2xjZTVaR243bDlia2I3M25iMElRTEk4T1ZBal9ZX3pJcnRTa05UYXlWTUR4bm9UZjBmckNpTFduMTNzT1BqZ3p6ZG1rUjB6WnU1WVJfbTE4Y0V3WWNaWU1xOXd4aGhKcDJPYzRyOVZHTXZGYkg0bEkxTUlKSEQwSGNLS2gzUUtYVHlGY2p3VkRkVEp4ZVB2Nl9PV3ROMHhFZk0?oc=5)
 
 ---
 

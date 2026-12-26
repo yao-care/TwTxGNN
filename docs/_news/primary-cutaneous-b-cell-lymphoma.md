@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
+title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。37 則新聞、8 個相關藥物。"
+description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。48 則新聞、8 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
 last_modified_at: 2026-12-26
 ---
 
-# 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
+# 淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>37 則</strong>相關新聞報導，8 個相關藥物。
+<p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
+<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>48 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「淋巴瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「淋巴癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,87 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（37 則）
+## 相關新聞（48 則）
+
+### [討論牆 | 亞東完成院內CAR-T治療 83歲淋巴癌患者達完全代謝緩解 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYVE4aXByLUxneEYzSnZKb3lON3BTVlB6VlF1OUlVXzFZV1VZZTRBM1dPU19sRHRMUGdGLUZQV0ExaUNrYkQ1d2QxR0hscFBYQzFrMUFGdENTQlFyY0VWLVZaNjg?oc=5)
+
+2026-12-26
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYVE4aXByLUxneEYzSnZKb3lON3BTVlB6VlF1OUlVXzFZV1VZZTRBM1dPU19sRHRMUGdGLUZQV0ExaUNrYkQ1d2QxR0hscFBYQzFrMUFGdENTQlFyY0VWLVZaNjg?oc=5)
+
+---
+
+### [亞東完成院內CAR-T治療 83歲淋巴癌患者達完全代謝緩解](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPS2Y1ZHhnenVpSzRqamdhbXNCNlgwWERuN1pwcElIWXZJT3JNZ1ltQ015S09JLU80YVNDY0tXb2M4V1RJSWF3UFI3cTg4SER5djYzU245emNWZVpZSldjQS14d25LM21HMmYtUUg5LXpGM25OVjI1ek56Z3pIbTFITm9hcDN3NC1aT2o4YjdyX3pIODhibmVlMDF3TUVGMVROVHJZaXBWakkzcmxmZ3Etbk9PRWpHOFlwQVd3eHBYS2NUNUpRU093V01pX19MeGpRRmRLY3VxTWVuNzhEY0xBREFBY2syM0dlMUtuS3RqaDQtejdMMGl6bWQ4V1J6UTFBUzYwdE5CX2pvb0M4dlR0ODFiTzNoX2VrNC1MdzhyNTE5NmV3bDFoVENoUUw4c0czbjJ2R09TX01aMmU1QTJhOVlIaE16WjVKM29lbEQ5b3JFYzJFQTFwa01R?oc=5)
+
+2026-12-26
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPS2Y1ZHhnenVpSzRqamdhbXNCNlgwWERuN1pwcElIWXZJT3JNZ1ltQ015S09JLU80YVNDY0tXb2M4V1RJSWF3UFI3cTg4SER5djYzU245emNWZVpZSldjQS14d25LM21HMmYtUUg5LXpGM25OVjI1ek56Z3pIbTFITm9hcDN3NC1aT2o4YjdyX3pIODhibmVlMDF3TUVGMVROVHJZaXBWakkzcmxmZ3Etbk9PRWpHOFlwQVd3eHBYS2NUNUpRU093V01pX19MeGpRRmRLY3VxTWVuNzhEY0xBREFBY2syM0dlMUtuS3RqaDQtejdMMGl6bWQ4V1J6UTFBUzYwdE5CX2pvb0M4dlR0ODFiTzNoX2VrNC1MdzhyNTE5NmV3bDFoVENoUUw4c0czbjJ2R09TX01aMmU1QTJhOVlIaE16WjVKM29lbEQ5b3JFYzJFQTFwa01R?oc=5)
+
+---
+
+### [8旬婦淋巴癌反覆復發！醫曝6大症狀超常見 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MbEh3amt6UC1fUXptRnB4TDREWS1LdjVHN0tRcmp4emh6OE9YXzRGM29ia0kycXhBTC1JQ1pyellRTkNPQXBaYUNmMTJvNjZzdGpTSXlNUTRYblZs?oc=5)
+
+2026-12-25
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MbEh3amt6UC1fUXptRnB4TDREWS1LdjVHN0tRcmp4emh6OE9YXzRGM29ia0kycXhBTC1JQ1pyellRTkNPQXBaYUNmMTJvNjZzdGpTSXlNUTRYblZs?oc=5)
+
+---
+
+### [脖子、腋下、鼠蹊部腫塊勿輕忽，83歲淋巴癌反覆復發，亞東首例CAR-T治療結合跨團隊照護](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aN2tlR2hmaUNCVnVFMFF6SXFTVzhwMTV4NlhKTmFuNXJOLWFQU3laREhRTE1QTThvQjBUT1ZMdzdMWDdoMFVHeFREU3lQTi1adFE?oc=5)
+
+2026-12-24
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aN2tlR2hmaUNCVnVFMFF6SXFTVzhwMTV4NlhKTmFuNXJOLWFQU3laREhRTE1QTThvQjBUT1ZMdzdMWDdoMFVHeFREU3lQTi1adFE?oc=5)
+
+---
+
+### [討論牆 | 脖子、腋下摸到腫塊別輕忽！醫揭淋巴癌6大症狀，反覆復發也有新療法 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWGg2US02TThBVUJYdGtYR3dwbnVQR2QtdlpSNmZydDR6NUxzYXJJcnRFRUNiLVhnYmFJUU1SaGdNZXZEMjZNSlM1NnYxVng0MnlyZ2RnaEcwbVdEd1JxUG1KUHI?oc=5)
+
+2026-12-24
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWGg2US02TThBVUJYdGtYR3dwbnVQR2QtdlpSNmZydDR6NUxzYXJJcnRFRUNiLVhnYmFJUU1SaGdNZXZEMjZNSlM1NnYxVng0MnlyZ2RnaEcwbVdEd1JxUG1KUHI?oc=5)
+
+---
+
+### [脖子、腋下摸到腫塊別輕忽！醫揭淋巴癌6大症狀，反覆復發也有新療法](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HekFYRWJKRVBCTnFxR19RMDU5Y0VyUnpPSUx3OWZoZ2c3OThOc1dxUGtiXy1xYmt0VWJVV2JpMGhLMkFKcEM0ZDZKVjg4aDhrNW1R?oc=5)
+
+2026-12-24
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HekFYRWJKRVBCTnFxR19RMDU5Y0VyUnpPSUx3OWZoZ2c3OThOc1dxUGtiXy1xYmt0VWJVV2JpMGhLMkFKcEM0ZDZKVjg4aDhrNW1R?oc=5)
+
+---
+
+### [脖子、腋下摸到腫塊別輕忽！醫揭淋巴癌6大症狀，反覆復發也有新療法 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoZWNwaVpmRU0wRjRWM1Z2bTctcS1wblRjMC1XMW4zM2NrZ1BpbW5tVy1hS1lmMFpJbFhGS25DSUdIeGw1SmZWRGtET2Z1TVc1bUV4M3BxZ3Fub2ZpT1cyeWx4cS0?oc=5)
+
+2026-12-24
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoZWNwaVpmRU0wRjRWM1Z2bTctcS1wblRjMC1XMW4zM2NrZ1BpbW5tVy1hS1lmMFpJbFhGS25DSUdIeGw1SmZWRGtET2Z1TVc1bUV4M3BxZ3Fub2ZpT1cyeWx4cS0?oc=5)
+
+---
+
+### [討論牆 | 手機拍顯微鏡就能找犬淋巴瘤！ 美大學AI判讀全過關 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzdDFOZVRkOTliQ1RoOUJDVUlzNlBJSmpITVloMTUzR1FJS0FqVGhkVmFiSUQyRkNhaUtGejFSWjBiUzRlQ3U1UUJrVndFRDZ0QnlyNGxWY19LVEZ5Vm5senZEWUg?oc=5)
+
+2026-12-24
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzdDFOZVRkOTliQ1RoOUJDVUlzNlBJSmpITVloMTUzR1FJS0FqVGhkVmFiSUQyRkNhaUtGejFSWjBiUzRlQ3U1UUJrVndFRDZ0QnlyNGxWY19LVEZ5Vm5senZEWUg?oc=5)
+
+---
+
+### [摸到脖子有腫塊、皮膚發癢要警覺！醫示警「淋巴癌」6大常見症狀，腫塊出現「這變化」快就醫](https://news.google.com/rss/articles/CBMiakFVX3lxTE80VjlCemJkM2ZmaDN2Qlp1bWFiaVVqZlJScGxzaldaUVYzQmczOTVRMTJaTHVla0FfX0lBOVg4ZGU3RmQtanlIUjNZYzJSOEhfbVNGeDh0MHhsN1lwbV9DMk0yQko0ZTVRV2c?oc=5)
+
+2026-12-24
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE80VjlCemJkM2ZmaDN2Qlp1bWFiaVVqZlJScGxzaldaUVYzQmczOTVRMTJaTHVla0FfX0lBOVg4ZGU3RmQtanlIUjNZYzJSOEhfbVNGeDh0MHhsN1lwbV9DMk0yQko0ZTVRV2c?oc=5)
+
+---
+
+### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
+
+2026-12-24
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
+
+---
 
 ### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNN3VVcVRCMm02UHVpVGoyakpfLWNHLXNfZjFybDR0YV83VFBQYjdWZTNLV1BXb3BCcG04ZW5FSmpFV3ZpalhQZUhUY2VlMDgyUE1LNnVoT0VTWkkzbW1nUng0UXlUU3JoR3BRdnhwY3RYR1owR0tmaUVKVFVZOHZ4WWN5OGViQnhmM1Frb2pUQ0hfRGQzYkNETFQ1TnZWYlZrWmFLOXJKa2xtTlFLaUt2NHpmNlAzQU9GcFpqdWtoY3pSbzh5SEsya1h5UWNxeHA3amJHcnBVTUJiUTBIWWxsZUdES2VvVHFCMW9kT0cyLXg4RFdpZjEtZzIzQmlXS1REb3NqMW02SzR3aW02MThER0V6SExyNVJKOF9uZFp0ZEJIRHBOeVVDVVl6Vk1ZSFQ3dm1yS2hyTmVQNkY1VVM3M2NkNlNNdXpfcWwzTjM2aHhiVFk?oc=5)
 
@@ -54,11 +134,19 @@ last_modified_at: 2026-12-26
 
 ---
 
-### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
+### [亞東首例CAR-T治療告捷 83歲淋巴癌婦病情穩定](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wSlZxZ0g1MzdVSzdYQkI1aWNQN205Z2lIeDROSWlwcWJna3JaYUppMHk5RWF3WS1vb1ByMkRYeGx5Vm5pY28tSy1Vd1I5Q29qSFE?oc=5)
 
-2026-12-24
+2026-12-23
 
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wSlZxZ0g1MzdVSzdYQkI1aWNQN205Z2lIeDROSWlwcWJna3JaYUppMHk5RWF3WS1vb1ByMkRYeGx5Vm5pY28tSy1Vd1I5Q29qSFE?oc=5)
+
+---
+
+### [83歲婦淋巴癌反覆復發 CAR-T為難治淋巴癌提供新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUpBTXF0WFpGZUVNSFc0Rm1pVDFzSUw2ck9LTkczUlgya1JVU1NEZlRaTlRPejNkR0RSSWZlcTZnZnZpT3BESlZNQnl4VmJMVHBDUGd2bEpzQloyMHVFRHp6ZzdyUEFUX24zbENCbVA3MU83dUlfc2RLb2MtNjdlOEF3ekdwa2h5SHN3ZEhEY0Q?oc=5)
+
+2026-12-23
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUpBTXF0WFpGZUVNSFc0Rm1pVDFzSUw2ck9LTkczUlgya1JVU1NEZlRaTlRPejNkR0RSSWZlcTZnZnZpT3BESlZNQnl4VmJMVHBDUGd2bEpzQloyMHVFRHp6ZzdyUEFUX24zbENCbVA3MU83dUlfc2RLb2MtNjdlOEF3ekdwa2h5SHN3ZEhEY0Q?oc=5)
 
 ---
 

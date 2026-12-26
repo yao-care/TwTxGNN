@@ -224,6 +224,14 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [前一晚聚餐大吃飯麵甜食，隔天竟癱在床上！30多歲男以為中風，急診一查血鉀只剩1.8，醫揭真正病因 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUTYyb0U4dFNJMy1CLW5xazFwekhtMWZBSjcxQjB0bVVQUlF6TW5OSzF5dXpwS0ZVaF80a2t5VmJYQ0dHRzhMelNwWFVYZkh0SngtckJB?oc=5)
+
+2026-12-21
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUTYyb0U4dFNJMy1CLW5xazFwekhtMWZBSjcxQjB0bVVQUlF6TW5OSzF5dXpwS0ZVaF80a2t5VmJYQ0dHRzhMelNwWFVYZkh0SngtckJB?oc=5)
+
+---
+
 ### [前一晚聚餐大吃飯麵甜食，隔天竟癱在床上！30多歲男以為中風，急診一查血鉀只剩1.8，醫揭真正病因 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZREt1WG9BUklDdUdsQzdfdjAyQ2NuWWhXNFFlQXRvWmRMS1pxMXNidW5yVzVKVlNULU1YWFVTNHhBdVZtZUJhWl9VU0IzWkpVR25V?oc=5)
 
 2026-12-21
@@ -237,14 +245,6 @@ last_modified_at: 2026-12-26
 2026-12-21
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tdDROUkdYUXc1cVlrTU9wd3c5UU1DaUVWRGF2VUlmMENocFRqQjZYaTNNdERnYU5BZEdQbmF3TTd4bVRpUkNYbWJMR3d6dzlfWmtIYmdlaFZELWdOSGhNVlJR0gFnQVVfeXFMTV9Jd3M0X05mTlFWdmo0dE0tZElGS3hnWFY4UG5WVzlQenVidXRxc0RTb3VRaG5HWUp4dnllbll2LVR0T3FHdE9nV0c1aFNUWEhIWGRna0NqbXBjRWlzNU53ME1scnVYZw?oc=5)
-
----
-
-### [前一晚聚餐大吃飯麵甜食，隔天竟癱在床上！30多歲男以為中風，急診一查血鉀只剩1.8，醫揭真正病因 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUTYyb0U4dFNJMy1CLW5xazFwekhtMWZBSjcxQjB0bVVQUlF6TW5OSzF5dXpwS0ZVaF80a2t5VmJYQ0dHRzhMelNwWFVYZkh0SngtckJB?oc=5)
-
-2026-12-21
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUTYyb0U4dFNJMy1CLW5xazFwekhtMWZBSjcxQjB0bVVQUlF6TW5OSzF5dXpwS0ZVaF80a2t5VmJYQ0dHRzhMelNwWFVYZkh0SngtckJB?oc=5)
 
 ---
 

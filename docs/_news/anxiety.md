@@ -41,6 +41,78 @@ last_modified_at: 2026-12-26
 
 ## 相關新聞（50 則）
 
+### [AI「大睡理論」爆紅海外社媒：與其焦慮熬夜學Prompt不如直接睡覺](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aV1ZRSzZsc0N0YmRwSy1CcHhQRVRXSmh0enJIVjZEWXpNMDl2SkxYbnFVVFZXZFE0UkxBQTJyUDZkNUw2eTJ5dmNxYVNfQQ?oc=5)
+
+2026-12-26
+
+來源: [HK01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aV1ZRSzZsc0N0YmRwSy1CcHhQRVRXSmh0enJIVjZEWXpNMDl2SkxYbnFVVFZXZFE0UkxBQTJyUDZkNUw2eTJ5dmNxYVNfQQ?oc=5)
+
+---
+
+### [魔羯座對未來規劃的焦慮，源於什麼？](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV29iTUVaZ0xaTklxMTJDRGlzcS1XVTlhQlF2aWZHbTBDc2ljTjlNQnh2UUozNlVlVFpyRl84REpnZmFzVXlUeDFpcUFrX2VhMGZzUVJKRUJmNHB1S0hRR2M1dWZNTlN6QjcxUGZIb0txNVl2Rl9xeUVha21Mb2ZoeUpVZEVVNzZrNjJvT2tjS3lyQzFOSWNsN0l1d25rbmN5c0p1VGgzemU?oc=5)
+
+2026-12-26
+
+來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV29iTUVaZ0xaTklxMTJDRGlzcS1XVTlhQlF2aWZHbTBDc2ljTjlNQnh2UUozNlVlVFpyRl84REpnZmFzVXlUeDFpcUFrX2VhMGZzUVJKRUJmNHB1S0hRR2M1dWZNTlN6QjcxUGZIb0txNVl2Rl9xeUVha21Mb2ZoeUpVZEVVNzZrNjJvT2tjS3lyQzFOSWNsN0l1d25rbmN5c0p1VGgzemU?oc=5)
+
+---
+
+### [【星座運勢】12/28：獅子消除工作焦慮，「這星座」感情需重視情感交流](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEMtVE4xRUVIM1NYMU90Z0dpR1BxZ3QtMkJYc19fdWN2Z3R4VEtpaGRHSk0taVM1S2p4XzRpU2Y2QmY3STN1am9jVnd4VkFuSWZaTl81SEhPODFoeXRtOHdDTTBTdTlZclJNRndJZ19RSl83WGxMaXczclN4TUd1WnNFb2w?oc=5)
+
+2026-12-26
+
+來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEMtVE4xRUVIM1NYMU90Z0dpR1BxZ3QtMkJYc19fdWN2Z3R4VEtpaGRHSk0taVM1S2p4XzRpU2Y2QmY3STN1am9jVnd4VkFuSWZaTl81SEhPODFoeXRtOHdDTTBTdTlZclJNRndJZ19RSl83WGxMaXczclN4TUd1WnNFb2w?oc=5)
+
+---
+
+### [習慣把生活安排得井井有條，計畫一被打亂就焦慮的星座TOP4：處女追求完美，「這星座」越怕失控越焦慮](https://news.google.com/rss/articles/CBMingFBVV95cUxQVHc1dHRfV3VHdW92RUE0Y2lvdnpnTmtrTkNOSmdlRk1BNU9fMnpUOC1NLTIzTVhkSHhJbDk0anpMN1RMTmQwOTV1dXVCQ292Z1RQLVdqWmFmLVNGbEk0UG5MZC1xZ2dTRGVod0ZFUXVQS1BJMGJucFd2Wkk4dUpfX3FCbmcxS0RoSGtUZnRmWnB2THFqNzBDRHgxc2VDZw?oc=5)
+
+2026-12-26
+
+來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMingFBVV95cUxQVHc1dHRfV3VHdW92RUE0Y2lvdnpnTmtrTkNOSmdlRk1BNU9fMnpUOC1NLTIzTVhkSHhJbDk0anpMN1RMTmQwOTV1dXVCQ292Z1RQLVdqWmFmLVNGbEk0UG5MZC1xZ2dTRGVod0ZFUXVQS1BJMGJucFd2Wkk4dUpfX3FCbmcxS0RoSGtUZnRmWnB2THFqNzBDRHgxc2VDZw?oc=5)
+
+---
+
+### [柯潔分享 AI 焦慮談 AlphaGo 衝擊 勸人別把太多快樂留待將來](https://news.google.com/rss/articles/CBMicEFVX3lxTE5jRWZZOG8zNEU1QnZnb244bm9jdzI0cUREOHFnbllEdnlyRWVCQXprdVYxUG1UaVZXOTU5S3dzRWE0eDdBYnVqQ1YzS0NOZnpqOVp4Z3k0NXc3d0RRcWNKaTRaSnZnbXpUN0JoNHJHZmc?oc=5)
+
+2026-12-26
+
+來源: [unwire](https://news.google.com/rss/articles/CBMicEFVX3lxTE5jRWZZOG8zNEU1QnZnb244bm9jdzI0cUREOHFnbllEdnlyRWVCQXprdVYxUG1UaVZXOTU5S3dzRWE0eDdBYnVqQ1YzS0NOZnpqOVp4Z3k0NXc3d0RRcWNKaTRaSnZnbXpUN0JoNHJHZmc?oc=5)
+
+---
+
+### [美媒：政治和技術焦慮情緒疊加，美國人正在做“武裝準備”美股 US Stocks Quote - 外圍新聞內容Golbal News Content](https://news.google.com/rss/articles/CBMiigFBVV95cUxORkZNS2JYbmFHRTNhbmtaV2dvUlhCRGduOHVEc2QwSlJsNGdtUzVkYzFTRng2Yi1lMXRPOXZEOG5vazd4ZlYxVFJtcVBmaTJlelh5Xy1XQlJ2VW85UTR6Ul9iWF9XTURab0h4eW5majRKeUFsSnYzdFlva0lLdmFBNWNTQzZ1eDR2Ync?oc=5)
+
+2026-12-26
+
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxORkZNS2JYbmFHRTNhbmtaV2dvUlhCRGduOHVEc2QwSlJsNGdtUzVkYzFTRng2Yi1lMXRPOXZEOG5vazd4ZlYxVFJtcVBmaTJlelh5Xy1XQlJ2VW85UTR6Ul9iWF9XTURab0h4eW5majRKeUFsSnYzdFlva0lLdmFBNWNTQzZ1eDR2Ync?oc=5)
+
+---
+
+### [起床先滑手機恐愈來愈焦慮？ 醫師教6分鐘晨間儀式重整身心](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RZHU1STVpQlc3S2RPYmVlU3ZTVDFsQUx5NGlBSk5ZZWc2T3MtMkZ5eXpqTmpYUlJMNmdueVZLLTFQUDRHOVhESTVVQ1VZaFNjWDhVVFo4aW03aFlmTG9SNGpn0gFiQVVfeXFMTlFkdTVJNWlCVzdLZE9iZWVTdlNUMWxBTHk0aUFKTlllZzZPcy0yRnl5empOalhSUkw2Z255VkstMVBQNEc5WERJNVVDVVloU2NYOFVUWjhpbTdoWWZMb1I0amc?oc=5)
+
+2026-12-26
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RZHU1STVpQlc3S2RPYmVlU3ZTVDFsQUx5NGlBSk5ZZWc2T3MtMkZ5eXpqTmpYUlJMNmdueVZLLTFQUDRHOVhESTVVQ1VZaFNjWDhVVFo4aW03aFlmTG9SNGpn0gFiQVVfeXFMTlFkdTVJNWlCVzdLZE9iZWVTdlNUMWxBTHk0aUFKTlllZzZPcy0yRnl5empOalhSUkw2Z255VkstMVBQNEc5WERJNVVDVVloU2NYOFVUWjhpbTdoWWZMb1I0amc?oc=5)
+
+---
+
+### [柯志恩心急爆出「2028國民黨焦慮」！猛點名3巨頭狂催表態…下秒慘遭藍軍反殺](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5faDMtMzFFdEw3eGUwaUxwcFdfN3d5cjN0VnFIendZa0JEYU04R2syeFZ5NWNxQUJ4WEowOUhwQ2daRXZGY2hDeGZHcnllRmRRTWVYb1ptck1PU2ZjSUtVQQ?oc=5)
+
+2026-12-26
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5faDMtMzFFdEw3eGUwaUxwcFdfN3d5cjN0VnFIendZa0JEYU04R2syeFZ5NWNxQUJ4WEowOUhwQ2daRXZGY2hDeGZHcnllRmRRTWVYb1ptck1PU2ZjSUtVQQ?oc=5)
+
+---
+
+### [AI Anxiety / AI 焦慮](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sY0xpbUFUOEMya2NINUlFdDFYcWJDS25kSmxmNXpYOFlDMkNOOXk4VFNqM1lVeWlpOXEwSHFpQzdTYm9YNmlXeVFHQ1lIeWcteVY5bDAtblpzbEhIeVHSAWNBVV95cUxQTElDd0N6aDEwazJKV19fYXBXa3dUREMzWXVUNmphTHpUdnVNWklBcjFnZDJJMUYtY3BzMkM5WC15RUZkSmJ0SWllUFFKdFg5R2sxcmtqMHEtYllrTk1Hb0hMZ3c?oc=5)
+
+2026-12-26
+
+來源: [vocus.cc](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sY0xpbUFUOEMya2NINUlFdDFYcWJDS25kSmxmNXpYOFlDMkNOOXk4VFNqM1lVeWlpOXEwSHFpQzdTYm9YNmlXeVFHQ1lIeWcteVY5bDAtblpzbEhIeVHSAWNBVV95cUxQTElDd0N6aDEwazJKV19fYXBXa3dUREMzWXVUNmphTHpUdnVNWklBcjFnZDJJMUYtY3BzMkM5WC15RUZkSmJ0SWllUFFKdFg5R2sxcmtqMHEtYllrTk1Hb0hMZ3c?oc=5)
+
+---
+
 ### [880萬人醫學分析出爐 常吃超加工食品恐增心血管與死亡風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxPaWFBNXBQMVBMVU9QdnVCREtaUG5lVWpXankxQ18wT3JmOGhEWEF1V0h5WUM2elF5empUWWppeWVRYVJ5Z0thNzRfOWRheDlvN0k1Y3M2S3dDSERETzM2WHpaOXFYVkN0aFlmb29kMDBaRmRZdUVTRXotRUhpeG1kemFxNFJJVzFNdFpWWlp3Y0VjMEJYeXg2Nlc2dmxQSlktejcyTDRsT19jV0pXMFhDQWNTNERLNmdLMUpULTlhNVlXMVVxVmZGYmpUUmZSbkdISEhyUllwVXlOdFhOZDVrWXN6Y0t0V2VkUzlmWFRLOE1XcUdnc1VzLUNhS2huTE9hdndRM3ZmZ2ZGRHA4a0pBMi1SZGR6QlBYSHQtd2tCaEhqYXBEalltdFF5M0VHYTZJbi1mdEMxRS1MWjdIR0E?oc=5)
 
 2026-12-26
@@ -366,78 +438,6 @@ last_modified_at: 2026-12-26
 2026-12-16
 
 來源: [台灣公益新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
-
----
-
-### [新手爸性格大變「一點就炸」！醫：恐是焦慮作祟 腹式呼吸幫大腦降溫](https://news.google.com/rss/articles/CBMiekFVX3lxTFBJT2s4Q1JkdjFtLWpCR2FlQVFmZFl6RHN0Vy0zelRKTm5Lcmh3OUpIUzl6VldzMFNyRFk4LVk2dm1fU25iOHdyNVV1eXFIN1Vnemh6S3NEakNHSFdSNTg3Vkthc0JraXY2aUh2S09VaUY3b1I1U2xxRHJ3?oc=5)
-
-2026-12-16
-
-來源: [美麗島電子報](https://news.google.com/rss/articles/CBMiekFVX3lxTFBJT2s4Q1JkdjFtLWpCR2FlQVFmZFl6RHN0Vy0zelRKTm5Lcmh3OUpIUzl6VldzMFNyRFk4LVk2dm1fU25iOHdyNVV1eXFIN1Vnemh6S3NEakNHSFdSNTg3Vkthc0JraXY2aUh2S09VaUY3b1I1U2xxRHJ3?oc=5)
-
----
-
-### [阿夜讚帕崎拉（PACHILA）會更強大 主唱Jimmy靠音樂對抗焦慮 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZGtFQmhORGw5WkhGclhGcG8teDN3a1FFVUxIanZWVnVVTnZsRGJvalJSNGt5aVI4ZGhSbE95OW9TWHh6LUNiRUN0S2JGV2F0U3VyOXpMZEtKUE9DLS1JNENac1d5UQ?oc=5)
-
-2026-12-15
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZGtFQmhORGw5WkhGclhGcG8teDN3a1FFVUxIanZWVnVVTnZsRGJvalJSNGt5aVI4ZGhSbE95OW9TWHh6LUNiRUN0S2JGV2F0U3VyOXpMZEtKUE9DLS1JNENac1d5UQ?oc=5)
-
----
-
-### [新手爸性格大變「一點就炸」！醫：恐是焦慮作祟 腹式呼吸幫大腦降溫](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
-
-2026-12-14
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTlh3ZGRvMUhRdjZBeGhieTdxalVkU0dDWFVsQ09EV1ZtQXluOW1mcE1FZHlWZXZ2S21PakNZRV9ySFc0MHhJLXdRMHJVcWRNSUUxdVV3?oc=5)
-
----
-
-### [12/14 擁抱情人節｜年底焦慮睡不好？每天一個 20 秒擁抱，是最溫暖的天然紓壓藥](https://heho.com.tw/archives/390411)
-
-2026-12-13
-
-來源: [Heho健康](https://heho.com.tw/archives/390411)
-
----
-
-### [擁抱不只暖心！《Nature》萬人研究揭抗壓黃金秒數，自己抱也有效](https://heho.com.tw/archives/390405)
-
-2026-12-13
-
-來源: [Heho健康](https://heho.com.tw/archives/390405)
-
----
-
-### [近半男性生殖器驗出 HPV 病毒！醫籲：別陷入預防盲點，不是伴侶打過疫苗就好](https://heho.com.tw/archives/390396)
-
-2026-12-11
-
-來源: [Heho健康](https://heho.com.tw/archives/390396)
-
----
-
-### [聖誕聚會恐引爆毛孩焦慮 獸醫盤點犬貓壓力警訊](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnZUU1ljaVluNFM5Ry1USnYwVmVPa2RfMVd4emtaUm5mNEc2ZHlUZmtWS3c4a3ZBWk96WHYwOHZpSHVLaUlMSXZ1VGctd3dGQnc?oc=5)
-
-2026-12-05
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnZUU1ljaVluNFM5Ry1USnYwVmVPa2RfMVd4emtaUm5mNEc2ZHlUZmtWS3c4a3ZBWk96WHYwOHZpSHVLaUlMSXZ1VGctd3dGQnc?oc=5)
-
----
-
-### [「選舉症候群」焦慮、失眠！醫分享3招調整情緒　恢復生活步調](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRFI2aGYtbHlydVJKQllobGVKa3k5TTNKUTRnUWFkcW5QR0lQeTFzbTR2LWR5SG1ack1VODI4RU1mTGd1dkM4elh6c0JxOV9YR2FwOHUtVDdwb1h4c3fSAUtBVV95cUxQU1c3aWM0SExoQmNldWtvTlZuZkdqNlFacFMzR2VRUnc5MWVBTi1MQ1lsLWx0bUYtZmhjdFVBUUF2cUFraWd1cnpYSUk?oc=5)
-
-2026-12-05
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRFI2aGYtbHlydVJKQllobGVKa3k5TTNKUTRnUWFkcW5QR0lQeTFzbTR2LWR5SG1ack1VODI4RU1mTGd1dkM4elh6c0JxOV9YR2FwOHUtVDdwb1h4c3fSAUtBVV95cUxQU1c3aWM0SExoQmNldWtvTlZuZkdqNlFacFMzR2VRUnc5MWVBTi1MQ1lsLWx0bUYtZmhjdFVBUUF2cUFraWd1cnpYSUk?oc=5)
-
----
-
-### [36 億清算引爆 BTC 暴跌，後量子焦慮加劇恐慌 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE13U21BR3djbThBNFQzVW5LOWxrci1BMmdFTVVuMWNmQUlVWWhpbHFoZUplSW14MUFIYl9VcGNOeEtlM05LQ2owOEVEZWZFakFSWUw1MmJXMUxQSjRuQUNwcVBWd0xvT3FIQVN1WjhOWkI?oc=5)
-
-2026-12-05
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE13U21BR3djbThBNFQzVW5LOWxrci1BMmdFTVVuMWNmQUlVWWhpbHFoZUplSW14MUFIYl9VcGNOeEtlM05LQ2owOEVEZWZFakFSWUw1MmJXMUxQSjRuQUNwcVBWd0xvT3FIQVN1WjhOWkI?oc=5)
 
 ---
 

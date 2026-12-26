@@ -36,6 +36,96 @@ last_modified_at: 2026-12-26
 
 ## 相關新聞（50 則）
 
+### [AI「大睡理論」爆紅海外社媒：與其焦慮熬夜學Prompt不如直接睡覺](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aV1ZRSzZsc0N0YmRwSy1CcHhQRVRXSmh0enJIVjZEWXpNMDl2SkxYbnFVVFZXZFE0UkxBQTJyUDZkNUw2eTJ5dmNxYVNfQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [HK01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aV1ZRSzZsc0N0YmRwSy1CcHhQRVRXSmh0enJIVjZEWXpNMDl2SkxYbnFVVFZXZFE0UkxBQTJyUDZkNUw2eTJ5dmNxYVNfQQ?oc=5)
+
+---
+
+### [魔羯座對未來規劃的焦慮，源於什麼？](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV29iTUVaZ0xaTklxMTJDRGlzcS1XVTlhQlF2aWZHbTBDc2ljTjlNQnh2UUozNlVlVFpyRl84REpnZmFzVXlUeDFpcUFrX2VhMGZzUVJKRUJmNHB1S0hRR2M1dWZNTlN6QjcxUGZIb0txNVl2Rl9xeUVha21Mb2ZoeUpVZEVVNzZrNjJvT2tjS3lyQzFOSWNsN0l1d25rbmN5c0p1VGgzemU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV29iTUVaZ0xaTklxMTJDRGlzcS1XVTlhQlF2aWZHbTBDc2ljTjlNQnh2UUozNlVlVFpyRl84REpnZmFzVXlUeDFpcUFrX2VhMGZzUVJKRUJmNHB1S0hRR2M1dWZNTlN6QjcxUGZIb0txNVl2Rl9xeUVha21Mb2ZoeUpVZEVVNzZrNjJvT2tjS3lyQzFOSWNsN0l1d25rbmN5c0p1VGgzemU?oc=5)
+
+---
+
+### [【星座運勢】12/28：獅子消除工作焦慮，「這星座」感情需重視情感交流](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEMtVE4xRUVIM1NYMU90Z0dpR1BxZ3QtMkJYc19fdWN2Z3R4VEtpaGRHSk0taVM1S2p4XzRpU2Y2QmY3STN1am9jVnd4VkFuSWZaTl81SEhPODFoeXRtOHdDTTBTdTlZclJNRndJZ19RSl83WGxMaXczclN4TUd1WnNFb2w?oc=5)
+
+2026-12-26 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEMtVE4xRUVIM1NYMU90Z0dpR1BxZ3QtMkJYc19fdWN2Z3R4VEtpaGRHSk0taVM1S2p4XzRpU2Y2QmY3STN1am9jVnd4VkFuSWZaTl81SEhPODFoeXRtOHdDTTBTdTlZclJNRndJZ19RSl83WGxMaXczclN4TUd1WnNFb2w?oc=5)
+
+---
+
+### [習慣把生活安排得井井有條，計畫一被打亂就焦慮的星座TOP4：處女追求完美，「這星座」越怕失控越焦慮](https://news.google.com/rss/articles/CBMingFBVV95cUxQVHc1dHRfV3VHdW92RUE0Y2lvdnpnTmtrTkNOSmdlRk1BNU9fMnpUOC1NLTIzTVhkSHhJbDk0anpMN1RMTmQwOTV1dXVCQ292Z1RQLVdqWmFmLVNGbEk0UG5MZC1xZ2dTRGVod0ZFUXVQS1BJMGJucFd2Wkk4dUpfX3FCbmcxS0RoSGtUZnRmWnB2THFqNzBDRHgxc2VDZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMingFBVV95cUxQVHc1dHRfV3VHdW92RUE0Y2lvdnpnTmtrTkNOSmdlRk1BNU9fMnpUOC1NLTIzTVhkSHhJbDk0anpMN1RMTmQwOTV1dXVCQ292Z1RQLVdqWmFmLVNGbEk0UG5MZC1xZ2dTRGVod0ZFUXVQS1BJMGJucFd2Wkk4dUpfX3FCbmcxS0RoSGtUZnRmWnB2THFqNzBDRHgxc2VDZw?oc=5)
+
+---
+
+### [柯潔分享 AI 焦慮談 AlphaGo 衝擊 勸人別把太多快樂留待將來](https://news.google.com/rss/articles/CBMicEFVX3lxTE5jRWZZOG8zNEU1QnZnb244bm9jdzI0cUREOHFnbllEdnlyRWVCQXprdVYxUG1UaVZXOTU5S3dzRWE0eDdBYnVqQ1YzS0NOZnpqOVp4Z3k0NXc3d0RRcWNKaTRaSnZnbXpUN0JoNHJHZmc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [unwire](https://news.google.com/rss/articles/CBMicEFVX3lxTE5jRWZZOG8zNEU1QnZnb244bm9jdzI0cUREOHFnbllEdnlyRWVCQXprdVYxUG1UaVZXOTU5S3dzRWE0eDdBYnVqQ1YzS0NOZnpqOVp4Z3k0NXc3d0RRcWNKaTRaSnZnbXpUN0JoNHJHZmc?oc=5)
+
+---
+
+### [美媒：政治和技術焦慮情緒疊加，美國人正在做“武裝準備”美股 US Stocks Quote - 外圍新聞內容Golbal News Content](https://news.google.com/rss/articles/CBMiigFBVV95cUxORkZNS2JYbmFHRTNhbmtaV2dvUlhCRGduOHVEc2QwSlJsNGdtUzVkYzFTRng2Yi1lMXRPOXZEOG5vazd4ZlYxVFJtcVBmaTJlelh5Xy1XQlJ2VW85UTR6Ul9iWF9XTURab0h4eW5majRKeUFsSnYzdFlva0lLdmFBNWNTQzZ1eDR2Ync?oc=5)
+
+2026-12-26 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxORkZNS2JYbmFHRTNhbmtaV2dvUlhCRGduOHVEc2QwSlJsNGdtUzVkYzFTRng2Yi1lMXRPOXZEOG5vazd4ZlYxVFJtcVBmaTJlelh5Xy1XQlJ2VW85UTR6Ul9iWF9XTURab0h4eW5majRKeUFsSnYzdFlva0lLdmFBNWNTQzZ1eDR2Ync?oc=5)
+
+---
+
+### [起床先滑手機恐愈來愈焦慮？ 醫師教6分鐘晨間儀式重整身心](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RZHU1STVpQlc3S2RPYmVlU3ZTVDFsQUx5NGlBSk5ZZWc2T3MtMkZ5eXpqTmpYUlJMNmdueVZLLTFQUDRHOVhESTVVQ1VZaFNjWDhVVFo4aW03aFlmTG9SNGpn0gFiQVVfeXFMTlFkdTVJNWlCVzdLZE9iZWVTdlNUMWxBTHk0aUFKTlllZzZPcy0yRnl5empOalhSUkw2Z255VkstMVBQNEc5WERJNVVDVVloU2NYOFVUWjhpbTdoWWZMb1I0amc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RZHU1STVpQlc3S2RPYmVlU3ZTVDFsQUx5NGlBSk5ZZWc2T3MtMkZ5eXpqTmpYUlJMNmdueVZLLTFQUDRHOVhESTVVQ1VZaFNjWDhVVFo4aW03aFlmTG9SNGpn0gFiQVVfeXFMTlFkdTVJNWlCVzdLZE9iZWVTdlNUMWxBTHk0aUFKTlllZzZPcy0yRnl5empOalhSUkw2Z255VkstMVBQNEc5WERJNVVDVVloU2NYOFVUWjhpbTdoWWZMb1I0amc?oc=5)
+
+---
+
+### [柯志恩心急爆出「2028國民黨焦慮」！猛點名3巨頭狂催表態…下秒慘遭藍軍反殺](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5faDMtMzFFdEw3eGUwaUxwcFdfN3d5cjN0VnFIendZa0JEYU04R2syeFZ5NWNxQUJ4WEowOUhwQ2daRXZGY2hDeGZHcnllRmRRTWVYb1ptck1PU2ZjSUtVQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5faDMtMzFFdEw3eGUwaUxwcFdfN3d5cjN0VnFIendZa0JEYU04R2syeFZ5NWNxQUJ4WEowOUhwQ2daRXZGY2hDeGZHcnllRmRRTWVYb1ptck1PU2ZjSUtVQQ?oc=5)
+
+---
+
+### [AI Anxiety / AI 焦慮](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sY0xpbUFUOEMya2NINUlFdDFYcWJDS25kSmxmNXpYOFlDMkNOOXk4VFNqM1lVeWlpOXEwSHFpQzdTYm9YNmlXeVFHQ1lIeWcteVY5bDAtblpzbEhIeVHSAWNBVV95cUxQTElDd0N6aDEwazJKV19fYXBXa3dUREMzWXVUNmphTHpUdnVNWklBcjFnZDJJMUYtY3BzMkM5WC15RUZkSmJ0SWllUFFKdFg5R2sxcmtqMHEtYllrTk1Hb0hMZ3c?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">對應：「anxiety」→ 原適應症</span>
+
+來源: [vocus.cc](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sY0xpbUFUOEMya2NINUlFdDFYcWJDS25kSmxmNXpYOFlDMkNOOXk4VFNqM1lVeWlpOXEwSHFpQzdTYm9YNmlXeVFHQ1lIeWcteVY5bDAtblpzbEhIeVHSAWNBVV95cUxQTElDd0N6aDEwazJKV19fYXBXa3dUREMzWXVUNmphTHpUdnVNWklBcjFnZDJJMUYtY3BzMkM5WC15RUZkSmJ0SWllUFFKdFg5R2sxcmtqMHEtYllrTk1Hb0hMZ3c?oc=5)
+
+---
+
 ### [880萬人醫學分析出爐 常吃超加工食品恐增心血管與死亡風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxPaWFBNXBQMVBMVU9QdnVCREtaUG5lVWpXankxQ18wT3JmOGhEWEF1V0h5WUM2elF5empUWWppeWVRYVJ5Z0thNzRfOWRheDlvN0k1Y3M2S3dDSERETzM2WHpaOXFYVkN0aFlmb29kMDBaRmRZdUVTRXotRUhpeG1kemFxNFJJVzFNdFpWWlp3Y0VjMEJYeXg2Nlc2dmxQSlktejcyTDRsT19jV0pXMFhDQWNTNERLNmdLMUpULTlhNVlXMVVxVmZGYmpUUmZSbkdISEhyUllwVXlOdFhOZDVrWXN6Y0t0V2VkUzlmWFRLOE1XcUdnc1VzLUNhS2huTE9hdndRM3ZmZ2ZGRHA4a0pBMi1SZGR6QlBYSHQtd2tCaEhqYXBEalltdFF5M0VHYTZJbi1mdEMxRS1MWjdIR0E?oc=5)
 
 2026-12-26 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">焦慮</span>
@@ -443,96 +533,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNR2p0d0pfbk9WWXNDalJOVmxTZzBvMnhnbEVxeTBsQWgwdXpyRUJ3WE5WSkttejM5UGhOU2k2OU1yeWRiRzRNV210OEhQdDZ3YjRxMEhhckltVEJZSkg0Mm1mVy03LUhLX0VTUmtUODUxMUZZRWxyYzFpMXlJclJKaExHUnhvYjh1TTA0YkcteHQ1RGhZMFN0ekNVUkxsbF9iNlB4YmlLV1dKV2NEa2k2UnlGQ3REMjBvQkVRRlY1cDUwWmRNdDJqY0lsRmNHUFd0UlhPWUUtUjlmMlUzUGFoWXphYVhTM1BacmV0SUcyaFp2NV80Y29ZUUs0N3BvSEgzczBOMUQ2NHk0ZWZxY242NnlFZUI0c3kwTzdlbVFLRFU2dTdoRzhncERtN2Y2RjRmeVRabUN3UTR6SGJqUElSOXJHZHNqWWtDSXlYdlJWdHFKbmdGaE1EM3QtSWNpTFdyeUZfQV9wWmZ6dw?oc=5)
-
----
-
-### [【即時新聞】全球網路攻擊頻傳引發資安焦慮，CrowdStrike(CRWD)大漲逾4%-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkpxTjFVTTY2dVNJNk8xajNnNWIzLTh2cTQ3VE0xS2hTc0VMSUVLMDQ3bWZOS3Q1aXBBc2xkVENJN1lVS25JeTc0VXg0MDMwUHR3YUxRdFlJMUp4OWRKOUxKLTFBdXAzb2Zqd1gtemJienNBSjNHRkxHUE9KdEJFV2pEUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkpxTjFVTTY2dVNJNk8xajNnNWIzLTh2cTQ3VE0xS2hTc0VMSUVLMDQ3bWZOS3Q1aXBBc2xkVENJN1lVS25JeTc0VXg0MDMwUHR3YUxRdFlJMUp4OWRKOUxKLTFBdXAzb2Zqd1gtemJienNBSjNHRkxHUE9KdEJFV2pEUQ?oc=5)
-
----
-
-### [80後死亡超千萬？大陸網路的年齡焦慮](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvNzd4VDFSVU8tX19IUGlKYk5EVU9CakZ4ZjF2eDNGWjFyZjlwZXVIcEVtSy0xVUp0T3VCR1NrUlpOVmhiRG1YNUJJTGh4ZDZ3b0RFSlZWZjRramFWMjlRcFBqTlJtTHV1UjNhVGt3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvNzd4VDFSVU8tX19IUGlKYk5EVU9CakZ4ZjF2eDNGWjFyZjlwZXVIcEVtSy0xVUp0T3VCR1NrUlpOVmhiRG1YNUJJTGh4ZDZ3b0RFSlZWZjRramFWMjlRcFBqTlJtTHV1UjNhVGt3?oc=5)
-
----
-
-### [皮蛇好了卻還像被電到？中醫揭疱疹後神經痛原因 掌握4大日常照護重點](https://news.google.com/rss/articles/CBMiywJBVV95cUxQVDFzanFkSmRqazNWdjN0SmpiUUMyajd5OExyc0ZQbERISGpQS2lWdHhXNFVHQzVKdU5maENmMGtBRmhsYUlLVzI1cVdOT0FHdmVDdFlDNzBiRnRWSUZaZjE3X3QwYXd6WXBzbHRqSkJDTU91YWs2blQtQW5Ualh4bHZnbnVHWmtqYm93ZklHNTROX1RWUnBLNnoyc2dUbXQxSkxLdTdDTHYzVWcwU0lDcTYwQlZzaHp4UV92SERVSlZFcXA2ZS03bEZpcUxEVHFJanF6ZThpanZFeFFlbWlGWE8yVDVtYldxRUlFNDRoa3pzSXdiV1dEWjd5eURPT2lsRXJJbFNTNUhVX0thRFNDOVdHOFJMaTNwWmw1YUhNYy1QWHZIZk1iOUx6UDJMYm5EM3ljbzlmRDBtb0l6MU12aEtRYWk4S1hVSE5Z?oc=5)
-
-2026-12-21 <span class="news-indication-tag">神經痛</span>
-
-<span class="news-basis">對應：「神經痛」→ 原適應症</span>
-
-來源: [https://www.yesmedia.com.tw/](https://news.google.com/rss/articles/CBMiywJBVV95cUxQVDFzanFkSmRqazNWdjN0SmpiUUMyajd5OExyc0ZQbERISGpQS2lWdHhXNFVHQzVKdU5maENmMGtBRmhsYUlLVzI1cVdOT0FHdmVDdFlDNzBiRnRWSUZaZjE3X3QwYXd6WXBzbHRqSkJDTU91YWs2blQtQW5Ualh4bHZnbnVHWmtqYm93ZklHNTROX1RWUnBLNnoyc2dUbXQxSkxLdTdDTHYzVWcwU0lDcTYwQlZzaHp4UV92SERVSlZFcXA2ZS03bEZpcUxEVHFJanF6ZThpanZFeFFlbWlGWE8yVDVtYldxRUlFNDRoa3pzSXdiV1dEWjd5eURPT2lsRXJJbFNTNUhVX0thRFNDOVdHOFJMaTNwWmw1YUhNYy1QWHZIZk1iOUx6UDJMYm5EM3ljbzlmRDBtb0l6MU12aEtRYWk4S1hVSE5Z?oc=5)
-
----
-
-### [聊出心的路／癌友最怕的不只是癌症！想擺脫焦慮、失眠，心理求助第一步怎麼走？](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UHBlbzRrMXlGZnBsWldMZk55eTN2MVJaNFVIZk9IaVhiQm5ETXdHZGZwOWs0TnVMbVRGbnoxN1hOT2Uwei1xd1NaZkFIX3VaNVktWG9vZEdDLXpsOEdfWDJn0gFiQVVfeXFMUDhQcGVvNGsxeUZmcGxaV0xmTnl5M3YxUlo0VUhmT0hpWGJCbkRNd0dkZnA5azROdUxtVEZuejE3WE5PZTB6LXF3U1pmQUhfdVo1WS1Yb29kR0Mtemw4R19YMmc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UHBlbzRrMXlGZnBsWldMZk55eTN2MVJaNFVIZk9IaVhiQm5ETXdHZGZwOWs0TnVMbVRGbnoxN1hOT2Uwei1xd1NaZkFIX3VaNVktWG9vZEdDLXpsOEdfWDJn0gFiQVVfeXFMUDhQcGVvNGsxeUZmcGxaV0xmTnl5M3YxUlo0VUhmT0hpWGJCbkRNd0dkZnA5azROdUxtVEZuejE3WE5PZTB6LXF3U1pmQUhfdVo1WS1Yb29kR0Mtemw4R19YMmc?oc=5)
-
----
-
-### [《匯市簡訊》澳元/美元小升，美股焦慮情緒緩解](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNNUVieVhuMEd3TWtQRlFndjFHYnpoa3haZ2ViZ1pLM19XWEZBRnBhNV95bXFpME1ZQ21zQ0FkdEZkTUVNelo3WTFqMzRIUXdZLXp3WnVLR1JNLUlYX3dsMEo4THJCUHhSRl9JVDRDcVllbGRvTzFB?oc=5)
-
-2026-12-21 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBNNUVieVhuMEd3TWtQRlFndjFHYnpoa3haZ2ViZ1pLM19XWEZBRnBhNV95bXFpME1ZQ21zQ0FkdEZkTUVNelo3WTFqMzRIUXdZLXp3WnVLR1JNLUlYX3dsMEo4THJCUHhSRl9JVDRDcVllbGRvTzFB?oc=5)
-
----
-
-### [防堵青少年成癮濫用 印度衛生部將神經痛藥物列嚴格管制 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOelN2NTdaOU5ZcWJnWEsyQWVVeW1oSlJIZ3UxOV9vTUlGVWpYZFphWUw0cDVFTVdadG00WWhvZHdSMFJjTnFJZmlUblNRTE5VQXlnN2lVZjg4WHVfZ3ZyOWxjRF85TWtFZFE1ZW1YTmR1aEpONTl2d0Q4ekE3VzZQWklBQndiVmpETExsRjFWUjhXX3BIQnVBb2lCZnJKRTByVUZBSEZ5Nmh2bHhESXFWTzMwb0t6LUotQ1pyYjVfVGRZTzVYdGxpc0h2RUo3ejhZaV91MVNxeVZBWlhhdzhBQkFZcWNvb2RQS0hicTIyeDJJWHdUcDhHdHY5TGhrWVlGWDU5ZGdTU3RrcGtUVWswNWhueVhQV19CY01MS1RfbjFkU0MzSG5iRnpIaG8zdnc5Vm5fVEhhcnc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">神經痛</span>
-
-<span class="news-basis">對應：「神經痛」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOelN2NTdaOU5ZcWJnWEsyQWVVeW1oSlJIZ3UxOV9vTUlGVWpYZFphWUw0cDVFTVdadG00WWhvZHdSMFJjTnFJZmlUblNRTE5VQXlnN2lVZjg4WHVfZ3ZyOWxjRF85TWtFZFE1ZW1YTmR1aEpONTl2d0Q4ekE3VzZQWklBQndiVmpETExsRjFWUjhXX3BIQnVBb2lCZnJKRTByVUZBSEZ5Nmh2bHhESXFWTzMwb0t6LUotQ1pyYjVfVGRZTzVYdGxpc0h2RUo3ejhZaV91MVNxeVZBWlhhdzhBQkFZcWNvb2RQS0hicTIyeDJJWHdUcDhHdHY5TGhrWVlGWDU5ZGdTU3RrcGtUVWswNWhueVhQV19CY01MS1RfbjFkU0MzSG5iRnpIaG8zdnc5Vm5fVEhhcnc?oc=5)
-
----
-
-### [心若不動，風又奈何！腦科學揭「迷走神經」開關：不硬撐，拉長吐氣反而能幫大腦關掉焦慮](https://heho.com.tw/archives/390604)
-
-2026-12-20 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390604)
-
----
-
-### [髖關節發育不全變關節炎！ 該保髖還是換人工關節？](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV0dmU3dsbU9pUVZhdVl2SHVnZTI1RnprdlNzS0tUMHZYV3FJNlFWaEpWSU5ROWNOZVR1cFRUSkh0ZjNXZVBtRFRhZ2h3bGR6?oc=5)
-
-2026-12-20 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV0dmU3dsbU9pUVZhdVl2SHVnZTI1RnprdlNzS0tUMHZYV3FJNlFWaEpWSU5ROWNOZVR1cFRUSkh0ZjNXZVBtRFRhZ2h3bGR6?oc=5)
-
----
-
-### [美股恐慌指數自高點回落 投資人年底焦慮降溫](https://news.google.com/rss/articles/CBMizAJBVV95cUxQUkd4V2MyRDFsX2lPWnBlY2h3Wl8wa2hlTWxKRWktR21OSDlkUmxuZmFlOEJBLUhxZkY4aGw0NWU3ZncwTEtOelRaM2R2OUhUR0ZfbEdhb25Kdnlic0hiZEJ3cHBua3ExdzdhdkRIR2tJaUNXNENMS2ExM1doaWtFR2ZYTWo5cExMV3FiTzltcWl0MHotRmZUaDJHTTdmU256WV9YRDA4WHRXYnlhbk1Lay1sVDlmVVFkZkVsY0NIU2w2SUZDZ194UFd5SXR0dWtUUGpkQlZlTFVYa0t2UjV0ZUxDb295ZGZiMlctUTQ0QmMzQjFIQklIdjBoQWQ3cmZWOWVLdEJsWVNHNUFwb3NWMnRIUVoxWTVDQ3dqQmxsUU1RVmRFWjF0NXdnYThnWlM3XzVLOW90UVNrZk1vSTJrM1M5ZGZrQ3ZudG1OVA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [Yahoo股市](https://news.google.com/rss/articles/CBMizAJBVV95cUxQUkd4V2MyRDFsX2lPWnBlY2h3Wl8wa2hlTWxKRWktR21OSDlkUmxuZmFlOEJBLUhxZkY4aGw0NWU3ZncwTEtOelRaM2R2OUhUR0ZfbEdhb25Kdnlic0hiZEJ3cHBua3ExdzdhdkRIR2tJaUNXNENMS2ExM1doaWtFR2ZYTWo5cExMV3FiTzltcWl0MHotRmZUaDJHTTdmU256WV9YRDA4WHRXYnlhbk1Lay1sVDlmVVFkZkVsY0NIU2w2SUZDZ194UFd5SXR0dWtUUGpkQlZlTFVYa0t2UjV0ZUxDb295ZGZiMlctUTQ0QmMzQjFIQklIdjBoQWQ3cmZWOWVLdEJsWVNHNUFwb3NWMnRIUVoxWTVDQ3dqQmxsUU1RVmRFWjF0NXdnYThnWlM3XzVLOW90UVNrZk1vSTJrM1M5ZGZrQ3ZudG1OVA?oc=5)
 
 ---
 

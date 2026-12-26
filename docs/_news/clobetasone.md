@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Clobetasone 有什麼相關新聞？">
-<strong>Clobetasone</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Clobetasone</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,107 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（26 則）
+
+### [討論牆 | 亞東完成院內CAR-T治療 83歲淋巴癌患者達完全代謝緩解 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYVE4aXByLUxneEYzSnZKb3lON3BTVlB6VlF1OUlVXzFZV1VZZTRBM1dPU19sRHRMUGdGLUZQV0ExaUNrYkQ1d2QxR0hscFBYQzFrMUFGdENTQlFyY0VWLVZaNjg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYVE4aXByLUxneEYzSnZKb3lON3BTVlB6VlF1OUlVXzFZV1VZZTRBM1dPU19sRHRMUGdGLUZQV0ExaUNrYkQ1d2QxR0hscFBYQzFrMUFGdENTQlFyY0VWLVZaNjg?oc=5)
+
+---
+
+### [亞東完成院內CAR-T治療 83歲淋巴癌患者達完全代謝緩解](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPS2Y1ZHhnenVpSzRqamdhbXNCNlgwWERuN1pwcElIWXZJT3JNZ1ltQ015S09JLU80YVNDY0tXb2M4V1RJSWF3UFI3cTg4SER5djYzU245emNWZVpZSldjQS14d25LM21HMmYtUUg5LXpGM25OVjI1ek56Z3pIbTFITm9hcDN3NC1aT2o4YjdyX3pIODhibmVlMDF3TUVGMVROVHJZaXBWakkzcmxmZ3Etbk9PRWpHOFlwQVd3eHBYS2NUNUpRU093V01pX19MeGpRRmRLY3VxTWVuNzhEY0xBREFBY2syM0dlMUtuS3RqaDQtejdMMGl6bWQ4V1J6UTFBUzYwdE5CX2pvb0M4dlR0ODFiTzNoX2VrNC1MdzhyNTE5NmV3bDFoVENoUUw4c0czbjJ2R09TX01aMmU1QTJhOVlIaE16WjVKM29lbEQ5b3JFYzJFQTFwa01R?oc=5)
+
+2026-12-26 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPS2Y1ZHhnenVpSzRqamdhbXNCNlgwWERuN1pwcElIWXZJT3JNZ1ltQ015S09JLU80YVNDY0tXb2M4V1RJSWF3UFI3cTg4SER5djYzU245emNWZVpZSldjQS14d25LM21HMmYtUUg5LXpGM25OVjI1ek56Z3pIbTFITm9hcDN3NC1aT2o4YjdyX3pIODhibmVlMDF3TUVGMVROVHJZaXBWakkzcmxmZ3Etbk9PRWpHOFlwQVd3eHBYS2NUNUpRU093V01pX19MeGpRRmRLY3VxTWVuNzhEY0xBREFBY2syM0dlMUtuS3RqaDQtejdMMGl6bWQ4V1J6UTFBUzYwdE5CX2pvb0M4dlR0ODFiTzNoX2VrNC1MdzhyNTE5NmV3bDFoVENoUUw4c0czbjJ2R09TX01aMmU1QTJhOVlIaE16WjVKM29lbEQ5b3JFYzJFQTFwa01R?oc=5)
+
+---
+
+### [8旬婦淋巴癌反覆復發！醫曝6大症狀超常見 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MbEh3amt6UC1fUXptRnB4TDREWS1LdjVHN0tRcmp4emh6OE9YXzRGM29ia0kycXhBTC1JQ1pyellRTkNPQXBaYUNmMTJvNjZzdGpTSXlNUTRYblZs?oc=5)
+
+2026-12-25 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MbEh3amt6UC1fUXptRnB4TDREWS1LdjVHN0tRcmp4emh6OE9YXzRGM29ia0kycXhBTC1JQ1pyellRTkNPQXBaYUNmMTJvNjZzdGpTSXlNUTRYblZs?oc=5)
+
+---
+
+### [脖子、腋下、鼠蹊部腫塊勿輕忽，83歲淋巴癌反覆復發，亞東首例CAR-T治療結合跨團隊照護](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aN2tlR2hmaUNCVnVFMFF6SXFTVzhwMTV4NlhKTmFuNXJOLWFQU3laREhRTE1QTThvQjBUT1ZMdzdMWDdoMFVHeFREU3lQTi1adFE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aN2tlR2hmaUNCVnVFMFF6SXFTVzhwMTV4NlhKTmFuNXJOLWFQU3laREhRTE1QTThvQjBUT1ZMdzdMWDdoMFVHeFREU3lQTi1adFE?oc=5)
+
+---
+
+### [討論牆 | 脖子、腋下摸到腫塊別輕忽！醫揭淋巴癌6大症狀，反覆復發也有新療法 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWGg2US02TThBVUJYdGtYR3dwbnVQR2QtdlpSNmZydDR6NUxzYXJJcnRFRUNiLVhnYmFJUU1SaGdNZXZEMjZNSlM1NnYxVng0MnlyZ2RnaEcwbVdEd1JxUG1KUHI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWGg2US02TThBVUJYdGtYR3dwbnVQR2QtdlpSNmZydDR6NUxzYXJJcnRFRUNiLVhnYmFJUU1SaGdNZXZEMjZNSlM1NnYxVng0MnlyZ2RnaEcwbVdEd1JxUG1KUHI?oc=5)
+
+---
+
+### [脖子、腋下摸到腫塊別輕忽！醫揭淋巴癌6大症狀，反覆復發也有新療法](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HekFYRWJKRVBCTnFxR19RMDU5Y0VyUnpPSUx3OWZoZ2c3OThOc1dxUGtiXy1xYmt0VWJVV2JpMGhLMkFKcEM0ZDZKVjg4aDhrNW1R?oc=5)
+
+2026-12-24 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HekFYRWJKRVBCTnFxR19RMDU5Y0VyUnpPSUx3OWZoZ2c3OThOc1dxUGtiXy1xYmt0VWJVV2JpMGhLMkFKcEM0ZDZKVjg4aDhrNW1R?oc=5)
+
+---
+
+### [脖子、腋下摸到腫塊別輕忽！醫揭淋巴癌6大症狀，反覆復發也有新療法 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoZWNwaVpmRU0wRjRWM1Z2bTctcS1wblRjMC1XMW4zM2NrZ1BpbW5tVy1hS1lmMFpJbFhGS25DSUdIeGw1SmZWRGtET2Z1TVc1bUV4M3BxZ3Fub2ZpT1cyeWx4cS0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoZWNwaVpmRU0wRjRWM1Z2bTctcS1wblRjMC1XMW4zM2NrZ1BpbW5tVy1hS1lmMFpJbFhGS25DSUdIeGw1SmZWRGtET2Z1TVc1bUV4M3BxZ3Fub2ZpT1cyeWx4cS0?oc=5)
+
+---
+
+### [摸到脖子有腫塊、皮膚發癢要警覺！醫示警「淋巴癌」6大常見症狀，腫塊出現「這變化」快就醫](https://news.google.com/rss/articles/CBMiakFVX3lxTE80VjlCemJkM2ZmaDN2Qlp1bWFiaVVqZlJScGxzaldaUVYzQmczOTVRMTJaTHVla0FfX0lBOVg4ZGU3RmQtanlIUjNZYzJSOEhfbVNGeDh0MHhsN1lwbV9DMk0yQko0ZTVRV2c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE80VjlCemJkM2ZmaDN2Qlp1bWFiaVVqZlJScGxzaldaUVYzQmczOTVRMTJaTHVla0FfX0lBOVg4ZGU3RmQtanlIUjNZYzJSOEhfbVNGeDh0MHhsN1lwbV9DMk0yQko0ZTVRV2c?oc=5)
+
+---
+
+### [亞東首例CAR-T治療告捷 83歲淋巴癌婦病情穩定](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wSlZxZ0g1MzdVSzdYQkI1aWNQN205Z2lIeDROSWlwcWJna3JaYUppMHk5RWF3WS1vb1ByMkRYeGx5Vm5pY28tSy1Vd1I5Q29qSFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wSlZxZ0g1MzdVSzdYQkI1aWNQN205Z2lIeDROSWlwcWJna3JaYUppMHk5RWF3WS1vb1ByMkRYeGx5Vm5pY28tSy1Vd1I5Q29qSFE?oc=5)
+
+---
+
+### [83歲婦淋巴癌反覆復發 CAR-T為難治淋巴癌提供新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUpBTXF0WFpGZUVNSFc0Rm1pVDFzSUw2ck9LTkczUlgya1JVU1NEZlRaTlRPejNkR0RSSWZlcTZnZnZpT3BESlZNQnl4VmJMVHBDUGd2bEpzQloyMHVFRHp6ZzdyUEFUX24zbENCbVA3MU83dUlfc2RLb2MtNjdlOEF3ekdwa2h5SHN3ZEhEY0Q?oc=5)
+
+2026-12-23 <span class="news-indication-tag">淋巴癌</span>
+
+<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUpBTXF0WFpGZUVNSFc0Rm1pVDFzSUw2ck9LTkczUlgya1JVU1NEZlRaTlRPejNkR0RSSWZlcTZnZnZpT3BESlZNQnl4VmJMVHBDUGd2bEpzQloyMHVFRHp6ZzdyUEFUX24zbENCbVA3MU83dUlfc2RLb2MtNjdlOEF3ekdwa2h5SHN3ZEhEY0Q?oc=5)
+
+---
 
 ### [80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人 發燒已是晚期](https://news.google.com/rss/articles/CBMizgNBVV95cUxQUnd4Nkhta0RTY0IxQ04zT3F6NXNIbVFVY2hQaFJDR3RYdm8zZFIwNzJ5WUFXR1dhbkpGT0dJekhjVDVLb1RWV3VsenB4bUFycEppaDU2SW9TZUo4Y0I5YmpiclJBSkJrU1hjWlA3a3VWWkFKaE5IUVVqYmpNTldTRjU1S0FnVExjSGExRWVGdVZmR3BmcVgxM3lVSVczazVTQklDaF9ObGkwMzJYSlJOeHN1MFFsM24xcS03Z0I3YjBCSjJ5dlN5Q0lhNXNndDZXUGFvaHFlRWlOUWZlZ0hvTkhwbXFGdWUyLWRyNVNkQ0pERkY2ZnJlWGU2OEMwc2hib21SaHI3X3pzazdGVFdJUFdHVmZXOVZ6WXB3elNSRDlKVW5TTVZRVXlHUk55M1B3d0JMZVp5clJUclU3ajRURU8zc2RGZ2RJbGVfb2ZrQ0NBMzNsN3F6OHh6Mk12ZHprUm4yQjFDTWd4Q01PVlpwdnhHN2NRanJxRDB2TklqeDV5Tko5cTFrc214RWtSSGlZbFVJREtXQzRxeF93cFk3VE9TTDVWMkszSndpUHlzc1hDUWdFa3NwZHlRbUd6RXVLN295bndLdUNoNXc5OFE?oc=5)
 
