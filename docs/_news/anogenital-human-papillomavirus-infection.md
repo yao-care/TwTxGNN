@@ -3,9 +3,9 @@ layout: default
 title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。37 則新聞、1 個相關藥物。"
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。36 則新聞、1 個相關藥物。"
 permalink: /news/anogenital-human-papillomavirus-infection/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # 菜花 (anogenital human papillomavirus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
-<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>37 則</strong>相關新聞報導，1 個相關藥物。
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>36 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（37 則）
+## 相關新聞（36 則）
 
 ### [健康網》男疑女友劈腿 抽血才知「自己得過性病」同時染菜花](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RSV9Vckd2MmVEQTM4b2Y2ZDBxa09wQTNiUndHQld0c0FhaGRkTWZPc19CeHpOWGNlODRkTWZlMy1RbGxiUERWY2pNY1R1clZ2b3loZDhZT01pQ082RDZ3OXZicXc?oc=5)
 
@@ -322,14 +322,6 @@ last_modified_at: 2026-12-24
 2026-11-27
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMihAVBVV95cUxNUzFWYWVBRGROUWlWdFdJLUloLThLb3dwa1lVRUg1aE1TRms3ZmJvbk1oZUdoN19LVjFUTFdXQk9iamlSVnRhZVFKMFVtRjZ1SWlOaEF4Z2RuclJuNFg0TUV1b3JnT2RLZlR6cWZySERnOGVGVlRWVlFzU2ZDdFAzR3hVRTBJN2ViUUdUcUtkbF8yTEV6MjZNOHhCelBwOVptcTBqMUgzckRTT1Vha3ZvLUMzQWNFdUxPYXk5VDZqVjQ2RXJ4RHZQamFfcTVGWDJ6eVFjbkluNEpmRjEzRHZhTzBJUDZkTU9PRHIxYVJTUjB5Z2dKTFdNTXFpVXllS1lCYTEzVFVQRkdSN3Ntbk5XaUJyTmlJakVycEQ1RUpEQVpsekJmeEkzZ3VnSWdhbEFLb2ZSWU5CV0I4VWVMUl9QRU5BeXNvclhxaWtYSnJaUVBxVkNrTU5lWUJuc01vRkRBYV9kX0JiSWZJdkk2V3VuWnhZd2VQNGluVFJwaXRZaXNwWF9wLVhoenBVcmt6M2N4aWp4WTJ0aS1XRFBsbDhKWlVqVXA1ZGp2NlV4dWNucDdzc2wwaExhUHg5Y0NrMTZlUS02YVFiekxzZ1E0czAzWWQ5cEJXNXFVVl9LWEpHRGF0cXRyWFc2U2NXXzJuQ1RGVG9TXy1Tc0xGWDFaZThZNGlfX1REMEZmc1JQTDhSdmdOQ0NnTEt0WVpjVjZBSXh3S2ItWXRvckIwWEc1X01EX1E3QzVQY3VWUTFsY2htaVZQcTFId28xSk5NM2FnaV93UFI0OE5zcW5CNGVpaTk0RWtQbC1VY1M3cC14UUNGV1RYcnVFcFA2V3VUYmJvb1ctd0MxUw?oc=5)
-
----
-
-### [腸易激｜怎麼吃都脹氣？營養師建議少吃5類食物 椰菜花蘋果不宜](https://news.google.com/rss/articles/CBMimwNBVV95cUxOQlYwNTY4VU53aVVSMUFTYmVLX3ZpdjFqc3p4bk1yS194TW41Q3JkX1ZwNFZVajBkYlRzZzhYdFFEV09SZzBBUk40SVNkZmNjTzctZmFiV2trUzk5ckdGQzh4Z2hOc1Y2c2xJSERyeXVJN1NZV2JfUVhhZDVpSldlcXFlczF6VEM5SkZGQmp5akFwUXBKSnhQUGJWR3A4TVkzTzlyY0tZN3c1a1F6dmdIbFFIVlpkQm5VN0I1RENITk5DcTRDY3hrWDhsUzFyd1R3SDFyS0NqN0phNnZmd2lTd1R5alpHSUhLN2NIaU40MzhNUFB2U19rc3pPckdDMG5wUXRmWi1pUVhFRXp4RVVKUHRENTVKR0tyZUZtaXVhbC0tN05CRXVZYTdvZHlZS2g2MV9GblVlcDBaZFJEd2F0SnhUd0ZQd1llTm1ueU1qYU5GVERBVjk3WUxQMzlWY01SZjNqTWFMcEwyMi1QaHBsNThFOWdYM0k0Szd2SE1vOURJSnVDWGl3OHZOVzNfMVNHYS12N1g3dXotbTA?oc=5)
-
-2026-11-26
-
-來源: [香港01](https://news.google.com/rss/articles/CBMimwNBVV95cUxOQlYwNTY4VU53aVVSMUFTYmVLX3ZpdjFqc3p4bk1yS194TW41Q3JkX1ZwNFZVajBkYlRzZzhYdFFEV09SZzBBUk40SVNkZmNjTzctZmFiV2trUzk5ckdGQzh4Z2hOc1Y2c2xJSERyeXVJN1NZV2JfUVhhZDVpSldlcXFlczF6VEM5SkZGQmp5akFwUXBKSnhQUGJWR3A4TVkzTzlyY0tZN3c1a1F6dmdIbFFIVlpkQm5VN0I1RENITk5DcTRDY3hrWDhsUzFyd1R3SDFyS0NqN0phNnZmd2lTd1R5alpHSUhLN2NIaU40MzhNUFB2U19rc3pPckdDMG5wUXRmWi1pUVhFRXp4RVVKUHRENTVKR0tyZUZtaXVhbC0tN05CRXVZYTdvZHlZS2g2MV9GblVlcDBaZFJEd2F0SnhUd0ZQd1llTm1ueU1qYU5GVERBVjk3WUxQMzlWY01SZjNqTWFMcEwyMi1QaHBsNThFOWdYM0k0Szd2SE1vOURJSnVDWGl3OHZOVzNfMVNHYS12N1g3dXotbTA?oc=5)
 
 ---
 

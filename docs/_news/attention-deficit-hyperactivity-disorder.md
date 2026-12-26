@@ -3,9 +3,9 @@ layout: default
 title: "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "注意力不足過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。8 則新聞、9 個相關藥物。"
+description: "注意力不足過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。7 則新聞、9 個相關藥物。"
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # 注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="注意力不足過動症 (attention deficit-hyperactivity disorder) 有什麼相關新聞？">
-<strong>注意力不足過動症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>8 則</strong>相關新聞報導，9 個相關藥物。
+<strong>注意力不足過動症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>7 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（7 則）
 
 ### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
 
@@ -100,14 +100,6 @@ last_modified_at: 2026-12-24
 2026-11-27
 
 來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU16OFBpVEg0U2tPVmNhdXBhTXNVMVI0MGJfSUNwc2ppNkhzSVVKUXo2OVBUZGVwYS12M1UyRWdEY1plM1pYUm5kZkgzYjZiSHdlSlpLX1B1am12YXBnSFo0c2NETUZxeUtHcnNTM0xJRVpWTmU1MDJKSTAzTTZFTmFMcVR4TlpCUndSR2RNdVYyVVRj?oc=5)
-
----
-
-### [過動症不一定都是坐不住！2種患者超容易分心、忘東忘西 不是太粗心 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aci1rOGNaLUQxOVl1cWVSZkFWaGIzX2gzMzRXV2NDLUwtZW8yclh6VTFZNHhnS0xzRm9FQzgxLWRsSTFxVk4zNDR6T2NpblFmTXF3?oc=5)
-
-2026-11-26
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aci1rOGNaLUQxOVl1cWVSZkFWaGIzX2gzMzRXV2NDLUwtZW8yclh6VTFZNHhnS0xzRm9FQzgxLWRsSTFxVk4zNDR6T2NpblFmTXF3?oc=5)
 
 ---
 

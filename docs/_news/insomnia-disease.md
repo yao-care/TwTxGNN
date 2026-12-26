@@ -3,9 +3,9 @@ layout: default
 title: "失眠 (insomnia (disease)) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "失眠 (insomnia (disease)) 的相關健康新聞報導。47 則新聞、2 個相關藥物。"
+description: "失眠 (insomnia (disease)) 的相關健康新聞報導。46 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="失眠 (insomnia (disease)) 有什麼相關新聞？">
-<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>47 則</strong>相關新聞報導，2 個相關藥物。
+<strong>失眠 (insomnia (disease))</strong> 目前有 <strong>46 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（47 則）
+## 相關新聞（46 則）
 
 ### [聊出心的路／癌友最怕的不只是癌症！想擺脫焦慮、失眠，心理求助第一步怎麼走？](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UHBlbzRrMXlGZnBsWldMZk55eTN2MVJaNFVIZk9IaVhiQm5ETXdHZGZwOWs0TnVMbVRGbnoxN1hOT2Uwei1xd1NaZkFIX3VaNVktWG9vZEdDLXpsOEdfWDJn0gFiQVVfeXFMUDhQcGVvNGsxeUZmcGxaV0xmTnl5M3YxUlo0VUhmT0hpWGJCbkRNd0dkZnA5azROdUxtVEZuejE3WE5PZTB6LXF3U1pmQUhfdVo1WS1Yb29kR0Mtemw4R19YMmc?oc=5)
 
@@ -405,14 +405,6 @@ last_modified_at: 2026-12-22
 2026-11-30
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBka1I0Y2hCUWl1ZVpIQ0NnWmtyUmhaU2ZxNzVGTWU1VHcwc3lyYXpjQTNpZGJMN1VfVWF2czF6aW4xRnBzbDN6dVBvWjNHWjRs0gFPQVVfeXFMT2VfbTR4QnJCSk5KVnpPMHNWeFZOaXFPMVJxckZVbjhCMzA5VTVJTHY4eXhlMlpRT1pnSjZJTDJOTTdJSjhwaXhTTmo5Mktzaw?oc=5)
-
----
-
-### [譚詠麟因一事憂心失眠冒痘！醫揭「診斷紅線」特定原因失眠恐是適應障礙- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80TUdzLUxXZDNSd0RGT2cwTzJ6eWdrM2JXYTh4b3JYc3JjUTVNeW5vdmo4Zk1TWnhFN1p5TzBEbk1tTDc4WWRaZnRQUTB0MXBoUEp4MVl3?oc=5)
-
-2026-11-26
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80TUdzLUxXZDNSd0RGT2cwTzJ6eWdrM2JXYTh4b3JYc3JjUTVNeW5vdmo4Zk1TWnhFN1p5TzBEbk1tTDc4WWRaZnRQUTB0MXBoUEp4MVl3?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Rotigotine 有什麼相關新聞？">
-<strong>Rotigotine</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Rotigotine</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（19 則）
 
 ### [台大研究發現，沒有三高慢性病的思覺失調症女性，子宮頸抹片篩檢率只有34%！恐被醫療體系漏接 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10MHJXbmxHak9RdUc5Q3MzUkhhbUoxbUM5dHN5ekROcUQ4dC03b09pNDIxeHB6SmxvYTlFeE5aT09oTXVwdmpXUmZDRm1jM1I4dGc?oc=5)
 
@@ -232,16 +232,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DeVJBNlpRc1ZNTGdBc2taQmhlcm9RLUVXelN2eFYtM18zRl95dnFyY3c3OXlNdG9GMElGX2FoVWZMZmI4dF9CTi1CdnJ4Yy1wNkVMVmp6UzBiN0hncGFTUXN6ZjA?oc=5)
-
----
-
-### [過動症不一定都是坐不住！2種患者超容易分心、忘東忘西 不是太粗心 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aci1rOGNaLUQxOVl1cWVSZkFWaGIzX2gzMzRXV2NDLUwtZW8yclh6VTFZNHhnS0xzRm9FQzgxLWRsSTFxVk4zNDR6T2NpblFmTXF3?oc=5)
-
-2026-11-26 <span class="news-indication-tag">過動症</span>
-
-<span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L5）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aci1rOGNaLUQxOVl1cWVSZkFWaGIzX2gzMzRXV2NDLUwtZW8yclh6VTFZNHhnS0xzRm9FQzgxLWRsSTFxVk4zNDR6T2NpblFmTXF3?oc=5)
 
 ---
 

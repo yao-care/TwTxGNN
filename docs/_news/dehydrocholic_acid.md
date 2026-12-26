@@ -45,6 +45,16 @@ last_modified_at: 2026-12-26
 
 ## 相關新聞（50 則）
 
+### [鎖定腫瘤黑暗抗原 美國生技團隊獲30萬美元研發廣譜癌症疫苗 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOUkpmNlhWblZxV09NNDFaTm1PX0RhekJlZGptX05uVW5YU1dxLVVKSmxIbWt0a21wNWJtc1BGelRScDlOZk9MYUZodkctVGhFVmdlcXljMlQ3RElJUXZPS1dLdlBISDBtNFpEN05SVHZFTzU0cEpOdEJhVjJqQkFuZU94LUlVSXp5SGlhUzE0WnAwbTBQOExlZ25zN1BGUHdzZXU2V21NNVlOc3g3VzZIcVF3Um1DM3IxcW4xUVg0TjVOYjl3S0F5Vi1hcUpseTJWRlpZc3RJU1lmX3A5R29YTDROSWluZ0szeTlMUGgyMDJwUjBDanVDSnlEb3hsOF95eTcyZUx1dHdXMGZFam85OE55czl5c0wxekdzZkRBdl9VMVo2bTNHQkdTR0JBbVl2WGhvOHEzVUZpbzJiaGpLWFhWbkw5VVFhb2t2X3BSSjZtSkdmWUJ1cnpHOWdNQ3Qxa1ZrRFFMQ1hPR0tGM1ZqOU9uQ2pUUk9EMmp4eVhTSWZWMkk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）；「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOUkpmNlhWblZxV09NNDFaTm1PX0RhekJlZGptX05uVW5YU1dxLVVKSmxIbWt0a21wNWJtc1BGelRScDlOZk9MYUZodkctVGhFVmdlcXljMlQ3RElJUXZPS1dLdlBISDBtNFpEN05SVHZFTzU0cEpOdEJhVjJqQkFuZU94LUlVSXp5SGlhUzE0WnAwbTBQOExlZ25zN1BGUHdzZXU2V21NNVlOc3g3VzZIcVF3Um1DM3IxcW4xUVg0TjVOYjl3S0F5Vi1hcUpseTJWRlpZc3RJU1lmX3A5R29YTDROSWluZ0szeTlMUGgyMDJwUjBDanVDSnlEb3hsOF95eTcyZUx1dHdXMGZFam85OE55czl5c0wxekdzZkRBdl9VMVo2bTNHQkdTR0JBbVl2WGhvOHEzVUZpbzJiaGpLWFhWbkw5VVFhb2t2X3BSSjZtSkdmWUJ1cnpHOWdNQ3Qxa1ZrRFFMQ1hPR0tGM1ZqOU9uQ2pUUk9EMmp4eVhTSWZWMkk?oc=5)
+
+---
+
 ### [研究：補充維生素 D 有望降 13% 癌症死亡率，但僅對「缺乏者」有效 | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03VDRQaEpxZXFsVnhxNXRVVFhDMUQzVm81eldGclo3QW1RdUt3eUpTTVRQdkxlWmFIdDRFQ2xfMmxNa3VTa0V5ZURCU05PQkkxeUl6T0J3?oc=5)
 
 2026-12-25 <span class="news-indication-tag">癌症</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
 
 來源: [U Food](https://news.google.com/rss/articles/CBMiwwNBVV95cUxQNkJyZG5NcXdNbW5la0FSdVZSS183Q1h1X2wzdzhHLUpUdFBuUnIzVjFWdExPWUROYzV3bVlWU256UHpuS19pMXRrYWwySF9Db0w4a2xjem13TTNzY1VqaWxYVXBFMWZneWMyNGJ5UTVPbVVod2JJcjB2bXptQVdUNFFzQWxjNU1uRnRQUWpNc2NZM0tEdTdocklic0dVS1BLRmRncnNRYU44LTJya2NydzRlSWhKRVVuRmY3bUxaUzNoczFvYkt5RDcySTc3cWlINXcxelQyU1Nyc19LcnZZc1VqSnVnekV1bzBWQ1JPNENzZjZIaVlpZzR4ZE9CekpJZDhsWXNsNVJJcEZfcW9vUjJZMmU3OS1YZ21DdTVfaW1yRnNCcWp2S3NzdzhJVllZNEhjQjcxTUo2WXRLNExRODZNVUJKSFN6c2F3a2wwd0NiV1ZVMnA5amEzNndVV0o0LWo1b2J5MFRlNHFScUNqVGMxVjNxbl9ZM3p4TDZ1VVVabFNZYm9KZGg1UDBUTTVMMU9OMDM0STdPZ01taF9vNUdNYzlhX2kwZTd0aVlIYWlyVk5uSHg4N1J2S1pSVWtNQnZj?oc=5)
-
----
-
-### [撒但要打擊我，讓我無法講道！張茂松烈火特會上台前得知「妻腫瘤消息」 邀眾人代禱，願經歷神蹟](https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1QzQ3RnSUJqZnRxZV9Na1U5SzY2RFVQX2E1bGVJS0lBdGFLY19SZ1B3YmxVZzNreXlpRTNUY1Z2Umgwc3lhZFRocGJKU2V6WEdubGZJRGltdGFtMlpZTE1HcHpWYVdtU0htWW1wUTIyNEhxakpHd2huVktZMjdnOA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [基督教今日報](https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1QzQ3RnSUJqZnRxZV9Na1U5SzY2RFVQX2E1bGVJS0lBdGFLY19SZ1B3YmxVZzNreXlpRTNUY1Z2Umgwc3lhZFRocGJKU2V6WEdubGZJRGltdGFtMlpZTE1HcHpWYVdtU0htWW1wUTIyNEhxakpHd2huVktZMjdnOA?oc=5)
 
 ---
 

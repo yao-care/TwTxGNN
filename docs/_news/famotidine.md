@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Famotidine 的相關健康新聞報導。原適應症：胃潰瘍、十二指腸潰瘍、逆流性食道炎、ＺＯＬＬＩＮＧＥＲ－ＥＬＬＩＳＯＮ症候群; 住院病人伴隨有病理性...。預測適應症 4 個。"
 permalink: /news/famotidine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # Famotidine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Famotidine 有什麼相關新聞？">
-<strong>Famotidine</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Famotidine</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/famotidine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（11 則）
 
 ### [Alumier Labs痤瘡潔膚凝膠更新產品資訊與臨床使用指南](https://news.google.com/rss/articles/CBMisgJBVV95cUxQeTgza1VNbmlJUTRQZmRFM0prMHhUUVpEWVNIdFZCOFFBNnJPQXAxS0JhbFNwb09KT2VBQ2J5NWZ0ZlBKRW1iUDdSXzdsMHBONVNqZTdoVFJsOUVpS0R3dmFBS3IxZlp2S3VhdGhEcVR1czl6QUJyNmF2MjZGQ3dCeG5Gb3VDeUhkem1MSU4wZEQtbE01X185NHBSM1NRMC1VcUlid3BvV3FHQWF4RUhLODNuRF9SRUg5c0k1SUlZSEsxbG1ZZlJIYjNwN2xjY3FNZlR5MzZkQjJBWXhZaGtDbi1SRnNWck1qOU9lZ1ZOWEdmMDlkeElvQzN2b01XSldzRDAtWGFfNDVjbldoT3g2dl8zeTl0dmpJLVhMYXBILTJOMnNHZUIyeFNpcW9PcXVOcnc?oc=5)
 
@@ -146,16 +146,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">對應：「青春痘」→ 預測適應症「痤瘡 (Acne) (acne (disease))」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Zi1VX1ZnWHRLVGQwRlZvTlAzb1BlcDlMa2JfMEkyaU9ZVVZiSXdRUWFjZWhINFpwdWM2Q3B0NjVIZEU5Vk9nTzh5Mkt2T3gtcE4xWkdXODhaMXktZjN3c0puRGg?oc=5)
-
----
-
-### [討論牆 | 天氣熱眼角膜長青春痘 眼科醫揭嚴重恐失明 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UZHpnTUEya0NnUERfLWp1V0FHNk1xTTdJQUMyWHFDdnU3S1Fta18tRkx6VHhXcTJTRl81TUlBYVl6QTBVOHNyM2lkT2dReG5ZNENVNjl1WEx0aTFtMmN5RXRkaTI?oc=5)
-
-2026-11-26 <span class="news-indication-tag">青春痘</span>
-
-<span class="news-basis">對應：「青春痘」→ 預測適應症「痤瘡 (Acne) (acne (disease))」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UZHpnTUEya0NnUERfLWp1V0FHNk1xTTdJQUMyWHFDdnU3S1Fta18tRkx6VHhXcTJTRl81TUlBYVl6QTBVOHNyM2lkT2dReG5ZNENVNjl1WEx0aTFtMmN5RXRkaTI?oc=5)
 
 ---
 

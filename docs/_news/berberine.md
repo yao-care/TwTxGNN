@@ -45,6 +45,16 @@ last_modified_at: 2026-12-26
 
 ## 相關新聞（50 則）
 
+### [鎖定腫瘤黑暗抗原 美國生技團隊獲30萬美元研發廣譜癌症疫苗 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOUkpmNlhWblZxV09NNDFaTm1PX0RhekJlZGptX05uVW5YU1dxLVVKSmxIbWt0a21wNWJtc1BGelRScDlOZk9MYUZodkctVGhFVmdlcXljMlQ3RElJUXZPS1dLdlBISDBtNFpEN05SVHZFTzU0cEpOdEJhVjJqQkFuZU94LUlVSXp5SGlhUzE0WnAwbTBQOExlZ25zN1BGUHdzZXU2V21NNVlOc3g3VzZIcVF3Um1DM3IxcW4xUVg0TjVOYjl3S0F5Vi1hcUpseTJWRlpZc3RJU1lmX3A5R29YTDROSWluZ0szeTlMUGgyMDJwUjBDanVDSnlEb3hsOF95eTcyZUx1dHdXMGZFam85OE55czl5c0wxekdzZkRBdl9VMVo2bTNHQkdTR0JBbVl2WGhvOHEzVUZpbzJiaGpLWFhWbkw5VVFhb2t2X3BSSjZtSkdmWUJ1cnpHOWdNQ3Qxa1ZrRFFMQ1hPR0tGM1ZqOU9uQ2pUUk9EMmp4eVhTSWZWMkk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）；「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxOUkpmNlhWblZxV09NNDFaTm1PX0RhekJlZGptX05uVW5YU1dxLVVKSmxIbWt0a21wNWJtc1BGelRScDlOZk9MYUZodkctVGhFVmdlcXljMlQ3RElJUXZPS1dLdlBISDBtNFpEN05SVHZFTzU0cEpOdEJhVjJqQkFuZU94LUlVSXp5SGlhUzE0WnAwbTBQOExlZ25zN1BGUHdzZXU2V21NNVlOc3g3VzZIcVF3Um1DM3IxcW4xUVg0TjVOYjl3S0F5Vi1hcUpseTJWRlpZc3RJU1lmX3A5R29YTDROSWluZ0szeTlMUGgyMDJwUjBDanVDSnlEb3hsOF95eTcyZUx1dHdXMGZFam85OE55czl5c0wxekdzZkRBdl9VMVo2bTNHQkdTR0JBbVl2WGhvOHEzVUZpbzJiaGpLWFhWbkw5VVFhb2t2X3BSSjZtSkdmWUJ1cnpHOWdNQ3Qxa1ZrRFFMQ1hPR0tGM1ZqOU9uQ2pUUk9EMmp4eVhTSWZWMkk?oc=5)
+
+---
+
 ### [研究：補充維生素 D 有望降 13% 癌症死亡率，但僅對「缺乏者」有效 | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03VDRQaEpxZXFsVnhxNXRVVFhDMUQzVm81eldGclo3QW1RdUt3eUpTTVRQdkxlWmFIdDRFQ2xfMmxNa3VTa0V5ZURCU05PQkkxeUl6T0J3?oc=5)
 
 2026-12-25 <span class="news-indication-tag">癌症</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxQNnlBWERDS3VYb2owT1BHSkw2MkxRQmRJZ2g5OUJFNWhqT0ZsNWNFMW1FazlyUDJPWDhBSlVGUzNXMmlfbWVuY2s4czRqc1NyUzNoQV9oenJtN0YybzdVNnpLNGdZd0lBMlhObmpIdFh5dU9GV1p6c2plNTRfS05IdEJGYXItUHRjODRvcXJnZWJmWXlJV05Fck9ma2JIeGdvdng1ZjhfTkNGc0tqdHBORS00eElnSWRxeFkwN212ck5LMUFoaUd3aXByRUlVTVpBc096X2dLeHNPeWxoa2VBNnRxdk9RQzJNbHJCTnhhLVAwSHVCSTVhMTV4aTY1eTdEbHVOQmJzMWY2WWtCM3dtdWlNWFZKZzBVR3BuTHMzc2dvbER4RWRQbm9VVzRjdEtOZURqM0xrLXBuVmVqeDJ5V2xia0tCWTFkbVNKQjFXSGh1cDVUMHNOMldYRThPSHpKNUVEVE5rMW5LdWc?oc=5)
-
----
-
-### [全球近99%成人水果吃不夠 研究示警恐增心血管與癌症風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQUHdMYTFVeXkzY1dxRks1UGxBMDJQWkxpZ1VNdTYyN3FWY21IU2tibnp4UEVURmk3cmtTbHpvN3VyUlAzRzJRWENrWVdJOW9MNk5Gb1lRLV9Gb2FqMzJTd25IcEgwZFpVNXR1WHR1TkdXOHAxOGFfWDIybklIUDFYRnllQ2YzT1docF81d2RmSHI3d2l5eWxlYnVPclo5a29fY0dZUkRQa0FoU0FjVXVJWWtlMUIyeTJwcDREZnRRZ2JDU0xHVWRna2tLWTl4c201akZqVWV3NkhtYjNPMURjd2YzQ3JIbjJFOTI5bXI5dS01eDFVV1JhaWQ5ZENBb1QyOTRpZVhyMVJWTEQxa2lsTEtFb1VLNGVBM1g4Slg1RUNTX1lpSENRRXBFWkNSZHpfbEFYUWc2dUQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxQUHdMYTFVeXkzY1dxRks1UGxBMDJQWkxpZ1VNdTYyN3FWY21IU2tibnp4UEVURmk3cmtTbHpvN3VyUlAzRzJRWENrWVdJOW9MNk5Gb1lRLV9Gb2FqMzJTd25IcEgwZFpVNXR1WHR1TkdXOHAxOGFfWDIybklIUDFYRnllQ2YzT1docF81d2RmSHI3d2l5eWxlYnVPclo5a29fY0dZUkRQa0FoU0FjVXVJWWtlMUIyeTJwcDREZnRRZ2JDU0xHVWRna2tLWTl4c201akZqVWV3NkhtYjNPMURjd2YzQ3JIbjJFOTI5bXI5dS01eDFVV1JhaWQ5ZENBb1QyOTRpZVhyMVJWTEQxa2lsTEtFb1VLNGVBM1g4Slg1RUNTX1lpSENRRXBFWkNSZHpfbEFYUWc2dUQ?oc=5)
 
 ---
 

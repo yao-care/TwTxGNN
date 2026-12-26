@@ -3,9 +3,9 @@ layout: default
 title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。27 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。25 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # 漸凍症 (amyotrophic lateral sclerosis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>27 則</strong>相關新聞報導，3 個相關藥物。
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>25 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（25 則）
 
 ### [NFL》傳奇跑衛罹患漸凍症泰坦赴Johnson家中舉行入選儀式- 綜合](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBuTkczdVdSTXRyb1k1SUoyTzdZYlZnc3RiX3JlanZNdmtmTTZPSVV5alFTSXNFMVc3WFRiU1FrNDlESThoa1E?oc=5)
 
@@ -231,22 +231,6 @@ last_modified_at: 2026-12-23
 2026-11-26
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xTHFGODJUbmk0QWQwV0dzcjRRaXlHeFVxY1RWOXJWSXpDX2FyUmhCZzdVMTU4aEVXZVdweExNWmNWeHc3V0s3YmotZ2ZaMFZsWDBUWnptdHMzalFDRzNlcF9UaWk5QQ?oc=5)
-
----
-
-### [自然捲奇哥罹漸凍症開唱！超多音樂人都來了　魏如萱「唱到哽咽」盼奇蹟](https://news.google.com/rss/articles/CBMiSkFVX3lxTE15dE5lMjRfX3JQb3FPTmdVR2lTYk1sNkJ2c2Ixc25TSFVJaDJLVXNCeXFEb1lQeGNralAtRVNVRldCblpiaEw3c0ZR0gFfQVVfeXFMT29jV0tNMTR4TzRDNkoyOThHOHg3OEdwUkwzYmswd3ExV3A3THA3b2tJek9NRFJPZHd2VjcwNXMydXdtc1l3V3d6MWJ2bDdoZnZhdTVpNHpHRHk2Q3RPc0U?oc=5)
-
-2026-11-26
-
-來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE15dE5lMjRfX3JQb3FPTmdVR2lTYk1sNkJ2c2Ixc25TSFVJaDJLVXNCeXFEb1lQeGNralAtRVNVRldCblpiaEw3c0ZR0gFfQVVfeXFMT29jV0tNMTR4TzRDNkoyOThHOHg3OEdwUkwzYmswd3ExV3A3THA3b2tJek9NRFJPZHd2VjcwNXMydXdtc1l3V3d6MWJ2bDdoZnZhdTVpNHpHRHk2Q3RPc0U?oc=5)
-
----
-
-### [韓國KoreaStemCellOn開發漸凍症幹細胞新藥，3b期臨床向韓國食藥處申請，力拚銜接美國加速批准 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBiSlh4ZzhteUhINXhlbUdGSzk4OTNfV1dBcVdvcVk2NnVVa3o4ak5DaW5Oc2J6WUdxblEzV1c5MGk1TFRuUHN2aXJjN04zUGtYb25YcnpMT2FFWVJvVFZEUTlCOVQ5M0szV2w2V1VldHM1N2RWbmRXTENB?oc=5)
-
-2026-11-26
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTFBiSlh4ZzhteUhINXhlbUdGSzk4OTNfV1dBcVdvcVk2NnVVa3o4ak5DaW5Oc2J6WUdxblEzV1c5MGk1TFRuUHN2aXJjN04zUGtYb25YcnpMT2FFWVJvVFZEUTlCOVQ5M0szV2w2V1VldHM1N2RWbmRXTENB?oc=5)
 
 ---
 

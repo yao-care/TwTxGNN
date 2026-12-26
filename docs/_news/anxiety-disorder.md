@@ -3,9 +3,9 @@ layout: default
 title: "焦慮症 (anxiety disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。15 則新聞、2 個相關藥物。"
+description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # 焦慮症 (anxiety disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="焦慮症 (anxiety disorder) 有什麼相關新聞？">
-<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>15 則</strong>相關新聞報導，2 個相關藥物。
+<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（13 則）
 
 ### [女性ADHD平均晚男性5年確診！常先被誤診成焦慮症！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
 
@@ -134,22 +134,6 @@ last_modified_at: 2026-12-23
 2026-11-30
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
-
----
-
-### [選舉焦慮症上身！ 精神科醫解析６大減壓方式助情緒調節](https://news.google.com/rss/articles/CBMiUkFVX3lxTE04UXdBbDBQWE9iQkIxRzBZLUNWQXp5Rkw2dmNkMF9JUTVVaGFVeVFra0V1MlhNYjRvczdMOGFNNEdmWmxlcGs5Vy1BeFNINUt1b0E?oc=5)
-
-2026-11-26
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE04UXdBbDBQWE9iQkIxRzBZLUNWQXp5Rkw2dmNkMF9JUTVVaGFVeVFra0V1MlhNYjRvczdMOGFNNEdmWmxlcGs5Vy1BeFNINUt1b0E?oc=5)
-
----
-
-### [確診前大腦就有跡象！史丹佛醫學院用 AI 找出 ADHD 與焦慮症三種腦型，有望成早期介入指標 - TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVBHQ3czSHlieUZ2cEJrR3cwbUNmNVNjSmRsQWIzVkh2Q2JiUVlGYVRVWWxwdy1OeVpuOU5fejA5RkpFZ1RxaTBuekhoZ0JNanlCeVU3enAxblk0WGt1MV9aVTJfVHc1Ty1RLVNTLXBxNUNKMFlUV3VORG4wZFpVeUJrcExNTW9udnh6YTdNQTZFZzg?oc=5)
-
-2026-11-26
-
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVBHQ3czSHlieUZ2cEJrR3cwbUNmNVNjSmRsQWIzVkh2Q2JiUVlGYVRVWWxwdy1OeVpuOU5fejA5RkpFZ1RxaTBuekhoZ0JNanlCeVU3enAxblk0WGt1MV9aVTJfVHc1Ty1RLVNTLXBxNUNKMFlUV3VORG4wZFpVeUJrcExNTW9udnh6YTdNQTZFZzg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Acetazolamide 相關新聞
@@ -44,6 +44,96 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 相關新聞（50 則）
+
+### [怕吵到鄰居「心臟病」改用群組打字叫牌！網笑：根本邪教考驗手速](https://news.google.com/rss/articles/CBMifkFVX3lxTE5Ea1BFUUdnclh4Wkh3bGVhRGtIeDZyTllYdUloNlR1a0hHc3JjR1BVeGdURUNfOVQxR19VUERDUjdwN3F2TElGYUtpbWtCdWJTRzl1UnJJSFg1aGxydnlqSWQ3anRlTHprRnBydmxBM3dpT21obnF1bmxyZUVGdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE5Ea1BFUUdnclh4Wkh3bGVhRGtIeDZyTllYdUloNlR1a0hHc3JjR1BVeGdURUNfOVQxR19VUERDUjdwN3F2TElGYUtpbWtCdWJTRzl1UnJJSFg1aGxydnlqSWQ3anRlTHprRnBydmxBM3dpT21obnF1bmxyZUVGdw?oc=5)
+
+---
+
+### [心臟病全新玩法曝光！他神改「搶奪規則」獲13萬網友讚：超有公德心](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DVUl3LTdiUFFic1FPVE1QZ0laRTRwa0ZSQjd4LW4xQllKRmlJWHhSUFY1RUR3UFBfX0JvNi1yb3VnemNQR2l6ZDQtLTVzS2ZQMXQzcndKSkNkbjlQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DVUl3LTdiUFFic1FPVE1QZ0laRTRwa0ZSQjd4LW4xQllKRmlJWHhSUFY1RUR3UFBfX0JvNi1yb3VnemNQR2l6ZDQtLTVzS2ZQMXQzcndKSkNkbjlQ?oc=5)
+
+---
+
+### [冬天洗澡、起床別急！低溫血管急縮增心臟病與腦中風風險](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KUHlCWF9sQU1vRHExM1NzbU9Jb2FtV1YyQUxBNUtVLXRJcDhIQXkxRFVZdHJiLU5xbWtCdTRXa25RM01fRkVGUG9nSHo5YzZwM0xJ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KUHlCWF9sQU1vRHExM1NzbU9Jb2FtV1YyQUxBNUtVLXRJcDhIQXkxRFVZdHJiLU5xbWtCdTRXa25RM01fRkVGUG9nSHo5YzZwM0xJ?oc=5)
+
+---
+
+### [880萬人醫學分析出爐 常吃超加工食品恐增心血管與死亡風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxPaWFBNXBQMVBMVU9QdnVCREtaUG5lVWpXankxQ18wT3JmOGhEWEF1V0h5WUM2elF5empUWWppeWVRYVJ5Z0thNzRfOWRheDlvN0k1Y3M2S3dDSERETzM2WHpaOXFYVkN0aFlmb29kMDBaRmRZdUVTRXotRUhpeG1kemFxNFJJVzFNdFpWWlp3Y0VjMEJYeXg2Nlc2dmxQSlktejcyTDRsT19jV0pXMFhDQWNTNERLNmdLMUpULTlhNVlXMVVxVmZGYmpUUmZSbkdISEhyUllwVXlOdFhOZDVrWXN6Y0t0V2VkUzlmWFRLOE1XcUdnc1VzLUNhS2huTE9hdndRM3ZmZ2ZGRHA4a0pBMi1SZGR6QlBYSHQtd2tCaEhqYXBEalltdFF5M0VHYTZJbi1mdEMxRS1MWjdIR0E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxPaWFBNXBQMVBMVU9QdnVCREtaUG5lVWpXankxQ18wT3JmOGhEWEF1V0h5WUM2elF5empUWWppeWVRYVJ5Z0thNzRfOWRheDlvN0k1Y3M2S3dDSERETzM2WHpaOXFYVkN0aFlmb29kMDBaRmRZdUVTRXotRUhpeG1kemFxNFJJVzFNdFpWWlp3Y0VjMEJYeXg2Nlc2dmxQSlktejcyTDRsT19jV0pXMFhDQWNTNERLNmdLMUpULTlhNVlXMVVxVmZGYmpUUmZSbkdISEhyUllwVXlOdFhOZDVrWXN6Y0t0V2VkUzlmWFRLOE1XcUdnc1VzLUNhS2huTE9hdndRM3ZmZ2ZGRHA4a0pBMi1SZGR6QlBYSHQtd2tCaEhqYXBEalltdFF5M0VHYTZJbi1mdEMxRS1MWjdIR0E?oc=5)
+
+---
+
+### [心臟病或中風不是突發？科學家發現可提前30年預測的危險訊號](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZdHFZNndONHlEcmZld3B4VmxKYmdJQUhmdFpXbWg1ZUhqTnpFQkJ3YjI1YnAzM2xLTUZfQndsN2o0ckZ0LXU3TThMVl9GQ2tmY3BmZWFYZmE2NTFz0gFiQVVfeXFMTXJYTDlIX0dkQW9vSmlKYkh0OFdBOEJ4d0NwOEQ5ay1uYkMtcFhmdHc5RE1tVXkwZVRJMHBlSENUdDNBdVhON0lqNmhGU2x5anp0X2l4R0dTTlBtVUpDRm5RUEE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZdHFZNndONHlEcmZld3B4VmxKYmdJQUhmdFpXbWg1ZUhqTnpFQkJ3YjI1YnAzM2xLTUZfQndsN2o0ckZ0LXU3TThMVl9GQ2tmY3BmZWFYZmE2NTFz0gFiQVVfeXFMTXJYTDlIX0dkQW9vSmlKYkh0OFdBOEJ4d0NwOEQ5ay1uYkMtcFhmdHc5RE1tVXkwZVRJMHBlSENUdDNBdVhON0lqNmhGU2x5anp0X2l4R0dTTlBtVUpDRm5RUEE?oc=5) · [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yWEw5SF9HZEFvb0ppSmJIdDhXQThCeHdDcDhEOWstbmJDLXBYZnR3OURNbVV5MGVUSTBwZUhDVHQzQXVYTjdJajZoRlNseWp6dF9peEdHU05QbVVKQ0ZuUVBB0gFiQVVfeXFMTXJYTDlIX0dkQW9vSmlKYkh0OFdBOEJ4d0NwOEQ5ay1uYkMtcFhmdHc5RE1tVXkwZVRJMHBlSENUdDNBdVhON0lqNmhGU2x5anp0X2l4R0dTTlBtVUpDRm5RUEE?oc=5)
+
+---
+
+### [寒流低溫下探8度！國健署示警心臟病、中風風險，外出記得洋蔥式穿搭！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sM0ZSS2xoaHpJZkFJOFRlaWJNWFBteFRCYVVEd29tWnFFWWhxcVBpdHVzWFh6MHZpQThJME1BS2VYNUFNUEMtem5PRTA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sM0ZSS2xoaHpJZkFJOFRlaWJNWFBteFRCYVVEd29tWnFFWWhxcVBpdHVzWFh6MHZpQThJME1BS2VYNUFNUEMtem5PRTA?oc=5)
+
+---
+
+### [中愛心之旅計畫 為柬埔寨童篩檢心臟病](https://news.google.com/rss/articles/CBMioAJBVV95cUxQRlJjbjFvOVIxNFhPUHlyNXpEZzBsUXNpN0owNHdta25kQ2c5R0Y2aVFIVFVPNjJzT1ZmR0xqME40Tk90aUNJbXUzTmpjbW5sS3dwZFVxWlVIdGdDcnNzYlNYSElsRm03YkROT0lSQWFFOEVzYXZ4Qm5fZDhmUWREbk9RWGdLY0dfdE1xbzI2dk9LbzdFU1Z6bnVDdVZoRlZ3NnJVbDh1SmQ5emVHNHd0WHNyLTZ5NlFlWjlfQ1R3RlBsOHJLcFhOemtEeEhlQlN1VnVybW5KSzc5OVdGN2c4NHFCUmc3YUtZMEFDbGhCOUxwQzdzeDRsd2U0S3d1YWR1aWgxV09OeWxraTFDcUxXcjVDNXFqb3A3OC1JUUcxc1A?oc=5)
+
+2026-12-25 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMioAJBVV95cUxQRlJjbjFvOVIxNFhPUHlyNXpEZzBsUXNpN0owNHdta25kQ2c5R0Y2aVFIVFVPNjJzT1ZmR0xqME40Tk90aUNJbXUzTmpjbW5sS3dwZFVxWlVIdGdDcnNzYlNYSElsRm03YkROT0lSQWFFOEVzYXZ4Qm5fZDhmUWREbk9RWGdLY0dfdE1xbzI2dk9LbzdFU1Z6bnVDdVZoRlZ3NnJVbDh1SmQ5emVHNHd0WHNyLTZ5NlFlWjlfQ1R3RlBsOHJLcFhOemtEeEhlQlN1VnVybW5KSzc5OVdGN2c4NHFCUmc3YUtZMEFDbGhCOUxwQzdzeDRsd2U0S3d1YWR1aWgxV09OeWxraTFDcUxXcjVDNXFqb3A3OC1JUUcxc1A?oc=5) · [Yahoo新聞](https://news.google.com/rss/articles/CBMioAJBVV95cUxNOXozVFRXbTg2SG00YlhZbkFzVVlQZ2JqZzU3QlRVQWhnaEd3ZFpOTzlCc1gwVFhXYVZLdlNpcTczbjE3QTUySFZfYUNWR1IxOE1SdHlYVWh4N1pnOTVVZ1Y0Z3RlZUo5dlpzOEI1d0JsSWUxd25acGczQVUyV2xuUDdJYUlCNHFXdzRKdHVQUG5MaE5BREQ2WG5xTlBnM1pGWnpFZnNCS1U2ZTNrU1gyeWZ2b3RSOFA4OFFlQ0lYdzFnNlJ0NVctQ0p6UmVTU01hc3lXQW5GR1lBZFdHaG03NVZoc0wyOEtTa3ZSUmVVZ21HNk9aZThKdzFqQkdEeFhXTHE2WTBoSHVEWmNOMFQ2QTdra0YxMU5FN1BJVDJZcGo?oc=5)
+
+---
+
+### [心臟病新玩法爆紅！不拍桌「改傳LINE超安靜」 全場讚：有公德心 | 新奇網搜 | 生活](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xSERIaTl3Sm4wUDQ0VTFYVG5MQ0k2dGxsWWVHLUstQ2xQeFcyR1piVm9UVWFrcEJ6NzA5cDZvUlBQOENzMUVNVEY1OTk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xSERIaTl3Sm4wUDQ0VTFYVG5MQ0k2dGxsWWVHLUstQ2xQeFcyR1piVm9UVWFrcEJ6NzA5cDZvUlBQOENzMUVNVEY1OTk?oc=5)
+
+---
+
+### [臺北低溫來襲 北市政府衛生局提醒 三高族群慎防心臟病及腦中風徵兆](https://news.google.com/rss/articles/CBMiUkFVX3lxTE44N3h6cUtPTWVwako2QVlyTV9OTDRITXRGRG8xWGd5R1VLaUVINGRvZVZNUWIxM19xOHY4UXBMZFJiZ3NucThObVBGZldibWgwSWc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE44N3h6cUtPTWVwako2QVlyTV9OTDRITXRGRG8xWGd5R1VLaUVINGRvZVZNUWIxM19xOHY4UXBMZFJiZ3NucThObVBGZldibWgwSWc?oc=5)
+
+---
 
 ### [低溫慎防心血管疾病 謹記「護心4招」抗寒保健康](https://www.mohw.gov.tw/cp-16-88895-1.html)
 
@@ -452,96 +542,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMisANBVV95cUxNdjBXeko2YVN3cVc2ZU9SaHhUR2pfenJDNVBYazRZM09lcG1ZUUJHWXNmaFlQSmk2Rmd0MGdDQnRqVnM5MGRqT1VMSHZGTTVYVTh0Q0FuWTltT0hfb3dMLU9TZGVmSmRpNDlSOGpPTTZnVjEtdlBOSTROUk9hTl95aGJRb2N5SVFEVDVlOVQ3X3pEYXVicWZrQVlFMXRKSmxkckt6TmtyRFhEejlkUl9YbjhCRmdCTDU1a3ZEVGlsdXdHSHdNZFkzdjZDbEktS0p2NU1CWVNpS2FMZEdpRDJrdEpETWVMMWRXZTlJdGJPZDlXYmRZSENDeEwzWmF5M2g3a3FfUHpRMmJQRUw0QklfeWRiRGVhRno4UFpIWldaMUFCV1RJaGNCSlUyV3JpSFFheU5Fb3huTnRBUDhQbmVOZ3VNSHIwRXVEakhBZVhwSTZ0Z3lGSGhJZEIzNE56cDEwSnMtVG9lMHlZSTdocUpwdjY0WkEyMW1rZkpndmpfTEd5My1KTF9UYVhzVmJmZXlOcldNdWxzS1lpa2pkb2dQcE1EcV9ocHZNY0dXNXlZcEw?oc=5)
-
----
-
-### [孩子胸痛未必是心臟病 醫揭也可能胃食道逆流、發炎 - 中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0MU52aTl6NVhhU0JwTVpUa0I0WjJMY3F3WlppSVBETlBycU8wcjVZTzhKRkxPYUR5V0NtMHRQREo5cWE4SmtwSXpoWmVoWEIyUVFhYUdBUHdiVHdvYVEw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0MU52aTl6NVhhU0JwTVpUa0I0WjJMY3F3WlppSVBETlBycU8wcjVZTzhKRkxPYUR5V0NtMHRQREo5cWE4SmtwSXpoWmVoWEIyUVFhYUdBUHdiVHdvYVEw?oc=5)
-
----
-
-### [乳癌康復後要看心臟科嗎？美研究開發十年心臟病風險評估工具](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQQ1E2cWtVb3B3MUZ4RFdRSU9CcGQ2Y3pNRTFTUjI5QVpBOWVYQnRLUGtJLUhZVkRFOUw0NkVpUFNiNDJoRHBsc1BNV0xWcFBRbGVMcjFScU50Q05lLVVSZUVrUzNnX3preV8yVGdib2ctblNGSHdnOHVpeW1ZeDR3aUZkN2t6VTZJc2NkNFZOcnZUdHZjNndXVDllMWxlUEgzT1BpRkw2UzBDQVc3ZHoyaHM2dVhhSjBrLW1qT2ZPSFFKcFd3MUtCRDhha3UxNTN3X0pzYngxS3RHbXE3OGVDTDNqSE1qZmZadjJfSlZhS1NsQ1QyVWV6X0NJNGxkTDFwZzhWNHNvTmJiMkdQcVpFcFVoYmZVM0tFWFBwU1ozeWtGU3NSLVp0N1ZyWGNpVU83NmxXRW95YUhTYUZyLWdmQ3dyZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQQ1E2cWtVb3B3MUZ4RFdRSU9CcGQ2Y3pNRTFTUjI5QVpBOWVYQnRLUGtJLUhZVkRFOUw0NkVpUFNiNDJoRHBsc1BNV0xWcFBRbGVMcjFScU50Q05lLVVSZUVrUzNnX3preV8yVGdib2ctblNGSHdnOHVpeW1ZeDR3aUZkN2t6VTZJc2NkNFZOcnZUdHZjNndXVDllMWxlUEgzT1BpRkw2UzBDQVc3ZHoyaHM2dVhhSjBrLW1qT2ZPSFFKcFd3MUtCRDhha3UxNTN3X0pzYngxS3RHbXE3OGVDTDNqSE1qZmZadjJfSlZhS1NsQ1QyVWV6X0NJNGxkTDFwZzhWNHNvTmJiMkdQcVpFcFVoYmZVM0tFWFBwU1ozeWtGU3NSLVp0N1ZyWGNpVU83NmxXRW95YUhTYUZyLWdmQ3dyZw?oc=5)
-
----
-
-### [孩子突然喊胸口痛 不一定是心臟病 醫揭常見原因出現「這情況」別輕忽](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WdkxVdk44VGxCb0NrZEZJaFJsZFdMRU5PU2pmbDIyMXZWUXhCR2w0TG9ycWpwU0tYOWpVZUtLSVhQRE4xOWFoMUJxMVhrOXQwU2xOVVc2ZzQ4YjNqYl9tMC1mMnJHS2_SAWdBVV95cUxOVnZMVXZOOFRsQm9Da2RGSWhSbGRXTEVOT1NqZmwyMjF2VlF4QkdsNExvcnFqcFNLWDlqVWVLS0lYUEROMTlhaDFCcTFYazl0MFNsTlVXNmc0OGIzamJfbTAtZjJyR0tv?oc=5)
-
-2026-12-09 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WdkxVdk44VGxCb0NrZEZJaFJsZFdMRU5PU2pmbDIyMXZWUXhCR2w0TG9ycWpwU0tYOWpVZUtLSVhQRE4xOWFoMUJxMVhrOXQwU2xOVVc2ZzQ4YjNqYl9tMC1mMnJHS2_SAWdBVV95cUxOVnZMVXZOOFRsQm9Da2RGSWhSbGRXTEVOT1NqZmwyMjF2VlF4QkdsNExvcnFqcFNLWDlqVWVLS0lYUEROMTlhaDFCcTFYazl0MFNsTlVXNmc0OGIzamJfbTAtZjJyR0tv?oc=5)
-
----
-
-### [青光眼不可逆 9成患者點藥控制](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jeVloOU9jMEl3OFVuSjVucU9MejNNc2FOLUdqd000X0tmUVJadEQ2OUJRR0hBSWZrY0VHWkM2RlYxV3U5dWpzaTBWX3BRQ0xkYk1sSlB1S1F3VmVDel9SU2h30gFnQVVfeXFMTURvSlJEc1Z6NEVUZWdoMmtJZkRnLUN2b1RyY3BzRFFFY0kyemZKQ1JPdGdlWldOLWZ0cWszcDdoUlUxemVmVS1IVmVoYlBEMl9KT2hieVNVZ3RtX19XNnNxMDdVUGNfdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">青光眼</span>
-
-<span class="news-basis">對應：「青光眼」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jeVloOU9jMEl3OFVuSjVucU9MejNNc2FOLUdqd000X0tmUVJadEQ2OUJRR0hBSWZrY0VHWkM2RlYxV3U5dWpzaTBWX3BRQ0xkYk1sSlB1S1F3VmVDel9SU2h30gFnQVVfeXFMTURvSlJEc1Z6NEVUZWdoMmtJZkRnLUN2b1RyY3BzRFFFY0kyemZKQ1JPdGdlWldOLWZ0cWszcDdoUlUxemVmVS1IVmVoYlBEMl9KT2hieVNVZ3RtX19XNnNxMDdVUGNfdw?oc=5)
-
----
-
-### [孩子胸口痛是心臟病嗎？兒科醫來解答！出現 1 狀況快就醫](https://heho.com.tw/archives/390335)
-
-2026-12-09 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">心律不整</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）；「心臟疾病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390335)
-
----
-
-### [抗藥性與年輕心臟病夾擊 印度盤點年度十大公衛威脅](https://news.google.com/rss/articles/CBMirgJBVV95cUxNOF9Hc3FSSWxwa1VWV1Y3Mk1PMFVJZU1FYlRZRmg0UFJGS2RJTU1XOUhxcWg0TGItWlI0YlhBbmhqN29NX0VrMG5ybTNHWlFHeE1kcGJlSjlwRUxzZThJMjFiY2VxSG5vUTN5WTdKQWpMRVBuaF9KSTFLei1xVkxPMHNscDRpdE9aWkNqVW5ic0F4YTM1LTBKZ0p3VS16NFVHS3NuaUoxWlcxbktIeUxqWGdYTUhfTjRSM3ZqODFyTFhtbDNBYnpjdUhCdkdRZ1J6WGdsWDF3eWNzMUZyLURCdktEZlRtNHJKWkdJWXQ2WTRtd3hHZEpEWk95NFNzMTN1MUwySjVwZ3RvTFpqdkhyVkxISER6V1ZYTmlnMWlaTm12YXFBSnh5dFNzejB5dw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMirgJBVV95cUxNOF9Hc3FSSWxwa1VWV1Y3Mk1PMFVJZU1FYlRZRmg0UFJGS2RJTU1XOUhxcWg0TGItWlI0YlhBbmhqN29NX0VrMG5ybTNHWlFHeE1kcGJlSjlwRUxzZThJMjFiY2VxSG5vUTN5WTdKQWpMRVBuaF9KSTFLei1xVkxPMHNscDRpdE9aWkNqVW5ic0F4YTM1LTBKZ0p3VS16NFVHS3NuaUoxWlcxbktIeUxqWGdYTUhfTjRSM3ZqODFyTFhtbDNBYnpjdUhCdkdRZ1J6WGdsWDF3eWNzMUZyLURCdktEZlRtNHJKWkdJWXQ2WTRtd3hHZEpEWk95NFNzMTN1MUwySjVwZ3RvTFpqdkhyVkxISER6V1ZYTmlnMWlaTm12YXFBSnh5dFNzejB5dw?oc=5)
-
----
-
-### [73歲醫生研究長壽50年！ 公開4大秘訣可預防心臟病 附一日三餐餐單晚飯竟吃1邪惡食物？](https://news.google.com/rss/articles/CBMilwRBVV95cUxPNXNpTmh1b29VazY4czBGSk9UdnpYYlMzc1hLaGt4WlktWGsyZjFneUgwQlg2c29yaFNHaXdWY2FTZnJGRl9DR1JCak1yTHVINXpGdC1FajF1c1l2anVxa0xtcWFQZFZyY1JmT0twTngxQ2dKRDlCTXJlbWxyQm5ZSkU4QzA5TnhyWjRDc0E4ZnVnLWVaSm5TNFdwUFp4TTZJWW1XNWFkS1JSdGdkYzVVNmp5bUlaZURfWlE3clRCeXFfakNheXZaMC1nWW1OTmMxM29NYW1QWUlmZ3czdTNFb0lKRmRnRlVBUGlnUi1FRUVidnp4T3R5TjdGbFE5S25Kd0F5eDRnb29keE5lVklFRk5OU3FSbjhTTFhqai1oWGh3Z2lMVXNpY2w5cmZXYTZpdFVFd0pBQUppLUtvYTViZXAwOVdjWEpub3MwYm9GMkk4Mnd3LTFoWGxjM0I0dEJ6aGJjdjBYcFdwVGFucGdYS2xOWUhhZnVGODRTOEo2ejZJU2owWVEzRGRGRXVGdUxqRUhocUpvWHpaOUhVM1BfRUhPY1drbTk4MUtfaG9fem4xdnRCOG80Rmotam5vd3JuQTR5VVU5MGZIZ2J6U2Q0RnFXZFczVnZ0elV3VGd3eTN4MzVmNkNqTE5qU09HRGNpbi1QUm4zQU5wZ0lzYXR5dDBWdFBydmd4YzVGQi1HdHhOd2lCV3BR0gGPAUFVX3lxTE12Tl8tZ1hfdklCV0NRSkJMQ0VNcGZPT0dVT2ZJbVAxbF9ITXF6bXIxeWgtb05wTFlQbEtkUWl6WHBhZVRvRW8yb1lLdDNPYmtOWHhLMzZHZ2FMMDktQVZfMUo2cEJucFpUQ0lScGJVUzBtcXJFM0hUOUstZ2c1ajBCdkstaVFjNmxVY2pLOHpN?oc=5)
-
-2026-12-07 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [singtao.ca](https://news.google.com/rss/articles/CBMilwRBVV95cUxPNXNpTmh1b29VazY4czBGSk9UdnpYYlMzc1hLaGt4WlktWGsyZjFneUgwQlg2c29yaFNHaXdWY2FTZnJGRl9DR1JCak1yTHVINXpGdC1FajF1c1l2anVxa0xtcWFQZFZyY1JmT0twTngxQ2dKRDlCTXJlbWxyQm5ZSkU4QzA5TnhyWjRDc0E4ZnVnLWVaSm5TNFdwUFp4TTZJWW1XNWFkS1JSdGdkYzVVNmp5bUlaZURfWlE3clRCeXFfakNheXZaMC1nWW1OTmMxM29NYW1QWUlmZ3czdTNFb0lKRmRnRlVBUGlnUi1FRUVidnp4T3R5TjdGbFE5S25Kd0F5eDRnb29keE5lVklFRk5OU3FSbjhTTFhqai1oWGh3Z2lMVXNpY2w5cmZXYTZpdFVFd0pBQUppLUtvYTViZXAwOVdjWEpub3MwYm9GMkk4Mnd3LTFoWGxjM0I0dEJ6aGJjdjBYcFdwVGFucGdYS2xOWUhhZnVGODRTOEo2ejZJU2owWVEzRGRGRXVGdUxqRUhocUpvWHpaOUhVM1BfRUhPY1drbTk4MUtfaG9fem4xdnRCOG80Rmotam5vd3JuQTR5VVU5MGZIZ2J6U2Q0RnFXZFczVnZ0elV3VGd3eTN4MzVmNkNqTE5qU09HRGNpbi1QUm4zQU5wZ0lzYXR5dDBWdFBydmd4YzVGQi1HdHhOd2lCV3BR0gGPAUFVX3lxTE12Tl8tZ1hfdklCV0NRSkJMQ0VNcGZPT0dVT2ZJbVAxbF9ITXF6bXIxeWgtb05wTFlQbEtkUWl6WHBhZVRvRW8yb1lLdDNPYmtOWHhLMzZHZ2FMMDktQVZfMUo2cEJucFpUQ0lScGJVUzBtcXJFM0hUOUstZ2c1ajBCdkstaVFjNmxVY2pLOHpN?oc=5)
-
----
-
-### [73歲醫生研究長壽50年！ 公開4大秘訣可預防心臟病 附一日三餐餐單晚飯竟吃1邪惡食物？](https://news.google.com/rss/articles/CBMi_gNBVV95cUxNb0RleVZJdTlicDZyUGNlVlVmTUR1S1Y0RmJiaFBZT09udGw4ejZfN3IyZWFJQ0hfWkQ0TjMySU5lM3pmWUR2U1BaZG1CdTJhUHRUcUtvTmx3Nk5TZFFRNTdxUzVGb01Yc3dNekpnM3VIZU1EeU9wbV84Z242U05YZmVseUppN0s4eTdCMjlYeWNuSUFlNkhVOHMwcC1lb015QjFFWTRnREtKaG8yZm5yeGdmRlR3ODRldU14QUs0X0RIOTgtZkIyMHpGd2ZadDZrZkUyWUJWZURiWmR1WjVoRGRYcl9PaktvLW80M0NvR0JFR3gwMW00OEhfOThzTnFsTUJveXV3U3ZsT2xtb2dMekx2VGlTLURjTnUyOTNZMzBPTTZiQWRNY3d4ZGltbnktQndra3gwUmRzZDExNnJJdi1QRE1EVEJrMk9sWFNtNUtFTVl0ZlpjNDJoR0VyUXo0T0xkRFdvakNOMzZvNDY4cUVvTjJYXzBwRHRPeVBHczFEXy1yLXZ5N0ljZ3ZXVDdoaU1Jd21uMG9qNldsWUs5c3p6N2JCVVJlWDNMVGNzcHBERFd2TzE0amJla0pRZVNzNjJ5SVBjMG1ybmtQNDNnbUNDRXg3aDk2YzgyZ0FzMTlIblJ3TzRzV0JHZ2NwNG9VSnV3cXVDYW56UTF0cGc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMi_gNBVV95cUxNb0RleVZJdTlicDZyUGNlVlVmTUR1S1Y0RmJiaFBZT09udGw4ejZfN3IyZWFJQ0hfWkQ0TjMySU5lM3pmWUR2U1BaZG1CdTJhUHRUcUtvTmx3Nk5TZFFRNTdxUzVGb01Yc3dNekpnM3VIZU1EeU9wbV84Z242U05YZmVseUppN0s4eTdCMjlYeWNuSUFlNkhVOHMwcC1lb015QjFFWTRnREtKaG8yZm5yeGdmRlR3ODRldU14QUs0X0RIOTgtZkIyMHpGd2ZadDZrZkUyWUJWZURiWmR1WjVoRGRYcl9PaktvLW80M0NvR0JFR3gwMW00OEhfOThzTnFsTUJveXV3U3ZsT2xtb2dMekx2VGlTLURjTnUyOTNZMzBPTTZiQWRNY3d4ZGltbnktQndra3gwUmRzZDExNnJJdi1QRE1EVEJrMk9sWFNtNUtFTVl0ZlpjNDJoR0VyUXo0T0xkRFdvakNOMzZvNDY4cUVvTjJYXzBwRHRPeVBHczFEXy1yLXZ5N0ljZ3ZXVDdoaU1Jd21uMG9qNldsWUs5c3p6N2JCVVJlWDNMVGNzcHBERFd2TzE0amJla0pRZVNzNjJ5SVBjMG1ybmtQNDNnbUNDRXg3aDk2YzgyZ0FzMTlIblJ3TzRzV0JHZ2NwNG9VSnV3cXVDYW56UTF0cGc?oc=5)
-
----
-
-### [勃起障礙恐提早4年預警心臟病 美醫學中心揭血管硬化警訊 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxPYnQxRUx4djFRQmptN1R0eEowMzJQdGI0TkEweDBVQmxiNWNmZ0g2RHBqWkhRbllDRWhxQzhDWXFuaV80MVM3QUVxQzVMdXVBN2hLNVB3Ni03czZJSlV5eFV3d1RPQkhISmVFVkN3aWJMYnlXSW1VUHRPZFI4bElpeG1TZUoyc0l6R0lMZFBoYk9RVUtnM0syMm16ZC1rT2U4dmZNLTdLNmJPbXdqNTJlSndTeFQ5TlR2di1UYTFROTFGS2tBNEVkWGJxUVFDTktfRkRudG54RERGMmhWUTI2allQMDI3Wi1venZfYVk4aF8xVkRxR3E4cHFPcUYwWXBydUFjMm1TTkxPeVphRkZMVjNoYmR2RUtCaFJPWHpnQjMzSWpGbTV3c2M4MkhwS044Q0RPNHllS0NZME5IakQwQWpaUWNMMUtpTE9hTGF1dmdtekdRb1VBWXFxTHdFQVlXTzkxQ1hPSTNWZDB5MXUwYU1YUngwQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxPYnQxRUx4djFRQmptN1R0eEowMzJQdGI0TkEweDBVQmxiNWNmZ0g2RHBqWkhRbllDRWhxQzhDWXFuaV80MVM3QUVxQzVMdXVBN2hLNVB3Ni03czZJSlV5eFV3d1RPQkhISmVFVkN3aWJMYnlXSW1VUHRPZFI4bElpeG1TZUoyc0l6R0lMZFBoYk9RVUtnM0syMm16ZC1rT2U4dmZNLTdLNmJPbXdqNTJlSndTeFQ5TlR2di1UYTFROTFGS2tBNEVkWGJxUVFDTktfRkRudG54RERGMmhWUTI2allQMDI3Wi1venZfYVk4aF8xVkRxR3E4cHFPcUYwWXBydUFjMm1TTkxPeVphRkZMVjNoYmR2RUtCaFJPWHpnQjMzSWpGbTV3c2M4MkhwS044Q0RPNHllS0NZME5IakQwQWpaUWNMMUtpTE9hTGF1dmdtekdRb1VBWXFxTHdFQVlXTzkxQ1hPSTNWZDB5MXUwYU1YUngwQQ?oc=5)
 
 ---
 

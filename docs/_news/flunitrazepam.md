@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Flunitrazepam 的相關健康新聞報導。原適應症：失眠; 失眠。; 寧神藥; 寧神藥。; 鎮靜、安眠; 安眠、鎮靜; 失眠症。預測適應症 8 個。"
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Flunitrazepam 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-25
 </div>
 
 ## 相關新聞（50 則）
+
+### [880萬人醫學分析出爐 常吃超加工食品恐增心血管與死亡風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxPaWFBNXBQMVBMVU9QdnVCREtaUG5lVWpXankxQ18wT3JmOGhEWEF1V0h5WUM2elF5empUWWppeWVRYVJ5Z0thNzRfOWRheDlvN0k1Y3M2S3dDSERETzM2WHpaOXFYVkN0aFlmb29kMDBaRmRZdUVTRXotRUhpeG1kemFxNFJJVzFNdFpWWlp3Y0VjMEJYeXg2Nlc2dmxQSlktejcyTDRsT19jV0pXMFhDQWNTNERLNmdLMUpULTlhNVlXMVVxVmZGYmpUUmZSbkdISEhyUllwVXlOdFhOZDVrWXN6Y0t0V2VkUzlmWFRLOE1XcUdnc1VzLUNhS2huTE9hdndRM3ZmZ2ZGRHA4a0pBMi1SZGR6QlBYSHQtd2tCaEhqYXBEalltdFF5M0VHYTZJbi1mdEMxRS1MWjdIR0E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxPaWFBNXBQMVBMVU9QdnVCREtaUG5lVWpXankxQ18wT3JmOGhEWEF1V0h5WUM2elF5empUWWppeWVRYVJ5Z0thNzRfOWRheDlvN0k1Y3M2S3dDSERETzM2WHpaOXFYVkN0aFlmb29kMDBaRmRZdUVTRXotRUhpeG1kemFxNFJJVzFNdFpWWlp3Y0VjMEJYeXg2Nlc2dmxQSlktejcyTDRsT19jV0pXMFhDQWNTNERLNmdLMUpULTlhNVlXMVVxVmZGYmpUUmZSbkdISEhyUllwVXlOdFhOZDVrWXN6Y0t0V2VkUzlmWFRLOE1XcUdnc1VzLUNhS2huTE9hdndRM3ZmZ2ZGRHA4a0pBMi1SZGR6QlBYSHQtd2tCaEhqYXBEalltdFF5M0VHYTZJbi1mdEMxRS1MWjdIR0E?oc=5)
+
+---
 
 ### [耶誕聚餐恐成心理重擔 英國慈善團體示警節慶飲食焦慮 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPakZpQW1WenBwcmUxal9CdzBnbVNIZTFod3hBN3A5eWsxNTI5U1N0cGpSbjRrX09LQWZMU25GSWp1cXR1YnlOdzZUekJuR3ZVdkkzU0RJUXdfcFlmZ0tOMEM0MW5feHBvSnB6RHZKclZ6dlpwR1pUcURoMTZDSnBzUWtaNVRwMGRySjhyTzFKa2ZCQ3R4cGw5V3k5VjhMVjVCRHRXTTdyS3dfTFpvX1hCdW9jeHdQTWxFQnRac2ZBSXJ2TGRMSjY5WENVcEFkMTlyVmhKb1pubzZPNFlOQmhnc1BkZ0FROEJmZ2tQeUkyVVRJdkZzYzNZejV1bS1UVHdnNk9TSDJ4THQ4YXF3OUhiZDVGUkhuV3JuSFN6ZkVrdEdTSFQ2dDN0V1VIbG56LXpwU3ZQREx0YzhnOFZiQXM2QW1mbUxVMjR0a092aEpMMGRoSHZUVWR4YXJJVVI2TlhOaEdZWV9UWmw?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [台灣公益新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
-
----
-
-### [熟齡女失眠臉凹？醫揭凍齡關鍵](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LZzBoYXFvUEF0enB3N0VVUlBydXl6cUZVeVFMbk9mNzEybEFGUG5RWUtIcVRRa1NvYmhKQ1JzODM3X3lLZUlhck5TTUZvVGd0Y1V3bw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「失眠」→ 原適應症</span>
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LZzBoYXFvUEF0enB3N0VVUlBydXl6cUZVeVFMbk9mNzEybEFGUG5RWUtIcVRRa1NvYmhKQ1JzODM3X3lLZUlhck5TTUZvVGd0Y1V3bw?oc=5)
 
 ---
 

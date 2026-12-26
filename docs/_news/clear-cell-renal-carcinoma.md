@@ -3,9 +3,9 @@ layout: default
 title: "腎癌 (clear cell renal carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。28 則新聞、6 個相關藥物。"
+description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。27 則新聞、6 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 腎癌 (clear cell renal carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>28 則</strong>相關新聞報導，6 個相關藥物。
+<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>27 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（27 則）
 
 ### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
 
@@ -257,14 +257,6 @@ last_modified_at: 2026-12-25
 2026-11-28
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWa2UybThBNnI2QW1kQk12VjhyWmlCX3d5ZF8yUXFXRTFFVFhfQ083T19KclFSNEdCS20yblBVc3l6b0c5Ty03TXowcmRLaHZ1aXc?oc=5)
-
----
-
-### [美國15歲高中生用AI預測腎癌轉移 準確率達九成獲登全國醫學年會](https://news.google.com/rss/articles/CBMiygJBVV95cUxPV0tMeU1oY0hldFNydWZRZHBkZGlSNWpSNGxnWVFaYTc1bXdGVUI5UXVKVDFBS3dqQUNFRWZNRXhBbVVScnVubmQyVHpabnI2QWNQQS0xZUpmYU5uQWp2TjVwc0E0bllyUkNWRnFCd1ZCM2ZaeTZpQ0RMUHppVFp6ekVCSzd6M3E0ZFpLT1NiUkFSU1RTcFpMLVpUSHVLRWsyVENmMjE1Y29VTGx5Wm5NQmJVdFhFNjJBYllKbDJCMFZMeU9UbFlsQlFEbk5mM0I4Mld4clNmXzNCUFk1TG96aXhzWFBKbm1qY2lEczR6NU5iOE1UZ2dKNFhjdlphNG90Z0trVTJhMWxXQUNwT21heVhJZk9wWEhxRlJTVGtPTVFrdFYyb19ocmI4cmx4RVotc1d5aUpVY1l5bG5oU2VnTDFqLWI3cEpWS1E?oc=5)
-
-2026-11-26
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiygJBVV95cUxPV0tMeU1oY0hldFNydWZRZHBkZGlSNWpSNGxnWVFaYTc1bXdGVUI5UXVKVDFBS3dqQUNFRWZNRXhBbVVScnVubmQyVHpabnI2QWNQQS0xZUpmYU5uQWp2TjVwc0E0bllyUkNWRnFCd1ZCM2ZaeTZpQ0RMUHppVFp6ekVCSzd6M3E0ZFpLT1NiUkFSU1RTcFpMLVpUSHVLRWsyVENmMjE1Y29VTGx5Wm5NQmJVdFhFNjJBYllKbDJCMFZMeU9UbFlsQlFEbk5mM0I4Mld4clNmXzNCUFk1TG96aXhzWFBKbm1qY2lEczR6NU5iOE1UZ2dKNFhjdlphNG90Z0trVTJhMWxXQUNwT21heVhJZk9wWEhxRlJTVGtPTVFrdFYyb19ocmI4cmx4RVotc1d5aUpVY1l5bG5oU2VnTDFqLWI3cEpWS1E?oc=5)
 
 ---
 

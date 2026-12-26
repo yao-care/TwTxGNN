@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Clomipramine 的相關健康新聞報導。原適應症：憂鬱病。預測適應症 8 個。"
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Clomipramine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Clomipramine 有什麼相關新聞？">
-<strong>Clomipramine</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Clomipramine</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（20 則）
 
 ### [女性ADHD平均晚男性5年確診！常先被誤診成焦慮症！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
 
@@ -240,36 +240,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
 
 來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU16OFBpVEg0U2tPVmNhdXBhTXNVMVI0MGJfSUNwc2ppNkhzSVVKUXo2OVBUZGVwYS12M1UyRWdEY1plM1pYUm5kZkgzYjZiSHdlSlpLX1B1am12YXBnSFo0c2NETUZxeUtHcnNTM0xJRVpWTmU1MDJKSTAzTTZFTmFMcVR4TlpCUndSR2RNdVYyVVRj?oc=5)
-
----
-
-### [選舉焦慮症上身！ 精神科醫解析６大減壓方式助情緒調節](https://news.google.com/rss/articles/CBMiUkFVX3lxTE04UXdBbDBQWE9iQkIxRzBZLUNWQXp5Rkw2dmNkMF9JUTVVaGFVeVFra0V1MlhNYjRvczdMOGFNNEdmWmxlcGs5Vy1BeFNINUt1b0E?oc=5)
-
-2026-11-26 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE04UXdBbDBQWE9iQkIxRzBZLUNWQXp5Rkw2dmNkMF9JUTVVaGFVeVFra0V1MlhNYjRvczdMOGFNNEdmWmxlcGs5Vy1BeFNINUt1b0E?oc=5)
-
----
-
-### [過動症不一定都是坐不住！2種患者超容易分心、忘東忘西 不是太粗心 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aci1rOGNaLUQxOVl1cWVSZkFWaGIzX2gzMzRXV2NDLUwtZW8yclh6VTFZNHhnS0xzRm9FQzgxLWRsSTFxVk4zNDR6T2NpblFmTXF3?oc=5)
-
-2026-11-26 <span class="news-indication-tag">過動症</span>
-
-<span class="news-basis">對應：「過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aci1rOGNaLUQxOVl1cWVSZkFWaGIzX2gzMzRXV2NDLUwtZW8yclh6VTFZNHhnS0xzRm9FQzgxLWRsSTFxVk4zNDR6T2NpblFmTXF3?oc=5)
-
----
-
-### [確診前大腦就有跡象！史丹佛醫學院用 AI 找出 ADHD 與焦慮症三種腦型，有望成早期介入指標 - TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVBHQ3czSHlieUZ2cEJrR3cwbUNmNVNjSmRsQWIzVkh2Q2JiUVlGYVRVWWxwdy1OeVpuOU5fejA5RkpFZ1RxaTBuekhoZ0JNanlCeVU3enAxblk0WGt1MV9aVTJfVHc1Ty1RLVNTLXBxNUNKMFlUV3VORG4wZFpVeUJrcExNTW9udnh6YTdNQTZFZzg?oc=5)
-
-2026-11-26 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
-
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVBHQ3czSHlieUZ2cEJrR3cwbUNmNVNjSmRsQWIzVkh2Q2JiUVlGYVRVWWxwdy1OeVpuOU5fejA5RkpFZ1RxaTBuekhoZ0JNanlCeVU3enAxblk0WGt1MV9aVTJfVHc1Ty1RLVNTLXBxNUNKMFlUV3VORG4wZFpVeUJrcExNTW9udnh6YTdNQTZFZzg?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "痤瘡 (acne (disease)) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "痤瘡 (acne (disease)) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
+description: "痤瘡 (acne (disease)) 的相關健康新聞報導。3 則新聞、2 個相關藥物。"
 permalink: /news/acne-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # 痤瘡 (acne (disease)) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="痤瘡 (acne (disease)) 有什麼相關新聞？">
-<strong>痤瘡 (acne (disease))</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
+<strong>痤瘡 (acne (disease))</strong> 目前有 <strong>3 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（3 則）
 
 ### [Alumier Labs痤瘡潔膚凝膠更新產品資訊與臨床使用指南](https://news.google.com/rss/articles/CBMisgJBVV95cUxQeTgza1VNbmlJUTRQZmRFM0prMHhUUVpEWVNIdFZCOFFBNnJPQXAxS0JhbFNwb09KT2VBQ2J5NWZ0ZlBKRW1iUDdSXzdsMHBONVNqZTdoVFJsOUVpS0R3dmFBS3IxZlp2S3VhdGhEcVR1czl6QUJyNmF2MjZGQ3dCeG5Gb3VDeUhkem1MSU4wZEQtbE01X185NHBSM1NRMC1VcUlid3BvV3FHQWF4RUhLODNuRF9SRUg5c0k1SUlZSEsxbG1ZZlJIYjNwN2xjY3FNZlR5MzZkQjJBWXhZaGtDbi1SRnNWck1qOU9lZ1ZOWEdmMDlkeElvQzN2b01XSldzRDAtWGFfNDVjbldoT3g2dl8zeTl0dmpJLVhMYXBILTJOMnNHZUIyeFNpcW9PcXVOcnc?oc=5)
 
@@ -61,14 +61,6 @@ last_modified_at: 2026-12-19
 2026-11-30
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Zi1VX1ZnWHRLVGQwRlZvTlAzb1BlcDlMa2JfMEkyaU9ZVVZiSXdRUWFjZWhINFpwdWM2Q3B0NjVIZEU5Vk9nTzh5Mkt2T3gtcE4xWkdXODhaMXktZjN3c0puRGg?oc=5)
-
----
-
-### [討論牆 | 天氣熱眼角膜長青春痘 眼科醫揭嚴重恐失明 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UZHpnTUEya0NnUERfLWp1V0FHNk1xTTdJQUMyWHFDdnU3S1Fta18tRkx6VHhXcTJTRl81TUlBYVl6QTBVOHNyM2lkT2dReG5ZNENVNjl1WEx0aTFtMmN5RXRkaTI?oc=5)
-
-2026-11-26
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UZHpnTUEya0NnUERfLWp1V0FHNk1xTTdJQUMyWHFDdnU3S1Fta18tRkx6VHhXcTJTRl81TUlBYVl6QTBVOHNyM2lkT2dReG5ZNENVNjl1WEx0aTFtMmN5RXRkaTI?oc=5)
 
 ---
 

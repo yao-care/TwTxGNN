@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dupilumab 的相關健康新聞報導。原適應症：1. 異位性皮膚炎：可用於治療患有中度至重度異位性皮膚炎且對局部處方治療控制不佳或不適合使用該療法的...。預測適應症 9 個。"
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Dupilumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Dupilumab 有什麼相關新聞？">
-<strong>Dupilumab</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Dupilumab</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（19 則）
 
 ### [8歲兒氣喘停2年突發作！媽認「從沒洗過」　打開驚見都發霉了](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BQ3h2Zjk3SjhKYl9TbDJqRjNZdUtGdEVWbENRNXRJSWx0RWRhOXdZd0JtenFiYUo5VVVWU1NCYTBfekc2d1ZHdDItcXozSElM0gFPQVVfeXFMTWlhS0g1OHNBYjRRRkpVc0syTXNfVnRDZ0lfLTBYVXJFV20yN2NWcDU3MkFHUGI2ZHZlMU04dEdocExaTU1TUVVNSlBmUlZvcw?oc=5)
 
@@ -231,16 +231,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbFRvOTlLSENnempnRDJIOUdHMmYzX1p1UUhqeGVnV1lqQ0pyNzZsMGgzQlA3MFJfZkhfRE9qT1NXRW0taWwxNUJEMEpVTGxM0gFWQVVfeXFMT3pkSkhyQ3dmY0JLdVUySnRXbjI5Um5SSGtaVjhKM2JIenRzZjRrTUxiRXptUTFoV0NXS1NLekdjYW9ucnZGbVhvanVKeW1VTlpPVUpZdXc?oc=5)
-
----
-
-### [沒喘不代表氣喘好了！ 醫揭只靠救急藥風險 恐造成肺功能不可逆損傷](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fbkg0WWhmSzRxQWVrM0VEMENCSHR3M1oyQjFENjkyZDM3MDZqbWdQdHRXZk1RaG8zeEIxNXdoVGFWNG1VbllhWGlaYmpENF9JZV9OcDFWU2pGSENi0gFiQVVfeXFMTU91TjhrWFNVeW9RQkVZeWdpcWtMaFBDdnZrYnZJcTEwNEUwLVZXQ3VfdU9POU00WlVkU0UzaW1GbC1pR0N5djNwV2tWSFMyYVNrY3BsaXZqVHNXUTkzYzNWX2c?oc=5)
-
-2026-11-26 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fbkg0WWhmSzRxQWVrM0VEMENCSHR3M1oyQjFENjkyZDM3MDZqbWdQdHRXZk1RaG8zeEIxNXdoVGFWNG1VbllhWGlaYmpENF9JZV9OcDFWU2pGSENi0gFiQVVfeXFMTU91TjhrWFNVeW9RQkVZeWdpcWtMaFBDdnZrYnZJcTEwNEUwLVZXQ3VfdU9POU00WlVkU0UzaW1GbC1pR0N5djNwV2tWSFMyYVNrY3BsaXZqVHNXUTkzYzNWX2c?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE45Zlo3bklOb0xMNlAyR0dYYnFiZ180VF9NTTZibzMtOEFBZDJpWFRDTVM1d1kzUmNnTzljU3BKT2dLcEpQaHFWWlpjY1dZSVR00gFWQVVfeXFMTUJ1RkRIX3ktWGY0VDVqM3pZUTBrOEw2aVdTSlp2RmJqV1dkQXZ0UC1aSTlFQnJES2hnMjItaVJ3Zl9UMzFzbjdWeWpfUmJaSm1SV2t6SEE?oc=5)
 
 ---
 

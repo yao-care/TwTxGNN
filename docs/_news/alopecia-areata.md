@@ -3,9 +3,9 @@ layout: default
 title: "圓形禿 (alopecia areata) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "圓形禿 (alopecia areata) 的相關健康新聞報導。24 則新聞、5 個相關藥物。"
+description: "圓形禿 (alopecia areata) 的相關健康新聞報導。23 則新聞、5 個相關藥物。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # 圓形禿 (alopecia areata) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="圓形禿 (alopecia areata) 有什麼相關新聞？">
-<strong>圓形禿 (alopecia areata)</strong> 目前有 <strong>24 則</strong>相關新聞報導，5 個相關藥物。
+<strong>圓形禿 (alopecia areata)</strong> 目前有 <strong>23 則</strong>相關新聞報導，5 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（23 則）
 
 ### [頭皮突然出現圓形禿斑別只怪壓力！免疫系統恐攻擊毛囊 眉毛、睫毛掉落也須留意 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
 
@@ -217,14 +217,6 @@ last_modified_at: 2026-12-25
 2026-11-26
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WV0RtUV9QZ09OVXR0ZnpiM2tRZEJfOTZQQkE1NlJUVWVZYWtRbTQ5V21NQzR3bHRkUFBrWE5Lal9icU05Q1pobzAtQXBWampKeVBCWW9ORzlmV215Rnl5ZEEzcTI?oc=5)
-
----
-
-### [韓菲《媽祖在人間》親吐與媽祖奇妙緣分 喬湲媛為戲真剃「鬼剃頭」拚了](https://news.google.com/rss/articles/CBMikANBVV95cUxPYTVuRDl3SzFjVm9DLWRWVk9rWUxUbHh0STRvaFVaTHRiQVZidU1YM0otbmdDdWpRY2xoMFRMS2xfbHJFYjhrVTRTTnBZZTRpZGpKMXlYUFR5OHVZamFnWDUwcTdZc1dUV2IxUkZRWERITmpyRXVDX3QzWW1obWpyWldLbC1mbi0wcm9OTzhhbHpObUVXbzdraG93SUlDS0Z1cEdQcDVIUElUQ3hqNDFwQVNpbzNPbnE3VGFDZmxGUk1EamdUS3NSd183NmkydEh1elVtRGVZX3B1RTdmRlQtWWd1RWkyOHhMTjh0eXQ4VWRESUlJUnM3ZklYSHk2NHM2R0Y2Y1lPbmctTGZjQ1hSek5Id0RMSEN1aFRVMDc5eld6MlhjYkR6VVJBUTlLYW04a1IyaUotSzBSajFXLWhmbmNWQXpSNlBLMUdnbzB5ZVFnWWZmVndMUGFCNVZPYUpEcmRFUlRoQnc0S0ZRYUJPQy1kQ1VUOUhKdWk2Slp6N2tPSDhwWEJudkFQM25HV2Yw?oc=5)
-
-2026-11-26
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMikANBVV95cUxPYTVuRDl3SzFjVm9DLWRWVk9rWUxUbHh0STRvaFVaTHRiQVZidU1YM0otbmdDdWpRY2xoMFRMS2xfbHJFYjhrVTRTTnBZZTRpZGpKMXlYUFR5OHVZamFnWDUwcTdZc1dUV2IxUkZRWERITmpyRXVDX3QzWW1obWpyWldLbC1mbi0wcm9OTzhhbHpObUVXbzdraG93SUlDS0Z1cEdQcDVIUElUQ3hqNDFwQVNpbzNPbnE3VGFDZmxGUk1EamdUS3NSd183NmkydEh1elVtRGVZX3B1RTdmRlQtWWd1RWkyOHhMTjh0eXQ4VWRESUlJUnM3ZklYSHk2NHM2R0Y2Y1lPbmctTGZjQ1hSek5Id0RMSEN1aFRVMDc5eld6MlhjYkR6VVJBUTlLYW04a1IyaUotSzBSajFXLWhmbmNWQXpSNlBLMUdnbzB5ZVFnWWZmVndMUGFCNVZPYUpEcmRFUlRoQnc0S0ZRYUJPQy1kQ1VUOUhKdWk2Slp6N2tPSDhwWEJudkFQM25HV2Yw?oc=5)
 
 ---
 

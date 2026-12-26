@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Avelumab 的相關健康新聞報導。原適應症：轉移性默克細胞癌 (Merkel Cell Carcinoma)；併用 axitinib 用於晚期腎...。預測適應症 9 個。"
 permalink: /news/avelumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Avelumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Avelumab 有什麼相關新聞？">
-<strong>Avelumab</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Avelumab</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/avelumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（28 則）
+## 相關新聞（27 則）
 
 ### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
 
@@ -311,16 +311,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「腎癌」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWa2UybThBNnI2QW1kQk12VjhyWmlCX3d5ZF8yUXFXRTFFVFhfQ083T19KclFSNEdCS20yblBVc3l6b0c5Ty03TXowcmRLaHZ1aXc?oc=5)
-
----
-
-### [美國15歲高中生用AI預測腎癌轉移 準確率達九成獲登全國醫學年會](https://news.google.com/rss/articles/CBMiygJBVV95cUxPV0tMeU1oY0hldFNydWZRZHBkZGlSNWpSNGxnWVFaYTc1bXdGVUI5UXVKVDFBS3dqQUNFRWZNRXhBbVVScnVubmQyVHpabnI2QWNQQS0xZUpmYU5uQWp2TjVwc0E0bllyUkNWRnFCd1ZCM2ZaeTZpQ0RMUHppVFp6ekVCSzd6M3E0ZFpLT1NiUkFSU1RTcFpMLVpUSHVLRWsyVENmMjE1Y29VTGx5Wm5NQmJVdFhFNjJBYllKbDJCMFZMeU9UbFlsQlFEbk5mM0I4Mld4clNmXzNCUFk1TG96aXhzWFBKbm1qY2lEczR6NU5iOE1UZ2dKNFhjdlphNG90Z0trVTJhMWxXQUNwT21heVhJZk9wWEhxRlJTVGtPTVFrdFYyb19ocmI4cmx4RVotc1d5aUpVY1l5bG5oU2VnTDFqLWI3cEpWS1E?oc=5)
-
-2026-11-26 <span class="news-indication-tag">腎癌</span>
-
-<span class="news-basis">對應：「腎癌」→ 原適應症</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiygJBVV95cUxPV0tMeU1oY0hldFNydWZRZHBkZGlSNWpSNGxnWVFaYTc1bXdGVUI5UXVKVDFBS3dqQUNFRWZNRXhBbVVScnVubmQyVHpabnI2QWNQQS0xZUpmYU5uQWp2TjVwc0E0bllyUkNWRnFCd1ZCM2ZaeTZpQ0RMUHppVFp6ekVCSzd6M3E0ZFpLT1NiUkFSU1RTcFpMLVpUSHVLRWsyVENmMjE1Y29VTGx5Wm5NQmJVdFhFNjJBYllKbDJCMFZMeU9UbFlsQlFEbk5mM0I4Mld4clNmXzNCUFk1TG96aXhzWFBKbm1qY2lEczR6NU5iOE1UZ2dKNFhjdlphNG90Z0trVTJhMWxXQUNwT21heVhJZk9wWEhxRlJTVGtPTVFrdFYyb19ocmI4cmx4RVotc1d5aUpVY1l5bG5oU2VnTDFqLWI3cEpWS1E?oc=5)
 
 ---
 

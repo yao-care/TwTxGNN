@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sodium carbonate 的相關健康新聞報導。原適應症：無菌製劑輔助劑(鹼化藥)（唯一單方原料藥許可證「展旺無菌碳酸鈉」，2023-06-30 已註銷）；現...。預測適應症 6 個。"
 permalink: /news/sodium_carbonate/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Sodium carbonate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Sodium carbonate 有什麼相關新聞？">
-<strong>Sodium carbonate</strong> 目前有 <strong>30 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Sodium carbonate</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -32,14 +32,14 @@ last_modified_at: 2026-12-22
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 過敏性休克</span></li>
 <li>food-dependent exercise-induced anaphylaxis</li>
 <li>obsolete neurogenic bladder (disease)</li>
-<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 乾眼</span></li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 乾眼症</span></li>
 <li>ventricular tachycardia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/sodium-carbonate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（30 則）
+## 相關新聞（29 則）
 
 ### [英國近200隻狗疑吃鮮食罹乾眼症 獸醫眼科醫學會展開調查 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPSFZKYnFsZENKd0ZWdUNuUTRtTzFrUzg1ckdHcFB6SWFyME1sR215WlNxU2lRMGJ1Rzd2Q3JLeEFwRGVKZlpQWHYzVW9zdF9LVmhvSmZHV2t6QS1UVmlKZU1WQ0FrbURPcGhhVDRSZ1I4b0VsRVhpZG5tZlI0X25jVDgyUEx3eHZ3RlFxc0lTUW8zM19mY2JsNjdobGt5OWdkM3FZazVRTzBGTmU5QUQ3SjJwX3F3SlBjUlZTbE12ZDNtNHpCOVRYNWVaU19HWHhrMkhOUFMyb3VkY0FGN1dvWURhekh2dHd0T21pNWx2c2tOaVRwbnN0X3ZhUjB2UFpYSFpiRUcwbDVLSzBZOTdxNDFjWHNZRVJ3TEdubGt2OWw5YWJZQUlaWFU0eFdrZjJ4RkEySXBQTUFLQU9GVi1TZm5PODd5aWo3Mm43SzlySmxaT1cwR05aZU1lRXVzWFZqLVc0UEFWVTJFSW55?oc=5)
 
@@ -329,16 +329,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Z21FV0JLdVdOVVpxTWFvd0lnbTNtTE5peWM4SFRtdGloY09iYkx6Q0VZWmhFX3VlTnBWVFdPRzg4Z1FZX2ZrQ2N0TngtWW5FUFE?oc=5)
-
----
-
-### [夜間眩光、熟齡老花、乾眼都會影響視覺品質 眼科醫師：視力矯正應先完整評估個人眼睛條件](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XeUpkM3NLS0FDTk42dVEyVnNiUWFfVnFMR1BXQ0R2amhaRlNuQ3RCRmYtRm9fdzFSMFNaeUpVU18xdURHSEVwSzEtZGFSRE1YZG54QQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">乾眼</span>
-
-<span class="news-basis">對應：「乾眼」→ 預測適應症「dry eye syndrome」（L5）</span>
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XeUpkM3NLS0FDTk42dVEyVnNiUWFfVnFMR1BXQ0R2amhaRlNuQ3RCRmYtRm9fdzFSMFNaeUpVU18xdURHSEVwSzEtZGFSRE1YZG54QQ?oc=5) · [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBBSG1HYzU2bHhfd2h1OC1sZGRDVXFHSTcwWjMxNkZpZTBPT1l0RWYybXZkaHFHTlZoRXhLUXdCckwwQQ?oc=5)
 
 ---
 
