@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisone 的相關健康新聞報導。原適應症：濕疹或皮膚炎; 急慢性濕疹、皮膚炎、嬰兒苔癬、蕁麻疹、中毒疹、凍傷、乾癬; 濕疹、感染性皮膚炎、過敏...。預測適應症 9 個。"
 permalink: /news/prednisone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Prednisone 相關新聞
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [自由時報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+---
+
+### [軟骨磨損只能換人工關節？醫解析「退化性膝關節炎治療新觀念」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Nk5nbHhDRkpzSjlPWTZvd0pkX0RDTDJqaHBRRW1ETDFKT01CM3pKTkUzVm5IMXVvLUIxREdHQklpcy1QSUNVRVVsTVlhTEFCbm9GSG9Pck83bFlKb3djaUNHZFhuUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [民視財經網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Nk5nbHhDRkpzSjlPWTZvd0pkX0RDTDJqaHBRRW1ETDFKT01CM3pKTkUzVm5IMXVvLUIxREdHQklpcy1QSUNVRVVsTVlhTEFCbm9GSG9Pck83bFlKb3djaUNHZFhuUQ?oc=5)
 
 ---
 
@@ -314,6 +324,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [髖關節發育不全變關節炎！ 該保髖還是換人工關節？](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV0dmU3dsbU9pUVZhdVl2SHVnZTI1RnprdlNzS0tUMHZYV3FJNlFWaEpWSU5ROWNOZVR1cFRUSkh0ZjNXZVBtRFRhZ2h3bGR6?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV0dmU3dsbU9pUVZhdVl2SHVnZTI1RnprdlNzS0tUMHZYV3FJNlFWaEpWSU5ROWNOZVR1cFRUSkh0ZjNXZVBtRFRhZ2h3bGR6?oc=5)
+
+---
+
 ### [乾癬惡化如燒燙傷 生物製劑助男重拾行動力](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4TFh1UkhZOUtxdDZ1Wk4zZkdoaGd1d3gxUkJSbERxbUVZdUR4ZVVzbWd4SzZfRTUtT0RGMDJ5YzRSTTY1T2UxUzVTTQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">乾癬</span>
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbExReDY0N1JkM2M4OXFJcXZvc0RKQlhTTHB3VHp0bVVJN2JZWTZ1SkRrZk55X0I0NlBCVXBzeV83czR0bUpmU2NqZXlOdFA1dThpVWlFMkNvb0pyQVY5ZVM1MHZLQzVVd2RVWDNKTzUyLWZDNERWUVJGUklHMVB1QXpjTXgta1hkUTAzazZFaGtNMFB0S3RyNi12MmRXbFlQTjVQWFk5RE5LUWFHSzFlTUQxbmwwTnJtaTVna1FKTV93V1NMQmUxX0hYRjZRcjNrQXk0ZFptNURoVWFUNnI3SHdkWmlISm9rbS1ibnBsQU9DY193bUhCR3dIRm0?oc=5)
-
----
-
-### [濕疹、乾癬為何總是復發？科學家揭開皮膚腺體的「祕密防空洞」](https://news.google.com/rss/articles/CBMibkFVX3lxTE5SQzRSY0Jia3dxcDlyeEVXQ3B2QXo1bVBvUGY5WVJjM2RXY3FiRHUwR3EtbXQyOTQ2UXhkWlZBeWNmYmJWX0ZTT1l1RnJKc0pmUnAzczdwT0VkQUh1ZGZ5bGlBUk1OODJZVDFQQ0pB?oc=5)
-
-2026-12-13 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">濕疹</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症；「濕疹」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5SQzRSY0Jia3dxcDlyeEVXQ3B2QXo1bVBvUGY5WVJjM2RXY3FiRHUwR3EtbXQyOTQ2UXhkWlZBeWNmYmJWX0ZTT1l1RnJKc0pmUnAzczdwT0VkQUh1ZGZ5bGlBUk1OODJZVDFQQ0pB?oc=5) · [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5haFRnTXdRUUxTVXVZcHN0c3JvQ2pkSl9zVUZCanBXTHJYbS14dlU3UjByb3pSbEtyTGl6Tm9ranhNX0V0dl9ENkVNX1J5bWMxeG4zTG5QVUxMTl94bllv?oc=5)
-
----
-
-### [Sick問識答｜骨科醫生拆解 退化性膝關節炎4大常見症狀 非老人獨有！1類人退化特別快 - 晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [晴報 Sky Post](https://news.google.com/rss/articles/CBMi6ANBVV95cUxPMGQ0NkQ5c0JUV2UzZmdGeTFjV1VQOFo0OXFFcEJpZlNNOUNxMk9tMW8xdFdYa0VzZmdWTVgwWEZGMmYwYzlDTmhxUGVUOGo1QTNnNF9hOTg1NFhIZXpnRF9lWHJGNEtEYjlxTF9EY1Z5UDdVRjhGVjRIRDJvcE8yb1BHRElCeW04TWZMZTR6UWJ5Ymhrc3BQT2hXd1VKaHE0R2ZoUXdHcG4tRXVSalhjR2ZaYTR0RjJ0bVV5cDJQaWw4WWlETUtTMlh5S1ltQkY2aTktSzBna3ptRFhRejBKVzN5dWx1N044WXBfMGxQd2Y3WWVKY3BNaUpUWmtRYmpiSHl6LUUydW1nRlNNTTRPSEhoR3FYSzZDdWF0RTRxVi10Yk4xS0dOWWFwRmt5YmpJY1QwcnhOSHNkTlNWVVZlWkZ1UUNUWTBtbVZMdk14Z2tub3BLNDRXQ3hFMk40MGJMNmFFb19jaWlRUGxpMzVvZkNiOEpMUVZacno1WmFCeEplUnpoVkpiUjZSV24xbV9hdUdlMmxTbTFYenZSVlVWMWpUOGd6YzlCaVRUOEo4V25UdmRQOVlZRkRLU2x6NG42VWRITjl2dklYc1gtNDhqZUpHT0lZRU1JTEtkY3Q2VUhOX3ljN0J1Yw?oc=5)
 
 ---
 

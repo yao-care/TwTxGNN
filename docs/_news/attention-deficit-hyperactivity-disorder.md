@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞"
+title: "過動症 (attention deficit-hyperactivity disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "注意力不足過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。7 則新聞、9 個相關藥物。"
+description: "過動症 (attention deficit-hyperactivity disorder) 的相關健康新聞報導。8 則新聞、9 個相關藥物。"
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-26
 ---
 
-# 注意力不足過動症 (attention deficit-hyperactivity disorder) 相關新聞
+# 過動症 (attention deficit-hyperactivity disorder) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="注意力不足過動症 (attention deficit-hyperactivity disorder) 有什麼相關新聞？">
-<strong>注意力不足過動症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>7 則</strong>相關新聞報導，9 個相關藥物。
+<p class="key-answer" data-question="過動症 (attention deficit-hyperactivity disorder) 有什麼相關新聞？">
+<strong>過動症 (attention deficit-hyperactivity disorder)</strong> 目前有 <strong>8 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「注意力不足過動症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「過動症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [專家籲正視自閉症與過動症兒童飲食挑戰 ARFID非單純挑食 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPbXpYYkdFT3V2b09oZFpDT2Z0VDFpdERjdzlaU2h4OUxsTkNVM1FpSUxYOFNaSzRVSU5tWGp2cnJKRzdrQi1NTXZIUXR6UWhpLXZ4MWZ2eUN0WGZKQTh5T01KWnRJS3duaGhIYWJLLTRBVlBmUjJoeVNFSVNiM2hMRzcwLXNhaWptZlZZMHRBTWNRQ2dyckl6Z2liZkcwdmtHRTZlQkR2X2lMTGMtbkNPWnF4ZmVFU1BJNE11MFZNZ1pIWnNINmltbmxQeTFRU09odjd0QUtSaGNDWWtOenE3SUtMSnMwRUVsUmYweDA3MzZQS3BBeUdVSWhPb3VxWVhEYU9vRVI3T1hpNk9FMXdPbEdTUG13YXB3bDFqcWxNcXhKVGlmQlNhbC1ITGg4RU5keU4yY0REUjUyMk5ncC1iLTZMQ1RFZE1OT0hXdWk0M1d1Unl5UFNOUFRyTlF6MlI0NElz?oc=5)
+
+2026-12-25
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPbXpYYkdFT3V2b09oZFpDT2Z0VDFpdERjdzlaU2h4OUxsTkNVM1FpSUxYOFNaSzRVSU5tWGp2cnJKRzdrQi1NTXZIUXR6UWhpLXZ4MWZ2eUN0WGZKQTh5T01KWnRJS3duaGhIYWJLLTRBVlBmUjJoeVNFSVNiM2hMRzcwLXNhaWptZlZZMHRBTWNRQ2dyckl6Z2liZkcwdmtHRTZlQkR2X2lMTGMtbkNPWnF4ZmVFU1BJNE11MFZNZ1pIWnNINmltbmxQeTFRU09odjd0QUtSaGNDWWtOenE3SUtMSnMwRUVsUmYweDA3MzZQS3BBeUdVSWhPb3VxWVhEYU9vRVI3T1hpNk9FMXdPbEdTUG13YXB3bDFqcWxNcXhKVGlmQlNhbC1ITGg4RU5keU4yY0REUjUyMk5ncC1iLTZMQ1RFZE1OT0hXdWk0M1d1Unl5UFNOUFRyTlF6MlI0NElz?oc=5)
+
+---
 
 ### [《ADHD大腦解密》注意力不足過動症實用圖解指南](https://news.google.com/rss/articles/CBMid0FVX3lxTE9pRXdXbm1qYlVnM3RJOWtDT1pCb21mN05iYmtVa2VGY0dMTEpBUjR2TWVobkRGbVJabmJXVHEtMVZZcE1wVnU0anhLc011eFB5VjNNalpvU1BzSnk3U19ySm4ycF82RjdxcFZvQk1CZTdkWGFhN1Zj?oc=5)
 

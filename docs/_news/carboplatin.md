@@ -104,6 +104,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [卵巢癌症狀隱匿難察 醫：便祕腸躁症莫輕忽](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VYmdkbVR3djhmLWhRa0h2dk1HR0pyVmxENm9GYW83MkVRaXJvU1lERGF5S1kzN1RwNThqV3QxemRUblRUQUpvWEpJOGRGS0NocFpF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VYmdkbVR3djhmLWhRa0h2dk1HR0pyVmxENm9GYW83MkVRaXJvU1lERGF5S1kzN1RwNThqV3QxemRUblRUQUpvWEpJOGRGS0NocFpF?oc=5)
+
+---
+
 ### [50歲後突便祕、腸躁症醫：卵巢癌重大警訊- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNUZ4T1hEWVY1M1ZMQ3ZxNE4tblpYa2h1bm5WRWRrTU13aTlBbFFFdFlsaFRHSWgyVzdWbjUyQlBkR3lWc2V0TThLQ2k4LUNOWVVYOFpHbEZEX01WcmhONTQ5MnctWTZVd1IxamJn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">腸躁症</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi-wJBVV95cUxOUlVfUW5HR0NHSTZ1M2FKWG11eFAtQVVKQ1d3c0dGLVVZVldkMGRWT3VERmZHU1g3eXBKTG9SSG9pd1BOOGZFaG1ZMUpXa3RVak9LOS1kOXRLZXhVYUFPWS1kd0JZYXVrUXZPWFEzWmppX3VtNzM4TnBSX21tUkVhM0ZnWDRJWGwzLW91NEMxOXBwRnNjRVBCelFta0cybXd3NU9RZ2o3cFYyVlRoODFQZXlsOTRSVUZncEtjbjZmYWdVaUl3SDVhcktJTHBCX0o0Q2FPQzlWbnV2NkZXM1BGalhqMnBJREU5aUpsdTU3alREejJFald2WU9acUFHVTJ6OUk1ZXVOWWVIZHk0OHNXN2x6Sm5xSUF5Q1JlZFd3OG1ZUnpjbU1yamNJd0ViS3RheFNvbnVndnVWaG04U0c5VXdQTEdLWnh1NWhTdDBQU1NabnBWczRPQ2NmekNWWVRvdm9rR1k3MDEwanl3WGdJTWJuczhKSXo5TW13?oc=5)
-
----
-
-### [UCLA攜手病友團體獲1490萬美元資助 啟動全美大腸癌血液篩檢研究 - LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxNN0V3VG83T05PNWI4WGN5ZGV6aVFaR3FvcTZYMk5zQmI0WWY1Y3dHUnZPRFBvUE1oZkdJbUFidkNiR2NhSFhJdWRXaVRGaVZmbUhPRlhzVDRxeDFMZlAwMUo4N0tLUVB6ZDRVYjMtTmQ3dE9ZbE43blhzdEhHenVybndQSWRFMDdtTHUzRmV2T1lOUGs1NGZkVktsWjI4RFZyWXBzR1pvSkg0QVYxRUdWdk9hR1JJS2ZIRThZNVhYWUpXbG53cDA4ckRSZURicDJqMzdoc2dZSjVHZjVYZVBvWndwNXJhY2FKSmNhUHJCcEliTF9UeVhNT0ZBUm5lRFp2RE53T0FzV1NNaXo1Y2plOFZWcDEyQ3JCTHhtN3JpMms4b3NGM0dSNTNxa2NQX1JtdU9qeHBVYWNvS2FUTnU3X2RaaXI4ZWgxRS10UWdKVQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxNN0V3VG83T05PNWI4WGN5ZGV6aVFaR3FvcTZYMk5zQmI0WWY1Y3dHUnZPRFBvUE1oZkdJbUFidkNiR2NhSFhJdWRXaVRGaVZmbUhPRlhzVDRxeDFMZlAwMUo4N0tLUVB6ZDRVYjMtTmQ3dE9ZbE43blhzdEhHenVybndQSWRFMDdtTHUzRmV2T1lOUGs1NGZkVktsWjI4RFZyWXBzR1pvSkg0QVYxRUdWdk9hR1JJS2ZIRThZNVhYWUpXbG53cDA4ckRSZURicDJqMzdoc2dZSjVHZjVYZVBvWndwNXJhY2FKSmNhUHJCcEliTF9UeVhNT0ZBUm5lRFp2RE53T0FzV1NNaXo1Y2plOFZWcDEyQ3JCTHhtN3JpMms4b3NGM0dSNTNxa2NQX1JtdU9qeHBVYWNvS2FUTnU3X2RaaXI4ZWgxRS10UWdKVQ?oc=5)
 
 ---
 

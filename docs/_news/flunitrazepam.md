@@ -93,11 +93,11 @@ last_modified_at: 2026-12-26
 
 ---
 
-### [女性ADHD平均晚男性5年確診！常先被誤診成焦慮症！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
+### [女性 ADHD 平均晚 5 年才確診！常先被誤診焦慮，心理學家談為何被忽略 - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
 
-2026-12-23 <span class="news-indication-tag">焦慮症</span>
+2026-12-23 <span class="news-indication-tag">焦慮</span>
 
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
 

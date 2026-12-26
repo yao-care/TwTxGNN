@@ -3,9 +3,9 @@ layout: default
 title: "呼吸衰竭 (respiratory failure) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "呼吸衰竭 (respiratory failure) 的相關健康新聞報導。14 則新聞、1 個相關藥物。"
+description: "呼吸衰竭 (respiratory failure) 的相關健康新聞報導。13 則新聞、1 個相關藥物。"
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-26
 ---
 
 # 呼吸衰竭 (respiratory failure) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="呼吸衰竭 (respiratory failure) 有什麼相關新聞？">
-<strong>呼吸衰竭 (respiratory failure)</strong> 目前有 <strong>14 則</strong>相關新聞報導，1 個相關藥物。
+<strong>呼吸衰竭 (respiratory failure)</strong> 目前有 <strong>13 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（13 則）
 
 ### [流感疫情緩降仍增16死 40多歲男肺炎住院 敗血性休克、呼吸衰竭亡](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
 
@@ -133,14 +133,6 @@ last_modified_at: 2026-12-15
 2026-12-03
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNcW12UGEtSGx1TzhaZ0h3UFBoeE1OOGFDUjBsZUVscWo5M2VnYkVqaVhCOGszZ0FaMnBYMGRseXNaRmZYTmJBdUZaNTF4NjJUZk9WdXYzZXplV3YxU21qM1Q5bmJOdU8xS0VIZjBKWVNaVHZCMEdlR1NfOWwyT0ZBbUlTVkFZSDhaTjBZa1MwY2NmbWJMaVJqZEpoLUpjWWhkaVZ5RUNVMkR6MUdFOXBibzdwS0x5a0hnQ05UNl9mWmJkd2hZazRMeWxrcEdMQ212RjFKQWlod1hkTDI5ZVFPdWliSmFGMzE0NTNrN2RGY0VraThoMWwyR2pFaUxyanFkc2FpUHJFSkxfUnlaN25TTTBuMnh3TldYOV8xaFVUWDFKcFUtNy1URjZjaw?oc=5)
-
----
-
-### [獨家／28歲女暴瘦呼吸衰竭死　父懷疑遭人餵毒](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kLW5NWWlyR0lzUUdVSXpVSUZUYVB2bWZfMGdFRGJoa0tWNnNFTkVNbUdvTDVJdEpIVGNnbHFCS3BpeXhDSE9GMdIBTEFVX3lxTE5uTDVaQnA1aFdXanY0a0x4TW12MF9OdFd2dzJna3ZhSWdKQjVlNUJ2OU9lNmdRM2Rpd0R3R3pPbk5JWHUweHJQWF9CNmI?oc=5)
-
-2026-11-26
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kLW5NWWlyR0lzUUdVSXpVSUZUYVB2bWZfMGdFRGJoa0tWNnNFTkVNbUdvTDVJdEpIVGNnbHFCS3BpeXhDSE9GMdIBTEFVX3lxTE5uTDVaQnA1aFdXanY0a0x4TW12MF9OdFd2dzJna3ZhSWdKQjVlNUJ2OU9lNmdRM2Rpd0R3R3pPbk5JWHUweHJQWF9CNmI?oc=5)
 
 ---
 

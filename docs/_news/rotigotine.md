@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Rotigotine 有什麼相關新聞？">
-<strong>Rotigotine</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Rotigotine</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（20 則）
+
+### [專家籲正視自閉症與過動症兒童飲食挑戰 ARFID非單純挑食 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPbXpYYkdFT3V2b09oZFpDT2Z0VDFpdERjdzlaU2h4OUxsTkNVM1FpSUxYOFNaSzRVSU5tWGp2cnJKRzdrQi1NTXZIUXR6UWhpLXZ4MWZ2eUN0WGZKQTh5T01KWnRJS3duaGhIYWJLLTRBVlBmUjJoeVNFSVNiM2hMRzcwLXNhaWptZlZZMHRBTWNRQ2dyckl6Z2liZkcwdmtHRTZlQkR2X2lMTGMtbkNPWnF4ZmVFU1BJNE11MFZNZ1pIWnNINmltbmxQeTFRU09odjd0QUtSaGNDWWtOenE3SUtMSnMwRUVsUmYweDA3MzZQS3BBeUdVSWhPb3VxWVhEYU9vRVI3T1hpNk9FMXdPbEdTUG13YXB3bDFqcWxNcXhKVGlmQlNhbC1ITGg4RU5keU4yY0REUjUyMk5ncC1iLTZMQ1RFZE1OT0hXdWk0M1d1Unl5UFNOUFRyTlF6MlI0NElz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">過動症</span>
+
+<span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPbXpYYkdFT3V2b09oZFpDT2Z0VDFpdERjdzlaU2h4OUxsTkNVM1FpSUxYOFNaSzRVSU5tWGp2cnJKRzdrQi1NTXZIUXR6UWhpLXZ4MWZ2eUN0WGZKQTh5T01KWnRJS3duaGhIYWJLLTRBVlBmUjJoeVNFSVNiM2hMRzcwLXNhaWptZlZZMHRBTWNRQ2dyckl6Z2liZkcwdmtHRTZlQkR2X2lMTGMtbkNPWnF4ZmVFU1BJNE11MFZNZ1pIWnNINmltbmxQeTFRU09odjd0QUtSaGNDWWtOenE3SUtMSnMwRUVsUmYweDA3MzZQS3BBeUdVSWhPb3VxWVhEYU9vRVI3T1hpNk9FMXdPbEdTUG13YXB3bDFqcWxNcXhKVGlmQlNhbC1ITGg4RU5keU4yY0REUjUyMk5ncC1iLTZMQ1RFZE1OT0hXdWk0M1d1Unl5UFNOUFRyTlF6MlI0NElz?oc=5)
+
+---
 
 ### [台大研究發現，沒有三高慢性病的思覺失調症女性，子宮頸抹片篩檢率只有34%！恐被醫療體系漏接 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10MHJXbmxHak9RdUc5Q3MzUkhhbUoxbUM5dHN5ekROcUQ4dC03b09pNDIxeHB6SmxvYTlFeE5aT09oTXVwdmpXUmZDRm1jM1I4dGc?oc=5)
 

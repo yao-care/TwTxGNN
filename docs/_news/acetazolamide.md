@@ -45,6 +45,16 @@ last_modified_at: 2026-12-26
 
 ## 相關新聞（50 則）
 
+### [56歲嬤關燈滑手機急性青光眼快瞎了醫嘆：早有警訊- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNDY0RXZBcWh3cDZMUllFNld2al9iYklPcW03aFNtNDhQQ0ZnNEk2dWxicnpGYlJ0ODAzLXZQYjhxX2VTbHdKX19CbzZLVlJDN0Y2eWRfRnBvT3ZmYlgxa2hnTFE5c2haanpxNGFR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNDY0RXZBcWh3cDZMUllFNld2al9iYklPcW03aFNtNDhQQ0ZnNEk2dWxicnpGYlJ0ODAzLXZQYjhxX2VTbHdKX19CbzZLVlJDN0Y2eWRfRnBvT3ZmYlgxa2hnTFE5c2haanpxNGFR?oc=5)
+
+---
+
 ### [怕吵到鄰居「心臟病」改用群組打字叫牌！網笑：根本邪教考驗手速](https://news.google.com/rss/articles/CBMifkFVX3lxTE5Ea1BFUUdnclh4Wkh3bGVhRGtIeDZyTllYdUloNlR1a0hHc3JjR1BVeGdURUNfOVQxR19VUERDUjdwN3F2TElGYUtpbWtCdWJTRzl1UnJJSFg1aGxydnlqSWQ3anRlTHprRnBydmxBM3dpT21obnF1bmxyZUVGdw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">心臟病</span>
@@ -92,6 +102,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZdHFZNndONHlEcmZld3B4VmxKYmdJQUhmdFpXbWg1ZUhqTnpFQkJ3YjI1YnAzM2xLTUZfQndsN2o0ckZ0LXU3TThMVl9GQ2tmY3BmZWFYZmE2NTFz0gFiQVVfeXFMTXJYTDlIX0dkQW9vSmlKYkh0OFdBOEJ4d0NwOEQ5ay1uYkMtcFhmdHc5RE1tVXkwZVRJMHBlSENUdDNBdVhON0lqNmhGU2x5anp0X2l4R0dTTlBtVUpDRm5RUEE?oc=5) · [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yWEw5SF9HZEFvb0ppSmJIdDhXQThCeHdDcDhEOWstbmJDLXBYZnR3OURNbVV5MGVUSTBwZUhDVHQzQXVYTjdJajZoRlNseWp6dF9peEdHU05QbVVKQ0ZuUVBB0gFiQVVfeXFMTXJYTDlIX0dkQW9vSmlKYkh0OFdBOEJ4d0NwOEQ5ay1uYkMtcFhmdHc5RE1tVXkwZVRJMHBlSENUdDNBdVhON0lqNmhGU2x5anp0X2l4R0dTTlBtVUpDRm5RUEE?oc=5)
+
+---
+
+### [5旬婦每夜關燈玩手機誘發青光眼險失明 醫：中老年女性風險更高](https://news.google.com/rss/articles/CBMivgNBVV95cUxPMXdpcFZodXdjOFF1R3lOQ3dhX3BYb0pjS2ZjSDg3UTh2SndLMzhnMWNjWVluSVVvM3MtQ1VmeVVmaEFfVDJ0b1FvQWIxX1dwMUxINzlsdjZCeGVubXdITkJ4Skc5MzNuc0JHNEJhWGpSeEx1U0ZDaHQwWTZubjhCX2JtbjE5a3c4S2dwSmcwcXN6b25HSGdyZEtaUWdJQXl0bU40RGo5Uk5vY2hUSTRWck1wc21HdmZzcnFjS0NxSnNyVDlzX0R0YjVjZmwtYWsxNUtMLVhrdjJIalE4Mmw3b3R6bkd1QlE0SjdWZS01OE45R1hTR2lFVm1iNkhQMDh5Vm9Eb3lYdFY3WTA0QW9pTGFpendVRDBfRkxhbHQydlJOU21pZUlQcW1CdEk4R21IbGF2NTI3TzcxMFV6cVBpdzRWSGdSMThBOEozZ3pKR19kVGp2VjBubmpRTWxSY0Rod25mQUE1ZXBKMWRBRW9nM1pzS2IteE5LdlQwS0VvTEFXYjVPSldjV2RBMG8wUkxmLWlqYWpZYjdWWmNYMkx0U0cwbG9DVGVkTmV6bS1TN2JzQThBZ1NucmdSSmlfZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMivgNBVV95cUxPMXdpcFZodXdjOFF1R3lOQ3dhX3BYb0pjS2ZjSDg3UTh2SndLMzhnMWNjWVluSVVvM3MtQ1VmeVVmaEFfVDJ0b1FvQWIxX1dwMUxINzlsdjZCeGVubXdITkJ4Skc5MzNuc0JHNEJhWGpSeEx1U0ZDaHQwWTZubjhCX2JtbjE5a3c4S2dwSmcwcXN6b25HSGdyZEtaUWdJQXl0bU40RGo5Uk5vY2hUSTRWck1wc21HdmZzcnFjS0NxSnNyVDlzX0R0YjVjZmwtYWsxNUtMLVhrdjJIalE4Mmw3b3R6bkd1QlE0SjdWZS01OE45R1hTR2lFVm1iNkhQMDh5Vm9Eb3lYdFY3WTA0QW9pTGFpendVRDBfRkxhbHQydlJOU21pZUlQcW1CdEk4R21IbGF2NTI3TzcxMFV6cVBpdzRWSGdSMThBOEozZ3pKR19kVGp2VjBubmpRTWxSY0Rod25mQUE1ZXBKMWRBRW9nM1pzS2IteE5LdlQwS0VvTEFXYjVPSldjV2RBMG8wUkxmLWlqYWpZYjdWWmNYMkx0U0cwbG9DVGVkTmV6bS1TN2JzQThBZ1NucmdSSmlfZw?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxQMWphOEJPNG1rTFVfVklYSDc4cWNFcW5CR29KdzRrZDhIekZXMS1WNEt6VExtT3RmV1N0SThfT3JVcUVUc2dhNTF4a2F4c29HV1pIUzZUNEt3M0h5Y3ZPanp5OE1VVGZFVmlaZE9kczJMUFR5em5wTE1KVkxQTURGTy1Mb0JwMkZOaU1IVy0zcTVLWmZhem0xdUEyOFFHcEF2YmVseEl2enNYNFhUNmc3T01sQUJrd2luQzNnQTF6VHlYUkRYeUZ4Vlg4MHhBMzU4Zk5QMnpUR3FuZ3o4bTlwZG55bURUMFNVcjBSN29HUnV3YWdHTl9nYTMtMlNaTXdlUWFDNEdNLXV0UGlGWTlOSTZWTVNMTlRLODdncmQyaFpwR1I2SWExZ0RUSzNfeW1qdjFISGU3R2VIN0tCaWc?oc=5)
-
----
-
-### [旺角夜總會猝死｜過量酒精加重負荷誘發心臟病 醫生籲定期檢查](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lVFpsb240RG5EWl9sS1YtSHBiQVM3TkIwZ1FBTl9vTXdTazU4bkg2eWRzYS1BbTNHcFFqZ00yZzQ2blhuSkU2dkgzTm1BQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lVFpsb240RG5EWl9sS1YtSHBiQVM3TkIwZ1FBTl9vTXdTazU4bkg2eWRzYS1BbTNHcFFqZ00yZzQ2blhuSkU2dkgzTm1BQQ?oc=5)
-
----
-
-### [旺角夜總會猝死｜事主患心悸哮喘 醫生指暴飲酒增負荷誘發心臟病](https://news.google.com/rss/articles/CBMisANBVV95cUxNdjBXeko2YVN3cVc2ZU9SaHhUR2pfenJDNVBYazRZM09lcG1ZUUJHWXNmaFlQSmk2Rmd0MGdDQnRqVnM5MGRqT1VMSHZGTTVYVTh0Q0FuWTltT0hfb3dMLU9TZGVmSmRpNDlSOGpPTTZnVjEtdlBOSTROUk9hTl95aGJRb2N5SVFEVDVlOVQ3X3pEYXVicWZrQVlFMXRKSmxkckt6TmtyRFhEejlkUl9YbjhCRmdCTDU1a3ZEVGlsdXdHSHdNZFkzdjZDbEktS0p2NU1CWVNpS2FMZEdpRDJrdEpETWVMMWRXZTlJdGJPZDlXYmRZSENDeEwzWmF5M2g3a3FfUHpRMmJQRUw0QklfeWRiRGVhRno4UFpIWldaMUFCV1RJaGNCSlUyV3JpSFFheU5Fb3huTnRBUDhQbmVOZ3VNSHIwRXVEakhBZVhwSTZ0Z3lGSGhJZEIzNE56cDEwSnMtVG9lMHlZSTdocUpwdjY0WkEyMW1rZkpndmpfTEd5My1KTF9UYVhzVmJmZXlOcldNdWxzS1lpa2pkb2dQcE1EcV9ocHZNY0dXNXlZcEw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMisANBVV95cUxNdjBXeko2YVN3cVc2ZU9SaHhUR2pfenJDNVBYazRZM09lcG1ZUUJHWXNmaFlQSmk2Rmd0MGdDQnRqVnM5MGRqT1VMSHZGTTVYVTh0Q0FuWTltT0hfb3dMLU9TZGVmSmRpNDlSOGpPTTZnVjEtdlBOSTROUk9hTl95aGJRb2N5SVFEVDVlOVQ3X3pEYXVicWZrQVlFMXRKSmxkckt6TmtyRFhEejlkUl9YbjhCRmdCTDU1a3ZEVGlsdXdHSHdNZFkzdjZDbEktS0p2NU1CWVNpS2FMZEdpRDJrdEpETWVMMWRXZTlJdGJPZDlXYmRZSENDeEwzWmF5M2g3a3FfUHpRMmJQRUw0QklfeWRiRGVhRno4UFpIWldaMUFCV1RJaGNCSlUyV3JpSFFheU5Fb3huTnRBUDhQbmVOZ3VNSHIwRXVEakhBZVhwSTZ0Z3lGSGhJZEIzNE56cDEwSnMtVG9lMHlZSTdocUpwdjY0WkEyMW1rZkpndmpfTEd5My1KTF9UYVhzVmJmZXlOcldNdWxzS1lpa2pkb2dQcE1EcV9ocHZNY0dXNXlZcEw?oc=5)
 
 ---
 

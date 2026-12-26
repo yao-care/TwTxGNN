@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "travoprost 的相關健康新聞報導。原適應症：降低隅角開放性青光眼、慢性隅角閉鎖性青光眼且曾施行週邊虹膜切開術之病人或高眼壓患者之眼壓。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-26
 ---
 
 # travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="travoprost 有什麼相關新聞？">
-<strong>travoprost</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>travoprost</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,27 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（7 則）
+
+### [56歲嬤關燈滑手機急性青光眼快瞎了醫嘆：早有警訊- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNDY0RXZBcWh3cDZMUllFNld2al9iYklPcW03aFNtNDhQQ0ZnNEk2dWxicnpGYlJ0ODAzLXZQYjhxX2VTbHdKX19CbzZLVlJDN0Y2eWRfRnBvT3ZmYlgxa2hnTFE5c2haanpxNGFR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNDY0RXZBcWh3cDZMUllFNld2al9iYklPcW03aFNtNDhQQ0ZnNEk2dWxicnpGYlJ0ODAzLXZQYjhxX2VTbHdKX19CbzZLVlJDN0Y2eWRfRnBvT3ZmYlgxa2hnTFE5c2haanpxNGFR?oc=5)
+
+---
+
+### [5旬婦每夜關燈玩手機誘發青光眼險失明 醫：中老年女性風險更高](https://news.google.com/rss/articles/CBMivgNBVV95cUxPMXdpcFZodXdjOFF1R3lOQ3dhX3BYb0pjS2ZjSDg3UTh2SndLMzhnMWNjWVluSVVvM3MtQ1VmeVVmaEFfVDJ0b1FvQWIxX1dwMUxINzlsdjZCeGVubXdITkJ4Skc5MzNuc0JHNEJhWGpSeEx1U0ZDaHQwWTZubjhCX2JtbjE5a3c4S2dwSmcwcXN6b25HSGdyZEtaUWdJQXl0bU40RGo5Uk5vY2hUSTRWck1wc21HdmZzcnFjS0NxSnNyVDlzX0R0YjVjZmwtYWsxNUtMLVhrdjJIalE4Mmw3b3R6bkd1QlE0SjdWZS01OE45R1hTR2lFVm1iNkhQMDh5Vm9Eb3lYdFY3WTA0QW9pTGFpendVRDBfRkxhbHQydlJOU21pZUlQcW1CdEk4R21IbGF2NTI3TzcxMFV6cVBpdzRWSGdSMThBOEozZ3pKR19kVGp2VjBubmpRTWxSY0Rod25mQUE1ZXBKMWRBRW9nM1pzS2IteE5LdlQwS0VvTEFXYjVPSldjV2RBMG8wUkxmLWlqYWpZYjdWWmNYMkx0U0cwbG9DVGVkTmV6bS1TN2JzQThBZ1NucmdSSmlfZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMivgNBVV95cUxPMXdpcFZodXdjOFF1R3lOQ3dhX3BYb0pjS2ZjSDg3UTh2SndLMzhnMWNjWVluSVVvM3MtQ1VmeVVmaEFfVDJ0b1FvQWIxX1dwMUxINzlsdjZCeGVubXdITkJ4Skc5MzNuc0JHNEJhWGpSeEx1U0ZDaHQwWTZubjhCX2JtbjE5a3c4S2dwSmcwcXN6b25HSGdyZEtaUWdJQXl0bU40RGo5Uk5vY2hUSTRWck1wc21HdmZzcnFjS0NxSnNyVDlzX0R0YjVjZmwtYWsxNUtMLVhrdjJIalE4Mmw3b3R6bkd1QlE0SjdWZS01OE45R1hTR2lFVm1iNkhQMDh5Vm9Eb3lYdFY3WTA0QW9pTGFpendVRDBfRkxhbHQydlJOU21pZUlQcW1CdEk4R21IbGF2NTI3TzcxMFV6cVBpdzRWSGdSMThBOEozZ3pKR19kVGp2VjBubmpRTWxSY0Rod25mQUE1ZXBKMWRBRW9nM1pzS2IteE5LdlQwS0VvTEFXYjVPSldjV2RBMG8wUkxmLWlqYWpZYjdWWmNYMkx0U0cwbG9DVGVkTmV6bS1TN2JzQThBZ1NucmdSSmlfZw?oc=5)
+
+---
 
 ### [青光眼不可逆 9成患者點藥控制](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jeVloOU9jMEl3OFVuSjVucU9MejNNc2FOLUdqd000X0tmUVJadEQ2OUJRR0hBSWZrY0VHWkM2RlYxV3U5dWpzaTBWX3BRQ0xkYk1sSlB1S1F3VmVDel9SU2h30gFnQVVfeXFMTURvSlJEc1Z6NEVUZWdoMmtJZkRnLUN2b1RyY3BzRFFFY0kyemZKQ1JPdGdlWldOLWZ0cWszcDdoUlUxemVmVS1IVmVoYlBEMl9KT2hieVNVZ3RtX19XNnNxMDdVUGNfdw?oc=5)
 

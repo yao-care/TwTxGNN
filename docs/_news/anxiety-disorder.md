@@ -3,7 +3,7 @@ layout: default
 title: "焦慮症 (anxiety disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
+description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。12 則新聞、2 個相關藥物。"
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="焦慮症 (anxiety disorder) 有什麼相關新聞？">
-<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
+<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>12 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,15 +31,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（13 則）
-
-### [女性ADHD平均晚男性5年確診！常先被誤診成焦慮症！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
-
-2026-12-23
-
-來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWWlRcnJPcFdlQzRsWkd5U1IydnFtcVBnX1I2cnhCdDRpNkYtaFpuX3B5bmZ6LWtEYlI1QzQ4OXU0d1pSNmNQNzRuY0k?oc=5)
-
----
+## 相關新聞（12 則）
 
 ### [憂鬱症、焦慮症會遺傳給孩子嗎？研究揭遺傳率最高43％，醫教5招降低風險](https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZzhvNmMtd2I1S3QtbHBOUktWN3dWZDVRR1gtX29GNjJSR1JrSEdUZmZuQmJEb1pNZVhiZlFKZ2hMTkRseDAxdWd2ekJReUQ2Sjgw?oc=5)
 

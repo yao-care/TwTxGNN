@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sodium citrate 的相關健康新聞報導。原適應症：輸血用抗凝結劑。預測適應症 8 個。"
 permalink: /news/sodium_citrate/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Sodium citrate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Sodium citrate 有什麼相關新聞？">
-<strong>Sodium citrate</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Sodium citrate</strong> 目前有 <strong>5 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/sodium-citrate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（5 則）
 
 ### [碰上這 8 種肚子痛，別以為忍忍就沒事了，很可能是大病徵兆](https://heho.com.tw/archives/40621)
 
@@ -90,16 +90,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「胃病」→ 預測適應症「stomach disease」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMi1AJBVV95cUxPRW05d0tXX1VsaEEtS2h3YVRsOTc0RS1FQjZ1cVJtQk5VRW9YU3dxdUU5S0p6ckJRcDZtOTZKS0JUVVk1dGxyd3owQkpiWWZvcXlpTV9qRm9yaE5ELXhUNUU2cWZHWjBTRGxzTUFNWUo2cWV2bm13TmdUR1ZUVlMwWW1ualQzbTlnbWVQQzBHTVRZbGY5bUdBVGNTOTQ0aXFKNFJhRG9hYnJCWFVKYTVQOHluR2tKbzE0cG9CVEJQaGtUTGF0NWtYTGd3UDlPVWE4TTlmbGpWUi1hQk5EZkRBenBOVkU0allTbTFvUkR4dFJOVmV1TlR1ZHJYX0dkcEJGRWR6Zl9vQWpKdC1WT3Nqc2pybHA4SGgzLXMxR01QYUF0QmdTa2w0ZmQydzNkTklrUVJ0M0tUU3F3VXg3UjlOLUVfUU1FZkdwNm1yNGUwUC15V3dV?oc=5)
-
----
-
-### [這個腫瘤很隱蔽！上腹不適別只當成胃病（美中报导）](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFdIYVp6REJFMWZmc3oyT2lKZ0pzQWQ2OXNxQUZJSVZ1RUNCSnV1MENqTGZMSnJqcFg2d2Qwanh4WURUNGpmVTNtU0xZMGdSa0R3ZzRuUU5xSVdrNzlNS2tSd1F5ZTMtdzc4WkN5bkdxWlQ1NE1ETkt5d01jOE9jQjNTQVpoUS1pQnAxRHln?oc=5)
-
-2026-11-26 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">胃病</span>
-
-<span class="news-basis">對應：「胃病」→ 預測適應症「stomach disease」（L5）</span>
-
-來源: [美中報導](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFdIYVp6REJFMWZmc3oyT2lKZ0pzQWQ2OXNxQUZJSVZ1RUNCSnV1MENqTGZMSnJqcFg2d2Qwanh4WURUNGpmVTNtU0xZMGdSa0R3ZzRuUU5xSVdrNzlNS2tSd1F5ZTMtdzc4WkN5bkdxWlQ1NE1ETkt5d01jOE9jQjNTQVpoUS1pQnAxRHln?oc=5)
 
 ---
 

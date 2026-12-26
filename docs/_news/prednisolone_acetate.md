@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone acetate 的相關健康新聞報導。原適應症：僂麻質斯性關節炎、骨關節炎、痛風性關節炎、僂麻質斯性脊椎炎、肌肉僂麻質斯、滑液囊炎。預測適應症 10 個。"
 permalink: /news/prednisolone_acetate/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Prednisolone acetate 相關新聞
@@ -65,6 +65,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [軟骨磨損只能換人工關節？醫解析「退化性膝關節炎治療新觀念」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Nk5nbHhDRkpzSjlPWTZvd0pkX0RDTDJqaHBRRW1ETDFKT01CM3pKTkUzVm5IMXVvLUIxREdHQklpcy1QSUNVRVVsTVlhTEFCbm9GSG9Pck83bFlKb3djaUNHZFhuUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [民視財經網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Nk5nbHhDRkpzSjlPWTZvd0pkX0RDTDJqaHBRRW1ETDFKT01CM3pKTkUzVm5IMXVvLUIxREdHQklpcy1QSUNVRVVsTVlhTEFCbm9GSG9Pck83bFlKb3djaUNHZFhuUQ?oc=5)
+
+---
+
 ### [討論牆 | 向榮退化性膝骨關節炎產品送件申請臨時藥證 拚加速臨床落地 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE03emVQT3ljcUFfeXpCSF9iYlhWeXFwR1pNcWJWWWVCU3JhN1pLYWpUM1hNWXF3N2dqRUxoZGlxRkhEVjdBbWRBYVJvYzBYd2ZqYjl0eDFYbWRvZ2dRbkpQWXFnTk8?oc=5)
 
 2026-12-24 <span class="news-indication-tag">骨關節炎</span>
@@ -121,7 +131,7 @@ last_modified_at: 2026-12-25
 
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
-來源: [鉅亨網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zZzA0b1BGWnpFZkRFY2JmNUMzSEZ6WE01WUdQRjF3SF9yRGxFNjNueERhbl9BZVJMZmN5UGJ5dmRxQ0s1enVDUF92eEloUHc1R09r?oc=5) · [Yahoo 財經](https://news.google.com/rss/articles/CBMiowNBVV95cUxPckNQUkVJZEZXdUtLWDl3dmdsMURqWmhza2p3NENTSjdDLUdUU1FqZ1hOMWdXa2FyN1RXYllMejdaX3EtVml0b1g3eHNzTGF1b3B0eVNKOWF4Qmo2YXBqbGp3UlQ1bC1VNXZJV0RINU1LcDdjRWl2el90ZmVYMlNiUnllSzJRWWoxV1dQVml0UlpTcDEwNlhhaHpid1ljcnFlOVFsXzF6NGNzRnlIb1NSd1lPckRUaDM0VE9hRTI5WTd6bjEzd1laMDR5THZYVm1vM1BzSzVxcmtUZjJ0dXBrZVRqb3hyMTk4cUVvZnhHUEJPX0N5Q19mVzB2R3g1ZkQ1dmdfQldHZ3gzNFBYajBHTlR1QnFDQXJtSFlNcF9WTHRrRUFZT0JBNWZlb0hyTnlBYUpzbU12M0NqSC1DUllDN0htM2NsUno2TXZmX1BIX3diZEVwZnNzVGpNcl9paFVnZU1JWmhwcURDX2Jkd0R5cVlvM2wzb3E0a1hPZm9PaHNpUXowSm9hMnhqS3d0RkdqSExZclJqWk1XQWQ2RjI5bFpZNA?oc=5) · [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hb0w3TXh1Z1gtanduUWJUX0s0amcwY2pBTGNSWTFSazhZcEVzYTR2WWNzOFhENkNNM1ZobXM1LUhRZjdQaDMzUkg0MmJ6VzQ?oc=5)
+來源: [鉅亨網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zZzA0b1BGWnpFZkRFY2JmNUMzSEZ6WE01WUdQRjF3SF9yRGxFNjNueERhbl9BZVJMZmN5UGJ5dmRxQ0s1enVDUF92eEloUHc1R09r?oc=5) · [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hb0w3TXh1Z1gtanduUWJUX0s0amcwY2pBTGNSWTFSazhZcEVzYTR2WWNzOFhENkNNM1ZobXM1LUhRZjdQaDMzUkg0MmJ6VzQ?oc=5)
 
 ---
 
@@ -182,6 +192,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「痛風」→ 原適應症</span>
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMilwNBVV95cUxPc2Q4MlJKZUJ6bUZnWTBWU3k5XzZsZVF5ZWhCTTF1MUF3b0szWmxtUmltakR5Q3JBTVJNbnZrQmlneUNyY1R2M0NwS0stUjNtVENvRGhrVTc0b0tQMkpsaXJ1ZkFjOWI1UElDWGRtVmV5ZWU4RklNU2JyanBoczllUHN1MFlXdk9LcU1rM2laVWphVlE1M3BkbnUyalpuMXVqYk81bzMwd0JqbnlLSHg4SUNPWGI1eDJZQl9PN0lVOEJ1VFY2WTNZb3NiOG9LZHN2VFl4Vk5FakRpaGtpSzVDZjd3QUFFR19xV3JwUVVrUjF0a1NDSWdFRkpQSUpsSXh1bzY0VnBkaUxRUnRickl3X3JWbml2Qlo2UVVoeUV2dGRlTUVfVVljNkR0c1Ftc3BXXzlON0luMk5EVC1aa0tuQVZHYUFSYVZXSlZWSG9WNUtSTHNYYml1LVU1OUo0VWlJUGEwaUNEdWJOZEFvTjJlQzMxa3c5bV9VNzMwNlNDbGdfNXJfMU5xVHQ4cVJwWnF3Vk1YOC15d9IBjAFBVV95cUxPczZud1pqR2dzdGpFQ3NvTGctcDJIaFI4Z09xcGR0WGVsNW1CZnlZV3hGVkswaW1hZkhTbXV3X1VXU1Q0OUpqSG5CNUhkRTgxSkh2T0wzTE1wbkdESThpMjNTdkNJazVaTHBEQ2JZZC1vVEZwTFQ2dE10bENjczhPUmdIWGxEX1h3c2xJeg?oc=5) · [星島頭條](https://news.google.com/rss/articles/CBMiigNBVV95cUxNUGhobDAzM25FaWoyVTM3eUxFTFRQdE52SWNLZDlyRjRrZ20wc29jTFFiR1lLVGRVbjFJdFhCdWtKWDAwREowMEFSQ1RJN202RUpKdEhUaWptRi0tMTFpZUlBdU1MSlJCQkpKNFh3dlNWWm5vcUxDYklBRS1oVXFCa2UtcGt2X25laUZpTWJMLXVLYnA0TXQzVW5jZ0FxV0RjZUlrbXp4aDFENGE4WkNDOFRFMUhNcUl2Ql9GbS1rUUtlQnlGYk5GcUp5MUVPV0lSOW1QYzE0VHY0cHd3bTdyd0xpMTZTdTRKVE4tWWJROUFpM1J2bjVQMTRaSVMwMW8yU2tlQTZ0RnhYUDlWY2RTNjR2ZHlIYW4tRU9ycnQ1OGRCV2gxU3JPRDVkd3V5ajI2SzBFQ21ZMlNfSHF1NW1PbWd0WlhabElYT2J4djI1aUpjVWtsRjhpTFJpOTZORW5FN24yZ1l3V0o0bTdCMDlkY0djaWtkR05PVFU2X1NSZGw1MFFlOGhuSER3?oc=5)
+
+---
+
+### [髖關節發育不全變關節炎！ 該保髖還是換人工關節？](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV0dmU3dsbU9pUVZhdVl2SHVnZTI1RnprdlNzS0tUMHZYV3FJNlFWaEpWSU5ROWNOZVR1cFRUSkh0ZjNXZVBtRFRhZ2h3bGR6?oc=5)
+
+2026-12-20 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV0dmU3dsbU9pUVZhdVl2SHVnZTI1RnprdlNzS0tUMHZYV3FJNlFWaEpWSU5ROWNOZVR1cFRUSkh0ZjNXZVBtRFRhZ2h3bGR6?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
 
 來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc053VXVqa1UtY19vZ2szbk9TRHBFQzdDOEdST0NWX1lDOE1tZzZOd1M4TmpycUpvakVzakxRenZGNzhhUmNaV2M3TTNrMFI0VV81Q3loOExnNnhJMnBZMUh2S1Y3VDhOZFdueTFJeTJyMERrVGhKSHcwOWR4dDhvd1RXVTZBUlVnYzUtSFk3Z3A5eWdXRTJSRQ?oc=5)
-
----
-
-### [分級醫療暨轉銜照護管理中心- 風濕免疫相關檢驗判讀及轉介](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [台灣大學醫學院附設醫院](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
-
----
-
-### [理大揭骨關節炎「血管病因」 新機制開拓治療新靶點](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMjFWMGNzWWNWT2h0WVo2RHJuWUdRYnlNcTIxalZfQW45YmZXcFFzY0l6dVRPcUJzRkZ6Rzl0UWk5YmQ0NTZVVUtUNnFKRmpZRXFhal9JWEhwR1NMZHVvS0x6LVVaeFYzVy1uVlRVM2hHR0wtS3Jpd2hvWWFWbGc3ZV82Vk9VZFp2TmJxeTlNNlR1bG1FNUhyRXNsSHNFcFFXSkF2T1FET3RSSG5KU1FSN3c3bURraVAwMURlekxKN3R0N2JhNzBrWnJScUMzek5CZXg0WXFGSkNkb3RYUnpsNnVaUDNjQllIczNtUWdaOFMzaHBvTklTYWFCbEcyUGFVLVc2SmpvZU9ubVY3d3V3ZTlCTkFUWVF2bjVKbEhiZ2gyTlFibndTcjNURnJlUm8waC15R0lDUEVtZ1pza0tlZWk1RDNCVmtXUFN5YklqOU56Ylhxei1MamNhczI0a2NaQ01QaDV5SlU2dmZUcmQ0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">骨關節炎</span>
-
-<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
-
-來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMjFWMGNzWWNWT2h0WVo2RHJuWUdRYnlNcTIxalZfQW45YmZXcFFzY0l6dVRPcUJzRkZ6Rzl0UWk5YmQ0NTZVVUtUNnFKRmpZRXFhal9JWEhwR1NMZHVvS0x6LVVaeFYzVy1uVlRVM2hHR0wtS3Jpd2hvWWFWbGc3ZV82Vk9VZFp2TmJxeTlNNlR1bG1FNUhyRXNsSHNFcFFXSkF2T1FET3RSSG5KU1FSN3c3bURraVAwMURlekxKN3R0N2JhNzBrWnJScUMzek5CZXg0WXFGSkNkb3RYUnpsNnVaUDNjQllIczNtUWdaOFMzaHBvTklTYWFCbEcyUGFVLVc2SmpvZU9ubVY3d3V3ZTlCTkFUWVF2bjVKbEhiZ2gyTlFibndTcjNURnJlUm8waC15R0lDUEVtZ1pza0tlZWk1RDNCVmtXUFN5YklqOU56Ylhxei1MamNhczI0a2NaQ01QaDV5SlU2dmZUcmQ0?oc=5)
 
 ---
 

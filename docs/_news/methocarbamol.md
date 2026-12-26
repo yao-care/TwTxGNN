@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Methocarbamol 的相關健康新聞報導。原適應症：肌肉攣縮症狀、肩痛斜頸、肌肉痙攣。預測適應症 10 個。"
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Methocarbamol 相關新聞
@@ -62,6 +62,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「腸躁症」→ 預測適應症「irritable bowel syndrome」（L5）</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMixARBVV95cUxQZGJPZzZmamRhWXlLM1ZsZS1VZGctdnlseDFMaHFXdWdXMHlIaGJZVnZvZm5aMHBoZkYxaG9tZmFHZ2JrMk5xaEZqZFVmSkhmY1c0Vk4zSzN1Sm1nWVdpZGhMTk9Ca3Jwd2JlWHJvUUJ3T2Jpb3hjUUxqYUhhUnVhbHV4c2Z0RDNYVHdaUkJyX2VNcktfMnJwdVhUOC1CekVCVEpocFFkOWRNQ3lZVW9xbVZOd29BYmFZUVlyUEZvTk9SRkJQUkhJVjVNQXplODNoLVh2THNmNC1ZYWVReHR3OC1CTE9nV0xkMkZ6MXpOYURMZkhmZ2pJN20xRzluOGtvU0JCV3M2eFg4ekFjQzFMZDZPa1VjTW9MN3NHd0JKN1YzeVU4VFNRcjlzU0VVRUI4VDJXMGtKcjNYS05jbzN0M3lvZTB0YVN1ZUNlZW9lOEhFQ08xQ0gwN3dGbE9lZzlZRk5nb2diYS0xa1RLbDYyQkM0Q3JvUF91NDVvdTdnTzZJWFlITkhMS2JSem1fTkpWMXB0UjFBTS1tUk5SWDItelExMkxuOXRxOU1YYzRSX2t0eGQ3cW5UelMwR1NTSFljajBtOEJfbFVONldWQmpCSExCd1NLWElEUk5TNXpSM0hSeTh3QW1MUWUxTEZWdmlMcFFoNlExT1ZBdzloLWxFSkZ2Zm1yeVF3RUxvdllXa25BdDdpeGwzaU1uY3hhZHgtNUZCV0pLME0wZ3RkNC1TeGVLYTRsTkRzWk9IU2JDS2NLTTNf?oc=5)
+
+---
+
+### [卵巢癌症狀隱匿難察 醫：便祕腸躁症莫輕忽](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VYmdkbVR3djhmLWhRa0h2dk1HR0pyVmxENm9GYW83MkVRaXJvU1lERGF5S1kzN1RwNThqV3QxemRUblRUQUpvWEpJOGRGS0NocFpF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">卵巢癌</span> <span class="news-indication-tag">腸躁症</span>
+
+<span class="news-basis">對應：「腸躁症」→ 預測適應症「irritable bowel syndrome」（L5）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VYmdkbVR3djhmLWhRa0h2dk1HR0pyVmxENm9GYW83MkVRaXJvU1lERGF5S1kzN1RwNThqV3QxemRUblRUQUpvWEpJOGRGS0NocFpF?oc=5)
 
 ---
 
@@ -263,16 +273,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「腸躁症」→ 預測適應症「irritable bowel syndrome」（L5）</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IaVFhNFpWRGdKelp6X3E1NjNyQmJVeVlPSERmdUJ6Y1ZiT2ZZVGlramZQa0FwWU9RLVNkX19ZZ0oxUmU5Wmk3TEFXYVhDaWw0R3lQd3hvRm5SRmpKZ2QyMkREVXE?oc=5)
-
----
-
-### [候選人忙拜票累出急性葡萄膜炎　洪啟庭籲勿熬夜](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UX1JnQWx6bHR1ZXZqOHRZZnY0eG9SWGtoWGhNVFJQaUMtRFdVQWtkYkF6Q0Vtd1E0MENGeHdiY3pFbHZKYVNQVHczb0PSAVJBVV95cUxNLUZDY1ZQemppSWlkamhNLXgxdGRqT3ltMkRDdGRTN19FNFB3QlRxbTlKUVJCR2o4T2xXZGpmQks4cjlRX0pNdVJBNTRxUUJ4N3hn?oc=5)
-
-2026-11-26 <span class="news-indication-tag">葡萄膜炎</span>
-
-<span class="news-basis">對應：「葡萄膜炎」→ 預測適應症「uveitis」（L5）</span>
-
-來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UX1JnQWx6bHR1ZXZqOHRZZnY0eG9SWGtoWGhNVFJQaUMtRFdVQWtkYkF6Q0Vtd1E0MENGeHdiY3pFbHZKYVNQVHczb0PSAVJBVV95cUxNLUZDY1ZQemppSWlkamhNLXgxdGRqT3ltMkRDdGRTN19FNFB3QlRxbTlKUVJCR2o4T2xXZGpmQks4cjlRX0pNdVJBNTRxUUJ4N3hn?oc=5)
 
 ---
 

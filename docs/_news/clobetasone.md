@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Clobetasone 的相關健康新聞報導。原適應症：輕度溼疹、脂漏性皮炎、其他對類固醇有反應的皮膚疾患。預測適應症 10 個。"
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Clobetasone 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Clobetasone 有什麼相關新聞？">
-<strong>Clobetasone</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Clobetasone</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（16 則）
 
 ### [80歲名導吳宇森抗癌近況曝光！醫曝：這款淋巴癌專挑中老年人 發燒已是晚期](https://news.google.com/rss/articles/CBMizgNBVV95cUxQUnd4Nkhta0RTY0IxQ04zT3F6NXNIbVFVY2hQaFJDR3RYdm8zZFIwNzJ5WUFXR1dhbkpGT0dJekhjVDVLb1RWV3VsenB4bUFycEppaDU2SW9TZUo4Y0I5YmpiclJBSkJrU1hjWlA3a3VWWkFKaE5IUVVqYmpNTldTRjU1S0FnVExjSGExRWVGdVZmR3BmcVgxM3lVSVczazVTQklDaF9ObGkwMzJYSlJOeHN1MFFsM24xcS03Z0I3YjBCSjJ5dlN5Q0lhNXNndDZXUGFvaHFlRWlOUWZlZ0hvTkhwbXFGdWUyLWRyNVNkQ0pERkY2ZnJlWGU2OEMwc2hib21SaHI3X3pzazdGVFdJUFdHVmZXOVZ6WXB3elNSRDlKVW5TTVZRVXlHUk55M1B3d0JMZVp5clJUclU3ajRURU8zc2RGZ2RJbGVfb2ZrQ0NBMzNsN3F6OHh6Mk12ZHprUm4yQjFDTWd4Q01PVlpwdnhHN2NRanJxRDB2TklqeDV5Tko5cTFrc214RWtSSGlZbFVJREtXQzRxeF93cFk3VE9TTDVWMkszSndpUHlzc1hDUWdFa3NwZHlRbUd6RXVLN295bndLdUNoNXc5OFE?oc=5)
 
@@ -202,16 +202,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE41N2Y1aXFwM2FlTm1xblgtSU56NVZxVjJHbzdkZ2k5Wm5uUDFPbXRROF9fcXEwOXJoQWs5TU5GRHEyR250d0JOdHp5YnowODBOdldKNmpib0JyOVo5NG1xRzFXbVc?oc=5)
-
----
-
-### [淋巴癌治療選擇增加 三總導入新型抗體療法拓展治療契機](https://news.google.com/rss/articles/CBMiUkFVX3lxTE91MkZfWGlPOWtKMzdzb29RUUg0MWRFYnZEd0dVbEswaFV3UWxFUVkwQkFNRDdXalN4NERjRE4wX3V5cVFlMHhtMGloRUxCTW1rU1E?oc=5)
-
-2026-11-26 <span class="news-indication-tag">淋巴癌</span>
-
-<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous T-cell lymphoma」（L5）、預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE91MkZfWGlPOWtKMzdzb29RUUg0MWRFYnZEd0dVbEswaFV3UWxFUVkwQkFNRDdXalN4NERjRE4wX3V5cVFlMHhtMGloRUxCTW1rU1E?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "葡萄膜炎 (uveitis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "葡萄膜炎 (uveitis) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
+description: "葡萄膜炎 (uveitis) 的相關健康新聞報導。1 則新聞、2 個相關藥物。"
 permalink: /news/uveitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-26
 ---
 
 # 葡萄膜炎 (uveitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="葡萄膜炎 (uveitis) 有什麼相關新聞？">
-<strong>葡萄膜炎 (uveitis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
+<strong>葡萄膜炎 (uveitis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,21 +31,13 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（1 則）
 
 ### [健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性](https://www.mohw.gov.tw/cp-16-88633-1.html)
 
 2026-11-30
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88633-1.html)
-
----
-
-### [候選人忙拜票累出急性葡萄膜炎　洪啟庭籲勿熬夜](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UX1JnQWx6bHR1ZXZqOHRZZnY0eG9SWGtoWGhNVFJQaUMtRFdVQWtkYkF6Q0Vtd1E0MENGeHdiY3pFbHZKYVNQVHczb0PSAVJBVV95cUxNLUZDY1ZQemppSWlkamhNLXgxdGRqT3ltMkRDdGRTN19FNFB3QlRxbTlKUVJCR2o4T2xXZGpmQks4cjlRX0pNdVJBNTRxUUJ4N3hn?oc=5)
-
-2026-11-26
-
-來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UX1JnQWx6bHR1ZXZqOHRZZnY0eG9SWGtoWGhNVFJQaUMtRFdVQWtkYkF6Q0Vtd1E0MENGeHdiY3pFbHZKYVNQVHczb0PSAVJBVV95cUxNLUZDY1ZQemppSWlkamhNLXgxdGRqT3ltMkRDdGRTN19FNFB3QlRxbTlKUVJCR2o4T2xXZGpmQks4cjlRX0pNdVJBNTRxUUJ4N3hn?oc=5)
 
 ---
 
