@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Omalizumab 有什麼相關新聞？">
-<strong>Omalizumab</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Omalizumab</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（22 則）
+
+### [8歲兒氣喘停2年突發作！媽認「從沒洗過」　打開驚見都發霉了](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BQ3h2Zjk3SjhKYl9TbDJqRjNZdUtGdEVWbENRNXRJSWx0RWRhOXdZd0JtenFiYUo5VVVWU1NCYTBfekc2d1ZHdDItcXozSElM0gFPQVVfeXFMTWlhS0g1OHNBYjRRRkpVc0syTXNfVnRDZ0lfLTBYVXJFV20yN2NWcDU3MkFHUGI2ZHZlMU04dEdocExaTU1TUVVNSlBmUlZvcw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BQ3h2Zjk3SjhKYl9TbDJqRjNZdUtGdEVWbENRNXRJSWx0RWRhOXdZd0JtenFiYUo5VVVWU1NCYTBfekc2d1ZHdDItcXozSElM0gFPQVVfeXFMTWlhS0g1OHNBYjRRRkpVc0syTXNfVnRDZ0lfLTBYVXJFV20yN2NWcDU3MkFHUGI2ZHZlMU04dEdocExaTU1TUVVNSlBmUlZvcw?oc=5)
+
+---
 
 ### [鼻炎、鼻竇炎別輕忽 耳鼻喉醫示警「恐連動氣喘」：增加重症、住院風險](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQekpEbzJWajJGUGkzU0VMZVIzcGhWT2VtbkdKTUVMQnhMa1dITFJObHNNcjlpaktPUE5NdERiSlg2Y0k3VWZkQ2ZnaUlEUVhtVl81ZUhtV3U2Vk9JV0xRSkhUaWd4SjVxUjRQUXdRLW9Ld3lMT21BMlFxd2JDcktlTkdHOC1xR2h6U0lVZlZqQjBlcGZlY29aZ3lJeWlSUGhaemZxZ3JyNURPWUcyVVNHOXBjcFllMkJvQ25oSk8wY1E5NVNBdk9xTWE0NjlmZ1dhTmgyc3dEYnBiRFRZa0hIZ21mVENmRERHcm1PSEx6QjdoaDZTbFgxZ1hCQzFvcUI4R3RQZkhNejJ2WEE3RjRCTkJJWFJ0Y2x6cExoLUhMOHlRY3cxOHdjMERvR1paN19ZVmxqQmpBcUNHc1E3d0QweHgtbExsMk9fU09GdzRtenJ3SElXVmdDa3UtaFMzaEJVRlFqLXRkOE9ySld3?oc=5)
 

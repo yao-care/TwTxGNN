@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Aluminum chloride 的相關健康新聞報導。原適應症：抗多汗。預測適應症 10 個。"
 permalink: /news/aluminum_chloride/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Aluminum chloride 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Aluminum chloride 有什麼相關新聞？">
-<strong>Aluminum chloride</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aluminum chloride</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-22
 <li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 脂漏性皮膚炎</span></li>
 <li>acne (disease)</li>
 <li>vulvar inverted follicular keratosis</li>
-<li class="indication-matched">skin disease<span class="indication-tag">📰 皮膚疾病</span></li>
+<li>skin disease</li>
 <li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 乾眼</span></li>
 <li>eye disease</li>
 <li>von Hippel anomaly</li>
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/aluminum-chloride/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（26 則）
 
 ### [英國近200隻狗疑吃鮮食罹乾眼症 獸醫眼科醫學會展開調查 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPSFZKYnFsZENKd0ZWdUNuUTRtTzFrUzg1ckdHcFB6SWFyME1sR215WlNxU2lRMGJ1Rzd2Q3JLeEFwRGVKZlpQWHYzVW9zdF9LVmhvSmZHV2t6QS1UVmlKZU1WQ0FrbURPcGhhVDRSZ1I4b0VsRVhpZG5tZlI0X25jVDgyUEx3eHZ3RlFxc0lTUW8zM19mY2JsNjdobGt5OWdkM3FZazVRTzBGTmU5QUQ3SjJwX3F3SlBjUlZTbE12ZDNtNHpCOVRYNWVaU19HWHhrMkhOUFMyb3VkY0FGN1dvWURhekh2dHd0T21pNWx2c2tOaVRwbnN0X3ZhUjB2UFpYSFpiRUcwbDVLSzBZOTdxNDFjWHNZRVJ3TEdubGt2OWw5YWJZQUlaWFU0eFdrZjJ4RkEySXBQTUFLQU9GVi1TZm5PODd5aWo3Mm43SzlySmxaT1cwR05aZU1lRXVzWFZqLVc0UEFWVTJFSW55?oc=5)
 
@@ -303,16 +303,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">對應：「乾眼」→ 預測適應症「dry eye syndrome」（L5）</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XeUpkM3NLS0FDTk42dVEyVnNiUWFfVnFMR1BXQ0R2amhaRlNuQ3RCRmYtRm9fdzFSMFNaeUpVU18xdURHSEVwSzEtZGFSRE1YZG54QQ?oc=5) · [墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBBSG1HYzU2bHhfd2h1OC1sZGRDVXFHSTcwWjMxNkZpZTBPT1l0RWYybXZkaHFHTlZoRXhLUXdCckwwQQ?oc=5)
-
----
-
-### [紅疹與搔癢！台灣人罹「異膚」上升 恐造成皮膚疾病累積損害](https://news.google.com/rss/articles/CBMi-AJBVV95cUxNbEpIblZyMmtDWEstYWw4dVlhOXhRTVl5UTZJWl9vdjF2LXByVDFOQXhNMFJIekthNUx5NmxEZ2tqYlRVaEF0ZVhfOXVNYnl3dzh4WDlIdWFQYm9VWV9SdkhOSHJ2U2RSSnNOOTZPZnkxWkZKX2pUZk1LQWpkRHFsVF9PQVV6ZXB3UGhVY2NWSWlHUl82dl9uU0Y3eG8wMlVrcUlpNG5aenM4N0k3UzJUVXRwTURZMmtfWUo5S0ZpSEoyVlFJSWNjcDE5amYtSmxKV1MwZGhOZVlvdktJZmIxRXNSWmJNOWdOQWJ5SnNHbzNSaENLT0ZaRUVYNkIzcTYzcVcycVFpYTZCRDlyRjhWeFNfUjdaUHozdFhvUE9NYkZncWZPbDZFdUhBUUVFNWg4MWVzZzI0QVg3TDB3MnNnUEhYUFhmdjk0TVdDTTJPOTZIN1ZhbmVLSFNTVVdKV2NlYjRLMENDNzFUeDJ3N1JxeWxuRVZsTmtJ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">皮膚疾病</span>
-
-<span class="news-basis">對應：「皮膚疾病」→ 預測適應症「skin disease」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi-AJBVV95cUxNbEpIblZyMmtDWEstYWw4dVlhOXhRTVl5UTZJWl9vdjF2LXByVDFOQXhNMFJIekthNUx5NmxEZ2tqYlRVaEF0ZVhfOXVNYnl3dzh4WDlIdWFQYm9VWV9SdkhOSHJ2U2RSSnNOOTZPZnkxWkZKX2pUZk1LQWpkRHFsVF9PQVV6ZXB3UGhVY2NWSWlHUl82dl9uU0Y3eG8wMlVrcUlpNG5aenM4N0k3UzJUVXRwTURZMmtfWUo5S0ZpSEoyVlFJSWNjcDE5amYtSmxKV1MwZGhOZVlvdktJZmIxRXNSWmJNOWdOQWJ5SnNHbzNSaENLT0ZaRUVYNkIzcTYzcVcycVFpYTZCRDlyRjhWeFNfUjdaUHozdFhvUE9NYkZncWZPbDZFdUhBUUVFNWg4MWVzZzI0QVg3TDB3MnNnUEhYUFhmdjk0TVdDTTJPOTZIN1ZhbmVLSFNTVVdKV2NlYjRLMENDNzFUeDJ3N1JxeWxuRVZsTmtJ?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sZDU0VUJEU3pUTkZvbW9XeEtuVF9fQ1RuYzYtb2lZT3lVZFljN3B1eFhHb21aZ0VsZ0xNcWlFSEhBX1pNZHpHTUNpRDFjMmJVSXc?oc=5)
 
 ---
 

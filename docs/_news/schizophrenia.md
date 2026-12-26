@@ -3,7 +3,7 @@ layout: default
 title: "思覺失調症 (schizophrenia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "思覺失調症 (schizophrenia) 的相關健康新聞報導。14 則新聞、2 個相關藥物。"
+description: "思覺失調症 (schizophrenia) 的相關健康新聞報導。13 則新聞、2 個相關藥物。"
 permalink: /news/schizophrenia/
 last_modified_at: 2026-12-25
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="思覺失調症 (schizophrenia) 有什麼相關新聞？">
-<strong>思覺失調症 (schizophrenia)</strong> 目前有 <strong>14 則</strong>相關新聞報導，2 個相關藥物。
+<strong>思覺失調症 (schizophrenia)</strong> 目前有 <strong>13 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（13 則）
 
 ### [台大研究發現，沒有三高慢性病的思覺失調症女性，子宮頸抹片篩檢率只有34%！恐被醫療體系漏接 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE10MHJXbmxHak9RdUc5Q3MzUkhhbUoxbUM5dHN5ekROcUQ4dC03b09pNDIxeHB6SmxvYTlFeE5aT09oTXVwdmpXUmZDRm1jM1I4dGc?oc=5)
 
@@ -134,14 +134,6 @@ last_modified_at: 2026-12-25
 2026-11-25
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZkdoSjdieS1BNVY2Nk5kLVdCMVZoS0FjS3Q2ZEVDc1BZaWdqYWJKcWtNVGV1OG9LRG1VdG9vNmdhOHFEUmo4TWdHZkhkdzJ0SWh6OEJTTWNLZnFJWG5vMWhnVHlPQVRNQjBvSzI1V0FQTXlTS3NvX2RjV3pMN3JoRHQxZ2JQNkJQY3ExR0hIMXNBMDVmd3BtLTZsTnBiVnVXU3dEc0F1Mm9hbGpnMnJVY04tMklROVYwNFRob1QwX0hpU1k3UHFZLUhpdno2b2hpUGc0N2NZb0F4WmVUbmFaMm96NTZaMUZzMmpNdTA5bVZsM2lPRFlFVGFpLTVQOW9nUHV3TEpTbHhBTkp4cF96RlNMSVFTZ3ZzYm0xdVFSLWxTbXB4X3BuaHkzUVBpY25iYzBjRkw5YUljUTh2eDdDVlRBc3Y1aVo4a243R0VJQ3JhV0g4V2tyR1ZiY2czNE5zMk5RcUdPM2xiQQ?oc=5)
-
----
-
-### [思覺失調症與遺傳有關？國衛院分析近8萬人 揭東亞人基因變異4新位點](https://news.google.com/rss/articles/CBMiYEFVX3lxTE43bVZsNVltNVNPWjNFSWlmUHdKb1lIcF9qRE53LUFqdFFiWENPNF9NMDlFZEYxcV9HdnBrOGRKUVpKRTZMXzZneU0tR0ROWE90QTJVZjY1UEcyN1dHaGp1SA?oc=5)
-
-2026-11-25
-
-來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE43bVZsNVltNVNPWjNFSWlmUHdKb1lIcF9qRE53LUFqdFFiWENPNF9NMDlFZEYxcV9HdnBrOGRKUVpKRTZMXzZneU0tR0ROWE90QTJVZjY1UEcyN1dHaGp1SA?oc=5)
 
 ---
 

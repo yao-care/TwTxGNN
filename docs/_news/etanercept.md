@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Etanercept 的相關健康新聞報導。原適應症：1、適用於對疾病緩解型抗風濕性藥物(即DMARDs，例如methotrexate)無適當療效之成人活...。預測適應症 3 個。"
 permalink: /news/etanercept/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Etanercept 相關新聞
@@ -38,6 +38,16 @@ last_modified_at: 2026-12-24
 
 ## 相關新聞（50 則）
 
+### [健康網》起床手指僵硬逾30分鐘≠正常老化 醫揭類風濕關節炎4徵兆](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">類風濕關節炎</span>
+
+<span class="news-basis">對應：「類風濕關節炎」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
+
+---
+
 ### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
 
 2026-12-24 <span class="news-indication-tag">關節炎</span>
@@ -65,6 +75,26 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEVNclhrcGkwbkRzQWkxcG5adVIycE1JejlvQy1PY0RUT0NDS2k5eFBLRUlJM1pvUzNWTWo5U3kwWjZZbGlnRDFMRm5xdTgtcjFnV0NHd1AzY0FrZ3I3VkQyc0V4UnZ2NFJScXJHUHJMREVaLUFtSTNIVTRZbUxQQnlUd1VnSmJP?oc=5)
+
+---
+
+### [高雄民生醫院增開台大醫師門診，風濕免疫、腎臟內科哪天看診？](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WT01LY2pFS2tmZXZzQ285TXh0Z2dpcGQtOWRDNFNmekRnT0JoS25XUjhJcWpLZ0JJRldSZG1rVDJsRVBCSjBGY1ZGOGhIYlNSd2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">風濕</span>
+
+<span class="news-basis">對應：「風濕」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WT01LY2pFS2tmZXZzQ285TXh0Z2dpcGQtOWRDNFNmekRnT0JoS25XUjhJcWpLZ0JJRldSZG1rVDJsRVBCSjBGY1ZGOGhIYlNSd2c?oc=5)
+
+---
+
+### [美國Cullinan自體免疫新藥早期資料包捷，狼瘡與關節炎緩解持久，股價仍重挫15% - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE82YnNUWmFBQm4yNENXZ1huNWR3VUNOQTY5ODNmTzZrNmkxSmVvRlA0ak10T1c2OEtYVFRadDdyaEFwbG82R3dfVkR5WS1qM0VWRzRBNUl5ZHlhRDhTd3RMQWVpQVNCTEl3ejJFN2xkWUlCZ0dzTTZmZUx3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE82YnNUWmFBQm4yNENXZ1huNWR3VUNOQTY5ODNmTzZrNmkxSmVvRlA0ak10T1c2OEtYVFRadDdyaEFwbG82R3dfVkR5WS1qM0VWRzRBNUl5ZHlhRDhTd3RMQWVpQVNCTEl3ejJFN2xkWUlCZ0dzTTZmZUx3?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JQVlIV3YzNVhMVzF0WmJCY1Y2RGJ5VjF6d0Z3Yi1FX3ByWEppTjUta04tUU9VakNzVTRwYXBPcjBOcDlUdzBhajZxb1FicFN4NXZIR0hnSDJ6OG40TWFiVW1JZ1o?oc=5)
-
----
-
-### [醫療科技展 膝關節炎治療新趨勢](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeHhUVHZkT3A2UmYyZGZSMUFjYUNDWnNsZ0JfSGVGdE1rV1lZaTdORlhJaWIwWHo1aTZqVXh0bVVvVmZFN1Q3b2NTbTBCcEFUVDBfRU8xWVNpM2thUk5pRkhHWEhqaDdKSXY5SC1NaElTdkQyeXFHNWladDQtaW5YY1JpM2dEdU1tQVRRc0VEaHQ3bVM3alFiV3JrNEVSTV91OXY2eEQwUmcwZ0dhRl9iVnBOQS05RGg4eDBNNmFBMG55RS1tdDNZLU5hYXhzWm83eUVhdHpMQnc2YVpwOTlmZHM4MVFVcUJyRXhJN2ZOTlAwY00wenc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [Yahoo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeHhUVHZkT3A2UmYyZGZSMUFjYUNDWnNsZ0JfSGVGdE1rV1lZaTdORlhJaWIwWHo1aTZqVXh0bVVvVmZFN1Q3b2NTbTBCcEFUVDBfRU8xWVNpM2thUk5pRkhHWEhqaDdKSXY5SC1NaElTdkQyeXFHNWladDQtaW5YY1JpM2dEdU1tQVRRc0VEaHQ3bVM3alFiV3JrNEVSTV91OXY2eEQwUmcwZ0dhRl9iVnBOQS05RGg4eDBNNmFBMG55RS1tdDNZLU5hYXhzWm83eUVhdHpMQnc2YVpwOTlmZHM4MVFVcUJyRXhJN2ZOTlAwY00wenc?oc=5)
-
----
-
-### [壯男「紅皮性乾癬」上身 只能坐輪椅！ 全身皮膚發炎如燒燙傷](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yeXZlcnNoZWxfZW02UjdUXzFNWlhUYUItanBjNWhuOENVSlQ5c0syUzdWaXl1MDZvUmZRLURqVm5MdUpSNVVMVTB3?oc=5)
-
-2026-12-05 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [匯流新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yeXZlcnNoZWxfZW02UjdUXzFNWlhUYUItanBjNWhuOENVSlQ5c0syUzdWaXl1MDZvUmZRLURqVm5MdUpSNVVMVTB3?oc=5)
-
----
-
-### [讓軟骨再生 逆轉退化性膝關節炎](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUTTBEWEdod0lhbFNpVkxEcE83aHJCUUZkVWc2aXNxYXBsUlluWkRkdWFmb3Z2UGdyVklmM0dEdnI1c3R0RGxtQnJmTFhrUVZNQXkyd1B3eERSdXBDcWtqMEl30gFnQVVfeXFMTjlCWUp2SVFmbUFLUXNpcGh3dHBaSnFUYVU0ZkxsUmU5WVFBM05tanJIWnRVRWZTMHlFdEpfbF9qYW42amNzclBmOERhcGk2b0tXWXdycTY1V2Y5VVZEd1UzQnJnb1BnZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUTTBEWEdod0lhbFNpVkxEcE83aHJCUUZkVWc2aXNxYXBsUlluWkRkdWFmb3Z2UGdyVklmM0dEdnI1c3R0RGxtQnJmTFhrUVZNQXkyd1B3eERSdXBDcWtqMEl30gFnQVVfeXFMTjlCWUp2SVFmbUFLUXNpcGh3dHBaSnFUYVU0ZkxsUmU5WVFBM05tanJIWnRVRWZTMHlFdEpfbF9qYW42amNzclBmOERhcGk2b0tXWXdycTY1V2Y5VVZEd1UzQnJnb1BnZw?oc=5)
 
 ---
 

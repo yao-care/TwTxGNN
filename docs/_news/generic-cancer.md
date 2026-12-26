@@ -169,6 +169,14 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
+
+2026-12-23
+
+來源: [亞太新聞網](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
+
+---
+
 ### [【即時新聞】阿斯利康(AZN)宣布終止癌症新藥開發計畫，資源轉向其他管線重點-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxORkVtazFpeW43NGJ5YnZOellqejN4WkJicWlmeVpWLUg0NU85U1ByVDRsN1hKSGplX1pyLXRFQ01XRURHaEFyUWw1WHFfOTVxSkVqd2RBd0ZCNXhnbktHbXduZXJsdjNnbWh1OVZBZzUwdlktalpvanBpM3ZBUHdIVWc4RQ?oc=5)
 
 2026-12-23
@@ -385,6 +393,14 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [權威期刊《自然》盤點2027年重大突破 癌症疫苗與核融合受矚目 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxNYnlVSnV6bEZCamVUbUNiamdLQW12NlE0T1JZaW1GZWV2VGc5UnJMQUtycE9FMGV4UF8xRXdGUWlPeXVXR1lYS1ZvQ2JtOTZ6cnNwTVhOSGsxd2pHNXlpbEpYa0lFcDdIUTV3MmxqZEJCRG82RUcyZXNqeGtiWmxuNF9iVF9KdFZvV3N6UjIzMG9VZ3NHU3dNLWVnRk15aUVkSjZ2Q2Mzdk9pVC01OEoyUXVwYnRoaG90WnJva0YxcVpvSmJtYjVyRkliQzczUmNMTWFtZE5FME5GT1JKbmpTa0FoancwMUl4SHB0b3Z3STZRTTNTWkhEOE80OElHRVpNUjAzX0NaTzVPMm9wNFdMZVcwQ3kyYmNoOGMyOXFLdnVNTHpKUnV5Mm53RDBlTklNZ2xmVWFLQlUyd29BM1E?oc=5)
+
+2026-12-21
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxNYnlVSnV6bEZCamVUbUNiamdLQW12NlE0T1JZaW1GZWV2VGc5UnJMQUtycE9FMGV4UF8xRXdGUWlPeXVXR1lYS1ZvQ2JtOTZ6cnNwTVhOSGsxd2pHNXlpbEpYa0lFcDdIUTV3MmxqZEJCRG82RUcyZXNqeGtiWmxuNF9iVF9KdFZvV3N6UjIzMG9VZ3NHU3dNLWVnRk15aUVkSjZ2Q2Mzdk9pVC01OEoyUXVwYnRoaG90WnJva0YxcVpvSmJtYjVyRkliQzczUmNMTWFtZE5FME5GT1JKbmpTa0FoancwMUl4SHB0b3Z3STZRTTNTWkhEOE80OElHRVpNUjAzX0NaTzVPMm9wNFdMZVcwQ3kyYmNoOGMyOXFLdnVNTHpKUnV5Mm53RDBlTklNZ2xmVWFLQlUyd29BM1E?oc=5)
+
+---
+
 ### [聊出心的路／癌友最怕的不只是癌症！想擺脫焦慮、失眠，心理求助第一步怎麼走？](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4UHBlbzRrMXlGZnBsWldMZk55eTN2MVJaNFVIZk9IaVhiQm5ETXdHZGZwOWs0TnVMbVRGbnoxN1hOT2Uwei1xd1NaZkFIX3VaNVktWG9vZEdDLXpsOEdfWDJn0gFiQVVfeXFMUDhQcGVvNGsxeUZmcGxaV0xmTnl5M3YxUlo0VUhmT0hpWGJCbkRNd0dkZnA5azROdUxtVEZuejE3WE5PZTB6LXF3U1pmQUhfdVo1WS1Yb29kR0Mtemw4R19YMmc?oc=5)
 
 2026-12-21
@@ -430,22 +446,6 @@ last_modified_at: 2026-12-25
 2026-12-19
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MUU5meEo0bWdHODhJVjlHaV9vaF90TnRCdkhIcnBNZHp6cHNzWFM4dks1ZzROT3JEUlg1cnJrZzhZYjhaU0k5SklwRS0xdTkwcnh4MkNhbUswcG9BcUJjN3R2VlE?oc=5)
-
----
-
-### [養黃金獵犬前必看：母黃金結紮與癌症風險，研究怎麼說？](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OemN3MnhBZUVqVjYwRUVRTGhoQ0U3Yml0TFFGZXlqRjJUTnVOUDlmVW94NTJ6UjZIR3hoMzNSbVNZWG9uZV8wSXFUWDVqNE5udWJrNU1XaFNYS3pDRUU2cFdXenBrLWM?oc=5)
-
-2026-12-19
-
-來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OemN3MnhBZUVqVjYwRUVRTGhoQ0U3Yml0TFFGZXlqRjJUTnVOUDlmVW94NTJ6UjZIR3hoMzNSbVNZWG9uZV8wSXFUWDVqNE5udWJrNU1XaFNYS3pDRUU2cFdXenBrLWM?oc=5)
-
----
-
-### [討論牆 | 國人女性癌症發生率第一！掌握3大利器，早期揪出乳房癌細胞 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
-
-2026-12-19
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaVHdEbjY0RDc5a0hGdkl2NHpKODRNNzA4YUJvZDhlZi1qVTZEeG9ITE9XMEs2cjJjbC1jdlhua21YLXJuUTh3dFNFYnFldjFWVTU1QmlkZ2ZTNEpDSUVQTzBrdjk?oc=5)
 
 ---
 

@@ -55,6 +55,26 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [歌手Lizzo公開植髮手術，直指出道初期造型釀成牽引性禿髮 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTjNBeWNndW9JR09KQTJSNVl1RGU5TWdJa2h0c1JKdk1uMWJ6V2J3M2RkT29NRFNHMFp6ZVNSc19jRHVNbEtNb3lNUHJMQ3VNa2gtVG1DY0tRQmx2Ym52eGFad19yZnNucWVLZzdpa1RkMTRRSnVvdVF3cUktNGhPM2RySW5FVHpybFZMY1YxZFpUTkRpVWl3bE9DZk9sSXFtUGVqR0hjMnVvS2NlNi1RQ0d5NXhUZUQtREt6bmw0QndLRzhyenVFU1NWSnFZSGladVczaV94RmU2cmlkZWxfRmRQR0V6WGlhUG9BUjE4dnFJWE9UNVRMenZhZGpHWkhuNWhuQ3hXbUg1SlVBWlpGOXA3NA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">禿髮</span>
+
+<span class="news-basis">對應：「禿髮」→ 原適應症</span>
+
+來源: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTjNBeWNndW9JR09KQTJSNVl1RGU5TWdJa2h0c1JKdk1uMWJ6V2J3M2RkT29NRFNHMFp6ZVNSc19jRHVNbEtNb3lNUHJMQ3VNa2gtVG1DY0tRQmx2Ym52eGFad19yZnNucWVLZzdpa1RkMTRRSnVvdVF3cUktNGhPM2RySW5FVHpybFZMY1YxZFpUTkRpVWl3bE9DZk9sSXFtUGVqR0hjMnVvS2NlNi1RQ0d5NXhUZUQtREt6bmw0QndLRzhyenVFU1NWSnFZSGladVczaV94RmU2cmlkZWxfRmRQR0V6WGlhUG9BUjE4dnFJWE9UNVRMenZhZGpHWkhuNWhuQ3hXbUg1SlVBWlpGOXA3NA?oc=5)
+
+---
+
+### [討論牆| 防掉髮方法排行榜公開！不只吃黑芝麻，正確洗髮方法居然也是關鍵、這點超多人忽略！ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GcEJscGFlZWpkaHdHem9EcGlxVDFocTBOY216Y1I5Wnp1VWxrSUhFNk5GOEwtQ2QwYWVESkowcVdUZTY3cmg3Y0VGcENISlFtWUFmMGJ6SE1xekZTblQyV3o5aFQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GcEJscGFlZWpkaHdHem9EcGlxVDFocTBOY216Y1I5Wnp1VWxrSUhFNk5GOEwtQ2QwYWVESkowcVdUZTY3cmg3Y0VGcENISlFtWUFmMGJ6SE1xekZTblQyV3o5aFQ?oc=5)
+
+---
+
 ### [全聯1款洗髮精好用到掃光貨架！內行實測「控油清爽、頭髮柔順香味自然」： 掉髮改善很多](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YbzZTTWZKQ0JDTUlpQlNLQW9DeWQxTk12ZXBCRV9DLXNzN2FpREhlZGxXNFNoV1ctSm5SZFhmNFFrZTJaZmhpaDgtQXM1elhG?oc=5)
 
 2026-12-24 <span class="news-indication-tag">掉髮</span>
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
-
----
-
-### [中風人數恐在2050年翻倍！1族群風險增 高血壓.肥胖.糖尿病別輕忽](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5)
-
----
-
-### [飲食健康｜6旬男患高血壓腎衰竭 憂大腸癌復發 醫生勸吃兩物 護腎改善蛋白尿穩血壓大腸超「靚仔」 - myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxPNnZ4QUM0azh6TGNNTmxtS25WbVNUQ29qUWVPeVNNUW9pQU1BM2ZfcHZHQldfYlk3NndHOGtyaEtuOHQ0QnpxTlUxREloYV82X1VzamZsVDB3Y1ZJSFBBZndUTDN3elRHZkd5VUtSUnRYZVczZk44MkpvanQtWVpNQUhLRXNELVRLMENnaFVrLXdOZ3VCZm0taWQzcXYxaVY0NTB6QXViemJDZFNNY2Zxcm5rRnRBS0JhS0ZZaDN4UV9zVlhiLVVIeGRLQ29CNl9DNnROdUZkQ1pBdWNGZDl3VHJaS0ZxQ2cwN3kwVGtvdkh1b0t4RDBCa2tnWV9zbXotS1lDQWZLMGFNOG8yYnZ1ZkJhYmktWHBVRG5VaFpiS0JjVFJvVlVDTnkxMk1lOWN4Y09ibVZQYU1hSW5JanRtWW1lQlRDNzViLVNOT3BPUnJodV9yeE8yWWhVYzc2clAxZGk0U1J2dncwcERQVXB6bmcxRHotNEx0Q3FtV3NXLU9iN2Q3a3AwNWZRemN1S2l6WFhmLVNFcW52WkFsNTNGcFFWdlVweXFYQ2xUM1VScTZpdXZsaWNwX2hfdzkzQ1daeHlXWTdXZ2h6WmJpOUNtOFlmLVN3QmVLUDlDMnJNUVh2bXBYRzFzR1hkakJnRV8tZ0E4MmhBNmoxR1NxclNiNVRsQzh1ajZKamVZR2tBb2FYaWdFXzNhTTlERzEyTEVxX0pvRGNmOGZpcmRHMHFPRVNieGk4MFZUc0ZBRWdvdVV2NWtvNkUwOGVTUmNEckdhLXJXT3VOSENmYzVaTGtkZEtDYlp6VEpTd2dBSEtjeGl6VzVUX04tR01GSHFpV1AzVG1iSWwzZmhIRE1jQ2pLREtjVlhLclk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxPNnZ4QUM0azh6TGNNTmxtS25WbVNUQ29qUWVPeVNNUW9pQU1BM2ZfcHZHQldfYlk3NndHOGtyaEtuOHQ0QnpxTlUxREloYV82X1VzamZsVDB3Y1ZJSFBBZndUTDN3elRHZkd5VUtSUnRYZVczZk44MkpvanQtWVpNQUhLRXNELVRLMENnaFVrLXdOZ3VCZm0taWQzcXYxaVY0NTB6QXViemJDZFNNY2Zxcm5rRnRBS0JhS0ZZaDN4UV9zVlhiLVVIeGRLQ29CNl9DNnROdUZkQ1pBdWNGZDl3VHJaS0ZxQ2cwN3kwVGtvdkh1b0t4RDBCa2tnWV9zbXotS1lDQWZLMGFNOG8yYnZ1ZkJhYmktWHBVRG5VaFpiS0JjVFJvVlVDTnkxMk1lOWN4Y09ibVZQYU1hSW5JanRtWW1lQlRDNzViLVNOT3BPUnJodV9yeE8yWWhVYzc2clAxZGk0U1J2dncwcERQVXB6bmcxRHotNEx0Q3FtV3NXLU9iN2Q3a3AwNWZRemN1S2l6WFhmLVNFcW52WkFsNTNGcFFWdlVweXFYQ2xUM1VScTZpdXZsaWNwX2hfdzkzQ1daeHlXWTdXZ2h6WmJpOUNtOFlmLVN3QmVLUDlDMnJNUVh2bXBYRzFzR1hkakJnRV8tZ0E4MmhBNmoxR1NxclNiNVRsQzh1ajZKamVZR2tBb2FYaWdFXzNhTTlERzEyTEVxX0pvRGNmOGZpcmRHMHFPRVNieGk4MFZUc0ZBRWdvdVV2NWtvNkUwOGVTUmNEckdhLXJXT3VOSENmYzVaTGtkZEtDYlp6VEpTd2dBSEtjeGl6VzVUX04tR01GSHFpV1AzVG1iSWwzZmhIRE1jQ2pLREtjVlhLclk?oc=5)
 
 ---
 

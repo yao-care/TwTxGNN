@@ -80,19 +80,19 @@ last_modified_at: 2026-12-25
 
 ---
 
-### [寒流來襲！5大心血管警訊：手臂痛也中 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ndmhzSUNvV0Izc3lzOHkySDVUZDFJWHZHT1dBcUtsREVDb1pKVEZ5bEw1TlpMMUFpYUJsUUc4Q0N2cDRqczJqdUItSVdaeldZUE9WSlhoVWNONXRK?oc=5)
-
-2026-12-25
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ndmhzSUNvV0Izc3lzOHkySDVUZDFJWHZHT1dBcUtsREVDb1pKVEZ5bEw1TlpMMUFpYUJsUUc4Q0N2cDRqczJqdUItSVdaeldZUE9WSlhoVWNONXRK?oc=5)
-
----
-
 ### [低溫慎防心血管疾病 謹記「護心4招」抗寒保健康](https://www.mohw.gov.tw/cp-16-88895-1.html)
 
 2026-12-25
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88895-1.html)
+
+---
+
+### [寒流來襲！5大心血管警訊：手臂痛也中 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ndmhzSUNvV0Izc3lzOHkySDVUZDFJWHZHT1dBcUtsREVDb1pKVEZ5bEw1TlpMMUFpYUJsUUc4Q0N2cDRqczJqdUItSVdaeldZUE9WSlhoVWNONXRK?oc=5)
+
+2026-12-25
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ndmhzSUNvV0Izc3lzOHkySDVUZDFJWHZHT1dBcUtsREVDb1pKVEZ5bEw1TlpMMUFpYUJsUUc4Q0N2cDRqczJqdUItSVdaeldZUE9WSlhoVWNONXRK?oc=5)
 
 ---
 
@@ -141,6 +141,14 @@ last_modified_at: 2026-12-25
 2026-12-24
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRGxpRzdrbVhteGlWc081YkcwWVEwRmdZNXdqY3Z6QUlqREJla09mM2pYMzZ5SllGaUlCeW9pQnRYcE45dmVWUWxabmx5cEJCY1lhX2llNXVpM1BmNTA5VVJOQXJ4SVJZVklpNlRzQ1YtdUJmNk1RWFk2c3pjZWRSNWJXdl9pUEtuaEJFemZ6TkxyRkxLeV9Ic3VLRW1WTmVWTFR1eW1kSnVaLWx2UEFBbHVYbkdRekZTbTNaWUdWbHZpalVPMGMwdXF4SWRiM042T1lDTUtqaEJZUXRjeExkUDIwQ0NJM19jaXlsUVhvR2s0Q1g3TW42ZHVrSGhoWkxLM2lqWEtCd2xJUWpZbkpmV2dydGE4VFM5QWx5RXVnSVJvYlZoaHR6ZExVQnBGZzlZTVNzbGJadFNaLWs3RkZtR21KcW1Ia1FnOEIya1RuNHdIWWw2cm5ZQ2VnaTBkcHBFZW8xRTJBdGI?oc=5)
+
+---
+
+### [章家瑄丈夫疑心肌梗塞猝逝！醫師揭沒有警訊的「健康假象」，血管卻早已老化](https://heho.com.tw/archives/390842)
+
+2026-12-24
+
+來源: [Heho健康](https://heho.com.tw/archives/390842)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-25
 2026-12-15
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M0d1Tmp4WmtmUlNpVS1ONTJkbU02V1lhXzV0OVE4bVFSTWtIczktVDlsM3VDQ3JzRFhHQVlIYWVpZWlvMnVnT3N2TDV4ZUlQM2E0Y3E2emI?oc=5)
-
----
-
-### [膽固醇高沒症狀可以不吃藥？小心血管傷害累積！研究揭提早用藥心肌梗塞住院率降20% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6LXBWc290R3E0YWQ1YzdQRUhrSU9PZHU4bUgyeE9HNlNCQk5tVk5jc0lEaFJ6ZXZEUFVoV3dMODR3RWJ4NUFfeWtKZEwtanJLSHRHbXN5NEF0RzFPZ1VXYjA3R3E?oc=5)
-
-2026-12-15
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6LXBWc290R3E0YWQ1YzdQRUhrSU9PZHU4bUgyeE9HNlNCQk5tVk5jc0lEaFJ6ZXZEUFVoV3dMODR3RWJ4NUFfeWtKZEwtanJLSHRHbXN5NEF0RzFPZ1VXYjA3R3E?oc=5)
 
 ---
 
