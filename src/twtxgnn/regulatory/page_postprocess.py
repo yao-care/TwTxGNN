@@ -208,10 +208,15 @@ def market_text(s: dict) -> str | None:
     return f"未上市（已註銷許可證 {s['total']} 張／共 {s['total']} 張）"
 
 
+# 2026-12-25（另成一組，原本的「許可證數」寫法不動）：報告偶爾把這一列寫成「台灣許可證數」，
+# 原 regex 只認「許可證數」、這一列就永遠不跟著快照更新（checker M1：pentoxifylline，資料集更新後有效 30→29）。
+# 只多認「台灣」這個前綴，299 頁原本就比中的寫法完全不受影響。
+COUNT_ROW_RE = re.compile(r"^(\|\s*(?:台灣)?許可證數\s*\|)[^|\n]*(\|)", re.M)
+
+
 def _count_row(text: str, s: dict) -> str:
     """快速總覽的「許可證數」列改成程式算的張數與分類；「台灣上市」列（標準寫法者）跟著同一份張數。"""
-    text = re.sub(r"^(\|\s*許可證數\s*\|)[^|\n]*(\|)", lambda m: f"{m.group(1)} {T.count_text(s)} {m.group(2)}",
-                  text, flags=re.M)
+    text = COUNT_ROW_RE.sub(lambda m: f"{m.group(1)} {T.count_text(s)} {m.group(2)}", text)
     mt = market_text(s)
     if mt:
         text, n = MARKET_ROW_RE.subn(lambda m: f"{m.group(1)} {mt} {m.group(2)}", text)

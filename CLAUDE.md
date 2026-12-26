@@ -1125,6 +1125,24 @@ Kramdown 屬性語法在某些情況下不會被正確處理，會直接顯示�
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/fetchers/google_rss.py` 加 `parse_with_retry`（Google News 偶爾整次回空或錯誤頁，最多試 3 次、間隔 20 秒）。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
 - 嘉義慈濟醫院健康衛教頁擋海外 IP（runner 回「Your IP not allow access this page」，2026-11 起每次 0 則），2026-12-03 換成 `scripts/fetchers/tw_health_rss.py`：Heho健康（heho.com.tw/feed）→ data/news/heho.json、衛福部焦點新聞（mohw.gov.tw/rss-16-1.html，含疾管署、國健署新聞稿）→ data/news/mohw.json，各一個檔讓 news_health 分別追蹤；只存標題、連結、時間與 RSS 摘要。tzuchi_chiayi 程式與資料檔刪除，docs/news.md 資料來源字樣同步。
 
+## 概覽表「許可證數」列照快照同步、程式許可證表的濃度不判分數（2026-12-25）
+
+母目錄 checker 擋住兩頁，兩件都是程式沒跟上、不是頁面寫錯：
+
+- **pentoxifylline（M1）**：快速總覽那一列報告寫成「台灣許可證數」，`src/twtxgnn/regulatory/page_postprocess.py`
+  的 regex 只認「許可證數」，這一列就永遠不跟著快照更新（資料集更新後有效 30→29、已過期 2→3）。
+  regex 另成一組 `COUNT_ROW_RE`，只多認「台灣」前綴（原本比中的 299 頁一個字都沒變，全站只多這 1 頁）。
+  另加 `scripts/sync_count_rows.py`：只用 `snapshots/tfda_licenses.json.gz`（＝gate 與 checker 比對的同一份事實）
+  與站上既有的 `_count_row` 同步這兩列，不碰許可證表、不碰正文，可重複執行；
+  `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑，`scripts/check_seo_docs.py` 擋不一致。
+  以前只有 `scripts/regenerate_tfda_tables.py` 會更新這兩列，而那一支要 `data/raw/tw_fda_drugs.json`（資料集 36）。
+- **thiamine（P2／P6）**：程式許可證表（`<!-- tfda-licenses:begin/end -->`）是 HTML、整張表擠在一行，
+  行內同時有品名裡的 Wert（命中 checker 的 SCORE_CTX）與品名、成分的濃度（２％、98%、0.1%），
+  整行被當成「有分數的句子」。修在母 repo `.claude/check_drug_page.py`（另成一組 LICENSE_TABLE_PCT_2026_12_25，
+  原本的 P2／P6 條件不動）：程式許可證表區塊的行跳過這兩條；工具鏈已同步到 `tools/txgnn/`。
+- 驗證：獨立偵測全量掃 30 站，落在程式許可證表區塊內的命中只有 thiamine 這 1 筆、區塊外 10,009 筆不受影響；
+  30 站重掃改前 M1 1＋P6 1、改後 0；本站 gate exit 0、`full_check.sh TwTxGNN` checker 0／skipped 0／row-status 0。
+
 ## 在地試驗表與程式產生的在地事實表（2026-12-25）
 
 用戶 2026-12-25 決定（ThTxGNN 試點後逐站推）：沒有可程式取得的在地仿單全文庫的站，藥物頁差異化做兩樣。

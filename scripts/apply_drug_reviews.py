@@ -482,6 +482,8 @@ if __name__ == "__main__":
         return r
     _lf_ax.register(lambda: _lf_fail and (_lf_sys.stdout.flush(), _lf_os._exit(1)))  # 最先註冊＝最後執行
     _lf_ax.register(lambda: "--check" in _lf_sys.argv or _lf_chk(_lf_sp.run([_lf_sys.executable, _lf_os.path.join(_lf_here, "local_facts.py"), "--write"]), "local_facts.py --write"))
+    # 2026-12-25：概覽表的許可證數／台灣上市列照快照同步（說明見 scripts/sync_count_rows.py）
+    _lf_ax.register(lambda: "--check" in _lf_sys.argv or _lf_chk(_lf_sp.run([_lf_sys.executable, _lf_os.path.join(_lf_here, "sync_count_rows.py")]), "sync_count_rows.py"))
     check = "--check" in sys.argv
     problems, changed = run(check=check)
     for p in problems:

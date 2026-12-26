@@ -654,6 +654,9 @@ if _fx_bad:
     errors.append(f"FHIR 檔的在地欄位錯 {len(_fx_bad)} 項：{'；'.join(_fx_bad[:6])}"
                   f"（只改國碼／網域那一處；metadata.json 照 metadata 寫；scripts/generate_fhir_resources.py 寫錯的地方一起改）")
 
+# 快速總覽的許可證數／台灣上市列＝許可證快照（2026-12-25；說明見 scripts/sync_count_rows.py）
+from sync_count_rows import check_errors as _cnt_row_errors  # noqa: E402
+errors += _cnt_row_errors()
 # 證據包漏收 DL 預測（2026-11-16；沒有 data/ 就略過，說明見 scripts/check_dl_coverage.py）
 from check_dl_coverage import check_errors as _dl_cov_errors  # noqa: E402
 errors += _dl_cov_errors()
