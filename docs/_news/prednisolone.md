@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone 的相關健康新聞報導。原適應症：風濕性疾患、支氣管氣喘、腎炎症候群、過敏性皮膚疾患。預測適應症 9 個。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Prednisolone 相關新聞
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [上、下呼吸道相互影響！ 鼻炎控制不佳恐加重氣喘症狀](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPUmY0cU1GYVh3SVZBRDk5d0xDSHRjazliUWlTR2FlenBsYXc1RkxMRC1OMkI2VlFkcDhORFE0ZkUtQWc3R0d1SElNVnJzT3hZUzFBdnVFM3ViVDZadzRKM2ItcWI2Ukd6OU5lbDJzY0pSTGFVRVpWcEdOOGVlcTNGRC1sZW5FbkR2X25WWXNmdy13WDJkTGR4LXFpakZnZ1lES0t2UjBfY3Z1VUc4NHkyalR1QlJ2cHBVYWVJWnhVWERWWnRDTGRQZ3k1Zlh3blh4SFdoZkNSbkdyeFg5RWtDVFBnMW04NjRlUnUzTVJrSURxRHpNbXRoUU1xRU9RaFpzR0NHWXF2WTFVaF9sTVBRdTBQVjhFYUhscDJJM0JvUGNWdW9ZMFB1ZE1mS1lzMDJVUzRIR0NlbEdNSlhJdTlJVURWYjNCRVhOdk02eDlBckFqd0RselV2d0hUSU4xZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPUmY0cU1GYVh3SVZBRDk5d0xDSHRjazliUWlTR2FlenBsYXc1RkxMRC1OMkI2VlFkcDhORFE0ZkUtQWc3R0d1SElNVnJzT3hZUzFBdnVFM3ViVDZadzRKM2ItcWI2Ukd6OU5lbDJzY0pSTGFVRVpWcEdOOGVlcTNGRC1sZW5FbkR2X25WWXNmdy13WDJkTGR4LXFpakZnZ1lES0t2UjBfY3Z1VUc4NHkyalR1QlJ2cHBVYWVJWnhVWERWWnRDTGRQZ3k1Zlh3blh4SFdoZkNSbkdyeFg5RWtDVFBnMW04NjRlUnUzTVJrSURxRHpNbXRoUU1xRU9RaFpzR0NHWXF2WTFVaF9sTVBRdTBQVjhFYUhscDJJM0JvUGNWdW9ZMFB1ZE1mS1lzMDJVUzRIR0NlbEdNSlhJdTlJVURWYjNCRVhOdk02eDlBckFqd0RselV2d0hUSU4xZw?oc=5)
+
+---
+
+### [上下呼吸道相連！鼻炎、鼻竇炎恐增加氣喘嚴重發作風險](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4WTVZU1hmczBQTHJUaEdJTmVaQlptQWlfeVh5NEZDZmJCUHFLT0ZkSDJ4R0tScjdkYkZNY2VCTmhiOGJSclNJTFFSdmxIS2loaFVr?oc=5)
+
+2026-12-26 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4WTVZU1hmczBQTHJUaEdJTmVaQlptQWlfeVh5NEZDZmJCUHFLT0ZkSDJ4R0tScjdkYkZNY2VCTmhiOGJSclNJTFFSdmxIS2loaFVr?oc=5)
+
+---
 
 ### [8歲兒氣喘停2年突發作！媽認「從沒洗過」　打開驚見都發霉了](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BQ3h2Zjk3SjhKYl9TbDJqRjNZdUtGdEVWbENRNXRJSWx0RWRhOXdZd0JtenFiYUo5VVVWU1NCYTBfekc2d1ZHdDItcXozSElM0gFPQVVfeXFMTWlhS0g1OHNBYjRRRkpVc0syTXNfVnRDZ0lfLTBYVXJFV20yN2NWcDU3MkFHUGI2ZHZlMU04dEdocExaTU1TUVVNSlBmUlZvcw?oc=5)
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcUJseGt4N2NxXzNsbERQTUlnUWk0b3VHa0I3dUNPNnB0blpkb3N1dEw3M2xHcmVtV201aFpEZFBfNXd5M0lRUEJocm9uYXN3cUdpSGlZSFFjaVVlMzFHd1hzQk80Y1RvdjNLTHhpbGlqOWdwcHZkaS1BN3J4Tk5SbjZtandvWHQwWlVqZVNtSkpWNVYtYlJub1hHLWtsbFJBaV9XMVNGRTZTTnhsWjJYYmFTcS1LRzNkMFp0MVRsdkswZjd5NmJVQVNJRC1YSkdSbjBIQmQ0aDg4Z3hxOW5seG9zbl9mRm5JZzhpRDBETnNKTVZTTnAyVGZ3NHY?oc=5)
-
----
-
-### [代謝血管功能失調 揭可致關節炎](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQODBRaTFZOElpSEtHUVR5Tl85NWhWMk5hNXgwdXlWLVAyb1FhQUs3ZGlfN2R3M2RRMVJtelhjSFg2VGlnbV9fQVdxck4tLWxybU9yUGlvYmVTd1loVXU2Tm9TWWNtQmhYY1BCd0FTTHVvMWV0Z2RHRDRreWNCaExxQ0c5dkhCdUZISXpR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQODBRaTFZOElpSEtHUVR5Tl85NWhWMk5hNXgwdXlWLVAyb1FhQUs3ZGlfN2R3M2RRMVJtelhjSFg2VGlnbV9fQVdxck4tLWxybU9yUGlvYmVTd1loVXU2Tm9TWWNtQmhYY1BCd0FTTHVvMWV0Z2RHRDRreWNCaExxQ0c5dkhCdUZISXpR?oc=5)
-
----
-
-### [代謝血管功能失調 揭可致關節炎](https://news.google.com/rss/articles/CBMizgJBVV95cUxQMWl3ZEc4cVQ3SnlHTmdleHpKNXVrMjdOYU5tbUg1OXp4UVY4Q0tFQzE1MENkX0ZCdUhJZGNqcUhBMk1tbjE2Y09kRnV6YnJwNkZCay1XUGlCVmRMcTNZekRBNExtWXRodVBvd29wNGNJYktHZXk0V1BkcXFESGZ4ckVFSy12SVBJdTZEMkRBN0Y3RUFGN0tIVWdQX3c1Q3Jrc2NwVW9mcmcxZk5raElxZkJ6NUNEa1EzUzh5RVpvWGkxT2Q3bEEzUTB6MlU5b0FzV1VLY1p6VzlYaF9NTEtmZC1rMUtsUkw0SHktem9NYVE4Zlc5VUtWMXhGLVV1cnFpM3dQS3FNM1JpWV9VSHlESjFzX01BcE16LTU2ZDlneld4NXRGQk80OWt1MWxEdTFZMmxQWHdFclRPZm0yeV9SMjhrRjRBR2RNUWVaT0dB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxQMWl3ZEc4cVQ3SnlHTmdleHpKNXVrMjdOYU5tbUg1OXp4UVY4Q0tFQzE1MENkX0ZCdUhJZGNqcUhBMk1tbjE2Y09kRnV6YnJwNkZCay1XUGlCVmRMcTNZekRBNExtWXRodVBvd29wNGNJYktHZXk0V1BkcXFESGZ4ckVFSy12SVBJdTZEMkRBN0Y3RUFGN0tIVWdQX3c1Q3Jrc2NwVW9mcmcxZk5raElxZkJ6NUNEa1EzUzh5RVpvWGkxT2Q3bEEzUTB6MlU5b0FzV1VLY1p6VzlYaF9NTEtmZC1rMUtsUkw0SHktem9NYVE4Zlc5VUtWMXhGLVV1cnFpM3dQS3FNM1JpWV9VSHlESjFzX01BcE16LTU2ZDlneld4NXRGQk80OWt1MWxEdTFZMmxQWHdFclRPZm0yeV9SMjhrRjRBR2RNUWVaT0dB?oc=5)
 
 ---
 

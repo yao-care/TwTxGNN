@@ -3,9 +3,9 @@ layout: default
 title: "中耳炎 (infectious otitis media) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中耳炎 (infectious otitis media) 的相關健康新聞報導。5 則新聞、4 個相關藥物。"
+description: "中耳炎 (infectious otitis media) 的相關健康新聞報導。6 則新聞、4 個相關藥物。"
 permalink: /news/infectious-otitis-media/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-27
 ---
 
 # 中耳炎 (infectious otitis media) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="中耳炎 (infectious otitis media) 有什麼相關新聞？">
-<strong>中耳炎 (infectious otitis media)</strong> 目前有 <strong>5 則</strong>相關新聞報導，4 個相關藥物。
+<strong>中耳炎 (infectious otitis media)</strong> 目前有 <strong>6 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（6 則）
+
+### [擤鼻涕別太用力 小心引發中耳炎](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSXlMdVFjZUFaeVBnVXJUMFh6MzB2RWphODdOc2ptdjdNaC1kTlZyLWh1LWFhX09CeWc0dHJJdENhcjdEd1BLSUVVNllRdW1LeEo4d1oyX1g2ZXJDdlNraHFnMTNqbVNoci1oeFBXNFA1UUtQamZJMklNVER4TC1jZlBrbm42VkI3T2JLY0NTbVRxaG9XZl81RHZvQWZ1bG9PVk43YjBuQVlyOVNUNUdwbElxdy05QkVjRmZaS0MwNlZPY0x5d2pxS2FpRnRxNUR0WS01NHdNb0c5TTZOdXJNSGZNakEtRHZWM0dnTXloc1Jadnk2WTZZZFF6Q3I?oc=5)
+
+2026-12-21
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSXlMdVFjZUFaeVBnVXJUMFh6MzB2RWphODdOc2ptdjdNaC1kTlZyLWh1LWFhX09CeWc0dHJJdENhcjdEd1BLSUVVNllRdW1LeEo4d1oyX1g2ZXJDdlNraHFnMTNqbVNoci1oeFBXNFA1UUtQamZJMklNVER4TC1jZlBrbm42VkI3T2JLY0NTbVRxaG9XZl81RHZvQWZ1bG9PVk43YjBuQVlyOVNUNUdwbElxdy05QkVjRmZaS0MwNlZPY0x5d2pxS2FpRnRxNUR0WS01NHdNb0c5TTZOdXJNSGZNakEtRHZWM0dnTXloc1Jadnk2WTZZZFF6Q3I?oc=5)
+
+---
 
 ### [健康網》許志豪重感冒併發中耳炎！ 醫提醒日常預防6招](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pZkxKNURUZ0MtRVFqQzdIQzVHYV9XQ1EwV3pHaXFodk05UEhoelN6TkNFUFRJTXZfWk1HSDJka3YwcW1hdGVpMGt6eHJIYVJKTXJVUEo3d2htR0N1NHVBRXdPVXE?oc=5)
 

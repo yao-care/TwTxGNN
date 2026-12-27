@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Zanubrutinib 的相關健康新聞報導。原適應症：先前曾接受至少一種治療的被套細胞淋巴瘤 (MCL) 成人病人（另含 WM、MZL、CLL/SLL、F...。預測適應症 6 個。"
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Zanubrutinib 相關新聞
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [影音/抗癌不必獨自硬撐！ 心理腫瘤門診接住癌友無聲眼淚](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ac3lIaHZmSHZBdW5famlreWhYemZ5ZlFjMC1XZWlzX0NCSFptNHVCMEFGT3FZZW12VTNYNVBKbHRUaUNuRU5QU0NFaHNpTlc5akE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [勢傳媒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ac3lIaHZmSHZBdW5famlreWhYemZ5ZlFjMC1XZWlzX0NCSFptNHVCMEFGT3FZZW12VTNYNVBKbHRUaUNuRU5QU0NFaHNpTlc5akE?oc=5)
+
+---
 
 ### [討論牆 | 亞東完成院內CAR-T治療 83歲淋巴癌患者達完全代謝緩解 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYVE4aXByLUxneEYzSnZKb3lON3BTVlB6VlF1OUlVXzFZV1VZZTRBM1dPU19sRHRMUGdGLUZQV0ExaUNrYkQ1d2QxR0hscFBYQzFrMUFGdENTQlFyY0VWLVZaNjg?oc=5)
 
@@ -321,16 +331,6 @@ last_modified_at: 2026-12-26
 
 ---
 
-### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
-
-2026-12-24 <span class="news-indication-tag">淋巴瘤</span>
-
-<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
-
----
-
 ### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNN3VVcVRCMm02UHVpVGoyakpfLWNHLXNfZjFybDR0YV83VFBQYjdWZTNLV1BXb3BCcG04ZW5FSmpFV3ZpalhQZUhUY2VlMDgyUE1LNnVoT0VTWkkzbW1nUng0UXlUU3JoR3BRdnhwY3RYR1owR0tmaUVKVFVZOHZ4WWN5OGViQnhmM1Frb2pUQ0hfRGQzYkNETFQ1TnZWYlZrWmFLOXJKa2xtTlFLaUt2NHpmNlAzQU9GcFpqdWtoY3pSbzh5SEsya1h5UWNxeHA3amJHcnBVTUJiUTBIWWxsZUdES2VvVHFCMW9kT0cyLXg4RFdpZjEtZzIzQmlXS1REb3NqMW02SzR3aW02MThER0V6SExyNVJKOF9uZFp0ZEJIRHBOeVVDVVl6Vk1ZSFQ3dm1yS2hyTmVQNkY1VVM3M2NkNlNNdXpfcWwzTjM2aHhiVFk?oc=5)
 
 2026-12-24 <span class="news-indication-tag">淋巴瘤</span>
@@ -338,6 +338,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNN3VVcVRCMm02UHVpVGoyakpfLWNHLXNfZjFybDR0YV83VFBQYjdWZTNLV1BXb3BCcG04ZW5FSmpFV3ZpalhQZUhUY2VlMDgyUE1LNnVoT0VTWkkzbW1nUng0UXlUU3JoR3BRdnhwY3RYR1owR0tmaUVKVFVZOHZ4WWN5OGViQnhmM1Frb2pUQ0hfRGQzYkNETFQ1TnZWYlZrWmFLOXJKa2xtTlFLaUt2NHpmNlAzQU9GcFpqdWtoY3pSbzh5SEsya1h5UWNxeHA3amJHcnBVTUJiUTBIWWxsZUdES2VvVHFCMW9kT0cyLXg4RFdpZjEtZzIzQmlXS1REb3NqMW02SzR3aW02MThER0V6SExyNVJKOF9uZFp0ZEJIRHBOeVVDVVl6Vk1ZSFQ3dm1yS2hyTmVQNkY1VVM3M2NkNlNNdXpfcWwzTjM2aHhiVFk?oc=5)
+
+---
+
+### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「白血病」→ 預測適應症「myeloid leukemia」（L3）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQWnpITElHOTFia3dWLTJjNFhseDZabUdMUzN6Y3pXLTlVYXE2ZG9mNGhGUWtvS3RTVDV1aURxeG4yZ3ZDSXo0UlFieG1uTFJieThMOUMyeXNKbHA5akx0a3ZRR0REeTlmaE5rMGh5cTNtSzJtVjEtaDJ5NGlNOWFGRDIzaWZRSzc0Y0g1MnU5ckM2SnJucmx5dElCZ0ZRUjhVQzZ4cUgxVEE5dFVlY0xaR2dqNUY4dG1VdVRkNmNRcGdPS1pvY21KcXQyWWNPOC00RUJnQUJmVVIxdjB2ZU1qR2hJYzBEblp2LVhPZUs2YmZiaHdyLXJOVDFibEsyVXFTS1pzRWtZQW5CRkdaUjJCUzFham5jOUpscFBMeFBvMjNtN3dsd1dUMEhuSjZuZDUtc0NLRl92QzZrU3hmUW4ycDF0aFBTT2pHMEhrWUtQVkt4dlN3NldCQmJPMnAxcHItUDBDX0NqWGw?oc=5)
-
----
-
-### [就醫路遙加劇罹癌風險 美國原住民癌症篩檢面臨重重障礙 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQSkJfSW5ZLUpCaHRMUnd2MDloUDYwbG1YUElkcnl0ekpUMDBWbXptOWNwbFd3cmk4bFctbnJ3Z3RxRWRsdXFYMTlpblhreGVtUTRzVGhNV0E2aEFLSm9EbmFLclk4d1p1dHo2a1o2TjZ0WHVmclhXdnVCR0NrbXAwRmtvaFBYaERTd1dBWDRPcDZJVFhfNDl5cWpNbV84ZWNWMXRldTU3dFJ4dEhJMVRxV050WDlNalllOGpOWFh3WnBfRy11UmJlUjI4TlRyeDdxRGJyalcwUVgyOW51aHFMNlVURjRya1Z5elVWdHlfUkxsM1dnNFZOY2l0djBLa3Z3MDU3UkdyRU1MRWNlU2tjU000ZlhTTkxVZjZrS3RJdEMxeTh6Xzd5ZHg0SU4wZ2cyOFJXUzR4UXFLUzBFajR1bHFrdGpoNWRXbDQwLTBXVHVSOEU5UGwwTllaLTFMem9OZjFtb1ZTN2Vkc05OQ292TVY3RWw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQSkJfSW5ZLUpCaHRMUnd2MDloUDYwbG1YUElkcnl0ekpUMDBWbXptOWNwbFd3cmk4bFctbnJ3Z3RxRWRsdXFYMTlpblhreGVtUTRzVGhNV0E2aEFLSm9EbmFLclk4d1p1dHo2a1o2TjZ0WHVmclhXdnVCR0NrbXAwRmtvaFBYaERTd1dBWDRPcDZJVFhfNDl5cWpNbV84ZWNWMXRldTU3dFJ4dEhJMVRxV050WDlNalllOGpOWFh3WnBfRy11UmJlUjI4TlRyeDdxRGJyalcwUVgyOW51aHFMNlVURjRya1Z5elVWdHlfUkxsM1dnNFZOY2l0djBLa3Z3MDU3UkdyRU1MRWNlU2tjU000ZlhTTkxVZjZrS3RJdEMxeTh6Xzd5ZHg0SU4wZ2cyOFJXUzR4UXFLUzBFajR1bHFrdGpoNWRXbDQwLTBXVHVSOEU5UGwwTllaLTFMem9OZjFtb1ZTN2Vkc05OQ292TVY3RWw?oc=5)
 
 ---
 

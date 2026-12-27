@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Interferon beta-1b 的相關健康新聞報導。原適應症：降低反覆發作型多發性硬化症的發作頻率及嚴重度。降低續發型多發性硬化症(secondary progr...。預測適應症 2 個。"
 permalink: /news/interferon_beta-1b/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Interferon beta-1b 相關新聞
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [影音/抗癌不必獨自硬撐！ 心理腫瘤門診接住癌友無聲眼淚](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ac3lIaHZmSHZBdW5famlreWhYemZ5ZlFjMC1XZWlzX0NCSFptNHVCMEFGT3FZZW12VTNYNVBKbHRUaUNuRU5QU0NFaHNpTlc5akE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [勢傳媒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ac3lIaHZmSHZBdW5famlreWhYemZ5ZlFjMC1XZWlzX0NCSFptNHVCMEFGT3FZZW12VTNYNVBKbHRUaUNuRU5QU0NFaHNpTlc5akE?oc=5)
+
+---
 
 ### [停經後出血不是回春！女性癌症一年新增逾6萬例 醫揭更年期必防4大癌症警訊](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZEpObmVrMDBjd2g1ekY4RGsxbXB0ajMyR3ZidmFyd0Vqc2tfRXpJQUZxMENUN1BtcGpNalRLdUpzSUJ3aHhCVG1oU3BqUUhxM2FnakMzQW5qd9IBX0FVX3lxTFA2eGpmOVQtWlhpNEVGZFNOa0kxQ0x2OGcxb09UZ0dKeFY1RUJnaXdKRDk2R1VLVVd3Q0RrRldKSUp5MUdKUEpONnBqZ3ZPNGdMODJMdXMyRG50QzNjeDVV?oc=5)
 
@@ -427,6 +437,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [日本醫院發表乳癌BNCT臨床成果 8例腫瘤皆縮小、半數影像病灶消失 - LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSmJ2c0pFbGdYMHdmcUpmZU85LXRDY1R6bnRBblJhcWswOTRNNnd3R3BFS0luN0FXbFNQbGowTzN6NDJSekltRWRZNDV4M0k2SXBuSGJacDFTMTZGTmxXY29ZdFc1cmplcWtGRlJoQjBaaEQyRjVpbjB4NUswN09YTWJCNGFya05iMy14b1Y5REVZMGFRQWxWSWxaVmJHejBxNS1DU2ljTmFrV2otX2VDZGEzYndQdkxaRlZzbXNoaTlSWklYZGQ2WjRDMV9iSWxRcnIxZDk5bTZOYVRZV2s1aU1GR0o4blIxc3hSMXl6QjJBQ0p6OVV3emhxd0JOUWk2ZGpLMmluREdsbUNmSUlGQktlU1JQSGw0QkJoeWEzcG56UXJleHJOYVRlbnB2MGpkdTRVdXp6cG84WXJsOVFfOWlTakowLWFyMEhOZDVmZXlkVm1QaUJoRGNKYzNNYWwtWHQtRg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSmJ2c0pFbGdYMHdmcUpmZU85LXRDY1R6bnRBblJhcWswOTRNNnd3R3BFS0luN0FXbFNQbGowTzN6NDJSekltRWRZNDV4M0k2SXBuSGJacDFTMTZGTmxXY29ZdFc1cmplcWtGRlJoQjBaaEQyRjVpbjB4NUswN09YTWJCNGFya05iMy14b1Y5REVZMGFRQWxWSWxaVmJHejBxNS1DU2ljTmFrV2otX2VDZGEzYndQdkxaRlZzbXNoaTlSWklYZGQ2WjRDMV9iSWxRcnIxZDk5bTZOYVRZV2s1aU1GR0o4blIxc3hSMXl6QjJBQ0p6OVV3emhxd0JOUWk2ZGpLMmluREdsbUNmSUlGQktlU1JQSGw0QkJoeWEzcG56UXJleHJOYVRlbnB2MGpkdTRVdXp6cG84WXJsOVFfOWlTakowLWFyMEhOZDVmZXlkVm1QaUJoRGNKYzNNYWwtWHQtRg?oc=5)
+
+---
+
 ### [深圳高中生確診白血病 父母緊急凍精保生機](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FMHhNYmpBdFJha3h3VzNWME5ET2tMMmZzOWk4UFZWaWV3bmdfbTk3NUtMSTJoaGd1UGNjdzgtZTdvTUU5RXFGbU9VQUpwUVVQNGRv?oc=5)
 
 2026-12-23 <span class="news-indication-tag">白血病</span>
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [優分析 UAnalyze](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UclpTak1HSlpqRklyX25zYTJPWFdveFV4QmJTamZSWVI4bXJzZzdhWndpRmtsSXVSTW1rZ3NBd1lBdWs5RWlkV01GZElhZGQ4MnBfZGNR?oc=5)
-
----
-
-### [破解胰臟癌治療異質性 跨國團隊發表自適應精準腫瘤學綜述 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQS1JGRWVWY1d2WFJycXdUejdrR1ZnWHF2YkU1RXkyaXduMHVQQmstVWdOZ2hMUVZLdE9pRlZORXVQV0gteUR5ZFVPRGFHS3YweVFxQ19WMUdXT0x1MWdaRDRIZ1BIR2pXY1cwTjhhTWowWHJYWHZQaERvVTRucVB3elBBZWdaN0ZEOGgxQU9ZZ1hHMUl3ZU05WU1GcHItWUoxOVNyWnFWNUJvQ1V1bzlpRENLSXJmLWRGQmw2Q2hia2pMRG8tWFBxcnNISXR6ZUVsbG5jLWhtZjRlMkNXS2gzVlI3SGVoSUxfdy1YaUNnYjAzSmJVLXFTeHNZNEcxRzZDREwtSFB2bW5USktxRGlER3NtZWpOMjFFRV9rR0xPdkVBQnFGbjdNc0lxdm5ZSy1uSEZSS3lpazNhay14X0FQSFFTLTV3VVBSMThfbXZDbEpXQ2RuYk1saDNYOWhhVUY3REhHVkhCbU42ZEpReDlSbi1SeWFMb3Y5NlJwb1JuOFo?oc=5)
-
-2026-12-22 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQS1JGRWVWY1d2WFJycXdUejdrR1ZnWHF2YkU1RXkyaXduMHVQQmstVWdOZ2hMUVZLdE9pRlZORXVQV0gteUR5ZFVPRGFHS3YweVFxQ19WMUdXT0x1MWdaRDRIZ1BIR2pXY1cwTjhhTWowWHJYWHZQaERvVTRucVB3elBBZWdaN0ZEOGgxQU9ZZ1hHMUl3ZU05WU1GcHItWUoxOVNyWnFWNUJvQ1V1bzlpRENLSXJmLWRGQmw2Q2hia2pMRG8tWFBxcnNISXR6ZUVsbG5jLWhtZjRlMkNXS2gzVlI3SGVoSUxfdy1YaUNnYjAzSmJVLXFTeHNZNEcxRzZDREwtSFB2bW5USktxRGlER3NtZWpOMjFFRV9rR0xPdkVBQnFGbjdNc0lxdm5ZSy1uSEZSS3lpazNhay14X0FQSFFTLTV3VVBSMThfbXZDbEpXQ2RuYk1saDNYOWhhVUY3REhHVkhCbU42ZEpReDlSbi1SeWFMb3Y5NlJwb1JuOFo?oc=5)
-
----
-
-### [破解胰臟癌治療異質性 跨國團隊發表自適應精準腫瘤學綜述 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxQRWkzMUJ2Y0dpekdtVHcwVVlEZ3dMZmloRnVmZUhzT3dZT1VjcVdjRldJendoVllEajZXU0lnTHJqZGoySmV2S19hM0t3TUVqNlVPc3NsbDJpb0kxWXgtdXgxdmp5Q0lwb3FtbHJHQ2xCb1VlM3B1d20xQjJBMjNnalZRODY5MWNxYzFib1VvT0c2MS1tY2plRndMNmlRY0hrTDB6a1RSaW8xOXBneHg1a09iaXNwcll0MkdPc3FTbE5lb0NWNC1zY1N2OHdja296ZDZ3OUFBeDdXdjUzMVIxS3BPV2M5cWZXZ2RrYXRIcGNQSjRFNGQ3cFN4OTYwUkZlWHpOOXB4a0FFV1U3X0JMTkpxZ3lRRy1FVWtjd09YM0VkYWxZZVMyU3ZDSnRURThtQ2JUbU4xRnZrNi1qVVE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxQRWkzMUJ2Y0dpekdtVHcwVVlEZ3dMZmloRnVmZUhzT3dZT1VjcVdjRldJendoVllEajZXU0lnTHJqZGoySmV2S19hM0t3TUVqNlVPc3NsbDJpb0kxWXgtdXgxdmp5Q0lwb3FtbHJHQ2xCb1VlM3B1d20xQjJBMjNnalZRODY5MWNxYzFib1VvT0c2MS1tY2plRndMNmlRY0hrTDB6a1RSaW8xOXBneHg1a09iaXNwcll0MkdPc3FTbE5lb0NWNC1zY1N2OHdja296ZDZ3OUFBeDdXdjUzMVIxS3BPV2M5cWZXZ2RrYXRIcGNQSjRFNGQ3cFN4OTYwUkZlWHpOOXB4a0FFV1U3X0JMTkpxZ3lRRy1FVWtjd09YM0VkYWxZZVMyU3ZDSnRURThtQ2JUbU4xRnZrNi1qVVE?oc=5)
 
 ---
 

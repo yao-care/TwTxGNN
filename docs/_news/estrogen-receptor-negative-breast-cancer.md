@@ -3,9 +3,9 @@ layout: default
 title: "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "三陰性乳癌 (estrogen-receptor negative breast cancer) 的相關健康新聞報導。8 則新聞、17 個相關藥物。"
+description: "三陰性乳癌 (estrogen-receptor negative breast cancer) 的相關健康新聞報導。11 則新聞、17 個相關藥物。"
 permalink: /news/estrogen-receptor-negative-breast-cancer/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="三陰性乳癌 (estrogen-receptor negative breast cancer) 有什麼相關新聞？">
-<strong>三陰性乳癌 (estrogen-receptor negative breast cancer)</strong> 目前有 <strong>8 則</strong>相關新聞報導，17 個相關藥物。
+<strong>三陰性乳癌 (estrogen-receptor negative breast cancer)</strong> 目前有 <strong>11 則</strong>相關新聞報導，17 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,23 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（11 則）
+
+### [討論牆 | 研究：高強度間歇運動後血清 抑制三陰性乳癌細胞最多29% - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYZFR4MFB2RU5iQTloY2hjZmozU2xxOHlCaDlKbnJtSDQ1ZUFMQVlobVdWVG0zV0JxRk1sWGJIbUJoc1p2TGl5TjJ1c3owd1lXN21CaWdkVlVGT0FEdXhyRXJkRnI?oc=5)
+
+2026-12-23
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYZFR4MFB2RU5iQTloY2hjZmozU2xxOHlCaDlKbnJtSDQ1ZUFMQVlobVdWVG0zV0JxRk1sWGJIbUJoc1p2TGl5TjJ1c3owd1lXN21CaWdkVlVGT0FEdXhyRXJkRnI?oc=5)
+
+---
+
+### [研究：高強度間歇運動後血清 抑制三陰性乳癌細胞最多29%](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBILVAxZTRFV0N4SkJLcllwTTNicXY1XzFOR01aOG03UGFQX3F1d2dyUDk0ajdPREw0WFVsX3pHWlI4cklXU1Y0eElJMHJjdFR1ajdJ?oc=5)
+
+2026-12-23
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBILVAxZTRFV0N4SkJLcllwTTNicXY1XzFOR01aOG03UGFQX3F1d2dyUDk0ajdPREw0WFVsX3pHWlI4cklXU1Y0eElJMHJjdFR1ajdJ?oc=5)
+
+---
 
 ### [研究：高強度間歇運動後血清 抑制三陰性乳癌細胞最多29%](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQcm9ZZmExMU02MzZteWh2cGh1X2VGaW9WWGhObnJBeTBWOGR1M2EwVnFHVkM3NVc1S1RYY0ZuUk1td09JRDh5U2JndERvVEJneW96T09Rd0tRSG5tbFJRZUJYOXNzRUY2ZTRJNFpiWDduTVVKSVNxd0hnSU9WaWJZTlpSMjM0RjNETkltbWVVYzlvR18xZDdySTZNRklUTFVFbk9FTEdxQXVnRVVITzBCOHhZRG0tSm13QVpsTXBlWGhRVHBqZG5qU1JyOWJpRFN2alo3bk1VcDF1XzlqcmphYUJHNlBTUXVWa1QyazhGVEdHTkpueFFITXRvR1hUMzQwYXE5VHZ1MWFlM1lWUFY5WnJ3RXNqQ1ZGUnNoTHF5WWd3RXNPMTcxSS14Q0dqME1KcE5TRUpQYzlkSlJydHc4enpYUWVTdXRNNkFaajh3a1B3Q29rN2NTVmVDU2I5OHFtRllHWFpNS0VwUWFE?oc=5)
 
@@ -68,6 +84,14 @@ last_modified_at: 2026-12-26
 2026-12-23
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWGJCS3AwQjF6YmpLVDRhN0F5OElYWW5yUC1rd2k3ZVNsdXk4YW5GWjZocGtUdGZQempEblU1SXhPRTltQ0xNdWFnOEhybW1zSU1kT0lna3JIMU5VZzNNblRlc1VfV2tmMUoxc0huNnZKNFJmZ200SmwxNmtmODcza2ljbnpIdVl4cEliTzN1RU9zeE1teERrUnFqMjM2SjcxZGR0Znlna1g3TjRTZVdKczY0RnNJTDFJS1B1QU5tb2w4TFQzbWxuWmxaT0E3WnJOQzN6UVprUTRidWtNVzBXNXhtZ0lyc3B0ZXpfWFZ1MWt0eS1abGdqYUhyZHgySEN0R0gweFY2bXZwN3V3RmlnUkhCcHNkY2ZqSWlOb19wT2dMblp0a1M2VGU0Q08wb2w2WnlOWUVYdjVBaGNQZlBLTklnSEpBbFpxTExEbFU0VEtpLXppcldLMHJoNFVUTWFvNXkxa2dmVDk5OVlqdm9rUW0yQTg?oc=5)
+
+---
+
+### [早期三陰性乳癌減藥新契機 免疫標記助高反應患者免受重度化療 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPNU1JNkFnLXZQeWN5QTN6YVV6aU8zZkFYMmhiSXlIcU4wSXVyRTRuX1EtQTFxanIwRVZSLVJkSW9aZEtaY3lmMUJvcmVWZE5hVkpJT0NsRGkzQmZEOFhQeXBscnVhR19QVEptZnNSeUJzSkpTaTlsM3FPNVh3V0tPRkZyMkpUak5zTjN0Z0xrR1h3ekhMeXFpdkRsUFI5YTg2aGF2eEZRNGprQjdXT1B6NzJYLU9Wd1FmSGlIbVRSNk9RRjFBVnNxbFpJUURKb2IxUTBlVjMwdkRZdW9UcUZKVk84eXJxX21uN1hKRmFxUDctdkdNUUdHQ0tTTl9jXzd5V2tMT280VmRHVi1uNnJmQjF4MEtqM1R5RndXWmhQMi0zbVBhYnM5ZTBJSlgtaVl4TmxWY2VQSmpEbUE4RVFsZHBWR0dINWp3?oc=5)
+
+2026-12-22
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPNU1JNkFnLXZQeWN5QTN6YVV6aU8zZkFYMmhiSXlIcU4wSXVyRTRuX1EtQTFxanIwRVZSLVJkSW9aZEtaY3lmMUJvcmVWZE5hVkpJT0NsRGkzQmZEOFhQeXBscnVhR19QVEptZnNSeUJzSkpTaTlsM3FPNVh3V0tPRkZyMkpUak5zTjN0Z0xrR1h3ekhMeXFpdkRsUFI5YTg2aGF2eEZRNGprQjdXT1B6NzJYLU9Wd1FmSGlIbVRSNk9RRjFBVnNxbFpJUURKb2IxUTBlVjMwdkRZdW9UcUZKVk84eXJxX21uN1hKRmFxUDctdkdNUUdHQ0tTTl9jXzd5V2tMT280VmRHVi1uNnJmQjF4MEtqM1R5RndXWmhQMi0zbVBhYnM5ZTBJSlgtaVl4TmxWY2VQSmpEbUE4RVFsZHBWR0dINWp3?oc=5)
 
 ---
 

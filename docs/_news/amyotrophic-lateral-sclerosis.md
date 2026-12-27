@@ -3,9 +3,9 @@ layout: default
 title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。26 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。25 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 漸凍症 (amyotrophic lateral sclerosis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>26 則</strong>相關新聞報導，3 個相關藥物。
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>25 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（25 則）
 
 ### [馬斯克Neuralink完成關鍵研究首例植入 探索漸凍症患者意念操控](https://news.google.com/rss/articles/CBMiowNBVV95cUxNdENuWFRIdWlabFRDWDJPeWxwaWlXYnJkU1U1ejBXZVBrMFNHMWVKN1JHT001ZlNncFNGUms5Z1BLWUs0N1RidGJyeHd0OHl3cEp3bzFiam9ad015TnlTeHJ0UzlDcXZHZGs4TVNOZmYwNDd3NjhBTkhWS1hiS2U5aDZhaWczTURNc1RsUU44T2FUZ3hYZ2dqc192aXJzbDJna2MyVHprTW9pS213bjVHd1dWOE4tQmwtV0dsRFJIZjRjZ0o3YUxXOWowekk5QVctY3VHb2YxcnduaXFOZXZqcFdEYkF0Rjdrd3dzVVo3MXpmdk9nUnlWd255U3F1S1VBb0JQaEtVMGZwWHNHeS03YnpoQ2QyOWx6VFZCa3c4Y0VmaVNFOFBjbFV5aC0zcHhHSW9lZEdFZ2F5YW1FOWthazBJTjgxNUI2QURMRnZCZHprX0hlUWZobjdscW45cDBHWWE3UDNfblBtMUJGMjdRYW90aVFjMG94WFUxREJnUlNIbGx3X2d6dGJuRFhqcEtzaVR3Njl0dFVTREdWNHFiRFlyaw?oc=5)
 
@@ -231,14 +231,6 @@ last_modified_at: 2026-12-26
 2026-11-27
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yVmlKd3dIRmxpUXF2M1k5cDZseEFYNjhwaTg4dFBtclAzb083SXJhTnpyazhWOEFoU3JsWnduUGQzSmt5M0lZal9QTW5jT0FiZUE?oc=5)
-
----
-
-### [討論牆 | Neuralink腦機介面獲FDA放行關鍵性臨床試驗 衝刺漸凍症患者上市前驗證 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rblBCaFVDSmlQRmgtc1J3U1M3QVgzMnBRb2ZwblVQTy1oaTd0NlNLZGxPNkUteUViT20zaGFuYzZjVERIVVRET3FCS2xZLUlGcHdoa2k1QzNhQmdDNWRnOVpaZW8?oc=5)
-
-2026-11-27
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rblBCaFVDSmlQRmgtc1J3U1M3QVgzMnBRb2ZwblVQTy1oaTd0NlNLZGxPNkUteUViT20zaGFuYzZjVERIVVRET3FCS2xZLUlGcHdoa2k1QzNhQmdDNWRnOVpaZW8?oc=5) · [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PYTVRMWZPanJHWkRGMlhqbkZmSF81cEtYVEVtWm1JUm5zamlVellxNEdtOVl0WXc5OTNTSkhUU0FKZ1FDWUN4NmR2cS0wQjQ?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VaTNONUpWNG5Nb1RuSkxabl9NSEJIdlkzM0F5MHBfQVJqb0ZsTFdabnE4Z09YZXY0NGxkZXg4T3A5VzNyeWhvQUxsa3JCZ0FZbkFwU1NYb3BVcE45MXNrdmhRanU?oc=5)
 
 ---
 

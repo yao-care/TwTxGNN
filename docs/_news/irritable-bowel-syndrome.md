@@ -3,9 +3,9 @@ layout: default
 title: "腸躁症 (irritable bowel syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腸躁症 (irritable bowel syndrome) 的相關健康新聞報導。16 則新聞、7 個相關藥物。"
+description: "腸躁症 (irritable bowel syndrome) 的相關健康新聞報導。15 則新聞、7 個相關藥物。"
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 腸躁症 (irritable bowel syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="腸躁症 (irritable bowel syndrome) 有什麼相關新聞？">
-<strong>腸躁症 (irritable bowel syndrome)</strong> 目前有 <strong>16 則</strong>相關新聞報導，7 個相關藥物。
+<strong>腸躁症 (irritable bowel syndrome)</strong> 目前有 <strong>15 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（15 則）
 
 ### [末期腸癌｜39歲女長期腹痛被誤診「腸躁症」 延醫5年始揭患末期腸癌 擴散全身2個月即病逝](https://news.google.com/rss/articles/CBMitwRBVV95cUxNWXJMYU1Mb3hNLUdZdUVvR2pfSXcwUllFTmxwY3FVYzlCSkpwSzR1NXBTbmNhYlB1Q0ZFZk5vcVozLTlKZi1tX1FiNUFqcW9lVmctWWRWSlVaMlhFQXNVOVAtaWlHSGl2RUw1WkZ3WFBFMkpSSG5BQ3QzM2ZxV1lLQkd2YlFxX0tWVW5IVE9jR3lVaW1pWWhDYkd2M19HR1Z6MmxjZmEwNEladm5GaXJNYlBGVTdMdDl2RkFsNmxNWjdndzFVSHQ5eENwM24tUG5SZ2Y1UjlObWtsX2hEbFE3TVBlTVFjRFVucnYwbWxESzJnaktEVTFsdmlRclBlV2xkRjc0bFFyeVY3bHVIalZzUlZTcm1SWDl5OFNWTkZZODFKbUlaMVRiSG1QbFE2WjItd0dRWW13UU9idnI0M3lHMnRvdGQtYjlfYUplazJJaFZRWHhKeFZEbTNzaTJORXlKbHNzV0h5M1REbjJidW5tRVdPMmpUVGhLSkJocmFFeGZzNnQ2b01VNHdVM0tmanVfZ253T1p5RlBLSEd0Y2tNVThTQjdQSUw3dGNTMHN5VU40dkZBSTZyd1pkQzM1RXFhR2FxMHJUVDBxVDhDZGdtb21FNnlTWHUzVnZmSjlCd3hBUDRoOFNDblR2d2hLYmU4UW1hWWVZazRvb09XYk9EMUhtUzhselBSMGpJb2pQMTQ0Vk5fWE02Q2hhNFlWNGtxWkFQUDFoam14NDdfbE5FWVF6a1ZEdWM?oc=5)
 
@@ -156,14 +156,6 @@ last_modified_at: 2026-12-26
 2026-12-05
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yX1pjeW1maGNkak52d3Z1R0dfY1plZEJ2R3BnZGk5dzN3bmpLTzNkMHlXZTFYejAwVzcxTVpKRkdrSE96SzJ2a0I3dXk?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE55bWNQMU51YmVDVF9nWFFFSjdERE5jOGw3Tk4yWENOUjlxc1JZV1JOUDF6d2dKam9Ld2xMWDZiSE85dDVkQUxwS21zdTHSAUxBVV95cUxOeW1jUDFOdWJlQ1RfZ1hRRUo3REROYzhsN05OMlhDTlI5cXNSWVdSTlAxendnSmpvS3dsTFg2YkhPOXQ1ZEFMcEttc3Ux?oc=5)
-
----
-
-### [腸躁症不只與細菌有關 研究：病毒恐是關鍵之一](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IaVFhNFpWRGdKelp6X3E1NjNyQmJVeVlPSERmdUJ6Y1ZiT2ZZVGlramZQa0FwWU9RLVNkX19ZZ0oxUmU5Wmk3TEFXYVhDaWw0R3lQd3hvRm5SRmpKZ2QyMkREVXE?oc=5)
-
-2026-11-27
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IaVFhNFpWRGdKelp6X3E1NjNyQmJVeVlPSERmdUJ6Y1ZiT2ZZVGlramZQa0FwWU9RLVNkX19ZZ0oxUmU5Wmk3TEFXYVhDaWw0R3lQd3hvRm5SRmpKZ2QyMkREVXE?oc=5)
 
 ---
 

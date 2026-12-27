@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "中風 (stroke) 相關新聞"
+title: "腦中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "腦中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# 中風 (stroke) 相關新聞
+# 腦中風 (stroke) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="腦中風 (stroke) 有什麼相關新聞？">
+<strong>腦中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腦中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,86 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [台南氣溫明顯驟降 慎防心梗、腦中風 衛生局：長者起床謹記5字原則](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnMDR4dTlKMlpWVUpJX0RZWnZZSzVsNGxkcGpfb2htSTVzQWUwb28ydndhV0doYXZPZzVkbk5jbUNIaHJSQ3RibVdwNFN6bVRw0gFWQVVfeXFMTUZ2dEIxbWdONjhrQkJ4Z3AwUlFydUhKb1c3TGlQZzk3bGlfcTRxUW5zVkZNNUlWNW9WdlJJcWZ5V2ZvNGhXeTF4VEpNWkFleU9zbUp1eUE?oc=5)
+
+2026-12-27
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnMDR4dTlKMlpWVUpJX0RZWnZZSzVsNGxkcGpfb2htSTVzQWUwb28ydndhV0doYXZPZzVkbk5jbUNIaHJSQ3RibVdwNFN6bVRw0gFWQVVfeXFMTUZ2dEIxbWdONjhrQkJ4Z3AwUlFydUhKb1c3TGlQZzk3bGlfcTRxUW5zVkZNNUlWNW9WdlJJcWZ5V2ZvNGhXeTF4VEpNWkFleU9zbUp1eUE?oc=5)
+
+---
+
+### [低溫恐引爆心肌梗塞、腦中風！每年奪走3.5萬人命 護心4招趕快看](https://news.google.com/rss/articles/CBMifkFVX3lxTE82dXdmT2Rvb3lWTHh1VkVZWEd3VTFlZVNMa1otSnJmRV9BTEFtRFBJcURpd3EyaGQyOFNMN0ZWNllvc3Bwb04tQmpNRzRiVlhMSlNBbGNPYTN3RlQ1cVA5dl9JRE5vOFVKbDB5TFFtYXlxenpYVUUtaG1DaTdWZw?oc=5)
+
+2026-12-27
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE82dXdmT2Rvb3lWTHh1VkVZWEd3VTFlZVNMa1otSnJmRV9BTEFtRFBJcURpd3EyaGQyOFNMN0ZWNllvc3Bwb04tQmpNRzRiVlhMSlNBbGNPYTN3RlQ1cVA5dl9JRE5vOFVKbDB5TFFtYXlxenpYVUUtaG1DaTdWZw?oc=5)
+
+---
+
+### [44歲「翻版王菲」母親腦中風2度開顱！每月開銷高達6位數港幣 她為扛家計拚命接商演](https://news.google.com/rss/articles/CBMiU0FVX3lxTE82RE9jQmdRS3Q4a3NBclV2ZlJZMzJaNnVjRTBmZjBlS1JndWh6OWhLZmtqaHJQOHhwbWJnWWxzWmdYYlR5Mko2czI3SzQzMVpLTXdZ?oc=5)
+
+2026-12-27
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE82RE9jQmdRS3Q4a3NBclV2ZlJZMzJaNnVjRTBmZjBlS1JndWh6OWhLZmtqaHJQOHhwbWJnWWxzWmdYYlR5Mko2czI3SzQzMVpLTXdZ?oc=5)
+
+---
+
+### [寒流急凍！台南衛生局示警心肌梗塞、腦中風　長者起床牢記5字訣](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JeEwtN0R2VmFnNzQ4VlN1clVvTjdyT1haQmQzM3dKTGlVc1AteDBPVmpHTllSTEltQkNoZmVsWXdORUhrWFF1aWpPd3NWZ1ppdGVmUTkxNzhhTGdNbUHSAUtBVV95cUxPeGEyOGhPcDBxMnBiUlAxTzJWTi1rT2lxR0FJaGlLSzJQZVVGTE52cG51eGhCamFiUXh3eW5MS2xpTzhLNUtoSktqT2c?oc=5)
+
+2026-12-27
+
+來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JeEwtN0R2VmFnNzQ4VlN1clVvTjdyT1haQmQzM3dKTGlVc1AteDBPVmpHTllSTEltQkNoZmVsWXdORUhrWFF1aWpPd3NWZ1ppdGVmUTkxNzhhTGdNbUHSAUtBVV95cUxPeGEyOGhPcDBxMnBiUlAxTzJWTi1rT2lxR0FJaGlLSzJQZVVGTE52cG51eGhCamFiUXh3eW5MS2xpTzhLNUtoSktqT2c?oc=5)
+
+---
+
+### [寒流猝死通報連3天攀升！醫提醒4招防心肌梗塞、中風](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51bHNtS1QxZ0JjcWNZSUpkaUl5eDVFaE1JYjdzb05ick0zMzdnd2Vicno4MU5IUHNFVFpIdGxZeE4ybGNZcVd3UEswQUp3Z0NFcWV3?oc=5)
+
+2026-12-27
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51bHNtS1QxZ0JjcWNZSUpkaUl5eDVFaE1JYjdzb05ick0zMzdnd2Vicno4MU5IUHNFVFpIdGxZeE4ybGNZcVd3UEswQUp3Z0NFcWV3?oc=5)
+
+---
+
+### [泳兒專訪｜母親腦中風兩次開腦 月花六位數醫藥費狂接騷：喊唔出](https://news.google.com/rss/articles/CBMivgNBVV95cUxPZUlfYlUtMTgxbHo0U2RrTEJhMnVhTUo1TTJBcHJ5cDlKcl82NWNwbnVMUlFyWEkwRFNHTVRpVlZaWm55N01GUEdtY2VCeDA2ZzZpc2lMcXRUR0otWTE4MFJaOWF1QmZaTTlfc1VCdXBuenBtaGVlcUZyMHIwdXBXSDdZZXcxcDl2WUl1MVJERDhBX0t3VGJNTDhORU1QOExYdlNNLXBNdC1NWEVFS3hvOEgwWDNpY25acGFmV2JmRS1tODhPVjFpMjVVUUVEV3VjbC1RRDEtTmljeVZ5SkE2cUdLRklodXp2N01iVkVyWm9WNS1McDRvT0s4SW1CTFRxOTVnRGZ3ZFVjMlNDTFl1bVRTdU1PV3RFYmE0Sk9GUmkwLVpTVF9lTkc0M0lRUDg4YlNnWDBVeG90TUZWMkNwUU1jTFExSm4ydnc2QXVCU2otWk5mNnZkbXN0elZXdkZENTlUVGNtZnkwOW5WS3o5SE5mbVB2T19oaU5vb0dwNWwtOWw3WTl2b1BKMi12eFgyV2RWOGh6ckRKQjV4SFdpTEZxYnBkZkVFSU5PeHZHVi03WDFnNlJZaU1MRlV5Zw?oc=5)
+
+2026-12-27
+
+來源: [香港01](https://news.google.com/rss/articles/CBMivgNBVV95cUxPZUlfYlUtMTgxbHo0U2RrTEJhMnVhTUo1TTJBcHJ5cDlKcl82NWNwbnVMUlFyWEkwRFNHTVRpVlZaWm55N01GUEdtY2VCeDA2ZzZpc2lMcXRUR0otWTE4MFJaOWF1QmZaTTlfc1VCdXBuenBtaGVlcUZyMHIwdXBXSDdZZXcxcDl2WUl1MVJERDhBX0t3VGJNTDhORU1QOExYdlNNLXBNdC1NWEVFS3hvOEgwWDNpY25acGFmV2JmRS1tODhPVjFpMjVVUUVEV3VjbC1RRDEtTmljeVZ5SkE2cUdLRklodXp2N01iVkVyWm9WNS1McDRvT0s4SW1CTFRxOTVnRGZ3ZFVjMlNDTFl1bVRTdU1PV3RFYmE0Sk9GUmkwLVpTVF9lTkc0M0lRUDg4YlNnWDBVeG90TUZWMkNwUU1jTFExSm4ydnc2QXVCU2otWk5mNnZkbXN0elZXdkZENTlUVGNtZnkwOW5WS3o5SE5mbVB2T19oaU5vb0dwNWwtOWw3WTl2b1BKMi12eFgyV2RWOGh6ckRKQjV4SFdpTEZxYnBkZkVFSU5PeHZHVi03WDFnNlJZaU1MRlV5Zw?oc=5)
+
+---
+
+### [劉金鎗突發中風倒地24小時日常生活成為他的新賽場| 生活萬象](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aa1plcVdxeEYxdEIxSTRnUTN3YTdWMGxGbmZOMkhFWUM2M1RNSWU4NGZ5alZfZWZuQkxrYUM1djFHcGhMRVRZdDRSVmRxZkhpd1QzY3cxdw?oc=5)
+
+2026-12-26
+
+來源: [聯合報數位版](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aa1plcVdxeEYxdEIxSTRnUTN3YTdWMGxGbmZOMkhFWUM2M1RNSWU4NGZ5alZfZWZuQkxrYUM1djFHcGhMRVRZdDRSVmRxZkhpd1QzY3cxdw?oc=5)
+
+---
+
+### [午休趴桌手癱軟 5旬男誤認腦中風](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XWG0td0k2QWVpZHVSQ1JFb1o0R0VaOXBzMHY4NzVuNEFFd2phQ0xfVDUzRS1MTWpqTVA2SUlyakk5dlZ6SDFYUHN3MjNyWVNsU3c?oc=5)
+
+2026-12-26
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XWG0td0k2QWVpZHVSQ1JFb1o0R0VaOXBzMHY4NzVuNEFFd2phQ0xfVDUzRS1MTWpqTVA2SUlyakk5dlZ6SDFYUHN3MjNyWVNsU3c?oc=5)
+
+---
+
+### [寒流來小心腦中風心臟病發！起床別急著下床 先暖身穿好衣服 留意急症發作徵兆 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrS2xkOU5xNGNhOGNpd0Z1QVU4REZkY3VUczN6Rmw1bEtFNE5keDc0UWh5NEdwZ1ZwUXU2Y0RpUFVyS2Fob21aRHcwdnlsbTVXTGRZ?oc=5)
+
+2026-12-26
+
+來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrS2xkOU5xNGNhOGNpd0Z1QVU4REZkY3VUczN6Rmw1bEtFNE5keDc0UWh5NEdwZ1ZwUXU2Y0RpUFVyS2Fob21aRHcwdnlsbTVXTGRZ?oc=5)
+
+---
+
+### [包緊緊還是冷？醫揭下半身漏熱3主因　逆向穿衣「先暖腳」防中風](https://news.google.com/rss/articles/CBMiSEFVX3lxTE01VWJvSS11UHNjYXNOUVZBVlgwVGNLaF95ZTh0WXhEVmpFSE9aVnUxdkFndHdHb1FLb2pwUzAwWEZTajhIWjN3ZtIBTEFVX3lxTE1VR1BfWk04QWl6REs1b0NnUjNOeFlXdTJsc0lrR0JhSDJnbUNONXFkcnVMOW1yUlpMTXhOcWJaUlFXTmRFTkwxTG5tRFU?oc=5)
+
+2026-12-26
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE01VWJvSS11UHNjYXNOUVZBVlgwVGNLaF95ZTh0WXhEVmpFSE9aVnUxdkFndHdHb1FLb2pwUzAwWEZTajhIWjN3ZtIBTEFVX3lxTE1VR1BfWk04QWl6REs1b0NnUjNOeFlXdTJsc0lrR0JhSDJnbUNONXFkcnVMOW1yUlpMTXhOcWJaUlFXTmRFTkwxTG5tRFU?oc=5)
+
+---
 
 ### [低溫慎防心肌梗塞中風 國健署提抗寒護心4招 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPcE5qVGlxMlVvVzBpdGhKU2xldXhsYWJEeEFlVWs3eVFUNkJKR2dhWUNMYzN3WHdmWnNDakRjMUJaWXJ0SWZQVUhidllOY0NPS2tHaGVMT01Vcm02SlZ4YXFHVE1DOEYtRl9aSHhvQmQteVp1LVBXanZFNUVOWEw1Si1FS0VzZ2xxc3Z1ZC1hMUNEVE05SExuX0l2NHRQRUFSLXZKRWhRMXdZSTBycmVRVVJOeFJwNk1WYV92bzl2OHZ3VjA5eGFxZm16Tkw0bHZDd3hoMWpLSXBUelAxUncxQk5iSER1amJFbUswUlpJQmxXa0tmNTd4Z0J5NDZOYW01ODhjX2lmWWM5amJkM2ZnQzNpUjNrMDRfWm9xOENvSkF6dWFWWFhCWnB4QTJZU3dmaFhkQkhHbVVJclZrSDU3aWxyZFdrZzlhdnB4NTVzWU4?oc=5)
 
@@ -349,86 +429,6 @@ last_modified_at: 2026-12-26
 2026-12-19
 
 來源: [myTV SUPER](https://news.google.com/rss/articles/CBMiugVBVV95cUxNc0ZwOHE5QW9SWlZTN2d2Y194ZHU4VmVlSlYwR19PbnZ0ZDdxM01GWHdzTkU5dTNZWGsyTG1KR2l0M1hwYThYVDZLbnNoMU5haVpfandMdFVTeTYxQmJobmNwVzJCQzFYMjlFYWhqSFhvSkVoVGNRX21sRGQyQ2M2ZGUtMloyRVp6YTYxTkxwa2RUbmlsSXVzRWp2RnBRUEdWUnEwVlk3UDNEcFh1NlFfZVlvakpJY0VmN0VMekFQeDFBWS1Nb3R3ZmxTdm5Sb2F1MVZ3czFkeUhTNTlsTmcwSTlEcnVCMEJaMzRVVHYyTWtabmRuQVEtNlhiYVVOVDU3VF92TTBqWFY4M1VjeldfNk9iUi1HTHd5VE5hTUxkTHlkNGg0eWZtdDZ4eFBwemhaWDJra3lPWlVER0s5Y2VoM3B4NFV5YWZjNHJmR3VmX3JPUjFBZmtkR3ktbExIRms2QXZGVktERkNsQjdETnJXSGZnaC1Lc0Y4R3p1bGJoaDgtZW1Xci1SbFBSeEJKWkJWbDh4c2xkeW1kLXItVU5NRDZTemNJVWUxYXI2VHBWM3VaU21rTDJYajNTblh6VmtEN0FNdEcwUGRxSmJvZEpVRDZiUEhmSFZGNnpsZkZYZjY1enFPWUNYekFKVEtwVU41SkFZLVZWM05Ud0JQYzNsLUQtclBNV2pOam5Xb0dZUTh2OFZnQU5MclAyNFFMQmU3cnUxdUQ2eHJ5VnJpZEJpS2VCVTdpT2diSklNSGJzeUV4ZXRrUEQ4eEVRQ09RXzMweXFqVzlUVGNUb19aVzhfNzFJYS04bVF5aEhDUXVPalNMWU5EWjY4V05RX1JBMi1LV1pzUElfZGZ1cGN6Q2FNYUJDRDZvb01qaW1ubk1XdW9OaF8zd1BIZ1M3ZnZuREFyNkNpbm01aHVEdw?oc=5)
-
----
-
-### [心臟開放性卵圓孔 婦3個月中風3次](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxemVaSjlEMDZlak5LdFphV0Rva015aDlrMmNEWDBQNXhONU12dG5hQ01uM1d0Tlpjc0sxN1RDVVRIV1l1YmJ0YXptaGg4bVVrUHc?oc=5)
-
-2026-12-18
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxemVaSjlEMDZlak5LdFphV0Rva015aDlrMmNEWDBQNXhONU12dG5hQ01uM1d0Tlpjc0sxN1RDVVRIV1l1YmJ0YXptaGg4bVVrUHc?oc=5)
-
----
-
-### [週末冷氣團"下探10度"當心腦中風?! "2動作自測"可保命?!│中視新聞 20261218](https://news.google.com/rss/articles/CBMi_AJBVV95cUxNN0FXTzlzVzVzd2dvcTlvNXVDMTducjNWS3A5bWdhUWoxamFseFRwU05jaUUxNV9nOXAwdGdMVUVpSEt3b2RZNzJxRW9kbGowNWJIeDNsMkpJX01ZeGExeHdUSWRCMERpTWpmY3dJTVJ3RXd5Tnl2TEtjSlNKeWltZFdNRXhQWUpMOTk3SVB6M0hHVjdpa1JBXzhONGo2ZFMzZkhHbTVUd2lFeEk2MmQ3ZXc4WGxFRnlNajZzdzVta2s1UEdGNE9YbHRhRWJqOHdlSDZYNjV1ZkNOREhGTWwwR3NxODZXYnF0NFZDMlBaeFZtUkEwNW94MzdWaldIZ0MtYjYwVzhRZmVCaFg4MXFTUGlxYnRzN0pfaDJEeTR0WEdNWmY3UGQxQTRTWnU0X0xVdmJQbzhKNGRpYU5Kblg5cG5GVXNkWjZUek1GWjVtZlpCbTVYSlJDaEIwbHowVGMzakNsU1NsSk5hc09FQ25IUUtWelFfclprckYwNg?oc=5)
-
-2026-12-18
-
-來源: [中視全球資訊網](https://news.google.com/rss/articles/CBMi_AJBVV95cUxNN0FXTzlzVzVzd2dvcTlvNXVDMTducjNWS3A5bWdhUWoxamFseFRwU05jaUUxNV9nOXAwdGdMVUVpSEt3b2RZNzJxRW9kbGowNWJIeDNsMkpJX01ZeGExeHdUSWRCMERpTWpmY3dJTVJ3RXd5Tnl2TEtjSlNKeWltZFdNRXhQWUpMOTk3SVB6M0hHVjdpa1JBXzhONGo2ZFMzZkhHbTVUd2lFeEk2MmQ3ZXc4WGxFRnlNajZzdzVta2s1UEdGNE9YbHRhRWJqOHdlSDZYNjV1ZkNOREhGTWwwR3NxODZXYnF0NFZDMlBaeFZtUkEwNW94MzdWaldIZ0MtYjYwVzhRZmVCaFg4MXFTUGlxYnRzN0pfaDJEeTR0WEdNWmY3UGQxQTRTWnU0X0xVdmJQbzhKNGRpYU5Kblg5cG5GVXNkWjZUek1GWjVtZlpCbTVYSlJDaEIwbHowVGMzakNsU1NsSk5hc09FQ25IUUtWelFfclprckYwNg?oc=5)
-
----
-
-### [精實熟男天天運動仍突發中風 員基、彰基遠距視訊及時救治](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XdjJGOGFNSGxGRkhGZDc3VFlmZFM0ZEduaDF4V1RpVGIwdFlPQURlclFfZVlpckNwcnEwQ2pacnVxNVIyTE5qakdHU1d4QQ?oc=5)
-
-2026-12-18
-
-來源: [newsdaily.tw](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XdjJGOGFNSGxGRkhGZDc3VFlmZFM0ZEduaDF4V1RpVGIwdFlPQURlclFfZVlpckNwcnEwQ2pacnVxNVIyTE5qakdHU1d4QQ?oc=5)
-
----
-
-### [14歲女無病史竟急性腦中風！醫生揭「致命飲水習慣」惹禍：過去10年青年中風率暴升40% - UHK 港生活](https://news.google.com/rss/articles/CBMi_wNBVV95cUxQci1CZXF2MkI3UUhiQWZTMzJQVzdUdXp0YlJuNGtTcFQxX09nVThvZU9KcUJ1QmdaUTlvRHg5VkR3WUlabDVOSGlnV2o2TFVfSkpyYk9lMWFlQzdCR004ZkQyeW93YjBkbkRGWm1UQnpHeWtwSzMzU2VKUFBONW9TS3JDUHZVbGh4akpRTUxIWGNQWTVVcHhXWDkxRTFlWk9hejBsVmRDWG82RnlRNGxwMEJhVy11QjMydEVaT2FKZFJtbnJsN3V1dWNPd2dKSVhpMmlyTlFWS2syNDF0TV9za2hPTlFPenh4dlhjVDZxSEptZUJlMlhMSFlMMFJ3cVB3cFpDaDB1c3E3Y2FlaEd0NHA4cXpNUXo4RGdfbTg4VDg3dWlKVmNUT1B5UUREMDZhb0x6SnBFM1NVQXBRZllkT0JsM3FOeG5YVFcyenJkMkxLYi1kXzg2eW12SUVSXzhuN3l1NElIbklrbmhGclJ3ZmhHc181SWhMVHVncnFzOUVaR1gwOTIxTVdoSDNJemtuQ3prYTNWblFFdVQ2ZjZEZnhXMkFPcml1NDBUS1NpbEQzLTFkT0RBNEpYQ0lHMGlqWE9EQXM5WXlvd1ZhdG9kMTVSa0Z1Q2lBSDY4SjJLWXMtSGdxdFNKRWY0bG5oNER1eEpVM0RvUjI1OUdvQTRn?oc=5)
-
-2026-12-18
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMi_wNBVV95cUxQci1CZXF2MkI3UUhiQWZTMzJQVzdUdXp0YlJuNGtTcFQxX09nVThvZU9KcUJ1QmdaUTlvRHg5VkR3WUlabDVOSGlnV2o2TFVfSkpyYk9lMWFlQzdCR004ZkQyeW93YjBkbkRGWm1UQnpHeWtwSzMzU2VKUFBONW9TS3JDUHZVbGh4akpRTUxIWGNQWTVVcHhXWDkxRTFlWk9hejBsVmRDWG82RnlRNGxwMEJhVy11QjMydEVaT2FKZFJtbnJsN3V1dWNPd2dKSVhpMmlyTlFWS2syNDF0TV9za2hPTlFPenh4dlhjVDZxSEptZUJlMlhMSFlMMFJ3cVB3cFpDaDB1c3E3Y2FlaEd0NHA4cXpNUXo4RGdfbTg4VDg3dWlKVmNUT1B5UUREMDZhb0x6SnBFM1NVQXBRZllkT0JsM3FOeG5YVFcyenJkMkxLYi1kXzg2eW12SUVSXzhuN3l1NElIbklrbmhGclJ3ZmhHc181SWhMVHVncnFzOUVaR1gwOTIxTVdoSDNJemtuQ3prYTNWblFFdVQ2ZjZEZnhXMkFPcml1NDBUS1NpbEQzLTFkT0RBNEpYQ0lHMGlqWE9EQXM5WXlvd1ZhdG9kMTVSa0Z1Q2lBSDY4SjJLWXMtSGdxdFNKRWY0bG5oNER1eEpVM0RvUjI1OUdvQTRn?oc=5)
-
----
-
-### [三度中風找不到原因 微創心導管解決心臟「隱形殺手」](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPNmNmQ0tiZHpHcTJLRWNDU3BhZ0tfdzdCWkR2VjBwMk5YNUxDRE9GQUxMSnhvNnNHWFdBTjBsdHVxSkpSVDhNUjV6Z0xqanZFNXNHMElUNFNaUFIySHJ2LTlZUEJJa25KOWFLZmRVZlVyanNkRlZnRWZRTUVFLXU4dHhydWVJMWZRak9Kb1BSRWFibUtEM3V5bE9heGF2VDJGUmlINk0xdmx6SXVMbmR5NzZyZVdhTjhrSDBHeU01djNzTXpYV3hRd0kzS2U4Wll1OVUwRmhleE1IOTNVcmpuNWZaTFBMeGVqbnRfbnlib1dEUF8tWVVxdHc0bld6UGxGVHp5a3FLYzhtN0k1eWd3b3NINmtGalZ0XzR6MXhiMm5JUUdBQ0gzMk5VdTlOREo2VGdJcTZJVDN4c3hfRnlmT2xfWHIxRzRLSkJJRXlRQno1V0FPZlZqSWxqRTc2UQ?oc=5)
-
-2026-12-18
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPNmNmQ0tiZHpHcTJLRWNDU3BhZ0tfdzdCWkR2VjBwMk5YNUxDRE9GQUxMSnhvNnNHWFdBTjBsdHVxSkpSVDhNUjV6Z0xqanZFNXNHMElUNFNaUFIySHJ2LTlZUEJJa25KOWFLZmRVZlVyanNkRlZnRWZRTUVFLXU4dHhydWVJMWZRak9Kb1BSRWFibUtEM3V5bE9heGF2VDJGUmlINk0xdmx6SXVMbmR5NzZyZVdhTjhrSDBHeU01djNzTXpYV3hRd0kzS2U4Wll1OVUwRmhleE1IOTNVcmpuNWZaTFBMeGVqbnRfbnlib1dEUF8tWVVxdHc0bld6UGxGVHp5a3FLYzhtN0k1eWd3b3NINmtGalZ0XzR6MXhiMm5JUUdBQ0gzMk5VdTlOREo2VGdJcTZJVDN4c3hfRnlmT2xfWHIxRzRLSkJJRXlRQno1V0FPZlZqSWxqRTc2UQ?oc=5)
-
----
-
-### [68歲熟男天天運動仍中風 彰基遠距會診、48分鐘完成取栓](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNbGkzRWhVMDB2Q204N3pvejY1UUJ3ZzVUaUYzdlFqelFDYmVqUDlGbElMVWZpS1RWb0VzNEVwZ183cmRhNHRuMDBYM1BlVzJ6ZFdIend2cnl2NWItZUtJRkNnMy1CWlEtYll5N1VzdENjNG9hdmtDVEV6ZkZfSEw2TGl2S3I2bERwTDBtUk5YVWtCbGRvQUs0ZGpzMFFLTkdLc3JRNWtxR3d4bHBaNHc4WXoxb1JBRWVkanZoSWNWWFNLQjBPOVZCeUpKaGhXTGREWVZNXzFDd3gtQ2F3M1FGMjZlaEpGVGxQNFNrcDA4RFptOFYyWjQ4b05pb1pPTF9kZkNIODl1eUg2VU5JWk1SZzVTLVBnSXF3U0FIUy1PZHFRaDRCSmxydS12RGlBZXkxbVRzRWhwQTU2eXZIYUtMX2oxR3lwelBUVi0xZ2ZPUlNUVldzdk5VU1g0d1RnSUNZemFj?oc=5)
-
-2026-12-18
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi4wJBVV95cUxNbGkzRWhVMDB2Q204N3pvejY1UUJ3ZzVUaUYzdlFqelFDYmVqUDlGbElMVWZpS1RWb0VzNEVwZ183cmRhNHRuMDBYM1BlVzJ6ZFdIend2cnl2NWItZUtJRkNnMy1CWlEtYll5N1VzdENjNG9hdmtDVEV6ZkZfSEw2TGl2S3I2bERwTDBtUk5YVWtCbGRvQUs0ZGpzMFFLTkdLc3JRNWtxR3d4bHBaNHc4WXoxb1JBRWVkanZoSWNWWFNLQjBPOVZCeUpKaGhXTGREWVZNXzFDd3gtQ2F3M1FGMjZlaEpGVGxQNFNrcDA4RFptOFYyWjQ4b05pb1pPTF9kZkNIODl1eUg2VU5JWk1SZzVTLVBnSXF3U0FIUy1PZHFRaDRCSmxydS12RGlBZXkxbVRzRWhwQTU2eXZIYUtMX2oxR3lwelBUVi0xZ2ZPUlNUVldzdk5VU1g0d1RnSUNZemFj?oc=5)
-
----
-
-### [68歲性學權威簡邦平猝逝！心臟驟停 不是心梗、無中風，醫揭心律不整警訊 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WbkMwdGNYc2tPSHd6alg0dHdDenJoS1Y2WWtMU2pIdFQxU2hqT3RGOVRDMkYyNGdmQk9PdmRjaTZQek0xaUw1YXNfNlV5QWlFVEZn?oc=5)
-
-2026-12-18
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WbkMwdGNYc2tPSHd6alg0dHdDenJoS1Y2WWtMU2pIdFQxU2hqT3RGOVRDMkYyNGdmQk9PdmRjaTZQek0xaUw1YXNfNlV5QWlFVEZn?oc=5)
-
----
-
-### [經常頭痛恐是腦動脈瘤警訊？吳明珠曝降壓祕訣 喝菊花茶護血管防中風 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
-
-2026-12-18
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EckVRSU9zVW43QnZONk9QSHdqcnJhSUlCQktBT3VheWo4Z2J6VUF2S0pNa1BYQmxBVkJYR0ZyQWlXU0JTMjlnQUlYR2pFRDVuS3c?oc=5)
-
----
-
-### [68歲熟男天天運動仍中風 彰基遠距會診、48分鐘完成取栓](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyU0xKQmQtUGZwOWQxd0JDV2QxejgwRFE1OE8ydUhoRWJtUml2NUZOQUVMYm5aYnR5dHZLMmNmczI2Qm9TRHFYNjNjUXVLMjFWMEE?oc=5)
-
-2026-12-18
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyU0xKQmQtUGZwOWQxd0JDV2QxejgwRFE1OE8ydUhoRWJtUml2NUZOQUVMYm5aYnR5dHZLMmNmczI2Qm9TRHFYNjNjUXVLMjFWMEE?oc=5)
-
----
-
-### [三度中風找不到原因 微創心導管解決心臟「隱形殺手」](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOa0s3U19FZS1RODlZaVJDcFd1RTdNUDRJeWlvNENLOXpuYWRGWVFCazNITkl2bUNlOGU5TF9ZYjdqU2lvNmZfQV9GNGZPRXFIclE?oc=5)
-
-2026-12-18
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOa0s3U19FZS1RODlZaVJDcFd1RTdNUDRJeWlvNENLOXpuYWRGWVFCazNITkl2bUNlOGU5TF9ZYjdqU2lvNmZfQV9GNGZPRXFIclE?oc=5)
 
 ---
 

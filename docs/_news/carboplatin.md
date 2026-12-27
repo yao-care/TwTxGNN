@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carboplatin 的相關健康新聞報導。原適應症：卵巢癌。; 卵巢癌; 上皮性卵巢癌、肺部小細胞癌及頭頸部麟狀細胞癌、子宮頸癌。; 卯巢癌; 抗腫瘤藥。預測適應症 9 個。"
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Carboplatin 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [全球子宮頸癌防治差距擴大 高所得國估2048年達消除門檻 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxNck9wZ0RCUFdfSUs3U2NxZWUxdUVRYnJFanhJS19Mb1BzZ3RhbzFjSkJuNV9UWUxVX3V3MzNERlA2aEwzSXVMZVl3NFh1WUVpd3E5TVN3TTcwX2JYSnRGdlVyRWZ0MG1TQldOV2llQVhodXlZaHBYNWVESWE4MWtDT183eUczYlB0OENMY0hMS0lNYmZzZlVFUEt4aE9UcEhDR211ZWhEbjEwU3hXR2kyT2V6WVVTNlg4ODF1U3c5b1VWcm1ib0NIYzI3MnZDNEZpQzZwNk9nWC1OU3k1OFBGVnFRUnJXMHplUmx3SllQeEVaTzA0ZVZ2SEVGZmUxUnRuaTlXb1lOQ3l0dlhCblhiR0ZTc29LenJTLWRaV1pvU0c5T2NINXdDLW02MGVHSWF5WU1Kenp1RnY0MGo4LUl6VDl1ZjdCUGpUdm9LZmFxWWlmUUZrVnlnejFVVUx1eEwza3c?oc=5)
+
+2026-12-26 <span class="news-indication-tag">子宮頸癌</span>
+
+<span class="news-basis">對應：「子宮頸癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxNck9wZ0RCUFdfSUs3U2NxZWUxdUVRYnJFanhJS19Mb1BzZ3RhbzFjSkJuNV9UWUxVX3V3MzNERlA2aEwzSXVMZVl3NFh1WUVpd3E5TVN3TTcwX2JYSnRGdlVyRWZ0MG1TQldOV2llQVhodXlZaHBYNWVESWE4MWtDT183eUczYlB0OENMY0hMS0lNYmZzZlVFUEt4aE9UcEhDR211ZWhEbjEwU3hXR2kyT2V6WVVTNlg4ODF1U3c5b1VWcm1ib0NIYzI3MnZDNEZpQzZwNk9nWC1OU3k1OFBGVnFRUnJXMHplUmx3SllQeEVaTzA0ZVZ2SEVGZmUxUnRuaTlXb1lOQ3l0dlhCblhiR0ZTc29LenJTLWRaV1pvU0c5T2NINXdDLW02MGVHSWF5WU1Kenp1RnY0MGo4LUl6VDl1ZjdCUGpUdm9LZmFxWWlmUUZrVnlnejFVVUx1eEwza3c?oc=5)
+
+---
 
 ### [全球子宮頸癌防治差距擴大 高所得國估2048年達消除門檻 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitAJBVV95cUxOSnBmamZXWTg1ZUZXdlE0SjI2ejRCWTZ6TE0wUFZBWXRqQVBBQ3ZueUMzWlg2N1UwWHdfLVViUDlYWU5RWENYZ2FtZjlxSk9qNG11NXdYb0RraDVBWlBqaE83MDNLSTQ0dk13a1VxNVdMNXpOblY3MmlOQmp3QWhtbEt2eUE0WjhUcDA5c2tfenkwRDlXWHI2VnkxUjdkSVpZdjVORzh6bFhzZ2Nfa25WSmJqTjI5UFpDbHRsRS1mRndnMDdMdzNUQml3ZlFYWXM4SU5rZ1pFcGREcG5DU3ROMFZNNVZlWFlxc1FaTE16d3lIcUlJX0haYllXaG9XVHdGYVFPX1htUzRHeWN2MjdmTWFTMGdIZkZoT3Yyb2d5blZEZ3pWVXpxSC1vVHFacVJNM3Z5Qg?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FbDhpMm5EcmtCVFlqQnJvMVllalBHOXZZNGFCS1F3SnA1WnJCOHlBRTI1bUtNMVJUNDdfYzZneHI2cC1WQTRuclpDTWoxS0JtVmU0?oc=5)
-
----
-
-### [別輕忽便秘！醫揭大腸癌「6大警訊」最易被誤診](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zdWdYYW83Vzc1TjlERnRlRW1fMFdad2llZ1VkeWpDRUhBWlQ4SVNzb21CX2d3M2EwNEZUWVpNRWVEaG90aVozamZsOFN3bjJ1Q2tMYw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zdWdYYW83Vzc1TjlERnRlRW1fMFdad2llZ1VkeWpDRUhBWlQ4SVNzb21CX2d3M2EwNEZUWVpNRWVEaG90aVozamZsOFN3bjJ1Q2tMYw?oc=5)
 
 ---
 
