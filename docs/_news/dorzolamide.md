@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Dorzolamide 有什麼相關新聞？">
-<strong>Dorzolamide</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Dorzolamide</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（44 則）
+## 相關新聞（45 則）
 
 ### [關燈滑手機恐誘發青光眼！56歲婦眼壓飆破60險失明](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TZ3BndE92NWtsSFo2U1VrU0p5bFZHZWhWWVd0ZDhnbmp1TXBqSmt3Um9ld1IxbExPay1tLWpnQzcxX3pwdnBQSy11OGo4STY0NEcw?oc=5)
 
@@ -119,6 +119,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Id1B0M2hmMXdxMFVRclZIbmg0TDBYUUZ4Y2pfVnFJcHVEYzU3X0dFNEgwWks0c0U5QWNLMFdnSER5OGp2UFlDS05tRkVGSHROVWZBa3ZrR2NqZG1kcG5GWWg1ZFg?oc=5)
+
+---
+
+### [圓形禿不是壓力大 高雄榮總揭掉髮真相](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUGlDbWJrRDlkd3Z5SzNyYVNyT09pSWh5RnhwbGVRY2NWS1JGMkp0NXV0N21vSmlXdHNRcGFGNExmZEQ5Q3hKaUVOeVRPUkJERE1VNGt6V0dvSTg2QkotSVBmUGR0SVpQTWJnVE1GX3Z2aE9KMXI2TTJXZmJUYlhqSzhveUFrUWxWRmducEoyYTBNUE5HR1k2VTFqaXp0b2U5LXQ3Z191Wll1NXVBd3dHUXhMdFktNlViRjlpZXBfLXp1WmNlV3NQUFpFbGg1X1pzVEZlM1JOcHZwdVVaOTBHYmNJMWxWVE5xSG5YdUVEdHhibkl5a2RLTHdhUHdzWGRkWkNhVzUxaDJzZDJudG96c0R1TUZVNjQ5VTlNQ3g2V3Y?oc=5)
+
+2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUGlDbWJrRDlkd3Z5SzNyYVNyT09pSWh5RnhwbGVRY2NWS1JGMkp0NXV0N21vSmlXdHNRcGFGNExmZEQ5Q3hKaUVOeVRPUkJERE1VNGt6V0dvSTg2QkotSVBmUGR0SVpQTWJnVE1GX3Z2aE9KMXI2TTJXZmJUYlhqSzhveUFrUWxWRmducEoyYTBNUE5HR1k2VTFqaXp0b2U5LXQ3Z191Wll1NXVBd3dHUXhMdFktNlViRjlpZXBfLXp1WmNlV3NQUFpFbGg1X1pzVEZlM1JOcHZwdVVaOTBHYmNJMWxWVE5xSG5YdUVEdHhibkl5a2RLTHdhUHdzWGRkWkNhVzUxaDJzZDJudG96c0R1TUZVNjQ5VTlNQ3g2V3Y?oc=5)
 
 ---
 

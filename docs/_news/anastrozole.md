@@ -40,6 +40,16 @@ last_modified_at: 2026-12-27
 
 ## 相關新聞（50 則）
 
+### [「瘦身針抗乳癌」存疑 重點是減脂，不是打針 - 20261228 - 副刊](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRVBVVUVmcExVSFh3ZEJ2LXJ3Qk1FNnZwS1BlcEZUR2NRQ1JLRkFQbkNLekpkc0ZndWQ2VHc3b3R0NzVndUJwbGlibVJzUDBGVmpscndJUWtaUW9ZR09xX3dfbFFZVnVfWWdwRTNZeTU4a1FOOTFtUlladWduVUFldjJ5OXdwLU9vODFZMnlZNElZcy1rcVhvbWJHXzBSU0F2VnZUSUtuUEtJRFZkQWRhcWViajVKOTlaMUhTbG9wS3RQTjFLejNLZGdvWkR6MzA5WlpDcEw5YWE3LWRwNUxSVjQ1cUZfUTk5alllQnlab1d4R3dJaWdhZC1ELWFYazRtUjhkSXlkbVVIZE5zU0F6WVZHU0hYaFZURGNIQ1pPZE1PcmdRLUczSWdmNWdMU3A2TlAwY0JySWVmSEQxMFN2Y0w5N1gxTDRCel9Jd0xYdnpZR1dPWTQ3d0NNcHFLdmhCX3VGY3FSbkhqZGMwOXFhWFRFaGpTZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [明報新聞網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRVBVVUVmcExVSFh3ZEJ2LXJ3Qk1FNnZwS1BlcEZUR2NRQ1JLRkFQbkNLekpkc0ZndWQ2VHc3b3R0NzVndUJwbGlibVJzUDBGVmpscndJUWtaUW9ZR09xX3dfbFFZVnVfWWdwRTNZeTU4a1FOOTFtUlladWduVUFldjJ5OXdwLU9vODFZMnlZNElZcy1rcVhvbWJHXzBSU0F2VnZUSUtuUEtJRFZkQWRhcWViajVKOTlaMUhTbG9wS3RQTjFLejNLZGdvWkR6MzA5WlpDcEw5YWE3LWRwNUxSVjQ1cUZfUTk5alllQnlab1d4R3dJaWdhZC1ELWFYazRtUjhkSXlkbVVIZE5zU0F6WVZHU0hYaFZURGNIQ1pPZE1PcmdRLUczSWdmNWdMU3A2TlAwY0JySWVmSEQxMFN2Y0w5N1gxTDRCel9Jd0xYdnpZR1dPWTQ3d0NNcHFLdmhCX3VGY3FSbkhqZGMwOXFhWFRFaGpTZw?oc=5)
+
+---
+
 ### [前空姐17歲患血癌 遇甩髮、失禁怕難再跳舞 淚崩揭抗病低潮 附血癌8大潛在風險](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOd2tiYl8zTWFNV20tbjRwM2xuS1NjTmNETGNsX0xZXzN1eWgtYUZSMGhIN2xBbmxwRkU1SDdjRFhJUGpnQWxubGhkSWYteklPZXd3dGp5WWhwMnJ6TGQxdjZCb05rS1NlV0ZnT1VuZ1VPcGxhZFFSN0k4RXlCNzgycklXWFFTNkVzYlhsS2NqZEltaUdrbG1fZUV3bXNUVXFHU0J5ZS1GSnhWOHhtSnlRSjlaaExhMmhnQ25pZ1c4Rmd3eDUxWHZJMC1hbzRodllJOVlMekxsWnZGYjlvWUo3R3ZKLXIyV1RCYkNqZlBPX1Vrc1M1Q1hldTM4QnFESmVtbXpvZGhLUXJRRUM4ZzFXbzBrTjZ0eExCR0RuWmVGdkVXanl6QWd6Tkc5TFNrMm1vMGV3YVV1S011cDM1V2lSTHpneTViODJmQlhjaUViU1JfS1NxckU4?oc=5)
 
 2026-12-27 <span class="news-indication-tag">血癌</span>
@@ -107,6 +117,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOUEEzNVdkQ3ZoY1Vram1tNjNqSXV3dkU2MW9nVkZJc0NpSkoweFlhMVNnZ21INDdTOExlUE0waUJNQ3NKdlpKRnp5RmRPTE1QQVBacjBVTEdTS2hYMUJlVjBZZ3Zhdjl6UEt6b0IxNVF1dy1NcVg3ejJyTEVtQmZhOXAzU1l0ZGo3NUhjS0pKMFRDb1cxUVZtWS02anBiSXJJSEZ6ZEx5TEJkSHJRVVJXTzhKUTE5c3E5NjFmUDloVlpvV0pUSmVSWnZsVWpYam9UZzBMX1YyUnRwU0E4akxhbFZoNnZURThzMHh5X2N1b3c4a1Rxd0xjclZYd3pYM190UkY0emt0TjlYQXRyTWlXa1JLTEJuQklrMEZ2QXl1QzFFRGhONzlISHFDcDl0RjFOWW1rUDNnaWd1RjhHTXBwRm50Um95Q0FvbjFFMDFfbzAxT2FORmppSURwSU9QMDdKNUpCM1FETnpPbklY?oc=5)
+
+---
+
+### [健康不平等 特定族群女性乳癌、子宮頸癌篩檢率低](https://news.google.com/rss/articles/CBMiYkFVX3lxTE51NzZLTHE2eE5ocDBXTkl0cHVrbXNUUE4zb2l6QVBsTzY2N0lJb3dWTGd5SHY3LUg0WmJ0MnNEQ1hVQXVnZ1FZTmxDMTZFVTdYeWo3TlhhcHFvUm9xNkYzVlV30gFiQVVfeXFMTnU3NktMcTZ4TmhwMFdOSXRwdWttc1RQTjNvaXpBUGxPNjY3SUlvd1ZMZ3lIdjctSDRaYnQyc0RDWFVBdWdnUVlObEMxNkVVN1h5ajdOWGFwcW9Sb3E2RjNWVXc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">子宮頸癌</span> <span class="news-indication-tag">女性乳癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症</span>
+
+來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE51NzZLTHE2eE5ocDBXTkl0cHVrbXNUUE4zb2l6QVBsTzY2N0lJb3dWTGd5SHY3LUg0WmJ0MnNEQ1hVQXVnZ1FZTmxDMTZFVTdYeWo3TlhhcHFvUm9xNkYzVlV30gFiQVVfeXFMTnU3NktMcTZ4TmhwMFdOSXRwdWttc1RQTjNvaXpBUGxPNjY3SUlvd1ZMZ3lIdjctSDRaYnQyc0RDWFVBdWdnUVlObEMxNkVVN1h5ajdOWGFwcW9Sb3E2RjNWVXc?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
 
 來源: [加西网](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOG9ZSlNDb1ZLbXdBdnVZV3Q3YzItdDdodzl4Y3Y1VVpuNDN6b2dCT0pLSWJqcnI3eDNFVTFEc0lvWEd3cU9mS0VOcnVwUE5KNE1YTUszeERHa0ExR2NpT0twTWtLTExYeDluMUVTNUNBdWkxLWs2R011ektiVzNDRFlqWldna3o0eE41cGRuODQzanhkeUZsWWp0T1F4VEJrZUcwYWtjTUF1clhNdklHVlRBdmU0cDlQNUhiVG51ejhMektVenl4N0FR?oc=5)
-
----
-
-### [《留下來做什麼》Jinseong罹血癌又長聲帶息肉為唱歌延後手術| STARNEWS](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU1lYZk1lcXJrQ0k0NThPSk5nbW9FajV2VXJiNG9EcW9CZUVWdGF1eHNnVmdmX2xCTVdQcXRwRTFWWFQ4VlpaMjdkUEJwLWhmVkl3aTYxaVdoNkU1allkOE0zRlZCeFR0Yi1PSVQxeG94cnJRd01MTUUzYXNtcmhoZ1hyRlUySzdVbThR?oc=5)
-
-2026-12-21 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">聲帶息肉</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [스타뉴스](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU1lYZk1lcXJrQ0k0NThPSk5nbW9FajV2VXJiNG9EcW9CZUVWdGF1eHNnVmdmX2xCTVdQcXRwRTFWWFQ4VlpaMjdkUEJwLWhmVkl3aTYxaVdoNkU1allkOE0zRlZCeFR0Yi1PSVQxeG94cnJRd01MTUUzYXNtcmhoZ1hyRlUySzdVbThR?oc=5)
-
----
-
-### [《紅樓夢》女星乳腺癌逝！昔替尪扛千萬債務 享年58歲](https://news.google.com/rss/articles/CBMiygJBVV95cUxNTnJsRUFIaXM1NWFMWDd6Q1VSYWJOQzZkaVJjWHFIOHRxMUVUazdaTVlYTzh0bGRzNlREMjRFc1BubEJJUm5NYnB0UnZWWHdWX1hpbUg1MkhESlRjN2xpeG90RldiWklaNUNXQ3JUd0x4ZGVFOXNWcHM1V0tNZzFTMFBreHV0bl9PdHkwR2JYVUVIYWFWTG1HM3pBMlN1SDdqOGxONDM5blRZTEN0eW13U1pSRVFZR2VON3hqVWhRbzlvMFlMMjA0NVlFTFl3anZPMzRUalBkNy1OZGV3a21keWxZQko4VUJXNVJ2aFg3OWpMaEhxWDRBV29KZ3ktaGRzR0RhZmdTeXMyWWVTaXdJUHdqNUxYdWZzVk5xR1ZGREc3bFI1S0NvZGRVNFNBNDF3YUYtczgzOGw5cjFXb3ZoV3I4TW5oWHlnN3c?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiygJBVV95cUxNTnJsRUFIaXM1NWFMWDd6Q1VSYWJOQzZkaVJjWHFIOHRxMUVUazdaTVlYTzh0bGRzNlREMjRFc1BubEJJUm5NYnB0UnZWWHdWX1hpbUg1MkhESlRjN2xpeG90RldiWklaNUNXQ3JUd0x4ZGVFOXNWcHM1V0tNZzFTMFBreHV0bl9PdHkwR2JYVUVIYWFWTG1HM3pBMlN1SDdqOGxONDM5blRZTEN0eW13U1pSRVFZR2VON3hqVWhRbzlvMFlMMjA0NVlFTFl3anZPMzRUalBkNy1OZGV3a21keWxZQko4VUJXNVJ2aFg3OWpMaEhxWDRBV29KZ3ktaGRzR0RhZmdTeXMyWWVTaXdJUHdqNUxYdWZzVk5xR1ZGREc3bFI1S0NvZGRVNFNBNDF3YUYtczgzOGw5cjFXb3ZoV3I4TW5oWHlnN3c?oc=5)
 
 ---
 

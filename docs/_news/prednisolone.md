@@ -284,6 +284,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [圓形禿不是壓力大 高雄榮總揭掉髮真相](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUGlDbWJrRDlkd3Z5SzNyYVNyT09pSWh5RnhwbGVRY2NWS1JGMkp0NXV0N21vSmlXdHNRcGFGNExmZEQ5Q3hKaUVOeVRPUkJERE1VNGt6V0dvSTg2QkotSVBmUGR0SVpQTWJnVE1GX3Z2aE9KMXI2TTJXZmJUYlhqSzhveUFrUWxWRmducEoyYTBNUE5HR1k2VTFqaXp0b2U5LXQ3Z191Wll1NXVBd3dHUXhMdFktNlViRjlpZXBfLXp1WmNlV3NQUFpFbGg1X1pzVEZlM1JOcHZwdVVaOTBHYmNJMWxWVE5xSG5YdUVEdHhibkl5a2RLTHdhUHdzWGRkWkNhVzUxaDJzZDJudG96c0R1TUZVNjQ5VTlNQ3g2V3Y?oc=5)
+
+2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
+
+<span class="news-basis">對應：「圓形禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUGlDbWJrRDlkd3Z5SzNyYVNyT09pSWh5RnhwbGVRY2NWS1JGMkp0NXV0N21vSmlXdHNRcGFGNExmZEQ5Q3hKaUVOeVRPUkJERE1VNGt6V0dvSTg2QkotSVBmUGR0SVpQTWJnVE1GX3Z2aE9KMXI2TTJXZmJUYlhqSzhveUFrUWxWRmducEoyYTBNUE5HR1k2VTFqaXp0b2U5LXQ3Z191Wll1NXVBd3dHUXhMdFktNlViRjlpZXBfLXp1WmNlV3NQUFpFbGg1X1pzVEZlM1JOcHZwdVVaOTBHYmNJMWxWVE5xSG5YdUVEdHhibkl5a2RLTHdhUHdzWGRkWkNhVzUxaDJzZDJudG96c0R1TUZVNjQ5VTlNQ3g2V3Y?oc=5)
+
+---
+
 ### [圓形禿不是壓力大 高雄榮總揭掉髮真相](https://news.google.com/rss/articles/CBMibkFVX3lxTFBsSDR0bDk1S2FJTFVYTklnc1RubEk4cFF3Nkt2OC1ZZndjd3llZFpFQzBHVUNHU1BXU2gyUXZORjhncG0tUFhVbWxtdy1yMElZeUNMa1NQV1k5MVJkUWR0VEMyNDdiN2c0UGhtZWtR?oc=5)
 
 2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05Z3oxMmctQ3FxZDNGTk45R0FZMmM3cjlIQkFOdWtwQ1NwZ1NRaHlWRXVLNm9pbkhHN2Nqd3FqbUNGZWxlMXkzdTdlWGZNUUVKOXphQkhHZklVOTJFel9iUU5tUWU?oc=5)
-
----
-
-### [醫療科技展 膝關節炎治療新趨勢](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcUJseGt4N2NxXzNsbERQTUlnUWk0b3VHa0I3dUNPNnB0blpkb3N1dEw3M2xHcmVtV201aFpEZFBfNXd5M0lRUEJocm9uYXN3cUdpSGlZSFFjaVVlMzFHd1hzQk80Y1RvdjNLTHhpbGlqOWdwcHZkaS1BN3J4Tk5SbjZtandvWHQwWlVqZVNtSkpWNVYtYlJub1hHLWtsbFJBaV9XMVNGRTZTTnhsWjJYYmFTcS1LRzNkMFp0MVRsdkswZjd5NmJVQVNJRC1YSkdSbjBIQmQ0aDg4Z3hxOW5seG9zbl9mRm5JZzhpRDBETnNKTVZTTnAyVGZ3NHY?oc=5)
-
-2026-12-06 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcUJseGt4N2NxXzNsbERQTUlnUWk0b3VHa0I3dUNPNnB0blpkb3N1dEw3M2xHcmVtV201aFpEZFBfNXd5M0lRUEJocm9uYXN3cUdpSGlZSFFjaVVlMzFHd1hzQk80Y1RvdjNLTHhpbGlqOWdwcHZkaS1BN3J4Tk5SbjZtandvWHQwWlVqZVNtSkpWNVYtYlJub1hHLWtsbFJBaV9XMVNGRTZTTnhsWjJYYmFTcS1LRzNkMFp0MVRsdkswZjd5NmJVQVNJRC1YSkdSbjBIQmQ0aDg4Z3hxOW5seG9zbl9mRm5JZzhpRDBETnNKTVZTTnAyVGZ3NHY?oc=5)
 
 ---
 

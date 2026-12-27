@@ -101,6 +101,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [影音/抗癌不必獨自硬撐！ 心理腫瘤門診接住癌友無聲眼淚](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mWVZ5S294NUpmMTNJWV8wUzZQRkNZRlRleWJ2cXZuYUNxdXpWZlFBTkJKQ2ZrLUhXUDZoUThxYXdZM1lOUkVpRG1qbXgxVXAwQlE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mWVZ5S294NUpmMTNJWV8wUzZQRkNZRlRleWJ2cXZuYUNxdXpWZlFBTkJKQ2ZrLUhXUDZoUThxYXdZM1lOUkVpRG1qbXgxVXAwQlE?oc=5)
+
+---
+
 ### [一家四口「三人都罹癌」！網炸鍋問「血癌會遺傳嗎」？ 醫揭真相](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NamdDbFMxMFRBNHJ2TmsyNEhTaE95X2lZejctdVRGQ1J0M215UGJnYmlXS0lieEpaT080ZWhpMGQ5d0lOZ1JxdjQ2bmp4bDVjWkE4?oc=5)
 
 2026-12-26 <span class="news-indication-tag">血癌</span>
@@ -228,6 +238,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「淋巴癌」→ 原適應症</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MbEh3amt6UC1fUXptRnB4TDREWS1LdjVHN0tRcmp4emh6OE9YXzRGM29ia0kycXhBTC1JQ1pyellRTkNPQXBaYUNmMTJvNjZzdGpTSXlNUTRYblZs?oc=5)
+
+---
+
+### [AI 揭露最致命腦癌的弱點，有望將腫瘤細胞導向較溫和狀態 - TechNews 科技新報](https://news.google.com/rss/articles/CBMinwFBVV95cUxOT3pWRHFRQUVTSXlUcG44RWZySzJMY1N1Y3I2V3NGcE5rdWdrRUxZdTNrT0c5NTFkQlhLdExSdlM5cEUxNlR2TXJkMXdjQkRQQ3EzQjRJZDBaS3ZtNHNvbzk0SHpHU09QTzJ0MkpCMlZGQXA4Z0hTRmxpREdBdDZ6U2t5UExHSjB2bVFFWU1xOW8zUThXUkZvcFdMRUkydEU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMinwFBVV95cUxOT3pWRHFRQUVTSXlUcG44RWZySzJMY1N1Y3I2V3NGcE5rdWdrRUxZdTNrT0c5NTFkQlhLdExSdlM5cEUxNlR2TXJkMXdjQkRQQ3EzQjRJZDBaS3ZtNHNvbzk0SHpHU09QTzJ0MkpCMlZGQXA4Z0hTRmxpREdBdDZ6U2t5UExHSjB2bVFFWU1xOW8zUThXUkZvcFdMRUkydEU?oc=5)
 
 ---
 
@@ -451,16 +471,6 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNN3VVcVRCMm02UHVpVGoyakpfLWNHLXNfZjFybDR0YV83VFBQYjdWZTNLV1BXb3BCcG04ZW5FSmpFV3ZpalhQZUhUY2VlMDgyUE1LNnVoT0VTWkkzbW1nUng0UXlUU3JoR3BRdnhwY3RYR1owR0tmaUVKVFVZOHZ4WWN5OGViQnhmM1Frb2pUQ0hfRGQzYkNETFQ1TnZWYlZrWmFLOXJKa2xtTlFLaUt2NHpmNlAzQU9GcFpqdWtoY3pSbzh5SEsya1h5UWNxeHA3amJHcnBVTUJiUTBIWWxsZUdES2VvVHFCMW9kT0cyLXg4RFdpZjEtZzIzQmlXS1REb3NqMW02SzR3aW02MThER0V6SExyNVJKOF9uZFp0ZEJIRHBOeVVDVVl6Vk1ZSFQ3dm1yS2hyTmVQNkY1VVM3M2NkNlNNdXpfcWwzTjM2aHhiVFk?oc=5)
-
-2026-12-24 <span class="news-indication-tag">淋巴瘤</span>
-
-<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNN3VVcVRCMm02UHVpVGoyakpfLWNHLXNfZjFybDR0YV83VFBQYjdWZTNLV1BXb3BCcG04ZW5FSmpFV3ZpalhQZUhUY2VlMDgyUE1LNnVoT0VTWkkzbW1nUng0UXlUU3JoR3BRdnhwY3RYR1owR0tmaUVKVFVZOHZ4WWN5OGViQnhmM1Frb2pUQ0hfRGQzYkNETFQ1TnZWYlZrWmFLOXJKa2xtTlFLaUt2NHpmNlAzQU9GcFpqdWtoY3pSbzh5SEsya1h5UWNxeHA3amJHcnBVTUJiUTBIWWxsZUdES2VvVHFCMW9kT0cyLXg4RFdpZjEtZzIzQmlXS1REb3NqMW02SzR3aW02MThER0V6SExyNVJKOF9uZFp0ZEJIRHBOeVVDVVl6Vk1ZSFQ3dm1yS2hyTmVQNkY1VVM3M2NkNlNNdXpfcWwzTjM2aHhiVFk?oc=5)
-
----
-
 ### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">淋巴瘤</span>
@@ -468,6 +478,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
+
+---
+
+### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNN3VVcVRCMm02UHVpVGoyakpfLWNHLXNfZjFybDR0YV83VFBQYjdWZTNLV1BXb3BCcG04ZW5FSmpFV3ZpalhQZUhUY2VlMDgyUE1LNnVoT0VTWkkzbW1nUng0UXlUU3JoR3BRdnhwY3RYR1owR0tmaUVKVFVZOHZ4WWN5OGViQnhmM1Frb2pUQ0hfRGQzYkNETFQ1TnZWYlZrWmFLOXJKa2xtTlFLaUt2NHpmNlAzQU9GcFpqdWtoY3pSbzh5SEsya1h5UWNxeHA3amJHcnBVTUJiUTBIWWxsZUdES2VvVHFCMW9kT0cyLXg4RFdpZjEtZzIzQmlXS1REb3NqMW02SzR3aW02MThER0V6SExyNVJKOF9uZFp0ZEJIRHBOeVVDVVl6Vk1ZSFQ3dm1yS2hyTmVQNkY1VVM3M2NkNlNNdXpfcWwzTjM2aHhiVFk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">淋巴瘤</span>
+
+<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNN3VVcVRCMm02UHVpVGoyakpfLWNHLXNfZjFybDR0YV83VFBQYjdWZTNLV1BXb3BCcG04ZW5FSmpFV3ZpalhQZUhUY2VlMDgyUE1LNnVoT0VTWkkzbW1nUng0UXlUU3JoR3BRdnhwY3RYR1owR0tmaUVKVFVZOHZ4WWN5OGViQnhmM1Frb2pUQ0hfRGQzYkNETFQ1TnZWYlZrWmFLOXJKa2xtTlFLaUt2NHpmNlAzQU9GcFpqdWtoY3pSbzh5SEsya1h5UWNxeHA3amJHcnBVTUJiUTBIWWxsZUdES2VvVHFCMW9kT0cyLXg4RFdpZjEtZzIzQmlXS1REb3NqMW02SzR3aW02MThER0V6SExyNVJKOF9uZFp0ZEJIRHBOeVVDVVl6Vk1ZSFQ3dm1yS2hyTmVQNkY1VVM3M2NkNlNNdXpfcWwzTjM2aHhiVFk?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
 
 來源: [亞太新聞網](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkelY1cjloSjJTT044R0ZOdEFnTy1ZUjdvXzNxSW1UZ2dJeC01dWhwQ01kTnQ3Y0pGWUE4QlR0cnlCdm05ME9sQkNqdk9kWTA?oc=5)
-
----
-
-### [深圳高中生患白血病緊急凍精登熱搜 網民激辯有人憂會否影響遺傳](https://news.google.com/rss/articles/CBMi0wNBVV95cUxObFhaY1ZJUHZPbkpBQlctRTlfeWpUM0pIYzZkYXdHbmE0VExBcEtpeHgyY3BZZkpibmZUaEN0bXg5clRvMWU2R2xCdFBKLS1wa2NpWElSWUFTdVJhNXNrN0hvOTluRHgxMGR6UGU4MWk2bmZ1VmJvMVk2MzliOUhOT0FzUEFrWnh0S2t4Y0gyZUUzRlpoLWNtcnRFaDBrR0I0N3R2eGRVOGpDcUNzeHRPNHg3cmM4eERoNUpyNHp4cTBDRm9TT1VNUk5iQkhqNjhoczlnV1VWWktUVDV6S1pCZk1uYS1LczB4Z3E4R1dRRHNvWU5hWDRJSE9KYjVRLWotdW1sWkNDMFBMMDhxelFRdFd3dl9PRlZrYnFWbDFGZ20yZ0lfMy1GbV9HUWhIYmwxYS0wNmdmY3VKTzZSSFFkeGRPc0hwRUU4YW9xYm9DdkFUb0Z1eW1BNm16R2V2WnVELTNSQmoyQnpKQ2xZZ1hNRWtMVE8taGgxUzMzVjdKTm54UF81V3o5SFRVUEVHWGh5ZW5qckt5bkJSdWRtSHg5aVBrVDdLaG5meWUwazZnNXg4YVVxMGF2N3hSYk00QWU2cXVQdGxoUUxleENGdHNDY09MMA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 預測適應症「myeloid leukemia」（L3）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMi0wNBVV95cUxObFhaY1ZJUHZPbkpBQlctRTlfeWpUM0pIYzZkYXdHbmE0VExBcEtpeHgyY3BZZkpibmZUaEN0bXg5clRvMWU2R2xCdFBKLS1wa2NpWElSWUFTdVJhNXNrN0hvOTluRHgxMGR6UGU4MWk2bmZ1VmJvMVk2MzliOUhOT0FzUEFrWnh0S2t4Y0gyZUUzRlpoLWNtcnRFaDBrR0I0N3R2eGRVOGpDcUNzeHRPNHg3cmM4eERoNUpyNHp4cTBDRm9TT1VNUk5iQkhqNjhoczlnV1VWWktUVDV6S1pCZk1uYS1LczB4Z3E4R1dRRHNvWU5hWDRJSE9KYjVRLWotdW1sWkNDMFBMMDhxelFRdFd3dl9PRlZrYnFWbDFGZ20yZ0lfMy1GbV9HUWhIYmwxYS0wNmdmY3VKTzZSSFFkeGRPc0hwRUU4YW9xYm9DdkFUb0Z1eW1BNm16R2V2WnVELTNSQmoyQnpKQ2xZZ1hNRWtMVE8taGgxUzMzVjdKTm54UF81V3o5SFRVUEVHWGh5ZW5qckt5bkJSdWRtSHg5aVBrVDdLaG5meWUwazZnNXg4YVVxMGF2N3hSYk00QWU2cXVQdGxoUUxleENGdHNDY09MMA?oc=5)
-
----
-
-### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究釐清純素與癌症風險](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「myeloid leukemia」（L3）、預測適應症「neuroblastoma」（L4）</span>
-
-來源: [亞太新聞網](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
 
 ---
 

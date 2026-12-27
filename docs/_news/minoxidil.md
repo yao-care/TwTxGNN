@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "minoxidil 的相關健康新聞報導。原適應症：雄激素禿髮（ＡＬＯＰＥＣＩＡ　ＡＮＤＲＯＧＥＮＥＴＩＣＡ）; 雄激素性禿髮; 雄激素性禿髮。; 雄激...。預測適應症 10 個。"
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # minoxidil 相關新聞
@@ -122,6 +122,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「掉髮」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Id1B0M2hmMXdxMFVRclZIbmg0TDBYUUZ4Y2pfVnFJcHVEYzU3X0dFNEgwWks0c0U5QWNLMFdnSER5OGp2UFlDS05tRkVGSHROVWZBa3ZrR2NqZG1kcG5GWWg1ZFg?oc=5)
+
+---
+
+### [圓形禿不是壓力大 高雄榮總揭掉髮真相](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUGlDbWJrRDlkd3Z5SzNyYVNyT09pSWh5RnhwbGVRY2NWS1JGMkp0NXV0N21vSmlXdHNRcGFGNExmZEQ5Q3hKaUVOeVRPUkJERE1VNGt6V0dvSTg2QkotSVBmUGR0SVpQTWJnVE1GX3Z2aE9KMXI2TTJXZmJUYlhqSzhveUFrUWxWRmducEoyYTBNUE5HR1k2VTFqaXp0b2U5LXQ3Z191Wll1NXVBd3dHUXhMdFktNlViRjlpZXBfLXp1WmNlV3NQUFpFbGg1X1pzVEZlM1JOcHZwdVVaOTBHYmNJMWxWVE5xSG5YdUVEdHhibkl5a2RLTHdhUHdzWGRkWkNhVzUxaDJzZDJudG96c0R1TUZVNjQ5VTlNQ3g2V3Y?oc=5)
+
+2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
+
+<span class="news-basis">對應：「掉髮」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUGlDbWJrRDlkd3Z5SzNyYVNyT09pSWh5RnhwbGVRY2NWS1JGMkp0NXV0N21vSmlXdHNRcGFGNExmZEQ5Q3hKaUVOeVRPUkJERE1VNGt6V0dvSTg2QkotSVBmUGR0SVpQTWJnVE1GX3Z2aE9KMXI2TTJXZmJUYlhqSzhveUFrUWxWRmducEoyYTBNUE5HR1k2VTFqaXp0b2U5LXQ3Z191Wll1NXVBd3dHUXhMdFktNlViRjlpZXBfLXp1WmNlV3NQUFpFbGg1X1pzVEZlM1JOcHZwdVVaOTBHYmNJMWxWVE5xSG5YdUVEdHhibkl5a2RLTHdhUHdzWGRkWkNhVzUxaDJzZDJudG96c0R1TUZVNjQ5VTlNQ3g2V3Y?oc=5)
 
 ---
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「肺動脈高壓」→ 預測適應症「肺動脈高壓 (pulmonary arterial hypertension)」（L5）</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTFBER1c5ZDZaMWdiT0VDa3dvOWFBd2Y1cTE4V0VwOFU4ZF9JWDBLWnBJVklTdUJaSjVaWDZDTHAtY3czRlB1SVF0Nl94d2pQTWpNZkY4bkpVV1RtblV4UnVCemt0Mk1FOXdPQlI1ZlVRc3Y1Mk1N?oc=5)
-
----
-
-### [他沒高血壓、糖尿病「突心肌梗塞」 醫揪出元凶竟是「這習慣」](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkRpRmJQUU9BOUdZbUlfVm51T19IUDhuMW5LX3ZqeldLZnhLcldockVONFVZVjJEdUxMSTVEenhNaGNvZ2VDXzZUTmxNT1VhZjdaMmFnbkFCSmw4SnRnUXJqUHVIajkzXzRlN0hpT1NSaFM1eV9IMzM4bldGYXhBUm5NSkhIZDFHMzA1M3gwdXVsUzl0Q2xOSmxZTFlxRE4yajZPbndsQXR5UXBOYWFZQTB6SVYxRFhKWHJCMi11bHU2aGY1bnNKZ052azU4NDE5QlZpUVRyNmI2MlVqOEw1Q25BY29rYzV3NjZrbnFlLTB4OURxTW0teWcwc0Q1dFllR01BVENWcWt0ZURrU1ZkSDJhdlFOYVd0OTVJWU55Yl9fQlFUZXNOXzhzMHRzSm44bEEtT3M5dWlpQnc4R0xiT2k4S2RUX1VjakVKcjNGT2x5SWdZNWU0VnhNMV9QamdhNlNWaF9SbEVDYWpB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkRpRmJQUU9BOUdZbUlfVm51T19IUDhuMW5LX3ZqeldLZnhLcldockVONFVZVjJEdUxMSTVEenhNaGNvZ2VDXzZUTmxNT1VhZjdaMmFnbkFCSmw4SnRnUXJqUHVIajkzXzRlN0hpT1NSaFM1eV9IMzM4bldGYXhBUm5NSkhIZDFHMzA1M3gwdXVsUzl0Q2xOSmxZTFlxRE4yajZPbndsQXR5UXBOYWFZQTB6SVYxRFhKWHJCMi11bHU2aGY1bnNKZ052azU4NDE5QlZpUVRyNmI2MlVqOEw1Q25BY29rYzV3NjZrbnFlLTB4OURxTW0teWcwc0Q1dFllR01BVENWcWt0ZURrU1ZkSDJhdlFOYVd0OTVJWU55Yl9fQlFUZXNOXzhzMHRzSm44bEEtT3M5dWlpQnc4R0xiT2k4S2RUX1VjakVKcjNGT2x5SWdZNWU0VnhNMV9QamdhNlNWaF9SbEVDYWpB?oc=5)
 
 ---
 

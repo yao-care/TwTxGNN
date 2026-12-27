@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "失眠 (insomnia (disease)) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [討論牆 | 買美股套牢失眠好痛苦！醫教「強迫大腦關機」入睡法 3招讓身體進入休息狀態 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aMDNRMmc3UmotLVF3cjhHbjBxM1BZNVY0SGtyRmxLLWNjTDlIV2JfQTVfbExaOWxzR2xjeF95OWRMNWpSdmdLdHMzcHB3VEZMYVFGc3VsandvVk03UUFoX1JaVkg?oc=5)
+
+2026-12-27
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aMDNRMmc3UmotLVF3cjhHbjBxM1BZNVY0SGtyRmxLLWNjTDlIV2JfQTVfbExaOWxzR2xjeF95OWRMNWpSdmdLdHMzcHB3VEZMYVFGc3VsandvVk03UUFoX1JaVkg?oc=5)
+
+---
 
 ### [衛采失眠藥物DAYVIGO更新臨床用藥指引與安全規範](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRXRCUHRMdHk1S2lHT0o5aS1TSVJqbDlIWTR0ZGgwWU5GNnRaSV8yTlA1bFYzQWt0NGpVYXhFclIwLVNiX2JXVmZCcFFPRjRyWFQ1a05Db0hOS2wxeGpHeGRETy1SWkVkY25BdXRST3oyYmYzU3U2Y2Y0RE96eGdJdVZyd1N6dFNrN0xLNHN3aHlTTFZuMHJCWlZaNE41OTdmQktnaG52Rmw1bzZQWHRDTFc4cWFBeVJXaFdCRXN4aGtGcThUTGJrUll6MDEyU01qZGJ6R1NNLXFGZ1NHSlRPaEV6cUM0ZTZhYmUydHdaejdNTnJMcGhyWDlnRFY2WEJFYk5xTUZfMEtKWnltTkd1YnJ3ZDZyNFpOWHdvRkpCbnJ5OGJoSzBYeGhjQQ?oc=5)
 
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-26
 2026-12-01
 
 來源: [TVB](https://news.google.com/rss/articles/CBMi0ANBVV95cUxQcFo2V1BocUlHbU92aXBCeWotSVlIa25EcHRLS1pjQl9RWFpyM09FOU1OQ3BNYzVkZ3hNLU80U21ZQUdKeHBEblBPOGpUSU80NGVOUmNBSmF1ODdYMzYtZ2g1Ui13LVFBS2wwNi1RYmFEdWlTa3hoSUZrZG56WVJIejV6anR6MFU1ek5hMHVwYkxWUnFIOFFVQk1FRWYtaWxDdjJubWR6clFFaWliZGhJN3NOLXVqWFZCTGV0Wjkwdkh4TG1sREU0S21Wd0NCS2h0ZXVHNG9RZ3R6WHMtS2tEUm1wZWFFV2E5bm5zSWVtai1xYUdwX0JFNm81SHpmaTNYOHJ6eUNuTTk1dHlya3EyNlpHanRWV2FiSEU1V3NkMFdwbXZGZHRfeUVCRGJXcWpGOHdXU003SEJiTzZWVGtlWHRqZVBOVFZneVFyd01NRl91R0xxUGlYZHVvd05FLVdZdlFES0YxX0ZZVzN3ZTNieWtFQTR5YzE2VldJQUs5RlM1ODdtZ2FlcVFVQ0NOQlMxck5NeWV2ZUVrUzdsaTJoc1g3aS05UHo4XzB6VG5JWDFoNWtrMDJmdUdzdWk4U2ZFTEJHYjR5Z0E0Mi1OU3M3Zw?oc=5)
-
----
-
-### [譚詠麟因一事憂心失眠冒痘！醫揭「診斷紅線」特定原因失眠恐是適應障礙 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
-
-2026-12-01
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMic0FVX3lxTE01YUNVQ19JNGhTU183YXVZVWZPQ1oxck1hdVpoVGRkY1RZUDU1OVZTXzlqbEkwdTVaRmxjU3BZc09yRFgwTkFLeDFNNHNJM1hrbUNRQTQ2RzBUbHhma0ZEdGx6a25ZLWo2a2ZkZWhiYkZIa00?oc=5)
 
 ---
 

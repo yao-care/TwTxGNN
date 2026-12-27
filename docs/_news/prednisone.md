@@ -294,6 +294,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [圓形禿不是壓力大 高雄榮總揭掉髮真相](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUGlDbWJrRDlkd3Z5SzNyYVNyT09pSWh5RnhwbGVRY2NWS1JGMkp0NXV0N21vSmlXdHNRcGFGNExmZEQ5Q3hKaUVOeVRPUkJERE1VNGt6V0dvSTg2QkotSVBmUGR0SVpQTWJnVE1GX3Z2aE9KMXI2TTJXZmJUYlhqSzhveUFrUWxWRmducEoyYTBNUE5HR1k2VTFqaXp0b2U5LXQ3Z191Wll1NXVBd3dHUXhMdFktNlViRjlpZXBfLXp1WmNlV3NQUFpFbGg1X1pzVEZlM1JOcHZwdVVaOTBHYmNJMWxWVE5xSG5YdUVEdHhibkl5a2RLTHdhUHdzWGRkWkNhVzUxaDJzZDJudG96c0R1TUZVNjQ5VTlNQ3g2V3Y?oc=5)
+
+2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
+
+<span class="news-basis">對應：「圓形禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUGlDbWJrRDlkd3Z5SzNyYVNyT09pSWh5RnhwbGVRY2NWS1JGMkp0NXV0N21vSmlXdHNRcGFGNExmZEQ5Q3hKaUVOeVRPUkJERE1VNGt6V0dvSTg2QkotSVBmUGR0SVpQTWJnVE1GX3Z2aE9KMXI2TTJXZmJUYlhqSzhveUFrUWxWRmducEoyYTBNUE5HR1k2VTFqaXp0b2U5LXQ3Z191Wll1NXVBd3dHUXhMdFktNlViRjlpZXBfLXp1WmNlV3NQUFpFbGg1X1pzVEZlM1JOcHZwdVVaOTBHYmNJMWxWVE5xSG5YdUVEdHhibkl5a2RLTHdhUHdzWGRkWkNhVzUxaDJzZDJudG96c0R1TUZVNjQ5VTlNQ3g2V3Y?oc=5)
+
+---
+
 ### [圓形禿不是壓力大 高雄榮總揭掉髮真相](https://news.google.com/rss/articles/CBMibkFVX3lxTFBsSDR0bDk1S2FJTFVYTklnc1RubEk4cFF3Nkt2OC1ZZndjd3llZFpFQzBHVUNHU1BXU2gyUXZORjhncG0tUFhVbWxtdy1yMElZeUNMa1NQV1k5MVJkUWR0VEMyNDdiN2c0UGhtZWtR?oc=5)
 
 2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
-
----
-
-### [朱珠斑禿畫面網驚呆 霸氣回應「只想好看就別當演員」](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RYlBydzFYdVV6bWJPdlB0VFQ0UlZrNXMtek9TOHBqV3NnSUN1MUZ1N2RhYmx2RFdnN1JVdngxempZeHhrVEtzRXVFVVNfdXpOQjY5NS01bWFpTGE0Mi0zQnd30gFnQVVfeXFMTWUwa3lUdXB3ZThtazBfWGNTcGtqcmttS2xhWm9Bckx2TS1kdTZVaDR4YXBqb2R4VUNubS1sMkh3OHlGTVh2ellibDhTUmJ3dXN2RGtTdXBlNXVVX2pLaVdkb05XZ21ORQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">斑禿</span>
-
-<span class="news-basis">對應：「斑禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RYlBydzFYdVV6bWJPdlB0VFQ0UlZrNXMtek9TOHBqV3NnSUN1MUZ1N2RhYmx2RFdnN1JVdngxempZeHhrVEtzRXVFVVNfdXpOQjY5NS01bWFpTGE0Mi0zQnd30gFnQVVfeXFMTWUwa3lUdXB3ZThtazBfWGNTcGtqcmttS2xhWm9Bckx2TS1kdTZVaDR4YXBqb2R4VUNubS1sMkh3OHlGTVh2ellibDhTUmJ3dXN2RGtTdXBlNXVVX2pLaVdkb05XZ21ORQ?oc=5)
 
 ---
 
