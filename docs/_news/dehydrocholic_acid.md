@@ -45,6 +45,16 @@ last_modified_at: 2026-12-27
 
 ## 相關新聞（50 則）
 
+### [美國創新癌症生醫公司OncoX BioPharma併購台北丹朵醫學美容診所](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KS2VvcDJTU0N1aFQ1Ylh1NHVQajJIdVVKYktMaERaU1dEb2VSYmhuVE55NVZfOGFNaG1qeUpMaDA3MnpZLU9Kck9ZYjN0TzMzYTdKamxHSmNiTnpyaVlzdUhFempMRW8?oc=5)
+
+2026-12-27 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KS2VvcDJTU0N1aFQ1Ylh1NHVQajJIdVVKYktMaERaU1dEb2VSYmhuVE55NVZfOGFNaG1qeUpMaDA3MnpZLU9Kck9ZYjN0TzMzYTdKamxHSmNiTnpyaVlzdUhFempMRW8?oc=5)
+
+---
+
 ### [養母罹癌開刀竟又發現新的癌症！40歲金在中得獎吐心酸媽媽1句話讓他隔空懇求：請活過100歲](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEd3lCTGNPMGNFT2lUeG1ldHpXbk9yS3hZb0FrSkw5Qy12ZkZkUkVIM2cxcDlQUHdfVUhSUC1qRFE2cURmRERrZ1FlUXotbUwtLXJ3?oc=5)
 
 2026-12-27 <span class="news-indication-tag">癌症</span>
@@ -162,16 +172,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
 
 來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE95MkdVTExaaFVZcF9ScnVwY1BRUFN6WEVBSHpicWIwWHcta1YyOHBBMnJ0bWhVQUl0WHUwSVpsTEkyc0Q1Wi05VXduWm1hR3dZMjhuTGIxTnc4Mk1yaVJqZ2ZCRjNWWXUwTDVVMVJ6dw?oc=5)
-
----
-
-### [研究：補充維生素 D 有望降 13% 癌症死亡率，但僅對「缺乏者」有效 | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03VDRQaEpxZXFsVnhxNXRVVFhDMUQzVm81eldGclo3QW1RdUt3eUpTTVRQdkxlWmFIdDRFQ2xfMmxNa3VTa0V5ZURCU05PQkkxeUl6T0J3?oc=5)
-
-2026-12-25 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03VDRQaEpxZXFsVnhxNXRVVFhDMUQzVm81eldGclo3QW1RdUt3eUpTTVRQdkxlWmFIdDRFQ2xfMmxNa3VTa0V5ZURCU05PQkkxeUl6T0J3?oc=5)
 
 ---
 
@@ -475,6 +475,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [研究：補充維生素 D 有望降 13% 癌症死亡率，但僅對「缺乏者」有效 | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03VDRQaEpxZXFsVnhxNXRVVFhDMUQzVm81eldGclo3QW1RdUt3eUpTTVRQdkxlWmFIdDRFQ2xfMmxNa3VTa0V5ZURCU05PQkkxeUl6T0J3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE03VDRQaEpxZXFsVnhxNXRVVFhDMUQzVm81eldGclo3QW1RdUt3eUpTTVRQdkxlWmFIdDRFQ2xfMmxNa3VTa0V5ZURCU05PQkkxeUl6T0J3?oc=5)
+
+---
+
 ### [關禁閉也擋不住漲勢！美時癌症新藥攻下美國藥證 瞄準20億美元市場、再拓東南亞版圖](https://news.google.com/rss/articles/CBMihgRBVV95cUxQOGxvS1JRY19Eb2REODdfbkgtTThhYkJPZ01aVnBFMEdqLVBFMFpSSGwzZmVKRjBFWExSajZkenVhTHNwTm9yYW5pN1RfeFVwUEhRNGhaRlVzSzBXTG94ZW85WXhWREJ0NnFDTnAyWW03a0FZeXh6YTF0YWxaYV8zQzZtYWJrcjdPM19GLS05ODUtSE1DdmpLZVZuenRzY1NhcUlUN19zdlFhNXp3bXp3cktBYzVwSDFQSVkxeVc1YlBIOXpTaC1rVzJXS0xZdmhRR3JQZ21CMjJ6N2J2SGk1Si1SYVREbEY4d2w4ZV9WSUpXYUJxaG1Gb2tybE90MFNXZ0NwTlljYVNGQjZBODl6NzZIOUZnNVdwNk9CU0NmTUF6cnd0dHY0Vk4wVG0wandsTnkyMVNiTmNxNTdtTEdqVFFndUtBZ2Q0RjJyMV9wRF9zUFFzaU9NdGpBclhHeGVBMUlzT1JfOGpNVV9qMHpXQmprNk1DRjBtR3htNkJ3QjJobWZ4R3ozMFREWDZ1bGk4TlcwbDFITWg4bm01OUdnMDBKRDJEQ3VaRmNJa0FVQVlDWDY0cXNIRDh2S3g2S0NyNzhhX0pVWThVblkwTG1yWUw2V1FQWHh1T21VNks0VFM0WFBwa3pRVURrdW1WNFJjaG1jWDRQVFV0M2c3cDU3RUlVd1FPQQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">癌症</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1cmFiRU9ieUxTSUpsNU1uSmw1YTNWdGJISHkwRVNkUjhVNHVCNGJJYV9tdWVLQlVTUjVTODRuY0ZGY1pJU0c0TEJhM2RwcDE3MFZNc09tQnA?oc=5)
-
----
-
-### [癌症原來真係有樣睇！醫生搭𨋢察覺同事面色異常暗沉勸做腸鏡驚揭患大腸癌3大典型癌症面相公開 - UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMi4ARBVV95cUxONkdSQW1ERGhmdU5LVTd0UlFScnBMMkxNaElPREd4MDZra255dDVrM2dFdTNYTEI0MHVVMTJwNlY2QW1ISmFKaWgtTHNNNlEyNHhCVXhsaFVjTDNzVldSOHFST250aFNRcElBVWNCQ2lsdzBnclc4ei1wZWZ4eEJGXzlmMnZYZ2puWlZ0bWV1cnN6OFVvWmVYYnU3Q2JZWVBRdV95cEdwLWR5dGE4TVJGamZfWnBKZUxRY2loQlFkc0g3N2RSUkFnclI5MGROQ2MyS21YLW9WQVc5WVVKWjNXeUJEYjBhWjJQaXhrc3ltUm1xcFZVMHBKZ1B0bm1jTVJ2bW9IY2FOVnhDMjVlZ3ZVQnFQTnBPOUM1Z2xmMmVMRjV6Q2ZrZnYteHJ3STdra2NYdnlaTE5UQVBMUEVNRFNEbDZwbk1DUF9vR0loT3FmRVE3TmlNTU1xc1M0SnQtQkQ4b09WaFZMUU1xSnptN3czczFIM1FQT08tQ3Q1UWJfaDRYbTVCb1BHcnRVXzFXWnRnYzU1UloxcmIyMHB2aXUtUm5GRmQyWFAxWnpNN29EOTlwdEVLdTJJVlppcjdIMEk4RmRsZ3Q0RlZlWGRVcUg5ZzFvYWZpRDQ4cUNtQmg0UEE3Vl9WRFJpaDVNeXZ0R3ZsaFAwQnk5TGZBclhUVTFVUFVObWpYRXBOVHFnTjFlQWl5UFo2RXZCWTBpejg2Z0kxS0ktWXU1ZU5QSWJuYjFvaXYwRDZ3bTQwdkNhS2NiQUhyemVzNW44Z3dIUzYxVWZhQTVheFpXWXRtSVcwSVZmVw?oc=5)
 
 ---
 

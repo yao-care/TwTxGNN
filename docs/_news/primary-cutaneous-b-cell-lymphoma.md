@@ -3,7 +3,7 @@ layout: default
 title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。48 則新聞、8 個相關藥物。"
+description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。46 則新聞、8 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>48 則</strong>相關新聞報導，8 個相關藥物。
+<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>46 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（48 則）
+## 相關新聞（46 則）
 
 ### [討論牆 | 亞東完成院內CAR-T治療 83歲淋巴癌患者達完全代謝緩解 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYVE4aXByLUxneEYzSnZKb3lON3BTVlB6VlF1OUlVXzFZV1VZZTRBM1dPU19sRHRMUGdGLUZQV0ExaUNrYkQ1d2QxR0hscFBYQzFrMUFGdENTQlFyY0VWLVZaNjg?oc=5)
 
@@ -118,19 +118,19 @@ last_modified_at: 2026-12-27
 
 ---
 
-### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
-
-2026-12-24
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
-
----
-
 ### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNN3VVcVRCMm02UHVpVGoyakpfLWNHLXNfZjFybDR0YV83VFBQYjdWZTNLV1BXb3BCcG04ZW5FSmpFV3ZpalhQZUhUY2VlMDgyUE1LNnVoT0VTWkkzbW1nUng0UXlUU3JoR3BRdnhwY3RYR1owR0tmaUVKVFVZOHZ4WWN5OGViQnhmM1Frb2pUQ0hfRGQzYkNETFQ1TnZWYlZrWmFLOXJKa2xtTlFLaUt2NHpmNlAzQU9GcFpqdWtoY3pSbzh5SEsya1h5UWNxeHA3amJHcnBVTUJiUTBIWWxsZUdES2VvVHFCMW9kT0cyLXg4RFdpZjEtZzIzQmlXS1REb3NqMW02SzR3aW02MThER0V6SExyNVJKOF9uZFp0ZEJIRHBOeVVDVVl6Vk1ZSFQ3dm1yS2hyTmVQNkY1VVM3M2NkNlNNdXpfcWwzTjM2aHhiVFk?oc=5)
 
 2026-12-24
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0wJBVV95cUxNN3VVcVRCMm02UHVpVGoyakpfLWNHLXNfZjFybDR0YV83VFBQYjdWZTNLV1BXb3BCcG04ZW5FSmpFV3ZpalhQZUhUY2VlMDgyUE1LNnVoT0VTWkkzbW1nUng0UXlUU3JoR3BRdnhwY3RYR1owR0tmaUVKVFVZOHZ4WWN5OGViQnhmM1Frb2pUQ0hfRGQzYkNETFQ1TnZWYlZrWmFLOXJKa2xtTlFLaUt2NHpmNlAzQU9GcFpqdWtoY3pSbzh5SEsya1h5UWNxeHA3amJHcnBVTUJiUTBIWWxsZUdES2VvVHFCMW9kT0cyLXg4RFdpZjEtZzIzQmlXS1REb3NqMW02SzR3aW02MThER0V6SExyNVJKOF9uZFp0ZEJIRHBOeVVDVVl6Vk1ZSFQ3dm1yS2hyTmVQNkY1VVM3M2NkNlNNdXpfcWwzTjM2aHhiVFk?oc=5)
+
+---
+
+### [紅斑性狼瘡罹癌風險高於常人 醫學研究點名年輕患者淋巴瘤機率更高 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
+
+2026-12-24
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxONnhmbkJGd0Q4YWlKalVZOEI1QmNtVnVqak41dGJkaWEtX2dPVEZpNnJld0RPWE1TbVN1Zjl6SlFYS3JsU2tSQjYwbjI2R29yRGozdk1SaUJILW9jQVd5N0pLN0dDTkhzNXpJVlY0eXA4M1dXUHg1S3BfVzR2WGhHc0ZBenVESFlZNHFrWmVnTEtHeGtKcHZVaVVwNDI4YWhrdS1IcFAyRjVnbFdFMmlBNlFvMTVGdmJJT3Z6SE9aeGpMX2tyM3cweUQyZ0k5SWN6WENhaExaQXJ3NGhlZXRFZmtadTF1cS1pRFQwaWZqY3o0UWtIVlZyMXhmNy1NNGlscWJSa0ZEc2xaLWRobnZFMFgwZFMyZW96YWprR2Y5YXdXQWxwaDJYa19vRGlRY0NsZlNqbjhkRHpaRURkX2pmdm9vVWU1Vi1qME9qZFg3RWxDa3dzVm9HZDdra1R5dzZXX3pPS1FtbGtfc3dQLXYydV9JZTRaV0pEampLMndWWFkxMHJJR3RhT2d5Q0N4UldUNkluN2xpWmlGTERqNFphOU9ySXA?oc=5)
 
 ---
 
@@ -411,22 +411,6 @@ last_modified_at: 2026-12-27
 2026-11-30
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WZ2lrZ1RnS3V2bmpPc3BGSmM2TElrZjgwU0hjMEptYk42ZVpUZUJiOVJMUDM2ZVU5am9KMGZ6T19OY1c1TmZR?oc=5)
-
----
-
-### [討論牆 | 資深綠葉淋巴癌病逝！《色，戒》扮梁朝偉司機開啟星路 遺照永留開朗笑容 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE41N2Y1aXFwM2FlTm1xblgtSU56NVZxVjJHbzdkZ2k5Wm5uUDFPbXRROF9fcXEwOXJoQWs5TU5GRHEyR250d0JOdHp5YnowODBOdldKNmpib0JyOVo5NG1xRzFXbVc?oc=5)
-
-2026-11-27
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE41N2Y1aXFwM2FlTm1xblgtSU56NVZxVjJHbzdkZ2k5Wm5uUDFPbXRROF9fcXEwOXJoQWs5TU5GRHEyR250d0JOdHp5YnowODBOdldKNmpib0JyOVo5NG1xRzFXbVc?oc=5)
-
----
-
-### [皇馬與華倫西亞分獲白血病淋巴瘤基金會錦標賽冠軍_籃球新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GVVQ0Zk9LWTFCMFpRcG1CSy1YQVBoV3lSZ296MzNPX1BvNWFLMEJqYjZIV05mMm5MZ2xOSEJYdjRCV0RqR2ZlVEhRTWlBaUVERkE?oc=5)
-
-2026-11-27
-
-來源: [懂球帝](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GVVQ0Zk9LWTFCMFpRcG1CSy1YQVBoV3lSZ296MzNPX1BvNWFLMEJqYjZIV05mMm5MZ2xOSEJYdjRCV0RqR2ZlVEhRTWlBaUVERkE?oc=5)
 
 ---
 

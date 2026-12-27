@@ -136,6 +136,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [眼皮紅以為濕疹？醫揭「變紫紅色」當心皮肌炎：高達1/4罹癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXcUZ0US1xZGttUEtjWU9ORm5ldWNxUnhRVEZ4Y2ZmZGhsckJCaUhaUEtrNk1jNGJ6cEMwVVpXOWJ5T3RIY1E2eDNrZVZENjZO?oc=5)
+
+2026-12-25 <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">肌炎</span>
+
+<span class="news-basis">對應：「肌炎」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXcUZ0US1xZGttUEtjWU9ORm5ldWNxUnhRVEZ4Y2ZmZGhsckJCaUhaUEtrNk1jNGJ6cEMwVVpXOWJ5T3RIY1E2eDNrZVZENjZO?oc=5)
+
+---
+
 ### [慢性病患出國賞雪先回診評估！三叉神經痛、糖友更要注意](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">神經痛</span>
@@ -372,7 +382,7 @@ last_modified_at: 2026-12-27
 
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
-來源: [鉅亨網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zZzA0b1BGWnpFZkRFY2JmNUMzSEZ6WE01WUdQRjF3SF9yRGxFNjNueERhbl9BZVJMZmN5UGJ5dmRxQ0s1enVDUF92eEloUHc1R09r?oc=5) · [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hb0w3TXh1Z1gtanduUWJUX0s0amcwY2pBTGNSWTFSazhZcEVzYTR2WWNzOFhENkNNM1ZobXM1LUhRZjdQaDMzUkg0MmJ6VzQ?oc=5)
+來源: [鉅亨網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zZzA0b1BGWnpFZkRFY2JmNUMzSEZ6WE01WUdQRjF3SF9yRGxFNjNueERhbl9BZVJMZmN5UGJ5dmRxQ0s1enVDUF92eEloUHc1R09r?oc=5) · [Yahoo 財經](https://news.google.com/rss/articles/CBMiowNBVV95cUxPckNQUkVJZEZXdUtLWDl3dmdsMURqWmhza2p3NENTSjdDLUdUU1FqZ1hOMWdXa2FyN1RXYllMejdaX3EtVml0b1g3eHNzTGF1b3B0eVNKOWF4Qmo2YXBqbGp3UlQ1bC1VNXZJV0RINU1LcDdjRWl2el90ZmVYMlNiUnllSzJRWWoxV1dQVml0UlpTcDEwNlhhaHpid1ljcnFlOVFsXzF6NGNzRnlIb1NSd1lPckRUaDM0VE9hRTI5WTd6bjEzd1laMDR5THZYVm1vM1BzSzVxcmtUZjJ0dXBrZVRqb3hyMTk4cUVvZnhHUEJPX0N5Q19mVzB2R3g1ZkQ1dmdfQldHZ3gzNFBYajBHTlR1QnFDQXJtSFlNcF9WTHRrRUFZT0JBNWZlb0hyTnlBYUpzbU12M0NqSC1DUllDN0htM2NsUno2TXZmX1BIX3diZEVwZnNzVGpNcl9paFVnZU1JWmhwcURDX2Jkd0R5cVlvM2wzb3E0a1hPZm9PaHNpUXowSm9hMnhqS3d0RkdqSExZclJqWk1XQWQ2RjI5bFpZNA?oc=5) · [鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hb0w3TXh1Z1gtanduUWJUX0s0amcwY2pBTGNSWTFSazhZcEVzYTR2WWNzOFhENkNNM1ZobXM1LUhRZjdQaDMzUkg0MmJ6VzQ?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [食力 foodNEXT](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByRWNsZnlMT01SemRBVzR2cl9yaDNpMVhBd2Z0eGFNd3NXM1FIRkRCMV9CLTVveXhrWl9mcjJVeHg0aW1Ea2ZqSWwzSDJSeGlfU3lyN2dSNS1MNmxaQm5PQnpVYng?oc=5)
-
----
-
-### [邁威生物-B(02493)：9MW5211注射液用於類風溼關節炎適應症的臨牀試驗申請獲得批准作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
 
 ---
 

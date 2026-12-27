@@ -68,6 +68,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [極端高溫危機！ 24歲女眼角膜「長青春痘」險瞎](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUjVrQVd4anRBaS1YZXRaQmFhUEVHc1JZZXpqWHhQTHdGeHFhYlVlcm5WSE9mMkFkRlBMbmRpa3JwVGp2b1ZJZGhPYzZsRlJfLS1yam01eDNidXZwdjUtRnVOQTdMX3lRaDlGWjhzdlVNRVdRM2lMSXNhSXU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">青春痘</span>
+
+<span class="news-basis">對應：「青春痘」→ 原適應症</span>
+
+來源: [台視全球資訊網](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUjVrQVd4anRBaS1YZXRaQmFhUEVHc1JZZXpqWHhQTHdGeHFhYlVlcm5WSE9mMkFkRlBMbmRpa3JwVGp2b1ZJZGhPYzZsRlJfLS1yam01eDNidXZwdjUtRnVOQTdMX3lRaDlGWjhzdlVNRVdRM2lMSXNhSXU?oc=5)
+
+---
+
 ### [濕疹不靠搽藥戒口？專家教全套控炎飲食法！牛皮癬/鼻敏感/異位性皮膚炎都關事 - U Food](https://news.google.com/rss/articles/CBMi_gNBVV95cUxPRzhjLTJhMHY3R05XYXBDLUo3eXJ6eHVqM2g3c0hZV3h2UzBNWDV0dmZWeG5TUDkta3FxX0R0bWRHLTRjNHdETVhBRi0xX1VuM0lxdHFxbFhfSmxVc1ZBQ2hSb1JlWG5XODE5N1E0dENoQWRlbGY5by1CN3RVbkRUN2doZ3llcE0xUUI0b3FXdnRSNFBEN1NWd3pHZXZnU3ZwRkZXNloycEtfNklNeFNMMnExbUk5TGdkQU9idXRzUEMyc3h5MFhWNkdvd2xCeldPSk1ZQWItMW5PVU9BRkh3LXNfLW1Sc1I1TWhmcU9vMGpBS3NGZ3BBRHlVdDZ6TzBNSnA1VkQtYUZONTlVQW5hRC13RXlpYkczYzNNclhIYkZOdW5JOE9NeGlrTkdpQ2tIWVNOXzFuUlpRc0tlYmhzMGpFSkRGcnVIRnhhbHN3cTNGY1BRR2k5Z2tjUHJOYTdubEdVenpfdEZGOVRVdEJsU1N1eVFqLW4tMkZpQ0pYSjdjWnpiQ09DbVdwUGluTkkxQWZjWHpsdFByQTlSTHp5RFF6UU1YamFVWG1fanp3UXdlZzBXdmJ1TndxeXVDamVxSWVnV0prOWNvdWp6X2NkcGdsNVNHc0dFandreDdpZkQ0RGVRX2pOOGR2WjFLYVVNclVnUVZSYS1tVDFKcFE?oc=5)
 
 2026-12-21 <span class="news-indication-tag">牛皮癬</span> <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">異位性皮膚炎</span>
@@ -525,16 +535,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclhGRUx6Zks2YkQ4Z3FpQ0J2VURnOXIycERITEtHVUNVRnpFMWR6Y3JYZVJlcjlkZ3BUVHJkZmNjY0dCUlVxR0hRZVZGSlkzZUNiRE4ySGpWQUxFbjVpS3gzSWthTHo5NnFaNzM1c2lmOThkUGh5aVlibUlRU2RLb2lMS3luOGst?oc=5)
-
----
-
-### [討論牆 | 口服A酸一定適合你嗎？青春痘治療5大QA一次看懂 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Zi1VX1ZnWHRLVGQwRlZvTlAzb1BlcDlMa2JfMEkyaU9ZVVZiSXdRUWFjZWhINFpwdWM2Q3B0NjVIZEU5Vk9nTzh5Mkt2T3gtcE4xWkdXODhaMXktZjN3c0puRGg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">青春痘</span>
-
-<span class="news-basis">對應：「青春痘」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Zi1VX1ZnWHRLVGQwRlZvTlAzb1BlcDlMa2JfMEkyaU9ZVVZiSXdRUWFjZWhINFpwdWM2Q3B0NjVIZEU5Vk9nTzh5Mkt2T3gtcE4xWkdXODhaMXktZjN3c0puRGg?oc=5)
 
 ---
 

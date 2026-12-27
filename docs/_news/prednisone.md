@@ -54,6 +54,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [眼皮紅以為濕疹？醫揭「變紫紅色」當心皮肌炎：高達1/4罹癌](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXcUZ0US1xZGttUEtjWU9ORm5ldWNxUnhRVEZ4Y2ZmZGhsckJCaUhaUEtrNk1jNGJ6cEMwVVpXOWJ5T3RIY1E2eDNrZVZENjZO?oc=5)
+
+2026-12-25 <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">肌炎</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXcUZ0US1xZGttUEtjWU9ORm5ldWNxUnhRVEZ4Y2ZmZGhsckJCaUhaUEtrNk1jNGJ6cEMwVVpXOWJ5T3RIY1E2eDNrZVZENjZO?oc=5)
+
+---
+
 ### [平價洗面巾驗出有毒化學物！21款標榜「植物纖維」暗藏劇毒恐致皮膚炎爛面附日本LDK15款安全推介 - UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
 
 2026-12-25 <span class="news-indication-tag">皮膚炎</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「斑禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RYlBydzFYdVV6bWJPdlB0VFQ0UlZrNXMtek9TOHBqV3NnSUN1MUZ1N2RhYmx2RFdnN1JVdngxempZeHhrVEtzRXVFVVNfdXpOQjY5NS01bWFpTGE0Mi0zQnd30gFnQVVfeXFMTWUwa3lUdXB3ZThtazBfWGNTcGtqcmttS2xhWm9Bckx2TS1kdTZVaDR4YXBqb2R4VUNubS1sMkh3OHlGTVh2ellibDhTUmJ3dXN2RGtTdXBlNXVVX2pLaVdkb05XZ21ORQ?oc=5)
-
----
-
-### [第一台|精靈一點|(主持：葉韻怡、虞逸峯) 慢性腎病/ 兒童及青少年接種季節性流感疫苗/ 冬季常見的濕疹與凍瘡](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ETlViZ1pXekJmd20weEFxTFVhLWR2TXNjeVc5d3pQOUtIQVRHb1k4R3c1S29MTzNmMmxZNHh2czdZZWJyZzNERkFSSUdlS3NmTmgtT0k0SXlTOEtxbTBUaTZIWnQwaVBCZDdEZFM4b2NQNHZPVnNHcV93?oc=5)
-
-2026-12-14 <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「濕疹」→ 原適應症</span>
-
-來源: [香港電台](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ETlViZ1pXekJmd20weEFxTFVhLWR2TXNjeVc5d3pQOUtIQVRHb1k4R3c1S29MTzNmMmxZNHh2czdZZWJyZzNERkFSSUdlS3NmTmgtT0k0SXlTOEtxbTBUaTZIWnQwaVBCZDdEZFM4b2NQNHZPVnNHcV93?oc=5)
 
 ---
 
