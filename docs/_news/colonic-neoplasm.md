@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "大腸癌 (colonic neoplasm) 相關新聞"
+title: "直腸癌 (colonic neoplasm) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "大腸癌 (colonic neoplasm) 的相關健康新聞報導。50 則新聞、8 個相關藥物。"
+description: "直腸癌 (colonic neoplasm) 的相關健康新聞報導。50 則新聞、8 個相關藥物。"
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# 大腸癌 (colonic neoplasm) 相關新聞
+# 直腸癌 (colonic neoplasm) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="大腸癌 (colonic neoplasm) 有什麼相關新聞？">
-<strong>大腸癌 (colonic neoplasm)</strong> 目前有 <strong>50 則</strong>相關新聞報導，8 個相關藥物。
+<p class="key-answer" data-question="直腸癌 (colonic neoplasm) 有什麼相關新聞？">
+<strong>直腸癌 (colonic neoplasm)</strong> 目前有 <strong>50 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「大腸癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「直腸癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -46,6 +46,14 @@ last_modified_at: 2026-12-26
 
 ## 相關新聞（50 則）
 
+### [免做大腸鏡？新型糞便檢測可偵測出 90% 的大腸直腸癌病例](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tOVlDd3Q3Y3FHNGVTOTM3MTNRLWNLYzBESHVvUHMzWDRpSDNXbktXbUJYSmJ2b2RyVjRXWk15S1lhcjNUd1ZHMVZKMm1jWGo4RWkzUWc3NnE2cks1cVFma3VYUTJXQVE?oc=5)
+
+2026-12-27
+
+來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tOVlDd3Q3Y3FHNGVTOTM3MTNRLWNLYzBESHVvUHMzWDRpSDNXbktXbUJYSmJ2b2RyVjRXWk15S1lhcjNUd1ZHMVZKMm1jWGo4RWkzUWc3NnE2cks1cVFma3VYUTJXQVE?oc=5)
+
+---
+
 ### [健檢別只看膽固醇！40歲壯男發現「這數值」略低，竟是大腸癌3期](https://news.google.com/rss/articles/CBMi_AJBVV95cUxNSUxfTzFqTHF2VkhfWW1OVjNVSmJUdmlGc1hZOFdTMmN3TGFiTDBfS0M5M2piYlRnN0FBM3dwYnJBWmdVSXJJUjZVRWhsSkotT1paLXdIeXdrYXVRN1lROHZwUUE2SWtJWlB1ckVqNFRkazh1bXFTMEJzeGczTEcxcjI1NFFmemFaZDhKQ3g1SGl0ZFl4OVFTMTBuZjl2dXpheGxKeUpRamJoSWMyMlYzcFd0RUg3QWttM2gtT1YwQ2dzVEVNMGs4T1g1MTJ1YXQzNlhobHpBd2FFTDdQZGRJM0l5aUF0dW12VENqcU51clhsWWN6VnNTTU9wZmFsZzhNOEZWNGxseVFlMFd4bHF0QW1DTV8wVjNTT3pDaFNqTnNmQjRIMlhBUXU3VldHcXdiX2JuUnZRUHJES2JjRlVLSXAxOXdwaUZkS3hlajJZbjczcDFfU2tjZ01VNFd5R1FnV24wRmF1eTVUdUY0VVUxYlZQSklidVQwbTREeQ?oc=5)
 
 2026-12-26
@@ -54,19 +62,19 @@ last_modified_at: 2026-12-26
 
 ---
 
-### [大腸癌篩檢現突破 新技術有望在癌前階段提早揪出病變 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxNS2tRRkJBWFZoVmhTcUxWUUlpUUZGazhPeHdoM0pCM19oeks4Y2xnMEJnX1dBMXhZMVNoZHhRRXVnUmdsSFdDZzlDWFhlbk9CVC04ejIyLWpvLXRzMzF2QmFxVV9ybUxMcHMyUWZuTWVLY0FkQTVHWGVnMVhTbVNnSHZPNVFtRWxidTRZS3VYelFEa2U1QmI0SnJWRzFpX1g0WWZNOXVDNW12UHhVcWcyZF84TzktcmJiRklZak50cEpsUGJkNDZ6TTNCRXB1NzQwQmdUc0VfZGl6MzZkOWtrbWxqSXdaX1JDUGlKUG1ra1pnVHN6YjlrU0ZvdGN6dWdxcmVFMlUzSkhqTTFOQ1E1UHc5YXVrc2ZWU1U3Z1h3V2VOSktVNW9EUEVJaFZGYm80UHdZ?oc=5)
-
-2026-12-25
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxNS2tRRkJBWFZoVmhTcUxWUUlpUUZGazhPeHdoM0pCM19oeks4Y2xnMEJnX1dBMXhZMVNoZHhRRXVnUmdsSFdDZzlDWFhlbk9CVC04ejIyLWpvLXRzMzF2QmFxVV9ybUxMcHMyUWZuTWVLY0FkQTVHWGVnMVhTbVNnSHZPNVFtRWxidTRZS3VYelFEa2U1QmI0SnJWRzFpX1g0WWZNOXVDNW12UHhVcWcyZF84TzktcmJiRklZak50cEpsUGJkNDZ6TTNCRXB1NzQwQmdUc0VfZGl6MzZkOWtrbWxqSXdaX1JDUGlKUG1ra1pnVHN6YjlrU0ZvdGN6dWdxcmVFMlUzSkhqTTFOQ1E1UHc5YXVrc2ZWU1U3Z1h3V2VOSktVNW9EUEVJaFZGYm80UHdZ?oc=5)
-
----
-
 ### [大腸癌篩檢現突破 新技術有望在癌前階段提早揪出病變 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaEc3N0tYdFBqWkF1LTdpM1Q5VHBEWUQ5X2pfTDBpdDUtTThxSVF0YkIzbVctWk82X1doMkxXUGxQMkJwSy1tcmhZQkNKZ3c4NlpDblBmMkZqQmtGWGxkSGFQYmEwSXNBSmVhYURhVVpYRmJmUDVQckdXdjVoVjh3OWRLdjNYQU5iUVpPUmVnVzVseTNxRHU1cTh2QlZGM09QVUF4RTRqMkE3M05xZEFDT2FFMGlRdU9ySHpaclZ3QWZrNWJPZFVHTWlPdElJVFJLbm5MbE1RSGpveVRWcVc4bGpNLVhmVllvd0h1MUlLUG9xVm1pWlBXc0dkRi1pcy1vcG0wLXdGMldGWjF2SGdZVl95SVlKS2U3bUt0OEVUVUMzRGJwclRHYUFVT09YOVpHcTFJNFRZWmVtbDZ4UEtKXzhINWh4UGdvRnVkSzFqblQ2TjVIbWVaSUtOczhTbkE2NzFLWFlQWlI?oc=5)
 
 2026-12-25
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOaEc3N0tYdFBqWkF1LTdpM1Q5VHBEWUQ5X2pfTDBpdDUtTThxSVF0YkIzbVctWk82X1doMkxXUGxQMkJwSy1tcmhZQkNKZ3c4NlpDblBmMkZqQmtGWGxkSGFQYmEwSXNBSmVhYURhVVpYRmJmUDVQckdXdjVoVjh3OWRLdjNYQU5iUVpPUmVnVzVseTNxRHU1cTh2QlZGM09QVUF4RTRqMkE3M05xZEFDT2FFMGlRdU9ySHpaclZ3QWZrNWJPZFVHTWlPdElJVFJLbm5MbE1RSGpveVRWcVc4bGpNLVhmVllvd0h1MUlLUG9xVm1pWlBXc0dkRi1pcy1vcG0wLXdGMldGWjF2SGdZVl95SVlKS2U3bUt0OEVUVUMzRGJwclRHYUFVT09YOVpHcTFJNFRZWmVtbDZ4UEtKXzhINWh4UGdvRnVkSzFqblQ2TjVIbWVaSUtOczhTbkE2NzFLWFlQWlI?oc=5)
+
+---
+
+### [大腸癌篩檢現突破 新技術有望在癌前階段提早揪出病變 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxNS2tRRkJBWFZoVmhTcUxWUUlpUUZGazhPeHdoM0pCM19oeks4Y2xnMEJnX1dBMXhZMVNoZHhRRXVnUmdsSFdDZzlDWFhlbk9CVC04ejIyLWpvLXRzMzF2QmFxVV9ybUxMcHMyUWZuTWVLY0FkQTVHWGVnMVhTbVNnSHZPNVFtRWxidTRZS3VYelFEa2U1QmI0SnJWRzFpX1g0WWZNOXVDNW12UHhVcWcyZF84TzktcmJiRklZak50cEpsUGJkNDZ6TTNCRXB1NzQwQmdUc0VfZGl6MzZkOWtrbWxqSXdaX1JDUGlKUG1ra1pnVHN6YjlrU0ZvdGN6dWdxcmVFMlUzSkhqTTFOQ1E1UHc5YXVrc2ZWU1U3Z1h3V2VOSktVNW9EUEVJaFZGYm80UHdZ?oc=5)
+
+2026-12-25
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxNS2tRRkJBWFZoVmhTcUxWUUlpUUZGazhPeHdoM0pCM19oeks4Y2xnMEJnX1dBMXhZMVNoZHhRRXVnUmdsSFdDZzlDWFhlbk9CVC04ejIyLWpvLXRzMzF2QmFxVV9ybUxMcHMyUWZuTWVLY0FkQTVHWGVnMVhTbVNnSHZPNVFtRWxidTRZS3VYelFEa2U1QmI0SnJWRzFpX1g0WWZNOXVDNW12UHhVcWcyZF84TzktcmJiRklZak50cEpsUGJkNDZ6TTNCRXB1NzQwQmdUc0VfZGl6MzZkOWtrbWxqSXdaX1JDUGlKUG1ra1pnVHN6YjlrU0ZvdGN6dWdxcmVFMlUzSkhqTTFOQ1E1UHc5YXVrc2ZWU1U3Z1h3V2VOSktVNW9EUEVJaFZGYm80UHdZ?oc=5)
 
 ---
 
@@ -134,6 +142,14 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [59歲本土女星直腸癌末！ 忍病痛為乾兒子歌手站台](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55Skg0VEJpdWNZVHRtYmxSVEV3UkZHNWtnM0N4VnVybnRJMVd6blkxbUFxRjkzcUIyaXZWbDhnWVd4M09LVGVDa2pfLUItcmRnVlB3SXRSelYtOWQxNGpoM2U3Q2I?oc=5)
+
+2026-12-24
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55Skg0VEJpdWNZVHRtYmxSVEV3UkZHNWtnM0N4VnVybnRJMVd6blkxbUFxRjkzcUIyaXZWbDhnWVd4M09LVGVDa2pfLUItcmRnVlB3SXRSelYtOWQxNGpoM2U3Q2I?oc=5)
+
+---
+
 ### [39歲女腹痛腹脹5年被診斷為腸躁症揭末期腸癌擴散3處確診僅2個月離世| 健康](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNVWloYmlqQ3hDZDZnLWp5NDk5ZDlfT1NNbmZUNDNrYW9INmRkTDdHcldYbktPbzFRdmt4a1hFcU5xVndGR0RWVUIzbUIzQ3VUX3RoWTZqOHdvNFNRN1IzeEdtWXQtNkdGd1ZyRi05ZE0wOFdaNmFCTnVrMUF3VEhwVmQxbFBUeGd0NVVURXItT1NWVUx6bkRGQjNVcHpQTFFsTEY1SjZpZDdhMEVHckpGbjJIVTkzdnJHTVg5aVo5b3U5Qm5HS2tpMlIyVHcyTm5iSHUzR1RQaTJKandxNGoyLV9US1NDelVpcDZqem5qcHI1NnY5aWlzUEpGR1BpQ2ZjaUVva05tOFJlazJhQ1JxZzE0RWd3d01SNGt1UEFXNWp5TzBwd3JMa2xucGhnSnhXOWtkalM5OEM0bzZFRExNa09MTlFrcDV6bUs1WEdxRGJOZG5JdnFtSldJVDg?oc=5)
 
 2026-12-24
@@ -163,6 +179,14 @@ last_modified_at: 2026-12-26
 2026-12-23
 
 來源: [亞太新聞網](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
+
+---
+
+### [吃素父子先後罹患大腸癌引熱議 陳惟華醫師引國際研究揭家族史與飲食關聯](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sNUstUTJ2OWo5aUJKZmhqRzFUOU53SkZWUF9wd1lhWktJZWIzZW1wcUFWeDFSSWFVakc5VXdNNldEOE5COEU0RjV4TXlhdm8xSjhMWg?oc=5)
+
+2026-12-23
+
+來源: [亞太新聞網](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sNUstUTJ2OWo5aUJKZmhqRzFUOU53SkZWUF9wd1lhWktJZWIzZW1wcUFWeDFSSWFVakc5VXdNNldEOE5COEU0RjV4TXlhdm8xSjhMWg?oc=5)
 
 ---
 
@@ -419,30 +443,6 @@ last_modified_at: 2026-12-26
 2026-12-16
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpd01WU2JTTFQ0dlhER3V1VWk4ME9ua2NzMDVVYzZmdzg0b2lreFdDNjRqYm9NTHB1Y0hZU3pOMVJmNG0yMW5UYzVaQzNCc3hnb0s0?oc=5)
-
----
-
-### [他便秘3天「連屁都放不出」！竟確診大腸癌　醫揭6大警訊](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nY2hlSTBJVjhlM25KQnpqMFRnOTM0RmNnNmZOdWJRcTJzWWZLREwzRHV3Wlk5VWlyaTdDRGkyc0FycjlKdmZLbXZyd1BldS110gFPQVVfeXFMUFpkRzVINFZ3NWg4S0xPaERqdUY1YlN6eUpONDFBZV9kQ1ZjenhqTW9wQXJjN3VydG45Z0pQbHJqT0wzOEdQbUs2bVdfbWc5WQ?oc=5)
-
-2026-12-16
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nY2hlSTBJVjhlM25KQnpqMFRnOTM0RmNnNmZOdWJRcTJzWWZLREwzRHV3Wlk5VWlyaTdDRGkyc0FycjlKdmZLbXZyd1BldS110gFPQVVfeXFMUFpkRzVINFZ3NWg4S0xPaERqdUY1YlN6eUpONDFBZV9kQ1ZjenhqTW9wQXJjN3VydG45Z0pQbHJqT0wzOEdQbUs2bVdfbWc5WQ?oc=5) · [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1INjNKcGliZjVHV25lbUdjWEZEa0JnUXRNRk9wbFB0UHl5RDNWLWtEVUJQVFNaS3N3dXRqX19EaFpFVnBSSmlDRmFpR3JqRk5PcmxVXzhQd0tkbm5FcEE?oc=5)
-
----
-
-### [便祕3天連屁都放不出！檢查驚見「5公分腫瘤」 醫揭大腸癌6警訊](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTllIbXNmc01iR0t6R09mazhqQVRkS203U3I1TFZQdzdhUGdKVEJWcmt4dUk0Ri1uN0h4UmJ2TFRLZXB4b2QtYzVJMEdXdXgx?oc=5)
-
-2026-12-16
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlTllIbXNmc01iR0t6R09mazhqQVRkS203U3I1TFZQdzdhUGdKVEJWcmt4dUk0Ri1uN0h4UmJ2TFRLZXB4b2QtYzVJMEdXdXgx?oc=5)
-
----
-
-### [便祕3天「屁都放不出來」 他一查驚見5cm大腸癌- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkVE1tNDlmRngzUjhTdVI1cXBCWWZVcXZIZV9uU0xzQVdtc2lwSDlSTzF0UnJUdmNBWjdXSFc1dl9CcXdYYl9KUXhRSGNiQ2xrdTZJUXpnbUVsam4xT1IwUS1VSjhiTTRGQUxrbzFB?oc=5)
-
-2026-12-16
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBkVE1tNDlmRngzUjhTdVI1cXBCWWZVcXZIZV9uU0xzQVdtc2lwSDlSTzF0UnJUdmNBWjdXSFc1dl9CcXdYYl9KUXhRSGNiQ2xrdTZJUXpnbUVsam4xT1IwUS1VSjhiTTRGQUxrbzFB?oc=5)
 
 ---
 

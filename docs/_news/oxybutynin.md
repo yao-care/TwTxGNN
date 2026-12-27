@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Oxybutynin 有什麼相關新聞？">
-<strong>Oxybutynin</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Oxybutynin</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（15 則）
 
 ### [專家籲正視自閉症與過動症兒童飲食挑戰 ARFID非單純挑食 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPbXpYYkdFT3V2b09oZFpDT2Z0VDFpdERjdzlaU2h4OUxsTkNVM1FpSUxYOFNaSzRVSU5tWGp2cnJKRzdrQi1NTXZIUXR6UWhpLXZ4MWZ2eUN0WGZKQTh5T01KWnRJS3duaGhIYWJLLTRBVlBmUjJoeVNFSVNiM2hMRzcwLXNhaWptZlZZMHRBTWNRQ2dyckl6Z2liZkcwdmtHRTZlQkR2X2lMTGMtbkNPWnF4ZmVFU1BJNE11MFZNZ1pIWnNINmltbmxQeTFRU09odjd0QUtSaGNDWWtOenE3SUtMSnMwRUVsUmYweDA3MzZQS3BBeUdVSWhPb3VxWVhEYU9vRVI3T1hpNk9FMXdPbEdTUG13YXB3bDFqcWxNcXhKVGlmQlNhbC1ITGg4RU5keU4yY0REUjUyMk5ncC1iLTZMQ1RFZE1OT0hXdWk0M1d1Unl5UFNOUFRyTlF6MlI0NElz?oc=5)
 
@@ -185,16 +185,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「不寧腿症候群」→ 預測適應症「restless legs syndrome」（L5）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTA1UUhwWTRqXy01bEFXY0xmd1lrU2JMVzB6QVdwR0M0OXE5eFFOS2I3X2FQWm5XT1ROWm9kdm1INl9qV1h2VWhhVUZIczRnRW9uZk83cGVyWERhcEswQURQcmZSd2tUVDkyNlNSRzVqd3hhOXdjZGItLUJnR0pQRDRDbHQtbmo2UWowOFJkVQ?oc=5)
-
----
-
-### [分心型ADHD沒有過動症狀「安靜的隱形患者」常被誤解- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU16OFBpVEg0U2tPVmNhdXBhTXNVMVI0MGJfSUNwc2ppNkhzSVVKUXo2OVBUZGVwYS12M1UyRWdEY1plM1pYUm5kZkgzYjZiSHdlSlpLX1B1am12YXBnSFo0c2NETUZxeUtHcnNTM0xJRVpWTmU1MDJKSTAzTTZFTmFMcVR4TlpCUndSR2RNdVYyVVRj?oc=5)
-
-2026-11-27 <span class="news-indication-tag">過動症</span>
-
-<span class="news-basis">對應：「過動症」→ 原適應症</span>
-
-來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU16OFBpVEg0U2tPVmNhdXBhTXNVMVI0MGJfSUNwc2ppNkhzSVVKUXo2OVBUZGVwYS12M1UyRWdEY1plM1pYUm5kZkgzYjZiSHdlSlpLX1B1am12YXBnSFo0c2NETUZxeUtHcnNTM0xJRVpWTmU1MDJKSTAzTTZFTmFMcVR4TlpCUndSR2RNdVYyVVRj?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Naproxen 的相關健康新聞報導。原適應症：消炎鎮痛劑（風濕性關節炎、骨關節炎、強直性脊椎炎、急性痛風、經痛等）。預測適應症 4 個。"
 permalink: /news/naproxen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Naproxen 相關新聞
@@ -39,6 +39,106 @@ last_modified_at: 2026-12-26
 
 ## 相關新聞（50 則）
 
+### [少吃海鮮還不夠！醫師點名1飲品恐釀痛風 竟不是啤酒](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4MEFzcDFfazZaM05JLXJnbTJtaUtYSGZNSWY3Rzl4Vl95SG1VZ2hXY3RCem1NMmZWZGN0M2FHWGRFaVZhUmstSGNHdUI?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4MEFzcDFfazZaM05JLXJnbTJtaUtYSGZNSWY3Rzl4Vl95SG1VZ2hXY3RCem1NMmZWZGN0M2FHWGRFaVZhUmstSGNHdUI?oc=5)
+
+---
+
+### [討論牆 | 戒火鍋、海鮮還是痛風？醫授5招控尿酸 急性期嚴禁碰酒精 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jNlctcS1BSmxuVl9kLTNYcV9GNUY0b1k1c2lNV0lfdnZvZk4xTEFPMWRRWG9UYllaUkF0MnFJLWZUY1IwUzhlQ3FSWXlIVkFTUzhLVjl2RWplaE5RN3VacnpYNkk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jNlctcS1BSmxuVl9kLTNYcV9GNUY0b1k1c2lNV0lfdnZvZk4xTEFPMWRRWG9UYllaUkF0MnFJLWZUY1IwUzhlQ3FSWXlIVkFTUzhLVjl2RWplaE5RN3VacnpYNkk?oc=5)
+
+---
+
+### [戒火鍋、海鮮還是痛風？醫授5招控尿酸 急性期嚴禁碰酒精 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85NWtNX3paeUtxdFRIQm5UM2JnTmViVlBTQm5aWVRERXJKaEZHNGNpN1dGcS1NZEJiQnZSaHZTNkxyYmUzTGVpc3B2QWo0aGQ4MlJpUjFqdXh3VHlHaEo1aE1jbHZqUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85NWtNX3paeUtxdFRIQm5UM2JnTmViVlBTQm5aWVRERXJKaEZHNGNpN1dGcS1NZEJiQnZSaHZTNkxyYmUzTGVpc3B2QWo0aGQ4MlJpUjFqdXh3VHlHaEo1aE1jbHZqUQ?oc=5)
+
+---
+
+### [健康網》痛風只防啤酒不夠！ 醫揭5飲食原則降低風險](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xUUd6VnlqTDI0QmlMYUZTazAwMnR4V3VGUjVQY2FPOGJTbkU1NDVpR1NmQlVidXN5RzY1ZVNCcHQ3S3R3ZDB3NGg0a2N5TVNlSkFmY19XeFNZSS1MM1A3OHdnckM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xUUd6VnlqTDI0QmlMYUZTazAwMnR4V3VGUjVQY2FPOGJTbkU1NDVpR1NmQlVidXN5RzY1ZVNCcHQ3S3R3ZDB3NGg0a2N5TVNlSkFmY19XeFNZSS1MM1A3OHdnckM?oc=5)
+
+---
+
+### [腹瀉痛風服慢性病藥配止痛藥 急性腎損傷](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vWFVHck9UR1p2cWdfeURYekFFeFgyTVhxQjFFUENxdmdRWU1FQW9YOXNsR1pKQ0FQY01UelVFdXE1Q1cwZDhKeFUzYXdMZXFhbVF1T25oWjk1NktvenAxZmtn0gFnQVVfeXFMUFFIR2s5QnRCeHNOeFc2SzZXQVN0MFRTXzRTNnhBS1RYdUtoSG1iRHlLZmJMVF92bFgtc1ItZlU2dzMxXzBwTXRoUFBBVnk5Vml6Vll3bnJqU0F6MXl3NXNXUmVZWGRUNA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vWFVHck9UR1p2cWdfeURYekFFeFgyTVhxQjFFUENxdmdRWU1FQW9YOXNsR1pKQ0FQY01UelVFdXE1Q1cwZDhKeFUzYXdMZXFhbVF1T25oWjk1NktvenAxZmtn0gFnQVVfeXFMUFFIR2s5QnRCeHNOeFc2SzZXQVN0MFRTXzRTNnhBS1RYdUtoSG1iRHlLZmJMVF92bFgtc1ItZlU2dzMxXzBwTXRoUFBBVnk5Vml6Vll3bnJqU0F6MXl3NXNXUmVZWGRUNA?oc=5)
+
+---
+
+### [討論牆 | 減重小心!竟誘發痛風還傷腎 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNM3p1bVpvUEF4NEpKQlJuTWlCT1ZBN3ZUMm5IM0FpQzNjTGk4cUN2eU8ySzg4X1oyVVUzOW1LRFBGdEhkWnd0bVRIbFdiMF84VlB0anE0MjhJLURoUDByTUgtd2Y?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNM3p1bVpvUEF4NEpKQlJuTWlCT1ZBN3ZUMm5IM0FpQzNjTGk4cUN2eU8ySzg4X1oyVVUzOW1LRFBGdEhkWnd0bVRIbFdiMF84VlB0anE0MjhJLURoUDByTUgtd2Y?oc=5)
+
+---
+
+### [討論牆 | 男痛風腳趾腫 腎功能竟掉20分 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LM0ZMWHc1TGZZRHhHeGVIb1BodjNTOHhPeFlsQk1PU3EyNjBfb0QzLUxnUWM3Q3ZnRTFVbkFVYTFnTFVya0lvMmpmMVQ3UjhLamZodU8zTGJJcmJBclA5NWh2WmM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LM0ZMWHc1TGZZRHhHeGVIb1BodjNTOHhPeFlsQk1PU3EyNjBfb0QzLUxnUWM3Q3ZnRTFVbkFVYTFnTFVya0lvMmpmMVQ3UjhLamZodU8zTGJJcmJBclA5NWh2WmM?oc=5)
+
+---
+
+### [男痛風腳趾腫 腎功能竟掉20分](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NQWRkY2VoNzJCajcwLTBNVU9oVzBZMnFCSlNQX0FIZmdZSllCNlVmOWFWV0Z5c05pdHB1U09VUFRETU1sT3dsNzFLNFltU2dfeVE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NQWRkY2VoNzJCajcwLTBNVU9oVzBZMnFCSlNQX0FIZmdZSllCNlVmOWFWV0Z5c05pdHB1U09VUFRETU1sT3dsNzFLNFltU2dfeVE?oc=5)
+
+---
+
+### [減重小心!竟誘發痛風還傷腎](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TMzJvOHRNbjNuN1lCTC1SR29xNVpVbHI1SWJQaU43d2RIMHpWTXRxWG5RY3Z4WjEwalpFNl9xM2xQMHE2Mjc1ZDRSS3pVY2dYc0E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TMzJvOHRNbjNuN1lCTC1SR29xNVpVbHI1SWJQaU43d2RIMHpWTXRxWG5RY3Z4WjEwalpFNl9xM2xQMHE2Mjc1ZDRSS3pVY2dYc0E?oc=5)
+
+---
+
+### [討論牆 | 手搖飲取代水？醫曝「4病」恐找上身！小心尿道感染、痛風缺水更嚴重 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04Z2NaNUs2YzBlZExxb0I0dXhZQl9kdUpmbmJjV3hrcGdKNVdETjNUYzhudlhhWTZhd3Y4bVNKd2dUb19jNEoyUU5WQ3hDcnZkLVlhQlNDSTZMeEtrWDBBSTc2VXk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04Z2NaNUs2YzBlZExxb0I0dXhZQl9kdUpmbmJjV3hrcGdKNVdETjNUYzhudlhhWTZhd3Y4bVNKd2dUb19jNEoyUU5WQ3hDcnZkLVlhQlNDSTZMeEtrWDBBSTc2VXk?oc=5)
+
+---
+
 ### [健康網》起床手指僵硬逾30分鐘≠正常老化 醫揭類風濕關節炎4徵兆](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
 
 2026-12-25 <span class="news-indication-tag">類風濕關節炎</span>
@@ -56,6 +156,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [自由時報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
+
+---
+
+### [痛風｜打邊爐飲酒後腳趾公半夜刺痛？先分清痛風還是感染 - etnet 經濟通](https://news.google.com/rss/articles/CBMiwwNBVV95cUxNa2g4T3VIUlhpcjR0akpydUdrWFhUa2xkd1k0TktBRS0zajBVZVBvQjF2Y05BWXM5TG55RC1jRHUyMTNvZm1NWjNfb2FPemJqbmx6TWo2SFRWQW54bmVESmFfdm1yRExwWTRZbHJUVWtGQ1pJZzVCbmR0aTJkcHpLTU5kbm53SzVFSmNDdUg2czJzSHM2LUM0eFFzSVRCOEZnUnBEY1BZNE1OaHZjNHdGbjBtRzYxRTdpSXVGT1llQW1oTzdzQ3JaNWJLZmU0UlVxekgzVzFjYXFJT3BJb09SY0Q4YlQwRWhMN3QzYnRla2p5WmJWMTQ5bURiT2ZEcHpjeXhUTTlrOFc4MDhvSnBHb1A0TXZBUDhzUVZSbVk2TEZkQlNGbklub1k2WVQ4U09hdDdBcmM5cGY1Z3U4QlB2Zmt2LTBqSUJwZWRwaVpwZFdMaHhLalJxUTIwN3BhSGJGMV9KdGpXc0lhZ3FmeUFEeHdqMTQxblVGWGhiRFM4RUN0eXFhYVZBbTVDODBwdzI5dnJMY3YySlRfVUFpRTgwcXotODFBT0JoaExkSTRqWXhPUmN0Y0hHLVRwWi1EOHM5SUhV?oc=5)
+
+2026-12-24 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMiwwNBVV95cUxNa2g4T3VIUlhpcjR0akpydUdrWFhUa2xkd1k0TktBRS0zajBVZVBvQjF2Y05BWXM5TG55RC1jRHUyMTNvZm1NWjNfb2FPemJqbmx6TWo2SFRWQW54bmVESmFfdm1yRExwWTRZbHJUVWtGQ1pJZzVCbmR0aTJkcHpLTU5kbm53SzVFSmNDdUg2czJzSHM2LUM0eFFzSVRCOEZnUnBEY1BZNE1OaHZjNHdGbjBtRzYxRTdpSXVGT1llQW1oTzdzQ3JaNWJLZmU0UlVxekgzVzFjYXFJT3BJb09SY0Q4YlQwRWhMN3QzYnRla2p5WmJWMTQ5bURiT2ZEcHpjeXhUTTlrOFc4MDhvSnBHb1A0TXZBUDhzUVZSbVk2TEZkQlNGbklub1k2WVQ4U09hdDdBcmM5cGY1Z3U4QlB2Zmt2LTBqSUJwZWRwaVpwZFdMaHhLalJxUTIwN3BhSGJGMV9KdGpXc0lhZ3FmeUFEeHdqMTQxblVGWGhiRFM4RUN0eXFhYVZBbTVDODBwdzI5dnJMY3YySlRfVUFpRTgwcXotODFBT0JoaExkSTRqWXhPUmN0Y0hHLVRwWi1EOHM5SUhV?oc=5)
 
 ---
 
@@ -426,116 +536,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「退化性關節炎」→ 原適應症</span>
 
 來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVTNObGJ0TFZPMnBoNkUzUURBbFo2aVpzYVpscnRIczY1VENyekQxYUNwRDR6bTBDUzRQOHhLdXFkUWEwWFdNNHdPQUsyQ0NHX2FIY3l6T1FTczJjXzhWbnhGVi1HRVlUajZQV0pvTjhqNm5pTGRoNnZYcWRvUUZEWi1rY0lZOWVkWGdnbGRDWWlTclBybGtoamt3R2EwUjlfYXo5cjhoYjBJTENT?oc=5)
-
----
-
-### [醫療科技展 膝關節炎治療新趨勢](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeHhUVHZkT3A2UmYyZGZSMUFjYUNDWnNsZ0JfSGVGdE1rV1lZaTdORlhJaWIwWHo1aTZqVXh0bVVvVmZFN1Q3b2NTbTBCcEFUVDBfRU8xWVNpM2thUk5pRkhHWEhqaDdKSXY5SC1NaElTdkQyeXFHNWladDQtaW5YY1JpM2dEdU1tQVRRc0VEaHQ3bVM3alFiV3JrNEVSTV91OXY2eEQwUmcwZ0dhRl9iVnBOQS05RGg4eDBNNmFBMG55RS1tdDNZLU5hYXhzWm83eUVhdHpMQnc2YVpwOTlmZHM4MVFVcUJyRXhJN2ZOTlAwY00wenc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [Yahoo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeHhUVHZkT3A2UmYyZGZSMUFjYUNDWnNsZ0JfSGVGdE1rV1lZaTdORlhJaWIwWHo1aTZqVXh0bVVvVmZFN1Q3b2NTbTBCcEFUVDBfRU8xWVNpM2thUk5pRkhHWEhqaDdKSXY5SC1NaElTdkQyeXFHNWladDQtaW5YY1JpM2dEdU1tQVRRc0VEaHQ3bVM3alFiV3JrNEVSTV91OXY2eEQwUmcwZ0dhRl9iVnBOQS05RGg4eDBNNmFBMG55RS1tdDNZLU5hYXhzWm83eUVhdHpMQnc2YVpwOTlmZHM4MVFVcUJyRXhJN2ZOTlAwY00wenc?oc=5)
-
----
-
-### [讓軟骨再生 逆轉退化性膝關節炎](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUTTBEWEdod0lhbFNpVkxEcE83aHJCUUZkVWc2aXNxYXBsUlluWkRkdWFmb3Z2UGdyVklmM0dEdnI1c3R0RGxtQnJmTFhrUVZNQXkyd1B3eERSdXBDcWtqMEl30gFnQVVfeXFMTjlCWUp2SVFmbUFLUXNpcGh3dHBaSnFUYVU0ZkxsUmU5WVFBM05tanJIWnRVRWZTMHlFdEpfbF9qYW42amNzclBmOERhcGk2b0tXWXdycTY1V2Y5VVZEd1UzQnJnb1BnZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUTTBEWEdod0lhbFNpVkxEcE83aHJCUUZkVWc2aXNxYXBsUlluWkRkdWFmb3Z2UGdyVklmM0dEdnI1c3R0RGxtQnJmTFhrUVZNQXkyd1B3eERSdXBDcWtqMEl30gFnQVVfeXFMTjlCWUp2SVFmbUFLUXNpcGh3dHBaSnFUYVU0ZkxsUmU5WVFBM05tanJIWnRVRWZTMHlFdEpfbF9qYW42amNzclBmOERhcGk2b0tXWXdycTY1V2Y5VVZEd1UzQnJnb1BnZw?oc=5)
-
----
-
-### [【即時新聞】Alvotech(ALVO)生物相似藥獲美FDA批准，搶攻嬌生(JNJ)27億美元關節炎市場](https://news.google.com/rss/articles/CBMikAFBVV95cUxOenU5UUlxWFR5bkY4WGk1YUplMWZJZ1NjTVhTVUNja1ZZdDhQWElaSnFFaEFRRHlBYUNmREllZE14TVNIU1p5UUxpTUk4SzZFdEFLc2xVbnZUdUJ1Z2l6Q0RhQkFCZGhpMG1oaHlEVnNCd00yamk1TUFJbnlvdnlIR0tDSXZWNFZwLVQyQm5YeVc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOenU5UUlxWFR5bkY4WGk1YUplMWZJZ1NjTVhTVUNja1ZZdDhQWElaSnFFaEFRRHlBYUNmREllZE14TVNIU1p5UUxpTUk4SzZFdEFLc2xVbnZUdUJ1Z2l6Q0RhQkFCZGhpMG1oaHlEVnNCd00yamk1TUFJbnlvdnlIR0tDSXZWNFZwLVQyQm5YeVc?oc=5)
-
----
-
-### [脛骨膝關節置換組件市場展望至2035年：高齡化與骨關節炎負擔支撐需求穩定成長 - 新聞與統計](https://news.google.com/rss/articles/CBMihwJBVV95cUxNemstQUpXb2E2MDA1cElhR2p6WG9BNVBRbVVtZkk5a0IwYXRwZ1NNaEVMeW5xOEUwbWZsV3AwbTRYdjQxN2NOalQ3XzhxcmJGVWlwTkdzeFlUQUtvd0dtU1RCcTB0RXdiOVdQSXhIQlg5N3NtSXhFbFhidkFaS0R4Q3RiTEh0cEJ1ZVZfR1NuWDJ3Zi1lWnJRQlhBSl9fbDN4WnM2ZnVPaEtJWnE3aHpjSXFBYllJS0Y4QWtWVGFpNHZWWGk2bTlSamtRM0xrX3IydmsyT2swMnlTeXotTHZSSHgxUjZLTmVqV0t1N19hN2VaWnRTYXhVRGxJOXE3ZWRxVVdzTzVndw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">骨關節炎</span>
-
-<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
-
-來源: [IndexBox](https://news.google.com/rss/articles/CBMihwJBVV95cUxNemstQUpXb2E2MDA1cElhR2p6WG9BNVBRbVVtZkk5a0IwYXRwZ1NNaEVMeW5xOEUwbWZsV3AwbTRYdjQxN2NOalQ3XzhxcmJGVWlwTkdzeFlUQUtvd0dtU1RCcTB0RXdiOVdQSXhIQlg5N3NtSXhFbFhidkFaS0R4Q3RiTEh0cEJ1ZVZfR1NuWDJ3Zi1lWnJRQlhBSl9fbDN4WnM2ZnVPaEtJWnE3aHpjSXFBYllJS0Y4QWtWVGFpNHZWWGk2bTlSamtRM0xrX3IydmsyT2swMnlTeXotTHZSSHgxUjZLTmVqV0t1N19hN2VaWnRTYXhVRGxJOXE3ZWRxVVdzTzVndw?oc=5)
-
----
-
-### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">類風濕性關節炎</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
-
----
-
-### [理大突破性研究揭示骨關節炎「血管病因」新機制 開拓治療新靶點](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVNtMlItanJkQkp3eTFlOGtsS0xQUzN2QmQ1eHd5dVR0UW5obE5SZGxmYjd2SDBxTGw3YkdrU1JfY3p6WG5adElRQXJ6OEtOcnRDbnFCR0ZKaGFWUEpMalFLZW9oaFBKSXdpV2ZyZTM0eGZYRUhwMWlybTVENkV5TVJQMTdyUVdyUV9Pc2l4NUM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">骨關節炎</span>
-
-<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
-
-來源: [紫荊網](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVNtMlItanJkQkp3eTFlOGtsS0xQUzN2QmQ1eHd5dVR0UW5obE5SZGxmYjd2SDBxTGw3YkdrU1JfY3p6WG5adElRQXJ6OEtOcnRDbnFCR0ZKaGFWUEpMalFLZW9oaFBKSXdpV2ZyZTM0eGZYRUhwMWlybTVENkV5TVJQMTdyUVdyUV9Pc2l4NUM?oc=5)
-
----
-
-### [風濕病醫學會](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RYWZvbnlUYTBZX1B6T2lRdW1iRlZxbzY5NXM1dWZMM09HQ2laTkJTeXVrWjh5ZFFLNWlVbGl3UTMzbVlOTDViXzNjX01xYUk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RYWZvbnlUYTBZX1B6T2lRdW1iRlZxbzY5NXM1dWZMM09HQ2laTkJTeXVrWjh5ZFFLNWlVbGl3UTMzbVlOTDViXzNjX01xYUk?oc=5)
-
----
-
-### [理大、港大聯合研究 | 骨關節炎的「血管病因」新機制](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yejgwbzM1S0FZVU9wRDFoS1NzVWR4T2s4ajBNaVpWckJPaWpGaVR2MERxR2xsemtvZ3prMFkxTXdRLVRkUlhrdWlxNWlOdlU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">骨關節炎</span>
-
-<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
-
-來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yejgwbzM1S0FZVU9wRDFoS1NzVWR4T2s4ajBNaVpWckJPaWpGaVR2MERxR2xsemtvZ3prMFkxTXdRLVRkUlhrdWlxNWlOdlU?oc=5)
-
----
-
-### [Alvotech聯手Teva兩款新核准生物相似藥衝擊市場──Gomosdi直指J&J暢銷抗風濕藥Simponi](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFNZRjhOdmJQVVBUZTdzNFotTmVpV0ZaOGpfUDd2cFc1LS1VSWstMUNEY3JUODBLQ0lVUFZ2OXp4dkw3VFctSWdTWVN5WGxSclhmMXI5c1dkSDYwNjctc25McXdDODN6dXF6VWxhcEJJNURmTlBiN0NoVzVJbzFQOEVma2tFNmppd1dxbGln?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HTWZLTUV2czJSTWVmR2ZBNjRPNGZnZWF5ak5hdl9UVlBaODM1OEotQldfb2RhNEpWRnE5c2pzd25IMDdZOUhIdVU0YXJpMjY1NjZZYnlsTVQ?oc=5)
-
----
-
-### [手指腫脹僵硬是關節炎？醫示警8大潛在疾病 伴隨2大症狀快就醫](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMioANBVV95cUxQaXNMeGtzZE1KR3picmE1bVZ0Q1A2Sm1yRGsyajJQU2pQNEJJVEVJMGhlTzcxZjV3NERVUHNxQy1RejlmTUNDSmhiQkZjX3R4UDFyTTAydXlkX01IXzJYTFM2aHk3ODZ5S0tKRUVCNmdBRDhUa2ZYYkw4YUVEWlhxcXF5ZTNVWGYwa3o0R3hEclpyQ0xRSE91NklwVEpXSFRvdm1LVDliSzAzM2VxcVZqRTdMRDB6SWsxS1FVaDhDbG02bE90RXZkdzZ4NEtSb1lLeERxQ3c0WUNvbW5WLVpoOEVUdjZsM24td2dYbTJMTG5PUnpYTHk5SFl3V0JwcVN1M2cyUjJFVktHenpfOHR3aDN2amYtblFrVlNDOGFkSl9hTnIxcDJOZXZsaGZmb0U4NVY2YW1TOVliUjJxdU5vdXVocHVyYWZJcmRIMWJ4ajVOU3Uza1MyZG80Sll2eDlQVGsyVnNZQlJiT2RJdHVWbnhFTHFQeDVGQjNCdkJOMzFfN25fTlVTV2V6SEszeEliV3V3RWFOS2g5Q3Y2OXc5MQ?oc=5)
-
----
-
-### [科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - TechNews 科技新報](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc053VXVqa1UtY19vZ2szbk9TRHBFQzdDOEdST0NWX1lDOE1tZzZOd1M4TmpycUpvakVzakxRenZGNzhhUmNaV2M3TTNrMFI0VV81Q3loOExnNnhJMnBZMUh2S1Y3VDhOZFdueTFJeTJyMERrVGhKSHcwOWR4dDhvd1RXVTZBUlVnYzUtSFk3Z3A5eWdXRTJSRQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">類風濕性關節炎</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
-
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc053VXVqa1UtY19vZ2szbk9TRHBFQzdDOEdST0NWX1lDOE1tZzZOd1M4TmpycUpvakVzakxRenZGNzhhUmNaV2M3TTNrMFI0VV81Q3loOExnNnhJMnBZMUh2S1Y3VDhOZFdueTFJeTJyMERrVGhKSHcwOWR4dDhvd1RXVTZBUlVnYzUtSFk3Z3A5eWdXRTJSRQ?oc=5)
 
 ---
 

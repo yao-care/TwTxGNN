@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Amcinonide 相關新聞
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-26
 
 ## 相關新聞（50 則）
 
+### [異位性皮膚炎夜癢只睡1小時 3源頭惡性循環](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5teU9NSjB5bHROc1B5SUtXWEVMelNIOUtEOGduTkxrR0pPcGRCT1FQOElvaTczZnJBVEpKRGs1ZHgyb1JKa1lrUENpSWRWbFlzQjRXRzNnNlltMllpckRCa1VR0gFnQVVfeXFMTktKcEl6S05vOUdxbV9qMlJ6bllPeGtVR2hzb2NjOHJSd0lkOFBvb1RSNXVhWl93UUoyOWxQUnNwejl5SkR2YkNucjdfOW9qSGs4RlZDMjZYZ3pld0tXdWh2aEpOYkhxMA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">異位性皮膚炎</span>
+
+<span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5teU9NSjB5bHROc1B5SUtXWEVMelNIOUtEOGduTkxrR0pPcGRCT1FQOElvaTczZnJBVEpKRGs1ZHgyb1JKa1lrUENpSWRWbFlzQjRXRzNnNlltMllpckRCa1VR0gFnQVVfeXFMTktKcEl6S05vOUdxbV9qMlJ6bllPeGtVR2hzb2NjOHJSd0lkOFBvb1RSNXVhWl93UUoyOWxQUnNwejl5SkR2YkNucjdfOW9qSGs4RlZDMjZYZ3pld0tXdWh2aEpOYkhxMA?oc=5)
+
+---
+
+### [健康網》吃泰式料理 檸檬汁恐害水泡 醫談「植物光毒性皮膚炎」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qdEdKVWFSTWE3aVZkVHZBbURsWE1lQmNOTThtVFJCOEJLcVNoSE9aZ2dIckVXZnI1ZUE0TWdKUWNwRHVISHJZam1abzFwajY1QjZSNTZDeGxFR0xxOTBoSFJrYzc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qdEdKVWFSTWE3aVZkVHZBbURsWE1lQmNOTThtVFJCOEJLcVNoSE9aZ2dIckVXZnI1ZUE0TWdKUWNwRHVISHJZam1abzFwajY1QjZSNTZDeGxFR0xxOTBoSFJrYzc?oc=5)
+
+---
+
 ### [討論牆 | 亞東完成院內CAR-T治療 83歲淋巴癌患者達完全代謝緩解 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYVE4aXByLUxneEYzSnZKb3lON3BTVlB6VlF1OUlVXzFZV1VZZTRBM1dPU19sRHRMUGdGLUZQV0ExaUNrYkQ1d2QxR0hscFBYQzFrMUFGdENTQlFyY0VWLVZaNjg?oc=5)
 
 2026-12-26 <span class="news-indication-tag">淋巴癌</span>
@@ -69,6 +89,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MbEh3amt6UC1fUXptRnB4TDREWS1LdjVHN0tRcmp4emh6OE9YXzRGM29ia0kycXhBTC1JQ1pyellRTkNPQXBaYUNmMTJvNjZzdGpTSXlNUTRYblZs?oc=5)
+
+---
+
+### [平價洗面巾驗出有毒化學物！21款標榜「植物纖維」暗藏劇毒恐致皮膚炎爛面附日本LDK15款安全推介 - UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
+
+2026-12-25 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oNFFUR2dkeVZsMWhvRTJ1Si1FVUZ5QzExWFNnTm56UXl3SGNCMVdFd1pFWG45ME1rLXBZMGR5Z0tEOTZ4UHpMSlktMA?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxaXVXUUNvTEJ5Q3lMM0VLckRBSDFXY0FDblFzYm9abHJCbW53bVF3Z1czeTZ4UkRKVU1fXzJDWDRrYkV4SW03ZXNxblhuNWxvS2c?oc=5)
-
----
-
-### [討論牆 | 以為只是皮膚差！40歲男「罹乾癬10年不就醫」 突發心梗住進ICU - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HNnI3SU1JajJHRm54SGdORy1mQm9zckN5Y19lOTluek1IMzc0SldRTDJSVW1TUGNkUldSUi1aMmVNa2tQYmRoc2dEQzVRSHpPRGZ0b1Y0ck5mdGhoRWJJY19TeGw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HNnI3SU1JajJHRm54SGdORy1mQm9zckN5Y19lOTluek1IMzc0SldRTDJSVW1TUGNkUldSUi1aMmVNa2tQYmRoc2dEQzVRSHpPRGZ0b1Y0ck5mdGhoRWJJY19TeGw?oc=5)
-
----
-
-### [高齡抗淋巴癌重拾日常 彰基助婦安心在家生活](https://news.google.com/rss/articles/CBMiS0FVX3lxTE82Ym9ZR2x5OXJhV0JuNkVhbFZ3NXZGUEVHQTE1U3dYMnpsbTJTanBJQzNqZHVGWVhVazYxdk9TaEg0cS1sWXU3SHdoMA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">淋巴癌</span>
-
-<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
-
-來源: [台灣教會公報新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE82Ym9ZR2x5OXJhV0JuNkVhbFZ3NXZGUEVHQTE1U3dYMnpsbTJTanBJQzNqZHVGWVhVazYxdk9TaEg0cS1sWXU3SHdoMA?oc=5)
-
----
-
-### [兩度呼吸衰竭竟能重返居家 彰基健保免疫新藥助78歲淋巴癌婦](https://news.google.com/rss/articles/CBMiREFVX3lxTE9JSVE2OGdhWk83dXJUTy16ZWgydkFDc2hGNEZBaGdlWHdlV1BBLWtzOU83X2FhOTliODQzdWRaNHVhZGd4?oc=5)
-
-2026-12-11 <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
-
-來源: [民生電子報](https://news.google.com/rss/articles/CBMiREFVX3lxTE9JSVE2OGdhWk83dXJUTy16ZWgydkFDc2hGNEZBaGdlWHdlV1BBLWtzOU83X2FhOTliODQzdWRaNHVhZGd4?oc=5) · [焦點時報](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ST21WblBlWHM0REdVM3htTjNrQ25XTTVTT1A0d3pFNzFDSWdZLTB1SjItTzNRaUUzRElMR09JOU1fRWFITi03SkNkcm5JMGNlOVotc1pTcw?oc=5)
 
 ---
 

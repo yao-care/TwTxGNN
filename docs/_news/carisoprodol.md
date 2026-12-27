@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carisoprodol 的相關健康新聞報導。原適應症：焦慮緊張症、經常緊張、肌炎、椎間神經痛、坐骨神經痛、頸痛、風濕性關節炎、骨關節炎、肌肉僵硬、肌肉痛。預測適應症 1 個。"
 permalink: /news/carisoprodol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Carisoprodol 相關新聞
@@ -136,6 +136,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [慢性病患出國賞雪先回診評估！三叉神經痛、糖友更要注意](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
+
+---
+
 ### [臉部突發電擊般劇痛？醫提醒「三叉神經痛」易被誤為牙痛](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XcVFyRFpXRXVaWnNEOGE1UkgxNGpKRTFvXzRqQmIwaXdlbjlUV0RMT1pxR1lwV1haU3BzUm9qTDlEM2VyNWFKVlFpVzg1NHBuNmNv?oc=5)
 
 2026-12-25 <span class="news-indication-tag">神經痛</span>
@@ -223,6 +233,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE03emVQT3ljcUFfeXpCSF9iYlhWeXFwR1pNcWJWWWVCU3JhN1pLYWpUM1hNWXF3N2dqRUxoZGlxRkhEVjdBbWRBYVJvYzBYd2ZqYjl0eDFYbWRvZ2dRbkpQWXFnTk8?oc=5)
+
+---
+
+### [乳過天晴｜癌症患者遇事問AI 小心誤讀報告添焦慮](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPbTRiMUFLNm5sdTkyQndOdXAyWmF4THR5bmd0ajZXTVZzSXNwd0hlbXljMzhrUHZJR19kWkNwalFJazllZzBNVVpnckFCc3k5c3N0dGdpOXBsS0dKaGQ4UDN2Ui1wWXBRcVJxWXpmM1c3N2tEU1VtcFM2b2NaaFV5bFlvZkh5dTJFUUJZczVZNEhVams0X3B5XzU1VGxmOTJQWExKWUtlYzFxQ3gzSXp5eTdmdG5lNzlUTUxEeW94cHl3dVltb2FWb3lXVkxZei1yQ0p1NEcxRE5qa0NFVkwyQnhLOGxuV3VwdEdTbzVxYzd6WWNLTVFjRkJ6a2gyYWxpZzE1ckpnOC0ySnp6Uy05dWVzekxBd1FSbnUzOVVfOVZ5ZGF3eTd6NGo0UjBfSHlCb0YwS3pTU3ZTdC1DTmhWeV84YnR6anhOaFFLSUdlaXFVS25rOXBVckg5Q3U?oc=5)
+
+2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPbTRiMUFLNm5sdTkyQndOdXAyWmF4THR5bmd0ajZXTVZzSXNwd0hlbXljMzhrUHZJR19kWkNwalFJazllZzBNVVpnckFCc3k5c3N0dGdpOXBsS0dKaGQ4UDN2Ui1wWXBRcVJxWXpmM1c3N2tEU1VtcFM2b2NaaFV5bFlvZkh5dTJFUUJZczVZNEhVams0X3B5XzU1VGxmOTJQWExKWUtlYzFxQ3gzSXp5eTdmdG5lNzlUTUxEeW94cHl3dVltb2FWb3lXVkxZei1yQ0p1NEcxRE5qa0NFVkwyQnhLOGxuV3VwdEdTbzVxYzd6WWNLTVFjRkJ6a2gyYWxpZzE1ckpnOC0ySnp6Uy05dWVzekxBd1FSbnUzOVVfOVZ5ZGF3eTd6NGo0UjBfSHlCb0YwS3pTU3ZTdC1DTmhWeV84YnR6anhOaFFLSUdlaXFVS25rOXBVckg5Q3U?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdlpFT2JRbVJMWlc1OVcxQkFzd1R0OHlpY09LSnh4bUVNZnRWdEY1UG5CTWEzWDNwTzVDcjh5SHdaQUtGX1lfUlp4b0tfRzRuU0JXd2tPYWl3cUk3T1d2RWZQN2FMNkNFbndlaFRoWjc?oc=5)
-
----
-
-### [#育兒焦慮](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPcE44el9IVjdTRmFEWU10MkR0YVo1Mm9OVmdiMG5WblFqMkt5QXFmaTdyZ3k3bk56cjM2cGdVLVZ2MklvM0dhbnhkc1Z6dGc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [優活健康網](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPcE44el9IVjdTRmFEWU10MkR0YVo1Mm9OVmdiMG5WblFqMkt5QXFmaTdyZ3k3bk56cjM2cGdVLVZ2MklvM0dhbnhkc1Z6dGc?oc=5)
-
----
-
-### [羅智強憂心大家土城相見 黃敬平：藍委焦慮非毫無原因](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNR2p0d0pfbk9WWXNDalJOVmxTZzBvMnhnbEVxeTBsQWgwdXpyRUJ3WE5WSkttejM5UGhOU2k2OU1yeWRiRzRNV210OEhQdDZ3YjRxMEhhckltVEJZSkg0Mm1mVy03LUhLX0VTUmtUODUxMUZZRWxyYzFpMXlJclJKaExHUnhvYjh1TTA0YkcteHQ1RGhZMFN0ekNVUkxsbF9iNlB4YmlLV1dKV2NEa2k2UnlGQ3REMjBvQkVRRlY1cDUwWmRNdDJqY0lsRmNHUFd0UlhPWUUtUjlmMlUzUGFoWXphYVhTM1BacmV0SUcyaFp2NV80Y29ZUUs0N3BvSEgzczBOMUQ2NHk0ZWZxY242NnlFZUI0c3kwTzdlbVFLRFU2dTdoRzhncERtN2Y2RjRmeVRabUN3UTR6SGJqUElSOXJHZHNqWWtDSXlYdlJWdHFKbmdGaE1EM3QtSWNpTFdyeUZfQV9wWmZ6dw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNR2p0d0pfbk9WWXNDalJOVmxTZzBvMnhnbEVxeTBsQWgwdXpyRUJ3WE5WSkttejM5UGhOU2k2OU1yeWRiRzRNV210OEhQdDZ3YjRxMEhhckltVEJZSkg0Mm1mVy03LUhLX0VTUmtUODUxMUZZRWxyYzFpMXlJclJKaExHUnhvYjh1TTA0YkcteHQ1RGhZMFN0ekNVUkxsbF9iNlB4YmlLV1dKV2NEa2k2UnlGQ3REMjBvQkVRRlY1cDUwWmRNdDJqY0lsRmNHUFd0UlhPWUUtUjlmMlUzUGFoWXphYVhTM1BacmV0SUcyaFp2NV80Y29ZUUs0N3BvSEgzczBOMUQ2NHk0ZWZxY242NnlFZUI0c3kwTzdlbVFLRFU2dTdoRzhncERtN2Y2RjRmeVRabUN3UTR6SGJqUElSOXJHZHNqWWtDSXlYdlJWdHFKbmdGaE1EM3QtSWNpTFdyeUZfQV9wWmZ6dw?oc=5)
 
 ---
 

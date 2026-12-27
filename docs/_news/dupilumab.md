@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Dupilumab 有什麼相關新聞？">
-<strong>Dupilumab</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Dupilumab</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（21 則）
 
 ### [上、下呼吸道相互影響！ 鼻炎控制不佳恐加重氣喘症狀](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPUmY0cU1GYVh3SVZBRDk5d0xDSHRjazliUWlTR2FlenBsYXc1RkxMRC1OMkI2VlFkcDhORFE0ZkUtQWc3R0d1SElNVnJzT3hZUzFBdnVFM3ViVDZadzRKM2ItcWI2Ukd6OU5lbDJzY0pSTGFVRVpWcEdOOGVlcTNGRC1sZW5FbkR2X25WWXNmdy13WDJkTGR4LXFpakZnZ1lES0t2UjBfY3Z1VUc4NHkyalR1QlJ2cHBVYWVJWnhVWERWWnRDTGRQZ3k1Zlh3blh4SFdoZkNSbkdyeFg5RWtDVFBnMW04NjRlUnUzTVJrSURxRHpNbXRoUU1xRU9RaFpzR0NHWXF2WTFVaF9sTVBRdTBQVjhFYUhscDJJM0JvUGNWdW9ZMFB1ZE1mS1lzMDJVUzRIR0NlbEdNSlhJdTlJVURWYjNCRVhOdk02eDlBckFqd0RselV2d0hUSU4xZw?oc=5)
 
@@ -64,6 +64,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [健康網》吃泰式料理 檸檬汁恐害水泡 醫談「植物光毒性皮膚炎」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qdEdKVWFSTWE3aVZkVHZBbURsWE1lQmNOTThtVFJCOEJLcVNoSE9aZ2dIckVXZnI1ZUE0TWdKUWNwRHVISHJZam1abzFwajY1QjZSNTZDeGxFR0xxOTBoSFJrYzc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qdEdKVWFSTWE3aVZkVHZBbURsWE1lQmNOTThtVFJCOEJLcVNoSE9aZ2dIckVXZnI1ZUE0TWdKUWNwRHVISHJZam1abzFwajY1QjZSNTZDeGxFR0xxOTBoSFJrYzc?oc=5)
+
+---
+
 ### [8歲兒氣喘停2年突發作！媽認「從沒洗過」　打開驚見都發霉了](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BQ3h2Zjk3SjhKYl9TbDJqRjNZdUtGdEVWbENRNXRJSWx0RWRhOXdZd0JtenFiYUo5VVVWU1NCYTBfekc2d1ZHdDItcXozSElM0gFPQVVfeXFMTWlhS0g1OHNBYjRRRkpVc0syTXNfVnRDZ0lfLTBYVXJFV20yN2NWcDU3MkFHUGI2ZHZlMU04dEdocExaTU1TUVVNSlBmUlZvcw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">氣喘</span>
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BQ3h2Zjk3SjhKYl9TbDJqRjNZdUtGdEVWbENRNXRJSWx0RWRhOXdZd0JtenFiYUo5VVVWU1NCYTBfekc2d1ZHdDItcXozSElM0gFPQVVfeXFMTWlhS0g1OHNBYjRRRkpVc0syTXNfVnRDZ0lfLTBYVXJFV20yN2NWcDU3MkFHUGI2ZHZlMU04dEdocExaTU1TUVVNSlBmUlZvcw?oc=5)
+
+---
+
+### [平價洗面巾驗出有毒化學物！21款標榜「植物纖維」暗藏劇毒恐致皮膚炎爛面附日本LDK15款安全推介 - UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
+
+2026-12-25 <span class="news-indication-tag">皮膚炎</span>
+
+<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
+
+來源: [UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
 
 ---
 
@@ -231,16 +251,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXYtSTJ4MmRpUjdvbHdjZUtNZTV0WmlmRmVKVlJIa1JXQ294bUl2a3Q3QkJYWlFvbms5d2FSSFNFMnhlNDhSb3FSNHh5REdpTXc?oc=5)
-
----
-
-### [平價洗面巾驗出有毒化學物！21款標榜「植物纖維」暗藏劇毒恐致皮膚炎爛面附日本LDK15款安全推介 - UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
-
-2026-11-27 <span class="news-indication-tag">皮膚炎</span>
-
-<span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
-
-來源: [UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
 
 ---
 

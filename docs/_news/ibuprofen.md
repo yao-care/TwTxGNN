@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ibuprofen 的相關健康新聞報導。原適應症：(僅用於成人)解熱、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰...。預測適應症 7 個。"
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ibuprofen 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [慢性病患出國賞雪先回診評估！三叉神經痛、糖友更要注意](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
+
+---
 
 ### [臉部突發電擊般劇痛？醫提醒「三叉神經痛」易被誤為牙痛](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XcVFyRFpXRXVaWnNEOGE1UkgxNGpKRTFvXzRqQmIwaXdlbjlUV0RMT1pxR1lwV1haU3BzUm9qTDlEM2VyNWFKVlFpVzg1NHBuNmNv?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「風濕」→ 原適應症</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SamNRU2NZSVZvQVpQaGN2VS1iVmo2SnJxcEZMbExaZDVuQ0l0bTNDYktIZE95UHZoX0ZHNEVKZlF0SDJwZERfS0hyMTB4QmxOa3VlNFBybUdKSkduR2dHcE1B?oc=5)
-
----
-
-### [乾癬、類風濕性關節炎等7大免疫疾病患者福音 健保明起擴大用藥給付](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTDh3Ykw1c20tdXVZdmJWWkhXU2lpUkh0eERheGRaOEtiNmtnS1JHZVI0SUVPSjVPUmRoYTVzS3lvMG5WQi01bHZRY0N5Q0tuczhPQVVEc0VoZ9IBX0FVX3lxTE95bnNfV0xpbzAxVXQybEM2YTFqZlBMcWRWVEM1X1B1Q2tmcWlzcVNLM1dkREtyRkpDSUNUb0VNYkNvc3U5VjBkclY5ZWFDejAtZXl3c1k5OVFjWEZDQmhj?oc=5)
-
-2026-11-30 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTDh3Ykw1c20tdXVZdmJWWkhXU2lpUkh0eERheGRaOEtiNmtnS1JHZVI0SUVPSjVPUmRoYTVzS3lvMG5WQi01bHZRY0N5Q0tuczhPQVVEc0VoZ9IBX0FVX3lxTE95bnNfV0xpbzAxVXQybEM2YTFqZlBMcWRWVEM1X1B1Q2tmcWlzcVNLM1dkREtyRkpDSUNUb0VNYkNvc3U5VjBkclY5ZWFDejAtZXl3c1k5OVFjWEZDQmhj?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE9USmtESW9FdWNrNjJ6NUFJc2tYTS1hZHFrOExJSnZ2QzM3OVM2X2c2V3B6cExVcG9lOEtpeE0zMTRXMFlxUVJ3UEM5SUpxVVZkRGYwUGE2WmxjSWtkQV9XSlREc3hFWDBEd2Ytb3VHNHAxZ9IBVkFVX3lxTE1RRGhMWFUxOUYwYWdjQVZDU1ZjVWlSblVUOTlhMW45eTBmb3BnM1Fjam44Tjd5eFBpelZZbF84bG0ycUloM1Y4QVI0RGNtY3NFNm1jQXRn?oc=5)
 
 ---
 

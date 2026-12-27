@@ -3,9 +3,9 @@ layout: default
 title: "痤瘡 (acne (disease)) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "痤瘡 (acne (disease)) 的相關健康新聞報導。3 則新聞、2 個相關藥物。"
+description: "痤瘡 (acne (disease)) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
 permalink: /news/acne-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 痤瘡 (acne (disease)) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="痤瘡 (acne (disease)) 有什麼相關新聞？">
-<strong>痤瘡 (acne (disease))</strong> 目前有 <strong>3 則</strong>相關新聞報導，2 個相關藥物。
+<strong>痤瘡 (acne (disease))</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [【即時新聞】Cipher製藥(CPH:CA)斥資3000萬美元收購Azelex美國權益，強化發炎性痤瘡市場佈局-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
+
+2026-12-24
+
+來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
+
+---
 
 ### [Alumier Labs痤瘡潔膚凝膠更新產品資訊與臨床使用指南](https://news.google.com/rss/articles/CBMisgJBVV95cUxQeTgza1VNbmlJUTRQZmRFM0prMHhUUVpEWVNIdFZCOFFBNnJPQXAxS0JhbFNwb09KT2VBQ2J5NWZ0ZlBKRW1iUDdSXzdsMHBONVNqZTdoVFJsOUVpS0R3dmFBS3IxZlp2S3VhdGhEcVR1czl6QUJyNmF2MjZGQ3dCeG5Gb3VDeUhkem1MSU4wZEQtbE01X185NHBSM1NRMC1VcUlid3BvV3FHQWF4RUhLODNuRF9SRUg5c0k1SUlZSEsxbG1ZZlJIYjNwN2xjY3FNZlR5MzZkQjJBWXhZaGtDbi1SRnNWck1qOU9lZ1ZOWEdmMDlkeElvQzN2b01XSldzRDAtWGFfNDVjbldoT3g2dl8zeTl0dmpJLVhMYXBILTJOMnNHZUIyeFNpcW9PcXVOcnc?oc=5)
 

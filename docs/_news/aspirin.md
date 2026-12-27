@@ -102,6 +102,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [慢性病患出國賞雪先回診評估！三叉神經痛、糖友更要注意](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iWE5sdlByeUVKZlpQSTllNVJCVEVwNHEtd0VXTXZqXzRGclJvNGdMdFBWcWpRR25KM1ZfS1hqWlRoLU5KdmhhSTZlWUFoWHFvUzQw?oc=5)
+
+---
+
 ### [臉部突發電擊般劇痛？醫提醒「三叉神經痛」易被誤為牙痛](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XcVFyRFpXRXVaWnNEOGE1UkgxNGpKRTFvXzRqQmIwaXdlbjlUV0RMT1pxR1lwV1haU3BzUm9qTDlEM2VyNWFKVlFpVzg1NHBuNmNv?oc=5)
 
 2026-12-25 <span class="news-indication-tag">神經痛</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [經濟日報](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWVkTjhZdENRcndwWS03cExwZFBBT2RvZUV6dWhXZnZLY20xUnA2aUxIY2tnNDFFUE9sQUVDRHdPZ1U0TnBMT29XcHk5TG15T3c1dnVVZGhfLUNfdUxPc1ZTRGVsLVp1SzJERjNlZkdoOFFRRlpPYXlxb0owQ19oWQ?oc=5)
-
----
-
-### [冷氣團來了！醫揭「上衣穿超多」沒有用 1舉動心梗風險降18% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
 
 ---
 

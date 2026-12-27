@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "焦慮 (anxiety) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -150,6 +150,14 @@ last_modified_at: 2026-12-26
 2026-12-24
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
+
+---
+
+### [乳過天晴｜癌症患者遇事問AI 小心誤讀報告添焦慮](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPbTRiMUFLNm5sdTkyQndOdXAyWmF4THR5bmd0ajZXTVZzSXNwd0hlbXljMzhrUHZJR19kWkNwalFJazllZzBNVVpnckFCc3k5c3N0dGdpOXBsS0dKaGQ4UDN2Ui1wWXBRcVJxWXpmM1c3N2tEU1VtcFM2b2NaaFV5bFlvZkh5dTJFUUJZczVZNEhVams0X3B5XzU1VGxmOTJQWExKWUtlYzFxQ3gzSXp5eTdmdG5lNzlUTUxEeW94cHl3dVltb2FWb3lXVkxZei1yQ0p1NEcxRE5qa0NFVkwyQnhLOGxuV3VwdEdTbzVxYzd6WWNLTVFjRkJ6a2gyYWxpZzE1ckpnOC0ySnp6Uy05dWVzekxBd1FSbnUzOVVfOVZ5ZGF3eTd6NGo0UjBfSHlCb0YwS3pTU3ZTdC1DTmhWeV84YnR6anhOaFFLSUdlaXFVS25rOXBVckg5Q3U?oc=5)
+
+2026-12-23
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPbTRiMUFLNm5sdTkyQndOdXAyWmF4THR5bmd0ajZXTVZzSXNwd0hlbXljMzhrUHZJR19kWkNwalFJazllZzBNVVpnckFCc3k5c3N0dGdpOXBsS0dKaGQ4UDN2Ui1wWXBRcVJxWXpmM1c3N2tEU1VtcFM2b2NaaFV5bFlvZkh5dTJFUUJZczVZNEhVams0X3B5XzU1VGxmOTJQWExKWUtlYzFxQ3gzSXp5eTdmdG5lNzlUTUxEeW94cHl3dVltb2FWb3lXVkxZei1yQ0p1NEcxRE5qa0NFVkwyQnhLOGxuV3VwdEdTbzVxYzd6WWNLTVFjRkJ6a2gyYWxpZzE1ckpnOC0ySnp6Uy05dWVzekxBd1FSbnUzOVVfOVZ5ZGF3eTd6NGo0UjBfSHlCb0YwS3pTU3ZTdC1DTmhWeV84YnR6anhOaFFLSUdlaXFVS25rOXBVckg5Q3U?oc=5)
 
 ---
 
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-26
 2026-12-18
 
 來源: [台灣華報](https://news.google.com/rss/articles/CBMia0FVX3lxTFBONFp5cWFXZHRRQ1RSUHhSbEtQdlNzZThIN0QwZ1ZFR1ZPSG9wdXlLbEpxSVNPRnA4UFRUUENkN2U2WEdqc3ZqdExIUlJLVlNOUndsSlNrTWp6Qk9zckhySjNxX0hTV2Q5TFpF?oc=5)
-
----
-
-### [糖尿病關懷基金會全台血糖調查：近八成糖友定期回診仍面臨控糖焦慮與挑戰醫師籲建立「平、扁、妥」血糖管理觀念降低兩大控糖困境](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
-
-2026-12-16
-
-來源: [台灣公益新聞網](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWmZ5WTVPaFhOOVFEdngtNjJNblBBZW9FbjRMV0pzbVZJVXpia3RKeTVhYVVvaFNBMlpGYWZ4UVBmcWlZYmlDaXU0UQ?oc=5)
 
 ---
 

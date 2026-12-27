@@ -40,6 +40,16 @@ last_modified_at: 2026-12-27
 
 ## 相關新聞（50 則）
 
+### [前空姐17歲患血癌 遇甩髮、失禁怕難再跳舞 淚崩揭抗病低潮 附血癌8大潛在風險](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOd2tiYl8zTWFNV20tbjRwM2xuS1NjTmNETGNsX0xZXzN1eWgtYUZSMGhIN2xBbmxwRkU1SDdjRFhJUGpnQWxubGhkSWYteklPZXd3dGp5WWhwMnJ6TGQxdjZCb05rS1NlV0ZnT1VuZ1VPcGxhZFFSN0k4RXlCNzgycklXWFFTNkVzYlhsS2NqZEltaUdrbG1fZUV3bXNUVXFHU0J5ZS1GSnhWOHhtSnlRSjlaaExhMmhnQ25pZ1c4Rmd3eDUxWHZJMC1hbzRodllJOVlMekxsWnZGYjlvWUo3R3ZKLXIyV1RCYkNqZlBPX1Vrc1M1Q1hldTM4QnFESmVtbXpvZGhLUXJRRUM4ZzFXbzBrTjZ0eExCR0RuWmVGdkVXanl6QWd6Tkc5TFNrMm1vMGV3YVV1S011cDM1V2lSTHpneTViODJmQlhjaUViU1JfS1NxckU4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOd2tiYl8zTWFNV20tbjRwM2xuS1NjTmNETGNsX0xZXzN1eWgtYUZSMGhIN2xBbmxwRkU1SDdjRFhJUGpnQWxubGhkSWYteklPZXd3dGp5WWhwMnJ6TGQxdjZCb05rS1NlV0ZnT1VuZ1VPcGxhZFFSN0k4RXlCNzgycklXWFFTNkVzYlhsS2NqZEltaUdrbG1fZUV3bXNUVXFHU0J5ZS1GSnhWOHhtSnlRSjlaaExhMmhnQ25pZ1c4Rmd3eDUxWHZJMC1hbzRodllJOVlMekxsWnZGYjlvWUo3R3ZKLXIyV1RCYkNqZlBPX1Vrc1M1Q1hldTM4QnFESmVtbXpvZGhLUXJRRUM4ZzFXbzBrTjZ0eExCR0RuWmVGdkVXanl6QWd6Tkc5TFNrMm1vMGV3YVV1S011cDM1V2lSTHpneTViODJmQlhjaUViU1JfS1NxckU4?oc=5)
+
+---
+
 ### [盼再感受女兒貼胸溫度 藝人許維恩曝乳癌手術背後的牽掛](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwUThUR0pQdmlkNWluQVJseHJPdk1LR0Zjbnl5RWN4THdHcEdNYmJ0YTM4S1RNOUcxRUJxZUF5YmtMc0FnVmoyb2hJdU9mRXJN0gFWQVVfeXFMUGx5d1BrS1dHWlBZcXB5S2pDb2E0Zi0zSHVZUkhmcl9SZW5QY1pKa3NNd0FnN2djTDR6YkN3OWRsellNaXBlN0ZiQ2I0OTNwNzcxU2RPOGc?oc=5)
 
 2026-12-26 <span class="news-indication-tag">乳癌</span>
@@ -47,6 +57,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwUThUR0pQdmlkNWluQVJseHJPdk1LR0Zjbnl5RWN4THdHcEdNYmJ0YTM4S1RNOUcxRUJxZUF5YmtMc0FnVmoyb2hJdU9mRXJN0gFWQVVfeXFMUGx5d1BrS1dHWlBZcXB5S2pDb2E0Zi0zSHVZUkhmcl9SZW5QY1pKa3NNd0FnN2djTDR6YkN3OWRsellNaXBlN0ZiQ2I0OTNwNzcxU2RPOGc?oc=5)
+
+---
+
+### [一家四口「三人都罹癌」！網炸鍋問「血癌會遺傳嗎」？ 醫揭真相](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NamdDbFMxMFRBNHJ2TmsyNEhTaE95X2lZejctdVRGQ1J0M215UGJnYmlXS0lieEpaT080ZWhpMGQ5d0lOZ1JxdjQ2bmp4bDVjWkE4?oc=5)
+
+2026-12-26 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NamdDbFMxMFRBNHJ2TmsyNEhTaE95X2lZejctdVRGQ1J0M215UGJnYmlXS0lieEpaT080ZWhpMGQ5d0lOZ1JxdjQ2bmp4bDVjWkE4?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiygJBVV95cUxNTnJsRUFIaXM1NWFMWDd6Q1VSYWJOQzZkaVJjWHFIOHRxMUVUazdaTVlYTzh0bGRzNlREMjRFc1BubEJJUm5NYnB0UnZWWHdWX1hpbUg1MkhESlRjN2xpeG90RldiWklaNUNXQ3JUd0x4ZGVFOXNWcHM1V0tNZzFTMFBreHV0bl9PdHkwR2JYVUVIYWFWTG1HM3pBMlN1SDdqOGxONDM5blRZTEN0eW13U1pSRVFZR2VON3hqVWhRbzlvMFlMMjA0NVlFTFl3anZPMzRUalBkNy1OZGV3a21keWxZQko4VUJXNVJ2aFg3OWpMaEhxWDRBV29KZ3ktaGRzR0RhZmdTeXMyWWVTaXdJUHdqNUxYdWZzVk5xR1ZGREc3bFI1S0NvZGRVNFNBNDF3YUYtczgzOGw5cjFXb3ZoV3I4TW5oWHlnN3c?oc=5)
-
----
-
-### [健康網》《紅樓夢》「最美晴雯」安雯辭世 乳癌5警訊當心](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JMnJ1MmJiUWNKcFRIbVNveVlOdGZ0dlNVVk12WWh5dzhxZDlMaW1UTkRERWpnNXNRS1JSSzRoQkt3dTR4ZXZIUTNIc2doa2NnZkJmdVpFNThlV1dHS0RaRzIwb1Q?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JMnJ1MmJiUWNKcFRIbVNveVlOdGZ0dlNVVk12WWh5dzhxZDlMaW1UTkRERWpnNXNRS1JSSzRoQkt3dTR4ZXZIUTNIc2doa2NnZkJmdVpFNThlV1dHS0RaRzIwb1Q?oc=5)
-
----
-
-### [《紅樓夢》最美丫鬟殞落 乳癌逝終年58歲](https://news.google.com/rss/articles/CBMilwFBVV95cUxPLW8xMDdINUhIR2kxNE1Oa0o3T3pEVENqNnJfM1dIWjhUaXBXMjZnN2d6alZZeGZZNEtCd1ZaZ1JwQWlkazkwdFdlcC1lNkljLU5PRDhESTJpZFFoREpybzZzX0lvT2VSWm0xa2NTM1cwdFp3M2Z1cWFIQnFjbVZSQUpZSkdpc0xlNmNwSzNFZERQSlhGcWRv?oc=5)
-
-2026-12-21 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [on.cc東網](https://news.google.com/rss/articles/CBMilwFBVV95cUxPLW8xMDdINUhIR2kxNE1Oa0o3T3pEVENqNnJfM1dIWjhUaXBXMjZnN2d6alZZeGZZNEtCd1ZaZ1JwQWlkazkwdFdlcC1lNkljLU5PRDhESTJpZFFoREpybzZzX0lvT2VSWm0xa2NTM1cwdFp3M2Z1cWFIQnFjbVZSQUpZSkdpc0xlNmNwSzNFZERQSlhGcWRv?oc=5)
 
 ---
 

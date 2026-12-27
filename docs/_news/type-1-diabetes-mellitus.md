@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "1型糖尿病 (type 1 diabetes mellitus) 相關新聞"
+title: "第一型糖尿病 (type 1 diabetes mellitus) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "1型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。16 則新聞、1 個相關藥物。"
+description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。19 則新聞、1 個相關藥物。"
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
-# 1型糖尿病 (type 1 diabetes mellitus) 相關新聞
+# 第一型糖尿病 (type 1 diabetes mellitus) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="1型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
-<strong>1型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>16 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="第一型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
+<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>19 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「1型糖尿病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「第一型糖尿病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（19 則）
+
+### [長期抗拒治療第一型糖尿病 英國31歲女子惡化成末期腎衰竭 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxNYkJ5YWVzbUstSm9XaUI1QkZIYTRsVl9nbjV0VUhBUHFnSzNXNFZITG1wM1MtQ3NjNUhVdFF1TFUyQUd2eXBEdnlFV0hvcFFvd1dBczV1TERhRnJnN0JQVlVnN256dGNkQTNGMHhrZ2FqT25iTV9LcWFJSkQ2RHRRMmFMakdBOWtIelJJVXBQa1k0cEtKT1JVYzMxb3FuOFdhRUhzOXlrbnc4T2pab1YyeTVHel95UzZZU0V2OFVLaXhiZ3dVelNTSVVDS0pFR0J1VGJVaTVLYzdhUTFCQ2hPdUlvTU5hSHQ2UFg3ZlJXTXdOODF2RU80MmZKY1l2alBlR0ZLeHJpRVZKVDhFelk4MFdlVEg2Sm1VVnJoMExWRm1GRk1ENEE5c3prZ3BvMmp0UEs3SGtqZlItbE1UMTFOR2VaOTVqMk9Cc3Rxa0h2aVNhNkp0Q1ZINkN2N3ZQYjNOU1gxeGYyTVZiSzhPQTJYb3FZVzdhUmc?oc=5)
+
+2026-12-23
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxNYkJ5YWVzbUstSm9XaUI1QkZIYTRsVl9nbjV0VUhBUHFnSzNXNFZITG1wM1MtQ3NjNUhVdFF1TFUyQUd2eXBEdnlFV0hvcFFvd1dBczV1TERhRnJnN0JQVlVnN256dGNkQTNGMHhrZ2FqT25iTV9LcWFJSkQ2RHRRMmFMakdBOWtIelJJVXBQa1k0cEtKT1JVYzMxb3FuOFdhRUhzOXlrbnc4T2pab1YyeTVHel95UzZZU0V2OFVLaXhiZ3dVelNTSVVDS0pFR0J1VGJVaTVLYzdhUTFCQ2hPdUlvTU5hSHQ2UFg3ZlJXTXdOODF2RU80MmZKY1l2alBlR0ZLeHJpRVZKVDhFelk4MFdlVEg2Sm1VVnJoMExWRm1GRk1ENEE5c3prZ3BvMmp0UEs3SGtqZlItbE1UMTFOR2VaOTVqMk9Cc3Rxa0h2aVNhNkp0Q1ZINkN2N3ZQYjNOU1gxeGYyTVZiSzhPQTJYb3FZVzdhUmc?oc=5)
+
+---
+
+### [Sana幹細胞胰島療法獲FDA准人體試驗 盼第一型糖尿病免打胰島素](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JcjlsamYzS1J0d2lpRWF5bUEzcFFwc3J0RDNkSktTaU9jb2VxX28tUEp6ZUVBVGxqTG1peFFYVXFnMVowaGZkamFQRUpZN2c?oc=5)
+
+2026-12-22
+
+來源: [品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JcjlsamYzS1J0d2lpRWF5bUEzcFFwc3J0RDNkSktTaU9jb2VxX28tUEp6ZUVBVGxqTG1peFFYVXFnMVowaGZkamFQRUpZN2c?oc=5)
+
+---
 
 ### [Sana Biotechnology Inc股價飆漲近20%，FDA批准1型糖尿病療法進入人體試驗作者Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE83Vnk0dFlFTk1mZDRjS01OZlVPWTdvdldYOWVDaHc1dk5RQUJ3UGZ4aDUzZ2wwRHBjOW45N0J5dEUtZGtTTVI5X1NyTndVZFZYcTAzS0kwb2o3TUNYMTdoamVyYVMzSzgyRVdyb2czdXk?oc=5)
 
@@ -45,6 +61,14 @@ last_modified_at: 2026-12-21
 2026-12-21
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SVUxEWnRpcWZKVlltQlZ5dktndUlWVWJoYndsRzBsc3ZlUkVOTUw5QzF2U2ptUzIydzM4TlVLTWxyWWk0RlA1TjVCQ3BwUDkwNEpuVDhzMjdsRUpnYXVBOGd30gFnQVVfeXFMT3JXLVRSbDRoVDhma3hLOHlzUEh5YTVwLTdod0JwTVVlVFlnVmw3RWgyYk5rdS12RHIxWDlpWlVjWFY1bWVZYXJDMWhlY00wazlLWTlFa2ttbkF4NE5uaVZUMjE1MzA5TQ?oc=5)
+
+---
+
+### [第一型糖尿病基因療法首度人體試驗 跳過胰臟改由肌肉分解葡萄糖 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxNQWg0Q2s4VVFkb0pLZFJJSzhRaElkUURPRmlpbmJKblQ5STdmZGc0XzFiTUdWX1k0T2ZWN09YUU9QeG03UklmWEs1MklkaV81Ti1xajBLMEpHa3pJak9IMjJIcVhNYVJhQnc3Z0t1Qjk1RUxEcWxGdW1lcWxNd3JBWGRESXBtTi01dW5ZV29RVFpBSS15Y05mbFJzb1dUVG1mV2Q3WFlkbnFUN1FLM0ZuOTVmY2ZWdW1OVVNRWE1HOUFEZ3BoMTkwMkRjMjF5Q1hPUENFT0FHaHh3cmxuZnBqRlE2NmUtaXdYdGtZQjZIMS1xZjNMWVlTcFl5d0hiNUwxZlZwMnpGb3lqX3l0WHBRbFczaE83dmZ6SzdpRF9INzJVZVl0TkVXUzk4TFhqcTQ1Mjk4V0dhMkZkSGV6MzJmT2tLQmtPckFPSTdFOVdB?oc=5)
+
+2026-12-21
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxNQWg0Q2s4VVFkb0pLZFJJSzhRaElkUURPRmlpbmJKblQ5STdmZGc0XzFiTUdWX1k0T2ZWN09YUU9QeG03UklmWEs1MklkaV81Ti1xajBLMEpHa3pJak9IMjJIcVhNYVJhQnc3Z0t1Qjk1RUxEcWxGdW1lcWxNd3JBWGRESXBtTi01dW5ZV29RVFpBSS15Y05mbFJzb1dUVG1mV2Q3WFlkbnFUN1FLM0ZuOTVmY2ZWdW1OVVNRWE1HOUFEZ3BoMTkwMkRjMjF5Q1hPUENFT0FHaHh3cmxuZnBqRlE2NmUtaXdYdGtZQjZIMS1xZjNMWVlTcFl5d0hiNUwxZlZwMnpGb3lqX3l0WHBRbFczaE83dmZ6SzdpRF9INzJVZVl0TkVXUzk4TFhqcTQ1Mjk4V0dhMkZkSGV6MzJmT2tLQmtPckFPSTdFOVdB?oc=5)
 
 ---
 

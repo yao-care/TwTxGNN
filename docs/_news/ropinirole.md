@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ropinirole 的相關健康新聞報導。原適應症：治療帕金森氏症。預測適應症 10 個。"
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ropinirole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Ropinirole 有什麼相關新聞？">
-<strong>Ropinirole</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ropinirole</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（19 則）
 
 ### [專家籲正視自閉症與過動症兒童飲食挑戰 ARFID非單純挑食 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPbXpYYkdFT3V2b09oZFpDT2Z0VDFpdERjdzlaU2h4OUxsTkNVM1FpSUxYOFNaSzRVSU5tWGp2cnJKRzdrQi1NTXZIUXR6UWhpLXZ4MWZ2eUN0WGZKQTh5T01KWnRJS3duaGhIYWJLLTRBVlBmUjJoeVNFSVNiM2hMRzcwLXNhaWptZlZZMHRBTWNRQ2dyckl6Z2liZkcwdmtHRTZlQkR2X2lMTGMtbkNPWnF4ZmVFU1BJNE11MFZNZ1pIWnNINmltbmxQeTFRU09odjd0QUtSaGNDWWtOenE3SUtMSnMwRUVsUmYweDA3MzZQS3BBeUdVSWhPb3VxWVhEYU9vRVI3T1hpNk9FMXdPbEdTUG13YXB3bDFqcWxNcXhKVGlmQlNhbC1ITGg4RU5keU4yY0REUjUyMk5ncC1iLTZMQ1RFZE1OT0hXdWk0M1d1Unl5UFNOUFRyTlF6MlI0NElz?oc=5)
 
@@ -232,16 +232,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X2Z2V25NaTR4TDlZTF9pU1pKVEgxYXVQWDZwTlVEYlg2Z0cwZ0ZSSlY5OGFwTE1fTVE4cHYtQWc0Vk5VMkt3WTJIRnpwSkc0Rk50cG13?oc=5)
-
----
-
-### [分心型ADHD沒有過動症狀「安靜的隱形患者」常被誤解- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU16OFBpVEg0U2tPVmNhdXBhTXNVMVI0MGJfSUNwc2ppNkhzSVVKUXo2OVBUZGVwYS12M1UyRWdEY1plM1pYUm5kZkgzYjZiSHdlSlpLX1B1am12YXBnSFo0c2NETUZxeUtHcnNTM0xJRVpWTmU1MDJKSTAzTTZFTmFMcVR4TlpCUndSR2RNdVYyVVRj?oc=5)
-
-2026-11-27 <span class="news-indication-tag">過動症</span>
-
-<span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L5）</span>
-
-來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU16OFBpVEg0U2tPVmNhdXBhTXNVMVI0MGJfSUNwc2ppNkhzSVVKUXo2OVBUZGVwYS12M1UyRWdEY1plM1pYUm5kZkgzYjZiSHdlSlpLX1B1am12YXBnSFo0c2NETUZxeUtHcnNTM0xJRVpWTmU1MDJKSTAzTTZFTmFMcVR4TlpCUndSR2RNdVYyVVRj?oc=5)
 
 ---
 

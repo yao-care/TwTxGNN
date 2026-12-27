@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Naphazoline 有什麼相關新聞？">
-<strong>Naphazoline</strong> 目前有 <strong>25 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Naphazoline</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（24 則）
 
 ### [歌手Lizzo公開植髮手術，直指出道初期造型釀成牽引性禿髮 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTjNBeWNndW9JR09KQTJSNVl1RGU5TWdJa2h0c1JKdk1uMWJ6V2J3M2RkT29NRFNHMFp6ZVNSc19jRHVNbEtNb3lNUHJMQ3VNa2gtVG1DY0tRQmx2Ym52eGFad19yZnNucWVLZzdpa1RkMTRRSnVvdVF3cUktNGhPM2RySW5FVHpybFZMY1YxZFpUTkRpVWl3bE9DZk9sSXFtUGVqR0hjMnVvS2NlNi1RQ0d5NXhUZUQtREt6bmw0QndLRzhyenVFU1NWSnFZSGladVczaV94RmU2cmlkZWxfRmRQR0V6WGlhUG9BUjE4dnFJWE9UNVRMenZhZGpHWkhuNWhuQ3hXbUg1SlVBWlpGOXA3NA?oc=5)
 
@@ -282,16 +282,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVFFIRjM4UEUtQ0FOQUhUUGd6eVVkV1UzMWttRGQ2aldCSWVEZDNmNHRpakw2U0ZlUFRubG1TeGZybU5IWTBUQUxCN0Z0U1RPRlBoXzdCekJGZlAwQncwWA?oc=5)
-
----
-
-### [營養師點名蛋白質不足7症狀　恐掉髮、容易感冒又骨折](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3TWRnbWZfaFBPblVRRWlibWJFbDZaeXZ4amFVQTJlM3hIVTBfYmFYdFdfMjlYV0l5c0RUbW54MjdVRDF6M0IxRNIBTEFVX3lxTE1PZHVzSy1mNng2YzY4bURBX2N3OWhsTV93WXZ0S085NzZ3alNocVNhQ2dZNWt0Q0ViWVZvVjVBaTR4anBPbGNDM3RQNi0?oc=5)
-
-2026-11-27 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3TWRnbWZfaFBPblVRRWlibWJFbDZaeXZ4amFVQTJlM3hIVTBfYmFYdFdfMjlYV0l5c0RUbW54MjdVRDF6M0IxRNIBTEFVX3lxTE1PZHVzSy1mNng2YzY4bURBX2N3OWhsTV93WXZ0S085NzZ3alNocVNhQ2dZNWt0Q0ViWVZvVjVBaTR4anBPbGNDM3RQNi0?oc=5)
 
 ---
 

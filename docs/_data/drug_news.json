@@ -74,7 +74,7 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "長新冠 (sequela of covid-19) 相關新聞",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/白血病/",
@@ -125,7 +125,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 14
+      "count": 25
     }
   ],
   "/drugs/alpelisib/": [
@@ -166,12 +166,12 @@
     {
       "url": "/news/aluminum_chloride/",
       "title": "Aluminum chloride 相關新聞",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "乾眼症 (dry eye syndrome) 相關新聞",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/seborrheic-dermatitis/",
@@ -230,12 +230,12 @@
     {
       "url": "/news/異位性皮膚炎/",
       "title": "異位性皮膚炎 相關新聞",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/tinea-corporis/",
@@ -274,13 +274,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -352,7 +352,7 @@
     {
       "url": "/news/神經痛/",
       "title": "神經痛 相關新聞",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/atezolizumab/": [
@@ -419,7 +419,7 @@
   "/drugs/axitinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -447,7 +447,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 14
+      "count": 25
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -523,19 +523,19 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/myeloid-leukemia/",
       "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/腹瀉/",
       "title": "腹瀉 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/腫瘤/",
@@ -572,7 +572,7 @@
     {
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/風濕/",
@@ -588,7 +588,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "title": "直腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -687,13 +687,13 @@
   ],
   "/drugs/cabazitaxel/": [
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -781,7 +781,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "title": "直腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -829,7 +829,7 @@
     {
       "url": "/news/神經痛/",
       "title": "神經痛 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/肌炎/",
@@ -861,7 +861,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 14
+      "count": 25
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -894,13 +894,13 @@
   "/drugs/cetuximab/": [
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "title": "直腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
       "url": "/news/pre-malignant-neoplasm/",
       "title": "癌前病變 (pre-malignant neoplasm) 相關新聞",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/腸癌/",
@@ -922,7 +922,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/cholic-acid/": [
@@ -989,7 +989,7 @@
     {
       "url": "/news/clomipramine/",
       "title": "Clomipramine 相關新聞",
-      "count": 23
+      "count": 22
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -999,7 +999,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/cobicistat/": [
@@ -1018,7 +1018,7 @@
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "漸凍症 (amyotrophic lateral sclerosis) 相關新聞",
-      "count": 25
+      "count": 23
     },
     {
       "url": "/news/skin-cancer/",
@@ -1056,7 +1056,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 14
+      "count": 25
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1083,13 +1083,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1110,14 +1110,14 @@
       "count": 43
     },
     {
+      "url": "/news/gout/",
+      "title": "痛風 (gout) 相關新聞",
+      "count": 25
+    },
+    {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
       "count": 17
-    },
-    {
-      "url": "/news/gout/",
-      "title": "痛風 (gout) 相關新聞",
-      "count": 14
     },
     {
       "url": "/news/風濕/",
@@ -1133,13 +1133,13 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "腎結石 (nephrolithiasis) 相關新聞",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/腫瘤/",
@@ -1241,7 +1241,7 @@
     {
       "url": "/news/disopyramide/",
       "title": "Disopyramide 相關新聞",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1251,7 +1251,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/docetaxel/": [
@@ -1261,13 +1261,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1310,12 +1310,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide 相關新聞",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/alopecia/",
       "title": "禿髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1330,23 +1330,23 @@
   ],
   "/drugs/doxorubicin/": [
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "count": 50
+    },
+    {
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/female-breast-carcinoma/",
       "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
-      "count": 50
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -1411,7 +1411,7 @@
     {
       "url": "/news/dupilumab/",
       "title": "Dupilumab 相關新聞",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/氣喘/",
@@ -1419,13 +1419,13 @@
       "count": 15
     },
     {
-      "url": "/news/bronchitis/",
-      "title": "支氣管炎 (bronchitis) 相關新聞",
-      "count": 2
-    },
-    {
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
+      "count": 3
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "支氣管炎 (bronchitis) 相關新聞",
       "count": 2
     },
     {
@@ -1504,7 +1504,7 @@
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "漸凍症 (amyotrophic lateral sclerosis) 相關新聞",
-      "count": 25
+      "count": 23
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1565,7 +1565,7 @@
     {
       "url": "/news/famotidine/",
       "title": "Famotidine 相關新聞",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/胃炎/",
@@ -1575,7 +1575,7 @@
     {
       "url": "/news/acne-disease/",
       "title": "痤瘡 (acne (disease)) 相關新聞",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/felodipine/": [
@@ -1623,7 +1623,7 @@
     {
       "url": "/news/腹瀉/",
       "title": "腹瀉 相關新聞",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/hordeolum/",
@@ -1670,13 +1670,13 @@
   ],
   "/drugs/fludarabine/": [
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -1751,13 +1751,13 @@
   ],
   "/drugs/fluorouracil/": [
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "直腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1901,13 +1901,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "直腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1974,7 +1974,7 @@
     {
       "url": "/news/alopecia/",
       "title": "禿髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1996,6 +1996,11 @@
   ],
   "/drugs/hesperidin/": [
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/influenza/",
       "title": "流感 (influenza) 相關新聞",
       "count": 50
@@ -2003,11 +2008,6 @@
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
-      "count": 50
-    },
-    {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2091,19 +2091,19 @@
     {
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/hydroquinone/": [
     {
       "url": "/news/hydroquinone/",
       "title": "Hydroquinone 相關新聞",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/黑斑/",
       "title": "黑斑 相關新聞",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/hydroxyprogesterone-caproate/": [
@@ -2125,18 +2125,18 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "title": "直腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -2172,14 +2172,14 @@
   ],
   "/drugs/hymecromone/": [
     {
-      "url": "/news/type-1-diabetes-mellitus/",
-      "title": "1型糖尿病 (type 1 diabetes mellitus) 相關新聞",
-      "count": 16
-    },
-    {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 14
+      "count": 25
+    },
+    {
+      "url": "/news/type-1-diabetes-mellitus/",
+      "title": "第一型糖尿病 (type 1 diabetes mellitus) 相關新聞",
+      "count": 19
     },
     {
       "url": "/news/bronchitis/",
@@ -2211,7 +2211,7 @@
     {
       "url": "/news/神經痛/",
       "title": "神經痛 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/風濕/",
@@ -2221,13 +2221,13 @@
   ],
   "/drugs/imatinib/": [
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -2282,13 +2282,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -2350,7 +2350,7 @@
     {
       "url": "/news/alopecia/",
       "title": "禿髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2372,7 +2372,7 @@
     {
       "url": "/news/alopecia/",
       "title": "禿髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2393,7 +2393,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "title": "直腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
@@ -2495,7 +2495,7 @@
     {
       "url": "/news/alopecia/",
       "title": "禿髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2512,7 +2512,7 @@
     {
       "url": "/news/alopecia/",
       "title": "禿髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2548,7 +2548,7 @@
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "乾眼症 (dry eye syndrome) 相關新聞",
-      "count": 24
+      "count": 23
     }
   ],
   "/drugs/larotrectinib/": [
@@ -2578,7 +2578,7 @@
   "/drugs/lenvatinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -2675,7 +2675,7 @@
   "/drugs/lutetium-lu-177-dotatate/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -2805,7 +2805,7 @@
     {
       "url": "/news/alopecia/",
       "title": "禿髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2815,13 +2815,13 @@
   ],
   "/drugs/mitomycin/": [
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -2866,12 +2866,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Naphazoline 相關新聞",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/alopecia/",
       "title": "禿髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 24
     }
   ],
   "/drugs/naproxen/": [
@@ -2886,14 +2886,14 @@
       "count": 43
     },
     {
+      "url": "/news/gout/",
+      "title": "痛風 (gout) 相關新聞",
+      "count": 25
+    },
+    {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
       "count": 17
-    },
-    {
-      "url": "/news/gout/",
-      "title": "痛風 (gout) 相關新聞",
-      "count": 14
     },
     {
       "url": "/news/風濕/",
@@ -2928,7 +2928,7 @@
   "/drugs/niraparib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -2944,7 +2944,7 @@
     {
       "url": "/news/pre-malignant-neoplasm/",
       "title": "癌前病變 (pre-malignant neoplasm) 相關新聞",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/nitrofurantoin/": [
@@ -2961,7 +2961,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 14
+      "count": 25
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2985,12 +2985,17 @@
     {
       "url": "/news/omalizumab/",
       "title": "Omalizumab 相關新聞",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/氣喘/",
       "title": "氣喘 相關新聞",
       "count": 15
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "皮膚炎 (dermatitis) 相關新聞",
+      "count": 3
     },
     {
       "url": "/news/bronchitis/",
@@ -3000,11 +3005,6 @@
     {
       "url": "/news/慢性自發性蕁麻疹/",
       "title": "慢性自發性蕁麻疹 相關新聞",
-      "count": 2
-    },
-    {
-      "url": "/news/dermatitis/",
-      "title": "皮膚炎 (dermatitis) 相關新聞",
       "count": 2
     },
     {
@@ -3066,16 +3066,16 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Oxybutynin 相關新聞",
-      "count": 16
-    },
-    {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 8
+      "count": 15
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "不寧腿症候群 (restless legs syndrome) 相關新聞",
+      "count": 7
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "過動症 (attention deficit-hyperactivity disorder) 相關新聞",
       "count": 7
     },
     {
@@ -3240,7 +3240,7 @@
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "漸凍症 (amyotrophic lateral sclerosis) 相關新聞",
-      "count": 25
+      "count": 23
     },
     {
       "url": "/news/her2-positive-breast-carcinoma/",
@@ -3285,7 +3285,7 @@
   "/drugs/pexidartinib/": [
     {
       "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -3303,12 +3303,12 @@
     {
       "url": "/news/pimozide/",
       "title": "Pimozide 相關新聞",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/pipemidic-acid/": [
@@ -3344,12 +3344,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Pitolisant 相關新聞",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/polyethylene-glycol-400/": [
@@ -3384,7 +3384,7 @@
     },
     {
       "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -3464,14 +3464,14 @@
       "count": 43
     },
     {
+      "url": "/news/gout/",
+      "title": "痛風 (gout) 相關新聞",
+      "count": 25
+    },
+    {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
       "count": 17
-    },
-    {
-      "url": "/news/gout/",
-      "title": "痛風 (gout) 相關新聞",
-      "count": 14
     }
   ],
   "/drugs/prednisolone/": [
@@ -3530,7 +3530,7 @@
     {
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/風濕/",
@@ -3542,7 +3542,7 @@
     {
       "url": "/news/神經痛/",
       "title": "神經痛 相關新聞",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/rhinitis/",
@@ -3569,7 +3569,7 @@
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 14
+      "count": 25
     }
   ],
   "/drugs/procaine/": [
@@ -3674,13 +3674,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "直腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
@@ -3730,12 +3730,12 @@
     {
       "url": "/news/ribavirin/",
       "title": "Ribavirin 相關新聞",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
       "title": "慢性B肝 (chronic hepatitis B virus infection) 相關新聞",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/rifampicin/": [
@@ -3788,7 +3788,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Ropinirole 相關新聞",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/schizophrenia/",
@@ -3798,14 +3798,14 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine 相關新聞",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/schizophrenia/",
@@ -3815,7 +3815,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/sacituzumab-govitecan/": [
@@ -3912,7 +3912,7 @@
     {
       "url": "/news/alopecia/",
       "title": "禿髮 (alopecia) 相關新聞",
-      "count": 25
+      "count": 24
     }
   ],
   "/drugs/simoctocog-alfa/": [
@@ -3943,12 +3943,12 @@
     {
       "url": "/news/sodium_carbonate/",
       "title": "Sodium carbonate 相關新聞",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "乾眼症 (dry eye syndrome) 相關新聞",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/anaphylaxis/",
@@ -4016,12 +4016,12 @@
     {
       "url": "/news/sulfamerazine/",
       "title": "Sulfamerazine 相關新聞",
-      "count": 15
+      "count": 26
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 14
+      "count": 25
     },
     {
       "url": "/news/conjunctivitis/",
@@ -4033,12 +4033,12 @@
     {
       "url": "/news/sulfamethazine/",
       "title": "Sulfamethazine 相關新聞",
-      "count": 16
+      "count": 27
     },
     {
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
-      "count": 14
+      "count": 25
     },
     {
       "url": "/news/conjunctivitis/",
@@ -4065,7 +4065,7 @@
     {
       "url": "/news/acne-disease/",
       "title": "痤瘡 (acne (disease)) 相關新聞",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/seborrheic-dermatitis/",
@@ -4077,7 +4077,7 @@
     {
       "url": "/news/tenofovir_alafenamide/",
       "title": "Tenofovir alafenamide 相關新聞",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/feline-acquired-immunodeficiency-syndrome/",
@@ -4087,7 +4087,7 @@
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
       "title": "慢性B肝 (chronic hepatitis B virus infection) 相關新聞",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/tetryzoline/": [
@@ -4157,12 +4157,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Tinidazole 相關新聞",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/aids/",
       "title": "AIDS 相關新聞",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/tizanidine/": [
@@ -4189,14 +4189,14 @@
       "count": 43
     },
     {
+      "url": "/news/gout/",
+      "title": "痛風 (gout) 相關新聞",
+      "count": 25
+    },
+    {
       "url": "/news/osteoarthritis/",
       "title": "骨關節炎 (osteoarthritis) 相關新聞",
       "count": 17
-    },
-    {
-      "url": "/news/gout/",
-      "title": "痛風 (gout) 相關新聞",
-      "count": 14
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -4228,13 +4228,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4338,12 +4338,12 @@
     {
       "url": "/news/trihexyphenidyl/",
       "title": "Trihexyphenidyl 相關新聞",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "過動症 (attention deficit-hyperactivity disorder) 相關新聞",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/myelitis/",
@@ -4377,13 +4377,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4473,13 +4473,13 @@
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "腫瘤 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {

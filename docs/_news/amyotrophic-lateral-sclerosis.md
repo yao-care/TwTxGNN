@@ -3,7 +3,7 @@ layout: default
 title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。25 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。23 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>25 則</strong>相關新聞報導，3 個相關藥物。
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>23 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（23 則）
 
 ### [馬斯克Neuralink完成關鍵研究首例植入 探索漸凍症患者意念操控](https://news.google.com/rss/articles/CBMiowNBVV95cUxNdENuWFRIdWlabFRDWDJPeWxwaWlXYnJkU1U1ejBXZVBrMFNHMWVKN1JHT001ZlNncFNGUms5Z1BLWUs0N1RidGJyeHd0OHl3cEp3bzFiam9ad015TnlTeHJ0UzlDcXZHZGs4TVNOZmYwNDd3NjhBTkhWS1hiS2U5aDZhaWczTURNc1RsUU44T2FUZ3hYZ2dqc192aXJzbDJna2MyVHprTW9pS213bjVHd1dWOE4tQmwtV0dsRFJIZjRjZ0o3YUxXOWowekk5QVctY3VHb2YxcnduaXFOZXZqcFdEYkF0Rjdrd3dzVVo3MXpmdk9nUnlWd255U3F1S1VBb0JQaEtVMGZwWHNHeS03YnpoQ2QyOWx6VFZCa3c4Y0VmaVNFOFBjbFV5aC0zcHhHSW9lZEdFZ2F5YW1FOWthazBJTjgxNUI2QURMRnZCZHprX0hlUWZobjdscW45cDBHWWE3UDNfblBtMUJGMjdRYW90aVFjMG94WFUxREJnUlNIbGx3X2d6dGJuRFhqcEtzaVR3Njl0dFVTREdWNHFiRFlyaw?oc=5)
 
@@ -215,22 +215,6 @@ last_modified_at: 2026-12-27
 2026-11-29
 
 來源: [東方日報](https://news.google.com/rss/articles/CBMipANBVV95cUxPUXpVVVVod20zQms4cFpDVk5FNm51VlFHLXl2M0pHLUJfT3FqYkFlTVpMMHRRcnAyNVNTckdQT1JOeFZtNE1fNlpIdDdJcDJzRW4wa1B5MEptWml5ZTdOMlRwcFN6dllXU0t5N2tmS3lvTUVZa1NueU9zcVNiNWE1WWEzR05jMVBBOWZVOVpkYnpBQVoyMVhidmYwSHhTRXdtSWpOaTN3VFJtMWJDdGJ4Wm42cmdBUkdCMzBFcEh0c3hibll0YTNtc0xpR2V5c1RwNWdvcS1ObDF2V25NUmVtaU5fYk9oQlJvb2t3UWxTRHBCWG1icjJhOWVuSzNqeVpoM2xTWmNuMDZ4SzE3OWFhUjN2UklkX29vYUVEVHVsWjRtSGtHbHN4OWExY09tWDJWdHZFanR3a0ZreHFXdXJwdmMyUnNuay1CVXBEWmk1V2toRTdoNmNuNUcwNVFLZEdCM3VIdzRRbDgwVWExSHVqRkxxZUx3VFlXZUNqQ0RXeF9Qd1NaLU43T3VNbzVlcV9nNmFTbDFJeXZOeVY3bW5kNE9RcUU?oc=5)
-
----
-
-### [討論牆 | 自然捲奇哥罹漸凍症 魏如萱哽咽「走到哪都會有奇蹟」 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QMndESlZUN1lMY3lZeGh3OG1pemJ6cDJveDZpUFo2eVREeG8wOGE3MHI4SnNjVmZfUGFpeFFHRUdIMnRvRG03alRPT2RMbnRNMWNiNGxzSy1IRUZKUnNBZ1czQVE?oc=5)
-
-2026-11-27
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QMndESlZUN1lMY3lZeGh3OG1pemJ6cDJveDZpUFo2eVREeG8wOGE3MHI4SnNjVmZfUGFpeFFHRUdIMnRvRG03alRPT2RMbnRNMWNiNGxzSy1IRUZKUnNBZ1czQVE?oc=5)
-
----
-
-### [Neuralink腦機介面獲FDA核准樞紐試驗 鎖定漸凍症患者控制裝置](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yVmlKd3dIRmxpUXF2M1k5cDZseEFYNjhwaTg4dFBtclAzb083SXJhTnpyazhWOEFoU3JsWnduUGQzSmt5M0lZal9QTW5jT0FiZUE?oc=5)
-
-2026-11-27
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yVmlKd3dIRmxpUXF2M1k5cDZseEFYNjhwaTg4dFBtclAzb083SXJhTnpyazhWOEFoU3JsWnduUGQzSmt5M0lZal9QTW5jT0FiZUE?oc=5)
 
 ---
 

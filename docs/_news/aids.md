@@ -3,9 +3,9 @@ layout: default
 title: "AIDS 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "AIDS 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
+description: "AIDS 的相關健康新聞報導。1 則新聞、2 個相關藥物。"
 permalink: /news/aids/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # AIDS 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="AIDS 有什麼相關新聞？">
-<strong>AIDS</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
+<strong>AIDS</strong> 目前有 <strong>1 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,21 +38,13 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（1 則）
 
 ### [疾管署響應世界愛滋日「為愛應援，勇往直前」攜手沈玉琳、變裝皇后及宇宙啦啦隊傳遞愛滋防治正確觀念](https://www.mohw.gov.tw/cp-16-88671-1.html)
 
 2026-12-01
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88671-1.html)
-
----
-
-### [衞生署本周末將在觀塘舉辦有關預防和治療愛滋病的戶外藝術展覽 歡迎市民參與](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdkptWGlOWlJfMWVHSlAybHhHc0d0TVc1V2FDVlA2c2hsVm4zSXE2Z052RnV3RWpIbW9xSkVSUWJfeTZBVUxuSUo1R3poN0pzMExBOEkzemdsMU55NWFzOFljMGJUcS00MnlHSHdPdXd4cEFzR2FXZTdhRWNwUUhkX2xtbDFkRmtfdEVrR0hwTjk?oc=5)
-
-2026-11-27
-
-來源: [紫荊雜誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdkptWGlOWlJfMWVHSlAybHhHc0d0TVc1V2FDVlA2c2hsVm4zSXE2Z052RnV3RWpIbW9xSkVSUWJfeTZBVUxuSUo1R3poN0pzMExBOEkzemdsMU55NWFzOFljMGJUcS00MnlHSHdPdXd4cEFzR2FXZTdhRWNwUUhkX2xtbDFkRmtfdEVrR0hwTjk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sulfamethazine 的相關健康新聞報導。原適應症：細菌性感染症。預測適應症 5 個。"
 permalink: /news/sulfamethazine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Sulfamethazine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Sulfamethazine 有什麼相關新聞？">
-<strong>Sulfamethazine</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Sulfamethazine</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,117 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/sulfamethazine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（27 則）
+
+### [少吃海鮮還不夠！醫師點名1飲品恐釀痛風 竟不是啤酒](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4MEFzcDFfazZaM05JLXJnbTJtaUtYSGZNSWY3Rzl4Vl95SG1VZ2hXY3RCem1NMmZWZGN0M2FHWGRFaVZhUmstSGNHdUI?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4MEFzcDFfazZaM05JLXJnbTJtaUtYSGZNSWY3Rzl4Vl95SG1VZ2hXY3RCem1NMmZWZGN0M2FHWGRFaVZhUmstSGNHdUI?oc=5)
+
+---
+
+### [討論牆 | 戒火鍋、海鮮還是痛風？醫授5招控尿酸 急性期嚴禁碰酒精 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jNlctcS1BSmxuVl9kLTNYcV9GNUY0b1k1c2lNV0lfdnZvZk4xTEFPMWRRWG9UYllaUkF0MnFJLWZUY1IwUzhlQ3FSWXlIVkFTUzhLVjl2RWplaE5RN3VacnpYNkk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jNlctcS1BSmxuVl9kLTNYcV9GNUY0b1k1c2lNV0lfdnZvZk4xTEFPMWRRWG9UYllaUkF0MnFJLWZUY1IwUzhlQ3FSWXlIVkFTUzhLVjl2RWplaE5RN3VacnpYNkk?oc=5)
+
+---
+
+### [戒火鍋、海鮮還是痛風？醫授5招控尿酸 急性期嚴禁碰酒精 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85NWtNX3paeUtxdFRIQm5UM2JnTmViVlBTQm5aWVRERXJKaEZHNGNpN1dGcS1NZEJiQnZSaHZTNkxyYmUzTGVpc3B2QWo0aGQ4MlJpUjFqdXh3VHlHaEo1aE1jbHZqUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85NWtNX3paeUtxdFRIQm5UM2JnTmViVlBTQm5aWVRERXJKaEZHNGNpN1dGcS1NZEJiQnZSaHZTNkxyYmUzTGVpc3B2QWo0aGQ4MlJpUjFqdXh3VHlHaEo1aE1jbHZqUQ?oc=5)
+
+---
+
+### [健康網》痛風只防啤酒不夠！ 醫揭5飲食原則降低風險](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xUUd6VnlqTDI0QmlMYUZTazAwMnR4V3VGUjVQY2FPOGJTbkU1NDVpR1NmQlVidXN5RzY1ZVNCcHQ3S3R3ZDB3NGg0a2N5TVNlSkFmY19XeFNZSS1MM1A3OHdnckM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xUUd6VnlqTDI0QmlMYUZTazAwMnR4V3VGUjVQY2FPOGJTbkU1NDVpR1NmQlVidXN5RzY1ZVNCcHQ3S3R3ZDB3NGg0a2N5TVNlSkFmY19XeFNZSS1MM1A3OHdnckM?oc=5)
+
+---
+
+### [腹瀉痛風服慢性病藥配止痛藥 急性腎損傷](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vWFVHck9UR1p2cWdfeURYekFFeFgyTVhxQjFFUENxdmdRWU1FQW9YOXNsR1pKQ0FQY01UelVFdXE1Q1cwZDhKeFUzYXdMZXFhbVF1T25oWjk1NktvenAxZmtn0gFnQVVfeXFMUFFIR2s5QnRCeHNOeFc2SzZXQVN0MFRTXzRTNnhBS1RYdUtoSG1iRHlLZmJMVF92bFgtc1ItZlU2dzMxXzBwTXRoUFBBVnk5Vml6Vll3bnJqU0F6MXl3NXNXUmVZWGRUNA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vWFVHck9UR1p2cWdfeURYekFFeFgyTVhxQjFFUENxdmdRWU1FQW9YOXNsR1pKQ0FQY01UelVFdXE1Q1cwZDhKeFUzYXdMZXFhbVF1T25oWjk1NktvenAxZmtn0gFnQVVfeXFMUFFIR2s5QnRCeHNOeFc2SzZXQVN0MFRTXzRTNnhBS1RYdUtoSG1iRHlLZmJMVF92bFgtc1ItZlU2dzMxXzBwTXRoUFBBVnk5Vml6Vll3bnJqU0F6MXl3NXNXUmVZWGRUNA?oc=5)
+
+---
+
+### [討論牆 | 減重小心!竟誘發痛風還傷腎 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNM3p1bVpvUEF4NEpKQlJuTWlCT1ZBN3ZUMm5IM0FpQzNjTGk4cUN2eU8ySzg4X1oyVVUzOW1LRFBGdEhkWnd0bVRIbFdiMF84VlB0anE0MjhJLURoUDByTUgtd2Y?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNM3p1bVpvUEF4NEpKQlJuTWlCT1ZBN3ZUMm5IM0FpQzNjTGk4cUN2eU8ySzg4X1oyVVUzOW1LRFBGdEhkWnd0bVRIbFdiMF84VlB0anE0MjhJLURoUDByTUgtd2Y?oc=5)
+
+---
+
+### [討論牆 | 男痛風腳趾腫 腎功能竟掉20分 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LM0ZMWHc1TGZZRHhHeGVIb1BodjNTOHhPeFlsQk1PU3EyNjBfb0QzLUxnUWM3Q3ZnRTFVbkFVYTFnTFVya0lvMmpmMVQ3UjhLamZodU8zTGJJcmJBclA5NWh2WmM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LM0ZMWHc1TGZZRHhHeGVIb1BodjNTOHhPeFlsQk1PU3EyNjBfb0QzLUxnUWM3Q3ZnRTFVbkFVYTFnTFVya0lvMmpmMVQ3UjhLamZodU8zTGJJcmJBclA5NWh2WmM?oc=5)
+
+---
+
+### [男痛風腳趾腫 腎功能竟掉20分](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NQWRkY2VoNzJCajcwLTBNVU9oVzBZMnFCSlNQX0FIZmdZSllCNlVmOWFWV0Z5c05pdHB1U09VUFRETU1sT3dsNzFLNFltU2dfeVE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NQWRkY2VoNzJCajcwLTBNVU9oVzBZMnFCSlNQX0FIZmdZSllCNlVmOWFWV0Z5c05pdHB1U09VUFRETU1sT3dsNzFLNFltU2dfeVE?oc=5)
+
+---
+
+### [減重小心!竟誘發痛風還傷腎](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TMzJvOHRNbjNuN1lCTC1SR29xNVpVbHI1SWJQaU43d2RIMHpWTXRxWG5RY3Z4WjEwalpFNl9xM2xQMHE2Mjc1ZDRSS3pVY2dYc0E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TMzJvOHRNbjNuN1lCTC1SR29xNVpVbHI1SWJQaU43d2RIMHpWTXRxWG5RY3Z4WjEwalpFNl9xM2xQMHE2Mjc1ZDRSS3pVY2dYc0E?oc=5)
+
+---
+
+### [討論牆 | 手搖飲取代水？醫曝「4病」恐找上身！小心尿道感染、痛風缺水更嚴重 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04Z2NaNUs2YzBlZExxb0I0dXhZQl9kdUpmbmJjV3hrcGdKNVdETjNUYzhudlhhWTZhd3Y4bVNKd2dUb19jNEoyUU5WQ3hDcnZkLVlhQlNDSTZMeEtrWDBBSTc2VXk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04Z2NaNUs2YzBlZExxb0I0dXhZQl9kdUpmbmJjV3hrcGdKNVdETjNUYzhudlhhWTZhd3Y4bVNKd2dUb19jNEoyUU5WQ3hDcnZkLVlhQlNDSTZMeEtrWDBBSTc2VXk?oc=5)
+
+---
+
+### [痛風｜打邊爐飲酒後腳趾公半夜刺痛？先分清痛風還是感染 - etnet 經濟通](https://news.google.com/rss/articles/CBMiwwNBVV95cUxNa2g4T3VIUlhpcjR0akpydUdrWFhUa2xkd1k0TktBRS0zajBVZVBvQjF2Y05BWXM5TG55RC1jRHUyMTNvZm1NWjNfb2FPemJqbmx6TWo2SFRWQW54bmVESmFfdm1yRExwWTRZbHJUVWtGQ1pJZzVCbmR0aTJkcHpLTU5kbm53SzVFSmNDdUg2czJzSHM2LUM0eFFzSVRCOEZnUnBEY1BZNE1OaHZjNHdGbjBtRzYxRTdpSXVGT1llQW1oTzdzQ3JaNWJLZmU0UlVxekgzVzFjYXFJT3BJb09SY0Q4YlQwRWhMN3QzYnRla2p5WmJWMTQ5bURiT2ZEcHpjeXhUTTlrOFc4MDhvSnBHb1A0TXZBUDhzUVZSbVk2TEZkQlNGbklub1k2WVQ4U09hdDdBcmM5cGY1Z3U4QlB2Zmt2LTBqSUJwZWRwaVpwZFdMaHhLalJxUTIwN3BhSGJGMV9KdGpXc0lhZ3FmeUFEeHdqMTQxblVGWGhiRFM4RUN0eXFhYVZBbTVDODBwdzI5dnJMY3YySlRfVUFpRTgwcXotODFBT0JoaExkSTRqWXhPUmN0Y0hHLVRwWi1EOHM5SUhV?oc=5)
+
+2026-12-24 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [etnet 經濟通](https://news.google.com/rss/articles/CBMiwwNBVV95cUxNa2g4T3VIUlhpcjR0akpydUdrWFhUa2xkd1k0TktBRS0zajBVZVBvQjF2Y05BWXM5TG55RC1jRHUyMTNvZm1NWjNfb2FPemJqbmx6TWo2SFRWQW54bmVESmFfdm1yRExwWTRZbHJUVWtGQ1pJZzVCbmR0aTJkcHpLTU5kbm53SzVFSmNDdUg2czJzSHM2LUM0eFFzSVRCOEZnUnBEY1BZNE1OaHZjNHdGbjBtRzYxRTdpSXVGT1llQW1oTzdzQ3JaNWJLZmU0UlVxekgzVzFjYXFJT3BJb09SY0Q4YlQwRWhMN3QzYnRla2p5WmJWMTQ5bURiT2ZEcHpjeXhUTTlrOFc4MDhvSnBHb1A0TXZBUDhzUVZSbVk2TEZkQlNGbklub1k2WVQ4U09hdDdBcmM5cGY1Z3U4QlB2Zmt2LTBqSUJwZWRwaVpwZFdMaHhLalJxUTIwN3BhSGJGMV9KdGpXc0lhZ3FmeUFEeHdqMTQxblVGWGhiRFM4RUN0eXFhYVZBbTVDODBwdzI5dnJMY3YySlRfVUFpRTgwcXotODFBT0JoaExkSTRqWXhPUmN0Y0hHLVRwWi1EOHM5SUhV?oc=5)
+
+---
 
 ### [討論牆 | 皮蛋醬搭青龍椒超台味！週末炸雞漢堡俱樂部聯名痛風老饕，端出5款海底龍宮美味 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYSEFxd3RTYUpvTjRGWTVTMVFKQ0lNMlpQdXZ5Tlk3U3RlcG11SGdYb05hZkFuRkxiS3gtUGZmd3BVa3RVTTJVUk5vcUZCUXZVOUU1VUZWalllVVJxQ0VnZW5rNko?oc=5)
 
