@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
+title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。46 則新聞、8 個相關藥物。"
+description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。47 則新聞、8 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
 last_modified_at: 2026-12-28
 ---
 
-# 淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞
+# 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>46 則</strong>相關新聞報導，8 個相關藥物。
+<p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
+<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>47 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「淋巴癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「淋巴瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（46 則）
+## 相關新聞（47 則）
+
+### [健保再擴大多項藥品給付 強化癌症及慢性病治療照護](https://www.mohw.gov.tw/cp-16-88896-1.html)
+
+2026-12-28
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88896-1.html)
+
+---
 
 ### [討論牆 | 亞東完成院內CAR-T治療 83歲淋巴癌患者達完全代謝緩解 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYVE4aXByLUxneEYzSnZKb3lON3BTVlB6VlF1OUlVXzFZV1VZZTRBM1dPU19sRHRMUGdGLUZQV0ExaUNrYkQ1d2QxR0hscFBYQzFrMUFGdENTQlFyY0VWLVZaNjg?oc=5)
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Metoprolol 的相關健康新聞報導。原適應症：高血壓、狹心症; 高血壓、狹心症。; 降血壓劑。; 降壓劑; 降血壓劑; 高血壓; 心室上部心律不整...。預測適應症 6 個。"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Metoprolol 相關新聞
@@ -381,6 +381,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [北市救護車串接AI系統 15秒揪心梗](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFcFdDUzVTYnBkdjFlUnJ1a3ExWWZXZjRxakNjMFNCUTFEZjkxdEh1MVJUVGNoSmlFcDB0b1c0OXR2U2JjY0dSdllpRTJHTzJFUUE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFcFdDUzVTYnBkdjFlUnJ1a3ExWWZXZjRxakNjMFNCUTFEZjkxdEh1MVJUVGNoSmlFcDB0b1c0OXR2U2JjY0dSdllpRTJHTzJFUUE?oc=5)
+
+---
+
 ### [《推動3年》高屏澎救護車心電圖判讀 搶救501人次心梗](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NVXU2UjZUWXRxeWtHOTNFTzNyNG9EaEpjMTdwUVZuVjJuOU1zYnFmN1JrU1EwSE1Oa2o0N1k3eWxtNDk1emRNZUd4QjFTcm9mZGJYVVJSMVRmaTTSAWBBVV95cUxNNjRIb0Z1RWw1a25qZjdyTjNKSGVEZUxVVy1JOE9aTDRWaW8yTzhFdU5NZmJ1RS1maTJCZFNvX01CcVMxXzNtUTVTMmI4VHFPY3lvMHhxSGF2TzdxMHNZODc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">心梗</span>
@@ -491,6 +501,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [討論牆 | 懷孕28周發生「嚴重子癲前症」 高醫妊娠高血壓團隊助攻順產 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE54UlhyQnlwX3l0d0g0VWNZX0txeEltdU05R2Vkcld0bTl4UmlFVGhvaXlpelpLdVFUTUszbm1FbnBIVTFfdW9CS3VwT0lzRXkwVWpSWUYtYkFnTVM3OXhldk5vNHpFTVFreGNmb1lPWFdxbGdyVWltWQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">嚴重子癲前症</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE54UlhyQnlwX3l0d0g0VWNZX0txeEltdU05R2Vkcld0bTl4UmlFVGhvaXlpelpLdVFUTUszbm1FbnBIVTFfdW9CS3VwT0lzRXkwVWpSWUYtYkFnTVM3OXhldk5vNHpFTVFreGNmb1lPWFdxbGdyVWltWQ?oc=5)
+
+---
+
 ### [男人不舉是心臟病中風警號？比心肌梗塞早5年出現 醫生教3招護心防猝死](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOWlY1MGZKNFRjM3R6RUNRdUtjSG1HUTM2cmRETVpnalRLRm9CSHVNSTVKaGxHc2VXVzRMNWJkUmlKNVNZU25OV3Npb0l3M3ZzZGNNOXAtM3BIYUhwS3JuZFJGMjhURi1YRkllUnJqNXZOQVFHdnoyc1ZtcU1IMzJ5WUxjQXIwTldVWVNRX2pHUnVjSTJBdjJ3UDVmV1kwR1NSempKYWNFY1BQU1dwcXhrcmVtNUZQSW42d3pmY0tLaEliR2Jyb2VuU3cwSzVUeHVJc2JpZld4QmlFZUV6MTVDdm53WFNsZnZVRlhMdk9GVmdRSEdwUXZVZm9MeXA2NDlkX29ac3hCTFBqeFZvbTBubE5qUE53dWZHU290aXBZQi12NFlJSllGTVMtdmdPOU5GVFUyaVFBSmItMkxWQjlNM3BDVkh6TDhUR3psQlpsSUswc1Y4U1JJb3ZIQWtiamM?oc=5)
 
 2026-12-21 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hTTg1RlZCczlZMkp1WDNpN1ZDRnRNSHN6MGJDSUtQVTkycGRSc0hGVVc2NzFDclBNaTZmWHVmRmtJYmFsR2RMaHEtMEM1UWRuRnpNVjNpbmlISVVyNUgzSXpJRldUY012azFzMXU1SmRGZFpvMnZR?oc=5)
-
----
-
-### [全台急凍長者注意！美心臟科醫師授護心5招 留意心肌梗塞警訊 | 國際焦點 | 國際](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWVkTjhZdENRcndwWS03cExwZFBBT2RvZUV6dWhXZnZLY20xUnA2aUxIY2tnNDFFUE9sQUVDRHdPZ1U0TnBMT29XcHk5TG15T3c1dnVVZGhfLUNfdUxPc1ZTRGVsLVp1SzJERjNlZkdoOFFRRlpPYXlxb0owQ19oWQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWVkTjhZdENRcndwWS03cExwZFBBT2RvZUV6dWhXZnZLY20xUnA2aUxIY2tnNDFFUE9sQUVDRHdPZ1U0TnBMT29XcHk5TG15T3c1dnVVZGhfLUNfdUxPc1ZTRGVsLVp1SzJERjNlZkdoOFFRRlpPYXlxb0owQ19oWQ?oc=5)
-
----
-
-### [冷氣團來了！醫揭「上衣穿超多」沒有用 1舉動心梗風險降18% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
 
 ---
 

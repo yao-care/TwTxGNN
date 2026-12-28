@@ -185,6 +185,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [討論牆 | 懷孕28周發生「嚴重子癲前症」 高醫妊娠高血壓團隊助攻順產 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE54UlhyQnlwX3l0d0g0VWNZX0txeEltdU05R2Vkcld0bTl4UmlFVGhvaXlpelpLdVFUTUszbm1FbnBIVTFfdW9CS3VwT0lzRXkwVWpSWUYtYkFnTVM3OXhldk5vNHpFTVFreGNmb1lPWFdxbGdyVWltWQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">嚴重子癲前症</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE54UlhyQnlwX3l0d0g0VWNZX0txeEltdU05R2Vkcld0bTl4UmlFVGhvaXlpelpLdVFUTUszbm1FbnBIVTFfdW9CS3VwT0lzRXkwVWpSWUYtYkFnTVM3OXhldk5vNHpFTVFreGNmb1lPWFdxbGdyVWltWQ?oc=5)
+
+---
+
 ### [食品著色劑吃多 高血壓風險增39%！法國11萬人研究揭心臟風險 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE1hTTg1RlZCczlZMkp1WDNpN1ZDRnRNSHN6MGJDSUtQVTkycGRSc0hGVVc2NzFDclBNaTZmWHVmRmtJYmFsR2RMaHEtMEM1UWRuRnpNVjNpbmlISVVyNUgzSXpJRldUY012azFzMXU1SmRGZFpvMnZR?oc=5)
 
 2026-12-20 <span class="news-indication-tag">高血壓</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「掉髮」→ 原適應症</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Da1FtTF84ZERvLThYSE9jelkxdzJ3QlFWemdib016OVhyWGlXUXRKNjhybENTVVUyRHQ0LW1oNVY5djRXbVUtZmNlaTlFQQ?oc=5)
-
----
-
-### [Stifel看好Alaunos Therapeutics Inc肺動脈高壓管線潛力，給予買入評級 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTFBER1c5ZDZaMWdiT0VDa3dvOWFBd2Y1cTE4V0VwOFU4ZF9JWDBLWnBJVklTdUJaSjVaWDZDTHAtY3czRlB1SVF0Nl94d2pQTWpNZkY4bkpVV1RtblV4UnVCemt0Mk1FOXdPQlI1ZlVRc3Y1Mk1N?oc=5)
-
-2026-12-02 <span class="news-indication-tag">肺動脈高壓</span>
-
-<span class="news-basis">對應：「肺動脈高壓」→ 預測適應症「肺動脈高壓 (pulmonary arterial hypertension)」（L5）</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTFBER1c5ZDZaMWdiT0VDa3dvOWFBd2Y1cTE4V0VwOFU4ZF9JWDBLWnBJVklTdUJaSjVaWDZDTHAtY3czRlB1SVF0Nl94d2pQTWpNZkY4bkpVV1RtblV4UnVCemt0Mk1FOXdPQlI1ZlVRc3Y1Mk1N?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "圓形禿 (alopecia areata) 的相關健康新聞報導。23 則新聞、5 個相關藥物。"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 圓形禿 (alopecia areata) 相關新聞
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-27
 
 ## 相關新聞（23 則）
 
-### [頭皮突然出現圓形禿斑別只怪壓力！免疫系統恐攻擊毛囊 眉毛、睫毛掉落也須留意 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
+### [頭皮突然出現圓形禿斑別只怪壓力！免疫系統恐攻擊毛囊眉毛、睫毛掉落也須留意- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
 
 2026-12-24
 

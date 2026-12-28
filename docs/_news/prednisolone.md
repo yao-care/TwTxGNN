@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone 的相關健康新聞報導。原適應症：風濕性疾患、支氣管氣喘、腎炎症候群、過敏性皮膚疾患。預測適應症 9 個。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Prednisolone 相關新聞
@@ -94,6 +94,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [頭皮突然出現圓形禿斑別只怪壓力！免疫系統恐攻擊毛囊眉毛、睫毛掉落也須留意- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">圓形禿</span>
+
+<span class="news-basis">對應：「圓形禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
+
+---
+
 ### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
 
 2026-12-24 <span class="news-indication-tag">關節炎</span>
@@ -121,16 +131,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [民視財經網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Nk5nbHhDRkpzSjlPWTZvd0pkX0RDTDJqaHBRRW1ETDFKT01CM3pKTkUzVm5IMXVvLUIxREdHQklpcy1QSUNVRVVsTVlhTEFCbm9GSG9Pck83bFlKb3djaUNHZFhuUQ?oc=5)
-
----
-
-### [頭皮突然出現圓形禿斑別只怪壓力！免疫系統恐攻擊毛囊 眉毛、睫毛掉落也須留意 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
-
-2026-12-24 <span class="news-indication-tag">圓形禿</span>
-
-<span class="news-basis">對應：「圓形禿」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1lPQU94OGkyWHJDSEhrZS1mbnk2ZE1HeEgzQ1NlQ1FYRWY3X1B2SThwSHQ2SzV3OXJIVndEWWVSMmVvNGpoZUtHYzBXSnJvd2Uwb1lhMFVaRHVva2hOVlBoS08yM1N2RWlIazNTdFNGd2RzenM5RDQtUG5pY21ZNEZDaGlOZ3lF?oc=5)
 
 ---
 

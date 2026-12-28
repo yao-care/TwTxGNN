@@ -3,7 +3,7 @@ layout: default
 title: "痛風 (gout) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "痛風 (gout) 的相關健康新聞報導。27 則新聞、13 個相關藥物。"
+description: "痛風 (gout) 的相關健康新聞報導。26 則新聞、13 個相關藥物。"
 permalink: /news/gout/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="痛風 (gout) 有什麼相關新聞？">
-<strong>痛風 (gout)</strong> 目前有 <strong>27 則</strong>相關新聞報導，13 個相關藥物。
+<strong>痛風 (gout)</strong> 目前有 <strong>26 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（26 則）
 
 ### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽 飲酒、濃肉湯恐增加風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
@@ -256,14 +256,6 @@ last_modified_at: 2026-12-28
 2026-11-28
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ScV9aX0dhMl9ac0Joc3hJb2VXWC1FWGFpTVM2Z3k2YlFvdERWWlYyVk5TVWFrdTFsRXMycUpHaHFFUzJTVDc0U2RmbmdlVUJMRnVrT0lxcWZTU1J2dnZnLUx3UkM?oc=5)
-
----
-
-### [週末炸雞聯名「痛風老饕」推2新品　爆量鮭魚卵炸雞回歸](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VTkRMWFU4VmUxSWo1SjdDbWo5WElnNEF3eWZkcUpXMXB2SGJQYXl6dWswQ2VQRV94R0ZpY0JYcy1XRXpKQzVNcHQwY1l2cGFqNVVJMWxYWkFDZWVvNUHSAUtBVV95cUxOYjh3WEVLbFRTREw0UnZSN0IydHNQcmtNSVVNOUhsek92Yk1NWFRsVDB5c3pjU2xxNUduNUZxWXg0MXd5SFlWbkFoc3M?oc=5)
-
-2026-11-28
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VTkRMWFU4VmUxSWo1SjdDbWo5WElnNEF3eWZkcUpXMXB2SGJQYXl6dWswQ2VQRV94R0ZpY0JYcy1XRXpKQzVNcHQwY1l2cGFqNVVJMWxYWkFDZWVvNUHSAUtBVV95cUxOYjh3WEVLbFRTREw0UnZSN0IydHNQcmtNSVVNOUhsek92Yk1NWFRsVDB5c3pjU2xxNUduNUZxWXg0MXd5SFlWbkFoc3M?oc=5)
 
 ---
 

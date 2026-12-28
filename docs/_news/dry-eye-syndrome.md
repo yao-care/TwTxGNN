@@ -3,9 +3,9 @@ layout: default
 title: "乾眼症 (dry eye syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乾眼症 (dry eye syndrome) 的相關健康新聞報導。23 則新聞、3 個相關藥物。"
+description: "乾眼症 (dry eye syndrome) 的相關健康新聞報導。22 則新聞、3 個相關藥物。"
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 乾眼症 (dry eye syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="乾眼症 (dry eye syndrome) 有什麼相關新聞？">
-<strong>乾眼症 (dry eye syndrome)</strong> 目前有 <strong>23 則</strong>相關新聞報導，3 個相關藥物。
+<strong>乾眼症 (dry eye syndrome)</strong> 目前有 <strong>22 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（22 則）
 
 ### [英國近200隻狗疑吃鮮食罹乾眼症 獸醫眼科醫學會展開調查 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPSFZKYnFsZENKd0ZWdUNuUTRtTzFrUzg1ckdHcFB6SWFyME1sR215WlNxU2lRMGJ1Rzd2Q3JLeEFwRGVKZlpQWHYzVW9zdF9LVmhvSmZHV2t6QS1UVmlKZU1WQ0FrbURPcGhhVDRSZ1I4b0VsRVhpZG5tZlI0X25jVDgyUEx3eHZ3RlFxc0lTUW8zM19mY2JsNjdobGt5OWdkM3FZazVRTzBGTmU5QUQ3SjJwX3F3SlBjUlZTbE12ZDNtNHpCOVRYNWVaU19HWHhrMkhOUFMyb3VkY0FGN1dvWURhekh2dHd0T21pNWx2c2tOaVRwbnN0X3ZhUjB2UFpYSFpiRUcwbDVLSzBZOTdxNDFjWHNZRVJ3TEdubGt2OWw5YWJZQUlaWFU0eFdrZjJ4RkEySXBQTUFLQU9GVi1TZm5PODd5aWo3Mm43SzlySmxaT1cwR05aZU1lRXVzWFZqLVc0UEFWVTJFSW55?oc=5)
 
@@ -208,14 +208,6 @@ last_modified_at: 2026-12-27
 2026-11-29
 
 來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhDaVV1WGZlODBwd2ZIa3pGNUdRdXVXS1J4WkVTVVZ5a0hBZXk3eXBBbmh5MXlHMXQ2aWk1SEJFV2xaN1BFSmxpMzM5VWhfMDQ1cXVmMEFWeXdiQ24xY09xWE1SNWtyMzdLVS1MVEl6Sl9ZYWFsaDhYRWpTWTlxTTNzWUszekZQUVpIbjhjal85ck0?oc=5)
-
----
-
-### [討論牆 | 冬天眼睛乾澀刺痛是乾眼症嗎？常見原因與居家照護重點 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ramkwa2p3RjUwZ2JndXJwQlphSEFSbF9MMXpXTDRoU2t3TzBuMXhjTGM0VjM3Vk8tdEM2RzhWZWxVWFpiNVVKMnNBYjJqaGpJaUZiS1ZVMXBjekpBUFd6RHJ2Vmw?oc=5)
-
-2026-11-28
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ramkwa2p3RjUwZ2JndXJwQlphSEFSbF9MMXpXTDRoU2t3TzBuMXhjTGM0VjM3Vk8tdEM2RzhWZWxVWFpiNVVKMnNBYjJqaGpJaUZiS1ZVMXBjekpBUFd6RHJ2Vmw?oc=5)
 
 ---
 

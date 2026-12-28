@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "血癌 (myeloid leukemia) 相關新聞"
+title: "白血病 (myeloid leukemia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "血癌 (myeloid leukemia) 的相關健康新聞報導。50 則新聞、13 個相關藥物。"
+description: "白血病 (myeloid leukemia) 的相關健康新聞報導。50 則新聞、13 個相關藥物。"
 permalink: /news/myeloid-leukemia/
 last_modified_at: 2026-12-28
 ---
 
-# 血癌 (myeloid leukemia) 相關新聞
+# 白血病 (myeloid leukemia) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="血癌 (myeloid leukemia) 有什麼相關新聞？">
-<strong>血癌 (myeloid leukemia)</strong> 目前有 <strong>50 則</strong>相關新聞報導，13 個相關藥物。
+<p class="key-answer" data-question="白血病 (myeloid leukemia) 有什麼相關新聞？">
+<strong>白血病 (myeloid leukemia)</strong> 目前有 <strong>50 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「血癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「白血病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -50,6 +50,14 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [健保再擴大多項藥品給付 強化癌症及慢性病治療照護](https://www.mohw.gov.tw/cp-16-88896-1.html)
+
+2026-12-28
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88896-1.html)
+
+---
 
 ### [前空姐17歲患血癌 遇甩髮、失禁怕難再跳舞 淚崩揭抗病低潮 附血癌8大潛在風險](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPT1A3dDdWWlY2WHNmR0haMU1DcVZMZERYcEJQcnpCTXItdi1HSWtJbWVCNlZyVHAxOXRVVmRWZDgzN2hvX0w4NXZMcEN0Z1QzMEVZOHlfNnQweFp4NGRYcng0a2h5ZGVUU01qRmJSY3FwNWpaaDZnd3lNV1Rjc3pmWllpdHlKR05YTkdHTk5qbjh4dUtCb0NBYlVuaGF4cmdCTFZIbG1Ub1h3c2lGNW1GeEtEUWx3TUI4bzFaTmt6b3NUSWJqX2tWajR1WVItdzdLeXZlbWh5ZHZrWHE3TzZ4eWFPc3FNeFJaNlVFejVBS2psZzFmYmtETXlEd1R5UEJVdUV0NlZoemtGVUdabDJuclo1am1qNzhQTEJQREFfb1UyNkNpX0ozX1FBaGhENWlsaHVzcXhwdGFwVUp3NEktTXRBWmZ5OHk3eDVySzJjZ0Fod3hIM0l0dVNZWXEzMHBHN1ViUmUxWE9CY2p5NTdoaFV5aFBqU0wtbHRCM1VQV250UzJHTmZtaEVUcFlaSmRTY0ItRUtabVlIc29UcFRrMUtnTXhYbmRGbXVWZDdfZEE5dXktN1dNLUVTWTFJM0FscEpfLXEwR0hkUHV5TWtkbThkMWRMX0RwcVpBUWhwcFZ2YWZZc1ZER19zTGlVZ2I40gGSAUFVX3lxTE5zaDgtMS1VSVBKY204bkxzZXJ1WDRzYTRiNDdid0tiTGdFckVPNElWdW1UYjZIV0hIalgyYVo2aWZFMXo2SkV2dktWTTRIMkpXU2xlZF9oajJoNE83YUZja2t5S0JfcU43NGd0NzNFMXZtQXZkaEluTk4wRTliSHY1T1M0UEdUN3BVdXN0VHlWcW9B?oc=5)
 
@@ -440,14 +448,6 @@ last_modified_at: 2026-12-28
 2026-12-15
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNelNlRWtVUEU2OHh4VjdOdTB2X0FXcEU1bGExMHVYaDRoN0t5NkVWLWQ4Z0djRmFFYWJ0X3hYMExfUDd1aEpxSWR1dmYyRWt4M0lqckp4NzZvei1NY0NIV2xuY0IybHhvTk04ZGhTcDA1OXZUNGRmczJ1dnA2M0FZSExQS2NQTXdMcldqQnR2SW40dzJMQWJqLVRNdFJVVmE1RTJGNTVfLVNjMU1nNFYxR0ZSOUtfckpKSnRNWU8ybHlRUWcyNDF4amRvM3N3WkJTQWxKV2NBWnpILW1Wc1ZfdjR4ZnhwSGZNUDJCekVILWlidlNlNDJUY3Zlay1zSGFJM0pnQnpaaHZUcU1nUzloaEEwZ3JGeFF3NDdfODdGNnhKR2pPd29GQXFkeGpxVHZSMlNhWW5NOGpFTkxTYVlHUktRRXJ4dmRZLXhDRWNiSnk?oc=5)
-
----
-
-### [慢淋白血病雙標靶試驗出爐 全口服組合兩年緩解率破九成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQaXFraUpVZ254MUUtZVd5TTA5MTNtMGpMMnJfUVliZjJEdDlFdk9vOGc0ajBTM0xDeF9YVXh6Q0ZTY1RjQjZWQVY1azFwUFRjWEtOQW1mZmF3X29VVTdaOWRmSk1QMGc3MkUwSmEtb3NRd0pSWkl0cDFRRGwxOUtXREdOMDFkX3hYM1lyYjNDbzhFOXhGZktTdnFmUVpfZnZnejFQbzFQZkZvRlJCQTFEdHRQM3hZM2ZsSFV6WnFPVEp5SDFwOVd1cmduZWlJNnZFblJtVnRmVlk5UjhBTDBBM1dRZjF3Zy1JaTlLVWdjbk8yU2ljRENYckg1aVdUS2luRkxFRTdsN2JkX2lJVV9KN2hFQ2pCWlRMLWtSQ1ctTGdJd29DQ2J6XzJablpGVENiOEYtV1k3NnZaYTdSalU3aVlEcXpqb3lscjdNV0xZMFdpaW1jSURCbDJrbUNScVMwWk1SZlFaUGNjTjh2WUphLTJtdTY?oc=5)
-
-2026-12-15
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQaXFraUpVZ254MUUtZVd5TTA5MTNtMGpMMnJfUVliZjJEdDlFdk9vOGc0ajBTM0xDeF9YVXh6Q0ZTY1RjQjZWQVY1azFwUFRjWEtOQW1mZmF3X29VVTdaOWRmSk1QMGc3MkUwSmEtb3NRd0pSWkl0cDFRRGwxOUtXREdOMDFkX3hYM1lyYjNDbzhFOXhGZktTdnFmUVpfZnZnejFQbzFQZkZvRlJCQTFEdHRQM3hZM2ZsSFV6WnFPVEp5SDFwOVd1cmduZWlJNnZFblJtVnRmVlk5UjhBTDBBM1dRZjF3Zy1JaTlLVWdjbk8yU2ljRENYckg1aVdUS2luRkxFRTdsN2JkX2lJVV9KN2hFQ2pCWlRMLWtSQ1ctTGdJd29DQ2J6XzJablpGVENiOEYtV1k3NnZaYTdSalU3aVlEcXpqb3lscjdNV0xZMFdpaW1jSURCbDJrbUNScVMwWk1SZlFaUGNjTjh2WUphLTJtdTY?oc=5)
 
 ---
 

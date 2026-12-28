@@ -43,6 +43,36 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
+### [長鴻BL 漫畫《長晴鯨歌》《為失眠的夜點上玫瑰香氛》推出作品聯名香氛- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ndlRiUEhJVTlDd1JQaGpJMUZLS3VINWxaN3JCNVl2dzNVT1k1eWlrZldpaXgyVkp4bFN6UXRPNXowMHNSWHpJMlFKd0ZjN2lsUnZWTGJOMU0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ndlRiUEhJVTlDd1JQaGpJMUZLS3VINWxaN3JCNVl2dzNVT1k1eWlrZldpaXgyVkp4bFN6UXRPNXowMHNSWHpJMlFKd0ZjN2lsUnZWTGJOMU0?oc=5) · [GNN 新聞網](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ubll2YkNLdzg5bGJRZUV0U0d6VXRXUmt4X3RLWVlUOTVGZG5tUDNLT0doZmJzdUMwMFBZSTRTVHJxd0dGM1RSa0FiNUwxWi1xM3h1d0dFeWk?oc=5)
+
+---
+
+### [陳卓賢｜MIRROR陳卓賢自爆顱內壓過高 每日頭痛嘔吐失眠 1窩心原因開騷尾場才曝病情](https://news.google.com/rss/articles/CBMiiwRBVV95cUxQdm15cGdscGZ5M19Fbnpsa1JueXl0SE4waHVUWlFZS1gyRWZmR0ZVVFZQOEFsQkk5SnN1X1EzM1U3MWREcUtyRkhSbXl5T1M3d2F1Tk90czhGbzBQYUthdDJvUklvR3paaFFvOTJkS3JrS25wdkpzdDJXWGZJaVNrS3F6MU1rb0xYX1BFc1lORW5oanN5bk56Y0tpakdJMjllU0VRbFoxRXV2bjNJaGplcEVhSzYtUmN1WEpwWTlmTnQ4ZmpLajV5bmV2NTcyR21VWkpzT2Z1S0Z6eTNTRS10UXk5LXp5MF9Na2dtRkZOaTZabW9CdEJhZmtHc19PeTh1dFlzZ3VOWEUxVXJfVGg0MzdlcFRJQWFMdHI0NGNHeXB4U3pnMUJCZUhvNzV5TF9QbXZ5NFZQWG5IZk16bXVCVnVnNkNsRVBSNkdqTlVjcmhJNUFadW90bkQ2RkVfQVhWY2J4MnVOOU9GZkl0aDdpNnozSnlUaXMxRXJvU2JHRDN3eWU1Sk85cEVFeVdyUUlfTU1vY3VjenBWVXhkVEFEYk5WVm42dmQ4cDB2UWJUX0VKam9TY2NpazFhNVEzYy1FODR4RGROWXJubjE2MzJJVlNieVZ1eE9neElKNmlSZVp3QVFvckVRSGFYV1RGZ1R3MVVKU3ZsRlVwbnVqM3lndFRfb05Tc29tai04?oc=5)
+
+2026-12-28 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiiwRBVV95cUxQdm15cGdscGZ5M19Fbnpsa1JueXl0SE4waHVUWlFZS1gyRWZmR0ZVVFZQOEFsQkk5SnN1X1EzM1U3MWREcUtyRkhSbXl5T1M3d2F1Tk90czhGbzBQYUthdDJvUklvR3paaFFvOTJkS3JrS25wdkpzdDJXWGZJaVNrS3F6MU1rb0xYX1BFc1lORW5oanN5bk56Y0tpakdJMjllU0VRbFoxRXV2bjNJaGplcEVhSzYtUmN1WEpwWTlmTnQ4ZmpLajV5bmV2NTcyR21VWkpzT2Z1S0Z6eTNTRS10UXk5LXp5MF9Na2dtRkZOaTZabW9CdEJhZmtHc19PeTh1dFlzZ3VOWEUxVXJfVGg0MzdlcFRJQWFMdHI0NGNHeXB4U3pnMUJCZUhvNzV5TF9QbXZ5NFZQWG5IZk16bXVCVnVnNkNsRVBSNkdqTlVjcmhJNUFadW90bkQ2RkVfQVhWY2J4MnVOOU9GZkl0aDdpNnozSnlUaXMxRXJvU2JHRDN3eWU1Sk85cEVFeVdyUUlfTU1vY3VjenBWVXhkVEFEYk5WVm42dmQ4cDB2UWJUX0VKam9TY2NpazFhNVEzYy1FODR4RGROWXJubjE2MzJJVlNieVZ1eE9neElKNmlSZVp3QVFvckVRSGFYV1RGZ1R3MVVKU3ZsRlVwbnVqM3lndFRfb05Tc29tai04?oc=5)
+
+---
+
+### [冬藏養生非進補 中醫籲「藏神」解決冬季失眠困擾](https://news.google.com/rss/articles/CBMiZEFVX3lxTE53VW00ejZJQ2JCdTRZcjJMZDhTT0d6QlVFM25mSnRUNHJwM015M1gyY1ByV0hsQnYyc1dYdUY1OWdUaGpwX3lvcURnY21VT0psOTFJQkZzSmxqM0FxRDdFczBEYkE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE53VW00ejZJQ2JCdTRZcjJMZDhTT0d6QlVFM25mSnRUNHJwM015M1gyY1ByV0hsQnYyc1dYdUY1OWdUaGpwX3lvcURnY21VT0psOTFJQkZzSmxqM0FxRDdFczBEYkE?oc=5)
+
+---
+
 ### [討論牆 | 買美股套牢失眠好痛苦！醫教「強迫大腦關機」入睡法 3招讓身體進入休息狀態 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aMDNRMmc3UmotLVF3cjhHbjBxM1BZNVY0SGtyRmxLLWNjTDlIV2JfQTVfbExaOWxzR2xjeF95OWRMNWpSdmdLdHMzcHB3VEZMYVFGc3VsandvVk03UUFoX1JaVkg?oc=5)
 
 2026-12-27 <span class="news-indication-tag">失眠</span>
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [優活健康網](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPcE44el9IVjdTRmFEWU10MkR0YVo1Mm9OVmdiMG5WblFqMkt5QXFmaTdyZ3k3bk56cjM2cGdVLVZ2MklvM0dhbnhkc1Z6dGc?oc=5)
-
----
-
-### [羅智強憂心大家土城相見 黃敬平：藍委焦慮非毫無原因](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNR2p0d0pfbk9WWXNDalJOVmxTZzBvMnhnbEVxeTBsQWgwdXpyRUJ3WE5WSkttejM5UGhOU2k2OU1yeWRiRzRNV210OEhQdDZ3YjRxMEhhckltVEJZSkg0Mm1mVy03LUhLX0VTUmtUODUxMUZZRWxyYzFpMXlJclJKaExHUnhvYjh1TTA0YkcteHQ1RGhZMFN0ekNVUkxsbF9iNlB4YmlLV1dKV2NEa2k2UnlGQ3REMjBvQkVRRlY1cDUwWmRNdDJqY0lsRmNHUFd0UlhPWUUtUjlmMlUzUGFoWXphYVhTM1BacmV0SUcyaFp2NV80Y29ZUUs0N3BvSEgzczBOMUQ2NHk0ZWZxY242NnlFZUI0c3kwTzdlbVFLRFU2dTdoRzhncERtN2Y2RjRmeVRabUN3UTR6SGJqUElSOXJHZHNqWWtDSXlYdlJWdHFKbmdGaE1EM3QtSWNpTFdyeUZfQV9wWmZ6dw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNR2p0d0pfbk9WWXNDalJOVmxTZzBvMnhnbEVxeTBsQWgwdXpyRUJ3WE5WSkttejM5UGhOU2k2OU1yeWRiRzRNV210OEhQdDZ3YjRxMEhhckltVEJZSkg0Mm1mVy03LUhLX0VTUmtUODUxMUZZRWxyYzFpMXlJclJKaExHUnhvYjh1TTA0YkcteHQ1RGhZMFN0ekNVUkxsbF9iNlB4YmlLV1dKV2NEa2k2UnlGQ3REMjBvQkVRRlY1cDUwWmRNdDJqY0lsRmNHUFd0UlhPWUUtUjlmMlUzUGFoWXphYVhTM1BacmV0SUcyaFp2NV80Y29ZUUs0N3BvSEgzczBOMUQ2NHk0ZWZxY242NnlFZUI0c3kwTzdlbVFLRFU2dTdoRzhncERtN2Y2RjRmeVRabUN3UTR6SGJqUElSOXJHZHNqWWtDSXlYdlJWdHFKbmdGaE1EM3QtSWNpTFdyeUZfQV9wWmZ6dw?oc=5)
-
----
-
-### [【即時新聞】全球網路攻擊頻傳引發資安焦慮，CrowdStrike(CRWD)大漲逾4%-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkpxTjFVTTY2dVNJNk8xajNnNWIzLTh2cTQ3VE0xS2hTc0VMSUVLMDQ3bWZOS3Q1aXBBc2xkVENJN1lVS25JeTc0VXg0MDMwUHR3YUxRdFlJMUp4OWRKOUxKLTFBdXAzb2Zqd1gtemJienNBSjNHRkxHUE9KdEJFV2pEUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkpxTjFVTTY2dVNJNk8xajNnNWIzLTh2cTQ3VE0xS2hTc0VMSUVLMDQ3bWZOS3Q1aXBBc2xkVENJN1lVS25JeTc0VXg0MDMwUHR3YUxRdFlJMUp4OWRKOUxKLTFBdXAzb2Zqd1gtemJienNBSjNHRkxHUE9KdEJFV2pEUQ?oc=5)
-
----
-
-### [80後死亡超千萬？大陸網路的年齡焦慮](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvNzd4VDFSVU8tX19IUGlKYk5EVU9CakZ4ZjF2eDNGWjFyZjlwZXVIcEVtSy0xVUp0T3VCR1NrUlpOVmhiRG1YNUJJTGh4ZDZ3b0RFSlZWZjRramFWMjlRcFBqTlJtTHV1UjNhVGt3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBvNzd4VDFSVU8tX19IUGlKYk5EVU9CakZ4ZjF2eDNGWjFyZjlwZXVIcEVtSy0xVUp0T3VCR1NrUlpOVmhiRG1YNUJJTGh4ZDZ3b0RFSlZWZjRramFWMjlRcFBqTlJtTHV1UjNhVGt3?oc=5)
 
 ---
 

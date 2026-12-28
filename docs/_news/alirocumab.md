@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Alirocumab 的相關健康新聞報導。原適應症：預防心血管事件：已確診心血管疾病的成年病人，降低心肌梗塞、中風及需住院治療的不穩定心絞痛之風險（另含...。預測適應症 10 個。"
 permalink: /news/alirocumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Alirocumab 相關新聞
@@ -375,6 +375,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [北市救護車串接AI系統 15秒揪心梗](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFcFdDUzVTYnBkdjFlUnJ1a3ExWWZXZjRxakNjMFNCUTFEZjkxdEh1MVJUVGNoSmlFcDB0b1c0OXR2U2JjY0dSdllpRTJHTzJFUUE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFcFdDUzVTYnBkdjFlUnJ1a3ExWWZXZjRxakNjMFNCUTFEZjkxdEh1MVJUVGNoSmlFcDB0b1c0OXR2U2JjY0dSdllpRTJHTzJFUUE?oc=5)
+
+---
+
 ### [《推動3年》高屏澎救護車心電圖判讀 搶救501人次心梗](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NVXU2UjZUWXRxeWtHOTNFTzNyNG9EaEpjMTdwUVZuVjJuOU1zYnFmN1JrU1EwSE1Oa2o0N1k3eWxtNDk1emRNZUd4QjFTcm9mZGJYVVJSMVRmaTTSAWBBVV95cUxNNjRIb0Z1RWw1a25qZjdyTjNKSGVEZUxVVy1JOE9aTDRWaW8yTzhFdU5NZmJ1RS1maTJCZFNvX01CcVMxXzNtUTVTMmI4VHFPY3lvMHhxSGF2TzdxMHNZODc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">心梗</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwZnQ3NFJSeHN6Y0pleXFSaHU4WlBEZDFKMzR0UUFTeklMd3hLQ1BaS0oxMEZNZkxLSm14SU1SZWJKRE45M2FiNGdZcWxDNGZ1YnJENE95T21pd9IBX0FVX3lxTE1DQ1pJOTBWMmVGR1ZWTTJMeHRrV1pTaHBBaG5NQkxZWGstdERtMjhzZkVmU3NMTU85VXY1VUdxNWhZdDIwaGlXRjMtUndCT0gxVUNRMFBXUU42aFM4Y3Yw?oc=5) · [經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE93U09Va2FIUERCeUFfeFVycF9XZ3I2QUZURVVjMkp5cnU2cnVJUDdYdnE4ZV9WTkxIR3F6Zi03cFFIZWFhRlFYLWR3dHlNUlpPWnQxYkREQzZ3WlnSAV9BVV95cUxNQ0NaSTkwVjJlRkdWVk0yTHh0a1daU2hwQWhuTUJMWVhrLXREbTI4c2ZFZlNzTE1POVV2NVVHcTVoWXQyMGhpV0YzLVJ3Qk9IMVVDUTBQV1FONmhTOGN2MA?oc=5) · [經濟日報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DQ1pJOTBWMmVGR1ZWTTJMeHRrV1pTaHBBaG5NQkxZWGstdERtMjhzZkVmU3NMTU85VXY1VUdxNWhZdDIwaGlXRjMtUndCT0gxVUNRMFBXUU42aFM4Y3Yw0gFfQVVfeXFMTUNDWkk5MFYyZUZHVlZNMkx4dGtXWlNocEFobk1CTFlYay10RG0yOHNmRWZTc0xNTzlVdjVVR3E1aFl0MjBoaVdGMy1Sd0JPSDFVQ1EwUFdRTjZoUzhjdjA?oc=5)
-
----
-
-### [討論牆 | 年底聚餐多恐誘發心梗！ 醫：胸悶、冒冷汗別當吃太飽 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkcjdzWl9qa0doTzUxN0FxT3dQbmwxZ01wbGppdzBrb014RXRPeFdPVmd1VFRLSDVzLW1GM1FZSDJ0OWRWb3BZTGtRVHl6S0RmUlpBMU91Z05RTWxMcFoxQTdoT2E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkcjdzWl9qa0doTzUxN0FxT3dQbmwxZ01wbGppdzBrb014RXRPeFdPVmd1VFRLSDVzLW1GM1FZSDJ0OWRWb3BZTGtRVHl6S0RmUlpBMU91Z05RTWxMcFoxQTdoT2E?oc=5)
 
 ---
 

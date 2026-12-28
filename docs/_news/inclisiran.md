@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Inclisiran 有什麼相關新聞？">
-<strong>Inclisiran</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Inclisiran</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（8 則）
 
 ### [男子一覺醒來四肢無力，急診查出低血鉀 醫師為何提醒別自行補鉀？](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wNGJJQW85MjFTM3YwWnVuMXZXZDloZUpJajJ2WUwzcmxPM2JiR2plOHRzN0VNY2JIa3VzRDFxc2dJM0hkcGl3UFF0TQ?oc=5)
 
@@ -121,16 +121,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「低血鉀」→ 預測適應症「鉀缺乏症 (potassium deficiency disease)」（L5）</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHNBYUZJOEVhdlBjMXhxOGhBR2FaYUd1QUgyeXFmS2hQcjg5Q2JERkhQbnI4MUZWRE9jOGZkSjhGRldYQWRQZnA1WE5IOHU2amFYcktCN0lNMi01WEZuVzBIM2Znb1VJclFDVWR3?oc=5)
-
----
-
-### [健康網》吃藥只喝一口水不夠！ 藥師：2地雷恐釀食道潰瘍](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Tb0Q4SzF5bGFoVUtBMkdDR1V3S1paNlhmUGpqeGpDV3J2YklMSlcwMzJsbEVwNHBjNHhGcER4QW4wZFd2YmxXcktiRjk5V3RxVWJmVTRhVmI0a052MGV5UzRYR2o?oc=5)
-
-2026-11-28 <span class="news-indication-tag">食道潰瘍</span>
-
-<span class="news-basis">對應：「食道潰瘍」→ 預測適應症「esophageal ulcer」（L5）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Tb0Q4SzF5bGFoVUtBMkdDR1V3S1paNlhmUGpqeGpDV3J2YklMSlcwMzJsbEVwNHBjNHhGcER4QW4wZFd2YmxXcktiRjk5V3RxVWJmVTRhVmI0a052MGV5UzRYR2o?oc=5)
 
 ---
 

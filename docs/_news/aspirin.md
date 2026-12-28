@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "aspirin 的相關健康新聞報導。原適應症：退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）; 退燒、止痛(緩解頭痛、牙痛...。預測適應症 7 個。"
 permalink: /news/aspirin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # aspirin 相關新聞
@@ -392,6 +392,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [北市救護車串接AI系統 15秒揪心梗](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFcFdDUzVTYnBkdjFlUnJ1a3ExWWZXZjRxakNjMFNCUTFEZjkxdEh1MVJUVGNoSmlFcDB0b1c0OXR2U2JjY0dSdllpRTJHTzJFUUE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">心梗</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFcFdDUzVTYnBkdjFlUnJ1a3ExWWZXZjRxakNjMFNCUTFEZjkxdEh1MVJUVGNoSmlFcDB0b1c0OXR2U2JjY0dSdllpRTJHTzJFUUE?oc=5)
+
+---
+
 ### [《推動3年》高屏澎救護車心電圖判讀 搶救501人次心梗](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NVXU2UjZUWXRxeWtHOTNFTzNyNG9EaEpjMTdwUVZuVjJuOU1zYnFmN1JrU1EwSE1Oa2o0N1k3eWxtNDk1emRNZUd4QjFTcm9mZGJYVVJSMVRmaTTSAWBBVV95cUxNNjRIb0Z1RWw1a25qZjdyTjNKSGVEZUxVVy1JOE9aTDRWaW8yTzhFdU5NZmJ1RS1maTJCZFNvX01CcVMxXzNtUTVTMmI4VHFPY3lvMHhxSGF2TzdxMHNZODc?oc=5)
 
 2026-12-23 <span class="news-indication-tag">心梗</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「神經痛」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOelN2NTdaOU5ZcWJnWEsyQWVVeW1oSlJIZ3UxOV9vTUlGVWpYZFphWUw0cDVFTVdadG00WWhvZHdSMFJjTnFJZmlUblNRTE5VQXlnN2lVZjg4WHVfZ3ZyOWxjRF85TWtFZFE1ZW1YTmR1aEpONTl2d0Q4ekE3VzZQWklBQndiVmpETExsRjFWUjhXX3BIQnVBb2lCZnJKRTByVUZBSEZ5Nmh2bHhESXFWTzMwb0t6LUotQ1pyYjVfVGRZTzVYdGxpc0h2RUo3ejhZaV91MVNxeVZBWlhhdzhBQkFZcWNvb2RQS0hicTIyeDJJWHdUcDhHdHY5TGhrWVlGWDU5ZGdTU3RrcGtUVWswNWhueVhQV19CY01MS1RfbjFkU0MzSG5iRnpIaG8zdnc5Vm5fVEhhcnc?oc=5)
-
----
-
-### [全台急凍長者注意！美心臟科醫師授護心5招 留意心肌梗塞警訊 | 國際焦點 | 國際](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWVkTjhZdENRcndwWS03cExwZFBBT2RvZUV6dWhXZnZLY20xUnA2aUxIY2tnNDFFUE9sQUVDRHdPZ1U0TnBMT29XcHk5TG15T3c1dnVVZGhfLUNfdUxPc1ZTRGVsLVp1SzJERjNlZkdoOFFRRlpPYXlxb0owQ19oWQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWVkTjhZdENRcndwWS03cExwZFBBT2RvZUV6dWhXZnZLY20xUnA2aUxIY2tnNDFFUE9sQUVDRHdPZ1U0TnBMT29XcHk5TG15T3c1dnVVZGhfLUNfdUxPc1ZTRGVsLVp1SzJERjNlZkdoOFFRRlpPYXlxb0owQ19oWQ?oc=5)
 
 ---
 

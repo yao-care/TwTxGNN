@@ -3,9 +3,9 @@ layout: default
 title: "腎癌 (clear cell renal carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。27 則新聞、6 個相關藥物。"
+description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。26 則新聞、6 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # 腎癌 (clear cell renal carcinoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>27 則</strong>相關新聞報導，6 個相關藥物。
+<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>26 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（26 則）
 
 ### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
 
@@ -249,14 +249,6 @@ last_modified_at: 2026-12-26
 2026-12-01
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EZ1lNX1RrRko0NmRQWmxUdzBTSzRrVXpCdGk5TGx4MzEtTF84QlpGN0lZMWlhX25OVlA3ZkE5N2tiTmlZTW56TnVSdVN1QXh60gFWQVVfeXFMTXZ2MFVNN1ZPZ05BUTFwTE9zMUdDLWV0ZVVFQm9LXzREeUdxVnhCb1hxdWE0OENKRlZXQ1BRcHBYeFVtX3lTLW5mSVg2Y3hQd3JwbnlobHc?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE5ZbDdkUjFESWhvbVljUEV0QmNsOXFRQlhSZmNVaWF0SVB1TlY2QU04czJ2WXV4dEdFNTdyM1hSNmNkTTRxZ2RLZ0ZRSUZCeXRFQ2g0YVFiRkhBWG9IX1BhbUV0TDE5cVNsQVZPanZheF96UdIBVkFVX3lxTE12djBVTTdWT2dOQVExcExPczFHQy1ldGVVRUJvS180RHlHcVZ4Qm9YcXVhNDhDSkZWV0NQUXBwWHhVbV95Uy1uZklYNmN4UHdycG55aGx3?oc=5)
-
----
-
-### [晚期腎癌口服新藥 腫瘤反應率22%](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWa2UybThBNnI2QW1kQk12VjhyWmlCX3d5ZF8yUXFXRTFFVFhfQ083T19KclFSNEdCS20yblBVc3l6b0c5Ty03TXowcmRLaHZ1aXc?oc=5)
-
-2026-11-28
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWa2UybThBNnI2QW1kQk12VjhyWmlCX3d5ZF8yUXFXRTFFVFhfQ083T19KclFSNEdCS20yblBVc3l6b0c5Ty03TXowcmRLaHZ1aXc?oc=5)
 
 ---
 

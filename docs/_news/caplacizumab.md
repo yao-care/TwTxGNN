@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Caplacizumab 有什麼相關新聞？">
-<strong>Caplacizumab</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Caplacizumab</strong> 目前有 <strong>14 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（14 則）
 
 ### [B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5peWpVQ1k4ZnhYREVzOW5XenBsTzIxdVNna3QxOU9ick9rSDFSUEJvVzgtU1dSQmFXOWxZT045YjJEQWxkcS03RFFn?oc=5)
 
@@ -181,16 +181,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKaW95WVpZMGVmN3pISVF4RzVOR2VkN2pxbnlwMG1RMVJ3dThaVEVaS2tlRllRbTBvTnBJUjZCQlBOV1h2NjhneU5MSUVFN19Ocjk5NUdJUmhwWkZnWkU5clhHenU?oc=5)
-
----
-
-### [印度放行兩款血友病新藥後期臨床試驗 諾和諾德與輝瑞搶攻市場](https://news.google.com/rss/articles/CBMisgNBVV95cUxNdDhNSk9naGg1Zm1vRXlwV3g0cjhlbTJwNHVSNTJpa3FLVDRHMkl2clJBR29kT19RVjZhUDVVRmJEM3ctcllRSFhKZnRpOUltamF5MDRrelg0d1dZUnFtVkt2dXhjZnpKVGlVa1FXT0Nyak5YdzhpRzJ0ZnJPM3R1UVNZbV9nNF9MRXZiZjVSeXMzdTFPQkhfaDk4RXZyN190ajhRVUNMZXNsdkUxVE5ac3ZqZWhRaVFzY0pKdGpsZ0VPM2FRZmUtQVc5TGxwWS1hamRreEtwWnVBa0UtajBZWXJsckIzYVc0WVU0RFlqQW05TXhJUzc4anJUUUhaTEhPSlZ3LVdqQlp2M0lrV01tTkJZTjZmQklYcEE3RWZHbWNXSUV1Qk9EMFFxZ3llcVpwYlMyWXZ1MU83OEpTektJd1JmSmFjZ3YtQndtWkdlbUR4aXpoTkx1Uk1pTDY1YXhCTUttZGdOYnhpcThDeUFSVjBMRFVoTUhBYWpZbmxlSTNLRFRkb0RyWS0wOU41LVlvbzlUTXhRZXBDb01xNlI2dEJIZDFOUTBGYk9tSU9JOUxJdw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">血友病</span>
-
-<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMisgNBVV95cUxNdDhNSk9naGg1Zm1vRXlwV3g0cjhlbTJwNHVSNTJpa3FLVDRHMkl2clJBR29kT19RVjZhUDVVRmJEM3ctcllRSFhKZnRpOUltamF5MDRrelg0d1dZUnFtVkt2dXhjZnpKVGlVa1FXT0Nyak5YdzhpRzJ0ZnJPM3R1UVNZbV9nNF9MRXZiZjVSeXMzdTFPQkhfaDk4RXZyN190ajhRVUNMZXNsdkUxVE5ac3ZqZWhRaVFzY0pKdGpsZ0VPM2FRZmUtQVc5TGxwWS1hamRreEtwWnVBa0UtajBZWXJsckIzYVc0WVU0RFlqQW05TXhJUzc4anJUUUhaTEhPSlZ3LVdqQlp2M0lrV01tTkJZTjZmQklYcEE3RWZHbWNXSUV1Qk9EMFFxZ3llcVpwYlMyWXZ1MU83OEpTektJd1JmSmFjZ3YtQndtWkdlbUR4aXpoTkx1Uk1pTDY1YXhCTUttZGdOYnhpcThDeUFSVjBMRFVoTUhBYWpZbmxlSTNLRFRkb0RyWS0wOU41LVlvbzlUTXhRZXBDb01xNlI2dEJIZDFOUTBGYk9tSU9JOUxJdw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "嘴破 (canker sore) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "嘴破 (canker sore) 的相關健康新聞報導。10 則新聞、1 個相關藥物。"
+description: "嘴破 (canker sore) 的相關健康新聞報導。17 則新聞、1 個相關藥物。"
 permalink: /news/canker-sore/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-28
 ---
 
 # 嘴破 (canker sore) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="嘴破 (canker sore) 有什麼相關新聞？">
-<strong>嘴破 (canker sore)</strong> 目前有 <strong>10 則</strong>相關新聞報導，1 個相關藥物。
+<strong>嘴破 (canker sore)</strong> 目前有 <strong>17 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,64 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（17 則）
+
+### [台中8旬翁不菸不酒嘴破半年未癒 就醫確診口腔癌|新創臺灣](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Pc0M2WU5MTlZzYnRJWlVfR0FLQmNNTVRQbmtFdDJ3RlMybnBRMVFoWi1mVC03bGtpZlZVbEpDV1V2LUp2dHllY3I1bw?oc=5)
+
+2026-12-27
+
+來源: [僑新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Pc0M2WU5MTlZzYnRJWlVfR0FLQmNNTVRQbmtFdDJ3RlMybnBRMVFoWi1mVC03bGtpZlZVbEpDV1V2LUp2dHllY3I1bw?oc=5)
+
+---
+
+### [討論牆 | 嘴破不會好？小心缺牙、假牙不合惹禍 恐增腦退化風險 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvVXdrWUxNdWdhakIwRy1rbUhBNktzZTBwbjcwOFlaankwb1lLRElLV3dSaFdnNlpkUXVZVGNMdDlXOVB2SUE1TV9Ec0NUaFZ1NFhOSWoyTzJka2cteEMxWDFhakQ?oc=5)
+
+2026-12-26
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvVXdrWUxNdWdhakIwRy1rbUhBNktzZTBwbjcwOFlaankwb1lLRElLV3dSaFdnNlpkUXVZVGNMdDlXOVB2SUE1TV9Ec0NUaFZ1NFhOSWoyTzJka2cteEMxWDFhakQ?oc=5)
+
+---
+
+### [嘴破不會好？小心缺牙、假牙不合惹禍 恐增腦退化風險](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOM3BPVEE1eHZXSlYxUWlwX2dOTWZLSHlDRC1DeU1mZ3c2RnI5M24tQVBXY2lNQnVUWFRVUXphQ3JlZW5HWW0wVHhhbmpCa1VOUWtFN1RSODBwSzJnUVprZjhDMVlfaUMzQVF4V093dlZ5TTFjSDJhMlduR2JOM1VKQVFqQkM0elNldFRMajZMQ3p5c251U0RPVUd2ZnVjcFAzMTV3ME9ERERGdElLa3NXR3lLdVhpZkZRb1ZwWHZTSnNSM2lVYmluNjA4NXhjMVhDNW9uS1prc3kyeUlBLXB4WHdLRDdHT0FtMkw2RDZ0cjlsYV9keHptbTRXelJJVll6dVdld0M1QzY2T09Jajl0NUVHMXpEXzc3YjE5MU5Tb1dNRVRBS0N5TkFyazgtYVJONEg4QjMza3UyVTVzOUMzM3B5Rm1jRDZFWjE4Q0Vad2otU0hnbll5VnpZUVlJVkU?oc=5)
+
+2026-12-26
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOM3BPVEE1eHZXSlYxUWlwX2dOTWZLSHlDRC1DeU1mZ3c2RnI5M24tQVBXY2lNQnVUWFRVUXphQ3JlZW5HWW0wVHhhbmpCa1VOUWtFN1RSODBwSzJnUVprZjhDMVlfaUMzQVF4V093dlZ5TTFjSDJhMlduR2JOM1VKQVFqQkM0elNldFRMajZMQ3p5c251U0RPVUd2ZnVjcFAzMTV3ME9ERERGdElLa3NXR3lLdVhpZkZRb1ZwWHZTSnNSM2lVYmluNjA4NXhjMVhDNW9uS1prc3kyeUlBLXB4WHdLRDdHT0FtMkw2RDZ0cjlsYV9keHptbTRXelJJVll6dVdld0M1QzY2T09Jajl0NUVHMXpEXzc3YjE5MU5Tb1dNRVRBS0N5TkFyazgtYVJONEg4QjMza3UyVTVzOUMzM3B5Rm1jRDZFWjE4Q0Vad2otU0hnbll5VnpZUVlJVkU?oc=5)
+
+---
+
+### [嘴破擦藥數週不好！竟是舊假牙導致 不處理恐增口腔癌風險](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZT3V1dW1GZy1WZHBwaW1RbEdCLURJZEJLNkhwMTE5clRLRnJ6ODFqU1ZkZVFGMzFCc0dFbHluMDJxVFBKMVdJbUsyeUFldV93?oc=5)
+
+2026-12-25
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZT3V1dW1GZy1WZHBwaW1RbEdCLURJZEJLNkhwMTE5clRLRnJ6ODFqU1ZkZVFGMzFCc0dFbHluMDJxVFBKMVdJbUsyeUFldV93?oc=5)
+
+---
+
+### [嘴破總好不了？醫示警忽略「2事」增失智、口腔癌風險](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPZkpmWmNfZTJHRTBXNlV6Ql9FNy0wOXpGYnhsbWVhcUtUc1JRQTN1dnhSSkFlNkw4YnVUU0ZWdWh4YWVqS3g2UmVXRmw?oc=5)
+
+2026-12-24
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPZkpmWmNfZTJHRTBXNlV6Ql9FNy0wOXpGYnhsbWVhcUtUc1JRQTN1dnhSSkFlNkw4YnVUU0ZWdWh4YWVqS3g2UmVXRmw?oc=5)
+
+---
+
+### [牙齒慢性摩擦別輕忽！8旬翁反覆嘴破、出血確診口腔癌，醫揭5大警訊與日常口腔照護3重點](https://news.google.com/rss/articles/CBMiakFVX3lxTE45RkJYWmE4UWktRGlnRVdWNVpXbWQwY1N6M3RibG5fdEtZSTFzd2ZLRHZ6NXYtTnJSTUstbEduTWxTcTlqWEV4SF82TldqTEYxLTdtM1lMSmFtQmdvbVpFX0xXUHN4a1JTa2c?oc=5)
+
+2026-12-24
+
+來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE45RkJYWmE4UWktRGlnRVdWNVpXbWQwY1N6M3RibG5fdEtZSTFzd2ZLRHZ6NXYtTnJSTUstbEduTWxTcTlqWEV4SF82TldqTEYxLTdtM1lMSmFtQmdvbVpFX0xXUHN4a1JTa2c?oc=5)
+
+---
+
+### [【台中男不抽菸「沒吃檳榔」嘴破半年就醫 竟是口腔癌末期】
+（#大表哥）](https://news.google.com/rss/articles/CBMiowNBVV95cUxNRkd4Y0R1WFE4YXoyMFhSeFo1LWdWNlo5NDBxa2JtVGs5Y0pJd0h2cDZSOVdvRnBTa21OLW1EQ3RWczJva3BNTk44czdoQjh4X3hZVHlxUTYzVHlHMDNNUGJkMDU0LVFwTmtSMlBNek1WZWlEbUxSeE9hTzA3bmlINXZfRWpGYXd4ZFhNRnRXNkhTQ2xVY3MxeHEzX1hxT0VPYnQ1STNONnlUYW9mMGNqSHZTQ01Kb1RpUVA5TXh0d1Z3UnUxNm5DRjZKdVlzSVFSYlRRcGEzU0NOUnFZRHVUWWd4Vnp1UG1CRzNKSGFnVzhBOTZmZDVQYnRRbU1pSWN0UXJoNTF4VjktemhmV2lBWWJHR3RrLW5sSjUzaExYRzJwMS15NG5uX2doRVY5ampHYVUzMm8yUWhTaEdJSzh5NjVyb0ZpSmNVMm1QODVlNkFCRVhmLWY4Z1lVNGQwRUhUQ2JYMGlsaVU3VDFxaWdSaVgtOUxqbVhSbXB0MzJQaWVURzViY2o0eU4xaGxMUmdwZUtPVk0zckdTNlNHamJ3dGpwZw?oc=5)
+
+2026-12-23
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMiowNBVV95cUxNRkd4Y0R1WFE4YXoyMFhSeFo1LWdWNlo5NDBxa2JtVGs5Y0pJd0h2cDZSOVdvRnBTa21OLW1EQ3RWczJva3BNTk44czdoQjh4X3hZVHlxUTYzVHlHMDNNUGJkMDU0LVFwTmtSMlBNek1WZWlEbUxSeE9hTzA3bmlINXZfRWpGYXd4ZFhNRnRXNkhTQ2xVY3MxeHEzX1hxT0VPYnQ1STNONnlUYW9mMGNqSHZTQ01Kb1RpUVA5TXh0d1Z3UnUxNm5DRjZKdVlzSVFSYlRRcGEzU0NOUnFZRHVUWWd4Vnp1UG1CRzNKSGFnVzhBOTZmZDVQYnRRbU1pSWN0UXJoNTF4VjktemhmV2lBWWJHR3RrLW5sSjUzaExYRzJwMS15NG5uX2doRVY5ampHYVUzMm8yUWhTaEdJSzh5NjVyb0ZpSmNVMm1QODVlNkFCRVhmLWY4Z1lVNGQwRUhUQ2JYMGlsaVU3VDFxaWdSaVgtOUxqbVhSbXB0MzJQaWVURzViY2o0eU4xaGxMUmdwZUtPVk0zckdTNlNHamJ3dGpwZw?oc=5)
+
+---
 
 ### [討論牆 | 為提神每天花500元嚼檳榔！65歲男嘴破拖3個月「爛到見骨」 醫列7大就醫警訊 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IZUNYTTNmZG1CTk5tVDhPdjNjVnZSM1VocVBRM0xkNzcwSUE4VGU4OVY2SVE5NEgweV9QSlhuS1AxaDdIY25BdERfWDlZMmVzcnh5Tmo2UHlHbjRlZ19xVllBdEI?oc=5)
 
