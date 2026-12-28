@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -87,6 +87,14 @@ last_modified_at: 2026-12-24
 2026-12-21
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
+
+---
+
+### [皮蛇好發季 抽痛伴感冒症狀勿輕忽 | 中華日報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyOFYtbFFDU25Ra3FuUzNaaXlyNElIemh5VmtLNmF0N2l5UHlPRzBuQ0JZdk54VG1mdVAtYTNmYk9nWVFlNHFDRlZwSkVmbmFtNld3MVVR?oc=5)
+
+2026-12-21
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyOFYtbFFDU25Ra3FuUzNaaXlyNElIemh5VmtLNmF0N2l5UHlPRzBuQ0JZdk54VG1mdVAtYTNmYk9nWVFlNHFDRlZwSkVmbmFtNld3MVVR?oc=5)
 
 ---
 
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-24
 2026-12-03
 
 來源: [Facebook](https://news.google.com/rss/articles/CBMiowNBVV95cUxPZlJBbXk3V2JXYXJmeFYxN0UyYXlUOGFLMHJYSWVJNThILW1CRmFGWVZVal83SEJPQjRQZDNKYVV5WmxDV3VVYVdlc2xSQS0yclo3Z3AzTFoxaWJla1hhZnFYREp6MDdSaGRuaEtJWFBPdVRxcmZ2dnlPUEpCdjdscktfc3lIRXpiWTZWWHc3Y1pGazV2TC0tUUkza2JkbkxjeTU1XzFxVzA5cXZLZjRUSkpJbjRKZjU1dkg1M1M5UUZLZHN0b2QtZTd5TkJCc0doX3h1WmlwakdWdGdCVjJOMXN1d2p3SkVKS3NxUEg3YUx1SWptTjZTZldlQ3BSU0k1NVJNU0JoaTY1SEt1NFlJTGFTdGx6WHRfYkFfYjlraWpDN0hhR2tLUEtydTRhblZJVk16SEZMalBWQWtBczU2VUltNF91d2wtR3pXVlVuSHBOMjQzLW9KNC1BcklSajd6Q2dnYWlwZlVrbFNLaUE0ZGNPR0pLZnRZTjR3enhsRXQwcG9FZEdZV1JsS3dvSnhaQ0JOT1NMeGc3N09obTRObjdhWQ?oc=5)
-
----
-
-### [感冒吃維生素C 效果有限 過量恐腹瀉](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXFNNm5pekd0MDNOaFU2OXg5d1dCTWtCZXRtRUJ3QUNMTV9GZ3JERHQ3bHlRci1qVHFkZTdjcU02em1rNVdoajV5VE5rZEVFbkJienBSRDhCem9DTmF5NnB1Q2VrSjQ0dUdNbVV6RmZJdnFwVzBiWVdscHJKR04xNGhxeVFvUExtNHdMeXdpSk56Q0RHTndkUi0yRmxBNGx4R09IbjZmd0tCOXVqSHNVTnNTY2k2WXFVRjdDbXN6endpY1UyMUtkdTBtdFk3Yi1Ma0FFcmVjbzRLVDhCRWticU42bElGY1BXb3FzTDJFY3hYeXpJdWE4NW1hQjdwM2tsYWctSXZKOUowdE0?oc=5)
-
-2026-12-02
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORXFNNm5pekd0MDNOaFU2OXg5d1dCTWtCZXRtRUJ3QUNMTV9GZ3JERHQ3bHlRci1qVHFkZTdjcU02em1rNVdoajV5VE5rZEVFbkJienBSRDhCem9DTmF5NnB1Q2VrSjQ0dUdNbVV6RmZJdnFwVzBiWVdscHJKR04xNGhxeVFvUExtNHdMeXdpSk56Q0RHTndkUi0yRmxBNGx4R09IbjZmd0tCOXVqSHNVTnNTY2k2WXFVRjdDbXN6endpY1UyMUtkdTBtdFk3Yi1Ma0FFcmVjbzRLVDhCRWticU42bElGY1BXb3FzTDJFY3hYeXpJdWE4NW1hQjdwM2tsYWctSXZKOUowdE0?oc=5)
 
 ---
 

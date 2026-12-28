@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dorzolamide 的相關健康新聞報導。原適應症：碳酸酐脢抑制劑，用於高眼壓和開角型青光眼患者，以降低眼內壓; 高眼壓症，廣角性青光眼。; 高眼壓症、...。預測適應症 7 個。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dorzolamide 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（45 則）
+
+### [健康醫療網／董至成搶救掉髮找上機器人植髮幫忙| 專欄](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
+
+---
 
 ### [關燈滑手機恐誘發青光眼！56歲婦眼壓飆破60險失明](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TZ3BndE92NWtsSFo2U1VrU0p5bFZHZWhWWVd0ZDhnbmp1TXBqSmt3Um9ld1IxbExPay1tLWpnQzcxX3pwdnBQSy11OGo4STY0NEcw?oc=5)
 
@@ -349,16 +359,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「青光眼」→ 原適應症</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMilwNBVV95cUxPRS1saDFsOGp0SzhEWkdCQkVkS0pJZDU5NTdyeXAwcjIyS3Y4amE5dk9Ba0VRdklWY3V2R1dLQlNUeGt1ZXpIQUx2aTU4UTlnRWp5M0JjbHR0SnVVS01MOXN5dmZIYk8zWlVqYVVybnNYM2xqMWtXNFVyb0JleDkzVG5kUW9qMHE0cUlSd0U4Z19IdzV2RldRYmp5Tmh3TFlTSEVXdnJlc1h0NmhiQ2trTEFZT3RHUm80Wk9tbGZsYUsycXJ2dUR0S2FiSkpkT1pNSDNBc3hodnE3ZkZUaVN4bHhaRFJkcHNFX1dWSl9XaEVURTRWVmc0RzhKT1JEdWlmd2pxWmlJRzFEdnNoTlV4N0lESWV3YnV4OXpxbWxnRDc0SGlyTGVXdWRPVWZ4VXZUdnZ0QzR6R29jSDhWUXBZQlRTRnVwZXkyaDY3ZzVQb05CYno5TEFlSWZMV0hhQl8wSFFwMnNKcnZpaEgza25mbmI2WWZpWXIzUjJ2TEFhbHdldEpTR2lJYkU4bGdUT19wYjBhN0FJcw?oc=5)
-
----
-
-### [健康醫療網／董至成搶救掉髮找上機器人植髮幫忙| 專欄](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
 
 ---
 

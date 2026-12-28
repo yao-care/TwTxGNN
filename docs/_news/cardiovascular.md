@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "心血管 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # 心血管 (cardiovascular) 相關新聞
@@ -336,6 +336,14 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [超加工食品可能不只影響身體健康！加拿大研究發現幼兒吃太多恐與焦慮、過動有關 - 食力 foodNEXT](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByRWNsZnlMT01SemRBVzR2cl9yaDNpMVhBd2Z0eGFNd3NXM1FIRkRCMV9CLTVveXhrWl9mcjJVeHg0aW1Ea2ZqSWwzSDJSeGlfU3lyN2dSNS1MNmxaQm5PQnpVYng?oc=5)
+
+2026-12-21
+
+來源: [食力 foodNEXT](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByRWNsZnlMT01SemRBVzR2cl9yaDNpMVhBd2Z0eGFNd3NXM1FIRkRCMV9CLTVveXhrWl9mcjJVeHg0aW1Ea2ZqSWwzSDJSeGlfU3lyN2dSNS1MNmxaQm5PQnpVYng?oc=5)
+
+---
+
 ### [名醫自曝輕忽健檢警訊 南希·斯尼德曼險釀心血管重症 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZ05sUTR5R2MyZVY5ZXB5Z01TUUJUMFhLdDRrSHRXNk5BSUFYbHBlV3VnNUhEVDhBN0J4Zk9SczRzczFqaVhVdDlzR0o5NEpKd1ZFai1oRVRRMFpyT1BhcGc2YWExblYxaFVZS2ZCQWd5amticmtPY3FZRjlaam9zV05lMHAyZkNRQ0RoaVNQa2JfUll6aDhhUTBYX2FHX2NPR213RVNvVE50RkpxbmZnUFFkb3Y5LUV0Y3RmazllbTNlX0R2TkdVZ2NYenpPdVBveEpFd2EyNGVGOU1uVFcwejgxMEdvSTdwd1JWNDJoU1hBRm84anBEamZ5WmRXSkp5dURxU3pFWEVhVk1ZMnlmOGotTnVvbzVvd19VR1FFZ28xc3FGblN0cjZTRlhrSFJYMUl4Y2l2Z0NqN0poT0JMdmpjM3BVM21VUWwwOWNvbF9nRGoyaHNGdWIxSkM?oc=5)
 
 2026-12-21
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-26
 2026-12-18
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMitgNBVV95cUxPYVNmeTJHU2lDend5amxTSFJDN193TGRxRW9kTzQtaEV2N3VDb2c2R2VPcTZOZ1Vwbm1UOGRHaTlMZEdqcWZNTHVSbzJxcmFOSnVjSG5wcjhnVVdOaXNUTHpCSXNtM1c4ZzBDa3BlSEQwVXlIanNGU01pcXZ1My1YanZqNk12Sk05a0hpQ3FGMU5YZ0drLWhZdHdzSTY5c1dDNEZUQ2tvcFpHaW5vbmhldFhTSlNCRnhnOFpyVE93N2JlNzVuREdmU3ZVaTFSajE4dDJPUHh6d1N2MTUyQ0JkVjJOT2xFOVhjRmhhTU5WSkRNblRpOF92bzlkckItS29QWkxBZUk5TGdLSVJ0aFdteVNsR0lQb0Y5RVhSdGNGQnJCQ1FHbmdVRm9QVV9FLXRFc09QUnFuX3BPdDFmMm1jVkdYTURTWjFjc2swa1g0X0RsdFRpR3JPaElfYkpMNWg4dXdqYjM3X0p3SXZvRHNyQXVyUF90a3pzczdHby0yczRSNUIwLTBsbURkNUJzZXEtQWRlbWVJVzRKdlF1VG52QVR4aEFKTXpPVkJFbElFSGZOTGF1THc?oc=5)
-
----
-
-### [冬季運動、飲食都要顧 啟動健康護心行動](https://www.mohw.gov.tw/cp-16-88803-1.html)
-
-2026-12-18
-
-來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88803-1.html)
 
 ---
 

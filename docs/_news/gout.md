@@ -3,9 +3,9 @@ layout: default
 title: "痛風 (gout) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "痛風 (gout) 的相關健康新聞報導。25 則新聞、13 個相關藥物。"
+description: "痛風 (gout) 的相關健康新聞報導。27 則新聞、13 個相關藥物。"
 permalink: /news/gout/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 痛風 (gout) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="痛風 (gout) 有什麼相關新聞？">
-<strong>痛風 (gout)</strong> 目前有 <strong>25 則</strong>相關新聞報導，13 個相關藥物。
+<strong>痛風 (gout)</strong> 目前有 <strong>27 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,23 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（27 則）
+
+### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽 飲酒、濃肉湯恐增加風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
+
+2026-12-28
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
+
+---
+
+### [患痛風18年仍日飲半斤酒 廣州59 歲翁雙腳嚴重感染壞死須截肢](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNX3F2TndFZnptc2RTSVlnNGQ2NU5KSGxnY1pURENCNlZTYVhsNG5aZG1RRTdWVmdDTDEzc0YwYkJLZTM3clc2TFpwMmlKNzJ1MVRNRTdmc1kzX1ZhUmdla0ZxMjg4alhMUGpycEkyeUxYaTlqSUdxM0ZLZzhEaVRvNkJFdHVCQmg4NzhaVjYyX2RSdWN5YXZRN1hmLVllNS1ObEdOazFrMi1OTXh4WDg1bnJhc3RaWVh1LTRkTmZIVmpYUHRBd0ZuOFJxMFpUUURpUXhHTDZ3UFRUNmVwNnFWT1ZTenFlMUNXNnBUbjhzaFZ3MmVuYjRLRDExT1JiNjlmdm5ycVE3QkVtZGtya3A3VHEwVnJsQW5CblJtblIya3JidGhBX3hKSzFiYm11UHFHQmsyMmgzMjE2N003SjJfLVlYRndWZC1TcXFaWUFnbjZQSVpvLXd2X3c5TDhpZE90YW05a3NpWUQ?oc=5)
+
+2026-12-27
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNX3F2TndFZnptc2RTSVlnNGQ2NU5KSGxnY1pURENCNlZTYVhsNG5aZG1RRTdWVmdDTDEzc0YwYkJLZTM3clc2TFpwMmlKNzJ1MVRNRTdmc1kzX1ZhUmdla0ZxMjg4alhMUGpycEkyeUxYaTlqSUdxM0ZLZzhEaVRvNkJFdHVCQmg4NzhaVjYyX2RSdWN5YXZRN1hmLVllNS1ObEdOazFrMi1OTXh4WDg1bnJhc3RaWVh1LTRkTmZIVmpYUHRBd0ZuOFJxMFpUUURpUXhHTDZ3UFRUNmVwNnFWT1ZTenFlMUNXNnBUbjhzaFZ3MmVuYjRLRDExT1JiNjlmdm5ycVE3QkVtZGtya3A3VHEwVnJsQW5CblJtblIya3JidGhBX3hKSzFiYm11UHFHQmsyMmgzMjE2N003SjJfLVlYRndWZC1TcXFaWUFnbjZQSVpvLXd2X3c5TDhpZE90YW05a3NpWUQ?oc=5)
+
+---
 
 ### [少吃海鮮還不夠！醫師點名1飲品恐釀痛風 竟不是啤酒](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4MEFzcDFfazZaM05JLXJnbTJtaUtYSGZNSWY3Rzl4Vl95SG1VZ2hXY3RCem1NMmZWZGN0M2FHWGRFaVZhUmstSGNHdUI?oc=5)
 

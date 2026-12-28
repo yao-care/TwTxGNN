@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Gefitinib 的相關健康新聞報導。原適應症：具 EGFR-TK 突變之局部侵犯性或轉移性非小細胞肺癌（NSCLC）第一線治療；先前接受化學治療後...。預測適應症 9 個。"
 permalink: /news/gefitinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Gefitinib 相關新聞
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-26
 </div>
 
 ## 相關新聞（50 則）
+
+### [賽普勒斯肺癌十年暴增四成四 胸腔權威疾呼篩檢與免疫療法助延命 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxPcnBmdHMwLXN1dElxeXRRaWN4OGNHeF9ldVJwVGhJczlLdi0waGVpdFNac0s0MDA5RmRuaVdCdWpDMXlWejMyeHg3Z0xsQVBpYlY0V1lsRlNYb2NBWXEybmwyQWtaTDV6UE93S29lY2VUZ2tQN0QtMVZGZ1FWTnZYbjBqcWhMQ3pzS0VRamVTMEQtZUVrdkw3YzNWZzhfOHZoSzk2UzZtaU1PcVFvdnpYeUpHV2E0eEdRTDdva0xVTDlXckxBX3RPZkQzcVBLY1EwTnFiRmZCMXFEQk5ZTEdwZVg0UFJ4ZDhWcXZMc21TMklOY0ZEMGFpNUNyaUpuNFg0Ykd0UWlaNWhoOENfNGpFZV9hU09leU51TUxTaDFpUGNlV0NqUlNqQ3hYTDZLZnZVV0JnU014d2Z5bTg2ZGxHYzBWUTNqNk1NZW9fSlV3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxPcnBmdHMwLXN1dElxeXRRaWN4OGNHeF9ldVJwVGhJczlLdi0waGVpdFNac0s0MDA5RmRuaVdCdWpDMXlWejMyeHg3Z0xsQVBpYlY0V1lsRlNYb2NBWXEybmwyQWtaTDV6UE93S29lY2VUZ2tQN0QtMVZGZ1FWTnZYbjBqcWhMQ3pzS0VRamVTMEQtZUVrdkw3YzNWZzhfOHZoSzk2UzZtaU1PcVFvdnpYeUpHV2E0eEdRTDdva0xVTDlXckxBX3RPZkQzcVBLY1EwTnFiRmZCMXFEQk5ZTEdwZVg0UFJ4ZDhWcXZMc21TMklOY0ZEMGFpNUNyaUpuNFg0Ykd0UWlaNWhoOENfNGpFZV9hU09leU51TUxTaDFpUGNlV0NqUlNqQ3hYTDZLZnZVV0JnU014d2Z5bTg2ZGxHYzBWUTNqNk1NZW9fSlV3?oc=5)
+
+---
+
+### [如何突破臺灣兩大癌症？肝癌尋免疫療效標誌、肺癌拚精準用藥與新療法](https://news.google.com/rss/articles/CBMid0FVX3lxTE5sMlpuNWRuMWJybnFSQUtMTUJVNUtsVlUycE1xV0x1N21KVl9SaWJST1BrNDNBMGhLZkthMW9nOTJ4RTliVnY5RjlsUGdsRXRHTUNVeGtuUVFFUWw2WEcwRWU2Wjg4WUx6eEE1anFSZkhGelFEYlBn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5sMlpuNWRuMWJybnFSQUtMTUJVNUtsVlUycE1xV0x1N21KVl9SaWJST1BrNDNBMGhLZkthMW9nOTJ4RTliVnY5RjlsUGdsRXRHTUNVeGtuUVFFUWw2WEcwRWU2Wjg4WUx6eEE1anFSZkhGelFEYlBn?oc=5)
+
+---
 
 ### [中國核准肺癌標靶新藥皮下注射劑 鎖定化療後罕見突變患者 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxPNUpnMXI1NzlyZTFXb09FWm0tbFJ1ekNYNnlfdlJCYkszQTZqdlJINi1lMzAwYlR5NmhnUGRwQmlhMkhkcURzeGQwMTZrRWZ2bTU2ZkNmQ3FSZTUzVEVoSjEydWx5WEplTlozRy1VdUM5VVAxdEpmRXBoUEJsT0lRci1rQUpxSHdKSHF6NUtOX0lvLXdMR3IxQzN3ai1DU3ZKQ0xBVl94TDljbjN6TlNWMkRNRHg3bEgwUWU1dVRqUVprUHN6NnFsc2lpS21PQlRHRlA1NEVYTXlka1JHdlplV1ladG0xX0NWQkF6TkZleUNhc0pLbkhUdFV5UDBNa2pkZ0NwR3pvcjQ1Ny1oTGhaNk9CRTQ5WV9RbjlVTEJSWnBsTDhxdi1FX1BQTzMwR3Y2TnhsWVFQSzhwTU5DVVBIR1NrSVN6NHVfTFpvMl9xaDFTdkJlbThoWjAtT1lLWkk0NjlDOE1McGpWa3hGeU9QRG4ydWJrOHlUZl9xVWpkYl8?oc=5)
 
@@ -527,26 +547,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHN3hRYU9tOVRnWF9jaTEzNjJjMjhoMWgwSk5QWERnMy1LTzRpa1R6cjNSMWJsTkpWNDZKYkV4bVJDbUZwNjdJY1hiYWZWLW1KYWc?oc=5)
-
----
-
-### [早期肺癌術後標靶納健保 估3500名病友受惠](https://news.google.com/rss/articles/CBMiUEFVX3lxTE54UjhlaXZDMzRnRkpDQkJYLTJHVnB3alZWb3o1MWxhT3A0RDRnaU80TnJFMUFjQk1EV2NGaGlpRWpFeE9IZnhhV0FveG9KbmFs?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [信吉衛視+](https://news.google.com/rss/articles/CBMiUEFVX3lxTE54UjhlaXZDMzRnRkpDQkJYLTJHVnB3alZWb3o1MWxhT3A0RDRnaU80TnJFMUFjQk1EV2NGaGlpRWpFeE9IZnhhV0FveG9KbmFs?oc=5)
-
----
-
-### [早期肺癌術後標靶納健保估3500名病友受惠| 生活 - 中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wbU1veHpjSGNJeklVUERVaEpkZk5oUTFBS3c1SjIweERYMXg5Zlg0em9sU2hfODhwTGlYNTBNZF9SdUtHc2J0TWRSNGg4Zm9qRnNXQmpEUnhmdzBSQlV3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wbU1veHpjSGNJeklVUERVaEpkZk5oUTFBS3c1SjIweERYMXg5Zlg0em9sU2hfODhwTGlYNTBNZF9SdUtHc2J0TWRSNGg4Zm9qRnNXQmpEUnhmdzBSQlV3?oc=5)
 
 ---
 

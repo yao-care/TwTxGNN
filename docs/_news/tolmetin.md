@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tolmetin 的相關健康新聞報導。原適應症：類風濕性關節炎、骨關節炎（關節痛、退化性關節炎）、僵直性脊椎炎、急性肌肉骨骼症狀、急性痛風。預測適應症 8 個。"
 permalink: /news/tolmetin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Tolmetin 相關新聞
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽 飲酒、濃肉湯恐增加風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
+
+2026-12-28 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
+
+---
+
+### [患痛風18年仍日飲半斤酒 廣州59 歲翁雙腳嚴重感染壞死須截肢](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNX3F2TndFZnptc2RTSVlnNGQ2NU5KSGxnY1pURENCNlZTYVhsNG5aZG1RRTdWVmdDTDEzc0YwYkJLZTM3clc2TFpwMmlKNzJ1MVRNRTdmc1kzX1ZhUmdla0ZxMjg4alhMUGpycEkyeUxYaTlqSUdxM0ZLZzhEaVRvNkJFdHVCQmg4NzhaVjYyX2RSdWN5YXZRN1hmLVllNS1ObEdOazFrMi1OTXh4WDg1bnJhc3RaWVh1LTRkTmZIVmpYUHRBd0ZuOFJxMFpUUURpUXhHTDZ3UFRUNmVwNnFWT1ZTenFlMUNXNnBUbjhzaFZ3MmVuYjRLRDExT1JiNjlmdm5ycVE3QkVtZGtya3A3VHEwVnJsQW5CblJtblIya3JidGhBX3hKSzFiYm11UHFHQmsyMmgzMjE2N003SjJfLVlYRndWZC1TcXFaWUFnbjZQSVpvLXd2X3c5TDhpZE90YW05a3NpWUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNX3F2TndFZnptc2RTSVlnNGQ2NU5KSGxnY1pURENCNlZTYVhsNG5aZG1RRTdWVmdDTDEzc0YwYkJLZTM3clc2TFpwMmlKNzJ1MVRNRTdmc1kzX1ZhUmdla0ZxMjg4alhMUGpycEkyeUxYaTlqSUdxM0ZLZzhEaVRvNkJFdHVCQmg4NzhaVjYyX2RSdWN5YXZRN1hmLVllNS1ObEdOazFrMi1OTXh4WDg1bnJhc3RaWVh1LTRkTmZIVmpYUHRBd0ZuOFJxMFpUUURpUXhHTDZ3UFRUNmVwNnFWT1ZTenFlMUNXNnBUbjhzaFZ3MmVuYjRLRDExT1JiNjlmdm5ycVE3QkVtZGtya3A3VHEwVnJsQW5CblJtblIya3JidGhBX3hKSzFiYm11UHFHQmsyMmgzMjE2N003SjJfLVlYRndWZC1TcXFaWUFnbjZQSVpvLXd2X3c5TDhpZE90YW05a3NpWUQ?oc=5)
+
+---
 
 ### [少吃海鮮還不夠！醫師點名1飲品恐釀痛風 竟不是啤酒](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4MEFzcDFfazZaM05JLXJnbTJtaUtYSGZNSWY3Rzl4Vl95SG1VZ2hXY3RCem1NMmZWZGN0M2FHWGRFaVZhUmstSGNHdUI?oc=5)
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcUJseGt4N2NxXzNsbERQTUlnUWk0b3VHa0I3dUNPNnB0blpkb3N1dEw3M2xHcmVtV201aFpEZFBfNXd5M0lRUEJocm9uYXN3cUdpSGlZSFFjaVVlMzFHd1hzQk80Y1RvdjNLTHhpbGlqOWdwcHZkaS1BN3J4Tk5SbjZtandvWHQwWlVqZVNtSkpWNVYtYlJub1hHLWtsbFJBaV9XMVNGRTZTTnhsWjJYYmFTcS1LRzNkMFp0MVRsdkswZjd5NmJVQVNJRC1YSkdSbjBIQmQ0aDg4Z3hxOW5seG9zbl9mRm5JZzhpRDBETnNKTVZTTnAyVGZ3NHY?oc=5)
-
----
-
-### [代謝血管功能失調 揭可致關節炎](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQODBRaTFZOElpSEtHUVR5Tl85NWhWMk5hNXgwdXlWLVAyb1FhQUs3ZGlfN2R3M2RRMVJtelhjSFg2VGlnbV9fQVdxck4tLWxybU9yUGlvYmVTd1loVXU2Tm9TWWNtQmhYY1BCd0FTTHVvMWV0Z2RHRDRreWNCaExxQ0c5dkhCdUZISXpR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQODBRaTFZOElpSEtHUVR5Tl85NWhWMk5hNXgwdXlWLVAyb1FhQUs3ZGlfN2R3M2RRMVJtelhjSFg2VGlnbV9fQVdxck4tLWxybU9yUGlvYmVTd1loVXU2Tm9TWWNtQmhYY1BCd0FTTHVvMWV0Z2RHRDRreWNCaExxQ0c5dkhCdUZISXpR?oc=5)
-
----
-
-### [代謝血管功能失調 揭可致關節炎](https://news.google.com/rss/articles/CBMizgJBVV95cUxQMWl3ZEc4cVQ3SnlHTmdleHpKNXVrMjdOYU5tbUg1OXp4UVY4Q0tFQzE1MENkX0ZCdUhJZGNqcUhBMk1tbjE2Y09kRnV6YnJwNkZCay1XUGlCVmRMcTNZekRBNExtWXRodVBvd29wNGNJYktHZXk0V1BkcXFESGZ4ckVFSy12SVBJdTZEMkRBN0Y3RUFGN0tIVWdQX3c1Q3Jrc2NwVW9mcmcxZk5raElxZkJ6NUNEa1EzUzh5RVpvWGkxT2Q3bEEzUTB6MlU5b0FzV1VLY1p6VzlYaF9NTEtmZC1rMUtsUkw0SHktem9NYVE4Zlc5VUtWMXhGLVV1cnFpM3dQS3FNM1JpWV9VSHlESjFzX01BcE16LTU2ZDlneld4NXRGQk80OWt1MWxEdTFZMmxQWHdFclRPZm0yeV9SMjhrRjRBR2RNUWVaT0dB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxQMWl3ZEc4cVQ3SnlHTmdleHpKNXVrMjdOYU5tbUg1OXp4UVY4Q0tFQzE1MENkX0ZCdUhJZGNqcUhBMk1tbjE2Y09kRnV6YnJwNkZCay1XUGlCVmRMcTNZekRBNExtWXRodVBvd29wNGNJYktHZXk0V1BkcXFESGZ4ckVFSy12SVBJdTZEMkRBN0Y3RUFGN0tIVWdQX3c1Q3Jrc2NwVW9mcmcxZk5raElxZkJ6NUNEa1EzUzh5RVpvWGkxT2Q3bEEzUTB6MlU5b0FzV1VLY1p6VzlYaF9NTEtmZC1rMUtsUkw0SHktem9NYVE4Zlc5VUtWMXhGLVV1cnFpM3dQS3FNM1JpWV9VSHlESjFzX01BcE16LTU2ZDlneld4NXRGQk80OWt1MWxEdTFZMmxQWHdFclRPZm0yeV9SMjhrRjRBR2RNUWVaT0dB?oc=5)
 
 ---
 

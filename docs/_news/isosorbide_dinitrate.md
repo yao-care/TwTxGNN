@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [健康醫療網／董至成搶救掉髮找上機器人植髮幫忙| 專欄](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">掉髮</span>
+
+<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
+
+---
 
 ### [高雄衛生局寒流急診整備 籲長者保暖防心血管一氧化碳](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRmNXNVUwd09rTnRUZ2MzcWJLVkR0V0MwVkVoTnBTbDc1bEZWVkwtTXZGRmRsMHktWmg2dldmNWpTUXpTV3YtcG5NRVJEb2J5WEtF?oc=5)
 
@@ -515,6 +525,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [超加工食品可能不只影響身體健康！加拿大研究發現幼兒吃太多恐與焦慮、過動有關 - 食力 foodNEXT](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByRWNsZnlMT01SemRBVzR2cl9yaDNpMVhBd2Z0eGFNd3NXM1FIRkRCMV9CLTVveXhrWl9mcjJVeHg0aW1Ea2ZqSWwzSDJSeGlfU3lyN2dSNS1MNmxaQm5PQnpVYng?oc=5)
+
+2026-12-21 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [食力 foodNEXT](https://news.google.com/rss/articles/CBMiZEFVX3lxTFByRWNsZnlMT01SemRBVzR2cl9yaDNpMVhBd2Z0eGFNd3NXM1FIRkRCMV9CLTVveXhrWl9mcjJVeHg0aW1Ea2ZqSWwzSDJSeGlfU3lyN2dSNS1MNmxaQm5PQnpVYng?oc=5)
+
+---
+
 ### [名醫自曝輕忽健檢警訊 南希·斯尼德曼險釀心血管重症 - LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZ05sUTR5R2MyZVY5ZXB5Z01TUUJUMFhLdDRrSHRXNk5BSUFYbHBlV3VnNUhEVDhBN0J4Zk9SczRzczFqaVhVdDlzR0o5NEpKd1ZFai1oRVRRMFpyT1BhcGc2YWExblYxaFVZS2ZCQWd5amticmtPY3FZRjlaam9zV05lMHAyZkNRQ0RoaVNQa2JfUll6aDhhUTBYX2FHX2NPR213RVNvVE50RkpxbmZnUFFkb3Y5LUV0Y3RmazllbTNlX0R2TkdVZ2NYenpPdVBveEpFd2EyNGVGOU1uVFcwejgxMEdvSTdwd1JWNDJoU1hBRm84anBEamZ5WmRXSkp5dURxU3pFWEVhVk1ZMnlmOGotTnVvbzVvd19VR1FFZ28xc3FGblN0cjZTRlhrSFJYMUl4Y2l2Z0NqN0poT0JMdmpjM3BVM21VUWwwOWNvbF9nRGoyaHNGdWIxSkM?oc=5)
 
 2026-12-21 <span class="news-indication-tag">心血管</span>
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZ05sUTR5R2MyZVY5ZXB5Z01TUUJUMFhLdDRrSHRXNk5BSUFYbHBlV3VnNUhEVDhBN0J4Zk9SczRzczFqaVhVdDlzR0o5NEpKd1ZFai1oRVRRMFpyT1BhcGc2YWExblYxaFVZS2ZCQWd5amticmtPY3FZRjlaam9zV05lMHAyZkNRQ0RoaVNQa2JfUll6aDhhUTBYX2FHX2NPR213RVNvVE50RkpxbmZnUFFkb3Y5LUV0Y3RmazllbTNlX0R2TkdVZ2NYenpPdVBveEpFd2EyNGVGOU1uVFcwejgxMEdvSTdwd1JWNDJoU1hBRm84anBEamZ5WmRXSkp5dURxU3pFWEVhVk1ZMnlmOGotTnVvbzVvd19VR1FFZ28xc3FGblN0cjZTRlhrSFJYMUl4Y2l2Z0NqN0poT0JMdmpjM3BVM21VUWwwOWNvbF9nRGoyaHNGdWIxSkM?oc=5)
-
----
-
-### [寒流來「雙腳像冰棒」！OL進補狂冒痘　醫推3穴位失眠掉髮都改善](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQM2pGZ0dzZUxBZkQyYmVTSjdLdDEwY1dOcmpfUzE4OFNmVVYxOXctNDA1M3J3VW5xbFhQM2xNNlphekF5VEVscUE1Z3E1bXU4M0lwR19PMkhpUGdZZmfSAUtBVV95cUxON2ozYTU2UjliaUlES1pmdEZMekJiSlZWWGktRU9SaXZPbE5JU2ZoMzZVX2ltSDJaNmdXRHVEekdVLTZveTZhRTdLMGs?oc=5)
-
-2026-12-20 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQM2pGZ0dzZUxBZkQyYmVTSjdLdDEwY1dOcmpfUzE4OFNmVVYxOXctNDA1M3J3VW5xbFhQM2xNNlphekF5VEVscUE1Z3E1bXU4M0lwR19PMkhpUGdZZmfSAUtBVV95cUxON2ozYTU2UjliaUlES1pmdEZMekJiSlZWWGktRU9SaXZPbE5JU2ZoMzZVX2ltSDJaNmdXRHVEekdVLTZveTZhRTdLMGs?oc=5)
-
----
-
-### [健康日曆｜每天被狗狗拉出門散步，研究發現：心血管死亡風險大降 31%](https://news.google.com/rss/articles/CBMiS0FVX3lxTE02cHByNmM2VkYxS3g3M1JoMnVoeV9WUnVkcHBId25CNFdwYktLVzV5RnRPSHROMFhtZFY1eFRSTFE2WktkMEdnV09OWQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [Heho健康](https://news.google.com/rss/articles/CBMiS0FVX3lxTE02cHByNmM2VkYxS3g3M1JoMnVoeV9WUnVkcHBId25CNFdwYktLVzV5RnRPSHROMFhtZFY1eFRSTFE2WktkMEdnV09OWQ?oc=5)
 
 ---
 

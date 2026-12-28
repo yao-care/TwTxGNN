@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Hydroxyurea 的相關健康新聞報導。原適應症：慢性骨髓性白血病（治療前期與安寧療護）、復發／轉移／不可開刀之卵巢癌、與放射線併用於除唇外之原發性頭...。預測適應症 6 個。"
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Hydroxyurea 相關新聞
@@ -40,6 +40,26 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [不必照大腸鏡？瑞士新型糞便檢測揪出九成大腸癌病例 - TechNews 科技新報](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3l4RElYaDlvRkVZMjI3V05IdnNvRWV4R2Z2cUJZVEtTQWdONl9KQlVOWDlzODQ4SkhtR3ktc0VabC1ZZEMzbmR3N1F2V3R3UHYtSGtLclA3dEo3YkNCcTNoa2hKcnA3a2dpVWdHbkFTbVN3M250dnJaTndQRE9meGtNcUt0c0dmd0tmcXcybktDZmsxTDRUamszdTlEMk5Ha04zR2QyamZCNk9HQ28xQ05YM1c4WVU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3l4RElYaDlvRkVZMjI3V05IdnNvRWV4R2Z2cUJZVEtTQWdONl9KQlVOWDlzODQ4SkhtR3ktc0VabC1ZZEMzbmR3N1F2V3R3UHYtSGtLclA3dEo3YkNCcTNoa2hKcnA3a2dpVWdHbkFTbVN3M250dnJaTndQRE9meGtNcUt0c0dmd0tmcXcybktDZmsxTDRUamszdTlEMk5Ha04zR2QyamZCNk9HQ28xQ05YM1c4WVU?oc=5)
+
+---
+
+### [前空姐17歲患血癌 遇甩髮、失禁怕難再跳舞 淚崩揭抗病低潮 附血癌8大潛在風險](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPT1A3dDdWWlY2WHNmR0haMU1DcVZMZERYcEJQcnpCTXItdi1HSWtJbWVCNlZyVHAxOXRVVmRWZDgzN2hvX0w4NXZMcEN0Z1QzMEVZOHlfNnQweFp4NGRYcng0a2h5ZGVUU01qRmJSY3FwNWpaaDZnd3lNV1Rjc3pmWllpdHlKR05YTkdHTk5qbjh4dUtCb0NBYlVuaGF4cmdCTFZIbG1Ub1h3c2lGNW1GeEtEUWx3TUI4bzFaTmt6b3NUSWJqX2tWajR1WVItdzdLeXZlbWh5ZHZrWHE3TzZ4eWFPc3FNeFJaNlVFejVBS2psZzFmYmtETXlEd1R5UEJVdUV0NlZoemtGVUdabDJuclo1am1qNzhQTEJQREFfb1UyNkNpX0ozX1FBaGhENWlsaHVzcXhwdGFwVUp3NEktTXRBWmZ5OHk3eDVySzJjZ0Fod3hIM0l0dVNZWXEzMHBHN1ViUmUxWE9CY2p5NTdoaFV5aFBqU0wtbHRCM1VQV250UzJHTmZtaEVUcFlaSmRTY0ItRUtabVlIc29UcFRrMUtnTXhYbmRGbXVWZDdfZEE5dXktN1dNLUVTWTFJM0FscEpfLXEwR0hkUHV5TWtkbThkMWRMX0RwcVpBUWhwcFZ2YWZZc1ZER19zTGlVZ2I40gGSAUFVX3lxTE5zaDgtMS1VSVBKY204bkxzZXJ1WDRzYTRiNDdid0tiTGdFckVPNElWdW1UYjZIV0hIalgyYVo2aWZFMXo2SkV2dktWTTRIMkpXU2xlZF9oajJoNE83YUZja2t5S0JfcU43NGd0NzNFMXZtQXZkaEluTk4wRTliSHY1T1M0UEdUN3BVdXN0VHlWcW9B?oc=5)
+
+2026-12-27 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPT1A3dDdWWlY2WHNmR0haMU1DcVZMZERYcEJQcnpCTXItdi1HSWtJbWVCNlZyVHAxOXRVVmRWZDgzN2hvX0w4NXZMcEN0Z1QzMEVZOHlfNnQweFp4NGRYcng0a2h5ZGVUU01qRmJSY3FwNWpaaDZnd3lNV1Rjc3pmWllpdHlKR05YTkdHTk5qbjh4dUtCb0NBYlVuaGF4cmdCTFZIbG1Ub1h3c2lGNW1GeEtEUWx3TUI4bzFaTmt6b3NUSWJqX2tWajR1WVItdzdLeXZlbWh5ZHZrWHE3TzZ4eWFPc3FNeFJaNlVFejVBS2psZzFmYmtETXlEd1R5UEJVdUV0NlZoemtGVUdabDJuclo1am1qNzhQTEJQREFfb1UyNkNpX0ozX1FBaGhENWlsaHVzcXhwdGFwVUp3NEktTXRBWmZ5OHk3eDVySzJjZ0Fod3hIM0l0dVNZWXEzMHBHN1ViUmUxWE9CY2p5NTdoaFV5aFBqU0wtbHRCM1VQV250UzJHTmZtaEVUcFlaSmRTY0ItRUtabVlIc29UcFRrMUtnTXhYbmRGbXVWZDdfZEE5dXktN1dNLUVTWTFJM0FscEpfLXEwR0hkUHV5TWtkbThkMWRMX0RwcVpBUWhwcFZ2YWZZc1ZER19zTGlVZ2I40gGSAUFVX3lxTE5zaDgtMS1VSVBKY204bkxzZXJ1WDRzYTRiNDdid0tiTGdFckVPNElWdW1UYjZIV0hIalgyYVo2aWZFMXo2SkV2dktWTTRIMkpXU2xlZF9oajJoNE83YUZja2t5S0JfcU43NGd0NzNFMXZtQXZkaEluTk4wRTliSHY1T1M0UEdUN3BVdXN0VHlWcW9B?oc=5)
+
+---
 
 ### [前空姐17歲患血癌 遇甩髮、失禁怕難再跳舞 淚崩揭抗病低潮 附血癌8大潛在風險](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOd2tiYl8zTWFNV20tbjRwM2xuS1NjTmNETGNsX0xZXzN1eWgtYUZSMGhIN2xBbmxwRkU1SDdjRFhJUGpnQWxubGhkSWYteklPZXd3dGp5WWhwMnJ6TGQxdjZCb05rS1NlV0ZnT1VuZ1VPcGxhZFFSN0k4RXlCNzgycklXWFFTNkVzYlhsS2NqZEltaUdrbG1fZUV3bXNUVXFHU0J5ZS1GSnhWOHhtSnlRSjlaaExhMmhnQ25pZ1c4Rmd3eDUxWHZJMC1hbzRodllJOVlMekxsWnZGYjlvWUo3R3ZKLXIyV1RCYkNqZlBPX1Vrc1M1Q1hldTM4QnFESmVtbXpvZGhLUXJRRUM4ZzFXbzBrTjZ0eExCR0RuWmVGdkVXanl6QWd6Tkc5TFNrMm1vMGV3YVV1S011cDM1V2lSTHpneTViODJmQlhjaUViU1JfS1NxckU4?oc=5)
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVFFEdnF4VmJwRFVKdkg0Yld5WHJLT2VCeVpMZkJaclY0cXFpbTV5d2Y4bzVodkNNTGUxZmJLOHBXY0xxem0wb3BaX01XcUI0aUd4V3ZNa21ON05NcVFWT0FOZWp2X2lYMjBfSm1aaGF2YjE0cllr?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE85SHN2MXBHa0FFLVVjemtTOHE5UXRONmFERjlNeU9KSnUzVUV6WkhvenNwaThZNl8ySjdTbDRSZzZMWDlkZmVteHo5d0lMOHNCdVk1eERLS2dxcU1UcmxXaWMySnRPM2tPbE9KVm0xRlFvYXFqLXRheg?oc=5)
-
----
-
-### [吉利德獲美批新血癌療法後上漲](https://news.google.com/rss/articles/CBMid0FVX3lxTFBaREktNkZiTVFpYUZMZWRkOUJtZThMa25ZYWRmdm5QRVZuMEdnNW53bDRadlRkR1dvQnlFZGEyT3ZYT0hEX1owM3J1ZFNvNWo3ZmJ3Y0E2bjl5c1RNZzlaaDhuazZaZmY1aXc5VDZDbFdkTXRwdXNJ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBaREktNkZiTVFpYUZMZWRkOUJtZThMa25ZYWRmdm5QRVZuMEdnNW53bDRadlRkR1dvQnlFZGEyT3ZYT0hEX1owM3J1ZFNvNWo3ZmJ3Y0E2bjl5c1RNZzlaaDhuazZaZmY1aXc5VDZDbFdkTXRwdXNJ?oc=5)
-
----
-
-### [大腸癌遺傳風險高也別慌！新研究揭生活習慣會影響罹癌機率！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xMDRWbHp3eEFNNUxXdUJ6VHZ5TTJPWnhFSDlSRWlvQ3lzaUVSX2NjQVVLcFhMcmRpSFRhWk54QmdKWFR1MkZ3NmlWQjI?oc=5)
-
-2026-12-22 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
-
-來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xMDRWbHp3eEFNNUxXdUJ6VHZ5TTJPWnhFSDlSRWlvQ3lzaUVSX2NjQVVLcFhMcmRpSFRhWk54QmdKWFR1MkZ3NmlWQjI?oc=5)
 
 ---
 

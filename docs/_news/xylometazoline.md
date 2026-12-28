@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Xylometazoline 的相關健康新聞報導。原適應症：暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水症狀。預測適應症 1 個。"
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Xylometazoline 相關新聞
@@ -153,6 +153,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
+
+---
+
+### [皮蛇好發季 抽痛伴感冒症狀勿輕忽 | 中華日報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyOFYtbFFDU25Ra3FuUzNaaXlyNElIemh5VmtLNmF0N2l5UHlPRzBuQ0JZdk54VG1mdVAtYTNmYk9nWVFlNHFDRlZwSkVmbmFtNld3MVVR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">感冒</span>
+
+<span class="news-basis">對應：「感冒」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyOFYtbFFDU25Ra3FuUzNaaXlyNElIemh5VmtLNmF0N2l5UHlPRzBuQ0JZdk54VG1mdVAtYTNmYk9nWVFlNHFDRlZwSkVmbmFtNld3MVVR?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UQ1JFdzdUZ0NNWU5CZFNfcTdCMGJUaGNnakZMWjRvTlRpOEZkbTRXVjIyXzR6aTNmTU9hekVNMUctNU4ta2VUSDlBTDF0cmZhOEE?oc=5)
-
----
-
-### [咳嗽也會咳到頭痛！合併4種症狀小心是腦部有病灶](https://heho.com.tw/archives/163907)
-
-2026-12-08 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/163907)
 
 ---
 

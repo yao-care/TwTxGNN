@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Caplacizumab 的相關健康新聞報導。原適應症：合併血漿置換術及免疫抑制劑，治療成人及 12 歲以上且體重 40 公斤以上青少年的後天性血栓性血小板...。預測適應症 9 個。"
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Caplacizumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Caplacizumab 有什麼相關新聞？">
-<strong>Caplacizumab</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Caplacizumab</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（15 則）
 
 ### [B型血友病基因治療取得藥證近兩年 病友盼及早納入健保給付](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5peWpVQ1k4ZnhYREVzOW5XenBsTzIxdVNna3QxOU9ick9rSDFSUEJvVzgtU1dSQmFXOWxZT045YjJEQWxkcS03RFFn?oc=5)
 
@@ -191,16 +191,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMisgNBVV95cUxNdDhNSk9naGg1Zm1vRXlwV3g0cjhlbTJwNHVSNTJpa3FLVDRHMkl2clJBR29kT19RVjZhUDVVRmJEM3ctcllRSFhKZnRpOUltamF5MDRrelg0d1dZUnFtVkt2dXhjZnpKVGlVa1FXT0Nyak5YdzhpRzJ0ZnJPM3R1UVNZbV9nNF9MRXZiZjVSeXMzdTFPQkhfaDk4RXZyN190ajhRVUNMZXNsdkUxVE5ac3ZqZWhRaVFzY0pKdGpsZ0VPM2FRZmUtQVc5TGxwWS1hamRreEtwWnVBa0UtajBZWXJsckIzYVc0WVU0RFlqQW05TXhJUzc4anJUUUhaTEhPSlZ3LVdqQlp2M0lrV01tTkJZTjZmQklYcEE3RWZHbWNXSUV1Qk9EMFFxZ3llcVpwYlMyWXZ1MU83OEpTektJd1JmSmFjZ3YtQndtWkdlbUR4aXpoTkx1Uk1pTDY1YXhCTUttZGdOYnhpcThDeUFSVjBMRFVoTUhBYWpZbmxlSTNLRFRkb0RyWS0wOU41LVlvbzlUTXhRZXBDb01xNlI2dEJIZDFOUTBGYk9tSU9JOUxJdw?oc=5)
-
----
-
-### [討論牆 | 高雄長庚舉辦血友病運動會(圖) - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE5jQjlNVU9mMk5ZS2FLTWZDX3F0cERUMTNEZ3VyQm5UeXlEMG1rc1ppcnMweEZJMXZRZFppaG1XRjRrSDNKM1RwODA4M2JHRm5fY1gtVmlvbG5MclVSendwNWJFaFc1ZTNxOUptSXVOR0FSS3FHa2pscg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">血友病</span>
-
-<span class="news-basis">對應：「血友病」→ 預測適應症「hemophilia」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE5jQjlNVU9mMk5ZS2FLTWZDX3F0cERUMTNEZ3VyQm5UeXlEMG1rc1ppcnMweEZJMXZRZFppaG1XRjRrSDNKM1RwODA4M2JHRm5fY1gtVmlvbG5MclVSendwNWJFaFc1ZTNxOUptSXVOR0FSS3FHa2pscg?oc=5)
 
 ---
 

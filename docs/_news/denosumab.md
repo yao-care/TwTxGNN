@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Denosumab 的相關健康新聞報導。原適應症：多發性骨髓瘤及實質腫瘤骨轉移：適用於實體腫瘤已有骨轉移及多發性骨髓瘤之成人病人，預防發生骨骼相關事件。預測適應症 2 個。"
 permalink: /news/denosumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Denosumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Denosumab 有什麼相關新聞？">
-<strong>Denosumab</strong> 目前有 <strong>38 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Denosumab</strong> 目前有 <strong>37 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（38 則）
+## 相關新聞（37 則）
 
 ### [美國FDA加速核准新型CAR-T療法 骨髓瘤復發患者迎第三款新藥 - LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxNczdKUnZGb0tWd19KLTdyTXN2OFpOWnRodkZXYXBUTzhHeE13c2VRTWhtVklOY2t6aFhRY3NqVlpfY3FsdmtxVFZJWlpMLXdMb3k1WGVCXzNNYmFsZFBFdzV2RFdublVLcUhCMGxpaEVBbHRTZUZNMl9tNUJZQ0V4cHFZRDFQNVFPdDl0TVk2Tk9zSl9XbF81akRkQ1lYckswTVlKc2VvS0UxdERITUhkQUJTSDZuRXFPSUFEdnZEWWlvckp2dm9Hd3dnOXJIc0F1VXZlbkRxVkJ4QVNkeFhvREN0ZVd5MFNwM0RhbW9JQnRJRTRJMWxtVW90TDZ1S2pIX1d5WnBobXc4NUFQcW8tanZhVmY2Zm1pUEtyVXQ0Y0RydWppR0hhYnZod3lJVVJocFJranZXcGFjSXo1anhtY1VVdWNrci16RXV1QVpJTQ?oc=5)
 
@@ -404,16 +404,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">對應：「骨髓瘤」→ 原適應症</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMU4weC1pU3EzZVg4aVBGaldyN2xoM2d2bjZIVFlWUDV6SS1rR2tCN09Jdnc3cGhNdmxLVzVSVWJoNVBFM0lhZXJFZGFsY1JXSWQxNFhSUzRxa2U5REp1X0p4RE0zblNjNVhiaHktOUd5S1ktb2NPeFV4TFFGZmd2Rm1B?oc=5)
-
----
-
-### [英國首度核准！Regeneron新藥Lynozyfic獲批治療三線以上難治性多發性骨髓瘤](https://news.google.com/rss/articles/CBMilAFBVV95cUxNLTQ2WVQwclFnR2tiX05DTkU4SVhRSmNHcXllSG1odFN4el9nMmwzU1JRNGMxRDBZWGhZdGRHUkZUUDdpdTBqc0V4NVo1NEs0akt4eEJCZ3lOY2I0bHlvS2swTGFrZ0lleWFKVXNzWm5RQ3ZNRXpEZGhUbmV4eVhKX3pPbXVTMEg0cmlJTkZxZ3pOdmxQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">多發性骨髓瘤</span>
-
-<span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
-
-來源: [美股放大鏡](https://news.google.com/rss/articles/CBMilAFBVV95cUxNLTQ2WVQwclFnR2tiX05DTkU4SVhRSmNHcXllSG1odFN4el9nMmwzU1JRNGMxRDBZWGhZdGRHUkZUUDdpdTBqc0V4NVo1NEs0akt4eEJCZ3lOY2I0bHlvS2swTGFrZ0lleWFKVXNzWm5RQ3ZNRXpEZGhUbmV4eVhKX3pPbXVTMEg0cmlJTkZxZ3pOdmxQ?oc=5)
 
 ---
 

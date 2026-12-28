@@ -3,9 +3,9 @@ layout: default
 title: "骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。38 則新聞、4 個相關藥物。"
+description: "骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。37 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # 骨髓瘤 (plasma cell myeloma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>38 則</strong>相關新聞報導，4 個相關藥物。
+<strong>骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>37 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（38 則）
+## 相關新聞（37 則）
 
 ### [美國FDA加速核准新型CAR-T療法 骨髓瘤復發患者迎第三款新藥 - LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxNczdKUnZGb0tWd19KLTdyTXN2OFpOWnRodkZXYXBUTzhHeE13c2VRTWhtVklOY2t6aFhRY3NqVlpfY3FsdmtxVFZJWlpMLXdMb3k1WGVCXzNNYmFsZFBFdzV2RFdublVLcUhCMGxpaEVBbHRTZUZNMl9tNUJZQ0V4cHFZRDFQNVFPdDl0TVk2Tk9zSl9XbF81akRkQ1lYckswTVlKc2VvS0UxdERITUhkQUJTSDZuRXFPSUFEdnZEWWlvckp2dm9Hd3dnOXJIc0F1VXZlbkRxVkJ4QVNkeFhvREN0ZVd5MFNwM0RhbW9JQnRJRTRJMWxtVW90TDZ1S2pIX1d5WnBobXc4NUFQcW8tanZhVmY2Zm1pUEtyVXQ0Y0RydWppR0hhYnZod3lJVVJocFJranZXcGFjSXo1anhtY1VVdWNrci16RXV1QVpJTQ?oc=5)
 
@@ -335,14 +335,6 @@ last_modified_at: 2026-12-26
 2026-11-29
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMU4weC1pU3EzZVg4aVBGaldyN2xoM2d2bjZIVFlWUDV6SS1rR2tCN09Jdnc3cGhNdmxLVzVSVWJoNVBFM0lhZXJFZGFsY1JXSWQxNFhSUzRxa2U5REp1X0p4RE0zblNjNVhiaHktOUd5S1ktb2NPeFV4TFFGZmd2Rm1B?oc=5)
-
----
-
-### [英國首度核准！Regeneron新藥Lynozyfic獲批治療三線以上難治性多發性骨髓瘤](https://news.google.com/rss/articles/CBMilAFBVV95cUxNLTQ2WVQwclFnR2tiX05DTkU4SVhRSmNHcXllSG1odFN4el9nMmwzU1JRNGMxRDBZWGhZdGRHUkZUUDdpdTBqc0V4NVo1NEs0akt4eEJCZ3lOY2I0bHlvS2swTGFrZ0lleWFKVXNzWm5RQ3ZNRXpEZGhUbmV4eVhKX3pPbXVTMEg0cmlJTkZxZ3pOdmxQ?oc=5)
-
-2026-11-27
-
-來源: [美股放大鏡](https://news.google.com/rss/articles/CBMilAFBVV95cUxNLTQ2WVQwclFnR2tiX05DTkU4SVhRSmNHcXllSG1odFN4el9nMmwzU1JRNGMxRDBZWGhZdGRHUkZUUDdpdTBqc0V4NVo1NEs0akt4eEJCZ3lOY2I0bHlvS2swTGFrZ0lleWFKVXNzWm5RQ3ZNRXpEZGhUbmV4eVhKX3pPbXVTMEg0cmlJTkZxZ3pOdmxQ?oc=5)
 
 ---
 
