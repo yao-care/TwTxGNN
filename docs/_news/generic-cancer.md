@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "癌症 相關新聞"
+title: "腫瘤 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "癌症 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
+description: "腫瘤 的相關健康新聞報導。50 則新聞、18 個相關藥物。"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-28
 ---
 
-# 癌症 相關新聞
+# 腫瘤 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="癌症 有什麼相關新聞？">
-<strong>癌症</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
+<p class="key-answer" data-question="腫瘤 有什麼相關新聞？">
+<strong>腫瘤</strong> 目前有 <strong>50 則</strong>相關新聞報導，18 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「癌症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腫瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -49,6 +49,22 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
+### [年輕人患大腸直腸癌為何更難治？ 研究揭腫瘤細胞組成有異或阻礙化療](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRjZWXy1zWGhOTUlQNnBId2Q1T3dWVzF5OHdVTU5LWi1PVmdKVG1kSnJFZ2FraHJpeXlpVk1xUVN6emFHUzFBYkZwZFoxMjk1WElTa3p0ZTNqeDBienQyQXcxN3VfWnlkVFFvSm4xWk9LWi1XWjVPVUJpU2xpU2hlRDlndzZMWElQQUxsQXJKVkZkaTdGWHpyVGM4Z0lEZ3hsU1FzZDdkeG1URUxEZFF2WC1BOWtaY05BUzRPYmNSYy1FUGFCa18tbWxXTkxxRk9HczRNYi1pa2xaR3hjZDdEUVRGeGtMenpBUEZuM05sZ1hQYlZ6RUw3MzU2Y1AzX0ZOZFEycnd1eldqSFhIeThlMnBBWGJvRmhLR0RjUVdaeXZOeDBOVnlDeDZPU1VDMThmS2hzb05KVVFlUmdUbFQtWWFiM05tVlBZSGxSUTFvUEhFYVQ0RVJEWFVmVmxra1hzTm01YWF0UXZDQUdnVnc?oc=5)
+
+2026-12-28
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRjZWXy1zWGhOTUlQNnBId2Q1T3dWVzF5OHdVTU5LWi1PVmdKVG1kSnJFZ2FraHJpeXlpVk1xUVN6emFHUzFBYkZwZFoxMjk1WElTa3p0ZTNqeDBienQyQXcxN3VfWnlkVFFvSm4xWk9LWi1XWjVPVUJpU2xpU2hlRDlndzZMWElQQUxsQXJKVkZkaTdGWHpyVGM4Z0lEZ3hsU1FzZDdkeG1URUxEZFF2WC1BOWtaY05BUzRPYmNSYy1FUGFCa18tbWxXTkxxRk9HczRNYi1pa2xaR3hjZDdEUVRGeGtMenpBUEZuM05sZ1hQYlZ6RUw3MzU2Y1AzX0ZOZFEycnd1eldqSFhIeThlMnBBWGJvRmhLR0RjUVdaeXZOeDBOVnlDeDZPU1VDMThmS2hzb05KVVFlUmdUbFQtWWFiM05tVlBZSGxSUTFvUEhFYVQ0RVJEWFVmVmxra1hzTm01YWF0UXZDQUdnVnc?oc=5)
+
+---
+
+### [阻斷 Ant2 蛋白重塑代謝 跨國研究證實可增強 T細胞抗腫瘤效果](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGMDEtMExKVmZHdHlzOW01anBFa0NIZ09STkFoY0d6a2o0ZUtmSjNrNnFodEpoeThkUGhwS3llaC1jNERLMXNtem9tMnE0WEEtV05qQlR1a09KbFNEdFN2VGw0dXMtSW9NWHBOQlhsOA?oc=5)
+
+2026-12-28
+
+來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGMDEtMExKVmZHdHlzOW01anBFa0NIZ09STkFoY0d6a2o0ZUtmSjNrNnFodEpoeThkUGhwS3llaC1jNERLMXNtem9tMnE0WEEtV05qQlR1a09KbFNEdFN2VGw0dXMtSW9NWHBOQlhsOA?oc=5)
+
+---
+
 ### [癌症研究2026大突破！美國胰臟癌新藥讓存活期近翻倍，瑞士糞便檢測揪出90%大腸癌！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySTE1Q2xYazRYWEFGVGdIVk5CRjdxLUU4c29kWVc1cnZXcTI4a1AzR3hHYlpFSjExOHB3ekZBSXpMNkRYR19URHIzNjg?oc=5)
 
 2026-12-28
@@ -62,6 +78,14 @@ last_modified_at: 2026-12-28
 2026-12-28
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcS0zN0RfZk9Cam1mV0VhTnhYN1dNQjFzaWR2TlZ4MlhQZU90NDRQeHBxM3ZhbmVfaThzY0d6bnZQMHVRRGM5bjBSOEIzNjl0?oc=5)
+
+---
+
+### [經濟、家庭壓力難喊停！逾8成癌友仍撐著上班 TBCA籲設癌症治療假](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
+
+2026-12-28
+
+來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE00UzZCT1BpeVZFR25jdlp3YWdxb1lLR05WYXdJcEUyejF1aElMWW9HU1p6a29GRDNEX1JQUmcxSkNKNGdrNXlwOEVNeXBLeGtUQXVJam13?oc=5)
 
 ---
 
@@ -422,30 +446,6 @@ last_modified_at: 2026-12-28
 2026-12-23
 
 來源: [亞太新聞網](https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tTXRxRHFlQWtSRXZUY2Y4SmRHeUZfYm5ZR2lqaTRWdGFubjIyNHNWN2RkVWVyazlLWVpuY1ZNVnUxNDVPQ1ZR?oc=5)
-
----
-
-### [【即時新聞】阿斯利康(AZN)宣布終止癌症新藥開發計畫，資源轉向其他管線重點-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxORkVtazFpeW43NGJ5YnZOellqejN4WkJicWlmeVpWLUg0NU85U1ByVDRsN1hKSGplX1pyLXRFQ01XRURHaEFyUWw1WHFfOTVxSkVqd2RBd0ZCNXhnbktHbXduZXJsdjNnbWh1OVZBZzUwdlktalpvanBpM3ZBUHdIVWc4RQ?oc=5)
-
-2026-12-23
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMigwFBVV95cUxORkVtazFpeW43NGJ5YnZOellqejN4WkJicWlmeVpWLUg0NU85U1ByVDRsN1hKSGplX1pyLXRFQ01XRURHaEFyUWw1WHFfOTVxSkVqd2RBd0ZCNXhnbktHbXduZXJsdjNnbWh1OVZBZzUwdlktalpvanBpM3ZBUHdIVWc4RQ?oc=5)
-
----
-
-### [用 AI 找出別人漏掉的癌症標靶｜The Bio Report - BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfUEJIRjY3Y08yNXJjWXJsR1U1QU9zYk90S2xpdzJKcHpTdVBlRG5uZTIwWTExY3pYTXZWVjBtZUtrcjZXelhmX190NFhyTTRoSHBBLVpSTWFtTF9xYmRYS20tOA?oc=5)
-
-2026-12-23
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfUEJIRjY3Y08yNXJjWXJsR1U1QU9zYk90S2xpdzJKcHpTdVBlRG5uZTIwWTExY3pYTXZWVjBtZUtrcjZXelhmX190NFhyTTRoSHBBLVpSTWFtTF9xYmRYS20tOA?oc=5)
-
----
-
-### [7歲童半年反覆流鼻血！鼻腔竟長「罕見花椰菜腫瘤」](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LSURYR3cwNjVyS3Nxcmd0ODl0Vjh3NERFUU5UV3lCNTllbVlwc21pdll5V0xQZlluM2l1UmlMMVVrdEVCb01NLUVUc2k0N09XMWE4?oc=5)
-
-2026-12-23
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LSURYR3cwNjVyS3Nxcmd0ODl0Vjh3NERFUU5UV3lCNTllbVlwc21pdll5V0xQZlluM2l1UmlMMVVrdEVCb01NLUVUc2k0N09XMWE4?oc=5)
 
 ---
 

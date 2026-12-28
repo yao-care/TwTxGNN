@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Aluminum chloride 有什麼相關新聞？">
-<strong>Aluminum chloride</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aluminum chloride</strong> 目前有 <strong>25 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,37 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/aluminum-chloride/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（25 則）
+
+### [討論牆 | 英國逾200隻狗突發嚴重乾眼！ 飼主憂鮮食引發專家追原因 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ya3AxT1VxVkxCc213bEYwbGFKQ2tFUGhhNnU5c05HbmU0Zi1xMXJjSVlWRUJxNXVUbU1zWk9FNGppN0FGQ2ctS1lyZVJuTzllcFUzSnpycG5OUHd3TGFGc0tQWFA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">乾眼</span>
+
+<span class="news-basis">對應：「乾眼」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ya3AxT1VxVkxCc213bEYwbGFKQ2tFUGhhNnU5c05HbmU0Zi1xMXJjSVlWRUJxNXVUbU1zWk9FNGppN0FGQ2ctS1lyZVJuTzllcFUzSnpycG5OUHd3TGFGc0tQWFA?oc=5)
+
+---
+
+### [討論牆 | 乾眼症是缺水？醫揭元凶其實是發炎！研究點名魚油Omega-3助改善 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yM2RCLWM3bmlNcS1td2tSM3Q0d2IxVmJ6MzUxZm91Z0JnWWJYUUNiUG1ISnJRZzlneG91MmNHUTJoNm5zNTZJUEFSaTBQNkwwaDJGWTRQb2FEQXFVOVFqd0RQUHk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">乾眼症</span>
+
+<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yM2RCLWM3bmlNcS1td2tSM3Q0d2IxVmJ6MzUxZm91Z0JnWWJYUUNiUG1ISnJRZzlneG91MmNHUTJoNm5zNTZJUEFSaTBQNkwwaDJGWTRQb2FEQXFVOVFqd0RQUHk?oc=5)
+
+---
+
+### [日本LDK嚴選7款日本最強眼藥水！12元起極速擊退眼乾眼矇CP值高 - U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
+
+2026-12-24 <span class="news-indication-tag">乾眼</span>
+
+<span class="news-basis">對應：「乾眼」→ 預測適應症「dry eye syndrome」（L5）</span>
+
+來源: [U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
+
+---
 
 ### [英國近200隻狗疑吃鮮食罹乾眼症 獸醫眼科醫學會展開調查 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxPSFZKYnFsZENKd0ZWdUNuUTRtTzFrUzg1ckdHcFB6SWFyME1sR215WlNxU2lRMGJ1Rzd2Q3JLeEFwRGVKZlpQWHYzVW9zdF9LVmhvSmZHV2t6QS1UVmlKZU1WQ0FrbURPcGhhVDRSZ1I4b0VsRVhpZG5tZlI0X25jVDgyUEx3eHZ3RlFxc0lTUW8zM19mY2JsNjdobGt5OWdkM3FZazVRTzBGTmU5QUQ3SjJwX3F3SlBjUlZTbE12ZDNtNHpCOVRYNWVaU19HWHhrMkhOUFMyb3VkY0FGN1dvWURhekh2dHd0T21pNWx2c2tOaVRwbnN0X3ZhUjB2UFpYSFpiRUcwbDVLSzBZOTdxNDFjWHNZRVJ3TEdubGt2OWw5YWJZQUlaWFU0eFdrZjJ4RkEySXBQTUFLQU9GVi1TZm5PODd5aWo3Mm43SzlySmxaT1cwR05aZU1lRXVzWFZqLVc0UEFWVTJFSW55?oc=5)
 
@@ -193,16 +223,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ZF8zcno5OUcxbjBGVV92MXdyakpCMmhjQVdQUV9vLXlXUXZlUmNMTnBOTnV1ZE1lV0w1ZUhpX09ZTy1SMERVamNSRzZYYnp2ZUo1RDFEN3BHd09OYl81WW1kbXk?oc=5)
-
----
-
-### [日本LDK嚴選7款日本最強眼藥水！12元起極速擊退眼乾眼矇CP值高 - U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
-
-2026-12-06 <span class="news-indication-tag">乾眼</span>
-
-<span class="news-basis">對應：「乾眼」→ 預測適應症「dry eye syndrome」（L5）</span>
-
-來源: [U Travel](https://news.google.com/rss/articles/CBMi6AJBVV95cUxNdldsbTFBMW80M3V5OXIzSGpjVVd6am4yNWpSN2J4Z3BfTTRKMzJrZ2dQSDd5UjQtQWtteUc1VWI0eU1UTWFxZXlTSVpfUjhtYUZvNDhmVUVfT1lBUnY3OXNScWxmSDNvVFZCT2JEa004SURIbkpOS1M5aHVDSU9oUjc2T0lVMExXWGxBQ2tqeVV6dGZJVlMxNXR5enJfMEVCdy0yNllJNlAtX3JmcnlNQTlzcmhiNldmQU5nR1l2ekREWlZJQXpPd1RNLTc0b2Fhcy1WOC1hMmwtVTlXMDVaT2xnU2NFRTliaXA3eTRNb0JvUjduUERFQzdaRWRSdVpuTmQ5bUlzYjJyMWd2X2RwZGxmTWpLSDFYXzZPRjhXcnFkLUxCVllQbTk0Vm5MZkJkM3VvR0dDSWZKY2tkYUEzVnh4MzgxbDltbUVRQVh5TXl5VlFCYVRLd19wOWRVQ3ZTRi00cEtFR2M?oc=5)
 
 ---
 

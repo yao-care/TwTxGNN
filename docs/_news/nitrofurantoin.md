@@ -28,7 +28,7 @@ last_modified_at: 2026-12-28
 <li><strong>原適應症</strong>: 腎盂炎、膀胱炎、淋病、尿路感染症</li>
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（10 個）</strong>:<ul>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 風濕</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 類風濕性關節炎</span></li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
 <li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 糖尿病腎病變</span></li>
@@ -92,6 +92,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「痛風」→ 預測適應症「gout」（L4）</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85NWtNX3paeUtxdFRIQm5UM2JnTmViVlBTQm5aWVRERXJKaEZHNGNpN1dGcS1NZEJiQnZSaHZTNkxyYmUzTGVpc3B2QWo0aGQ4MlJpUjFqdXh3VHlHaEo1aE1jbHZqUQ?oc=5)
+
+---
+
+### [乾癬只是皮膚病？醫揭：1/3病友恐併關節炎　乾癬生物製劑治療精準助攻](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
+
+2026-12-26 <span class="news-indication-tag">關節炎</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L4）</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
 
 ---
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「rheumatoid arthritis」（L4）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
-
----
-
-### [風濕病醫學會](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RYWZvbnlUYTBZX1B6T2lRdW1iRlZxbzY5NXM1dWZMM09HQ2laTkJTeXVrWjh5ZFFLNWlVbGl3UTMzbVlOTDViXzNjX01xYUk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 預測適應症「rheumatoid arthritis」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RYWZvbnlUYTBZX1B6T2lRdW1iRlZxbzY5NXM1dWZMM09HQ2laTkJTeXVrWjh5ZFFLNWlVbGl3UTMzbVlOTDViXzNjX01xYUk?oc=5)
 
 ---
 

@@ -44,6 +44,16 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
+### [年輕人患大腸直腸癌為何更難治？ 研究揭腫瘤細胞組成有異或阻礙化療](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRjZWXy1zWGhOTUlQNnBId2Q1T3dWVzF5OHdVTU5LWi1PVmdKVG1kSnJFZ2FraHJpeXlpVk1xUVN6emFHUzFBYkZwZFoxMjk1WElTa3p0ZTNqeDBienQyQXcxN3VfWnlkVFFvSm4xWk9LWi1XWjVPVUJpU2xpU2hlRDlndzZMWElQQUxsQXJKVkZkaTdGWHpyVGM4Z0lEZ3hsU1FzZDdkeG1URUxEZFF2WC1BOWtaY05BUzRPYmNSYy1FUGFCa18tbWxXTkxxRk9HczRNYi1pa2xaR3hjZDdEUVRGeGtMenpBUEZuM05sZ1hQYlZ6RUw3MzU2Y1AzX0ZOZFEycnd1eldqSFhIeThlMnBBWGJvRmhLR0RjUVdaeXZOeDBOVnlDeDZPU1VDMThmS2hzb05KVVFlUmdUbFQtWWFiM05tVlBZSGxSUTFvUEhFYVQ0RVJEWFVmVmxra1hzTm01YWF0UXZDQUdnVnc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">直腸癌</span>
+
+<span class="news-basis">對應：「直腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRjZWXy1zWGhOTUlQNnBId2Q1T3dWVzF5OHdVTU5LWi1PVmdKVG1kSnJFZ2FraHJpeXlpVk1xUVN6emFHUzFBYkZwZFoxMjk1WElTa3p0ZTNqeDBienQyQXcxN3VfWnlkVFFvSm4xWk9LWi1XWjVPVUJpU2xpU2hlRDlndzZMWElQQUxsQXJKVkZkaTdGWHpyVGM4Z0lEZ3hsU1FzZDdkeG1URUxEZFF2WC1BOWtaY05BUzRPYmNSYy1FUGFCa18tbWxXTkxxRk9HczRNYi1pa2xaR3hjZDdEUVRGeGtMenpBUEZuM05sZ1hQYlZ6RUw3MzU2Y1AzX0ZOZFEycnd1eldqSFhIeThlMnBBWGJvRmhLR0RjUVdaeXZOeDBOVnlDeDZPU1VDMThmS2hzb05KVVFlUmdUbFQtWWFiM05tVlBZSGxSUTFvUEhFYVQ0RVJEWFVmVmxra1hzTm01YWF0UXZDQUdnVnc?oc=5)
+
+---
+
 ### [癌症研究2026大突破！美國胰臟癌新藥讓存活期近翻倍，瑞士糞便檢測揪出90%大腸癌！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySTE1Q2xYazRYWEFGVGdIVk5CRjdxLUU4c29kWVc1cnZXcTI4a1AzR3hHYlpFSjExOHB3ekZBSXpMNkRYR19URHIzNjg?oc=5)
 
 2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PcU9jeXNLc01JNjJnSWZITklQZW95Ukp6dnZFMjdhcS1YT3VnTDRYRkhnZE95aEl1R0ZhWWF5amROR0M1QmUteko4YTU?oc=5)
-
----
-
-### [石藥集團(01093)：貝柯妥塔單抗(JMT101)聯合伊立替康治療二線或以上標準治療失敗的晚期結直腸癌的隨機、開放、陽性藥對照、多中心Ⅲ期臨牀試驗取得陽性頂線結果 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5HcEY0MVN2c25kVkZqZ0hKX0ZSZVIwNnFPMHdGazFJbzQzR2JjQ0tDeGxwX2JjX0hXTUlCSm5mM0NPRE93cWV2Yk1Fb3hWd3M5WkJrOEFjUzZJX3JwbmFOU1phbVNDSkNIOHRZUUNST3o?oc=5)
-
-2026-12-18 <span class="news-indication-tag">直腸癌</span>
-
-<span class="news-basis">對應：「直腸癌」→ 預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）、預測適應症「colon mucinous adenocarcinoma」（L5）</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE5HcEY0MVN2c25kVkZqZ0hKX0ZSZVIwNnFPMHdGazFJbzQzR2JjQ0tDeGxwX2JjX0hXTUlCSm5mM0NPRE93cWV2Yk1Fb3hWd3M5WkJrOEFjUzZJX3JwbmFOU1phbVNDSkNIOHRZUUNST3o?oc=5)
 
 ---
 

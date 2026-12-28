@@ -44,6 +44,16 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
+### [乾癬只是皮膚病？醫揭：1/3病友恐併關節炎　乾癬生物製劑治療精準助攻](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
+
+2026-12-26 <span class="news-indication-tag">關節炎</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症；「乾癬」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
+
+---
+
 ### [健康網》吃泰式料理 檸檬汁恐害水泡 醫談「植物光毒性皮膚炎」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qdEdKVWFSTWE3aVZkVHZBbURsWE1lQmNOTThtVFJCOEJLcVNoSE9aZ2dIckVXZnI1ZUE0TWdKUWNwRHVISHJZam1abzFwajY1QjZSNTZDeGxFR0xxOTBoSFJrYzc?oc=5)
 
 2026-12-26 <span class="news-indication-tag">皮膚炎</span>
@@ -64,6 +74,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [討論牆 | 冬天好發季來臨 乾癬濕疹族群 泡澡比淋浴更適宜 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95S1RYLVhJaHVKbkVKNy1sSkRVRFVNRW9PSzZlMGhEMjBJSXk0bnBtLXZubEVDbmdGX2tlMzV2Qkh0YXlHVldHUjZtVXpXUUhkTW1wSVNCcFNrM1BUWWhvREp0QnM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症；「濕疹」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95S1RYLVhJaHVKbkVKNy1sSkRVRFVNRW9PSzZlMGhEMjBJSXk0bnBtLXZubEVDbmdGX2tlMzV2Qkh0YXlHVldHUjZtVXpXUUhkTW1wSVNCcFNrM1BUWWhvREp0QnM?oc=5)
+
+---
+
 ### [平價洗面巾驗出有毒化學物！21款標榜「植物纖維」暗藏劇毒恐致皮膚炎爛面附日本LDK15款安全推介 - UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
 
 2026-12-25 <span class="news-indication-tag">皮膚炎</span>
@@ -71,6 +91,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
+
+---
+
+### [冬天好發季來臨 乾癬濕疹族群 泡澡比淋浴更適宜 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84dlZEajVzSUJjcVM0UDRTM2JWeURHMGQxZGpGaEtSc2FZTm96d2F1QkJYV1drS0hpY2NiYmJQNjkyMHI4cTJRSmdoVnY5T25ETWhaZll6TGU2dw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症；「濕疹」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84dlZEajVzSUJjcVM0UDRTM2JWeURHMGQxZGpGaEtSc2FZTm96d2F1QkJYV1drS0hpY2NiYmJQNjkyMHI4cTJRSmdoVnY5T25ETWhaZll6TGU2dw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdU0xYUpnRW1aTFNFblFWWnNxSjNXX2tBbWhIZDhFc0lFQkZsc0xWZWpzN3NaS3hDZ3ByUmlxUXo0bWFRT3NrZXJLWlplNmVOZV92dUFjRDc0Z9IBX0FVX3lxTE9hX3hqU2FvSFhpV0I0MzV1THk4S3M4OXRsblhXTUlmRDFwQjdwbHRjWGdoOXBkRVlLV0xnVG5JcnFoM2VaeDNqcXBFSm5OeDBEektDM3FuWDhEOWVtVEFr?oc=5)
-
----
-
-### [美國Oruka乾癬新藥一年無需追加給藥仍維持皮膚淨空，股價大漲13% - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5QdEZINDFQcEFjbDlFTFdpdUJMbXBLZDRmNlVwcUVjcFpIa0MwOW1kLUVLNTdLeUk5QWRNU2xvUkQ0NDlSOFNNNDFsdHdNVlRocmlUQnM0STR4dC01SFpERmV3ZUhzdFJIbUFVaEpVM3gwRm5DbVVnWEx3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5QdEZINDFQcEFjbDlFTFdpdUJMbXBLZDRmNlVwcUVjcFpIa0MwOW1kLUVLNTdLeUk5QWRNU2xvUkQ0NDlSOFNNNDFsdHdNVlRocmlUQnM0STR4dC01SFpERmV3ZUhzdFJIbUFVaEpVM3gwRm5DbVVnWEx3?oc=5)
-
----
-
-### [Oruka Therapeutics Inc股價飆升16%，一年期牛皮癬臨床數據突破性亮眼 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1FbDAtRThTZnVHU2xEU2xUbWw2VkdoQS1rYlJVVXcwVi1JWml1ZllKc01hMEN6THk1eC1GZEY1V21EeVYtM0MxZTR0ckV0aHd0eTc2VjFQYmh0VGZzSFhIbmxuXzIwQjlfd1BNTWFRNC0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">牛皮癬</span>
-
-<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1FbDAtRThTZnVHU2xEU2xUbWw2VkdoQS1rYlJVVXcwVi1JWml1ZllKc01hMEN6THk1eC1GZEY1V21EeVYtM0MxZTR0ckV0aHd0eTc2VjFQYmh0VGZzSFhIbmxuXzIwQjlfd1BNTWFRNC0?oc=5)
-
----
-
-### [Oruka Therapeutics的ORKA-001在2a期試驗中展現持久牛皮癬清除效果 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">牛皮癬</span>
-
-<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
 
 ---
 

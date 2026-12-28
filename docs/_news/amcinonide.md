@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Amcinonide 的相關健康新聞報導。原適應症：副腎上腺皮質荷爾蒙; 消炎、抗過敏; 副腎皮質荷爾蒙劑; 急慢性皮膚病如異味性皮膚炎、接觸性或濕疹性...。預測適應症 7 個。"
 permalink: /news/amcinonide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Amcinonide 相關新聞
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [乾癬只是皮膚病？醫揭：1/3病友恐併關節炎　乾癬生物製劑治療精準助攻](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
+
+2026-12-26 <span class="news-indication-tag">關節炎</span> <span class="news-indication-tag">乾癬</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
+
+---
+
 ### [健康網》吃泰式料理 檸檬汁恐害水泡 醫談「植物光毒性皮膚炎」](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qdEdKVWFSTWE3aVZkVHZBbURsWE1lQmNOTThtVFJCOEJLcVNoSE9aZ2dIckVXZnI1ZUE0TWdKUWNwRHVISHJZam1abzFwajY1QjZSNTZDeGxFR0xxOTBoSFJrYzc?oc=5)
 
 2026-12-26 <span class="news-indication-tag">皮膚炎</span>
@@ -92,6 +102,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [討論牆 | 冬天好發季來臨 乾癬濕疹族群 泡澡比淋浴更適宜 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95S1RYLVhJaHVKbkVKNy1sSkRVRFVNRW9PSzZlMGhEMjBJSXk0bnBtLXZubEVDbmdGX2tlMzV2Qkh0YXlHVldHUjZtVXpXUUhkTW1wSVNCcFNrM1BUWWhvREp0QnM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症；「濕疹」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE95S1RYLVhJaHVKbkVKNy1sSkRVRFVNRW9PSzZlMGhEMjBJSXk0bnBtLXZubEVDbmdGX2tlMzV2Qkh0YXlHVldHUjZtVXpXUUhkTW1wSVNCcFNrM1BUWWhvREp0QnM?oc=5)
+
+---
+
 ### [8旬婦淋巴癌反覆復發！醫曝6大症狀超常見 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MbEh3amt6UC1fUXptRnB4TDREWS1LdjVHN0tRcmp4emh6OE9YXzRGM29ia0kycXhBTC1JQ1pyellRTkNPQXBaYUNmMTJvNjZzdGpTSXlNUTRYblZs?oc=5)
 
 2026-12-25 <span class="news-indication-tag">淋巴癌</span>
@@ -109,6 +129,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「皮膚炎」→ 原適應症</span>
 
 來源: [UHK 港生活](https://news.google.com/rss/articles/CBMikwNBVV95cUxNN0lvV3VCdk1ycjZqeFlfeXBWQ1VDUFlKR1VHbG9rak4xQ3k5UklDWEZrYzY3cWtKT3hEdHhYVzctNDY3QUMwRXdMQTc3bHpfVVlIdkZLRndGU3dfOGoxcTNWSTFUOFVEb3pfX1BkWHhVRzFoa2R0NWNoSUtDdDJGREJRczFuaEY2OWg3SUFLYTlrQno2UWQ3b25LeDdFZXhwa1FLYi1IY1ZHblZlWDN2dnNOTGpYanJjZnRrLVFvUTdYTDc0V3BkOFJKaUtkRms2SHgwLURhaENTUVQyeVNnQnJJUW5iWUJGdnVvRTZhSExvUTFkRGJ1aGZYZnROZlRmVXZxSjBpdWhPUHluRmdwa2VFRHk2QTBKbXRXc0RVNWtKcVVhdUJHVUk1Qzl1dEVHakdiLTctZWZWTDBLXzdNRmk0TE01ZFV3M3h3ZmJLQzFsaWt4REhsYi1OWHlOanRhLXZnU3pIa3U3VHVaS2l1Nzdmblp4djRPVjF4S0Q1WGFlblhYSHNZR1k2NkVBbTBOR0lF?oc=5)
+
+---
+
+### [冬天好發季來臨 乾癬濕疹族群 泡澡比淋浴更適宜 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84dlZEajVzSUJjcVM0UDRTM2JWeURHMGQxZGpGaEtSc2FZTm96d2F1QkJYV1drS0hpY2NiYmJQNjkyMHI4cTJRSmdoVnY5T25ETWhaZll6TGU2dw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「乾癬」→ 原適應症；「濕疹」→ 原適應症</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiWkFVX3lxTE84dlZEajVzSUJjcVM0UDRTM2JWeURHMGQxZGpGaEtSc2FZTm96d2F1QkJYV1drS0hpY2NiYmJQNjkyMHI4cTJRSmdoVnY5T25ETWhaZll6TGU2dw?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「乾癬」→ 原適應症；「濕疹」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5SQzRSY0Jia3dxcDlyeEVXQ3B2QXo1bVBvUGY5WVJjM2RXY3FiRHUwR3EtbXQyOTQ2UXhkWlZBeWNmYmJWX0ZTT1l1RnJKc0pmUnAzczdwT0VkQUh1ZGZ5bGlBUk1OODJZVDFQQ0pB?oc=5) · [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5haFRnTXdRUUxTVXVZcHN0c3JvQ2pkSl9zVUZCanBXTHJYbS14dlU3UjByb3pSbEtyTGl6Tm9ranhNX0V0dl9ENkVNX1J5bWMxeG4zTG5QVUxMTl94bllv?oc=5)
-
----
-
-### [VNDA Vanda Pharmaceuticals - 全身皮膚冒膿疱的乾癬，第二支新藥卡在代工廠- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wZnRzZWxzSklSTXZEUkZyMEI3YUJOS2F0cGZGR1VXcl9JOXBKc2kxLVNjd3p1Q3hxRXQ2ZUx6SG9EbkJkQzFuenA4Z1NCdTQzdFVKVjFZc28?oc=5)
-
-2026-12-12 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wZnRzZWxzSklSTXZEUkZyMEI3YUJOS2F0cGZGR1VXcl9JOXBKc2kxLVNjd3p1Q3hxRXQ2ZUx6SG9EbkJkQzFuenA4Z1NCdTQzdFVKVjFZc28?oc=5)
-
----
-
-### [乾癬多年未治 4旬男心梗上身](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iS2twTnladWxXRlhYdER3b2FLRFU5Y1l6OVZPZ1F5YTRkQ09XUzdoUzQtTFZJdU9NbUlDSGlsVW1ZTDlxcnZuUGlKMktOUUZseEE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iS2twTnladWxXRlhYdER3b2FLRFU5Y1l6OVZPZ1F5YTRkQ09XUzdoUzQtTFZJdU9NbUlDSGlsVW1ZTDlxcnZuUGlKMktOUUZseEE?oc=5)
-
----
-
-### [淋巴癌婦兩度呼吸衰竭 「健保免疫新藥」助消滅腫瘤活性](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">淋巴癌</span> <span class="news-indication-tag">呼吸衰竭</span>
-
-<span class="news-basis">對應：「淋巴癌」→ 預測適應症「primary cutaneous B-cell lymphoma」（L5）</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwVzU2LWVQRVVOcm9vWkRFaVk4UjcycGZ0dTNIRUJHNVlWaGRYaEFUM2x0LTkzQ3dDcUsxZnltbFpRMUwybTFSczNkUlhYenQ1SVFUN2ZyeFdoVzg?oc=5)
 
 ---
 

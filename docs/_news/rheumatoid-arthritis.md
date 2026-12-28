@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "類風濕關節炎 (rheumatoid arthritis) 相關新聞"
+title: "關節炎 (rheumatoid arthritis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "類風濕關節炎 (rheumatoid arthritis) 的相關健康新聞報導。43 則新聞、36 個相關藥物。"
+description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。44 則新聞、36 個相關藥物。"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
-# 類風濕關節炎 (rheumatoid arthritis) 相關新聞
+# 關節炎 (rheumatoid arthritis) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="類風濕關節炎 (rheumatoid arthritis) 有什麼相關新聞？">
-<strong>類風濕關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>43 則</strong>相關新聞報導，36 個相關藥物。
+<p class="key-answer" data-question="關節炎 (rheumatoid arthritis) 有什麼相關新聞？">
+<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>44 則</strong>相關新聞報導，36 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「類風濕關節炎」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「關節炎」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -72,7 +72,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（43 則）
+## 相關新聞（44 則）
+
+### [乾癬只是皮膚病？醫揭：1/3病友恐併關節炎　乾癬生物製劑治療精準助攻](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
+
+2026-12-26
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
+
+---
 
 ### [健康網》起床手指僵硬逾30分鐘≠正常老化 醫揭類風濕關節炎4徵兆](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
 

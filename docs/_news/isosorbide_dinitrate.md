@@ -45,6 +45,16 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
+### [握力強護心血管 中風風險降31％](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2lBNjl6eWVoOG8zeVppVUpOcWJrYTZnYUUtNm8xMlhXUXZsWmRrLUxzb012dUlFTWQ1a3E5Sjlhb21VeEdlV3NqSVdfYU04Qk1aREU4SWlua1V1UUNaYmwwTzJsYU1RRkp2eUVnZ1JZcC1zeGpBRklNajNrNmpnM2lRaHpTNTI4dGpnM1RTeTlSZjhnTFMtV0Q0ZVFXZXN5M1VvNXk1YTcxQXQ5bVRJRFVoRUdUY0pYQmI0VnF6SDBZQWtPdEZPXzJYU2lPNDc3T2p5UUk0MFV1c084b24zRmQwMTZMWDQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2lBNjl6eWVoOG8zeVppVUpOcWJrYTZnYUUtNm8xMlhXUXZsWmRrLUxzb012dUlFTWQ1a3E5Sjlhb21VeEdlV3NqSVdfYU04Qk1aREU4SWlua1V1UUNaYmwwTzJsYU1RRkp2eUVnZ1JZcC1zeGpBRklNajNrNmpnM2lRaHpTNTI4dGpnM1RTeTlSZjhnTFMtV0Q0ZVFXZXN5M1VvNXk1YTcxQXQ5bVRJRFVoRUdUY0pYQmI0VnF6SDBZQWtPdEZPXzJYU2lPNDc3T2p5UUk0MFV1c084b24zRmQwMTZMWDQ?oc=5)
+
+---
+
 ### [寒流襲心血管疾病風險增！國健署提醒護心4招 保暖.洗澡.三高要注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1YVB3Y1o3OUFzVVZHc21DdjNiNm5jSC10eENNakdKcEJvZTFPX241VHVadDdrZXFTSHJCdGU2cHFGb193NUZRQWdUVUNfV1M4eUVoWW1ZMA?oc=5)
 
 2026-12-28 <span class="news-indication-tag">心血管疾病</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kVTk3QUVDT2ZlNk50RjBtdDY4dTZ6N3hKclZadWVXemdtVm5zVGdHZmJ4LWNPN0REaGt4cHZlb3ZaUE5KbUFMNXpnZ0tNM1ppNHc?oc=5)
-
----
-
-### [掉髮禿一塊不是鬼剃頭！醫揭免疫系統暴走才是元凶：這類人白斑風險飆6.6倍 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40LVQ2dW9uOUVjRk5ZS3lRbGtRb19PcHZCV0RxYW56blhCbUF3QjhRXzdMM1N0cVVkUTc5VTNpSTV5eUF6NHlkbDBVMlBfak10YVNn?oc=5)
-
-2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">鬼剃頭</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE40LVQ2dW9uOUVjRk5ZS3lRbGtRb19PcHZCV0RxYW56blhCbUF3QjhRXzdMM1N0cVVkUTc5VTNpSTV5eUF6NHlkbDBVMlBfak10YVNn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Oxybutynin 的相關健康新聞報導。原適應症：適用於12歲以上之原發性手掌多汗症病人（擦劑）；錠劑、貼片則用於膀胱過動症及排尿症狀緩解。預測適應症 3 個。"
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Oxybutynin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Oxybutynin 有什麼相關新聞？">
-<strong>Oxybutynin</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Oxybutynin</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（16 則）
 
 ### [專家籲正視自閉症與過動症兒童飲食挑戰 ARFID非單純挑食 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPbXpYYkdFT3V2b09oZFpDT2Z0VDFpdERjdzlaU2h4OUxsTkNVM1FpSUxYOFNaSzRVSU5tWGp2cnJKRzdrQi1NTXZIUXR6UWhpLXZ4MWZ2eUN0WGZKQTh5T01KWnRJS3duaGhIYWJLLTRBVlBmUjJoeVNFSVNiM2hMRzcwLXNhaWptZlZZMHRBTWNRQ2dyckl6Z2liZkcwdmtHRTZlQkR2X2lMTGMtbkNPWnF4ZmVFU1BJNE11MFZNZ1pIWnNINmltbmxQeTFRU09odjd0QUtSaGNDWWtOenE3SUtMSnMwRUVsUmYweDA3MzZQS3BBeUdVSWhPb3VxWVhEYU9vRVI3T1hpNk9FMXdPbEdTUG13YXB3bDFqcWxNcXhKVGlmQlNhbC1ITGg4RU5keU4yY0REUjUyMk5ncC1iLTZMQ1RFZE1OT0hXdWk0M1d1Unl5UFNOUFRyTlF6MlI0NElz?oc=5)
 
@@ -65,6 +65,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「不寧腿症候群」→ 預測適應症「restless legs syndrome」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSVVpuSXBNZXE3VjM3aE5jZVZmZWoxbXRmbmtPeEwwRklGMng0WFBacEU4YkF4YmtNaEhfUTAyaGRZZlgxc0JGSHM3VTloRGNUSE84bHZIb1dYcTdBVFZJTGpOUmQ?oc=5)
+
+---
+
+### [天冷不寧腿症候群更難受？了解不寧腿原因！ 醫生推薦3招舒緩| KingNet 國家網路醫藥 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VTWZ1M3E0V0d0bjB5SkhJTUEyTy16bWJvb3BEemdDcERZdmVnY3FNRXE3Q1ZxZWdoUk9OZU5GaFYyM2hwS2pFb3lGSFV0OTkxVzFxbHdR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">不寧腿症候群</span>
+
+<span class="news-basis">對應：「不寧腿症候群」→ 預測適應症「restless legs syndrome」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VTWZ1M3E0V0d0bjB5SkhJTUEyTy16bWJvb3BEemdDcERZdmVnY3FNRXE3Q1ZxZWdoUk9OZU5GaFYyM2hwS2pFb3lGSFV0OTkxVzFxbHdR?oc=5)
 
 ---
 

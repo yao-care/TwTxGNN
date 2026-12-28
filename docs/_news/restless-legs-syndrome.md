@@ -3,9 +3,9 @@ layout: default
 title: "不寧腿症候群 (restless legs syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "不寧腿症候群 (restless legs syndrome) 的相關健康新聞報導。7 則新聞、2 個相關藥物。"
+description: "不寧腿症候群 (restless legs syndrome) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 不寧腿症候群 (restless legs syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="不寧腿症候群 (restless legs syndrome) 有什麼相關新聞？">
-<strong>不寧腿症候群 (restless legs syndrome)</strong> 目前有 <strong>7 則</strong>相關新聞報導，2 個相關藥物。
+<strong>不寧腿症候群 (restless legs syndrome)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
 
 ### [每晚求媽媽「打屁股」才能睡！陸童怪癖竟是「不寧腿症候群」](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOWHFMbnFsQ3FIYndZU3B2OE1WNTZfTEVWUW95UmowdVd6RTNVVzRXT1FIejVHa0R1V3FvRGlEdHhCOXVlV3JUcmpWODI1b3ZDRGNGZHV4S29CRVJQRFVwTzlCYWJjd2EzWG1Od2s4M1Y3SW52cDVXWmVnWVRGOXJSdEFNTDBlYTJveHhhY3BzR0dtZjVuaGFGZ3FTU3RrdDBMR1BrUlNMWk9CTVg1RjV1X2dncnRDejNNQm5ReXYtQ09fWWRid2w4bVdOaFpvN3l0ZU43aG5hUi1DQVUtNndPYlEtTzcwN0oyYWV0N21DSG0zNUNLcTVLaTN0MmJkaGk0cjdlU1ZFbE9TZ3BCWkNNUEwybGxOb2pCc0puZEhlTEdZQ20xN0JPUDkwN1JNRjJidmFnMXh3eWVPQUtyajd5S1dETXFhWm1aYnJqLTk0cjlxT043V0U0aWotQ0FhMndDUlN0UWFhSXUxVENa?oc=5)
 
@@ -46,6 +46,14 @@ last_modified_at: 2026-12-27
 2026-12-22
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSVVpuSXBNZXE3VjM3aE5jZVZmZWoxbXRmbmtPeEwwRklGMng0WFBacEU4YkF4YmtNaEhfUTAyaGRZZlgxc0JGSHM3VTloRGNUSE84bHZIb1dYcTdBVFZJTGpOUmQ?oc=5)
+
+---
+
+### [天冷不寧腿症候群更難受？了解不寧腿原因！ 醫生推薦3招舒緩| KingNet 國家網路醫藥 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VTWZ1M3E0V0d0bjB5SkhJTUEyTy16bWJvb3BEemdDcERZdmVnY3FNRXE3Q1ZxZWdoUk9OZU5GaFYyM2hwS2pFb3lGSFV0OTkxVzFxbHdR?oc=5)
+
+2026-12-22
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VTWZ1M3E0V0d0bjB5SkhJTUEyTy16bWJvb3BEemdDcERZdmVnY3FNRXE3Q1ZxZWdoUk9OZU5GaFYyM2hwS2pFb3lGSFV0OTkxVzFxbHdR?oc=5)
 
 ---
 

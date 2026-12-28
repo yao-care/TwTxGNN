@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # 流感 (influenza) 相關新聞
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-27
 </div>
 
 ## 相關新聞（50 則）
+
+### [TWiV 1387：流感學堂開課了｜This Week in Virology - BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qOUdyazVVZ3VYLUp3ckFMejNRV0JpazNwY3NQQWhQZUZna2lzRWtBNFp1STdFQng3aExCTmJLRHZoWkdZcTNpUzNZQ0kxZC1WeElHNk1uNU9LdU1sSnBlQjNtVQ?oc=5)
+
+2026-12-27
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qOUdyazVVZ3VYLUp3ckFMejNRV0JpazNwY3NQQWhQZUZna2lzRWtBNFp1STdFQng3aExCTmJLRHZoWkdZcTNpUzNZQ0kxZC1WeElHNk1uNU9LdU1sSnBlQjNtVQ?oc=5)
+
+---
 
 ### [研究指克流感對流感重症患者無助益 未治療組死亡率14%低於用藥組 - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTFBXWUVEWlMxSFZXcXRoRW9nOFFYa0Q4UUwzWkVvSTZwVE5NRnFvejFHaHYwRVJtdmRBYVJoWEVwc3BTNVZSZkZ5d3pnZ0cxU3lUcmxOS0p1ZFZlVVNqUGo1a001Q0NXZGtHelVNdWY0bXVZV1NXQUlr?oc=5)
 
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-27
 2026-12-18
 
 來源: [newsdaily.tw](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pdmZPaUlubXRYelhxcTFvbGlHN3dyRUFlWjBzRHhQend3NmszNjNJNkNXTkdIUld5Tm9RaklEQzdLS3dMc2M5NHVBVl8xdw?oc=5)
-
----
-
-### [阿里山流感疫苗打氣佳 青壯年接種意願提升](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Bc1VvTWFTbEd4RUxIdnF3OTk1MktRTi1KY0JFSW1UOG1kUnhjZDJBWGY0YWJYcUFKR2gxcksxcVdoT0VoMGc?oc=5)
-
-2026-12-18
-
-來源: [原住民族文化事業基金會](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Bc1VvTWFTbEd4RUxIdnF3OTk1MktRTi1KY0JFSW1UOG1kUnhjZDJBWGY0YWJYcUFKR2gxcksxcVdoT0VoMGc?oc=5)
 
 ---
 

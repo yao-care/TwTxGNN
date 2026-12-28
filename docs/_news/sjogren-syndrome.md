@@ -3,9 +3,9 @@ layout: default
 title: "乾燥症 (sjogren syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乾燥症 (sjogren syndrome) 的相關健康新聞報導。3 則新聞、1 個相關藥物。"
+description: "乾燥症 (sjogren syndrome) 的相關健康新聞報導。6 則新聞、1 個相關藥物。"
 permalink: /news/sjogren-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # 乾燥症 (sjogren syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="乾燥症 (sjogren syndrome) 有什麼相關新聞？">
-<strong>乾燥症 (sjogren syndrome)</strong> 目前有 <strong>3 則</strong>相關新聞報導，1 個相關藥物。
+<strong>乾燥症 (sjogren syndrome)</strong> 目前有 <strong>6 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（6 則）
+
+### [7759 視航生醫- 乾燥症終於有標靶藥，諾華卻沒對準乾- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uazVUWUY3Y2xTaG1lUHdBeGluYndYdzdROFhZc3h6WkFCeTNyQVktblVRYnlDT0RUaWo3ZHo1aGlWYWoxcEwwSUxITFdXWnJ1MnZYYUhfcVE?oc=5)
+
+2026-12-26
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uazVUWUY3Y2xTaG1lUHdBeGluYndYdzdROFhZc3h6WkFCeTNyQVktblVRYnlDT0RUaWo3ZHo1aGlWYWoxcEwwSUxITFdXWnJ1MnZYYUhfcVE?oc=5)
+
+---
+
+### [諾華乾燥症新藥Conideia獲日本核准 首款針對根本病因標靶藥物問世 - LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxOUFJqblFoOVNhdFE0bHZrMlVmR29pc0dZekEtdXlOcjZ5UFk4bFdoMUN5N1ltSmc2aGhoaE1RYkVEdEdXNVB2RGhYblRMd0w0OERSc2tqRmRWaldnQVNwSDF1ZkVydjBpY3Uzd2F6T1JGX3dra251MS01VHpMVHdsTE5DVjhLZlpjNzh6NmN2Qko2Wk1BeFRvUEFWRXFNUjZUNlZVelFCeXVaZ2kxRWNvZi1INllkMU5lWjVzbjhNQ09MRTlWRzg4dEkyc0o1MFY4SURWUUtGbzdJVjFtTHkwOVN2bF9EbmdVa1Nsc0padXFiNXV2bkN6RjBQN2N4dmJHR2I0bXI0TWRwQzA5ZDJDSHhkMjE0amV6Q3N0ZkdHQXNXa1hNRFZhXzcxb3M5bU5WMHd4SFdNV1Y3elpVcUVmbC1UdjdqcmUwaDVpN05WNA?oc=5)
+
+2026-12-25
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMizwJBVV95cUxOUFJqblFoOVNhdFE0bHZrMlVmR29pc0dZekEtdXlOcjZ5UFk4bFdoMUN5N1ltSmc2aGhoaE1RYkVEdEdXNVB2RGhYblRMd0w0OERSc2tqRmRWaldnQVNwSDF1ZkVydjBpY3Uzd2F6T1JGX3dra251MS01VHpMVHdsTE5DVjhLZlpjNzh6NmN2Qko2Wk1BeFRvUEFWRXFNUjZUNlZVelFCeXVaZ2kxRWNvZi1INllkMU5lWjVzbjhNQ09MRTlWRzg4dEkyc0o1MFY4SURWUUtGbzdJVjFtTHkwOVN2bF9EbmdVa1Nsc0padXFiNXV2bkN6RjBQN2N4dmJHR2I0bXI0TWRwQzA5ZDJDSHhkMjE0amV6Q3N0ZkdHQXNXa1hNRFZhXzcxb3M5bU5WMHd4SFdNV1Y3elpVcUVmbC1UdjdqcmUwaDVpN05WNA?oc=5)
+
+---
+
+### [美剛核准的諾華乾燥症藥 血小板三期未達標](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rSXNaRGlLYi1OQkxWamJLWnp6ZTdOZGxGcGtEd1d0aUdsV2V0c19FdHRHY1VmS0ZGX09ELUFQRTh5MEdyVGtYRnBQdnhjT0xueGVZWg?oc=5)
+
+2026-12-22
+
+來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rSXNaRGlLYi1OQkxWamJLWnp6ZTdOZGxGcGtEd1d0aUdsV2V0c19FdHRHY1VmS0ZGX09ELUFQRTh5MEdyVGtYRnBQdnhjT0xueGVZWg?oc=5)
+
+---
 
 ### [美剛核准的諾華乾燥症藥 血小板三期未達標](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zQlZIT0VTT2tYdVZoOXpEVkdrVzBwWWdXOWhIeEt5Q3NpV1hUVjZiTWdvM2M2SVhJeWF0UkwyQmtEZXUwSmtQMjdiRHNoWi1XRUE?oc=5)
 
