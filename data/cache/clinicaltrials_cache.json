@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-28T04:19:45.764157",
+  "last_check": "2026-12-28T21:56:07.077154",
   "seen_trials": {
     "Acetazolamide": [
       "NCT05470283",
@@ -1795,7 +1795,8 @@
       "NCT07962981"
     ],
     "Acyclovir": [
-      "NCT07978256"
+      "NCT07978256",
+      "NCT08011315"
     ],
     "Methylprednisone": [
       "NCT07461961"
