@@ -41,6 +41,16 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
+### [癌症連44年居十大死因之首！醫揭4大身體警訊別輕忽](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcS0zN0RfZk9Cam1mV0VhTnhYN1dNQjFzaWR2TlZ4MlhQZU90NDRQeHBxM3ZhbmVfaThzY0d6bnZQMHVRRGM5bjBSOEIzNjl0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">子宮內膜癌</span>
+
+<span class="news-basis">對應：「子宮內膜癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcS0zN0RfZk9Cam1mV0VhTnhYN1dNQjFzaWR2TlZ4MlhQZU90NDRQeHBxM3ZhbmVfaThzY0d6bnZQMHVRRGM5bjBSOEIzNjl0?oc=5)
+
+---
+
 ### [賽普勒斯肺癌十年暴增四成四 胸腔權威疾呼篩檢與免疫療法助延命 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxPcnBmdHMwLXN1dElxeXRRaWN4OGNHeF9ldVJwVGhJczlLdi0waGVpdFNac0s0MDA5RmRuaVdCdWpDMXlWejMyeHg3Z0xsQVBpYlY0V1lsRlNYb2NBWXEybmwyQWtaTDV6UE93S29lY2VUZ2tQN0QtMVZGZ1FWTnZYbjBqcWhMQ3pzS0VRamVTMEQtZUVrdkw3YzNWZzhfOHZoSzk2UzZtaU1PcVFvdnpYeUpHV2E0eEdRTDdva0xVTDlXckxBX3RPZkQzcVBLY1EwTnFiRmZCMXFEQk5ZTEdwZVg0UFJ4ZDhWcXZMc21TMklOY0ZEMGFpNUNyaUpuNFg0Ykd0UWlaNWhoOENfNGpFZV9hU09leU51TUxTaDFpUGNlV0NqUlNqQ3hYTDZLZnZVV0JnU014d2Z5bTg2ZGxHYzBWUTNqNk1NZW9fSlV3?oc=5)
 
 2026-12-28 <span class="news-indication-tag">肺癌</span>
@@ -534,16 +544,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
 
 來源: [信報網站](https://news.google.com/rss/articles/CBMivAJBVV95cUxQU29JQVFLZk1Qem95ZTBqQ0hWaUYyTXJpSGhxTTZUQUxyTkZscVZyaUJQSVdnS0F0TnlxYVY3TE9ndUVsM0oyQ0IyUDFYSWxoeVVhb0pmTjN4VkF5Vk5PV1R3Q1kxTTZELUdzcElRX0JiS3FOQ0JRdFRDckNEUWR6UHZndklKeEN5YzNBcWJjRFJNNzdzVGlhc29NWllXNVhHSDZXVjRWMkcwcUdYcF82MXljNk9ZTVRFWWlzTmNEeDdoLUhHd19zQkEwZC1neTJOUm1jX1U5VkpnQ0pMTEdCeGd0anRWSHBMbnhGRzIza19YSFR3d1V1bXRjVEwyVm43LV92WHp0RkJ4YXR5WnoxYWtkS2pmOVBzal9mTHFYc1VSX0s5SDg2WUpyZG9YdEFmcEV4ZmtabXNUQ0o5?oc=5)
-
----
-
-### [東張西望｜中介推赴日治癌再爆爭議 肺癌漢花百萬做免疫細胞治療 嚴重惡化返港後離世](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQOFRiaE15YnhmbUF2NV9ISGdsYTFpRXlxWTNJODVMYkhvSmVUa2tGNEM1aXdrN010SkJpc2Fad3FCeElnbUtoWGI4M0oxaUtCanJ1MktqWC1mWmpDbVB3VlU4bDJwb2lOeFRIYUx3S0p4V3lXTjFmUFdmMG9zSzJ2RlFaZ2IyOHh0WTBfbTlDRjA2bDJLTHV1czZCLUlIbktUNFRJeXFscWdTNXBpRDB0ZjBJbnJHOUtrWHBHekE5akFudnRUMGtqRERMbUNiOGY0WHZqaFlkam1TZWhzUkJWNUhmbGtqQXp6cmlna1hPVDQ1SDJVVjEtWVVEZ2JXcER0cXdYUUpyWHgzU1FJcjBzVW9LY2tkZFRyWDYzSmNycFUtN0dLTHFoSTB5UEF4M1Y0d0xIRGYySmFyc0hCTzM4RFVIZzlfaEwxeG9sUFVuUUR0QmhOMThmZGtiam00YXc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQOFRiaE15YnhmbUF2NV9ISGdsYTFpRXlxWTNJODVMYkhvSmVUa2tGNEM1aXdrN010SkJpc2Fad3FCeElnbUtoWGI4M0oxaUtCanJ1MktqWC1mWmpDbVB3VlU4bDJwb2lOeFRIYUx3S0p4V3lXTjFmUFdmMG9zSzJ2RlFaZ2IyOHh0WTBfbTlDRjA2bDJLTHV1czZCLUlIbktUNFRJeXFscWdTNXBpRDB0ZjBJbnJHOUtrWHBHekE5akFudnRUMGtqRERMbUNiOGY0WHZqaFlkam1TZWhzUkJWNUhmbGtqQXp6cmlna1hPVDQ1SDJVVjEtWVVEZ2JXcER0cXdYUUpyWHgzU1FJcjBzVW9LY2tkZFRyWDYzSmNycFUtN0dLTHFoSTB5UEF4M1Y0d0xIRGYySmFyc0hCTzM4RFVIZzlfaEwxeG9sUFVuUUR0QmhOMThmZGtiam00YXc?oc=5)
 
 ---
 

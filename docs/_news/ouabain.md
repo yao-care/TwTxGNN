@@ -30,7 +30,7 @@ last_modified_at: 2026-12-28
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
-<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心肌梗塞</span></li>
+<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心梗</span></li>
 <li>thrombotic disease</li>
 <li>hyperthyroidism</li>
 <li>homozygous familial hypercholesterolemia</li>
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [全台急凍！心肌梗塞、腦中風恐猝發 國健署曝「護心4招」保命 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wd09LOVNQbGZtMmtubFBXd3ZqQS1aMmVQMXBDSHVsY3N3RTFqcXJXY2dDbFc5RGdqOEJpRS0wZ2M4d1RTeTdhUXRxT2RNakdrQ251Y1hB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wd09LOVNQbGZtMmtubFBXd3ZqQS1aMmVQMXBDSHVsY3N3RTFqcXJXY2dDbFc5RGdqOEJpRS0wZ2M4d1RTeTdhUXRxT2RNakdrQ251Y1hB?oc=5)
+
+---
 
 ### [台南氣溫明顯驟降 慎防心梗、腦中風 衛生局：長者起床謹記5字原則](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnMDR4dTlKMlpWVUpJX0RZWnZZSzVsNGxkcGpfb2htSTVzQWUwb28ydndhV0doYXZPZzVkbk5jbUNIaHJSQ3RibVdwNFN6bVRw0gFWQVVfeXFMTUZ2dEIxbWdONjhrQkJ4Z3AwUlFydUhKb1c3TGlQZzk3bGlfcTRxUW5zVkZNNUlWNW9WdlJJcWZ5V2ZvNGhXeTF4VEpNWkFleU9zbUp1eUE?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwANBVV95cUxQeXRTbjVYX1J4NUo1cHl6ZGtnVmdfZ1hZNDJDUWRkclhwMk9ialVZdkhCV2ptay1SYzk3MFdXYUJaVUFVQUpVUWNGR0tVQjBHcW83Ry1NZTcyRnZBSGxqbmpjVWVoekMySnhDTEc4TXpyTW4tME9KM2ZTWXFXSkxxbHViM1VPalJIdFJkbzdXa3g3S19IZFQ3MDFFRmZ0MEhNOWJ6b3pEN0M1TWtGSE5LYXBORnFHbGgtdVM0N2FVdWkxblBfbC1TTzloc2ZGcTNPTlpmSXJQM2MzQ0E4T1NVN0hJUzN2cnkxcVM5a1E4V1RYTFVwS1ZJVzVSUVFrbUdyWTdZeTdyc3lvTzB5bE1feFhzNmJlZEgtNHg0NkVvMWI5NEN3ZmlaYWJIVHRleFJsU2N3ZXJKbXNLb0FqZEQtVDI5b1JwcUNramZNNTQwbF9PSUU4TDhreHVPR1hrbHY0SkNYWTZBb0dlc055c2pxSlFnZE1WVHAzS0hXc2Jid0ppa3BaUGpwai1ZdWJDVW9pZW5BTnJqNUdPUFE5WlI1ZXFTdE1ENUZKMktWdWVTTE5zX3ZGUDZxVEFmV1RqUmpM?oc=5)
-
----
-
-### [心肌梗塞好發清晨！心臟科醫師揭5個晨間護心習慣](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwZnQ3NFJSeHN6Y0pleXFSaHU4WlBEZDFKMzR0UUFTeklMd3hLQ1BaS0oxMEZNZkxLSm14SU1SZWJKRE45M2FiNGdZcWxDNGZ1YnJENE95T21pd9IBX0FVX3lxTE1DQ1pJOTBWMmVGR1ZWTTJMeHRrV1pTaHBBaG5NQkxZWGstdERtMjhzZkVmU3NMTU85VXY1VUdxNWhZdDIwaGlXRjMtUndCT0gxVUNRMFBXUU42aFM4Y3Yw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwZnQ3NFJSeHN6Y0pleXFSaHU4WlBEZDFKMzR0UUFTeklMd3hLQ1BaS0oxMEZNZkxLSm14SU1SZWJKRE45M2FiNGdZcWxDNGZ1YnJENE95T21pd9IBX0FVX3lxTE1DQ1pJOTBWMmVGR1ZWTTJMeHRrV1pTaHBBaG5NQkxZWGstdERtMjhzZkVmU3NMTU85VXY1VUdxNWhZdDIwaGlXRjMtUndCT0gxVUNRMFBXUU42aFM4Y3Yw?oc=5) · [經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE93U09Va2FIUERCeUFfeFVycF9XZ3I2QUZURVVjMkp5cnU2cnVJUDdYdnE4ZV9WTkxIR3F6Zi03cFFIZWFhRlFYLWR3dHlNUlpPWnQxYkREQzZ3WlnSAV9BVV95cUxNQ0NaSTkwVjJlRkdWVk0yTHh0a1daU2hwQWhuTUJMWVhrLXREbTI4c2ZFZlNzTE1POVV2NVVHcTVoWXQyMGhpV0YzLVJ3Qk9IMVVDUTBQV1FONmhTOGN2MA?oc=5) · [經濟日報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DQ1pJOTBWMmVGR1ZWTTJMeHRrV1pTaHBBaG5NQkxZWGstdERtMjhzZkVmU3NMTU85VXY1VUdxNWhZdDIwaGlXRjMtUndCT0gxVUNRMFBXUU42aFM4Y3Yw0gFfQVVfeXFMTUNDWkk5MFYyZUZHVlZNMkx4dGtXWlNocEFobk1CTFlYay10RG0yOHNmRWZTc0xNTzlVdjVVR3E1aFl0MjBoaVdGMy1Sd0JPSDFVQ1EwUFdRTjZoUzhjdjA?oc=5)
 
 ---
 

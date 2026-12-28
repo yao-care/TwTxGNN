@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Fenoterol 的相關健康新聞報導。原適應症：下列支氣管痙攣疾患之治療與預防：支氣管氣喘、阻塞性支氣管炎、肺氣腫和伴有支氣管痙攣之肺支氣管障害。預測適應症 8 個。"
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Fenoterol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Fenoterol 有什麼相關新聞？">
-<strong>Fenoterol</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Fenoterol</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（18 則）
 
 ### [上、下呼吸道相互影響！ 鼻炎控制不佳恐加重氣喘症狀](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPUmY0cU1GYVh3SVZBRDk5d0xDSHRjazliUWlTR2FlenBsYXc1RkxMRC1OMkI2VlFkcDhORFE0ZkUtQWc3R0d1SElNVnJzT3hZUzFBdnVFM3ViVDZadzRKM2ItcWI2Ukd6OU5lbDJzY0pSTGFVRVpWcEdOOGVlcTNGRC1sZW5FbkR2X25WWXNmdy13WDJkTGR4LXFpakZnZ1lES0t2UjBfY3Z1VUc4NHkyalR1QlJ2cHBVYWVJWnhVWERWWnRDTGRQZ3k1Zlh3blh4SFdoZkNSbkdyeFg5RWtDVFBnMW04NjRlUnUzTVJrSURxRHpNbXRoUU1xRU9RaFpzR0NHWXF2WTFVaF9sTVBRdTBQVjhFYUhscDJJM0JvUGNWdW9ZMFB1ZE1mS1lzMDJVUzRIR0NlbEdNSlhJdTlJVURWYjNCRVhOdk02eDlBckFqd0RselV2d0hUSU4xZw?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPUmY0cU1GYVh3SVZBRDk5d0xDSHRjazliUWlTR2FlenBsYXc1RkxMRC1OMkI2VlFkcDhORFE0ZkUtQWc3R0d1SElNVnJzT3hZUzFBdnVFM3ViVDZadzRKM2ItcWI2Ukd6OU5lbDJzY0pSTGFVRVpWcEdOOGVlcTNGRC1sZW5FbkR2X25WWXNmdy13WDJkTGR4LXFpakZnZ1lES0t2UjBfY3Z1VUc4NHkyalR1QlJ2cHBVYWVJWnhVWERWWnRDTGRQZ3k1Zlh3blh4SFdoZkNSbkdyeFg5RWtDVFBnMW04NjRlUnUzTVJrSURxRHpNbXRoUU1xRU9RaFpzR0NHWXF2WTFVaF9sTVBRdTBQVjhFYUhscDJJM0JvUGNWdW9ZMFB1ZE1mS1lzMDJVUzRIR0NlbEdNSlhJdTlJVURWYjNCRVhOdk02eDlBckFqd0RselV2d0hUSU4xZw?oc=5)
+
+---
+
+### [上、下呼吸道相互影響！ 鼻炎控制不佳恐加重氣喘症狀 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMm5RMmh4Um1lUjI0TzNWWDdiZy1BdVI1ZGRCSy1TVGNQMXVRN25JMHVsSUJ5bkMtYTYweTFWQnJEY1dzQ2xha014SDd4MjVVbENCRGhVRzlRdnIzc3QyMXNvOEYwUEJaRXYxZ3EtLXpUcVl2aDltNHdpMjBQVXJlV1ltUXVCbUpQdVNlTlFvWUdjNEhKM2U1aFBIc2NNTDE4Z2xoY3lLN1BnVFgyejZveGN3OExwSGVqbUZCWGQyTjIwYjNPU0Zjc0pNVHREN1ZlU3dIbDgwZFF4QUhPUU90MmItdFFENGVuTlBuaGtTOEs4SnpCNU0tRWY5aV9EWWhPM3VYYmN4SlNPbXk0Z3R2WnY5YWthaUh6cm81VlVVRVk2dzIzSGZGOHBSbDlkMzNxNE5MbWZjWTFlU3FUUGlLTEYzbUtiSDZacUxhZHlyOVhUdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMm5RMmh4Um1lUjI0TzNWWDdiZy1BdVI1ZGRCSy1TVGNQMXVRN25JMHVsSUJ5bkMtYTYweTFWQnJEY1dzQ2xha014SDd4MjVVbENCRGhVRzlRdnIzc3QyMXNvOEYwUEJaRXYxZ3EtLXpUcVl2aDltNHdpMjBQVXJlV1ltUXVCbUpQdVNlTlFvWUdjNEhKM2U1aFBIc2NNTDE4Z2xoY3lLN1BnVFgyejZveGN3OExwSGVqbUZCWGQyTjIwYjNPU0Zjc0pNVHREN1ZlU3dIbDgwZFF4QUhPUU90MmItdFFENGVuTlBuaGtTOEs4SnpCNU0tRWY5aV9EWWhPM3VYYmN4SlNPbXk0Z3R2WnY5YWthaUh6cm81VlVVRVk2dzIzSGZGOHBSbDlkMzNxNE5MbWZjWTFlU3FUUGlLTEYzbUtiSDZacUxhZHlyOVhUdw?oc=5)
 
 ---
 

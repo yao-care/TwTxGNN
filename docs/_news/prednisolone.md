@@ -54,6 +54,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [上、下呼吸道相互影響！ 鼻炎控制不佳恐加重氣喘症狀 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMm5RMmh4Um1lUjI0TzNWWDdiZy1BdVI1ZGRCSy1TVGNQMXVRN25JMHVsSUJ5bkMtYTYweTFWQnJEY1dzQ2xha014SDd4MjVVbENCRGhVRzlRdnIzc3QyMXNvOEYwUEJaRXYxZ3EtLXpUcVl2aDltNHdpMjBQVXJlV1ltUXVCbUpQdVNlTlFvWUdjNEhKM2U1aFBIc2NNTDE4Z2xoY3lLN1BnVFgyejZveGN3OExwSGVqbUZCWGQyTjIwYjNPU0Zjc0pNVHREN1ZlU3dIbDgwZFF4QUhPUU90MmItdFFENGVuTlBuaGtTOEs4SnpCNU0tRWY5aV9EWWhPM3VYYmN4SlNPbXk0Z3R2WnY5YWthaUh6cm81VlVVRVk2dzIzSGZGOHBSbDlkMzNxNE5MbWZjWTFlU3FUUGlLTEYzbUtiSDZacUxhZHlyOVhUdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻炎</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMm5RMmh4Um1lUjI0TzNWWDdiZy1BdVI1ZGRCSy1TVGNQMXVRN25JMHVsSUJ5bkMtYTYweTFWQnJEY1dzQ2xha014SDd4MjVVbENCRGhVRzlRdnIzc3QyMXNvOEYwUEJaRXYxZ3EtLXpUcVl2aDltNHdpMjBQVXJlV1ltUXVCbUpQdVNlTlFvWUdjNEhKM2U1aFBIc2NNTDE4Z2xoY3lLN1BnVFgyejZveGN3OExwSGVqbUZCWGQyTjIwYjNPU0Zjc0pNVHREN1ZlU3dIbDgwZFF4QUhPUU90MmItdFFENGVuTlBuaGtTOEs4SnpCNU0tRWY5aV9EWWhPM3VYYmN4SlNPbXk0Z3R2WnY5YWthaUh6cm81VlVVRVk2dzIzSGZGOHBSbDlkMzNxNE5MbWZjWTFlU3FUUGlLTEYzbUtiSDZacUxhZHlyOVhUdw?oc=5)
+
+---
+
 ### [上下呼吸道相連！鼻炎、鼻竇炎恐增加氣喘嚴重發作風險](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4WTVZU1hmczBQTHJUaEdJTmVaQlptQWlfeVh5NEZDZmJCUHFLT0ZkSDJ4R0tScjdkYkZNY2VCTmhiOGJSclNJTFFSdmxIS2loaFVr?oc=5)
 
 2026-12-26 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻炎</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVWVZ5VjBaUjdab254Qjd6Z1FGbmxtMUdRNTJLV2NIdmZscTRxRWlfRzYtd0g0V2JaUDFPQy1rMTJKSmF4a3ZfYjJkTlZYdi1QTm03U21ZOVpDZjNLTzBMX0Nn0gFnQVVfeXFMUFZJTzlFSTJzcHVFNE5udmxyazJIY0p5emMwVnZRZTNwclBsS2M2SFBBRDlRSjdzdVoxT2lldHZiTnFOd1hJSUFRQ3BRd3pCQjM0bjJSejl5X3M5dk9lNEpacHE2UGw3dw?oc=5)
-
----
-
-### [討論牆 | 醫療科技展 膝關節炎治療新趨勢 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05Z3oxMmctQ3FxZDNGTk45R0FZMmM3cjlIQkFOdWtwQ1NwZ1NRaHlWRXVLNm9pbkhHN2Nqd3FqbUNGZWxlMXkzdTdlWGZNUUVKOXphQkhHZklVOTJFel9iUU5tUWU?oc=5)
-
-2026-12-06 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE05Z3oxMmctQ3FxZDNGTk45R0FZMmM3cjlIQkFOdWtwQ1NwZ1NRaHlWRXVLNm9pbkhHN2Nqd3FqbUNGZWxlMXkzdTdlWGZNUUVKOXphQkhHZklVOTJFel9iUU5tUWU?oc=5)
 
 ---
 

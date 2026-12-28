@@ -32,6 +32,14 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
+### [全台急凍！心肌梗塞、腦中風恐猝發 國健署曝「護心4招」保命 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wd09LOVNQbGZtMmtubFBXd3ZqQS1aMmVQMXBDSHVsY3N3RTFqcXJXY2dDbFc5RGdqOEJpRS0wZ2M4d1RTeTdhUXRxT2RNakdrQ251Y1hB?oc=5)
+
+2026-12-27
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wd09LOVNQbGZtMmtubFBXd3ZqQS1aMmVQMXBDSHVsY3N3RTFqcXJXY2dDbFc5RGdqOEJpRS0wZ2M4d1RTeTdhUXRxT2RNakdrQ251Y1hB?oc=5)
+
+---
+
 ### [台南氣溫明顯驟降 慎防心梗、腦中風 衛生局：長者起床謹記5字原則](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnMDR4dTlKMlpWVUpJX0RZWnZZSzVsNGxkcGpfb2htSTVzQWUwb28ydndhV0doYXZPZzVkbk5jbUNIaHJSQ3RibVdwNFN6bVRw0gFWQVVfeXFMTUZ2dEIxbWdONjhrQkJ4Z3AwUlFydUhKb1c3TGlQZzk3bGlfcTRxUW5zVkZNNUlWNW9WdlJJcWZ5V2ZvNGhXeTF4VEpNWkFleU9zbUp1eUE?oc=5)
 
 2026-12-27
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-28
 2026-12-20
 
 來源: [Heho健康](https://heho.com.tw/archives/390626)
-
----
-
-### [洪國瑋醫師：入冬天冷注意腦中風 - LIFE 生活網](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUUQ4dEcxUFFBalVYR3pjVkFHYlptR0lsUXpEUG1mYk5XVDJSYkplMDdBVVpnT0VwTGxoY1A1MVEzY2hyMGVkRXc0ZlZTaVVQT0ZRTjlMVUNseWZacjIwZHBpZ2lhVnQ1c25ZZ0lCTWxySjJKbWdoTHN2UWFUMUpPdVBmMHY3VHBMNHc2VVhCVDBCWWpUZDBSYVRWcFMzU2Judm01U2VrMVJZbzNXalFjR1hONVA2bFo2bUVqYkgyN3VaR19zRGstRlZQblVIZFJWTFozcnVvVHRXZGozUjljV3Q4THlNZGl6dWtLRGxhOXU?oc=5)
-
-2026-12-19
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUUQ4dEcxUFFBalVYR3pjVkFHYlptR0lsUXpEUG1mYk5XVDJSYkplMDdBVVpnT0VwTGxoY1A1MVEzY2hyMGVkRXc0ZlZTaVVQT0ZRTjlMVUNseWZacjIwZHBpZ2lhVnQ1c25ZZ0lCTWxySjJKbWdoTHN2UWFUMUpPdVBmMHY3VHBMNHc2VVhCVDBCWWpUZDBSYVRWcFMzU2Judm01U2VrMVJZbzNXalFjR1hONVA2bFo2bUVqYkgyN3VaR19zRGstRlZQblVIZFJWTFozcnVvVHRXZGozUjljV3Q4THlNZGl6dWtLRGxhOXU?oc=5)
 
 ---
 
