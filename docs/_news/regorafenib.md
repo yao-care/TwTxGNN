@@ -243,6 +243,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [35歲上班族久坐常吃1款飯盒 驚患大腸癌晚期 醫生揭久坐這時間增患癌風險](https://news.google.com/rss/articles/CBMi1gNBVV95cUxPcFFYNVN5eHVmOW5GODlkN3ZjMEt4bmMyZGdvR3pCZWJTd2VYX0tpaXRwdllycVRQak1ad1JwZjdrNGN2R0VCMlphVjNNVllJUkNENlhOLWVJZEw5Qm56Z0wxTFNxcmhVaC1Ib1U4VWJxcjNoXzNZSVk4TGpHSmdQNXlGYmNpZ3VLbXpGVHNCb3RJQVg2Y2VyZEw3WlUySDJqTXVQUF9hSFRmWE43aUdNR2VVTTJXaXV2Yjk0WFFWS21TRVhYSlNXZWxpZWxnQkJFNVpYN2E5bVVyR2dkSE4zdjB5SWJaYUQ3TTFYZmxQcy1RTTRER01DUVZGZktQRXVRSUYwUkJCemdvajR6RzJIZlQwQXhEbTJ4ckZaa0tWc2VITndWNmtFQjJ2NW50cTVoU29jaUR4OC1YSjJNdWJ0LXdONjZ4QTFRak5EZUZTaEtRVnNyaVFQbWNnWGl6X3pxX09KZG9VOWpQSXZfYXMtSVZZbUREcDFIRWRLd0dFS2w3VlhGd3lzWDBFNl9zck9hLTFLZllXYmprV0RnZ1g5ZVpaYmtEanlvMnlrSGFsVGJfcl96ZkxuRTZ5R3VIV0xJMVR5a1VqU0ZfZE1kNXkxWUF1VENSUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMi1gNBVV95cUxPcFFYNVN5eHVmOW5GODlkN3ZjMEt4bmMyZGdvR3pCZWJTd2VYX0tpaXRwdllycVRQak1ad1JwZjdrNGN2R0VCMlphVjNNVllJUkNENlhOLWVJZEw5Qm56Z0wxTFNxcmhVaC1Ib1U4VWJxcjNoXzNZSVk4TGpHSmdQNXlGYmNpZ3VLbXpGVHNCb3RJQVg2Y2VyZEw3WlUySDJqTXVQUF9hSFRmWE43aUdNR2VVTTJXaXV2Yjk0WFFWS21TRVhYSlNXZWxpZWxnQkJFNVpYN2E5bVVyR2dkSE4zdjB5SWJaYUQ3TTFYZmxQcy1RTTRER01DUVZGZktQRXVRSUYwUkJCemdvajR6RzJIZlQwQXhEbTJ4ckZaa0tWc2VITndWNmtFQjJ2NW50cTVoU29jaUR4OC1YSjJNdWJ0LXdONjZ4QTFRak5EZUZTaEtRVnNyaVFQbWNnWGl6X3pxX09KZG9VOWpQSXZfYXMtSVZZbUREcDFIRWRLd0dFS2w3VlhGd3lzWDBFNl9zck9hLTFLZllXYmprV0RnZ1g5ZVpaYmtEanlvMnlrSGFsVGJfcl96ZkxuRTZ5R3VIV0xJMVR5a1VqU0ZfZE1kNXkxWUF1VENSUQ?oc=5)
+
+---
+
 ### [年度10大癌症排名出爐！「這癌症」連4年居首 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzJ2eGYwTGtHM1BsMk9QMTRBRnAxalBNamxVTGVHdjFsa2ZobXY1VF9oT3o0TVV0TTZWOGhna20zb2ZvWG0tektVVkI3WUxQN2o1bHBR?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌症</span>
@@ -253,13 +263,13 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [113年國人癌症登記報告出爐！國健署：6項公費篩檢為健康把關](https://news.google.com/rss/articles/CBMiW0FVX3lxTE16NFFiaVNGRUtrTUZ1SF9SZWVEMkJhVnlYdjU3QmxMTnl2WVFhM3RacWM2TmlRNWVXQ3ZhWHEzZDdvSlFVYy1wZ1pFNTg5a3RYSURDcFlDZmoxQm8?oc=5)
+### [113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關](https://www.mohw.gov.tw/cp-16-88905-1.html)
 
-2026-12-29 <span class="news-indication-tag">癌症</span>
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
 
-<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
+<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）；「大腸癌」→ 原適應症</span>
 
-來源: [Newtalk新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE16NFFiaVNGRUtrTUZ1SF9SZWVEMkJhVnlYdjU3QmxMTnl2WVFhM3RacWM2TmlRNWVXQ3ZhWHEzZDdvSlFVYy1wZ1pFNTg5a3RYSURDcFlDZmoxQm8?oc=5) · [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sNTY3cWgxQWg5dTNsUTNHc0JPNmQtYnF4UWZHM3ItaHNBZDlacFFub1k5djNsVERMelR2aVFoVzhvV1BTelc0d3g5SmpFN19VUFNFLXZoY3k?oc=5)
-
----
-
-### [不易得癌症者都在吃「這4種食物」！醫曝死亡風險全降低了](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPZkR5TjVNZzJPVEZvem40eE43bXNINUdBY0RpVVlhODk4dXlVZW8tQkhpbHVzcFZvWXV1c05PN0FFMGkyb1doSUhVNlNtYW9oLTMwaEt4dVhOd0REX3RGOXc2blJPTjZGNWRCTmN2S0hfTkVQdlFzZGJsRVFWWXB6VHBzN0RaLW9zZHFMLXRsTENwMnVvc3E1SXpRMW1TdkttdWNpd2N0MDZhQ3ZwazFTeGxabENhV0o1cHNOV215MFBiR1I3Wk94OUM0S3N2UUVWZDUzZHBrOFVyQ1V2WmNLYVVQMS1SemUzUlJoZUVnQzFWMTJwNGEzVHRBOXlPZWpPYktJYXJNLVZfSFBKRmd5SHN1ZzBKUnR5a3BEN1FteE94bmxOT29jekdpa1ZOeUFxaFp3ZlV0V2tROVZ1U2d1cGVCT29iZjJqZFE0QS1mS1lVb0p6LUpjTHZxM1dxWkNvLTN3eGQyaFYyZ0k?oc=5)
-
-2026-12-27 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPZkR5TjVNZzJPVEZvem40eE43bXNINUdBY0RpVVlhODk4dXlVZW8tQkhpbHVzcFZvWXV1c05PN0FFMGkyb1doSUhVNlNtYW9oLTMwaEt4dVhOd0REX3RGOXc2blJPTjZGNWRCTmN2S0hfTkVQdlFzZGJsRVFWWXB6VHBzN0RaLW9zZHFMLXRsTENwMnVvc3E1SXpRMW1TdkttdWNpd2N0MDZhQ3ZwazFTeGxabENhV0o1cHNOV215MFBiR1I3Wk94OUM0S3N2UUVWZDUzZHBrOFVyQ1V2WmNLYVVQMS1SemUzUlJoZUVnQzFWMTJwNGEzVHRBOXlPZWpPYktJYXJNLVZfSFBKRmd5SHN1ZzBKUnR5a3BEN1FteE94bmxOT29jekdpa1ZOeUFxaFp3ZlV0V2tROVZ1U2d1cGVCT29iZjJqZFE0QS1mS1lVb0p6LUpjTHZxM1dxWkNvLTN3eGQyaFYyZ0k?oc=5)
 
 ---
 

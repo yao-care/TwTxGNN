@@ -79,6 +79,14 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+2026-12-29
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+---
+
 ### [逾8成在職癌友確診後仍工作，近1成因請假延後或減少看診 乳癌病友協會籲友善職場](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15MDh3SUI2dnBnZjVEWHY1U2tiWHRHVWl5RjNaZ01sOXVnRUlWeld4Qk5wNXgyYnlybU9JelVXYzluTTYtQUFtemNZSmRXdktHS2c?oc=5)
 
 2026-12-28
@@ -444,14 +452,6 @@ last_modified_at: 2026-12-29
 2026-12-21
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JMnJ1MmJiUWNKcFRIbVNveVlOdGZ0dlNVVk12WWh5dzhxZDlMaW1UTkRERWpnNXNRS1JSSzRoQkt3dTR4ZXZIUTNIc2doa2NnZkJmdVpFNThlV1dHS0RaRzIwb1Q?oc=5)
-
----
-
-### [《紅樓夢》最美丫鬟殞落 乳癌逝終年58歲](https://news.google.com/rss/articles/CBMilwFBVV95cUxPLW8xMDdINUhIR2kxNE1Oa0o3T3pEVENqNnJfM1dIWjhUaXBXMjZnN2d6alZZeGZZNEtCd1ZaZ1JwQWlkazkwdFdlcC1lNkljLU5PRDhESTJpZFFoREpybzZzX0lvT2VSWm0xa2NTM1cwdFp3M2Z1cWFIQnFjbVZSQUpZSkdpc0xlNmNwSzNFZERQSlhGcWRv?oc=5)
-
-2026-12-21
-
-來源: [on.cc東網](https://news.google.com/rss/articles/CBMilwFBVV95cUxPLW8xMDdINUhIR2kxNE1Oa0o3T3pEVENqNnJfM1dIWjhUaXBXMjZnN2d6alZZeGZZNEtCd1ZaZ1JwQWlkazkwdFdlcC1lNkljLU5PRDhESTJpZFFoREpybzZzX0lvT2VSWm0xa2NTM1cwdFp3M2Z1cWFIQnFjbVZSQUpZSkdpc0xlNmNwSzNFZERQSlhGcWRv?oc=5)
 
 ---
 

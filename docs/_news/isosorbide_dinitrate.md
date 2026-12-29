@@ -45,6 +45,26 @@ last_modified_at: 2026-12-29
 
 ## 相關新聞（50 則）
 
+### [邵音音患血癌丨與死神搏鬥50年少女期患皮膚癌 近年腦栓塞心血管破洞全靠血塊續命](https://news.google.com/rss/articles/CBMiqgRBVV95cUxQS2ROMjlwTG1wbUNjRUV3b3h1OHRpRl9IOF8tOEdDV2o0NGQ5dFFER3J2dHZTTl85T2M1STlWUU96WUxaLVhzNk1pSVNCbHFMaFlaeGxfczAtaVVhZ2xKNmc1UGlRbnlEenZZWG9BanZiTGV3bEI1Mko3c1RGa2MzaEtlMlpEaERYQjVQWG5ITEFNTW9oTXBvcGFtNEJqb09wRDVJZUJNQnhYWUxvNXNIdVllY3NzZ0V0UVFYV3JYSVh3ZHBfZlJlMHJPREVmVi1DWXg4RWpMRlFfaGx0WDU0M1BhMHY1MWRfd0xtTEt6eFd1YzhiUnlQOTNkd2NTa25lSWxCZ09WNjQ5NFNHcl9nMEZGSkpkZG81aFZDRUp6TXRleF93MVVlcDFVSmRuUGVJb1BMNkJ1MV9pdm1XaHFEMWlPWnZfbUhHaTdQMkpXS1VMa0VDNDFfOXZvenVXQXp2eUxXb0s4anNaaHdOVmVjeTR1QXIxbVBhLVF4c2NBVFR2eUNHb0hyWXRPWmVwbk5HSkVaZl8tc1VMbXd6VkcwaEtiR3B6YUNrUjhyV1MxTlNibkNkdzlILVBOWW9GYTQxQldwQlVnOTV5M0xST2tscGNUNTI4dUpmSzlFVUwtcmNvbTNnc09VRDZkWGR5Nm80RkF3djU1RnhhdG12VjJqY29XSWlyeU9ZY2RoODhiczNpLWtDeHFyMmhCYlY4LXhuYk9uN3JGWWhXZ9IBigFBVV95cUxON041QzVMWmE4SFZjU0t6MUUxdUpDNzFNQl81TUVXR25FZ3AwYjloRWZaN0E5Q2xhNEFkdmRsSlQwTS1rQnNFUTJzQlZka3hkLW1xeGRxM0ZZeE1xalk1T3JKM1Q5OGkyTzBSSGNReEJPTE5XRmxoLWsyS1dqVTVJUWx2SG5SZHJRRmc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">皮膚癌</span> <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMiqgRBVV95cUxQS2ROMjlwTG1wbUNjRUV3b3h1OHRpRl9IOF8tOEdDV2o0NGQ5dFFER3J2dHZTTl85T2M1STlWUU96WUxaLVhzNk1pSVNCbHFMaFlaeGxfczAtaVVhZ2xKNmc1UGlRbnlEenZZWG9BanZiTGV3bEI1Mko3c1RGa2MzaEtlMlpEaERYQjVQWG5ITEFNTW9oTXBvcGFtNEJqb09wRDVJZUJNQnhYWUxvNXNIdVllY3NzZ0V0UVFYV3JYSVh3ZHBfZlJlMHJPREVmVi1DWXg4RWpMRlFfaGx0WDU0M1BhMHY1MWRfd0xtTEt6eFd1YzhiUnlQOTNkd2NTa25lSWxCZ09WNjQ5NFNHcl9nMEZGSkpkZG81aFZDRUp6TXRleF93MVVlcDFVSmRuUGVJb1BMNkJ1MV9pdm1XaHFEMWlPWnZfbUhHaTdQMkpXS1VMa0VDNDFfOXZvenVXQXp2eUxXb0s4anNaaHdOVmVjeTR1QXIxbVBhLVF4c2NBVFR2eUNHb0hyWXRPWmVwbk5HSkVaZl8tc1VMbXd6VkcwaEtiR3B6YUNrUjhyV1MxTlNibkNkdzlILVBOWW9GYTQxQldwQlVnOTV5M0xST2tscGNUNTI4dUpmSzlFVUwtcmNvbTNnc09VRDZkWGR5Nm80RkF3djU1RnhhdG12VjJqY29XSWlyeU9ZY2RoODhiczNpLWtDeHFyMmhCYlY4LXhuYk9uN3JGWWhXZ9IBigFBVV95cUxON041QzVMWmE4SFZjU0t6MUUxdUpDNzFNQl81TUVXR25FZ3AwYjloRWZaN0E5Q2xhNEFkdmRsSlQwTS1rQnNFUTJzQlZka3hkLW1xeGRxM0ZZeE1xalk1T3JKM1Q5OGkyTzBSSGNReEJPTE5XRmxoLWsyS1dqVTVJUWx2SG5SZHJRRmc?oc=5)
+
+---
+
+### [22分鐘就奪一命！躲心血管疾病醫曝5事最關鍵：改吃白肉- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE9nUjFOMFRqN1M4QWJSN0xKNVBCTy1qUm1vZEhYbV91cFN2cm1jWHFvYnBtQmxnS2VTSXEzalZUYVdxVmpWTnZ2bExpZUxmTU56QVNObURkSjVuMUFmOG91YWZBOE9uMFFKRFVTYmZR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9nUjFOMFRqN1M4QWJSN0xKNVBCTy1qUm1vZEhYbV91cFN2cm1jWHFvYnBtQmxnS2VTSXEzalZUYVdxVmpWTnZ2bExpZUxmTU56QVNObURkSjVuMUFmOG91YWZBOE9uMFFKRFVTYmZR?oc=5)
+
+---
+
 ### [握力強護心血管 中風風險降31％](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2lBNjl6eWVoOG8zeVppVUpOcWJrYTZnYUUtNm8xMlhXUXZsWmRrLUxzb012dUlFTWQ1a3E5Sjlhb21VeEdlV3NqSVdfYU04Qk1aREU4SWlua1V1UUNaYmwwTzJsYU1RRkp2eUVnZ1JZcC1zeGpBRklNajNrNmpnM2lRaHpTNTI4dGpnM1RTeTlSZjhnTFMtV0Q0ZVFXZXN5M1VvNXk1YTcxQXQ5bVRJRFVoRUdUY0pYQmI0VnF6SDBZQWtPdEZPXzJYU2lPNDc3T2p5UUk0MFV1c084b24zRmQwMTZMWDQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">中風</span>
@@ -52,6 +72,26 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2lBNjl6eWVoOG8zeVppVUpOcWJrYTZnYUUtNm8xMlhXUXZsWmRrLUxzb012dUlFTWQ1a3E5Sjlhb21VeEdlV3NqSVdfYU04Qk1aREU4SWlua1V1UUNaYmwwTzJsYU1RRkp2eUVnZ1JZcC1zeGpBRklNajNrNmpnM2lRaHpTNTI4dGpnM1RTeTlSZjhnTFMtV0Q0ZVFXZXN5M1VvNXk1YTcxQXQ5bVRJRFVoRUdUY0pYQmI0VnF6SDBZQWtPdEZPXzJYU2lPNDc3T2p5UUk0MFV1c084b24zRmQwMTZMWDQ?oc=5)
+
+---
+
+### [預測心血管疾病風險 / 鄭志文 - 20261229 - 作家專欄](https://news.google.com/rss/articles/CBMikwJBVV95cUxNYTZvTTdlQkdwSEhFTmhtOTI5UzU0dExUQlRKNnlMdTZBMTEyc3BNMzNQM0dWV21PdjdaVHRFV0FRcnhyS1BXbWRMZ2tPZ1JTaUFrQk9wTXlteThydXhuSk1vYUFwdFhIbk1ISGxYZ2o5MXlrcE4yb2NENE9GSV8xNGczd2FfeHJmd0l6dXNNRDhMVXI4YXRlSzRaMWQ0dzh0WTJLQ3dxbVRlMlJmNHdpWEc3cXk3UWU2cWtXX2kwTGozbnVOX0xBWXBra29fQjN6aGpfbmVYQ293NzdMX0tfdlZJRDhEbFA1bVRieXpQVlJIMk03X0Zia01pYnRpczR0b2ZDZ2dPNElMa1k3WGJpS043QQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [明報新聞網](https://news.google.com/rss/articles/CBMikwJBVV95cUxNYTZvTTdlQkdwSEhFTmhtOTI5UzU0dExUQlRKNnlMdTZBMTEyc3BNMzNQM0dWV21PdjdaVHRFV0FRcnhyS1BXbWRMZ2tPZ1JTaUFrQk9wTXlteThydXhuSk1vYUFwdFhIbk1ISGxYZ2o5MXlrcE4yb2NENE9GSV8xNGczd2FfeHJmd0l6dXNNRDhMVXI4YXRlSzRaMWQ0dzh0WTJLQ3dxbVRlMlJmNHdpWEc3cXk3UWU2cWtXX2kwTGozbnVOX0xBWXBra29fQjN6aGpfbmVYQ293NzdMX0tfdlZJRDhEbFA1bVRieXpQVlJIMk03X0Zia01pYnRpczR0b2ZDZ2dPNElMa1k3WGJpS043QQ?oc=5)
+
+---
+
+### [握力強護心血管 中風風險降31％ | 中華日報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pYnlOa09pemd5cm90WXgtS0xjUGVTTWFnTHNCU2NKcEZOOVRCOFVRRXNZMDdqWmpwN3hpVGloM0U4aF9uT0d2OUxzWHAzSGZpY0Z2TTlR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pYnlOa09pemd5cm90WXgtS0xjUGVTTWFnTHNCU2NKcEZOOVRCOFVRRXNZMDdqWmpwN3hpVGloM0U4aF9uT0d2OUxzWHAzSGZpY0Z2TTlR?oc=5)
 
 ---
 
@@ -72,6 +112,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1YVB3Y1o3OUFzVVZHc21DdjNiNm5jSC10eENNakdKcEJvZTFPX241VHVadDdrZXFTSHJCdGU2cHFGb193NUZRQWdUVUNfV1M4eUVoWW1ZMA?oc=5)
+
+---
+
+### [冬季低溫增加心血管負擔 血壓監測與日常保養不應分季節 - PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnN4cXU5emJ2UEc4dWNybnZ2UXlZQnRaNHZMTzJNYXJSdW8yZFVGOFU1aE5NWG94czJYcDBmYnJydm9pbFJ4MzR4em1pUGh2cnFQQy1qRV9vYUI3N2RGTGM5dV94WDZadkJPUWdabHlQRGJuaFlodjVCVlRRbmNBUTlsUzFtSGxtQmNRdkhZTmFiMld2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnN4cXU5emJ2UEc4dWNybnZ2UXlZQnRaNHZMTzJNYXJSdW8yZFVGOFU1aE5NWG94czJYcDBmYnJydm9pbFJ4MzR4em1pUGh2cnFQQy1qRV9vYUI3N2RGTGM5dV94WDZadkJPUWdabHlQRGJuaFlodjVCVlRRbmNBUTlsUzFtSGxtQmNRdkhZTmFiMld2?oc=5)
 
 ---
 
@@ -492,56 +542,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wbUdOMVBqb19XYUU0V2VLQ0pUb3hSam5FV3p3ZkdrWlhOckpEdHk3UjVSZlBoWXctcmtwdXZBRkdZN2h2RzBqQnJ2R2NMclhWUGJJXzIyTnRpSW9yWUlaTno5STVlREJrMnI3aDZCQl9UaE9MOVo3T1R3?oc=5)
-
----
-
-### [討論牆 | 圓形禿不是壓力大 高雄榮總揭掉髮真相 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Id1B0M2hmMXdxMFVRclZIbmg0TDBYUUZ4Y2pfVnFJcHVEYzU3X0dFNEgwWks0c0U5QWNLMFdnSER5OGp2UFlDS05tRkVGSHROVWZBa3ZrR2NqZG1kcG5GWWg1ZFg?oc=5)
-
-2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Id1B0M2hmMXdxMFVRclZIbmg0TDBYUUZ4Y2pfVnFJcHVEYzU3X0dFNEgwWks0c0U5QWNLMFdnSER5OGp2UFlDS05tRkVGSHROVWZBa3ZrR2NqZG1kcG5GWWg1ZFg?oc=5)
-
----
-
-### [圓形禿不是壓力大 高雄榮總揭掉髮真相](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUGlDbWJrRDlkd3Z5SzNyYVNyT09pSWh5RnhwbGVRY2NWS1JGMkp0NXV0N21vSmlXdHNRcGFGNExmZEQ5Q3hKaUVOeVRPUkJERE1VNGt6V0dvSTg2QkotSVBmUGR0SVpQTWJnVE1GX3Z2aE9KMXI2TTJXZmJUYlhqSzhveUFrUWxWRmducEoyYTBNUE5HR1k2VTFqaXp0b2U5LXQ3Z191Wll1NXVBd3dHUXhMdFktNlViRjlpZXBfLXp1WmNlV3NQUFpFbGg1X1pzVEZlM1JOcHZwdVVaOTBHYmNJMWxWVE5xSG5YdUVEdHhibkl5a2RLTHdhUHdzWGRkWkNhVzUxaDJzZDJudG96c0R1TUZVNjQ5VTlNQ3g2V3Y?oc=5)
-
-2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMioAJBVV95cUxOUGlDbWJrRDlkd3Z5SzNyYVNyT09pSWh5RnhwbGVRY2NWS1JGMkp0NXV0N21vSmlXdHNRcGFGNExmZEQ5Q3hKaUVOeVRPUkJERE1VNGt6V0dvSTg2QkotSVBmUGR0SVpQTWJnVE1GX3Z2aE9KMXI2TTJXZmJUYlhqSzhveUFrUWxWRmducEoyYTBNUE5HR1k2VTFqaXp0b2U5LXQ3Z191Wll1NXVBd3dHUXhMdFktNlViRjlpZXBfLXp1WmNlV3NQUFpFbGg1X1pzVEZlM1JOcHZwdVVaOTBHYmNJMWxWVE5xSG5YdUVEdHhibkl5a2RLTHdhUHdzWGRkWkNhVzUxaDJzZDJudG96c0R1TUZVNjQ5VTlNQ3g2V3Y?oc=5)
-
----
-
-### [圓形禿不是壓力大 高雄榮總揭掉髮真相](https://news.google.com/rss/articles/CBMibkFVX3lxTFBsSDR0bDk1S2FJTFVYTklnc1RubEk4cFF3Nkt2OC1ZZndjd3llZFpFQzBHVUNHU1BXU2gyUXZORjhncG0tUFhVbWxtdy1yMElZeUNMa1NQV1k5MVJkUWR0VEMyNDdiN2c0UGhtZWtR?oc=5)
-
-2026-12-22 <span class="news-indication-tag">掉髮</span> <span class="news-indication-tag">圓形禿</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [青年日報](https://news.google.com/rss/articles/CBMibkFVX3lxTFBsSDR0bDk1S2FJTFVYTklnc1RubEk4cFF3Nkt2OC1ZZndjd3llZFpFQzBHVUNHU1BXU2gyUXZORjhncG0tUFhVbWxtdy1yMElZeUNMa1NQV1k5MVJkUWR0VEMyNDdiN2c0UGhtZWtR?oc=5)
-
----
-
-### [天天吃蛋卻掉髮？這個吃法快戒掉](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wTTJzRFhKVzR1X2NHMnZVNTNtbE9qdWdSaHR1SGFpRVltTF8zNVhEUjNkdXFtMWliaUc0TGlwUjRVWjJsdnR0UHFFR3VFS0s0blBDZw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wTTJzRFhKVzR1X2NHMnZVNTNtbE9qdWdSaHR1SGFpRVltTF8zNVhEUjNkdXFtMWliaUc0TGlwUjRVWjJsdnR0UHFFR3VFS0s0blBDZw?oc=5)
-
----
-
-### [不只是皮膚病 罹乾癬心血管風險加倍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xWi1QRTZCOG5rdnpaNkU1Rjliem1KX0Z1M0pvWUcxMnlsT0pTSHJubEdJZnp5R0piS1YzemVaUDNoQU9UdkptcURHa21GbDFMXzJTTmRZaTRlOVlmbmNSalZn0gFnQVVfeXFMUDI3UTlWelA5NUtOeWNyVlJpNFhDSGVBdjFiS1hhN3k0aTBqVTZoRWloUXpfeGJnb19tNmpvOG13UV8xbmR0Q0EyQ1NrOE1SWE9Dc2lGT0pZTFdacURnTFdqTTdLM2VCQQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xWi1QRTZCOG5rdnpaNkU1Rjliem1KX0Z1M0pvWUcxMnlsT0pTSHJubEdJZnp5R0piS1YzemVaUDNoQU9UdkptcURHa21GbDFMXzJTTmRZaTRlOVlmbmNSalZn0gFnQVVfeXFMUDI3UTlWelA5NUtOeWNyVlJpNFhDSGVBdjFiS1hhN3k0aTBqVTZoRWloUXpfeGJnb19tNmpvOG13UV8xbmR0Q0EyQ1NrOE1SWE9Dc2lGT0pZTFdacURnTFdqTTdLM2VCQQ?oc=5)
 
 ---
 

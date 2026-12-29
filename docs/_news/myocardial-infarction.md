@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心梗 (myocardial infarction) 相關新聞"
+title: "心肌梗塞 (myocardial infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
+description: "心肌梗塞 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# 心梗 (myocardial infarction) 相關新聞
+# 心肌梗塞 (myocardial infarction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
-<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
+<p class="key-answer" data-question="心肌梗塞 (myocardial infarction) 有什麼相關新聞？">
+<strong>心肌梗塞 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心梗」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心肌梗塞」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,14 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [50歲也可能突發心肌梗塞！沒有三高、沒症狀就安全？醫揭血管老化警訊：冬天更要小心| 信傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BU1lZdXJwS2VzM1RYaWM0eGg0N1RzZ2lzd3prTTFqNHg5Um5aUUlQVkhfZkFQdFc5NUZRWENRMDNNQ19hY202Q1A4Slk2UFN1OXNHMnln?oc=5)
+
+2026-12-29
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BU1lZdXJwS2VzM1RYaWM0eGg0N1RzZ2lzd3prTTFqNHg5Um5aUUlQVkhfZkFQdFc5NUZRWENRMDNNQ19hY202Q1A4Slk2UFN1OXNHMnln?oc=5)
+
+---
 
 ### [寒流來襲防心梗也要防腦梗 男子彎腰穿鞋重摔倒地突發腦中風 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMia0FVX3lxTFA0MHpfcmNsSlhvS01CcE1RT1JYU2RYZUhkLWxnSWhkNlREekR0bGxsNkI0TFdid0xPbUJBblZuVG1WVkZCdDFhbEVaa29SVU02TTVQTUh4TENZRFVsekI0dDVCeHg2OTYzbkdv?oc=5)
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-28
 2026-12-20
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
-
----
-
-### [慟！曾締造「完全打擊」成就 大聯盟內野手名將心臟病發離世](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGbzlNUXBPWlAzRy1hX043cnJqVDczOW9FdWtteWVPWlhhcjBKaGtsdEJjMmU1UnlXVjNHV1B3bjR6dVFxZW54SGxzY21pa19N?oc=5)
-
-2026-12-20
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGbzlNUXBPWlAzRy1hX043cnJqVDczOW9FdWtteWVPWlhhcjBKaGtsdEJjMmU1UnlXVjNHV1B3bjR6dVFxZW54SGxzY21pa19N?oc=5)
 
 ---
 

@@ -136,6 +136,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+---
+
 ### [癌症時鐘變快！每3分47秒就多1人確診 肺癌居冠、攝護腺癌排名升](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YaG1OTkRCSTRrY21sQVhZWVNZTWVYSm1odk5kMVRqV1M2MFpUeU14dlhsR2JFTFN3cXZVSXBwSkpIZXYtS3lVWFY3aGZ6dUFpZTY1eXpUcEYwLTQ?oc=5)
-
----
-
-### [討論牆 | 研究：高強度間歇運動後血清 抑制三陰性乳癌細胞最多29% - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYZFR4MFB2RU5iQTloY2hjZmozU2xxOHlCaDlKbnJtSDQ1ZUFMQVlobVdWVG0zV0JxRk1sWGJIbUJoc1p2TGl5TjJ1c3owd1lXN21CaWdkVlVGT0FEdXhyRXJkRnI?oc=5)
-
-2026-12-23 <span class="news-indication-tag">三陰性乳癌</span>
-
-<span class="news-basis">對應：「三陰性乳癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYZFR4MFB2RU5iQTloY2hjZmozU2xxOHlCaDlKbnJtSDQ1ZUFMQVlobVdWVG0zV0JxRk1sWGJIbUJoc1p2TGl5TjJ1c3owd1lXN21CaWdkVlVGT0FEdXhyRXJkRnI?oc=5)
 
 ---
 

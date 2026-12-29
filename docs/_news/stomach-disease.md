@@ -3,9 +3,9 @@ layout: default
 title: "胃病 (stomach disease) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "胃病 (stomach disease) 的相關健康新聞報導。5 則新聞、1 個相關藥物。"
+description: "胃病 (stomach disease) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
 permalink: /news/stomach-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # 胃病 (stomach disease) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="胃病 (stomach disease) 有什麼相關新聞？">
-<strong>胃病 (stomach disease)</strong> 目前有 <strong>5 則</strong>相關新聞報導，1 個相關藥物。
+<strong>胃病 (stomach disease)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（4 則）
 
 ### [碰上這 8 種肚子痛，別以為忍忍就沒事了，很可能是大病徵兆](https://heho.com.tw/archives/40621)
 
@@ -61,14 +61,6 @@ last_modified_at: 2026-12-26
 2026-12-01
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YRWQ5eW1OZDR4M3ZEMEM5Z3Q0ME9mMG1xY1NmSzU5S2Vyank0THQ5TC0wQzJSZ2hzOC1jbGYxYlpyLXlCZmZadjBjY2J4ZjVJTmgycHlEeXRjaTRCUmJtaGg0Z1Q?oc=5)
-
----
-
-### [傅穎社恐人一多就變安靜：忙到胃病發作入院吊鹽水](https://news.google.com/rss/articles/CBMi1AJBVV95cUxPRW05d0tXX1VsaEEtS2h3YVRsOTc0RS1FQjZ1cVJtQk5VRW9YU3dxdUU5S0p6ckJRcDZtOTZKS0JUVVk1dGxyd3owQkpiWWZvcXlpTV9qRm9yaE5ELXhUNUU2cWZHWjBTRGxzTUFNWUo2cWV2bm13TmdUR1ZUVlMwWW1ualQzbTlnbWVQQzBHTVRZbGY5bUdBVGNTOTQ0aXFKNFJhRG9hYnJCWFVKYTVQOHluR2tKbzE0cG9CVEJQaGtUTGF0NWtYTGd3UDlPVWE4TTlmbGpWUi1hQk5EZkRBenBOVkU0allTbTFvUkR4dFJOVmV1TlR1ZHJYX0dkcEJGRWR6Zl9vQWpKdC1WT3Nqc2pybHA4SGgzLXMxR01QYUF0QmdTa2w0ZmQydzNkTklrUVJ0M0tUU3F3VXg3UjlOLUVfUU1FZkdwNm1yNGUwUC15V3dV?oc=5)
-
-2026-11-29
-
-來源: [香港01](https://news.google.com/rss/articles/CBMi1AJBVV95cUxPRW05d0tXX1VsaEEtS2h3YVRsOTc0RS1FQjZ1cVJtQk5VRW9YU3dxdUU5S0p6ckJRcDZtOTZKS0JUVVk1dGxyd3owQkpiWWZvcXlpTV9qRm9yaE5ELXhUNUU2cWZHWjBTRGxzTUFNWUo2cWV2bm13TmdUR1ZUVlMwWW1ualQzbTlnbWVQQzBHTVRZbGY5bUdBVGNTOTQ0aXFKNFJhRG9hYnJCWFVKYTVQOHluR2tKbzE0cG9CVEJQaGtUTGF0NWtYTGd3UDlPVWE4TTlmbGpWUi1hQk5EZkRBenBOVkU0allTbTFvUkR4dFJOVmV1TlR1ZHJYX0dkcEJGRWR6Zl9vQWpKdC1WT3Nqc2pybHA4SGgzLXMxR01QYUF0QmdTa2w0ZmQydzNkTklrUVJ0M0tUU3F3VXg3UjlOLUVfUU1FZkdwNm1yNGUwUC15V3dV?oc=5)
 
 ---
 

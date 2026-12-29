@@ -30,7 +30,7 @@ last_modified_at: 2026-12-29
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
-<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心梗</span></li>
+<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心肌梗塞</span></li>
 <li>thrombotic disease</li>
 <li>hyperthyroidism</li>
 <li>homozygous familial hypercholesterolemia</li>
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [50歲也可能突發心肌梗塞！沒有三高、沒症狀就安全？醫揭血管老化警訊：冬天更要小心| 信傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BU1lZdXJwS2VzM1RYaWM0eGg0N1RzZ2lzd3prTTFqNHg5Um5aUUlQVkhfZkFQdFc5NUZRWENRMDNNQ19hY202Q1A4Slk2UFN1OXNHMnln?oc=5)
+
+2026-12-29 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BU1lZdXJwS2VzM1RYaWM0eGg0N1RzZ2lzd3prTTFqNHg5Um5aUUlQVkhfZkFQdFc5NUZRWENRMDNNQ19hY202Q1A4Slk2UFN1OXNHMnln?oc=5)
+
+---
 
 ### [心臟衰竭不只危及長者 氣喘腳腫勿視等閒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPSGhCOHhZM3dzZXZ5eGE0cGZMNk9FVDRzbXJwUThnVDBvaVowakRfRjBOS0dTSWgtbmxnNjZhZm1FalE2a0lxby1wM2M5TjNEWHhESDhNbDBnZFBIVXJ1eVZUQkNaRnFCN0dndUs5OHUzWGl4aVNLY0w5cEUtaVdUNndkQ2tYTXR0eDNYR2ZpWXpERHFienZ4empoREtKTlhQZW1CZHk1bjFhanJMbjZKdlV6cGxEdXBwNnR5Nk5mc01MVnZ3WHV0TUlIMGZrUklhYmJHRVBMSlUtODVidUJLNTZMdXpIczg0bGotWnNpTi04anZjWEdkZU42MTBEVlBlWDlwRENXMFo1M085TTg3LUNJUThUaWdfSmM1WTBlTFVUTDM3LTRJZG0zSy1ZaW1aeHJUeVBnWFRhUGVFRDA1UkUxYw?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [經濟日報](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWVkTjhZdENRcndwWS03cExwZFBBT2RvZUV6dWhXZnZLY20xUnA2aUxIY2tnNDFFUE9sQUVDRHdPZ1U0TnBMT29XcHk5TG15T3c1dnVVZGhfLUNfdUxPc1ZTRGVsLVp1SzJERjNlZkdoOFFRRlpPYXlxb0owQ19oWQ?oc=5)
-
----
-
-### [冷氣團來了！醫揭「上衣穿超多」沒有用 1舉動心梗風險降18% - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2a1g0Y1E3SnprM0NJcnZyZ04yWk0yS1VHWW9FWFJZUjBJTGRyZmh2ZUFsd1ZPSjNzVWp0cnRUQXRQaldSNXhFVkRIQV9sdHpzQkkzRmVTLTM4dmg5OGNpOXJaaUQ?oc=5)
 
 ---
 

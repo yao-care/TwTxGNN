@@ -121,6 +121,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+---
+
 ### [癌症時鐘變快！每3分47秒就多1人確診 肺癌居冠、攝護腺癌排名升](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
@@ -258,6 +268,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxPd2tqNmtScUdaTVlFemljSlVUSkp6UnNwYXZRM1NSay1IVkFSaXA3dkJBcl95Tzk3OUUwRDE5bDlZZmtmeXBUN3kwUTJ1ZXVMd0N0ZndnZk5TRmlsSm5BdEpibXgyT011N2V0Mk5BYmpBeDVzZ1Y4clhGV2ZOTnU2TlJtZThualNFUFhkbldnRjNscEdtaDBqNG8wQ0ktbDJtN2U4MktwVUpWbU02LXQ0emlTTXY0ajJMbE4xZW5ISTZBQ0NNS1VOMHRtWUJrSXdRMlFFaWFydDVwRF9hNDhhMHk1SGlBMFRHOGY5Y0x0YnYyWk5mWHc5TGItcGdGek1adjdoMG1XX1JhZFRxYmQtSE5KNW1TVEV3cGh3bDFWenJNbEVKSGYtVFFXZi00WTVEcjYyZ2QwOHIxRVN3bTdaS1NNYm94T2hoV0dWdHpaek1LbHJqWnUwTGtKR2JCS0dSbWF1Ykh2SEJlYndIVURBWjBQQmQ3QUp1QmgwaTB6VFM?oc=5)
+
+---
+
+### [5旬男左肩合併胸痛竟罹肺癌 醫師靠新技術精準揪病灶](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kU2kwbzZlbmNBaUNDU0JBOG5BcDhUMlN1emM0SURPa3RkZ0xkRW9SX0lQdjd2QnUwV2phOTJBZHFiV09SeFdJeVdrcEpDNURRd0FxekJZdmY4Tm9tYTBid215ZXJucnBtbkMzWjJR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kU2kwbzZlbmNBaUNDU0JBOG5BcDhUMlN1emM0SURPa3RkZ0xkRW9SX0lQdjd2QnUwV2phOTJBZHFiV09SeFdJeVdrcEpDNURRd0FxekJZdmY4Tm9tYTBid215ZXJucnBtbkMzWjJR?oc=5)
 
 ---
 
@@ -524,26 +544,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQOFRiaE15YnhmbUF2NV9ISGdsYTFpRXlxWTNJODVMYkhvSmVUa2tGNEM1aXdrN010SkJpc2Fad3FCeElnbUtoWGI4M0oxaUtCanJ1MktqWC1mWmpDbVB3VlU4bDJwb2lOeFRIYUx3S0p4V3lXTjFmUFdmMG9zSzJ2RlFaZ2IyOHh0WTBfbTlDRjA2bDJLTHV1czZCLUlIbktUNFRJeXFscWdTNXBpRDB0ZjBJbnJHOUtrWHBHekE5akFudnRUMGtqRERMbUNiOGY0WHZqaFlkam1TZWhzUkJWNUhmbGtqQXp6cmlna1hPVDQ1SDJVVjEtWVVEZ2JXcER0cXdYUUpyWHgzU1FJcjBzVW9LY2tkZFRyWDYzSmNycFUtN0dLTHFoSTB5UEF4M1Y0d0xIRGYySmFyc0hCTzM4RFVIZzlfaEwxeG9sUFVuUUR0QmhOMThmZGtiam00YXc?oc=5)
-
----
-
-### [年省百萬！早期肺癌術後標靶納給付，降近８成復發風險](https://news.google.com/rss/articles/CBMiUkFVX3lxTE16ZlFRMWp4bm55NWR5b2JZMzhlUXQtZVVuY3VfQjVxODdDdFpfTExNR1hWUU1BRDJRMWdwU2U4WlZfcGkyQWtLNk9iQzh6V2NQcXc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE16ZlFRMWp4bm55NWR5b2JZMzhlUXQtZVVuY3VfQjVxODdDdFpfTExNR1hWUU1BRDJRMWdwU2U4WlZfcGkyQWtLNk9iQzh6V2NQcXc?oc=5)
-
----
-
-### [早期肺癌開刀後仍可能復發！術後標靶健保給付，誰符合年省115萬元](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVRkIxVV9CX3VEOE96THVfc2plSmhhQllPc0lrRF9GN3NIcFlpYzNTRnhDYWxYaUVPbkl0aXZLOUxUVGIxQ1E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVRkIxVV9CX3VEOE96THVfc2plSmhhQllPc0lrRF9GN3NIcFlpYzNTRnhDYWxYaUVPbkl0aXZLOUxUVGIxQ1E?oc=5)
 
 ---
 

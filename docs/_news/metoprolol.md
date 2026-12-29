@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Metoprolol 的相關健康新聞報導。原適應症：高血壓、狹心症; 高血壓、狹心症。; 降血壓劑。; 降壓劑; 降血壓劑; 高血壓; 心室上部心律不整...。預測適應症 6 個。"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Metoprolol 相關新聞
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [50歲也可能突發心肌梗塞！沒有三高、沒症狀就安全？醫揭血管老化警訊：冬天更要小心| 信傳媒 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BU1lZdXJwS2VzM1RYaWM0eGg0N1RzZ2lzd3prTTFqNHg5Um5aUUlQVkhfZkFQdFc5NUZRWENRMDNNQ19hY202Q1A4Slk2UFN1OXNHMnln?oc=5)
+
+2026-12-29 <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BU1lZdXJwS2VzM1RYaWM0eGg0N1RzZ2lzd3prTTFqNHg5Um5aUUlQVkhfZkFQdFc5NUZRWENRMDNNQ19hY202Q1A4Slk2UFN1OXNHMnln?oc=5)
+
+---
 
 ### [寒流來襲防心梗也要防腦梗 男子彎腰穿鞋重摔倒地突發腦中風 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMia0FVX3lxTFA0MHpfcmNsSlhvS01CcE1RT1JYU2RYZUhkLWxnSWhkNlREekR0bGxsNkI0TFdid0xPbUJBblZuVG1WVkZCdDFhbEVaa29SVU02TTVQTUh4TENZRFVsekI0dDVCeHg2OTYzbkdv?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Ea0VmMmszMm5YdklNc294cGVad1djajJnNGpIR0E0NUNENHdUemxjSlJSdkNubDZ1ZEhidXR6bzNmaTdiWTJ2Tmw5SWU4dw?oc=5)
-
----
-
-### [討論牆 | 懷孕28周發生「嚴重子癲前症」 高醫妊娠高血壓團隊助攻順產 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE54UlhyQnlwX3l0d0g0VWNZX0txeEltdU05R2Vkcld0bTl4UmlFVGhvaXlpelpLdVFUTUszbm1FbnBIVTFfdW9CS3VwT0lzRXkwVWpSWUYtYkFnTVM3OXhldk5vNHpFTVFreGNmb1lPWFdxbGdyVWltWQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">嚴重子癲前症</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTE54UlhyQnlwX3l0d0g0VWNZX0txeEltdU05R2Vkcld0bTl4UmlFVGhvaXlpelpLdVFUTUszbm1FbnBIVTFfdW9CS3VwT0lzRXkwVWpSWUYtYkFnTVM3OXhldk5vNHpFTVFreGNmb1lPWFdxbGdyVWltWQ?oc=5)
 
 ---
 

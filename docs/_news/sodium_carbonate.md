@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Sodium carbonate 有什麼相關新聞？">
-<strong>Sodium carbonate</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Sodium carbonate</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -32,14 +32,14 @@ last_modified_at: 2026-12-29
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 過敏性休克</span></li>
 <li>food-dependent exercise-induced anaphylaxis</li>
 <li>obsolete neurogenic bladder (disease)</li>
-<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 乾眼症</span></li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 乾眼</span></li>
 <li>ventricular tachycardia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/sodium-carbonate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（26 則）
 
 ### [討論牆 | 英國逾200隻狗突發嚴重乾眼！ 飼主憂鮮食引發專家追原因 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ya3AxT1VxVkxCc213bEYwbGFKQ2tFUGhhNnU5c05HbmU0Zi1xMXJjSVlWRUJxNXVUbU1zWk9FNGppN0FGQ2ctS1lyZVJuTzllcFUzSnpycG5OUHd3TGFGc0tQWFA?oc=5)
 
@@ -299,16 +299,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「過敏性休克」→ 預測適應症「anaphylaxis」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TQ2ZJTERJcUVRUmJVX2EzX0Qtb0R5c3NJRUVvM2VQV1BVTUp5VHJjNUVpdHpSWGxhajg2OE9USkV1Z2k5V3hlbkdJZk12VGZKT3pmQmt6M0N4OENSSXlqMWkzUFY?oc=5)
-
----
-
-### [盯螢幕、冷氣直吹都中！營養師揭5習慣：乾眼症恐找上門](https://news.google.com/rss/articles/CBMiUEFVX3lxTE01TDAwODMxQVhQbDhwdlUtWnY5SVNJTl90eXJ6cjJLWmtNdFlnb2tlaEVLZ3hHendOaHprTTV3bVIzbTZJZ2tNWHNpUS15RWpV?oc=5)
-
-2026-11-29 <span class="news-indication-tag">乾眼症</span>
-
-<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE01TDAwODMxQVhQbDhwdlUtWnY5SVNJTl90eXJ6cjJLWmtNdFlnb2tlaEVLZ3hHendOaHprTTV3bVIzbTZJZ2tNWHNpUS15RWpV?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "乾眼 (dry eye syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乾眼 (dry eye syndrome) 的相關健康新聞報導。22 則新聞、3 個相關藥物。"
+description: "乾眼 (dry eye syndrome) 的相關健康新聞報導。21 則新聞、3 個相關藥物。"
 permalink: /news/dry-eye-syndrome/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="乾眼 (dry eye syndrome) 有什麼相關新聞？">
-<strong>乾眼 (dry eye syndrome)</strong> 目前有 <strong>22 則</strong>相關新聞報導，3 個相關藥物。
+<strong>乾眼 (dry eye syndrome)</strong> 目前有 <strong>21 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（21 則）
 
 ### [討論牆 | 英國逾200隻狗突發嚴重乾眼！ 飼主憂鮮食引發專家追原因 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ya3AxT1VxVkxCc213bEYwbGFKQ2tFUGhhNnU5c05HbmU0Zi1xMXJjSVlWRUJxNXVUbU1zWk9FNGppN0FGQ2ctS1lyZVJuTzllcFUzSnpycG5OUHd3TGFGc0tQWFA?oc=5)
 
@@ -200,14 +200,6 @@ last_modified_at: 2026-12-29
 2026-12-03
 
 來源: [壹電視](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWFwVTJWSlRBWXF3MUdKTVlYWGJhY2czSzFQaVdtdjh0TWFLZ0xWNUpVX2lKdjh0ZWF3NUNvNWM5WVB4WThnaEIyN293US1SUU5MM1hLaHA0aDBtUDE2WVM1cWJCQkIyV245V1JnMVJJZjJIZGdyNW9lZ1dyeXJqNkZ3QXNMRDVL?oc=5)
-
----
-
-### [盯螢幕、冷氣直吹都中！營養師揭5習慣：乾眼症恐找上門](https://news.google.com/rss/articles/CBMiUEFVX3lxTE01TDAwODMxQVhQbDhwdlUtWnY5SVNJTl90eXJ6cjJLWmtNdFlnb2tlaEVLZ3hHendOaHprTTV3bVIzbTZJZ2tNWHNpUS15RWpV?oc=5)
-
-2026-11-29
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE01TDAwODMxQVhQbDhwdlUtWnY5SVNJTl90eXJ6cjJLWmtNdFlnb2tlaEVLZ3hHendOaHprTTV3bVIzbTZJZ2tNWHNpUS15RWpV?oc=5)
 
 ---
 
