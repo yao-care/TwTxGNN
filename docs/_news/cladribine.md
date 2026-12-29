@@ -42,6 +42,16 @@ last_modified_at: 2026-12-29
 
 ## 相關新聞（50 則）
 
+### [十大癌症排名洗牌！「這1癌」超越肝癌 國健署公布最新數據](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
+
+---
+
 ### [不是肝癌、大腸癌！國人罹癌「最新癌王」是它 3類癌症發生率逆勢上升](https://news.google.com/rss/articles/CBMipAJBVV95cUxPTE1yc25OV1hWcnlNSlRxc2xpd1NKSXpEZ0V3dXRPcnU1R2pyX3dMYlZJLTVTVVFRSF9oelFuV2N5NGN2OXhBOVRTSDRZZzRjQjROVHBUX08wZC0yeWJ0RXJJaTZpbDBld2hfcG1QRUM5NEt2Q0NLejFrelZUNTlXZU16dUJsSDlvQ1VJWG1QbURFMmhSOTFqVE1VUVdUT0NUdHRuRkM2c2NQUXJsT0NzWjM4dEZMRGo4WjFnQnZpLW00bVpNSFBFQXFudXFUM0hpRFI2WGNOSDFvZnZ2QTFPYnV1akJWb2xSa29nYVFCYlhIdHFublF5d0NNTnJSYlc1VkdzR2xMODE5MEVYZFd1OFMxUE5pUEZ3eXI1NjBuTkxUVC1W?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
-
----
-
-### [男肝癌晚期常吃「1蔬菜＋治療」8腫瘤全消 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WQUpyaUtqZVMyQ0EzaGRMM2dhZXV2alJmWXd4VTBUUzMzeWFMeGFWN0lkMTFWd25qRjRMVERaaXItd0RNUW56Y2c2UUtzY2dicUc5WDJLS21aVXZX?oc=5)
-
-2026-12-10 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WQUpyaUtqZVMyQ0EzaGRMM2dhZXV2alJmWXd4VTBUUzMzeWFMeGFWN0lkMTFWd25qRjRMVERaaXItd0RNUW56Y2c2UUtzY2dicUc5WDJLS21aVXZX?oc=5)
 
 ---
 

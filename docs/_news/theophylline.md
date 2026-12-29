@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Theophylline 有什麼相關新聞？">
-<strong>Theophylline</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Theophylline</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（19 則）
 
 ### [心臟衰竭不只危及長者 氣喘腳腫勿視等閒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPSGhCOHhZM3dzZXZ5eGE0cGZMNk9FVDRzbXJwUThnVDBvaVowakRfRjBOS0dTSWgtbmxnNjZhZm1FalE2a0lxby1wM2M5TjNEWHhESDhNbDBnZFBIVXJ1eVZUQkNaRnFCN0dndUs5OHUzWGl4aVNLY0w5cEUtaVdUNndkQ2tYTXR0eDNYR2ZpWXpERHFienZ4empoREtKTlhQZW1CZHk1bjFhanJMbjZKdlV6cGxEdXBwNnR5Nk5mc01MVnZ3WHV0TUlIMGZrUklhYmJHRVBMSlUtODVidUJLNTZMdXpIczg0bGotWnNpTi04anZjWEdkZU42MTBEVlBlWDlwRENXMFo1M085TTg3LUNJUThUaWdfSmM1WTBlTFVUTDM3LTRJZG0zSy1ZaW1aeHJUeVBnWFRhUGVFRDA1UkUxYw?oc=5)
 
@@ -48,6 +48,26 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPSGhCOHhZM3dzZXZ5eGE0cGZMNk9FVDRzbXJwUThnVDBvaVowakRfRjBOS0dTSWgtbmxnNjZhZm1FalE2a0lxby1wM2M5TjNEWHhESDhNbDBnZFBIVXJ1eVZUQkNaRnFCN0dndUs5OHUzWGl4aVNLY0w5cEUtaVdUNndkQ2tYTXR0eDNYR2ZpWXpERHFienZ4empoREtKTlhQZW1CZHk1bjFhanJMbjZKdlV6cGxEdXBwNnR5Nk5mc01MVnZ3WHV0TUlIMGZrUklhYmJHRVBMSlUtODVidUJLNTZMdXpIczg0bGotWnNpTi04anZjWEdkZU42MTBEVlBlWDlwRENXMFo1M085TTg3LUNJUThUaWdfSmM1WTBlTFVUTDM3LTRJZG0zSy1ZaW1aeHJUeVBnWFRhUGVFRDA1UkUxYw?oc=5)
+
+---
+
+### [中國中藥旗下顆粒獲准臨床試驗 搶攻兒童急性咽炎用藥市場 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNcXY2TlhCVDF5ckNQY2lWMlZpOUhiczQwT3I2N2V1VHFQbVVqWkpsYWs0Rjh0eGhWN2pvOEd0Qk9DTDIwd2I2Xy1FZnAxOHNLWG93dGppOTNoRFc4QU5VS1ZDbmw4UDQ4V3RGb1VKNEZua2ltanBLdmFMdk5Oc3p5bHdZZ3B6ZlhRb2hqb1VKOHJtMUN2ODFkUW8yejFvY3QzNnUtSFJWUVRwVGVER19OMGJ4cFV6OUhYemhUX0ZZZ2lFQzZLMHVzMGxwTzdpRElMLWFCbUY5QVQwa01lc2NnLXBZUUlTQTBZeWV0amVhMFRkaU55UHRKaUJtNGFPczZESWI3UDIzTS1McThLMlBHcVRMU3JGTlE5OGppdFBZajJwSUl2QUpzQk16T3pXVzR6aDRDY1c4OUJDYVZuNkNiMGFJZl81NEdwVU45UUxkamllRTdXYW1IVWZnR2pIWkJZem9kbHR1dWZLeVdSUlZza1dsdjhTa2poQk9NTkpkWWg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">咽炎</span>
+
+<span class="news-basis">對應：「咽炎」→ 預測適應症「咽炎 (pharyngitis)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNcXY2TlhCVDF5ckNQY2lWMlZpOUhiczQwT3I2N2V1VHFQbVVqWkpsYWs0Rjh0eGhWN2pvOEd0Qk9DTDIwd2I2Xy1FZnAxOHNLWG93dGppOTNoRFc4QU5VS1ZDbmw4UDQ4V3RGb1VKNEZua2ltanBLdmFMdk5Oc3p5bHdZZ3B6ZlhRb2hqb1VKOHJtMUN2ODFkUW8yejFvY3QzNnUtSFJWUVRwVGVER19OMGJ4cFV6OUhYemhUX0ZZZ2lFQzZLMHVzMGxwTzdpRElMLWFCbUY5QVQwa01lc2NnLXBZUUlTQTBZeWV0amVhMFRkaU55UHRKaUJtNGFPczZESWI3UDIzTS1McThLMlBHcVRMU3JGTlE5OGppdFBZajJwSUl2QUpzQk16T3pXVzR6aDRDY1c4OUJDYVZuNkNiMGFJZl81NEdwVU45UUxkamllRTdXYW1IVWZnR2pIWkJZem9kbHR1dWZLeVdSUlZza1dsdjhTa2poQk9NTkpkWWg?oc=5)
+
+---
+
+### [中國中藥旗下顆粒獲准臨床試驗 搶攻兒童急性咽炎用藥市場 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxPcTJzN0xIc0tMS2ZNcjRQeXN6V3RURzRZVlIwdDBfUFhnb3FXUDdpLXgxQk9YdENVS0xhNmFXQm5lTjlqN3hBQWhrYW9fVlJUSjlNRkZ4bkpBWm1BLVdDMjJ6WEtFWVJScmZwMkJtMm5Xd2x1Vkk2di1FbF9KcGVyOXQwcDREaWV2R2k5Q25EVEhnanpQa3JRUjk2SzJXUGVTMHpJdHpQaTEtbmtZNVJ4STJyckg2dkFjcEY0b3o0dFNWblg2cUUwYlJndVR6MzR0THlVQ1ljQlphMlhubzdfUldDVnliZWotTzBBR3Z3Y1pLcmpPWHhnZS1tQW9fNUZBM0I5dHNJcDZ4NDg3THlaWE9aeVZ3LXVDcS1STDJWLUhleFhmNWVnM2tIVDhQTFpiWS1TQjFhb3Z3WVVjaWc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">咽炎</span>
+
+<span class="news-basis">對應：「咽炎」→ 預測適應症「咽炎 (pharyngitis)」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxPcTJzN0xIc0tMS2ZNcjRQeXN6V3RURzRZVlIwdDBfUFhnb3FXUDdpLXgxQk9YdENVS0xhNmFXQm5lTjlqN3hBQWhrYW9fVlJUSjlNRkZ4bkpBWm1BLVdDMjJ6WEtFWVJScmZwMkJtMm5Xd2x1Vkk2di1FbF9KcGVyOXQwcDREaWV2R2k5Q25EVEhnanpQa3JRUjk2SzJXUGVTMHpJdHpQaTEtbmtZNVJ4STJyckg2dkFjcEY0b3o0dFNWblg2cUUwYlJndVR6MzR0THlVQ1ljQlphMlhubzdfUldDVnliZWotTzBBR3Z3Y1pLcmpPWHhnZS1tQW9fNUZBM0I5dHNJcDZ4NDg3THlaWE9aeVZ3LXVDcS1STDJWLUhleFhmNWVnM2tIVDhQTFpiWS1TQjFhb3Z3WVVjaWc?oc=5)
 
 ---
 

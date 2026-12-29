@@ -95,6 +95,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [十大癌症排名洗牌！「這1癌」超越肝癌 國健署公布最新數據](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
+
+---
+
 ### [台灣最新癌症數據出爐！平均每3分47秒1人罹癌 肺癌仍居榜首 | CTWANT - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15VDF3TlotQzdoaHE2R0VGeXBlWGZTTk9ScnlxdmFRSnd4QTEtVzBLQUhNR2VUR2toUE51eFMzeXh2OVk1U3JGMThNSm9wSngzWkswejd3?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
@@ -262,6 +272,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaW96dmg3SC1iMVhMc01nSmU4OE54cHhVVHFTMC1IY2d1R01iU05iRlNmYm9xbHk0S1VvSnBIdVpaczktT1p4cDRrV290SE9yRnhldkVUUHM2YWozNkNvMEktNS0zWFpvQjhKZFRFZ3NkbEdLa0tIN3pvUVA5RnpsdzZrNDNZeGJ3QklMTA?oc=5)
+
+---
+
+### [深圳男拔牙後痛到失眠竟確診癌症 醫生切小腿骨重建下巴骨架](https://news.google.com/rss/articles/CBMiuwNBVV95cUxQUFlfbXJnY3d0Mm1yOEtXMXduVk1VXzFFWVBvTDZOUmFnUWFzX2FxNmZuSlJQblg2eGNoc3lTZ0hickJ1dHFnZ1lWa3B5QjlrTm5ZbFZvWWxlOGNadlBGSlNLWkYxRjZHSGxERWhtN05iTTlQRjhBRjVLLU9aQjVkTm5JT19JaUgzUV8yR0FWUVNyMk5ZOEp2OW9oSi1FM1lrbE1RdHY4eWRpbHFIaEFSSWxRV2w1eFhCSkFCaGVDNmc4ZFFPendoOG0xUDJIbG1WeEFXUTdpMnVPRWdrd0JXMWN4UjAzaFF0NHRUVW8yZ21VSTd3aHlLV1VSZ1FCSjlsdTM0c19hZlFjX3RkdF9ucjRucG5oeTNNQzZRaEo3Mzg3ZUJNZzhKYnlzWE51OVlFbUZHRjh0ampNZHRMVWw1QnRWcUo1aENJSU8xVDRzTGpqZ3VYMUJJLVRDTjJYNHZkQmhUSDBMT3dLTTgzbmt3Ym9OdmxhaWQyV2NEa1ltNUJ5S2xKUkdobDBDaHREOE1fR0U3Z25icHlxMnBvYnhaT1JrMW9rZlZnREE1b01MeE5ST2hDdllSN2tlQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiuwNBVV95cUxQUFlfbXJnY3d0Mm1yOEtXMXduVk1VXzFFWVBvTDZOUmFnUWFzX2FxNmZuSlJQblg2eGNoc3lTZ0hickJ1dHFnZ1lWa3B5QjlrTm5ZbFZvWWxlOGNadlBGSlNLWkYxRjZHSGxERWhtN05iTTlQRjhBRjVLLU9aQjVkTm5JT19JaUgzUV8yR0FWUVNyMk5ZOEp2OW9oSi1FM1lrbE1RdHY4eWRpbHFIaEFSSWxRV2w1eFhCSkFCaGVDNmc4ZFFPendoOG0xUDJIbG1WeEFXUTdpMnVPRWdrd0JXMWN4UjAzaFF0NHRUVW8yZ21VSTd3aHlLV1VSZ1FCSjlsdTM0c19hZlFjX3RkdF9ucjRucG5oeTNNQzZRaEo3Mzg3ZUJNZzhKYnlzWE51OVlFbUZHRjh0ampNZHRMVWw1QnRWcUo1aENJSU8xVDRzTGpqZ3VYMUJJLVRDTjJYNHZkQmhUSDBMT3dLTTgzbmt3Ym9OdmxhaWQyV2NEa1ltNUJ5S2xKUkdobDBDaHREOE1fR0U3Z25icHlxMnBvYnhaT1JrMW9rZlZnREE1b01MeE5ST2hDdllSN2tlQQ?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxQUENKdkdFTW9IbVpUb3M0anFKR0dGTzZQMFdfeTVqTnYwVkw4M3M5aUxqd3Jrb2lwdkdRc3diazBraURXSUZMNnE1ZUFqYzM3b0JQTWdTQmVnYUxrWHhlNVlJMVQ1Z2hoY1lGci1QZXZFSUx5VW1ReWcxVTVHeUlDOVpsWUJSM25PS2xyS25zSkJwQjEtQUgxRVBEdnVDT2Fzd2ktZjBSNi1XQnl0MDF5V05QQ2NDeTFETG5FNG1FUGlYRFBoQUc5eHptRGNhMTRoQ2JYVmU1OVV1LTdvRFdabWRqeXA0R01tdG03UHA3Q21hYjgwTkdEWVVUZ3lQbnh4eHdlSDFLMFJBa2xpeTdkSlBIQWpaVllWS0xsZkpGalgzcEpZMW53NFFqZG03YnFNYXI0bzZUb1p2cmc1aDFzTXdkNlQwYy1nczZuSmJoNTFBUTNDenRCUEhRSTVlY19Lb1E?oc=5)
-
----
-
-### [美股：癌症疫苗大突破，莫德納今年飆751%居標普成分股之冠，市值重登千億美元](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVm5Eb2JQUHR5dm9Pejl4ajAyNFlRMWpLcFJmX2lfRC1mbUdVeC1qVGE2ZjFhdTVCblpEZWJfYnMzdzRZbEFxaTlOS2V3Zkk4YzF3QVdfRTV4U2Rta0ZGb3dfTi0zcnFHcGJfRXotTGpVYk1rNFoxU1ZGaHpVUENWY1ZaTHE0ekRo?oc=5)
-
-2026-12-27 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVm5Eb2JQUHR5dm9Pejl4ajAyNFlRMWpLcFJmX2lfRC1mbUdVeC1qVGE2ZjFhdTVCblpEZWJfYnMzdzRZbEFxaTlOS2V3Zkk4YzF3QVdfRTV4U2Rta0ZGb3dfTi0zcnFHcGJfRXotTGpVYk1rNFoxU1ZGaHpVUENWY1ZaTHE0ekRo?oc=5)
-
----
-
-### [美國FDA核准首款多癌症早期血液篩檢 多發性骨髓瘤多項新藥同月過關 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOeDkxVG8waENkcVZBSTR1OHVlOFVoUkdiVElDTGlvbWFFQmpnc19jM1JiRF9aN2xQQV9zQzhXOU1femF3bVRRbE1qWWt2VFNMa0pfeGtZeVNXMXQxNlRjTmVyMTlkcWFLbl9OVEZqWFU4bzliU0dEbUJrOVBETF9Ib2V2UjBrSUE1U01aRFBGQ1pvQjJISHN4a2FXZHJSV0d1OVBkR0ZzbTBZZGxOUnByVVhIaWxiSmtyRWExNlMycTdZNlEydVRkWFVqMVFGcVNhVlpSMG1ES0NCQXpyR09WY0gzSjhiZ0RyY05CVU02TWdRczFDNzVkdXI1N1gxRXhFdkdicml6dEdqeWNDMUNKWUR6bzY0Vl8xZHFEZXV6Q2VFc3ZmVWctcGoyaEFwMDhXTmgxUWNZMTdBeV9TRkI1a212RUVaSks2YU12SzVqc2dDdElpRk9Kc2dBV1MtdHliNHJzQktFMUJ5cjloS3dTX0NNWmcxbFdBdlVBa0piZW03UjE3?oc=5)
-
-2026-12-27 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">多發性骨髓瘤</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOeDkxVG8waENkcVZBSTR1OHVlOFVoUkdiVElDTGlvbWFFQmpnc19jM1JiRF9aN2xQQV9zQzhXOU1femF3bVRRbE1qWWt2VFNMa0pfeGtZeVNXMXQxNlRjTmVyMTlkcWFLbl9OVEZqWFU4bzliU0dEbUJrOVBETF9Ib2V2UjBrSUE1U01aRFBGQ1pvQjJISHN4a2FXZHJSV0d1OVBkR0ZzbTBZZGxOUnByVVhIaWxiSmtyRWExNlMycTdZNlEydVRkWFVqMVFGcVNhVlpSMG1ES0NCQXpyR09WY0gzSjhiZ0RyY05CVU02TWdRczFDNzVkdXI1N1gxRXhFdkdicml6dEdqeWNDMUNKWUR6bzY0Vl8xZHFEZXV6Q2VFc3ZmVWctcGoyaEFwMDhXTmgxUWNZMTdBeV9TRkI1a212RUVaSks2YU12SzVqc2dDdElpRk9Kc2dBV1MtdHliNHJzQktFMUJ5cjloS3dTX0NNWmcxbFdBdlVBa0piZW03UjE3?oc=5)
 
 ---
 

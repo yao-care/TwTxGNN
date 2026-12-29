@@ -3,7 +3,7 @@ layout: default
 title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。37 則新聞、4 個相關藥物。"
+description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。38 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>37 則</strong>相關新聞報導，4 個相關藥物。
+<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>38 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 相關新聞（37 則）
+## 相關新聞（38 則）
 
 ### [美國FDA核准首款多癌症早期血液篩檢 多發性骨髓瘤多項新藥同月過關 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOeDkxVG8waENkcVZBSTR1OHVlOFVoUkdiVElDTGlvbWFFQmpnc19jM1JiRF9aN2xQQV9zQzhXOU1femF3bVRRbE1qWWt2VFNMa0pfeGtZeVNXMXQxNlRjTmVyMTlkcWFLbl9OVEZqWFU4bzliU0dEbUJrOVBETF9Ib2V2UjBrSUE1U01aRFBGQ1pvQjJISHN4a2FXZHJSV0d1OVBkR0ZzbTBZZGxOUnByVVhIaWxiSmtyRWExNlMycTdZNlEydVRkWFVqMVFGcVNhVlpSMG1ES0NCQXpyR09WY0gzSjhiZ0RyY05CVU02TWdRczFDNzVkdXI1N1gxRXhFdkdicml6dEdqeWNDMUNKWUR6bzY0Vl8xZHFEZXV6Q2VFc3ZmVWctcGoyaEFwMDhXTmgxUWNZMTdBeV9TRkI1a212RUVaSks2YU12SzVqc2dDdElpRk9Kc2dBV1MtdHliNHJzQktFMUJ5cjloS3dTX0NNWmcxbFdBdlVBa0piZW03UjE3?oc=5)
 
@@ -111,6 +111,14 @@ last_modified_at: 2026-12-29
 2026-12-23
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hSlRXY3FpaFBPY2lYb1hKdVduY2g5TFA5dUxTcXVlMVJmV1VQNGUxN0dDS2dNOTdMT2xEVkJpZklIT090X3NPYVZaUGkyV2RQZ2c?oc=5)
+
+---
+
+### [美國FDA加速核准多發性骨髓瘤CAR-T新療法Anito-Cel - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcy1pUDMxZ2Y2QktyN19RREtNY2wtbW9zY29fMDdSSnpHbEtBZkFKRkJGVXplN1lSVzYxbjg1S2xqc1hhOTJuclhvQVpkSjlkRmwyZDJkSnpQYXBEdmNoZVcxaWRaV2tobEQyQ0VPb01tZGtXTFkwQ096NEw3bmdaa1BRdFV1VFJVN2VDQkNXMkFOTXlfZDN6NFNWR3U5TExjLU1VWERjLWZKbFkxUUEyMHFyNFhUZVd0a0tqLWY5emNSV2tuaHFpeU92emUzUHdFcXY1ZUllZjRKM3NrQ2JOUm9hOWQ0SFp2blAxbkVxcFY2Vmp1YmVQcFBSN005dzJ4UHBEekh0b3g0amJVRVdobFBLRlFpMUVCNHRrUTBpYw?oc=5)
+
+2026-12-22
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMinwJBVV95cUxPcy1pUDMxZ2Y2QktyN19RREtNY2wtbW9zY29fMDdSSnpHbEtBZkFKRkJGVXplN1lSVzYxbjg1S2xqc1hhOTJuclhvQVpkSjlkRmwyZDJkSnpQYXBEdmNoZVcxaWRaV2tobEQyQ0VPb01tZGtXTFkwQ096NEw3bmdaa1BRdFV1VFJVN2VDQkNXMkFOTXlfZDN6NFNWR3U5TExjLU1VWERjLWZKbFkxUUEyMHFyNFhUZVd0a0tqLWY5emNSV2tuaHFpeU92emUzUHdFcXY1ZUllZjRKM3NrQ2JOUm9hOWQ0SFp2blAxbkVxcFY2Vmp1YmVQcFBSN005dzJ4UHBEekh0b3g0amJVRVdobFBLRlFpMUVCNHRrUTBpYw?oc=5)
 
 ---
 

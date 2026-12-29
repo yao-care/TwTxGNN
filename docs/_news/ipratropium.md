@@ -64,6 +64,26 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [中國中藥旗下顆粒獲准臨床試驗 搶攻兒童急性咽炎用藥市場 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNcXY2TlhCVDF5ckNQY2lWMlZpOUhiczQwT3I2N2V1VHFQbVVqWkpsYWs0Rjh0eGhWN2pvOEd0Qk9DTDIwd2I2Xy1FZnAxOHNLWG93dGppOTNoRFc4QU5VS1ZDbmw4UDQ4V3RGb1VKNEZua2ltanBLdmFMdk5Oc3p5bHdZZ3B6ZlhRb2hqb1VKOHJtMUN2ODFkUW8yejFvY3QzNnUtSFJWUVRwVGVER19OMGJ4cFV6OUhYemhUX0ZZZ2lFQzZLMHVzMGxwTzdpRElMLWFCbUY5QVQwa01lc2NnLXBZUUlTQTBZeWV0amVhMFRkaU55UHRKaUJtNGFPczZESWI3UDIzTS1McThLMlBHcVRMU3JGTlE5OGppdFBZajJwSUl2QUpzQk16T3pXVzR6aDRDY1c4OUJDYVZuNkNiMGFJZl81NEdwVU45UUxkamllRTdXYW1IVWZnR2pIWkJZem9kbHR1dWZLeVdSUlZza1dsdjhTa2poQk9NTkpkWWg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">咽炎</span>
+
+<span class="news-basis">對應：「咽炎」→ 預測適應症「咽炎 (pharyngitis)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxNcXY2TlhCVDF5ckNQY2lWMlZpOUhiczQwT3I2N2V1VHFQbVVqWkpsYWs0Rjh0eGhWN2pvOEd0Qk9DTDIwd2I2Xy1FZnAxOHNLWG93dGppOTNoRFc4QU5VS1ZDbmw4UDQ4V3RGb1VKNEZua2ltanBLdmFMdk5Oc3p5bHdZZ3B6ZlhRb2hqb1VKOHJtMUN2ODFkUW8yejFvY3QzNnUtSFJWUVRwVGVER19OMGJ4cFV6OUhYemhUX0ZZZ2lFQzZLMHVzMGxwTzdpRElMLWFCbUY5QVQwa01lc2NnLXBZUUlTQTBZeWV0amVhMFRkaU55UHRKaUJtNGFPczZESWI3UDIzTS1McThLMlBHcVRMU3JGTlE5OGppdFBZajJwSUl2QUpzQk16T3pXVzR6aDRDY1c4OUJDYVZuNkNiMGFJZl81NEdwVU45UUxkamllRTdXYW1IVWZnR2pIWkJZem9kbHR1dWZLeVdSUlZza1dsdjhTa2poQk9NTkpkWWg?oc=5)
+
+---
+
+### [中國中藥旗下顆粒獲准臨床試驗 搶攻兒童急性咽炎用藥市場 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxPcTJzN0xIc0tMS2ZNcjRQeXN6V3RURzRZVlIwdDBfUFhnb3FXUDdpLXgxQk9YdENVS0xhNmFXQm5lTjlqN3hBQWhrYW9fVlJUSjlNRkZ4bkpBWm1BLVdDMjJ6WEtFWVJScmZwMkJtMm5Xd2x1Vkk2di1FbF9KcGVyOXQwcDREaWV2R2k5Q25EVEhnanpQa3JRUjk2SzJXUGVTMHpJdHpQaTEtbmtZNVJ4STJyckg2dkFjcEY0b3o0dFNWblg2cUUwYlJndVR6MzR0THlVQ1ljQlphMlhubzdfUldDVnliZWotTzBBR3Z3Y1pLcmpPWHhnZS1tQW9fNUZBM0I5dHNJcDZ4NDg3THlaWE9aeVZ3LXVDcS1STDJWLUhleFhmNWVnM2tIVDhQTFpiWS1TQjFhb3Z3WVVjaWc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">咽炎</span>
+
+<span class="news-basis">對應：「咽炎」→ 預測適應症「咽炎 (pharyngitis)」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxPcTJzN0xIc0tMS2ZNcjRQeXN6V3RURzRZVlIwdDBfUFhnb3FXUDdpLXgxQk9YdENVS0xhNmFXQm5lTjlqN3hBQWhrYW9fVlJUSjlNRkZ4bkpBWm1BLVdDMjJ6WEtFWVJScmZwMkJtMm5Xd2x1Vkk2di1FbF9KcGVyOXQwcDREaWV2R2k5Q25EVEhnanpQa3JRUjk2SzJXUGVTMHpJdHpQaTEtbmtZNVJ4STJyckg2dkFjcEY0b3o0dFNWblg2cUUwYlJndVR6MzR0THlVQ1ljQlphMlhubzdfUldDVnliZWotTzBBR3Z3Y1pLcmpPWHhnZS1tQW9fNUZBM0I5dHNJcDZ4NDg3THlaWE9aeVZ3LXVDcS1STDJWLUhleFhmNWVnM2tIVDhQTFpiWS1TQjFhb3Z3WVVjaWc?oc=5)
+
+---
+
 ### [上、下呼吸道相互影響！ 鼻炎控制不佳恐加重氣喘症狀](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPUmY0cU1GYVh3SVZBRDk5d0xDSHRjazliUWlTR2FlenBsYXc1RkxMRC1OMkI2VlFkcDhORFE0ZkUtQWc3R0d1SElNVnJzT3hZUzFBdnVFM3ViVDZadzRKM2ItcWI2Ukd6OU5lbDJzY0pSTGFVRVpWcEdOOGVlcTNGRC1sZW5FbkR2X25WWXNmdy13WDJkTGR4LXFpakZnZ1lES0t2UjBfY3Z1VUc4NHkyalR1QlJ2cHBVYWVJWnhVWERWWnRDTGRQZ3k1Zlh3blh4SFdoZkNSbkdyeFg5RWtDVFBnMW04NjRlUnUzTVJrSURxRHpNbXRoUU1xRU9RaFpzR0NHWXF2WTFVaF9sTVBRdTBQVjhFYUhscDJJM0JvUGNWdW9ZMFB1ZE1mS1lzMDJVUzRIR0NlbEdNSlhJdTlJVURWYjNCRVhOdk02eDlBckFqd0RselV2d0hUSU4xZw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">鼻炎</span>
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiTkFVX3lxTE83T2pQX3ZtVzAzMUlFSzR3N0MwaXZVMU9hMktwSVQ1U3FpczZGYmx4dGlLZ0drZl9EaDBfTFVNamRWaG9LODB4V3ZmS3V1UQ?oc=5)
-
----
-
-### [照護線上》RSV一定會住院嗎？何時要送醫？避免「小感冒」發展成呼吸中止而未即時發現！兒科醫師解析重症警訊、治療、預防常見4問](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOTRZdlB5Z3BacS1Nb2lHUUhFUHJMVHp3aGZRNmhNdElvQUJ4T3kzNVl3SFFYT3RiTTA5THNJZmlKZnh5bTc2Z3ZqUFBHOXh5SDRndUoycXZwQnBWODZ4YWJn0gFnQVVfeXFMTm16QVczQ0lyTkRnN2tsUXEwV0RQQ20yYmtjYXN4ejJrWHhaSmlYVjE5YTAyZFNkQ016LU9uQVdOZVlNWEZ2aUxkMXR0M1BUUExqSHJab3U0cS01czhqY1JvUHAxM2Nkaw?oc=5)
-
----
-
-### [發燒、痠痛別當感冒！醫警告：「這些人」染流感恐變重症](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41YTA4N0FzQzlMVG03dkY1YnFGSVJOOHpTVHREQkExQUx0Tk1PcnE3OUZKcmVjMEFxZWJneEJPRUZqcW1kVVpIMThmZjlua0hvWHpDd3h3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41YTA4N0FzQzlMVG03dkY1YnFGSVJOOHpTVHREQkExQUx0Tk1PcnE3OUZKcmVjMEFxZWJneEJPRUZqcW1kVVpIMThmZjlua0hvWHpDd3h3?oc=5)
 
 ---
 

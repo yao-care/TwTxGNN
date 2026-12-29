@@ -93,6 +93,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [十大癌症排名洗牌！「這1癌」超越肝癌 國健署公布最新數據](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
+
+---
+
 ### [台灣最新癌症數據出爐！平均每3分47秒1人罹癌 肺癌仍居榜首 | CTWANT - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15VDF3TlotQzdoaHE2R0VGeXBlWGZTTk9ScnlxdmFRSnd4QTEtVzBLQUhNR2VUR2toUE51eFMzeXh2OVk1U3JGMThNSm9wSngzWkswejd3?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
@@ -270,6 +280,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaW96dmg3SC1iMVhMc01nSmU4OE54cHhVVHFTMC1IY2d1R01iU05iRlNmYm9xbHk0S1VvSnBIdVpaczktT1p4cDRrV290SE9yRnhldkVUUHM2YWozNkNvMEktNS0zWFpvQjhKZFRFZ3NkbEdLa0tIN3pvUVA5RnpsdzZrNDNZeGJ3QklMTA?oc=5)
+
+---
+
+### [深圳男拔牙後痛到失眠竟確診癌症 醫生切小腿骨重建下巴骨架](https://news.google.com/rss/articles/CBMiuwNBVV95cUxQUFlfbXJnY3d0Mm1yOEtXMXduVk1VXzFFWVBvTDZOUmFnUWFzX2FxNmZuSlJQblg2eGNoc3lTZ0hickJ1dHFnZ1lWa3B5QjlrTm5ZbFZvWWxlOGNadlBGSlNLWkYxRjZHSGxERWhtN05iTTlQRjhBRjVLLU9aQjVkTm5JT19JaUgzUV8yR0FWUVNyMk5ZOEp2OW9oSi1FM1lrbE1RdHY4eWRpbHFIaEFSSWxRV2w1eFhCSkFCaGVDNmc4ZFFPendoOG0xUDJIbG1WeEFXUTdpMnVPRWdrd0JXMWN4UjAzaFF0NHRUVW8yZ21VSTd3aHlLV1VSZ1FCSjlsdTM0c19hZlFjX3RkdF9ucjRucG5oeTNNQzZRaEo3Mzg3ZUJNZzhKYnlzWE51OVlFbUZHRjh0ampNZHRMVWw1QnRWcUo1aENJSU8xVDRzTGpqZ3VYMUJJLVRDTjJYNHZkQmhUSDBMT3dLTTgzbmt3Ym9OdmxhaWQyV2NEa1ltNUJ5S2xKUkdobDBDaHREOE1fR0U3Z25icHlxMnBvYnhaT1JrMW9rZlZnREE1b01MeE5ST2hDdllSN2tlQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMiuwNBVV95cUxQUFlfbXJnY3d0Mm1yOEtXMXduVk1VXzFFWVBvTDZOUmFnUWFzX2FxNmZuSlJQblg2eGNoc3lTZ0hickJ1dHFnZ1lWa3B5QjlrTm5ZbFZvWWxlOGNadlBGSlNLWkYxRjZHSGxERWhtN05iTTlQRjhBRjVLLU9aQjVkTm5JT19JaUgzUV8yR0FWUVNyMk5ZOEp2OW9oSi1FM1lrbE1RdHY4eWRpbHFIaEFSSWxRV2w1eFhCSkFCaGVDNmc4ZFFPendoOG0xUDJIbG1WeEFXUTdpMnVPRWdrd0JXMWN4UjAzaFF0NHRUVW8yZ21VSTd3aHlLV1VSZ1FCSjlsdTM0c19hZlFjX3RkdF9ucjRucG5oeTNNQzZRaEo3Mzg3ZUJNZzhKYnlzWE51OVlFbUZHRjh0ampNZHRMVWw1QnRWcUo1aENJSU8xVDRzTGpqZ3VYMUJJLVRDTjJYNHZkQmhUSDBMT3dLTTgzbmt3Ym9OdmxhaWQyV2NEa1ltNUJ5S2xKUkdobDBDaHREOE1fR0U3Z25icHlxMnBvYnhaT1JrMW9rZlZnREE1b01MeE5ST2hDdllSN2tlQQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPZkR5TjVNZzJPVEZvem40eE43bXNINUdBY0RpVVlhODk4dXlVZW8tQkhpbHVzcFZvWXV1c05PN0FFMGkyb1doSUhVNlNtYW9oLTMwaEt4dVhOd0REX3RGOXc2blJPTjZGNWRCTmN2S0hfTkVQdlFzZGJsRVFWWXB6VHBzN0RaLW9zZHFMLXRsTENwMnVvc3E1SXpRMW1TdkttdWNpd2N0MDZhQ3ZwazFTeGxabENhV0o1cHNOV215MFBiR1I3Wk94OUM0S3N2UUVWZDUzZHBrOFVyQ1V2WmNLYVVQMS1SemUzUlJoZUVnQzFWMTJwNGEzVHRBOXlPZWpPYktJYXJNLVZfSFBKRmd5SHN1ZzBKUnR5a3BEN1FteE94bmxOT29jekdpa1ZOeUFxaFp3ZlV0V2tROVZ1U2d1cGVCT29iZjJqZFE0QS1mS1lVb0p6LUpjTHZxM1dxWkNvLTN3eGQyaFYyZ0k?oc=5)
-
----
-
-### [不容易得癌症的人都吃這4種食物 研究發現罹癌機率明顯下降](https://news.google.com/rss/articles/CBMifkFVX3lxTE9fSEN4bklIN2szTjdDYnJSUDNjcWU1X1l1ai1DVXlUR3RSMm04TlRrempzSnZpcmJLZjhqbFVpUDAxb3RxaW9MN2VZOEpkY3hWUjNLcnI1N0Z5bFFBdWhjYXJ4TGFJYk9HQlNyTXZlekhxWWNFTnowSi1oZHdWUQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE9fSEN4bklIN2szTjdDYnJSUDNjcWU1X1l1ai1DVXlUR3RSMm04TlRrempzSnZpcmJLZjhqbFVpUDAxb3RxaW9MN2VZOEpkY3hWUjNLcnI1N0Z5bFFBdWhjYXJ4TGFJYk9HQlNyTXZlekhxWWNFTnowSi1oZHdWUQ?oc=5)
-
----
-
-### [美國創新癌症生醫公司OncoX BioPharma併購台北丹朵醫學美容診所](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KS2VvcDJTU0N1aFQ1Ylh1NHVQajJIdVVKYktMaERaU1dEb2VSYmhuVE55NVZfOGFNaG1qeUpMaDA3MnpZLU9Kck9ZYjN0TzMzYTdKamxHSmNiTnpyaVlzdUhFempMRW8?oc=5)
-
-2026-12-27 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KS2VvcDJTU0N1aFQ1Ylh1NHVQajJIdVVKYktMaERaU1dEb2VSYmhuVE55NVZfOGFNaG1qeUpMaDA3MnpZLU9Kck9ZYjN0TzMzYTdKamxHSmNiTnpyaVlzdUhFempMRW8?oc=5)
 
 ---
 

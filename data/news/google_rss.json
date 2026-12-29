@@ -1,6 +1,6 @@
 {
   "source": "google_rss",
-  "fetched_at": "2026-12-29T13:01:22.533349+00:00",
+  "fetched_at": "2026-12-29T13:45:51.164803+00:00",
   "count": 70,
   "news": [
     {
@@ -12,6 +12,18 @@
         {
           "name": "三立新聞",
           "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4cDNOUDFOc2RQaHlSOHRRRE5sbVVDZXhzX0xWeURzbEl0S0pHRHFSdjY2VVNsQ2kzdHJJazhoZmVaeUxQdmRZRnBmSUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a81ac1794b16",
+      "title": "停止撫摸後貓咪為何還在呼嚕 數學模型指向大腦的慢訊號 - Martin Cid Magazine",
+      "published": "2026-12-29T13:08:06+00:00",
+      "summary": "停止撫摸後貓咪為何還在呼嚕 數學模型指向大腦的慢訊號&nbsp;&nbsp;Martin Cid Magazine",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORzk0OWRZOWJpOEdoZ0I3T3BkYW1wc29mOGNmZm1FUEdJMHJCaXpPYXZZNnRlYVZfTUJqaUZFbXdSdHNXcmt6RXdiempZUzBTRS0za0lseWxNNlJrWlVrMEtRQzFyMFN0WUdBNzVrOURlSmlOdWRTaGEwVlNEMGFBUlM4UWc0Vld2QlJ3X1Rza0Z1ZWFGQUtEV0l4Q2RzVEpkZW1ELVhieldhVW8zRHFLNldydmo2SEFodnhqYnVhRXVZcG9QYXhFRXY0ZUl2cTBSbTRmYXhaYmRvX1FBYXJUMk5iTi1nYW1YZV91Q2lYUXdIemRkSDUw?oc=5"
         }
       ]
     },
@@ -828,18 +840,6 @@
         {
           "name": "香港經濟日報HKET",
           "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPSGhCOHhZM3dzZXZ5eGE0cGZMNk9FVDRzbXJwUThnVDBvaVowakRfRjBOS0dTSWgtbmxnNjZhZm1FalE2a0lxby1wM2M5TjNEWHhESDhNbDBnZFBIVXJ1eVZUQkNaRnFCN0dndUs5OHUzWGl4aVNLY0w5cEUtaVdUNndkQ2tYTXR0eDNYR2ZpWXpERHFienZ4empoREtKTlhQZW1CZHk1bjFhanJMbjZKdlV6cGxEdXBwNnR5Nk5mc01MVnZ3WHV0TUlIMGZrUklhYmJHRVBMSlUtODVidUJLNTZMdXpIczg0bGotWnNpTi04anZjWEdkZU42MTBEVlBlWDlwRENXMFo1M085TTg3LUNJUThUaWdfSmM1WTBlTFVUTDM3LTRJZG0zSy1ZaW1aeHJUeVBnWFRhUGVFRDA1UkUxYw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ee65a442ae0d",
-      "title": "加州流感死亡升至553人 一周住院暴增近3000人 - Singtaousa",
-      "published": "2026-12-29T00:55:18+00:00",
-      "summary": "加州流感死亡升至553人 一周住院暴增近3000人&nbsp;&nbsp;Singtaousa",
-      "sources": [
-        {
-          "name": "Singtaousa",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUFUREY3SlZhTzBTdjVIY2s0Z3NySzlNOEREc2lOVEdTVjdmLVBzeGowaWY5OFc5TzNUbFBvQWQ5bWM2cGt2Sk1nREVsUGF0MXQ4azBhMkU3TTdVRHFhZjlIWnNMM21LaENLdGI1dkxmbi1CTmVBWHowR0xaVkV4VlFJZ05YaEQ4S3FUZTJVVFM3SnAwZVJuR3NDM1poTG9ZTlZBUjBOVmhRUjl0ZkdwYTJn?oc=5"
         }
       ]
     }

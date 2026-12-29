@@ -665,7 +665,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/白血病/",
@@ -1186,12 +1186,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Denosumab 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 37
+      "count": 38
     }
   ],
   "/drugs/deoxycholic-acid/": [
@@ -1372,7 +1372,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/卵巢癌/",
@@ -1702,7 +1702,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "多發性骨髓瘤 (plasma cell myeloma) 相關新聞",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/腫瘤/",
@@ -1771,13 +1771,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/liver-sarcoma/",
+      "title": "肝癌 (liver sarcoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/liver-sarcoma/",
-      "title": "肝癌 (liver sarcoma) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -2479,6 +2479,11 @@
       "count": 5
     },
     {
+      "url": "/news/pharyngitis/",
+      "title": "咽炎 (pharyngitis) 相關新聞",
+      "count": 2
+    },
+    {
       "url": "/news/bronchitis/",
       "title": "支氣管炎 (bronchitis) 相關新聞",
       "count": 2
@@ -2708,7 +2713,12 @@
     {
       "url": "/news/magnesium_sulfate/",
       "title": "Magnesium sulfate 相關新聞",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "咽炎 (pharyngitis) 相關新聞",
+      "count": 2
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -3889,6 +3899,18 @@
       "count": 7
     }
   ],
+  "/drugs/salicylamide/": [
+    {
+      "url": "/news/salicylamide/",
+      "title": "Salicylamide 相關新聞",
+      "count": 2
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "咽炎 (pharyngitis) 相關新聞",
+      "count": 2
+    }
+  ],
   "/drugs/salicylic-acid/": [
     {
       "url": "/news/salicylic_acid/",
@@ -4121,12 +4143,17 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline 相關新聞",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/氣喘/",
       "title": "氣喘 相關新聞",
       "count": 16
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "咽炎 (pharyngitis) 相關新聞",
+      "count": 2
     },
     {
       "url": "/news/thrombotic-disease/",
