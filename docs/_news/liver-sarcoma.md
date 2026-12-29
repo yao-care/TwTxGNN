@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "肝癌 (liver sarcoma) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 肝癌 (liver sarcoma) 相關新聞
@@ -32,6 +32,22 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌](https://heho.com.tw/archives/390933)
+
+2026-12-29
+
+來源: [Heho健康](https://heho.com.tw/archives/390933)
+
+---
+
+### [癌症時鐘3分47秒 發生數排行攝護腺超肝癌 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0V3em40NDkxUDRuVmozcW1uLTJYSWVPQ2FNSnliQUdCV0c0cGhqZjA1YUdrb3pjM19mMVAxOUlQZWJGN0NzLTB6U0lLYmw0WGxYekZ1eVRCSXpzTUMwMFRNTDNuMTFMRzBwVVl5UmVnZXNweWRhNjlvaGdkeDl5dHBCYlBTb3JvZUE?oc=5)
+
+2026-12-29
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0V3em40NDkxUDRuVmozcW1uLTJYSWVPQ2FNSnliQUdCV0c0cGhqZjA1YUdrb3pjM19mMVAxOUlQZWJGN0NzLTB6U0lLYmw0WGxYekZ1eVRCSXpzTUMwMFRNTDNuMTFMRzBwVVl5UmVnZXNweWRhNjlvaGdkeDl5dHBCYlBTb3JvZUE?oc=5)
+
+---
 
 ### [如何突破臺灣兩大癌症？肝癌尋免疫療效標誌、肺癌拚精準用藥與新療法](https://news.google.com/rss/articles/CBMid0FVX3lxTE5sMlpuNWRuMWJybnFSQUtMTUJVNUtsVlUycE1xV0x1N21KVl9SaWJST1BrNDNBMGhLZkthMW9nOTJ4RTliVnY5RjlsUGdsRXRHTUNVeGtuUVFFUWw2WEcwRWU2Wjg4WUx6eEE1anFSZkhGelFEYlBn?oc=5)
 
@@ -414,22 +430,6 @@ last_modified_at: 2026-12-28
 2026-12-08
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMiqgNBVV95cUxOQTNNeHdwdGctVTFBMWlsTUloT0lFRXFUeWltQVlPY3pyQlhNdUNycHlZQ3BVMWRDYUI5eGlqYXhpOVFWQzcyRHMxQmVmR3RHWHQ1V1FXQUhMSnlnS2Z0Q0cyTGNPdUdoUFJSNmp6WlFWZDdQTlNLTEpMNDN2UGZrZWVOZGdLbVpzbm04MnFwTjhvMnVyeGVUaTl0QnVuU2Mwc3J6Q1RNWHZwdEh0ZGVlaTlycEdtSmU2d1cwOHdyTDhEY1hXa1FkbmtQdUxQakFuLXdza1JqUnUtTTBRLWNnZHBnWmZEa3ptcld3d1hqSkpic3NKblZzNjZURGk3TU5YYW1mUXBjc2QwVzBYQTNWUTdNRHNWbUFPUUZmNzBNa1lYam92MFJENGlvdmxLNTZsRlk5QVNKTkZXRlNsZmZ6TEExbWlvaUdjVmdKcVpGaEtzMFgyRDVJZVpMcW5zeWNKdFhkYzRzNGQ3cVZHUmlwdTZnM1RHU0t3ODl4U2FsRWw2WWJrbU1mN29PT1RSWFl5Vk4yb2RsbUV2dGZhTm1OUVNuV01rZTlLYWfSAY8BQVVfeXFMTlZmV3NMNDVfOWVrZ2tKTkFJcE9wZzZEeWpZb29aNHdlZG5tdnBRNXEyRjV1UU1oWUhNb0ZkUmJuZjJ0d2x6VkE3UTlHb0s5c1hiSjZBalV1c3g4bmROLTYxRkVuY2xUNm53ZVRoMUtWYlBMeE00SEpKQm9mQU9fajYxejZtQUg2RnZfRlZpQk0?oc=5)
-
----
-
-### [肝癌腹水帶來治療挑戰！溫灸陪伴病友舒緩不適，重拾抗癌勇氣 - Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82UXBHeUVYcTJPR040MzQwbGZaSnY2Rm1tYXUyWGFLSkF4T1RCcjhHQ0NSMzExdHVUbEhKTXF6SUpEc1RWOE1UYjdxa2d5WHJ4a284cFBn?oc=5)
-
-2026-12-08
-
-來源: [Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE82UXBHeUVYcTJPR040MzQwbGZaSnY2Rm1tYXUyWGFLSkF4T1RCcjhHQ0NSMzExdHVUbEhKTXF6SUpEc1RWOE1UYjdxa2d5WHJ4a284cFBn?oc=5)
-
----
-
-### [醫療室｜免疫治療近年起應用於肝癌 增加T細胞數量](https://news.google.com/rss/articles/CBMixAJBVV95cUxQZVRUZlJtOGlzQ3c1VFpXeDhLM2JEaTl3X1ltS0FwM2FRdUtXZ3lkUkpldGtjUTV5TVVpT0QxOGdUYWNIcTVVRmptbVRYZ0pOTjYyMDNZa0t5NVJnOENKa3R0T2JQZWdzdi01cFR6SXJvTkk1bmJIT0hTLTJzUHY1V0NScmd5bzBDN0Vwa05zUmdRZlpqUzNYblVoZnpWcjg4Z082XzZuVzNzM0VFRG96VERaZ19LZHZCeEk1UWlrN1RrakhtXzh2X1hEZVV6OXBMb2pWZ2ZiT2JuMXR2RlQxWXRadHo0cUFLRGFMbk9Ha21ZQmtCcmpHLVQwWXQxTnE4VVNzcDZmb2NyTURUTG4yeEVDQklJXzNTcHloaC16Sm92LWJQbmdzeWl0YkxRSzlGZ25YQ0hLUWN3MWNNQmRsRGE3TVU?oc=5)
-
-2026-12-07
-
-來源: [TVB](https://news.google.com/rss/articles/CBMixAJBVV95cUxQZVRUZlJtOGlzQ3c1VFpXeDhLM2JEaTl3X1ltS0FwM2FRdUtXZ3lkUkpldGtjUTV5TVVpT0QxOGdUYWNIcTVVRmptbVRYZ0pOTjYyMDNZa0t5NVJnOENKa3R0T2JQZWdzdi01cFR6SXJvTkk1bmJIT0hTLTJzUHY1V0NScmd5bzBDN0Vwa05zUmdRZlpqUzNYblVoZnpWcjg4Z082XzZuVzNzM0VFRG96VERaZ19LZHZCeEk1UWlrN1RrakhtXzh2X1hEZVV6OXBMb2pWZ2ZiT2JuMXR2RlQxWXRadHo0cUFLRGFMbk9Ha21ZQmtCcmpHLVQwWXQxTnE4VVNzcDZmb2NyTURUTG4yeEVDQklJXzNTcHloaC16Sm92LWJQbmdzeWl0YkxRSzlGZ25YQ0hLUWN3MWNNQmRsRGE3TVU?oc=5)
 
 ---
 

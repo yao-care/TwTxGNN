@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "乳癌 (female breast carcinoma) 相關新聞"
+title: "女性乳癌 (female breast carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。50 則新聞、17 個相關藥物。"
+description: "女性乳癌 (female breast carcinoma) 的相關健康新聞報導。50 則新聞、17 個相關藥物。"
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# 乳癌 (female breast carcinoma) 相關新聞
+# 女性乳癌 (female breast carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="乳癌 (female breast carcinoma) 有什麼相關新聞？">
-<strong>乳癌 (female breast carcinoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，17 個相關藥物。
+<p class="key-answer" data-question="女性乳癌 (female breast carcinoma) 有什麼相關新聞？">
+<strong>女性乳癌 (female breast carcinoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，17 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「乳癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「女性乳癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -54,6 +54,22 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌](https://heho.com.tw/archives/390933)
+
+2026-12-29
+
+來源: [Heho健康](https://heho.com.tw/archives/390933)
+
+---
+
+### [113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+2026-12-29
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+---
 
 ### [逾8成在職癌友確診後仍工作，近1成因請假延後或減少看診 乳癌病友協會籲友善職場](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15MDh3SUI2dnBnZjVEWHY1U2tiWHRHVWl5RjNaZ01sOXVnRUlWeld4Qk5wNXgyYnlybU9JelVXYzluTTYtQUFtemNZSmRXdktHS2c?oc=5)
 
@@ -108,6 +124,14 @@ last_modified_at: 2026-12-28
 2026-12-28
 
 來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92TEJsWVZOWUUydkJKem85NVFQd2xncllpS2Y3eTh6YUdFeWRjWmM1SjlLZVd4NU14WUFmdEljVzRBT3d5YnYydml0SVZDZWVUXzlF?oc=5)
+
+---
+
+### [不必照大腸鏡？瑞士新型糞便檢測揪出九成大腸癌病例 - TechNews 科技新報](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3l4RElYaDlvRkVZMjI3V05IdnNvRWV4R2Z2cUJZVEtTQWdONl9KQlVOWDlzODQ4SkhtR3ktc0VabC1ZZEMzbmR3N1F2V3R3UHYtSGtLclA3dEo3YkNCcTNoa2hKcnA3a2dpVWdHbkFTbVN3M250dnJaTndQRE9meGtNcUt0c0dmd0tmcXcybktDZmsxTDRUamszdTlEMk5Ha04zR2QyamZCNk9HQ28xQ05YM1c4WVU?oc=5)
+
+2026-12-28
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3l4RElYaDlvRkVZMjI3V05IdnNvRWV4R2Z2cUJZVEtTQWdONl9KQlVOWDlzODQ4SkhtR3ktc0VabC1ZZEMzbmR3N1F2V3R3UHYtSGtLclA3dEo3YkNCcTNoa2hKcnA3a2dpVWdHbkFTbVN3M250dnJaTndQRE9meGtNcUt0c0dmd0tmcXcybktDZmsxTDRUamszdTlEMk5Ha04zR2QyamZCNk9HQ28xQ05YM1c4WVU?oc=5)
 
 ---
 
@@ -428,30 +452,6 @@ last_modified_at: 2026-12-28
 2026-12-21
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MNkFPdjFpLXNNV3dKckJXRDRaek05ZHlxT0ZmU2cyQ3ZBNFJGSS1UQUlXMlpRZVZnQXZ1Ukl5WkZ5Rk9kYWxLaExXNTNFQlZaZmc?oc=5)
-
----
-
-### [討論牆 | 《紅樓夢》女星乳腺癌逝！昔替尪扛千萬債務 享年58歲 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0Q3kzTGs3bVN3dlF1cWNmTmVsRWtHek5OaFRSaUdMYUw4OFRvZ3AtcWRmYUJpNUp2TXJWNG4tbW42dkhKZkZxb0o2M3NlLVh3UDF1VkRlWTlJMWExbmFDZmtvSU8?oc=5)
-
-2026-12-21
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0Q3kzTGs3bVN3dlF1cWNmTmVsRWtHek5OaFRSaUdMYUw4OFRvZ3AtcWRmYUJpNUp2TXJWNG4tbW42dkhKZkZxb0o2M3NlLVh3UDF1VkRlWTlJMWExbmFDZmtvSU8?oc=5)
-
----
-
-### [87版《紅樓夢》晴雯扮演者安雯因乳腺癌擴散去世，終年58歲](https://news.google.com/rss/articles/CBMidEFVX3lxTE15dlhORXdUdTU1eUFxUVNGTm1WdmRIRUc3R3czajZVWjlJeEZtOTdUWEhjczBXTGZ3eDlkeEdKdWtPQ1FyU2tnenROSUR2RE1jUTJDd2VrNjVpQ3hHZGU3eUZUNmRoZFRERkNaaVFocE5lN1At?oc=5)
-
-2026-12-21
-
-來源: [風火輪傳媒有限公司](https://news.google.com/rss/articles/CBMidEFVX3lxTE15dlhORXdUdTU1eUFxUVNGTm1WdmRIRUc3R3czajZVWjlJeEZtOTdUWEhjczBXTGZ3eDlkeEdKdWtPQ1FyU2tnenROSUR2RE1jUTJDd2VrNjVpQ3hHZGU3eUZUNmRoZFRERkNaaVFocE5lN1At?oc=5) · [www.hkcna.hk](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McjRJMjU1c0x5MmhyS21fa3B2OGtyTGtmeUZXZkFuU3FMTWpHazluM0xPV29NSHpVYTBudXV1STloaHdvZms1SzRrbGhXVUV3V0E0SXBZeFU0dXo4TGVrOGJJMXg0dS1kWnlBb3U1cw?oc=5)
-
----
-
-### [《紅樓夢》女星乳癌逝！58歲安雯超坎坷 曾熬9年替詐騙夫還千萬 | 戲劇 | 娛樂](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iTExtbVpoRzdxSXNKNk1JZHpiLW5OSVl6Y2p5MGszTGlUOXg4WlgxLTBtVHRwU3ZHR2Q4aEZILVdDdGhKcnU4WVl0ZXA?oc=5)
-
-2026-12-21
-
-來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iTExtbVpoRzdxSXNKNk1JZHpiLW5OSVl6Y2p5MGszTGlUOXg4WlgxLTBtVHRwU3ZHR2Q4aEZILVdDdGhKcnU4WVl0ZXA?oc=5)
 
 ---
 

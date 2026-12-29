@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Trastuzumab deruxtecan 的相關健康新聞報導。原適應症：轉移性乳癌（HER2 陽性、HER2 弱陽性／微陽性）、HER2 突變之無法切除或轉移性非小細胞肺癌...。預測適應症 1 個。"
 permalink: /news/trastuzumab_deruxtecan/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Trastuzumab deruxtecan 相關新聞
@@ -35,6 +35,66 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [國人罹癌3》沒篩50%肺癌確診已4期 6項公費癌篩資格一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtY29HN3M3akFHa09WV2lLbUxRbGN4cXBhZ1hhaTFTVmthdk16T2xPSlBKLTNmWHBGU0JWWTNuUmlIb1Zac0QtLXlpSHVMeS10d1RkUTdubmVEUHdjcGtJbA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtY29HN3M3akFHa09WV2lLbUxRbGN4cXBhZ1hhaTFTVmthdk16T2xPSlBKLTNmWHBGU0JWWTNuUmlIb1Zac0QtLXlpSHVMeS10d1RkUTdubmVEUHdjcGtJbA?oc=5)
+
+---
+
+### [癌症時鐘快轉1秒「每3分47秒1人罹癌」 肺癌發生率連4年居首](https://news.google.com/rss/articles/CBMiT0FVX3lxTE83SnplUnpzZ1BqWGhNeUllUjJneXpEREt1eVQxTEllb3JQSkFTZHBKMFczbUxtUzFhMXlTWk9CdG9vTnNid1NWcFBnSzR0OGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE83SnplUnpzZ1BqWGhNeUllUjJneXpEREt1eVQxTEllb3JQSkFTZHBKMFczbUxtUzFhMXlTWk9CdG9vTnNid1NWcFBnSzR0OGc?oc=5)
+
+---
+
+### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌](https://heho.com.tw/archives/390933)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390933)
+
+---
+
+### [113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+---
+
+### [癌症時鐘變快！每3分47秒就多1人確診 肺癌居冠、攝護腺癌排名升](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
+
+---
+
+### [癌症時鐘快轉中！十大癌症「肺癌」又霸榜 一年逾2萬人慘中 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaW96dmg3SC1iMVhMc01nSmU4OE54cHhVVHFTMC1IY2d1R01iU05iRlNmYm9xbHk0S1VvSnBIdVpaczktT1p4cDRrV290SE9yRnhldkVUUHM2YWozNkNvMEktNS0zWFpvQjhKZFRFZ3NkbEdLa0tIN3pvUVA5RnpsdzZrNDNZeGJ3QklMTA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaW96dmg3SC1iMVhMc01nSmU4OE54cHhVVHFTMC1IY2d1R01iU05iRlNmYm9xbHk0S1VvSnBIdVpaczktT1p4cDRrV290SE9yRnhldkVUUHM2YWozNkNvMEktNS0zWFpvQjhKZFRFZ3NkbEdLa0tIN3pvUVA5RnpsdzZrNDNZeGJ3QklMTA?oc=5)
+
+---
 
 ### [逾8成在職癌友確診後仍工作，近1成因請假延後或減少看診 乳癌病友協會籲友善職場](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15MDh3SUI2dnBnZjVEWHY1U2tiWHRHVWl5RjNaZ01sOXVnRUlWeld4Qk5wNXgyYnlybU9JelVXYzluTTYtQUFtemNZSmRXdktHS2c?oc=5)
 
@@ -103,6 +163,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92TEJsWVZOWUUydkJKem85NVFQd2xncllpS2Y3eTh6YUdFeWRjWmM1SjlLZVd4NU14WUFmdEljVzRBT3d5YnYydml0SVZDZWVUXzlF?oc=5)
+
+---
+
+### [不必照大腸鏡？瑞士新型糞便檢測揪出九成大腸癌病例 - TechNews 科技新報](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3l4RElYaDlvRkVZMjI3V05IdnNvRWV4R2Z2cUJZVEtTQWdONl9KQlVOWDlzODQ4SkhtR3ktc0VabC1ZZEMzbmR3N1F2V3R3UHYtSGtLclA3dEo3YkNCcTNoa2hKcnA3a2dpVWdHbkFTbVN3M250dnJaTndQRE9meGtNcUt0c0dmd0tmcXcybktDZmsxTDRUamszdTlEMk5Ha04zR2QyamZCNk9HQ28xQ05YM1c4WVU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3l4RElYaDlvRkVZMjI3V05IdnNvRWV4R2Z2cUJZVEtTQWdONl9KQlVOWDlzODQ4SkhtR3ktc0VabC1ZZEMzbmR3N1F2V3R3UHYtSGtLclA3dEo3YkNCcTNoa2hKcnA3a2dpVWdHbkFTbVN3M250dnJaTndQRE9meGtNcUt0c0dmd0tmcXcybktDZmsxTDRUamszdTlEMk5Ha04zR2QyamZCNk9HQ28xQ05YM1c4WVU?oc=5)
 
 ---
 
@@ -463,76 +533,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDZ0VwUHdsSFNyMmh2ekloVjB1ay1NODhDYWg5T0FaRVhBVUstVFRiUE9sRExqMDdpNWdXR2lIbnROVXgwdXlzVHhTU1pPUXNP0gFPQVVfeXFMT2NSb19ia2dMSnlOMzlHUTQyNHN6ZlFOZU40Qy1EUnhYNkg0T1RkUjljRVVmVy1WU1ZuWlRHYUtneVpVMjhlbTRMYThhUzg5WQ?oc=5)
-
----
-
-### [康寧傑瑞製藥：安尼妥單抗獲美FDA批准開展乳腺癌II期臨床財經新聞Financial News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmhqdlp1bE9aN0Y1c29YbERSWG9MTW1KUEFsUXV5cUU0OG9FTWZwVnNLRUw2NnhYdC04MFB0VFhMdnVtRFRVZm5WOGlwOTBVZkdmVlNaZFhJU2NBa1RDVUkzNC1kYjdJWjIxWGh2Zy1ra3pxUG85NnZjeHNBQWU2MEotR0p0b0lLckt6MXI2cGZtbk5aWk94cg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmhqdlp1bE9aN0Y1c29YbERSWG9MTW1KUEFsUXV5cUU0OG9FTWZwVnNLRUw2NnhYdC04MFB0VFhMdnVtRFRVZm5WOGlwOTBVZkdmVlNaZFhJU2NBa1RDVUkzNC1kYjdJWjIxWGh2Zy1ra3pxUG85NnZjeHNBQWU2MEotR0p0b0lLckt6MXI2cGZtbk5aWk94cg?oc=5)
-
----
-
-### [康寧傑瑞製藥：安尼妥單抗獲美國FDA批准開展一項用於德曲妥珠單抗經治HER2陽性乳腺癌的II期臨床研究](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzlWaUx5VlZCWHEwRzM2REJzTUF1Qm9USFdLbkJacWNIb1V1c2JtRDltREhWT21QRFoyOVg0bTlOQjl6ZkhDOGtBYnBQTGFGZUhSTTJlSFpMSXUxYzB4VjU4M1o5UHFVTFM1bDhDVDZCLV9Nb2QwWG84NmN0alRlZHlXM0Q2aU9zYnlDSHhwdlBPSHBzaFpzOUp3?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzlWaUx5VlZCWHEwRzM2REJzTUF1Qm9USFdLbkJacWNIb1V1c2JtRDltREhWT21QRFoyOVg0bTlOQjl6ZkhDOGtBYnBQTGFGZUhSTTJlSFpMSXUxYzB4VjU4M1o5UHFVTFM1bDhDVDZCLV9Nb2QwWG84NmN0alRlZHlXM0Q2aU9zYnlDSHhwdlBPSHBzaFpzOUp3?oc=5)
-
----
-
-### [康寧傑瑞製藥：安尼妥單抗獲美國FDA批准開展一項用於德曲妥珠單抗經治HER2陽性乳腺癌的II期臨床研究](https://news.google.com/rss/articles/CBMilAFBVV95cUxPazJjVmE1SFBoR1BsbGtIUldBVDlUeWZnTlg5TTNRUFJmSjdjSk5HMlgzanBlTS1HOGplQVBTSWxqb05ldFdWWUc4OW80WEZ6b2p4LVlneFF3S1d4NE04cmNiT1Zld0hLb2NNc0JwVGctUTI4cjd3UzExRU8yODNLOVptUGF2aWg1NXFhRXJiTzM1LUdm?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPazJjVmE1SFBoR1BsbGtIUldBVDlUeWZnTlg5TTNRUFJmSjdjSk5HMlgzanBlTS1HOGplQVBTSWxqb05ldFdWWUc4OW80WEZ6b2p4LVlneFF3S1d4NE04cmNiT1Zld0hLb2NNc0JwVGctUTI4cjd3UzExRU8yODNLOVptUGF2aWg1NXFhRXJiTzM1LUdm?oc=5)
-
----
-
-### [康寧傑瑞(09966.HK)安尼妥單抗獲FDA批准HER2陽性乳腺癌相關II期臨床財經新聞Financial News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEt3QkUyNmZDSTJCcmFWaEpiaExVdkhCWTdtel9ibmVPOWxhalBYaWE2VzFWS0Juek5QOVZrR01GQVlrd05Vd3BxQUdrTjV4M0ZhVlh2UDVIQ21zS2IycVJXU1lWdHZJOGNVRUpzREtUbXN2RDNpNmI3ZW5XM2RKVXBPY2J2Zw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEt3QkUyNmZDSTJCcmFWaEpiaExVdkhCWTdtel9ibmVPOWxhalBYaWE2VzFWS0Juek5QOVZrR01GQVlrd05Vd3BxQUdrTjV4M0ZhVlh2UDVIQ21zS2IycVJXU1lWdHZJOGNVRUpzREtUbXN2RDNpNmI3ZW5XM2RKVXBPY2J2Zw?oc=5) · [AASTOCKS.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnNIcmVqZ0NjMjF4bENaQmFiRmRyMWpRbkh4dGNUOGlxVXdhb0VYTEVlUGpjSFNLX184SnRJVzRYZ3o2bU44V0N4VThVRmZ4SUJoZWVLT1hJcG85bHpBODIxSGRWa0tfbHVJOWp1WFlyLVZTdHozeUkwVG1VelE0eG1reVJMN0ZHU2RQQkhYTHlqbnMtVWVuT1pqWlh2ZnM?oc=5)
-
----
-
-### [5旬男肩痛竟是小細胞肺癌 新技術助精準切片確診](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Vc1ZCVTU0MkY1Q2ZrTUxlN0haTC1pRl9NbkhNMjBzSzlLUzZxSVZXdEJSdGw0REQtZFdvZGRwSlRFNFcweEF1WFlUU1FXYkg2bDFicXBPYWRkbzNucS1vMWk2X3o?oc=5)
-
-2026-12-23 <span class="news-indication-tag">小細胞肺癌</span>
-
-<span class="news-basis">對應：「小細胞肺癌」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Vc1ZCVTU0MkY1Q2ZrTUxlN0haTC1pRl9NbkhNMjBzSzlLUzZxSVZXdEJSdGw0REQtZFdvZGRwSlRFNFcweEF1WFlUU1FXYkg2bDFicXBPYWRkbzNucS1vMWk2X3o?oc=5)
-
----
-
-### [美國偏鄉肺癌基因檢測率僅36% 恐錯失標靶治療黃金期 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQQlluZm9jdEM1VGVOTGplMmZDSVI3UXdoOFJvVEtYU3AtQUFXaVd0d3BDX0JQc1IwVWFXWk1ZTVFrNEdvY292bzBPRzN0b056QmRzMGYtMHV5eWZZMldkaGc0bk1qczJkZ09kTEJEbnVYU2NGQmJuMTdha21oblZWWFYyb2hhR3M5YVlYWGdiOW5qWV9CaUw4alhXWDNOeVNJblFYdzZlYU9XRmZ2b1lKM1JrZDlVLXJ1U2xjZTVaR243bDlia2I3M25iMElRTEk4T1ZBal9ZX3pJcnRTa05UYXlWTUR4bm9UZjBmckNpTFduMTNzT1BqZ3p6ZG1rUjB6WnU1WVJfbTE4Y0V3WWNaWU1xOXd4aGhKcDJPYzRyOVZHTXZGYkg0bEkxTUlKSEQwSGNLS2gzUUtYVHlGY2p3VkRkVEp4ZVB2Nl9PV3ROMHhFZk0?oc=5)
-
-2026-12-23 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQQlluZm9jdEM1VGVOTGplMmZDSVI3UXdoOFJvVEtYU3AtQUFXaVd0d3BDX0JQc1IwVWFXWk1ZTVFrNEdvY292bzBPRzN0b056QmRzMGYtMHV5eWZZMldkaGc0bk1qczJkZ09kTEJEbnVYU2NGQmJuMTdha21oblZWWFYyb2hhR3M5YVlYWGdiOW5qWV9CaUw4alhXWDNOeVNJblFYdzZlYU9XRmZ2b1lKM1JrZDlVLXJ1U2xjZTVaR243bDlia2I3M25iMElRTEk4T1ZBal9ZX3pJcnRTa05UYXlWTUR4bm9UZjBmckNpTFduMTNzT1BqZ3p6ZG1rUjB6WnU1WVJfbTE4Y0V3WWNaWU1xOXd4aGhKcDJPYzRyOVZHTXZGYkg0bEkxTUlKSEQwSGNLS2gzUUtYVHlGY2p3VkRkVEp4ZVB2Nl9PV3ROMHhFZk0?oc=5)
-
----
-
-### [立體定位消融放療結合AI分析 非小細胞肺癌治療邁向精準醫療 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxNWGNYakFqTDQ3WWRGaDVlbEZoZHlhdXpiN0d0S0J6c0RkdEdiSGgwdHZNMzlndXBuR0M2ZHYtczFZZVhTX0hwZHRXVU16cFVZQVBYajV6YzNKZTFveGFUNGIxanNWalhETUhWZ3NJNlhPV1phb1lmX3JjWEJweGNaR0pBWmU2b1E5bTlXY3lhNkZndE9pSm5KYUNLcmJQZ1N2UzZ5SjJwUzBKNVN3OUF6dDlKa1pUc3gyTnN6Y2lRWTRGNlJ6eHZmV2p1RWFBTEx0c2ZvY2pTM0RkU25qbWZIQm45bmY4S2NicWFtbUw1NU03c2JiVDJnRjhpd1NabEN4S3dtUUR2d1Y5MUJ6WkVOd09qcjdqRGJDaWU3SE5najExWkQwX21hWng3QjhKZEdEZVdJRFN6TmVQNURMTkVCakdZUjRvbTV0TVdiRS1UdVFWWUJobVRoNXJjZ1g2NzNfOWZ0TmVBNnRSSjc3QnFrLU5ReURBaDUxZWJUbXZfZ2xfQVU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">非小細胞肺癌</span>
-
-<span class="news-basis">對應：「非小細胞肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxNWGNYakFqTDQ3WWRGaDVlbEZoZHlhdXpiN0d0S0J6c0RkdEdiSGgwdHZNMzlndXBuR0M2ZHYtczFZZVhTX0hwZHRXVU16cFVZQVBYajV6YzNKZTFveGFUNGIxanNWalhETUhWZ3NJNlhPV1phb1lmX3JjWEJweGNaR0pBWmU2b1E5bTlXY3lhNkZndE9pSm5KYUNLcmJQZ1N2UzZ5SjJwUzBKNVN3OUF6dDlKa1pUc3gyTnN6Y2lRWTRGNlJ6eHZmV2p1RWFBTEx0c2ZvY2pTM0RkU25qbWZIQm45bmY4S2NicWFtbUw1NU03c2JiVDJnRjhpd1NabEN4S3dtUUR2d1Y5MUJ6WkVOd09qcjdqRGJDaWU3SE5najExWkQwX21hWng3QjhKZEdEZVdJRFN6TmVQNURMTkVCakdZUjRvbTV0TVdiRS1UdVFWWUJobVRoNXJjZ1g2NzNfOWZ0TmVBNnRSSjc3QnFrLU5ReURBaDUxZWJUbXZfZ2xfQVU?oc=5)
 
 ---
 

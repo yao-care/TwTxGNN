@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "warfarin 的相關健康新聞報導。原適應症：1.預防及/或治療靜脈栓塞症及其相關疾病，以及肺栓塞。2.預防或治療因心房纖維顫動及/或更換心臟瓣膜...。預測適應症 7 個。"
 permalink: /news/warfarin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # warfarin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="warfarin 有什麼相關新聞？">
-<strong>warfarin</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>warfarin</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（8 則）
 
 ### [健康網》起床手指僵硬逾30分鐘≠正常老化 醫揭類風濕關節炎4徵兆](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
 
@@ -119,16 +119,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88633-1.html)
-
----
-
-### [浸大聯合研究 | 揭示免疫細胞新機制，預防類風濕關節炎的潛在解決方案](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fVlJFR2Z5ZW5XNDhqd3U5SHNLN3VNNWRKNWJ6QmxvdTVGN1dWRFl1dVozQVFUWV9wa0dfTS04blFRRDRnU3RXSjFNcW1jSVE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">類風濕關節炎</span>
-
-<span class="news-basis">對應：「類風濕關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
-
-來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fVlJFR2Z5ZW5XNDhqd3U5SHNLN3VNNWRKNWJ6QmxvdTVGN1dWRFl1dVozQVFUWV9wa0dfTS04blFRRDRnU3RXSjFNcW1jSVE?oc=5)
 
 ---
 

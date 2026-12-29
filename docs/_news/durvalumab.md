@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Durvalumab 的相關健康新聞報導。原適應症：非小細胞肺癌（可切除之前導性／輔助治療，及局部晚期無法切除且放化療後未惡化者）、小細胞肺癌、膽道癌、...。預測適應症 6 個。"
 permalink: /news/durvalumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Durvalumab 相關新聞
@@ -40,6 +40,66 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [國人罹癌3》沒篩50%肺癌確診已4期 6項公費癌篩資格一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtY29HN3M3akFHa09WV2lLbUxRbGN4cXBhZ1hhaTFTVmthdk16T2xPSlBKLTNmWHBGU0JWWTNuUmlIb1Zac0QtLXlpSHVMeS10d1RkUTdubmVEUHdjcGtJbA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtY29HN3M3akFHa09WV2lLbUxRbGN4cXBhZ1hhaTFTVmthdk16T2xPSlBKLTNmWHBGU0JWWTNuUmlIb1Zac0QtLXlpSHVMeS10d1RkUTdubmVEUHdjcGtJbA?oc=5)
+
+---
+
+### [癌症時鐘快轉1秒「每3分47秒1人罹癌」 肺癌發生率連4年居首](https://news.google.com/rss/articles/CBMiT0FVX3lxTE83SnplUnpzZ1BqWGhNeUllUjJneXpEREt1eVQxTEllb3JQSkFTZHBKMFczbUxtUzFhMXlTWk9CdG9vTnNid1NWcFBnSzR0OGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE83SnplUnpzZ1BqWGhNeUllUjJneXpEREt1eVQxTEllb3JQSkFTZHBKMFczbUxtUzFhMXlTWk9CdG9vTnNid1NWcFBnSzR0OGc?oc=5)
+
+---
+
+### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌](https://heho.com.tw/archives/390933)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390933)
+
+---
+
+### [113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+---
+
+### [癌症時鐘變快！每3分47秒就多1人確診 肺癌居冠、攝護腺癌排名升](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
+
+---
+
+### [癌症時鐘快轉中！十大癌症「肺癌」又霸榜 一年逾2萬人慘中 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaW96dmg3SC1iMVhMc01nSmU4OE54cHhVVHFTMC1IY2d1R01iU05iRlNmYm9xbHk0S1VvSnBIdVpaczktT1p4cDRrV290SE9yRnhldkVUUHM2YWozNkNvMEktNS0zWFpvQjhKZFRFZ3NkbEdLa0tIN3pvUVA5RnpsdzZrNDNZeGJ3QklMTA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaW96dmg3SC1iMVhMc01nSmU4OE54cHhVVHFTMC1IY2d1R01iU05iRlNmYm9xbHk0S1VvSnBIdVpaczktT1p4cDRrV290SE9yRnhldkVUUHM2YWozNkNvMEktNS0zWFpvQjhKZFRFZ3NkbEdLa0tIN3pvUVA5RnpsdzZrNDNZeGJ3QklMTA?oc=5)
+
+---
 
 ### [癌症連44年居十大死因之首！醫揭4大身體警訊別輕忽](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcS0zN0RfZk9Cam1mV0VhTnhYN1dNQjFzaWR2TlZ4MlhQZU90NDRQeHBxM3ZhbmVfaThzY0d6bnZQMHVRRGM5bjBSOEIzNjl0?oc=5)
 
@@ -484,66 +544,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
 
 來源: [MoneyDJ](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0RXMUJ3UG9aWF9raklUbnNNYlNja09tNkVRaTNfSDRHWUs3TmxITzhTaUhOUUhCVXNud2x0Wl9KaVJZSFRyLUZXblc0dzVDRFZQRDV6a1FRZURSMExmWUdxTGlacG5SNFF3cjRJUF9OX2ZlbzVEMDhFTEdtYUhpT1VtZ195dy1XSG9LWmFDdUVPUQ?oc=5)
-
----
-
-### [莫德納mRNA膀胱癌疫苗傳喜訊 盤中狂飆近28%](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejEyM0k3R3JQbWlPU2hVNVQ5Q3FOeUNlVlBlTDZmZ3pJX3NjX0hBYmlxT2ZBNUJfeFBiWkVRaTFBanpWUTBYWFVrcFRlR0V5SjZhUndQVGNSbmVJOGl6V0ZVeFRDQWJCWVUtTG9JYzROU3pTSUVQYVd1TlZrTmYyd21QbzFHMF91WndzRTdlUjNzcE1MNHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
-
-來源: [MoneyDJ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejEyM0k3R3JQbWlPU2hVNVQ5Q3FOeUNlVlBlTDZmZ3pJX3NjX0hBYmlxT2ZBNUJfeFBiWkVRaTFBanpWUTBYWFVrcFRlR0V5SjZhUndQVGNSbmVJOGl6V0ZVeFRDQWJCWVUtTG9JYzROU3pTSUVQYVd1TlZrTmYyd21QbzFHMF91WndzRTdlUjNzcE1MNHc?oc=5)
-
----
-
-### [肺癌治療後別忽略日常照護！掌握飲食、運動、睡眠5大關鍵- 書房](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wY191c0dZUnoyUzVOMWxZTnNnZG1qX1F5a2pVay1NNVpxd1lkakZPV0pOdi1ZZ1JBVjdQVjlaNmFPV1FLTWdJaFZpWkVUQlpQM2Fsc1hTLVhqaUFzdUo0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wY191c0dZUnoyUzVOMWxZTnNnZG1qX1F5a2pVay1NNVpxd1lkakZPV0pOdi1ZZ1JBVjdQVjlaNmFPV1FLTWdJaFZpWkVUQlpQM2Fsc1hTLVhqaUFzdUo0?oc=5)
-
----
-
-### [Moderna默沙東膀胱癌疫苗試驗報捷 股價飆升](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVmZvLVRJWUxfRjY5eW9vdTA3a1ZOMEdyRThISTUyQWtybW9maXNDNzBuTUROci1aNXZZM3JycnU5U05JWUFvbmxmam5UdGVZek5kSmxzOXJSLXF4S09GYlNDLWRiWG9VelpYdTJxTngzWlRXNWR5NWJSR25yR3FNY2tSSU1LZU45aHdSTE5ZTi1tWXhNM1pubmdGTHlhUUQweWxoMlVGaXF0elRMTlotU2xhaWtpNGxEaXZIaEVmeEF4OTNURmd6bkVnUDNFd2E0aUN4WURFdnh0TW83aEo4YzVzX1ctaDdTelNPOHN2M256eDZpQW9SdWk0bjhkODA3TURtV2tJQUpoT0lTMll3aERDeE5rYTJxM0ZpR29Jbi1Ea3AxZWdkTg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
-
-來源: [metrohk.com.hk](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVmZvLVRJWUxfRjY5eW9vdTA3a1ZOMEdyRThISTUyQWtybW9maXNDNzBuTUROci1aNXZZM3JycnU5U05JWUFvbmxmam5UdGVZek5kSmxzOXJSLXF4S09GYlNDLWRiWG9VelpYdTJxTngzWlRXNWR5NWJSR25yR3FNY2tSSU1LZU45aHdSTE5ZTi1tWXhNM1pubmdGTHlhUUQweWxoMlVGaXF0elRMTlotU2xhaWtpNGxEaXZIaEVmeEF4OTNURmd6bkVnUDNFd2E0aUN4WURFdnh0TW83aEo4YzVzX1ctaDdTelNPOHN2M256eDZpQW9SdWk0bjhkODA3TURtV2tJQUpoT0lTMll3aERDeE5rYTJxM0ZpR29Jbi1Ea3AxZWdkTg?oc=5)
-
----
-
-### [莫德納股價飆升27%，膀胱癌疫苗二期臨床取得積極進展 - HK MoneyClub](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPc1B0SHg5ckw4N1pudGN1dHFZcUxFNml6bEctSmxOWEt2QXM0WGFHQ2VBZjhoVkYwUVFvMTRNNjhIN2hydjRsMWRIMGhGOTZRQ0tETTE3NjFpYkZUcUM4cU5UMHJqb2pQSlROd04yUXJzWGtBTktwOTdfbnRmQUprTi1VM1JLNV8wczdRRXBKVkl1SXVqUjRCZU1ucmZ6YlNJV3k4VFV3R21IRTJENDNZT2RRZllGVktndVgxaVVJbGJkSVhYc2VUUnp1aGZOWGVNb3VPM0tFUUtXUDRBMUpMODNvSXpraUppTXV1eXROZU9KZkZyQXBUNUp1MmNFbExwcW96Vm9JbnZ3UmZyOUNmXy1JcGQzR1QtZEpGaDVLYmowcF9yY1ZKYUxRU2R2UWp0STZJY1BkMUdnTXQ4QTg5WUpJQ0prcXdsbkg3WlNQT0xtX0tRcTF1SHJGRGY?oc=5)
-
-2026-12-17 <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
-
-來源: [HK MoneyClub](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPc1B0SHg5ckw4N1pudGN1dHFZcUxFNml6bEctSmxOWEt2QXM0WGFHQ2VBZjhoVkYwUVFvMTRNNjhIN2hydjRsMWRIMGhGOTZRQ0tETTE3NjFpYkZUcUM4cU5UMHJqb2pQSlROd04yUXJzWGtBTktwOTdfbnRmQUprTi1VM1JLNV8wczdRRXBKVkl1SXVqUjRCZU1ucmZ6YlNJV3k4VFV3R21IRTJENDNZT2RRZllGVktndVgxaVVJbGJkSVhYc2VUUnp1aGZOWGVNb3VPM0tFUUtXUDRBMUpMODNvSXpraUppTXV1eXROZU9KZkZyQXBUNUp1MmNFbExwcW96Vm9JbnZ3UmZyOUNmXy1JcGQzR1QtZEpGaDVLYmowcF9yY1ZKYUxRU2R2UWp0STZJY1BkMUdnTXQ4QTg5WUpJQ0prcXdsbkg3WlNQT0xtX0tRcTF1SHJGRGY?oc=5)
-
----
-
-### [莫德納股價飆升27%，膀胱癌疫苗二期臨床取得積極進展](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaUltVTl1Y0RXY2tBM1RCM0gzNHFBOG1zUGk1dDVCZUVhX041SEdyZks0SmFMTlJIQXpPc0tkZ0RmRldOWmJHM2EzZXdhOGNPZTlpUVJjWndWa2NWUmdZQXh0NWlFeXJCczd3anFHYmM5LVdBS2N3enRYSVE3d3Q2N3JfY29JTlpMMFgwU3h5WUNTNURJTUxPRUtGVzJfaFVOemRxdWNGZHkxTmNmakoza1pVSXVTM09NWUo3dzJjeER3R00?oc=5)
-
-2026-12-17 <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
-
-來源: [TradingKey](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaUltVTl1Y0RXY2tBM1RCM0gzNHFBOG1zUGk1dDVCZUVhX041SEdyZks0SmFMTlJIQXpPc0tkZ0RmRldOWmJHM2EzZXdhOGNPZTlpUVJjWndWa2NWUmdZQXh0NWlFeXJCczd3anFHYmM5LVdBS2N3enRYSVE3d3Q2N3JfY29JTlpMMFgwU3h5WUNTNURJTUxPRUtGVzJfaFVOemRxdWNGZHkxTmNmakoza1pVSXVTM09NWUo3dzJjeER3R00?oc=5)
-
----
-
-### [默沙東及莫德納疫苗治療膀胱癌具成效](https://news.google.com/rss/articles/CBMivAJBVV95cUxQU29JQVFLZk1Qem95ZTBqQ0hWaUYyTXJpSGhxTTZUQUxyTkZscVZyaUJQSVdnS0F0TnlxYVY3TE9ndUVsM0oyQ0IyUDFYSWxoeVVhb0pmTjN4VkF5Vk5PV1R3Q1kxTTZELUdzcElRX0JiS3FOQ0JRdFRDckNEUWR6UHZndklKeEN5YzNBcWJjRFJNNzdzVGlhc29NWllXNVhHSDZXVjRWMkcwcUdYcF82MXljNk9ZTVRFWWlzTmNEeDdoLUhHd19zQkEwZC1neTJOUm1jX1U5VkpnQ0pMTEdCeGd0anRWSHBMbnhGRzIza19YSFR3d1V1bXRjVEwyVm43LV92WHp0RkJ4YXR5WnoxYWtkS2pmOVBzal9mTHFYc1VSX0s5SDg2WUpyZG9YdEFmcEV4ZmtabXNUQ0o5?oc=5)
-
-2026-12-17 <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
-
-來源: [信報網站](https://news.google.com/rss/articles/CBMivAJBVV95cUxQU29JQVFLZk1Qem95ZTBqQ0hWaUYyTXJpSGhxTTZUQUxyTkZscVZyaUJQSVdnS0F0TnlxYVY3TE9ndUVsM0oyQ0IyUDFYSWxoeVVhb0pmTjN4VkF5Vk5PV1R3Q1kxTTZELUdzcElRX0JiS3FOQ0JRdFRDckNEUWR6UHZndklKeEN5YzNBcWJjRFJNNzdzVGlhc29NWllXNVhHSDZXVjRWMkcwcUdYcF82MXljNk9ZTVRFWWlzTmNEeDdoLUhHd19zQkEwZC1neTJOUm1jX1U5VkpnQ0pMTEdCeGd0anRWSHBMbnhGRzIza19YSFR3d1V1bXRjVEwyVm43LV92WHp0RkJ4YXR5WnoxYWtkS2pmOVBzal9mTHFYc1VSX0s5SDg2WUpyZG9YdEFmcEV4ZmtabXNUQ0o5?oc=5)
 
 ---
 

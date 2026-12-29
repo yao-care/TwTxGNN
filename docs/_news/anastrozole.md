@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Anastrozole 的相關健康新聞報導。原適應症：治療停經後婦女晚期乳癌。其療效對於雌激素接受器陰性之病患尚未被證實，除非這些病患曾經對TAMOXIF...。預測適應症 5 個。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Anastrozole 相關新聞
@@ -39,6 +39,36 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌](https://heho.com.tw/archives/390933)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390933)
+
+---
+
+### [113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+---
+
+### [健保116年起擴增多項藥品給付！血癌、糖尿病、腎臟病患者治療再添新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
+
+---
 
 ### [逾8成在職癌友確診後仍工作，近1成因請假延後或減少看診 乳癌病友協會籲友善職場](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15MDh3SUI2dnBnZjVEWHY1U2tiWHRHVWl5RjNaZ01sOXVnRUlWeld4Qk5wNXgyYnlybU9JelVXYzluTTYtQUFtemNZSmRXdktHS2c?oc=5)
 
@@ -97,6 +127,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
 
 來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE12OHgxTEQ3WjdXQWJ3bGtETXlsWk1DSkRXRVhJVm9lVk93ZGFBOWZDSVFmTzRRN05hTjBldURQMjBkVDE1eWh4RlhRTm5xLWY3a0d1N0lKckF2LXJIUFhNcUswMDZHOXBkRTVOZm1TQQ?oc=5)
+
+---
+
+### [健保明年元旦擴大藥品給付！ 糖尿病、血癌及腎臟病患者受惠](https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Uk5EY1FQcnBEcnRrdy1Kd0c2MWlHYXNhcDh1c3JieXkxR0pmY3NSdTBoS3UxRHEyTzZKTm53a01yckQtTUladTg5TWc0YVlqT1kyQUNkQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Uk5EY1FQcnBEcnRrdy1Kd0c2MWlHYXNhcDh1c3JieXkxR0pmY3NSdTBoS3UxRHEyTzZKTm53a01yckQtTUladTg5TWc0YVlqT1kyQUNkQQ?oc=5)
 
 ---
 
@@ -207,6 +247,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92TEJsWVZOWUUydkJKem85NVFQd2xncllpS2Y3eTh6YUdFeWRjWmM1SjlLZVd4NU14WUFmdEljVzRBT3d5YnYydml0SVZDZWVUXzlF?oc=5)
+
+---
+
+### [不必照大腸鏡？瑞士新型糞便檢測揪出九成大腸癌病例 - TechNews 科技新報](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3l4RElYaDlvRkVZMjI3V05IdnNvRWV4R2Z2cUJZVEtTQWdONl9KQlVOWDlzODQ4SkhtR3ktc0VabC1ZZEMzbmR3N1F2V3R3UHYtSGtLclA3dEo3YkNCcTNoa2hKcnA3a2dpVWdHbkFTbVN3M250dnJaTndQRE9meGtNcUt0c0dmd0tmcXcybktDZmsxTDRUamszdTlEMk5Ha04zR2QyamZCNk9HQ28xQ05YM1c4WVU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3l4RElYaDlvRkVZMjI3V05IdnNvRWV4R2Z2cUJZVEtTQWdONl9KQlVOWDlzODQ4SkhtR3ktc0VabC1ZZEMzbmR3N1F2V3R3UHYtSGtLclA3dEo3YkNCcTNoa2hKcnA3a2dpVWdHbkFTbVN3M250dnJaTndQRE9meGtNcUt0c0dmd0tmcXcybktDZmsxTDRUamszdTlEMk5Ha04zR2QyamZCNk9HQ28xQ05YM1c4WVU?oc=5)
 
 ---
 
@@ -487,56 +537,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「三陰性乳癌」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQcm9ZZmExMU02MzZteWh2cGh1X2VGaW9WWGhObnJBeTBWOGR1M2EwVnFHVkM3NVc1S1RYY0ZuUk1td09JRDh5U2JndERvVEJneW96T09Rd0tRSG5tbFJRZUJYOXNzRUY2ZTRJNFpiWDduTVVKSVNxd0hnSU9WaWJZTlpSMjM0RjNETkltbWVVYzlvR18xZDdySTZNRklUTFVFbk9FTEdxQXVnRVVITzBCOHhZRG0tSm13QVpsTXBlWGhRVHBqZG5qU1JyOWJpRFN2alo3bk1VcDF1XzlqcmphYUJHNlBTUXVWa1QyazhGVEdHTkpueFFITXRvR1hUMzQwYXE5VHZ1MWFlM1lWUFY5WnJ3RXNqQ1ZGUnNoTHF5WWd3RXNPMTcxSS14Q0dqME1KcE5TRUpQYzlkSlJydHc4enpYUWVTdXRNNkFaajh3a1B3Q29rN2NTVmVDU2I5OHFtRllHWFpNS0VwUWFE?oc=5)
-
----
-
-### [血癌｜前空姐17歲確診血癌化療後突失禁被迫放棄芭蕾舞夢 驚揭抗癌期間對胞弟一件事最內疚](https://news.google.com/rss/articles/CBMiwARBVV95cUxOWHBac3BuWUtTWFRSSHBSa2dpdklZeTVjLWc2cEQycGpWWEVTU3JReGdJdUZYMmp6SG1sSDNLOVlxTDBISTduX1JfTlc3YnROUWFCQ0duMjBjWTljVURWbmJob095MDc2X1JSNVJzcC02OHlaVnVkdW50YjJNV3EyWjdtRHoyUTBzWkM0ZFlKY0NRSkR2OERiaUNKQUxwWEI1RmlEVjkwdUFIVlRjYmdWaDcxeTF3a19NVmNxeldVTnN2NHpPTlRCQ0dqaTc0eXNvX2RVd21VcExaYnpadDQzVFJ6REctUmNZNHRpeC1LQk5XOS1oY1I3cmY0QXRGT3hoNWFEZW16U3Zic1p0UE9OTEFlcDA0aFZZUTZXOEpCSjFCaEhKbEdRby1VU2dtWjF5djJCRi0ta0hCUVpnbTEyLXFqbkFFb0tTUTlNczU3aXF1dk9NZ2ZsanlCTU5fWjlNQzhYS0g1M180UFEwZDNmaHNSSmQ1Y0stZ2doeDlZeGx1WlhGQkhESlJ6bFhOYWRReE14Y19vUTJ3ZW16OFNiUDJSRUZCODRMQUlUZW9hVGkwbkZaVDk1THh6bzlTcVc5NklKRDRpcHNyYlNWQ1dIYmpXTExBai1ueThPLTIxUXNwVUl5Q05LOFo2ZFBrQmI3ZDlFNVlyOEtMMl9vUHVWMy01cG54VFAzQ1ZMMGFJcWNsRFRaUDkzYVRTWmhHalNGYzNHcm9icFhvWmJzSy1NNF9ob3JHMGJkbTFZWnN0SHo?oc=5)
-
-2026-12-23 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwARBVV95cUxOWHBac3BuWUtTWFRSSHBSa2dpdklZeTVjLWc2cEQycGpWWEVTU3JReGdJdUZYMmp6SG1sSDNLOVlxTDBISTduX1JfTlc3YnROUWFCQ0duMjBjWTljVURWbmJob095MDc2X1JSNVJzcC02OHlaVnVkdW50YjJNV3EyWjdtRHoyUTBzWkM0ZFlKY0NRSkR2OERiaUNKQUxwWEI1RmlEVjkwdUFIVlRjYmdWaDcxeTF3a19NVmNxeldVTnN2NHpPTlRCQ0dqaTc0eXNvX2RVd21VcExaYnpadDQzVFJ6REctUmNZNHRpeC1LQk5XOS1oY1I3cmY0QXRGT3hoNWFEZW16U3Zic1p0UE9OTEFlcDA0aFZZUTZXOEpCSjFCaEhKbEdRby1VU2dtWjF5djJCRi0ta0hCUVpnbTEyLXFqbkFFb0tTUTlNczU3aXF1dk9NZ2ZsanlCTU5fWjlNQzhYS0g1M180UFEwZDNmaHNSSmQ1Y0stZ2doeDlZeGx1WlhGQkhESlJ6bFhOYWRReE14Y19vUTJ3ZW16OFNiUDJSRUZCODRMQUlUZW9hVGkwbkZaVDk1THh6bzlTcVc5NklKRDRpcHNyYlNWQ1dIYmpXTExBai1ueThPLTIxUXNwVUl5Q05LOFo2ZFBrQmI3ZDlFNVlyOEtMMl9vUHVWMy01cG54VFAzQ1ZMMGFJcWNsRFRaUDkzYVRTWmhHalNGYzNHcm9icFhvWmJzSy1NNF9ob3JHMGJkbTFZWnN0SHo?oc=5)
-
----
-
-### [血癌｜前空姐17歲確診血癌化療後突失禁被迫放棄芭蕾舞夢 驚揭抗癌期間對胞弟一件事最內疚](https://news.google.com/rss/articles/CBMizgRBVV95cUxPNmNCeG5xbXRyV2FOU0ZjTFpjNkNLMThQUFpUYWVxUllXb0laQ2VacUR0aF9tbERVSnRhNUdxdXE4bDlOYzVGR2VpQlV0Ulh1b0lNX3NQalNpbXNSZ01uU2JiNWw5d0dOTzJsQ2w2YlljRE1sdHM1Sm1ZWHBuMm5kcU53a0ttak1TVjR2bnRoRVg4QWJfRkM4Q1hvQmpNWUJ1QlpFbldGeUxFYnJMaVN5dzRFLWpZc3FJYmNYSnRPbVoyeGR4dFVKVTZKd2VnUFdxb2M2TDhiSVI4cHE1YW9oQmc1bjZFUUpEOEdGdnlaU3IyLWh4UTZhVVlERzNtckRmTUxxcGtpZkNibW96ZUl3a05sM003eW9VQno1bWpNUk1zYTFBU01pUnFvTXRWMzFMNURLczVNVDRYaVV0cEFxc3h1NGo1aFJKMFFZRmVXdDd2amx3dU1ZcFhYZm1xemNsZ3JpWU9CcUlvdkMtUS1QQUsycUI4RzZ4WTBJUWtheUxzaHRoNHNsTXVjb0F2V1EtRU9YSjBNUDk5TS13Yno5Nm82TWlPQ05nbHU1NXFGQnJxUDFDMnVNaWNra1c0VUpZNWhveFBLbWphdTBybHdCcU9RcUw1Um94aFR4UF8zbFV4N3FuM1I2U3JVVzZORE42V2V2YWMxWlJUWEY1aTBicUlyQWFENjNSUDBQODJNdFJuMTBXZWlTWWsxdDNvcXUtVkN2MkJ3WDJkUHdqNDFmd0N1VFUxUVdsS3RzaTNJaTJNNjVuRmVGRDl3RkI4Zw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMizgRBVV95cUxPNmNCeG5xbXRyV2FOU0ZjTFpjNkNLMThQUFpUYWVxUllXb0laQ2VacUR0aF9tbERVSnRhNUdxdXE4bDlOYzVGR2VpQlV0Ulh1b0lNX3NQalNpbXNSZ01uU2JiNWw5d0dOTzJsQ2w2YlljRE1sdHM1Sm1ZWHBuMm5kcU53a0ttak1TVjR2bnRoRVg4QWJfRkM4Q1hvQmpNWUJ1QlpFbldGeUxFYnJMaVN5dzRFLWpZc3FJYmNYSnRPbVoyeGR4dFVKVTZKd2VnUFdxb2M2TDhiSVI4cHE1YW9oQmc1bjZFUUpEOEdGdnlaU3IyLWh4UTZhVVlERzNtckRmTUxxcGtpZkNibW96ZUl3a05sM003eW9VQno1bWpNUk1zYTFBU01pUnFvTXRWMzFMNURLczVNVDRYaVV0cEFxc3h1NGo1aFJKMFFZRmVXdDd2amx3dU1ZcFhYZm1xemNsZ3JpWU9CcUlvdkMtUS1QQUsycUI4RzZ4WTBJUWtheUxzaHRoNHNsTXVjb0F2V1EtRU9YSjBNUDk5TS13Yno5Nm82TWlPQ05nbHU1NXFGQnJxUDFDMnVNaWNra1c0VUpZNWhveFBLbWphdTBybHdCcU9RcUw1Um94aFR4UF8zbFV4N3FuM1I2U3JVVzZORE42V2V2YWMxWlJUWEY1aTBicUlyQWFENjNSUDBQODJNdFJuMTBXZWlTWWsxdDNvcXUtVkN2MkJ3WDJkUHdqNDFmd0N1VFUxUVdsS3RzaTNJaTJNNjVuRmVGRDl3RkI4Zw?oc=5)
-
----
-
-### [國際研究揭示急性骨髓性白血病遺傳機制與免疫調控關聯](https://news.google.com/rss/articles/CBMixgJBVV95cUxOakNqWjFGZzB6aG42WG1nNjc0QkF0dE13VFhhenlrd2twckkxLXAtVF9pUnJpRURRUjFoYVBlN2FGdWg5ZmN3T1JOTzlHcXZUa1FFTW80SmxLVTR1TXEtaGVCVXNUU1FDU3hJWEFiSExaaGdPX2dGcktVWkxOdHlJZ05MU2FWaVhpN3RILUZORTdmY2tBQjZJRTJHcVlFbmdEQWRsUDI1TVFRSFJ1ZGdhUFNETzJpTHRKN3NFdnJORHpoOUJjbjJPdzFOdERPdGY4bUZYcUNfcG8tRHFuc3Q3ZnhtZktRNlhXT2w5eFZlb0l2ajFFTUJyQ28tTUxkOVJUX2hMTlJ3T29hdVFPV3hOalAzWFJWak5BdThneEc5QWxaVkRFMzZzekx3c2tOaEhKZFZHLTQ5Uk55RVB6alkwa2ZVZktsdw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">骨髓性白血病</span>
-
-<span class="news-basis">對應：「骨髓性白血病」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxOakNqWjFGZzB6aG42WG1nNjc0QkF0dE13VFhhenlrd2twckkxLXAtVF9pUnJpRURRUjFoYVBlN2FGdWg5ZmN3T1JOTzlHcXZUa1FFTW80SmxLVTR1TXEtaGVCVXNUU1FDU3hJWEFiSExaaGdPX2dGcktVWkxOdHlJZ05MU2FWaVhpN3RILUZORTdmY2tBQjZJRTJHcVlFbmdEQWRsUDI1TVFRSFJ1ZGdhUFNETzJpTHRKN3NFdnJORHpoOUJjbjJPdzFOdERPdGY4bUZYcUNfcG8tRHFuc3Q3ZnhtZktRNlhXT2w5eFZlb0l2ajFFTUJyQ28tTUxkOVJUX2hMTlJ3T29hdVFPV3hOalAzWFJWak5BdThneEc5QWxaVkRFMzZzekx3c2tOaEhKZFZHLTQ5Uk55RVB6alkwa2ZVZktsdw?oc=5)
-
----
-
-### [康寧傑瑞製藥：安尼妥單抗獲美FDA批准開展乳腺癌II期臨床財經新聞Financial News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmhqdlp1bE9aN0Y1c29YbERSWG9MTW1KUEFsUXV5cUU0OG9FTWZwVnNLRUw2NnhYdC04MFB0VFhMdnVtRFRVZm5WOGlwOTBVZkdmVlNaZFhJU2NBa1RDVUkzNC1kYjdJWjIxWGh2Zy1ra3pxUG85NnZjeHNBQWU2MEotR0p0b0lLckt6MXI2cGZtbk5aWk94cg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmhqdlp1bE9aN0Y1c29YbERSWG9MTW1KUEFsUXV5cUU0OG9FTWZwVnNLRUw2NnhYdC04MFB0VFhMdnVtRFRVZm5WOGlwOTBVZkdmVlNaZFhJU2NBa1RDVUkzNC1kYjdJWjIxWGh2Zy1ra3pxUG85NnZjeHNBQWU2MEotR0p0b0lLckt6MXI2cGZtbk5aWk94cg?oc=5)
-
----
-
-### [康寧傑瑞製藥：安尼妥單抗獲美國FDA批准開展一項用於德曲妥珠單抗經治HER2陽性乳腺癌的II期臨床研究](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzlWaUx5VlZCWHEwRzM2REJzTUF1Qm9USFdLbkJacWNIb1V1c2JtRDltREhWT21QRFoyOVg0bTlOQjl6ZkhDOGtBYnBQTGFGZUhSTTJlSFpMSXUxYzB4VjU4M1o5UHFVTFM1bDhDVDZCLV9Nb2QwWG84NmN0alRlZHlXM0Q2aU9zYnlDSHhwdlBPSHBzaFpzOUp3?oc=5)
-
-2026-12-23 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzlWaUx5VlZCWHEwRzM2REJzTUF1Qm9USFdLbkJacWNIb1V1c2JtRDltREhWT21QRFoyOVg0bTlOQjl6ZkhDOGtBYnBQTGFGZUhSTTJlSFpMSXUxYzB4VjU4M1o5UHFVTFM1bDhDVDZCLV9Nb2QwWG84NmN0alRlZHlXM0Q2aU9zYnlDSHhwdlBPSHBzaFpzOUp3?oc=5)
 
 ---
 

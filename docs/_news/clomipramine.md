@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Clomipramine 的相關健康新聞報導。原適應症：憂鬱病。預測適應症 8 個。"
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Clomipramine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Clomipramine 有什麼相關新聞？">
-<strong>Clomipramine</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Clomipramine</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（24 則）
+
+### [《婚姻地獄》Oh Eun-young指妻子疑有分離焦慮症【星星TV】](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
+
+2026-12-28 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [스타뉴스](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
+
+---
+
+### [生命早期限制糖攝取，焦慮症、憂鬱症大降17%與14%，糖份攝取影響HPA軸與終身壓力反應](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CUlNKZ2lkTWQyMC1mbTVPTHVoc2pFZXByZ2M4eUhKb0R2Y3EtNUFyTmdkMHhTSjRCSWZPSHlZeDZ1RlZ5V0Q2Y2ZDSjljNUZEVmc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CUlNKZ2lkTWQyMC1mbTVPTHVoc2pFZXByZ2M4eUhKb0R2Y3EtNUFyTmdkMHhTSjRCSWZPSHlZeDZ1RlZ5V0Q2Y2ZDSjljNUZEVmc?oc=5)
+
+---
 
 ### [專家籲正視自閉症與過動症兒童飲食挑戰 ARFID非單純挑食 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPbXpYYkdFT3V2b09oZFpDT2Z0VDFpdERjdzlaU2h4OUxsTkNVM1FpSUxYOFNaSzRVSU5tWGp2cnJKRzdrQi1NTXZIUXR6UWhpLXZ4MWZ2eUN0WGZKQTh5T01KWnRJS3duaGhIYWJLLTRBVlBmUjJoeVNFSVNiM2hMRzcwLXNhaWptZlZZMHRBTWNRQ2dyckl6Z2liZkcwdmtHRTZlQkR2X2lMTGMtbkNPWnF4ZmVFU1BJNE11MFZNZ1pIWnNINmltbmxQeTFRU09odjd0QUtSaGNDWWtOenE3SUtMSnMwRUVsUmYweDA3MzZQS3BBeUdVSWhPb3VxWVhEYU9vRVI3T1hpNk9FMXdPbEdTUG13YXB3bDFqcWxNcXhKVGlmQlNhbC1ITGg4RU5keU4yY0REUjUyMk5ncC1iLTZMQ1RFZE1OT0hXdWk0M1d1Unl5UFNOUFRyTlF6MlI0NElz?oc=5)
 

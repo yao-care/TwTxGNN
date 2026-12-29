@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Nitrofurantoin 的相關健康新聞報導。原適應症：腎盂炎、膀胱炎、淋病、尿路感染症。預測適應症 10 個。"
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nitrofurantoin 相關新聞
@@ -28,7 +28,7 @@ last_modified_at: 2026-12-28
 <li><strong>原適應症</strong>: 腎盂炎、膀胱炎、淋病、尿路感染症</li>
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（10 個）</strong>:<ul>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 類風濕性關節炎</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 關節炎</span></li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
 <li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 糖尿病腎病變</span></li>
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
-### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽 飲酒、濃肉湯恐增加風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
+### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
 2026-12-28 <span class="news-indication-tag">痛風</span>
 
@@ -122,6 +122,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「痛風」→ 預測適應症「gout」（L4）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vWFVHck9UR1p2cWdfeURYekFFeFgyTVhxQjFFUENxdmdRWU1FQW9YOXNsR1pKQ0FQY01UelVFdXE1Q1cwZDhKeFUzYXdMZXFhbVF1T25oWjk1NktvenAxZmtn0gFnQVVfeXFMUFFIR2s5QnRCeHNOeFc2SzZXQVN0MFRTXzRTNnhBS1RYdUtoSG1iRHlLZmJMVF92bFgtc1ItZlU2dzMxXzBwTXRoUFBBVnk5Vml6Vll3bnJqU0F6MXl3NXNXUmVZWGRUNA?oc=5)
+
+---
+
+### [痛風反覆發作，止痛針無效！搭配中醫調理有解方- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnl2cUxSeThDNDhMRVBqd0t0STFjT2otTUFJTi1rTDdKaGFTaW9fWlVTQkFnXy0xOTdvc19RQk5DOHJGMmxZQjQwdWZmaGVWemdmcUZRZTRqZEVYbXBMajFxTTdOYjhTRHBjdW4wTmRhN1VnRVI2QVFLVGZtS3F6ckdtVk9ocDBsZFE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「gout」（L4）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnl2cUxSeThDNDhMRVBqd0t0STFjT2otTUFJTi1rTDdKaGFTaW9fWlVTQkFnXy0xOTdvc19RQk5DOHJGMmxZQjQwdWZmaGVWemdmcUZRZTRqZEVYbXBMajFxTTdOYjhTRHBjdW4wTmRhN1VnRVI2QVFLVGZtS3F6ckdtVk9ocDBsZFE?oc=5)
 
 ---
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L4）</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOenU5UUlxWFR5bkY4WGk1YUplMWZJZ1NjTVhTVUNja1ZZdDhQWElaSnFFaEFRRHlBYUNmREllZE14TVNIU1p5UUxpTUk4SzZFdEFLc2xVbnZUdUJ1Z2l6Q0RhQkFCZGhpMG1oaHlEVnNCd00yamk1TUFJbnlvdnlIR0tDSXZWNFZwLVQyQm5YeVc?oc=5)
-
----
-
-### [討論牆 | 科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">類風濕性關節炎</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「rheumatoid arthritis」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
 
 ---
 

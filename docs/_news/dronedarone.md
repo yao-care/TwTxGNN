@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dronedarone 的相關健康新聞報導。原適應症：血管擴張劑。（另一張許可證：最近 6 個月內有陣發性或持續性 AF/AFL，且目前處於竇性節律者，降...。預測適應症 9 個。"
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Dronedarone 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [一大笑就漏尿！6旬婦怕出糗不敢出門 微創「尿道填充」15分鐘找回乾爽自信](https://heho.com.tw/archives/390760)
+
+2026-12-29 <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390760)
+
+---
 
 ### [握力強護心血管 中風風險降31％](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2lBNjl6eWVoOG8zeVppVUpOcWJrYTZnYUUtNm8xMlhXUXZsWmRrLUxzb012dUlFTWQ1a3E5Sjlhb21VeEdlV3NqSVdfYU04Qk1aREU4SWlua1V1UUNaYmwwTzJsYU1RRkp2eUVnZ1JZcC1zeGpBRklNajNrNmpnM2lRaHpTNTI4dGpnM1RTeTlSZjhnTFMtV0Q0ZVFXZXN5M1VvNXk1YTcxQXQ5bVRJRFVoRUdUY0pYQmI0VnF6SDBZQWtPdEZPXzJYU2lPNDc3T2p5UUk0MFV1c084b24zRmQwMTZMWDQ?oc=5)
 
@@ -351,16 +361,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）；「腦中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuR01xSVp3R0VJTG5yeGdYSC1xYjFycWZpcVJ5MHBId1JzbkRfN0lLX0RjNDQyblJyTHNRSDRKRXBGY2oxODVudnFIZ1NsS0MtSTZWV3A2b1R3alRiTzg5aFVaWTRMeFh5WkE?oc=5)
-
----
-
-### [一大笑就漏尿！6旬婦怕出糗不敢出門 微創「尿道填充」15分鐘找回乾爽自信](https://heho.com.tw/archives/390760)
-
-2026-12-24 <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「中風」→ 預測適應症「中風相關疾患 (stroke disorder)」（L4）</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390760)
 
 ---
 

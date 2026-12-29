@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Allopurinol 的相關健康新聞報導。原適應症：痛風症、痛風性關節炎、尿酸結石、癌症或經化學治療產生之高尿酸血症。預測適應症 10 個。"
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Allopurinol 相關新聞
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（50 則）
 
-### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽 飲酒、濃肉湯恐增加風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
+### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
 2026-12-28 <span class="news-indication-tag">痛風</span>
 
@@ -122,6 +122,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「痛風」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vWFVHck9UR1p2cWdfeURYekFFeFgyTVhxQjFFUENxdmdRWU1FQW9YOXNsR1pKQ0FQY01UelVFdXE1Q1cwZDhKeFUzYXdMZXFhbVF1T25oWjk1NktvenAxZmtn0gFnQVVfeXFMUFFIR2s5QnRCeHNOeFc2SzZXQVN0MFRTXzRTNnhBS1RYdUtoSG1iRHlLZmJMVF92bFgtc1ItZlU2dzMxXzBwTXRoUFBBVnk5Vml6Vll3bnJqU0F6MXl3NXNXUmVZWGRUNA?oc=5)
+
+---
+
+### [痛風反覆發作，止痛針無效！搭配中醫調理有解方- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnl2cUxSeThDNDhMRVBqd0t0STFjT2otTUFJTi1rTDdKaGFTaW9fWlVTQkFnXy0xOTdvc19RQk5DOHJGMmxZQjQwdWZmaGVWemdmcUZRZTRqZEVYbXBMajFxTTdOYjhTRHBjdW4wTmRhN1VnRVI2QVFLVGZtS3F6ckdtVk9ocDBsZFE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnl2cUxSeThDNDhMRVBqd0t0STFjT2otTUFJTi1rTDdKaGFTaW9fWlVTQkFnXy0xOTdvc19RQk5DOHJGMmxZQjQwdWZmaGVWemdmcUZRZTRqZEVYbXBMajFxTTdOYjhTRHBjdW4wTmRhN1VnRVI2QVFLVGZtS3F6ckdtVk9ocDBsZFE?oc=5)
 
 ---
 
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2d25ESmFUNDFyODZCRFlha29raWhNR0Y0S2xJUHBCYlZsN2JhSWJjQ3N0ZDl4RFR3aUpBTl9MbmhSN3FQbFFjSGRzWE5vbEZhYXY5bEdzQXJ4OW5oX21HbnRHQTI?oc=5)
-
----
-
-### [風濕病醫學會](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RYWZvbnlUYTBZX1B6T2lRdW1iRlZxbzY5NXM1dWZMM09HQ2laTkJTeXVrWjh5ZFFLNWlVbGl3UTMzbVlOTDViXzNjX01xYUk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RYWZvbnlUYTBZX1B6T2lRdW1iRlZxbzY5NXM1dWZMM09HQ2laTkJTeXVrWjh5ZFFLNWlVbGl3UTMzbVlOTDViXzNjX01xYUk?oc=5)
 
 ---
 

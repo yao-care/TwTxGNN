@@ -3,9 +3,9 @@ layout: default
 title: "焦慮症 (anxiety disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。15 則新聞、2 個相關藥物。"
+description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。17 則新聞、2 個相關藥物。"
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # 焦慮症 (anxiety disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="焦慮症 (anxiety disorder) 有什麼相關新聞？">
-<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>15 則</strong>相關新聞報導，2 個相關藥物。
+<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>17 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（17 則）
+
+### [《婚姻地獄》Oh Eun-young指妻子疑有分離焦慮症【星星TV】](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
+
+2026-12-28
+
+來源: [스타뉴스](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
+
+---
+
+### [生命早期限制糖攝取，焦慮症、憂鬱症大降17%與14%，糖份攝取影響HPA軸與終身壓力反應](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CUlNKZ2lkTWQyMC1mbTVPTHVoc2pFZXByZ2M4eUhKb0R2Y3EtNUFyTmdkMHhTSjRCSWZPSHlZeDZ1RlZ5V0Q2Y2ZDSjljNUZEVmc?oc=5)
+
+2026-12-28
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CUlNKZ2lkTWQyMC1mbTVPTHVoc2pFZXByZ2M4eUhKb0R2Y3EtNUFyTmdkMHhTSjRCSWZPSHlZeDZ1RlZ5V0Q2Y2ZDSjljNUZEVmc?oc=5)
+
+---
 
 ### [Weeekly智阭因焦慮症確定退團！公司宣告：將以六人制活動！](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Rc3YxMUhrTlEybnlIQjMwd2dEbkQ1UXlEMHp0SDlWV0tleW5QWThTVTM1MnVtd08ta25QWHlIX240cmh4YTQ4M2V3STczX21TVjA3OTJWSGx2RDNQZ3dTWlhYbTRCUlVfRmpZYXEzaWNTNXM?oc=5)
 

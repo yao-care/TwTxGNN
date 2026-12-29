@@ -3,9 +3,9 @@ layout: default
 title: "關節炎 (rheumatoid arthritis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。44 則新聞、36 個相關藥物。"
+description: "關節炎 (rheumatoid arthritis) 的相關健康新聞報導。43 則新聞、36 個相關藥物。"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 關節炎 (rheumatoid arthritis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="關節炎 (rheumatoid arthritis) 有什麼相關新聞？">
-<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>44 則</strong>相關新聞報導，36 個相關藥物。
+<strong>關節炎 (rheumatoid arthritis)</strong> 目前有 <strong>43 則</strong>相關新聞報導，36 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -72,7 +72,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（44 則）
+## 相關新聞（43 則）
 
 ### [乾癬只是皮膚病？醫揭：1/3病友恐併關節炎　乾癬生物製劑治療精準助攻](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
 
@@ -415,14 +415,6 @@ last_modified_at: 2026-12-28
 2026-11-29
 
 來源: [IndexBox](https://news.google.com/rss/articles/CBMimwJBVV95cUxOZVRodzZoWW8wdjB1STlRSWZnYWI2S1JJZS05LXVBUE5zMlllSGRULV9JbXFtU0xqSmp3TDJjTnM1SXJWLUkwUS1UV1NLeE1Cb2tUaUQybWc1ZUQ3OHpxX1RxdWdBTVUweFltM3NJV3c2b2JCZGpJRmY5djVvb2pVY0xLZVJKLUdCY1pTakVlSjVLbUx4ZHF4Q2lTVFFfcUhJZ1h4ZDZZMDY1aTV1bEFzeW5XN0pWeVJ0OC10aVhBYnFYYzd6aDJOMEYxbzJ5cTJCVVREdHRvNHJJVXEwWmFqMmVyVkVEdWtLUTNRMHBMSGdwS3VRN1N4V0dReU9md2FYX1pDSmRmX1dmbU1zcHZrVmxrdUltZ2dqclA4?oc=5)
-
----
-
-### [浸大聯合研究 | 揭示免疫細胞新機制，預防類風濕關節炎的潛在解決方案](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fVlJFR2Z5ZW5XNDhqd3U5SHNLN3VNNWRKNWJ6QmxvdTVGN1dWRFl1dVozQVFUWV9wa0dfTS04blFRRDRnU3RXSjFNcW1jSVE?oc=5)
-
-2026-11-29
-
-來源: [京港學術交流中心](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fVlJFR2Z5ZW5XNDhqd3U5SHNLN3VNNWRKNWJ6QmxvdTVGN1dWRFl1dVozQVFUWV9wa0dfTS04blFRRDRnU3RXSjFNcW1jSVE?oc=5)
 
 ---
 

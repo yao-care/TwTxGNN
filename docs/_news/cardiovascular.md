@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "心血管 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 心血管 (cardiovascular) 相關新聞
@@ -37,6 +37,14 @@ last_modified_at: 2026-12-28
 2026-12-28
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2lBNjl6eWVoOG8zeVppVUpOcWJrYTZnYUUtNm8xMlhXUXZsWmRrLUxzb012dUlFTWQ1a3E5Sjlhb21VeEdlV3NqSVdfYU04Qk1aREU4SWlua1V1UUNaYmwwTzJsYU1RRkp2eUVnZ1JZcC1zeGpBRklNajNrNmpnM2lRaHpTNTI4dGpnM1RTeTlSZjhnTFMtV0Q0ZVFXZXN5M1VvNXk1YTcxQXQ5bVRJRFVoRUdUY0pYQmI0VnF6SDBZQWtPdEZPXzJYU2lPNDc3T2p5UUk0MFV1c084b24zRmQwMTZMWDQ?oc=5)
+
+---
+
+### [【影音】新四高危機 高尿酸傷腎臟 + 心血管](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzMnlLcEJ6bHRCV29Sa1RPenQtNjlERmU2MEhwZUV1R1pjQ3BwcnZzUmFxQUJwdUpYbHBnR3JqdFN4RWUwR2NtUlFrWQ?oc=5)
+
+2026-12-28
+
+來源: [樂聯網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzMnlLcEJ6bHRCV29Sa1RPenQtNjlERmU2MEhwZUV1R1pjQ3BwcnZzUmFxQUJwdUpYbHBnR3JqdFN4RWUwR2NtUlFrWQ?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-28
 2026-12-19
 
 來源: [Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHNGFQZ19XQWNaMXhOdlJhLW1wWXZxZUN4Sm5kYTdUTUY2Y3pWY1ByVkl6OTZIbnhtZFV5VVhjOTd4bFh2LWd5aUVldVpLM0N0UDh6LXVzWmY?oc=5)
-
----
-
-### [每天睡逾10小時心血管風險增41% 專家警示恐是慢性病徵兆 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxQZ1BjRk5TTDZ0TW5UbWtvNTNrRi1JY0pxS25aTGdBaTFkZUI2dmppMjhTQjZ4Wi01LWtjQzZNTnJzS25ubkIzbW1fRkxnM3ZWNEVWc1E4Q1huQUtCNlBnOE1VUlJRWkNJdG01RU9WbFQ0R3g5a1ByUXlxaVA4Z3VqbFY4VFNndUN3bldvcGtDY1dxcEZXcUdIdll6bDF6VXQ5S2hnMkNJSTlaWXViOWEzSWE2T0F2VUhmalZZYi15MEhRTFNGeEpSZ0N3bWtnVVlYRDBSTFoxa2Jmell3bVhpRTR5ZzVObmIzUGhobXY5b0YyTGxTR1FrdlFmaG41Q1A2UEpaQ0FFY0JIcFR1Y1NQbjg5RVowUGNaUUJ0VWhWR0xKZlUxbW5Ddjl5ZzRYQmd6M1ZuQVFGMXBKYWxjcVpQWnJ0NlozOXpZaUhDQzI2a0hVM01GOGw1UllGenowQ0R6R2c?oc=5)
-
-2026-12-19
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxQZ1BjRk5TTDZ0TW5UbWtvNTNrRi1JY0pxS25aTGdBaTFkZUI2dmppMjhTQjZ4Wi01LWtjQzZNTnJzS25ubkIzbW1fRkxnM3ZWNEVWc1E4Q1huQUtCNlBnOE1VUlJRWkNJdG01RU9WbFQ0R3g5a1ByUXlxaVA4Z3VqbFY4VFNndUN3bldvcGtDY1dxcEZXcUdIdll6bDF6VXQ5S2hnMkNJSTlaWXViOWEzSWE2T0F2VUhmalZZYi15MEhRTFNGeEpSZ0N3bWtnVVlYRDBSTFoxa2Jmell3bVhpRTR5ZzVObmIzUGhobXY5b0YyTGxTR1FrdlFmaG41Q1A2UEpaQ0FFY0JIcFR1Y1NQbjg5RVowUGNaUUJ0VWhWR0xKZlUxbW5Ddjl5ZzRYQmd6M1ZuQVFGMXBKYWxjcVpQWnJ0NlozOXpZaUhDQzI2a0hVM01GOGw1UllGenowQ0R6R2c?oc=5)
 
 ---
 

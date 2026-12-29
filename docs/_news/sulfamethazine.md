@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sulfamethazine 的相關健康新聞報導。原適應症：細菌性感染症。預測適應症 5 個。"
 permalink: /news/sulfamethazine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Sulfamethazine 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Sulfamethazine 有什麼相關新聞？">
-<strong>Sulfamethazine</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Sulfamethazine</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,9 +38,9 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/sulfamethazine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（28 則）
 
-### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽 飲酒、濃肉湯恐增加風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
+### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
 2026-12-28 <span class="news-indication-tag">痛風</span>
 
@@ -107,6 +107,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vWFVHck9UR1p2cWdfeURYekFFeFgyTVhxQjFFUENxdmdRWU1FQW9YOXNsR1pKQ0FQY01UelVFdXE1Q1cwZDhKeFUzYXdMZXFhbVF1T25oWjk1NktvenAxZmtn0gFnQVVfeXFMUFFIR2s5QnRCeHNOeFc2SzZXQVN0MFRTXzRTNnhBS1RYdUtoSG1iRHlLZmJMVF92bFgtc1ItZlU2dzMxXzBwTXRoUFBBVnk5Vml6Vll3bnJqU0F6MXl3NXNXUmVZWGRUNA?oc=5)
+
+---
+
+### [痛風反覆發作，止痛針無效！搭配中醫調理有解方- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnl2cUxSeThDNDhMRVBqd0t0STFjT2otTUFJTi1rTDdKaGFTaW9fWlVTQkFnXy0xOTdvc19RQk5DOHJGMmxZQjQwdWZmaGVWemdmcUZRZTRqZEVYbXBMajFxTTdOYjhTRHBjdW4wTmRhN1VnRVI2QVFLVGZtS3F6ckdtVk9ocDBsZFE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnl2cUxSeThDNDhMRVBqd0t0STFjT2otTUFJTi1rTDdKaGFTaW9fWlVTQkFnXy0xOTdvc19RQk5DOHJGMmxZQjQwdWZmaGVWemdmcUZRZTRqZEVYbXBMajFxTTdOYjhTRHBjdW4wTmRhN1VnRVI2QVFLVGZtS3F6ckdtVk9ocDBsZFE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "低血鉀 (potassium deficiency disease) 的相關健康新聞報導。7 則新聞、1 個相關藥物。"
 permalink: /news/potassium-deficiency-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 低血鉀 (potassium deficiency disease) 相關新聞
@@ -32,11 +32,11 @@ last_modified_at: 2026-12-28
 
 ## 相關新聞（7 則）
 
-### [男子一覺醒來四肢無力，急診查出低血鉀 醫師為何提醒別自行補鉀？](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wNGJJQW85MjFTM3YwWnVuMXZXZDloZUpJajJ2WUwzcmxPM2JiR2plOHRzN0VNY2JIa3VzRDFxc2dJM0hkcGl3UFF0TQ?oc=5)
+### [男子一覺醒來四肢無力，急診查出低血鉀 醫師為何提醒別自行補鉀？](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CVF9aeHFCMEhiZWRMWVBZLXd1SjNUNjJFWDJCRktaSG51OWpfaU00TTRZbFRHeVRMaTVQZGI5bXNEVzJhb2xWS3BHQXJoN1V5clE?oc=5)
 
 2026-12-22
 
-來源: [maygoddejia.com.tw](https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wNGJJQW85MjFTM3YwWnVuMXZXZDloZUpJajJ2WUwzcmxPM2JiR2plOHRzN0VNY2JIa3VzRDFxc2dJM0hkcGl3UFF0TQ?oc=5) · [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CVF9aeHFCMEhiZWRMWVBZLXd1SjNUNjJFWDJCRktaSG51OWpfaU00TTRZbFRHeVRMaTVQZGI5bXNEVzJhb2xWS3BHQXJoN1V5clE?oc=5)
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CVF9aeHFCMEhiZWRMWVBZLXd1SjNUNjJFWDJCRktaSG51OWpfaU00TTRZbFRHeVRMaTVQZGI5bXNEVzJhb2xWS3BHQXJoN1V5clE?oc=5)
 
 ---
 
