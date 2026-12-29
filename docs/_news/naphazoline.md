@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Naphazoline 的相關健康新聞報導。原適應症：交感神經藥（血管收縮藥）。預測適應症 10 個。"
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Naphazoline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Naphazoline 有什麼相關新聞？">
-<strong>Naphazoline</strong> 目前有 <strong>25 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Naphazoline</strong> 目前有 <strong>24 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（25 則）
+## 相關新聞（24 則）
 
 ### [健康醫療網／董至成搶救掉髮找上機器人植髮幫忙| 專欄](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
 
@@ -282,16 +282,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwdjZBYXNNczZxMHRIY0UwcDRCcjRwT2ZsVFU3LUF0TGVYYk5zR2JPTXBLZ3VocHZ5N0pVbHFSS0VlVUJFRDhNN0c2Z3dKRXJ2?oc=5)
-
----
-
-### [找回自我價值！ 美健康教育機構助掉髮患者走出低潮](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVFFIRjM4UEUtQ0FOQUhUUGd6eVVkV1UzMWttRGQ2aldCSWVEZDNmNHRpakw2U0ZlUFRubG1TeGZybU5IWTBUQUxCN0Z0U1RPRlBoXzdCekJGZlAwQncwWA?oc=5)
-
-2026-11-29 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVFFIRjM4UEUtQ0FOQUhUUGd6eVVkV1UzMWttRGQ2aldCSWVEZDNmNHRpakw2U0ZlUFRubG1TeGZybU5IWTBUQUxCN0Z0U1RPRlBoXzdCekJGZlAwQncwWA?oc=5)
 
 ---
 

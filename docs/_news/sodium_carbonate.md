@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sodium carbonate 的相關健康新聞報導。原適應症：無菌製劑輔助劑(鹼化藥)（唯一單方原料藥許可證「展旺無菌碳酸鈉」，2023-06-30 已註銷）；現...。預測適應症 6 個。"
 permalink: /news/sodium_carbonate/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Sodium carbonate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Sodium carbonate 有什麼相關新聞？">
-<strong>Sodium carbonate</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Sodium carbonate</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/sodium-carbonate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（27 則）
 
 ### [討論牆 | 英國逾200隻狗突發嚴重乾眼！ 飼主憂鮮食引發專家追原因 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ya3AxT1VxVkxCc213bEYwbGFKQ2tFUGhhNnU5c05HbmU0Zi1xMXJjSVlWRUJxNXVUbU1zWk9FNGppN0FGQ2ctS1lyZVJuTzllcFUzSnpycG5OUHd3TGFGc0tQWFA?oc=5)
 
@@ -309,26 +309,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE01TDAwODMxQVhQbDhwdlUtWnY5SVNJTl90eXJ6cjJLWmtNdFlnb2tlaEVLZ3hHendOaHprTTV3bVIzbTZJZ2tNWHNpUS15RWpV?oc=5)
-
----
-
-### [冬天眼睛乾澀刺痛是乾眼症嗎？常見原因與居家照護重點](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EdS1ydG5uMFFyMmxNNnVjOFhfcVlpR0pSUU5Sa2xkOEpCWmEtal8zaTZxeHNyb1lpY3dSeHRwdlhLbFNOdy1RZHROV1Fpbjl6V0xwNXdfRXA?oc=5)
-
-2026-11-29 <span class="news-indication-tag">乾眼症</span>
-
-<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EdS1ydG5uMFFyMmxNNnVjOFhfcVlpR0pSUU5Sa2xkOEpCWmEtal8zaTZxeHNyb1lpY3dSeHRwdlhLbFNOdy1RZHROV1Fpbjl6V0xwNXdfRXA?oc=5)
-
----
-
-### [冬天眼睛乾澀刺痛是乾眼症嗎？常見原因與居家照護重點- 健康新聞 - PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhDaVV1WGZlODBwd2ZIa3pGNUdRdXVXS1J4WkVTVVZ5a0hBZXk3eXBBbmh5MXlHMXQ2aWk1SEJFV2xaN1BFSmxpMzM5VWhfMDQ1cXVmMEFWeXdiQ24xY09xWE1SNWtyMzdLVS1MVEl6Sl9ZYWFsaDhYRWpTWTlxTTNzWUszekZQUVpIbjhjal85ck0?oc=5)
-
-2026-11-29 <span class="news-indication-tag">乾眼症</span>
-
-<span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
-
-來源: [PChome Online新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhDaVV1WGZlODBwd2ZIa3pGNUdRdXVXS1J4WkVTVVZ5a0hBZXk3eXBBbmh5MXlHMXQ2aWk1SEJFV2xaN1BFSmxpMzM5VWhfMDQ1cXVmMEFWeXdiQ24xY09xWE1SNWtyMzdLVS1MVEl6Sl9ZYWFsaDhYRWpTWTlxTTNzWUszekZQUVpIbjhjal85ck0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisolone 的相關健康新聞報導。原適應症：風濕性疾患、支氣管氣喘、腎炎症候群、過敏性皮膚疾患。預測適應症 9 個。"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Prednisolone 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [心臟衰竭不只危及長者 氣喘腳腫勿視等閒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPSGhCOHhZM3dzZXZ5eGE0cGZMNk9FVDRzbXJwUThnVDBvaVowakRfRjBOS0dTSWgtbmxnNjZhZm1FalE2a0lxby1wM2M5TjNEWHhESDhNbDBnZFBIVXJ1eVZUQkNaRnFCN0dndUs5OHUzWGl4aVNLY0w5cEUtaVdUNndkQ2tYTXR0eDNYR2ZpWXpERHFienZ4empoREtKTlhQZW1CZHk1bjFhanJMbjZKdlV6cGxEdXBwNnR5Nk5mc01MVnZ3WHV0TUlIMGZrUklhYmJHRVBMSlUtODVidUJLNTZMdXpIczg0bGotWnNpTi04anZjWEdkZU42MTBEVlBlWDlwRENXMFo1M085TTg3LUNJUThUaWdfSmM1WTBlTFVUTDM3LTRJZG0zSy1ZaW1aeHJUeVBnWFRhUGVFRDA1UkUxYw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">心臟衰竭</span> <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPSGhCOHhZM3dzZXZ5eGE0cGZMNk9FVDRzbXJwUThnVDBvaVowakRfRjBOS0dTSWgtbmxnNjZhZm1FalE2a0lxby1wM2M5TjNEWHhESDhNbDBnZFBIVXJ1eVZUQkNaRnFCN0dndUs5OHUzWGl4aVNLY0w5cEUtaVdUNndkQ2tYTXR0eDNYR2ZpWXpERHFienZ4empoREtKTlhQZW1CZHk1bjFhanJMbjZKdlV6cGxEdXBwNnR5Nk5mc01MVnZ3WHV0TUlIMGZrUklhYmJHRVBMSlUtODVidUJLNTZMdXpIczg0bGotWnNpTi04anZjWEdkZU42MTBEVlBlWDlwRENXMFo1M085TTg3LUNJUThUaWdfSmM1WTBlTFVUTDM3LTRJZG0zSy1ZaW1aeHJUeVBnWFRhUGVFRDA1UkUxYw?oc=5)
+
+---
 
 ### [上、下呼吸道相互影響！ 鼻炎控制不佳恐加重氣喘症狀](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPUmY0cU1GYVh3SVZBRDk5d0xDSHRjazliUWlTR2FlenBsYXc1RkxMRC1OMkI2VlFkcDhORFE0ZkUtQWc3R0d1SElNVnJzT3hZUzFBdnVFM3ViVDZadzRKM2ItcWI2Ukd6OU5lbDJzY0pSTGFVRVpWcEdOOGVlcTNGRC1sZW5FbkR2X25WWXNmdy13WDJkTGR4LXFpakZnZ1lES0t2UjBfY3Z1VUc4NHkyalR1QlJ2cHBVYWVJWnhVWERWWnRDTGRQZ3k1Zlh3blh4SFdoZkNSbkdyeFg5RWtDVFBnMW04NjRlUnUzTVJrSURxRHpNbXRoUU1xRU9RaFpzR0NHWXF2WTFVaF9sTVBRdTBQVjhFYUhscDJJM0JvUGNWdW9ZMFB1ZE1mS1lzMDJVUzRIR0NlbEdNSlhJdTlJVURWYjNCRVhOdk02eDlBckFqd0RselV2d0hUSU4xZw?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
 
 來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5a08xYmlSWEVZVFBLeEVoTVB1SjRvdnB6R1UyV0lhekN0S2tROEI0LWxJZXhLQVpya0RVUE5SWWNtVDQyUE1kZURrdVhlTUpqdnRV?oc=5)
-
----
-
-### [Kolon TissueGene 膝關節炎細胞基因治療劑TG-C 美國三期臨床連兩敗，股價跌停鎖死8,880 韓元 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5vWVNLZFFZTDIyREs0bTZQenpJZU16UWhnbldnaUdWQVB6aVZSSUE5b01uT0o1MGU1SERnN1J0dGRMWHcxS1plNDRaWlJLcERZYVRiLTNxSzlmM0JwakxiQWh5cEpkZE00UHA1S2ViMkFjbFYzSHpwZmZR?oc=5)
-
-2026-12-07 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE5vWVNLZFFZTDIyREs0bTZQenpJZU16UWhnbldnaUdWQVB6aVZSSUE5b01uT0o1MGU1SERnN1J0dGRMWHcxS1plNDRaWlJLcERZYVRiLTNxSzlmM0JwakxiQWh5cEpkZE00UHA1S2ViMkFjbFYzSHpwZmZR?oc=5)
 
 ---
 

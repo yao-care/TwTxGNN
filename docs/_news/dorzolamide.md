@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dorzolamide 的相關健康新聞報導。原適應症：碳酸酐脢抑制劑，用於高眼壓和開角型青光眼患者，以降低眼內壓; 高眼壓症，廣角性青光眼。; 高眼壓症、...。預測適應症 7 個。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Dorzolamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Dorzolamide 有什麼相關新聞？">
-<strong>Dorzolamide</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Dorzolamide</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（45 則）
+## 相關新聞（44 則）
+
+### [30歲男跌倒送醫竟染流感、黴漿菌 住院2周呼吸衰竭亡](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EM29DZEZnLWgxNHNpWEVObms1WG50bUJfOHZXQkR1MmlnTWpDNFFPZTNiUmJWaE1YZEE3a0VVOGpqLTRHbmtHSGVRcXpHZk410gFWQVVfeXFMUEpudXdycXZyR1Y0a2VRMkNlYzFJVFczdENEQ0JXblQ4UGJEVFlNVWw5WWE4ODU2eDdwWXNHMER3LWhVc1JVUXo0bV9qOTdyUUV5a1JQT2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">呼吸衰竭</span> <span class="news-indication-tag">流感</span>
+
+<span class="news-basis">對應：「呼吸衰竭」→ 預測適應症「respiratory failure」（L5）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EM29DZEZnLWgxNHNpWEVObms1WG50bUJfOHZXQkR1MmlnTWpDNFFPZTNiUmJWaE1YZEE3a0VVOGpqLTRHbmtHSGVRcXpHZk410gFWQVVfeXFMUEpudXdycXZyR1Y0a2VRMkNlYzFJVFczdENEQ0JXblQ4UGJEVFlNVWw5WWE4ODU2eDdwWXNHMER3LWhVc1JVUXo0bV9qOTdyUUV5a1JQT2c?oc=5)
+
+---
 
 ### [健康醫療網／董至成搶救掉髮找上機器人植髮幫忙| 專欄](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
 
@@ -469,26 +479,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwdjZBYXNNczZxMHRIY0UwcDRCcjRwT2ZsVFU3LUF0TGVYYk5zR2JPTXBLZ3VocHZ5N0pVbHFSS0VlVUJFRDhNN0c2Z3dKRXJ2?oc=5)
-
----
-
-### [找回自我價值！ 美健康教育機構助掉髮患者走出低潮](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVFFIRjM4UEUtQ0FOQUhUUGd6eVVkV1UzMWttRGQ2aldCSWVEZDNmNHRpakw2U0ZlUFRubG1TeGZybU5IWTBUQUxCN0Z0U1RPRlBoXzdCekJGZlAwQncwWA?oc=5)
-
-2026-11-29 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
-
-來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVFFIRjM4UEUtQ0FOQUhUUGd6eVVkV1UzMWttRGQ2aldCSWVEZDNmNHRpakw2U0ZlUFRubG1TeGZybU5IWTBUQUxCN0Z0U1RPRlBoXzdCekJGZlAwQncwWA?oc=5)
-
----
-
-### [健保大數據／青光眼治療特色院所](https://news.google.com/rss/articles/CBMiYkFVX3lxTE10UHExTzdqSnlXN0VHY2FPRW9QMXAyQVA2VUNXMTltR0k4dmhIMHkxdGFmRGlDcTUtY0ZtNHZ2azUtYjF2ZVRmc2FWenp5cU9USW53TFVIMGFFblUyWTJLX2tB0gFiQVVfeXFMTXRQcTFPN2pKeVc3RUdjYU9Fb1AxcDJBUDZVQ1cxOW1HSTh2aEgweTF0YWZEaUNxNS1jRm00dnZrNS1iMXZlVGZzYVZ6enlxT1RJbndMVUgwYUVuVTJZMktfa0E?oc=5)
-
-2026-11-29 <span class="news-indication-tag">青光眼</span>
-
-<span class="news-basis">對應：「青光眼」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE10UHExTzdqSnlXN0VHY2FPRW9QMXAyQVA2VUNXMTltR0k4dmhIMHkxdGFmRGlDcTUtY0ZtNHZ2azUtYjF2ZVRmc2FWenp5cU9USW53TFVIMGFFblUyWTJLX2tB0gFiQVVfeXFMTXRQcTFPN2pKeVc3RUdjYU9Fb1AxcDJBUDZVQ1cxOW1HSTh2aEgweTF0YWZEaUNxNS1jRm00dnZrNS1iMXZlVGZzYVZ6enlxT1RJbndMVUgwYUVuVTJZMktfa0E?oc=5)
 
 ---
 

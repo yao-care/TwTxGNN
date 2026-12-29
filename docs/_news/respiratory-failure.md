@@ -3,9 +3,9 @@ layout: default
 title: "呼吸衰竭 (respiratory failure) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "呼吸衰竭 (respiratory failure) 的相關健康新聞報導。13 則新聞、1 個相關藥物。"
+description: "呼吸衰竭 (respiratory failure) 的相關健康新聞報導。14 則新聞、1 個相關藥物。"
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # 呼吸衰竭 (respiratory failure) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="呼吸衰竭 (respiratory failure) 有什麼相關新聞？">
-<strong>呼吸衰竭 (respiratory failure)</strong> 目前有 <strong>13 則</strong>相關新聞報導，1 個相關藥物。
+<strong>呼吸衰竭 (respiratory failure)</strong> 目前有 <strong>14 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（14 則）
+
+### [30歲男跌倒送醫竟染流感、黴漿菌 住院2周呼吸衰竭亡](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EM29DZEZnLWgxNHNpWEVObms1WG50bUJfOHZXQkR1MmlnTWpDNFFPZTNiUmJWaE1YZEE3a0VVOGpqLTRHbmtHSGVRcXpHZk410gFWQVVfeXFMUEpudXdycXZyR1Y0a2VRMkNlYzFJVFczdENEQ0JXblQ4UGJEVFlNVWw5WWE4ODU2eDdwWXNHMER3LWhVc1JVUXo0bV9qOTdyUUV5a1JQT2c?oc=5)
+
+2026-12-29
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EM29DZEZnLWgxNHNpWEVObms1WG50bUJfOHZXQkR1MmlnTWpDNFFPZTNiUmJWaE1YZEE3a0VVOGpqLTRHbmtHSGVRcXpHZk410gFWQVVfeXFMUEpudXdycXZyR1Y0a2VRMkNlYzFJVFczdENEQ0JXblQ4UGJEVFlNVWw5WWE4ODU2eDdwWXNHMER3LWhVc1JVUXo0bV9qOTdyUUV5a1JQT2c?oc=5)
+
+---
 
 ### [流感疫情緩降仍增16死 40多歲男肺炎住院 敗血性休克、呼吸衰竭亡](https://news.google.com/rss/articles/CBMickFVX3lxTE1GRnc4cXFHN05DVTBqaENuWEpmazB2VHVydF9GUFZUNHJXb2xkMmVlclRPbS0yNEJHdF8xY29VbHVvcFZSYVRsa1p5M0JMY2hhWWtvaEgzNWIxUXFoTWlkQzYyWjdNUXpQX1FXcGFLWmNudw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Sulfamerazine 有什麼相關新聞？">
-<strong>Sulfamerazine</strong> 目前有 <strong>27 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Sulfamerazine</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/sulfamerazine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（26 則）
 
 ### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
@@ -296,16 +296,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「痛風」→ 預測適應症「gout」（L5）</span>
 
 來源: [新唐人亞太電視台](https://news.google.com/rss/articles/CBMisAhBVV95cUxNU1ZQN1ppbEVYMkxja1BRektfS3lZdFFyVkZuOUY3N25IRFdPLXh4NDQ2QjRFeVBkbE1pUEUxc0FYdzVFSWd0Y09UenlhSEVuY2dFUEdtUEtWZi12YlJBTVJlNWE1Nlh6SzkzRnhSMHVNUWlsQjFYdm5HOExvX0NTV3JVdE1MYi0wa2ZkcE9CckQ3NmxEcEtDTy1nd0tyXy05Uy1VN0NuaGgxUXpQbTlZdWxfazR3M3NMc1U5MVFqOG5vMUNrZjBRR2NWdnYzVEpsb1lFZlZKbWlEaDVyV3B1Ml8ycWtLd2lUNnpXeDFnNUJ1bVBva2VicXpuQnlVckxlWlRUbUVDX3RwNjktc01yTTVic1FOTmpJYWREc1ZKeVNZbTZiNVNvR3RjTGdseGNBOVRrdXl3ZVdKT2xleU80MnBXVFBYZmdRTjYzUm96MXAzVkk1dl9BU25vMno3b3NMaFNoWTBnSWxMUlJIbzJtUU5nMXZHQTZnZ0JXQm1BcEVSSVo3UkdMM1pxYVJpQnp4WkRyT3dqVi1YMVBOdjZkWGRQeEh4bHlwZ056V2w4SVZIRW5heXRKelpYZ184QVdCajZfdVFjUzFSemNBdmhOT2V3aEY2MGpMT29pOW0wQXNtRHRaUEV2bFE5eWNhUGE4aTlGMmNXLVF4b3k4aUoza0oyVHVOMksxRHlIakw2cVloZGdYYldVUFl2Y3BYLVlmeVBRV1hxU0I4eHFZd0c2NFloSVlOdWdDYlBsV0ZMZ2FVQVZGUEcwakRGR2dRMG8xOWh1MENZOVo3aUZhMnM2bk1XV3dtZ1VURDdubUhzYzVOUU02WUxCRWUzZzFlRzA0QXJTMDlMSHhQTWZDR3NpemxNNjdQSDZheF9PXzBEZ1ZfQ3NVRms3TURxV2hEQTBqWi1CcTdRRWtBQUt0b0k3QnVRN2FlWUw0WThmZjR0N0gzZmdEMUhja1d3WUlhTjRYYWc4Ml9JR1otUWVfU3ZGZlNSTTYteWJjeTFkUlpXMk40UExUVDVRcmVCU0FPV3hNTjdhSkpRaUFKcFY4eVBweGk5WjJYLWtIZmVOQXE3S2pmTHM0aGxvM1ZvZG1fbUV0YVVzYzh6LTlUV2RtVlNIY2o5VHJvOFJWbWNpOVN3OWdPWXh4MHp1RUFSNk56bWpRNDl1NGdmSFVaUEdPYUNfR05SZ0FQRm9jZkFqVU1yb2gxQlBlYUwwc3JzQUNRWUViY0tpZy1uSnpkN0s5RVBtdV9CYmRDVnB5MEhOMlhwWlVhWFlUeUlRWnZIbXpiRmlPQmJ4QWhFcS1HNlgxa2lvWE04dGxBX1JVVUhlMmU4cjBHSTA0SS14ZDZ1cVU5NkVPbFk2Qm1nb19wcnhmbDdoXzM3QWVCdEJCeDJMS1FzSEN5c2c2S0NQbkhiZUxXckp4?oc=5)
-
----
-
-### [痛風發作怎麼吃？少碰紅肉內臟海鮮與降尿酸控制重點- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFR2xxWUJ1aTVKd1ZwdVBfelQ1b1FiRDNjbHV0cHJVYXV4dVkyUXM1Y1dtZlg1Mk04WlpicUk0aHViVE83QTRlOEdDVnF5bTRoMUZBLXZSSnk?oc=5)
-
-2026-11-29 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">對應：「痛風」→ 預測適應症「gout」（L5）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFR2xxWUJ1aTVKd1ZwdVBfelQ1b1FiRDNjbHV0cHJVYXV4dVkyUXM1Y1dtZlg1Mk04WlpicUk0aHViVE83QTRlOEdDVnF5bTRoMUZBLXZSSnk?oc=5)
 
 ---
 

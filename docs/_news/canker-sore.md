@@ -3,9 +3,9 @@ layout: default
 title: "嘴破 (canker sore) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "嘴破 (canker sore) 的相關健康新聞報導。17 則新聞、1 個相關藥物。"
+description: "嘴破 (canker sore) 的相關健康新聞報導。19 則新聞、1 個相關藥物。"
 permalink: /news/canker-sore/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # 嘴破 (canker sore) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="嘴破 (canker sore) 有什麼相關新聞？">
-<strong>嘴破 (canker sore)</strong> 目前有 <strong>17 則</strong>相關新聞報導，1 個相關藥物。
+<strong>嘴破 (canker sore)</strong> 目前有 <strong>19 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（19 則）
+
+### [嘴破擦口內膏「黏得到處都是」！牙醫揭關鍵：最後要弄濕](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SOWg0bERZZFZXQ0ZHb0FsbTJjeWV3dE9EejQwMGxDMG5ZQUtsd1ZQZnAzQmU2eE14Z1N6U1p4MFp0NjBHN2NFZ3BQVDhNLTJh0gFPQVVfeXFMT09aMll0dnJBZlJVbWtvSzU3TXAyR1F5c2d1d0JhQUZNckpDTDZyMGoxS1pCMS1ucmhLdC1VNXdmTVY3S1ItbHh1bnhJT0IwQQ?oc=5)
+
+2026-12-29
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SOWg0bERZZFZXQ0ZHb0FsbTJjeWV3dE9EejQwMGxDMG5ZQUtsd1ZQZnAzQmU2eE14Z1N6U1p4MFp0NjBHN2NFZ3BQVDhNLTJh0gFPQVVfeXFMT09aMll0dnJBZlJVbWtvSzU3TXAyR1F5c2d1d0JhQUZNckpDTDZyMGoxS1pCMS1ucmhLdC1VNXdmTVY3S1ItbHh1bnhJT0IwQQ?oc=5)
+
+---
 
 ### [台中8旬翁不菸不酒嘴破半年未癒 就醫確診口腔癌|新創臺灣](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Pc0M2WU5MTlZzYnRJWlVfR0FLQmNNTVRQbmtFdDJ3RlMybnBRMVFoWi1mVC03bGtpZlZVbEpDV1V2LUp2dHllY3I1bw?oc=5)
 
@@ -86,6 +94,14 @@ last_modified_at: 2026-12-28
 2026-12-23
 
 來源: [Facebook](https://news.google.com/rss/articles/CBMiowNBVV95cUxNRkd4Y0R1WFE4YXoyMFhSeFo1LWdWNlo5NDBxa2JtVGs5Y0pJd0h2cDZSOVdvRnBTa21OLW1EQ3RWczJva3BNTk44czdoQjh4X3hZVHlxUTYzVHlHMDNNUGJkMDU0LVFwTmtSMlBNek1WZWlEbUxSeE9hTzA3bmlINXZfRWpGYXd4ZFhNRnRXNkhTQ2xVY3MxeHEzX1hxT0VPYnQ1STNONnlUYW9mMGNqSHZTQ01Kb1RpUVA5TXh0d1Z3UnUxNm5DRjZKdVlzSVFSYlRRcGEzU0NOUnFZRHVUWWd4Vnp1UG1CRzNKSGFnVzhBOTZmZDVQYnRRbU1pSWN0UXJoNTF4VjktemhmV2lBWWJHR3RrLW5sSjUzaExYRzJwMS15NG5uX2doRVY5ampHYVUzMm8yUWhTaEdJSzh5NjVyb0ZpSmNVMm1QODVlNkFCRVhmLWY4Z1lVNGQwRUhUQ2JYMGlsaVU3VDFxaWdSaVgtOUxqbVhSbXB0MzJQaWVURzViY2o0eU4xaGxMUmdwZUtPVk0zckdTNlNHamJ3dGpwZw?oc=5)
+
+---
+
+### [不菸不檳也罹口腔癌 嘴破半年未癒竟已第四期](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hUXhrZWFVcGs3a3hNZDJxbFBXX2pfd1RRcXYyQm55UFlLdTAxa19mZ1FWV3RBdWNqamhsMURRY2NnWjBrMHFFQ3RfVEEzbjVZZ1VOTWgyOGNaQkE?oc=5)
+
+2026-12-23
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hUXhrZWFVcGs3a3hNZDJxbFBXX2pfd1RRcXYyQm55UFlLdTAxa19mZ1FWV3RBdWNqamhsMURRY2NnWjBrMHFFQ3RfVEEzbjVZZ1VOTWgyOGNaQkE?oc=5)
 
 ---
 

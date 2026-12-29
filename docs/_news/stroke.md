@@ -304,6 +304,14 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [耳朵劇痛、臉歪嘴斜竟不是中風！醫提醒 1 疾病也可能引發](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xMGFFNF95RzFkM0M4TmVsWFZWWDB5S09SbWFzUkppWVFGR19OenUxaGVDN1FMRUdqWUZrNWRiVFJPUUo0N1BXcnNCSQ?oc=5)
+
+2026-12-23
+
+來源: [Heho健康](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xMGFFNF95RzFkM0M4TmVsWFZWWDB5S09SbWFzUkppWVFGR19OenUxaGVDN1FMRUdqWUZrNWRiVFJPUUo0N1BXcnNCSQ?oc=5)
+
+---
+
 ### [耳朵劇痛、臉歪嘴斜竟不是中風！醫提醒 1 疾病也可能引發](https://heho.com.tw/archives/390782)
 
 2026-12-23
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-29
 2026-12-21
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVSGIxXzNfVHBRajAtanhaNjR3Ym5OZ0NFTE5GNVNGdGNvd2k5UDJLOGxsakFwbGhIYkl1VHpWbmREM1l0U2dQd1pHMU1fU1NCa3ZacWt3aDc3cHJxaGfSAUtBVV95cUxORGdnbXVBZ29hU1FCelp3eFZnSFp5UjJFTEZaSGlFeHctcGVWYUpFUW40MVREeWJHVWlMbVhWejQ5XzRHVVE1QTZ5ZDA?oc=5)
-
----
-
-### [從坐輪椅會滑下去，到重新站在急診第一線！鄭筆方分享中風復健心得：沒有奇蹟，只有累積](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Za2NnOWdGWnNoZDFUWW1EaU91UmNrZmF2Q0p4TkNIT3IzeXhGcGFjc3RpMTh2a2xxTk5GSU1zby1MTHQ2dUJPcE04MW9iWnVDU2dnd0luUktXYlVVdzAtYzhFejlNRWt1S3c?oc=5)
-
-2026-12-21
-
-來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Za2NnOWdGWnNoZDFUWW1EaU91UmNrZmF2Q0p4TkNIT3IzeXhGcGFjc3RpMTh2a2xxTk5GSU1zby1MTHQ2dUJPcE04MW9iWnVDU2dnd0luUktXYlVVdzAtYzhFejlNRWt1S3c?oc=5)
 
 ---
 

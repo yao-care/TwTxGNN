@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Denosumab 的相關健康新聞報導。原適應症：多發性骨髓瘤及實質腫瘤骨轉移：適用於實體腫瘤已有骨轉移及多發性骨髓瘤之成人病人，預防發生骨骼相關事件。預測適應症 2 個。"
 permalink: /news/denosumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Denosumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Denosumab 有什麼相關新聞？">
-<strong>Denosumab</strong> 目前有 <strong>38 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Denosumab</strong> 目前有 <strong>37 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（38 則）
+## 相關新聞（37 則）
 
 ### [美國FDA核准首款多癌症早期血液篩檢 多發性骨髓瘤多項新藥同月過關 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOeDkxVG8waENkcVZBSTR1OHVlOFVoUkdiVElDTGlvbWFFQmpnc19jM1JiRF9aN2xQQV9zQzhXOU1femF3bVRRbE1qWWt2VFNMa0pfeGtZeVNXMXQxNlRjTmVyMTlkcWFLbl9OVEZqWFU4bzliU0dEbUJrOVBETF9Ib2V2UjBrSUE1U01aRFBGQ1pvQjJISHN4a2FXZHJSV0d1OVBkR0ZzbTBZZGxOUnByVVhIaWxiSmtyRWExNlMycTdZNlEydVRkWFVqMVFGcVNhVlpSMG1ES0NCQXpyR09WY0gzSjhiZ0RyY05CVU02TWdRczFDNzVkdXI1N1gxRXhFdkdicml6dEdqeWNDMUNKWUR6bzY0Vl8xZHFEZXV6Q2VFc3ZmVWctcGoyaEFwMDhXTmgxUWNZMTdBeV9TRkI1a212RUVaSks2YU12SzVqc2dDdElpRk9Kc2dBV1MtdHliNHJzQktFMUJ5cjloS3dTX0NNWmcxbFdBdlVBa0piZW03UjE3?oc=5)
 
@@ -404,16 +404,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1QblFSeEFqUlJ5aUpqVk44bVkyRGc4Z05YRVZSNGc5RG9scnE5d3RwUjdlbFZTZExmSFhlZzdSOVloN0N6bzhtNkVUSEpiWXBKb0R3YXJEdE1jaDYxb25uRWltbEE2WVpOMzUtSGJ5ZGluWExTT3VtcVNn?oc=5)
-
----
-
-### [Regeneron 英國拿下骨髓瘤新藥核准，NHS給付談得成嗎？-許明哲的產業筆記本](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMU4weC1pU3EzZVg4aVBGaldyN2xoM2d2bjZIVFlWUDV6SS1rR2tCN09Jdnc3cGhNdmxLVzVSVWJoNVBFM0lhZXJFZGFsY1JXSWQxNFhSUzRxa2U5REp1X0p4RE0zblNjNVhiaHktOUd5S1ktb2NPeFV4TFFGZmd2Rm1B?oc=5)
-
-2026-11-29 <span class="news-indication-tag">骨髓瘤</span>
-
-<span class="news-basis">對應：「骨髓瘤」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMU4weC1pU3EzZVg4aVBGaldyN2xoM2d2bjZIVFlWUDV6SS1rR2tCN09Jdnc3cGhNdmxLVzVSVWJoNVBFM0lhZXJFZGFsY1JXSWQxNFhSUzRxa2U5REp1X0p4RE0zblNjNVhiaHktOUd5S1ktb2NPeFV4TFFGZmd2Rm1B?oc=5)
 
 ---
 

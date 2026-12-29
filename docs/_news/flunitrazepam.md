@@ -43,6 +43,16 @@ last_modified_at: 2026-12-29
 
 ## 相關新聞（50 則）
 
+### [吃感冒成藥卻心悸、狂冒汗，竟是成藥和處方藥打架！醫揭罕見「血清素症候群」](https://heho.com.tw/archives/390954)
+
+2026-12-29 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390954)
+
+---
+
 ### [足球》千球倒數C羅嘆焦慮 羨煞姆巴佩的速度：給我還能多踢10年](https://news.google.com/rss/articles/CBMikANBVV95cUxQSHgzLXV2cXBhNGF0XzFXaGg4OG0xcXhZazM1S2QybHFfOUJDNVVGLU9UR05Jc2RxZGgyaHV3ay1zaVBiSUQtbkRoYnRIQmdJR0MweDFEcFhDeHlWT0ltYUozemxHUmxJcDBodlZBamlRbTVRZjRNdGdXZUQ5akNlai11RUpUQUJJdzNvZEV5RFM2Vk13MkdSU2lWVG9VSzR1OVROeEJsdV9PNmVGVWFQcUNSa0d4Y3plYjc5RXAyMk9nTWpnSmtYUDZ4X2VxOG5MbDVHS2kxQ0d6QWI5LTd3YVhkMHVYTllPZk94ZjRpOTVKS3dvdFlzS08wQ29YMm5UcEFSdHdNMlNvdlhqbWtUQWd4cDdaX0wzUlF2ZjJtYTZBX0Z1Q0RtWXpLdUsyei1ycUNXUWlsQURXOWo0ZlhhNmhTZXh1VFlRREUyZ3Z0MUtlRVJzSTRtMWwxdkpTYUM5TjZxV19tRzJrXzRlWEFacGVXckFvRU1YSkhnemdPbllZVkVWQTA0TkRCaHJscUFC?oc=5)
 
 2026-12-29 <span class="news-indication-tag">焦慮</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [A Day Magazine](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTllwaVB4aUV4alV2eC1NUVpqbzhHSDFzdk5iNDRCXzR2TGIzbnU3OWNLTE5RQU95N05ldGZGcUZkTmxvUktHcDdYd3FxOVhjQ1hoODFUZi1jWHVNLU5XcHplVFRwWVZRT21rVVZVUENBMWFjNUUtT0NhNzlGWFRraGphLUIyZk50ejhINnRsMHhzUlE?oc=5)
-
----
-
-### [討論牆 | 憂鬱症、焦慮症會遺傳給孩子嗎？研究揭遺傳率最高43％，醫教5招降低風險 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KSmpqazZBdTNsc3pYRmJHeDBNdDcwbjlDTkU3RnVfc19qRWhMbGlVSTItTlVNeXRRN2V3THFNZlRBZUlkcG04a20tNDU3bXRxR1QzR3BHZFh6X1lWcGREM1pERVY?oc=5)
-
-2026-12-23 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KSmpqazZBdTNsc3pYRmJHeDBNdDcwbjlDTkU3RnVfc19qRWhMbGlVSTItTlVNeXRRN2V3THFNZlRBZUlkcG04a20tNDU3bXRxR1QzR3BHZFh6X1lWcGREM1pERVY?oc=5)
 
 ---
 

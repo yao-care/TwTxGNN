@@ -36,6 +36,16 @@ last_modified_at: 2026-12-29
 
 ## 相關新聞（50 則）
 
+### [吃感冒成藥卻心悸、狂冒汗，竟是成藥和處方藥打架！醫揭罕見「血清素症候群」](https://heho.com.tw/archives/390954)
+
+2026-12-29 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390954)
+
+---
+
 ### [足球》千球倒數C羅嘆焦慮 羨煞姆巴佩的速度：給我還能多踢10年](https://news.google.com/rss/articles/CBMikANBVV95cUxQSHgzLXV2cXBhNGF0XzFXaGg4OG0xcXhZazM1S2QybHFfOUJDNVVGLU9UR05Jc2RxZGgyaHV3ay1zaVBiSUQtbkRoYnRIQmdJR0MweDFEcFhDeHlWT0ltYUozemxHUmxJcDBodlZBamlRbTVRZjRNdGdXZUQ5akNlai11RUpUQUJJdzNvZEV5RFM2Vk13MkdSU2lWVG9VSzR1OVROeEJsdV9PNmVGVWFQcUNSa0d4Y3plYjc5RXAyMk9nTWpnSmtYUDZ4X2VxOG5MbDVHS2kxQ0d6QWI5LTd3YVhkMHVYTllPZk94ZjRpOTVKS3dvdFlzS08wQ29YMm5UcEFSdHdNMlNvdlhqbWtUQWd4cDdaX0wzUlF2ZjJtYTZBX0Z1Q0RtWXpLdUsyei1ycUNXUWlsQURXOWo0ZlhhNmhTZXh1VFlRREUyZ3Z0MUtlRVJzSTRtMWwxdkpTYUM5TjZxV19tRzJrXzRlWEFacGVXckFvRU1YSkhnemdPbllZVkVWQTA0TkRCaHJscUFC?oc=5)
 
 2026-12-29 <span class="news-indication-tag">焦慮</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NWThIQnlPczFveks1cnVkMjlhdmNZOGo2dkI2X2RpSzFCYzlvcUFVbVYtOFBmNFNDLUhzeUl0Y3NQczJfbG9nNXN6WFBVZ1lSQXYtYmZUMVZackNaRTFER3pUd29oYzjSAWdBVV95cUxOTVk4SEJ5T3Mxb3pLNXJ1ZDI5YXZjWThqNnZCNl9kaUsxQmM5b3FBVW1WLThQZjRTQy1Ic3lJdGNzUHMyX2xvZzVzelhQVWdZUkF2LWJmVDFWWnJDWkUxREd6VHdvaGM4?oc=5)
-
----
-
-### [Emily Blunt 罹患嚴重恐慌症，幸好老公懂她：要接受焦慮，也是人生很正常的一部分 - A Day Magazine](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTllwaVB4aUV4alV2eC1NUVpqbzhHSDFzdk5iNDRCXzR2TGIzbnU3OWNLTE5RQU95N05ldGZGcUZkTmxvUktHcDdYd3FxOVhjQ1hoODFUZi1jWHVNLU5XcHplVFRwWVZRT21rVVZVUENBMWFjNUUtT0NhNzlGWFRraGphLUIyZk50ejhINnRsMHhzUlE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [A Day Magazine](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTllwaVB4aUV4alV2eC1NUVpqbzhHSDFzdk5iNDRCXzR2TGIzbnU3OWNLTE5RQU95N05ldGZGcUZkTmxvUktHcDdYd3FxOVhjQ1hoODFUZi1jWHVNLU5XcHplVFRwWVZRT21rVVZVUENBMWFjNUUtT0NhNzlGWFRraGphLUIyZk50ejhINnRsMHhzUlE?oc=5)
 
 ---
 

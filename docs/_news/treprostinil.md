@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Treprostinil 的相關健康新聞報導。原適應症：特發性或遺傳性肺動脈高壓(WHO functional class III 及IV); 治療特發性或...。預測適應症 5 個。"
 permalink: /news/treprostinil/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-29
 ---
 
 # Treprostinil 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Treprostinil 有什麼相關新聞？">
-<strong>Treprostinil</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Treprostinil</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/treprostinil/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（3 則）
 
 ### [肺動脈高壓新藥ALG-801獲歐盟孤兒藥資格認定](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdGxOdFFvc29DUUhnTFh4T2QyaDNFZ0tvU0RWYW1Yclc5djduZjRsdlllekFfdGVGVUlNUkZuZ1IwMjdJZVd2NHBTejN3NzF1alJTWjdmOHZsRWpsLUdoRg?oc=5)
 
@@ -67,16 +67,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">對應：「肺高壓」→ 原適應症</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOQ3hPZlZ5RFJKdEZuaW0xNG80X1drWFllcFktX2s0NUFPb0RSS0ZvLVdGWF9xWDluZUgyNm12Z0cxakxuMWFiNGI1Q3RiajZ3YmdnRS04aDYybHhpcWNmSThIZi1VdlJvcUVMLWVOeVFURE5RaEJ2YU10UW5yaS1tQkd2R0lEVlB1VGxLbTRXSURYT0x4SmlSYlZoVVVqX2tLalo1VDN6OFJrNWQ5R1ZyZk5PUlhXVzV1elpzV3NpYWxIMWtDUFZxUVMzeER0ek5COEw0c0FJaTQ3ZjFwM2FqTzV3aldMZ1A4OXktazNISVkzM3RmTUhKVURSVEF6SWdlQ0NxTy1JMWZmaFdlaEE0MU9yVnhYT05yZktmVzRCVThQc3ZZVUFPaFlUeWtJcWV0a1ZXOGtaTXpkQ1kyN28za1ZUX2dzblZyclozOTJhY0k3aXR6ZC10SmRMZHFCQQ?oc=5)
-
----
-
-### [行幾步路就氣來氣喘？醫生提醒「肺動脈高壓」警號 頭暈、水腫都要留意](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXYtSTJ4MmRpUjdvbHdjZUtNZTV0WmlmRmVKVlJIa1JXQ294bUl2a3Q3QkJYWlFvbms5d2FSSFNFMnhlNDhSb3FSNHh5REdpTXc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">氣喘</span> <span class="news-indication-tag">肺動脈高壓</span>
-
-<span class="news-basis">對應：「肺動脈高壓」→ 原適應症</span>
-
-來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXYtSTJ4MmRpUjdvbHdjZUtNZTV0WmlmRmVKVlJIa1JXQ294bUl2a3Q3QkJYWlFvbms5d2FSSFNFMnhlNDhSb3FSNHh5REdpTXc?oc=5)
 
 ---
 
