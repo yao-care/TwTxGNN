@@ -36,6 +36,36 @@ last_modified_at: 2026-12-30
 
 ## 相關新聞（50 則）
 
+### [攝護腺癌躍居第四名的警訊](https://heho.com.tw/archives/390994)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390994)
+
+---
+
+### [AI數位病理預測早期乳癌復發 準確度傳超越傳統基因檢測 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxPS1NTd1Z6czlCNDNRdUV1Yks3QVBjRUVZRGR2QnZlNEtST1pTYTNPZ3pCaWRPYlR4TDNWUjFqWG0xUzNmQnZINVhmNHgyY0F1R29MaHRMVlBRa1JvYjVHMng3TzZvRVp4TzByajU4S0FtR1pUcUgxWmpXSXdGWER5N0lqSlBwaG1aanlZWGVHVEFrYmxlR2RxRzJCS3kwTTdLWFlmamJocjNhazhDTGYyUnRkZjFtblFzLWZZMlp5SjR4akJReW9MT3hJQ2pwMURYdWltMWdsdExwMlF3V29taFdmUHpTQTlYbXN1MGxCMWJpTkJ6N3dXd0ZTeVVrb2FSWXdTWnRrXzRfeEhLTktQWWNYbXk2dmxBaERCcTZ4dlAtUDdNaU5VU1VFbXo4MUlBSE9GazlR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxPS1NTd1Z6czlCNDNRdUV1Yks3QVBjRUVZRGR2QnZlNEtST1pTYTNPZ3pCaWRPYlR4TDNWUjFqWG0xUzNmQnZINVhmNHgyY0F1R29MaHRMVlBRa1JvYjVHMng3TzZvRVp4TzByajU4S0FtR1pUcUgxWmpXSXdGWER5N0lqSlBwaG1aanlZWGVHVEFrYmxlR2RxRzJCS3kwTTdLWFlmamJocjNhazhDTGYyUnRkZjFtblFzLWZZMlp5SjR4akJReW9MT3hJQ2pwMURYdWltMWdsdExwMlF3V29taFdmUHpTQTlYbXN1MGxCMWJpTkJ6N3dXd0ZTeVVrb2FSWXdTWnRrXzRfeEhLTktQWWNYbXk2dmxBaERCcTZ4dlAtUDdNaU5VU1VFbXo4MUlBSE9GazlR?oc=5)
+
+---
+
+### [社交可抗癌？研究揭社交健康與乳癌復發有關 專家教4招重建連結](https://news.google.com/rss/articles/CBMiogNBVV95cUxNTnBnX1pRNFRjUEw5TTZnTktZZmliVy1JZDdBUzhtVTN1VXRtMnBjYm5rTXkweWd0dnBpb3Q0Z01vY1NNRG14YnN2clc5eGFETE1ud0s2OG9UQUprQ1JocUhkTzRRUWpienUtdV9aNVIxNEZLX09lalZ1elRCelZoLVRNZ2g5Q3ZDX1hrNXZEQVZyVThRNjJYczRXUEc5WHVqU1VCYk1PeVN6cWdMektwR0NBS1J4WFpWNk5XZkhBTEhwNEQ5OXJTdzlUSVIwU3Rpc092OUpOdk9UajV4dmxuajhzYk1wcl81S2pTbE0yaTNlYjdtTGstaWtBYVNHOWctYkUwcWZuakF3N1hwRWVzeVZoR216SDhHa3B5VEE3c0N4RzVNeVR5cVhmbUhEcWVzYUJ6Z2VyVDlXRHdVTWZnMUVibWFtdFp0RDJVeVFyUXZncHlzTHh2R2tXLXNUeURUV2tRUWNUbVRmd1JlRDE5RHFDOEhrYzhNeGFGSDd1ZnRlT1YzeFktZzE1MEIwdzd2Z3ZtTUVfUTJEbmt1NTZwT3Nn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMiogNBVV95cUxNTnBnX1pRNFRjUEw5TTZnTktZZmliVy1JZDdBUzhtVTN1VXRtMnBjYm5rTXkweWd0dnBpb3Q0Z01vY1NNRG14YnN2clc5eGFETE1ud0s2OG9UQUprQ1JocUhkTzRRUWpienUtdV9aNVIxNEZLX09lalZ1elRCelZoLVRNZ2g5Q3ZDX1hrNXZEQVZyVThRNjJYczRXUEc5WHVqU1VCYk1PeVN6cWdMektwR0NBS1J4WFpWNk5XZkhBTEhwNEQ5OXJTdzlUSVIwU3Rpc092OUpOdk9UajV4dmxuajhzYk1wcl81S2pTbE0yaTNlYjdtTGstaWtBYVNHOWctYkUwcWZuakF3N1hwRWVzeVZoR216SDhHa3B5VEE3c0N4RzVNeVR5cVhmbUhEcWVzYUJ6Z2VyVDlXRHdVTWZnMUVibWFtdFp0RDJVeVFyUXZncHlzTHh2R2tXLXNUeURUV2tRUWNUbVRmd1JlRDE5RHFDOEhrYzhNeGFGSDd1ZnRlT1YzeFktZzE1MEIwdzd2Z3ZtTUVfUTJEbmt1NTZwT3Nn?oc=5)
+
+---
+
 ### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三 6項公費篩檢別錯過 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
@@ -503,36 +533,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「女性乳癌」→ 原適應症</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE55TmRCeVJ5RUxQVXktYjBTTENaQ2NucjNMMDVPUmZNY2lxU0l0d0xOVXhETnV4V1ExZzhVMjdFY3BEMzJEM3l6OXJDRkNaa0Iz0gFWQVVfeXFMT1VYTWN5bURuTktJSlR2TUZlWGY2OU1CSUR4UEFTVlUtRzBPeGNlS0RoR2trRmdWUHBfaGFCQTRDd2hQUXBrdGhHWHVLRXR0MDlQVEI0aEE?oc=5)
-
----
-
-### [基石藥業抗癌藥舒格利單抗覆蓋逾60國 42國批出肺癌適應症財經新聞Financial News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjd3Z1pONnRPaks2UWJleWdRc0swbGdJM3RsVjkzNWg4aGdoN1ZtYnplYW5DRWM5SUp6WXY2bzI2ZjNlNkE2elFEZ0hOalo0QW95M3RyZTI5SUY3QjJORVFhMjc0al9JOENfdnlvc1R3dkhrT29KY0JnWUQ4NFFJM0tZUG85WWw5?oc=5)
-
-2026-12-24 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjd3Z1pONnRPaks2UWJleWdRc0swbGdJM3RsVjkzNWg4aGdoN1ZtYnplYW5DRWM5SUp6WXY2bzI2ZjNlNkE2elFEZ0hOalo0QW95M3RyZTI5SUY3QjJORVFhMjc0al9JOENfdnlvc1R3dkhrT29KY0JnWUQ4NFFJM0tZUG85WWw5?oc=5)
-
----
-
-### [52歲男「左肩疼痛」急送醫！一查竟是肺癌擴散 背後原因曝光](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tWUV0RF9CMjIwc0UtUmh0d3Y0Wm9FOUxiUGRTMEhmaTNlV0stWm1tSG9na0I2d096M3ZGY0cyWUZVWUEyOG5YV19XRVo0TF9haUI0TW1odw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tWUV0RF9CMjIwc0UtUmh0d3Y0Wm9FOUxiUGRTMEhmaTNlV0stWm1tSG9na0I2d096M3ZGY0cyWUZVWUEyOG5YV19XRVo0TF9haUI0TW1odw?oc=5)
-
----
-
-### [乳癌康復者心血管風險恐遭嚴重低估 研究指現行預測模型失準近半 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxQWEIwRXdFdE5ScjhNczdhQ1pFTW5RT014RHRJN0JfcmVIQ0NCWl9zZm9lWXFoVWRxbU51S0hMX3NzbTNFbWF6aXJvLTBhUlpwZnFrQXQwLUswN0Facld1bW1QQ1k1YXpzR01vN3JHN2F1NW1LbmV2eFE5dDhubUF0eXdHQ3I3cnBmNmlUN0kteHdZcFA2QVV3RkJYenRVel9OTUdnYzdvbnV5NXRYY25PSlg4alJIYk1hckMxZ3dBbng1azV2RmFFOTBMS243eVQzNWEyc2hWOGNYX1psTkY2NHNYUFY1WUg4LVppMzZROEpoMGhUNjk1NEdmN3RJVFJqYk50dEM1NUdsMG1sRU53ZFhwZGxGRkVTSGlOMlZRMFJxS2xDdS1MTzNVenJTMUQ3emVKSUd2MEhIbXZSak13ODVIMXVWVG9pNjEtVjl3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxQWEIwRXdFdE5ScjhNczdhQ1pFTW5RT014RHRJN0JfcmVIQ0NCWl9zZm9lWXFoVWRxbU51S0hMX3NzbTNFbWF6aXJvLTBhUlpwZnFrQXQwLUswN0Facld1bW1QQ1k1YXpzR01vN3JHN2F1NW1LbmV2eFE5dDhubUF0eXdHQ3I3cnBmNmlUN0kteHdZcFA2QVV3RkJYenRVel9OTUdnYzdvbnV5NXRYY25PSlg4alJIYk1hckMxZ3dBbng1azV2RmFFOTBMS243eVQzNWEyc2hWOGNYX1psTkY2NHNYUFY1WUg4LVppMzZROEpoMGhUNjk1NEdmN3RJVFJqYk50dEM1NUdsMG1sRU53ZFhwZGxGRkVTSGlOMlZRMFJxS2xDdS1MTzNVenJTMUQ3emVKSUd2MEhIbXZSak13ODVIMXVWVG9pNjEtVjl3?oc=5)
 
 ---
 

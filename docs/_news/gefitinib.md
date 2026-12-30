@@ -44,6 +44,16 @@ last_modified_at: 2026-12-30
 
 ## 相關新聞（50 則）
 
+### [攝護腺癌躍居第四名的警訊](https://heho.com.tw/archives/390994)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390994)
+
+---
+
 ### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三 6項公費篩檢別錯過 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
@@ -537,16 +547,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWNkN2amx2SjNMWFpXMHlBemhOTUtmNHBkZjl4WEMzcVo5T09vazR5Y3FPZnVzWGxSYmJBM1YyNWN4cmpVMEpTN3R4dldTclVpWm1MV2RR?oc=5)
-
----
-
-### [「1+」機制再多七款新藥獲批註冊 包括治療心肌病、晚期肺癌等](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOQm5oZmhrbzdIRHh4M0hISTlqV0JmVG9tUm95SjJZQzJ2cUNUemtMSFh2NGhLTDdnb2NzMmxOTjJZNm5wYVBqYVNMQlpQTVJOd2RkOVhPMjVzQmtDZ2RRUTZ6dG1EUXFydnYxajN5c3FfbWk4eTlOMlZMcDVWa293d1lhbzFBbnZPUE1wQkt1U2IzR0dCQjJRaU85dk5OaUZ2cndUbFBKMWR0R3FLeWE3Mkk4X2loVjMxQURDdlByeWZXdU1ETTVqOHNWbFo4cXE0UzlwTHg1ckwtWlZLNkZGa05aelZuWTdjOUx1eW14RHlLbmt0UEpaNF9vbWRYUXp4SENrS0JXblh0UWhURVBSeEQ1Wm5JOGF1bWFOdWRWNzBycW1wd1BucXVhOFVncVZYVU0zbVBpZ0V4NThoN1JaSzFtRTdmdEFJeWZDZkoxa0FvSVdZTDZUWFlLNVpEdUk?oc=5)
-
-2026-12-18 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [i-CABLE](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOQm5oZmhrbzdIRHh4M0hISTlqV0JmVG9tUm95SjJZQzJ2cUNUemtMSFh2NGhLTDdnb2NzMmxOTjJZNm5wYVBqYVNMQlpQTVJOd2RkOVhPMjVzQmtDZ2RRUTZ6dG1EUXFydnYxajN5c3FfbWk4eTlOMlZMcDVWa293d1lhbzFBbnZPUE1wQkt1U2IzR0dCQjJRaU85dk5OaUZ2cndUbFBKMWR0R3FLeWE3Mkk4X2loVjMxQURDdlByeWZXdU1ETTVqOHNWbFo4cXE0UzlwTHg1ckwtWlZLNkZGa05aelZuWTdjOUx1eW14RHlLbmt0UEpaNF9vbWRYUXp4SENrS0JXblh0UWhURVBSeEQ1Wm5JOGF1bWFOdWRWNzBycW1wd1BucXVhOFVncVZYVU0zbVBpZ0V4NThoN1JaSzFtRTdmdEFJeWZDZkoxa0FvSVdZTDZUWFlLNVpEdUk?oc=5)
 
 ---
 

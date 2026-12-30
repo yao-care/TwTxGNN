@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Inclisiran 的相關健康新聞報導。原適應症：原發性高血脂症（家族性高膽固醇血症僅適用於異合子型 HeFH）：作為飲食及其他降血脂藥品（例如最大耐...。預測適應症 9 個。"
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Inclisiran 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Inclisiran 有什麼相關新聞？">
-<strong>Inclisiran</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Inclisiran</strong> 目前有 <strong>6 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（6 則）
 
 ### [男子一覺醒來四肢無力，急診查出低血鉀 醫師為何提醒別自行補鉀？](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CVF9aeHFCMEhiZWRMWVBZLXd1SjNUNjJFWDJCRktaSG51OWpfaU00TTRZbFRHeVRMaTVQZGI5bXNEVzJhb2xWS3BHQXJoN1V5clE?oc=5)
 
@@ -101,26 +101,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「低血鉀」→ 預測適應症「鉀缺乏症 (potassium deficiency disease)」（L5）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UMUJORUFsVVM3Z3ZQaXBYYzRvQzJGY1RmV1JIM3FROGJqQUFBem80WnJIYjFURXdvOWZxd1o5d2M3Zzk3RVhEWTd4bE5rbDItWEt0R0hpZ25SZVl1MVQ1V05R0gFnQVVfeXFMUE9LaVlOVkhmaVpRMXFJek1hQzNKN3JoTU5BWmEzSGJPZzVRRDVfMXJrSmFwd1FSVHRtQzdjNXFBcGw2S3U1Z01pdWEtWUZBRnMtMHRLWjd3SnRiZ1NVNEIwVWp0RDBQbw?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wQVhGN1U3ZzYwLWlEazMxTXBxRzNkQWxKdlZ4cHhkNG80Ui1NdVQ4LUhxa19FWG1yTGpRU1Q3Q2Z2X2gzMzVubzZIQm9qUThK0gFWQVVfeXFMUF9rLW9UX3BtdWRmRnVWWDZzUGxhNVl0ZkZ4M3BnakpwRlgxOVFVc1hIQ2dTSUhUdVE4d1hEMFBoTlNvS2RjY1M5ODU4SnNZR3ZWckFoekE?oc=5)
-
----
-
-### [高血壓不是老年專利 低血鉀 竟是腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tSmFPbEZEa1NvenU3OG5vTFF4dURzSGF4REZrVllWdHFsaW9xRVZ5V0ZuVXkzYTFhTXUwWjdwYzdBelRseFIxN01qRExtaUFMUGttOF9IcjZUQ2tydHpLNGlB0gFnQVVfeXFMUE5SSXoxOEFrUGM2dW82M1BwdWdMajBCSFBXWnkyM21tV3NfS1lKcFhORHhsTFNmTEtET2JkUzBWNUZmYnhUcHVvaE9uejZPM1FZMFpSOGRfVzZWMkVoZmR1dFBtblVEVQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">低血鉀</span>
-
-<span class="news-basis">對應：「低血鉀」→ 預測適應症「鉀缺乏症 (potassium deficiency disease)」（L5）</span>
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tSmFPbEZEa1NvenU3OG5vTFF4dURzSGF4REZrVllWdHFsaW9xRVZ5V0ZuVXkzYTFhTXUwWjdwYzdBelRseFIxN01qRExtaUFMUGttOF9IcjZUQ2tydHpLNGlB0gFnQVVfeXFMUE5SSXoxOEFrUGM2dW82M1BwdWdMajBCSFBXWnkyM21tV3NfS1lKcFhORHhsTFNmTEtET2JkUzBWNUZmYnhUcHVvaE9uejZPM1FZMFpSOGRfVzZWMkVoZmR1dFBtblVEVQ?oc=5)
-
----
-
-### [年輕女血壓居高不下還低血鉀 醫揭腎上腺腫瘤惹的禍](https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHNBYUZJOEVhdlBjMXhxOGhBR2FaYUd1QUgyeXFmS2hQcjg5Q2JERkhQbnI4MUZWRE9jOGZkSjhGRldYQWRQZnA1WE5IOHU2amFYcktCN0lNMi01WEZuVzBIM2Znb1VJclFDVWR3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">低血鉀</span>
-
-<span class="news-basis">對應：「低血鉀」→ 預測適應症「鉀缺乏症 (potassium deficiency disease)」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTHNBYUZJOEVhdlBjMXhxOGhBR2FaYUd1QUgyeXFmS2hQcjg5Q2JERkhQbnI4MUZWRE9jOGZkSjhGRldYQWRQZnA1WE5IOHU2amFYcktCN0lNMi01WEZuVzBIM2Znb1VJclFDVWR3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Brodalumab 的相關健康新聞報導。原適應症：斑塊性乾癬：治療適合接受全身性治療的中至重度斑塊性乾癬成人病人（另含膿疱性乾癬、乾癬性關節炎、僵直性...。預測適應症 10 個。"
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Brodalumab 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [腰背痛「愈動愈不痛」？醫師解析僵直性脊椎炎警訊與治療新選擇 - Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「僵直性脊椎炎」→ 原適應症</span>
+
+來源: [Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
+
+---
 
 ### [乾癬只是皮膚病？醫揭：1/3病友恐併關節炎　乾癬生物製劑治療精準助攻](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
 
@@ -342,16 +352,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
-
----
-
-### [腰背痛「愈動愈不痛」？醫師解析僵直性脊椎炎警訊與治療新選擇 - Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">僵直性脊椎炎</span>
-
-<span class="news-basis">對應：「僵直性脊椎炎」→ 原適應症</span>
-
-來源: [Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
 
 ---
 

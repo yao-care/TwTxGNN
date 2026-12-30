@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tolmetin 的相關健康新聞報導。原適應症：類風濕性關節炎、骨關節炎（關節痛、退化性關節炎）、僵直性脊椎炎、急性肌肉骨骼症狀、急性痛風。預測適應症 8 個。"
 permalink: /news/tolmetin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Tolmetin 相關新聞
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [腰背痛「愈動愈不痛」？醫師解析僵直性脊椎炎警訊與治療新選擇 - Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">僵直性脊椎炎</span>
+
+<span class="news-basis">對應：「僵直性脊椎炎」→ 原適應症</span>
+
+來源: [Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
+
+---
 
 ### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
@@ -460,16 +470,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxNUjBubWZ0U0pETUZoeTRzbnlONGUwWG5GdHg2ZlZYMmRIcGNIU0o4OHBBbkZFVmNsVmNmTTVaSFdUWlNMRS1XLThPREhud2RGZnlEbjNGS1g2YUtyZHp4RldwV0QtaEIwSFdabE45d3RwRXRSNkkwb21oVHVLVnphZnMzUW1tVkhhd2RKcXJHWUZvUzc1WmhCcU9OcWgyYTdpOVJTcXluWURFUzdQR3laS1dDcXlnRG5ZUEMzSTM3VHRGMUNaQ3F1b0NVVDNQUDhwMjcxWWwxMGViaU1PVllDX0FGUUc0aWdQSWtlWnNJQV9Pano0X29NTW04OHAySVNRam41Ylp4UkNtV3ZQZ1dGTGVjYTNCQWhQMHlnSl9kN05DLUdJWGVLSjRtMUdQNkdaNWxodEZETFFMeFVMYko5UkhyTk4wWFZyWnNxUTBseUVfM054ZWNYZzdsTGxDTE9zTjhQcVltOFVySWkzTWY2a1lRNkV3QXQ5SlhwR21LYzg1ekRJNGlQLWg1T2VOZXhlaWNScU9YZHk?oc=5)
-
----
-
-### [腰背痛「愈動愈不痛」？醫師解析僵直性脊椎炎警訊與治療新選擇 - Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">僵直性脊椎炎</span>
-
-<span class="news-basis">對應：「僵直性脊椎炎」→ 原適應症</span>
-
-來源: [Hello 醫師](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEE4azloSnZzV01YZTVPRmd5YWZVMzJuNHlWa1dKTUtnRmdPLVZqZWs4bUZvcXlVaDFDY0xDbm5IRUI1dzVQcWY5c3VXQkxSRzJ4ZzZTMkxIcXQ3SDc2V2U0bTBxeEhMZS1USjhYM1lCcXp4ejZ2VE1ZUTZfckUtZkxRb1hMWUZQZnpmc0pyd1E0aUg3MkIyM2RHaE5Ic25lUzJkTjl0SHpBaS1HUW5hVzV4S0tLTWh3RUJDOVR5WkROZG1NZTFKSHZkSDNJQQ?oc=5)
 
 ---
 

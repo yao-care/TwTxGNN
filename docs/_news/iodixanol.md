@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Iodixanol 的相關健康新聞報導。原適應症：X 光對比劑：用於心臟血管、腦血管、周邊動脈造影、腹腔動脈造影、泌尿道攝影、靜脈造影、電腦斷層影像加...。預測適應症 2 個。"
 permalink: /news/iodixanol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Iodixanol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Iodixanol 有什麼相關新聞？">
-<strong>Iodixanol</strong> 目前有 <strong>23 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Iodixanol</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/iodixanol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（23 則）
+## 相關新聞（21 則）
 
 ### [健康網》起床手指僵硬逾30分鐘≠正常老化 醫揭類風濕關節炎4徵兆](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
 
@@ -244,26 +244,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZ0JhOTRVTnYtU3Y2dl9vU1A4N25hVkM3VElCTTRsc3A0MHdKN2wwN1VnTTZlbmllTldud1NTMHJyOFVpeVJoTGlfSnRWZXRqSTBiM2NPZHpwaVVfbDV6T2RR0gFnQVVfeXFMTWs1bGdpTjZOSnFGcXFxMWwwdUlWWWFlUzJNUFJ3VUtPRWZzTmZjWE1oQ08xNTFzVmlZRTJZR3E1d3BJTjVTVjR1Rjk3RE9qNjlNdU5GbEFxWHdlOWdiYTU5Vzg2clBkaw?oc=5)
-
----
-
-### [乾癬、類風濕性關節炎等7大免疫疾病患者福音 健保明起擴大用藥給付](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTDh3Ykw1c20tdXVZdmJWWkhXU2lpUkh0eERheGRaOEtiNmtnS1JHZVI0SUVPSjVPUmRoYTVzS3lvMG5WQi01bHZRY0N5Q0tuczhPQVVEc0VoZ9IBX0FVX3lxTE95bnNfV0xpbzAxVXQybEM2YTFqZlBMcWRWVEM1X1B1Q2tmcWlzcVNLM1dkREtyRkpDSUNUb0VNYkNvc3U5VjBkclY5ZWFDejAtZXl3c1k5OVFjWEZDQmhj?oc=5)
-
-2026-11-30 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
-
-來源: [經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTDh3Ykw1c20tdXVZdmJWWkhXU2lpUkh0eERheGRaOEtiNmtnS1JHZVI0SUVPSjVPUmRoYTVzS3lvMG5WQi01bHZRY0N5Q0tuczhPQVVEc0VoZ9IBX0FVX3lxTE95bnNfV0xpbzAxVXQybEM2YTFqZlBMcWRWVEM1X1B1Q2tmcWlzcVNLM1dkREtyRkpDSUNUb0VNYkNvc3U5VjBkclY5ZWFDejAtZXl3c1k5OVFjWEZDQmhj?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE9USmtESW9FdWNrNjJ6NUFJc2tYTS1hZHFrOExJSnZ2QzM3OVM2X2c2V3B6cExVcG9lOEtpeE0zMTRXMFlxUVJ3UEM5SUpxVVZkRGYwUGE2WmxjSWtkQV9XSlREc3hFWDBEd2Ytb3VHNHAxZ9IBVkFVX3lxTE1RRGhMWFUxOUYwYWdjQVZDU1ZjVWlSblVUOTlhMW45eTBmb3BnM1Fjam44Tjd5eFBpelZZbF84bG0ycUloM1Y4QVI0RGNtY3NFNm1jQXRn?oc=5)
-
----
-
-### [健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性](https://www.mohw.gov.tw/cp-16-88633-1.html)
-
-2026-11-30 <span class="news-indication-tag">類風濕性關節炎</span> <span class="news-indication-tag">風濕</span> <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">葡萄膜炎</span> <span class="news-indication-tag">僵直性脊椎炎</span> <span class="news-indication-tag">潰瘍性結腸炎</span>
-
-<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
-
-來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88633-1.html)
 
 ---
 

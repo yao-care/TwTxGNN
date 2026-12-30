@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Dorzolamide 有什麼相關新聞？">
-<strong>Dorzolamide</strong> 目前有 <strong>40 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Dorzolamide</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（40 則）
+## 相關新聞（39 則）
 
 ### [30歲男跌倒送醫竟染流感、黴漿菌 住院2周呼吸衰竭亡](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EM29DZEZnLWgxNHNpWEVObms1WG50bUJfOHZXQkR1MmlnTWpDNFFPZTNiUmJWaE1YZEE3a0VVOGpqLTRHbmtHSGVRcXpHZk410gFWQVVfeXFMUEpudXdycXZyR1Y0a2VRMkNlYzFJVFczdENEQ0JXblQ4UGJEVFlNVWw5WWE4ODU2eDdwWXNHMER3LWhVc1JVUXo0bV9qOTdyUUV5a1JQT2c?oc=5)
 
@@ -429,16 +429,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Da1FtTF84ZERvLThYSE9jelkxdzJ3QlFWemdib016OVhyWGlXUXRKNjhybENTVVUyRHQ0LW1oNVY5djRXbVUtZmNlaTlFQQ?oc=5)
-
----
-
-### [9 成女性為掉髮所擾、一半擔心看起來變老：近 200 位女性的髮量心事，掉髮常從最忙的那段日子開始](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IYUlfdTQ2anpyRGRLVWlYM21aX1BfU3F5NGVfbWlmZklGY2RHOGRVZHNXQzhONUVFZG9iYkxyc2RRYkRMZ0p1eTdVZkJWZ9IBTkFVX3lxTE9LczhoeHNxcmZERFltVHhXWjZFa1dHbEc4TzIwSTNGWThsNmtuaW0weTU1Y2FnUHY2QjVyUVZ0VlBMRzdUem9MRHhtZENGQQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
-
-來源: [女人迷Womany](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IYUlfdTQ2anpyRGRLVWlYM21aX1BfU3F5NGVfbWlmZklGY2RHOGRVZHNXQzhONUVFZG9iYkxyc2RRYkRMZ0p1eTdVZkJWZ9IBTkFVX3lxTE9LczhoeHNxcmZERFltVHhXWjZFa1dHbEc4TzIwSTNGWThsNmtuaW0weTU1Y2FnUHY2QjVyUVZ0VlBMRzdUem9MRHhtZENGQQ?oc=5)
 
 ---
 

@@ -42,6 +42,16 @@ last_modified_at: 2026-12-30
 
 ## 相關新聞（50 則）
 
+### [攝護腺癌躍居第四名的警訊](https://heho.com.tw/archives/390994)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390994)
+
+---
+
 ### [癌症發生率 近3年首度下降 攝護腺癌超越肝癌 躍居十大癌症第四](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZW5ycTlOdTZfNG1YVjZ2dzd3N21Sb0VsWThrNzIyS216cVlkRFYtb2ZRSVNqcnRwOW1sd19aTnhaUGlxeHZlM0N5Y3VfWHRpRDN2NXc3VmRzaDDSAWBBVV95cUxNODFjdi1pdzNyd3RaU2pEQ0dvSmgxcHcxaE00UVBHeThDRXF6V0tGd0RweGZTaFFvM2h6ZzRjLUJTOTB2aTJGQmtXaXA3c1pxVmtoT1R6WTNmc3RpbVloTjE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMisAJBVV95cUxOUXRwdjFwS044aElXWXJyVndTZm5tQ0U2TU43eVItZWFIMkVwMWg0TDZpRzllUVVReDRqQzRtaGNsZ2tteXR1OF9YR2U0RHlLZm5lWGRSbVhnbjdWUXZhT19BaGw2cnRtZDkxRWo3Y0R3elh1SE5JQXY4aHpEVUotMXBSSFNSTjluN1lJMURwLVpmQWN3VFN4Ry1YZlV0ZTF1RW1zZ1IxdFBZUnNveXo5OGMzclc2akN1b3N6Qzhmd1haVjZTSjZxUS1rQm5GSDh2UU9uMXJ5S0Z6V3pyRmR5amFRcVd5QWY2MDFoT2RxMW92ajRKdUV4UUJyLUtPMks2ZjZYNnpUMHExM2lmZ3JjeGlxcHhOUXAyWUFWSGdBTmI2OG9zdDhiTUZjRTBNdDht?oc=5)
-
----
-
-### [血癌CAR-T療法跨界試驗 澳洲力求單劑逆轉多發性硬化症 - LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPVjNFdWg0cndVRWFEZmxGZlkteERrQ09BQnM4b1pwZzR3SnpnYm5paHdCOWlUcXBvSUdmOEZSWThxa3c0TFI0ZUV1RnhhOHR0LUs5T2pJaFppSlRHYlFOVHY0RS1Tb0UzN0ZWQzB2NzE1dUhIczJEa0M4bVlTRzJVZmxtbVg1RlB2b2lHVlNwQms5Y0V6VlJBLU9rQlJHa2liNHhxZC03UjdDWm13dEprT0ZaM3FzME5yZV8wRm5sMkFMZURPVWVEdkQ1V0kyYWpiZGtsLUNDZGczQnpabTI3TWVfeFBlMW5DZW1CUDVMVW1LTlhIYlBGYjdhbWt2Q184MExZNE9HcS1XLWlzTFdWdmhfTnllcWJhaTFUNVBxQjh6QmF3MURYenFBakJmZkhCUWZsbjYtenRWUUJZUXpyUmtPWXJieDJDSkpJQVh3cUI0eEx0QTln?oc=5)
-
-2026-12-14 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">多發性硬化症</span>
-
-<span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPVjNFdWg0cndVRWFEZmxGZlkteERrQ09BQnM4b1pwZzR3SnpnYm5paHdCOWlUcXBvSUdmOEZSWThxa3c0TFI0ZUV1RnhhOHR0LUs5T2pJaFppSlRHYlFOVHY0RS1Tb0UzN0ZWQzB2NzE1dUhIczJEa0M4bVlTRzJVZmxtbVg1RlB2b2lHVlNwQms5Y0V6VlJBLU9rQlJHa2liNHhxZC03UjdDWm13dEprT0ZaM3FzME5yZV8wRm5sMkFMZURPVWVEdkQ1V0kyYWpiZGtsLUNDZGczQnpabTI3TWVfeFBlMW5DZW1CUDVMVW1LTlhIYlBGYjdhbWt2Q184MExZNE9HcS1XLWlzTFdWdmhfTnllcWJhaTFUNVBxQjh6QmF3MURYenFBakJmZkhCUWZsbjYtenRWUUJZUXpyUmtPWXJieDJDSkpJQVh3cUI0eEx0QTln?oc=5)
 
 ---
 

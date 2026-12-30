@@ -45,6 +45,26 @@ last_modified_at: 2026-12-30
 
 ## 相關新聞（50 則）
 
+### [攝護腺癌躍居第四名的警訊](https://heho.com.tw/archives/390994)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390994)
+
+---
+
+### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMmtnYXI3VHFRbTZOOVpkUFpvWUNrVEdIUXZDNWdFRW5PNEJwaXZIYWJ3TXN1OEhVaTM2bHJQUXl5WDFwVDczVjlSWmRjaldsUzNKUjhwTU56WkxoaFJPWUYxLWFpOFBFQUM1aTdzYmtnRUw4TS1GcE01eVBQeFk1eEVkZlJzeVhxOGduTGxrUlJfMDU2SF9KODY3WFpMRS1TNkVtNWpBX3FCMUdSTG5mc3lZcDFPRmlYelJHU1kzU3pUSENLYkRwTzVEZ01nMERTOHFEWU1YZVNMTnNvc1lubG14bHdMa3dMVlB0amR5aHczbE9IcTRyLWFkYXBWandYTFdhWV9HbkhObDlycmxsUUdiMmJMWVpXN2xTX0dVZ1BPWWFrb0JUWG1RNnNhVmk4ZzdCT3ZGckRpMkZoQjdzWDJHVmN1VHFpLUcydGNGa0lyQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMmtnYXI3VHFRbTZOOVpkUFpvWUNrVEdIUXZDNWdFRW5PNEJwaXZIYWJ3TXN1OEhVaTM2bHJQUXl5WDFwVDczVjlSWmRjaldsUzNKUjhwTU56WkxoaFJPWUYxLWFpOFBFQUM1aTdzYmtnRUw4TS1GcE01eVBQeFk1eEVkZlJzeVhxOGduTGxrUlJfMDU2SF9KODY3WFpMRS1TNkVtNWpBX3FCMUdSTG5mc3lZcDFPRmlYelJHU1kzU3pUSENLYkRwTzVEZ01nMERTOHFEWU1YZVNMTnNvc1lubG14bHdMa3dMVlB0amR5aHczbE9IcTRyLWFkYXBWandYTFdhWV9HbkhObDlycmxsUUdiMmJMWVpXN2xTX0dVZ1BPWWFrb0JUWG1RNnNhVmk4ZzdCT3ZGckRpMkZoQjdzWDJHVmN1VHFpLUcydGNGa0lyQQ?oc=5)
+
+---
+
 ### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三 6項公費篩檢別錯過 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
 
 來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEd3lCTGNPMGNFT2lUeG1ldHpXbk9yS3hZb0FrSkw5Qy12ZkZkUkVIM2cxcDlQUHdfVUhSUC1qRFE2cURmRERrZ1FlUXotbUwtLXJ3?oc=5)
-
----
-
-### [7850 寶泰生醫- 癌症疫苗一人做一支，台灣人腳底那型還沒答案- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0NjFPTWM4UHpQM0h4OWVRczJ4VjhmemtaVnNfU0lBZW5MUWdqRXVZX0EzN3JSWWozaGxYM0xFUnlzZzh0Vm9Zd3BXWlI3cWlLY3l5dGxiTXk?oc=5)
-
-2026-12-27 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0NjFPTWM4UHpQM0h4OWVRczJ4VjhmemtaVnNfU0lBZW5MUWdqRXVZX0EzN3JSWWozaGxYM0xFUnlzZzh0Vm9Zd3BXWlI3cWlLY3l5dGxiTXk?oc=5)
-
----
-
-### [影音/抗癌不必獨自硬撐！ 心理腫瘤門診接住癌友無聲眼淚](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ac3lIaHZmSHZBdW5famlreWhYemZ5ZlFjMC1XZWlzX0NCSFptNHVCMEFGT3FZZW12VTNYNVBKbHRUaUNuRU5QU0NFaHNpTlc5akE?oc=5)
-
-2026-12-26 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「bile duct neoplasm」（L4）</span>
-
-來源: [勢傳媒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ac3lIaHZmSHZBdW5famlreWhYemZ5ZlFjMC1XZWlzX0NCSFptNHVCMEFGT3FZZW12VTNYNVBKbHRUaUNuRU5QU0NFaHNpTlc5akE?oc=5)
 
 ---
 

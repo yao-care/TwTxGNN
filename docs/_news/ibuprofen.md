@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ibuprofen 的相關健康新聞報導。原適應症：(僅用於成人)解熱、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰...。預測適應症 7 個。"
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Ibuprofen 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Ibuprofen 有什麼相關新聞？">
-<strong>Ibuprofen</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Ibuprofen</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（50 則）
+## 相關新聞（49 則）
 
 ### [乾癬只是皮膚病？醫揭：1/3病友恐併關節炎　乾癬生物製劑治療精準助攻](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
 
@@ -529,16 +529,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「關節炎」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUNVZaZmppR1B5dHpjWWF0WmNzM3l3RHdWXzZJZFF6ZHExR1FfSUVKMXhpTkFvQTBvTWFyejN5bWRZdEtpVFVr0gFLQVVfeXFMT2VkOVd4SUV2eGNJWWR1LWVGTksxZlB6TVRTazBwLWZVU01sM3daME4tWHl6WE5UX2lkb2lsYS1lT2lDaEFEMVVHdTI4?oc=5)
-
----
-
-### [嘴破、紅疹、關節痛是警訊！風濕免疫失調恐傷全身器官 醫籲及早揪病因](https://news.google.com/rss/articles/CBMitANBVV95cUxNTmhzc0xJU3lzRWE0RDdvX1NrZzVHcnVfYUpSOGtEVDFHSk1QckYwcHowdV9TNkVqenphcWxVTVQ2dnV6MloxQUw0b3NVd05zdWhqYmhiRDdjRkhqbFBYSHV6VVVoVlNKUTd3dTZOVWh4TWxMdlloUVpEQjRUWHhJRmdjak5rYTBxLS13bExrZmtpUTRzb1RTRzBJbGRXdkl4bDdrN2RWTFRWb1c1VkJpRVI0MnlTOUtWRWc3eGY5a1RpSDR1XzZMWm1GOEU2QUh0X0Q3U3BIUWJIUHNnZ0JFS1pVRk1ZbllKLWVVdWh1TmNwTTd2WlFPZFhLQ1JBcHlpMjFROG9WclBEZUVJcE1lTC1lNnl4TF9mcFFrcWhBN1YxOEI1UzNOUWZkTkR2V0swMEZvTEJiNTBuaWk5R01KcVNBbFNRTDYteEtKLXhLbGJHbXZHd2dvc0dQb0JCT0FSRzNGZEhTa3JfWVQ0XzJDZmRxd3NMUm4tQ3dTQkxCU3pKbzVQVTJVRGRyRjg4YWZLQUlUMnpMWjk0aWtPNjBVRV83UjNHUWtzRXBUSDlxTll0eGhz?oc=5)
-
-2026-11-30 <span class="news-indication-tag">風濕</span> <span class="news-indication-tag">嘴破</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMitANBVV95cUxNTmhzc0xJU3lzRWE0RDdvX1NrZzVHcnVfYUpSOGtEVDFHSk1QckYwcHowdV9TNkVqenphcWxVTVQ2dnV6MloxQUw0b3NVd05zdWhqYmhiRDdjRkhqbFBYSHV6VVVoVlNKUTd3dTZOVWh4TWxMdlloUVpEQjRUWHhJRmdjak5rYTBxLS13bExrZmtpUTRzb1RTRzBJbGRXdkl4bDdrN2RWTFRWb1c1VkJpRVI0MnlTOUtWRWc3eGY5a1RpSDR1XzZMWm1GOEU2QUh0X0Q3U3BIUWJIUHNnZ0JFS1pVRk1ZbllKLWVVdWh1TmNwTTd2WlFPZFhLQ1JBcHlpMjFROG9WclBEZUVJcE1lTC1lNnl4TF9mcFFrcWhBN1YxOEI1UzNOUWZkTkR2V0swMEZvTEJiNTBuaWk5R01KcVNBbFNRTDYteEtKLXhLbGJHbXZHd2dvc0dQb0JCT0FSRzNGZEhTa3JfWVQ0XzJDZmRxd3NMUm4tQ3dTQkxCU3pKbzVQVTJVRGRyRjg4YWZLQUlUMnpMWjk0aWtPNjBVRV83UjNHUWtzRXBUSDlxTll0eGhz?oc=5)
 
 ---
 

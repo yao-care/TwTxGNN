@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acitretin 的相關健康新聞報導。原適應症：嚴重性牛皮癬、皮膚角化症。預測適應症 4 個。"
 permalink: /news/acitretin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Acitretin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Acitretin 有什麼相關新聞？">
-<strong>Acitretin</strong> 目前有 <strong>50 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Acitretin</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/acitretin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（50 則）
+## 相關新聞（49 則）
 
 ### [乾癬只是皮膚病？醫揭：1/3病友恐併關節炎　乾癬生物製劑治療精準助攻](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
 
@@ -526,16 +526,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [Rti 中央廣播電臺](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wQVJPRm5OdG1USTJiWFI1b1haMDQxQWZ2bkNpUUo0elROcGtaMHlxalo3ZmJ5R1gxY2t1RFhoNHdpTVZPM0dHOHZ1d2c0cDlNdzVCTG5RaE0?oc=5)
-
----
-
-### [12/1起健保擴大7疾病用藥給付！僵直性脊椎炎放寬門檻、乾癬取消半年換藥限制 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMF8yZnFoZkVrZDVFRElqbHRBbXRzWmRqNUgycnZfNE10Smh4dE9VWlVVVjNQb3Atd3UwYlc3UllZbEhoX0ZDTnFvZHBuLW1OWHAw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">乾癬</span> <span class="news-indication-tag">僵直性脊椎炎</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMF8yZnFoZkVrZDVFRElqbHRBbXRzWmRqNUgycnZfNE10Smh4dE9VWlVVVjNQb3Atd3UwYlc3UllZbEhoX0ZDTnFvZHBuLW1OWHAw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "travoprost 的相關健康新聞報導。原適應症：降低隅角開放性青光眼、慢性隅角閉鎖性青光眼且曾施行週邊虹膜切開術之病人或高眼壓患者之眼壓。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="travoprost 有什麼相關新聞？">
-<strong>travoprost</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>travoprost</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [抗癌老藥臨床突破 罕病血管疾病患者出血與貧血獲改善 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOZlFUbmhXUVhxMm1oWmh3dlhYTl9qS0tmRGJ5R0pQTzlkUnFRYXpwdkRYclBiT1N4NTRhRlJ0NjdJNFE4dlh4U3hmMDQ5RlBlM01kT1hVeGltVS1RdU9laFV4NmRPQjJROVdMcWpMLThyZi02cEh5X3U1REpObUNMWUhWQkZjNVNjdG53UDhuNlUzdU9OeW5hWFpFU0ZkbTRzeHh5MHA0ZXNQeDExMEZOSXh4T0xhUVBsbXdadXRZbzcxYzJFQVVnRE43alFxT2J6bGlUNl9NUDV2UFhzdUx4cXU1Zy1aeUVlTEhCUG9rQlVDOUxyUGVBOG5SS0JFU1BzazZpWlE0UlZmeEhORVRraVBGTGZoaVlUcHBmdk5wLW5OdHA0a2hjQUczMWxSZkZPR1ZUNTI1S09weEJwT0VBX0xFM001VTUwRHRucGFWc3IwLW5qOHRua3N2OUxJR0dYWmdZMGRjOTY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOZlFUbmhXUVhxMm1oWmh3dlhYTl9qS0tmRGJ5R0pQTzlkUnFRYXpwdkRYclBiT1N4NTRhRlJ0NjdJNFE4dlh4U3hmMDQ5RlBlM01kT1hVeGltVS1RdU9laFV4NmRPQjJROVdMcWpMLThyZi02cEh5X3U1REpObUNMWUhWQkZjNVNjdG53UDhuNlUzdU9OeW5hWFpFU0ZkbTRzeHh5MHA0ZXNQeDExMEZOSXh4T0xhUVBsbXdadXRZbzcxYzJFQVVnRE43alFxT2J6bGlUNl9NUDV2UFhzdUx4cXU1Zy1aeUVlTEhCUG9rQlVDOUxyUGVBOG5SS0JFU1BzazZpWlE0UlZmeEhORVRraVBGTGZoaVlUcHBmdk5wLW5OdHA0a2hjQUczMWxSZkZPR1ZUNTI1S09weEJwT0VBX0xFM001VTUwRHRucGFWc3IwLW5qOHRua3N2OUxJR0dYWmdZMGRjOTY?oc=5)
+
+---
 
 ### [關燈滑手機恐誘發青光眼！56歲婦眼壓飆破60險失明](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TZ3BndE92NWtsSFo2U1VrU0p5bFZHZWhWWVd0ZDhnbmp1TXBqSmt3Um9ld1IxbExPay1tLWpnQzcxX3pwdnBQSy11OGo4STY0NEcw?oc=5)
 

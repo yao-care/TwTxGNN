@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Naphazoline 有什麼相關新聞？">
-<strong>Naphazoline</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Naphazoline</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/naphazoline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（19 則）
 
 ### [健康醫療網／董至成搶救掉髮找上機器人植髮幫忙| 專欄](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
 
@@ -232,16 +232,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Da1FtTF84ZERvLThYSE9jelkxdzJ3QlFWemdib016OVhyWGlXUXRKNjhybENTVVUyRHQ0LW1oNVY5djRXbVUtZmNlaTlFQQ?oc=5)
-
----
-
-### [9 成女性為掉髮所擾、一半擔心看起來變老：近 200 位女性的髮量心事，掉髮常從最忙的那段日子開始](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IYUlfdTQ2anpyRGRLVWlYM21aX1BfU3F5NGVfbWlmZklGY2RHOGRVZHNXQzhONUVFZG9iYkxyc2RRYkRMZ0p1eTdVZkJWZ9IBTkFVX3lxTE9LczhoeHNxcmZERFltVHhXWjZFa1dHbEc4TzIwSTNGWThsNmtuaW0weTU1Y2FnUHY2QjVyUVZ0VlBMRzdUem9MRHhtZENGQQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [女人迷Womany](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IYUlfdTQ2anpyRGRLVWlYM21aX1BfU3F5NGVfbWlmZklGY2RHOGRVZHNXQzhONUVFZG9iYkxyc2RRYkRMZ0p1eTdVZkJWZ9IBTkFVX3lxTE9LczhoeHNxcmZERFltVHhXWjZFa1dHbEc4TzIwSTNGWThsNmtuaW0weTU1Y2FnUHY2QjVyUVZ0VlBMRzdUem9MRHhtZENGQQ?oc=5)
 
 ---
 

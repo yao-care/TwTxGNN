@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cytarabine 的相關健康新聞報導。原適應症：急性顆粒白血病及其他急性白血病（衛署藥輸字第001879號）；抗腫瘤劑（衛署藥輸字第025603號、...。預測適應症 9 個。"
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cytarabine 相關新聞
@@ -43,6 +43,86 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [76歲邵音音白血球超標疑患血癌 豁達面對生死 (16:19) - 20261230 - 明報 Our Lifestyle](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPNnI0MUY2eU02aTR4cFcyMUhyQTd2M3ktclhRNVFWUGdXdEVzUzNXcXJOVFJNZ3FaQWRHdnZMWjJKVlhMOXRVdjFEdFdQZjVpSUctOWU2S04wSkptSUhSd2tpbjRrUU53Vl9GUkctdDZiaFZ2aURKNGVlZjdwaVZXRDQ4OXBCaG00alQzWnB0R3RCTDB4Tkh0TFNiazVib0otQWt0eHdXYjJZVGVkalAtVW50X0lLUF9kbGJvYVo5eV9ZVGYtdVU5UWI4R2xYQzcyb1dVanFpU3hYMHJ2S2g1WnUxOU9JTTllX0ttcjE3Q3VIVnB2a2o1ODkyeHVFMDdsVldyQndGbG94Z3pfQzZxdjR5bFg2elJUU2JDN0hTM2R4M3dpbVRtT1IzQk1KZmlVdS1MUVVySDJTUFJRbWg4MUVpZHY1OVVCeWtYRU81eGNvLUFObHliQzNFRQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [明報 Our Lifestyle](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPNnI0MUY2eU02aTR4cFcyMUhyQTd2M3ktclhRNVFWUGdXdEVzUzNXcXJOVFJNZ3FaQWRHdnZMWjJKVlhMOXRVdjFEdFdQZjVpSUctOWU2S04wSkptSUhSd2tpbjRrUU53Vl9GUkctdDZiaFZ2aURKNGVlZjdwaVZXRDQ4OXBCaG00alQzWnB0R3RCTDB4Tkh0TFNiazVib0otQWt0eHdXYjJZVGVkalAtVW50X0lLUF9kbGJvYVo5eV9ZVGYtdVU5UWI4R2xYQzcyb1dVanFpU3hYMHJ2S2g1WnUxOU9JTTllX0ttcjE3Q3VIVnB2a2o1ODkyeHVFMDdsVldyQndGbG94Z3pfQzZxdjR5bFg2elJUU2JDN0hTM2R4M3dpbVRtT1IzQk1KZmlVdS1MUVVySDJTUFJRbWg4MUVpZHY1OVVCeWtYRU81eGNvLUFObHliQzNFRQ?oc=5)
+
+---
+
+### [76歲邵音音患血癌 驗血指數「1狀況」不樂觀 揭17大常見症狀 頭痛亦屬警號](https://news.google.com/rss/articles/CBMizwNBVV95cUxPX25mekxQS0hzWjM0aHc1RldOMmIwazJxQjNudmt2ek1Cc1hFTGVjTHNIbkhBZ29mc0p4clhvdVpJSjZVNFpuOU9BSWh4TC13cFhMTTczcGRfV0pkNmZobkR4SGthS3g4TzNSb0lBNGY1andXN0w2dlVkMG5yelVteFJTdkp0N3hMSmg4Z2xjd3NKSmxpWE9GOF9rWS1ILW1CbWt1MEJ2bDhVM3hhUDJEWEw5SU9mU2ZhWkJfUmFNZzdYTUhqeUlCRG5ILWFLYXhTdHNwSGVnSWxCSmJLaVRpR1AwVWtMQ1g4RjJPUzZjMkxuelNmamZjaWhzR3dXMEJCbTNtZmUzNkZkTXhYOEpmeEphTl9iSXNvYWFfSk8yNjAtYVZzb2Y0TVJlRnpGVGZsb1lCZHdha0w0cXJGdmVMUS0xd0dZYWxzTDZybVJId2FVYXptRmxZMG13d2ZXVnhaRWV6WVdEcnFtbWxwSWpNcE5tNVFhLTJPNFR6bkI3cGtsbGdZVVJSRjlwdDlNdnRnakdhaVhvWnk4UTZXV2h1bFJUSVgyYjVkUHRCTmNRclpwdkZZLUlReFlkMXJNLWxyZkZQRGpCR1pkQzlBSEo00gGSAUFVX3lxTE1Ta0xWYUN6S3RVNXowRjh3Q2MyOURrbUxjNWc1dWxLQTRWREk4ZFZBUUlDaXFfMktUVGFKOEZacjgweWJYdWZoUnFlM2lNd25IQ3hGUTBVQkhlazlCUEU4ZDJOalVGLW1zX2xqWUlWalFYUTl3MFg3OGd1ZFdmeDdaMXNSbHY5RmF6ZWQtNGlxdTdR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMizwNBVV95cUxPX25mekxQS0hzWjM0aHc1RldOMmIwazJxQjNudmt2ek1Cc1hFTGVjTHNIbkhBZ29mc0p4clhvdVpJSjZVNFpuOU9BSWh4TC13cFhMTTczcGRfV0pkNmZobkR4SGthS3g4TzNSb0lBNGY1andXN0w2dlVkMG5yelVteFJTdkp0N3hMSmg4Z2xjd3NKSmxpWE9GOF9rWS1ILW1CbWt1MEJ2bDhVM3hhUDJEWEw5SU9mU2ZhWkJfUmFNZzdYTUhqeUlCRG5ILWFLYXhTdHNwSGVnSWxCSmJLaVRpR1AwVWtMQ1g4RjJPUzZjMkxuelNmamZjaWhzR3dXMEJCbTNtZmUzNkZkTXhYOEpmeEphTl9iSXNvYWFfSk8yNjAtYVZzb2Y0TVJlRnpGVGZsb1lCZHdha0w0cXJGdmVMUS0xd0dZYWxzTDZybVJId2FVYXptRmxZMG13d2ZXVnhaRWV6WVdEcnFtbWxwSWpNcE5tNVFhLTJPNFR6bkI3cGtsbGdZVVJSRjlwdDlNdnRnakdhaVhvWnk4UTZXV2h1bFJUSVgyYjVkUHRCTmNRclpwdkZZLUlReFlkMXJNLWxyZkZQRGpCR1pkQzlBSEo00gGSAUFVX3lxTE1Ta0xWYUN6S3RVNXowRjh3Q2MyOURrbUxjNWc1dWxLQTRWREk4ZFZBUUlDaXFfMktUVGFKOEZacjgweWJYdWZoUnFlM2lNd25IQ3hGUTBVQkhlazlCUEU4ZDJOalVGLW1zX2xqWUlWalFYUTl3MFg3OGd1ZFdmeDdaMXNSbHY5RmF6ZWQtNGlxdTdR?oc=5)
+
+---
+
+### [邵音音疑患血癌！留意血癌常見徵狀 持續疲倦、臉色蒼白都關事](https://news.google.com/rss/articles/CBMinwNBVV95cUxQTnVjX0lGcHNpbEJSNURkTlBCQVpZcUJ2ckFvcDY5Yl84bzdxTWU1ZXI2MDhTZGdteFRtV2dSeTlWM3RmVVhVc3BESE5ERXNQV3FYdUJ6M1BkMkFDeEctMjhPZnRhRlFGWF9WRTV0OUNlSTI5TlQtcWhBYzcwM3ZIdDRoaXl4Sml6TFZLSUFWeTJyYzlyTlYwekdoaTlDQmc2ZzFCcklsOHBzbzJJYUhYRmxpd25HVExRenllWFd0WlBxclowSWVHMUg2ZjZsdDFwM3NvcHcwUFE4ZDhKZTM2TjVsNnJvSzdiNEZMUE1Tdm9DaTNUNDdGMkwtZ21mOTZYOWQtQUxOOERrYnl5Y293MzZVeFNhZUZoeU1mc0RNXzQ5UUJ2NVVlUktaQWtsTTZjTnpBV2hCSmZEM1c4ZzlrRTlTV3dCUFZtTXJoekRqclZzZmc0X3NHWGI4UVA2WFlfbEtPcEVoN3RvTnRTeldBOE5iTU45dzdQWkl4WmJqOG1CNHo1ZXY4SWhoa05LanJNU1ByNGVOcjdfT19LbGZn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [香港01](https://news.google.com/rss/articles/CBMinwNBVV95cUxQTnVjX0lGcHNpbEJSNURkTlBCQVpZcUJ2ckFvcDY5Yl84bzdxTWU1ZXI2MDhTZGdteFRtV2dSeTlWM3RmVVhVc3BESE5ERXNQV3FYdUJ6M1BkMkFDeEctMjhPZnRhRlFGWF9WRTV0OUNlSTI5TlQtcWhBYzcwM3ZIdDRoaXl4Sml6TFZLSUFWeTJyYzlyTlYwekdoaTlDQmc2ZzFCcklsOHBzbzJJYUhYRmxpd25HVExRenllWFd0WlBxclowSWVHMUg2ZjZsdDFwM3NvcHcwUFE4ZDhKZTM2TjVsNnJvSzdiNEZMUE1Tdm9DaTNUNDdGMkwtZ21mOTZYOWQtQUxOOERrYnl5Y293MzZVeFNhZUZoeU1mc0RNXzQ5UUJ2NVVlUktaQWtsTTZjTnpBV2hCSmZEM1c4ZzlrRTlTV3dCUFZtTXJoekRqclZzZmc0X3NHWGI4UVA2WFlfbEtPcEVoN3RvTnRTeldBOE5iTU45dzdQWkl4WmJqOG1CNHo1ZXY4SWhoa05LanJNU1ByNGVOcjdfT19LbGZn?oc=5)
+
+---
+
+### [邵音音公開患血癌 交代離世後毋須對外通知 不必安排拜祭](https://news.google.com/rss/articles/CBMiigRBVV95cUxPc2w1VlNVdHRRRVVhME52eTZOZVV2TzdLMkoyM3AwY01YeHJJZWpCVUV1UHRfTHZEOUVPbWoxWC1pTUplQWlvb0dkN2hRRjdWSlBiZldtN01hLWRGeG1XamxRVWpkVHhzUWI3TkQtZXlBNjZmUWE1VDBTX0NNU2U2cURGS0YtdlI3YWJSSXRpV2UyNVg1dEJ3Wi1weUZJUm53RHhCRWMzUGVhNm4tRkctS2pVdTlCMG1SRUpqdzQ2S09jX3VjanJOakJWUmN2SndjaVJRQUpvRGJvRkwyYUxwd2hYalJQSUlTYUNXbnpqNXhUanFXZ1FpX3lGUWxjcHpUZWExMEpvbkp2MDlpMkM2QzZZV1Z3elRoY18tNmJNbEN1cExaZ3ZENzVTSjVMb2g1bVdZdFd3OTBmWW5VSlM4T293NW5DdERndDNPTjFnUXVkLUxuVnVodGQ3Qi00OFQtbVJuSS1XTzdiU1M1a1BndjQyUUJKSHFVOV9HTlFud1RGRDFha3A5Z2xqVk9BempVOFczY1YtNXFIV3FmZ1MyTEllOXdnbGFTXzg0Y3o4UjNBQlZBZlNoRnZvWnBNN2xfSF9WTEFoUzM1TmpYWnZYQ19kRldhSlZUT2RyNjlaNWNBX1VMVXBYWTBuXzB0QzJHdmRQRDFmYnU4WkFnbEg4eUx4eUlaUlYxTlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [堅料網](https://news.google.com/rss/articles/CBMiigRBVV95cUxPc2w1VlNVdHRRRVVhME52eTZOZVV2TzdLMkoyM3AwY01YeHJJZWpCVUV1UHRfTHZEOUVPbWoxWC1pTUplQWlvb0dkN2hRRjdWSlBiZldtN01hLWRGeG1XamxRVWpkVHhzUWI3TkQtZXlBNjZmUWE1VDBTX0NNU2U2cURGS0YtdlI3YWJSSXRpV2UyNVg1dEJ3Wi1weUZJUm53RHhCRWMzUGVhNm4tRkctS2pVdTlCMG1SRUpqdzQ2S09jX3VjanJOakJWUmN2SndjaVJRQUpvRGJvRkwyYUxwd2hYalJQSUlTYUNXbnpqNXhUanFXZ1FpX3lGUWxjcHpUZWExMEpvbkp2MDlpMkM2QzZZV1Z3elRoY18tNmJNbEN1cExaZ3ZENzVTSjVMb2g1bVdZdFd3OTBmWW5VSlM4T293NW5DdERndDNPTjFnUXVkLUxuVnVodGQ3Qi00OFQtbVJuSS1XTzdiU1M1a1BndjQyUUJKSHFVOV9HTlFud1RGRDFha3A5Z2xqVk9BempVOFczY1YtNXFIV3FmZ1MyTEllOXdnbGFTXzg0Y3o4UjNBQlZBZlNoRnZvWnBNN2xfSF9WTEFoUzM1TmpYWnZYQ19kRldhSlZUT2RyNjlaNWNBX1VMVXBYWTBuXzB0QzJHdmRQRDFmYnU4WkFnbEg4eUx4eUlaUlYxTlE?oc=5)
+
+---
+
+### [傳奇女星驚傳健康亮紅燈！自爆罹患血癌　看淡生死立妥遺囑安排好後事](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JdWFDY3pCa2pRU3ZwZ3BoUU9HYkMxT1I5cmFOcDIxQmN0SUFYOUZyenZUTldzR0JXWkhsNWtPZ3gzbG05Wkp5ZGFWUld4dk1JaTk3YzdMc3pHTDR5YmpN0gFfQVVfeXFMTUl1YUNjekJralFTdnBncGhRT0diQzFPUjlyYU5wMjFCY3RJQVg5RnJ6dlROV3NHQldaSGw1a09neDNsbTlaSnlkYVZSV3h2TUlpOTdjN0xzekdMNHliak0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [噓！星聞](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JdWFDY3pCa2pRU3ZwZ3BoUU9HYkMxT1I5cmFOcDIxQmN0SUFYOUZyenZUTldzR0JXWkhsNWtPZ3gzbG05Wkp5ZGFWUld4dk1JaTk3YzdMc3pHTDR5YmpN0gFfQVVfeXFMTUl1YUNjekJralFTdnBncGhRT0diQzFPUjlyYU5wMjFCY3RJQVg5RnJ6dlROV3NHQldaSGw1a09neDNsbTlaSnlkYVZSV3h2TUlpOTdjN0xzekdMNHliak0?oc=5)
+
+---
+
+### [血小板飆破500！76歲資深女星驚罹血癌「早已立遺囑」：走了不用拜我](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UV1R0Y2pRRjEzdlRRbTJ6TUxtbmY2WHBjMW5NNFctOUtfbnFWaUNLaFctdEllU29MaDcwNE5xR0pDNlVldTZFOEZ30gFfQVVfeXFMTlhnYVBRcTNoQm9FVk1pSTJVYjdVY0NfeXc2a1ZKSWdrcGRUb3UzckJKUFJfaVJlSXh4cVJnc21PR2MzaXRzOTdNRUp3NkNfUFVBY1d1MDk1VjVuV2xMYlU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UV1R0Y2pRRjEzdlRRbTJ6TUxtbmY2WHBjMW5NNFctOUtfbnFWaUNLaFctdEllU29MaDcwNE5xR0pDNlVldTZFOEZ30gFfQVVfeXFMTlhnYVBRcTNoQm9FVk1pSTJVYjdVY0NfeXc2a1ZKSWdrcGRUb3UzckJKUFJfaVJlSXh4cVJnc21PR2MzaXRzOTdNRUp3NkNfUFVBY1d1MDk1VjVuV2xMYlU?oc=5)
+
+---
+
+### [76歲港星邵音音爆罹血癌 寫好遺囑交代子女不用拜祭](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tckp1OTRpRktVRnU4Q2hnVUJsNXpFVm03SFg0YzV2S3RUb1YtRkFUQWVudUlFX1NDakpnSHl2QjlDR28xNUFRd0tBQU1lY3g2REdvVnpMR1JtU3dE0gFiQVVfeXFMUDVpMmJZRzV3U3o5czc5N29CUDBZY0JYOXR1SHJNSXNwa1pnYXRFdkRxNmRCQ2R2bk5jYmtITVV0R2h2MXZDcDIzdHRGSy14Ni1weDVMWWZCRkRzLS1nRjczRFE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tckp1OTRpRktVRnU4Q2hnVUJsNXpFVm03SFg0YzV2S3RUb1YtRkFUQWVudUlFX1NDakpnSHl2QjlDR28xNUFRd0tBQU1lY3g2REdvVnpMR1JtU3dE0gFiQVVfeXFMUDVpMmJZRzV3U3o5czc5N29CUDBZY0JYOXR1SHJNSXNwa1pnYXRFdkRxNmRCQ2R2bk5jYmtITVV0R2h2MXZDcDIzdHRGSy14Ni1weDVMWWZCRkRzLS1nRjczRFE?oc=5)
+
+---
+
+### [印度批准學名藥 Ibrutinib 上市 助血癌病友取得標靶治療 - LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxPUTM2NTZ2T2ZlY2NlcVN5LU1BUnNQQ3VyMHJaRnV6WHZwdXFsWE84Y091aUhsU3ItOEdoM1FHSXdTQlpQZThQZl92eWJ1cVJIYTQzbkpldkZ3aGY4UklEOXpKLS1RbXNFV2dXNkE0Q0M1T2lWZDdMMnE0UmFnT3JjV05oYUlTWTdnb1NkeFJnVlBNYTBNZ2g4cXlaMVdfUHNTaW1xQ0dsS3lQclpFSFU4Qkt4WVlScnJEM3lmNUxfUUFrNWFac0E3ZE5tcFpGZGNZNjR6UVRPSlBRRDJqY3dzMzhHQlFEek0zQkUxYi1IakllT2hZMzRjSUtJVUt6SGxUN0tORzcwMUFJR09pSEdWY1hCVzQ3SWFJMUsyUnBpbWc0MkhDaWZBSC1TMVA5cDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMirwJBVV95cUxPUTM2NTZ2T2ZlY2NlcVN5LU1BUnNQQ3VyMHJaRnV6WHZwdXFsWE84Y091aUhsU3ItOEdoM1FHSXdTQlpQZThQZl92eWJ1cVJIYTQzbkpldkZ3aGY4UklEOXpKLS1RbXNFV2dXNkE0Q0M1T2lWZDdMMnE0UmFnT3JjV05oYUlTWTdnb1NkeFJnVlBNYTBNZ2g4cXlaMVdfUHNTaW1xQ0dsS3lQclpFSFU4Qkt4WVlScnJEM3lmNUxfUUFrNWFac0E3ZE5tcFpGZGNZNjR6UVRPSlBRRDJqY3dzMzhHQlFEek0zQkUxYi1IakllT2hZMzRjSUtJVUt6SGxUN0tORzcwMUFJR09pSEdWY1hCVzQ3SWFJMUsyUnBpbWc0MkhDaWZBSC1TMVA5cDA?oc=5)
+
+---
 
 ### [百病纏身再疑患血癌 邵音音：為何要受這些苦？](https://news.google.com/rss/articles/CBMiywJBVV95cUxPbVdiN05HeHRDaU9TRVVNdnZXVmJCSE43VDc0ZjNtdVUxOWtZNFVZRlBKdWQwV05LR3k2cUp1Zm9lRGRpNDk3REsyRm5qMWtxSHBoV0kyWEJMd3ZpUi1TQWNzazZjRG1IQTZPQ0wtX3J4STJjajZuU2w5VHctYzc0RDZobjcxU0RlR3J2ZFZKU1R3QTBCRlFRb1hoTmhZNjk0MVBLLWtKYzZvZmtyeUpTVmdpalVYT0Q5RDFIeF94UHROZmNUb252cGxYN0ZoV3BQSkdxSDlqVnZRUTJvWWU3SXpFOXlGMTZKejlUdkF3TTZjakk3Yjl3N1Z0MFlBaUNKTmFkNlBKMGV2c0pQZWtCV3F3MXhQcWo3WnJnN0lWQV85eXl5Qi1DNEZiRnN4cUZ1X1l2Vjd6LVBRMTZBTlZSNXY2cVdpeG9iQVMw?oc=5)
 
@@ -461,86 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVFFEdnF4VmJwRFVKdkg0Yld5WHJLT2VCeVpMZkJaclY0cXFpbTV5d2Y4bzVodkNNTGUxZmJLOHBXY0xxem0wb3BaX01XcUI0aUd4V3ZNa21ON05NcVFWT0FOZWp2X2lYMjBfSm1aaGF2YjE0cllr?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE85SHN2MXBHa0FFLVVjemtTOHE5UXRONmFERjlNeU9KSnUzVUV6WkhvenNwaThZNl8ySjdTbDRSZzZMWDlkZmVteHo5d0lMOHNCdVk1eERLS2dxcU1UcmxXaWMySnRPM2tPbE9KVm0xRlFvYXFqLXRheg?oc=5)
-
----
-
-### [吉利德獲美批新血癌療法後上漲](https://news.google.com/rss/articles/CBMid0FVX3lxTFBaREktNkZiTVFpYUZMZWRkOUJtZThMa25ZYWRmdm5QRVZuMEdnNW53bDRadlRkR1dvQnlFZGEyT3ZYT0hEX1owM3J1ZFNvNWo3ZmJ3Y0E2bjl5c1RNZzlaaDhuazZaZmY1aXc5VDZDbFdkTXRwdXNJ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBaREktNkZiTVFpYUZMZWRkOUJtZThMa25ZYWRmdm5QRVZuMEdnNW53bDRadlRkR1dvQnlFZGEyT3ZYT0hEX1owM3J1ZFNvNWo3ZmJ3Y0E2bjl5c1RNZzlaaDhuazZaZmY1aXc5VDZDbFdkTXRwdXNJ?oc=5)
-
----
-
-### [死因曝光！「江澤民逝世」享耆壽96歲　因白血病併多臟器功能衰竭](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oLWlsempTVV9xaTYtYVFaRUsyVU5WWWgzanFDck12YzNMb2oxZmdNS2tPaFZJekI0d2pjWnBSNWtNUmVyRDIwU9IBTEFVX3lxTE5FMzlNZWJyeUpYTXhjdmo3UDhvbGJOMXFpV3V3SUxrNGlwQTNHZ3hjU2I4c1VmM0xFRThyRkZBdUVvWHphWDdDZ2ZIbUs?oc=5)
-
-2026-12-22 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oLWlsempTVV9xaTYtYVFaRUsyVU5WWWgzanFDck12YzNMb2oxZmdNS2tPaFZJekI0d2pjWnBSNWtNUmVyRDIwU9IBTEFVX3lxTE5FMzlNZWJyeUpYTXhjdmo3UDhvbGJOMXFpV3V3SUxrNGlwQTNHZ3hjU2I4c1VmM0xFRThyRkZBdUVvWHphWDdDZ2ZIbUs?oc=5)
-
----
-
-### [12月22日 Genet新聞: 【基亞、金萬林-創、浩泰、漢達、台微醫、合一法說】、【仁新*】LBS-007急性白血病之1/2期臨床試驗設計變更獲TFDA核准新增一治療組以助探索劑量與療程、【仲恩生醫】初次上市前現增發行新股暨暫定承銷價每股158.6元、【永昕】Q3單季毛利轉正](https://news.google.com/rss/articles/CBMib0FVX3lxTE14bkhGNERxNVJMLWNtV3pmWUxaekVLZ3NpOHF0OVc2cjA1YlBFemo0cGNha0JGSjI3djJDRFpibXVJS0ZpSV9lT2VDU1I1RmtVTl9wZ0ttNHdVUU9OOFlhemdqSUhyNGF1YmUxbGtxVQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [生技投資第一站-Genet觀點](https://news.google.com/rss/articles/CBMib0FVX3lxTE14bkhGNERxNVJMLWNtV3pmWUxaekVLZ3NpOHF0OVc2cjA1YlBFemo0cGNha0JGSjI3djJDRFpibXVJS0ZpSV9lT2VDU1I1RmtVTl9wZ0ttNHdVUU9OOFlhemdqSUhyNGF1YmUxbGtxVQ?oc=5)
-
----
-
-### [興櫃：仁新*(6696)急性白血病LBS-007一/二期臨床試驗設計變更，獲食藥署核准](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEJYdkhxRUpDX3RwT2RDSjJSdUt4MWRuMVpmWHdZSzRiZVdGZWJsYTFKakRpb3ZPR1h3NVRJMGpQQUdMQ0dVbkZFallKNGgzYkhoU19ETzdkbmwzWTVyNnRzb1hKUEdGenZRWjJHWklaZkluWGlTZm8zUjh3LW5PTzZNWWdLX3RX?oc=5)
-
-2026-12-21 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEJYdkhxRUpDX3RwT2RDSjJSdUt4MWRuMVpmWHdZSzRiZVdGZWJsYTFKakRpb3ZPR1h3NVRJMGpQQUdMQ0dVbkZFallKNGgzYkhoU19ETzdkbmwzWTVyNnRzb1hKUEdGenZRWjJHWklaZkluWGlTZm8zUjh3LW5PTzZNWWdLX3RX?oc=5)
-
----
-
-### [仁新(6696)LBS-007急性白血病一/二期臨床試驗設計變更案，獲TFDA核准執行](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yS3lickVIRUN3VmFyOVhkTHF5OUY2TjBqbkNZVVFGWHdUNW1zdXkxcWxLVkppS3hETURkTTN6MFd2UnctMlJvZnk5ZEZzVGYxQ0ZpVkx1WGQ5VUVTbENUYmZwbElNMWM?oc=5)
-
-2026-12-21 <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「白血病」→ 原適應症</span>
-
-來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yS3lickVIRUN3VmFyOVhkTHF5OUY2TjBqbkNZVVFGWHdUNW1zdXkxcWxLVkppS3hETURkTTN6MFd2UnctMlJvZnk5ZEZzVGYxQ0ZpVkx1WGQ5VUVTbENUYmZwbElNMWM?oc=5)
-
----
-
-### [Ipsen 取得 Corellia 臨床前血癌 ADC 授權，交易總額上看 8.8 億美元 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XSmhLdnprZkJsejJDTHEyTkZEa0wxb3ZNUWtPQUJIaDJPRF82YXQ5cEprRUVodndNbWRFTzBHcUJ4ZE5IZDU0bUQ5dkxneU9MUEZXakNSXzR4U1NadHBESlJsYUlqeThrZXVSUUY3V1NrdVY2bFJmLWZn?oc=5)
-
-2026-12-21 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XSmhLdnprZkJsejJDTHEyTkZEa0wxb3ZNUWtPQUJIaDJPRF82YXQ5cEprRUVodndNbWRFTzBHcUJ4ZE5IZDU0bUQ5dkxneU9MUEZXakNSXzR4U1NadHBESlJsYUlqeThrZXVSUUY3V1NrdVY2bFJmLWZn?oc=5)
-
----
-
-### [《留下來做什麼》Jinseong罹血癌又長聲帶息肉為唱歌延後手術| STARNEWS](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU1lYZk1lcXJrQ0k0NThPSk5nbW9FajV2VXJiNG9EcW9CZUVWdGF1eHNnVmdmX2xCTVdQcXRwRTFWWFQ4VlpaMjdkUEJwLWhmVkl3aTYxaVdoNkU1allkOE0zRlZCeFR0Yi1PSVQxeG94cnJRd01MTUUzYXNtcmhoZ1hyRlUySzdVbThR?oc=5)
-
-2026-12-21 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">聲帶息肉</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [스타뉴스](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU1lYZk1lcXJrQ0k0NThPSk5nbW9FajV2VXJiNG9EcW9CZUVWdGF1eHNnVmdmX2xCTVdQcXRwRTFWWFQ4VlpaMjdkUEJwLWhmVkl3aTYxaVdoNkU1allkOE0zRlZCeFR0Yi1PSVQxeG94cnJRd01MTUUzYXNtcmhoZ1hyRlUySzdVbThR?oc=5)
-
----
-
-### [上個月還好好的，突然確診白血病！莫名瘀青、突然很累別輕忽...醫揭血癌4大類型與治療差異](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuaHhQNlBUZkt4ZTFFUmhkZnVlSWZoZUtGLTNGZXc5YmI4Tll5d2RLZ0hiZjNRY0p1SjJCSkFBZnFlRm9iR2paSUVwaGpabGNFYWs3a0pUbWVxd0tmR29adnRGd09JNGY2cnc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">白血病</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症；「白血病」→ 原適應症</span>
-
-來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuaHhQNlBUZkt4ZTFFUmhkZnVlSWZoZUtGLTNGZXc5YmI4Tll5d2RLZ0hiZjNRY0p1SjJCSkFBZnFlRm9iR2paSUVwaGpabGNFYWs3a0pUbWVxd0tmR29adnRGd09JNGY2cnc?oc=5)
 
 ---
 

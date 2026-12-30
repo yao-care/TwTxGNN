@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Benzylpenicillin 的相關健康新聞報導。原適應症：急慢性感染症（由葡萄球菌、鏈球菌、肺炎球菌、髓膜炎菌、放線菌、紡錘狀菌等引起的化膿性疾患）、髓膜炎、...。預測適應症 7 個。"
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Benzylpenicillin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Benzylpenicillin 有什麼相關新聞？">
-<strong>Benzylpenicillin</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Benzylpenicillin</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（18 則）
 
 ### [嘴破擦口內膏「黏得到處都是」！牙醫揭關鍵：最後要弄濕](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SOWg0bERZZFZXQ0ZHb0FsbTJjeWV3dE9EejQwMGxDMG5ZQUtsd1ZQZnAzQmU2eE14Z1N6U1p4MFp0NjBHN2NFZ3BQVDhNLTJh0gFPQVVfeXFMT09aMll0dnJBZlJVbWtvSzU3TXAyR1F5c2d1d0JhQUZNckpDTDZyMGoxS1pCMS1ucmhLdC1VNXdmTVY3S1ItbHh1bnhJT0IwQQ?oc=5)
 
@@ -220,26 +220,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMikANBVV95cUxPYkhVLXFkSGJ4c28tWE5laVZYMXNnTTZTaWk0T1V0dTd3WnF6TWx0UDdBTkxvQU5mVTBkZEp4WTB3TVpFY1k0VU1VeC1QdnJYTUUxSENZVTZSTXFlTy1YbEtGR1dmMlNTWWlqUXhqSFl0S08xYnlHMVpYb1h0REFZSFljLVhILUczWUN2WGtyV0twOEdPQ1JZM21RTncwMlJqWjl1NUl2b19BdTFWS1BrMGVfaDliVHJjZWttSGRIeXhBeHZCWFktQklXSFBGX2wwMVdGWXhYbU1KZUctYkczN0d2ZjFNZXUzQVlDZzFqUFRoTGh2T0Uwb2VBSE5qckZKMklvcDdndmd0QVRScEE4bF9zaVNpRlpGbFU1SVd2UGJXWUFreER1NXZuWDIyb0xHbjN5UW9DRnpxem1NYXVnRXJyb3VibWdmcF9Pd0ZhRUxmeDdxVjJfSEJzS2xoYUNXeDZsNEtkT2ZMbGNxbkQ0a0N5dzltTVZsbVZVUkJEU1h0eTc3OWdKMGFsWjZqS1Nz?oc=5) · [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3cVdLQTVScHNFcmJVYllEUHFaSjM3T0xUTWtoR2ItckY2ZnptQTVrOGJyUVN1OTh3NkRORVhJOHVfNDB3b2xSY2Z3Vi1OUXVlc2RJ?oc=5)
-
----
-
-### [嘴破、紅疹、關節痛是警訊！風濕免疫失調恐傷全身器官 醫籲及早揪病因](https://news.google.com/rss/articles/CBMitANBVV95cUxNTmhzc0xJU3lzRWE0RDdvX1NrZzVHcnVfYUpSOGtEVDFHSk1QckYwcHowdV9TNkVqenphcWxVTVQ2dnV6MloxQUw0b3NVd05zdWhqYmhiRDdjRkhqbFBYSHV6VVVoVlNKUTd3dTZOVWh4TWxMdlloUVpEQjRUWHhJRmdjak5rYTBxLS13bExrZmtpUTRzb1RTRzBJbGRXdkl4bDdrN2RWTFRWb1c1VkJpRVI0MnlTOUtWRWc3eGY5a1RpSDR1XzZMWm1GOEU2QUh0X0Q3U3BIUWJIUHNnZ0JFS1pVRk1ZbllKLWVVdWh1TmNwTTd2WlFPZFhLQ1JBcHlpMjFROG9WclBEZUVJcE1lTC1lNnl4TF9mcFFrcWhBN1YxOEI1UzNOUWZkTkR2V0swMEZvTEJiNTBuaWk5R01KcVNBbFNRTDYteEtKLXhLbGJHbXZHd2dvc0dQb0JCT0FSRzNGZEhTa3JfWVQ0XzJDZmRxd3NMUm4tQ3dTQkxCU3pKbzVQVTJVRGRyRjg4YWZLQUlUMnpMWjk0aWtPNjBVRV83UjNHUWtzRXBUSDlxTll0eGhz?oc=5)
-
-2026-11-30 <span class="news-indication-tag">風濕</span> <span class="news-indication-tag">嘴破</span>
-
-<span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMitANBVV95cUxNTmhzc0xJU3lzRWE0RDdvX1NrZzVHcnVfYUpSOGtEVDFHSk1QckYwcHowdV9TNkVqenphcWxVTVQ2dnV6MloxQUw0b3NVd05zdWhqYmhiRDdjRkhqbFBYSHV6VVVoVlNKUTd3dTZOVWh4TWxMdlloUVpEQjRUWHhJRmdjak5rYTBxLS13bExrZmtpUTRzb1RTRzBJbGRXdkl4bDdrN2RWTFRWb1c1VkJpRVI0MnlTOUtWRWc3eGY5a1RpSDR1XzZMWm1GOEU2QUh0X0Q3U3BIUWJIUHNnZ0JFS1pVRk1ZbllKLWVVdWh1TmNwTTd2WlFPZFhLQ1JBcHlpMjFROG9WclBEZUVJcE1lTC1lNnl4TF9mcFFrcWhBN1YxOEI1UzNOUWZkTkR2V0swMEZvTEJiNTBuaWk5R01KcVNBbFNRTDYteEtKLXhLbGJHbXZHd2dvc0dQb0JCT0FSRzNGZEhTa3JfWVQ0XzJDZmRxd3NMUm4tQ3dTQkxCU3pKbzVQVTJVRGRyRjg4YWZLQUlUMnpMWjk0aWtPNjBVRV83UjNHUWtzRXBUSDlxTll0eGhz?oc=5)
-
----
-
-### [嘴破、紅疹、關節痛是警訊！風濕免疫失調恐傷全身器官 醫籲及早揪病因 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SamNRU2NZSVZvQVpQaGN2VS1iVmo2SnJxcEZMbExaZDVuQ0l0bTNDYktIZE95UHZoX0ZHNEVKZlF0SDJwZERfS0hyMTB4QmxOa3VlNFBybUdKSkduR2dHcE1B?oc=5)
-
-2026-11-30 <span class="news-indication-tag">風濕</span> <span class="news-indication-tag">嘴破</span>
-
-<span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SamNRU2NZSVZvQVpQaGN2VS1iVmo2SnJxcEZMbExaZDVuQ0l0bTNDYktIZE95UHZoX0ZHNEVKZlF0SDJwZERfS0hyMTB4QmxOa3VlNFBybUdKSkduR2dHcE1B?oc=5)
 
 ---
 

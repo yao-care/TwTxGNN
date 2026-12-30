@@ -3,9 +3,9 @@ layout: default
 title: "腦血管疾病 (cerebrovascular disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腦血管疾病 (cerebrovascular disorder) 的相關健康新聞報導。5 則新聞、2 個相關藥物。"
+description: "腦血管疾病 (cerebrovascular disorder) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
 permalink: /news/cerebrovascular-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # 腦血管疾病 (cerebrovascular disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="腦血管疾病 (cerebrovascular disorder) 有什麼相關新聞？">
-<strong>腦血管疾病 (cerebrovascular disorder)</strong> 目前有 <strong>5 則</strong>相關新聞報導，2 個相關藥物。
+<strong>腦血管疾病 (cerebrovascular disorder)</strong> 目前有 <strong>4 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## 相關新聞（5 則）
+## 相關新聞（4 則）
 
 ### [低溫慎防心血管疾病 謹記「護心4招」抗寒保健康](https://www.mohw.gov.tw/cp-16-88895-1.html)
 
@@ -62,14 +62,6 @@ last_modified_at: 2026-12-25
 2026-12-01
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhOW1YM2V2Y1BRZVZsNzFEV1hkM3hTMXN2bDVna0l4Nlljc08tWGd0cFJKMDhhZ28xZHhjbDJnTWVITzRPNHM3ZkZKR182akwtT3l5THNPeUJDNXZlQW81aU9sVzk?oc=5)
-
----
-
-### [心腦血管疾病港死亡率18% 議員倡津貼市民到內地進行檢查](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR2FfUVdFemRubmVLb3U0TlhsNGstdnN3QTJqa2lwRFIwOG5uUmYxdktjR3Zra3ZNMUE0WGJvT0pIQ1dlLV9kR3hLdXJmOGwyQjBNQ1BFNjhIVUo3RVR1WTE3elRUenh0c21NcHVVOHZXT0JKTGpsZHhZM0VZRXNNQTVHT0JhQkhLcWNZ?oc=5)
-
-2026-11-30
-
-來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR2FfUVdFemRubmVLb3U0TlhsNGstdnN3QTJqa2lwRFIwOG5uUmYxdktjR3Zra3ZNMUE0WGJvT0pIQ1dlLV9kR3hLdXJmOGwyQjBNQ1BFNjhIVUo3RVR1WTE3elRUenh0c21NcHVVOHZXT0JKTGpsZHhZM0VZRXNNQTVHT0JhQkhLcWNZ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Bempedoic acid 的相關健康新聞報導。原適應症：１、適用於患有異合子家族性或非家族性之原發性高膽固醇血症、或混合型血脂異常的成人病人，作為飲食的輔助...。預測適應症 9 個。"
 permalink: /news/bempedoic_acid/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-30
 ---
 
 # Bempedoic acid 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Bempedoic acid 有什麼相關新聞？">
-<strong>Bempedoic acid</strong> 目前有 <strong>3 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Bempedoic acid</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/bempedoic-acid/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（3 則）
+## 相關新聞（4 則）
+
+### [抗癌老藥臨床突破 罕病血管疾病患者出血與貧血獲改善 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOZlFUbmhXUVhxMm1oWmh3dlhYTl9qS0tmRGJ5R0pQTzlkUnFRYXpwdkRYclBiT1N4NTRhRlJ0NjdJNFE4dlh4U3hmMDQ5RlBlM01kT1hVeGltVS1RdU9laFV4NmRPQjJROVdMcWpMLThyZi02cEh5X3U1REpObUNMWUhWQkZjNVNjdG53UDhuNlUzdU9OeW5hWFpFU0ZkbTRzeHh5MHA0ZXNQeDExMEZOSXh4T0xhUVBsbXdadXRZbzcxYzJFQVVnRE43alFxT2J6bGlUNl9NUDV2UFhzdUx4cXU1Zy1aeUVlTEhCUG9rQlVDOUxyUGVBOG5SS0JFU1BzazZpWlE0UlZmeEhORVRraVBGTGZoaVlUcHBmdk5wLW5OdHA0a2hjQUczMWxSZkZPR1ZUNTI1S09weEJwT0VBX0xFM001VTUwRHRucGFWc3IwLW5qOHRua3N2OUxJR0dYWmdZMGRjOTY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">血管疾病</span>
+
+<span class="news-basis">對應：「血管疾病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOZlFUbmhXUVhxMm1oWmh3dlhYTl9qS0tmRGJ5R0pQTzlkUnFRYXpwdkRYclBiT1N4NTRhRlJ0NjdJNFE4dlh4U3hmMDQ5RlBlM01kT1hVeGltVS1RdU9laFV4NmRPQjJROVdMcWpMLThyZi02cEh5X3U1REpObUNMWUhWQkZjNVNjdG53UDhuNlUzdU9OeW5hWFpFU0ZkbTRzeHh5MHA0ZXNQeDExMEZOSXh4T0xhUVBsbXdadXRZbzcxYzJFQVVnRE43alFxT2J6bGlUNl9NUDV2UFhzdUx4cXU1Zy1aeUVlTEhCUG9rQlVDOUxyUGVBOG5SS0JFU1BzazZpWlE0UlZmeEhORVRraVBGTGZoaVlUcHBmdk5wLW5OdHA0a2hjQUczMWxSZkZPR1ZUNTI1S09weEJwT0VBX0xFM001VTUwRHRucGFWc3IwLW5qOHRua3N2OUxJR0dYWmdZMGRjOTY?oc=5)
+
+---
 
 ### [PFAS︱60歲男患雙重癌症、女患甲狀腺亢進揭體內PFAS毒素嚴重超標元兇竟是家中常見物教6招排毒自救 - U Food](https://news.google.com/rss/articles/CBMivARBVV95cUxQeXhiQ2k1SFdNSTRWaDQ1Vnd4S3NZYUNLdmVwRWxoNkY0S2g4N1hRNTRpcTQzYmRmZ0Y5NGMxdTZrYXRZb2NNeC0zclZGVU5xRnJvc2E4RUctZXFkaWJxaG5VQzUtR1NTSDdqcm94TXZ5WTJFWGNWZ0UycFVBZmFMY3Bjd1BpY2dhNnhVX2RkYmM2TXk5M1dCVktrNDVzRWlnSmpNWVZ0S25PYnJmMDIyS2MxNmJjbHEzcEI2Nk5rWXBlT0trcFJxOE1NN1VfVFZXY0IzNHN2azVVSUlpU1hJTWQxaVg4Qjc1VVFLdzg3V0tkYm05aV9xQ1ZaZVgtSHBvVUlKaXg1dGs2Y21QRDZIZW53U1dsWDB6V1ZYa2VDV2tuaFExWmlnUTZWUC1Pa3BXcnJCeFRFQ1pEM3lNeFJTU0oxN1RLV2FjZTBBQzVFUE4xbkpNR0hONWtraUl5VlpjaC1lQ3d3MWdWQU1uQ1BURk5EWVBIZ3ZKWU0yS1RjelowLTZWTzdlUUlVaC1FV2ZXb1ktSkFpN2Rqblo2Wl96SE5LcHgtYVprSEZIN0VuNTg2RXJnRHlHNTljcDVzZ0h0MGgzQS1WdjBTYUxZRE43ZTNSZFVsOHJaQUt1RE1JMV96VmV2bFA4VWxCRjJXc2E5QUh0Ri1OejJMMTlsUVE3bjcyYUVHcHlKNDRBeHZkajdvcjc1NGFnLVhVekNJdXBZZExQTWRwNDhvaXZUdzExclJXQnhSd05fSGs5eg?oc=5)
 
