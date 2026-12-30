@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Sacituzumab govitecan 的相關健康新聞報導。原適應症：1. 先前已接受兩次以上全身性治療無效（其中一次需為治療晚期疾病）之無法切除的局部晚期或轉移性三陰性...。預測適應症 4 個。"
 permalink: /news/sacituzumab_govitecan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Sacituzumab govitecan 相關新聞
@@ -38,6 +38,26 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三 6項公費篩檢別錯過 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+
+---
+
+### [每3分47秒就有1人罹癌！肺癌、大腸癌、乳癌居前三「發生率近3年首降」，6項公費癌篩別漏做](https://news.google.com/rss/articles/CBMiiwNBVV95cUxObW9nLW9tdVlPa0N3RDJTdENnNW5Uc3BGZThhWW5jcVdyTGpVMnpkOGluNzVURl8wN0ozb3NuQnBnZzFNZmhST2V4NllpMURSODRUN2VyOHBEMUdYZWh3Z2ZmUVZKUGNhUWNWUEc3VGh6TnExbWF6WVd6Q1BmUkdWSFl3c29ZQ08wdWhwRVl0NkNWd3FsNGdfamoydFVqbWZ4ZXhBVnRaWUxvV05uSG5qSTRMQ0ZVTUNoSVhOU1ZpbmR5VGFDbzRmdVd5MFVESWVpUmJ3ZHRWV2R5Z3ZiZ3NVa202X0RRdDNTTjdSN19CQ3hoR2ZhMktlT1l0RW1OUEJKdGVQajdKLWpkYllKWkpvNFhTM1dpUHYtbWdiMDZFMk4yMGhfS09pS29pTm1LMC15SUZ2ZDJGaWJMc0xKNTRWLW9YRmd6N1Fzb2NMWDN0VkFEWnlJU28xVXR2U2xXejAwX3IybldMZWVEMzYwb045SGYySVdselg5UUgtOW5xaDZaNHB2LVFXWDNjMA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiwNBVV95cUxObW9nLW9tdVlPa0N3RDJTdENnNW5Uc3BGZThhWW5jcVdyTGpVMnpkOGluNzVURl8wN0ozb3NuQnBnZzFNZmhST2V4NllpMURSODRUN2VyOHBEMUdYZWh3Z2ZmUVZKUGNhUWNWUEc3VGh6TnExbWF6WVd6Q1BmUkdWSFl3c29ZQ08wdWhwRVl0NkNWd3FsNGdfamoydFVqbWZ4ZXhBVnRaWUxvV05uSG5qSTRMQ0ZVTUNoSVhOU1ZpbmR5VGFDbzRmdVd5MFVESWVpUmJ3ZHRWV2R5Z3ZiZ3NVa202X0RRdDNTTjdSN19CQ3hoR2ZhMktlT1l0RW1OUEJKdGVQajdKLWpkYllKWkpvNFhTM1dpUHYtbWdiMDZFMk4yMGhfS09pS29pTm1LMC15SUZ2ZDJGaWJMc0xKNTRWLW9YRmd6N1Fzb2NMWDN0VkFEWnlJU28xVXR2U2xXejAwX3IybldMZWVEMzYwb045SGYySVdselg5UUgtOW5xaDZaNHB2LVFXWDNjMA?oc=5)
+
+---
 
 ### [女性發生率最高、死亡率第二高 名醫揭國人乳癌高發生率3大原因](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPaXFUMHVId1NMOEZQUnpkZlpFaUFnUHBUaHVwUzBlVUpOQWxJMW90bEZLR2FlTUU0Q3l3LXE0YnVGb3BKeGEwcVUxTjNvUWVN0gFWQVVfeXFMTlBZNGxua2ppYUtxMjhuOE1WckZodEFPVDl3TTJBTTdRQzVoVlNYYjRjdXlqZmRDV2czVHpQeGNSREE3cHdkX2F5a2JUUldLcmkzU2JGWGc?oc=5)
 
@@ -516,26 +536,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「三陰性乳癌」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPNU1JNkFnLXZQeWN5QTN6YVV6aU8zZkFYMmhiSXlIcU4wSXVyRTRuX1EtQTFxanIwRVZSLVJkSW9aZEtaY3lmMUJvcmVWZE5hVkpJT0NsRGkzQmZEOFhQeXBscnVhR19QVEptZnNSeUJzSkpTaTlsM3FPNVh3V0tPRkZyMkpUak5zTjN0Z0xrR1h3ekhMeXFpdkRsUFI5YTg2aGF2eEZRNGprQjdXT1B6NzJYLU9Wd1FmSGlIbVRSNk9RRjFBVnNxbFpJUURKb2IxUTBlVjMwdkRZdW9UcUZKVk84eXJxX21uN1hKRmFxUDctdkdNUUdHQ0tTTl9jXzd5V2tMT280VmRHVi1uNnJmQjF4MEtqM1R5RndXWmhQMi0zbVBhYnM5ZTBJSlgtaVl4TmxWY2VQSmpEbUE4RVFsZHBWR0dINWp3?oc=5)
-
----
-
-### [早期三陰性乳癌減藥新契機 免疫標記助高反應患者免受重度化療 - LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPalNfSVVmc3hsSTcwMlhTUmlFNzM3RzdNOTV0UjgtX2t3ZlFMemcwTUw5U3g5ckJqSFVDalVhekZBUG9zeEd3dzFzRGlJcHBoemJlX3lMX0Y3cWdabVZUX1hqeXNfc256bGpPWlVLUGFPbTFMU0ktWW5uWDdRTW9LekFwQmlrbEpIaVpXQkhiUFVfclJCOXBnN2YxX2JqVElfenhlczhiVFBMUGpVbDR1U3p6RC1OMHhnOHRpdmJqMjdYanZ5dDJ6aHhsMFctV19IVGhrRjE5WHVaSmlfV19vMVBwSnZTZWFNb2ZXMmpReTdiV3dSbm9tenAxUkpIQVlYdjljVHlwLXRfTnBDWWFKS2dRRFlBbFlFNWJVemZPQVFjcUZjb0QtLThYdUNPNnhiemxxeVNURUtJdWdVUm04TmNfMU5kZ3I5NERHVFF0ZURqUGVQQzBLQmhzdGNnbnJ2d1c2a05XdG01d2RyRm9PUFV0SjAyWWdNTFM4VzhHUWtyRWVyMGlISkxuUlV0azJGVEhSS25KVlg?oc=5)
-
-2026-12-22 <span class="news-indication-tag">三陰性乳癌</span>
-
-<span class="news-basis">對應：「三陰性乳癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimANBVV95cUxPalNfSVVmc3hsSTcwMlhTUmlFNzM3RzdNOTV0UjgtX2t3ZlFMemcwTUw5U3g5ckJqSFVDalVhekZBUG9zeEd3dzFzRGlJcHBoemJlX3lMX0Y3cWdabVZUX1hqeXNfc256bGpPWlVLUGFPbTFMU0ktWW5uWDdRTW9LekFwQmlrbEpIaVpXQkhiUFVfclJCOXBnN2YxX2JqVElfenhlczhiVFBMUGpVbDR1U3p6RC1OMHhnOHRpdmJqMjdYanZ5dDJ6aHhsMFctV19IVGhrRjE5WHVaSmlfV19vMVBwSnZTZWFNb2ZXMmpReTdiV3dSbm9tenAxUkpIQVlYdjljVHlwLXRfTnBDWWFKS2dRRFlBbFlFNWJVemZPQVFjcUZjb0QtLThYdUNPNnhiemxxeVNURUtJdWdVUm04TmNfMU5kZ3I5NERHVFF0ZURqUGVQQzBLQmhzdGNnbnJ2d1c2a05XdG01d2RyRm9PUFV0SjAyWWdNTFM4VzhHUWtyRWVyMGlISkxuUlV0azJGVEhSS25KVlg?oc=5)
-
----
-
-### [8點檔裴琳「沾毒」重生近況曝光！痛「妹妹」乳腺癌末期逝](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XelFGM2dKejZxdjFZX1FyUy0yYTRucUpNcFJqM3Uzc19mTEVMYnBlN3VmOE15VVpKLUFhaU90YlJ3ZEMzSTNWcNIBTEFVX3lxTFBsVDhWZWRaTVd4LXVaQkVLaHoyUUdGOHlSaUZ2UzBrVFhrVGlCTkVPSWNxRXEzWVAxZFJicHZHOWoxUS1hSl9qcnJBQkE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XelFGM2dKejZxdjFZX1FyUy0yYTRucUpNcFJqM3Uzc19mTEVMYnBlN3VmOE15VVpKLUFhaU90YlJ3ZEMzSTNWcNIBTEFVX3lxTFBsVDhWZWRaTVd4LXVaQkVLaHoyUUdGOHlSaUZ2UzBrVFhrVGlCTkVPSWNxRXEzWVAxZFJicHZHOWoxUS1hSl9qcnJBQkE?oc=5)
 
 ---
 

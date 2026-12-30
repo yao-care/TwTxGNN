@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Anastrozole 的相關健康新聞報導。原適應症：治療停經後婦女晚期乳癌。其療效對於雌激素接受器陰性之病患尚未被證實，除非這些病患曾經對TAMOXIF...。預測適應症 5 個。"
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Anastrozole 相關新聞
@@ -39,6 +39,26 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三 6項公費篩檢別錯過 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+
+---
+
+### [每3分47秒就有1人罹癌！肺癌、大腸癌、乳癌居前三「發生率近3年首降」，6項公費癌篩別漏做](https://news.google.com/rss/articles/CBMiiwNBVV95cUxObW9nLW9tdVlPa0N3RDJTdENnNW5Uc3BGZThhWW5jcVdyTGpVMnpkOGluNzVURl8wN0ozb3NuQnBnZzFNZmhST2V4NllpMURSODRUN2VyOHBEMUdYZWh3Z2ZmUVZKUGNhUWNWUEc3VGh6TnExbWF6WVd6Q1BmUkdWSFl3c29ZQ08wdWhwRVl0NkNWd3FsNGdfamoydFVqbWZ4ZXhBVnRaWUxvV05uSG5qSTRMQ0ZVTUNoSVhOU1ZpbmR5VGFDbzRmdVd5MFVESWVpUmJ3ZHRWV2R5Z3ZiZ3NVa202X0RRdDNTTjdSN19CQ3hoR2ZhMktlT1l0RW1OUEJKdGVQajdKLWpkYllKWkpvNFhTM1dpUHYtbWdiMDZFMk4yMGhfS09pS29pTm1LMC15SUZ2ZDJGaWJMc0xKNTRWLW9YRmd6N1Fzb2NMWDN0VkFEWnlJU28xVXR2U2xXejAwX3IybldMZWVEMzYwb045SGYySVdselg5UUgtOW5xaDZaNHB2LVFXWDNjMA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiwNBVV95cUxObW9nLW9tdVlPa0N3RDJTdENnNW5Uc3BGZThhWW5jcVdyTGpVMnpkOGluNzVURl8wN0ozb3NuQnBnZzFNZmhST2V4NllpMURSODRUN2VyOHBEMUdYZWh3Z2ZmUVZKUGNhUWNWUEc3VGh6TnExbWF6WVd6Q1BmUkdWSFl3c29ZQ08wdWhwRVl0NkNWd3FsNGdfamoydFVqbWZ4ZXhBVnRaWUxvV05uSG5qSTRMQ0ZVTUNoSVhOU1ZpbmR5VGFDbzRmdVd5MFVESWVpUmJ3ZHRWV2R5Z3ZiZ3NVa202X0RRdDNTTjdSN19CQ3hoR2ZhMktlT1l0RW1OUEJKdGVQajdKLWpkYllKWkpvNFhTM1dpUHYtbWdiMDZFMk4yMGhfS09pS29pTm1LMC15SUZ2ZDJGaWJMc0xKNTRWLW9YRmd6N1Fzb2NMWDN0VkFEWnlJU28xVXR2U2xXejAwX3IybldMZWVEMzYwb045SGYySVdselg5UUgtOW5xaDZaNHB2LVFXWDNjMA?oc=5)
+
+---
 
 ### [百病纏身再疑患血癌 邵音音：為何要受這些苦？](https://news.google.com/rss/articles/CBMiywJBVV95cUxPbVdiN05HeHRDaU9TRVVNdnZXVmJCSE43VDc0ZjNtdVUxOWtZNFVZRlBKdWQwV05LR3k2cUp1Zm9lRGRpNDk3REsyRm5qMWtxSHBoV0kyWEJMd3ZpUi1TQWNzazZjRG1IQTZPQ0wtX3J4STJjajZuU2w5VHctYzc0RDZobjcxU0RlR3J2ZFZKU1R3QTBCRlFRb1hoTmhZNjk0MVBLLWtKYzZvZmtyeUpTVmdpalVYT0Q5RDFIeF94UHROZmNUb252cGxYN0ZoV3BQSkdxSDlqVnZRUTJvWWU3SXpFOXlGMTZKejlUdkF3TTZjakk3Yjl3N1Z0MFlBaUNKTmFkNlBKMGV2c0pQZWtCV3F3MXhQcWo3WnJnN0lWQV85eXl5Qi1DNEZiRnN4cUZ1X1l2Vjd6LVBRMTZBTlZSNXY2cVdpeG9iQVMw?oc=5)
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE93a0pSQ2JGbDllcTdwQ1o4MVFBcHV3MlVfZWxFVEp1SDdaandINHF5cUYxSGNrZzMtdTFxV1NkRnAxTk56RS1wSHhTWHZESjQ3c2c?oc=5)
-
----
-
-### [讓癌細胞「變硬」或可抑制移動！美研究以鉀離子通道抑制乳癌轉移 | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MWWRqQVVmXzdVdDhKMmNUU3loaG94RnJCUll0R08taWExR3pXTFBFQlNTYUE4NG9DUWN3MzNZZW42cF9Ba215c3piUmNrdnd4YU5ZNjNB?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MWWRqQVVmXzdVdDhKMmNUU3loaG94RnJCUll0R08taWExR3pXTFBFQlNTYUE4NG9DUWN3MzNZZW42cF9Ba215c3piUmNrdnd4YU5ZNjNB?oc=5)
-
----
-
-### [每晚睡12小時仍極疲倦！27歲女發現乳房小腫塊7年多次求醫被拒 確診末期乳癌擴散全身](https://news.google.com/rss/articles/CBMihgRBVV95cUxOYUdudElBZ3hjazBWeTFGZnVUd05nZElrUzZmXzRqSWhRX1JKY3VSY1RfVXhNZXRwcWk0NEFmNTBYcDhxMGl2OVBhZk9nWHdka3ZVREY1Qm5ETF9oN0kyZ0pHTVRHMGNNVFZvYVNQZGx4eHpzTUdKY1d4VGlkLXZoeGVnemdpMmFVSThCQkJGMTF3a0Q1TllPaldpRTItM05IXy1iTFlRRmExOWZoMGtMRjNlYVVrV0N3STJVc045TXlJa1owdDFlMDNnR2NSNV9VaDJDbGtYeU9UZUNjT1RDR0tGejBPQWFJM0Q4S0tJYUk4d1MwcTdzMlFLeDBxZUtEbFVycFEtaHVtYWJRU2JfSm1ackF6cGhwMXlzbG9GNmpsYVNidzdkbkFJbUFoTVgxa3N0akdGZWNmR2gyRGVMN1FtbjM1VjdiMGJlaHc1R3dob1JKS3JmcUQ3YUpxZUp3UVI3emVuS3U4cVdJSERhVkkzbDBTekFickZkaWNEakpINE5lMURJNXEyeFIwdlZpS0c1bUdQTWIzUUxQekhaTl8ydUZZdlo3dWwyMU9PWDJ4TW5VYXZfTUo3aUg1QTB2QUF1SXo3TFFRTDZxdDJMcTQ1YnlzTmJxQWNlQ3Z2WGhUT3VCNlF5NUhxUWxndU85SFM4VDUzZXQ5eWtjWGhRZ2RvX3N1Zw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMihgRBVV95cUxOYUdudElBZ3hjazBWeTFGZnVUd05nZElrUzZmXzRqSWhRX1JKY3VSY1RfVXhNZXRwcWk0NEFmNTBYcDhxMGl2OVBhZk9nWHdka3ZVREY1Qm5ETF9oN0kyZ0pHTVRHMGNNVFZvYVNQZGx4eHpzTUdKY1d4VGlkLXZoeGVnemdpMmFVSThCQkJGMTF3a0Q1TllPaldpRTItM05IXy1iTFlRRmExOWZoMGtMRjNlYVVrV0N3STJVc045TXlJa1owdDFlMDNnR2NSNV9VaDJDbGtYeU9UZUNjT1RDR0tGejBPQWFJM0Q4S0tJYUk4d1MwcTdzMlFLeDBxZUtEbFVycFEtaHVtYWJRU2JfSm1ackF6cGhwMXlzbG9GNmpsYVNidzdkbkFJbUFoTVgxa3N0akdGZWNmR2gyRGVMN1FtbjM1VjdiMGJlaHc1R3dob1JKS3JmcUQ3YUpxZUp3UVI3emVuS3U4cVdJSERhVkkzbDBTekFickZkaWNEakpINE5lMURJNXEyeFIwdlZpS0c1bUdQTWIzUUxQekhaTl8ydUZZdlo3dWwyMU9PWDJ4TW5VYXZfTUo3aUg1QTB2QUF1SXo3TFFRTDZxdDJMcTQ1YnlzTmJxQWNlQ3Z2WGhUT3VCNlF5NUhxUWxndU85SFM4VDUzZXQ5eWtjWGhRZ2RvX3N1Zw?oc=5)
 
 ---
 

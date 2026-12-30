@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Paclitaxel 的相關健康新聞報導。原適應症：晚期卵巢癌、腋下淋巴轉移之乳癌，作為接續含杜薩魯比辛（DOXORUBICIN）在內之輔助化學療法、已...。預測適應症 2 個。"
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Paclitaxel 相關新聞
@@ -37,6 +37,66 @@ last_modified_at: 2026-12-29
 
 ## 相關新聞（50 則）
 
+### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三 6項公費篩檢別錯過 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+
+---
+
+### [每3分47秒就有1人罹癌！肺癌、大腸癌、乳癌居前三「發生率近3年首降」，6項公費癌篩別漏做](https://news.google.com/rss/articles/CBMiiwNBVV95cUxObW9nLW9tdVlPa0N3RDJTdENnNW5Uc3BGZThhWW5jcVdyTGpVMnpkOGluNzVURl8wN0ozb3NuQnBnZzFNZmhST2V4NllpMURSODRUN2VyOHBEMUdYZWh3Z2ZmUVZKUGNhUWNWUEc3VGh6TnExbWF6WVd6Q1BmUkdWSFl3c29ZQ08wdWhwRVl0NkNWd3FsNGdfamoydFVqbWZ4ZXhBVnRaWUxvV05uSG5qSTRMQ0ZVTUNoSVhOU1ZpbmR5VGFDbzRmdVd5MFVESWVpUmJ3ZHRWV2R5Z3ZiZ3NVa202X0RRdDNTTjdSN19CQ3hoR2ZhMktlT1l0RW1OUEJKdGVQajdKLWpkYllKWkpvNFhTM1dpUHYtbWdiMDZFMk4yMGhfS09pS29pTm1LMC15SUZ2ZDJGaWJMc0xKNTRWLW9YRmd6N1Fzb2NMWDN0VkFEWnlJU28xVXR2U2xXejAwX3IybldMZWVEMzYwb045SGYySVdselg5UUgtOW5xaDZaNHB2LVFXWDNjMA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiiwNBVV95cUxObW9nLW9tdVlPa0N3RDJTdENnNW5Uc3BGZThhWW5jcVdyTGpVMnpkOGluNzVURl8wN0ozb3NuQnBnZzFNZmhST2V4NllpMURSODRUN2VyOHBEMUdYZWh3Z2ZmUVZKUGNhUWNWUEc3VGh6TnExbWF6WVd6Q1BmUkdWSFl3c29ZQ08wdWhwRVl0NkNWd3FsNGdfamoydFVqbWZ4ZXhBVnRaWUxvV05uSG5qSTRMQ0ZVTUNoSVhOU1ZpbmR5VGFDbzRmdVd5MFVESWVpUmJ3ZHRWV2R5Z3ZiZ3NVa202X0RRdDNTTjdSN19CQ3hoR2ZhMktlT1l0RW1OUEJKdGVQajdKLWpkYllKWkpvNFhTM1dpUHYtbWdiMDZFMk4yMGhfS09pS29pTm1LMC15SUZ2ZDJGaWJMc0xKNTRWLW9YRmd6N1Fzb2NMWDN0VkFEWnlJU28xVXR2U2xXejAwX3IybldMZWVEMzYwb045SGYySVdselg5UUgtOW5xaDZaNHB2LVFXWDNjMA?oc=5)
+
+---
+
+### [2024年台灣新增13萬9113人罹癌 肺癌仍居首、攝護腺癌超越肝癌升第4](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
+
+---
+
+### [數據會說話…肺癌5年存活率 早期、晚期差6倍 | 聯合新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSS1dkekhncVdPem04d0VvZi1VQldpeS1pSFdQQ05fRGlKNlZ0Rk01eldDUGZiQU9QX1h1YzdSemJITlNXaUhhRE5UVEh3VWdmUGxTMDBn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSS1dkekhncVdPem04d0VvZi1VQldpeS1pSFdQQ05fRGlKNlZ0Rk01eldDUGZiQU9QX1h1YzdSemJITlNXaUhhRE5UVEh3VWdmUGxTMDBn?oc=5)
+
+---
+
+### [癌症時鐘快轉！每3分47秒就有1人罹癌 肺癌連4年居首](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGeXBxZ3BwbWZaVy0wcjBMRFBneHU2bTc4cjU2d2dWT0lnM2M5QkxVRkJkdTVsUWR3bXNJRXhIWmJLZTRTYjBHSWhlUzNPNDhTbElZ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [《現代保險》雜誌](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGeXBxZ3BwbWZaVy0wcjBMRFBneHU2bTc4cjU2d2dWT0lnM2M5QkxVRkJkdTVsUWR3bXNJRXhIWmJLZTRTYjBHSWhlUzNPNDhTbElZ?oc=5)
+
+---
+
+### [癌症時鐘…肺癌連4年居首 攝護腺癌躍居第4](https://news.google.com/rss/articles/CBMiUEFVX3lxTE03bWNHa2VhdG9jQkpWdU9iV3dNOW9TZHdhRjdFcTI1SXo5ODl0S3lYNWNtbFFnUzk0SmFzR1VGUThjMFF5X2FqWGVTMXlfN1pN0gFWQVVfeXFMUFBXMDdFZVFsRmFWbGgtLW1jN0ZRWFVYUHFNM25MNzZtQU5iM0JoMkI3ZHgzZnN4ME52U2c2dUpzcG1rUmZCZVY3YW52dElaNUt1ajZURmc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE03bWNHa2VhdG9jQkpWdU9iV3dNOW9TZHdhRjdFcTI1SXo5ODl0S3lYNWNtbFFnUzk0SmFzR1VGUThjMFF5X2FqWGVTMXlfN1pN0gFWQVVfeXFMUFBXMDdFZVFsRmFWbGgtLW1jN0ZRWFVYUHFNM25MNzZtQU5iM0JoMkI3ZHgzZnN4ME52U2c2dUpzcG1rUmZCZVY3YW52dElaNUt1ajZURmc?oc=5)
+
+---
+
 ### [台灣2024年新增13萬9113人罹癌，肺癌居首 45歲能做哪些公費篩檢？](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBudGRtbklxUTVOdXVKOVgwZkh1Q2hDMHh6dlVRZTJ0YVFUSXpCYmtZTk5FRl9aT3FHR1JzSDBaMV9vX0s1WEhqNllPaHZqTmJ0TFE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">肺癌</span>
@@ -54,16 +114,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtTG1YaTBIQmxpamY1OUV2NUxQSDcwSkRCeG9NbDBDdVplV0JqeDF4d193T3V3R0JTWmJCa1FsUmZEdzNZZFM4MGZDQzM?oc=5)
-
----
-
-### [癌症時鐘快轉！每3分47秒就有1人罹癌 肺癌連4年居首](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGeXBxZ3BwbWZaVy0wcjBMRFBneHU2bTc4cjU2d2dWT0lnM2M5QkxVRkJkdTVsUWR3bXNJRXhIWmJLZTRTYjBHSWhlUzNPNDhTbElZ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [《現代保險》雜誌](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGeXBxZ3BwbWZaVy0wcjBMRFBneHU2bTc4cjU2d2dWT0lnM2M5QkxVRkJkdTVsUWR3bXNJRXhIWmJLZTRTYjBHSWhlUzNPNDhTbElZ?oc=5)
 
 ---
 
@@ -484,56 +534,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
 
 來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNUZ4T1hEWVY1M1ZMQ3ZxNE4tblpYa2h1bm5WRWRrTU13aTlBbFFFdFlsaFRHSWgyVzdWbjUyQlBkR3lWc2V0TThLQ2k4LUNOWVVYOFpHbEZEX01WcmhONTQ5MnctWTZVd1IxamJn?oc=5)
-
----
-
-### [基石藥業抗癌藥舒格利單抗覆蓋逾60國 42國批出肺癌適應症財經新聞Financial News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjd3Z1pONnRPaks2UWJleWdRc0swbGdJM3RsVjkzNWg4aGdoN1ZtYnplYW5DRWM5SUp6WXY2bzI2ZjNlNkE2elFEZ0hOalo0QW95M3RyZTI5SUY3QjJORVFhMjc0al9JOENfdnlvc1R3dkhrT29KY0JnWUQ4NFFJM0tZUG85WWw5?oc=5)
-
-2026-12-24 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjd3Z1pONnRPaks2UWJleWdRc0swbGdJM3RsVjkzNWg4aGdoN1ZtYnplYW5DRWM5SUp6WXY2bzI2ZjNlNkE2elFEZ0hOalo0QW95M3RyZTI5SUY3QjJORVFhMjc0al9JOENfdnlvc1R3dkhrT29KY0JnWUQ4NFFJM0tZUG85WWw5?oc=5)
-
----
-
-### [52歲男「左肩疼痛」急送醫！一查竟是肺癌擴散 背後原因曝光](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tWUV0RF9CMjIwc0UtUmh0d3Y0Wm9FOUxiUGRTMEhmaTNlV0stWm1tSG9na0I2d096M3ZGY0cyWUZVWUEyOG5YV19XRVo0TF9haUI0TW1odw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [四季線上4gTV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tWUV0RF9CMjIwc0UtUmh0d3Y0Wm9FOUxiUGRTMEhmaTNlV0stWm1tSG9na0I2d096M3ZGY0cyWUZVWUEyOG5YV19XRVo0TF9haUI0TW1odw?oc=5)
-
----
-
-### [乳癌康復者心血管風險恐遭嚴重低估 研究指現行預測模型失準近半 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxQWEIwRXdFdE5ScjhNczdhQ1pFTW5RT014RHRJN0JfcmVIQ0NCWl9zZm9lWXFoVWRxbU51S0hMX3NzbTNFbWF6aXJvLTBhUlpwZnFrQXQwLUswN0Facld1bW1QQ1k1YXpzR01vN3JHN2F1NW1LbmV2eFE5dDhubUF0eXdHQ3I3cnBmNmlUN0kteHdZcFA2QVV3RkJYenRVel9OTUdnYzdvbnV5NXRYY25PSlg4alJIYk1hckMxZ3dBbng1azV2RmFFOTBMS243eVQzNWEyc2hWOGNYX1psTkY2NHNYUFY1WUg4LVppMzZROEpoMGhUNjk1NEdmN3RJVFJqYk50dEM1NUdsMG1sRU53ZFhwZGxGRkVTSGlOMlZRMFJxS2xDdS1MTzNVenJTMUQ3emVKSUd2MEhIbXZSak13ODVIMXVWVG9pNjEtVjl3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxQWEIwRXdFdE5ScjhNczdhQ1pFTW5RT014RHRJN0JfcmVIQ0NCWl9zZm9lWXFoVWRxbU51S0hMX3NzbTNFbWF6aXJvLTBhUlpwZnFrQXQwLUswN0Facld1bW1QQ1k1YXpzR01vN3JHN2F1NW1LbmV2eFE5dDhubUF0eXdHQ3I3cnBmNmlUN0kteHdZcFA2QVV3RkJYenRVel9OTUdnYzdvbnV5NXRYY25PSlg4alJIYk1hckMxZ3dBbng1azV2RmFFOTBMS243eVQzNWEyc2hWOGNYX1psTkY2NHNYUFY1WUg4LVppMzZROEpoMGhUNjk1NEdmN3RJVFJqYk50dEM1NUdsMG1sRU53ZFhwZGxGRkVTSGlOMlZRMFJxS2xDdS1MTzNVenJTMUQ3emVKSUd2MEhIbXZSak13ODVIMXVWVG9pNjEtVjl3?oc=5)
-
----
-
-### [乳癌康復者心血管風險恐遭嚴重低估 研究指現行預測模型失準近半 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPRFQ5OXdXWnk1bmlkcjJUMEtYRDdPakp6MV9EWmlEOVJYMldVaFZBSmRkYjNlOUlEdXNicE51QjBlOE0yeHBXa2g5Um15QjVCTHJfTFN0dnptM1c4VzJQY05WU3ZDV2NQVUpDQjN2dEl6QTRxNWNuQjNlYTRMSHplbjdQYi1ybFhSdkNqV3hremp1aHBTSjlndjBxMEVwa09CYVZNMnJSVXl6blVBblpzU0NQVHc0MnNPRXRqNGhpM0VQbWR6V1lLbVFzMS1ibnlBbFYtb2k4Qy1TWll2MWpURXRnWExucFNMTm1FYmxXbV96UjVDX2txSGtjZWczTnMzRnctazZaaWUwYzZkT1oyUHRuRTlPVmdrR1lsejFGNDhqV1p6alhoMERuc21IeHhKckNXQUMyOGJxTmFFTV9oZ1ZMRGQ5NVhxYk5ldVhGNklHc1RINnc4MUo4YVpHblhhUmxMUnFVbUpOdWJWdGltOGN5amotdHRhVV9QZzZRdWNuRVctaTVfUllPel9QbmZmSEZPd1dyLU1zSHdWYklHZUNUNDQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPRFQ5OXdXWnk1bmlkcjJUMEtYRDdPakp6MV9EWmlEOVJYMldVaFZBSmRkYjNlOUlEdXNicE51QjBlOE0yeHBXa2g5Um15QjVCTHJfTFN0dnptM1c4VzJQY05WU3ZDV2NQVUpDQjN2dEl6QTRxNWNuQjNlYTRMSHplbjdQYi1ybFhSdkNqV3hremp1aHBTSjlndjBxMEVwa09CYVZNMnJSVXl6blVBblpzU0NQVHc0MnNPRXRqNGhpM0VQbWR6V1lLbVFzMS1ibnlBbFYtb2k4Qy1TWll2MWpURXRnWExucFNMTm1FYmxXbV96UjVDX2txSGtjZWczTnMzRnctazZaaWUwYzZkT1oyUHRuRTlPVmdrR1lsejFGNDhqV1p6alhoMERuc21IeHhKckNXQUMyOGJxTmFFTV9oZ1ZMRGQ5NVhxYk5ldVhGNklHc1RINnc4MUo4YVpHblhhUmxMUnFVbUpOdWJWdGltOGN5amotdHRhVV9QZzZRdWNuRVctaTVfUllPel9QbmZmSEZPd1dyLU1zSHdWYklHZUNUNDQ?oc=5)
-
----
-
-### [讓癌細胞「變硬」或可抑制移動！美研究以鉀離子通道抑制乳癌轉移 - TechNews 科技新報](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcHpURG5PN2lxVEhJQ29sY04tWnUzN21qako1b0ZfNDduZ3pFSFMyRVh0WjRTREdwcUJmQjcxNlE0QzJiSzFqY3R4RWZQSTFfTUpVN2NmMTUyZG9nd2pVWk50bndselJLY2RVbWUtNi1iQTQ1Nng4OFIza2l3X1pseXFQSFFlZXFqR29vRkZSS2VweXQ5UGFsdTFiX3A?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcHpURG5PN2lxVEhJQ29sY04tWnUzN21qako1b0ZfNDduZ3pFSFMyRVh0WjRTREdwcUJmQjcxNlE0QzJiSzFqY3R4RWZQSTFfTUpVN2NmMTUyZG9nd2pVWk50bndselJLY2RVbWUtNi1iQTQ1Nng4OFIza2l3X1pseXFQSFFlZXFqR29vRkZSS2VweXQ5UGFsdTFiX3A?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cladribine 的相關健康新聞報導。原適應症：復發型多發性硬化症（臨床上有發作，且前二年有二次復發者）。預測適應症 7 個。"
 permalink: /news/cladribine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cladribine 相關新聞
@@ -34,13 +34,33 @@ last_modified_at: 2026-12-29
 <li>prostate embryonal rhabdomyosarcoma</li>
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
 <li>rhabdomyosarcoma (disease)</li>
-<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝癌</span></li>
+<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝腫瘤</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
 ## 相關新聞（50 則）
+
+### [癌症發生率 近3年首度下降 攝護腺癌超越肝癌 躍居十大癌症第四](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZW5ycTlOdTZfNG1YVjZ2dzd3N21Sb0VsWThrNzIyS216cVlkRFYtb2ZRSVNqcnRwOW1sd19aTnhaUGlxeHZlM0N5Y3VfWHRpRDN2NXc3VmRzaDDSAWBBVV95cUxNODFjdi1pdzNyd3RaU2pEQ0dvSmgxcHcxaE00UVBHeThDRXF6V0tGd0RweGZTaFFvM2h6ZzRjLUJTOTB2aTJGQmtXaXA3c1pxVmtoT1R6WTNmc3RpbVloTjE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZW5ycTlOdTZfNG1YVjZ2dzd3N21Sb0VsWThrNzIyS216cVlkRFYtb2ZRSVNqcnRwOW1sd19aTnhaUGlxeHZlM0N5Y3VfWHRpRDN2NXc3VmRzaDDSAWBBVV95cUxNODFjdi1pdzNyd3RaU2pEQ0dvSmgxcHcxaE00UVBHeThDRXF6V0tGd0RweGZTaFFvM2h6ZzRjLUJTOTB2aTJGQmtXaXA3c1pxVmtoT1R6WTNmc3RpbVloTjE?oc=5)
+
+---
+
+### [2024年台灣新增13萬9113人罹癌 肺癌仍居首、攝護腺癌超越肝癌升第4](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
+
+---
 
 ### [十大癌症排名洗牌！「這1癌」超越肝癌 國健署公布最新數據](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPVjNFdWg0cndVRWFEZmxGZlkteERrQ09BQnM4b1pwZzR3SnpnYm5paHdCOWlUcXBvSUdmOEZSWThxa3c0TFI0ZUV1RnhhOHR0LUs5T2pJaFppSlRHYlFOVHY0RS1Tb0UzN0ZWQzB2NzE1dUhIczJEa0M4bVlTRzJVZmxtbVg1RlB2b2lHVlNwQms5Y0V6VlJBLU9rQlJHa2liNHhxZC03UjdDWm13dEprT0ZaM3FzME5yZV8wRm5sMkFMZURPVWVEdkQ1V0kyYWpiZGtsLUNDZGczQnpabTI3TWVfeFBlMW5DZW1CUDVMVW1LTlhIYlBGYjdhbWt2Q184MExZNE9HcS1XLWlzTFdWdmhfTnllcWJhaTFUNVBxQjh6QmF3MURYenFBakJmZkhCUWZsbjYtenRWUUJZUXpyUmtPWXJieDJDSkpJQVh3cUI0eEx0QTln?oc=5)
-
----
-
-### [B肝多無症狀！醫：肝炎、肝硬化、肝癌未必是「3部曲」 籲做這事](https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WU5kaWVFcDlsdExaMWlTM2hWZmxrMkJuZmZOVlJfTWFhcVAyTnBpX3F4bVBmQXgtWUVIeWhKOGZDbWJjNHlSLVZZV2tqcWc3d1pDaDRn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">肝硬化</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WU5kaWVFcDlsdExaMWlTM2hWZmxrMkJuZmZOVlJfTWFhcVAyTnBpX3F4bVBmQXgtWUVIeWhKOGZDbWJjNHlSLVZZV2tqcWc3d1pDaDRn?oc=5)
-
----
-
-### [肝癌：本港第五大常見癌症 乙肝帶菌者患癌機率高？｜最強生命線‧延伸閱讀](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxOYXdrYXVDOWdKRjdWUE1VdU1iUWl2bDBBeERla0pWa2Y2c1NmS2JmWHVwOUlVTzRhOWt5ZmpCVS1paXV0enRoc0wwTnBtLUI5d3d0LTcwenVZejV6NDF6M1BlNWRJMUVYVERHdUJhdE9UdjNqaUxZeEo4T1ltMDZUUmQtX3NOSk1NSkcwdFVScGl3T2t5SmFvUUZESmRZaUttcVZxUWE5TDZtbDI1LU8wUl8xX3JiUUZ2NmM5RndWeldZdll3X2N5VU5wWDJpeVZIN1I2QU5yb2NURDNHbFFfdjRiMmdZZ1dZVTRnNGpUaDlhUXd4MWxqMVJrQ0lBTUxJSXRMY2NFTE9penBGOW5oUDB0SHV0R1RCSjV1cEFQUkFfTEVhUjhVcnJtYnZ2c3ctcUhrd3p2X2dTRDdzZ0F2NTVybjkzQ2FZb1h1RE41aGV5V0gydDJWdld2ZUxtN3huQ0tzd3dkbWY5MlpTcnJOY010S0dhWkp5dmxpOEZxTVB2Rm1oTkJ6dzNYMG1IU0MwbEYtNE8xSzI0cVZiSzRESlNQbVBCUkVZLXdITjlPcw?oc=5)
 
 ---
 

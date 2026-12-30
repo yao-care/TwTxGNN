@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "肝癌 (liver sarcoma) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 肝癌 (liver sarcoma) 相關新聞
@@ -32,6 +32,22 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [癌症發生率 近3年首度下降 攝護腺癌超越肝癌 躍居十大癌症第四](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZW5ycTlOdTZfNG1YVjZ2dzd3N21Sb0VsWThrNzIyS216cVlkRFYtb2ZRSVNqcnRwOW1sd19aTnhaUGlxeHZlM0N5Y3VfWHRpRDN2NXc3VmRzaDDSAWBBVV95cUxNODFjdi1pdzNyd3RaU2pEQ0dvSmgxcHcxaE00UVBHeThDRXF6V0tGd0RweGZTaFFvM2h6ZzRjLUJTOTB2aTJGQmtXaXA3c1pxVmtoT1R6WTNmc3RpbVloTjE?oc=5)
+
+2026-12-29
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZW5ycTlOdTZfNG1YVjZ2dzd3N21Sb0VsWThrNzIyS216cVlkRFYtb2ZRSVNqcnRwOW1sd19aTnhaUGlxeHZlM0N5Y3VfWHRpRDN2NXc3VmRzaDDSAWBBVV95cUxNODFjdi1pdzNyd3RaU2pEQ0dvSmgxcHcxaE00UVBHeThDRXF6V0tGd0RweGZTaFFvM2h6ZzRjLUJTOTB2aTJGQmtXaXA3c1pxVmtoT1R6WTNmc3RpbVloTjE?oc=5)
+
+---
+
+### [2024年台灣新增13萬9113人罹癌 肺癌仍居首、攝護腺癌超越肝癌升第4](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
+
+2026-12-29
+
+來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
+
+---
 
 ### [十大癌症排名洗牌！「這1癌」超越肝癌 國健署公布最新數據](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
 
@@ -414,22 +430,6 @@ last_modified_at: 2026-12-29
 2026-12-10
 
 來源: [TVB](https://news.google.com/rss/articles/CBMiowNBVV95cUxNZmpMODRqQk14UHNiLVE3Z1lnVmdCMHh4QnZYSGVKQWI4QzBfeHlwMFVMM2E0Sm9Jb3ZSVk5SRTJzV3RLX00taENFZkpOYXo0QW8yYUNrR3hNWkJvdC1OZlN2ZEpoeF9sQmNZbjlpYndtQW1PeXg3UExyQUV0VTIxazluUkV2N21lSkNfRi0yVFoxUkJlSzYwY0ZLZTNTVHg4YmcyUGl6cTU0T19kMWxiZnFvNU5sLTJlNEhUeTYyWHZ0MU92ZUxGX0RYN1hkUTk5VWpKUUR5MzVuODktNEo0c2hFWW9JazBuTER6TnBic3dsd1RNbDY4LU9jWEhaREVSR20wbE0wU0g5N18yZ05mN0RlN3JBdWVYUmxsSmI0WmxnaXB2b2NRZXlLQjdCV3puaWxkenlUd1Rjc2NmVlo2dFI3VktXanVMQ2R2NzFCTGhpTlZoVXM3bkwyemJCbTBESFhyT2JZYUVjd0N1UmlEUHMzYmVDLTlYMkFEdWpoN3NUenA1VFNZTlFWREI3SjF4cXVxb1dYRXhTVE9NaUh6NFozaw?oc=5)
-
----
-
-### [東大追蹤265萬人證實 服用低劑量避孕藥不增肝癌風險](https://news.google.com/rss/articles/CBMirgJBVV95cUxQS0tPNTNtUEViUVdQRmVUdm42bUZ1d0pfQjF2ZGkxQXU5dEtaTjhFNWVTcE1hbXNodlNPQnd0S3RPQW5aNEd1eC1iWVBUeHFvVjhENjBhdjByZ3Z0dklhbzNKQkRKOTRjUlZZNDB6Q3o1c0tQV2pHbHV0bXRhVEYtSkFkemZ1QzI5MEx5cXppQ2VDRHpHRnZmc2hRYkx0OHd5Rm8tdExxR0lOY0thTi1JZGhOQzh2RmRPdkM0NVZVTFpRbi1vdkI4TmpVQ2t2UTlta1ZzNmVVRjZleWY0Z2k5bVdPeDB3blgtdnRaNk84a2g1Z3ZROFhlcDZ3Skk2c2RBd2dHWVdiNmpQUkJITnBqRFVhaFk3QkJPRVBQdlRqeHVuakkxN1NKb1EzdVZ5Zw?oc=5)
-
-2026-12-09
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMirgJBVV95cUxQS0tPNTNtUEViUVdQRmVUdm42bUZ1d0pfQjF2ZGkxQXU5dEtaTjhFNWVTcE1hbXNodlNPQnd0S3RPQW5aNEd1eC1iWVBUeHFvVjhENjBhdjByZ3Z0dklhbzNKQkRKOTRjUlZZNDB6Q3o1c0tQV2pHbHV0bXRhVEYtSkFkemZ1QzI5MEx5cXppQ2VDRHpHRnZmc2hRYkx0OHd5Rm8tdExxR0lOY0thTi1JZGhOQzh2RmRPdkM0NVZVTFpRbi1vdkI4TmpVQ2t2UTlta1ZzNmVVRjZleWY0Z2k5bVdPeDB3blgtdnRaNk84a2g1Z3ZROFhlcDZ3Skk2c2RBd2dHWVdiNmpQUkJITnBqRFVhaFk3QkJPRVBQdlRqeHVuakkxN1NKb1EzdVZ5Zw?oc=5)
-
----
-
-### [信《藍調時光》演落魄中年！演法被酸像肝癌末期　網急勸照超音波](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xa1VqUHlmbDYyUUY0UDI2dGlNRzhfb0plelRNdW9haExZVTd5RWlMbU91ano4Y1M5c2puYl9SZkZST1A0b0lYeENUWXTSAVJBVV95cUxPbEg4MUtNdE1mNGN3UmFTU2EyeENVNlprYmNIcUx1YWVlOVM4ejdzNWExNDBka2NGeHgyMWwwUXpDZ1dpVDhXOXlnVGFfYS1mcG5n?oc=5)
-
-2026-12-09
-
-來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xa1VqUHlmbDYyUUY0UDI2dGlNRzhfb0plelRNdW9haExZVTd5RWlMbU91ano4Y1M5c2puYl9SZkZST1A0b0lYeENUWXTSAVJBVV95cUxPbEg4MUtNdE1mNGN3UmFTU2EyeENVNlprYmNIcUx1YWVlOVM4ejdzNWExNDBka2NGeHgyMWwwUXpDZ1dpVDhXOXlnVGFfYS1mcG5n?oc=5)
 
 ---
 

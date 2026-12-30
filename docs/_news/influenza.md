@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 流感 (influenza) 相關新聞
@@ -39,6 +39,22 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [家人患上流感 中醫師教你如何「不被傳染」](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwa2VpYlR5anlxdEd1WW9adzczUXBsUk9ONEZ3bUFlZWpFS3lrNTZjV1o5QlpTU3FSUWxGZXZDMkZCRWd3S1lVQ05oOXJySnJaWm03YWxObUJXYkNFMEdSMUtB0gFnQVVfeXFMTkpaZjZ5OWVTY0RaQ0tuTHF3bXctcTlNMVI0ZkxVajdJUmg5aFlMS1EzYjBZdDBJVWRkRXhRdHF4SnFDenM5RXBLT1k4X192UDNsemN1dU1sV3g5emtVTXhpVDk2ODdoWQ?oc=5)
+
+2026-12-30
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwa2VpYlR5anlxdEd1WW9adzczUXBsUk9ONEZ3bUFlZWpFS3lrNTZjV1o5QlpTU3FSUWxGZXZDMkZCRWd3S1lVQ05oOXJySnJaWm03YWxObUJXYkNFMEdSMUtB0gFnQVVfeXFMTkpaZjZ5OWVTY0RaQ0tuTHF3bXctcTlNMVI0ZkxVajdJUmg5aFlMS1EzYjBZdDBJVWRkRXhRdHF4SnFDenM5RXBLT1k4X192UDNsemN1dU1sV3g5emtVTXhpVDk2ODdoWQ?oc=5)
+
+---
+
+### [加拿大照護機構爆發A型流感 衛生當局急封閉兩病區防堵 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitAJBVV95cUxQQnFSNTBRazNpdERfUzhjejJ2SU9NWmxqd1QxaWQwM1VlSG1NVTNBWmo2YzFTQzhBdDhENUJDc196YldZX1ExNlJTcnd2VHZWM3oyclhGTkNJWHlfYWZzYjl6MmNxQm51Q0J2VUJPQ2FZWjdlWGZOejQ2V0dYT2pYLV9Oa3JZN0tOdlV5b2lER1JkU2I4NXdkNWxickxDSXNCUnc2cExxbjJnNWtEX1o3c2xDNXZ4aHlrakJCSFVDOFd4NnlrcExNM01iaXBBTXZkN3JhYzZKMlpBOE5GaEFDRjFpVXh2cGhEX0NoQUFXNnM4TTZqbWFRenZRa2ZRdzV0UkNDZFUwSV9ZUUktbDdCQUhPYjBwUWFtT2hyWV9Xb0R0emxjWVk0S3Q4ZGJjcjlrZWdvQw?oc=5)
+
+2026-12-29
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitAJBVV95cUxQQnFSNTBRazNpdERfUzhjejJ2SU9NWmxqd1QxaWQwM1VlSG1NVTNBWmo2YzFTQzhBdDhENUJDc196YldZX1ExNlJTcnd2VHZWM3oyclhGTkNJWHlfYWZzYjl6MmNxQm51Q0J2VUJPQ2FZWjdlWGZOejQ2V0dYT2pYLV9Oa3JZN0tOdlV5b2lER1JkU2I4NXdkNWxickxDSXNCUnc2cExxbjJnNWtEX1o3c2xDNXZ4aHlrakJCSFVDOFd4NnlrcExNM01iaXBBTXZkN3JhYzZKMlpBOE5GaEFDRjFpVXh2cGhEX0NoQUFXNnM4TTZqbWFRenZRa2ZRdzV0UkNDZFUwSV9ZUUktbDdCQUhPYjBwUWFtT2hyWV9Xb0R0emxjWVk0S3Q4ZGJjcjlrZWdvQw?oc=5)
+
+---
 
 ### [疾管署示警跨年後流感疫情升溫 放寬加強型流感疫苗接種對象](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SdkZnT2RZTlRWWXlpa3YxdHIyYWN0YTBEX2VSbzRYVjNBd3RObWI5RlBnSWM1MXpyODQwSFN1X2tFdnV0bzlZUHdjaUVCLVk?oc=5)
 
@@ -109,6 +125,22 @@ last_modified_at: 2026-12-29
 2026-12-29
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Zd0paVlFtZmZLZnozdnlVNW9Pa0EtZF9FZEJlR2phekdDSVBqUS1rd2tia0o1VWpDbm9fVzVqeGptYk14X2pwVDBDRTJMNFBJ0gFPQVVfeXFMUHJhRWxuYXZ2UTA5RVI2dk1HeFE3aVkwdlUwM25jZzVXUmRSUi1ES3VPRG1CQl9tR1IzWC1mRWUxeFhwN2ZXNm1xLXRqcnI3aw?oc=5)
+
+---
+
+### [30多歲男「跌倒撞頭」竟揪出染流感！沒發燒肺浸潤 住院僅2週宣告不治](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Qc1FZTDFTV0wtYjNJTTMwU0hVQzdnYWsyRkxiVWNqbm85TjFfWDI0aXF1XzVnU2JGWG9CZW9BM25RQXd5Uk5tZFBzczM?oc=5)
+
+2026-12-29
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Qc1FZTDFTV0wtYjNJTTMwU0hVQzdnYWsyRkxiVWNqbm85TjFfWDI0aXF1XzVnU2JGWG9CZW9BM25RQXd5Uk5tZFBzczM?oc=5)
+
+---
+
+### [流感無聲奪命！糖尿病男跌倒送醫才知肺炎+敗血症 住院2 周亡](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DcEZLUHYxTjd6NU1Cc005amJvbmF4dkVXeFl6aWJTaTNJMzdINjFEdWZtNUdWdTJpcHFmUXhYUkpORTRqc2lzWWV3?oc=5)
+
+2026-12-29
+
+來源: [匯流新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DcEZLUHYxTjd6NU1Cc005amJvbmF4dkVXeFl6aWJTaTNJMzdINjFEdWZtNUdWdTJpcHFmUXhYUkpORTRqc2lzWWV3?oc=5)
 
 ---
 
@@ -405,38 +437,6 @@ last_modified_at: 2026-12-29
 2026-12-21
 
 來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TUmZzbDV1Wlo3RXFuczhWT3pZTkJDb21vc05TanIyTGhGOTBZenkxVUdqbVJYQjVHRGFSaFZ4ZlpWUjRjckdUNlRVNFQ3S0RuOThvTEppQTZFblpMNjA0bzJn0gFnQVVfeXFMTzRGVlowTEVtZ043RE5iTVU0Y0VpaTF1SVAxTHlYYTRSbmFzbU1NY2RtV2pudll4UEpQclFBTVM3WlU4S3Byam9URFdzcGV3WVFSRmh2ZElDcFgtU3hLTWFEc3gwbEJOZw?oc=5)
-
----
-
-### [流感高峰來襲！專家私藏不吃藥抗病毒秘訣，醫師允許吃成藥嗎？ - Vogue Taiwan](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVzdUV3VHbEZLVmh0UVNJV1hzWGFHc3dVZGtsOGViQzdBU2xhdVpHQ2U3TVFjY3o2a3V4a09BSGtEcTVyak44OFNOWWt2MUZUNnVGaVhyS25RZGlVZTRnNVFaY3d3RVhhZjhENXd3emxUT2tqUkotUkw5Ni1oQm1heXp2U29TR0UtVGFGa0tzaVl5RUlRMWdkbFZsZjZSZnR6RnpUblVaOGNxWnBteGdzVEU5VjJfMy1Oam5TY0VhaVktS0E?oc=5)
-
-2026-12-21
-
-來源: [Vogue Taiwan](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVzdUV3VHbEZLVmh0UVNJV1hzWGFHc3dVZGtsOGViQzdBU2xhdVpHQ2U3TVFjY3o2a3V4a09BSGtEcTVyak44OFNOWWt2MUZUNnVGaVhyS25RZGlVZTRnNVFaY3d3RVhhZjhENXd3emxUT2tqUkotUkw5Ni1oQm1heXp2U29TR0UtVGFGa0tzaVl5RUlRMWdkbFZsZjZSZnR6RnpUblVaOGNxWnBteGdzVEU5VjJfMy1Oam5TY0VhaVktS0E?oc=5)
-
----
-
-### [全球新型A型流感新增2例！今年63人感染 75國及地區爆逾5千起禽流感疫情](https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Qkh5eHNNcVVXX1diTGxSM2dxNkIzVGNoNEt5VU5VNDlNNTZ5c0RTMjdVOFNRejdzY0ZrTU9PUVd0SlZBcm5hUGo2eGQwRmVER3dVbnlyRkJPZzQ?oc=5)
-
-2026-12-21
-
-來源: [Newtalk新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Qkh5eHNNcVVXX1diTGxSM2dxNkIzVGNoNEt5VU5VNDlNNTZ5c0RTMjdVOFNRejdzY0ZrTU9PUVd0SlZBcm5hUGo2eGQwRmVER3dVbnlyRkJPZzQ?oc=5)
-
----
-
-### [流感升溫！感冒藥恐致嗜睡 中榮提醒注意開車安全](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
-
-2026-12-21
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qX1JkU3ZSa0pGcDZ3b09qZDJMVzRTZzNybzZKaDhncXVIQ21OandTRlN0eVpCMVF4YWExTW1nd0oxMmtuZHBEOGNmenF4Rk1vVGRYcktkdElTYW1zZEJxZWtXSkQ?oc=5)
-
----
-
-### [日本流感升溫！出國前兩週快接種 明年1/5起長者加強型疫苗擴大施打](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oUUM4U2c0Vk1nNnEyRGtwd0E2RnJRX3FSMUxib25NWG8tMUFxdG9xanBpUnNrODFWSG92VWFGM1UzdTQtX2tNaXZ4c1A?oc=5)
-
-2026-12-21
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oUUM4U2c0Vk1nNnEyRGtwd0E2RnJRX3FSMUxib25NWG8tMUFxdG9xanBpUnNrODFWSG92VWFGM1UzdTQtX2tNaXZ4c1A?oc=5)
 
 ---
 

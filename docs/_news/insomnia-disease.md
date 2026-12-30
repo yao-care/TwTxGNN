@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "失眠 (insomnia (disease)) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [失眠門診擬明年5間衛生中心試點推行](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdE8wTnktZkUzNjVXQlJhUHJlVmt6d2ZQOUE2UG9qRmtWUXNQdXFQRTNSemk0WUpVY3Z1YkVBZFhyY29Fc0dUWThmZ3pBZG8yMUVuTFFMWkdtbENGc0RDQlZiNDRqbW05V2JuUVFUUGQtb3R2cmlERFg2cmpvZUV2LU5kRFJkRmxjMGVnWk1HRDRoODJieFZIWWRn?oc=5)
+
+2026-12-29
+
+來源: [TDM](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdE8wTnktZkUzNjVXQlJhUHJlVmt6d2ZQOUE2UG9qRmtWUXNQdXFQRTNSemk0WUpVY3Z1YkVBZFhyY29Fc0dUWThmZ3pBZG8yMUVuTFFMWkdtbENGc0RDQlZiNDRqbW05V2JuUVFUUGQtb3R2cmlERFg2cmpvZUV2LU5kRFJkRmxjMGVnWk1HRDRoODJieFZIWWRn?oc=5)
+
+---
 
 ### [七旬教授長期失眠 醫生建議睡前食奇異果三個月斷藥](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQRGNSbjJMdlJ1SVJRWEpfZUF4UmVwVlZNRHUxVm9pZ2dqYTZSOEtaV21iaEFYOFI3aUN1X1ZaTzRDT3RJejBqNlFqLXlIaGdkWWtwT09yU3hMT2RzTTB4bDdIS29TYmgwUVdmN2ZkWmg3ZnVFWGU3TWxBQUNHdmUtSEVibEJ6blAxY0xoTWhRdERKZHFjWG5VaEV2VjJaU2ZHbnFLMUMydFFlTHdQZW1oS0VLMnRaSXFUMnFrd0tVUzRrNkRDQ3FJdWZUY1dkY3Y0TS1lcXdSY3VqQ2h6SXVBc2FqQ2MzZjBPRTRERWpIRDlVWkdIZjdpa0t5ZkI1NVBOeWdqTEhiZVR4RkVwZU52QmpGdmVQS3lmTkpNNTk3WFZUSy0xeU54bVVMV3lBZnlZMDE0bUg0SWlSWnY0OXlEQUswZHJVaW8yaXhYWmVXUHFuUjVaeWtsMVZNTW10dU5fUWkwNV9oZS00eW5XbFhxNHd4WQ?oc=5)
 
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-29
 2026-12-04
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PSEFLcXNFTHFQWWJWdVR1MFZVVTRDU2NxWlZOWUtqemRVS05yS1dGVHVGdkVWV3dwWmNUTFhZOHBURkFaek8xUDJaMzBfOE5lMmtQX1oyZ1pBc3Ax?oc=5)
-
----
-
-### [每月花幾千元買助眠保健品還是睡不好？醫揭6大盲點：先找出失眠真正原因 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE96M1JqT29nT0gzTTZJMXNVdnd2R1gwck5IRVkwZVBZX2VyTnNoZGhoQUxUT09DdWhmRThiODUwanZtSEJyV1diMEM4cVdqbmcxZ01vWnR3VS1oVEFBUnBEMjhjTzI?oc=5)
-
-2026-12-04
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE96M1JqT29nT0gzTTZJMXNVdnd2R1gwck5IRVkwZVBZX2VyTnNoZGhoQUxUT09DdWhmRThiODUwanZtSEJyV1diMEM4cVdqbmcxZ01vWnR3VS1oVEFBUnBEMjhjTzI?oc=5)
 
 ---
 

@@ -131,7 +131,7 @@
   "/drugs/alpelisib/": [
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -143,11 +143,6 @@
       "url": "/news/轉移性乳癌/",
       "title": "轉移性乳癌 相關新聞",
       "count": 5
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
     },
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
@@ -236,11 +231,6 @@
       "url": "/news/dermatitis/",
       "title": "皮膚炎 (dermatitis) 相關新聞",
       "count": 3
-    },
-    {
-      "url": "/news/tinea-corporis/",
-      "title": "體癬 (tinea corporis) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/amorolfine/": [
@@ -274,13 +264,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -313,11 +303,6 @@
     {
       "url": "/news/angular-cheilitis/",
       "title": "口角炎 (angular cheilitis) 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/tinea-corporis/",
-      "title": "體癬 (tinea corporis) 相關新聞",
       "count": 1
     }
   ],
@@ -528,13 +513,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -683,18 +668,6 @@
       "count": 1
     }
   ],
-  "/drugs/butenafine/": [
-    {
-      "url": "/news/butenafine/",
-      "title": "Butenafine 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/tinea-corporis/",
-      "title": "體癬 (tinea corporis) 相關新聞",
-      "count": 1
-    }
-  ],
   "/drugs/cabazitaxel/": [
     {
       "url": "/news/generic-cancer/",
@@ -703,7 +676,7 @@
     },
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -752,11 +725,6 @@
       "url": "/news/tourette-syndrome/",
       "title": "妥瑞症 (Tourette syndrome) 相關新聞",
       "count": 11
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/caplacizumab/": [
@@ -797,7 +765,7 @@
     {
       "url": "/news/子宮頸癌/",
       "title": "子宮頸癌 相關新聞",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/卵巢癌/",
@@ -942,13 +910,6 @@
       "count": 3
     }
   ],
-  "/drugs/choline-salicylate/": [
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
-    }
-  ],
   "/drugs/cisatracurium/": [
     {
       "url": "/news/cisatracurium/",
@@ -1072,11 +1033,6 @@
       "url": "/news/gout/",
       "title": "痛風 (gout) 相關新聞",
       "count": 25
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/cyclizine/": [
@@ -1098,13 +1054,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -1282,7 +1238,7 @@
     },
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1325,12 +1281,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide 相關新聞",
-      "count": 41
+      "count": 40
     },
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1345,23 +1301,23 @@
   ],
   "/drugs/doxorubicin/": [
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/generic-cancer/",
       "title": "癌症 相關新聞",
       "count": 50
     },
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
+      "count": 50
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -1409,7 +1365,7 @@
     {
       "url": "/news/腦中風/",
       "title": "腦中風 相關新聞",
-      "count": 13
+      "count": 10
     },
     {
       "url": "/news/cerebrovascular-disorder/",
@@ -1463,7 +1419,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/非小細胞肺癌/",
@@ -1492,7 +1448,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/cerebral-infarction/",
@@ -1522,11 +1478,6 @@
       "count": 22
     },
     {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
-    },
-    {
       "url": "/news/風濕/",
       "title": "風濕 相關新聞",
       "count": 1
@@ -1537,11 +1488,6 @@
       "url": "/news/leprosy/",
       "title": "漢生病 (leprosy) 相關新聞",
       "count": 5
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/etanercept/": [
@@ -1685,13 +1631,13 @@
   ],
   "/drugs/fludarabine/": [
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -1732,13 +1678,13 @@
       "count": 50
     },
     {
-      "url": "/news/anxiety/",
-      "title": "焦慮 (anxiety) 相關新聞",
+      "url": "/news/insomnia-disease/",
+      "title": "失眠 (insomnia (disease)) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/insomnia-disease/",
-      "title": "失眠 (insomnia (disease)) 相關新聞",
+      "url": "/news/anxiety/",
+      "title": "焦慮 (anxiety) 相關新聞",
       "count": 50
     },
     {
@@ -1767,7 +1713,7 @@
   "/drugs/fluorouracil/": [
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1776,13 +1722,13 @@
       "count": 50
     },
     {
-      "url": "/news/liver-sarcoma/",
-      "title": "肝癌 (liver sarcoma) 相關新聞",
+      "url": "/news/colonic-neoplasm/",
+      "title": "大腸癌 (colonic neoplasm) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "url": "/news/liver-sarcoma/",
+      "title": "肝癌 (liver sarcoma) 相關新聞",
       "count": 50
     },
     {
@@ -1831,7 +1777,7 @@
   "/drugs/fulvestrant/": [
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1917,7 +1863,7 @@
     },
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -1933,7 +1879,7 @@
     {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/卵巢癌/",
@@ -1989,7 +1935,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2011,11 +1957,6 @@
   ],
   "/drugs/hesperidin/": [
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/influenza/",
       "title": "流感 (influenza) 相關新聞",
       "count": 50
@@ -2023,6 +1964,11 @@
     {
       "url": "/news/common-cold/",
       "title": "感冒 (common cold) 相關新聞",
+      "count": 50
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2140,18 +2086,18 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
       "url": "/news/colonic-neoplasm/",
       "title": "大腸癌 (colonic neoplasm) 相關新聞",
+      "count": 50
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2236,13 +2182,13 @@
   ],
   "/drugs/imatinib/": [
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2297,13 +2243,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
@@ -2346,13 +2292,13 @@
   ],
   "/drugs/iohexol/": [
     {
-      "url": "/news/anxiety/",
-      "title": "焦慮 (anxiety) 相關新聞",
+      "url": "/news/insomnia-disease/",
+      "title": "失眠 (insomnia (disease)) 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/insomnia-disease/",
-      "title": "失眠 (insomnia (disease)) 相關新聞",
+      "url": "/news/anxiety/",
+      "title": "焦慮 (anxiety) 相關新聞",
       "count": 50
     }
   ],
@@ -2365,7 +2311,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2387,7 +2333,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2515,12 +2461,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 21
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
+      "count": 20
     },
     {
       "url": "/news/vascular-disease/",
@@ -2532,7 +2473,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2625,7 +2566,7 @@
   "/drugs/letrozole/": [
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -2641,18 +2582,6 @@
     {
       "url": "/news/estrogen-receptor-positive-breast-cancer/",
       "title": "荷爾蒙陽性乳癌 (estrogen-receptor positive breast cancer) 相關新聞",
-      "count": 1
-    }
-  ],
-  "/drugs/lidocaine/": [
-    {
-      "url": "/news/lidocaine/",
-      "title": "Lidocaine 相關新聞",
-      "count": 1
-    },
-    {
-      "url": "/news/tinea-corporis/",
-      "title": "體癬 (tinea corporis) 相關新聞",
       "count": 1
     }
   ],
@@ -2809,11 +2738,6 @@
       "url": "/news/心律不整/",
       "title": "心律不整 相關新聞",
       "count": 6
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/minoxidil/": [
@@ -2830,7 +2754,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2840,19 +2764,19 @@
   ],
   "/drugs/mitomycin/": [
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
-      "count": 50
-    },
-    {
       "url": "/news/small-cell-lung-carcinoma/",
       "title": "肺癌 (small cell lung carcinoma) 相關新聞",
       "count": 50
     },
     {
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "count": 50
+    },
+    {
       "url": "/news/膀胱癌/",
       "title": "膀胱癌 相關新聞",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/胃癌/",
@@ -2891,12 +2815,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Naphazoline 相關新聞",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 21
+      "count": 20
     }
   ],
   "/drugs/naproxen/": [
@@ -3144,7 +3068,7 @@
     },
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -3181,7 +3105,7 @@
   "/drugs/palbociclib/": [
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -3438,11 +3362,6 @@
       "url": "/news/leprosy/",
       "title": "漢生病 (leprosy) 相關新聞",
       "count": 5
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
     },
     {
       "url": "/news/風濕/",
@@ -3851,7 +3770,7 @@
     },
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -3949,7 +3868,7 @@
     {
       "url": "/news/alopecia/",
       "title": "掉髮 (alopecia) 相關新聞",
-      "count": 21
+      "count": 20
     }
   ],
   "/drugs/simoctocog-alfa/": [
@@ -4008,7 +3927,7 @@
   "/drugs/sorafenib/": [
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4166,11 +4085,6 @@
       "url": "/news/hyperthyroidism/",
       "title": "甲狀腺亢進 (hyperthyroidism) 相關新聞",
       "count": 2
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/timepidium/": [
@@ -4276,7 +4190,7 @@
     },
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4303,7 +4217,7 @@
     },
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4363,17 +4277,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Treprostinil 相關新聞",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "肺動脈高壓 (pulmonary arterial hypertension) 相關新聞",
       "count": 2
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "肺高壓 (pulmonary hypertension) 相關新聞",
-      "count": 1
     }
   ],
   "/drugs/trihexyphenidyl/": [
@@ -4425,7 +4334,7 @@
     },
     {
       "url": "/news/female-breast-carcinoma/",
-      "title": "乳癌 (female breast carcinoma) 相關新聞",
+      "title": "女性乳癌 (female breast carcinoma) 相關新聞",
       "count": 50
     },
     {
@@ -4515,13 +4424,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "血癌 (myeloid leukemia) 相關新聞",
+      "url": "/news/generic-cancer/",
+      "title": "癌症 相關新聞",
       "count": 50
     },
     {
-      "url": "/news/generic-cancer/",
-      "title": "癌症 相關新聞",
+      "url": "/news/myeloid-leukemia/",
+      "title": "血癌 (myeloid leukemia) 相關新聞",
       "count": 50
     },
     {
