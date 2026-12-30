@@ -225,6 +225,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [血尿發現輸尿管癌 醫師徒手合併腹腔鏡手術摘除腫瘤](https://news.google.com/rss/articles/CBMidkFVX3lxTE56RENPNUJERndCak4yUHN3VmYzd3l0YmhWTUFhRWliNV9tVFUzSHYxN2ppTTdlR0tSZE9QNzVHam9zZzVvMGU5ZGNNQXBPWmg1eG5wNkprSkpJOVR0WU5wak9tNUFVY2dSNjducjJ6Q1AxcHJzZ3c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [警政時報](https://news.google.com/rss/articles/CBMidkFVX3lxTE56RENPNUJERndCak4yUHN3VmYzd3l0YmhWTUFhRWliNV9tVFUzSHYxN2ppTTdlR0tSZE9QNzVHam9zZzVvMGU5ZGNNQXBPWmg1eG5wNkprSkpJOVR0WU5wak9tNUFVY2dSNjducjJ6Q1AxcHJzZ3c?oc=5)
+
+---
+
 ### [邵音音驚爆患血癌 腦血管封死恐中風先天心破洞](https://news.google.com/rss/articles/CBMijgRBVV95cUxQUi1FdzJyTFNxaTRjUHJEUU1fOXBTUTlBRzRsRjN0VUt5amlSaVNjNXpuQVdVU1pQQW1HU2NSSzlxLW9selFYSEplOFhLV200VjBfaVBWQ3RGc19ySzk3VU12Z2dHNlowTjdUVzFYanMtcEpRc2VRZWhfWDExUjMxMUtiNHhfNlF4YWQtQ0NsNlU0amtGT2xEOWZKMjdKWkZuSm04djJ5bHN1Y0xtZmJhZkpjc0lyanFmSVJfQXdNYjA5WGJ2bks4ZUZUaGxzZmlCMkhjZ1ozVE1OMDlyQ2p0RGRid0lYM0wydHI4UlgycTRZRHFsSFdsaGhBaGFENnc5TTFlSzdNbGw2cGZBYm10RnpMMHpPcl9vRzVHanM5S2JFSGZTdkJ2MGNrSHdIeEUzV3piWnlVX2t1TFl5TmgwMTRyNGtQWVkxTXo0NFRYcG5VMDlsc3M2cC1ERTBBMEJQXzRmeUhWRmtHT0gtWkhTU2hLSWJNRERjODdwYk5qQTd4VVRUbEROZWxFXzRhMEpJUU4zdXFrbE9TLXMtNDVvTDJoLXV1WW1wcFlsSFpVeDh6MkFsRE5lX0hpQjJkLWVjSFlUZVdtVklJczNlV28wX3Q5RUxydF9ETjNPWlNjXzlhZkxsbWd5b09qZDV2ZHRtRms1YU9pMkVKeS1WZDFNMHM3bERDc1RNdUZKa193?oc=5)
 
 2026-12-29 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">中風</span>
@@ -532,16 +542,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [巴士的報](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRjZWXy1zWGhOTUlQNnBId2Q1T3dWVzF5OHdVTU5LWi1PVmdKVG1kSnJFZ2FraHJpeXlpVk1xUVN6emFHUzFBYkZwZFoxMjk1WElTa3p0ZTNqeDBienQyQXcxN3VfWnlkVFFvSm4xWk9LWi1XWjVPVUJpU2xpU2hlRDlndzZMWElQQUxsQXJKVkZkaTdGWHpyVGM4Z0lEZ3hsU1FzZDdkeG1URUxEZFF2WC1BOWtaY05BUzRPYmNSYy1FUGFCa18tbWxXTkxxRk9HczRNYi1pa2xaR3hjZDdEUVRGeGtMenpBUEZuM05sZ1hQYlZ6RUw3MzU2Y1AzX0ZOZFEycnd1eldqSFhIeThlMnBBWGJvRmhLR0RjUVdaeXZOeDBOVnlDeDZPU1VDMThmS2hzb05KVVFlUmdUbFQtWWFiM05tVlBZSGxSUTFvUEhFYVQ0RVJEWFVmVmxra1hzTm01YWF0UXZDQUdnVnc?oc=5)
-
----
-
-### [阻斷 Ant2 蛋白重塑代謝 跨國研究證實可增強 T細胞抗腫瘤效果](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGMDEtMExKVmZHdHlzOW01anBFa0NIZ09STkFoY0d6a2o0ZUtmSjNrNnFodEpoeThkUGhwS3llaC1jNERLMXNtem9tMnE0WEEtV05qQlR1a09KbFNEdFN2VGw0dXMtSW9NWHBOQlhsOA?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span>
-
-<span class="news-basis">對應：「腫瘤」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGMDEtMExKVmZHdHlzOW01anBFa0NIZ09STkFoY0d6a2o0ZUtmSjNrNnFodEpoeThkUGhwS3llaC1jNERLMXNtem9tMnE0WEEtV05qQlR1a09KbFNEdFN2VGw0dXMtSW9NWHBOQlhsOA?oc=5)
 
 ---
 

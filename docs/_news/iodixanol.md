@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Iodixanol 有什麼相關新聞？">
-<strong>Iodixanol</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Iodixanol</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/iodixanol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（20 則）
 
 ### [健康網》起床手指僵硬逾30分鐘≠正常老化 醫揭類風濕關節炎4徵兆](https://news.google.com/rss/articles/CBMiZEFVX3lxTE55OF9WZUtYVkUtZWdlMmdTN1FtaHZSNi16LTJEM1lBcmZUY3JpLTNtNzR3dFV1UWYtT0RlNk9mQjFQZzlQX2h5MzIyVC1PTE1jdFpZUC1jazZZUVhWSUJoTEMteFE?oc=5)
 
@@ -234,16 +234,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「類風濕性關節炎 (rheumatoid arthritis)」（L5）</span>
 
 來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxY3RrQmdCN1NobDYxZWkxRUdYZ2wybVlwTUl6UXViWl9yY285U0dJQVlHRUpZT2NUNElIamhQbEtmZU1TVVJKeXBraXZieDQ?oc=5)
-
----
-
-### [酸奶和奶酪或可降低膝骨關節炎風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZ0JhOTRVTnYtU3Y2dl9vU1A4N25hVkM3VElCTTRsc3A0MHdKN2wwN1VnTTZlbmllTldud1NTMHJyOFVpeVJoTGlfSnRWZXRqSTBiM2NPZHpwaVVfbDV6T2RR0gFnQVVfeXFMTWs1bGdpTjZOSnFGcXFxMWwwdUlWWWFlUzJNUFJ3VUtPRWZzTmZjWE1oQ08xNTFzVmlZRTJZR3E1d3BJTjVTVjR1Rjk3RE9qNjlNdU5GbEFxWHdlOWdiYTU5Vzg2clBkaw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">骨關節炎</span>
-
-<span class="news-basis">對應：「骨關節炎」→ 預測適應症「骨關節炎 (osteoarthritis)」（L5）</span>
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZ0JhOTRVTnYtU3Y2dl9vU1A4N25hVkM3VElCTTRsc3A0MHdKN2wwN1VnTTZlbmllTldud1NTMHJyOFVpeVJoTGlfSnRWZXRqSTBiM2NPZHpwaVVfbDV6T2RR0gFnQVVfeXFMTWs1bGdpTjZOSnFGcXFxMWwwdUlWWWFlUzJNUFJ3VUtPRWZzTmZjWE1oQ08xNTFzVmlZRTJZR3E1d3BJTjVTVjR1Rjk3RE9qNjlNdU5GbEFxWHdlOWdiYTU5Vzg2clBkaw?oc=5)
 
 ---
 

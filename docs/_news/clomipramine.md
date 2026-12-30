@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Clomipramine 的相關健康新聞報導。原適應症：憂鬱病。預測適應症 8 個。"
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Clomipramine 相關新聞
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（24 則）
+
+### [兒曾患過動症+妥瑞氏症 台大副院長陳晉興曝照顧壓力：常接學校電話](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">過動症</span> <span class="news-indication-tag">妥瑞氏症</span>
+
+<span class="news-basis">對應：「過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
+
+---
+
+### [安靜乖巧也可能有ADHD！女性注意力不足過動症容易被忽略，醫揭4大原因：健忘、拖延不一定是不夠努力 - Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fNGdqaTRDX0NYemQ1YmpoZWU0NVBQbVF0aTFCRTRLS1hrdEZvS2FpSTdMbG1xLXpwX2I4RTR5Wm5lYTBqYnIwdVJIeUN2emFMeGNYRTRB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">注意力不足過動症</span>
+
+<span class="news-basis">對應：「注意力不足過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
+
+來源: [Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fNGdqaTRDX0NYemQ1YmpoZWU0NVBQbVF0aTFCRTRLS1hrdEZvS2FpSTdMbG1xLXpwX2I4RTR5Wm5lYTBqYnIwdVJIeUN2emFMeGNYRTRB?oc=5)
+
+---
 
 ### [《婚姻地獄》Oh Eun-young指妻子疑有分離焦慮症【星星TV】](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
 
@@ -260,26 +280,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
 
 來源: [Singtaousa](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTZpVHZZeFdSTVVKblBIV2RpdjdJMUg2WmsxcDFCMWRlQk9iMWx3ZlYwYXpmZzZvXzZmTVJIaHBwY1NpUy1SLTBkMlV6YWplVXIwc2RhZElpT2ZZOExBTkFaSDRpY2QwMVhfdGJZUWRQWG41NF9iTDFlREhvN2ViWk9YcW1RMFRJM01xYjdhZUU5QQ?oc=5)
-
----
-
-### [討論牆 | MLB／投球計時器太逼人？運動家投手患焦慮症進傷病名單 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
-
----
-
-### [大學排名的集體焦慮症](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
-
-2026-11-30 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
 
 ---
 

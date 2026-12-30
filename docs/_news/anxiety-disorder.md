@@ -3,9 +3,9 @@ layout: default
 title: "焦慮症 (anxiety disorder) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。17 則新聞、2 個相關藥物。"
+description: "焦慮症 (anxiety disorder) 的相關健康新聞報導。15 則新聞、2 個相關藥物。"
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 焦慮症 (anxiety disorder) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="焦慮症 (anxiety disorder) 有什麼相關新聞？">
-<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>17 則</strong>相關新聞報導，2 個相關藥物。
+<strong>焦慮症 (anxiety disorder)</strong> 目前有 <strong>15 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（15 則）
 
 ### [《婚姻地獄》Oh Eun-young指妻子疑有分離焦慮症【星星TV】](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
 
@@ -150,22 +150,6 @@ last_modified_at: 2026-12-29
 2026-12-01
 
 來源: [Singtaousa](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTZpVHZZeFdSTVVKblBIV2RpdjdJMUg2WmsxcDFCMWRlQk9iMWx3ZlYwYXpmZzZvXzZmTVJIaHBwY1NpUy1SLTBkMlV6YWplVXIwc2RhZElpT2ZZOExBTkFaSDRpY2QwMVhfdGJZUWRQWG41NF9iTDFlREhvN2ViWk9YcW1RMFRJM01xYjdhZUU5QQ?oc=5)
-
----
-
-### [討論牆 | MLB／投球計時器太逼人？運動家投手患焦慮症進傷病名單 - LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
-
-2026-11-30
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRk1taWE5Uy12S19Ga0FsQWE1b256UjJRQUk4eWR6T2tHYjlDczl5a2dDWERGMlAzU2pFRC1iQnYzOE1LaEc1U0xqMVZhM2FEMWRqcXFJWjBFZjB1NWFYYUlqeTExQkhZcTFvN0hIVl90WGp1Nlk5Nw?oc=5)
-
----
-
-### [大學排名的集體焦慮症](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
-
-2026-11-30
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OTGtqclBtakFlQzZqYm5YRU1odWZWdjhMdlpNOWRuN1Q2SGc5SWJjYWtBM0VNTWtzbHBoUml3ODNwal82VmxJM0JvVmIwams?oc=5)
 
 ---
 

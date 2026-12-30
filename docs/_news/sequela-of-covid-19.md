@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "長新冠 (sequela of covid-19) 相關新聞"
+title: "新冠後遺症 (sequela of covid-19) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "長新冠 (sequela of covid-19) 的相關健康新聞報導。6 則新聞、1 個相關藥物。"
+description: "新冠後遺症 (sequela of covid-19) 的相關健康新聞報導。7 則新聞、1 個相關藥物。"
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
-# 長新冠 (sequela of covid-19) 相關新聞
+# 新冠後遺症 (sequela of covid-19) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="長新冠 (sequela of covid-19) 有什麼相關新聞？">
-<strong>長新冠 (sequela of covid-19)</strong> 目前有 <strong>6 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="新冠後遺症 (sequela of covid-19) 有什麼相關新聞？">
+<strong>新冠後遺症 (sequela of covid-19)</strong> 目前有 <strong>7 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「長新冠」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「新冠後遺症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [加國發布預防新冠後遺症的新指南| 加西網(溫哥華門戶)](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQXo4cEFMRkJaN3Nob2hUX3BqQWNrakM1Q0xPTFI5SGlwUE5SckFBMnZraTg0QVYtOEU2cDJhM3ZLRnRnTjBLWTFPVnhhX0FwYWhXY1cwdHl4VzFvZmM2WGQ2b3FSY1FiTlFTSlE2V2I1WDU4YTg0eGtYdm03Q2JLVENHOTgtWUUwS2pBQ1ktYUJiV0lDajFWREJjaTB5UWVvUzNaSGFKTjRKR0dtQnZHU1U5MGZ0ZElZc0ZrN3pfOTBvTGFrbHRORkV2aFlFdnN3OXVGdGZVLXpVWWE2bld4bFdISDR6QjNnZU1Vc1RCWFlPR1JKVWFtVjNxdG5YOGRpV2x4aURBYkV6OHI3UFY5MDloaEhsd25LVV9QSnlzLUstNnRJMy1KNzNB?oc=5)
+
+2026-12-26
+
+來源: [加西网](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQXo4cEFMRkJaN3Nob2hUX3BqQWNrakM1Q0xPTFI5SGlwUE5SckFBMnZraTg0QVYtOEU2cDJhM3ZLRnRnTjBLWTFPVnhhX0FwYWhXY1cwdHl4VzFvZmM2WGQ2b3FSY1FiTlFTSlE2V2I1WDU4YTg0eGtYdm03Q2JLVENHOTgtWUUwS2pBQ1ktYUJiV0lDajFWREJjaTB5UWVvUzNaSGFKTjRKR0dtQnZHU1U5MGZ0ZElZc0ZrN3pfOTBvTGFrbHRORkV2aFlFdnN3OXVGdGZVLXpVWWE2bld4bFdISDR6QjNnZU1Vc1RCWFlPR1JKVWFtVjNxdG5YOGRpV2x4aURBYkV6OHI3UFY5MDloaEhsd25LVV9QSnlzLUstNnRJMy1KNzNB?oc=5)
+
+---
 
 ### [討論牆 | COVID-19／「長新冠」加上中暑症狀雪上加霜！常見有五大表現 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IMkRVXzZ5aUZPQ3RJSFhySGJfMGFmUW9SaFdILUFwS2JNMjhSY28tV1lwc1ZVSTR6a3lONHlCQjVsQWt4VnBaeHlEZzhLd1N6TXIzYVFXSFJvYjFVWFFlc3B5RHg?oc=5)
 

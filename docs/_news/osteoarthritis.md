@@ -3,9 +3,9 @@ layout: default
 title: "骨關節炎 (osteoarthritis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "骨關節炎 (osteoarthritis) 的相關健康新聞報導。15 則新聞、9 個相關藥物。"
+description: "骨關節炎 (osteoarthritis) 的相關健康新聞報導。14 則新聞、9 個相關藥物。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # 骨關節炎 (osteoarthritis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="骨關節炎 (osteoarthritis) 有什麼相關新聞？">
-<strong>骨關節炎 (osteoarthritis)</strong> 目前有 <strong>15 則</strong>相關新聞報導，9 個相關藥物。
+<strong>骨關節炎 (osteoarthritis)</strong> 目前有 <strong>14 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 相關新聞（15 則）
+## 相關新聞（14 則）
 
 ### [討論牆 | 向榮退化性膝骨關節炎產品送件申請臨時藥證 拚加速臨床落地 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE03emVQT3ljcUFfeXpCSF9iYlhWeXFwR1pNcWJWWWVCU3JhN1pLYWpUM1hNWXF3N2dqRUxoZGlxRkhEVjdBbWRBYVJvYzBYd2ZqYjl0eDFYbWRvZ2dRbkpQWXFnTk8?oc=5)
 
@@ -156,14 +156,6 @@ last_modified_at: 2026-12-29
 2026-12-01
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BejhGV2RSQXpTeXZtWFVQMlkwcWxTUjhaN2VVUzF1bVgtcWNiSmdaVlBRdjlrY3hWNjlXVDAzdFU4cE5DY1RLUGpmRm1HaXBtRmItUGtfWVViMDQ0enY5SXFDZDM?oc=5)
-
----
-
-### [酸奶和奶酪或可降低膝骨關節炎風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZ0JhOTRVTnYtU3Y2dl9vU1A4N25hVkM3VElCTTRsc3A0MHdKN2wwN1VnTTZlbmllTldud1NTMHJyOFVpeVJoTGlfSnRWZXRqSTBiM2NPZHpwaVVfbDV6T2RR0gFnQVVfeXFMTWs1bGdpTjZOSnFGcXFxMWwwdUlWWWFlUzJNUFJ3VUtPRWZzTmZjWE1oQ08xNTFzVmlZRTJZR3E1d3BJTjVTVjR1Rjk3RE9qNjlNdU5GbEFxWHdlOWdiYTU5Vzg2clBkaw?oc=5)
-
-2026-11-30
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZ0JhOTRVTnYtU3Y2dl9vU1A4N25hVkM3VElCTTRsc3A0MHdKN2wwN1VnTTZlbmllTldud1NTMHJyOFVpeVJoTGlfSnRWZXRqSTBiM2NPZHpwaVVfbDV6T2RR0gFnQVVfeXFMTWs1bGdpTjZOSnFGcXFxMWwwdUlWWWFlUzJNUFJ3VUtPRWZzTmZjWE1oQ08xNTFzVmlZRTJZR3E1d3BJTjVTVjR1Rjk3RE9qNjlNdU5GbEFxWHdlOWdiYTU5Vzg2clBkaw?oc=5)
 
 ---
 
