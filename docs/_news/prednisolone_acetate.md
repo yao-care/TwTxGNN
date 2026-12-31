@@ -115,7 +115,7 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
+### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽 飲酒、濃肉湯恐增加風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
 2026-12-28 <span class="news-indication-tag">痛風</span>
 

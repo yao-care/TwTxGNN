@@ -3,7 +3,7 @@ layout: default
 title: "第一型糖尿病 (type 1 diabetes mellitus) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。18 則新聞、1 個相關藥物。"
+description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。19 則新聞、1 個相關藥物。"
 permalink: /news/type-1-diabetes-mellitus/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="第一型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
-<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>18 則</strong>相關新聞報導，1 個相關藥物。
+<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>19 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
+
+### [第一型糖尿病基因治療試驗首人接受注射 腿部肌肉能幫忙穩定餐後血糖？](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tT1Z3VmVacW5EaTBZRmNTVEtQblZySW9kTUxQbmprU0N3dmx3RkZSSmlNN1AtWlFmSlV3X3hxWFQ1VXU1TzNIdGZMSktYdm9KTWc?oc=5)
+
+2026-12-31
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tT1Z3VmVacW5EaTBZRmNTVEtQblZySW9kTUxQbmprU0N3dmx3RkZSSmlNN1AtWlFmSlV3X3hxWFQ1VXU1TzNIdGZMSktYdm9KTWc?oc=5)
+
+---
 
 ### [長期抗拒治療第一型糖尿病 英國31歲女子惡化成末期腎衰竭 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxNYkJ5YWVzbUstSm9XaUI1QkZIYTRsVl9nbjV0VUhBUHFnSzNXNFZITG1wM1MtQ3NjNUhVdFF1TFUyQUd2eXBEdnlFV0hvcFFvd1dBczV1TERhRnJnN0JQVlVnN256dGNkQTNGMHhrZ2FqT25iTV9LcWFJSkQ2RHRRMmFMakdBOWtIelJJVXBQa1k0cEtKT1JVYzMxb3FuOFdhRUhzOXlrbnc4T2pab1YyeTVHel95UzZZU0V2OFVLaXhiZ3dVelNTSVVDS0pFR0J1VGJVaTVLYzdhUTFCQ2hPdUlvTU5hSHQ2UFg3ZlJXTXdOODF2RU80MmZKY1l2alBlR0ZLeHJpRVZKVDhFelk4MFdlVEg2Sm1VVnJoMExWRm1GRk1ENEE5c3prZ3BvMmp0UEs3SGtqZlItbE1UMTFOR2VaOTVqMk9Cc3Rxa0h2aVNhNkp0Q1ZINkN2N3ZQYjNOU1gxeGYyTVZiSzhPQTJYb3FZVzdhUmc?oc=5)
 

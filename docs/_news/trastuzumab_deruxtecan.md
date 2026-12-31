@@ -36,6 +36,16 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [豐原醫院癌評取得最長6年效期！癌症新診斷個案年增9％ 三陰性乳癌術後無殘存腫瘤 攝護腺癌海扶刀治療突破50例](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1bGdQNEJhN1REN1BoOWF1NWxEb1FEYzhQT2FfNVVCWU1GME54UVZpY1ZqQ0FaNDlwcF9fakpfM0ItWUNBN0xIdVNiNzNCT2wteXZNUXhScDd6QkQ2MUxaOUpLVEZ0NnBB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">三陰性乳癌</span>
+
+<span class="news-basis">對應：「三陰性乳癌」→ 原適應症</span>
+
+來源: [元丰傳媒](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1bGdQNEJhN1REN1BoOWF1NWxEb1FEYzhQT2FfNVVCWU1GME54UVZpY1ZqQ0FaNDlwcF9fakpfM0ItWUNBN0xIdVNiNzNCT2wteXZNUXhScDd6QkQ2MUxaOUpLVEZ0NnBB?oc=5)
+
+---
+
 ### [豐原醫院癌評取得最長6年效期！癌症新診斷個案年增9％ 三陰性乳癌術後無殘存腫瘤 攝護腺癌海扶刀治療突破50例](https://news.google.com/rss/articles/CBMibkFVX3lxTE5LUXFDUTVJOXp2VFhMUWV2cGtqbGtKLTl6Ymx5M2hOSkNyc3RXM0tyUWZER1RQME51THRBdFRkclZVczN4c0FycU9fUmRxN2djN3c1V1BvcVg4eUxuNHlZd3pmanY4aW5kSkpSTjdR?oc=5)
 
 2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">三陰性乳癌</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOUEEzNVdkQ3ZoY1Vram1tNjNqSXV3dkU2MW9nVkZJc0NpSkoweFlhMVNnZ21INDdTOExlUE0waUJNQ3NKdlpKRnp5RmRPTE1QQVBacjBVTEdTS2hYMUJlVjBZZ3Zhdjl6UEt6b0IxNVF1dy1NcVg3ejJyTEVtQmZhOXAzU1l0ZGo3NUhjS0pKMFRDb1cxUVZtWS02anBiSXJJSEZ6ZEx5TEJkSHJRVVJXTzhKUTE5c3E5NjFmUDloVlpvV0pUSmVSWnZsVWpYam9UZzBMX1YyUnRwU0E4akxhbFZoNnZURThzMHh5X2N1b3c4a1Rxd0xjclZYd3pYM190UkY0emt0TjlYQXRyTWlXa1JLTEJuQklrMEZ2QXl1QzFFRGhONzlISHFDcDl0RjFOWW1rUDNnaWd1RjhHTXBwRm50Um95Q0FvbjFFMDFfbzAxT2FORmppSURwSU9QMDdKNUpCM1FETnpPbklY?oc=5)
-
----
-
-### [中國核准肺癌標靶新藥皮下注射劑 鎖定化療後罕見突變患者 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxPNUpnMXI1NzlyZTFXb09FWm0tbFJ1ekNYNnlfdlJCYkszQTZqdlJINi1lMzAwYlR5NmhnUGRwQmlhMkhkcURzeGQwMTZrRWZ2bTU2ZkNmQ3FSZTUzVEVoSjEydWx5WEplTlozRy1VdUM5VVAxdEpmRXBoUEJsT0lRci1rQUpxSHdKSHF6NUtOX0lvLXdMR3IxQzN3ai1DU3ZKQ0xBVl94TDljbjN6TlNWMkRNRHg3bEgwUWU1dVRqUVprUHN6NnFsc2lpS21PQlRHRlA1NEVYTXlka1JHdlplV1ladG0xX0NWQkF6TkZleUNhc0pLbkhUdFV5UDBNa2pkZ0NwR3pvcjQ1Ny1oTGhaNk9CRTQ5WV9RbjlVTEJSWnBsTDhxdi1FX1BQTzMwR3Y2TnhsWVFQSzhwTU5DVVBIR1NrSVN6NHVfTFpvMl9xaDFTdkJlbThoWjAtT1lLWkk0NjlDOE1McGpWa3hGeU9QRG4ydWJrOHlUZl9xVWpkYl8?oc=5)
-
-2026-12-25 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxPNUpnMXI1NzlyZTFXb09FWm0tbFJ1ekNYNnlfdlJCYkszQTZqdlJINi1lMzAwYlR5NmhnUGRwQmlhMkhkcURzeGQwMTZrRWZ2bTU2ZkNmQ3FSZTUzVEVoSjEydWx5WEplTlozRy1VdUM5VVAxdEpmRXBoUEJsT0lRci1rQUpxSHdKSHF6NUtOX0lvLXdMR3IxQzN3ai1DU3ZKQ0xBVl94TDljbjN6TlNWMkRNRHg3bEgwUWU1dVRqUVprUHN6NnFsc2lpS21PQlRHRlA1NEVYTXlka1JHdlplV1ladG0xX0NWQkF6TkZleUNhc0pLbkhUdFV5UDBNa2pkZ0NwR3pvcjQ1Ny1oTGhaNk9CRTQ5WV9RbjlVTEJSWnBsTDhxdi1FX1BQTzMwR3Y2TnhsWVFQSzhwTU5DVVBIR1NrSVN6NHVfTFpvMl9xaDFTdkJlbThoWjAtT1lLWkk0NjlDOE1McGpWa3hGeU9QRG4ydWJrOHlUZl9xVWpkYl8?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Nebivolol 有什麼相關新聞？">
-<strong>Nebivolol</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Nebivolol</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/nebivolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（34 則）
+## 相關新聞（35 則）
 
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
@@ -76,6 +76,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0LWVGc0JxMmV4YnJvUVlHYTdNRXB0a2lCNUQwT240Y2ZwRGsza09JNnprYXBDZnlXVVVWUlFaREhObkJjSmtQY3hvVHI?oc=5)
+
+---
+
+### [喝酒臉紅更容易高血壓嗎？ 韓國研究曝：風險比不臉紅者高2倍以上 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPakRFV29Ybk9JdXpHN190UzdqTm9WREhwU0NBN0kwU0JCWlFUNkMyTnhyMTIwdGRrcGdxb2l3SWZDOUREVGRqTVhXdkpLTGl2ZDVHT05QSEJsZDJ3WjZXTVU1N0hkNnQtUWREcE1CQmt6VW1UZ2pwM3ZGcnl0TlQ2YjJmVzJnbjhXckdvamp4ZC1xMG04WGU1cDAzWjNobGZGeS1EMjVjaTU0Sl9GUll6QlZSWDh6VWdpYjVJOXVJdmZKME5VSlRvWV9XMldiZHhLYjUyTEUzNjdnVk90cEV0THRzZjZkOWx6V2NjYXZEeGxyV3UzbzFBVHRfWnRYMm16aWJXMUNpOGdOZkN2OHZXaDJNdFRMRGFRMVdULWs5MnlNMktJOVF6cjlnblQ2a1d1MGllaGpUS2poUmFkWnhRUlJhN2xSRURSNXNBMnFXbGZ1cF9MSTFBb05xQnN3LVZWSFdnc1NhT0puclkxcmdELWhvSC1ZU0pmQnB2YmdUSFpOb180MXBxQmtvRkpxMDQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPakRFV29Ybk9JdXpHN190UzdqTm9WREhwU0NBN0kwU0JCWlFUNkMyTnhyMTIwdGRrcGdxb2l3SWZDOUREVGRqTVhXdkpLTGl2ZDVHT05QSEJsZDJ3WjZXTVU1N0hkNnQtUWREcE1CQmt6VW1UZ2pwM3ZGcnl0TlQ2YjJmVzJnbjhXckdvamp4ZC1xMG04WGU1cDAzWjNobGZGeS1EMjVjaTU0Sl9GUll6QlZSWDh6VWdpYjVJOXVJdmZKME5VSlRvWV9XMldiZHhLYjUyTEUzNjdnVk90cEV0THRzZjZkOWx6V2NjYXZEeGxyV3UzbzFBVHRfWnRYMm16aWJXMUNpOGdOZkN2OHZXaDJNdFRMRGFRMVdULWs5MnlNMktJOVF6cjlnblQ2a1d1MGllaGpUS2poUmFkWnhRUlJhN2xSRURSNXNBMnFXbGZ1cF9MSTFBb05xQnN3LVZWSFdnc1NhT0puclkxcmdELWhvSC1ZU0pmQnB2YmdUSFpOb180MXBxQmtvRkpxMDQ?oc=5)
 
 ---
 

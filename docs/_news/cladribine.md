@@ -34,13 +34,23 @@ last_modified_at: 2026-12-31
 <li>prostate embryonal rhabdomyosarcoma</li>
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
 <li>rhabdomyosarcoma (disease)</li>
-<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝腫瘤</span></li>
+<li class="indication-matched">liver sarcoma<span class="indication-tag">📰 肝癌</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
 ## 相關新聞（50 則）
+
+### [防癌飲食｜醫生推介+9萬人研究實證 常吃「1類食物」 肝癌風險大降36％](https://news.google.com/rss/articles/CBMizANBVV95cUxPQmJLbVFHLUVUYUU1MzlFZ25rbDg2Wl9SYm9kMmk1enRYd0x1S2p4RnMycUpwYmdNazdzZk1sVFluZGlhRlNZOVZ4dUJndDhuRGpueDZWaEF5WUEzRXJId1hHUlBxYmxwTmtPY0RLVnFGcEtPa3NqcEJwMzI4TmdNZm9mLUpLRTMteWxKREtCNmdJeE5QUzU2MHhwMTlmTlZVV0JkRGVEY3h5WnlxbEJLVFRLUGhZVXUxdmNacjhvQ3kxblktWE43R2hUejNPV0xSSDJkcGItTEMwWWtCcWU4ek42MU1tTHdDMGdZamtmeG9wYy01SFJ3X0pDSXZXTnVKZVZ2OWx1d1hxOXZFTWtROVotX2dlTTlzeVJrNnZPTnp5c2JHcWpHeDZ2MEpCQWZ0cXJ3SE1fZ2lSRnNZQ2h0TWdobkJFc2wzdy1rWGkwQUpIajhYbERFelVKcUZrOGR4Z0VyNWJZYjVuMS1obHlHZkU3bkliVkNLWVBuS294NnZyLVJUclNraG8tUlB4aF8yTFA0Z0F1RGlVMmlOcWNDaFc5bEJuaF9pTllNU2NSSFhZcjBQSDFYMDdqSW1TM0tma0hrUjQ4SktkUFZy?oc=5)
+
+2026-12-31 <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMizANBVV95cUxPQmJLbVFHLUVUYUU1MzlFZ25rbDg2Wl9SYm9kMmk1enRYd0x1S2p4RnMycUpwYmdNazdzZk1sVFluZGlhRlNZOVZ4dUJndDhuRGpueDZWaEF5WUEzRXJId1hHUlBxYmxwTmtPY0RLVnFGcEtPa3NqcEJwMzI4TmdNZm9mLUpLRTMteWxKREtCNmdJeE5QUzU2MHhwMTlmTlZVV0JkRGVEY3h5WnlxbEJLVFRLUGhZVXUxdmNacjhvQ3kxblktWE43R2hUejNPV0xSSDJkcGItTEMwWWtCcWU4ek42MU1tTHdDMGdZamtmeG9wYy01SFJ3X0pDSXZXTnVKZVZ2OWx1d1hxOXZFTWtROVotX2dlTTlzeVJrNnZPTnp5c2JHcWpHeDZ2MEpCQWZ0cXJ3SE1fZ2lSRnNZQ2h0TWdobkJFc2wzdy1rWGkwQUpIajhYbERFelVKcUZrOGR4Z0VyNWJZYjVuMS1obHlHZkU3bkliVkNLWVBuS294NnZyLVJUclNraG8tUlB4aF8yTFA0Z0F1RGlVMmlOcWNDaFc5bEJuaF9pTllNU2NSSFhZcjBQSDFYMDdqSW1TM0tma0hrUjQ4SktkUFZy?oc=5)
+
+---
 
 ### [攝護腺癌躍居第四名的警訊](https://heho.com.tw/archives/390994)
 
@@ -89,6 +99,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
+
+---
+
+### [年度十大癌症排名洗牌！「這癌症」首超車肝癌，男女前10名一次看](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwb2FwelVfT1BwRUxNSEFaSndET21YN3IxNTFvbFV3Q29CeU82Zmw5Vy1zYmJFTnlLZzF3WTU0dGhwbXJLZ0E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwb2FwelVfT1BwRUxNSEFaSndET21YN3IxNTFvbFV3Q29CeU82Zmw5Vy1zYmJFTnlLZzF3WTU0dGhwbXJLZ0E?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QQzNremJBZG9RNzJNRGNFSF9SbVdITXZydUh6TDFHZHdVZzdSN0pMdEFMOWpxZGVXUFl4SlktREVlUUZPSjZEbGdNbllhcUhhSlk0ZmdlTHNGRVlpOWNSRzhkYWJ1RWc?oc=5)
-
----
-
-### [2026/12/14【中廣】脂肪肝成全民隱憂 AI助攻揪出肝腫瘤](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hTDFoSHZpcWhBTWt3NEQ3MngxU2RsU2N3dkJnUFdIMXRjbjM3WlVpMzBhV0I2aWNfd2RlOE5xSnNwR2JfVk9jT2RHWWMwbnhTUzVsTzFSa0VheUlUckZlX21HZw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">肝腫瘤</span>
-
-<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [肝病防治學術基金會](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hTDFoSHZpcWhBTWt3NEQ3MngxU2RsU2N3dkJnUFdIMXRjbjM3WlVpMzBhV0I2aWNfd2RlOE5xSnNwR2JfVk9jT2RHWWMwbnhTUzVsTzFSa0VheUlUckZlX21HZw?oc=5)
-
----
-
-### [討論牆 | 影／脂肪肝成全民隱憂 AI助攻揪出肝腫瘤 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVDQycWFneF9lb1VybGVHdWFlcEVTRlhXelZKRFBqMFZ6VlZaWWZvSEswSTZlQkUydzlUbE85bTBpU2ttcDQtekdfaV8tM21tWklrNHhmWHpJSmpUN0JLMUxaOHE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">肝腫瘤</span>
-
-<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVDQycWFneF9lb1VybGVHdWFlcEVTRlhXelZKRFBqMFZ6VlZaWWZvSEswSTZlQkUydzlUbE85bTBpU2ttcDQtekdfaV8tM21tWklrNHhmWHpJSmpUN0JLMUxaOHE?oc=5)
 
 ---
 

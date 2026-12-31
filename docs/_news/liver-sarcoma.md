@@ -33,6 +33,14 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [防癌飲食｜醫生推介+9萬人研究實證 常吃「1類食物」 肝癌風險大降36％](https://news.google.com/rss/articles/CBMizANBVV95cUxPQmJLbVFHLUVUYUU1MzlFZ25rbDg2Wl9SYm9kMmk1enRYd0x1S2p4RnMycUpwYmdNazdzZk1sVFluZGlhRlNZOVZ4dUJndDhuRGpueDZWaEF5WUEzRXJId1hHUlBxYmxwTmtPY0RLVnFGcEtPa3NqcEJwMzI4TmdNZm9mLUpLRTMteWxKREtCNmdJeE5QUzU2MHhwMTlmTlZVV0JkRGVEY3h5WnlxbEJLVFRLUGhZVXUxdmNacjhvQ3kxblktWE43R2hUejNPV0xSSDJkcGItTEMwWWtCcWU4ek42MU1tTHdDMGdZamtmeG9wYy01SFJ3X0pDSXZXTnVKZVZ2OWx1d1hxOXZFTWtROVotX2dlTTlzeVJrNnZPTnp5c2JHcWpHeDZ2MEpCQWZ0cXJ3SE1fZ2lSRnNZQ2h0TWdobkJFc2wzdy1rWGkwQUpIajhYbERFelVKcUZrOGR4Z0VyNWJZYjVuMS1obHlHZkU3bkliVkNLWVBuS294NnZyLVJUclNraG8tUlB4aF8yTFA0Z0F1RGlVMmlOcWNDaFc5bEJuaF9pTllNU2NSSFhZcjBQSDFYMDdqSW1TM0tma0hrUjQ4SktkUFZy?oc=5)
+
+2026-12-31
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMizANBVV95cUxPQmJLbVFHLUVUYUU1MzlFZ25rbDg2Wl9SYm9kMmk1enRYd0x1S2p4RnMycUpwYmdNazdzZk1sVFluZGlhRlNZOVZ4dUJndDhuRGpueDZWaEF5WUEzRXJId1hHUlBxYmxwTmtPY0RLVnFGcEtPa3NqcEJwMzI4TmdNZm9mLUpLRTMteWxKREtCNmdJeE5QUzU2MHhwMTlmTlZVV0JkRGVEY3h5WnlxbEJLVFRLUGhZVXUxdmNacjhvQ3kxblktWE43R2hUejNPV0xSSDJkcGItTEMwWWtCcWU4ek42MU1tTHdDMGdZamtmeG9wYy01SFJ3X0pDSXZXTnVKZVZ2OWx1d1hxOXZFTWtROVotX2dlTTlzeVJrNnZPTnp5c2JHcWpHeDZ2MEpCQWZ0cXJ3SE1fZ2lSRnNZQ2h0TWdobkJFc2wzdy1rWGkwQUpIajhYbERFelVKcUZrOGR4Z0VyNWJZYjVuMS1obHlHZkU3bkliVkNLWVBuS294NnZyLVJUclNraG8tUlB4aF8yTFA0Z0F1RGlVMmlOcWNDaFc5bEJuaF9pTllNU2NSSFhZcjBQSDFYMDdqSW1TM0tma0hrUjQ4SktkUFZy?oc=5)
+
+---
+
 ### [攝護腺癌躍居第四名的警訊](https://heho.com.tw/archives/390994)
 
 2026-12-30
@@ -70,6 +78,14 @@ last_modified_at: 2026-12-31
 2026-12-29
 
 來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
+
+---
+
+### [年度十大癌症排名洗牌！「這癌症」首超車肝癌，男女前10名一次看](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwb2FwelVfT1BwRUxNSEFaSndET21YN3IxNTFvbFV3Q29CeU82Zmw5Vy1zYmJFTnlLZzF3WTU0dGhwbXJLZ0E?oc=5)
+
+2026-12-29
+
+來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwb2FwelVfT1BwRUxNSEFaSndET21YN3IxNTFvbFV3Q29CeU82Zmw5Vy1zYmJFTnlLZzF3WTU0dGhwbXJLZ0E?oc=5)
 
 ---
 
@@ -414,22 +430,6 @@ last_modified_at: 2026-12-31
 2026-12-14
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVDQycWFneF9lb1VybGVHdWFlcEVTRlhXelZKRFBqMFZ6VlZaWWZvSEswSTZlQkUydzlUbE85bTBpU2ttcDQtekdfaV8tM21tWklrNHhmWHpJSmpUN0JLMUxaOHE?oc=5)
-
----
-
-### [影／脂肪肝成全民隱憂 AI助攻揪出肝腫瘤](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdUpidkpIZ2pHOFZjNjRHeWJCMHBaaDNST1FRUjd1WTlvWVloLURqRk9jZ0lIVVJZNGhwRzlja0JvbUUwQjRJUEhJbFNKRXVRdGdjazQyeHRneEFTR3hQRzBCbEMzbFlUaTV4aVR1cHY5MXRXT3o0UmN1VlppdEQyV2lTSHFHUjRkM2w5eUtfdFpxVng5ZldubGZubzlzX2M4QW9Gb0E5SWthblJGa1JMQWcyYzB4NS0xWTRIdkFNa24zZVFBMlhwQU1VRmF6YjVHbmlRQm9mcC02R0FpN1h3U0hKOFBwMlJiaXZ4M3BxUlRNUnc0Unk3QnpHV1JkVTl5Y1NPZG5wcGpXOUM2NzhrUVdfRHBnN2tL?oc=5)
-
-2026-12-14
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdUpidkpIZ2pHOFZjNjRHeWJCMHBaaDNST1FRUjd1WTlvWVloLURqRk9jZ0lIVVJZNGhwRzlja0JvbUUwQjRJUEhJbFNKRXVRdGdjazQyeHRneEFTR3hQRzBCbEMzbFlUaTV4aVR1cHY5MXRXT3o0UmN1VlppdEQyV2lTSHFHUjRkM2w5eUtfdFpxVng5ZldubGZubzlzX2M4QW9Gb0E5SWthblJGa1JMQWcyYzB4NS0xWTRIdkFNa24zZVFBMlhwQU1VRmF6YjVHbmlRQm9mcC02R0FpN1h3U0hKOFBwMlJiaXZ4M3BxUlRNUnc0Unk3QnpHV1JkVTl5Y1NPZG5wcGpXOUM2NzhrUVdfRHBnN2tL?oc=5)
-
----
-
-### [B肝多無症狀！醫：肝炎、肝硬化、肝癌未必是「3部曲」 籲做這事](https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WU5kaWVFcDlsdExaMWlTM2hWZmxrMkJuZmZOVlJfTWFhcVAyTnBpX3F4bVBmQXgtWUVIeWhKOGZDbWJjNHlSLVZZV2tqcWc3d1pDaDRn?oc=5)
-
-2026-12-11
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WU5kaWVFcDlsdExaMWlTM2hWZmxrMkJuZmZOVlJfTWFhcVAyTnBpX3F4bVBmQXgtWUVIeWhKOGZDbWJjNHlSLVZZV2tqcWc3d1pDaDRn?oc=5)
 
 ---
 

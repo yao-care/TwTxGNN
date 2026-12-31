@@ -42,6 +42,16 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [港女深圳接受醫美療程後出現三叉神經痛 與醫生交涉後達成和解](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWJtS3d6QzlENV9YWGw2dlNkN0dBb0RxQkk3c0pOOTFaY1BfektlY0JOdkJUc2tHZHFWMGs4SzZ3WnA2aDNscUJwd1FfS09fV09uZXljZ1NsZW55QzRqWV9EVzhuVnJ3N1hxblRrWTU1SzJSa0g5NWxzZlRrLTVoazRMWmhPNE01ekkyU21Tc19lYUV5UnRRNndB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [Singtaousa](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWJtS3d6QzlENV9YWGw2dlNkN0dBb0RxQkk3c0pOOTFaY1BfektlY0JOdkJUc2tHZHFWMGs4SzZ3WnA2aDNscUJwd1FfS09fV09uZXljZ1NsZW55QzRqWV9EVzhuVnJ3N1hxblRrWTU1SzJSa0g5NWxzZlRrLTVoazRMWmhPNE01ekkyU21Tc19lYUV5UnRRNndB?oc=5)
+
+---
+
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
 2026-12-31 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">腦血管疾病</span>
@@ -59,6 +69,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
+
+### [港女深圳做醫美 術後面部患三叉神經痛 北上追究醫生拒認責](https://news.google.com/rss/articles/CBMimARBVV95cUxNUGYzTUlYWVo2VWF6c25Fd0NBY0pTTjZHMWJla3ZvZjNQU0xSMFZHQVBaXzBVNEJ5X0NkVER5OHpRbHQxNm40QlE2UzZTRUlXSHhEeVZMU285RkFtUExDZjI5UWJ6a2NnLTN4LVhQemlzTUNReWlIZzc0N1N6MUNwempWc1diOTVZNlVzWHBwWTI3M05jRExrdVlwdkU5a0lMcUd3QnJCSzZ4OW92SVNWSUk1NGJMVXNQRnFiYTIyUTMya0gtd05BckpGN2RaZDNNdTRCQVJmY1J5OVkzY2I1SzV1SmdXejVEYzd6TlFqQ3dxTGlpV0xOdE82UER0U2V0WFNJMHVDZC0zUm45aHNMUDg5VDN0X0VoUFFUdFl5Vnh3bDRTOTJma05oZmpOM0pzNngxeHRjZlRfZEN3WkI0d0hmcEpxbWYyMW9Gdlowb0k3cjVsS1U0eHNaRDRzVG9pRnpkSGJEekRCalFqWGpSQTc0dnJLS041WGRUSkM4X3lPczh1Rkw4ckRiRWw1U3NLRjdLTnlsb1VDMGZENFkyNmM5eTZPV3RxZnE3ZDZqSGF3NTFLdmVvbmM5YmFxVW1xOHM1MVJWY1I1eTcxdmNTdmJsQnBVRnRuS2tnOHJIay1xQXM1dXotVlhnVlZwY3o2OUpDMmRPd0ZmOGVGSjRINGNJM0Q5QzdnQVd3UC1yYlZPSm5Oa29ISg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMimARBVV95cUxNUGYzTUlYWVo2VWF6c25Fd0NBY0pTTjZHMWJla3ZvZjNQU0xSMFZHQVBaXzBVNEJ5X0NkVER5OHpRbHQxNm40QlE2UzZTRUlXSHhEeVZMU285RkFtUExDZjI5UWJ6a2NnLTN4LVhQemlzTUNReWlIZzc0N1N6MUNwempWc1diOTVZNlVzWHBwWTI3M05jRExrdVlwdkU5a0lMcUd3QnJCSzZ4OW92SVNWSUk1NGJMVXNQRnFiYTIyUTMya0gtd05BckpGN2RaZDNNdTRCQVJmY1J5OVkzY2I1SzV1SmdXejVEYzd6TlFqQ3dxTGlpV0xOdE82UER0U2V0WFNJMHVDZC0zUm45aHNMUDg5VDN0X0VoUFFUdFl5Vnh3bDRTOTJma05oZmpOM0pzNngxeHRjZlRfZEN3WkI0d0hmcEpxbWYyMW9Gdlowb0k3cjVsS1U0eHNaRDRzVG9pRnpkSGJEekRCalFqWGpSQTc0dnJLS041WGRUSkM4X3lPczh1Rkw4ckRiRWw1U3NLRjdLTnlsb1VDMGZENFkyNmM5eTZPV3RxZnE3ZDZqSGF3NTFLdmVvbmM5YmFxVW1xOHM1MVJWY1I1eTcxdmNTdmJsQnBVRnRuS2tnOHJIay1xQXM1dXotVlhnVlZwY3o2OUpDMmRPd0ZmOGVGSjRINGNJM0Q5QzdnQVd3UC1yYlZPSm5Oa29ISg?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
-
----
-
-### [新聞挖挖哇-心肌梗塞 跟死神搶人 1223](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kUEwwcEFZQTkzZkVkVEhER3VkZHc2VHctOW1lQjhaMFVwZTI4V09VUE1pWDVBSXlrUjJ0MlNYeTItVGtscmtobF9USVRnNHNlYXhiaWNwV2ttZTZKWnB2OHZhY25qNERvNEg3clVwRFc0b1ZMZzRz?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [美洲台灣日報](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kUEwwcEFZQTkzZkVkVEhER3VkZHc2VHctOW1lQjhaMFVwZTI4V09VUE1pWDVBSXlrUjJ0MlNYeTItVGtscmtobF9USVRnNHNlYXhiaWNwV2ttZTZKWnB2OHZhY25qNERvNEg3clVwRFc0b1ZMZzRz?oc=5)
-
----
-
-### [章家瑄50歲尪睡夢中猝逝！生前無慢性病 醫揭心肌梗塞10大警訊 | CTWANT - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JRTM0eEIxMUloMEVNektWcS1FODUwNk5ka3RFTVJkU1RTWDAwLVl5U044V0JzdHppZmRYeE9OajJWcHJtQk92bFJUdndSdGpMTFhfb0JR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JRTM0eEIxMUloMEVNektWcS1FODUwNk5ka3RFTVJkU1RTWDAwLVl5U044V0JzdHppZmRYeE9OajJWcHJtQk92bFJUdndSdGpMTFhfb0JR?oc=5)
 
 ---
 

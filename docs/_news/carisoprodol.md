@@ -36,6 +36,16 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [港女深圳接受醫美療程後出現三叉神經痛 與醫生交涉後達成和解](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWJtS3d6QzlENV9YWGw2dlNkN0dBb0RxQkk3c0pOOTFaY1BfektlY0JOdkJUc2tHZHFWMGs4SzZ3WnA2aDNscUJwd1FfS09fV09uZXljZ1NsZW55QzRqWV9EVzhuVnJ3N1hxblRrWTU1SzJSa0g5NWxzZlRrLTVoazRMWmhPNE01ekkyU21Tc19lYUV5UnRRNndB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [Singtaousa](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWJtS3d6QzlENV9YWGw2dlNkN0dBb0RxQkk3c0pOOTFaY1BfektlY0JOdkJUc2tHZHFWMGs4SzZ3WnA2aDNscUJwd1FfS09fV09uZXljZ1NsZW55QzRqWV9EVzhuVnJ3N1hxblRrWTU1SzJSa0g5NWxzZlRrLTVoazRMWmhPNE01ekkyU21Tc19lYUV5UnRRNndB?oc=5)
+
+---
+
 ### [5天3名中青年墜亡 中港社會焦慮引關注](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXUHcydzlNN3RvUkJoZXpBV1pHc3V3RDRXUnRBOVFUMDJGUF9udTVTdmtPd1dQaXB4Z3ZPN2FDdng3clVEcGkyRG1pT1duOEpQUmdrUDhwVnhiaUZ3S1l0NtIBZkFVX3lxTFBSZEdfZHh0U0Q0U2FrVTlNNWtMMXBFSjhPcndxY2xoZHR1bW14ZS02ZGd0Y1VXUlc5R2xWblVtaC04MFBxcTBOUjJ3Smd2Z3FZWGJ3R3FlcnNmajRIakE0dWJlOFQ0Zw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">焦慮</span>
@@ -83,6 +93,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcTJ1RnNTSURJQngybDZ5cDJaeFhuUjA3RVAzOXlfcU1GTGs1cFd1Wnc3d2RyM3pVQmZmZGV5UzBOVk1SaGlHdWU0TktsbUllV0Y4RkFNd0pkU1FKUzlQV2I5eHlQekFsSHd4S1dpcWNxa0JFUEd2Z1haX3hSQ01hR0t2aFZLZW9ZNy1ZWTlR?oc=5)
+
+---
+
+### [港女深圳做醫美 術後面部患三叉神經痛 北上追究醫生拒認責](https://news.google.com/rss/articles/CBMimARBVV95cUxNUGYzTUlYWVo2VWF6c25Fd0NBY0pTTjZHMWJla3ZvZjNQU0xSMFZHQVBaXzBVNEJ5X0NkVER5OHpRbHQxNm40QlE2UzZTRUlXSHhEeVZMU285RkFtUExDZjI5UWJ6a2NnLTN4LVhQemlzTUNReWlIZzc0N1N6MUNwempWc1diOTVZNlVzWHBwWTI3M05jRExrdVlwdkU5a0lMcUd3QnJCSzZ4OW92SVNWSUk1NGJMVXNQRnFiYTIyUTMya0gtd05BckpGN2RaZDNNdTRCQVJmY1J5OVkzY2I1SzV1SmdXejVEYzd6TlFqQ3dxTGlpV0xOdE82UER0U2V0WFNJMHVDZC0zUm45aHNMUDg5VDN0X0VoUFFUdFl5Vnh3bDRTOTJma05oZmpOM0pzNngxeHRjZlRfZEN3WkI0d0hmcEpxbWYyMW9Gdlowb0k3cjVsS1U0eHNaRDRzVG9pRnpkSGJEekRCalFqWGpSQTc0dnJLS041WGRUSkM4X3lPczh1Rkw4ckRiRWw1U3NLRjdLTnlsb1VDMGZENFkyNmM5eTZPV3RxZnE3ZDZqSGF3NTFLdmVvbmM5YmFxVW1xOHM1MVJWY1I1eTcxdmNTdmJsQnBVRnRuS2tnOHJIay1xQXM1dXotVlhnVlZwY3o2OUpDMmRPd0ZmOGVGSjRINGNJM0Q5QzdnQVd3UC1yYlZPSm5Oa29ISg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMimARBVV95cUxNUGYzTUlYWVo2VWF6c25Fd0NBY0pTTjZHMWJla3ZvZjNQU0xSMFZHQVBaXzBVNEJ5X0NkVER5OHpRbHQxNm40QlE2UzZTRUlXSHhEeVZMU285RkFtUExDZjI5UWJ6a2NnLTN4LVhQemlzTUNReWlIZzc0N1N6MUNwempWc1diOTVZNlVzWHBwWTI3M05jRExrdVlwdkU5a0lMcUd3QnJCSzZ4OW92SVNWSUk1NGJMVXNQRnFiYTIyUTMya0gtd05BckpGN2RaZDNNdTRCQVJmY1J5OVkzY2I1SzV1SmdXejVEYzd6TlFqQ3dxTGlpV0xOdE82UER0U2V0WFNJMHVDZC0zUm45aHNMUDg5VDN0X0VoUFFUdFl5Vnh3bDRTOTJma05oZmpOM0pzNngxeHRjZlRfZEN3WkI0d0hmcEpxbWYyMW9Gdlowb0k3cjVsS1U0eHNaRDRzVG9pRnpkSGJEekRCalFqWGpSQTc0dnJLS041WGRUSkM4X3lPczh1Rkw4ckRiRWw1U3NLRjdLTnlsb1VDMGZENFkyNmM5eTZPV3RxZnE3ZDZqSGF3NTFLdmVvbmM5YmFxVW1xOHM1MVJWY1I1eTcxdmNTdmJsQnBVRnRuS2tnOHJIay1xQXM1dXotVlhnVlZwY3o2OUpDMmRPd0ZmOGVGSjRINGNJM0Q5QzdnQVd3UC1yYlZPSm5Oa29ISg?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE03emVQT3ljcUFfeXpCSF9iYlhWeXFwR1pNcWJWWWVCU3JhN1pLYWpUM1hNWXF3N2dqRUxoZGlxRkhEVjdBbWRBYVJvYzBYd2ZqYjl0eDFYbWRvZ2dRbkpQWXFnTk8?oc=5)
-
----
-
-### [乳過天晴｜癌症患者遇事問AI 小心誤讀報告添焦慮](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPbTRiMUFLNm5sdTkyQndOdXAyWmF4THR5bmd0ajZXTVZzSXNwd0hlbXljMzhrUHZJR19kWkNwalFJazllZzBNVVpnckFCc3k5c3N0dGdpOXBsS0dKaGQ4UDN2Ui1wWXBRcVJxWXpmM1c3N2tEU1VtcFM2b2NaaFV5bFlvZkh5dTJFUUJZczVZNEhVams0X3B5XzU1VGxmOTJQWExKWUtlYzFxQ3gzSXp5eTdmdG5lNzlUTUxEeW94cHl3dVltb2FWb3lXVkxZei1yQ0p1NEcxRE5qa0NFVkwyQnhLOGxuV3VwdEdTbzVxYzd6WWNLTVFjRkJ6a2gyYWxpZzE1ckpnOC0ySnp6Uy05dWVzekxBd1FSbnUzOVVfOVZ5ZGF3eTd6NGo0UjBfSHlCb0YwS3pTU3ZTdC1DTmhWeV84YnR6anhOaFFLSUdlaXFVS25rOXBVckg5Q3U?oc=5)
-
-2026-12-23 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi3AJBVV95cUxPbTRiMUFLNm5sdTkyQndOdXAyWmF4THR5bmd0ajZXTVZzSXNwd0hlbXljMzhrUHZJR19kWkNwalFJazllZzBNVVpnckFCc3k5c3N0dGdpOXBsS0dKaGQ4UDN2Ui1wWXBRcVJxWXpmM1c3N2tEU1VtcFM2b2NaaFV5bFlvZkh5dTJFUUJZczVZNEhVams0X3B5XzU1VGxmOTJQWExKWUtlYzFxQ3gzSXp5eTdmdG5lNzlUTUxEeW94cHl3dVltb2FWb3lXVkxZei1yQ0p1NEcxRE5qa0NFVkwyQnhLOGxuV3VwdEdTbzVxYzd6WWNLTVFjRkJ6a2gyYWxpZzE1ckpnOC0ySnp6Uy05dWVzekxBd1FSbnUzOVVfOVZ5ZGF3eTd6NGo0UjBfSHlCb0YwS3pTU3ZTdC1DTmhWeV84YnR6anhOaFFLSUdlaXFVS25rOXBVckg5Q3U?oc=5)
-
----
-
-### [【即時新聞】向榮生技退化性關節炎新藥送件，力拚縮短審查至120天取得許可](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXZ5OGUyaVItTUZlbXZfWVNxaXc3RDlhRDBwbTJzelNzNmoteWxoMUpiX0pPdzg3YXVEWWhjZVI1NFczd0VqQTlUYVFQVEl5S3FaajJoM3pxOUdLMDB0bTlaZXdYZWNORzR5dklwWW5zMlVncTV1ekxWZVduZDFZTWJRYWR5cTZHUnpEYkdtMlk?oc=5)
-
-2026-12-23 <span class="news-indication-tag">退化性關節炎</span>
-
-<span class="news-basis">對應：「退化性關節炎」→ 原適應症</span>
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXZ5OGUyaVItTUZlbXZfWVNxaXc3RDlhRDBwbTJzelNzNmoteWxoMUpiX0pPdzg3YXVEWWhjZVI1NFczd0VqQTlUYVFQVEl5S3FaajJoM3pxOUdLMDB0bTlaZXdYZWNORzR5dklwWW5zMlVncTV1ekxWZVduZDFZTWJRYWR5cTZHUnpEYkdtMlk?oc=5)
 
 ---
 

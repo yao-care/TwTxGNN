@@ -3,7 +3,7 @@ layout: default
 title: "痛風 (gout) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "痛風 (gout) 的相關健康新聞報導。27 則新聞、13 個相關藥物。"
+description: "痛風 (gout) 的相關健康新聞報導。26 則新聞、13 個相關藥物。"
 permalink: /news/gout/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="痛風 (gout) 有什麼相關新聞？">
-<strong>痛風 (gout)</strong> 目前有 <strong>27 則</strong>相關新聞報導，13 個相關藥物。
+<strong>痛風 (gout)</strong> 目前有 <strong>26 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（27 則）
+## 相關新聞（26 則）
 
 ### [花生吃太多害痛風台大名醫「踩煞車有困難」 秋水仙素可預防- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kZkQtLW5BaHVpYzdRWTZnSGNYVEFzc3I0ZEtlek9jSWdfeXdUVlp5dnU5TUMxUWZpdEFYZWl5Z0tEWHFCZVdGYTJ2NEprQzR3dFFGc3pTSUp4Rk9ob3VmYWJjelEycEdCTENpdkZn?oc=5)
 
@@ -75,7 +75,7 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
+### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽 飲酒、濃肉湯恐增加風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
 2026-12-28
 
@@ -256,14 +256,6 @@ last_modified_at: 2026-12-31
 2026-12-16
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMirgFBVV95cUxNalh2b2U2b0VWM1ppb0ZlOEo0bTlfdUMySzZtNkV4VmFNUzVLa1Z4bFVka2ZJZ2NrTk90MmNtQWxkVnRQWnVHMF9FVTZMal91akYtRHNyakhwQklsaFJXS3MyQUlMTGJ6Wngzdmw0eWZ2Tk82M2hlVlZmbkROYWZJMXNtVERWWTZaaVFXWVNTSTZNODBaNHkybVJCZ3Z3ZUJKZGtFaVBHaWp3dnhuYWfSAUxBVV95cUxQMUlXaE1jMWN3dk9ja2RXQ3RzZTNFaVYtV1Jjd2FZemVUcHpmSUVObkpHVkNSZVlSWjRYWEt4OVZWUFFEWFJyeEIxQkl0?oc=5)
-
----
-
-### [皮蛋與青龍椒塞進炸雞堡！週末炸雞漢堡俱樂部聯名痛風老饕開吃|美食 - WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
-
-2026-12-01
-
-來源: [WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
 
 ---
 

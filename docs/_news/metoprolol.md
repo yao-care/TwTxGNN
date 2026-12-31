@@ -121,6 +121,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [喝酒臉紅更容易高血壓嗎？ 韓國研究曝：風險比不臉紅者高2倍以上 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPakRFV29Ybk9JdXpHN190UzdqTm9WREhwU0NBN0kwU0JCWlFUNkMyTnhyMTIwdGRrcGdxb2l3SWZDOUREVGRqTVhXdkpLTGl2ZDVHT05QSEJsZDJ3WjZXTVU1N0hkNnQtUWREcE1CQmt6VW1UZ2pwM3ZGcnl0TlQ2YjJmVzJnbjhXckdvamp4ZC1xMG04WGU1cDAzWjNobGZGeS1EMjVjaTU0Sl9GUll6QlZSWDh6VWdpYjVJOXVJdmZKME5VSlRvWV9XMldiZHhLYjUyTEUzNjdnVk90cEV0THRzZjZkOWx6V2NjYXZEeGxyV3UzbzFBVHRfWnRYMm16aWJXMUNpOGdOZkN2OHZXaDJNdFRMRGFRMVdULWs5MnlNMktJOVF6cjlnblQ2a1d1MGllaGpUS2poUmFkWnhRUlJhN2xSRURSNXNBMnFXbGZ1cF9MSTFBb05xQnN3LVZWSFdnc1NhT0puclkxcmdELWhvSC1ZU0pmQnB2YmdUSFpOb180MXBxQmtvRkpxMDQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPakRFV29Ybk9JdXpHN190UzdqTm9WREhwU0NBN0kwU0JCWlFUNkMyTnhyMTIwdGRrcGdxb2l3SWZDOUREVGRqTVhXdkpLTGl2ZDVHT05QSEJsZDJ3WjZXTVU1N0hkNnQtUWREcE1CQmt6VW1UZ2pwM3ZGcnl0TlQ2YjJmVzJnbjhXckdvamp4ZC1xMG04WGU1cDAzWjNobGZGeS1EMjVjaTU0Sl9GUll6QlZSWDh6VWdpYjVJOXVJdmZKME5VSlRvWV9XMldiZHhLYjUyTEUzNjdnVk90cEV0THRzZjZkOWx6V2NjYXZEeGxyV3UzbzFBVHRfWnRYMm16aWJXMUNpOGdOZkN2OHZXaDJNdFRMRGFRMVdULWs5MnlNMktJOVF6cjlnblQ2a1d1MGllaGpUS2poUmFkWnhRUlJhN2xSRURSNXNBMnFXbGZ1cF9MSTFBb05xQnN3LVZWSFdnc1NhT0puclkxcmdELWhvSC1ZU0pmQnB2YmdUSFpOb180MXBxQmtvRkpxMDQ?oc=5)
+
+---
+
 ### [寒流來襲防心梗也要防腦梗 男子彎腰穿鞋重摔倒地突發腦中風 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMia0FVX3lxTFA0MHpfcmNsSlhvS01CcE1RT1JYU2RYZUhkLWxnSWhkNlREekR0bGxsNkI0TFdid0xPbUJBblZuVG1WVkZCdDFhbEVaa29SVU02TTVQTUh4TENZRFVsekI0dDVCeHg2OTYzbkdv?oc=5)
 
 2026-12-28 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">腦中風</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
-
----
-
-### [新聞挖挖哇-心肌梗塞 跟死神搶人 1223](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kUEwwcEFZQTkzZkVkVEhER3VkZHc2VHctOW1lQjhaMFVwZTI4V09VUE1pWDVBSXlrUjJ0MlNYeTItVGtscmtobF9USVRnNHNlYXhiaWNwV2ttZTZKWnB2OHZhY25qNERvNEg3clVwRFc0b1ZMZzRz?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [美洲台灣日報](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kUEwwcEFZQTkzZkVkVEhER3VkZHc2VHctOW1lQjhaMFVwZTI4V09VUE1pWDVBSXlrUjJ0MlNYeTItVGtscmtobF9USVRnNHNlYXhiaWNwV2ttZTZKWnB2OHZhY25qNERvNEg3clVwRFc0b1ZMZzRz?oc=5)
 
 ---
 

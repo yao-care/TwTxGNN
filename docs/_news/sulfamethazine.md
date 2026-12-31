@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Sulfamethazine 有什麼相關新聞？">
-<strong>Sulfamethazine</strong> 目前有 <strong>29 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Sulfamethazine</strong> 目前有 <strong>28 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/sulfamethazine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（28 則）
 
 ### [花生吃太多害痛風台大名醫「踩煞車有困難」 秋水仙素可預防- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kZkQtLW5BaHVpYzdRWTZnSGNYVEFzc3I0ZEtlek9jSWdfeXdUVlp5dnU5TUMxUWZpdEFYZWl5Z0tEWHFCZVdGYTJ2NEprQzR3dFFGc3pTSUp4Rk9ob3VmYWJjelEycEdCTENpdkZn?oc=5)
 
@@ -70,7 +70,7 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
+### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽 飲酒、濃肉湯恐增加風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 
 2026-12-28 <span class="news-indication-tag">痛風</span>
 
@@ -317,16 +317,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「糖尿病腎病變」→ 預測適應症「糖尿病腎病變 (diabetic nephropathy)」（L5）</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNWmFZWW1NNndXNktZYlh4b1VMRXhndlRsbjNBMUtiOXFmU0xPaEVLOTl6eUszdnVGejZfLUxPdk83OEtocWZMYXF4ZEp4bGRhU0ltQjZSSlpqcC1CU3BOSUdhYWxkcUpBVXZNVTd4LXFzeW42QU5DWkw1REdTV2lnS0xJUjhoRGxmOEs2XzNJUWZuQ2lneHktTU5TOUlnMlJzMml4RzNCWDZBSnRKUHpLdnhVc1dwNHBfSjdCN3FhTTZqcVVVUzloZ2dibXYxVEZlS3pFTUozWUZraEZUdGJscy1yVXFidVJRXzM2X3dHQXJGV25FeXZ5Z0JSMk9ERjIwZVVKQ1VmSTFmTHpRQUJOSDhUdEo3dnYtVkU2S1VqZ0hEaXViNS1wVnhreFBubFRtV29FeHVMOTRHZ1FlR2JSa0tlV01EZUVD?oc=5)
-
----
-
-### [皮蛋與青龍椒塞進炸雞堡！週末炸雞漢堡俱樂部聯名痛風老饕開吃|美食 - WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">痛風</span>
-
-<span class="news-basis">對應：「痛風」→ 預測適應症「痛風 (gout)」（L5）</span>
-
-來源: [WalkerLand 窩客島](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNkI4TFNWbTBnY2JYYUk3ZUhaTG1RdmczakkteGRlTnUwYkJBdFJPeXhyc2VySS1kajhSSFlEY2lqS2c5dENKNDNnYWNWSW91d0FCcG1pdnFmRXdQaUE?oc=5)
 
 ---
 

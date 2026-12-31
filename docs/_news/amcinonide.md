@@ -52,6 +52,26 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [凌科藥業宣佈LNK01004軟膏治療慢性手部濕疹Ⅱ期臨床研究完成首例患者給藥](https://news.google.com/rss/articles/CBMiYkFVX3lxTE80WXY1MzV6dk5TeEo1VmZtSkpxa2QwR242Y2FjSjFqdkNkbHFNUFVWYm0tQjE4blg2T3M0NTFiMjRlQ0Z6QW5IREhzcW8teTZSa2ZqNzBXTElrdGxDbHA1T0p30gFiQVVfeXFMTzRZdjUzNXp2TlN4SjVWZm1KSnFrZDBHbjZjYWNKMWp2Q2RscU1QVVZibS1CMThuWDZPczQ1MWIyNGVDRnpBbkhESHNxby15NlJrZmo3MFdMSWt0bENscDVPSnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiYkFVX3lxTE80WXY1MzV6dk5TeEo1VmZtSkpxa2QwR242Y2FjSjFqdkNkbHFNUFVWYm0tQjE4blg2T3M0NTFiMjRlQ0Z6QW5IREhzcW8teTZSa2ZqNzBXTElrdGxDbHA1T0p30gFiQVVfeXFMTzRZdjUzNXp2TlN4SjVWZm1KSnFrZDBHbjZjYWNKMWp2Q2RscU1QVVZibS1CMThuWDZPczQ1MWIyNGVDRnpBbkhESHNxby15NlJrZmo3MFdMSWt0bENscDVPSnc?oc=5)
+
+---
+
+### [口服異位性皮膚炎新藥傳斬獲日本專利 專利期看至2042年 - LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTjd1SUNjS25vZHNJTnNVQWtKWjl1dW9QLUxoaDFNM1FUbndScVBkbUdrb3hkU0pWUVV6MDRXNnF5RV9adFdqMWdiUGlGT21qTC1pSW1jeDdqTHNQZWVaQlFjUS1TbE5vWU5PSjVGVWphdUVnVFV2eEdFQUgtVnpTb2tsMWdvOUxjZllNYzRaQktDYnVTMnZ6LTFURjZTLUVWUHc0azgzQWNUdHBrT1N6TS1qQWEybkptekJQbWp5S3E3UVZTNno3RUN4M2lSZTRiY3JqaHlZUkhGWU0xdm5vMkZONGRISmMtSzZkNlNia0JDQjRjOS1GZmxjZ1Fvbmc2NFMyNDQ4dzIwcDEyNXZMVlQxZGs4THpiWmtIdnRSdmlUdi1ZYUNZcUZLNUZYenpnMTZLdlFRdjlmYWU3WGxhei1EMEI4N2ZING8zRFp1N1Y2TXZoTlZTRG8xUmlpYnBRcVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">異位性皮膚炎</span>
+
+<span class="news-basis">對應：「異位性皮膚炎」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOTjd1SUNjS25vZHNJTnNVQWtKWjl1dW9QLUxoaDFNM1FUbndScVBkbUdrb3hkU0pWUVV6MDRXNnF5RV9adFdqMWdiUGlGT21qTC1pSW1jeDdqTHNQZWVaQlFjUS1TbE5vWU5PSjVGVWphdUVnVFV2eEdFQUgtVnpTb2tsMWdvOUxjZllNYzRaQktDYnVTMnZ6LTFURjZTLUVWUHc0azgzQWNUdHBrT1N6TS1qQWEybkptekJQbWp5S3E3UVZTNno3RUN4M2lSZTRiY3JqaHlZUkhGWU0xdm5vMkZONGRISmMtSzZkNlNia0JDQjRjOS1GZmxjZ1Fvbmc2NFMyNDQ4dzIwcDEyNXZMVlQxZGs4THpiWmtIdnRSdmlUdi1ZYUNZcUZLNUZYenpnMTZLdlFRdjlmYWU3WGxhei1EMEI4N2ZING8zRFp1N1Y2TXZoTlZTRG8xUmlpYnBRcVE?oc=5)
+
+---
+
 ### [異位性皮膚炎反覆發作！每年37萬人就醫醫曝治療新趨勢| 專欄](https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tNVY1d29vaFAzbG9lbGhXTWhlNjB2c3ZwNnB1b1gwTkl1dzhKSlJwQlMxMGg1V2NoRGlOd1FKeEdOLUV1TW9Saw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">異位性皮膚炎</span>
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
 
 來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1FbDAtRThTZnVHU2xEU2xUbWw2VkdoQS1rYlJVVXcwVi1JWml1ZllKc01hMEN6THk1eC1GZEY1V21EeVYtM0MxZTR0ckV0aHd0eTc2VjFQYmh0VGZzSFhIbmxuXzIwQjlfd1BNTWFRNC0?oc=5)
-
----
-
-### [Oruka Therapeutics的ORKA-001在2a期試驗中展現持久牛皮癬清除效果 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">牛皮癬</span>
-
-<span class="news-basis">對應：「牛皮癬」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTFBGckppeWdSd0xyWEpWOFMwdHVDVnlRdUtYeFZaOWFBWGcxME91ZXZ5QlA2c2hpVHBfVWpLQ1h6S2RuNHBMSjJoc1hydllJOGEzazhYY0I4clluRE9BMTVSVnA5dGJucV9yQXpyN1dKTTg?oc=5)
-
----
-
-### [第一台|精靈一點|(主持：葉韻怡、虞逸峯) 慢性腎病/ 兒童及青少年接種季節性流感疫苗/ 冬季常見的濕疹與凍瘡](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ETlViZ1pXekJmd20weEFxTFVhLWR2TXNjeVc5d3pQOUtIQVRHb1k4R3c1S29MTzNmMmxZNHh2czdZZWJyZzNERkFSSUdlS3NmTmgtT0k0SXlTOEtxbTBUaTZIWnQwaVBCZDdEZFM4b2NQNHZPVnNHcV93?oc=5)
-
-2026-12-14 <span class="news-indication-tag">濕疹</span> <span class="news-indication-tag">流感</span>
-
-<span class="news-basis">對應：「濕疹」→ 原適應症</span>
-
-來源: [香港電台](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ETlViZ1pXekJmd20weEFxTFVhLWR2TXNjeVc5d3pQOUtIQVRHb1k4R3c1S29MTzNmMmxZNHh2czdZZWJyZzNERkFSSUdlS3NmTmgtT0k0SXlTOEtxbTBUaTZIWnQwaVBCZDdEZFM4b2NQNHZPVnNHcV93?oc=5)
 
 ---
 

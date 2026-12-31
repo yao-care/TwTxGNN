@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Ibuprofen 有什麼相關新聞？">
-<strong>Ibuprofen</strong> 目前有 <strong>47 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Ibuprofen</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（47 則）
+## 相關新聞（49 則）
+
+### [港女深圳接受醫美療程後出現三叉神經痛 與醫生交涉後達成和解](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWJtS3d6QzlENV9YWGw2dlNkN0dBb0RxQkk3c0pOOTFaY1BfektlY0JOdkJUc2tHZHFWMGs4SzZ3WnA2aDNscUJwd1FfS09fV09uZXljZ1NsZW55QzRqWV9EVzhuVnJ3N1hxblRrWTU1SzJSa0g5NWxzZlRrLTVoazRMWmhPNE01ekkyU21Tc19lYUV5UnRRNndB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [Singtaousa](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWJtS3d6QzlENV9YWGw2dlNkN0dBb0RxQkk3c0pOOTFaY1BfektlY0JOdkJUc2tHZHFWMGs4SzZ3WnA2aDNscUJwd1FfS09fV09uZXljZ1NsZW55QzRqWV9EVzhuVnJ3N1hxblRrWTU1SzJSa0g5NWxzZlRrLTVoazRMWmhPNE01ekkyU21Tc19lYUV5UnRRNndB?oc=5)
+
+---
+
+### [港女深圳做醫美 術後面部患三叉神經痛 北上追究醫生拒認責](https://news.google.com/rss/articles/CBMimARBVV95cUxNUGYzTUlYWVo2VWF6c25Fd0NBY0pTTjZHMWJla3ZvZjNQU0xSMFZHQVBaXzBVNEJ5X0NkVER5OHpRbHQxNm40QlE2UzZTRUlXSHhEeVZMU285RkFtUExDZjI5UWJ6a2NnLTN4LVhQemlzTUNReWlIZzc0N1N6MUNwempWc1diOTVZNlVzWHBwWTI3M05jRExrdVlwdkU5a0lMcUd3QnJCSzZ4OW92SVNWSUk1NGJMVXNQRnFiYTIyUTMya0gtd05BckpGN2RaZDNNdTRCQVJmY1J5OVkzY2I1SzV1SmdXejVEYzd6TlFqQ3dxTGlpV0xOdE82UER0U2V0WFNJMHVDZC0zUm45aHNMUDg5VDN0X0VoUFFUdFl5Vnh3bDRTOTJma05oZmpOM0pzNngxeHRjZlRfZEN3WkI0d0hmcEpxbWYyMW9Gdlowb0k3cjVsS1U0eHNaRDRzVG9pRnpkSGJEekRCalFqWGpSQTc0dnJLS041WGRUSkM4X3lPczh1Rkw4ckRiRWw1U3NLRjdLTnlsb1VDMGZENFkyNmM5eTZPV3RxZnE3ZDZqSGF3NTFLdmVvbmM5YmFxVW1xOHM1MVJWY1I1eTcxdmNTdmJsQnBVRnRuS2tnOHJIay1xQXM1dXotVlhnVlZwY3o2OUpDMmRPd0ZmOGVGSjRINGNJM0Q5QzdnQVd3UC1yYlZPSm5Oa29ISg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">神經痛</span>
+
+<span class="news-basis">對應：「神經痛」→ 原適應症</span>
+
+來源: [星島頭條](https://news.google.com/rss/articles/CBMimARBVV95cUxNUGYzTUlYWVo2VWF6c25Fd0NBY0pTTjZHMWJla3ZvZjNQU0xSMFZHQVBaXzBVNEJ5X0NkVER5OHpRbHQxNm40QlE2UzZTRUlXSHhEeVZMU285RkFtUExDZjI5UWJ6a2NnLTN4LVhQemlzTUNReWlIZzc0N1N6MUNwempWc1diOTVZNlVzWHBwWTI3M05jRExrdVlwdkU5a0lMcUd3QnJCSzZ4OW92SVNWSUk1NGJMVXNQRnFiYTIyUTMya0gtd05BckpGN2RaZDNNdTRCQVJmY1J5OVkzY2I1SzV1SmdXejVEYzd6TlFqQ3dxTGlpV0xOdE82UER0U2V0WFNJMHVDZC0zUm45aHNMUDg5VDN0X0VoUFFUdFl5Vnh3bDRTOTJma05oZmpOM0pzNngxeHRjZlRfZEN3WkI0d0hmcEpxbWYyMW9Gdlowb0k3cjVsS1U0eHNaRDRzVG9pRnpkSGJEekRCalFqWGpSQTc0dnJLS041WGRUSkM4X3lPczh1Rkw4ckRiRWw1U3NLRjdLTnlsb1VDMGZENFkyNmM5eTZPV3RxZnE3ZDZqSGF3NTFLdmVvbmM5YmFxVW1xOHM1MVJWY1I1eTcxdmNTdmJsQnBVRnRuS2tnOHJIay1xQXM1dXotVlhnVlZwY3o2OUpDMmRPd0ZmOGVGSjRINGNJM0Q5QzdnQVd3UC1yYlZPSm5Oa29ISg?oc=5)
+
+---
 
 ### [克里夫蘭醫學中心植入迷走神經刺激裝置 類風濕性關節炎添新解方 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
 

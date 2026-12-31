@@ -64,6 +64,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [凌科藥業宣佈LNK01004軟膏治療慢性手部濕疹Ⅱ期臨床研究完成首例患者給藥](https://news.google.com/rss/articles/CBMiYkFVX3lxTE80WXY1MzV6dk5TeEo1VmZtSkpxa2QwR242Y2FjSjFqdkNkbHFNUFVWYm0tQjE4blg2T3M0NTFiMjRlQ0Z6QW5IREhzcW8teTZSa2ZqNzBXTElrdGxDbHA1T0p30gFiQVVfeXFMTzRZdjUzNXp2TlN4SjVWZm1KSnFrZDBHbjZjYWNKMWp2Q2RscU1QVVZibS1CMThuWDZPczQ1MWIyNGVDRnpBbkhESHNxby15NlJrZmo3MFdMSWt0bENscDVPSnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">濕疹</span>
+
+<span class="news-basis">對應：「濕疹」→ 原適應症</span>
+
+來源: [經濟日報](https://news.google.com/rss/articles/CBMiYkFVX3lxTE80WXY1MzV6dk5TeEo1VmZtSkpxa2QwR242Y2FjSjFqdkNkbHFNUFVWYm0tQjE4blg2T3M0NTFiMjRlQ0Z6QW5IREhzcW8teTZSa2ZqNzBXTElrdGxDbHA1T0p30gFiQVVfeXFMTzRZdjUzNXp2TlN4SjVWZm1KSnFrZDBHbjZjYWNKMWp2Q2RscU1QVVZibS1CMThuWDZPczQ1MWIyNGVDRnpBbkhESHNxby15NlJrZmo3MFdMSWt0bENscDVPSnc?oc=5)
+
+---
+
 ### [乾癬只是皮膚病？醫揭：1/3病友恐併關節炎　乾癬生物製劑治療精準助攻](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
 
 2026-12-26 <span class="news-indication-tag">關節炎</span> <span class="news-indication-tag">乾癬</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [環球生技月刊](https://news.google.com/rss/articles/CBMickFVX3lxTE00Wl9oRzJPQkhTV05wa1RSdDcxVUpkOEJlUHR2aGVnZlNvUjhoWjNfamR6OXVQWGVYZlRxRS1pTnNmSXZOdkdHTjdFbXJkcV94aFJsU1RERDZaQThfamF3dGlUQndyWmdPNVAtLWRrSjhYdw?oc=5)
-
----
-
-### [艾爾攜工研院攻乾癬新藥瞄準365億美元商機- 產業](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8td29selRnTlB2Q0ZwelRFQVEtU19MNHF1NDlFeW9ncUM4WnFqd2VscUxxNTRzalBpaU5WRm9wWXBnTUt4VnUzUy1iSDd2RGZoYzZpOS1OOWdFVFBGUE9N?oc=5)
-
-2026-12-15 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8td29selRnTlB2Q0ZwelRFQVEtU19MNHF1NDlFeW9ncUM4WnFqd2VscUxxNTRzalBpaU5WRm9wWXBnTUt4VnUzUy1iSDd2RGZoYzZpOS1OOWdFVFBGUE9N?oc=5)
 
 ---
 

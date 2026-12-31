@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Ramucirumab 有什麼相關新聞？">
-<strong>Ramucirumab</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ramucirumab</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/ramucirumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
 
 ### [反覆胃痛、解黑便別拖延！兩名男子確診第二期胃癌 未感染幽門螺旋桿菌仍有風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWxvSHpTUzUxTWJRcGlHTnZRcUdvMDM5TjBESU9kdHhXa3JPSHBvRlFPUHpudl9pOEYwSHBJTHBsVEVJRFlvMnJiUWNtdkstdVlGYno3WlhmTHRYbElfak5tbTh4LUU5QWwtYUhlNVVlSmJfczVPdFJhbEl4eTJ1MVBJQlNkVHdI?oc=5)
 
@@ -72,6 +72,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「胃癌」→ 原適應症</span>
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE01eHpuTmNzR29JNklLYk1NQWxzc01lckNDUmNtNWhMUXhJVEIyZW5BUHdsTnJVMzJGbkNnUGRjaERRVEhiYWNPN1dOaVV0OHVvQzdGdTdIUW9zOFF1VVHSAUtBVV95cUxPaE9ENms2YWk2UkFLQ3Q4M05saG1kNDNLRFpUSDVaNXQ5MzhvTTlhVGNTVEJNdFhWOUhzY054VG1KWk5xRkc5VHJQMWc?oc=5)
+
+---
+
+### [最暖聖誕禮物！她胃癌康復「捐5年長髮」傳愛　溫暖全台癌友](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9maEVvOFVUanlTa09zeWxWQTBGNWlvcTNBU2dERWNGX0NpTmRzU1BFRWFYc2I5VnFYUjd5aF8yOVRNb05XNF8zY9IBTEFVX3lxTFBGbUJ1Z3RiSEQtODlGZzk0bU5PZWFJTlRCWi01Zkljd3NjUlZJcnJ4Q1VaR2ZlNmVyWmpLckVNS2wwVWxYQllta2YydXA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">胃癌</span>
+
+<span class="news-basis">對應：「胃癌」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9maEVvOFVUanlTa09zeWxWQTBGNWlvcTNBU2dERWNGX0NpTmRzU1BFRWFYc2I5VnFYUjd5aF8yOVRNb05XNF8zY9IBTEFVX3lxTFBGbUJ1Z3RiSEQtODlGZzk0bU5PZWFJTlRCWi01Zkljd3NjUlZJcnJ4Q1VaR2ZlNmVyWmpLckVNS2wwVWxYQllta2YydXA?oc=5)
 
 ---
 
