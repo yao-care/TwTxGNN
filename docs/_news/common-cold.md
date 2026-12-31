@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "感冒 (common cold) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 感冒 (common cold) 相關新聞
@@ -33,6 +33,14 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 相關新聞（50 則）
+
+### [跨年迎新年，健康不打烊！衛福部部立醫院持續提供門診服務 籲民眾落實分級就醫](https://www.mohw.gov.tw/cp-16-88971-1.html)
+
+2026-12-31
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88971-1.html)
+
+---
 
 ### [狂吃水果補維他命C能防感冒？營養師拆解迷思 揭7大冬季水果營養功效](https://news.google.com/rss/articles/CBMi1gJBVV95cUxObnA5SXF4elZyOU1OSk9XZ3ltNThla21teFg1T1BvbkZaZG1udzl2TkNhWnBfR0QzYW53bk56RFZ5ZzdPN1U1YzZnT09nbVBRb21YekJrZjFCTTZ3Q2RxcTAydnRHcl81S1BQTDQzcVU2bXhIR2VyWmh4ZnFkWDF3UkhUUm1McUkxQ2puV1BkTFlpeC1OZ3lTbHczNHlvdEpPWTJocHZLVlQwNjZuVnh1SGlhTERJSnFHWVB3dmktT1o1NUlTLWVXNEVpRkxMMG0ySUNibWFBM1hYVzZzS21Za2RKSkYwRk5fb2ZrdExGYkNHUkp5a3MtVTVnRnh6dVB0Z0NVdUI3YUZ2RGVrRTlVeHl4NjhLODF2OWw2czRWbGZTcDBfenBYQ0NOTkF4dEhjQzFYTlVSMndjWWpuemo5clhRcW1WQkFUQ2wwQWdjaUlFWkFDdkE?oc=5)
 
@@ -423,14 +431,6 @@ last_modified_at: 2026-12-30
 2026-12-03
 
 來源: [東方新地](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNYk9xemFTclM3UUN5cTNCUEVBank3R0VId3h0NG9hSUVQRUFuUEZJM2NwNW15SE9hZ0FHUTBTOGZxNW0tRHVrWlJTX2Qtal9POWhDcEtTYURON2JxS0JFWDZMSVFuekVmbjNwRFFsYUdyVUlmcC1JOXZKcndzaVJCRmNNS3hNWi05MFZUb1dqQ0VCVUZadVBjS1NpU0lrbmx1TC1mR0ZjdGhlMnBkX0RXODVHdzA0WGdzeVpuekhCcmt5ZXFNUjFXS0pDZnMySFQycWN6SjlTNXdpUzdtLWVld1pkbHhwYWdyMHB2ZlU5Rm5xUzFSNlk1ejZVWlppdmlJMDFWdzlDcHRGT3EzRmJMWjU4TTM0Z2x2M1JoSldsOF9wX2VfQWZ6UDBaelBvdFlpNExzMl8yM2lBdnpVOGJfQ0lERjJxM1EwYnF0OGpnRmU?oc=5)
-
----
-
-### [感冒快好了反而更會傳染？耳鼻喉醫揭傳染力高峰，這時最容易忽略防護 - Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mV25FZUtnMEdyX0t6SzVBY3FqT080S0x2ZGlwRl85Yk9Sc2x0anVjUmJodGQ2UkhsMjY2TlI2ZjY1N1lfTUhvdTRHYlFZRVVHeXBsU2xR?oc=5)
-
-2026-12-03
-
-來源: [Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mV25FZUtnMEdyX0t6SzVBY3FqT080S0x2ZGlwRl85Yk9Sc2x0anVjUmJodGQ2UkhsMjY2TlI2ZjY1N1lfTUhvdTRHYlFZRVVHeXBsU2xR?oc=5)
 
 ---
 

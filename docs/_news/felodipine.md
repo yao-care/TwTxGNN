@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Felodipine 有什麼相關新聞？">
-<strong>Felodipine</strong> 目前有 <strong>36 則</strong>相關新聞報導，預測適應症 5 個。
+<strong>Felodipine</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 5 個。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/felodipine/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（36 則）
+## 相關新聞（34 則）
 
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
@@ -50,16 +50,6 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [年輕型高血壓 須當心5潛在病因](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
-
-2026-12-31 <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
-
----
-
 ### [冷氣團低溫來襲 「暖心3招」備戰跨年元旦](https://www.mohw.gov.tw/cp-16-88959-1.html)
 
 2026-12-31 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
@@ -67,6 +57,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
+
+### [年輕型高血壓 須當心5潛在病因](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
 
 ---
 
@@ -377,26 +377,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNckx0RHl5UWFqbHpMR0JHem5uTHI2Mjg0OWpHbWhxMjBra3lTLV9vUnRQenRGVGJZYTN3czZTMTJNR09BVkJ1RkJ0cVMwWU5TYmVrbnZWdkRhMXI3Z2FoLTl4Z1FpQk9JNkZtRkdwdFoyNXcwcEd5ZWRlZTQyU2h1X3FYOUt1MzZPNnVVMmgxMXR3VXdiN0NpTWVma0xURWpqRHJoMjd6NlNzNGF0eWZ5ODhKRXNRa1VLelVZSTQzRmlLblpOSEJRRXFmQ0VhRjBNU2Z1Q2d1SGNhTGxOLXlMX3RGVk5KU2J3dzhHLS0xeEYwVFAwZGdvV1Q2MEF6RHhkVlRrXzFYX1ZsNnFROWhQelNiamRjeFZZSWp5cldUU3dYYlFjWHgxWnBaTElmWGw1czdnbnh2Sm96WDJBZEktcG5PZw?oc=5)
-
----
-
-### [他沒高血壓、糖尿病「突心肌梗塞」 醫揪出元凶竟是「這習慣」](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkRpRmJQUU9BOUdZbUlfVm51T19IUDhuMW5LX3ZqeldLZnhLcldockVONFVZVjJEdUxMSTVEenhNaGNvZ2VDXzZUTmxNT1VhZjdaMmFnbkFCSmw4SnRnUXJqUHVIajkzXzRlN0hpT1NSaFM1eV9IMzM4bldGYXhBUm5NSkhIZDFHMzA1M3gwdXVsUzl0Q2xOSmxZTFlxRE4yajZPbndsQXR5UXBOYWFZQTB6SVYxRFhKWHJCMi11bHU2aGY1bnNKZ052azU4NDE5QlZpUVRyNmI2MlVqOEw1Q25BY29rYzV3NjZrbnFlLTB4OURxTW0teWcwc0Q1dFllR01BVENWcWt0ZURrU1ZkSDJhdlFOYVd0OTVJWU55Yl9fQlFUZXNOXzhzMHRzSm44bEEtT3M5dWlpQnc4R0xiT2k4S2RUX1VjakVKcjNGT2x5SWdZNWU0VnhNMV9QamdhNlNWaF9SbEVDYWpB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkRpRmJQUU9BOUdZbUlfVm51T19IUDhuMW5LX3ZqeldLZnhLcldockVONFVZVjJEdUxMSTVEenhNaGNvZ2VDXzZUTmxNT1VhZjdaMmFnbkFCSmw4SnRnUXJqUHVIajkzXzRlN0hpT1NSaFM1eV9IMzM4bldGYXhBUm5NSkhIZDFHMzA1M3gwdXVsUzl0Q2xOSmxZTFlxRE4yajZPbndsQXR5UXBOYWFZQTB6SVYxRFhKWHJCMi11bHU2aGY1bnNKZ052azU4NDE5QlZpUVRyNmI2MlVqOEw1Q25BY29rYzV3NjZrbnFlLTB4OURxTW0teWcwc0Q1dFllR01BVENWcWt0ZURrU1ZkSDJhdlFOYVd0OTVJWU55Yl9fQlFUZXNOXzhzMHRzSm44bEEtT3M5dWlpQnc4R0xiT2k4S2RUX1VjakVKcjNGT2x5SWdZNWU0VnhNMV9QamdhNlNWaF9SbEVDYWpB?oc=5)
-
----
-
-### [40歲女高血壓吃藥6年卻沒用 原因竟然是腫瘤！醫揭5大病因及警訊 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "腎癌 (clear cell renal carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。22 則新聞、6 個相關藥物。"
+description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。20 則新聞、6 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>22 則</strong>相關新聞報導，6 個相關藥物。
+<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>20 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（20 則）
 
 ### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
 
@@ -201,22 +201,6 @@ last_modified_at: 2026-12-31
 2026-12-02
 
 來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZzdsVmlLY3dPcC1JdlVyWVYzbHAwRmc2TUFQSUp6RC1XNzdVQ0t3Uk9NdDE1cHNDWGt6SWhFUnNidThZMmdFTmRLQzU4MWlwZThwTlhnQU1WY2RlNXBmZXYxUjRVNnY5RWNLR1diNzFSXzcxcXVaTklBUURQWGRwbUxYWQ?oc=5)
-
----
-
-### [名醫陳順勝病逝…腎細胞癌早期無症狀 3大警訊別輕忽](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0ODRPb2pTOVg2enc4RGlaS3FRQi13OWVCcGRQZWJlQnktRTdwMjJ0M0w4bHNGVnN4cldadkZCSTBFMG04eWtYWHZud1N0Y2s20gFWQVVfeXFMUE02d21xNUtXYVBSZ09zdVlyb1R1aW1MVURMdEY2WjZtM3pSRjVUTDVOcWJqelh4cDlicHk0d1R1TVJnbjZVSzJSQzFhUWd4SUFUYktrelE?oc=5)
-
-2026-12-01
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0ODRPb2pTOVg2enc4RGlaS3FRQi13OWVCcGRQZWJlQnktRTdwMjJ0M0w4bHNGVnN4cldadkZCSTBFMG04eWtYWHZud1N0Y2s20gFWQVVfeXFMUE02d21xNUtXYVBSZ09zdVlyb1R1aW1MVURMdEY2WjZtM3pSRjVUTDVOcWJqelh4cDlicHk0d1R1TVJnbjZVSzJSQzFhUWd4SUFUYktrelE?oc=5)
-
----
-
-### [腎細胞癌早期無症狀 3大警訊別輕忽](https://news.google.com/rss/articles/CBMiXEFVX3lxTE04YXhUQjFuOVhfYUdPRWhYdkFUZVB3bnNHU2oxTy13VWZjNU1vM3N0QkYyWXJfRGpBTU1NelJhbkNVNmZ5SmN3YlRkd1FuSVVqSi1mekxrbHpodWI50gFiQVVfeXFMTTM3UUdTWXY4OVVhSkg0bUcxeUVGWVRNRWJGZ3NxYTg3LXlKbUp6czFpVVpXQjQzb2t6MThrMFZIWkludHk5ekc0T0poc3VtUnVWZXIzNUlRLTJFS3VJYzg3M2c?oc=5)
-
-2026-12-01
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE04YXhUQjFuOVhfYUdPRWhYdkFUZVB3bnNHU2oxTy13VWZjNU1vM3N0QkYyWXJfRGpBTU1NelJhbkNVNmZ5SmN3YlRkd1FuSVVqSi1mekxrbHpodWI50gFiQVVfeXFMTTM3UUdTWXY4OVVhSkg0bUcxeUVGWVRNRWJGZ3NxYTg3LXlKbUp6czFpVVpXQjQzb2t6MThrMFZIWkludHk5ekc0T0poc3VtUnVWZXIzNUlRLTJFS3VJYzg3M2c?oc=5) · [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zN1FHU1l2ODlVYUpING1HMXlFRllUTUViRmdzcWE4Ny15Sm1KenMxaVVaV0I0M29rejE4azBWSFpJbnR5OXpHNE9KaHN1bVJ1VmVyMzVJUS0yRUt1SWM4NzNn0gFiQVVfeXFMTTM3UUdTWXY4OVVhSkg0bUcxeUVGWVRNRWJGZ3NxYTg3LXlKbUp6czFpVVpXQjQzb2t6MThrMFZIWkludHk5ekc0T0poc3VtUnVWZXIzNUlRLTJFS3VJYzg3M2c?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNNndtcTVLV2FQUmdPc3VZcm9UdWltTFVETHRGNlo2bTN6UkY1VEw1TnFianpYeHA5YnB5NHdUdU1SZ242VUsyUkMxYVFneElBVGJLa3pR0gFWQVVfeXFMUE02d21xNUtXYVBSZ09zdVlyb1R1aW1MVURMdEY2WjZtM3pSRjVUTDVOcWJqelh4cDlicHk0d1R1TVJnbjZVSzJSQzFhUWd4SUFUYktrelE?oc=5)
 
 ---
 

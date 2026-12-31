@@ -51,16 +51,6 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [年輕型高血壓 須當心5潛在病因](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
-
-2026-12-31 <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
-
----
-
 ### [冷氣團低溫來襲 「暖心3招」備戰跨年元旦](https://www.mohw.gov.tw/cp-16-88959-1.html)
 
 2026-12-31 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
@@ -68,6 +58,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「高血壓」→ 原適應症；「心肌梗塞」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
+
+### [年輕型高血壓 須當心5潛在病因](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Theophylline 有什麼相關新聞？">
-<strong>Theophylline</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Theophylline</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（18 則）
 
 ### [心臟衰竭不只危及長者 氣喘腳腫勿視等閒](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWXRNdnVRLW9fV3Vodjd1dE8wTU8tZExEaGdMVUhRLXJUampFTGIyWFVpTjRDbzJPU2F6TFg1Wk96eDIwTjJ4NS1YTGc3Q2dEaE03b01yVl9ldzFFd2RyNk0yd0lnelE0azhDQ094ZGpOVlJxV0pWSlRxMHo3VUx4V0FtTHcyOTZFeFJKZ1BmTFRfNEpKSml2LTdRd0Jta3Brb2l6REd2YS1Sbk5FVnhzSU91OFVmTU1PU1ZiQ19rRjJabnNLdTFJdFJiN2Z6TzhNbUFqb0ppNnFaeVhXcW1LUDZ3XzQxREdfSUxSbkNTdkFOcURObjR0OHQzX3pkbzFDVkhGOGtrQS00Q19LdVFwaWJNLVFYVlhENENSOFpDaUhZeWktR2FVTE0wekx6MmNpQWduVUdB?oc=5)
 
@@ -218,16 +218,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「血栓症」→ 預測適應症「血栓性疾病 (thrombotic disease)」（L5）</span>
 
 來源: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jU0tIZ1lPeEw0VmxhbEdTQ3JFNUJMaFFYSHlrbXBmdGdZaG9mRGsxa29RU21rLVF6SWJkZEx4bFRyT0ZGZ1N3SVRBa1VFa1VRb2pKTGtTV0YyajlLR0thSThTT00?oc=5)
-
----
-
-### [一直咳嗽卻不會喘，也可能是氣喘？醫示警：超過「●●週」別再拖延](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SanVITnJHQWktWnVNc1psYmtiVWpKbDM0dEtSbDQtdUE5czduVlpvRXdxTGtYWGt5NWNqSUNaNlZDekNDM19GUzctRjBmSTJCT0M0?oc=5)
-
-2026-12-01 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SanVITnJHQWktWnVNc1psYmtiVWpKbDM0dEtSbDQtdUE5czduVlpvRXdxTGtYWGt5NWNqSUNaNlZDekNDM19GUzctRjBmSTJCT0M0?oc=5)
 
 ---
 

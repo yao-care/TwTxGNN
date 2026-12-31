@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Denosumab 有什麼相關新聞？">
-<strong>Denosumab</strong> 目前有 <strong>37 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Denosumab</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（37 則）
+## 相關新聞（35 則）
 
 ### [美國FDA核准首款多癌症早期血液篩檢 多發性骨髓瘤多項新藥同月過關 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOeDkxVG8waENkcVZBSTR1OHVlOFVoUkdiVElDTGlvbWFFQmpnc19jM1JiRF9aN2xQQV9zQzhXOU1femF3bVRRbE1qWWt2VFNMa0pfeGtZeVNXMXQxNlRjTmVyMTlkcWFLbl9OVEZqWFU4bzliU0dEbUJrOVBETF9Ib2V2UjBrSUE1U01aRFBGQ1pvQjJISHN4a2FXZHJSV0d1OVBkR0ZzbTBZZGxOUnByVVhIaWxiSmtyRWExNlMycTdZNlEydVRkWFVqMVFGcVNhVlpSMG1ES0NCQXpyR09WY0gzSjhiZ0RyY05CVU02TWdRczFDNzVkdXI1N1gxRXhFdkdicml6dEdqeWNDMUNKWUR6bzY0Vl8xZHFEZXV6Q2VFc3ZmVWctcGoyaEFwMDhXTmgxUWNZMTdBeV9TRkI1a212RUVaSks2YU12SzVqc2dDdElpRk9Kc2dBV1MtdHliNHJzQktFMUJ5cjloS3dTX0NNWmcxbFdBdlVBa0piZW03UjE3?oc=5)
 
@@ -384,26 +384,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
-
----
-
-### [體內CAR-T治骨髓瘤 首例給藥](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzX2liY010SmxKclF0Y0lBZHV4Y1hGYUJTUzFGMVd4Z25JdUxqQkZyRFY3cGdnb2ppTC0xejRNM1lhci0zNmdqSjNsSVh4RnQ3Q1E?oc=5)
-
-2026-12-01 <span class="news-indication-tag">骨髓瘤</span>
-
-<span class="news-basis">對應：「骨髓瘤」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzX2liY010SmxKclF0Y0lBZHV4Y1hGYUJTUzFGMVd4Z25JdUxqQkZyRFY3cGdnb2ppTC0xejRNM1lhci0zNmdqSjNsSVh4RnQ3Q1E?oc=5)
-
----
-
-### [體內CAR-T治骨髓瘤 首例給藥](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xSGpKOE1ZUWdrNlQxZkNCOXJybUJoQnFyQXpvTS1nRy1rVGhKYkplYWtaekFQY3pPUnNKRGZQUHlWdThPN0k3eGhQTi01VThHSVp5Qw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">骨髓瘤</span>
-
-<span class="news-basis">對應：「骨髓瘤」→ 原適應症</span>
-
-來源: [短新聞SHOTNEWS](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xSGpKOE1ZUWdrNlQxZkNCOXJybUJoQnFyQXpvTS1nRy1rVGhKYkplYWtaekFQY3pPUnNKRGZQUHlWdThPN0k3eGhQTi01VThHSVp5Qw?oc=5)
 
 ---
 

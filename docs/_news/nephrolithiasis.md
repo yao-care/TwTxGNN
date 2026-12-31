@@ -3,7 +3,7 @@ layout: default
 title: "腎結石 (nephrolithiasis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。19 則新聞、1 個相關藥物。"
+description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。18 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>19 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>18 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（18 則）
 
 ### [温嵐因腎結石感染住進ICU！ 31萬人研究：延遲引流僅2天，死亡風險增近3成](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
 
@@ -173,14 +173,6 @@ last_modified_at: 2026-12-31
 2026-12-05
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CSFJOOGZWQlJYc1VMd1Bqd1o1U29HTU5OYXBxWnNUUnd1SldQdzVfYXRwV0lqNHpOUUVwRUNnN2xOR2NGWHRFaDA2YVNFaVJWb09SQVYtbmVKSE9zSDY0UDdiTEw?oc=5)
-
----
-
-### [高雄長庚雙鏡聯合微創手術締造治療新里程碑！ 雙側13公分腎結石，115分鐘完成一次性清除！ - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPYTd3UElyZkJLamM1YTJiVGtSTU42TG1JREdUSXA2Z1d0UlBtU25DazZHNmluWTlyekNwUXdmczFtbHlrSjNMYW1wejZheHBqR3FORHZQTzJUTnJoQ3Zxa25YbkJzTmNSc3A5VE5WdFA5bHA1RDZWU1lkaEZ6YXNVTWlkNUFpZVZ2c0UydFBRZVhVZFY1MU5IX2phZEVocDVjNGtsaDN5OUtTQWN5VGxZODZKRzA0ZzM5ZzdUM3J1R3RjLWpQQi1rR3h3ZDFvaUYzMEQxYXVRcWRzWFI2N2RwTWRQU0JaQTZCbnRZWWYzVDU2TEtJUHZlc09uTU1OUmY5d1pEa0xPaVBpUFFjYjdrRWh1VzRja2E0WEl5cHRMQ192aXdoY1NpbXhaZ1haNG9uMDBPbmNyWW95MmdPOG1QZjl6OFFJYjVyRmNyc1NHTS1PbW5mQ0o1YVRYWjFMN2xubS1iUHl3bXhtbnpyYXVnREVDOVo0QUp0aUVnSm1aM1hLdWpteTZ5b2x3ZEdTdmc?oc=5)
-
-2026-12-01
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPYTd3UElyZkJLamM1YTJiVGtSTU42TG1JREdUSXA2Z1d0UlBtU25DazZHNmluWTlyekNwUXdmczFtbHlrSjNMYW1wejZheHBqR3FORHZQTzJUTnJoQ3Zxa25YbkJzTmNSc3A5VE5WdFA5bHA1RDZWU1lkaEZ6YXNVTWlkNUFpZVZ2c0UydFBRZVhVZFY1MU5IX2phZEVocDVjNGtsaDN5OUtTQWN5VGxZODZKRzA0ZzM5ZzdUM3J1R3RjLWpQQi1rR3h3ZDFvaUYzMEQxYXVRcWRzWFI2N2RwTWRQU0JaQTZCbnRZWWYzVDU2TEtJUHZlc09uTU1OUmY5d1pEa0xPaVBpUFFjYjdrRWh1VzRja2E0WEl5cHRMQ192aXdoY1NpbXhaZ1haNG9uMDBPbmNyWW95MmdPOG1QZjl6OFFJYjVyRmNyc1NHTS1PbW5mQ0o1YVRYWjFMN2xubS1iUHl3bXhtbnpyYXVnREVDOVo0QUp0aUVnSm1aM1hLdWpteTZ5b2x3ZEdTdmc?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Tazarotene 有什麼相關新聞？">
-<strong>Tazarotene</strong> 目前有 <strong>45 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Tazarotene</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/tazarotene/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（45 則）
+## 相關新聞（44 則）
 
 ### [美國DailyMed更新Sunday Riley痤瘡治療精華液產品資訊與使用規範](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOaHF1bjRXSU5KTkxaQWtMT3pIMF95YTNaSzBOUFZtMk1WcF8ya1FDVjJMR1pJY2NFVTRHeXJDa2V3M1I5bFc0dnp5Mld4ZWUteXVTa2pSblZyLXhmc28yY2FxVWlad09wc0ZxSXU1UVZaV292Zks3YUdPRlZrSWNKZERlcWJsVzJQNFJDWVkyUDlCcnRmQzV3XzZYTXEydU9RTGN4c2ZkR1dGdVB6bXhYUWdXVjZMQklDV3ExS0kwVnAyNTI1Y1RGbUJEMGY4TGF4WjRaazlnTzNOdDFBODJjVklRYVd0X0JSWVNiTXp6Z0pUdWI2d1Q5dzhPWXk2cEZJU2Z5VlJNbngyUUpEa19wOFRWR2NZRXFXdGhQZkF2UThSNjMxWE9SV3NvMm5YQlREeEwwNUwxbVFKY3NLdWJXOHBxa0JQZkRi?oc=5)
 
@@ -475,16 +475,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCM3BsV01TODBYYnVoZVlyVjZIaHEwVF9ybnc3bnZBOFNEQ0NqXzhjdjREeHZfNm03TWh5MEVoQzRmcFNsaWNEcm1vTUVSTEtnek9WbUFROFJHb1k?oc=5)
-
----
-
-### [45歲男嚴重乾癬需靠輪椅代步 生物製劑助成功穩控病情](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lblJrT0JCc2FMaFVWYzZTS0xrWHVPUGxwRzYzcnhrNUM4WTZqa0dWcFE1N3h3NTNZQWlIX0dpZ2NRbjc3RWI4MG5ZZkVsUGFzLUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lblJrT0JCc2FMaFVWYzZTS0xrWHVPUGxwRzYzcnhrNUM4WTZqa0dWcFE1N3h3NTNZQWlIX0dpZ2NRbjc3RWI4MG5ZZkVsUGFzLUE?oc=5)
 
 ---
 

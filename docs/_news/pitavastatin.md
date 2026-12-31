@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Pitavastatin 有什麼相關新聞？">
-<strong>Pitavastatin</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Pitavastatin</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/pitavastatin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（7 則）
 
 ### [討論牆 | 我國捐血具多重安全把關機制 網傳人類免疫缺乏病毒感染者捐血貼文 疾管署將依法送辦 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bENGWW50T1NrTmJsZE5YQm1VdjJmVGozQUZmLWJXcktUS3czWmx6WktieDdLREtVa0pENjNBSncycmlrZk92VzFGVTdYVnoxYW1sbVI4Uy1UMlZGRDlLSS1VU2Y?oc=5)
 
@@ -106,26 +106,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「愛滋病毒感染」→ 預測適應症「HIV 感染 (HIV infectious disease)」（L5）</span>
 
 來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ld083UjhELVZ3UGY2bmgyWXJKcXBzczBUekFiQ2dlQnZnTkJnUGhIS0hycjktd2FOSy1STGt3bXpNYTJXTkY4cEdWLUNvZk40THc?oc=5)
-
----
-
-### [貓愛滋不是絕症！新北八里動物之家「旺來」重獲健康 盼有心人給牠第二個家](https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ejJmUWtYZXRhdTdyS19FMnFkNHh4d0p0MHVhVl9MeENYQjNlSmR2RU16RVJtTU5jOVRmX0Y0QmpWZmNLQnlmbGpqYkczV2dzZlE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ejJmUWtYZXRhdTdyS19FMnFkNHh4d0p0MHVhVl9MeENYQjNlSmR2RU16RVJtTU5jOVRmX0Y0QmpWZmNLQnlmbGpqYkczV2dzZlE?oc=5)
-
----
-
-### [新北八里貓咪旺來感染貓愛滋 盼單貓家庭認養 - LIFE 生活網](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOMTY1ay1CSGh3cGNxdTJHUXI2S0lRSmRvSTQ4VFpvUTVicC0yZzVKSmRycDN3YkdKU01ZN25Cb3Q1VlUxZjlpRVY4amtHNExKeTBFZUxSN015UnVTVW93SF9kNjJUOEw5X013UExNLV8xOHdadVltZGpqcHZrTUF0cDZub3RDX2x2d1BPLTNpTVVPaXpJXzdra1BBZUxkS0Q3eHFoUkM1TDdQczVPY01KTGF1c3QzWkhBQUVRUWZ1YmNoUm9oSS1RSkVfOFJkR1R1cW5OZU5PcXdfbVZjejlsV1B4MktyQkQwTWFTa0dydVgtTWRlZy11WG5fYnRZUVdTOWgtaTNJZmNvUXJUYWpsNjZQMEN2RTRhVWFWTy1WWWNvdEE4MG12d2U0Q1VkOG1fanpDNExmemw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOMTY1ay1CSGh3cGNxdTJHUXI2S0lRSmRvSTQ4VFpvUTVicC0yZzVKSmRycDN3YkdKU01ZN25Cb3Q1VlUxZjlpRVY4amtHNExKeTBFZUxSN015UnVTVW93SF9kNjJUOEw5X013UExNLV8xOHdadVltZGpqcHZrTUF0cDZub3RDX2x2d1BPLTNpTVVPaXpJXzdra1BBZUxkS0Q3eHFoUkM1TDdQczVPY01KTGF1c3QzWkhBQUVRUWZ1YmNoUm9oSS1RSkVfOFJkR1R1cW5OZU5PcXdfbVZjejlsV1B4MktyQkQwTWFTa0dydVgtTWRlZy11WG5fYnRZUVdTOWgtaTNJZmNvUXJUYWpsNjZQMEN2RTRhVWFWTy1WWWNvdEE4MG12d2U0Q1VkOG1fanpDNExmemw?oc=5)
 
 ---
 

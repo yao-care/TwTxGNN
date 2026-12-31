@@ -3,7 +3,7 @@ layout: default
 title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。33 則新聞、1 個相關藥物。"
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。30 則新聞、1 個相關藥物。"
 permalink: /news/anogenital-human-papillomavirus-infection/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
-<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>33 則</strong>相關新聞報導，1 個相關藥物。
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>30 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（33 則）
+## 相關新聞（30 則）
 
 ### [健康網》男疑女友劈腿 抽血才知「自己得過性病」同時染菜花](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RSV9Vckd2MmVEQTM4b2Y2ZDBxa09wQTNiUndHQld0c0FhaGRkTWZPc19CeHpOWGNlODRkTWZlMy1RbGxiUERWY2pNY1R1clZ2b3loZDhZT01pQ082RDZ3OXZicXc?oc=5)
 
@@ -273,30 +273,6 @@ last_modified_at: 2026-12-31
 2026-12-02
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE00T2VPQUVLQ3F3UlpNRzNKdkVYVlBmc0NJYk5NOWdiWHdjRHpUTkVRd1NueVpPa1hqczJzckRqdkVlblBqRnF2S1BVQ1c?oc=5)
-
----
-
-### [討論牆 | 泡湯坐公共板凳會染菜花？醫：感染機率極低 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3SXhWcjJGSGdoODlfTHBXTTllNjBqYXNxUmppOUFxMTE4VUI5djhQYVJ4Wnp3ZUJ6Q2FaQmVSNG14LW5vZGIxMjhDdW5GT1RYZnRpNGNrd21wd0tranlKV3UzUF8?oc=5)
-
-2026-12-01
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3SXhWcjJGSGdoODlfTHBXTTllNjBqYXNxUmppOUFxMTE4VUI5djhQYVJ4Wnp3ZUJ6Q2FaQmVSNG14LW5vZGIxMjhDdW5GT1RYZnRpNGNrd21wd0tranlKV3UzUF8?oc=5)
-
----
-
-### [菜花拖10年不切！男GG變「狼牙棒」堵死尿道　醫看傻：不敢數](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRLVd1NmVVWWs3Q3ptZVJHRk9pY1dhcDBUcUU1aEpJaHI0Tm4xVC1kcUVLTXNKTFVzRWhBQ2lEbkFHYXFWSVZuNGNZVERIa3Vs0gFPQVVfeXFMT0xRUWxKTFRBbXU0bWE4ZXh0Qm1wWlFyZTZxS0FWOGZZRmNnVl80SXRHbFhkLUtBdW13UW45NnRJRU9rNTQybjg4cE9jTUpIMA?oc=5)
-
-2026-12-01
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRLVd1NmVVWWs3Q3ptZVJHRk9pY1dhcDBUcUU1aEpJaHI0Tm4xVC1kcUVLTXNKTFVzRWhBQ2lEbkFHYXFWSVZuNGNZVERIa3Vs0gFPQVVfeXFMT0xRUWxKTFRBbXU0bWE4ZXh0Qm1wWlFyZTZxS0FWOGZZRmNnVl80SXRHbFhkLUtBdW13UW45NnRJRU9rNTQybjg4cE9jTUpIMA?oc=5)
-
----
-
-### [泡湯坐公共板凳會染菜花？醫：感染機率極低](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzZzJ5UDRWYk5hX2Z5WEZVSlZHbEwwUHdjTTZXNHBlNF9fSGJOVjRRUXRZTTRGZmxsSm5XcnBvc3c0ZE5lYWRSVWxvc0VIRnJwdEVB?oc=5)
-
-2026-12-01
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzZzJ5UDRWYk5hX2Z5WEZVSlZHbEwwUHdjTTZXNHBlNF9fSGJOVjRRUXRZTTRGZmxsSm5XcnBvc3c0ZE5lYWRSVWxvc0VIRnJwdEVB?oc=5)
 
 ---
 
