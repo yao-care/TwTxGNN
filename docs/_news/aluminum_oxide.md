@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Aluminum oxide 的相關健康新聞報導。原適應症：緩解胃部不適或灼熱感、或經診斷為胃及十二指腸潰瘍、胃炎、食道炎所伴隨之胃酸過多。。預測適應症 10 個。"
 permalink: /news/aluminum_oxide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Aluminum oxide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Aluminum oxide 有什麼相關新聞？">
-<strong>Aluminum oxide</strong> 目前有 <strong>47 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aluminum oxide</strong> 目前有 <strong>48 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ last_modified_at: 2026-12-30
 <li><strong>原適應症</strong>: 緩解胃部不適或灼熱感、或經診斷為胃及十二指腸潰瘍、胃炎、食道炎所伴隨之胃酸過多。</li>
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（10 個）</strong>:<ul>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 關節炎</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 類風濕性關節炎</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>heparin cofactor 2 deficiency</li>
@@ -43,7 +43,27 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/aluminum-oxide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（47 則）
+## 相關新聞（48 則）
+
+### [克里夫蘭醫學中心植入迷走神經刺激裝置 類風濕性關節炎添新解方 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">類風濕性關節炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 預測適應症「rheumatoid arthritis」（L3）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
+
+---
+
+### [脊椎小面關節炎 疼痛科注射治療改善](https://news.google.com/rss/articles/CBMijgJBVV95cUxPa1BFcHYzMnBPams3ejA2d0NZZ1R6VUV3aGVLamlHUUNVSFZKTFBpcUY2Y3NiV19MZGZuRTFtaWU0NFJjSXV2TkdUZnVDUFlSNTUtMFd2WUNmOTVUNFBIS3BUTUg3R3d3dXVWX0RWZFRhMW5ySl9ORGtoUHdzdm9DRG1Uc2ZzVi11d3JhX0gwbzg3RWhFUFh5dDJxUmlzYkphUlVZR3NhVm0xV1ZIdU5JdXpYNVcySjEwakZDbmVvVHZsWnBYMm9FVTNHYno1WVdWem9LZllYWnc5R0d2TFJaZmpLRXpVR1JCZlBBNWZyOWE4NDFvejE4b0pfRkVWdmI1Yk5fNlFEYTZVaVNKRnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L3）</span>
+
+來源: [Yahoo](https://news.google.com/rss/articles/CBMijgJBVV95cUxPa1BFcHYzMnBPams3ejA2d0NZZ1R6VUV3aGVLamlHUUNVSFZKTFBpcUY2Y3NiV19MZGZuRTFtaWU0NFJjSXV2TkdUZnVDUFlSNTUtMFd2WUNmOTVUNFBIS3BUTUg3R3d3dXVWX0RWZFRhMW5ySl9ORGtoUHdzdm9DRG1Uc2ZzVi11d3JhX0gwbzg3RWhFUFh5dDJxUmlzYkphUlVZR3NhVm0xV1ZIdU5JdXpYNVcySjEwakZDbmVvVHZsWnBYMm9FVTNHYno1WVdWem9LZllYWnc5R0d2TFJaZmpLRXpVR1JCZlBBNWZyOWE4NDFvejE4b0pfRkVWdmI1Yk5fNlFEYTZVaVNKRnc?oc=5)
+
+---
 
 ### [乾癬只是皮膚病？醫揭：1/3病友恐併關節炎　乾癬生物製劑治療精準助攻](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNmdBMThxT0h4QS1sSWhxZ2xFT0s0UE1QS1A2YXRIWkVnTHBySERWQjZJU3QwZkhNMFFEWXVvS3NxY1FpcFBqZtIBTEFVX3lxTE9iWTZMdlpPTGpNcEs4cm5hS3ZoamduRG9HZ2JlSGR6QzY3T3RDQTBMOGlIbHBRTlJVT0ZXR3JMdTUwb2FWbXdIVnpzdWY?oc=5)
 
@@ -502,16 +522,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「胃炎」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88657-1.html)
-
----
-
-### [嘴巴張不開！文明病顳顎關節炎　錯誤姿勢恐「掉下巴」](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUNVZaZmppR1B5dHpjWWF0WmNzM3l3RHdWXzZJZFF6ZHExR1FfSUVKMXhpTkFvQTBvTWFyejN5bWRZdEtpVFVr0gFLQVVfeXFMT2VkOVd4SUV2eGNJWWR1LWVGTksxZlB6TVRTazBwLWZVU01sM3daME4tWHl6WE5UX2lkb2lsYS1lT2lDaEFEMVVHdTI4?oc=5)
-
-2026-11-30 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L3）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUNVZaZmppR1B5dHpjWWF0WmNzM3l3RHdWXzZJZFF6ZHExR1FfSUVKMXhpTkFvQTBvTWFyejN5bWRZdEtpVFVr0gFLQVVfeXFMT2VkOVd4SUV2eGNJWWR1LWVGTksxZlB6TVRTazBwLWZVU01sM3daME4tWHl6WE5UX2lkb2lsYS1lT2lDaEFEMVVHdTI4?oc=5)
 
 ---
 

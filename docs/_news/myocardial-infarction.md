@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心梗 (myocardial infarction) 相關新聞"
+title: "心肌梗塞 (myocardial infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
+description: "心肌梗塞 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# 心梗 (myocardial infarction) 相關新聞
+# 心肌梗塞 (myocardial infarction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
-<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
+<p class="key-answer" data-question="心肌梗塞 (myocardial infarction) 有什麼相關新聞？">
+<strong>心肌梗塞 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心梗」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心肌梗塞」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,14 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 相關新聞（50 則）
+
+### [70歲婦噁心腹瀉無胸痛 竟是心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcE9sd3BVRFQ2V2w2Q0FIV2U3NTFoc3QySmZrSHVNVXRxTnA5Q3VESUxZZEJpb2Fxd0lMWUdFTVBxUXFEcW1Ba1pOWEpxWjZhdTEwaTVDZ0RienVoVDdzemZn0gFnQVVfeXFMTi1iNzZDdnhXUDFpdUstYm9EY2NpRFA5dHZxOC1PZWJObDdHbm9DYk4xQm9WNkZ2dFZsbWs1amtOVEZ5ajd0YTktdnlUQkNHZWhXOEY4Q2picmh5SmM4ZWZUXzJlX214TQ?oc=5)
+
+2026-12-30
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcE9sd3BVRFQ2V2w2Q0FIV2U3NTFoc3QySmZrSHVNVXRxTnA5Q3VESUxZZEJpb2Fxd0lMWUdFTVBxUXFEcW1Ba1pOWEpxWjZhdTEwaTVDZ0RienVoVDdzemZn0gFnQVVfeXFMTi1iNzZDdnhXUDFpdUstYm9EY2NpRFA5dHZxOC1PZWJObDdHbm9DYk4xQm9WNkZ2dFZsbWs1amtOVEZ5ajd0YTktdnlUQkNHZWhXOEY4Q2picmh5SmM4ZWZUXzJlX214TQ?oc=5)
+
+---
 
 ### [不是收縮or舒張壓！「1血壓數字」害心梗、中風：沒三高也中](https://news.google.com/rss/articles/CBMiTEFVX3lxTE04ZGxSRDZqOHhMT2l2bmpnSkxmSWVlRkowaWZMSUhvRm1lT2NKRDlaNEdFamVIU2djQXpBNDY5UFhOR3RyaTJNbXdKNmk?oc=5)
 
@@ -434,14 +442,6 @@ last_modified_at: 2026-12-30
 2026-12-21
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOWlY1MGZKNFRjM3R6RUNRdUtjSG1HUTM2cmRETVpnalRLRm9CSHVNSTVKaGxHc2VXVzRMNWJkUmlKNVNZU25OV3Npb0l3M3ZzZGNNOXAtM3BIYUhwS3JuZFJGMjhURi1YRkllUnJqNXZOQVFHdnoyc1ZtcU1IMzJ5WUxjQXIwTldVWVNRX2pHUnVjSTJBdjJ3UDVmV1kwR1NSempKYWNFY1BQU1dwcXhrcmVtNUZQSW42d3pmY0tLaEliR2Jyb2VuU3cwSzVUeHVJc2JpZld4QmlFZUV6MTVDdm53WFNsZnZVRlhMdk9GVmdRSEdwUXZVZm9MeXA2NDlkX29ac3hCTFBqeFZvbTBubE5qUE53dWZHU290aXBZQi12NFlJSllGTVMtdmdPOU5GVFUyaVFBSmItMkxWQjlNM3BDVkh6TDhUR3psQlpsSUswc1Y4U1JJb3ZIQWtiamM?oc=5)
-
----
-
-### [心臟病發｜12歲男童現2症狀憂患心臟病遭醫生「一笑置之」當肩膀扭傷3日後突暈倒猝逝母憶愛兒最後遺言極心酸【附心肌梗塞7大症狀】](https://news.google.com/rss/articles/CBMiqAZBVV95cUxPenotMmN4c2VoYkhEU2R6WGRwY1JDbmcyQVlkSFA3Wm5wSGk3X2xUYk16dmhqT3BDb3l2SnFJS2tiVW1sZmF0ODFGT2JyTU9KWFNLZVg3RnZDeG9hSS1SY0VjaFZjZWlIeDl3UXc5WHNZcmxJOTdKNHpDNm1HbWszdEtUTHZPTTR3STlDUHVYWGpOVWZyaW96bjdiV0hYZFNRSFU5al9qdHRjaUZTLU5vcE5GYTdlYkF0YVFvT1dZdWxKbE9paWRBRFozRWtCVVBvb1dIYk50LUNOMzhReTZQcHU4Q1FMaDAzalNKZU5ZVFVaYV95N2k5SFQtb29hUkR4Ym5PMndmQ1hDOXlDWjR1TkxkcWJzSWxkMzhRd25QeUVvVFY4VUx4cE1DNEE3MmF6c0prQ1RXd24xaW10eXJJMEd3V2luNW1HcXJFLWVIaHpaSHlJemh6NXJHNldYRjk1dUEwTkFFV1ByOUpSOWVlUzRSMG5DcWNYeWFSUnQtNENScTBhTFp2Um5ZLWFOeDVzdWZEamcxOVVBNy12S0RpbVZpU2JmaGxuWHJYNGxqRU9RVjh3SGRfQkFscGRNUlRfUXNrMjdpMGxYd0h2OFhRdy1XaE1WeWt1RHlzb1lWOEpkZ2JWQnRPOTdkNThwTXFheFM0ckZ4NUxmZUhNZmF3XzA5REdzXzBfVGh1bXNVN3VrN1ZMMWJDc2tjN1JvU1hFandQc09sY0JYMDNXNkdDUkJJTHAtQ2ppTU82d2RjM1JmZS1DUkVRLTd5NWx0NXhxeEM1anUtRFNhVTRabldGSTZIR0swTlljeU5UamZOcXBkaFpTcWpfTWRIVjlxdTBzcjNNa1doOVM3Q2pXSmU0QnNWSDZzV3VjdnRjQ2JqcEVkXzFsLUJTNUtZSmFOdnZPelZzTVp5N3pFaU92OVJzbk42SW10ZlNNUzFQLTBRUnVqQ01vYU9sQklNQ3l3eTU5cV9xM0RmakRtbmxwdHBDcW5ELW5MUkVjaEVMTC11cHY2MnJXUE1IZGVVZzdGei14Wm9fR29aY1o2V2U5WXVackI4VUlJREE0?oc=5)
-
-2026-12-21
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiqAZBVV95cUxPenotMmN4c2VoYkhEU2R6WGRwY1JDbmcyQVlkSFA3Wm5wSGk3X2xUYk16dmhqT3BDb3l2SnFJS2tiVW1sZmF0ODFGT2JyTU9KWFNLZVg3RnZDeG9hSS1SY0VjaFZjZWlIeDl3UXc5WHNZcmxJOTdKNHpDNm1HbWszdEtUTHZPTTR3STlDUHVYWGpOVWZyaW96bjdiV0hYZFNRSFU5al9qdHRjaUZTLU5vcE5GYTdlYkF0YVFvT1dZdWxKbE9paWRBRFozRWtCVVBvb1dIYk50LUNOMzhReTZQcHU4Q1FMaDAzalNKZU5ZVFVaYV95N2k5SFQtb29hUkR4Ym5PMndmQ1hDOXlDWjR1TkxkcWJzSWxkMzhRd25QeUVvVFY4VUx4cE1DNEE3MmF6c0prQ1RXd24xaW10eXJJMEd3V2luNW1HcXJFLWVIaHpaSHlJemh6NXJHNldYRjk1dUEwTkFFV1ByOUpSOWVlUzRSMG5DcWNYeWFSUnQtNENScTBhTFp2Um5ZLWFOeDVzdWZEamcxOVVBNy12S0RpbVZpU2JmaGxuWHJYNGxqRU9RVjh3SGRfQkFscGRNUlRfUXNrMjdpMGxYd0h2OFhRdy1XaE1WeWt1RHlzb1lWOEpkZ2JWQnRPOTdkNThwTXFheFM0ckZ4NUxmZUhNZmF3XzA5REdzXzBfVGh1bXNVN3VrN1ZMMWJDc2tjN1JvU1hFandQc09sY0JYMDNXNkdDUkJJTHAtQ2ppTU82d2RjM1JmZS1DUkVRLTd5NWx0NXhxeEM1anUtRFNhVTRabldGSTZIR0swTlljeU5UamZOcXBkaFpTcWpfTWRIVjlxdTBzcjNNa1doOVM3Q2pXSmU0QnNWSDZzV3VjdnRjQ2JqcEVkXzFsLUJTNUtZSmFOdnZPelZzTVp5N3pFaU92OVJzbk42SW10ZlNNUzFQLTBRUnVqQ01vYU9sQklNQ3l3eTU5cV9xM0RmakRtbmxwdHBDcW5ELW5MUkVjaEVMTC11cHY2MnJXUE1IZGVVZzdGei14Wm9fR29aY1o2V2U5WXVackI4VUlJREE0?oc=5)
 
 ---
 

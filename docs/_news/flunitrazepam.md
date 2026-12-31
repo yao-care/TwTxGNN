@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Flunitrazepam 的相關健康新聞報導。原適應症：失眠; 失眠。; 寧神藥; 寧神藥。; 鎮靜、安眠; 安眠、鎮靜; 失眠症。預測適應症 8 個。"
 permalink: /news/flunitrazepam/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Flunitrazepam 相關新聞
@@ -443,7 +443,7 @@ last_modified_at: 2026-12-30
 
 ---
 
-### [陳彥勛平安夜發片自爆容貌焦慮！寫歌悼念失智外婆超催淚 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
+### [陳彥勛平安夜發片自爆容貌焦慮！寫歌悼念失智外婆超催淚- 娛樂新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
 
 2026-12-24 <span class="news-indication-tag">焦慮</span>
 

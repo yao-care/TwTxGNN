@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Metoprolol 的相關健康新聞報導。原適應症：高血壓、狹心症; 高血壓、狹心症。; 降血壓劑。; 降壓劑; 降血壓劑; 高血壓; 心室上部心律不整...。預測適應症 6 個。"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Metoprolol 相關新聞
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 相關新聞（50 則）
+
+### [70歲婦噁心腹瀉無胸痛 竟是心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcE9sd3BVRFQ2V2w2Q0FIV2U3NTFoc3QySmZrSHVNVXRxTnA5Q3VESUxZZEJpb2Fxd0lMWUdFTVBxUXFEcW1Ba1pOWEpxWjZhdTEwaTVDZ0RienVoVDdzemZn0gFnQVVfeXFMTi1iNzZDdnhXUDFpdUstYm9EY2NpRFA5dHZxOC1PZWJObDdHbm9DYk4xQm9WNkZ2dFZsbWs1amtOVEZ5ajd0YTktdnlUQkNHZWhXOEY4Q2picmh5SmM4ZWZUXzJlX214TQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcE9sd3BVRFQ2V2w2Q0FIV2U3NTFoc3QySmZrSHVNVXRxTnA5Q3VESUxZZEJpb2Fxd0lMWUdFTVBxUXFEcW1Ba1pOWEpxWjZhdTEwaTVDZ0RienVoVDdzemZn0gFnQVVfeXFMTi1iNzZDdnhXUDFpdUstYm9EY2NpRFA5dHZxOC1PZWJObDdHbm9DYk4xQm9WNkZ2dFZsbWs1amtOVEZ5ajd0YTktdnlUQkNHZWhXOEY4Q2picmh5SmM4ZWZUXzJlX214TQ?oc=5)
+
+---
 
 ### [高血壓恐害脂肪肝惡化！死亡風險增16倍 醫推5食物降血壓又護肝](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0LWVGc0JxMmV4YnJvUVlHYTdNRXB0a2lCNUQwT240Y2ZwRGsza09JNnprYXBDZnlXVVVWUlFaREhObkJjSmtQY3hvVHI?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「心律不整」→ 原適應症</span>
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
-
----
-
-### [不只少鹽！研究：多吃「1物」能降低中風、糖尿病機率- 尋夢新聞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ21UUXRnVVZnZVM4TW1zV2tFYllFbmJDaUp5SEc4MkdnSXQ1cW0zVGJlVFh4RTJDN2lFMWtaY244UDFITHZjWEMydjZuVXRhWmtjZE9rX3BhUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nQ21UUXRnVVZnZVM4TW1zV2tFYllFbmJDaUp5SEc4MkdnSXQ1cW0zVGJlVFh4RTJDN2lFMWtaY244UDFITHZjWEMydjZuVXRhWmtjZE9rX3BhUQ?oc=5)
 
 ---
 

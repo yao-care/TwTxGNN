@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -132,6 +132,26 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [樂聯網](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzMnlLcEJ6bHRCV29Sa1RPenQtNjlERmU2MEhwZUV1R1pjQ3BwcnZzUmFxQUJwdUpYbHBnR3JqdFN4RWUwR2NtUlFrWQ?oc=5)
+
+---
+
+### [近3萬人健保大數據揭用藥風險 馬偕醫大破解抗精神病藥物心血管毒性機轉 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZVEs3U1R0QUFid01rSUYwQ25uOXV3Y0NwT3hiSmRWUUZIblVmcjh0aldacjBiblhLNTRjY3FpWFpsaTJnQUJZVjFoQlFPV3BobjdENDRoc1dTRE40am9JQXk4SHJWdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZVEs3U1R0QUFid01rSUYwQ25uOXV3Y0NwT3hiSmRWUUZIblVmcjh0aldacjBiblhLNTRjY3FpWFpsaTJnQUJZVjFoQlFPV3BobjdENDRoc1dTRE40am9JQXk4SHJWdw?oc=5)
+
+---
+
+### [馬偕醫大培育醫師科學家 探索抗精神病藥物心血管毒性新機轉 跨領域轉譯研究登國際頂尖期刊](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xYkRVaFZyODNEVTA1Q2V5RUd5ZDc5Y2hzUEFNNHB4eVF4bnBRR0ZPeEVaYXN2c0RKQnZrRFl0SVBOT05pZnFhQUtNZW1mZUEwUkE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xYkRVaFZyODNEVTA1Q2V5RUd5ZDc5Y2hzUEFNNHB4eVF4bnBRR0ZPeEVaYXN2c0RKQnZrRFl0SVBOT05pZnFhQUtNZW1mZUEwUkE?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [Women's Health](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zd09wT04ydkJUSjhLYXptM1BMNFRuc0ZybWtqR0F0TWdDSkxWbWVMb282cW10X1pDUU1uM0F3UHZ1OUY1RER6V2tiNkF4ZG5HQUJLYmNvQWNvY1FaRmRUUWNmUV9hc0hHM0JGWXQ4NGNjTXJXREVsNzRTOFh1cUU?oc=5)
-
----
-
-### [乳癌康復者心血管風險恐遭嚴重低估 研究指現行預測模型失準近半 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxQWEIwRXdFdE5ScjhNczdhQ1pFTW5RT014RHRJN0JfcmVIQ0NCWl9zZm9lWXFoVWRxbU51S0hMX3NzbTNFbWF6aXJvLTBhUlpwZnFrQXQwLUswN0Facld1bW1QQ1k1YXpzR01vN3JHN2F1NW1LbmV2eFE5dDhubUF0eXdHQ3I3cnBmNmlUN0kteHdZcFA2QVV3RkJYenRVel9OTUdnYzdvbnV5NXRYY25PSlg4alJIYk1hckMxZ3dBbng1azV2RmFFOTBMS243eVQzNWEyc2hWOGNYX1psTkY2NHNYUFY1WUg4LVppMzZROEpoMGhUNjk1NEdmN3RJVFJqYk50dEM1NUdsMG1sRU53ZFhwZGxGRkVTSGlOMlZRMFJxS2xDdS1MTzNVenJTMUQ3emVKSUd2MEhIbXZSak13ODVIMXVWVG9pNjEtVjl3?oc=5)
-
-2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMizgJBVV95cUxQWEIwRXdFdE5ScjhNczdhQ1pFTW5RT014RHRJN0JfcmVIQ0NCWl9zZm9lWXFoVWRxbU51S0hMX3NzbTNFbWF6aXJvLTBhUlpwZnFrQXQwLUswN0Facld1bW1QQ1k1YXpzR01vN3JHN2F1NW1LbmV2eFE5dDhubUF0eXdHQ3I3cnBmNmlUN0kteHdZcFA2QVV3RkJYenRVel9OTUdnYzdvbnV5NXRYY25PSlg4alJIYk1hckMxZ3dBbng1azV2RmFFOTBMS243eVQzNWEyc2hWOGNYX1psTkY2NHNYUFY1WUg4LVppMzZROEpoMGhUNjk1NEdmN3RJVFJqYk50dEM1NUdsMG1sRU53ZFhwZGxGRkVTSGlOMlZRMFJxS2xDdS1MTzNVenJTMUQ3emVKSUd2MEhIbXZSak13ODVIMXVWVG9pNjEtVjl3?oc=5)
-
----
-
-### [乳癌康復者心血管風險恐遭嚴重低估 研究指現行預測模型失準近半 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPRFQ5OXdXWnk1bmlkcjJUMEtYRDdPakp6MV9EWmlEOVJYMldVaFZBSmRkYjNlOUlEdXNicE51QjBlOE0yeHBXa2g5Um15QjVCTHJfTFN0dnptM1c4VzJQY05WU3ZDV2NQVUpDQjN2dEl6QTRxNWNuQjNlYTRMSHplbjdQYi1ybFhSdkNqV3hremp1aHBTSjlndjBxMEVwa09CYVZNMnJSVXl6blVBblpzU0NQVHc0MnNPRXRqNGhpM0VQbWR6V1lLbVFzMS1ibnlBbFYtb2k4Qy1TWll2MWpURXRnWExucFNMTm1FYmxXbV96UjVDX2txSGtjZWczTnMzRnctazZaaWUwYzZkT1oyUHRuRTlPVmdrR1lsejFGNDhqV1p6alhoMERuc21IeHhKckNXQUMyOGJxTmFFTV9oZ1ZMRGQ5NVhxYk5ldVhGNklHc1RINnc4MUo4YVpHblhhUmxMUnFVbUpOdWJWdGltOGN5amotdHRhVV9QZzZRdWNuRVctaTVfUllPel9QbmZmSEZPd1dyLU1zSHdWYklHZUNUNDQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxPRFQ5OXdXWnk1bmlkcjJUMEtYRDdPakp6MV9EWmlEOVJYMldVaFZBSmRkYjNlOUlEdXNicE51QjBlOE0yeHBXa2g5Um15QjVCTHJfTFN0dnptM1c4VzJQY05WU3ZDV2NQVUpDQjN2dEl6QTRxNWNuQjNlYTRMSHplbjdQYi1ybFhSdkNqV3hremp1aHBTSjlndjBxMEVwa09CYVZNMnJSVXl6blVBblpzU0NQVHc0MnNPRXRqNGhpM0VQbWR6V1lLbVFzMS1ibnlBbFYtb2k4Qy1TWll2MWpURXRnWExucFNMTm1FYmxXbV96UjVDX2txSGtjZWczTnMzRnctazZaaWUwYzZkT1oyUHRuRTlPVmdrR1lsejFGNDhqV1p6alhoMERuc21IeHhKckNXQUMyOGJxTmFFTV9oZ1ZMRGQ5NVhxYk5ldVhGNklHc1RINnc4MUo4YVpHblhhUmxMUnFVbUpOdWJWdGltOGN5amotdHRhVV9QZzZRdWNuRVctaTVfUllPel9QbmZmSEZPd1dyLU1zSHdWYklHZUNUNDQ?oc=5)
 
 ---
 

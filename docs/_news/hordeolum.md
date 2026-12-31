@@ -3,9 +3,9 @@ layout: default
 title: "針眼 (hordeolum) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "針眼 (hordeolum) 的相關健康新聞報導。7 則新聞、2 個相關藥物。"
+description: "針眼 (hordeolum) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
 permalink: /news/hordeolum/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # 針眼 (hordeolum) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="針眼 (hordeolum) 有什麼相關新聞？">
-<strong>針眼 (hordeolum)</strong> 目前有 <strong>7 則</strong>相關新聞報導，2 個相關藥物。
+<strong>針眼 (hordeolum)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（9 則）
+
+### [對付泡泡眼袋，試試微針眼霜👀性價比高⚠️😎 - U Lifestyle](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX3RfWlNEODZ1aXVnbURxM0hoYkVmSVVBcDBhemhIOUxHbUtwcFlHZXczOW4yemVvcmhOYmpOYTNqamZ0Yy10cVZWdDVwWmtBaHl4WEp2bWpLQzBqZFdnVk9YOWVjWEVBd3pSS0NtZ1ZFY2dCMno3NlV4a1JiTXlpVWlXVk9tbkFudGRlMjhlYklWTzdzMEdtNkhmSEpjSW5tT08zd044blpVMHJPYzlKYUZZbVNmYThoZjNpU05SUHZ4R3J4bkZrWFNtNU1kT0xuRkpvRWMzeTdrcFB0Y3c?oc=5)
+
+2026-12-30
+
+來源: [U Lifestyle](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX3RfWlNEODZ1aXVnbURxM0hoYkVmSVVBcDBhemhIOUxHbUtwcFlHZXczOW4yemVvcmhOYmpOYTNqamZ0Yy10cVZWdDVwWmtBaHl4WEp2bWpLQzBqZFdnVk9YOWVjWEVBd3pSS0NtZ1ZFY2dCMno3NlV4a1JiTXlpVWlXVk9tbkFudGRlMjhlYklWTzdzMEdtNkhmSEpjSW5tT08zd044blpVMHJPYzlKYUZZbVNmYThoZjNpU05SUHZ4R3J4bkZrWFNtNU1kT0xuRkpvRWMzeTdrcFB0Y3c?oc=5)
+
+---
+
+### [天津幼兒園爆3歲童遭按頭擦地關小黑屋 全身逾40處針眼 3人被拘](https://news.google.com/rss/articles/CBMitgNBVV95cUxNb3d5WlJEVHI4WXFfRUpSNXdoWXFNRDhUV1lkeVpaSXNrNnUzV3JNalFBZWQzYjZxWnpjRjd0c0N0WVphVGhOVGlBM3E3UjRWNEFyRTA2X29WYkprV21aVndmOWxWMW5QT1ZUOFZxLU8zZm05eTc2MWc1d2ZnUVhZYUcwVkRKdDlUbDdSSHZnQ1luMjEyaktXbE1iT0dIWXJmQ3FOYVliU3BMLV9iZlJZcnhyT21pTTJZVHJkdjFGNkdpMkgzMkE0RVBHTVI2azE3TDZZclVWM2hmNHNtOXhoQ3BIM2RmRzhab1owT2ROeGFHbW9aNmZRV2ttZElXRU9XS19pbjBUYk5yYXlIaFVoYkItUzdobGVUNEhCcmVtcGU5TjVia1dGNWVGdWxtWGQwdHdzWXp4Yy14dXhpaWxSWndZdjhieEhqU1Jya2NHOE93cGVrUnNWeDhHS1RZTjlRbWdhMVpqUEZKbzVMVllvVUhWSjdNSU1mZkczcmtoWkYwWVNHVHNnOXhRUTF3WUI0amNtblFyQzhwUC16SEo1WE1nc0ZuRVhNeDkwcks4MVVjVTJNTWc?oc=5)
+
+2026-12-29
+
+來源: [香港01](https://news.google.com/rss/articles/CBMitgNBVV95cUxNb3d5WlJEVHI4WXFfRUpSNXdoWXFNRDhUV1lkeVpaSXNrNnUzV3JNalFBZWQzYjZxWnpjRjd0c0N0WVphVGhOVGlBM3E3UjRWNEFyRTA2X29WYkprV21aVndmOWxWMW5QT1ZUOFZxLU8zZm05eTc2MWc1d2ZnUVhZYUcwVkRKdDlUbDdSSHZnQ1luMjEyaktXbE1iT0dIWXJmQ3FOYVliU3BMLV9iZlJZcnhyT21pTTJZVHJkdjFGNkdpMkgzMkE0RVBHTVI2azE3TDZZclVWM2hmNHNtOXhoQ3BIM2RmRzhab1owT2ROeGFHbW9aNmZRV2ttZElXRU9XS19pbjBUYk5yYXlIaFVoYkItUzdobGVUNEhCcmVtcGU5TjVia1dGNWVGdWxtWGQwdHdzWXp4Yy14dXhpaWxSWndZdjhieEhqU1Jya2NHOE93cGVrUnNWeDhHS1RZTjlRbWdhMVpqUEZKbzVMVllvVUhWSjdNSU1mZkczcmtoWkYwWVNHVHNnOXhRUTF3WUI0amNtblFyQzhwUC16SEo1WE1nc0ZuRVhNeDkwcks4MVVjVTJNTWc?oc=5)
+
+---
 
 ### [幼園學童疑受虐現40處針眼 警立案教體局調查](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEFldjVVLXlQM3hNMXI3MFlwVm1YUy1GdnhhTjVkLUlCbDYxelVrUlQxZld3MGtwMlRnSUhFSU4xdWRoaWxXckQ5ZWE5NHpwMFNxb0ZBdXBSZm5ZMUh2d0JwT0IxelB2ZlhDQ1M0VWx3ckd0ZHFnRFJPZ1YwNjJxV0xPOE4ybDZ3TTYw?oc=5)
 

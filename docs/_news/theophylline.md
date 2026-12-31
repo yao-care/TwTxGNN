@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Theophylline 的相關健康新聞報導。原適應症：氣喘及支氣管痙攣。預測適應症 6 個。"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Theophylline 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Theophylline 有什麼相關新聞？">
-<strong>Theophylline</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Theophylline</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（19 則）
 
 ### [心臟衰竭不只危及長者 氣喘腳腫勿視等閒](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWXRNdnVRLW9fV3Vodjd1dE8wTU8tZExEaGdMVUhRLXJUampFTGIyWFVpTjRDbzJPU2F6TFg1Wk96eDIwTjJ4NS1YTGc3Q2dEaE03b01yVl9ldzFFd2RyNk0yd0lnelE0azhDQ094ZGpOVlJxV0pWSlRxMHo3VUx4V0FtTHcyOTZFeFJKZ1BmTFRfNEpKSml2LTdRd0Jta3Brb2l6REd2YS1Sbk5FVnhzSU91OFVmTU1PU1ZiQ19rRjJabnNLdTFJdFJiN2Z6TzhNbUFqb0ppNnFaeVhXcW1LUDZ3XzQxREdfSUxSbkNTdkFOcURObjR0OHQzX3pkbzFDVkhGOGtrQS00Q19LdVFwaWJNLVFYVlhENENSOFpDaUhZeWktR2FVTE0wekx6MmNpQWduVUdB?oc=5)
 
@@ -228,16 +228,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「氣喘」→ 原適應症</span>
 
 來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SanVITnJHQWktWnVNc1psYmtiVWpKbDM0dEtSbDQtdUE5czduVlpvRXdxTGtYWGt5NWNqSUNaNlZDekNDM19GUzctRjBmSTJCT0M0?oc=5)
-
----
-
-### [天冷夜間頻咳醒 輕熟女確診氣喘](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGdjNfWnItWk5JeS1WdkNPLUFOWVgyQ1c1Qy1LakpQYUN2dkh3WXFvZ3F3Ujdfa0pSNTEtUDJDdDJIUXl0a21LNzJWTnJKZEYwNHc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">氣喘</span>
-
-<span class="news-basis">對應：「氣喘」→ 原適應症</span>
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGdjNfWnItWk5JeS1WdkNPLUFOWVgyQ1c1Qy1LakpQYUN2dkh3WXFvZ3F3Ujdfa0pSNTEtUDJDdDJIUXl0a21LNzJWTnJKZEYwNHc?oc=5)
 
 ---
 

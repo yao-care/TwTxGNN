@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "aspirin 的相關健康新聞報導。原適應症：退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）; 退燒、止痛(緩解頭痛、牙痛...。預測適應症 7 個。"
 permalink: /news/aspirin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # aspirin 相關新聞
@@ -41,6 +41,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 相關新聞（50 則）
+
+### [70歲婦噁心腹瀉無胸痛 竟是心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcE9sd3BVRFQ2V2w2Q0FIV2U3NTFoc3QySmZrSHVNVXRxTnA5Q3VESUxZZEJpb2Fxd0lMWUdFTVBxUXFEcW1Ba1pOWEpxWjZhdTEwaTVDZ0RienVoVDdzemZn0gFnQVVfeXFMTi1iNzZDdnhXUDFpdUstYm9EY2NpRFA5dHZxOC1PZWJObDdHbm9DYk4xQm9WNkZ2dFZsbWs1amtOVEZ5ajd0YTktdnlUQkNHZWhXOEY4Q2picmh5SmM4ZWZUXzJlX214TQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腹瀉</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcE9sd3BVRFQ2V2w2Q0FIV2U3NTFoc3QySmZrSHVNVXRxTnA5Q3VESUxZZEJpb2Fxd0lMWUdFTVBxUXFEcW1Ba1pOWEpxWjZhdTEwaTVDZ0RienVoVDdzemZn0gFnQVVfeXFMTi1iNzZDdnhXUDFpdUstYm9EY2NpRFA5dHZxOC1PZWJObDdHbm9DYk4xQm9WNkZ2dFZsbWs1amtOVEZ5ajd0YTktdnlUQkNHZWhXOEY4Q2picmh5SmM4ZWZUXzJlX214TQ?oc=5)
+
+---
 
 ### [不是收縮or舒張壓！「1血壓數字」害心梗、中風：沒三高也中](https://news.google.com/rss/articles/CBMiTEFVX3lxTE04ZGxSRDZqOHhMT2l2bmpnSkxmSWVlRkowaWZMSUhvRm1lT2NKRDlaNEdFamVIU2djQXpBNDY5UFhOR3RyaTJNbXdKNmk?oc=5)
 
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「神經痛」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYzczejRZZl90RFVOUGdrWnFrLXZaTDNFb0lIQlNUbTVmcHQ3VDlrVmJGNG1SUi1tb1MyMTlNWWcwQk5WOG8zQnN1b2ltalA4TGtpWEhPUjV3STJRX3h5a1l3TDM?oc=5)
-
----
-
-### [竟天帶狀疱疹後神經痛噴霧新藥三期臨床試驗　美國完成首例受試者收案 | 財經 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SUFkM1RldTdhVnp4elM0U0gxZFlCWFpjZ1lSVHZRUjRlS3E0aS14cFdpc0t2S3dUV3h0SEx5YThKcEhxTG1oeDRjTlNuYlnSAVRBVV95cUxOUTdBek1hOVU4QUhDa3p6bXRjRGNhR1hmcklZZ01zSEZENlZ5aWh5dWprOGVreTE0NlNJekh6TmJIeGFKRlV1TkZGVzdpdGloSXdrU0k?oc=5)
-
-2026-12-22 <span class="news-indication-tag">神經痛</span>
-
-<span class="news-basis">對應：「神經痛」→ 原適應症</span>
-
-來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SUFkM1RldTdhVnp4elM0U0gxZFlCWFpjZ1lSVHZRUjRlS3E0aS14cFdpc0t2S3dUV3h0SEx5YThKcEhxTG1oeDRjTlNuYlnSAVRBVV95cUxOUTdBek1hOVU4QUhDa3p6bXRjRGNhR1hmcklZZ01zSEZENlZ5aWh5dWprOGVreTE0NlNJekh6TmJIeGFKRlV1TkZGVzdpdGloSXdrU0k?oc=5)
 
 ---
 

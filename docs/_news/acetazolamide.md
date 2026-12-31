@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Acetazolamide 相關新聞
@@ -44,6 +44,26 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [一點下去，眼睛馬上變紅？青光眼眼藥水系列⑤ ROCK 抑制劑](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [vocus.cc](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
+
+---
+
+### [眼睛健康｜長期1狀況下玩手機險盲 女子視力模糊驚患急性青光眼 醫揭6大警號1類人最高危](https://news.google.com/rss/articles/CBMitgRBVV95cUxQbFQxczB3cmdpOVNFdTdSTFBTMFNHMFVoWUliOXoxSTJSRmFkUkdvRlJFT3ljcjctTEVZSk9sTWZRb3BJYUttOGZsTkhGVEJ6RC14T25LWWZFdFo1YWNDYWYwaFlVOUlDS1dUWFM1WWc2Vk1FSVFYaEJrQ1RSa0ZLaXpINTVYbUJSVlpkV3gzWmxQVTZRN3BfOVA1UVpLV0g2NDAxVGQ0eU00UkJwWDlORlRueGloUXBsNE92RFM5aG1jWmw4VWFRZV80WEE1R0VfVDZ3RWVQbEJ1QTNzTVVtZzdOYmR6OEFMZnhycWZkTW1nbDliVFA3N3IwSHZkcU5YaGRUSm9uQWhBRmRiWUdNQkM4cXZHbGYzZUxwRUFYdFEyVXF6Zmk5VG9IRUFzS3E0am5FekotV2hZcFExMjh6TVdqU210UXZadjZFRVNDZ2JqQzNMa2UxZVppLW5fNURRRG0wb2wwU2FUeXE5ZWw0OG1BRDlBbUtscXBzN04zMzk3TnRLQlRXdEZNS0dCSjdUdUtPY0FmQWdDWjNqMGhRWmFKWkJoNHgwLXZBeThPWVlocW9tSEl0Sm9zelBTYXdWM1ZYYzdDb1lBNmMtWmFGMDRENjgyUEtLRW1DdS1tNGR3dmpWNTBQcjVXQW42ajA4THdSLUdjUWQyZkVvSHUtZXNxdDdOSV9Oc2RsTkx6Nk9RMHM2eDAyMUwzTnRvU2txc0ZobmkxemJaaG14VDRDcGZtNmpXZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMitgRBVV95cUxQbFQxczB3cmdpOVNFdTdSTFBTMFNHMFVoWUliOXoxSTJSRmFkUkdvRlJFT3ljcjctTEVZSk9sTWZRb3BJYUttOGZsTkhGVEJ6RC14T25LWWZFdFo1YWNDYWYwaFlVOUlDS1dUWFM1WWc2Vk1FSVFYaEJrQ1RSa0ZLaXpINTVYbUJSVlpkV3gzWmxQVTZRN3BfOVA1UVpLV0g2NDAxVGQ0eU00UkJwWDlORlRueGloUXBsNE92RFM5aG1jWmw4VWFRZV80WEE1R0VfVDZ3RWVQbEJ1QTNzTVVtZzdOYmR6OEFMZnhycWZkTW1nbDliVFA3N3IwSHZkcU5YaGRUSm9uQWhBRmRiWUdNQkM4cXZHbGYzZUxwRUFYdFEyVXF6Zmk5VG9IRUFzS3E0am5FekotV2hZcFExMjh6TVdqU210UXZadjZFRVNDZ2JqQzNMa2UxZVppLW5fNURRRG0wb2wwU2FUeXE5ZWw0OG1BRDlBbUtscXBzN04zMzk3TnRLQlRXdEZNS0dCSjdUdUtPY0FmQWdDWjNqMGhRWmFKWkJoNHgwLXZBeThPWVlocW9tSEl0Sm9zelBTYXdWM1ZYYzdDb1lBNmMtWmFGMDRENjgyUEtLRW1DdS1tNGR3dmpWNTBQcjVXQW42ajA4THdSLUdjUWQyZkVvSHUtZXNxdDdOSV9Oc2RsTkx6Nk9RMHM2eDAyMUwzTnRvU2txc0ZobmkxemJaaG14VDRDcGZtNmpXZw?oc=5)
+
+---
 
 ### [關燈滑手機恐誘發青光眼！56歲婦眼壓飆破60險失明](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TZ3BndE92NWtsSFo2U1VrU0p5bFZHZWhWWVd0ZDhnbmp1TXBqSmt3Um9ld1IxbExPay1tLWpnQzcxX3pwdnBQSy11OGo4STY0NEcw?oc=5)
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdXU2YlY0Rzd1YzRFWGxXRC1hSDIwUjlGTUtQRkdlMEhYRGJMWjJ6SVM1bkdqRi1hd2FJYnNpNGlINDc2Tl9HLUlkMHBrU1k5ZTZtSjZpVnNjRzhHdHJkS2ltTXQ?oc=5)
-
----
-
-### [腹瀉數月又暴瘦！男大腸癌拖到腸阻塞 老婆聽到要手術竟嗆：讓他去死一死 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZnJmYkoza0pFZHlrcjFDVGZ4dzFVcEU4TE1MVGo1V3p2dTFXMzhvMUpTaExjdXRLdXlYQzUxUTJzM0pQWVpubFdFZWZEWjl1NUZjajBkLWZUNnBYSElDZmdVbUE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸阻塞</span> <span class="news-indication-tag">腹瀉</span>
-
-<span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZnJmYkoza0pFZHlrcjFDVGZ4dzFVcEU4TE1MVGo1V3p2dTFXMzhvMUpTaExjdXRLdXlYQzUxUTJzM0pQWVpubFdFZWZEWjl1NUZjajBkLWZUNnBYSElDZmdVbUE?oc=5) · [mirrordaily.news](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uLVFxN3NHV05zR2Njek1GTGtFYnAyUERJT28tQkxibE9PRDFDQkFkWWlncXRMNTdTMGV6S3RuVDNGYUJNOVNudmJreHZUOFdnR0hn?oc=5)
-
----
-
-### [一吸氣胸口就刺痛，以為是心臟病？醫教「深呼吸＋輕壓」分辨肋軟骨炎](https://heho.com.tw/archives/149773)
-
-2026-12-13 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/149773)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Paclitaxel 的相關健康新聞報導。原適應症：晚期卵巢癌、腋下淋巴轉移之乳癌，作為接續含杜薩魯比辛（DOXORUBICIN）在內之輔助化學療法、已...。預測適應症 2 個。"
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Paclitaxel 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [JUKSY KOL](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QUEhlbm9Pa29vU2dicE5vM19KbXloZkFYR1ZvSTh1a3ZEbWlaSG51M3JOTFQwSE1ONTBCM1VpWk5PVmQ4bXU1b0V4Y2Q?oc=5)
+
+---
+
+### [社交可抗癌？研究揭社交健康與乳癌復發有關 專家教4招重建連結](https://news.google.com/rss/articles/CBMirwNBVV95cUxOQ2dNaGVJdUNRZFNROXhiWmF2Y1lXVEFhOVpreC0ycEhqNWR2R3N1X2puaW8zMm9Wb1I2bnJqUHNZZXlIVUYwREdEeVhXYjBtU3hneG5sOEsyZnJJRnJpNEdJRDRmMGJCRnRBbDB0cFJCRnM3cU1BZ19JdnA3WnRQY0J5dWt6UHg2RDNNR2dOeFVEeW4ycEZxajIwM3o3ZHRSc3p0dlhfZ3ZVd3dOT1E3VWJfbzJXekU2MnZwcDhrQkdDT2xyWVNNbUJ6ZDAyTV9acmY3WlRfejdYLWZmX3ZxYWNJMXlXeEpfY1lJYVExR2tXR1FfMGotWl9nNlp3TUFCMXZySW04Y0F1dC1FMFRPTHhJY3lZZy1iTDJ6YkFScUQ3V1hTSTVSSksxVXVNRUVYTGRXSzJZT0NpSXYwREM4OWNjMGU0cTRpMURYQ0VBR3pEWGpDc1FMbThEcHkyNHVrYTZkRkRBem9VTmt1bDRzcGswY1F6WFRyM09kUWp4Sm5xU0JLYmhsbldaeTVyLUhmQ3JONXhYRDVlTE9TZFNuMGJ6c3JuYnJaT2lZZ3Y4Y9IBjwFBVV95cUxOR0dNTkxkTjY3RUtiLVJUbVMxUlNKRnEwcW52TjhIN0hNSEZUb19vLWk1cHJheV8wZ3R3RmxSeXAtVE15bU5MQUFtX1JTSGN0VllUWnAxSERJY2tRMGdiRzZCbm9WemQwVDZtbHNzQUxyUVJSS2lKRnc4NkpZQzBUZnRGbndqS3pVZFJoMFlNMA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMirwNBVV95cUxOQ2dNaGVJdUNRZFNROXhiWmF2Y1lXVEFhOVpreC0ycEhqNWR2R3N1X2puaW8zMm9Wb1I2bnJqUHNZZXlIVUYwREdEeVhXYjBtU3hneG5sOEsyZnJJRnJpNEdJRDRmMGJCRnRBbDB0cFJCRnM3cU1BZ19JdnA3WnRQY0J5dWt6UHg2RDNNR2dOeFVEeW4ycEZxajIwM3o3ZHRSc3p0dlhfZ3ZVd3dOT1E3VWJfbzJXekU2MnZwcDhrQkdDT2xyWVNNbUJ6ZDAyTV9acmY3WlRfejdYLWZmX3ZxYWNJMXlXeEpfY1lJYVExR2tXR1FfMGotWl9nNlp3TUFCMXZySW04Y0F1dC1FMFRPTHhJY3lZZy1iTDJ6YkFScUQ3V1hTSTVSSksxVXVNRUVYTGRXSzJZT0NpSXYwREM4OWNjMGU0cTRpMURYQ0VBR3pEWGpDc1FMbThEcHkyNHVrYTZkRkRBem9VTmt1bDRzcGswY1F6WFRyM09kUWp4Sm5xU0JLYmhsbldaeTVyLUhmQ3JONXhYRDVlTE9TZFNuMGJ6c3JuYnJaT2lZZ3Y4Y9IBjwFBVV95cUxOR0dNTkxkTjY3RUtiLVJUbVMxUlNKRnEwcW52TjhIN0hNSEZUb19vLWk1cHJheV8wZ3R3RmxSeXAtVE15bU5MQUFtX1JTSGN0VllUWnAxSERJY2tRMGdiRzZCbm9WemQwVDZtbHNzQUxyUVJSS2lKRnc4NkpZQzBUZnRGbndqS3pVZFJoMFlNMA?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE10WmVaZks2M2pKSW5CUTR2d3VTaW1CTGE0eFFjSG9wbldWWEJBSEFyamlNWE1hNDNVMklYN1JfbVFCc2k3Nl9XaW4tR2Y?oc=5)
-
----
-
-### [讓癌細胞「變硬」或可抑制移動！美研究以鉀離子通道抑制乳癌轉移 | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MWWRqQVVmXzdVdDhKMmNUU3loaG94RnJCUll0R08taWExR3pXTFBFQlNTYUE4NG9DUWN3MzNZZW42cF9Ba215c3piUmNrdnd4YU5ZNjNB?oc=5)
-
-2026-12-24 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MWWRqQVVmXzdVdDhKMmNUU3loaG94RnJCUll0R08taWExR3pXTFBFQlNTYUE4NG9DUWN3MzNZZW42cF9Ba215c3piUmNrdnd4YU5ZNjNB?oc=5)
 
 ---
 

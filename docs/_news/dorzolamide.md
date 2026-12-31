@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dorzolamide 的相關健康新聞報導。原適應症：碳酸酐脢抑制劑，用於高眼壓和開角型青光眼患者，以降低眼內壓; 高眼壓症，廣角性青光眼。; 高眼壓症、...。預測適應症 7 個。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dorzolamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Dorzolamide 有什麼相關新聞？">
-<strong>Dorzolamide</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Dorzolamide</strong> 目前有 <strong>41 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（39 則）
+## 相關新聞（41 則）
+
+### [一點下去，眼睛馬上變紅？青光眼眼藥水系列⑤ ROCK 抑制劑](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [vocus.cc](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
+
+---
 
 ### [30歲男跌倒送醫竟染流感、黴漿菌 住院2周呼吸衰竭亡](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EM29DZEZnLWgxNHNpWEVObms1WG50bUJfOHZXQkR1MmlnTWpDNFFPZTNiUmJWaE1YZEE3a0VVOGpqLTRHbmtHSGVRcXpHZk410gFWQVVfeXFMUEpudXdycXZyR1Y0a2VRMkNlYzFJVFczdENEQ0JXblQ4UGJEVFlNVWw5WWE4ODU2eDdwWXNHMER3LWhVc1JVUXo0bV9qOTdyUUV5a1JQT2c?oc=5)
 
@@ -49,6 +59,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「呼吸衰竭」→ 預測適應症「respiratory failure」（L5）</span>
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EM29DZEZnLWgxNHNpWEVObms1WG50bUJfOHZXQkR1MmlnTWpDNFFPZTNiUmJWaE1YZEE3a0VVOGpqLTRHbmtHSGVRcXpHZk410gFWQVVfeXFMUEpudXdycXZyR1Y0a2VRMkNlYzFJVFczdENEQ0JXblQ4UGJEVFlNVWw5WWE4ODU2eDdwWXNHMER3LWhVc1JVUXo0bV9qOTdyUUV5a1JQT2c?oc=5)
+
+---
+
+### [眼睛健康｜長期1狀況下玩手機險盲 女子視力模糊驚患急性青光眼 醫揭6大警號1類人最高危](https://news.google.com/rss/articles/CBMitgRBVV95cUxQbFQxczB3cmdpOVNFdTdSTFBTMFNHMFVoWUliOXoxSTJSRmFkUkdvRlJFT3ljcjctTEVZSk9sTWZRb3BJYUttOGZsTkhGVEJ6RC14T25LWWZFdFo1YWNDYWYwaFlVOUlDS1dUWFM1WWc2Vk1FSVFYaEJrQ1RSa0ZLaXpINTVYbUJSVlpkV3gzWmxQVTZRN3BfOVA1UVpLV0g2NDAxVGQ0eU00UkJwWDlORlRueGloUXBsNE92RFM5aG1jWmw4VWFRZV80WEE1R0VfVDZ3RWVQbEJ1QTNzTVVtZzdOYmR6OEFMZnhycWZkTW1nbDliVFA3N3IwSHZkcU5YaGRUSm9uQWhBRmRiWUdNQkM4cXZHbGYzZUxwRUFYdFEyVXF6Zmk5VG9IRUFzS3E0am5FekotV2hZcFExMjh6TVdqU210UXZadjZFRVNDZ2JqQzNMa2UxZVppLW5fNURRRG0wb2wwU2FUeXE5ZWw0OG1BRDlBbUtscXBzN04zMzk3TnRLQlRXdEZNS0dCSjdUdUtPY0FmQWdDWjNqMGhRWmFKWkJoNHgwLXZBeThPWVlocW9tSEl0Sm9zelBTYXdWM1ZYYzdDb1lBNmMtWmFGMDRENjgyUEtLRW1DdS1tNGR3dmpWNTBQcjVXQW42ajA4THdSLUdjUWQyZkVvSHUtZXNxdDdOSV9Oc2RsTkx6Nk9RMHM2eDAyMUwzTnRvU2txc0ZobmkxemJaaG14VDRDcGZtNmpXZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMitgRBVV95cUxQbFQxczB3cmdpOVNFdTdSTFBTMFNHMFVoWUliOXoxSTJSRmFkUkdvRlJFT3ljcjctTEVZSk9sTWZRb3BJYUttOGZsTkhGVEJ6RC14T25LWWZFdFo1YWNDYWYwaFlVOUlDS1dUWFM1WWc2Vk1FSVFYaEJrQ1RSa0ZLaXpINTVYbUJSVlpkV3gzWmxQVTZRN3BfOVA1UVpLV0g2NDAxVGQ0eU00UkJwWDlORlRueGloUXBsNE92RFM5aG1jWmw4VWFRZV80WEE1R0VfVDZ3RWVQbEJ1QTNzTVVtZzdOYmR6OEFMZnhycWZkTW1nbDliVFA3N3IwSHZkcU5YaGRUSm9uQWhBRmRiWUdNQkM4cXZHbGYzZUxwRUFYdFEyVXF6Zmk5VG9IRUFzS3E0am5FekotV2hZcFExMjh6TVdqU210UXZadjZFRVNDZ2JqQzNMa2UxZVppLW5fNURRRG0wb2wwU2FUeXE5ZWw0OG1BRDlBbUtscXBzN04zMzk3TnRLQlRXdEZNS0dCSjdUdUtPY0FmQWdDWjNqMGhRWmFKWkJoNHgwLXZBeThPWVlocW9tSEl0Sm9zelBTYXdWM1ZYYzdDb1lBNmMtWmFGMDRENjgyUEtLRW1DdS1tNGR3dmpWNTBQcjVXQW42ajA4THdSLUdjUWQyZkVvSHUtZXNxdDdOSV9Oc2RsTkx6Nk9RMHM2eDAyMUwzTnRvU2txc0ZobmkxemJaaG14VDRDcGZtNmpXZw?oc=5)
 
 ---
 

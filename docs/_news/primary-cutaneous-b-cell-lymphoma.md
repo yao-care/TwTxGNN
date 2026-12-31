@@ -3,9 +3,9 @@ layout: default
 title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。48 則新聞、8 個相關藥物。"
+description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。47 則新聞、8 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>48 則</strong>相關新聞報導，8 個相關藥物。
+<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>47 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 相關新聞（48 則）
+## 相關新聞（47 則）
 
 ### [迎2027健保新制！淋巴瘤、血癌、糖尿病與腎臟病用藥擴大給付](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
 
@@ -419,14 +419,6 @@ last_modified_at: 2026-12-29
 2026-12-01
 
 來源: [ETtoday寵物雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFNVVDc0JMNHFFTHZmWkpMMWxlckw2SXhrZ0RXQkEybW05UFgzTGlHcVJQWnlTZkpkdWo5Ni03VlNUWXlyTGxmaDJCSkotQdIBTEFVX3lxTE1sQlNrZTAxZkxSeC0wWmtKOWRZS1N5akNFeXBNallpX0RmcWtvSWlPSy0yVm56NmRSbWlVUWFVUHE1VXg4LWdzVEVKdEI?oc=5)
-
----
-
-### [秘密神隱半年抗淋巴癌 葉金川漂亮復出！](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WZ2lrZ1RnS3V2bmpPc3BGSmM2TElrZjgwU0hjMEptYk42ZVpUZUJiOVJMUDM2ZVU5am9KMGZ6T19OY1c1TmZR?oc=5)
-
-2026-11-30
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WZ2lrZ1RnS3V2bmpPc3BGSmM2TElrZjgwU0hjMEptYk42ZVpUZUJiOVJMUDM2ZVU5am9KMGZ6T19OY1c1TmZR?oc=5)
 
 ---
 

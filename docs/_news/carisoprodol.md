@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carisoprodol 的相關健康新聞報導。原適應症：焦慮緊張症、經常緊張、肌炎、椎間神經痛、坐骨神經痛、頸痛、風濕性關節炎、骨關節炎、肌肉僵硬、肌肉痛。預測適應症 1 個。"
 permalink: /news/carisoprodol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Carisoprodol 相關新聞
@@ -35,6 +35,36 @@ last_modified_at: 2026-12-29
 </div>
 
 ## 相關新聞（50 則）
+
+### [克里夫蘭醫學中心植入迷走神經刺激裝置 類風濕性關節炎添新解方 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">類風濕性關節炎</span>
+
+<span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
+
+---
+
+### [陳昇腰痠痛3年罹「退化性關節炎」！拒戴護腰怕顯老 堅持不吃止痛藥：要活得有尊嚴](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2NjZZMU00RDA2MjRVRnR5YUpHU0FHUXlNWXZjbmZzWWJLRWZ4bkNEMGNMZUFmdUlyb3RZMUFDbE96TU4zTm9hNnhrR1JpUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">退化性關節炎</span>
+
+<span class="news-basis">對應：「退化性關節炎」→ 原適應症</span>
+
+來源: [newsdaily.tw](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2NjZZMU00RDA2MjRVRnR5YUpHU0FHUXlNWXZjbmZzWWJLRWZ4bkNEMGNMZUFmdUlyb3RZMUFDbE96TU4zTm9hNnhrR1JpUQ?oc=5)
+
+---
+
+### [脊椎小面關節炎 疼痛科注射治療改善](https://news.google.com/rss/articles/CBMijgJBVV95cUxPa1BFcHYzMnBPams3ejA2d0NZZ1R6VUV3aGVLamlHUUNVSFZKTFBpcUY2Y3NiV19MZGZuRTFtaWU0NFJjSXV2TkdUZnVDUFlSNTUtMFd2WUNmOTVUNFBIS3BUTUg3R3d3dXVWX0RWZFRhMW5ySl9ORGtoUHdzdm9DRG1Uc2ZzVi11d3JhX0gwbzg3RWhFUFh5dDJxUmlzYkphUlVZR3NhVm0xV1ZIdU5JdXpYNVcySjEwakZDbmVvVHZsWnBYMm9FVTNHYno1WVdWem9LZllYWnc5R0d2TFJaZmpLRXpVR1JCZlBBNWZyOWE4NDFvejE4b0pfRkVWdmI1Yk5fNlFEYTZVaVNKRnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">關節炎</span>
+
+<span class="news-basis">對應：「關節炎」→ 原適應症</span>
+
+來源: [Yahoo](https://news.google.com/rss/articles/CBMijgJBVV95cUxPa1BFcHYzMnBPams3ejA2d0NZZ1R6VUV3aGVLamlHUUNVSFZKTFBpcUY2Y3NiV19MZGZuRTFtaWU0NFJjSXV2TkdUZnVDUFlSNTUtMFd2WUNmOTVUNFBIS3BUTUg3R3d3dXVWX0RWZFRhMW5ySl9ORGtoUHdzdm9DRG1Uc2ZzVi11d3JhX0gwbzg3RWhFUFh5dDJxUmlzYkphUlVZR3NhVm0xV1ZIdU5JdXpYNVcySjEwakZDbmVvVHZsWnBYMm9FVTNHYno1WVdWem9LZllYWnc5R0d2TFJaZmpLRXpVR1JCZlBBNWZyOWE4NDFvejE4b0pfRkVWdmI1Yk5fNlFEYTZVaVNKRnc?oc=5)
+
+---
 
 ### [吃感冒成藥卻心悸、狂冒汗，竟是成藥和處方藥打架！醫揭罕見「血清素症候群」](https://heho.com.tw/archives/390954)
 
@@ -336,7 +366,7 @@ last_modified_at: 2026-12-29
 
 ---
 
-### [陳彥勛平安夜發片自爆容貌焦慮！寫歌悼念失智外婆超催淚 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
+### [陳彥勛平安夜發片自爆容貌焦慮！寫歌悼念失智外婆超催淚- 娛樂新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
 
 2026-12-24 <span class="news-indication-tag">焦慮</span>
 
@@ -503,36 +533,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqaENvMjh5UTRlRmZyM1RBakJ2TGRVVjhMVFNrN0pPYVpUNmZnQUN3NHp2aEFtNXFLbzR6cFhKY1ZzLVdOQmhjeFhxLU1sMERM0gFPQVVfeXFMUFZYY1RFTFo0UFhRWE1Qb0JYS09iVlkxLXBLYXFibWs3TkNqS0dlcWJXd1NzektFSkhTWlNxWS1kb2VfTVJvUzlVbGhuV25kcw?oc=5)
-
----
-
-### [身高181公分陳彥勛出道前曝「容貌焦慮」！青春期狂冒痘曾想藏起自己 盼用音樂感動大家 - LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxNeHVBaDI4a091NUZHZWVIeUNXYi14eTNYY0p6SDQ3MTJHa1A3cWFhRE1OME9jZkV4dWxZRURWcDdzdTdTRkhzQkNLV0Z3TTA0ZHdwdjFVUEJsYkRyanpHa0xtZ01xUml0SmwxRFpaZC03ZjlFcHpTSktpNEVkcjlxRmpBMTQ3ZlY5Q2JSNEdITFBKVnRLU3dLaTVqc0dCSVkwd3NGVVBCUnFxRUFkQTJHektEMjI1R2NKcGlxbkpKdDB3VERhZm9SeGhMVUZHc2xfTWFub3lTTnUwVS1DZi1WcVRZeHB1UXZCd0pXdWpSZjh3cmx5dG1nVi1IbVlRbkJVUU9RYlY5dmRRX3pVenN4d21heFZvejNXSl8xaE50TGdDMnF6cnFLckp3cF9XMTFvTlN6Q0NyX2libk9nWWVOaVZFb0Zpc3dYelgyYmlGbnlfLURlWGRLdlNEX0pYUHFNZnA3SEIxc1J5RnVoUGYzX0QzaVEzT2taYkE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi-gJBVV95cUxNeHVBaDI4a091NUZHZWVIeUNXYi14eTNYY0p6SDQ3MTJHa1A3cWFhRE1OME9jZkV4dWxZRURWcDdzdTdTRkhzQkNLV0Z3TTA0ZHdwdjFVUEJsYkRyanpHa0xtZ01xUml0SmwxRFpaZC03ZjlFcHpTSktpNEVkcjlxRmpBMTQ3ZlY5Q2JSNEdITFBKVnRLU3dLaTVqc0dCSVkwd3NGVVBCUnFxRUFkQTJHektEMjI1R2NKcGlxbkpKdDB3VERhZm9SeGhMVUZHc2xfTWFub3lTTnUwVS1DZi1WcVRZeHB1UXZCd0pXdWpSZjh3cmx5dG1nVi1IbVlRbkJVUU9RYlY5dmRRX3pVenN4d21heFZvejNXSl8xaE50TGdDMnF6cnFLckp3cF9XMTFvTlN6Q0NyX2libk9nWWVOaVZFb0Zpc3dYelgyYmlGbnlfLURlWGRLdlNEX0pYUHFNZnA3SEIxc1J5RnVoUGYzX0QzaVEzT2taYkE?oc=5)
-
----
-
-### [沈伯洋每周直播藏焦慮？ 陳以信：8席立委補選將驗證洋流- 政治](https://news.google.com/rss/articles/CBMibkFVX3lxTE05ODBWTkh3UFR1YS13OTJDSGlOZUI2VFp3UUg2YVkxdUJCLUMxdV8tOE9lN3NPYTFSWW1FdjZkQTZncEpCQm90dXcycFlXLXVRS0V2RmIyNndPMHFBc2tPTGc0U2haUXZkYTRJQnpB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE05ODBWTkh3UFR1YS13OTJDSGlOZUI2VFp3UUg2YVkxdUJCLUMxdV8tOE9lN3NPYTFSWW1FdjZkQTZncEpCQm90dXcycFlXLXVRS0V2RmIyNndPMHFBc2tPTGc0U2haUXZkYTRJQnpB?oc=5)
-
----
-
-### [「性感男神」也會容貌焦慮 傑米道南44歲才學會放下](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NWThIQnlPczFveks1cnVkMjlhdmNZOGo2dkI2X2RpSzFCYzlvcUFVbVYtOFBmNFNDLUhzeUl0Y3NQczJfbG9nNXN6WFBVZ1lSQXYtYmZUMVZackNaRTFER3pUd29oYzjSAWdBVV95cUxOTVk4SEJ5T3Mxb3pLNXJ1ZDI5YXZjWThqNnZCNl9kaUsxQmM5b3FBVW1WLThQZjRTQy1Ic3lJdGNzUHMyX2xvZzVzelhQVWdZUkF2LWJmVDFWWnJDWkUxREd6VHdvaGM4?oc=5)
-
-2026-12-23 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NWThIQnlPczFveks1cnVkMjlhdmNZOGo2dkI2X2RpSzFCYzlvcUFVbVYtOFBmNFNDLUhzeUl0Y3NQczJfbG9nNXN6WFBVZ1lSQXYtYmZUMVZackNaRTFER3pUd29oYzjSAWdBVV95cUxOTVk4SEJ5T3Mxb3pLNXJ1ZDI5YXZjWThqNnZCNl9kaUsxQmM5b3FBVW1WLThQZjRTQy1Ic3lJdGNzUHMyX2xvZzVzelhQVWdZUkF2LWJmVDFWWnJDWkUxREd6VHdvaGM4?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "骨關節炎 (osteoarthritis) 相關新聞"
+title: "退化性關節炎 (osteoarthritis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "骨關節炎 (osteoarthritis) 的相關健康新聞報導。14 則新聞、9 個相關藥物。"
+description: "退化性關節炎 (osteoarthritis) 的相關健康新聞報導。15 則新聞、9 個相關藥物。"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# 骨關節炎 (osteoarthritis) 相關新聞
+# 退化性關節炎 (osteoarthritis) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="骨關節炎 (osteoarthritis) 有什麼相關新聞？">
-<strong>骨關節炎 (osteoarthritis)</strong> 目前有 <strong>14 則</strong>相關新聞報導，9 個相關藥物。
+<p class="key-answer" data-question="退化性關節炎 (osteoarthritis) 有什麼相關新聞？">
+<strong>退化性關節炎 (osteoarthritis)</strong> 目前有 <strong>15 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「骨關節炎」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「退化性關節炎」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（14 則）
+## 相關新聞（15 則）
+
+### [陳昇腰痠痛3年罹「退化性關節炎」！拒戴護腰怕顯老 堅持不吃止痛藥：要活得有尊嚴](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2NjZZMU00RDA2MjRVRnR5YUpHU0FHUXlNWXZjbmZzWWJLRWZ4bkNEMGNMZUFmdUlyb3RZMUFDbE96TU4zTm9hNnhrR1JpUQ?oc=5)
+
+2026-12-30
+
+來源: [newsdaily.tw](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2NjZZMU00RDA2MjRVRnR5YUpHU0FHUXlNWXZjbmZzWWJLRWZ4bkNEMGNMZUFmdUlyb3RZMUFDbE96TU4zTm9hNnhrR1JpUQ?oc=5)
+
+---
 
 ### [討論牆 | 向榮退化性膝骨關節炎產品送件申請臨時藥證 拚加速臨床落地 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE03emVQT3ljcUFfeXpCSF9iYlhWeXFwR1pNcWJWWWVCU3JhN1pLYWpUM1hNWXF3N2dqRUxoZGlxRkhEVjdBbWRBYVJvYzBYd2ZqYjl0eDFYbWRvZ2dRbkpQWXFnTk8?oc=5)
 

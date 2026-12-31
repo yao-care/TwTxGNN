@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "travoprost 的相關健康新聞報導。原適應症：降低隅角開放性青光眼、慢性隅角閉鎖性青光眼且曾施行週邊虹膜切開術之病人或高眼壓患者之眼壓。預測適應症 10 個。"
 permalink: /news/travoprost/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # travoprost 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="travoprost 有什麼相關新聞？">
-<strong>travoprost</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>travoprost</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（10 則）
+
+### [一點下去，眼睛馬上變紅？青光眼眼藥水系列⑤ ROCK 抑制劑](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [vocus.cc](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
+
+---
 
 ### [抗癌老藥臨床突破 罕病血管疾病患者出血與貧血獲改善 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOZlFUbmhXUVhxMm1oWmh3dlhYTl9qS0tmRGJ5R0pQTzlkUnFRYXpwdkRYclBiT1N4NTRhRlJ0NjdJNFE4dlh4U3hmMDQ5RlBlM01kT1hVeGltVS1RdU9laFV4NmRPQjJROVdMcWpMLThyZi02cEh5X3U1REpObUNMWUhWQkZjNVNjdG53UDhuNlUzdU9OeW5hWFpFU0ZkbTRzeHh5MHA0ZXNQeDExMEZOSXh4T0xhUVBsbXdadXRZbzcxYzJFQVVnRE43alFxT2J6bGlUNl9NUDV2UFhzdUx4cXU1Zy1aeUVlTEhCUG9rQlVDOUxyUGVBOG5SS0JFU1BzazZpWlE0UlZmeEhORVRraVBGTGZoaVlUcHBmdk5wLW5OdHA0a2hjQUczMWxSZkZPR1ZUNTI1S09weEJwT0VBX0xFM001VTUwRHRucGFWc3IwLW5qOHRua3N2OUxJR0dYWmdZMGRjOTY?oc=5)
 
@@ -52,6 +62,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「血管疾病」→ 預測適應症「vascular disease」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxOZlFUbmhXUVhxMm1oWmh3dlhYTl9qS0tmRGJ5R0pQTzlkUnFRYXpwdkRYclBiT1N4NTRhRlJ0NjdJNFE4dlh4U3hmMDQ5RlBlM01kT1hVeGltVS1RdU9laFV4NmRPQjJROVdMcWpMLThyZi02cEh5X3U1REpObUNMWUhWQkZjNVNjdG53UDhuNlUzdU9OeW5hWFpFU0ZkbTRzeHh5MHA0ZXNQeDExMEZOSXh4T0xhUVBsbXdadXRZbzcxYzJFQVVnRE43alFxT2J6bGlUNl9NUDV2UFhzdUx4cXU1Zy1aeUVlTEhCUG9rQlVDOUxyUGVBOG5SS0JFU1BzazZpWlE0UlZmeEhORVRraVBGTGZoaVlUcHBmdk5wLW5OdHA0a2hjQUczMWxSZkZPR1ZUNTI1S09weEJwT0VBX0xFM001VTUwRHRucGFWc3IwLW5qOHRua3N2OUxJR0dYWmdZMGRjOTY?oc=5)
+
+---
+
+### [眼睛健康｜長期1狀況下玩手機險盲 女子視力模糊驚患急性青光眼 醫揭6大警號1類人最高危](https://news.google.com/rss/articles/CBMitgRBVV95cUxQbFQxczB3cmdpOVNFdTdSTFBTMFNHMFVoWUliOXoxSTJSRmFkUkdvRlJFT3ljcjctTEVZSk9sTWZRb3BJYUttOGZsTkhGVEJ6RC14T25LWWZFdFo1YWNDYWYwaFlVOUlDS1dUWFM1WWc2Vk1FSVFYaEJrQ1RSa0ZLaXpINTVYbUJSVlpkV3gzWmxQVTZRN3BfOVA1UVpLV0g2NDAxVGQ0eU00UkJwWDlORlRueGloUXBsNE92RFM5aG1jWmw4VWFRZV80WEE1R0VfVDZ3RWVQbEJ1QTNzTVVtZzdOYmR6OEFMZnhycWZkTW1nbDliVFA3N3IwSHZkcU5YaGRUSm9uQWhBRmRiWUdNQkM4cXZHbGYzZUxwRUFYdFEyVXF6Zmk5VG9IRUFzS3E0am5FekotV2hZcFExMjh6TVdqU210UXZadjZFRVNDZ2JqQzNMa2UxZVppLW5fNURRRG0wb2wwU2FUeXE5ZWw0OG1BRDlBbUtscXBzN04zMzk3TnRLQlRXdEZNS0dCSjdUdUtPY0FmQWdDWjNqMGhRWmFKWkJoNHgwLXZBeThPWVlocW9tSEl0Sm9zelBTYXdWM1ZYYzdDb1lBNmMtWmFGMDRENjgyUEtLRW1DdS1tNGR3dmpWNTBQcjVXQW42ajA4THdSLUdjUWQyZkVvSHUtZXNxdDdOSV9Oc2RsTkx6Nk9RMHM2eDAyMUwzTnRvU2txc0ZobmkxemJaaG14VDRDcGZtNmpXZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">青光眼</span>
+
+<span class="news-basis">對應：「青光眼」→ 原適應症</span>
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMitgRBVV95cUxQbFQxczB3cmdpOVNFdTdSTFBTMFNHMFVoWUliOXoxSTJSRmFkUkdvRlJFT3ljcjctTEVZSk9sTWZRb3BJYUttOGZsTkhGVEJ6RC14T25LWWZFdFo1YWNDYWYwaFlVOUlDS1dUWFM1WWc2Vk1FSVFYaEJrQ1RSa0ZLaXpINTVYbUJSVlpkV3gzWmxQVTZRN3BfOVA1UVpLV0g2NDAxVGQ0eU00UkJwWDlORlRueGloUXBsNE92RFM5aG1jWmw4VWFRZV80WEE1R0VfVDZ3RWVQbEJ1QTNzTVVtZzdOYmR6OEFMZnhycWZkTW1nbDliVFA3N3IwSHZkcU5YaGRUSm9uQWhBRmRiWUdNQkM4cXZHbGYzZUxwRUFYdFEyVXF6Zmk5VG9IRUFzS3E0am5FekotV2hZcFExMjh6TVdqU210UXZadjZFRVNDZ2JqQzNMa2UxZVppLW5fNURRRG0wb2wwU2FUeXE5ZWw0OG1BRDlBbUtscXBzN04zMzk3TnRLQlRXdEZNS0dCSjdUdUtPY0FmQWdDWjNqMGhRWmFKWkJoNHgwLXZBeThPWVlocW9tSEl0Sm9zelBTYXdWM1ZYYzdDb1lBNmMtWmFGMDRENjgyUEtLRW1DdS1tNGR3dmpWNTBQcjVXQW42ajA4THdSLUdjUWQyZkVvSHUtZXNxdDdOSV9Oc2RsTkx6Nk9RMHM2eDAyMUwzTnRvU2txc0ZobmkxemJaaG14VDRDcGZtNmpXZw?oc=5)
 
 ---
 
