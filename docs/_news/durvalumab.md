@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Durvalumab 的相關健康新聞報導。原適應症：非小細胞肺癌（可切除之前導性／輔助治療，及局部晚期無法切除且放化療後未惡化者）、小細胞肺癌、膽道癌、...。預測適應症 6 個。"
 permalink: /news/durvalumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Durvalumab 相關新聞
@@ -41,6 +41,36 @@ last_modified_at: 2026-12-30
 
 ## 相關新聞（50 則）
 
+### [不抽菸也中！肺癌「新診斷破2萬人」居首位 醫揭治療轉機與解方](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DazFuUERSR0t0RDA1bWpSVXFxT0kwLUVKM3FNTGNtZjhTSTN4aGpKMDVuVnFfT1cwd1gzRVJPTi16NFpCQVkzRjgxWUo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DazFuUERSR0t0RDA1bWpSVXFxT0kwLUVKM3FNTGNtZjhTSTN4aGpKMDVuVnFfT1cwd1gzRVJPTi16NFpCQVkzRjgxWUo?oc=5)
+
+---
+
+### [更年期｜停經多年忽然見紅？恐子宮內膜癌警號 醫生揭5大停經後出血常見成因](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtSnZjM3dfVWxCOEl1WDdnTXU4SHczVUl4cnk5ZGRIeVhDNTBsc3l6bUJrRW45djBaVDc5emFSNVdVSlZsU1FiSWZOeEhwSmRQakE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">子宮內膜癌</span>
+
+<span class="news-basis">對應：「子宮內膜癌」→ 原適應症</span>
+
+來源: [am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtSnZjM3dfVWxCOEl1WDdnTXU4SHczVUl4cnk5ZGRIeVhDNTBsc3l6bUJrRW45djBaVDc5emFSNVdVSlZsU1FiSWZOeEhwSmRQakE?oc=5)
+
+---
+
+### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三6項公費篩檢別錯過- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+
+---
+
 ### [攝護腺癌躍居第四名的警訊](https://heho.com.tw/archives/390994)
 
 2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
@@ -51,13 +81,23 @@ last_modified_at: 2026-12-30
 
 ---
 
-### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三 6項公費篩檢別錯過 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+### [台癌症時鐘撥快1秒肺癌連4年居首攝護腺癌首超肝癌躍第4 | 寶島大小事| 台灣 | 世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XU3hnLUVtbDlSVVdoRE03TVVrNEtnWV9kd0tlX3gxNDdXdnZmOGZsMi1yczZVNU1xMEpaZk0wRDUwYllXQUJ1VFJfX2R4T0JYR2NHLURXNHVkTWh2UHBJY3BB?oc=5)
 
-2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span>
 
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XU3hnLUVtbDlSVVdoRE03TVVrNEtnWV9kd0tlX3gxNDdXdnZmOGZsMi1yczZVNU1xMEpaZk0wRDUwYllXQUJ1VFJfX2R4T0JYR2NHLURXNHVkTWh2UHBJY3BB?oc=5)
+
+---
+
+### [癌症報告：肺癌新增破2萬人仍居第1、攝護腺癌超越肝癌成第4大癌症](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrZzByY09GYmtiVlJTZi1OcXBZMUljNExrLUxlakRUYW4yZ0JhY0JCSmlJUjFZMmRicVBZaWh3bnVZVkstS0t1Q2pNTHFEMGlRR1htZlVqZXJTdEU5bXBJ0gFkQVVfeXFMT2FGRVl5ejhqdkQ4NzFCTjh1QmstLUFoRjROMFZlaDRLcE1EeGVhTS1qSHhlUGlscU5scDlVN0gtMjktQWlQZ2lsbFlmWGRXcmFZNVI4VG9pNEJzYWFUMGRXNUJpUg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [倡議家](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrZzByY09GYmtiVlJTZi1OcXBZMUljNExrLUxlakRUYW4yZ0JhY0JCSmlJUjFZMmRicVBZaWh3bnVZVkstS0t1Q2pNTHFEMGlRR1htZlVqZXJTdEU5bXBJ0gFkQVVfeXFMT2FGRVl5ejhqdkQ4NzFCTjh1QmstLUFoRjROMFZlaDRLcE1EeGVhTS1qSHhlUGlscU5scDlVN0gtMjktQWlQZ2lsbFlmWGRXcmFZNVI4VG9pNEJzYWFUMGRXNUJpUg?oc=5)
 
 ---
 
@@ -151,7 +191,7 @@ last_modified_at: 2026-12-30
 
 ---
 
-### [國人罹癌3》沒篩50%肺癌確診已4期 6項公費癌篩資格一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtY29HN3M3akFHa09WV2lLbUxRbGN4cXBhZ1hhaTFTVmthdk16T2xPSlBKLTNmWHBGU0JWWTNuUmlIb1Zac0QtLXlpSHVMeS10d1RkUTdubmVEUHdjcGtJbA?oc=5)
+### [國人罹癌3》沒篩近50%肺癌確診已4期 6項公費癌篩資格一次看](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtY29HN3M3akFHa09WV2lLbUxRbGN4cXBhZ1hhaTFTVmthdk16T2xPSlBKLTNmWHBGU0JWWTNuUmlIb1Zac0QtLXlpSHVMeS10d1RkUTdubmVEUHdjcGtJbA?oc=5)
 
 2026-12-29 <span class="news-indication-tag">肺癌</span>
 
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivgJBVV95cUxNdkdlaFNHeW9iZWNjTnNMLTdBU2FwWUFlSXd3N1NyX0FSMHk4ZEg5M2xGaU1Id2tobVJ0ZHF0d2t3bTRpRjVvaHlQZFQ5YTQzTFp0TnZhSlBQRTFZZmxMUE9ObEs4WlhNZ2Z2VktWMU1DRXAxWWdVVzdxbjkyY3ZJVktMcXhybGtiSVNSUWpEam42eWZSVzF1bUhWZlBUaUh4ai1DSVMxTVp3RWdmVWdkaFVCems0S1JCZlJsMWlyREM2dDdHeTJaRDMxTmtqQ0RWSkJtWjFVUlpMUkxsTmFpM2hKS3NOQ0tOa0x5U2lWZFpHTmZvbHhoSnpQb2o1ZVQ4Rmp5WU1HeUktczdMaU5nSlN0Q0dpTDNPQVJJM0lVZ2hIcFR3cTMtZ2dGQU1rNVJNMi12eGFVTjlYNlVQc3c?oc=5)
-
----
-
-### [肺癌精準免疫治療新突破 美研究鎖定特定基因缺陷助攻藥效 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOTWRCVUNMWjVmT3RLQ2NCZVI0OXl3VUt3MXVSWUYweVRjN1I2QXpFSVdzRTlqY0xteVVEbjVMaERIRkJBY0pJVTRWSDA0VXVpdGNialM2ZjcyUHNheDZ1RENTbjJEY25ubVJCMzc0QTFLQzdOUzRrbm5yZGVKemkyckJ0bGNwMnBrVEZKOU1wdjlIYVlnVWx0LTQ2TUE4akVER0FDME5nQUhESFlQbDhkRUs1RFZoVWlKY2lSTjdycWY0RG9rOVRiQ2xadVdPRUF6VHJUcXE0QWU3MThjcXdZVGx4NHhJQjc2NDU1a05IZ3d4a3NDM0o5bmpxYjRlc2tRNHROSW02THBOaloyN1ktVTJ0dTdmOGNCaE9GTDZWbHpuUlBfYkhTNElOUDVNUmNuOG1OUDBtdzhJbEh2RnRFbV9mZWVfa2ZsSmR5T25USVNxNkRqaV8tNzVyeWdmS0p0eGdKc193c19KRFhoTkI0eUtHdDRTNXVoc19wRkZoM0c?oc=5)
-
-2026-12-21 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOTWRCVUNMWjVmT3RLQ2NCZVI0OXl3VUt3MXVSWUYweVRjN1I2QXpFSVdzRTlqY0xteVVEbjVMaERIRkJBY0pJVTRWSDA0VXVpdGNialM2ZjcyUHNheDZ1RENTbjJEY25ubVJCMzc0QTFLQzdOUzRrbm5yZGVKemkyckJ0bGNwMnBrVEZKOU1wdjlIYVlnVWx0LTQ2TUE4akVER0FDME5nQUhESFlQbDhkRUs1RFZoVWlKY2lSTjdycWY0RG9rOVRiQ2xadVdPRUF6VHJUcXE0QWU3MThjcXdZVGx4NHhJQjc2NDU1a05IZ3d4a3NDM0o5bmpxYjRlc2tRNHROSW02THBOaloyN1ktVTJ0dTdmOGNCaE9GTDZWbHpuUlBfYkhTNElOUDVNUmNuOG1OUDBtdzhJbEh2RnRFbV9mZWVfa2ZsSmR5T25USVNxNkRqaV8tNzVyeWdmS0p0eGdKc193c19KRFhoTkI0eUtHdDRTNXVoc19wRkZoM0c?oc=5)
-
----
-
-### [第一期肺癌開刀後要注意什麼？醫解析「復發風險」為何因人而異](https://news.google.com/rss/articles/CBMiSkFVX3lxTE11OXozSE13YWpfR2xCODlFVHZnancwemlSSGtwdjY3UHA4QVZjaE9HbE5TMzBkdi12dVVaa01hZFdQUWNGWTRvV1pB?oc=5)
-
-2026-12-20 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [草根影響力新視野](https://news.google.com/rss/articles/CBMiSkFVX3lxTE11OXozSE13YWpfR2xCODlFVHZnancwemlSSGtwdjY3UHA4QVZjaE9HbE5TMzBkdi12dVVaa01hZFdQUWNGWTRvV1pB?oc=5)
-
----
-
-### [無痛血尿誤認火氣大 竟是膀胱癌](https://news.google.com/rss/articles/CBMiUkFVX3lxTE00eHRDVXowT2JFTmtyRnNMeXZxRmE1aUZjMEVldUw3azhqSGFGZ0R6RGExai1IVzlsOFNQRXlJUjVfYm9wclh6NWlIN3JfeVlVekE?oc=5)
-
-2026-12-19 <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE00eHRDVXowT2JFTmtyRnNMeXZxRmE1aUZjMEVldUw3azhqSGFGZ0R6RGExai1IVzlsOFNQRXlJUjVfYm9wclh6NWlIN3JfeVlVekE?oc=5)
-
----
-
-### [無痛血尿誤認火氣大 竟是膀胱癌](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbTdzU0pWTV9aS2NiSjYxdFZSYmZXMWNLVzV4RTRZWVlReHpiUXN3N0h5YjNYSzFmVGo3bjRpcEgtX0VnWWpJaV9tZGFuZG9LdFkxSFVHU0NpaUxsT0QwMGVKQXVBSklzX0haM1pQeURJSzg2YXdNR2FuUzJ1T0RKQURBN0s3T1NyVkVjZEFjenkxWGc2dnlyNHV3VVY1VThHLU1LSzJTbU9fNHhFTFF5aTZQd1pSQkF5ejh0Y1FMRVlkZGt3ZjVrMm12S1BwRllhZEFDU1hUN0JoV0VCeERGdHhWNDAtUTFPN3lYS3JjOVkwYVFkTmFnVzFmOW8?oc=5)
-
-2026-12-19 <span class="news-indication-tag">膀胱癌</span>
-
-<span class="news-basis">對應：「膀胱癌」→ 原適應症</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbTdzU0pWTV9aS2NiSjYxdFZSYmZXMWNLVzV4RTRZWVlReHpiUXN3N0h5YjNYSzFmVGo3bjRpcEgtX0VnWWpJaV9tZGFuZG9LdFkxSFVHU0NpaUxsT0QwMGVKQXVBSklzX0haM1pQeURJSzg2YXdNR2FuUzJ1T0RKQURBN0s3T1NyVkVjZEFjenkxWGc2dnlyNHV3VVY1VThHLU1LSzJTbU9fNHhFTFF5aTZQd1pSQkF5ejh0Y1FMRVlkZGt3ZjVrMm12S1BwRllhZEFDU1hUN0JoV0VCeERGdHhWNDAtUTFPN3lYS3JjOVkwYVFkTmFnVzFmOW8?oc=5)
 
 ---
 

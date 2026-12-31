@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Homatropine methylbromide 的相關健康新聞報導。原適應症：胃潰瘍、十二指腸潰瘍、胃炎、十二指腸炎、胃痛、腸疝痛、膽管及尿路痙攣。預測適應症 1 個。"
 permalink: /news/homatropine_methylbromide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-31
 ---
 
 # Homatropine methylbromide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Homatropine methylbromide 有什麼相關新聞？">
-<strong>Homatropine methylbromide</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Homatropine methylbromide</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/homatropine-methylbromide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（8 則）
 
 ### [臺灣「護國神珊」開啟新藥研發新契機 跨機構團隊發現全球首個海洋衍生STING蛋白質降解劑](https://www.mohw.gov.tw/cp-16-88811-1.html)
 
@@ -113,16 +113,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">對應：「胃炎」→ 原適應症</span>
 
 來源: [https://www.atanews.net/](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yck80UFNzNnJJa0JaWUhONXROSUNzU25GUnd0ZzFNUy0wODdvRjEwVzRXQnJ3eHFlanFyNmJJeUFJWnlEY2VZRWM1Z28?oc=5)
-
----
-
-### [國內新增1例腸病毒感染併發重症病例 籲請民眾落實腸病毒防治措施 並注意嬰幼童重症前兆病徵](https://www.mohw.gov.tw/cp-16-88657-1.html)
-
-2026-12-01 <span class="news-indication-tag">胃炎</span> <span class="news-indication-tag">腹瀉</span>
-
-<span class="news-basis">對應：「胃炎」→ 原適應症</span>
-
-來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88657-1.html)
 
 ---
 

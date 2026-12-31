@@ -32,6 +32,22 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
+
+2026-12-31
+
+來源: [Heho健康](https://heho.com.tw/archives/391052)
+
+---
+
+### [冷氣團低溫來襲 「暖心3招」備戰跨年元旦](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+2026-12-31
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
+
 ### [糖尿病不只看血糖！研究：握力強心血管風險降最多32% - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZMU9DTkt1d0FRNlRENnNoYThfWGR4U1Z1bmRpSmIwV2ZSWDB1bnVzRXBSRXBLSjRXdzJoaXVQeHg2VllkdHZwakg4UEV4U2oyLTRLX3lFYUNjQVBpa3ZSdkpsVVR2OWxPSGRUWUk2Vk9vM3Q4LUlz?oc=5)
 
 2026-12-30
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-31
 2026-12-24
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LSUhmb1NhTG04cGR2MmE0OUQ0TGRHS3BCcHFOTk9CazJFc2VwUExfV0Q5MHd2Rng1eXA3M2hpeTVrTWpXYUVDVVMtMFdwTHlF?oc=5)
-
----
-
-### [睡覺打呼竟影響中風恢復？亞東研究：睡眠治療有助心臟、神經健康](https://heho.com.tw/archives/390766)
-
-2026-12-23
-
-來源: [Heho健康](https://heho.com.tw/archives/390766)
-
----
-
-### [不只是皮膚病 罹乾癬心血管風險加倍](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xWi1QRTZCOG5rdnpaNkU1Rjliem1KX0Z1M0pvWUcxMnlsT0pTSHJubEdJZnp5R0piS1YzemVaUDNoQU9UdkptcURHa21GbDFMXzJTTmRZaTRlOVlmbmNSalZn0gFnQVVfeXFMUDI3UTlWelA5NUtOeWNyVlJpNFhDSGVBdjFiS1hhN3k0aTBqVTZoRWloUXpfeGJnb19tNmpvOG13UV8xbmR0Q0EyQ1NrOE1SWE9Dc2lGT0pZTFdacURnTFdqTTdLM2VCQQ?oc=5)
-
-2026-12-22
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xWi1QRTZCOG5rdnpaNkU1Rjliem1KX0Z1M0pvWUcxMnlsT0pTSHJubEdJZnp5R0piS1YzemVaUDNoQU9UdkptcURHa21GbDFMXzJTTmRZaTRlOVlmbmNSalZn0gFnQVVfeXFMUDI3UTlWelA5NUtOeWNyVlJpNFhDSGVBdjFiS1hhN3k0aTBqVTZoRWloUXpfeGJnb19tNmpvOG13UV8xbmR0Q0EyQ1NrOE1SWE9Dc2lGT0pZTFdacURnTFdqTTdLM2VCQQ?oc=5)
 
 ---
 

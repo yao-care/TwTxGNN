@@ -40,6 +40,16 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [豐原醫院癌評取得最長6年效期！癌症新診斷個案年增9％ 三陰性乳癌術後無殘存腫瘤 攝護腺癌海扶刀治療突破50例](https://news.google.com/rss/articles/CBMibkFVX3lxTE5LUXFDUTVJOXp2VFhMUWV2cGtqbGtKLTl6Ymx5M2hOSkNyc3RXM0tyUWZER1RQME51THRBdFRkclZVczN4c0FycU9fUmRxN2djN3c1V1BvcVg4eUxuNHlZd3pmanY4aW5kSkpSTjdR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">三陰性乳癌</span>
+
+<span class="news-basis">對應：「三陰性乳癌」→ 原適應症</span>
+
+來源: [元丰傳媒](https://news.google.com/rss/articles/CBMibkFVX3lxTE5LUXFDUTVJOXp2VFhMUWV2cGtqbGtKLTl6Ymx5M2hOSkNyc3RXM0tyUWZER1RQME51THRBdFRkclZVczN4c0FycU9fUmRxN2djN3c1V1BvcVg4eUxuNHlZd3pmanY4aW5kSkpSTjdR?oc=5)
+
+---
+
 ### [陳語謙乳癌二期完成第5次化療！聚會大方摘假髮露光頭笑了！ - JUKSY KOL](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QUEhlbm9Pa29vU2dicE5vM19KbXloZkFYR1ZvSTh1a3ZEbWlaSG51M3JOTFQwSE1ONTBCM1VpWk5PVmQ4bXU1b0V4Y2Q?oc=5)
 
 2026-12-30 <span class="news-indication-tag">乳癌</span>
@@ -47,6 +57,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [JUKSY KOL](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QUEhlbm9Pa29vU2dicE5vM19KbXloZkFYR1ZvSTh1a3ZEbWlaSG51M3JOTFQwSE1ONTBCM1VpWk5PVmQ4bXU1b0V4Y2Q?oc=5)
+
+---
+
+### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三6項公費篩檢別錯過- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「女性乳癌」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
 
 ---
 
@@ -140,16 +160,6 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [台灣癌症時鐘每3分47秒新增1人！肺癌、大腸癌、女性乳癌居前三 6項公費篩檢別錯過 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
-
-2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「女性乳癌」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3AwX2R1TWNLVWJmREJMUkdETGlqNFc2eExwSnpMMzFJNUNhTEFORm5fSUhPc0Q0dUo2Ulloazh4NV9KU3dvS3dDLVZIQl9EejdFOGwzMXM2SUpQUVI5OGhyOWI5M1dPSkxCaDBYMkpxNXpBT1gxQlRpNnhQaHBnQnJKbkM0bXM2?oc=5)
-
----
-
 ### [血小板飆破500！76歲資深女星驚罹血癌「早已立遺囑」：走了不用拜我](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UV1R0Y2pRRjEzdlRRbTJ6TUxtbmY2WHBjMW5NNFctOUtfbnFWaUNLaFctdEllU29MaDcwNE5xR0pDNlVldTZFOEZ30gFfQVVfeXFMTlhnYVBRcTNoQm9FVk1pSTJVYjdVY0NfeXc2a1ZKSWdrcGRUb3UzckJKUFJfaVJlSXh4cVJnc21PR2MzaXRzOTdNRUp3NkNfUFVBY1d1MDk1VjVuV2xMYlU?oc=5)
 
 2026-12-30 <span class="news-indication-tag">血癌</span>
@@ -220,6 +230,16 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [才27歲就得乳癌！她感謝「男友摸到、堅持做檢查」：術後看到自己忍不住落淚](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iaXlOT28xQ0ZOTWZSTkpSNzFBeEhyS25QS1c3ZVJtTkFNTnZLbk9IWFNrN3FKeC13TG1RZHBlcDZIX3daS0lzODJPNmhJOU9qZ3VaYVdRWEV6b28?oc=5)
+
+2026-12-29 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [鏡新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iaXlOT28xQ0ZOTWZSTkpSNzFBeEhyS25QS1c3ZVJtTkFNTnZLbk9IWFNrN3FKeC13TG1RZHBlcDZIX3daS0lzODJPNmhJOU9qZ3VaYVdRWEV6b28?oc=5)
+
+---
+
 ### [邵音音驚爆患血癌 腦血管封死恐中風先天心破洞](https://news.google.com/rss/articles/CBMijgRBVV95cUxQUi1FdzJyTFNxaTRjUHJEUU1fOXBTUTlBRzRsRjN0VUt5amlSaVNjNXpuQVdVU1pQQW1HU2NSSzlxLW9selFYSEplOFhLV200VjBfaVBWQ3RGc19ySzk3VU12Z2dHNlowTjdUVzFYanMtcEpRc2VRZWhfWDExUjMxMUtiNHhfNlF4YWQtQ0NsNlU0amtGT2xEOWZKMjdKWkZuSm04djJ5bHN1Y0xtZmJhZkpjc0lyanFmSVJfQXdNYjA5WGJ2bks4ZUZUaGxzZmlCMkhjZ1ozVE1OMDlyQ2p0RGRid0lYM0wydHI4UlgycTRZRHFsSFdsaGhBaGFENnc5TTFlSzdNbGw2cGZBYm10RnpMMHpPcl9vRzVHanM5S2JFSGZTdkJ2MGNrSHdIeEUzV3piWnlVX2t1TFl5TmgwMTRyNGtQWVkxTXo0NFRYcG5VMDlsc3M2cC1ERTBBMEJQXzRmeUhWRmtHT0gtWkhTU2hLSWJNRERjODdwYk5qQTd4VVRUbEROZWxFXzRhMEpJUU4zdXFrbE9TLXMtNDVvTDJoLXV1WW1wcFlsSFpVeDh6MkFsRE5lX0hpQjJkLWVjSFlUZVdtVklJczNlV28wX3Q5RUxydF9ETjNPWlNjXzlhZkxsbWd5b09qZDV2ZHRtRms1YU9pMkVKeS1WZDFNMHM3bERDc1RNdUZKa193?oc=5)
 
 2026-12-29 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">中風</span>
@@ -247,6 +267,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMi5wNBVV95cUxOcWJWaXVGMzNlX0NKWWU4Zjl6NmRrSVpGZ1JJekV3Y0lrWVhZMTVQUGJuOXhNTktONXB0U3NvVUp0TklHLXp0OVpwX1UzcmhVeDJtSXJ2ME1veVlWRGpFcTROeHlVSzd3SENCeXRoN2pyMkJKX3lKOWhYSFBtOW84SnBIdnhWUHFaS0tCa2FtcHUyNjk3NURGNFNQRW5pR1p2LW9mSmlYNkxwdlRXVVVJWnBWR3duRVgxM2VYcGFqVm5wV0JGU1FuTEUwWnQyWnVOaUtMNXBmblVRT3N3UG0zeWVNamZ5T3Z1b0RwdGdMdmJyRVQxNjBjZEFZdnBiczc2aFlpVTlFZkNPYTVXanlJdmtKNHJvOU9zUk96RGVIS0l1RU9mcFZHdEJ6emstMTZYWHM1R24tSkpSSVRnSTZtTlo4V25pYUZWSnp1Z3NHazU0T0VUZkpuWGR0Q0Z4a3pjU1VJTG9qN21IVlBYTklwU3BnNm1sWXRtcFFQVUE0dmZ3V2F1NVp5VnlVdmRHRXRFSk9YckJLOUZDZ0hienRKQVNzXzBfY29LeUNULXNBRlhQSVI2WlQ0MC14OTZkOVJPU0lvMElIX3pQMlRfTTlSTWthME5GMTNVRUFjVXRwSTBSaW5YaXB3?oc=5)
+
+---
+
+### [血癌用藥、瘦瘦針 健保放寬給付 - 中國時報](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVN2OG4tejUxSUtTNXBsZXNlbkI4eVc4aDJPNHJHSVBSQ1dVTzI4a2VET0xtbFRZcWFoUWJ1TkdKb2lDNXRMRC1IVkx4QXRLQ0FLN3J5RGFjdTgzbW9iZUdrQnhoTE01T0tTVTZRdFhjeU1lV1VHOXZwbzR4Nmk5LXNiRUZRZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">血癌</span>
+
+<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
+
+來源: [中國時報- 翻爆](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVN2OG4tejUxSUtTNXBsZXNlbkI4eVc4aDJPNHJHSVBSQ1dVTzI4a2VET0xtbFRZcWFoUWJ1TkdKb2lDNXRMRC1IVkx4QXRLQ0FLN3J5RGFjdTgzbW9iZUdrQnhoTE01T0tTVTZRdFhjeU1lV1VHOXZwbzR4Nmk5LXNiRUZRZw?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [造咖](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92TEJsWVZOWUUydkJKem85NVFQd2xncllpS2Y3eTh6YUdFeWRjWmM1SjlLZVd4NU14WUFmdEljVzRBT3d5YnYydml0SVZDZWVUXzlF?oc=5)
-
----
-
-### [不必照大腸鏡？瑞士新型糞便檢測揪出九成大腸癌病例 - TechNews 科技新報](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3l4RElYaDlvRkVZMjI3V05IdnNvRWV4R2Z2cUJZVEtTQWdONl9KQlVOWDlzODQ4SkhtR3ktc0VabC1ZZEMzbmR3N1F2V3R3UHYtSGtLclA3dEo3YkNCcTNoa2hKcnA3a2dpVWdHbkFTbVN3M250dnJaTndQRE9meGtNcUt0c0dmd0tmcXcybktDZmsxTDRUamszdTlEMk5Ha04zR2QyamZCNk9HQ28xQ05YM1c4WVU?oc=5)
-
-2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">乳癌</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3l4RElYaDlvRkVZMjI3V05IdnNvRWV4R2Z2cUJZVEtTQWdONl9KQlVOWDlzODQ4SkhtR3ktc0VabC1ZZEMzbmR3N1F2V3R3UHYtSGtLclA3dEo3YkNCcTNoa2hKcnA3a2dpVWdHbkFTbVN3M250dnJaTndQRE9meGtNcUt0c0dmd0tmcXcybktDZmsxTDRUamszdTlEMk5Ha04zR2QyamZCNk9HQ28xQ05YM1c4WVU?oc=5)
-
----
-
-### [「瘦身針抗乳癌」存疑 重點是減脂，不是打針 - 20261228 - BEAUTY - 明報 Our Lifestyle](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQZWhHaXVpSnh0OUM0WGpFRUV0UVhYSTNKa2JRTnduQ1RZTmVUY1M3WE5wRlpvR21fWGFUNFBQczkwSDM3YlJVeTRFbE4wSllHeEN4aHJQZERmYUF1bnZONFlVbGxBbmlHTkRwOE9BdG4zWmVHYUpEejNIVlRfdzhXZHNmalgtNTRWUHBtczhzdGR3WjZSNXZORWpLcFRrM1hyYndXcExKMUUtX0tBLThWMldMS2hRSG83MV9kdk1zUUVES0Z2bUNLSWVOT3JXcHN6bHk5eGJ1c1V1ckcxTlRkZ3BGcEpyQVVPYXpFVXptcTMxQno4eGsyOXR4RDQ0TnY0QjFENVF4SFRNc0xucF9Id2VnRVFEWFdPb0Z5NV9kRjhpZ0hBY0JLZFV2cjEyT1dCdWN2ckduaDdMQlpmNzNBbmU3czB4Q19ZR0xxMERwa3VZZ0xXQ1VaVnB3M3hkRFpG?oc=5)
-
-2026-12-27 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [明報 Our Lifestyle](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQZWhHaXVpSnh0OUM0WGpFRUV0UVhYSTNKa2JRTnduQ1RZTmVUY1M3WE5wRlpvR21fWGFUNFBQczkwSDM3YlJVeTRFbE4wSllHeEN4aHJQZERmYUF1bnZONFlVbGxBbmlHTkRwOE9BdG4zWmVHYUpEejNIVlRfdzhXZHNmalgtNTRWUHBtczhzdGR3WjZSNXZORWpLcFRrM1hyYndXcExKMUUtX0tBLThWMldMS2hRSG83MV9kdk1zUUVES0Z2bUNLSWVOT3JXcHN6bHk5eGJ1c1V1ckcxTlRkZ3BGcEpyQVVPYXpFVXptcTMxQno4eGsyOXR4RDQ0TnY0QjFENVF4SFRNc0xucF9Id2VnRVFEWFdPb0Z5NV9kRjhpZ0hBY0JLZFV2cjEyT1dCdWN2ckduaDdMQlpmNzNBbmU3czB4Q19ZR0xxMERwa3VZZ0xXQ1VaVnB3M3hkRFpG?oc=5)
-
----
-
-### [「瘦身針抗乳癌」存疑 重點是減脂，不是打針 - 20261228 - 副刊](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRVBVVUVmcExVSFh3ZEJ2LXJ3Qk1FNnZwS1BlcEZUR2NRQ1JLRkFQbkNLekpkc0ZndWQ2VHc3b3R0NzVndUJwbGlibVJzUDBGVmpscndJUWtaUW9ZR09xX3dfbFFZVnVfWWdwRTNZeTU4a1FOOTFtUlladWduVUFldjJ5OXdwLU9vODFZMnlZNElZcy1rcVhvbWJHXzBSU0F2VnZUSUtuUEtJRFZkQWRhcWViajVKOTlaMUhTbG9wS3RQTjFLejNLZGdvWkR6MzA5WlpDcEw5YWE3LWRwNUxSVjQ1cUZfUTk5alllQnlab1d4R3dJaWdhZC1ELWFYazRtUjhkSXlkbVVIZE5zU0F6WVZHU0hYaFZURGNIQ1pPZE1PcmdRLUczSWdmNWdMU3A2TlAwY0JySWVmSEQxMFN2Y0w5N1gxTDRCel9Jd0xYdnpZR1dPWTQ3d0NNcHFLdmhCX3VGY3FSbkhqZGMwOXFhWFRFaGpTZw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [明報新聞網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRVBVVUVmcExVSFh3ZEJ2LXJ3Qk1FNnZwS1BlcEZUR2NRQ1JLRkFQbkNLekpkc0ZndWQ2VHc3b3R0NzVndUJwbGlibVJzUDBGVmpscndJUWtaUW9ZR09xX3dfbFFZVnVfWWdwRTNZeTU4a1FOOTFtUlladWduVUFldjJ5OXdwLU9vODFZMnlZNElZcy1rcVhvbWJHXzBSU0F2VnZUSUtuUEtJRFZkQWRhcWViajVKOTlaMUhTbG9wS3RQTjFLejNLZGdvWkR6MzA5WlpDcEw5YWE3LWRwNUxSVjQ1cUZfUTk5alllQnlab1d4R3dJaWdhZC1ELWFYazRtUjhkSXlkbVVIZE5zU0F6WVZHU0hYaFZURGNIQ1pPZE1PcmdRLUczSWdmNWdMU3A2TlAwY0JySWVmSEQxMFN2Y0w5N1gxTDRCel9Jd0xYdnpZR1dPWTQ3d0NNcHFLdmhCX3VGY3FSbkhqZGMwOXFhWFRFaGpTZw?oc=5)
 
 ---
 

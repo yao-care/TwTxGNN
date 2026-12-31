@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Tizanidine 的相關健康新聞報導。原適應症：神經疾患所引起之痙攣症狀、疼痛性肌肉痙攣。預測適應症 5 個。"
 permalink: /news/tizanidine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Tizanidine 相關新聞
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-30
 
 <span class="news-basis">對應：「妥瑞氏症」→ 預測適應症「妥瑞氏症 (Tourette syndrome)」（L5）</span>
 
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
 
 ---
 

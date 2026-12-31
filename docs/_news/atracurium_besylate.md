@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Atracurium besylate 的相關健康新聞報導。原適應症：本藥乃一高選擇性及競爭性的非去極化神經肌肉阻斷劑。可作為手術全身麻醉或加護病房鎮靜的輔助劑、以鬆弛骨...。預測適應症 10 個。"
 permalink: /news/atracurium_besylate/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Atracurium besylate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Atracurium besylate 有什麼相關新聞？">
-<strong>Atracurium besylate</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Atracurium besylate</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-28
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>preeclampsia</li>
 <li>cauda equina syndrome</li>
-<li class="indication-matched">blepharospasm<span class="indication-tag">📰 眼瞼痙攣</span></li>
+<li>blepharospasm</li>
 <li>migraine disorder</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li class="indication-matched">thrombotic disease<span class="indication-tag">📰 血栓症</span></li>
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/atracurium-besylate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（17 則）
 
 ### [末期腸癌｜39歲女長期腹痛被誤診「腸躁症」 延醫5年始揭患末期腸癌 擴散全身2個月即病逝](https://news.google.com/rss/articles/CBMitwRBVV95cUxNWXJMYU1Mb3hNLUdZdUVvR2pfSXcwUllFTmxwY3FVYzlCSkpwSzR1NXBTbmNhYlB1Q0ZFZk5vcVozLTlKZi1tX1FiNUFqcW9lVmctWWRWSlVaMlhFQXNVOVAtaWlHSGl2RUw1WkZ3WFBFMkpSSG5BQ3QzM2ZxV1lLQkd2YlFxX0tWVW5IVE9jR3lVaW1pWWhDYkd2M19HR1Z6MmxjZmEwNEladm5GaXJNYlBGVTdMdDl2RkFsNmxNWjdndzFVSHQ5eENwM24tUG5SZ2Y1UjlObWtsX2hEbFE3TVBlTVFjRFVucnYwbWxESzJnaktEVTFsdmlRclBlV2xkRjc0bFFyeVY3bHVIalZzUlZTcm1SWDl5OFNWTkZZODFKbUlaMVRiSG1QbFE2WjItd0dRWW13UU9idnI0M3lHMnRvdGQtYjlfYUplazJJaFZRWHhKeFZEbTNzaTJORXlKbHNzV0h5M1REbjJidW5tRVdPMmpUVGhLSkJocmFFeGZzNnQ2b01VNHdVM0tmanVfZ253T1p5RlBLSEd0Y2tNVThTQjdQSUw3dGNTMHN5VU40dkZBSTZyd1pkQzM1RXFhR2FxMHJUVDBxVDhDZGdtb21FNnlTWHUzVnZmSjlCd3hBUDRoOFNDblR2d2hLYmU4UW1hWWVZazRvb09XYk9EMUhtUzhselBSMGpJb2pQMTQ0Vk5fWE02Q2hhNFlWNGtxWkFQUDFoam14NDdfbE5FWVF6a1ZEdWM?oc=5)
 
@@ -213,16 +213,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「血栓症」→ 預測適應症「thrombotic disease」（L5）</span>
 
 來源: [パ・リーグ.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jU0tIZ1lPeEw0VmxhbEdTQ3JFNUJMaFFYSHlrbXBmdGdZaG9mRGsxa29RU21rLVF6SWJkZEx4bFRyT0ZGZ1N3SVRBa1VFa1VRb2pKTGtTV0YyajlLR0thSThTT00?oc=5)
-
----
-
-### [眼睛眨不停、打不開？「眼瞼痙攣」的原因、症狀、怎麼治療| 專欄](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DTDctTWZBdC1rTWkxUTlFYy1IUjhyUWRzbFkxRXU4VTNrdGpDRmppRnJxQ056XzJMZHY2QXBXRzB6Y2ljRGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">眼瞼痙攣</span>
-
-<span class="news-basis">對應：「眼瞼痙攣」→ 預測適應症「blepharospasm」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DTDctTWZBdC1rTWkxUTlFYy1IUjhyUWRzbFkxRXU4VTNrdGpDRmppRnJxQ056XzJMZHY2QXBXRzB6Y2ljRGc?oc=5)
 
 ---
 

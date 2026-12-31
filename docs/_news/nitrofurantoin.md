@@ -45,6 +45,16 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [花生吃太多害痛風台大名醫「踩煞車有困難」 秋水仙素可預防- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kZkQtLW5BaHVpYzdRWTZnSGNYVEFzc3I0ZEtlek9jSWdfeXdUVlp5dnU5TUMxUWZpdEFYZWl5Z0tEWHFCZVdGYTJ2NEprQzR3dFFGc3pTSUp4Rk9ob3VmYWJjelEycEdCTENpdkZn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「gout」（L4）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kZkQtLW5BaHVpYzdRWTZnSGNYVEFzc3I0ZEtlek9jSWdfeXdUVlp5dnU5TUMxUWZpdEFYZWl5Z0tEWHFCZVdGYTJ2NEprQzR3dFFGc3pTSUp4Rk9ob3VmYWJjelEycEdCTENpdkZn?oc=5)
+
+---
+
 ### [克里夫蘭醫學中心植入迷走神經刺激裝置 類風濕性關節炎添新解方 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
 
 2026-12-30 <span class="news-indication-tag">類風濕性關節炎</span>
@@ -62,6 +72,26 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L4）</span>
 
 來源: [Yahoo](https://news.google.com/rss/articles/CBMijgJBVV95cUxPa1BFcHYzMnBPams3ejA2d0NZZ1R6VUV3aGVLamlHUUNVSFZKTFBpcUY2Y3NiV19MZGZuRTFtaWU0NFJjSXV2TkdUZnVDUFlSNTUtMFd2WUNmOTVUNFBIS3BUTUg3R3d3dXVWX0RWZFRhMW5ySl9ORGtoUHdzdm9DRG1Uc2ZzVi11d3JhX0gwbzg3RWhFUFh5dDJxUmlzYkphUlVZR3NhVm0xV1ZIdU5JdXpYNVcySjEwakZDbmVvVHZsWnBYMm9FVTNHYno1WVdWem9LZllYWnc5R0d2TFJaZmpLRXpVR1JCZlBBNWZyOWE4NDFvejE4b0pfRkVWdmI1Yk5fNlFEYTZVaVNKRnc?oc=5)
+
+---
+
+### [果糖比海鮮還危險！5大痛風地雷食物曝- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSEkyY1Z2b19zZE1GZU1DSHBOT3A0RjlyZnF4Y0xfdEstdzU2XzBWY3NieFBiV1otS0VCX1lFMlhLSENFSTQyNmlLbkdzamdxNGFIR0JrNTZ5UzJwbnBFWUlaZWo2VGo3YkR1ci1B?oc=5)
+
+2026-12-30 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「gout」（L4）</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSEkyY1Z2b19zZE1GZU1DSHBOT3A0RjlyZnF4Y0xfdEstdzU2XzBWY3NieFBiV1otS0VCX1lFMlhLSENFSTQyNmlLbkdzamdxNGFIR0JrNTZ5UzJwbnBFWUlaZWo2VGo3YkR1ci1B?oc=5)
+
+---
+
+### [痛風元兇不只海鮮啤酒！1類飲品日飲2份風險高85%／食肉都高逾4成 - U Food](https://news.google.com/rss/articles/CBMilANBVV95cUxNeDhPS09laFZqZ1dfdEotVHRSZHhCQzE3TDh3TTRfNVZpMVpuUXBka01lTUU4cmNERmx4QkF5TUxiUFlLUGVNZnFqc2V5RjBtWjI0UnZOZk5sbjE4OWpnTm1URHRHX0hzTl9GWmdKcXgwV012Z3VhUHExSVJocjdFLWxTT0R5QlBwc2QtMmIzQVVHalNDdkthMktBLW1GUGdmNVZ0RGFENm5uVFpjbTRwWW5JSGdNWnFOQ3VsQ0tic2duZzdzLXplTk5MVXE1X3ZUaTlBVG0zSXNqWTZJYVFMN0Naa3JoaE1nYTJXdm5fMVdOdkpweWNsTm81a2k5MVV5dXZneG5ldkFLOXNjRkI2aHVOVDhCZk04TXlWdjgtV3Z4QV8tQm5VN1hUUnBHd210SVNvcjRwWkI1bklhQzJJM2pZQ1Jsb3BiTW1XdnBzRTdBNHBub0tjZEwzbWljZDAwYkZ2VTVXb25WZHd2MlU1d2xsSEhCRHpFZzFvelNzVDdfMzFkWnhOZEJGLVhOUmxZblF2cg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">痛風</span>
+
+<span class="news-basis">對應：「痛風」→ 預測適應症「gout」（L4）</span>
+
+來源: [U Food](https://news.google.com/rss/articles/CBMilANBVV95cUxNeDhPS09laFZqZ1dfdEotVHRSZHhCQzE3TDh3TTRfNVZpMVpuUXBka01lTUU4cmNERmx4QkF5TUxiUFlLUGVNZnFqc2V5RjBtWjI0UnZOZk5sbjE4OWpnTm1URHRHX0hzTl9GWmdKcXgwV012Z3VhUHExSVJocjdFLWxTT0R5QlBwc2QtMmIzQVVHalNDdkthMktBLW1GUGdmNVZ0RGFENm5uVFpjbTRwWW5JSGdNWnFOQ3VsQ0tic2duZzdzLXplTk5MVXE1X3ZUaTlBVG0zSXNqWTZJYVFMN0Naa3JoaE1nYTJXdm5fMVdOdkpweWNsTm81a2k5MVV5dXZneG5ldkFLOXNjRkI2aHVOVDhCZk04TXlWdjgtV3Z4QV8tQm5VN1hUUnBHd210SVNvcjRwWkI1bklhQzJJM2pZQ1Jsb3BiTW1XdnBzRTdBNHBub0tjZEwzbWljZDAwYkZ2VTVXb25WZHd2MlU1d2xsSEhCRHpFZzFvelNzVDdfMzFkWnhOZEJGLVhOUmxZblF2cg?oc=5)
 
 ---
 
@@ -512,36 +542,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L4）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcUJseGt4N2NxXzNsbERQTUlnUWk0b3VHa0I3dUNPNnB0blpkb3N1dEw3M2xHcmVtV201aFpEZFBfNXd5M0lRUEJocm9uYXN3cUdpSGlZSFFjaVVlMzFHd1hzQk80Y1RvdjNLTHhpbGlqOWdwcHZkaS1BN3J4Tk5SbjZtandvWHQwWlVqZVNtSkpWNVYtYlJub1hHLWtsbFJBaV9XMVNGRTZTTnhsWjJYYmFTcS1LRzNkMFp0MVRsdkswZjd5NmJVQVNJRC1YSkdSbjBIQmQ0aDg4Z3hxOW5seG9zbl9mRm5JZzhpRDBETnNKTVZTTnAyVGZ3NHY?oc=5)
-
----
-
-### [代謝血管功能失調 揭可致關節炎](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQODBRaTFZOElpSEtHUVR5Tl85NWhWMk5hNXgwdXlWLVAyb1FhQUs3ZGlfN2R3M2RRMVJtelhjSFg2VGlnbV9fQVdxck4tLWxybU9yUGlvYmVTd1loVXU2Tm9TWWNtQmhYY1BCd0FTTHVvMWV0Z2RHRDRreWNCaExxQ0c5dkhCdUZISXpR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L4）</span>
-
-來源: [on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQODBRaTFZOElpSEtHUVR5Tl85NWhWMk5hNXgwdXlWLVAyb1FhQUs3ZGlfN2R3M2RRMVJtelhjSFg2VGlnbV9fQVdxck4tLWxybU9yUGlvYmVTd1loVXU2Tm9TWWNtQmhYY1BCd0FTTHVvMWV0Z2RHRDRreWNCaExxQ0c5dkhCdUZISXpR?oc=5)
-
----
-
-### [代謝血管功能失調 揭可致關節炎](https://news.google.com/rss/articles/CBMizgJBVV95cUxQMWl3ZEc4cVQ3SnlHTmdleHpKNXVrMjdOYU5tbUg1OXp4UVY4Q0tFQzE1MENkX0ZCdUhJZGNqcUhBMk1tbjE2Y09kRnV6YnJwNkZCay1XUGlCVmRMcTNZekRBNExtWXRodVBvd29wNGNJYktHZXk0V1BkcXFESGZ4ckVFSy12SVBJdTZEMkRBN0Y3RUFGN0tIVWdQX3c1Q3Jrc2NwVW9mcmcxZk5raElxZkJ6NUNEa1EzUzh5RVpvWGkxT2Q3bEEzUTB6MlU5b0FzV1VLY1p6VzlYaF9NTEtmZC1rMUtsUkw0SHktem9NYVE4Zlc5VUtWMXhGLVV1cnFpM3dQS3FNM1JpWV9VSHlESjFzX01BcE16LTU2ZDlneld4NXRGQk80OWt1MWxEdTFZMmxQWHdFclRPZm0yeV9SMjhrRjRBR2RNUWVaT0dB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L4）</span>
-
-來源: [東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxQMWl3ZEc4cVQ3SnlHTmdleHpKNXVrMjdOYU5tbUg1OXp4UVY4Q0tFQzE1MENkX0ZCdUhJZGNqcUhBMk1tbjE2Y09kRnV6YnJwNkZCay1XUGlCVmRMcTNZekRBNExtWXRodVBvd29wNGNJYktHZXk0V1BkcXFESGZ4ckVFSy12SVBJdTZEMkRBN0Y3RUFGN0tIVWdQX3c1Q3Jrc2NwVW9mcmcxZk5raElxZkJ6NUNEa1EzUzh5RVpvWGkxT2Q3bEEzUTB6MlU5b0FzV1VLY1p6VzlYaF9NTEtmZC1rMUtsUkw0SHktem9NYVE4Zlc5VUtWMXhGLVV1cnFpM3dQS3FNM1JpWV9VSHlESjFzX01BcE16LTU2ZDlneld4NXRGQk80OWt1MWxEdTFZMmxQWHdFclRPZm0yeV9SMjhrRjRBR2RNUWVaT0dB?oc=5)
-
----
-
-### [醫療科技展 膝關節炎治療新趨勢](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeHhUVHZkT3A2UmYyZGZSMUFjYUNDWnNsZ0JfSGVGdE1rV1lZaTdORlhJaWIwWHo1aTZqVXh0bVVvVmZFN1Q3b2NTbTBCcEFUVDBfRU8xWVNpM2thUk5pRkhHWEhqaDdKSXY5SC1NaElTdkQyeXFHNWladDQtaW5YY1JpM2dEdU1tQVRRc0VEaHQ3bVM3alFiV3JrNEVSTV91OXY2eEQwUmcwZ0dhRl9iVnBOQS05RGg4eDBNNmFBMG55RS1tdDNZLU5hYXhzWm83eUVhdHpMQnc2YVpwOTlmZHM4MVFVcUJyRXhJN2ZOTlAwY00wenc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 預測適應症「rheumatoid arthritis」（L4）</span>
-
-來源: [Yahoo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeHhUVHZkT3A2UmYyZGZSMUFjYUNDWnNsZ0JfSGVGdE1rV1lZaTdORlhJaWIwWHo1aTZqVXh0bVVvVmZFN1Q3b2NTbTBCcEFUVDBfRU8xWVNpM2thUk5pRkhHWEhqaDdKSXY5SC1NaElTdkQyeXFHNWladDQtaW5YY1JpM2dEdU1tQVRRc0VEaHQ3bVM3alFiV3JrNEVSTV91OXY2eEQwUmcwZ0dhRl9iVnBOQS05RGg4eDBNNmFBMG55RS1tdDNZLU5hYXhzWm83eUVhdHpMQnc2YVpwOTlmZHM4MVFVcUJyRXhJN2ZOTlAwY00wenc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Cladribine 的相關健康新聞報導。原適應症：復發型多發性硬化症（臨床上有發作，且前二年有二次復發者）。預測適應症 7 個。"
 permalink: /news/cladribine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Cladribine 相關新聞
@@ -49,6 +49,26 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/390994)
+
+---
+
+### [台癌症時鐘撥快1秒肺癌連4年居首攝護腺癌首超肝癌躍第4 | 寶島大小事| 台灣 | 世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XU3hnLUVtbDlSVVdoRE03TVVrNEtnWV9kd0tlX3gxNDdXdnZmOGZsMi1yczZVNU1xMEpaZk0wRDUwYllXQUJ1VFJfX2R4T0JYR2NHLURXNHVkTWh2UHBJY3BB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XU3hnLUVtbDlSVVdoRE03TVVrNEtnWV9kd0tlX3gxNDdXdnZmOGZsMi1yczZVNU1xMEpaZk0wRDUwYllXQUJ1VFJfX2R4T0JYR2NHLURXNHVkTWh2UHBJY3BB?oc=5)
+
+---
+
+### [癌症報告：肺癌新增破2萬人仍居第1、攝護腺癌超越肝癌成第4大癌症](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrZzByY09GYmtiVlJTZi1OcXBZMUljNExrLUxlakRUYW4yZ0JhY0JCSmlJUjFZMmRicVBZaWh3bnVZVkstS0t1Q2pNTHFEMGlRR1htZlVqZXJTdEU5bXBJ0gFkQVVfeXFMT2FGRVl5ejhqdkQ4NzFCTjh1QmstLUFoRjROMFZlaDRLcE1EeGVhTS1qSHhlUGlscU5scDlVN0gtMjktQWlQZ2lsbFlmWGRXcmFZNVI4VG9pNEJzYWFUMGRXNUJpUg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [倡議家](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrZzByY09GYmtiVlJTZi1OcXBZMUljNExrLUxlakRUYW4yZ0JhY0JCSmlJUjFZMmRicVBZaWh3bnVZVkstS0t1Q2pNTHFEMGlRR1htZlVqZXJTdEU5bXBJ0gFkQVVfeXFMT2FGRVl5ejhqdkQ4NzFCTjh1QmstLUFoRjROMFZlaDRLcE1EeGVhTS1qSHhlUGlscU5scDlVN0gtMjktQWlQZ2lsbFlmWGRXcmFZNVI4VG9pNEJzYWFUMGRXNUJpUg?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QVDQycWFneF9lb1VybGVHdWFlcEVTRlhXelZKRFBqMFZ6VlZaWWZvSEswSTZlQkUydzlUbE85bTBpU2ttcDQtekdfaV8tM21tWklrNHhmWHpJSmpUN0JLMUxaOHE?oc=5)
-
----
-
-### [影／脂肪肝成全民隱憂 AI助攻揪出肝腫瘤](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdUpidkpIZ2pHOFZjNjRHeWJCMHBaaDNST1FRUjd1WTlvWVloLURqRk9jZ0lIVVJZNGhwRzlja0JvbUUwQjRJUEhJbFNKRXVRdGdjazQyeHRneEFTR3hQRzBCbEMzbFlUaTV4aVR1cHY5MXRXT3o0UmN1VlppdEQyV2lTSHFHUjRkM2w5eUtfdFpxVng5ZldubGZubzlzX2M4QW9Gb0E5SWthblJGa1JMQWcyYzB4NS0xWTRIdkFNa24zZVFBMlhwQU1VRmF6YjVHbmlRQm9mcC02R0FpN1h3U0hKOFBwMlJiaXZ4M3BxUlRNUnc0Unk3QnpHV1JkVTl5Y1NPZG5wcGpXOUM2NzhrUVdfRHBnN2tL?oc=5)
-
-2026-12-14 <span class="news-indication-tag">肝腫瘤</span>
-
-<span class="news-basis">對應：「肝腫瘤」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdUpidkpIZ2pHOFZjNjRHeWJCMHBaaDNST1FRUjd1WTlvWVloLURqRk9jZ0lIVVJZNGhwRzlja0JvbUUwQjRJUEhJbFNKRXVRdGdjazQyeHRneEFTR3hQRzBCbEMzbFlUaTV4aVR1cHY5MXRXT3o0UmN1VlppdEQyV2lTSHFHUjRkM2w5eUtfdFpxVng5ZldubGZubzlzX2M4QW9Gb0E5SWthblJGa1JMQWcyYzB4NS0xWTRIdkFNa24zZVFBMlhwQU1VRmF6YjVHbmlRQm9mcC02R0FpN1h3U0hKOFBwMlJiaXZ4M3BxUlRNUnc0Unk3QnpHV1JkVTl5Y1NPZG5wcGpXOUM2NzhrUVdfRHBnN2tL?oc=5)
-
----
-
-### [血癌CAR-T療法跨界試驗 澳洲力求單劑逆轉多發性硬化症 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMisAJBVV95cUxOUXRwdjFwS044aElXWXJyVndTZm5tQ0U2TU43eVItZWFIMkVwMWg0TDZpRzllUVVReDRqQzRtaGNsZ2tteXR1OF9YR2U0RHlLZm5lWGRSbVhnbjdWUXZhT19BaGw2cnRtZDkxRWo3Y0R3elh1SE5JQXY4aHpEVUotMXBSSFNSTjluN1lJMURwLVpmQWN3VFN4Ry1YZlV0ZTF1RW1zZ1IxdFBZUnNveXo5OGMzclc2akN1b3N6Qzhmd1haVjZTSjZxUS1rQm5GSDh2UU9uMXJ5S0Z6V3pyRmR5amFRcVd5QWY2MDFoT2RxMW92ajRKdUV4UUJyLUtPMks2ZjZYNnpUMHExM2lmZ3JjeGlxcHhOUXAyWUFWSGdBTmI2OG9zdDhiTUZjRTBNdDht?oc=5)
-
-2026-12-14 <span class="news-indication-tag">血癌</span> <span class="news-indication-tag">多發性硬化症</span>
-
-<span class="news-basis">對應：「多發性硬化症」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMisAJBVV95cUxOUXRwdjFwS044aElXWXJyVndTZm5tQ0U2TU43eVItZWFIMkVwMWg0TDZpRzllUVVReDRqQzRtaGNsZ2tteXR1OF9YR2U0RHlLZm5lWGRSbVhnbjdWUXZhT19BaGw2cnRtZDkxRWo3Y0R3elh1SE5JQXY4aHpEVUotMXBSSFNSTjluN1lJMURwLVpmQWN3VFN4Ry1YZlV0ZTF1RW1zZ1IxdFBZUnNveXo5OGMzclc2akN1b3N6Qzhmd1haVjZTSjZxUS1rQm5GSDh2UU9uMXJ5S0Z6V3pyRmR5amFRcVd5QWY2MDFoT2RxMW92ajRKdUV4UUJyLUtPMks2ZjZYNnpUMHExM2lmZ3JjeGlxcHhOUXAyWUFWSGdBTmI2OG9zdDhiTUZjRTBNdDht?oc=5)
 
 ---
 

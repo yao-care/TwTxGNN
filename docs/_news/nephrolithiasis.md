@@ -3,9 +3,9 @@ layout: default
 title: "腎結石 (nephrolithiasis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。21 則新聞、1 個相關藥物。"
+description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。19 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # 腎結石 (nephrolithiasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>21 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>19 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（19 則）
 
 ### [温嵐因腎結石感染住進ICU！ 31萬人研究：延遲引流僅2天，死亡風險增近3成](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
 
@@ -181,22 +181,6 @@ last_modified_at: 2026-12-27
 2026-12-01
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxPYTd3UElyZkJLamM1YTJiVGtSTU42TG1JREdUSXA2Z1d0UlBtU25DazZHNmluWTlyekNwUXdmczFtbHlrSjNMYW1wejZheHBqR3FORHZQTzJUTnJoQ3Zxa25YbkJzTmNSc3A5VE5WdFA5bHA1RDZWU1lkaEZ6YXNVTWlkNUFpZVZ2c0UydFBRZVhVZFY1MU5IX2phZEVocDVjNGtsaDN5OUtTQWN5VGxZODZKRzA0ZzM5ZzdUM3J1R3RjLWpQQi1rR3h3ZDFvaUYzMEQxYXVRcWRzWFI2N2RwTWRQU0JaQTZCbnRZWWYzVDU2TEtJUHZlc09uTU1OUmY5d1pEa0xPaVBpUFFjYjdrRWh1VzRja2E0WEl5cHRMQ192aXdoY1NpbXhaZ1haNG9uMDBPbmNyWW95MmdPOG1QZjl6OFFJYjVyRmNyc1NHTS1PbW5mQ0o1YVRYWjFMN2xubS1iUHl3bXhtbnpyYXVnREVDOVo0QUp0aUVnSm1aM1hLdWpteTZ5b2x3ZEdTdmc?oc=5)
-
----
-
-### [怕腎結石要少吃豆腐少喝奶？研究破迷思：適量「天然鈣」反而能攔截草酸！](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OcVIxX3kwQWxMV1h0YVRyV19XeXJQbDFyN3BSN2JXYm56ZnBHNUJsZkpxb1VjVHV5VUw1Q0N0dExubFRydkQxZjlUM1B0TkUzZTRwU1JiV2k5M1VQ0gFiQVVfeXFMUHdEQ0FhTEI2S3puSFdZd2xkYTJDUjlPbE9ERWFUNmlsWV9yRXliTzNnMVY3bGFBeHBKOFVJTndCN1Y2M2E1SXZyZDY0b1d0eVBFUXR2QWVNOUxlczNvRW1HR1E?oc=5)
-
-2026-12-01
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OcVIxX3kwQWxMV1h0YVRyV19XeXJQbDFyN3BSN2JXYm56ZnBHNUJsZkpxb1VjVHV5VUw1Q0N0dExubFRydkQxZjlUM1B0TkUzZTRwU1JiV2k5M1VQ0gFiQVVfeXFMUHdEQ0FhTEI2S3puSFdZd2xkYTJDUjlPbE9ERWFUNmlsWV9yRXliTzNnMVY3bGFBeHBKOFVJTndCN1Y2M2E1SXZyZDY0b1d0eVBFUXR2QWVNOUxlczNvRW1HR1E?oc=5)
-
----
-
-### [腎結石｜醫生點名3大水果黑名單食錯恐致腎石復發嚴重可致命3款水果如「結石救星」尿酸大降近20%](https://news.google.com/rss/articles/CBMi6ARBVV95cUxNY0VNeGVtUXk0WmZ2SGF5UzBPQTF3Z2h3aW5BelliSWk1ekxnZ1hzMXlSbFpEcVBRckJWTEcwUjhWZHhXSUUzbW01a2pFSGFKTmd6eG9LbEFjVGtuV0lmTkpnQkV0X3p4eVpGU0NWamc1cXNxc2J5WFphZ25RX1VzMWc3SDNEUW94dEpkbGtZMDh2Nl9IUXFkYVJZb2FJT3VEQWd6aUwtajBpeHBOaDcxTnlWYVFlelRleDItTlJIdHNxQlljY202Z0h1TUVCZWxWNWNwQi1sWWtjTlo3cUlyNkxDclM2Rl9fandYa3hDWXJhcjA4ZVpOSURQRWZXX2hva0dPR2lzVk9HRXczZllNdWFMeW5hVHN0QkdBck9UcUFHRFI1R2JYQ2hRc3pibHZoYXFjNkFfMVBab2JsRUh0UllNcmxOMVVIcUREWndXel9SUVBzTDc4OVJKN1plUHNucWJmM1ZZWGZES0QyMU5JUndBNGt2dE9BbmI4RTJEMUlsbmxRYUwyeHFqTXBxWU95NFltMjF4SHI4OUZueTFMNm52dm1GdUpWQmpwdUFvUnVwLWwxTDd2MkJfOG50RkFIY0tTMTRDMHdvZDhubW5WSC1PeGVYbkp0TFZka1pHeGxQbkJjUVhuOEJjWEpCRlVSd084QzR6QWExbXN2RGJWalh0dkFVaFoyRHd3QkNEb3p1SFMxYm5GT3pwT2ZxY3NvbGZQLTlTT3pwT3lkTmZsY180Vi1XRkprN01MdjJ6SjllWTEyMlJsajFITVNBSlRuZzhkczJGUVB4NnVDX2VQcWhZWHJId2ll?oc=5)
-
-2026-12-01
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi6ARBVV95cUxNY0VNeGVtUXk0WmZ2SGF5UzBPQTF3Z2h3aW5BelliSWk1ekxnZ1hzMXlSbFpEcVBRckJWTEcwUjhWZHhXSUUzbW01a2pFSGFKTmd6eG9LbEFjVGtuV0lmTkpnQkV0X3p4eVpGU0NWamc1cXNxc2J5WFphZ25RX1VzMWc3SDNEUW94dEpkbGtZMDh2Nl9IUXFkYVJZb2FJT3VEQWd6aUwtajBpeHBOaDcxTnlWYVFlelRleDItTlJIdHNxQlljY202Z0h1TUVCZWxWNWNwQi1sWWtjTlo3cUlyNkxDclM2Rl9fandYa3hDWXJhcjA4ZVpOSURQRWZXX2hva0dPR2lzVk9HRXczZllNdWFMeW5hVHN0QkdBck9UcUFHRFI1R2JYQ2hRc3pibHZoYXFjNkFfMVBab2JsRUh0UllNcmxOMVVIcUREWndXel9SUVBzTDc4OVJKN1plUHNucWJmM1ZZWGZES0QyMU5JUndBNGt2dE9BbmI4RTJEMUlsbmxRYUwyeHFqTXBxWU95NFltMjF4SHI4OUZueTFMNm52dm1GdUpWQmpwdUFvUnVwLWwxTDd2MkJfOG50RkFIY0tTMTRDMHdvZDhubW5WSC1PeGVYbkp0TFZka1pHeGxQbkJjUVhuOEJjWEpCRlVSd084QzR6QWExbXN2RGJWalh0dkFVaFoyRHd3QkNEb3p1SFMxYm5GT3pwT2ZxY3NvbGZQLTlTT3pwT3lkTmZsY180Vi1XRkprN01MdjJ6SjllWTEyMlJsajFITVNBSlRuZzhkczJGUVB4NnVDX2VQcWhZWHJId2ll?oc=5)
 
 ---
 

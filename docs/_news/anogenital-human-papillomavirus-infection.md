@@ -3,9 +3,9 @@ layout: default
 title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。34 則新聞、1 個相關藥物。"
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。33 則新聞、1 個相關藥物。"
 permalink: /news/anogenital-human-papillomavirus-infection/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 菜花 (anogenital human papillomavirus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
-<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>34 則</strong>相關新聞報導，1 個相關藥物。
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>33 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（34 則）
+## 相關新聞（33 則）
 
 ### [健康網》男疑女友劈腿 抽血才知「自己得過性病」同時染菜花](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RSV9Vckd2MmVEQTM4b2Y2ZDBxa09wQTNiUndHQld0c0FhaGRkTWZPc19CeHpOWGNlODRkTWZlMy1RbGxiUERWY2pNY1R1clZ2b3loZDhZT01pQ082RDZ3OXZicXc?oc=5)
 
@@ -297,14 +297,6 @@ last_modified_at: 2026-12-30
 2026-12-01
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzZzJ5UDRWYk5hX2Z5WEZVSlZHbEwwUHdjTTZXNHBlNF9fSGJOVjRRUXRZTTRGZmxsSm5XcnBvc3c0ZE5lYWRSVWxvc0VIRnJwdEVB?oc=5)
-
----
-
-### [單日電燒150顆菜花！醫驚「以為在經營花椰菜農場」千萬別做這1動作](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKcUozMmhUSVAwR1NPdDBWNnRDNWN1elBjTDhFZDVBM0hDanFvVFZGLTR4ckNWY0l1cFNYMEdKdXBDV095VzFfZTZJdU1uUEpSQVcxUi0tdHlQVGxNYm0zR3FLUzA?oc=5)
-
-2026-12-01
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKcUozMmhUSVAwR1NPdDBWNnRDNWN1elBjTDhFZDVBM0hDanFvVFZGLTR4ckNWY0l1cFNYMEdKdXBDV095VzFfZTZJdU1uUEpSQVcxUi0tdHlQVGxNYm0zR3FLUzA?oc=5)
 
 ---
 

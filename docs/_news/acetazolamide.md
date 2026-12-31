@@ -45,6 +45,36 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
+
+2026-12-31 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">腦血管疾病</span>
+
+<span class="news-basis">對應：「心臟疾病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/391052)
+
+---
+
+### [冷氣團低溫來襲 「暖心3招」備戰跨年元旦](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+2026-12-31 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「心臟疾病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
+
+### [聲波震碎動脈鈣化 美臨床試驗助女性心臟病支架成功率達98% - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOaHVsdFZsNGxZeURQYmU0bmJ2aUxOLXZzMTRCbjlhcWw5WmJiWFVVNXFMMmZaaUlJVUZhREt6MWJZQXoxaWI5RWg1Nkp3U0pNV2prTUl4dTRkVVl4cGNKT3o5ZDAtZG9Ea0lPZnVMejVzT2ZyVFF2TGJ0MW9OSjdZcnRzVU5BSGVsWFEwM1hUd3lEbzhDWkJYbzI4WTRSNXQ5bmxONlpvZXhsYVZ4UmFvelFpQUFmYVhadzRJUUl4QVZfdGhvcW5ueWZDSjJ2N3Jhck9oOS1yTllRb2E3M2lDeHYtN19sWmdaNTZmMm1PbkdNNVl3Y2ZkOUFEU09RWHhsX1JzRU9xN011V2dqTWlMSXNMeURwRzNVSGg2cHJBSHl2eTVVWG9lQkg5THB4bXV3akRtQ0VMMEQtU2s?oc=5)
+
+2026-12-31 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOaHVsdFZsNGxZeURQYmU0bmJ2aUxOLXZzMTRCbjlhcWw5WmJiWFVVNXFMMmZaaUlJVUZhREt6MWJZQXoxaWI5RWg1Nkp3U0pNV2prTUl4dTRkVVl4cGNKT3o5ZDAtZG9Ea0lPZnVMejVzT2ZyVFF2TGJ0MW9OSjdZcnRzVU5BSGVsWFEwM1hUd3lEbzhDWkJYbzI4WTRSNXQ5bmxONlpvZXhsYVZ4UmFvelFpQUFmYVhadzRJUUl4QVZfdGhvcW5ueWZDSjJ2N3Jhck9oOS1yTllRb2E3M2lDeHYtN19sWmdaNTZmMm1PbkdNNVl3Y2ZkOUFEU09RWHhsX1JzRU9xN011V2dqTWlMSXNMeURwRzNVSGg2cHJBSHl2eTVVWG9lQkg5THB4bXV3akRtQ0VMMEQtU2s?oc=5)
+
+---
+
 ### [一點下去，眼睛馬上變紅？青光眼眼藥水系列⑤ ROCK 抑制劑](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
 
 2026-12-30 <span class="news-indication-tag">青光眼</span>
@@ -512,36 +542,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [Techritual](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13VVBqZTFSQS1EWVZnQ0VEUkFTUXZHWHBpc2czZmlCMFNSNjF0Y1JsdUlkZWVNaGJBZGFqc3Jnb1IzdW1LYm9qM1dDUHR0UDhOcW9ydldaVmMwaXA5eFNlQUNiWQ?oc=5)
-
----
-
-### [知名糖尿病減重藥傳新療效 心臟病與中風風險估降三分之一 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdjROSUJxbUFnY3FQdDByZlJWbDJLTWd4SFE0NzhYcVVVZ2dJWmYwbWdsVWs4NUVldjZvV1hRanBEaWdFdTZCUFY4Y1NsSmQ4cXlOclJDS2FTbDZfU2I1Q19ka21Xbzgxdndub3pKYlN2aFVFQThWVVFhMHVab3BreVV1c1NIMGRzQS1ZREFmU01WQzlkVldPWkk5NkhOaUcwYTFoWllzdl9wc1FhQ0pSZWZRQ2FIbEpqM2FhVnhPWGc2VUloR3FvRjRUMlUyZ2EzQWFjRHU3MkZVTGRCYk9kdVo5S0NVS21zS1pwVl8xVy1SR3RwM3JPMWVoZ1Z2ZzVHV2NYR1NGM2VJWjVCS2U0a0RPcVJEOEV2WFZzN1ZmamNEVVdYOXU2YS1vR053TDRsaWdfbE43aGJZaUhVUWFuRVV5TjNSbE1yOE1lRVVqRktueXlpcVRFTmo4bzExMmFDeEVvMGptOXdEWkIyZHpGYVZlNnNIa0xVeUdGa2V5anA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxOdjROSUJxbUFnY3FQdDByZlJWbDJLTWd4SFE0NzhYcVVVZ2dJWmYwbWdsVWs4NUVldjZvV1hRanBEaWdFdTZCUFY4Y1NsSmQ4cXlOclJDS2FTbDZfU2I1Q19ka21Xbzgxdndub3pKYlN2aFVFQThWVVFhMHVab3BreVV1c1NIMGRzQS1ZREFmU01WQzlkVldPWkk5NkhOaUcwYTFoWllzdl9wc1FhQ0pSZWZRQ2FIbEpqM2FhVnhPWGc2VUloR3FvRjRUMlUyZ2EzQWFjRHU3MkZVTGRCYk9kdVo5S0NVS21zS1pwVl8xVy1SR3RwM3JPMWVoZ1Z2ZzVHV2NYR1NGM2VJWjVCS2U0a0RPcVJEOEV2WFZzN1ZmamNEVVdYOXU2YS1vR053TDRsaWdfbE43aGJZaUhVUWFuRVV5TjNSbE1yOE1lRVVqRktueXlpcVRFTmo4bzExMmFDeEVvMGptOXdEWkIyZHpGYVZlNnNIa0xVeUdGa2V5anA?oc=5)
-
----
-
-### [日本癲癇診療指引時隔8年大修訂 局部發作首選藥物迎重大變更 - LIFE 生活網](https://news.google.com/rss/articles/CBMijgNBVV95cUxNNDNYcVdBN3FDc3hmY1V1WFRYalMxblQ2clJUdEE5emk4Yk5vaGtLZXI5Z3FVU0I1bUI4LVpsamc2eGZqRElQb3I3RFBVTWJ2REw2cnhPMEhYYlNVdUtYbmZmczFCaG1Hd0lzWXZ5X3ZrOGN1SEthTEI2ZHNXcWVJNzFwYld6RXRuU0JvdDhRNVFKakNQSFBmNFdFY1VzTS14THlVamVKWUZocjhyX3VsUGtLZWRtODlVM3N2eTl2MWpveVBTaDN0NnZVWDhURGx6bng2dmVuOVNzR25ZSG9Ia21KaXhYSWxoWFVkUTh4SlF6RGJadXBXTnlTV2V0Z1VfaFBHNlg4anU0Z1ZPSlprUEo0LU1CcnJTRkNvSy04eDh5SUh2VUQwcUllR2VYMnMtY0hnWGxPMzl2MjQtY3hxci1NRnE0VjNwc082dlZmVnRGdm9FYXYwRXdKZnRhN0JtZVlETUxHZ3kybzFJR3lrUUV1T0JDX3NNejFwZkxfRDlBQTNwY2Y4aUhiQjRXdw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">癲癇</span>
-
-<span class="news-basis">對應：「癲癇」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijgNBVV95cUxNNDNYcVdBN3FDc3hmY1V1WFRYalMxblQ2clJUdEE5emk4Yk5vaGtLZXI5Z3FVU0I1bUI4LVpsamc2eGZqRElQb3I3RFBVTWJ2REw2cnhPMEhYYlNVdUtYbmZmczFCaG1Hd0lzWXZ5X3ZrOGN1SEthTEI2ZHNXcWVJNzFwYld6RXRuU0JvdDhRNVFKakNQSFBmNFdFY1VzTS14THlVamVKWUZocjhyX3VsUGtLZWRtODlVM3N2eTl2MWpveVBTaDN0NnZVWDhURGx6bng2dmVuOVNzR25ZSG9Ia21KaXhYSWxoWFVkUTh4SlF6RGJadXBXTnlTV2V0Z1VfaFBHNlg4anU0Z1ZPSlprUEo0LU1CcnJTRkNvSy04eDh5SUh2VUQwcUllR2VYMnMtY0hnWGxPMzl2MjQtY3hxci1NRnE0VjNwc082dlZmVnRGdm9FYXYwRXdKZnRhN0JtZVlETUxHZ3kybzFJR3lrUUV1T0JDX3NNejFwZkxfRDlBQTNwY2Y4aUhiQjRXdw?oc=5)
-
----
-
-### [討論牆 | 腹瀉數月又暴瘦！男大腸癌拖到腸阻塞 老婆聽到要手術竟嗆：讓他去死一死 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdXU2YlY0Rzd1YzRFWGxXRC1hSDIwUjlGTUtQRkdlMEhYRGJMWjJ6SVM1bkdqRi1hd2FJYnNpNGlINDc2Tl9HLUlkMHBrU1k5ZTZtSjZpVnNjRzhHdHJkS2ltTXQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">腸阻塞</span> <span class="news-indication-tag">腹瀉</span>
-
-<span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdXU2YlY0Rzd1YzRFWGxXRC1hSDIwUjlGTUtQRkdlMEhYRGJMWjJ6SVM1bkdqRi1hd2FJYnNpNGlINDc2Tl9HLUlkMHBrU1k5ZTZtSjZpVnNjRzhHdHJkS2ltTXQ?oc=5)
 
 ---
 

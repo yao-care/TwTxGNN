@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "中風 (stroke) 相關新聞"
+title: "腦中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "腦中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# 中風 (stroke) 相關新聞
+# 腦中風 (stroke) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
-<strong>中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="腦中風 (stroke) 有什麼相關新聞？">
+<strong>腦中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腦中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,30 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 相關新聞（50 則）
+
+### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
+
+2026-12-31
+
+來源: [Heho健康](https://heho.com.tw/archives/391052)
+
+---
+
+### [冷氣團低溫來襲 「暖心3招」備戰跨年元旦](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+2026-12-31
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
+
+### [腦中風｜33歲女睇演唱會太激動後頸劇痛揭中風 輕視2大即時症狀 誤當拉傷按摩反加重病情](https://news.google.com/rss/articles/CBMitgRBVV95cUxPSmx3bnFyaWIyc3AtUkdMT3YxeWhrbnA0VS15Wng5Uk1fWlRKNkZrUjBsUnMxWkdOaU5wQ3Z6TEVWVGxxUDFBQTNsRlY3VnBvbmlYajlabFZzaERTdFdLNVRRZ19qT2QyY2hhci05ZF9DNXVjRy05VXBZX3VjbWFrWDdhS1N0MXpFd0s4dWhiZkRITF9kQXZNYVhUbUZocHRXci0weHZHdldKNV9yWEZWcHR3bkY3Sk1fRU1CUTA1YWpqdlFsdE5RWDFCNjlCaGtid2N0aHFveVlNaUFycG9iRDJiTjZqYnR3Qkh4VGJ6MDRMSk5KQkp6OHh0a0tvblRXaU9TRlRxc1J0T285RXI2dmpBbi1YaFQ2OVlXazRERnJSSXYxZDZmcW9OaXhwN2ItNUVWaDJwNkxld211OUFTSElsWDRiZjRybmZlZVl5dlR3WXFUWWttLTJaS2ZtVHlfN2JFOUZ4T2hNZlpxbEFxRnVzaVhoRi1qQnFoU2hweThENmVDUy1QaFJaT3dyTnF5Ukoyd1ZteHJQc2ZnOXpZUlVPbHlqbWtlT285Nl9sVjZXSEZuNU9VTWlKdDAxT0ZEWFRuVGdUc0FNRG9HUS1UNXNSV0QyMmUzYndTeDRPakZCUmVXYXRMb2Q0MFh0WVRnTjJhVHNuLUxuaTQyMDBFcmVyYk5jbk5ZQjFPNkZUVDJnY3kxMHJNNGw2UVZNdmJ6eVYwYkJobndyWkFLQzJlcWxLczdnZw?oc=5)
+
+2026-12-31
+
+來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMitgRBVV95cUxPSmx3bnFyaWIyc3AtUkdMT3YxeWhrbnA0VS15Wng5Uk1fWlRKNkZrUjBsUnMxWkdOaU5wQ3Z6TEVWVGxxUDFBQTNsRlY3VnBvbmlYajlabFZzaERTdFdLNVRRZ19qT2QyY2hhci05ZF9DNXVjRy05VXBZX3VjbWFrWDdhS1N0MXpFd0s4dWhiZkRITF9kQXZNYVhUbUZocHRXci0weHZHdldKNV9yWEZWcHR3bkY3Sk1fRU1CUTA1YWpqdlFsdE5RWDFCNjlCaGtid2N0aHFveVlNaUFycG9iRDJiTjZqYnR3Qkh4VGJ6MDRMSk5KQkp6OHh0a0tvblRXaU9TRlRxc1J0T285RXI2dmpBbi1YaFQ2OVlXazRERnJSSXYxZDZmcW9OaXhwN2ItNUVWaDJwNkxld211OUFTSElsWDRiZjRybmZlZVl5dlR3WXFUWWttLTJaS2ZtVHlfN2JFOUZ4T2hNZlpxbEFxRnVzaVhoRi1qQnFoU2hweThENmVDUy1QaFJaT3dyTnF5Ukoyd1ZteHJQc2ZnOXpZUlVPbHlqbWtlT285Nl9sVjZXSEZuNU9VTWlKdDAxT0ZEWFRuVGdUc0FNRG9HUS1UNXNSV0QyMmUzYndTeDRPakZCUmVXYXRMb2Q0MFh0WVRnTjJhVHNuLUxuaTQyMDBFcmVyYk5jbk5ZQjFPNkZUVDJnY3kxMHJNNGw2UVZNdmJ6eVYwYkJobndyWkFLQzJlcWxLczdnZw?oc=5)
+
+---
 
 ### [不是收縮or舒張壓！「1血壓數字」害心梗、中風：沒三高也中](https://news.google.com/rss/articles/CBMiTEFVX3lxTE04ZGxSRDZqOHhMT2l2bmpnSkxmSWVlRkowaWZMSUhvRm1lT2NKRDlaNEdFamVIU2djQXpBNDY5UFhOR3RyaTJNbXdKNmk?oc=5)
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-30
 2026-12-21
 
 來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOWlY1MGZKNFRjM3R6RUNRdUtjSG1HUTM2cmRETVpnalRLRm9CSHVNSTVKaGxHc2VXVzRMNWJkUmlKNVNZU25OV3Npb0l3M3ZzZGNNOXAtM3BIYUhwS3JuZFJGMjhURi1YRkllUnJqNXZOQVFHdnoyc1ZtcU1IMzJ5WUxjQXIwTldVWVNRX2pHUnVjSTJBdjJ3UDVmV1kwR1NSempKYWNFY1BQU1dwcXhrcmVtNUZQSW42d3pmY0tLaEliR2Jyb2VuU3cwSzVUeHVJc2JpZld4QmlFZUV6MTVDdm53WFNsZnZVRlhMdk9GVmdRSEdwUXZVZm9MeXA2NDlkX29ac3hCTFBqeFZvbTBubE5qUE53dWZHU290aXBZQi12NFlJSllGTVMtdmdPOU5GVFUyaVFBSmItMkxWQjlNM3BDVkh6TDhUR3psQlpsSUswc1Y4U1JJb3ZIQWtiamM?oc=5)
-
----
-
-### [77歲李炳輝二度中風仍惦記晚輩！硬塞香蕉小孩紅包：不收就不理你 | 綜藝 | 娛樂](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xMTFQTnF6MmxMcWJsMF9qZjhLZDBEMXJDVVRwR2M1ZWZnREVZNWw0YzJIcUNxV3FQb0UyT0VzZGd4UEpkQjk0Y0pVQWM?oc=5)
-
-2026-12-21
-
-來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xMTFQTnF6MmxMcWJsMF9qZjhLZDBEMXJDVVRwR2M1ZWZnREVZNWw0YzJIcUNxV3FQb0UyT0VzZGd4UEpkQjk0Y0pVQWM?oc=5)
-
----
-
-### [健康網》喝咖啡防中風有最佳杯數！ 49萬人研究揭關鍵](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rOFkzdmF4LS1uYVB4NFV3eEpGYVFORWZZeXJZUGRPTkl2X2NSd0M0T1NCMUEyZnBTbnRveU12X3FjX25LSXdhaWxnU19sNDQ3X1dkbm84VzNYcXdMZmhHVmhsUkc?oc=5)
-
-2026-12-21
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rOFkzdmF4LS1uYVB4NFV3eEpGYVFORWZZeXJZUGRPTkl2X2NSd0M0T1NCMUEyZnBTbnRveU12X3FjX25LSXdhaWxnU19sNDQ3X1dkbm84VzNYcXdMZmhHVmhsUkc?oc=5)
-
----
-
-### [前一晚聚餐大吃飯麵甜食，隔天竟癱在床上！30多歲男以為中風，急診一查血鉀只剩1.8，醫揭真正病因 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUTYyb0U4dFNJMy1CLW5xazFwekhtMWZBSjcxQjB0bVVQUlF6TW5OSzF5dXpwS0ZVaF80a2t5VmJYQ0dHRzhMelNwWFVYZkh0SngtckJB?oc=5)
-
-2026-12-21
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUTYyb0U4dFNJMy1CLW5xazFwekhtMWZBSjcxQjB0bVVQUlF6TW5OSzF5dXpwS0ZVaF80a2t5VmJYQ0dHRzhMelNwWFVYZkh0SngtckJB?oc=5)
 
 ---
 

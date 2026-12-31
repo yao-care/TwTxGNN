@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Clomipramine 的相關健康新聞報導。原適應症：憂鬱病。預測適應症 8 個。"
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Clomipramine 相關新聞
@@ -49,7 +49,17 @@ last_modified_at: 2026-12-30
 
 <span class="news-basis">對應：「過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
 
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
+
+---
+
+### [討論牆 | MLB／洛磯終結者砸傷「阿土伯」 焦慮症列傷兵名單 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdUg5c19famctYUViRzFBdXFncWQtbkp2UTBOMWkxcnpweW5fTThGRUxxYi1ISjhPQzBWbGZuSEdZeVY0NVQxVmpOdkpzWWNiamJkWDdqOGgzTFcxZVhFUU1rMjY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">焦慮症</span>
+
+<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdUg5c19famctYUViRzFBdXFncWQtbkp2UTBOMWkxcnpweW5fTThGRUxxYi1ISjhPQzBWbGZuSEdZeVY0NVQxVmpOdkpzWWNiamJkWDdqOGgzTFcxZVhFUU1rMjY?oc=5)
 
 ---
 
@@ -60,16 +70,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「注意力不足過動症」→ 預測適應症「注意力不足過動症 (attention deficit-hyperactivity disorder)」（L5）</span>
 
 來源: [Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fNGdqaTRDX0NYemQ1YmpoZWU0NVBQbVF0aTFCRTRLS1hrdEZvS2FpSTdMbG1xLXpwX2I4RTR5Wm5lYTBqYnIwdVJIeUN2emFMeGNYRTRB?oc=5)
-
----
-
-### [《婚姻地獄》Oh Eun-young指妻子疑有分離焦慮症【星星TV】](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
-
-2026-12-28 <span class="news-indication-tag">焦慮症</span>
-
-<span class="news-basis">對應：「焦慮症」→ 預測適應症「焦慮症 (anxiety disorder)」（L1）</span>
-
-來源: [스타뉴스](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Ixdk4yQzRMUE9hZ2xqYlp2U0k0VVFfY0VMXzNUZzNTWGN4WHczaWdFSG4zbEFmS3QtOEdsYnNMQzY1MExESUNSNXd2YkxqQnUzM2R4T3JiWElwM1ZKNk5CVlhuSjRaT1VCMmpkanNHcTdsSDM5RU9XVTcxVFJTcGdOOXpUWmxGYTFv?oc=5)
 
 ---
 

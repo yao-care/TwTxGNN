@@ -3,9 +3,9 @@ layout: default
 title: "第一型糖尿病 (type 1 diabetes mellitus) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。19 則新聞、1 個相關藥物。"
+description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。18 則新聞、1 個相關藥物。"
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # 第一型糖尿病 (type 1 diabetes mellitus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="第一型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
-<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>19 則</strong>相關新聞報導，1 個相關藥物。
+<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>18 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（18 則）
 
 ### [長期抗拒治療第一型糖尿病 英國31歲女子惡化成末期腎衰竭 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxNYkJ5YWVzbUstSm9XaUI1QkZIYTRsVl9nbjV0VUhBUHFnSzNXNFZITG1wM1MtQ3NjNUhVdFF1TFUyQUd2eXBEdnlFV0hvcFFvd1dBczV1TERhRnJnN0JQVlVnN256dGNkQTNGMHhrZ2FqT25iTV9LcWFJSkQ2RHRRMmFMakdBOWtIelJJVXBQa1k0cEtKT1JVYzMxb3FuOFdhRUhzOXlrbnc4T2pab1YyeTVHel95UzZZU0V2OFVLaXhiZ3dVelNTSVVDS0pFR0J1VGJVaTVLYzdhUTFCQ2hPdUlvTU5hSHQ2UFg3ZlJXTXdOODF2RU80MmZKY1l2alBlR0ZLeHJpRVZKVDhFelk4MFdlVEg2Sm1VVnJoMExWRm1GRk1ENEE5c3prZ3BvMmp0UEs3SGtqZlItbE1UMTFOR2VaOTVqMk9Cc3Rxa0h2aVNhNkp0Q1ZINkN2N3ZQYjNOU1gxeGYyTVZiSzhPQTJYb3FZVzdhUmc?oc=5)
 
@@ -173,14 +173,6 @@ last_modified_at: 2026-12-27
 2026-12-01
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNaEIxQU9YUXN3eUtuWnltem9keDJzUnFMYkt5Tzh2NHNPYW9FR05IdFo1M3dHbXJ5Sy1DMzJaR3Y2Wlc1RnZVVlVqWVFldGlkTUd4NHdLbFdneTQ1bkJNNnFIc2cwcmJwWnJoLWktNUdPNk93d1pRUi02VjZiVVpaVUJndVRESFhJOW1nLThXX1JkYjM2WmZTUFZjalo0Rjk2a0hkSEc2UE54dzluZnVCYzNadXdySHM2RzdHQUFqMGJzWElwOUtXLWFZMjJlNjNYeF9yaVdfb2xFUEFuSGo3R1hscVlkRC1iNjVRYnhVU2NmR281YWsxYWd0UjVEMnU4bXNOWW5XRlpadGVObk15OFpLR0dNZ0FRdERyWWs4QjNwYVhpenFzZg?oc=5)
-
----
-
-### [孩子半年暴瘦10公斤！竟確診第1型糖尿病？醫提醒家長留意4大警訊 - Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SLU0zdElDNktNN09PRHU2ZlhSWlJLWXJMemZBUG9UUmZpRGZPSV9aYzEzNTNDS2dNLWRMdE82d29nM3ctd0FWQzVUZFEzVFBFb2FfcGxn?oc=5)
-
-2026-12-01
-
-來源: [Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SLU0zdElDNktNN09PRHU2ZlhSWlJLWXJMemZBUG9UUmZpRGZPSV9aYzEzNTNDS2dNLWRMdE82d29nM3ctd0FWQzVUZFEzVFBFb2FfcGxn?oc=5)
 
 ---
 

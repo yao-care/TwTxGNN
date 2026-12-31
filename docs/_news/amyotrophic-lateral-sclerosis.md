@@ -3,9 +3,9 @@ layout: default
 title: "漸凍症 (amyotrophic lateral sclerosis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。22 則新聞、3 個相關藥物。"
+description: "漸凍症 (amyotrophic lateral sclerosis) 的相關健康新聞報導。23 則新聞、3 個相關藥物。"
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # 漸凍症 (amyotrophic lateral sclerosis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="漸凍症 (amyotrophic lateral sclerosis) 有什麼相關新聞？">
-<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>22 則</strong>相關新聞報導，3 個相關藥物。
+<strong>漸凍症 (amyotrophic lateral sclerosis)</strong> 目前有 <strong>23 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（23 則）
+
+### [AI腦機介面走進日常，漸凍症患者說了18萬句、自己改了2萬多句](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJMnlobUxTMGo3VXVzNkhQV0ZqbTN0OGpTNXhFWHpWR2dKWEpzVU9jcWJtNFo3SldsZlJoVXVVOFVxWEQ2R2NMSVZPWjJ0cTlhMGc?oc=5)
+
+2026-12-30
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJMnlobUxTMGo3VXVzNkhQV0ZqbTN0OGpTNXhFWHpWR2dKWEpzVU9jcWJtNFo3SldsZlJoVXVVOFVxWEQ2R2NMSVZPWjJ0cTlhMGc?oc=5)
+
+---
 
 ### [漸凍症鋼琴家彭怡文老師眼控邀約，病房音樂延續15年 新書明年6月發表](https://news.google.com/rss/articles/CBMiUkFVX3lxTE52MG5qcDdrcVZ4WkVkV3R3a3ZleWFBbTJnMjNTNmNmQzRqU2plUzRzMF91cUVCTC02UXpKazJxTENIR3VldkxOcWw3c3lPa1VEd2c?oc=5)
 

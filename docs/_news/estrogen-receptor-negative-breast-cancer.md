@@ -3,9 +3,9 @@ layout: default
 title: "三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "三陰性乳癌 (estrogen-receptor negative breast cancer) 的相關健康新聞報導。11 則新聞、17 個相關藥物。"
+description: "三陰性乳癌 (estrogen-receptor negative breast cancer) 的相關健康新聞報導。12 則新聞、17 個相關藥物。"
 permalink: /news/estrogen-receptor-negative-breast-cancer/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # 三陰性乳癌 (estrogen-receptor negative breast cancer) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="三陰性乳癌 (estrogen-receptor negative breast cancer) 有什麼相關新聞？">
-<strong>三陰性乳癌 (estrogen-receptor negative breast cancer)</strong> 目前有 <strong>11 則</strong>相關新聞報導，17 個相關藥物。
+<strong>三陰性乳癌 (estrogen-receptor negative breast cancer)</strong> 目前有 <strong>12 則</strong>相關新聞報導，17 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（12 則）
+
+### [豐原醫院癌評取得最長6年效期！癌症新診斷個案年增9％ 三陰性乳癌術後無殘存腫瘤 攝護腺癌海扶刀治療突破50例](https://news.google.com/rss/articles/CBMibkFVX3lxTE5LUXFDUTVJOXp2VFhMUWV2cGtqbGtKLTl6Ymx5M2hOSkNyc3RXM0tyUWZER1RQME51THRBdFRkclZVczN4c0FycU9fUmRxN2djN3c1V1BvcVg4eUxuNHlZd3pmanY4aW5kSkpSTjdR?oc=5)
+
+2026-12-31
+
+來源: [元丰傳媒](https://news.google.com/rss/articles/CBMibkFVX3lxTE5LUXFDUTVJOXp2VFhMUWV2cGtqbGtKLTl6Ymx5M2hOSkNyc3RXM0tyUWZER1RQME51THRBdFRkclZVczN4c0FycU9fUmRxN2djN3c1V1BvcVg4eUxuNHlZd3pmanY4aW5kSkpSTjdR?oc=5)
+
+---
 
 ### [討論牆 | 研究：高強度間歇運動後血清 抑制三陰性乳癌細胞最多29% - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYZFR4MFB2RU5iQTloY2hjZmozU2xxOHlCaDlKbnJtSDQ1ZUFMQVlobVdWVG0zV0JxRk1sWGJIbUJoc1p2TGl5TjJ1c3owd1lXN21CaWdkVlVGT0FEdXhyRXJkRnI?oc=5)
 

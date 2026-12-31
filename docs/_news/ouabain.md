@@ -30,7 +30,7 @@ last_modified_at: 2026-12-31
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
-<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心臟病發</span></li>
+<li class="indication-matched">myocardial infarction<span class="indication-tag">📰 心肌梗塞</span></li>
 <li>thrombotic disease</li>
 <li>hyperthyroidism</li>
 <li>homozygous familial hypercholesterolemia</li>
@@ -44,6 +44,26 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
+
+2026-12-31 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">腦血管疾病</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/391052)
+
+---
+
+### [冷氣團低溫來襲 「暖心3招」備戰跨年元旦](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+2026-12-31 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
 
 ### [70歲婦噁心腹瀉無胸痛 竟是心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcE9sd3BVRFQ2V2w2Q0FIV2U3NTFoc3QySmZrSHVNVXRxTnA5Q3VESUxZZEJpb2Fxd0lMWUdFTVBxUXFEcW1Ba1pOWEpxWjZhdTEwaTVDZ0RienVoVDdzemZn0gFnQVVfeXFMTi1iNzZDdnhXUDFpdUstYm9EY2NpRFA5dHZxOC1PZWJObDdHbm9DYk4xQm9WNkZ2dFZsbWs1amtOVEZ5ajd0YTktdnlUQkNHZWhXOEY4Q2picmh5SmM4ZWZUXzJlX214TQ?oc=5)
 
@@ -522,26 +542,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JRTM0eEIxMUloMEVNektWcS1FODUwNk5ka3RFTVJkU1RTWDAwLVl5U044V0JzdHppZmRYeE9OajJWcHJtQk92bFJUdndSdGpMTFhfb0JR?oc=5)
-
----
-
-### [章家瑄50歲尪猝逝！醫示警心肌梗塞10大警訊 胸悶、冒冷汗別當小事](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LdWJMS0I2eVdmRm5PMUtOb2V1ZllrbUphb2ZKcDczdzkxamtGNzhmb280Q3hUX1JLajZCM0VYbFBPaVN4NVlhMk9KNDNBX0EyWEpYcnFYa0FfZmFwdTZQTU5HQkZUNEF3VTlZXzluUE04VzdxSXJSeEE2eFFxZw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LdWJMS0I2eVdmRm5PMUtOb2V1ZllrbUphb2ZKcDczdzkxamtGNzhmb280Q3hUX1JLajZCM0VYbFBPaVN4NVlhMk9KNDNBX0EyWEpYcnFYa0FfZmFwdTZQTU5HQkZUNEF3VTlZXzluUE04VzdxSXJSeEE2eFFxZw?oc=5)
-
----
-
-### [夠鐘放假︱打工仔長期不放假心臟病發率高8倍專家建議每年請假頻率](https://news.google.com/rss/articles/CBMi0wNBVV95cUxNaGpVamgxeDlFNlJpbl9MTVZNUFhlcUdIcG4tYlZQRWI0eklESlhMX0MyMFp6WHNLZGh4c1UtbFdVYldXTGNfOEwyXzNHNV9xcUJNR19GZF95Y2FXZ05QZll4NWFXM3oyeFdmR1Frdm1zYUhZQVBDcHRjY1M4X1ZEQzQwdk92cWpZSFppRkhkNWZPRjgyN2JpRUpQcW9HMDF2TnlHU2hLZ28ySUFpUFdUU2pvUVNMSGFCcUZGMUxqN3JKMERWMjlxNHc3Q1lCMTl0SnZzZDB5TDloVmk2cTU1WTVsYzJaRHNmQWswNVNuNnpxVjlNbWI2eEg4VUdybXFRNXd5cHlfQ0c3QjNIM1JSZG02YnFoeWV6VDE4QnRhTW53eFp5VHBCX2lYOUVWUm5jZTM2VmVCZ242b3lsUXpsS1ZsZDR1WWQxVVEwd2FuUUxOY3FUUnFYNV9rNDVuSGNDc0hPdjVUNmxBeFRISm9PSWtRN212SGtvNWRLZ0hMX2V1aE54RVBxYndIUHBQaVlXdDduMlhnclRmNFczQTYxT0ltSi1TS200T2FuYm5ReU1hV1ZXbWFYYVdsRXphUkNZRzZaQ0p5NWtlY0s2NlprenVlcw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 預測適應症「myocardial infarction」（L5）</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi0wNBVV95cUxNaGpVamgxeDlFNlJpbl9MTVZNUFhlcUdIcG4tYlZQRWI0eklESlhMX0MyMFp6WHNLZGh4c1UtbFdVYldXTGNfOEwyXzNHNV9xcUJNR19GZF95Y2FXZ05QZll4NWFXM3oyeFdmR1Frdm1zYUhZQVBDcHRjY1M4X1ZEQzQwdk92cWpZSFppRkhkNWZPRjgyN2JpRUpQcW9HMDF2TnlHU2hLZ28ySUFpUFdUU2pvUVNMSGFCcUZGMUxqN3JKMERWMjlxNHc3Q1lCMTl0SnZzZDB5TDloVmk2cTU1WTVsYzJaRHNmQWswNVNuNnpxVjlNbWI2eEg4VUdybXFRNXd5cHlfQ0c3QjNIM1JSZG02YnFoeWV6VDE4QnRhTW53eFp5VHBCX2lYOUVWUm5jZTM2VmVCZ242b3lsUXpsS1ZsZDR1WWQxVVEwd2FuUUxOY3FUUnFYNV9rNDVuSGNDc0hPdjVUNmxBeFRISm9PSWtRN212SGtvNWRLZ0hMX2V1aE54RVBxYndIUHBQaVlXdDduMlhnclRmNFczQTYxT0ltSi1TS200T2FuYm5ReU1hV1ZXbWFYYVdsRXphUkNZRzZaQ0p5NWtlY0s2NlprenVlcw?oc=5)
 
 ---
 

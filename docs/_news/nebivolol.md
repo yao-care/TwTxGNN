@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Nebivolol 的相關健康新聞報導。原適應症：治療原發性高血壓。。預測適應症 4 個。"
 permalink: /news/nebivolol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nebivolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Nebivolol 有什麼相關新聞？">
-<strong>Nebivolol</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Nebivolol</strong> 目前有 <strong>36 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/nebivolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（36 則）
+
+### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
+
+2026-12-31 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">腦血管疾病</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/391052)
+
+---
+
+### [年輕型高血壓 須當心5潛在病因](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
+
+---
+
+### [冷氣團低溫來襲 「暖心3招」備戰跨年元旦](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+2026-12-31 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
 
 ### [高血壓恐害脂肪肝惡化！死亡風險增16倍 醫推5食物降血壓又護肝](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0LWVGc0JxMmV4YnJvUVlHYTdNRXB0a2lCNUQwT240Y2ZwRGsza09JNnprYXBDZnlXVVVWUlFaREhObkJjSmtQY3hvVHI?oc=5)
 
@@ -366,26 +396,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R3RDS0lFQkJXd2hBYUtoYWp4OHA2a2hLdDljTmllc21TUnQ1Sl9vRndNVW1hbnpSMmNrZWpFTGhtUlBsVVRPQUJMT3h3RG04Vll3?oc=5)
-
----
-
-### [中風人數恐在2050年翻倍！1族群風險增 高血壓.肥胖.糖尿病別輕忽](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">腦中風</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YZjRTRVNDWUFGYWNhWUtxOHQ2UjF6Uy1Qcy1RTmpkVng1Zy1ka0FqZ19DcnM0NVFvX2xzbnE2emdNU0lsS3RxQWIxcEZXSXFleGpDVW5SRQ?oc=5)
-
----
-
-### [飲食健康｜6旬男患高血壓腎衰竭 憂大腸癌復發 醫生勸吃兩物 護腎改善蛋白尿穩血壓大腸超「靚仔」 - myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxPNnZ4QUM0azh6TGNNTmxtS25WbVNUQ29qUWVPeVNNUW9pQU1BM2ZfcHZHQldfYlk3NndHOGtyaEtuOHQ0QnpxTlUxREloYV82X1VzamZsVDB3Y1ZJSFBBZndUTDN3elRHZkd5VUtSUnRYZVczZk44MkpvanQtWVpNQUhLRXNELVRLMENnaFVrLXdOZ3VCZm0taWQzcXYxaVY0NTB6QXViemJDZFNNY2Zxcm5rRnRBS0JhS0ZZaDN4UV9zVlhiLVVIeGRLQ29CNl9DNnROdUZkQ1pBdWNGZDl3VHJaS0ZxQ2cwN3kwVGtvdkh1b0t4RDBCa2tnWV9zbXotS1lDQWZLMGFNOG8yYnZ1ZkJhYmktWHBVRG5VaFpiS0JjVFJvVlVDTnkxMk1lOWN4Y09ibVZQYU1hSW5JanRtWW1lQlRDNzViLVNOT3BPUnJodV9yeE8yWWhVYzc2clAxZGk0U1J2dncwcERQVXB6bmcxRHotNEx0Q3FtV3NXLU9iN2Q3a3AwNWZRemN1S2l6WFhmLVNFcW52WkFsNTNGcFFWdlVweXFYQ2xUM1VScTZpdXZsaWNwX2hfdzkzQ1daeHlXWTdXZ2h6WmJpOUNtOFlmLVN3QmVLUDlDMnJNUVh2bXBYRzFzR1hkakJnRV8tZ0E4MmhBNmoxR1NxclNiNVRsQzh1ajZKamVZR2tBb2FYaWdFXzNhTTlERzEyTEVxX0pvRGNmOGZpcmRHMHFPRVNieGk4MFZUc0ZBRWdvdVV2NWtvNkUwOGVTUmNEckdhLXJXT3VOSENmYzVaTGtkZEtDYlp6VEpTd2dBSEtjeGl6VzVUX04tR01GSHFpV1AzVG1iSWwzZmhIRE1jQ2pLREtjVlhLclk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [myTV SUPER](https://news.google.com/rss/articles/CBMilwVBVV95cUxPNnZ4QUM0azh6TGNNTmxtS25WbVNUQ29qUWVPeVNNUW9pQU1BM2ZfcHZHQldfYlk3NndHOGtyaEtuOHQ0QnpxTlUxREloYV82X1VzamZsVDB3Y1ZJSFBBZndUTDN3elRHZkd5VUtSUnRYZVczZk44MkpvanQtWVpNQUhLRXNELVRLMENnaFVrLXdOZ3VCZm0taWQzcXYxaVY0NTB6QXViemJDZFNNY2Zxcm5rRnRBS0JhS0ZZaDN4UV9zVlhiLVVIeGRLQ29CNl9DNnROdUZkQ1pBdWNGZDl3VHJaS0ZxQ2cwN3kwVGtvdkh1b0t4RDBCa2tnWV9zbXotS1lDQWZLMGFNOG8yYnZ1ZkJhYmktWHBVRG5VaFpiS0JjVFJvVlVDTnkxMk1lOWN4Y09ibVZQYU1hSW5JanRtWW1lQlRDNzViLVNOT3BPUnJodV9yeE8yWWhVYzc2clAxZGk0U1J2dncwcERQVXB6bmcxRHotNEx0Q3FtV3NXLU9iN2Q3a3AwNWZRemN1S2l6WFhmLVNFcW52WkFsNTNGcFFWdlVweXFYQ2xUM1VScTZpdXZsaWNwX2hfdzkzQ1daeHlXWTdXZ2h6WmJpOUNtOFlmLVN3QmVLUDlDMnJNUVh2bXBYRzFzR1hkakJnRV8tZ0E4MmhBNmoxR1NxclNiNVRsQzh1ajZKamVZR2tBb2FYaWdFXzNhTTlERzEyTEVxX0pvRGNmOGZpcmRHMHFPRVNieGk4MFZUc0ZBRWdvdVV2NWtvNkUwOGVTUmNEckdhLXJXT3VOSENmYzVaTGtkZEtDYlp6VEpTd2dBSEtjeGl6VzVUX04tR01GSHFpV1AzVG1iSWwzZmhIRE1jQ2pLREtjVlhLclk?oc=5)
 
 ---
 

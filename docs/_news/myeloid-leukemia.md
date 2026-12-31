@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "血癌 (myeloid leukemia) 的相關健康新聞報導。50 則新聞、13 個相關藥物。"
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 血癌 (myeloid leukemia) 相關新聞
@@ -160,6 +160,14 @@ last_modified_at: 2026-12-30
 2026-12-29
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMi5wNBVV95cUxOcWJWaXVGMzNlX0NKWWU4Zjl6NmRrSVpGZ1JJekV3Y0lrWVhZMTVQUGJuOXhNTktONXB0U3NvVUp0TklHLXp0OVpwX1UzcmhVeDJtSXJ2ME1veVlWRGpFcTROeHlVSzd3SENCeXRoN2pyMkJKX3lKOWhYSFBtOW84SnBIdnhWUHFaS0tCa2FtcHUyNjk3NURGNFNQRW5pR1p2LW9mSmlYNkxwdlRXVVVJWnBWR3duRVgxM2VYcGFqVm5wV0JGU1FuTEUwWnQyWnVOaUtMNXBmblVRT3N3UG0zeWVNamZ5T3Z1b0RwdGdMdmJyRVQxNjBjZEFZdnBiczc2aFlpVTlFZkNPYTVXanlJdmtKNHJvOU9zUk96RGVIS0l1RU9mcFZHdEJ6emstMTZYWHM1R24tSkpSSVRnSTZtTlo4V25pYUZWSnp1Z3NHazU0T0VUZkpuWGR0Q0Z4a3pjU1VJTG9qN21IVlBYTklwU3BnNm1sWXRtcFFQVUE0dmZ3V2F1NVp5VnlVdmRHRXRFSk9YckJLOUZDZ0hienRKQVNzXzBfY29LeUNULXNBRlhQSVI2WlQ0MC14OTZkOVJPU0lvMElIX3pQMlRfTTlSTWthME5GMTNVRUFjVXRwSTBSaW5YaXB3?oc=5)
+
+---
+
+### [血癌用藥、瘦瘦針 健保放寬給付 - 中國時報](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVN2OG4tejUxSUtTNXBsZXNlbkI4eVc4aDJPNHJHSVBSQ1dVTzI4a2VET0xtbFRZcWFoUWJ1TkdKb2lDNXRMRC1IVkx4QXRLQ0FLN3J5RGFjdTgzbW9iZUdrQnhoTE01T0tTVTZRdFhjeU1lV1VHOXZwbzR4Nmk5LXNiRUZRZw?oc=5)
+
+2026-12-29
+
+來源: [中國時報- 翻爆](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVN2OG4tejUxSUtTNXBsZXNlbkI4eVc4aDJPNHJHSVBSQ1dVTzI4a2VET0xtbFRZcWFoUWJ1TkdKb2lDNXRMRC1IVkx4QXRLQ0FLN3J5RGFjdTgzbW9iZUdrQnhoTE01T0tTVTZRdFhjeU1lV1VHOXZwbzR4Nmk5LXNiRUZRZw?oc=5)
 
 ---
 
@@ -440,14 +448,6 @@ last_modified_at: 2026-12-30
 2026-12-22
 
 來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVFFEdnF4VmJwRFVKdkg0Yld5WHJLT2VCeVpMZkJaclY0cXFpbTV5d2Y4bzVodkNNTGUxZmJLOHBXY0xxem0wb3BaX01XcUI0aUd4V3ZNa21ON05NcVFWT0FOZWp2X2lYMjBfSm1aaGF2YjE0cllr?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE85SHN2MXBHa0FFLVVjemtTOHE5UXRONmFERjlNeU9KSnUzVUV6WkhvenNwaThZNl8ySjdTbDRSZzZMWDlkZmVteHo5d0lMOHNCdVk1eERLS2dxcU1UcmxXaWMySnRPM2tPbE9KVm0xRlFvYXFqLXRheg?oc=5)
-
----
-
-### [吉利德獲美批新血癌療法後上漲](https://news.google.com/rss/articles/CBMid0FVX3lxTFBaREktNkZiTVFpYUZMZWRkOUJtZThMa25ZYWRmdm5QRVZuMEdnNW53bDRadlRkR1dvQnlFZGEyT3ZYT0hEX1owM3J1ZFNvNWo3ZmJ3Y0E2bjl5c1RNZzlaaDhuazZaZmY1aXc5VDZDbFdkTXRwdXNJ?oc=5)
-
-2026-12-22
-
-來源: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFBaREktNkZiTVFpYUZMZWRkOUJtZThMa25ZYWRmdm5QRVZuMEdnNW53bDRadlRkR1dvQnlFZGEyT3ZYT0hEX1owM3J1ZFNvNWo3ZmJ3Y0E2bjl5c1RNZzlaaDhuazZaZmY1aXc5VDZDbFdkTXRwdXNJ?oc=5)
 
 ---
 

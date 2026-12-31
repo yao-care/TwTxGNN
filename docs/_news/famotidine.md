@@ -39,6 +39,16 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（12 則）
 
+### [美國DailyMed更新Sunday Riley痤瘡治療精華液產品資訊與使用規範](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOaHF1bjRXSU5KTkxaQWtMT3pIMF95YTNaSzBOUFZtMk1WcF8ya1FDVjJMR1pJY2NFVTRHeXJDa2V3M1I5bFc0dnp5Mld4ZWUteXVTa2pSblZyLXhmc28yY2FxVWlad09wc0ZxSXU1UVZaV292Zks3YUdPRlZrSWNKZERlcWJsVzJQNFJDWVkyUDlCcnRmQzV3XzZYTXEydU9RTGN4c2ZkR1dGdVB6bXhYUWdXVjZMQklDV3ExS0kwVnAyNTI1Y1RGbUJEMGY4TGF4WjRaazlnTzNOdDFBODJjVklRYVd0X0JSWVNiTXp6Z0pUdWI2d1Q5dzhPWXk2cEZJU2Z5VlJNbngyUUpEa19wOFRWR2NZRXFXdGhQZkF2UThSNjMxWE9SV3NvMm5YQlREeEwwNUwxbVFKY3NLdWJXOHBxa0JQZkRi?oc=5)
+
+2026-12-31 <span class="news-indication-tag">痤瘡</span>
+
+<span class="news-basis">對應：「痤瘡」→ 預測適應症「痤瘡 (Acne) (acne (disease))」（L5）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOaHF1bjRXSU5KTkxaQWtMT3pIMF95YTNaSzBOUFZtMk1WcF8ya1FDVjJMR1pJY2NFVTRHeXJDa2V3M1I5bFc0dnp5Mld4ZWUteXVTa2pSblZyLXhmc28yY2FxVWlad09wc0ZxSXU1UVZaV292Zks3YUdPRlZrSWNKZERlcWJsVzJQNFJDWVkyUDlCcnRmQzV3XzZYTXEydU9RTGN4c2ZkR1dGdVB6bXhYUWdXVjZMQklDV3ExS0kwVnAyNTI1Y1RGbUJEMGY4TGF4WjRaazlnTzNOdDFBODJjVklRYVd0X0JSWVNiTXp6Z0pUdWI2d1Q5dzhPWXk2cEZJU2Z5VlJNbngyUUpEa19wOFRWR2NZRXFXdGhQZkF2UThSNjMxWE9SV3NvMm5YQlREeEwwNUwxbVFKY3NLdWJXOHBxa0JQZkRi?oc=5)
+
+---
+
 ### [【即時新聞】Cipher製藥(CPH:CA)斥資3000萬美元收購Azelex美國權益，強化發炎性痤瘡市場佈局-川爺講美股](https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2g3TmZKVTZQQkNEU2o4M3J1MG8xN2pwZGYxTFVQMGZDajYyTURfa2Z0cDJ4QS1zOEd1dk1WaDUxdVdiamxkQjNreGNpSWRKZ3F1NlI1cFl5a05VUGZ0NFpkeHQ0ZTJxd2dxUkhTT2l0QUhIbHpzeW12QW5XWmNEbGpUVQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">痤瘡</span>
@@ -146,16 +156,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「胃炎」→ 原適應症</span>
 
 來源: [https://www.atanews.net/](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yck80UFNzNnJJa0JaWUhONXROSUNzU25GUnd0ZzFNUy0wODdvRjEwVzRXQnJ3eHFlanFyNmJJeUFJWnlEY2VZRWM1Z28?oc=5)
-
----
-
-### [國內新增1例腸病毒感染併發重症病例 籲請民眾落實腸病毒防治措施 並注意嬰幼童重症前兆病徵](https://www.mohw.gov.tw/cp-16-88657-1.html)
-
-2026-12-01 <span class="news-indication-tag">胃炎</span> <span class="news-indication-tag">腹瀉</span>
-
-<span class="news-basis">對應：「胃炎」→ 原適應症</span>
-
-來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88657-1.html)
 
 ---
 

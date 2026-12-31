@@ -3,9 +3,9 @@ layout: default
 title: "消化不良 (dyspepsia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "消化不良 (dyspepsia) 的相關健康新聞報導。10 則新聞、2 個相關藥物。"
+description: "消化不良 (dyspepsia) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # 消化不良 (dyspepsia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="消化不良 (dyspepsia) 有什麼相關新聞？">
-<strong>消化不良 (dyspepsia)</strong> 目前有 <strong>10 則</strong>相關新聞報導，2 個相關藥物。
+<strong>消化不良 (dyspepsia)</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（10 則）
+## 相關新聞（11 則）
+
+### [過節食滯｜聖誕節大魚大肉食滯咗？肚脹脹消化不良10款消滯茶湯去油解膩按摩2個穴位促排便消水腫- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMiowVBVV95cUxQRk1uNmNKX3hFOUpCdFRNQkNKZUxrbXhVcjFmcXJSY1RkM1lCLWY0VDdHREMzU1hZY3oxSTRjQmpkdVRCQm9CWngteWR0TU5IV3o2SFRtNUtMUngxRm1XOGlpZU13QUIyVEdSQkJHQnBjeW52aktQRnEzb05GbWMtSEtDbjZ2TV9Lb01PUnl5Z1JXN0cwTEplRDJJbHRfUHJXdDVvYVpzcWRxbXI4REczNFN2X0hoNHl3ZkQxQkxqS3hLZVloUkFhZUFzX3E4UllabjVEY1dmSTZ0LWZCNlBDNXg2NmxWdlJxNFlBN2VWNjBSZHNVeDdBUV9OY2lLdHpWbzZSZkV3SERSdHBPQzAyQk9rcUdUdEFNd3JJTFhvVXVvX01CeTdjd05iMnhWNFgxMk83TGZFTmpQblZqNzc0WnNpNlpSYnlvQWYzM0hMdWtsVHlfSkZleTlVQWIyamNjUjR0LTFyczdfNHRieklCSnJTQy0xbmh4TF9UOV9CSTViQmduWDE1bGFPU0pBWm9HcG5QTnh4LWdkWUp4YnlwTnFGc182RE4yTTBSUDJVNF9heDhrbDRiZk9EeXpQRlhPYlcxRElLVWh1cDJtLVpPNWFxY2RXS29yNlhuUmdjbmJNYW85NjhEUWZBenpjN01UczFKb1lQQXhFcy1NcTZ5X211dEkzLURPLThhOGtScERBSGhwVWc2VVp1SVdaUHNLUm1zLVlxeWhyNC01TFdXTWlBck96cWtxVm1hejVzTU5tb0Jzcm1qdExleGlZMnFqNFp0b01HcDNhMm9ZUWEwZGp2dGZYUkRCaUlqcWszLVNkS2Z5VFRsWlM4UUdsSERKN1QzamN0SFVkU01ZY2dRUGZ6RHUwZHNqbXlUOTFaQ2pSUnM?oc=5)
+
+2026-12-28
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMiowVBVV95cUxQRk1uNmNKX3hFOUpCdFRNQkNKZUxrbXhVcjFmcXJSY1RkM1lCLWY0VDdHREMzU1hZY3oxSTRjQmpkdVRCQm9CWngteWR0TU5IV3o2SFRtNUtMUngxRm1XOGlpZU13QUIyVEdSQkJHQnBjeW52aktQRnEzb05GbWMtSEtDbjZ2TV9Lb01PUnl5Z1JXN0cwTEplRDJJbHRfUHJXdDVvYVpzcWRxbXI4REczNFN2X0hoNHl3ZkQxQkxqS3hLZVloUkFhZUFzX3E4UllabjVEY1dmSTZ0LWZCNlBDNXg2NmxWdlJxNFlBN2VWNjBSZHNVeDdBUV9OY2lLdHpWbzZSZkV3SERSdHBPQzAyQk9rcUdUdEFNd3JJTFhvVXVvX01CeTdjd05iMnhWNFgxMk83TGZFTmpQblZqNzc0WnNpNlpSYnlvQWYzM0hMdWtsVHlfSkZleTlVQWIyamNjUjR0LTFyczdfNHRieklCSnJTQy0xbmh4TF9UOV9CSTViQmduWDE1bGFPU0pBWm9HcG5QTnh4LWdkWUp4YnlwTnFGc182RE4yTTBSUDJVNF9heDhrbDRiZk9EeXpQRlhPYlcxRElLVWh1cDJtLVpPNWFxY2RXS29yNlhuUmdjbmJNYW85NjhEUWZBenpjN01UczFKb1lQQXhFcy1NcTZ5X211dEkzLURPLThhOGtScERBSGhwVWc2VVp1SVdaUHNLUm1zLVlxeWhyNC01TFdXTWlBck96cWtxVm1hejVzTU5tb0Jzcm1qdExleGlZMnFqNFp0b01HcDNhMm9ZUWEwZGp2dGZYUkRCaUlqcWszLVNkS2Z5VFRsWlM4UUdsSERKN1QzamN0SFVkU01ZY2dRUGZ6RHUwZHNqbXlUOTFaQ2pSUnM?oc=5)
+
+---
 
 ### [大谷翔平稱2026是「消化不良的一年」 7月3日後未再登板 2027年續拚二刀流 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeFotaDc1RlhkaXdEVXk1QWNlZUxVZS05Vk1EZEZoeVZSZzE1UjFGRzU0T1VOUkNyMFlveUhva1ZrUVNyVzlwTHVxR0lVa0lKekFZUEt3TTZfZUtJYXBRcXNZMHQyOEJKcUxkZ1dqZ0lXLVpLVy11cUtVVEMyNE9tYWQ5Z2p2em95Ylk4OW5EVGlHTWQ3cXVhZmc4SnJSYlRCN0hHWU5mUWJMQ3NzQWc?oc=5)
 

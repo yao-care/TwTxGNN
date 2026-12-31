@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心臟病 相關新聞"
+title: "心臟疾病 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心臟病 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "心臟疾病 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
-# 心臟病 相關新聞
+# 心臟疾病 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心臟病 有什麼相關新聞？">
-<strong>心臟病</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="心臟疾病 有什麼相關新聞？">
+<strong>心臟疾病</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心臟病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心臟疾病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,30 @@ last_modified_at: 2026-12-28
 </div>
 
 ## 相關新聞（50 則）
+
+### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
+
+2026-12-31
+
+來源: [Heho健康](https://heho.com.tw/archives/391052)
+
+---
+
+### [冷氣團低溫來襲 「暖心3招」備戰跨年元旦](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+2026-12-31
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
+
+### [聲波震碎動脈鈣化 美臨床試驗助女性心臟病支架成功率達98% - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOaHVsdFZsNGxZeURQYmU0bmJ2aUxOLXZzMTRCbjlhcWw5WmJiWFVVNXFMMmZaaUlJVUZhREt6MWJZQXoxaWI5RWg1Nkp3U0pNV2prTUl4dTRkVVl4cGNKT3o5ZDAtZG9Ea0lPZnVMejVzT2ZyVFF2TGJ0MW9OSjdZcnRzVU5BSGVsWFEwM1hUd3lEbzhDWkJYbzI4WTRSNXQ5bmxONlpvZXhsYVZ4UmFvelFpQUFmYVhadzRJUUl4QVZfdGhvcW5ueWZDSjJ2N3Jhck9oOS1yTllRb2E3M2lDeHYtN19sWmdaNTZmMm1PbkdNNVl3Y2ZkOUFEU09RWHhsX1JzRU9xN011V2dqTWlMSXNMeURwRzNVSGg2cHJBSHl2eTVVWG9lQkg5THB4bXV3akRtQ0VMMEQtU2s?oc=5)
+
+2026-12-31
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOaHVsdFZsNGxZeURQYmU0bmJ2aUxOLXZzMTRCbjlhcWw5WmJiWFVVNXFMMmZaaUlJVUZhREt6MWJZQXoxaWI5RWg1Nkp3U0pNV2prTUl4dTRkVVl4cGNKT3o5ZDAtZG9Ea0lPZnVMejVzT2ZyVFF2TGJ0MW9OSjdZcnRzVU5BSGVsWFEwM1hUd3lEbzhDWkJYbzI4WTRSNXQ5bmxONlpvZXhsYVZ4UmFvelFpQUFmYVhadzRJUUl4QVZfdGhvcW5ueWZDSjJ2N3Jhck9oOS1yTllRb2E3M2lDeHYtN19sWmdaNTZmMm1PbkdNNVl3Y2ZkOUFEU09RWHhsX1JzRU9xN011V2dqTWlMSXNMeURwRzNVSGg2cHJBSHl2eTVVWG9lQkg5THB4bXV3akRtQ0VMMEQtU2s?oc=5)
+
+---
 
 ### [怕吵到鄰居「心臟病」改用群組打字叫牌！網笑：根本邪教考驗手速](https://news.google.com/rss/articles/CBMifkFVX3lxTE5Ea1BFUUdnclh4Wkh3bGVhRGtIeDZyTllYdUloNlR1a0hHc3JjR1BVeGdURUNfOVQxR19VUERDUjdwN3F2TElGYUtpbWtCdWJTRzl1UnJJSFg1aGxydnlqSWQ3anRlTHprRnBydmxBM3dpT21obnF1bmxyZUVGdw?oc=5)
 
@@ -405,30 +429,6 @@ last_modified_at: 2026-12-28
 2026-12-10
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQQ1E2cWtVb3B3MUZ4RFdRSU9CcGQ2Y3pNRTFTUjI5QVpBOWVYQnRLUGtJLUhZVkRFOUw0NkVpUFNiNDJoRHBsc1BNV0xWcFBRbGVMcjFScU50Q05lLVVSZUVrUzNnX3preV8yVGdib2ctblNGSHdnOHVpeW1ZeDR3aUZkN2t6VTZJc2NkNFZOcnZUdHZjNndXVDllMWxlUEgzT1BpRkw2UzBDQVc3ZHoyaHM2dVhhSjBrLW1qT2ZPSFFKcFd3MUtCRDhha3UxNTN3X0pzYngxS3RHbXE3OGVDTDNqSE1qZmZadjJfSlZhS1NsQ1QyVWV6X0NJNGxkTDFwZzhWNHNvTmJiMkdQcVpFcFVoYmZVM0tFWFBwU1ozeWtGU3NSLVp0N1ZyWGNpVU83NmxXRW95YUhTYUZyLWdmQ3dyZw?oc=5)
-
----
-
-### [孩子突然喊胸口痛 不一定是心臟病 醫揭常見原因出現「這情況」別輕忽](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WdkxVdk44VGxCb0NrZEZJaFJsZFdMRU5PU2pmbDIyMXZWUXhCR2w0TG9ycWpwU0tYOWpVZUtLSVhQRE4xOWFoMUJxMVhrOXQwU2xOVVc2ZzQ4YjNqYl9tMC1mMnJHS2_SAWdBVV95cUxOVnZMVXZOOFRsQm9Da2RGSWhSbGRXTEVOT1NqZmwyMjF2VlF4QkdsNExvcnFqcFNLWDlqVWVLS0lYUEROMTlhaDFCcTFYazl0MFNsTlVXNmc0OGIzamJfbTAtZjJyR0tv?oc=5)
-
-2026-12-09
-
-來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WdkxVdk44VGxCb0NrZEZJaFJsZFdMRU5PU2pmbDIyMXZWUXhCR2w0TG9ycWpwU0tYOWpVZUtLSVhQRE4xOWFoMUJxMVhrOXQwU2xOVVc2ZzQ4YjNqYl9tMC1mMnJHS2_SAWdBVV95cUxOVnZMVXZOOFRsQm9Da2RGSWhSbGRXTEVOT1NqZmwyMjF2VlF4QkdsNExvcnFqcFNLWDlqVWVLS0lYUEROMTlhaDFCcTFYazl0MFNsTlVXNmc0OGIzamJfbTAtZjJyR0tv?oc=5)
-
----
-
-### [孩子胸口痛是心臟病嗎？兒科醫來解答！出現 1 狀況快就醫](https://heho.com.tw/archives/390335)
-
-2026-12-09
-
-來源: [Heho健康](https://heho.com.tw/archives/390335)
-
----
-
-### [抗藥性與年輕心臟病夾擊 印度盤點年度十大公衛威脅](https://news.google.com/rss/articles/CBMirgJBVV95cUxNOF9Hc3FSSWxwa1VWV1Y3Mk1PMFVJZU1FYlRZRmg0UFJGS2RJTU1XOUhxcWg0TGItWlI0YlhBbmhqN29NX0VrMG5ybTNHWlFHeE1kcGJlSjlwRUxzZThJMjFiY2VxSG5vUTN5WTdKQWpMRVBuaF9KSTFLei1xVkxPMHNscDRpdE9aWkNqVW5ic0F4YTM1LTBKZ0p3VS16NFVHS3NuaUoxWlcxbktIeUxqWGdYTUhfTjRSM3ZqODFyTFhtbDNBYnpjdUhCdkdRZ1J6WGdsWDF3eWNzMUZyLURCdktEZlRtNHJKWkdJWXQ2WTRtd3hHZEpEWk95NFNzMTN1MUwySjVwZ3RvTFpqdkhyVkxISER6V1ZYTmlnMWlaTm12YXFBSnh5dFNzejB5dw?oc=5)
-
-2026-12-08
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMirgJBVV95cUxNOF9Hc3FSSWxwa1VWV1Y3Mk1PMFVJZU1FYlRZRmg0UFJGS2RJTU1XOUhxcWg0TGItWlI0YlhBbmhqN29NX0VrMG5ybTNHWlFHeE1kcGJlSjlwRUxzZThJMjFiY2VxSG5vUTN5WTdKQWpMRVBuaF9KSTFLei1xVkxPMHNscDRpdE9aWkNqVW5ic0F4YTM1LTBKZ0p3VS16NFVHS3NuaUoxWlcxbktIeUxqWGdYTUhfTjRSM3ZqODFyTFhtbDNBYnpjdUhCdkdRZ1J6WGdsWDF3eWNzMUZyLURCdktEZlRtNHJKWkdJWXQ2WTRtd3hHZEpEWk95NFNzMTN1MUwySjVwZ3RvTFpqdkhyVkxISER6V1ZYTmlnMWlaTm12YXFBSnh5dFNzejB5dw?oc=5)
 
 ---
 

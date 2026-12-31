@@ -41,6 +41,36 @@ last_modified_at: 2026-12-31
 
 ## 相關新聞（50 則）
 
+### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
+
+2026-12-31 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">腦血管疾病</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症；「心肌梗塞」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/391052)
+
+---
+
+### [年輕型高血壓 須當心5潛在病因](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbV84U1ZyUnAxVmp5RXlueHViekFzZzBjQ0lrUHBOdTNNWndMU2ZRbGxfYlZBY0k1d2hDLXlxRU9iUHhYNEVKeG1kV3NHdkFNOEtFQ2lfUTdIZllqMDk5bnVB0gFnQVVfeXFMTk90dWtfTzlrbC12Wlo3WGllYjJyUVZoTm5ZVmEtTk5SbkliN3o5QWVpZ2hvRFpaRkhJSnoydGU2MUZIMlhxQ2x6bWhpa0NqMk42RXRzeWE5OVZyYWRiUmkwbGhxRVFIZw?oc=5)
+
+---
+
+### [冷氣團低溫來襲 「暖心3招」備戰跨年元旦](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+2026-12-31 <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症；「心肌梗塞」→ 原適應症</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
+
 ### [70歲婦噁心腹瀉無胸痛 竟是心肌梗塞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcE9sd3BVRFQ2V2w2Q0FIV2U3NTFoc3QySmZrSHVNVXRxTnA5Q3VESUxZZEJpb2Fxd0lMWUdFTVBxUXFEcW1Ba1pOWEpxWjZhdTEwaTVDZ0RienVoVDdzemZn0gFnQVVfeXFMTi1iNzZDdnhXUDFpdUstYm9EY2NpRFA5dHZxOC1PZWJObDdHbm9DYk4xQm9WNkZ2dFZsbWs1amtOVEZ5ajd0YTktdnlUQkNHZWhXOEY4Q2picmh5SmM4ZWZUXzJlX214TQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腹瀉</span>
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [美洲台灣日報](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kUEwwcEFZQTkzZkVkVEhER3VkZHc2VHctOW1lQjhaMFVwZTI4V09VUE1pWDVBSXlrUjJ0MlNYeTItVGtscmtobF9USVRnNHNlYXhiaWNwV2ttZTZKWnB2OHZhY25qNERvNEg3clVwRFc0b1ZMZzRz?oc=5)
-
----
-
-### [章家瑄50歲尪睡夢中猝逝！生前無慢性病 醫揭心肌梗塞10大警訊 | CTWANT - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JRTM0eEIxMUloMEVNektWcS1FODUwNk5ka3RFTVJkU1RTWDAwLVl5U044V0JzdHppZmRYeE9OajJWcHJtQk92bFJUdndSdGpMTFhfb0JR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JRTM0eEIxMUloMEVNektWcS1FODUwNk5ka3RFTVJkU1RTWDAwLVl5U044V0JzdHppZmRYeE9OajJWcHJtQk92bFJUdndSdGpMTFhfb0JR?oc=5)
-
----
-
-### [章家瑄50歲尪猝逝！醫示警心肌梗塞10大警訊 胸悶、冒冷汗別當小事](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LdWJMS0I2eVdmRm5PMUtOb2V1ZllrbUphb2ZKcDczdzkxamtGNzhmb280Q3hUX1JLajZCM0VYbFBPaVN4NVlhMk9KNDNBX0EyWEpYcnFYa0FfZmFwdTZQTU5HQkZUNEF3VTlZXzluUE04VzdxSXJSeEE2eFFxZw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LdWJMS0I2eVdmRm5PMUtOb2V1ZllrbUphb2ZKcDczdzkxamtGNzhmb280Q3hUX1JLajZCM0VYbFBPaVN4NVlhMk9KNDNBX0EyWEpYcnFYa0FfZmFwdTZQTU5HQkZUNEF3VTlZXzluUE04VzdxSXJSeEE2eFFxZw?oc=5)
-
----
-
-### [突發四肢無力不一定是中風！醫揭甲狀腺毒性週期性麻痺警訊，嚴重恐引發致命心律不整](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心律不整</span> <span class="news-indication-tag">中風</span>
-
-<span class="news-basis">對應：「心律不整」→ 原適應症</span>
-
-來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE81b2VWVFZ1RE14RHFkY19WVDdRdFhDa184cmdhOHVxZGl4NHpMQnhYQk40RTZRWkRfNUY5d3R5M1hOSTZGeTFoYmZnNnI1eEw2Vk5HSjBKWjFMUnNLSlZZcUZBUXFTUlQ5MkE?oc=5)
 
 ---
 

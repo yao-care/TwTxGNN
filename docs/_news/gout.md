@@ -3,9 +3,9 @@ layout: default
 title: "痛風 (gout) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "痛風 (gout) 的相關健康新聞報導。24 則新聞、13 個相關藥物。"
+description: "痛風 (gout) 的相關健康新聞報導。27 則新聞、13 個相關藥物。"
 permalink: /news/gout/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 痛風 (gout) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="痛風 (gout) 有什麼相關新聞？">
-<strong>痛風 (gout)</strong> 目前有 <strong>24 則</strong>相關新聞報導，13 個相關藥物。
+<strong>痛風 (gout)</strong> 目前有 <strong>27 則</strong>相關新聞報導，13 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,31 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（24 則）
+## 相關新聞（27 則）
+
+### [花生吃太多害痛風台大名醫「踩煞車有困難」 秋水仙素可預防- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kZkQtLW5BaHVpYzdRWTZnSGNYVEFzc3I0ZEtlek9jSWdfeXdUVlp5dnU5TUMxUWZpdEFYZWl5Z0tEWHFCZVdGYTJ2NEprQzR3dFFGc3pTSUp4Rk9ob3VmYWJjelEycEdCTENpdkZn?oc=5)
+
+2026-12-31
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5kZkQtLW5BaHVpYzdRWTZnSGNYVEFzc3I0ZEtlek9jSWdfeXdUVlp5dnU5TUMxUWZpdEFYZWl5Z0tEWHFCZVdGYTJ2NEprQzR3dFFGc3pTSUp4Rk9ob3VmYWJjelEycEdCTENpdkZn?oc=5)
+
+---
+
+### [果糖比海鮮還危險！5大痛風地雷食物曝- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSEkyY1Z2b19zZE1GZU1DSHBOT3A0RjlyZnF4Y0xfdEstdzU2XzBWY3NieFBiV1otS0VCX1lFMlhLSENFSTQyNmlLbkdzamdxNGFIR0JrNTZ5UzJwbnBFWUlaZWo2VGo3YkR1ci1B?oc=5)
+
+2026-12-30
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSEkyY1Z2b19zZE1GZU1DSHBOT3A0RjlyZnF4Y0xfdEstdzU2XzBWY3NieFBiV1otS0VCX1lFMlhLSENFSTQyNmlLbkdzamdxNGFIR0JrNTZ5UzJwbnBFWUlaZWo2VGo3YkR1ci1B?oc=5)
+
+---
+
+### [痛風元兇不只海鮮啤酒！1類飲品日飲2份風險高85%／食肉都高逾4成 - U Food](https://news.google.com/rss/articles/CBMilANBVV95cUxNeDhPS09laFZqZ1dfdEotVHRSZHhCQzE3TDh3TTRfNVZpMVpuUXBka01lTUU4cmNERmx4QkF5TUxiUFlLUGVNZnFqc2V5RjBtWjI0UnZOZk5sbjE4OWpnTm1URHRHX0hzTl9GWmdKcXgwV012Z3VhUHExSVJocjdFLWxTT0R5QlBwc2QtMmIzQVVHalNDdkthMktBLW1GUGdmNVZ0RGFENm5uVFpjbTRwWW5JSGdNWnFOQ3VsQ0tic2duZzdzLXplTk5MVXE1X3ZUaTlBVG0zSXNqWTZJYVFMN0Naa3JoaE1nYTJXdm5fMVdOdkpweWNsTm81a2k5MVV5dXZneG5ldkFLOXNjRkI2aHVOVDhCZk04TXlWdjgtV3Z4QV8tQm5VN1hUUnBHd210SVNvcjRwWkI1bklhQzJJM2pZQ1Jsb3BiTW1XdnBzRTdBNHBub0tjZEwzbWljZDAwYkZ2VTVXb25WZHd2MlU1d2xsSEhCRHpFZzFvelNzVDdfMzFkWnhOZEJGLVhOUmxZblF2cg?oc=5)
+
+2026-12-29
+
+來源: [U Food](https://news.google.com/rss/articles/CBMilANBVV95cUxNeDhPS09laFZqZ1dfdEotVHRSZHhCQzE3TDh3TTRfNVZpMVpuUXBka01lTUU4cmNERmx4QkF5TUxiUFlLUGVNZnFqc2V5RjBtWjI0UnZOZk5sbjE4OWpnTm1URHRHX0hzTl9GWmdKcXgwV012Z3VhUHExSVJocjdFLWxTT0R5QlBwc2QtMmIzQVVHalNDdkthMktBLW1GUGdmNVZ0RGFENm5uVFpjbTRwWW5JSGdNWnFOQ3VsQ0tic2duZzdzLXplTk5MVXE1X3ZUaTlBVG0zSXNqWTZJYVFMN0Naa3JoaE1nYTJXdm5fMVdOdkpweWNsTm81a2k5MVV5dXZneG5ldkFLOXNjRkI2aHVOVDhCZk04TXlWdjgtV3Z4QV8tQm5VN1hUUnBHd210SVNvcjRwWkI1bklhQzJJM2pZQ1Jsb3BiTW1XdnBzRTdBNHBub0tjZEwzbWljZDAwYkZ2VTVXb25WZHd2MlU1d2xsSEhCRHpFZzFvelNzVDdfMzFkWnhOZEJGLVhOUmxZblF2cg?oc=5)
+
+---
 
 ### [歲末聚餐後大腳趾突然紅腫劇痛！痛風發作別輕忽飲酒、濃肉湯恐增加風險- 生活新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHdVRnRyTXRhdFFUWFN2UlVtNkxGaHV3eElYUHlLN2FxLXFQc2pFakhla0ZKNlhXMTNXeVowY0FCZ3FydktkU1ZVS3AtRV9OZ3dHQzNNTXpQVmJETE9TV1RzbFc2c2MyeDNIX2hjVExyOWhyNGg2VnR1NXNWTTc0UEswVU5aZm4y?oc=5)
 

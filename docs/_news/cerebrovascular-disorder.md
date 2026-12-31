@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "腦血管疾病 (cerebrovascular disorder) 的相關健康新聞報導。4 則新聞、2 個相關藥物。"
 permalink: /news/cerebrovascular-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 腦血管疾病 (cerebrovascular disorder) 相關新聞
@@ -33,6 +33,14 @@ last_modified_at: 2026-12-30
 
 ## 相關新聞（4 則）
 
+### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
+
+2026-12-31
+
+來源: [Heho健康](https://heho.com.tw/archives/391052)
+
+---
+
 ### [低溫慎防心血管疾病 謹記「護心4招」抗寒保健康](https://www.mohw.gov.tw/cp-16-88895-1.html)
 
 2026-12-25
@@ -54,14 +62,6 @@ last_modified_at: 2026-12-30
 2026-12-01
 
 來源: [TVB](https://news.google.com/rss/articles/CBMiiwNBVV95cUxQVy1IUGZXRF9EYW1oazlCaEFTb1l2dWpUMUlrZEtZbU1uMkF4a2x0R3Rha0tueVh5QVNLeWVaUE5ROWkzUDY4VHRINVRPRXJwNDBEWk1GaHJVT05YMTl4bGdraFQ0c25yOWEyY2xJNU5jU1hPLUs2UEIybk40NHQzdFBmb1NNUXBzTldQQ2tKaTY4MGJrd29IVEsyaV9zNUJsWnZzYVhRZFBXUi1HNFA0OHhzQ0tGRzZqWkdRVEZYQ1BWNmdtT1FjM3hwV2xBRXcyTE80Sk5Bc2dRZ1M2eGloeGplWDV3TVpoV3E4dmoydF9Pa2NLMDFzeUw5N3F2ZjJxNTJBNnVNc1pkQWdIazhtNkQta1NWUUZnSlhQR2NCM3NyZWhzb3hRS3AzdFFqUVg3MzJIVUpxZU9yS1lhY2x6MXJwb2k5aHcxYnp3d0JfYzRCQkdGa1ZIaWxjaEpWWklDQXhJVkoyWUt2dWp3NkVhQnYxamhUNDdZUzdUUG9HT3hMRExkMl9LRUk0UQ?oc=5)
-
----
-
-### [天氣變化極端好發腦血管疾病 凌天航空單日後送2重症患者](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhOW1YM2V2Y1BRZVZsNzFEV1hkM3hTMXN2bDVna0l4Nlljc08tWGd0cFJKMDhhZ28xZHhjbDJnTWVITzRPNHM3ZkZKR182akwtT3l5THNPeUJDNXZlQW81aU9sVzk?oc=5)
-
-2026-12-01
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhOW1YM2V2Y1BRZVZsNzFEV1hkM3hTMXN2bDVna0l4Nlljc08tWGd0cFJKMDhhZ28xZHhjbDJnTWVITzRPNHM3ZkZKR182akwtT3l5THNPeUJDNXZlQW81aU9sVzk?oc=5)
 
 ---
 

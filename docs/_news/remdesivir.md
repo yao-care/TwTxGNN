@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Remdesivir 的相關健康新聞報導。原適應症：適用於治療新型冠狀病毒疾病 (COVID-19)：發生肺炎並須給予氧氣治療的成人與 28 天大以上且...。預測適應症 6 個。"
 permalink: /news/remdesivir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-31
 ---
 
 # Remdesivir 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Remdesivir 有什麼相關新聞？">
-<strong>Remdesivir</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 6 個。
+<strong>Remdesivir</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 6 個。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/remdesivir/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（9 則）
 
 ### [討論牆 | 我國捐血具多重安全把關機制 網傳人類免疫缺乏病毒感染者捐血貼文 疾管署將依法送辦 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bENGWW50T1NrTmJsZE5YQm1VdjJmVGozQUZmLWJXcktUS3czWmx6WktieDdLREtVa0pENjNBSncycmlrZk92VzFGVTdYVnoxYW1sbVI4Uy1UMlZGRDlLSS1VU2Y?oc=5)
 
@@ -128,36 +128,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">對應：「貓愛滋」→ 預測適應症「feline acquired immunodeficiency syndrome」（L5）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOMTY1ay1CSGh3cGNxdTJHUXI2S0lRSmRvSTQ4VFpvUTVicC0yZzVKSmRycDN3YkdKU01ZN25Cb3Q1VlUxZjlpRVY4amtHNExKeTBFZUxSN015UnVTVW93SF9kNjJUOEw5X013UExNLV8xOHdadVltZGpqcHZrTUF0cDZub3RDX2x2d1BPLTNpTVVPaXpJXzdra1BBZUxkS0Q3eHFoUkM1TDdQczVPY01KTGF1c3QzWkhBQUVRUWZ1YmNoUm9oSS1RSkVfOFJkR1R1cW5OZU5PcXdfbVZjejlsV1B4MktyQkQwTWFTa0dydVgtTWRlZy11WG5fYnRZUVdTOWgtaTNJZmNvUXJUYWpsNjZQMEN2RTRhVWFWTy1WWWNvdEE4MG12d2U0Q1VkOG1fanpDNExmemw?oc=5)
-
----
-
-### [染貓愛滋卻超溫馴親人！傷癒貓「旺來」等兩年盼有緣人](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVSGwtbmhoUTF5SFl6SWJMNUpJN3N5Mm5Bb0FsbG9uNWNTWVZPR1N2VUV1bGJKTG5LT1haOFZkVlNaZDFqVXllN0xGZ1lNejdKYm9z?oc=5)
-
-2026-12-01 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「feline acquired immunodeficiency syndrome」（L5）</span>
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVSGwtbmhoUTF5SFl6SWJMNUpJN3N5Mm5Bb0FsbG9uNWNTWVZPR1N2VUV1bGJKTG5LT1haOFZkVlNaZDFqVXllN0xGZ1lNejdKYm9z?oc=5)
-
----
-
-### [曾遭橡皮筋緊勒脖子、腋下！「旺來」染貓愛滋康復 苦等新家](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PT2gzWHB6SXlIZEs2VDFJcG9QbHBkT0kwWDRWeXYyN3NhaGhKd29GZXE2WEZIYzBPeUJOYUF0SGxtRlVKVXN2RG13WEluODJ0U2ZDQ3U4c285bFRZakZlMmJDTVdFYVZvVmY0bFp3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「feline acquired immunodeficiency syndrome」（L5）</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PT2gzWHB6SXlIZEs2VDFJcG9QbHBkT0kwWDRWeXYyN3NhaGhKd29GZXE2WEZIYzBPeUJOYUF0SGxtRlVKVXN2RG13WEluODJ0U2ZDQ3U4c285bFRZakZlMmJDTVdFYVZvVmY0bFp3?oc=5)
-
----
-
-### [世界愛滋日為貓愛滋平反 八里動物之家「旺來」親人又撒嬌盼找到新家](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「feline acquired immunodeficiency syndrome」（L5）</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QWWFUQ0RYTGR4ZXZOSmZXbkh5Y2dwakRDTS1pMTc0aTR5cnpyQnp5dXNXMkJaUk9wNnFoRW0wYzZaaDF2T1JMdGlDa3ZYZ3J40gFWQVVfeXFMUG90VkxxZ3l5bkMwUnFycmxSWlJDalJESG1TcjR5UVUwVGdhOHV3ZVFWXzZweGhCeFZ6SnJibWpzZUlPRjhRekdPQkNyaWE1aTk0RFQtOEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "失眠 (insomnia (disease)) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -39,6 +39,14 @@ last_modified_at: 2026-12-30
 </div>
 
 ## 相關新聞（50 則）
+
+### [孫儷自曝曾焦慮到每晚失眠 靠這一招解困](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYTBUTFVOMF9BVkk5dGU2czlwWGJXb1h1dnhQLVVSVTdDZXp6TnhJTVZBMHItd1VHYmZxNUhxZmhsX0w2RzA3RGdicHBwWnlhNEtXbEZFMlQ1ODBDbDhLTNIBZkFVX3lxTFBNNks5VDdDem1ReVUwcl81aE5PcXdsMG5HYUJxNVNLQ29EbTh5ZG1jZDR6S09jT1h4VHA0ZU1qRnFfV2ZwR1JhQl9wN1pNY2Nnby1DcVlvWTRzVUV5NGxCV1RJYnRZUQ?oc=5)
+
+2026-12-31
+
+來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYTBUTFVOMF9BVkk5dGU2czlwWGJXb1h1dnhQLVVSVTdDZXp6TnhJTVZBMHItd1VHYmZxNUhxZmhsX0w2RzA3RGdicHBwWnlhNEtXbEZFMlQ1ODBDbDhLTNIBZkFVX3lxTFBNNks5VDdDem1ReVUwcl81aE5PcXdsMG5HYUJxNVNLQ29EbTh5ZG1jZDR6S09jT1h4VHA0ZU1qRnFfV2ZwR1JhQl9wN1pNY2Nnby1DcVlvWTRzVUV5NGxCV1RJYnRZUQ?oc=5)
+
+---
 
 ### [失眠門診擬明年5間衛生中心試點推行](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdE8wTnktZkUzNjVXQlJhUHJlVmt6d2ZQOUE2UG9qRmtWUXNQdXFQRTNSemk0WUpVY3Z1YkVBZFhyY29Fc0dUWThmZ3pBZG8yMUVuTFFMWkdtbENGc0RDQlZiNDRqbW05V2JuUVFUUGQtb3R2cmlERFg2cmpvZUV2LU5kRFJkRmxjMGVnWk1HRDRoODJieFZIWWRn?oc=5)
 
@@ -429,14 +437,6 @@ last_modified_at: 2026-12-30
 2026-12-04
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NzYzcmZzcUV2SzRzLWUzMmJHSElRU3R4OHd1RGw5cXVNVTQ3NnZ3TGItZ0VmWGRjLUh6dnFyZ2RtZGZaZjVTTVBRRnJEdGlZOGV6VUFpOTNyR1h0aTc0dUw0REE?oc=5)
-
----
-
-### [失眠怕吃藥上癮 吞保健品OK？醫3個字回答 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PSEFLcXNFTHFQWWJWdVR1MFZVVTRDU2NxWlZOWUtqemRVS05yS1dGVHVGdkVWV3dwWmNUTFhZOHBURkFaek8xUDJaMzBfOE5lMmtQX1oyZ1pBc3Ax?oc=5)
-
-2026-12-04
-
-來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PSEFLcXNFTHFQWWJWdVR1MFZVVTRDU2NxWlZOWUtqemRVS05yS1dGVHVGdkVWV3dwWmNUTFhZOHBURkFaek8xUDJaMzBfOE5lMmtQX1oyZ1pBc3Ax?oc=5)
 
 ---
 

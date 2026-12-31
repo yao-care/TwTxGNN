@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Lornoxicam 的相關健康新聞報導。原適應症：輕度至中度急性疼痛之短期止痛。預測適應症 8 個。"
 permalink: /news/lornoxicam/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # Lornoxicam 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Lornoxicam 有什麼相關新聞？">
-<strong>Lornoxicam</strong> 目前有 <strong>1 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Lornoxicam</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/lornoxicam/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（1 則）
+## 相關新聞（2 則）
+
+### [K-pop 開唱、跨年拍煙火後，手舉不起來？骨科醫揭「追星肩」真相](https://heho.com.tw/archives/391020)
+
+2026-12-31 <span class="news-indication-tag">肌腱炎</span>
+
+<span class="news-basis">對應：「肌腱炎」→ 預測適應症「肌腱炎 (tendinitis)」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/391020)
+
+---
 
 ### [討論牆 | 旋轉肌腱炎併50肩黏連 增生治療免開刀 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWmlQeXNhNE9VME5JamdLMlk5ZDVYVXRzT2hrUDFMOHdyZFhiSi1sNUVPWVhLRTU1UEdyc1dZLUJpWVg2c1pBNkMzaDFmM285OUNKRGRsVTJBUWFZNXY4a0lmWV8?oc=5)
 

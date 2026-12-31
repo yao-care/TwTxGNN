@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Avelumab 的相關健康新聞報導。原適應症：轉移性默克細胞癌 (Merkel Cell Carcinoma)；併用 axitinib 用於晚期腎...。預測適應症 9 個。"
 permalink: /news/avelumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Avelumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Avelumab 有什麼相關新聞？">
-<strong>Avelumab</strong> 目前有 <strong>26 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Avelumab</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/avelumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（22 則）
 
 ### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
 
@@ -261,46 +261,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">對應：「腎細胞癌」→ 原適應症</span>
 
 來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE04YXhUQjFuOVhfYUdPRWhYdkFUZVB3bnNHU2oxTy13VWZjNU1vM3N0QkYyWXJfRGpBTU1NelJhbkNVNmZ5SmN3YlRkd1FuSVVqSi1mekxrbHpodWI50gFiQVVfeXFMTTM3UUdTWXY4OVVhSkg0bUcxeUVGWVRNRWJGZ3NxYTg3LXlKbUp6czFpVVpXQjQzb2t6MThrMFZIWkludHk5ekc0T0poc3VtUnVWZXIzNUlRLTJFS3VJYzg3M2c?oc=5) · [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zN1FHU1l2ODlVYUpING1HMXlFRllUTUViRmdzcWE4Ny15Sm1KenMxaVVaV0I0M29rejE4azBWSFpJbnR5OXpHNE9KaHN1bVJ1VmVyMzVJUS0yRUt1SWM4NzNn0gFiQVVfeXFMTTM3UUdTWXY4OVVhSkg0bUcxeUVGWVRNRWJGZ3NxYTg3LXlKbUp6czFpVVpXQjQzb2t6MThrMFZIWkludHk5ekc0T0poc3VtUnVWZXIzNUlRLTJFS3VJYzg3M2c?oc=5) · [UDN](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNNndtcTVLV2FQUmdPc3VZcm9UdWltTFVETHRGNlo2bTN6UkY1VEw1TnFianpYeHA5YnB5NHdUdU1SZ242VUsyUkMxYVFneElBVGJLa3pR0gFWQVVfeXFMUE02d21xNUtXYVBSZ09zdVlyb1R1aW1MVURMdEY2WjZtM3pSRjVUTDVOcWJqelh4cDlicHk0d1R1TVJnbjZVSzJSQzFhUWd4SUFUYktrelE?oc=5)
-
----
-
-### [名醫陳順勝腎臟癌逝 醫嘆抽血也驗不出 中年後必做1檢查](https://news.google.com/rss/articles/CBMibkFVX3lxTE8ycUhsXzB0RTRuc3VBcU9GUWZfOXM2QktYb0ZfNXNEMmgtRk0zc0NOcGF1c1dmMFhWbzgtYlctVzRIM3JKVGgtc3o1Und4UTRndFozdUxaVWFTVnV4a05mSVVYRFJJMVJ6RzZldVNR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腎臟癌</span>
-
-<span class="news-basis">對應：「腎臟癌」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE8ycUhsXzB0RTRuc3VBcU9GUWZfOXM2QktYb0ZfNXNEMmgtRk0zc0NOcGF1c1dmMFhWbzgtYlctVzRIM3JKVGgtc3o1Und4UTRndFozdUxaVWFTVnV4a05mSVVYRFJJMVJ6RzZldVNR?oc=5)
-
----
-
-### [健康網》陳水扁醫療召集人陳順勝病逝 醫：腎臟癌出現血尿、腰痛要警覺](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04OU5lWW1PMEQ3cUV5dHRzS2xkTURQcEdpbVNqbTlkTEI3aHBmTTlsMEZPNzZaVWR5VWxkazZKM09KMHhMdlNobHluN2g0b3ROZFR0YTF2YzUxTHNXVWQ4UFhHbFg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腎臟癌</span>
-
-<span class="news-basis">對應：「腎臟癌」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE04OU5lWW1PMEQ3cUV5dHRzS2xkTURQcEdpbVNqbTlkTEI3aHBmTTlsMEZPNzZaVWR5VWxkazZKM09KMHhMdlNobHluN2g0b3ROZFR0YTF2YzUxTHNXVWQ4UFhHbFg?oc=5)
-
----
-
-### [名醫陳順勝腎細胞癌逝世／早期多無症狀、8大危險因子一次看](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00OHVZZk9sQVpIWnU2LVlKX21SYVJKMng5SkRzMVdvdWVrTUZRaGM2ajZncHVaeEw0TlpzWmYtSTF5QUlVMnp6Z1pkYVY1TlpjSjRoNEpwZVZhT1d2YUROV3hn0gFiQVVfeXFMTTQ4dVlmT2xBWkhadTYtWUpfbVJhUkoyeDlKRHMxV291ZWtNRlFoYzZqNmdwdVp4TDROWnNaZi1JMXlBSVUyenpnWmRhVjVOWmNKNGg0SnBlVmFPV3ZhRE5XeGc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腎細胞癌</span>
-
-<span class="news-basis">對應：「腎細胞癌」→ 原適應症</span>
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00OHVZZk9sQVpIWnU2LVlKX21SYVJKMng5SkRzMVdvdWVrTUZRaGM2ajZncHVaeEw0TlpzWmYtSTF5QUlVMnp6Z1pkYVY1TlpjSjRoNEpwZVZhT1d2YUROV3hn0gFiQVVfeXFMTTQ4dVlmT2xBWkhadTYtWUpfbVJhUkoyeDlKRHMxV291ZWtNRlFoYzZqNmdwdVp4TDROWnNaZi1JMXlBSVUyenpnWmRhVjVOWmNKNGg0SnBlVmFPV3ZhRE5XeGc?oc=5)
-
----
-
-### [陳水扁醫療團隊召集人陳順勝腎癌逝 腎細胞癌早期無症狀、3警訊別忽略](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EZ1lNX1RrRko0NmRQWmxUdzBTSzRrVXpCdGk5TGx4MzEtTF84QlpGN0lZMWlhX25OVlA3ZkE5N2tiTmlZTW56TnVSdVN1QXh60gFWQVVfeXFMTXZ2MFVNN1ZPZ05BUTFwTE9zMUdDLWV0ZVVFQm9LXzREeUdxVnhCb1hxdWE0OENKRlZXQ1BRcHBYeFVtX3lTLW5mSVg2Y3hQd3JwbnlobHc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">腎癌</span> <span class="news-indication-tag">腎細胞癌</span>
-
-<span class="news-basis">對應：「腎癌」→ 原適應症；「腎細胞癌」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EZ1lNX1RrRko0NmRQWmxUdzBTSzRrVXpCdGk5TGx4MzEtTF84QlpGN0lZMWlhX25OVlA3ZkE5N2tiTmlZTW56TnVSdVN1QXh60gFWQVVfeXFMTXZ2MFVNN1ZPZ05BUTFwTE9zMUdDLWV0ZVVFQm9LXzREeUdxVnhCb1hxdWE0OENKRlZXQ1BRcHBYeFVtX3lTLW5mSVg2Y3hQd3JwbnlobHc?oc=5) · [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE5ZbDdkUjFESWhvbVljUEV0QmNsOXFRQlhSZmNVaWF0SVB1TlY2QU04czJ2WXV4dEdFNTdyM1hSNmNkTTRxZ2RLZ0ZRSUZCeXRFQ2g0YVFiRkhBWG9IX1BhbUV0TDE5cVNsQVZPanZheF96UdIBVkFVX3lxTE12djBVTTdWT2dOQVExcExPczFHQy1ldGVVRUJvS180RHlHcVZ4Qm9YcXVhNDhDSkZWV0NQUXBwWHhVbV95Uy1uZklYNmN4UHdycG55aGx3?oc=5)
 
 ---
 
