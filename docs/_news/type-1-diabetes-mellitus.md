@@ -3,9 +3,9 @@ layout: default
 title: "第一型糖尿病 (type 1 diabetes mellitus) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。19 則新聞、1 個相關藥物。"
+description: "第一型糖尿病 (type 1 diabetes mellitus) 的相關健康新聞報導。18 則新聞、1 個相關藥物。"
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 第一型糖尿病 (type 1 diabetes mellitus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="第一型糖尿病 (type 1 diabetes mellitus) 有什麼相關新聞？">
-<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>19 則</strong>相關新聞報導，1 個相關藥物。
+<strong>第一型糖尿病 (type 1 diabetes mellitus)</strong> 目前有 <strong>18 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（18 則）
 
 ### [第一型糖尿病基因治療試驗首人接受注射 腿部肌肉能幫忙穩定餐後血糖？](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tT1Z3VmVacW5EaTBZRmNTVEtQblZySW9kTUxQbmprU0N3dmx3RkZSSmlNN1AtWlFmSlV3X3hxWFQ1VXU1TzNIdGZMSktYdm9KTWc?oc=5)
 
@@ -173,14 +173,6 @@ last_modified_at: 2026-12-31
 2026-12-06
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMivwJBVV95cUxOOFhrM2NrcXJ5blBqX3JNOUd3YjZiZGhZQjlpYnM2RHJEbnBpQjhYbmZrZzVDZVZ1c01obFc5YlNmZGNmaDVUcUFuUnFEMXhaZ3RtQTlMYmlZYnZ2d0E0YW81UnMxbGIxUTZpWnZhYm1GSFRpcXpHazlxcWFjeHhhelA3bF9VLVVPTng4WW01V3VJSDVJNlJJLVJKMUt2Z1hWVGZsdGhOTHpmSWdzS0RzWjJfTUlZRzdiMm8tNUkwOERLRmRvT0hZVGlmd1dSM0QwSjh3c3pEMGxKWTVfT05tWGstbFd4QVJXRXZYUnoxQUJNYTBFcWNHRzlSVG5QUWVScmxwb29BY3UyTHFRY1hEeV96ZEx1alQ3emdpSVBSSURvUkhGYWsyRHJvbjkxdnMxMzNicmozZzZPODZQNG9V?oc=5)
-
----
-
-### [WHO首發成人第一型糖尿病指引 聚焦平價胰島素普及](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNaEIxQU9YUXN3eUtuWnltem9keDJzUnFMYkt5Tzh2NHNPYW9FR05IdFo1M3dHbXJ5Sy1DMzJaR3Y2Wlc1RnZVVlVqWVFldGlkTUd4NHdLbFdneTQ1bkJNNnFIc2cwcmJwWnJoLWktNUdPNk93d1pRUi02VjZiVVpaVUJndVRESFhJOW1nLThXX1JkYjM2WmZTUFZjalo0Rjk2a0hkSEc2UE54dzluZnVCYzNadXdySHM2RzdHQUFqMGJzWElwOUtXLWFZMjJlNjNYeF9yaVdfb2xFUEFuSGo3R1hscVlkRC1iNjVRYnhVU2NmR281YWsxYWd0UjVEMnU4bXNOWW5XRlpadGVObk15OFpLR0dNZ0FRdERyWWs4QjNwYVhpenFzZg?oc=5)
-
-2026-12-01
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNaEIxQU9YUXN3eUtuWnltem9keDJzUnFMYkt5Tzh2NHNPYW9FR05IdFo1M3dHbXJ5Sy1DMzJaR3Y2Wlc1RnZVVlVqWVFldGlkTUd4NHdLbFdneTQ1bkJNNnFIc2cwcmJwWnJoLWktNUdPNk93d1pRUi02VjZiVVpaVUJndVRESFhJOW1nLThXX1JkYjM2WmZTUFZjalo0Rjk2a0hkSEc2UE54dzluZnVCYzNadXdySHM2RzdHQUFqMGJzWElwOUtXLWFZMjJlNjNYeF9yaVdfb2xFUEFuSGo3R1hscVlkRC1iNjVRYnhVU2NmR281YWsxYWd0UjVEMnU4bXNOWW5XRlpadGVObk15OFpLR0dNZ0FRdERyWWs4QjNwYVhpenFzZg?oc=5)
 
 ---
 

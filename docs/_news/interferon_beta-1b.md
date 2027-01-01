@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Interferon beta-1b 的相關健康新聞報導。原適應症：降低反覆發作型多發性硬化症的發作頻率及嚴重度。降低續發型多發性硬化症(secondary progr...。預測適應症 2 個。"
 permalink: /news/interferon_beta-1b/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Interferon beta-1b 相關新聞
@@ -36,6 +36,26 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [健保116年元旦起再擴大癌症及腦中風等多項重症給付](https://www.mohw.gov.tw/cp-16-88973-1.html)
+
+2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">缺血性腦中風</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88973-1.html)
+
+---
+
+### [健保挹注103億調升醫師診察費](https://www.mohw.gov.tw/cp-16-88972-1.html)
+
+2027-01-01 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88972-1.html)
+
+---
 
 ### [癌症防治](https://news.google.com/rss/articles/CBMifkFVX3lxTE91WXUxU3JjekhHVE5hSHU2TXRQcVpDc0o1QUdvd0NvbEVCMklaVDFmUGJHbGtTWGRhYUVlSWNhcEZlbVpNdFpkS0h4SktGWXY1N3VoTlVtMks0QUk5c2FsS21EOTJaQTRzbktqMDNWTDhaN1d0NzJ0QWhETElSQQ?oc=5)
 
@@ -267,16 +287,6 @@ last_modified_at: 2026-12-31
 
 ---
 
-### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMmtnYXI3VHFRbTZOOVpkUFpvWUNrVEdIUXZDNWdFRW5PNEJwaXZIYWJ3TXN1OEhVaTM2bHJQUXl5WDFwVDczVjlSWmRjaldsUzNKUjhwTU56WkxoaFJPWUYxLWFpOFBFQUM1aTdzYmtnRUw4TS1GcE01eVBQeFk1eEVkZlJzeVhxOGduTGxrUlJfMDU2SF9KODY3WFpMRS1TNkVtNWpBX3FCMUdSTG5mc3lZcDFPRmlYelJHU1kzU3pUSENLYkRwTzVEZ01nMERTOHFEWU1YZVNMTnNvc1lubG14bHdMa3dMVlB0amR5aHczbE9IcTRyLWFkYXBWandYTFdhWV9HbkhObDlycmxsUUdiMmJMWVpXN2xTX0dVZ1BPWWFrb0JUWG1RNnNhVmk4ZzdCT3ZGckRpMkZoQjdzWDJHVmN1VHFpLUcydGNGa0lyQQ?oc=5)
-
-2026-12-30 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMmtnYXI3VHFRbTZOOVpkUFpvWUNrVEdIUXZDNWdFRW5PNEJwaXZIYWJ3TXN1OEhVaTM2bHJQUXl5WDFwVDczVjlSWmRjaldsUzNKUjhwTU56WkxoaFJPWUYxLWFpOFBFQUM1aTdzYmtnRUw4TS1GcE01eVBQeFk1eEVkZlJzeVhxOGduTGxrUlJfMDU2SF9KODY3WFpMRS1TNkVtNWpBX3FCMUdSTG5mc3lZcDFPRmlYelJHU1kzU3pUSENLYkRwTzVEZ01nMERTOHFEWU1YZVNMTnNvc1lubG14bHdMa3dMVlB0amR5aHczbE9IcTRyLWFkYXBWandYTFdhWV9HbkhObDlycmxsUUdiMmJMWVpXN2xTX0dVZ1BPWWFrb0JUWG1RNnNhVmk4ZzdCT3ZGckRpMkZoQjdzWDJHVmN1VHFpLUcydGNGa0lyQQ?oc=5)
-
----
-
 ### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span>
@@ -284,6 +294,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
+
+---
+
+### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMmtnYXI3VHFRbTZOOVpkUFpvWUNrVEdIUXZDNWdFRW5PNEJwaXZIYWJ3TXN1OEhVaTM2bHJQUXl5WDFwVDczVjlSWmRjaldsUzNKUjhwTU56WkxoaFJPWUYxLWFpOFBFQUM1aTdzYmtnRUw4TS1GcE01eVBQeFk1eEVkZlJzeVhxOGduTGxrUlJfMDU2SF9KODY3WFpMRS1TNkVtNWpBX3FCMUdSTG5mc3lZcDFPRmlYelJHU1kzU3pUSENLYkRwTzVEZ01nMERTOHFEWU1YZVNMTnNvc1lubG14bHdMa3dMVlB0amR5aHczbE9IcTRyLWFkYXBWandYTFdhWV9HbkhObDlycmxsUUdiMmJMWVpXN2xTX0dVZ1BPWWFrb0JUWG1RNnNhVmk4ZzdCT3ZGckRpMkZoQjdzWDJHVmN1VHFpLUcydGNGa0lyQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMmtnYXI3VHFRbTZOOVpkUFpvWUNrVEdIUXZDNWdFRW5PNEJwaXZIYWJ3TXN1OEhVaTM2bHJQUXl5WDFwVDczVjlSWmRjaldsUzNKUjhwTU56WkxoaFJPWUYxLWFpOFBFQUM1aTdzYmtnRUw4TS1GcE01eVBQeFk1eEVkZlJzeVhxOGduTGxrUlJfMDU2SF9KODY3WFpMRS1TNkVtNWpBX3FCMUdSTG5mc3lZcDFPRmlYelJHU1kzU3pUSENLYkRwTzVEZ01nMERTOHFEWU1YZVNMTnNvc1lubG14bHdMa3dMVlB0amR5aHczbE9IcTRyLWFkYXBWandYTFdhWV9HbkhObDlycmxsUUdiMmJMWVpXN2xTX0dVZ1BPWWFrb0JUWG1RNnNhVmk4ZzdCT3ZGckRpMkZoQjdzWDJHVmN1VHFpLUcydGNGa0lyQQ?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
-
----
-
-### [台灣最新癌症數據出爐！平均每3分47秒1人罹癌 肺癌仍居榜首 | CTWANT - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15VDF3TlotQzdoaHE2R0VGeXBlWGZTTk9ScnlxdmFRSnd4QTEtVzBLQUhNR2VUR2toUE51eFMzeXh2OVk1U3JGMThNSm9wSngzWkswejd3?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15VDF3TlotQzdoaHE2R0VGeXBlWGZTTk9ScnlxdmFRSnd4QTEtVzBLQUhNR2VUR2toUE51eFMzeXh2OVk1U3JGMThNSm9wSngzWkswejd3?oc=5)
-
----
-
-### [癌症時鐘快轉1秒！平均每3分47秒1人罹癌…3大癌王是哪些？早期發現存活率最高逾99％](https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYURFZllRcDk5V3lkdFhOUE42bS1DdHUzOFhwbnFRd0tub09jTXJkNG00VjZ0YnVwRGhfVFVidkt6cmQyX3RVY1NJRHR4OWVOMXdPVU13ZmdVSFBoZ3dvaEROQlQzYi03MmxhQVR3UkNNQW1XcnVtQ19Cdw?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [幸福熟齡](https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYURFZllRcDk5V3lkdFhOUE42bS1DdHUzOFhwbnFRd0tub09jTXJkNG00VjZ0YnVwRGhfVFVidkt6cmQyX3RVY1NJRHR4OWVOMXdPVU13ZmdVSFBoZ3dvaEROQlQzYi03MmxhQVR3UkNNQW1XcnVtQ19Cdw?oc=5)
 
 ---
 

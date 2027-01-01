@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Paclitaxel 的相關健康新聞報導。原適應症：晚期卵巢癌、腋下淋巴轉移之乳癌，作為接續含杜薩魯比辛（DOXORUBICIN）在內之輔助化學療法、已...。預測適應症 2 個。"
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Paclitaxel 相關新聞
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [腹部脂肪較多與肺癌風險較高有關聯，BMI 卻看不出差異 - TechNews 科技新報](https://news.google.com/rss/articles/CBMiowFBVV95cUxONHFQeUl4bmxzYmFyYnUwUnhUMjZXLVdEM1BPaE5HdW1JcGpTOEpfaDBzY2w5NVVrN0h3OWJ4dE5mRDZuM2FxSUlaRlZhNjhuNWx5Z1BwckJFeXpIcjI1M3d6UmpoV3hyU1M0eUtIdG12ekpCOVNkU18wazdTQ3ZGU2RwOGlBdm5nWkREMXVHR2diSTlHa2hsNDQ3T0RJcjNWV3NB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMiowFBVV95cUxONHFQeUl4bmxzYmFyYnUwUnhUMjZXLVdEM1BPaE5HdW1JcGpTOEpfaDBzY2w5NVVrN0h3OWJ4dE5mRDZuM2FxSUlaRlZhNjhuNWx5Z1BwckJFeXpIcjI1M3d6UmpoV3hyU1M0eUtIdG12ekpCOVNkU18wazdTQ3ZGU2RwOGlBdm5nWkREMXVHR2diSTlHa2hsNDQ3T0RJcjNWV3NB?oc=5)
+
+---
 
 ### [豐原醫院癌評取得最長6年效期！癌症新診斷個案年增9％ 三陰性乳癌術後無殘存腫瘤 攝護腺癌海扶刀治療突破50例](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1bGdQNEJhN1REN1BoOWF1NWxEb1FEYzhQT2FfNVVCWU1GME54UVZpY1ZqQ0FaNDlwcF9fakpfM0ItWUNBN0xIdVNiNzNCT2wteXZNUXhScDd6QkQ2MUxaOUpLVEZ0NnBB?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxPNUpnMXI1NzlyZTFXb09FWm0tbFJ1ekNYNnlfdlJCYkszQTZqdlJINi1lMzAwYlR5NmhnUGRwQmlhMkhkcURzeGQwMTZrRWZ2bTU2ZkNmQ3FSZTUzVEVoSjEydWx5WEplTlozRy1VdUM5VVAxdEpmRXBoUEJsT0lRci1rQUpxSHdKSHF6NUtOX0lvLXdMR3IxQzN3ai1DU3ZKQ0xBVl94TDljbjN6TlNWMkRNRHg3bEgwUWU1dVRqUVprUHN6NnFsc2lpS21PQlRHRlA1NEVYTXlka1JHdlplV1ladG0xX0NWQkF6TkZleUNhc0pLbkhUdFV5UDBNa2pkZ0NwR3pvcjQ1Ny1oTGhaNk9CRTQ5WV9RbjlVTEJSWnBsTDhxdi1FX1BQTzMwR3Y2TnhsWVFQSzhwTU5DVVBIR1NrSVN6NHVfTFpvMl9xaDFTdkJlbThoWjAtT1lLWkk0NjlDOE1McGpWa3hGeU9QRG4ydWJrOHlUZl9xVWpkYl8?oc=5)
-
----
-
-### [以為五十肩！52歲男肩膀痛就醫「確診肺癌」3症狀要小心](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lVE51ak5EbEZ2WFhaUzYtLTFvdmg2ZFAtekdoNm5RX2NpVXdfTU9YYU9LUFZLdVloY1U1Wk5Fa2t3WTIwcGFqTkFtMng?oc=5)
-
-2026-12-25 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lVE51ak5EbEZ2WFhaUzYtLTFvdmg2ZFAtekdoNm5RX2NpVXdfTU9YYU9LUFZLdVloY1U1Wk5Fa2t3WTIwcGFqTkFtMng?oc=5)
 
 ---
 

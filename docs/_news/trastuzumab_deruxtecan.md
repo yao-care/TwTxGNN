@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Trastuzumab deruxtecan 的相關健康新聞報導。原適應症：轉移性乳癌（HER2 陽性、HER2 弱陽性／微陽性）、HER2 突變之無法切除或轉移性非小細胞肺癌...。預測適應症 1 個。"
 permalink: /news/trastuzumab_deruxtecan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Trastuzumab deruxtecan 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [腹部脂肪較多與肺癌風險較高有關聯，BMI 卻看不出差異 - TechNews 科技新報](https://news.google.com/rss/articles/CBMiowFBVV95cUxONHFQeUl4bmxzYmFyYnUwUnhUMjZXLVdEM1BPaE5HdW1JcGpTOEpfaDBzY2w5NVVrN0h3OWJ4dE5mRDZuM2FxSUlaRlZhNjhuNWx5Z1BwckJFeXpIcjI1M3d6UmpoV3hyU1M0eUtIdG12ekpCOVNkU18wazdTQ3ZGU2RwOGlBdm5nWkREMXVHR2diSTlHa2hsNDQ3T0RJcjNWV3NB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMiowFBVV95cUxONHFQeUl4bmxzYmFyYnUwUnhUMjZXLVdEM1BPaE5HdW1JcGpTOEpfaDBzY2w5NVVrN0h3OWJ4dE5mRDZuM2FxSUlaRlZhNjhuNWx5Z1BwckJFeXpIcjI1M3d6UmpoV3hyU1M0eUtIdG12ekpCOVNkU18wazdTQ3ZGU2RwOGlBdm5nWkREMXVHR2diSTlHa2hsNDQ3T0RJcjNWV3NB?oc=5)
+
+---
 
 ### [豐原醫院癌評取得最長6年效期！癌症新診斷個案年增9％ 三陰性乳癌術後無殘存腫瘤 攝護腺癌海扶刀治療突破50例](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1bGdQNEJhN1REN1BoOWF1NWxEb1FEYzhQT2FfNVVCWU1GME54UVZpY1ZqQ0FaNDlwcF9fakpfM0ItWUNBN0xIdVNiNzNCT2wteXZNUXhScDd6QkQ2MUxaOUpLVEZ0NnBB?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVDRydWluSXJXQU1jb205eHRkZ2tfbmdvdzlfWnlqdWJWeWRfVE1nZGR6ZUN6U0RxZHMycGlOS3VSQmdycDUtUjRheHh0ejJIdzF0SFJWdmc4eGgxQWxlTmF1NFhkZ2dfOHRaR21TclQ4dV9UeDZHT2ZvN2dseUN5a241MFg?oc=5)
-
----
-
-### [全球年增逾300萬乳癌病例 低發展國家死亡率面臨翻倍考驗 - LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOUEEzNVdkQ3ZoY1Vram1tNjNqSXV3dkU2MW9nVkZJc0NpSkoweFlhMVNnZ21INDdTOExlUE0waUJNQ3NKdlpKRnp5RmRPTE1QQVBacjBVTEdTS2hYMUJlVjBZZ3Zhdjl6UEt6b0IxNVF1dy1NcVg3ejJyTEVtQmZhOXAzU1l0ZGo3NUhjS0pKMFRDb1cxUVZtWS02anBiSXJJSEZ6ZEx5TEJkSHJRVVJXTzhKUTE5c3E5NjFmUDloVlpvV0pUSmVSWnZsVWpYam9UZzBMX1YyUnRwU0E4akxhbFZoNnZURThzMHh5X2N1b3c4a1Rxd0xjclZYd3pYM190UkY0emt0TjlYQXRyTWlXa1JLTEJuQklrMEZ2QXl1QzFFRGhONzlISHFDcDl0RjFOWW1rUDNnaWd1RjhHTXBwRm50Um95Q0FvbjFFMDFfbzAxT2FORmppSURwSU9QMDdKNUpCM1FETnpPbklY?oc=5)
-
-2026-12-26 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOUEEzNVdkQ3ZoY1Vram1tNjNqSXV3dkU2MW9nVkZJc0NpSkoweFlhMVNnZ21INDdTOExlUE0waUJNQ3NKdlpKRnp5RmRPTE1QQVBacjBVTEdTS2hYMUJlVjBZZ3Zhdjl6UEt6b0IxNVF1dy1NcVg3ejJyTEVtQmZhOXAzU1l0ZGo3NUhjS0pKMFRDb1cxUVZtWS02anBiSXJJSEZ6ZEx5TEJkSHJRVVJXTzhKUTE5c3E5NjFmUDloVlpvV0pUSmVSWnZsVWpYam9UZzBMX1YyUnRwU0E4akxhbFZoNnZURThzMHh5X2N1b3c4a1Rxd0xjclZYd3pYM190UkY0emt0TjlYQXRyTWlXa1JLTEJuQklrMEZ2QXl1QzFFRGhONzlISHFDcDl0RjFOWW1rUDNnaWd1RjhHTXBwRm50Um95Q0FvbjFFMDFfbzAxT2FORmppSURwSU9QMDdKNUpCM1FETnpPbklY?oc=5)
 
 ---
 

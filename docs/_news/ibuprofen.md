@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ibuprofen 的相關健康新聞報導。原適應症：(僅用於成人)解熱、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰...。預測適應症 7 個。"
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ibuprofen 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Ibuprofen 有什麼相關新聞？">
-<strong>Ibuprofen</strong> 目前有 <strong>49 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Ibuprofen</strong> 目前有 <strong>46 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（49 則）
+## 相關新聞（46 則）
 
 ### [港女深圳接受醫美療程後出現三叉神經痛 與醫生交涉後達成和解](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWJtS3d6QzlENV9YWGw2dlNkN0dBb0RxQkk3c0pOOTFaY1BfektlY0JOdkJUc2tHZHFWMGs4SzZ3WnA2aDNscUJwd1FfS09fV09uZXljZ1NsZW55QzRqWV9EVzhuVnJ3N1hxblRrWTU1SzJSa0g5NWxzZlRrLTVoazRMWmhPNE01ekkyU21Tc19lYUV5UnRRNndB?oc=5)
 
@@ -499,36 +499,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「類風濕關節炎」→ 原適應症</span>
 
 來源: [香港電台](https://news.google.com/rss/articles/CBMiekFVX3lxTE13NXBZZWEyTkZnaGIwMWttZlJCSkFjekhGWkt3bFRZdWJOckw3cU5GaFlwWTBtTTJ3M214VE1IbjZQS3VxSmZkc0c4U1JfUnVhVVJlZkFRNkZPZWVTUERBaFlCRFp0Q1dHS01UMFhoYUtQeFNtM2phRDVn?oc=5)
-
----
-
-### [冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXk1cHVjdDdYbnhqRE4yZnVjd0lWOUFsY3VzT2puaWduQVlXaDBQejkySzhIRmhSVUVJckFiNElsZkFoS3BSMjFoS0ZURnQtWkNhYTVYY1ZoZVVMLS1kWlJmNDRWOFNLbTVya2kxbmRMTC1weVREMk1MT3JBNEFJLVVneVl2WENiLWc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">神經痛</span>
-
-<span class="news-basis">對應：「神經痛」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXk1cHVjdDdYbnhqRE4yZnVjd0lWOUFsY3VzT2puaWduQVlXaDBQejkySzhIRmhSVUVJckFiNElsZkFoS3BSMjFoS0ZURnQtWkNhYTVYY1ZoZVVMLS1kWlJmNDRWOFNLbTVya2kxbmRMTC1weVREMk1MT3JBNEFJLVVneVl2WENiLWc?oc=5)
-
----
-
-### [冬天三叉神經痛增！冷風一吹如電擊，刷牙洗臉都痛](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bllyd045eWxfTjRJaW1qaExFdVUwa05vZVVvVG5laU1DcVNfZDdjM3RsckdZVjczYVJxZ01tRjFWQVpCTWhpU0FsdDVraFRaVmtV?oc=5)
-
-2026-12-02 <span class="news-indication-tag">神經痛</span>
-
-<span class="news-basis">對應：「神經痛」→ 原適應症</span>
-
-來源: [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bllyd045eWxfTjRJaW1qaExFdVUwa05vZVVvVG5laU1DcVNfZDdjM3RsckdZVjczYVJxZ01tRjFWQVpCTWhpU0FsdDVraFRaVmtV?oc=5)
-
----
-
-### [風濕病患免疫系統紊亂 生蛇風險高宜早接種疫苗](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQWFRKY2RhNWJHVXcwTDVTTGloMml2YVQ4UnhDdlhiWkNSRFQ0OHRBN3d6WENwREZMcmhwd2ViV1FlcDl0a0VEX2ZudVRBVnRVR1FNX2doRUlQUTNFNGZ1eVJFb0JyZW1MNENYVHB2UEI1WEpwT0l1RU1vamtIMm9Xejc5VnFFeUNpZ0ZSY21SQk84cWN4aklIcGFiaGFGM2haNVU3X3FTMV9LRHJQWEMzVk5SRnVfNEMzdzMtckJlX24wYnRkLVhpYzQ3SDRkVkZsUUJ4R1hYZ3hsOTFsbHNaMW9mcm1hY0dURUVWbnRqMGZhTDZWRnFWNnhDQTZCTm96WlFaeHE4M0VweV9rVTU4b0Ywa0dNc08xV3JQRWhzbEN1R293ZE5hN2h2VFUtdHdZMDYyMzNHZTdTeGRVYUc2MFRES1pZbUkwZG01dHMwSlJraXN2X3lhbW9R?oc=5)
-
-2026-12-02 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQWFRKY2RhNWJHVXcwTDVTTGloMml2YVQ4UnhDdlhiWkNSRFQ0OHRBN3d6WENwREZMcmhwd2ViV1FlcDl0a0VEX2ZudVRBVnRVR1FNX2doRUlQUTNFNGZ1eVJFb0JyZW1MNENYVHB2UEI1WEpwT0l1RU1vamtIMm9Xejc5VnFFeUNpZ0ZSY21SQk84cWN4aklIcGFiaGFGM2haNVU3X3FTMV9LRHJQWEMzVk5SRnVfNEMzdzMtckJlX24wYnRkLVhpYzQ3SDRkVkZsUUJ4R1hYZ3hsOTFsbHNaMW9mcm1hY0dURUVWbnRqMGZhTDZWRnFWNnhDQTZCTm96WlFaeHE4M0VweV9rVTU4b0Ywa0dNc08xV3JQRWhzbEN1R293ZE5hN2h2VFUtdHdZMDYyMzNHZTdTeGRVYUc2MFRES1pZbUkwZG01dHMwSlJraXN2X3lhbW9R?oc=5)
 
 ---
 

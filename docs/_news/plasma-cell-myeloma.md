@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "多發性骨髓瘤 (plasma cell myeloma) 相關新聞"
+title: "骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "多發性骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。35 則新聞、4 個相關藥物。"
+description: "骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。36 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# 多發性骨髓瘤 (plasma cell myeloma) 相關新聞
+# 骨髓瘤 (plasma cell myeloma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="多發性骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>多發性骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>35 則</strong>相關新聞報導，4 個相關藥物。
+<p class="key-answer" data-question="骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
+<strong>骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>36 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「多發性骨髓瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「骨髓瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（36 則）
+
+### [翻轉骨髓瘤治療思維 早期介入臨床試驗完全緩解率破七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPSktsb040Z2MweFpTQkRxOFFYaEVmeTFrbFdtSm1lbEJ3Ullpc0JVYnhMZUFLVlN5QUJXRlk4LTZnd0kyZ2xIeXVBSVRBb2FRVFNkQVhSZEFDU3NjenlXZWlaMVpjMXR3aHQwLTBKUTRuOUpJbGp0UkhMTW5BcGJOUnUyUllPYmJrNnlkMmpaWTBUY3Z0ZDMyWUpueFRtUkpDX0lQcDJCbkQ2SE1ZQWk3RHZ2V2JVM0MyMldKMy1XRE9WRkJSNmZ3aURxMm16N2loMFlFdXdtV2dxVWtuY09JQ0RhYnJGcnNmcWRGcXBFYkpmcS1oWmZTVWdQd3VZd1JyaFlaTE9WWG5FcWJIZ0RMYjM3QTA0am9DZkJEZzFBdEwyaGNSQXpoZDNSN2MtV0hlbkJSazdTbmdwRjItWDF1WHFOV3pQN1ozS3UxbEJpT3RxZVRoVVFxOEZjM20wbTZidk1rcXB2VVU1a0JaRDZ1NTFMcGs?oc=5)
+
+2026-12-31
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPSktsb040Z2MweFpTQkRxOFFYaEVmeTFrbFdtSm1lbEJ3Ullpc0JVYnhMZUFLVlN5QUJXRlk4LTZnd0kyZ2xIeXVBSVRBb2FRVFNkQVhSZEFDU3NjenlXZWlaMVpjMXR3aHQwLTBKUTRuOUpJbGp0UkhMTW5BcGJOUnUyUllPYmJrNnlkMmpaWTBUY3Z0ZDMyWUpueFRtUkpDX0lQcDJCbkQ2SE1ZQWk3RHZ2V2JVM0MyMldKMy1XRE9WRkJSNmZ3aURxMm16N2loMFlFdXdtV2dxVWtuY09JQ0RhYnJGcnNmcWRGcXBFYkpmcS1oWmZTVWdQd3VZd1JyaFlaTE9WWG5FcWJIZ0RMYjM3QTA0am9DZkJEZzFBdEwyaGNSQXpoZDNSN2MtV0hlbkJSazdTbmdwRjItWDF1WHFOV3pQN1ozS3UxbEJpT3RxZVRoVVFxOEZjM20wbTZidk1rcXB2VVU1a0JaRDZ1NTFMcGs?oc=5)
+
+---
 
 ### [美國FDA核准首款多癌症早期血液篩檢 多發性骨髓瘤多項新藥同月過關 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxOeDkxVG8waENkcVZBSTR1OHVlOFVoUkdiVElDTGlvbWFFQmpnc19jM1JiRF9aN2xQQV9zQzhXOU1femF3bVRRbE1qWWt2VFNMa0pfeGtZeVNXMXQxNlRjTmVyMTlkcWFLbl9OVEZqWFU4bzliU0dEbUJrOVBETF9Ib2V2UjBrSUE1U01aRFBGQ1pvQjJISHN4a2FXZHJSV0d1OVBkR0ZzbTBZZGxOUnByVVhIaWxiSmtyRWExNlMycTdZNlEydVRkWFVqMVFGcVNhVlpSMG1ES0NCQXpyR09WY0gzSjhiZ0RyY05CVU02TWdRczFDNzVkdXI1N1gxRXhFdkdicml6dEdqeWNDMUNKWUR6bzY0Vl8xZHFEZXV6Q2VFc3ZmVWctcGoyaEFwMDhXTmgxUWNZMTdBeV9TRkI1a212RUVaSks2YU12SzVqc2dDdElpRk9Kc2dBV1MtdHliNHJzQktFMUJ5cjloS3dTX0NNWmcxbFdBdlVBa0piZW03UjE3?oc=5)
 

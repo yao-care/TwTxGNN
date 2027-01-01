@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Metoprolol 的相關健康新聞報導。原適應症：高血壓、狹心症; 高血壓、狹心症。; 降血壓劑。; 降壓劑; 降血壓劑; 高血壓; 心室上部心律不整...。預測適應症 6 個。"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Metoprolol 相關新聞
@@ -118,6 +118,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BU1lZdXJwS2VzM1RYaWM0eGg0N1RzZ2lzd3prTTFqNHg5Um5aUUlQVkhfZkFQdFc5NUZRWENRMDNNQ19hY202Q1A4Slk2UFN1OXNHMnln?oc=5)
+
+---
+
+### [喝酒臉紅更容易高血壓嗎？ 韓國研究曝：風險比不臉紅者高2倍以上](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Bd2Q5aGx0SXBiVEd2UkZfQ0p3SzFkeVpWU1plWGFSWDlqMVRnS1JVZjFOOUFfMzVrU0lvMkg5THhXbUFPV1gtMmpvcEJETzkzZ1E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Bd2Q5aGx0SXBiVEd2UkZfQ0p3SzFkeVpWU1plWGFSWDlqMVRnS1JVZjFOOUFfMzVrU0lvMkg5THhXbUFPV1gtMmpvcEJETzkzZ1E?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxORDctMG05d0pDR1ExRm9hNjFKWHdqT3ZYbkFnMld5V1RHUDVrU1Eya2ZnSXdYYjVpa0pfS1BnVEV0UXYxdmRJUjB3THRwOUtWTTRVVXE1YjVWT0RKaWZTOFdRTjhTTGVUa3RWWHR0aHJrZ013bHVvZ1pZd3kweVA2NnBtcw?oc=5)
-
----
-
-### [「極道千金」製片尪心肌梗塞逝享年50歲 醫：天冷增發生率、4族群要小心 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
 
 ---
 

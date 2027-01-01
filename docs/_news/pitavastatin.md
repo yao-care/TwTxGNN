@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pitavastatin 的相關健康新聞報導。原適應症：原發性高膽固醇血症及混合型血脂異常與10歲以上兒童家族性高膽固醇血症。; 原發性高膽固醇血症及混合型...。預測適應症 4 個。"
 permalink: /news/pitavastatin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Pitavastatin 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Pitavastatin 有什麼相關新聞？">
-<strong>Pitavastatin</strong> 目前有 <strong>7 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Pitavastatin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/pitavastatin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（4 則）
 
 ### [討論牆 | 我國捐血具多重安全把關機制 網傳人類免疫缺乏病毒感染者捐血貼文 疾管署將依法送辦 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bENGWW50T1NrTmJsZE5YQm1VdjJmVGozQUZmLWJXcktUS3czWmx6WktieDdLREtVa0pENjNBSncycmlrZk92VzFGVTdYVnoxYW1sbVI4Uy1UMlZGRDlLSS1VU2Y?oc=5)
 
@@ -76,36 +76,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE81TGxqTW9zLTNKZlk5TkNPdTRTRlJZdVJ4LVRoSldUNmU3VS1SaFRRVkZDTUZFSmVvS1pNY2VRSnpTcy14eGxVcDZZYmFaQQ?oc=5)
-
----
-
-### [「旺來」染貓愛滋等不到家！ 新北市動保處曝「不會傳染給人類」：別被病名嚇退](https://news.google.com/rss/articles/CBMiwANBVV95cUxQWFBpaGZaLWJSMXVpeVZjNEVmUm9iQUJxSWswTVkzS2dXWGVMV2RYS1JEa21VYnZ1OWREUV9RSjh6dHBCQjVzYWpyUm5iWGVfSTNvZ1J1WXVweU5UdWwzRnFIWmdhSzI2dVVuSDFjanZZTGZmN3lxTFZCbmhEbG1Vb3YwcDhjUDhCeXlUam9UZHRWMUQ5enMwS0lkWkZTZ3gwNGNoblJDNk9Ca3EtVWctS0R4aC1LUG05c0R4SHdhME16MGlhTXMzdDVGN0JIX0o4dExYdEstLW5kbWZGNWV4eHBGQV9DdHJ4aHBKRUh3bGIxLUdpWnBaWkZyRkR5TXdOVkZQaU93X3VPUm1Qal9BSmpidlpMZkNUZDFMcG9WQkxYSzlHbHMyaktqdFJNS0lieC1odUpTODgyVEwxeWFVLU9rVEZ5Um5JTk8yUmRrNEhFLUhITlJUQVB0NDlRVEhvNjlqZXRZdVBKZUFTVG5jSEQ4WFRweE5HZFV4Wmo4RmNVZlhRVjRGMWcyZ2dHUE43b3M5Z1pLZWJEbkRESHNqRlZiYzlUVjFzX0hvdW82X1BKTm9QVEVaSENPUkZZUTBV?oc=5)
-
-2026-12-02 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiwANBVV95cUxQWFBpaGZaLWJSMXVpeVZjNEVmUm9iQUJxSWswTVkzS2dXWGVMV2RYS1JEa21VYnZ1OWREUV9RSjh6dHBCQjVzYWpyUm5iWGVfSTNvZ1J1WXVweU5UdWwzRnFIWmdhSzI2dVVuSDFjanZZTGZmN3lxTFZCbmhEbG1Vb3YwcDhjUDhCeXlUam9UZHRWMUQ5enMwS0lkWkZTZ3gwNGNoblJDNk9Ca3EtVWctS0R4aC1LUG05c0R4SHdhME16MGlhTXMzdDVGN0JIX0o4dExYdEstLW5kbWZGNWV4eHBGQV9DdHJ4aHBKRUh3bGIxLUdpWnBaWkZyRkR5TXdOVkZQaU93X3VPUm1Qal9BSmpidlpMZkNUZDFMcG9WQkxYSzlHbHMyaktqdFJNS0lieC1odUpTODgyVEwxeWFVLU9rVEZ5Um5JTk8yUmRrNEhFLUhITlJUQVB0NDlRVEhvNjlqZXRZdVBKZUFTVG5jSEQ4WFRweE5HZFV4Wmo4RmNVZlhRVjRGMWcyZ2dHUE43b3M5Z1pLZWJEbkRESHNqRlZiYzlUVjFzX0hvdW82X1BKTm9QVEVaSENPUkZZUTBV?oc=5)
-
----
-
-### [「旺來」染貓愛滋等不到家！　新北市動保處曝「不會傳染給人類」：別被病名嚇退 | 生活 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tUUk4UDlmVW9yX21sbjBKaTQ2MDZPLVp3ZWJtMlczS3luZVpTR0lRZjVqLTJEZjBEN0o3WFNMRmhNbFJYdFNvUWZUME0tdmvSAVRBVV95cUxPOG9nVVBlTDdGeVRta0dlQWFjekRxdE5jdDlJUTBQMWhJUUp3S3Q0QmJ1VWtaWnZyUFFlOEFneHNISnB6eWVtRGk4NHRXTVpheW5SX1g?oc=5)
-
-2026-12-02 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
-
-來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tUUk4UDlmVW9yX21sbjBKaTQ2MDZPLVp3ZWJtMlczS3luZVpTR0lRZjVqLTJEZjBEN0o3WFNMRmhNbFJYdFNvUWZUME0tdmvSAVRBVV95cUxPOG9nVVBlTDdGeVRta0dlQWFjekRxdE5jdDlJUTBQMWhJUUp3S3Q0QmJ1VWtaWnZyUFFlOEFneHNISnB6eWVtRGk4NHRXTVpheW5SX1g?oc=5)
-
----
-
-### [全臺今年新增804名愛滋病毒感染者 臺南強化篩檢資源打造友善就醫環境](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ld083UjhELVZ3UGY2bmgyWXJKcXBzczBUekFiQ2dlQnZnTkJnUGhIS0hycjktd2FOSy1STGt3bXpNYTJXTkY4cEdWLUNvZk40THc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">愛滋病毒感染</span>
-
-<span class="news-basis">對應：「愛滋病毒感染」→ 預測適應症「HIV 感染 (HIV infectious disease)」（L5）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ld083UjhELVZ3UGY2bmgyWXJKcXBzczBUekFiQ2dlQnZnTkJnUGhIS0hycjktd2FOSy1STGt3bXpNYTJXTkY4cEdWLUNvZk40THc?oc=5)
 
 ---
 

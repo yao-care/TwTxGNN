@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。50 則新聞、8 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞
@@ -62,6 +62,14 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [淋巴瘤治療新契機！ 元旦健保擴大給付，5年無惡化存活率近65% - LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUkdFcTB4UTc0U0hwLUZXY0ZCSDlWaUVKTEVpNVZaQUZxZzVvUFFvN3RBdjhTVFlUU3VSd1JvZmYybDJxZGh2X2NwZmVhdDN1OFhscTUxSDBfbGl5NVUyQm5Ic21ULTdhbHpPWXFPRXVLdW9KN1NEMXgzS2FXSDh3dm9OVW1hLTNfamNTQUgydWhvQVBHMExsNEwyOTlUN1JwT3FnT2pnLTh4elJqOXBvQ0VfTVBSeVhRVUcyQ044eTBJNGhiTUh2U3B0N2hrdFk0NmxEaDYxdzJCUHpUNjJyaTZHY21tMmg1eDFLSkVoYmp6WnJRd0FmN2dyb0pnRV9veDVYcVVSeVYtWjZJLUhXTEU3Z2ZvZy0wQU9VdkRGRTkwaWowZ1pQVC1vZEhEN0pHeEV0a3IwTUpQMW1IV3Z4NzR6RFlucDduaHk3YmlINU9NWmVUV0VJdGRSTjNYMER3OXpXRXFVbFFraGJOOUE?oc=5)
+
+2026-12-30
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUkdFcTB4UTc0U0hwLUZXY0ZCSDlWaUVKTEVpNVZaQUZxZzVvUFFvN3RBdjhTVFlUU3VSd1JvZmYybDJxZGh2X2NwZmVhdDN1OFhscTUxSDBfbGl5NVUyQm5Ic21ULTdhbHpPWXFPRXVLdW9KN1NEMXgzS2FXSDh3dm9OVW1hLTNfamNTQUgydWhvQVBHMExsNEwyOTlUN1JwT3FnT2pnLTh4elJqOXBvQ0VfTVBSeVhRVUcyQ044eTBJNGhiTUh2U3B0N2hrdFk0NmxEaDYxdzJCUHpUNjJyaTZHY21tMmg1eDFLSkVoYmp6WnJRd0FmN2dyb0pnRV9veDVYcVVSeVYtWjZJLUhXTEU3Z2ZvZy0wQU9VdkRGRTkwaWowZ1pQVC1vZEhEN0pHeEV0a3IwTUpQMW1IV3Z4NzR6RFlucDduaHk3YmlINU9NWmVUV0VJdGRSTjNYMER3OXpXRXFVbFFraGJOOUE?oc=5)
+
+---
+
 ### [異動股丨藥捷安康曾飆22% 治療淋巴瘤中國臨床完成首例給藥](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hNzhUQTIwLVNpQk53TzZLVGJzVkVYd2FtbFNTNU9tdnNEU1hwYjZVRWZ4bnEyYTIyRWVtNmtHazdoVmxnWjJneVM4VURmdmcxWEdVVU5hLXpPd0NSUFNKSg?oc=5)
 
 2026-12-29
@@ -91,6 +99,14 @@ last_modified_at: 2026-12-31
 2026-12-29
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE15M2tQSVNqcV9SN1BQYW16R2tBR3ZxWGdQMlV0VzZ2SEQ0Qmw4b3kwcldFOTU0VFBDd2d1NXRYYTU1aHVFTlBralNwdV9neTZfWmkwdWZVa2F1dHNrbkYxT2psWWxxV2w3R0czc3I5Q1NLU0FaZklnWERR?oc=5)
+
+---
+
+### [健保1月1日起擴大給付4項藥品 涵蓋淋巴瘤、白血病、糖尿病、多囊性腎臟病](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
+
+2026-12-28
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYlNRM2x3WU02Rk13S0IzVXNCWHVtRURlQ0RXVWJwRlJYTXZUbW1EZVpUUnlBaUlVSjNheldwdnV6ZjREWTh4NnkxT2NUMnpTM3c?oc=5)
 
 ---
 
@@ -427,22 +443,6 @@ last_modified_at: 2026-12-31
 2026-12-04
 
 來源: [民視運動網](https://news.google.com/rss/articles/CBMiY0FVX3lxTE01MkgzN2cyRmRoczZOYjV3eThKLXZSZVA2Y0ptSENidjlkbV9MTTRfNEhxUFFPSWR3SkZud19UZVRwNEhOQzR0eWh4a1p6RTVmVnpIbzFZNUpyeHZ3M1U2WDJqUQ?oc=5)
-
----
-
-### [【即時新聞】Genmab(GMAB)與艾伯維延遲向FDA提交淋巴瘤藥物申請，ADR股價應聲下跌](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXh6NjRIVlU1WXVKRFh5SjhjM2FBb1o3MF9qeW9sb0xJQkhLUXVfYU92QldER05hcTBRNmd1LUd3Njh3c2xHMDNzU3g3VVRNSWdXYUh2ZEdST3g3dFBYUUx4V1NlWWJJYXVPcHdkTFFydlhKV1oyRl9jQmNrX2F4amM3R3F5Qm9xZC05R0xtWGM?oc=5)
-
-2026-12-04
-
-來源: [CMoney投資網誌](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXh6NjRIVlU1WXVKRFh5SjhjM2FBb1o3MF9qeW9sb0xJQkhLUXVfYU92QldER05hcTBRNmd1LUd3Njh3c2xHMDNzU3g3VVRNSWdXYUh2ZEdST3g3dFBYUUx4V1NlWWJJYXVPcHdkTFFydlhKV1oyRl9jQmNrX2F4amM3R3F5Qm9xZC05R0xtWGM?oc=5) · [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiNVhCZUt3Z3dwWGdKZjk0MXZKOG4tN2d4d3gyNFJaTWxJVTVQc1huU2l2eUZ5bEdFM1E4YWwzNzR5UXlBYUxUNGVTMEdCZmdtWHhqRTRTZWI?oc=5)
-
----
-
-### [瀰漫性大B細胞淋巴瘤別絕望，CAR-T精準擊殺癌細胞！什麼是CAR-T療法、治療前評估、治療過程、健保給付條件一次看](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUlCTHpTcWpEQjVRUmdBMG5VZUZXQ0JSa2VCbG00NmlsbnVNZzRkLWIyb3dnb3loMC1kcTEwNkVNdGRjTFlXcFpHSnZJMFphREZIQlVxS1hza3IyVHFQdS1IUi1xZlktdHZCdWF3aE02elRBbFNFWUhCa1V3R1FibA?oc=5)
-
-2026-12-03
-
-來源: [今周刊](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUlCTHpTcWpEQjVRUmdBMG5VZUZXQ0JSa2VCbG00NmlsbnVNZzRkLWIyb3dnb3loMC1kcTEwNkVNdGRjTFlXcFpHSnZJMFphREZIQlVxS1hza3IyVHFQdS1IUi1xZlktdHZCdWF3aE02elRBbFNFWUhCa1V3R1FibA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ipratropium 的相關健康新聞報導。原適應症：慢性阻塞性支氣管炎、支氣管氣喘。; 慢性阻塞性支氣管炎、支氣管氣喘; 慢性阻塞性肺疾、支氣管氣喘; ...。預測適應症 9 個。"
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ipratropium 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [重度肥胖恐增氣喘發作風險57% 醫學研究指獨立於發炎指標 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNQzhpYVZmZjIyaTl2bDJfX25WSWpvemtReklmc01YU0FwUFR2bHp5eVdnbmpNRm9xLVpYMDZIRXE1QThtZDZSbHEtZ1hpMjZzZGlybjBYOXJFZEZYOTU3YkFPWWYwcWVocUZhN1F3bWVlbGdtYzBWZlVSMlhEMU9rNkdadlJaWlVnMWNYYUQ1WW5yR1A0STRLZFRxRmxiREtkT2FIUTVCZlYzeDBYUVNhNGVGZmxMRGZ6RlB2T3d5NERObmJvMEtONzFpam9DTXJxU3BqdUM3ckxQQklsNFpXS2Z4UjJFUHowSXVoLTZoWlQxc2VQSnc3MjA2dEc4RUM5NEExelgwYlBwbUEzQ3E4VzZ4SlZPaVBlN0x3VUtqNHlKOEhjbzEzdE5ZQVlUMzZFS0Z5dC10cmJQMWZoMm9Zc1R5bHZ1UTVxdjJPdE1XMHhfSVZJRkxxN1RRV0V6MHBrOU82ODhhYUN5bW8?oc=5)
+
+2027-01-01 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNQzhpYVZmZjIyaTl2bDJfX25WSWpvemtReklmc01YU0FwUFR2bHp5eVdnbmpNRm9xLVpYMDZIRXE1QThtZDZSbHEtZ1hpMjZzZGlybjBYOXJFZEZYOTU3YkFPWWYwcWVocUZhN1F3bWVlbGdtYzBWZlVSMlhEMU9rNkdadlJaWlVnMWNYYUQ1WW5yR1A0STRLZFRxRmxiREtkT2FIUTVCZlYzeDBYUVNhNGVGZmxMRGZ6RlB2T3d5NERObmJvMEtONzFpam9DTXJxU3BqdUM3ckxQQklsNFpXS2Z4UjJFUHowSXVoLTZoWlQxc2VQSnc3MjA2dEc4RUM5NEExelgwYlBwbUEzQ3E4VzZ4SlZPaVBlN0x3VUtqNHlKOEhjbzEzdE5ZQVlUMzZFS0Z5dC10cmJQMWZoMm9Zc1R5bHZ1UTVxdjJPdE1XMHhfSVZJRkxxN1RRV0V6MHBrOU82ODhhYUN5bW8?oc=5)
+
+---
 
 ### [跨年迎新年，健康不打烊！衛福部部立醫院持續提供門診服務 籲民眾落實分級就醫](https://www.mohw.gov.tw/cp-16-88971-1.html)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「感冒」→ 原適應症</span>
 
 來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pZkxKNURUZ0MtRVFqQzdIQzVHYV9XQ1EwV3pHaXFodk05UEhoelN6TkNFUFRJTXZfWk1HSDJka3YwcW1hdGVpMGt6eHJIYVJKTXJVUEo3d2htR0N1NHVBRXdPVXE?oc=5)
-
----
-
-### [新冠當感冒？這些風險別忽略](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mWEtPTWt2YlIzQTVmeVJtdWoxYVJJQTJ3Zko4NWZTdWU1c1Vpb2hTaVZxaXJId1A2QTl6NElrNTJWOFNHdUFPOGF3cXF1dlBpZkZUUjZyNnFPSks4Z05XdkNLbG4yanPSAWdBVV95cUxPZlhLT01rdmJSM0E1ZnlSbXVqMWFSSUEyd2ZKODVmU3VlNXNVaW9oU2lWcWlySHdQNkE5ejRJazUyVjhTR3VBTzhhd3FxdXZQaWZGVFI2cjZxT0pLOGdOV3ZDS2xuMmpz?oc=5)
-
-2026-12-12 <span class="news-indication-tag">感冒</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [大紀元](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mWEtPTWt2YlIzQTVmeVJtdWoxYVJJQTJ3Zko4NWZTdWU1c1Vpb2hTaVZxaXJId1A2QTl6NElrNTJWOFNHdUFPOGF3cXF1dlBpZkZUUjZyNnFPSks4Z05XdkNLbG4yanPSAWdBVV95cUxPZlhLT01rdmJSM0E1ZnlSbXVqMWFSSUEyd2ZKODVmU3VlNXNVaW9oU2lWcWlySHdQNkE5ejRJazUyVjhTR3VBTzhhd3FxdXZQaWZGVFI2cjZxT0pLOGdOV3ZDS2xuMmpz?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "嘴破 (canker sore) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "嘴破 (canker sore) 的相關健康新聞報導。17 則新聞、1 個相關藥物。"
+description: "嘴破 (canker sore) 的相關健康新聞報導。16 則新聞、1 個相關藥物。"
 permalink: /news/canker-sore/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # 嘴破 (canker sore) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="嘴破 (canker sore) 有什麼相關新聞？">
-<strong>嘴破 (canker sore)</strong> 目前有 <strong>17 則</strong>相關新聞報導，1 個相關藥物。
+<strong>嘴破 (canker sore)</strong> 目前有 <strong>16 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（16 則）
 
 ### [嘴破擦口內膏「黏得到處都是」！牙醫揭關鍵：最後要弄濕](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SOWg0bERZZFZXQ0ZHb0FsbTJjeWV3dE9EejQwMGxDMG5ZQUtsd1ZQZnAzQmU2eE14Z1N6U1p4MFp0NjBHN2NFZ3BQVDhNLTJh0gFPQVVfeXFMT09aMll0dnJBZlJVbWtvSzU3TXAyR1F5c2d1d0JhQUZNckpDTDZyMGoxS1pCMS1ucmhLdC1VNXdmTVY3S1ItbHh1bnhJT0IwQQ?oc=5)
 
@@ -158,14 +158,6 @@ last_modified_at: 2026-12-30
 2026-12-02
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Ba0N2Y01BZ2lxc1ZEbmRmaWNiTTZremFUeFdYTVJqZk5OZ1ZJRGVJQ1p2bzd1WVg0QzhOZ0k5cDFlSXBFNTBBVtIBTEFVX3lxTE1rSmxvd1llcmdpc01zMnJvUXVlUFZZTEVlN2RLNDBmMmJPam5KRHNlWllUNmxqZEZzSmlmeDVyYmcxX1BCTkZSLTRMc2I?oc=5)
-
----
-
-### [冬天進補過頭，當心嘴破上火！中醫提倡「冬天涼補」吃豆花速降火](https://news.google.com/rss/articles/CBMikANBVV95cUxPYkhVLXFkSGJ4c28tWE5laVZYMXNnTTZTaWk0T1V0dTd3WnF6TWx0UDdBTkxvQU5mVTBkZEp4WTB3TVpFY1k0VU1VeC1QdnJYTUUxSENZVTZSTXFlTy1YbEtGR1dmMlNTWWlqUXhqSFl0S08xYnlHMVpYb1h0REFZSFljLVhILUczWUN2WGtyV0twOEdPQ1JZM21RTncwMlJqWjl1NUl2b19BdTFWS1BrMGVfaDliVHJjZWttSGRIeXhBeHZCWFktQklXSFBGX2wwMVdGWXhYbU1KZUctYkczN0d2ZjFNZXUzQVlDZzFqUFRoTGh2T0Uwb2VBSE5qckZKMklvcDdndmd0QVRScEE4bF9zaVNpRlpGbFU1SVd2UGJXWUFreER1NXZuWDIyb0xHbjN5UW9DRnpxem1NYXVnRXJyb3VibWdmcF9Pd0ZhRUxmeDdxVjJfSEJzS2xoYUNXeDZsNEtkT2ZMbGNxbkQ0a0N5dzltTVZsbVZVUkJEU1h0eTc3OWdKMGFsWjZqS1Nz?oc=5)
-
-2026-12-02
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMikANBVV95cUxPYkhVLXFkSGJ4c28tWE5laVZYMXNnTTZTaWk0T1V0dTd3WnF6TWx0UDdBTkxvQU5mVTBkZEp4WTB3TVpFY1k0VU1VeC1QdnJYTUUxSENZVTZSTXFlTy1YbEtGR1dmMlNTWWlqUXhqSFl0S08xYnlHMVpYb1h0REFZSFljLVhILUczWUN2WGtyV0twOEdPQ1JZM21RTncwMlJqWjl1NUl2b19BdTFWS1BrMGVfaDliVHJjZWttSGRIeXhBeHZCWFktQklXSFBGX2wwMVdGWXhYbU1KZUctYkczN0d2ZjFNZXUzQVlDZzFqUFRoTGh2T0Uwb2VBSE5qckZKMklvcDdndmd0QVRScEE4bF9zaVNpRlpGbFU1SVd2UGJXWUFreER1NXZuWDIyb0xHbjN5UW9DRnpxem1NYXVnRXJyb3VibWdmcF9Pd0ZhRUxmeDdxVjJfSEJzS2xoYUNXeDZsNEtkT2ZMbGNxbkQ0a0N5dzltTVZsbVZVUkJEU1h0eTc3OWdKMGFsWjZqS1Nz?oc=5) · [優活健康網](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3cVdLQTVScHNFcmJVYllEUHFaSjM3T0xUTWtoR2ItckY2ZnptQTVrOGJyUVN1OTh3NkRORVhJOHVfNDB3b2xSY2Z3Vi1OUXVlc2RJ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Trihexyphenidyl 的相關健康新聞報導。原適應症：帕金森氏症候群。預測適應症 10 個。"
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Trihexyphenidyl 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 有什麼相關新聞？">
-<strong>Trihexyphenidyl</strong> 目前有 <strong>16 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Trihexyphenidyl</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（16 則）
+## 相關新聞（15 則）
 
 ### [兒曾患過動症+妥瑞氏症 台大副院長陳晉興曝照顧壓力：常接學校電話](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
 
@@ -192,16 +192,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L4）</span>
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPeTBmcmhPd3hlYmg1el9IWTBQemoxMzlOLWhWeTRyRE5QcjJHTTMzSkNiazFMM0dVQ0ZrRDA5Um9leU5uZnpqYU9VS2c2dEh5NzlWYXdqZDVqQTFDbWV5X2RabGl5RWFTTy1zMG9MdXNFSHVySWlUUFlLUzNXLTdsZkJERkFudGV2ekxBZTVQdmJMMFNCOENaZUV3MHM0SXBsQUVqQVdRWGJ2cmlqQWtnZXo4M21GNVlYdTBabFBKZUpzRnhacnY4bTdjaElIUGhzVS1XN3dTQmwxME9jQkY5MGVhLTlldWQ2Z19OT080ZU1VRW0xVHRJaTVOYlBCekdiZXhlZW1fQVVWaWdlV1dWbjFJY1JEdW1kZ2dkWlVhNklqelhyVm9nbFozRS02UWlGMERIcTZ0NDZDTUFQLVVvZ0xSYw?oc=5)
-
----
-
-### [討論牆 | 醫學突破為僵直性脊髓炎帶來希望 席琳·迪翁所患罕病露曙光 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xWnFFMkFwdkc1Z2NFZzF5ZE5Fd09oZldzX2MwajRvVkpaRE1Jem9tRlEzMkJBaUd0MmxTb2xTVDdVeWZTekhLeS1Bc192R2pWck1mNURtSHFqX2JBaE9qaGxrNHU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">脊髓炎</span>
-
-<span class="news-basis">對應：「脊髓炎」→ 預測適應症「myelitis」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xWnFFMkFwdkc1Z2NFZzF5ZE5Fd09oZldzX2MwajRvVkpaRE1Jem9tRlEzMkJBaUd0MmxTb2xTVDdVeWZTekhLeS1Bc192R2pWck1mNURtSHFqX2JBaE9qaGxrNHU?oc=5)
 
 ---
 

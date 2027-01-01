@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Prednisone 的相關健康新聞報導。原適應症：濕疹或皮膚炎; 急慢性濕疹、皮膚炎、嬰兒苔癬、蕁麻疹、中毒疹、凍傷、乾癬; 濕疹、感染性皮膚炎、過敏...。預測適應症 9 個。"
 permalink: /news/prednisone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Prednisone 相關新聞
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [頭髮突然禿一塊是鬼剃頭？兒童、青壯年也可能罹患圓禿！醫揭高風險族群與治療方式 - Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjM3FPM05rNWVua1YtcXFUcUk2X3dEVncwWEozU01jRHo2U3BmU2lEMlF4THR2ck8talRyeVdhS2tCakxZSS1uYkpyTDNXVktLZnRMbVpB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">鬼剃頭</span>
+
+<span class="news-basis">對應：「鬼剃頭」→ 預測適應症「斑禿 (alopecia areata)」（L2）</span>
+
+來源: [Mombaby 媽媽寶寶懷孕生活網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjM3FPM05rNWVua1YtcXFUcUk2X3dEVncwWEozU01jRHo2U3BmU2lEMlF4THR2ck8talRyeVdhS2tCakxZSS1uYkpyTDNXVktLZnRMbVpB?oc=5)
+
+---
 
 ### [克里夫蘭醫學中心植入迷走神經刺激裝置 類風濕性關節炎添新解方 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNSEVZOFZPWTQxSWxmRTZoV0sxMzJRT2ZUY1RSUXkyZFJ2YjJsd1FBak5yVG51N1hhX2NUTFdWOWx5QmpabHZsMkFmM1d6N1Q4bTY3RjNiQjVjRExFN0hvdGRjOXlxRlEzN1RfTlBDTUVlNXlzT2hoSHJ0SVItS191VWhwbl81NXpqbEU3bFNzTE9ZSVpYNGFXSGRoTHExMU9QcndWUmt4ZUR0Z0J4N0h6bWt5bXk2Z3pZZ2g3c19YelFTVlV1aFZiWV9iek5NUElqX2piZVNNMmxZVE43MEU5U1VtVGRjNDROUkE0NlpHaEpuMWlrQkh5WTRfZzlwNzNMRnpSRFZGUlF4cWxEa0ZlR1A0TWt6X1lBaFNBbEF3SnpCMktxVEFWYzZsVkNMazd4SExXaHBQUkJKWGVNQWl2VmdxRzF0ZU42aGp0dnNGeVdnaWpwWWNhN3hZZWZGTUU0bFVyT2l2Q3g4VnM1UzM4OEpxelMwYV92Z1Z1c29ES0xYYmxCdFNrWEYyMl9fbUxTSHBXRnJ5Z0RqZHp4NjVfOFZQNm0?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「風濕」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUWl0cFB2VWFQdGhQMW1kRzJ2TVVNalZxdU9LYlQ2cjdrT1VfbWV0YjR5d2p6QnI3eVZRXzE2OUZsdm8tdGNjS0d1U2xmMkZlQ0xPeXE3QVFTWWFNUUpLYWl6TExqcGt0bnZaNFl1dENSSUdXendwS2o2bEp3VzhmUWxGSU15Y1FTc2lrS3R1V055UjZzeElwWDRkQkFqcmlkM2oxR2dXZ3p2NTFEdk5BaUNBMVhDLVZOWHJvcVl4VzJ2cm1YTlI3YW13N2c2M2F1ZkFGOFk4c0hCVWpKa3Z2SkdUM01Gd1pyVVp6UzNiYjY0a3ZHLUZSNG1EdTdsWFBNN0hZbGYwUTU1Q3BBOEFmZEYxcWdyd0NGZnd3SzZrVV9qd1FFSDB2Nl9ua3psYkRoLUx1VmFsMTFLNHZ3aEpWVTZ6UmgzYUZF?oc=5)
-
----
-
-### [艾爾生醫獲工研院乾癬植物新藥專屬授權 估2027年赴澳啟臨床](https://news.google.com/rss/articles/CBMickFVX3lxTE00Wl9oRzJPQkhTV05wa1RSdDcxVUpkOEJlUHR2aGVnZlNvUjhoWjNfamR6OXVQWGVYZlRxRS1pTnNmSXZOdkdHTjdFbXJkcV94aFJsU1RERDZaQThfamF3dGlUQndyWmdPNVAtLWRrSjhYdw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [環球生技月刊](https://news.google.com/rss/articles/CBMickFVX3lxTE00Wl9oRzJPQkhTV05wa1RSdDcxVUpkOEJlUHR2aGVnZlNvUjhoWjNfamR6OXVQWGVYZlRxRS1pTnNmSXZOdkdHTjdFbXJkcV94aFJsU1RERDZaQThfamF3dGlUQndyWmdPNVAtLWRrSjhYdw?oc=5)
 
 ---
 

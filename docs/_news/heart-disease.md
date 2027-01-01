@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心臟疾病 相關新聞"
+title: "心臟病 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心臟疾病 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "心臟病 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# 心臟疾病 相關新聞
+# 心臟病 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心臟疾病 有什麼相關新聞？">
-<strong>心臟疾病</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="心臟病 有什麼相關新聞？">
+<strong>心臟病</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心臟疾病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心臟病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,22 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [健保116年元旦起再擴大癌症及腦中風等多項重症給付](https://www.mohw.gov.tw/cp-16-88973-1.html)
+
+2027-01-01
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88973-1.html)
+
+---
+
+### [健保挹注103億調升醫師診察費](https://www.mohw.gov.tw/cp-16-88972-1.html)
+
+2027-01-01
+
+來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88972-1.html)
+
+---
 
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
@@ -45,6 +61,22 @@ last_modified_at: 2026-12-31
 2026-12-31
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88959-1.html)
+
+---
+
+### [亞洲最大規模研究！母患紅斑性狼瘡、乾燥症 胎兒「結構性心臟病」風險翻倍](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xcTJhaENkSFFUMzlDZkZLT0h5Sk50UHdubjlQbk54cVV6dFpIb0JEcXJBeVQ2SVRyRDhCV3gyMWRfeG9BQ2lqbDU2a1BVSUpMMjcwSU9KcGJqZnI2blZKamZ5ZFM?oc=5)
+
+2026-12-31
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xcTJhaENkSFFUMzlDZkZLT0h5Sk50UHdubjlQbk54cVV6dFpIb0JEcXJBeVQ2SVRyRDhCV3gyMWRfeG9BQ2lqbDU2a1BVSUpMMjcwSU9KcGJqZnI2blZKamZ5ZFM?oc=5)
+
+---
+
+### [「免疫媽媽也能迎來健康心寶貝」中榮研究登國際期刊 揭自體免疫疾病與先天性心臟病關聯](https://news.google.com/rss/articles/CBMiUkFVX3lxTE90VG1GLUNxa3JEaS1KODlReklpSlk4Mjd5bGpHczN0ZjNjUEFnSDR6UzdHR0s3Vl9HY3EtdHFBeFFTZVFLWUVOdjByQlh0RTAxSGc?oc=5)
+
+2026-12-31
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE90VG1GLUNxa3JEaS1KODlReklpSlk4Mjd5bGpHczN0ZjNjUEFnSDR6UzdHR0s3Vl9HY3EtdHFBeFFTZVFLWUVOdjByQlh0RTAxSGc?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ last_modified_at: 2026-12-31
 2026-12-13
 
 來源: [Heho健康](https://heho.com.tw/archives/149773)
-
----
-
-### [量腰圍抓出心血管警訊 研究指胰島素阻抗增1.5倍心臟病風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUJMTGZpNmtZN1R0MmY3YUZpc21SRFctQWtQY09MeXVJc0FwUFNmS0lkYXg0S3JPTWx3YmRrRGNWeEFiS3c4UnZzMmdJVVVTZkYtVmZOTmotdEN3WTZYMTYtOVFWcmQyY1VWSUZhZE5mcFFWN3JselFkbnE3WmQzWVR5azZoQ3ZJRktRR1JCUkQxTVlyci0tZ25QNlRyeUJKV0c2aUUxZjl6TTNIUWRNeWEwQjVySS1RWk4wcndpUXExZUpRcmhmQTVRLTBiMGtlMWg5dndwZ1V2eGVwNTY4V0lyYW85Y0hCWnpRc0JSSzhMdk42UGFOZXBISkhvUjhQX2N3UzUtYzk2YXNLMkRXdFV6WjhIZjNmQktaekpTQS1GMndMMVFPZmtMendYOEhSY3czNVQ4VzRSUzlFRjRxYThqeVBrZTJ4bUR5V0hIMkhGbHZqcm9XclJKQTVrTUpycXl2LUw5aVB0YlZLaGs4RkIydThQRFk?oc=5)
-
-2026-12-11
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUJMTGZpNmtZN1R0MmY3YUZpc21SRFctQWtQY09MeXVJc0FwUFNmS0lkYXg0S3JPTWx3YmRrRGNWeEFiS3c4UnZzMmdJVVVTZkYtVmZOTmotdEN3WTZYMTYtOVFWcmQyY1VWSUZhZE5mcFFWN3JselFkbnE3WmQzWVR5azZoQ3ZJRktRR1JCUkQxTVlyci0tZ25QNlRyeUJKV0c2aUUxZjl6TTNIUWRNeWEwQjVySS1RWk4wcndpUXExZUpRcmhmQTVRLTBiMGtlMWg5dndwZ1V2eGVwNTY4V0lyYW85Y0hCWnpRc0JSSzhMdk42UGFOZXBISkhvUjhQX2N3UzUtYzk2YXNLMkRXdFV6WjhIZjNmQktaekpTQS1GMndMMVFPZmtMendYOEhSY3czNVQ4VzRSUzlFRjRxYThqeVBrZTJ4bUR5V0hIMkhGbHZqcm9XclJKQTVrTUpycXl2LUw5aVB0YlZLaGs4RkIydThQRFk?oc=5)
-
----
-
-### [量腰圍抓出心血管警訊 研究指胰島素阻抗增1.5倍心臟病風險](https://news.google.com/rss/articles/CBMivgJBVV95cUxQMWphOEJPNG1rTFVfVklYSDc4cWNFcW5CR29KdzRrZDhIekZXMS1WNEt6VExtT3RmV1N0SThfT3JVcUVUc2dhNTF4a2F4c29HV1pIUzZUNEt3M0h5Y3ZPanp5OE1VVGZFVmlaZE9kczJMUFR5em5wTE1KVkxQTURGTy1Mb0JwMkZOaU1IVy0zcTVLWmZhem0xdUEyOFFHcEF2YmVseEl2enNYNFhUNmc3T01sQUJrd2luQzNnQTF6VHlYUkRYeUZ4Vlg4MHhBMzU4Zk5QMnpUR3FuZ3o4bTlwZG55bURUMFNVcjBSN29HUnV3YWdHTl9nYTMtMlNaTXdlUWFDNEdNLXV0UGlGWTlOSTZWTVNMTlRLODdncmQyaFpwR1I2SWExZ0RUSzNfeW1qdjFISGU3R2VIN0tCaWc?oc=5)
-
-2026-12-11
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMivgJBVV95cUxQMWphOEJPNG1rTFVfVklYSDc4cWNFcW5CR29KdzRrZDhIekZXMS1WNEt6VExtT3RmV1N0SThfT3JVcUVUc2dhNTF4a2F4c29HV1pIUzZUNEt3M0h5Y3ZPanp5OE1VVGZFVmlaZE9kczJMUFR5em5wTE1KVkxQTURGTy1Mb0JwMkZOaU1IVy0zcTVLWmZhem0xdUEyOFFHcEF2YmVseEl2enNYNFhUNmc3T01sQUJrd2luQzNnQTF6VHlYUkRYeUZ4Vlg4MHhBMzU4Zk5QMnpUR3FuZ3o4bTlwZG55bURUMFNVcjBSN29HUnV3YWdHTl9nYTMtMlNaTXdlUWFDNEdNLXV0UGlGWTlOSTZWTVNMTlRLODdncmQyaFpwR1I2SWExZ0RUSzNfeW1qdjFISGU3R2VIN0tCaWc?oc=5)
-
----
-
-### [旺角夜總會猝死｜過量酒精加重負荷誘發心臟病 醫生籲定期檢查](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lVFpsb240RG5EWl9sS1YtSHBiQVM3TkIwZ1FBTl9vTXdTazU4bkg2eWRzYS1BbTNHcFFqZ00yZzQ2blhuSkU2dkgzTm1BQQ?oc=5)
-
-2026-12-10
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lVFpsb240RG5EWl9sS1YtSHBiQVM3TkIwZ1FBTl9vTXdTazU4bkg2eWRzYS1BbTNHcFFqZ00yZzQ2blhuSkU2dkgzTm1BQQ?oc=5)
-
----
-
-### [旺角夜總會猝死｜事主患心悸哮喘 醫生指暴飲酒增負荷誘發心臟病](https://news.google.com/rss/articles/CBMisANBVV95cUxNdjBXeko2YVN3cVc2ZU9SaHhUR2pfenJDNVBYazRZM09lcG1ZUUJHWXNmaFlQSmk2Rmd0MGdDQnRqVnM5MGRqT1VMSHZGTTVYVTh0Q0FuWTltT0hfb3dMLU9TZGVmSmRpNDlSOGpPTTZnVjEtdlBOSTROUk9hTl95aGJRb2N5SVFEVDVlOVQ3X3pEYXVicWZrQVlFMXRKSmxkckt6TmtyRFhEejlkUl9YbjhCRmdCTDU1a3ZEVGlsdXdHSHdNZFkzdjZDbEktS0p2NU1CWVNpS2FMZEdpRDJrdEpETWVMMWRXZTlJdGJPZDlXYmRZSENDeEwzWmF5M2g3a3FfUHpRMmJQRUw0QklfeWRiRGVhRno4UFpIWldaMUFCV1RJaGNCSlUyV3JpSFFheU5Fb3huTnRBUDhQbmVOZ3VNSHIwRXVEakhBZVhwSTZ0Z3lGSGhJZEIzNE56cDEwSnMtVG9lMHlZSTdocUpwdjY0WkEyMW1rZkpndmpfTEd5My1KTF9UYVhzVmJmZXlOcldNdWxzS1lpa2pkb2dQcE1EcV9ocHZNY0dXNXlZcEw?oc=5)
-
-2026-12-10
-
-來源: [香港01](https://news.google.com/rss/articles/CBMisANBVV95cUxNdjBXeko2YVN3cVc2ZU9SaHhUR2pfenJDNVBYazRZM09lcG1ZUUJHWXNmaFlQSmk2Rmd0MGdDQnRqVnM5MGRqT1VMSHZGTTVYVTh0Q0FuWTltT0hfb3dMLU9TZGVmSmRpNDlSOGpPTTZnVjEtdlBOSTROUk9hTl95aGJRb2N5SVFEVDVlOVQ3X3pEYXVicWZrQVlFMXRKSmxkckt6TmtyRFhEejlkUl9YbjhCRmdCTDU1a3ZEVGlsdXdHSHdNZFkzdjZDbEktS0p2NU1CWVNpS2FMZEdpRDJrdEpETWVMMWRXZTlJdGJPZDlXYmRZSENDeEwzWmF5M2g3a3FfUHpRMmJQRUw0QklfeWRiRGVhRno4UFpIWldaMUFCV1RJaGNCSlUyV3JpSFFheU5Fb3huTnRBUDhQbmVOZ3VNSHIwRXVEakhBZVhwSTZ0Z3lGSGhJZEIzNE56cDEwSnMtVG9lMHlZSTdocUpwdjY0WkEyMW1rZkpndmpfTEd5My1KTF9UYVhzVmJmZXlOcldNdWxzS1lpa2pkb2dQcE1EcV9ocHZNY0dXNXlZcEw?oc=5)
 
 ---
 

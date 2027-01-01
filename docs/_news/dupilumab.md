@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dupilumab 的相關健康新聞報導。原適應症：1. 異位性皮膚炎：可用於治療患有中度至重度異位性皮膚炎且對局部處方治療控制不佳或不適合使用該療法的...。預測適應症 9 個。"
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Dupilumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Dupilumab 有什麼相關新聞？">
-<strong>Dupilumab</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Dupilumab</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（22 則）
+
+### [重度肥胖恐增氣喘發作風險57% 醫學研究指獨立於發炎指標 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNQzhpYVZmZjIyaTl2bDJfX25WSWpvemtReklmc01YU0FwUFR2bHp5eVdnbmpNRm9xLVpYMDZIRXE1QThtZDZSbHEtZ1hpMjZzZGlybjBYOXJFZEZYOTU3YkFPWWYwcWVocUZhN1F3bWVlbGdtYzBWZlVSMlhEMU9rNkdadlJaWlVnMWNYYUQ1WW5yR1A0STRLZFRxRmxiREtkT2FIUTVCZlYzeDBYUVNhNGVGZmxMRGZ6RlB2T3d5NERObmJvMEtONzFpam9DTXJxU3BqdUM3ckxQQklsNFpXS2Z4UjJFUHowSXVoLTZoWlQxc2VQSnc3MjA2dEc4RUM5NEExelgwYlBwbUEzQ3E4VzZ4SlZPaVBlN0x3VUtqNHlKOEhjbzEzdE5ZQVlUMzZFS0Z5dC10cmJQMWZoMm9Zc1R5bHZ1UTVxdjJPdE1XMHhfSVZJRkxxN1RRV0V6MHBrOU82ODhhYUN5bW8?oc=5)
+
+2027-01-01 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNQzhpYVZmZjIyaTl2bDJfX25WSWpvemtReklmc01YU0FwUFR2bHp5eVdnbmpNRm9xLVpYMDZIRXE1QThtZDZSbHEtZ1hpMjZzZGlybjBYOXJFZEZYOTU3YkFPWWYwcWVocUZhN1F3bWVlbGdtYzBWZlVSMlhEMU9rNkdadlJaWlVnMWNYYUQ1WW5yR1A0STRLZFRxRmxiREtkT2FIUTVCZlYzeDBYUVNhNGVGZmxMRGZ6RlB2T3d5NERObmJvMEtONzFpam9DTXJxU3BqdUM3ckxQQklsNFpXS2Z4UjJFUHowSXVoLTZoWlQxc2VQSnc3MjA2dEc4RUM5NEExelgwYlBwbUEzQ3E4VzZ4SlZPaVBlN0x3VUtqNHlKOEhjbzEzdE5ZQVlUMzZFS0Z5dC10cmJQMWZoMm9Zc1R5bHZ1UTVxdjJPdE1XMHhfSVZJRkxxN1RRV0V6MHBrOU82ODhhYUN5bW8?oc=5)
+
+---
 
 ### [心臟衰竭不只危及長者 氣喘腳腫勿視等閒](https://news.google.com/rss/articles/CBMitgJBVV95cUxQWXRNdnVRLW9fV3Vodjd1dE8wTU8tZExEaGdMVUhRLXJUampFTGIyWFVpTjRDbzJPU2F6TFg1Wk96eDIwTjJ4NS1YTGc3Q2dEaE03b01yVl9ldzFFd2RyNk0yd0lnelE0azhDQ094ZGpOVlJxV0pWSlRxMHo3VUx4V0FtTHcyOTZFeFJKZ1BmTFRfNEpKSml2LTdRd0Jta3Brb2l6REd2YS1Sbk5FVnhzSU91OFVmTU1PU1ZiQ19rRjJabnNLdTFJdFJiN2Z6TzhNbUFqb0ppNnFaeVhXcW1LUDZ3XzQxREdfSUxSbkNTdkFOcURObjR0OHQzX3pkbzFDVkhGOGtrQS00Q19LdVFwaWJNLVFYVlhENENSOFpDaUhZeWktR2FVTE0wekx6MmNpQWduVUdB?oc=5)
 

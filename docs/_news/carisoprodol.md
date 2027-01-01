@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carisoprodol 的相關健康新聞報導。原適應症：焦慮緊張症、經常緊張、肌炎、椎間神經痛、坐骨神經痛、頸痛、風濕性關節炎、骨關節炎、肌肉僵硬、肌肉痛。預測適應症 1 個。"
 permalink: /news/carisoprodol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Carisoprodol 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [吃發酵食物能抗焦慮？ 科學家解密腸腦軸線與情緒關聯 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxQWnhZeEpidVMtc3RKNHVzZkxyQl9JMFk0cThJbHB5Zk5NTHpGaEY2enlnbWpNbnNJckZQNklSQklzakRfbldCQmlGQUUzdkhqeExzY0JxVFRuZE5yVlcwNnRxZmlxVHpDM05WUXdkcmJnLXZkUVJESklnZjlxa2x0MVNaUlR6UXc2VGpSWkhwWWRPb0FQaElFZno3Tl9hcEk4YVRMNkhSaG5KdzBTX3FCU3JEYkduZ3YwWFpWeS1tV2tCX1h3UVh2V1I1azBqYkJnZlM5bU1udjFrcndiazYtTzVFeTdyS2dKbndtQzhJa0JuS3IyM2RyUmp5UnVTQU1Dcnk2dERpNHdSQWdHU0cwU1ljWmxTVkhvZmpnZW8tN2hSRzJFSEtPdl8ydGhqQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxQWnhZeEpidVMtc3RKNHVzZkxyQl9JMFk0cThJbHB5Zk5NTHpGaEY2enlnbWpNbnNJckZQNklSQklzakRfbldCQmlGQUUzdkhqeExzY0JxVFRuZE5yVlcwNnRxZmlxVHpDM05WUXdkcmJnLXZkUVJESklnZjlxa2x0MVNaUlR6UXc2VGpSWkhwWWRPb0FQaElFZno3Tl9hcEk4YVRMNkhSaG5KdzBTX3FCU3JEYkduZ3YwWFpWeS1tV2tCX1h3UVh2V1I1azBqYkJnZlM5bU1udjFrcndiazYtTzVFeTdyS2dKbndtQzhJa0JuS3IyM2RyUmp5UnVTQU1Dcnk2dERpNHdSQWdHU0cwU1ljWmxTVkhvZmpnZW8tN2hSRzJFSEtPdl8ydGhqQQ?oc=5)
+
+---
 
 ### [港女深圳接受醫美療程後出現三叉神經痛 與醫生交涉後達成和解](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWJtS3d6QzlENV9YWGw2dlNkN0dBb0RxQkk3c0pOOTFaY1BfektlY0JOdkJUc2tHZHFWMGs4SzZ3WnA2aDNscUJwd1FfS09fV09uZXljZ1NsZW55QzRqWV9EVzhuVnJ3N1hxblRrWTU1SzJSa0g5NWxzZlRrLTVoazRMWmhPNE01ekkyU21Tc19lYUV5UnRRNndB?oc=5)
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
-
----
-
-### [討論牆 | 向榮退化性膝骨關節炎產品送件申請臨時藥證 拚加速臨床落地 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE03emVQT3ljcUFfeXpCSF9iYlhWeXFwR1pNcWJWWWVCU3JhN1pLYWpUM1hNWXF3N2dqRUxoZGlxRkhEVjdBbWRBYVJvYzBYd2ZqYjl0eDFYbWRvZ2dRbkpQWXFnTk8?oc=5)
-
-2026-12-24 <span class="news-indication-tag">骨關節炎</span>
-
-<span class="news-basis">對應：「骨關節炎」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE03emVQT3ljcUFfeXpCSF9iYlhWeXFwR1pNcWJWWWVCU3JhN1pLYWpUM1hNWXF3N2dqRUxoZGlxRkhEVjdBbWRBYVJvYzBYd2ZqYjl0eDFYbWRvZ2dRbkpQWXFnTk8?oc=5)
 
 ---
 

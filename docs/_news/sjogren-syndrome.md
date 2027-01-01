@@ -3,9 +3,9 @@ layout: default
 title: "乾燥症 (sjogren syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乾燥症 (sjogren syndrome) 的相關健康新聞報導。6 則新聞、1 個相關藥物。"
+description: "乾燥症 (sjogren syndrome) 的相關健康新聞報導。7 則新聞、1 個相關藥物。"
 permalink: /news/sjogren-syndrome/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # 乾燥症 (sjogren syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="乾燥症 (sjogren syndrome) 有什麼相關新聞？">
-<strong>乾燥症 (sjogren syndrome)</strong> 目前有 <strong>6 則</strong>相關新聞報導，1 個相關藥物。
+<strong>乾燥症 (sjogren syndrome)</strong> 目前有 <strong>7 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（7 則）
+
+### [亞洲最大規模研究！母患紅斑性狼瘡、乾燥症 胎兒「結構性心臟病」風險翻倍](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xcTJhaENkSFFUMzlDZkZLT0h5Sk50UHdubjlQbk54cVV6dFpIb0JEcXJBeVQ2SVRyRDhCV3gyMWRfeG9BQ2lqbDU2a1BVSUpMMjcwSU9KcGJqZnI2blZKamZ5ZFM?oc=5)
+
+2026-12-31
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xcTJhaENkSFFUMzlDZkZLT0h5Sk50UHdubjlQbk54cVV6dFpIb0JEcXJBeVQ2SVRyRDhCV3gyMWRfeG9BQ2lqbDU2a1BVSUpMMjcwSU9KcGJqZnI2blZKamZ5ZFM?oc=5)
+
+---
 
 ### [7759 視航生醫- 乾燥症終於有標靶藥，諾華卻沒對準乾- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uazVUWUY3Y2xTaG1lUHdBeGluYndYdzdROFhZc3h6WkFCeTNyQVktblVRYnlDT0RUaWo3ZHo1aGlWYWoxcEwwSUxITFdXWnJ1MnZYYUhfcVE?oc=5)
 

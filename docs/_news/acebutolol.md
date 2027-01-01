@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acebutolol 的相關健康新聞報導。原適應症：高血壓、狹心症、心律不整（心室性心律不整、上心室性心律不整）。預測適應症 1 個。"
 permalink: /news/acebutolol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Acebutolol 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Acebutolol 有什麼相關新聞？">
-<strong>Acebutolol</strong> 目前有 <strong>41 則</strong>相關新聞報導，預測適應症 1 個。
+<strong>Acebutolol</strong> 目前有 <strong>42 則</strong>相關新聞報導，預測適應症 1 個。
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/acebutolol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（41 則）
+## 相關新聞（42 則）
 
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
@@ -73,6 +73,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0LWVGc0JxMmV4YnJvUVlHYTdNRXB0a2lCNUQwT240Y2ZwRGsza09JNnprYXBDZnlXVVVWUlFaREhObkJjSmtQY3hvVHI?oc=5)
+
+---
+
+### [喝酒臉紅更容易高血壓嗎？ 韓國研究曝：風險比不臉紅者高2倍以上](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Bd2Q5aGx0SXBiVEd2UkZfQ0p3SzFkeVpWU1plWGFSWDlqMVRnS1JVZjFOOUFfMzVrU0lvMkg5THhXbUFPV1gtMmpvcEJETzkzZ1E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">高血壓</span>
+
+<span class="news-basis">對應：「高血壓」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Bd2Q5aGx0SXBiVEd2UkZfQ0p3SzFkeVpWU1plWGFSWDlqMVRnS1JVZjFOOUFfMzVrU0lvMkg5THhXbUFPV1gtMmpvcEJETzkzZ1E?oc=5)
 
 ---
 

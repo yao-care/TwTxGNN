@@ -3,9 +3,9 @@ layout: default
 title: "貓愛滋 (feline acquired immunodeficiency syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "貓愛滋 (feline acquired immunodeficiency syndrome) 的相關健康新聞報導。4 則新聞、9 個相關藥物。"
+description: "貓愛滋 (feline acquired immunodeficiency syndrome) 的相關健康新聞報導。2 則新聞、9 個相關藥物。"
 permalink: /news/feline-acquired-immunodeficiency-syndrome/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 貓愛滋 (feline acquired immunodeficiency syndrome) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="貓愛滋 (feline acquired immunodeficiency syndrome) 有什麼相關新聞？">
-<strong>貓愛滋 (feline acquired immunodeficiency syndrome)</strong> 目前有 <strong>4 則</strong>相關新聞報導，9 個相關藥物。
+<strong>貓愛滋 (feline acquired immunodeficiency syndrome)</strong> 目前有 <strong>2 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（2 則）
 
 ### [「旺來」染貓愛滋等不到家！ 新北市動保處曝「不會傳染給人類」：別被病名嚇退 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSl82ejdDU2JKd2RGMWVtS0VmbmlDZ2V1MmJVMGI1eUZxTFRzc1pVanFWWl9jbkJTbGpCTENremItM3pSLXhFRklhNTZGYXFZZTItTW5KYmdLTmVhNmktT1hsVlY?oc=5)
 
@@ -53,22 +53,6 @@ last_modified_at: 2026-12-31
 2026-12-02
 
 來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE81TGxqTW9zLTNKZlk5TkNPdTRTRlJZdVJ4LVRoSldUNmU3VS1SaFRRVkZDTUZFSmVvS1pNY2VRSnpTcy14eGxVcDZZYmFaQQ?oc=5)
-
----
-
-### [「旺來」染貓愛滋等不到家！ 新北市動保處曝「不會傳染給人類」：別被病名嚇退](https://news.google.com/rss/articles/CBMiwANBVV95cUxQWFBpaGZaLWJSMXVpeVZjNEVmUm9iQUJxSWswTVkzS2dXWGVMV2RYS1JEa21VYnZ1OWREUV9RSjh6dHBCQjVzYWpyUm5iWGVfSTNvZ1J1WXVweU5UdWwzRnFIWmdhSzI2dVVuSDFjanZZTGZmN3lxTFZCbmhEbG1Vb3YwcDhjUDhCeXlUam9UZHRWMUQ5enMwS0lkWkZTZ3gwNGNoblJDNk9Ca3EtVWctS0R4aC1LUG05c0R4SHdhME16MGlhTXMzdDVGN0JIX0o4dExYdEstLW5kbWZGNWV4eHBGQV9DdHJ4aHBKRUh3bGIxLUdpWnBaWkZyRkR5TXdOVkZQaU93X3VPUm1Qal9BSmpidlpMZkNUZDFMcG9WQkxYSzlHbHMyaktqdFJNS0lieC1odUpTODgyVEwxeWFVLU9rVEZ5Um5JTk8yUmRrNEhFLUhITlJUQVB0NDlRVEhvNjlqZXRZdVBKZUFTVG5jSEQ4WFRweE5HZFV4Wmo4RmNVZlhRVjRGMWcyZ2dHUE43b3M5Z1pLZWJEbkRESHNqRlZiYzlUVjFzX0hvdW82X1BKTm9QVEVaSENPUkZZUTBV?oc=5)
-
-2026-12-02
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMiwANBVV95cUxQWFBpaGZaLWJSMXVpeVZjNEVmUm9iQUJxSWswTVkzS2dXWGVMV2RYS1JEa21VYnZ1OWREUV9RSjh6dHBCQjVzYWpyUm5iWGVfSTNvZ1J1WXVweU5UdWwzRnFIWmdhSzI2dVVuSDFjanZZTGZmN3lxTFZCbmhEbG1Vb3YwcDhjUDhCeXlUam9UZHRWMUQ5enMwS0lkWkZTZ3gwNGNoblJDNk9Ca3EtVWctS0R4aC1LUG05c0R4SHdhME16MGlhTXMzdDVGN0JIX0o4dExYdEstLW5kbWZGNWV4eHBGQV9DdHJ4aHBKRUh3bGIxLUdpWnBaWkZyRkR5TXdOVkZQaU93X3VPUm1Qal9BSmpidlpMZkNUZDFMcG9WQkxYSzlHbHMyaktqdFJNS0lieC1odUpTODgyVEwxeWFVLU9rVEZ5Um5JTk8yUmRrNEhFLUhITlJUQVB0NDlRVEhvNjlqZXRZdVBKZUFTVG5jSEQ4WFRweE5HZFV4Wmo4RmNVZlhRVjRGMWcyZ2dHUE43b3M5Z1pLZWJEbkRESHNqRlZiYzlUVjFzX0hvdW82X1BKTm9QVEVaSENPUkZZUTBV?oc=5)
-
----
-
-### [「旺來」染貓愛滋等不到家！　新北市動保處曝「不會傳染給人類」：別被病名嚇退 | 生活 | CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tUUk4UDlmVW9yX21sbjBKaTQ2MDZPLVp3ZWJtMlczS3luZVpTR0lRZjVqLTJEZjBEN0o3WFNMRmhNbFJYdFNvUWZUME0tdmvSAVRBVV95cUxPOG9nVVBlTDdGeVRta0dlQWFjekRxdE5jdDlJUTBQMWhJUUp3S3Q0QmJ1VWtaWnZyUFFlOEFneHNISnB6eWVtRGk4NHRXTVpheW5SX1g?oc=5)
-
-2026-12-02
-
-來源: [CTWANT](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tUUk4UDlmVW9yX21sbjBKaTQ2MDZPLVp3ZWJtMlczS3luZVpTR0lRZjVqLTJEZjBEN0o3WFNMRmhNbFJYdFNvUWZUME0tdmvSAVRBVV95cUxPOG9nVVBlTDdGeVRta0dlQWFjekRxdE5jdDlJUTBQMWhJUUp3S3Q0QmJ1VWtaWnZyUFFlOEFneHNISnB6eWVtRGk4NHRXTVpheW5SX1g?oc=5)
 
 ---
 

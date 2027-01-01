@@ -3,9 +3,9 @@ layout: default
 title: "脊髓炎 (myelitis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "脊髓炎 (myelitis) 的相關健康新聞報導。7 則新聞、3 個相關藥物。"
+description: "脊髓炎 (myelitis) 的相關健康新聞報導。6 則新聞、3 個相關藥物。"
 permalink: /news/myelitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2027-01-01
 ---
 
 # 脊髓炎 (myelitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="脊髓炎 (myelitis) 有什麼相關新聞？">
-<strong>脊髓炎 (myelitis)</strong> 目前有 <strong>7 則</strong>相關新聞報導，3 個相關藥物。
+<strong>脊髓炎 (myelitis)</strong> 目前有 <strong>6 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（6 則）
 
 ### [討論牆 | 一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBING5KT3ZzOFFGc2hsdGh6QUpqbUV6eW5JaDhBVTFWN0ZXeXpsUExXVW5ITlBqY2lWUkF4cVVkYTE1TDI2TnZ2UFFNMDNRdnZfRHdYc2FWRi1NU2g5UU1wMkRJY2E?oc=5)
 
@@ -86,14 +86,6 @@ last_modified_at: 2026-12-17
 2026-12-09
 
 來源: [照護線上](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xSnZSREhMZFcxV3BIOUVtNlZvMUxYTk5nZVhXeGNhUURZampKemtQYlNnYk1ZNXRuUnV2T1dYdkZ5UW00OUZOb0trZ1RMNklMQUNKVGFfU2tiSHRBUllid3lONVhtZw?oc=5)
-
----
-
-### [討論牆 | 醫學突破為僵直性脊髓炎帶來希望 席琳·迪翁所患罕病露曙光 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xWnFFMkFwdkc1Z2NFZzF5ZE5Fd09oZldzX2MwajRvVkpaRE1Jem9tRlEzMkJBaUd0MmxTb2xTVDdVeWZTekhLeS1Bc192R2pWck1mNURtSHFqX2JBaE9qaGxrNHU?oc=5)
-
-2026-12-02
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xWnFFMkFwdkc1Z2NFZzF5ZE5Fd09oZldzX2MwajRvVkpaRE1Jem9tRlEzMkJBaUd0MmxTb2xTVDdVeWZTekhLeS1Bc192R2pWck1mNURtSHFqX2JBaE9qaGxrNHU?oc=5)
 
 ---
 

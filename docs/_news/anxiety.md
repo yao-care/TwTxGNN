@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "焦慮 (anxiety) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -40,6 +40,14 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [吃發酵食物能抗焦慮？ 科學家解密腸腦軸線與情緒關聯 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxQWnhZeEpidVMtc3RKNHVzZkxyQl9JMFk0cThJbHB5Zk5NTHpGaEY2enlnbWpNbnNJckZQNklSQklzakRfbldCQmlGQUUzdkhqeExzY0JxVFRuZE5yVlcwNnRxZmlxVHpDM05WUXdkcmJnLXZkUVJESklnZjlxa2x0MVNaUlR6UXc2VGpSWkhwWWRPb0FQaElFZno3Tl9hcEk4YVRMNkhSaG5KdzBTX3FCU3JEYkduZ3YwWFpWeS1tV2tCX1h3UVh2V1I1azBqYkJnZlM5bU1udjFrcndiazYtTzVFeTdyS2dKbndtQzhJa0JuS3IyM2RyUmp5UnVTQU1Dcnk2dERpNHdSQWdHU0cwU1ljWmxTVkhvZmpnZW8tN2hSRzJFSEtPdl8ydGhqQQ?oc=5)
+
+2027-01-01
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxQWnhZeEpidVMtc3RKNHVzZkxyQl9JMFk0cThJbHB5Zk5NTHpGaEY2enlnbWpNbnNJckZQNklSQklzakRfbldCQmlGQUUzdkhqeExzY0JxVFRuZE5yVlcwNnRxZmlxVHpDM05WUXdkcmJnLXZkUVJESklnZjlxa2x0MVNaUlR6UXc2VGpSWkhwWWRPb0FQaElFZno3Tl9hcEk4YVRMNkhSaG5KdzBTX3FCU3JEYkduZ3YwWFpWeS1tV2tCX1h3UVh2V1I1azBqYkJnZlM5bU1udjFrcndiazYtTzVFeTdyS2dKbndtQzhJa0JuS3IyM2RyUmp5UnVTQU1Dcnk2dERpNHdSQWdHU0cwU1ljWmxTVkhvZmpnZW8tN2hSRzJFSEtPdl8ydGhqQQ?oc=5)
+
+---
 
 ### [5天3名中青年墜亡 中港社會焦慮引關注](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXUHcydzlNN3RvUkJoZXpBV1pHc3V3RDRXUnRBOVFUMDJGUF9udTVTdmtPd1dQaXB4Z3ZPN2FDdng3clVEcGkyRG1pT1duOEpQUmdrUDhwVnhiaUZ3S1l0NtIBZkFVX3lxTFBSZEdfZHh0U0Q0U2FrVTlNNWtMMXBFSjhPcndxY2xoZHR1bW14ZS02ZGd0Y1VXUlc5R2xWblVtaC04MFBxcTBOUjJ3Smd2Z3FZWGJ3R3FlcnNmajRIakE0dWJlOFQ0Zw?oc=5)
 
@@ -430,14 +438,6 @@ last_modified_at: 2026-12-31
 2026-12-23
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NWThIQnlPczFveks1cnVkMjlhdmNZOGo2dkI2X2RpSzFCYzlvcUFVbVYtOFBmNFNDLUhzeUl0Y3NQczJfbG9nNXN6WFBVZ1lSQXYtYmZUMVZackNaRTFER3pUd29oYzjSAWdBVV95cUxOTVk4SEJ5T3Mxb3pLNXJ1ZDI5YXZjWThqNnZCNl9kaUsxQmM5b3FBVW1WLThQZjRTQy1Ic3lJdGNzUHMyX2xvZzVzelhQVWdZUkF2LWJmVDFWWnJDWkUxREd6VHdvaGM4?oc=5)
-
----
-
-### [Emily Blunt 罹患嚴重恐慌症，幸好老公懂她：要接受焦慮，也是人生很正常的一部分 - A Day Magazine](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTllwaVB4aUV4alV2eC1NUVpqbzhHSDFzdk5iNDRCXzR2TGIzbnU3OWNLTE5RQU95N05ldGZGcUZkTmxvUktHcDdYd3FxOVhjQ1hoODFUZi1jWHVNLU5XcHplVFRwWVZRT21rVVZVUENBMWFjNUUtT0NhNzlGWFRraGphLUIyZk50ejhINnRsMHhzUlE?oc=5)
-
-2026-12-23
-
-來源: [A Day Magazine](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTllwaVB4aUV4alV2eC1NUVpqbzhHSDFzdk5iNDRCXzR2TGIzbnU3OWNLTE5RQU95N05ldGZGcUZkTmxvUktHcDdYd3FxOVhjQ1hoODFUZi1jWHVNLU5XcHplVFRwWVZRT21rVVZVUENBMWFjNUUtT0NhNzlGWFRraGphLUIyZk50ejhINnRsMHhzUlE?oc=5)
 
 ---
 
