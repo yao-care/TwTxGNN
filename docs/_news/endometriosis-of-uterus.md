@@ -3,9 +3,9 @@ layout: default
 title: "子宮肌腺症 (endometriosis of uterus) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "子宮肌腺症 (endometriosis of uterus) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
+description: "子宮肌腺症 (endometriosis of uterus) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
 permalink: /news/endometriosis-of-uterus/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # 子宮肌腺症 (endometriosis of uterus) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="子宮肌腺症 (endometriosis of uterus) 有什麼相關新聞？">
-<strong>子宮肌腺症 (endometriosis of uterus)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
+<strong>子宮肌腺症 (endometriosis of uterus)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [做過人工流產也會得子宮肌腺症？成因、一站式檢查與保留子宮自然孔微波治療｜韓健明醫師](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sQkRzd2Q3SnB2SUFlZVhSMVdFUG5MTGRfUFFTc2tZZk1zYnYzdzNvZk15Q1YyZjBsTFNBMEEwQ05YQQ?oc=5)
+
+2026-12-29
+
+來源: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sQkRzd2Q3SnB2SUFlZVhSMVdFUG5MTGRfUFFTc2tZZk1zYnYzdzNvZk15Q1YyZjBsTFNBMEEwQ05YQQ?oc=5)
+
+---
 
 ### [討論牆 | 經痛、經血量多困擾12年 中藥調理4個月改善子宮肌腺症 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44X2NxWEZkVGEweW9mNWZJZmhmN2t1S2duMzlvMmhqdUk3cnJqN2h3bkJJTlVFb1RqM1Q2VVp2N1oxaFh2NE9hNlFfVm1RN1ZYUzdTRGJtUjE2bjlSX2JjT3Q1NHc?oc=5)
 

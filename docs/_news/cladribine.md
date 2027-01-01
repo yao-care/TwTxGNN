@@ -232,6 +232,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [如何突破臺灣兩大癌症？肝癌尋免疫療效標誌、肺癌拚精準用藥與新療法](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndDRYUkY4bG1Cdl9UZUdaVWhES040WHM2NVphbzViUGMwRUI0aTBveWJSNzdNWGVYRVJHd3lzMjlxQ1ZxNU9IRmxBbUtiWnkySDBKYmVGcm9rN0xHZWQ1TXRON2lQUl9a?oc=5)
+
+2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
+
+來源: [環球生技月刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndDRYUkY4bG1Cdl9UZUdaVWhES040WHM2NVphbzViUGMwRUI0aTBveWJSNzdNWGVYRVJHd3lzMjlxQ1ZxNU9IRmxBbUtiWnkySDBKYmVGcm9rN0xHZWQ1TXRON2lQUl9a?oc=5)
+
+---
+
 ### [如何突破臺灣兩大癌症？肝癌尋免疫療效標誌、肺癌拚精準用藥與新療法](https://news.google.com/rss/articles/CBMid0FVX3lxTE5sMlpuNWRuMWJybnFSQUtMTUJVNUtsVlUycE1xV0x1N21KVl9SaWJST1BrNDNBMGhLZkthMW9nOTJ4RTliVnY5RjlsUGdsRXRHTUNVeGtuUVFFUWw2WEcwRWU2Wjg4WUx6eEE1anFSZkhGelFEYlBn?oc=5)
 
 2026-12-28 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span>
@@ -529,16 +539,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
 
 來源: [鏡報](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xMzFZTjFPX3o0RzR1cXlCMEV6TFVyUlVVc19vV0NMMEJFaEFrbFBqUldKNW9rQkhnYXozZ3hQSW1WUEd3aGk0aFY3TkhwdEFSbS00?oc=5)
-
----
-
-### [《我們的藍調時光》信笑看遭酸「演得像肝癌末期」 郭泓志展現脆弱面惹妻泛淚](https://news.google.com/rss/articles/CBMi-ANBVV95cUxQck8xeEhKZFhKRmpSRzB6RDM2a2R0YVJBOS1VQzJUTTFxUjNpa1FWZTJHaUF0MUp0MXR2QzI4ZjZTTkRibGRXbUE2eC1wUC10NWt1YWlLLW10MEstZmllWWtodmh2U1pjNlJmalduVVpEU1h0ZEFhNkNSNXlkNUQ0QTQxUHp1elZweUFSTzliWG5iSXNiWndZM043TkNOQkRQM3llV3Bjek5tbDMyZ2I5N1F6RlNoU2xLc0VJOHNjbGJ3T0xINmdFX0RKYnkxbXBCcXJuUGNuOG04cXhwamRGX0ZoNHJoeVIyODdSSFlkdmJhOHQtTlJkT2dNRkp6ZzBWSDZJVGlBVWh4eUlRVEU5YmZRRWc0WTR0QkloOGtFN1p5ZXh3RTVWQmdfcnJMM0c2anZyTEhEQmxmSl9BOXFYUENzSW14SkZKYmd3RUVkVGVsTGFSNzFtVGRHbjF3bTNadTlIUWh4dFdQZzhHZEdQUDBXSG93eU5QVFd5QVduRVAwLTdDZmNEM29fMVdhWEhxN1FvMUdtS01abmIxbktkQkp1anEtS01sMXdnbkJMNjVjSjFDbHBSdXgyODF2OU56X05HV2gyaXI0d2xnT1cxeGxKTUZiaFJkMzM0dlpRTzl5SGNKZXI3SWVmRkc0bjNpa1JiZTdIeXQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肝癌」→ 預測適應症「liver sarcoma」（L5）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi-ANBVV95cUxQck8xeEhKZFhKRmpSRzB6RDM2a2R0YVJBOS1VQzJUTTFxUjNpa1FWZTJHaUF0MUp0MXR2QzI4ZjZTTkRibGRXbUE2eC1wUC10NWt1YWlLLW10MEstZmllWWtodmh2U1pjNlJmalduVVpEU1h0ZEFhNkNSNXlkNUQ0QTQxUHp1elZweUFSTzliWG5iSXNiWndZM043TkNOQkRQM3llV3Bjek5tbDMyZ2I5N1F6RlNoU2xLc0VJOHNjbGJ3T0xINmdFX0RKYnkxbXBCcXJuUGNuOG04cXhwamRGX0ZoNHJoeVIyODdSSFlkdmJhOHQtTlJkT2dNRkp6ZzBWSDZJVGlBVWh4eUlRVEU5YmZRRWc0WTR0QkloOGtFN1p5ZXh3RTVWQmdfcnJMM0c2anZyTEhEQmxmSl9BOXFYUENzSW14SkZKYmd3RUVkVGVsTGFSNzFtVGRHbjF3bTNadTlIUWh4dFdQZzhHZEdQUDBXSG93eU5QVFd5QVduRVAwLTdDZmNEM29fMVdhWEhxN1FvMUdtS01abmIxbktkQkp1anEtS01sMXdnbkJMNjVjSjFDbHBSdXgyODF2OU56X05HV2gyaXI0d2xnT1cxeGxKTUZiaFJkMzM0dlpRTzl5SGNKZXI3SWVmRkc0bjNpa1JiZTdIeXQ?oc=5)
 
 ---
 

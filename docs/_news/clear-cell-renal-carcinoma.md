@@ -3,7 +3,7 @@ layout: default
 title: "腎癌 (clear cell renal carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。18 則新聞、6 個相關藥物。"
+description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。17 則新聞、6 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>18 則</strong>相關新聞報導，6 個相關藥物。
+<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>17 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（17 則）
 
 ### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
 
@@ -177,14 +177,6 @@ last_modified_at: 2027-01-01
 2026-12-05
 
 來源: [商傳媒](https://news.google.com/rss/articles/CBMiugJBVV95cUxQWmZyZFd5WnVHaVdCbGVEenlNMklybkFzdDlrb05hdXoxRkk3X3ZxOWd6VXFYZUkwTGVoN0p2eUY0dGFmNUc1VXNndTZWUHJxcHJmQzh6TUE4WEN0ZF8xVV9BeEpiYmFONHpnQmFrV0tQMXNtdWFWRjB6S3FvU2EyUHlFMW5qbEhUM2FFQWt5cjZ4VHhPTmhJU09rYlRIYXFoTUNNcEZOYUxXLXNDVXI3UGlobU9ETVAxdFl5T2pld0otZ0c3OEpNZUNjREVDYTd0RWMydnE5d0xab1RkNVBxTDhsekVhZzd3WmtqQkJDRkdLZUZ5cHJ0elRmMEVIeDRIVHd2U0J3eWR4TzVkMjh0T3B3dWVjSnJZRUJtMy1GdEpobXBMYko0dF8tTm5FMUZpVmZEQTBzb1lBUQ?oc=5)
-
----
-
-### [機械臂新技術 腎癌患者佳音 保留半個腎臟 續享健康生活](https://news.google.com/rss/articles/CBMiygRBVV95cUxNZ2FXMEdwOUtUdUFKNS1BZ09BWHdidFdoei1kdGdPSUNfU0pjY1VWZUVDNHZrS00tSjlNaHIzQVoxZ3F5MFc5YWVGTHZ3XzkwTVgwSzlaWC1MZEtuU1ZHMnhGRDBiZFZyYktiU3ZSRThJaWtFbkcwRmxUSHE4MV9rSlZPcU12QUd4d3lvaGpfWGZXSnRsN0pibDFTWlF1MWw2TkpMSHYtLUxWR0ZUaFZlRW1Da01id1hrWXNpZjBsSzVOWGFqQzQ5c1pwbURfSVhBZ0FZVFlBUXNaY05vQkhQRVUzZnA5cHBDMEtRenlQdVZXQW5kZGUtTGl1QUNFOG50V3hfUzgzVmpJY1JmYl94TU9vLXducmJsVEY4UlhxTlViZXFQaDhoSjJtMkdzWk55dkhGbzZwOFdkQVZnRHA4Q1FjNU5qSXQ5RVN1NmdOMlJaN1VLbEhlbVBHU3AxWWJJWGZtQXNCZ1gyMDh5djF0TnFuVkxNQnIxd05sanlHc3RlRGhqd1E1aUZxUW1sMllEMWR4WkJQSmZkZnNUSUhGTGJRUWVaenJud0lpbFBCMkpuSXhRVDJabTlUVDdRcnBqUGZraXhzWjVIWmVGTkJGMGpOMVZUbl92ZTVlbzNjYlhsUEY4UHdrYjVrM1VGLTdXRjliWjlrZWxCbTFtNlNrRXlEOGVwQS0yTEpFMENCQWx2OE50dUgtcGFadDdYdlIwb2VNOVd0d3JCWHV3LXJGdjVVdEl5eU1IbUV0d0xNUC1oR0I4Wll1VkV3?oc=5)
-
-2026-12-02
-
-來源: [信報網站](https://news.google.com/rss/articles/CBMiygRBVV95cUxNZ2FXMEdwOUtUdUFKNS1BZ09BWHdidFdoei1kdGdPSUNfU0pjY1VWZUVDNHZrS00tSjlNaHIzQVoxZ3F5MFc5YWVGTHZ3XzkwTVgwSzlaWC1MZEtuU1ZHMnhGRDBiZFZyYktiU3ZSRThJaWtFbkcwRmxUSHE4MV9rSlZPcU12QUd4d3lvaGpfWGZXSnRsN0pibDFTWlF1MWw2TkpMSHYtLUxWR0ZUaFZlRW1Da01id1hrWXNpZjBsSzVOWGFqQzQ5c1pwbURfSVhBZ0FZVFlBUXNaY05vQkhQRVUzZnA5cHBDMEtRenlQdVZXQW5kZGUtTGl1QUNFOG50V3hfUzgzVmpJY1JmYl94TU9vLXducmJsVEY4UlhxTlViZXFQaDhoSjJtMkdzWk55dkhGbzZwOFdkQVZnRHA4Q1FjNU5qSXQ5RVN1NmdOMlJaN1VLbEhlbVBHU3AxWWJJWGZtQXNCZ1gyMDh5djF0TnFuVkxNQnIxd05sanlHc3RlRGhqd1E1aUZxUW1sMllEMWR4WkJQSmZkZnNUSUhGTGJRUWVaenJud0lpbFBCMkpuSXhRVDJabTlUVDdRcnBqUGZraXhzWjVIWmVGTkJGMGpOMVZUbl92ZTVlbzNjYlhsUEY4UHdrYjVrM1VGLTdXRjliWjlrZWxCbTFtNlNrRXlEOGVwQS0yTEpFMENCQWx2OE50dUgtcGFadDdYdlIwb2VNOVd0d3JCWHV3LXJGdjVVdEl5eU1IbUV0d0xNUC1oR0I4Wll1VkV3?oc=5)
 
 ---
 

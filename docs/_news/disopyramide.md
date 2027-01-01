@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Disopyramide 的相關健康新聞報導。原適應症：心室性不整律。預測適應症 10 個。"
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Disopyramide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Disopyramide 有什麼相關新聞？">
-<strong>Disopyramide</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Disopyramide</strong> 目前有 <strong>25 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,57 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/disopyramide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（25 則）
+
+### [狂眨眼、吸鼻子就是妥瑞症？專家揭真相：也可能是過敏或壓力！](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15QVJhRkl0TlV0bVdRWXRDMW0wS1RfRVNsaWVyaTVmS1U4bXhpMDFDZzRJVWZvQk5YcmI0RTdULVRIR1RWczlwOVNINDJtRllldE11dVpWSkt6QQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">妥瑞症</span>
+
+<span class="news-basis">對應：「妥瑞症」→ 預測適應症「Tourette syndrome」（L5）</span>
+
+來源: [天才領袖](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15QVJhRkl0TlV0bVdRWXRDMW0wS1RfRVNsaWVyaTVmS1U4bXhpMDFDZzRJVWZvQk5YcmI0RTdULVRIR1RWczlwOVNINDJtRllldE11dVpWSkt6QQ?oc=5)
+
+---
+
+### [台大設兒少心智病房 名醫揭「兒子過動、妥瑞症」照顧壓力](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BQlJZbGV2Q3premNXVGRRLWRrYnJfZHNrc2xob2tUZmc4cVE4MTNHenZRSnZuZjFNZXFCWjdzRFpKY0hOWVhDWS00WUdBbFp0aXhv?oc=5)
+
+2026-12-31 <span class="news-indication-tag">妥瑞症</span>
+
+<span class="news-basis">對應：「妥瑞症」→ 預測適應症「Tourette syndrome」（L5）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BQlJZbGV2Q3premNXVGRRLWRrYnJfZHNrc2xob2tUZmc4cVE4MTNHenZRSnZuZjFNZXFCWjdzRFpKY0hOWVhDWS00WUdBbFp0aXhv?oc=5)
+
+---
+
+### [討論牆 | 兒曾患過動症+妥瑞氏症 台大副院長陳晉興曝照顧壓力：常接學校電話 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4Zm16d1hvUm1fODd4NmV5X0ZzT3ZBNlFKN2lnaEdaX3VHb0ZOeW4tLS0wVnlEVFJMMW5mMUVjNGNpUkxjNW1EVnQ5UXVjdERFb0RtWXhuTVZJd1FnS2RNMjF1S3I?oc=5)
+
+2026-12-30 <span class="news-indication-tag">過動症</span> <span class="news-indication-tag">妥瑞氏症</span>
+
+<span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L5）；「妥瑞氏症」→ 預測適應症「Tourette syndrome」（L5）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4Zm16d1hvUm1fODd4NmV5X0ZzT3ZBNlFKN2lnaEdaX3VHb0ZOeW4tLS0wVnlEVFJMMW5mMUVjNGNpUkxjNW1EVnQ5UXVjdERFb0RtWXhuTVZJd1FnS2RNMjF1S3I?oc=5)
+
+---
+
+### [名醫揭「兒子過動、妥瑞症」照顧壓力　台大首設兒少心智病房](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EYUkxeXBiU0xENDQyS1lsZTQ4Z284VXVEY3BodkNveXo0VTlvUTdiNllTYkxmWUtIUGNnRjdzMlpnMy0xT2JncUItVzVaZFBm0gFPQVVfeXFMTm9Eb29VN0dyQ2xWY05WQTdfT2pWUHp2Tk1VcmFleGpIUWF3STdvem56aW1lOFhUZDVxcjZuMWRSMEU0cVg3eTFEVmhReXFHWQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">妥瑞症</span>
+
+<span class="news-basis">對應：「妥瑞症」→ 預測適應症「Tourette syndrome」（L5）</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EYUkxeXBiU0xENDQyS1lsZTQ4Z284VXVEY3BodkNveXo0VTlvUTdiNllTYkxmWUtIUGNnRjdzMlpnMy0xT2JncUItVzVaZFBm0gFPQVVfeXFMTm9Eb29VN0dyQ2xWY05WQTdfT2pWUHp2Tk1VcmFleGpIUWF3STdvem56aW1lOFhUZDVxcjZuMWRSMEU0cVg3eTFEVmhReXFHWQ?oc=5)
+
+---
+
+### [全台首座兒少心智病房亮相！ 台大名醫揭過動症、妥瑞症愛子「空手道冠軍之路」](https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRnpzanRFM3BuMUwtMFFBS3g5QnFjSmkySkFUR1pyaXBVVGtlX1NKbkIzaGZzNTcydHlCUEZpMjdQOXVObzY3NEUzQ25FNzRiTXJObTdOcHRsZGdJb09lZk9aQW5sLVRSOGJ5aDVWTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">過動症</span> <span class="news-indication-tag">妥瑞症</span>
+
+<span class="news-basis">對應：「過動症」→ 預測適應症「attention deficit-hyperactivity disorder」（L5）；「妥瑞症」→ 預測適應症「Tourette syndrome」（L5）</span>
+
+來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRnpzanRFM3BuMUwtMFFBS3g5QnFjSmkySkFUR1pyaXBVVGtlX1NKbkIzaGZzNTcydHlCUEZpMjdQOXVObzY3NEUzQ25FNzRiTXJObTdOcHRsZGdJb09lZk9aQW5sLVRSOGJ5aDVWTQ?oc=5)
+
+---
 
 ### [兒曾患過動症+妥瑞氏症 台大副院長陳晉興曝照顧壓力：常接學校電話](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
 

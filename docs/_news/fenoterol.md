@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Fenoterol 有什麼相關新聞？">
-<strong>Fenoterol</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Fenoterol</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
+
+### [重度肥胖恐增氣喘發作風險57% 醫學研究指獨立於發炎指標 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxPa2xiYm4xUGUxVFVyRklpUlpkLWNXUUw4RUdCMVhaTVJEOHRkLTFOb282dW1obWpLbjloRHlSSnFNVTJVMW1KNkt0TURodFR5NkUtQ1lxLUNmQjQ5WFRrd2QyMXpWc1k2ZWVnQy1ZQzd5NlVzODJBRVAyS2RiRFVxRTdFMlRhTGc4NGI2aHh0aHNUQkVibzNoR2paNGswb2swX3k0VEhmcVA5TW5xRjJ1SXRrSzBxM0Y1WmhhY3RaVkxmeU1OYU9RNjNqbzZXdmdpbEk5dDZ0UThsV2FuZWx4NUNoU09nY09oaWJiLVZKX2NCR0pZVlo1WGNEWi10S2xFc3N6bDVCZzFoODh1QkkzeUVrTTUtYTlNUG5yYVZyRndpakc4LUZFTkQySXR6NVIyOWs5eWFB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxPa2xiYm4xUGUxVFVyRklpUlpkLWNXUUw4RUdCMVhaTVJEOHRkLTFOb282dW1obWpLbjloRHlSSnFNVTJVMW1KNkt0TURodFR5NkUtQ1lxLUNmQjQ5WFRrd2QyMXpWc1k2ZWVnQy1ZQzd5NlVzODJBRVAyS2RiRFVxRTdFMlRhTGc4NGI2aHh0aHNUQkVibzNoR2paNGswb2swX3k0VEhmcVA5TW5xRjJ1SXRrSzBxM0Y1WmhhY3RaVkxmeU1OYU9RNjNqbzZXdmdpbEk5dDZ0UThsV2FuZWx4NUNoU09nY09oaWJiLVZKX2NCR0pZVlo1WGNEWi10S2xFc3N6bDVCZzFoODh1QkkzeUVrTTUtYTlNUG5yYVZyRndpakc4LUZFTkQySXR6NVIyOWs5eWFB?oc=5)
+
+---
 
 ### [重度肥胖恐增氣喘發作風險57% 醫學研究指獨立於發炎指標 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNQzhpYVZmZjIyaTl2bDJfX25WSWpvemtReklmc01YU0FwUFR2bHp5eVdnbmpNRm9xLVpYMDZIRXE1QThtZDZSbHEtZ1hpMjZzZGlybjBYOXJFZEZYOTU3YkFPWWYwcWVocUZhN1F3bWVlbGdtYzBWZlVSMlhEMU9rNkdadlJaWlVnMWNYYUQ1WW5yR1A0STRLZFRxRmxiREtkT2FIUTVCZlYzeDBYUVNhNGVGZmxMRGZ6RlB2T3d5NERObmJvMEtONzFpam9DTXJxU3BqdUM3ckxQQklsNFpXS2Z4UjJFUHowSXVoLTZoWlQxc2VQSnc3MjA2dEc4RUM5NEExelgwYlBwbUEzQ3E4VzZ4SlZPaVBlN0x3VUtqNHlKOEhjbzEzdE5ZQVlUMzZFS0Z5dC10cmJQMWZoMm9Zc1R5bHZ1UTVxdjJPdE1XMHhfSVZJRkxxN1RRV0V6MHBrOU82ODhhYUN5bW8?oc=5)
 

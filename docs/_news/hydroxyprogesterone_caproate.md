@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Hydroxyprogesterone caproate 的相關健康新聞報導。原適應症：先兆流產、習慣流產、子宮機能性出血、痛經、月經困難。預測適應症 8 個。"
 permalink: /news/hydroxyprogesterone_caproate/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Hydroxyprogesterone caproate 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hydroxyprogesterone caproate 有什麼相關新聞？">
-<strong>Hydroxyprogesterone caproate</strong> 目前有 <strong>8 則</strong>相關新聞報導，預測適應症 8 個。
+<strong>Hydroxyprogesterone caproate</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 8 個。
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/hydroxyprogesterone-caproate/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（8 則）
+## 相關新聞（9 則）
+
+### [做過人工流產也會得子宮肌腺症？成因、一站式檢查與保留子宮自然孔微波治療｜韓健明醫師](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sQkRzd2Q3SnB2SUFlZVhSMVdFUG5MTGRfUFFTc2tZZk1zYnYzdzNvZk15Q1YyZjBsTFNBMEEwQ05YQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">子宮肌腺症</span>
+
+<span class="news-basis">對應：「子宮肌腺症」→ 預測適應症「子宮內膜異位症 (endometriosis of uterus)」（L5）</span>
+
+來源: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sQkRzd2Q3SnB2SUFlZVhSMVdFUG5MTGRfUFFTc2tZZk1zYnYzdzNvZk15Q1YyZjBsTFNBMEEwQ05YQQ?oc=5)
+
+---
 
 ### [討論牆 | 經痛、經血量多困擾12年 中藥調理4個月改善子宮肌腺症 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE44X2NxWEZkVGEweW9mNWZJZmhmN2t1S2duMzlvMmhqdUk3cnJqN2h3bkJJTlVFb1RqM1Q2VVp2N1oxaFh2NE9hNlFfVm1RN1ZYUzdTRGJtUjE2bjlSX2JjT3Q1NHc?oc=5)
 

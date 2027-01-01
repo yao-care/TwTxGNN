@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "妥瑞氏症 (Tourette syndrome) 相關新聞"
+title: "妥瑞症 (Tourette syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "妥瑞氏症 (Tourette syndrome) 的相關健康新聞報導。12 則新聞、7 個相關藥物。"
+description: "妥瑞症 (Tourette syndrome) 的相關健康新聞報導。17 則新聞、7 個相關藥物。"
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# 妥瑞氏症 (Tourette syndrome) 相關新聞
+# 妥瑞症 (Tourette syndrome) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="妥瑞氏症 (Tourette syndrome) 有什麼相關新聞？">
-<strong>妥瑞氏症 (Tourette syndrome)</strong> 目前有 <strong>12 則</strong>相關新聞報導，7 個相關藥物。
+<p class="key-answer" data-question="妥瑞症 (Tourette syndrome) 有什麼相關新聞？">
+<strong>妥瑞症 (Tourette syndrome)</strong> 目前有 <strong>17 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「妥瑞氏症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「妥瑞症」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,47 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（17 則）
+
+### [狂眨眼、吸鼻子就是妥瑞症？專家揭真相：也可能是過敏或壓力！](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15QVJhRkl0TlV0bVdRWXRDMW0wS1RfRVNsaWVyaTVmS1U4bXhpMDFDZzRJVWZvQk5YcmI0RTdULVRIR1RWczlwOVNINDJtRllldE11dVpWSkt6QQ?oc=5)
+
+2026-12-31
+
+來源: [天才領袖](https://news.google.com/rss/articles/CBMiWkFVX3lxTE15QVJhRkl0TlV0bVdRWXRDMW0wS1RfRVNsaWVyaTVmS1U4bXhpMDFDZzRJVWZvQk5YcmI0RTdULVRIR1RWczlwOVNINDJtRllldE11dVpWSkt6QQ?oc=5)
+
+---
+
+### [台大設兒少心智病房 名醫揭「兒子過動、妥瑞症」照顧壓力](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BQlJZbGV2Q3premNXVGRRLWRrYnJfZHNrc2xob2tUZmc4cVE4MTNHenZRSnZuZjFNZXFCWjdzRFpKY0hOWVhDWS00WUdBbFp0aXhv?oc=5)
+
+2026-12-31
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BQlJZbGV2Q3premNXVGRRLWRrYnJfZHNrc2xob2tUZmc4cVE4MTNHenZRSnZuZjFNZXFCWjdzRFpKY0hOWVhDWS00WUdBbFp0aXhv?oc=5)
+
+---
+
+### [討論牆 | 兒曾患過動症+妥瑞氏症 台大副院長陳晉興曝照顧壓力：常接學校電話 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4Zm16d1hvUm1fODd4NmV5X0ZzT3ZBNlFKN2lnaEdaX3VHb0ZOeW4tLS0wVnlEVFJMMW5mMUVjNGNpUkxjNW1EVnQ5UXVjdERFb0RtWXhuTVZJd1FnS2RNMjF1S3I?oc=5)
+
+2026-12-30
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4Zm16d1hvUm1fODd4NmV5X0ZzT3ZBNlFKN2lnaEdaX3VHb0ZOeW4tLS0wVnlEVFJMMW5mMUVjNGNpUkxjNW1EVnQ5UXVjdERFb0RtWXhuTVZJd1FnS2RNMjF1S3I?oc=5)
+
+---
+
+### [名醫揭「兒子過動、妥瑞症」照顧壓力　台大首設兒少心智病房](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EYUkxeXBiU0xENDQyS1lsZTQ4Z284VXVEY3BodkNveXo0VTlvUTdiNllTYkxmWUtIUGNnRjdzMlpnMy0xT2JncUItVzVaZFBm0gFPQVVfeXFMTm9Eb29VN0dyQ2xWY05WQTdfT2pWUHp2Tk1VcmFleGpIUWF3STdvem56aW1lOFhUZDVxcjZuMWRSMEU0cVg3eTFEVmhReXFHWQ?oc=5)
+
+2026-12-30
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EYUkxeXBiU0xENDQyS1lsZTQ4Z284VXVEY3BodkNveXo0VTlvUTdiNllTYkxmWUtIUGNnRjdzMlpnMy0xT2JncUItVzVaZFBm0gFPQVVfeXFMTm9Eb29VN0dyQ2xWY05WQTdfT2pWUHp2Tk1VcmFleGpIUWF3STdvem56aW1lOFhUZDVxcjZuMWRSMEU0cVg3eTFEVmhReXFHWQ?oc=5)
+
+---
+
+### [全台首座兒少心智病房亮相！ 台大名醫揭過動症、妥瑞症愛子「空手道冠軍之路」](https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRnpzanRFM3BuMUwtMFFBS3g5QnFjSmkySkFUR1pyaXBVVGtlX1NKbkIzaGZzNTcydHlCUEZpMjdQOXVObzY3NEUzQ25FNzRiTXJObTdOcHRsZGdJb09lZk9aQW5sLVRSOGJ5aDVWTQ?oc=5)
+
+2026-12-30
+
+來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRnpzanRFM3BuMUwtMFFBS3g5QnFjSmkySkFUR1pyaXBVVGtlX1NKbkIzaGZzNTcydHlCUEZpMjdQOXVObzY3NEUzQ25FNzRiTXJObTdOcHRsZGdJb09lZk9aQW5sLVRSOGJ5aDVWTQ?oc=5)
+
+---
 
 ### [兒曾患過動症+妥瑞氏症 台大副院長陳晉興曝照顧壓力：常接學校電話](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
 

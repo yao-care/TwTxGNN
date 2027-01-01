@@ -44,6 +44,16 @@ last_modified_at: 2027-01-01
 
 ## 相關新聞（50 則）
 
+### [重度肥胖恐增氣喘發作風險57% 醫學研究指獨立於發炎指標 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxPa2xiYm4xUGUxVFVyRklpUlpkLWNXUUw4RUdCMVhaTVJEOHRkLTFOb282dW1obWpLbjloRHlSSnFNVTJVMW1KNkt0TURodFR5NkUtQ1lxLUNmQjQ5WFRrd2QyMXpWc1k2ZWVnQy1ZQzd5NlVzODJBRVAyS2RiRFVxRTdFMlRhTGc4NGI2aHh0aHNUQkVibzNoR2paNGswb2swX3k0VEhmcVA5TW5xRjJ1SXRrSzBxM0Y1WmhhY3RaVkxmeU1OYU9RNjNqbzZXdmdpbEk5dDZ0UThsV2FuZWx4NUNoU09nY09oaWJiLVZKX2NCR0pZVlo1WGNEWi10S2xFc3N6bDVCZzFoODh1QkkzeUVrTTUtYTlNUG5yYVZyRndpakc4LUZFTkQySXR6NVIyOWs5eWFB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">氣喘</span>
+
+<span class="news-basis">對應：「氣喘」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMitgJBVV95cUxPa2xiYm4xUGUxVFVyRklpUlpkLWNXUUw4RUdCMVhaTVJEOHRkLTFOb282dW1obWpLbjloRHlSSnFNVTJVMW1KNkt0TURodFR5NkUtQ1lxLUNmQjQ5WFRrd2QyMXpWc1k2ZWVnQy1ZQzd5NlVzODJBRVAyS2RiRFVxRTdFMlRhTGc4NGI2aHh0aHNUQkVibzNoR2paNGswb2swX3k0VEhmcVA5TW5xRjJ1SXRrSzBxM0Y1WmhhY3RaVkxmeU1OYU9RNjNqbzZXdmdpbEk5dDZ0UThsV2FuZWx4NUNoU09nY09oaWJiLVZKX2NCR0pZVlo1WGNEWi10S2xFc3N6bDVCZzFoODh1QkkzeUVrTTUtYTlNUG5yYVZyRndpakc4LUZFTkQySXR6NVIyOWs5eWFB?oc=5)
+
+---
+
 ### [重度肥胖恐增氣喘發作風險57% 醫學研究指獨立於發炎指標 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNQzhpYVZmZjIyaTl2bDJfX25WSWpvemtReklmc01YU0FwUFR2bHp5eVdnbmpNRm9xLVpYMDZIRXE1QThtZDZSbHEtZ1hpMjZzZGlybjBYOXJFZEZYOTU3YkFPWWYwcWVocUZhN1F3bWVlbGdtYzBWZlVSMlhEMU9rNkdadlJaWlVnMWNYYUQ1WW5yR1A0STRLZFRxRmxiREtkT2FIUTVCZlYzeDBYUVNhNGVGZmxMRGZ6RlB2T3d5NERObmJvMEtONzFpam9DTXJxU3BqdUM3ckxQQklsNFpXS2Z4UjJFUHowSXVoLTZoWlQxc2VQSnc3MjA2dEc4RUM5NEExelgwYlBwbUEzQ3E4VzZ4SlZPaVBlN0x3VUtqNHlKOEhjbzEzdE5ZQVlUMzZFS0Z5dC10cmJQMWZoMm9Zc1R5bHZ1UTVxdjJPdE1XMHhfSVZJRkxxN1RRV0V6MHBrOU82ODhhYUN5bW8?oc=5)
 
 2027-01-01 <span class="news-indication-tag">氣喘</span>
@@ -531,16 +541,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「氣喘」→ 原適應症；「感冒」→ 原適應症</span>
 
 來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQTAyTW5wM0hMN1l5NGVQVlJnTTNOek9sUGlzWGdwUkdHdEZaUlhKV2YzelZDbV9qZTFwblh3eU9IMjh5Vjh4aEtEdERHME1BczVpUDIyb2lmT09LNGJVOXB1emJPbk0?oc=5)
-
----
-
-### [健康網》許志豪重感冒併發中耳炎！ 醫提醒日常預防6招](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pZkxKNURUZ0MtRVFqQzdIQzVHYV9XQ1EwV3pHaXFodk05UEhoelN6TkNFUFRJTXZfWk1HSDJka3YwcW1hdGVpMGt6eHJIYVJKTXJVUEo3d2htR0N1NHVBRXdPVXE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">感冒</span> <span class="news-indication-tag">中耳炎</span>
-
-<span class="news-basis">對應：「感冒」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pZkxKNURUZ0MtRVFqQzdIQzVHYV9XQ1EwV3pHaXFodk05UEhoelN6TkNFUFRJTXZfWk1HSDJka3YwcW1hdGVpMGt6eHJIYVJKTXJVUEo3d2htR0N1NHVBRXdPVXE?oc=5)
 
 ---
 

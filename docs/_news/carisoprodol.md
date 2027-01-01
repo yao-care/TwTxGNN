@@ -36,6 +36,16 @@ last_modified_at: 2027-01-01
 
 ## 相關新聞（50 則）
 
+### [世上無難事，只要肯放空！每天發呆10分鐘，大腦反而更清醒、不怕提早老化](https://heho.com.tw/archives/390900)
+
+2027-01-01 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/390900)
+
+---
+
 ### [吃發酵食物能抗焦慮？ 科學家解密腸腦軸線與情緒關聯 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxQWnhZeEpidVMtc3RKNHVzZkxyQl9JMFk0cThJbHB5Zk5NTHpGaEY2enlnbWpNbnNJckZQNklSQklzakRfbldCQmlGQUUzdkhqeExzY0JxVFRuZE5yVlcwNnRxZmlxVHpDM05WUXdkcmJnLXZkUVJESklnZjlxa2x0MVNaUlR6UXc2VGpSWkhwWWRPb0FQaElFZno3Tl9hcEk4YVRMNkhSaG5KdzBTX3FCU3JEYkduZ3YwWFpWeS1tV2tCX1h3UVh2V1I1azBqYkJnZlM5bU1udjFrcndiazYtTzVFeTdyS2dKbndtQzhJa0JuS3IyM2RyUmp5UnVTQU1Dcnk2dERpNHdSQWdHU0cwU1ljWmxTVkhvZmpnZW8tN2hSRzJFSEtPdl8ydGhqQQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">焦慮</span>
@@ -43,6 +53,26 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMirgJBVV95cUxQWnhZeEpidVMtc3RKNHVzZkxyQl9JMFk0cThJbHB5Zk5NTHpGaEY2enlnbWpNbnNJckZQNklSQklzakRfbldCQmlGQUUzdkhqeExzY0JxVFRuZE5yVlcwNnRxZmlxVHpDM05WUXdkcmJnLXZkUVJESklnZjlxa2x0MVNaUlR6UXc2VGpSWkhwWWRPb0FQaElFZno3Tl9hcEk4YVRMNkhSaG5KdzBTX3FCU3JEYkduZ3YwWFpWeS1tV2tCX1h3UVh2V1I1azBqYkJnZlM5bU1udjFrcndiazYtTzVFeTdyS2dKbndtQzhJa0JuS3IyM2RyUmp5UnVTQU1Dcnk2dERpNHdSQWdHU0cwU1ljWmxTVkhvZmpnZW8tN2hSRzJFSEtPdl8ydGhqQQ?oc=5)
+
+---
+
+### [「你當我提款機？」59歲美魔女怒控遭欠300多萬　從7月失眠焦慮至今](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lbXBGNFQ1VFpWMTVWNjRvc1JNRkh6QVlERDJLYlIwdEJvdkRkaVc1Zm9EUWZIcUxtaE5peHpSLVA1em1HeFpMbjR30gFfQVVfeXFMUFZVYjlqaVI3NGZQb2RQMHJFSzd2RjlTZXJDX2lrZ2lwWW1nSHVuYW5ucEwxZ3ZGRWl1WE5uYktjZUZGZzJiNUxfY3ltaVlIdi1oclFwdlhMamNnUnhKVnc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lbXBGNFQ1VFpWMTVWNjRvc1JNRkh6QVlERDJLYlIwdEJvdkRkaVc1Zm9EUWZIcUxtaE5peHpSLVA1em1HeFpMbjR30gFfQVVfeXFMUFZVYjlqaVI3NGZQb2RQMHJFSzd2RjlTZXJDX2lrZ2lwWW1nSHVuYW5ucEwxZ3ZGRWl1WE5uYktjZUZGZzJiNUxfY3ltaVlIdi1oclFwdlhMamNnUnhKVnc?oc=5)
+
+---
+
+### [長輩看AI短劇停不下來！焦慮、憂鬱、失眠...醫揭短影音成癮5大原因，如何有效溝通才不會傷感情？](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUEwY0lxZk9LdHdGamFnQ0pfOUtYaTBqclBfcEdfdDkzVWItS0U5YV9Qa2RVSkxlWG9lZFZqcE1PYlVJLXY4SUVXcFFydk52N0NISVNWclhUdlZjOEVVcWxnbTZxNVRyVE5QS1hIX3FScDFnYkJGYW5fcjRYTjN2SQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [今周刊](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUEwY0lxZk9LdHdGamFnQ0pfOUtYaTBqclBfcEdfdDkzVWItS0U5YV9Qa2RVSkxlWG9lZFZqcE1PYlVJLXY4SUVXcFFydk52N0NISVNWclhUdlZjOEVVcWxnbTZxNVRyVE5QS1hIX3FScDFnYkJGYW5fcjRYTjN2SQ?oc=5)
 
 ---
 
@@ -503,36 +533,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQml0WXhreDVpcWlRTDRhX1JUT2FtUHdzenhLcGd1Sno2MURUcnZwMzRwamdDcVlfRjRSNUpDREVRQklYQkg3YXIxQXNzYzVJVndxZnNBNjZiXzlDSjhoNUhIeWFEZkFvMEd4TExHZkhPWnRmSkJvd09zbF95aHk4c1ZQNl9mano0TGNZ?oc=5)
-
----
-
-### [SpaceX遭控逼80小時工時、拒合理調整 致24歲關節炎技術員輕生](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
-
-2026-12-24 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [自由時報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42Z0pFdEFVZmM5WEtZT3FRam5ZNnNsdW05LWJfZG1uYmxrcnVmZ3d3aENONVpDWEVuWGxMYVFxODNnNVZfYUpTUmZ2bE83OG9UemhhTUIyZFUxbmNGTkVQVXI5YlZaQdIBa0FVX3lxTE5nTG9QNlBqWE9YY3IyM0VwSmh5MUl6QVUwOHFLelBPbS1rQlVlaUR2UGUzeklFTzJjOVlVdjN2cHBZR01FMnFxTkM0Q1hwbnAtVTNTQkRHa0JPYmtSeFRCdmszTi0tYW96V05R?oc=5)
-
----
-
-### [軟骨磨損只能換人工關節？醫解析「退化性膝關節炎治療新觀念」](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Nk5nbHhDRkpzSjlPWTZvd0pkX0RDTDJqaHBRRW1ETDFKT01CM3pKTkUzVm5IMXVvLUIxREdHQklpcy1QSUNVRVVsTVlhTEFCbm9GSG9Pck83bFlKb3djaUNHZFhuUQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">關節炎</span>
-
-<span class="news-basis">對應：「關節炎」→ 原適應症</span>
-
-來源: [民視財經網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Nk5nbHhDRkpzSjlPWTZvd0pkX0RDTDJqaHBRRW1ETDFKT01CM3pKTkUzVm5IMXVvLUIxREdHQklpcy1QSUNVRVVsTVlhTEFCbm9GSG9Pck83bFlKb3djaUNHZFhuUQ?oc=5)
-
----
-
-### [陳彥勛平安夜發片自爆容貌焦慮！寫歌悼念失智外婆超催淚- 娛樂新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
-
-2026-12-24 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dxZC04ZHE1eTRoRk9INmdzODZNMWU4eVVYT3pTTVF3cGYzMDdObFRXYU5GT1BHdDExeXhPZHgzNEp0cDU3TTVBOHNTcVpyc0ZJZ3NDYTdJcXhRRFJPYnlucVp2bUJWdDFxSm1wQmp5aC0ycVdVUlg4Q3FFbUJxMVo3ZGdBdTVFclFLdHdGM0ZnRUk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "失眠 (insomnia (disease)) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -39,6 +39,86 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [失眠不是月光太亮，最新研究：月球引力悄悄左右入睡時間 - TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
+
+2027-01-01
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
+
+---
+
+### [失眠不是月光太亮，最新研究：月球引力悄悄左右入睡時間- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CaS04czRWN3A0UjRxdlRaTXNObms5TDF0NUYyUEVnTFN6djJyeHdkd3dIdGxReC1GT1FWM2NhblNWRHBWWWRsVlh0S3p3Q3VvSG9PV2xxOEo?oc=5)
+
+2027-01-01
+
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CaS04czRWN3A0UjRxdlRaTXNObms5TDF0NUYyUEVnTFN6djJyeHdkd3dIdGxReC1GT1FWM2NhblNWRHBWWWRsVlh0S3p3Q3VvSG9PV2xxOEo?oc=5)
+
+---
+
+### [MYNT魔音女團首登維港跨年騷 BBQ慶功交換禮物勁有愛 倪樂琳圓夢跟湯令山集郵興奮到失眠](https://news.google.com/rss/articles/CBMi3gJBVV95cUxQYXJaRXVjakNXamhnb3A5YWF6b0d6cXpKM3JtaDF2cU0tNUVSVWMyWDFWU1VoTV9uS1VkUGNnLWZfenZ1Q1FyMlI2WHhmTjBPSFBrMUdfSmRKaUF3NER6SWlRUE02R0d0OGpxR19jUjRJUExBZ1FUV3hLYl9kRHJiVFA1MEUxU2hUZTB3R25BQjF0SVU3ZjQ4SURkYXRLNTBibmZROUJkbGhpa0Zzd1NfSm1zeHcwQTdEeW4tN1k0S1BqVEV4NlNHMHNkUnVtRjA5YVpuNDI1WDdlakkzUFcyXzVTakZkX202SC1wRzEtYXkwWDlUTWdwNDB0SV9nd2stWmszZmM1aUY1cjdzaDhETDUyeE82T1BYRmJDOWhLTzExTTFTWUJTNTdfZzNiejRiZWNlRGNuZk15YnBZUlFuS1dmckh5UUs5LVMxVG5fYWJHa3VLYW01WnB1S1RTQQ?oc=5)
+
+2027-01-01
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxQYXJaRXVjakNXamhnb3A5YWF6b0d6cXpKM3JtaDF2cU0tNUVSVWMyWDFWU1VoTV9uS1VkUGNnLWZfenZ1Q1FyMlI2WHhmTjBPSFBrMUdfSmRKaUF3NER6SWlRUE02R0d0OGpxR19jUjRJUExBZ1FUV3hLYl9kRHJiVFA1MEUxU2hUZTB3R25BQjF0SVU3ZjQ4SURkYXRLNTBibmZROUJkbGhpa0Zzd1NfSm1zeHcwQTdEeW4tN1k0S1BqVEV4NlNHMHNkUnVtRjA5YVpuNDI1WDdlakkzUFcyXzVTakZkX202SC1wRzEtYXkwWDlUTWdwNDB0SV9nd2stWmszZmM1aUY1cjdzaDhETDUyeE82T1BYRmJDOWhLTzExTTFTWUJTNTdfZzNiejRiZWNlRGNuZk15YnBZUlFuS1dmckh5UUs5LVMxVG5fYWJHa3VLYW01WnB1S1RTQQ?oc=5)
+
+---
+
+### [一直睡不好怎麼辦？他失眠10年「睡前改吃１水果」，３個月後成功戒掉安眠藥](https://news.google.com/rss/articles/CBMinwNBVV95cUxOUE11akwyYXJrT25FN0hjWk9yR0VmTndnWC1DSEVaVE1HbUV2b2VqM3oyUFhjTkJoMmFZUmhVSS02SnlRa2ZkTVR6NUFCSnZUN0c4RmZWdmFMMndzdUxrS1l6SkIweEIyejduQ09lQS1VNTA2cVE0Uk15LUhhVHZOeTJGcTIwRWV3SmJIYXpEYVBMMHp2dG9XZS01eXZNejY0X3hBeElTT2xDQ05EY2hVTldISWJOcWdlcThfNEpnczg1bzRoYThfR21ObjVlM0hHZmd2TDFpTGFzVlAyVWF6RkkxQXdVaTZoV2dKem96Z2R6VjJlVWRONWdrbnhfODhSbF9KdDNCWFdpNFZTcFJsdTgyd2JyRmhxdEJha0w5MGpfY1NZajQ3OGxMQml6V2IwWUI3cVp2LW1xQnlGb0tlQmNWWllBZG16RXl0ckJhTHNjamZsbU1Fb0VIaHMtenhPbVRWdmdxakpMREY2T2FGY3dnX3AtblRyZFB3cUhPM1Fpb0FiYVlIRUZOeFkwbUZZX0M4Y1VFNTlkbTctdkxF?oc=5)
+
+2027-01-01
+
+來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMinwNBVV95cUxOUE11akwyYXJrT25FN0hjWk9yR0VmTndnWC1DSEVaVE1HbUV2b2VqM3oyUFhjTkJoMmFZUmhVSS02SnlRa2ZkTVR6NUFCSnZUN0c4RmZWdmFMMndzdUxrS1l6SkIweEIyejduQ09lQS1VNTA2cVE0Uk15LUhhVHZOeTJGcTIwRWV3SmJIYXpEYVBMMHp2dG9XZS01eXZNejY0X3hBeElTT2xDQ05EY2hVTldISWJOcWdlcThfNEpnczg1bzRoYThfR21ObjVlM0hHZmd2TDFpTGFzVlAyVWF6RkkxQXdVaTZoV2dKem96Z2R6VjJlVWRONWdrbnhfODhSbF9KdDNCWFdpNFZTcFJsdTgyd2JyRmhxdEJha0w5MGpfY1NZajQ3OGxMQml6V2IwWUI3cVp2LW1xQnlGb0tlQmNWWllBZG16RXl0ckJhTHNjamZsbU1Fb0VIaHMtenhPbVRWdmdxakpMREY2T2FGY3dnX3AtblRyZFB3cUhPM1Fpb0FiYVlIRUZOeFkwbUZZX0M4Y1VFNTlkbTctdkxF?oc=5)
+
+---
+
+### [失眠孖寶闖寓言世界《城市安眠曲》盼君想想下一代- 20270101 - 明報 Our Lifestyle](https://news.google.com/rss/articles/CBMikwNBVV95cUxNRkJWOThQbXFDSVI1dDVZMjJrc2t3c3ZJVnV2WUNzRTB1NFJuYmR3WDdFVHRpS3hHVWRYYUVoeEh3Z25PTzI1VmV3UHg4ZzBDRjN5d25UaVlHMjVjOEJZbVp0SUFtMzV1cEJzX1BsRV9sOVFmZDIwZnNBQTA3NXZDcjJsbm5RWENERlpBM1FiSWN1REhrV21XOFJXcHdTMjB6M2xxT1J3LXFIMGFJZXdLdTVYRW9sR2dwYURCNVpBLUtVT2M4SzlnUXpHOXZzbF84UmRFczl4YWV4TGxVc1ZEMlZfNWdGcE9ZWTRQWXdXaVA2ZmJjdlNDWmEyWjBPTkhYVjdFcm9zTTFDYmhzX0pxUHZ3d2lwSS1QdVNzaFRJSXhvZXdPWG9vNEdRU1hYSi1oODl3RDRYdG5QZTRoU2J2aUUzc0wtX3d0ZWEydlFyUFJ6dklYZUhrWWRLTFNnUUxuZ0cwV2RiUUJzVGtqY3I3NDRLVWdXS29fNGVWYk5PbVlURlp3S1ZEWGRaYVBRZkVSQTQ0?oc=5)
+
+2026-12-31
+
+來源: [明報 Our Lifestyle](https://news.google.com/rss/articles/CBMikwNBVV95cUxNRkJWOThQbXFDSVI1dDVZMjJrc2t3c3ZJVnV2WUNzRTB1NFJuYmR3WDdFVHRpS3hHVWRYYUVoeEh3Z25PTzI1VmV3UHg4ZzBDRjN5d25UaVlHMjVjOEJZbVp0SUFtMzV1cEJzX1BsRV9sOVFmZDIwZnNBQTA3NXZDcjJsbm5RWENERlpBM1FiSWN1REhrV21XOFJXcHdTMjB6M2xxT1J3LXFIMGFJZXdLdTVYRW9sR2dwYURCNVpBLUtVT2M4SzlnUXpHOXZzbF84UmRFczl4YWV4TGxVc1ZEMlZfNWdGcE9ZWTRQWXdXaVA2ZmJjdlNDWmEyWjBPTkhYVjdFcm9zTTFDYmhzX0pxUHZ3d2lwSS1QdVNzaFRJSXhvZXdPWG9vNEdRU1hYSi1oODl3RDRYdG5QZTRoU2J2aUUzc0wtX3d0ZWEydlFyUFJ6dklYZUhrWWRLTFNnUUxuZ0cwV2RiUUJzVGtqY3I3NDRLVWdXS29fNGVWYk5PbVlURlp3S1ZEWGRaYVBRZkVSQTQ0?oc=5)
+
+---
+
+### [保健》心理創傷後失眠 小撇步找回睡意](https://news.google.com/rss/articles/CBMia0FVX3lxTE1LWEJBbzV6eDlEVXJ0bWxWRlo1aFl1UkhSdW1tcTRXZUJ3Y1VLSkNTLXc2OFZQT1JfTmxFa0paVTJFbjBVdl9QMmtTZkhoZXptaWdMLVZjRlotZ2RSZktYV0RpRE9SeUdjSFlF?oc=5)
+
+2026-12-31
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE1LWEJBbzV6eDlEVXJ0bWxWRlo1aFl1UkhSdW1tcTRXZUJ3Y1VLSkNTLXc2OFZQT1JfTmxFa0paVTJFbjBVdl9QMmtTZkhoZXptaWdMLVZjRlotZ2RSZktYV0RpRE9SeUdjSFlF?oc=5)
+
+---
+
+### [失眠10年靠睡前吃「1水果」改善？醫揭8大壞習慣恐害睡不好](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mOFpNSXB2SEVKcTAxdU0tempPTE1sR3pYcmNnX0t0Vm1RR0pMY2hxU1ktME9scmhOTzVJV1NUY0JmRUJtM19uS25taG9vOE5I?oc=5)
+
+2026-12-31
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mOFpNSXB2SEVKcTAxdU0tempPTE1sR3pYcmNnX0t0Vm1RR0pMY2hxU1ktME9scmhOTzVJV1NUY0JmRUJtM19uS25taG9vOE5I?oc=5)
+
+---
+
+### [喀什米爾之王傳奇《布內羅：織夢人》登大銀幕　本尊看完後激動失眠 - ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE45VnBEeXFJbGo2QVRaNHZEOE9iWDBHb085OTl1TUNOYlBaaHh3ajFnRG5wX19wdkxraGswREZKQ3A2NWpoTExESnZHV1RPUdIBTEFVX3lxTE41SkhuMDJYNFEtN0x3dnBtSGgxVTQxeEw1cUhfYkxDTS1HZmE1SDNVNjhhdXdFVWVzRzM3cV8yNkd5cC1yQ1k1dHJiQkg?oc=5)
+
+2026-12-31
+
+來源: [ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE45VnBEeXFJbGo2QVRaNHZEOE9iWDBHb085OTl1TUNOYlBaaHh3ajFnRG5wX19wdkxraGswREZKQ3A2NWpoTExESnZHV1RPUdIBTEFVX3lxTE41SkhuMDJYNFEtN0x3dnBtSGgxVTQxeEw1cUhfYkxDTS1HZmE1SDNVNjhhdXdFVWVzRzM3cV8yNkd5cC1yQ1k1dHJiQkg?oc=5)
+
+---
+
+### [「你當我提款機？」59歲美魔女怒控遭欠300多萬　從7月失眠焦慮至今](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lbXBGNFQ1VFpWMTVWNjRvc1JNRkh6QVlERDJLYlIwdEJvdkRkaVc1Zm9EUWZIcUxtaE5peHpSLVA1em1HeFpMbjR30gFfQVVfeXFMUFZVYjlqaVI3NGZQb2RQMHJFSzd2RjlTZXJDX2lrZ2lwWW1nSHVuYW5ucEwxZ3ZGRWl1WE5uYktjZUZGZzJiNUxfY3ltaVlIdi1oclFwdlhMamNnUnhKVnc?oc=5)
+
+2026-12-31
+
+來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lbXBGNFQ1VFpWMTVWNjRvc1JNRkh6QVlERDJLYlIwdEJvdkRkaVc1Zm9EUWZIcUxtaE5peHpSLVA1em1HeFpMbjR30gFfQVVfeXFMUFZVYjlqaVI3NGZQb2RQMHJFSzd2RjlTZXJDX2lrZ2lwWW1nSHVuYW5ucEwxZ3ZGRWl1WE5uYktjZUZGZzJiNUxfY3ltaVlIdi1oclFwdlhMamNnUnhKVnc?oc=5)
+
+---
+
+### [長輩看AI短劇停不下來！焦慮、憂鬱、失眠...醫揭短影音成癮5大原因，如何有效溝通才不會傷感情？](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUEwY0lxZk9LdHdGamFnQ0pfOUtYaTBqclBfcEdfdDkzVWItS0U5YV9Qa2RVSkxlWG9lZFZqcE1PYlVJLXY4SUVXcFFydk52N0NISVNWclhUdlZjOEVVcWxnbTZxNVRyVE5QS1hIX3FScDFnYkJGYW5fcjRYTjN2SQ?oc=5)
+
+2026-12-31
+
+來源: [今周刊](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUEwY0lxZk9LdHdGamFnQ0pfOUtYaTBqclBfcEdfdDkzVWItS0U5YV9Qa2RVSkxlWG9lZFZqcE1PYlVJLXY4SUVXcFFydk52N0NISVNWclhUdlZjOEVVcWxnbTZxNVRyVE5QS1hIX3FScDFnYkJGYW5fcjRYTjN2SQ?oc=5)
+
+---
 
 ### [孫儷自曝曾焦慮到每晚失眠 靠這一招解困](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYTBUTFVOMF9BVkk5dGU2czlwWGJXb1h1dnhQLVVSVTdDZXp6TnhJTVZBMHItd1VHYmZxNUhxZmhsX0w2RzA3RGdicHBwWnlhNEtXbEZFMlQ1ODBDbDhLTNIBZkFVX3lxTFBNNks5VDdDem1ReVUwcl81aE5PcXdsMG5HYUJxNVNLQ29EbTh5ZG1jZDR6S09jT1h4VHA0ZU1qRnFfV2ZwR1JhQl9wN1pNY2Nnby1DcVlvWTRzVUV5NGxCV1RJYnRZUQ?oc=5)
 
@@ -357,86 +437,6 @@ last_modified_at: 2026-12-31
 2026-12-12
 
 來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE41Z3dhbnp6dnpiMVZQc0oyeWdTczc4dDBjQzN2YlVhTlZ1TUVMTUcxaEVFeDE5MXA4c29BR25EWG44QXJnMExEdHo1UC1NRUk1bmpnd2JVOVJwcHB6YTJaQlZudEdjMGZCXzZtT1IwZw?oc=5)
-
----
-
-### [半夜一直醒、太早醒都是失眠？醫揭「判斷關鍵」 白天3種變化要注意](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtb2pYYTVQZGppNmlTWGZRdThNUm1sc0xxM0Myd21Wb3NtR3ZxbFp6VlRsUElweHpMWC1HSS01Ry1mNDdONHJxMU9pdzBYcFFvVnpRZTAxaw?oc=5)
-
-2026-12-11
-
-來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtb2pYYTVQZGppNmlTWGZRdThNUm1sc0xxM0Myd21Wb3NtR3ZxbFp6VlRsUElweHpMWC1HSS01Ry1mNDdONHJxMU9pdzBYcFFvVnpRZTAxaw?oc=5)
-
----
-
-### [天冷不寧腿更難受！半夜痠麻難眠，別誤當失眠- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
-
-2026-12-09
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDhtZVFnTGRvUDZyWlF4SEoyTnlMaGhpeVoxelVhbVM1TXhMLUtLbmJoOEg2SnRqNXdLOWdad01LN1BIeHhuNDM2SDVkMzJ5TmRBOVRMRWFVMTlfb0R4MmU4VmJMczJVb1FFYVhoLU9aczhiUkVYTkVxb3Q1ZWtfVFdXeUx1LUgtNkE?oc=5)
-
----
-
-### [失眠治療不只是吃安眠藥桃療腦醫學中心協助找回自然入睡能力- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQME5ONHJIdk1mZHlUNDFpRWs3THBxNlktY1FWT0xyek9CSVQ0MkxVSVdNYU5TR2F5ZXljWVVsUUw0cW4xdmJMM3FadFJsXzJTUjgyb0xuOGZ1cVNCSE1KQUxfazUxeDU5TDlaOE9TT2QzWW90SmlfSzZJZWlnNGNlaEFDQ3dqRHJYcmVuS2hPRE1Jdw?oc=5)
-
-2026-12-09
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxQME5ONHJIdk1mZHlUNDFpRWs3THBxNlktY1FWT0xyek9CSVQ0MkxVSVdNYU5TR2F5ZXljWVVsUUw0cW4xdmJMM3FadFJsXzJTUjgyb0xuOGZ1cVNCSE1KQUxfazUxeDU5TDlaOE9TT2QzWW90SmlfSzZJZWlnNGNlaEFDQ3dqRHJYcmVuS2hPRE1Jdw?oc=5)
-
----
-
-### [褪黑激素軟糖有用嗎？台灣買得到嗎？身心科醫師解析功效、副作用與攜帶規定](https://heho.com.tw/archives/232168)
-
-2026-12-09
-
-來源: [Heho健康](https://heho.com.tw/archives/232168)
-
----
-
-### [反覆腹脹痛跑遍各科都找不到病因？醫揭恐與長期壓力、失眠有關- 營養好食 - TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GS19WZExnekFWMFYzbU9vWF9vaEFUZHZVczJXZVZUc0NvQUR1YVlMc294cXBWY2hWVGNlRDJjM3JqemZ2S2ZpWW1GOWN4UjhnR21zMHNn?oc=5)
-
-2026-12-08
-
-來源: [TVBS 健康2.0](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GS19WZExnekFWMFYzbU9vWF9vaEFUZHZVczJXZVZUc0NvQUR1YVlMc294cXBWY2hWVGNlRDJjM3JqemZ2S2ZpWW1GOWN4UjhnR21zMHNn?oc=5)
-
----
-
-### [失眠10年睡不好！退休教授睡前「改吃1水果」 3個月後戒掉安眠藥](https://news.google.com/rss/articles/CBMiTEFVX3lxTFByTHlvU3dEblJlamk5M0R3M2FRVDNzaU9EVDYxNy1mWnpiU0VxU0MxeDMxUkF3SlFBWUJhS1pRNEYzWmtsVDJxU0NyLW4?oc=5)
-
-2026-12-05
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFByTHlvU3dEblJlamk5M0R3M2FRVDNzaU9EVDYxNy1mWnpiU0VxU0MxeDMxUkF3SlFBWUJhS1pRNEYzWmtsVDJxU0NyLW4?oc=5)
-
----
-
-### [男子陳屍南鯤鯓代天府萬善堂金爐 家屬指近日曾失眠](https://news.google.com/rss/articles/CBMibkFVX3lxTE51dzFxVXQtSmVuSzJmeFU3MGdGbkFCc09rR0ZkUGR5dGpsVlhzS0pYR1pEdTREbDFxblRPSGRtMkFfYnNxMllWeG9idjFZMmZIam5RODFfTTF1cXRJd19EdG1uLXhieHJQM0tNNzV30gFuQVVfeXFMTnV3MXFVdC1KZW5LMmZ4VTcwZ0ZuQUJzT2tHRmRQZHl0amxWWHNLSlhHWkR1NERsMXFuVE9IZG0yQV9ic3EyWVZ4b2J2MVkyZkhqblE4MV9NMXVxdEl3X0R0bW4teGJ4clAzS003NXc?oc=5)
-
-2026-12-05
-
-來源: [自由時報](https://news.google.com/rss/articles/CBMibkFVX3lxTE51dzFxVXQtSmVuSzJmeFU3MGdGbkFCc09rR0ZkUGR5dGpsVlhzS0pYR1pEdTREbDFxblRPSGRtMkFfYnNxMllWeG9idjFZMmZIam5RODFfTTF1cXRJd19EdG1uLXhieHJQM0tNNzV30gFuQVVfeXFMTnV3MXFVdC1KZW5LMmZ4VTcwZ0ZuQUJzT2tHRmRQZHl0amxWWHNLSlhHWkR1NERsMXFuVE9IZG0yQV9ic3EyWVZ4b2J2MVkyZkhqblE4MV9NMXVxdEl3X0R0bW4teGJ4clAzS003NXc?oc=5)
-
----
-
-### [「選舉症候群」焦慮、失眠！醫分享3招調整情緒　恢復生活步調](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRFI2aGYtbHlydVJKQllobGVKa3k5TTNKUTRnUWFkcW5QR0lQeTFzbTR2LWR5SG1ack1VODI4RU1mTGd1dkM4elh6c0JxOV9YR2FwOHUtVDdwb1h4c3fSAUtBVV95cUxQU1c3aWM0SExoQmNldWtvTlZuZkdqNlFacFMzR2VRUnc5MWVBTi1MQ1lsLWx0bUYtZmhjdFVBUUF2cUFraWd1cnpYSUk?oc=5)
-
-2026-12-05
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRFI2aGYtbHlydVJKQllobGVKa3k5TTNKUTRnUWFkcW5QR0lQeTFzbTR2LWR5SG1ack1VODI4RU1mTGd1dkM4elh6c0JxOV9YR2FwOHUtVDdwb1h4c3fSAUtBVV95cUxQU1c3aWM0SExoQmNldWtvTlZuZkdqNlFacFMzR2VRUnc5MWVBTi1MQ1lsLWx0bUYtZmhjdFVBUUF2cUFraWd1cnpYSUk?oc=5)
-
----
-
-### [楊麗花獲頒景星勳章！進總統府「失眠一週」怕1事　陳亞蘭安撫這樣說](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tMzZscWxoVElqZG44a3Fub0JJckh3ODdoODRwRWRTcUpndUJIMXpETXM5NWdmRjM3NnM2QjJHYlljTThjelp0LW5R0gFfQVVfeXFMUG1LS0RWMXB3bWx5NXR0eTlad2NWdHRDRWNhLXJQWkJNZXNHcDVDWU5hVFBla3F0SjNyZncyRTFRQ1UtUkZ5TzRJTTRET0dqSTRxRkJsVGU3cXBNRlp6amc?oc=5)
-
-2026-12-04
-
-來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tMzZscWxoVElqZG44a3Fub0JJckh3ODdoODRwRWRTcUpndUJIMXpETXM5NWdmRjM3NnM2QjJHYlljTThjelp0LW5R0gFfQVVfeXFMUG1LS0RWMXB3bWx5NXR0eTlad2NWdHRDRWNhLXJQWkJNZXNHcDVDWU5hVFBla3F0SjNyZncyRTFRQ1UtUkZ5TzRJTTRET0dqSTRxRkJsVGU3cXBNRlp6amc?oc=5) · [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pcjhtSUlOb3VJWG4ydnk2Nmx1ZW11anBQSGxydHZ6VDNaT0JWcTYyZ09NTGtIVHhCWmxFOFJiRDRCX3VvSGtMdDNnN2vSAUxBVV95cUxOaXI4bUlJTm91SVhuMnZ5NjZsdWVtdWpwUEhscnR2elQzWk9CVnE2MmdPTUxrSFR4QlpsRThSYkQ0Ql91b0hrTHQzZzdr?oc=5)
-
----
-
-### [討論牆 | 每月花幾千元買助眠保健品還是睡不好？醫揭6大盲點：先找出失眠真正原因 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NzYzcmZzcUV2SzRzLWUzMmJHSElRU3R4OHd1RGw5cXVNVTQ3NnZ3TGItZ0VmWGRjLUh6dnFyZ2RtZGZaZjVTTVBRRnJEdGlZOGV6VUFpOTNyR1h0aTc0dUw0REE?oc=5)
-
-2026-12-04
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NzYzcmZzcUV2SzRzLWUzMmJHSElRU3R4OHd1RGw5cXVNVTQ3NnZ3TGItZ0VmWGRjLUh6dnFyZ2RtZGZaZjVTTVBRRnJEdGlZOGV6VUFpOTNyR1h0aTc0dUw0REE?oc=5)
 
 ---
 
