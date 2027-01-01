@@ -45,6 +45,16 @@ last_modified_at: 2027-01-01
 
 ## 相關新聞（50 則）
 
+### [元旦假期睡太長？研究：作息不定增心臟風險 心臟病患睡9小時以上死亡風險高51%](https://news.google.com/rss/articles/CBMi_gNBVV95cUxORE1Da0kzckpNbXp6VmpPckdRdVNyOTJ0MC1NTXpqRGdvVFAycmZWM2Y1aFRCOHQwNDlqSlNMa0tfdzZrdE96OVhSOUx6Nzg0ZGFDM0xsa1lqRkJNSFRuT2hzYmM4SmhtWHRTUUpCcTNCb2ZSQWpaNUcwQk9aWnRhYk9hRWhHSG1RdVBlZHE0NVU3RjVMbWE2c3c3VDVibnNkSzFPLTR3T3lXU0IyM25DQzRLSlR5UERPVGdmWlJpTjQxZW8yOHQ2Q3c3WFB6V0kzOGdndVFZYWkzYzNFVnVlUEFJNXBESENGaFBEcXRJT0xVam9xOV9Kb05WeFNNN0FKZlloZmJ5cmJkY05TdlBSelFqdmI1Q3lqZjNmaVdaU0JTM00xT0ZtaUJ2aE04VTRZd05LUEMwYmVYSUdIOVNhLWNFMmhLU0dacXY5Q2Y4VjFveVVWN0FONm5TNUtFMjQ5UGdnOUx1Q1VsMWw3RnpKVVhYTkVDQlFHSnlBMXltZHU1N1FfMjJYVUJ5dDdPNnUwV1BFVDM5aTlWQ1hTWmhqUi0zWTN1LTZRbDJxS0ZCaThxT29JQTBTeUdpZVhBSGJ4QU9yVGNMMGswSktTcVNTN3lyd2E2Rm9fNFVKMS1HSlJ3NXhsckZ1RWlWNkswUER0UEY3b1AtckFxb2JSRlHSAY8BQVVfeXFMTmpiUlVDZGhoSF9ucnNTVkJUd0c2T1BCdGdFZ1R0Z2JyTFBuMTRzQ2pYZnF6MzNxNWY0SnRTX0dUR2I5dldJVmx3aURTMjhMU1Q4eGthWjIwR053VmdWMG1nb1JmNC10T0tMZDhnQkdFYU9jTE1RUFlYSmt5Mjl0dXpLY3BoN1lUNHNDVHpJd0k?oc=5)
+
+2027-01-01 <span class="news-indication-tag">心臟病</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [singtao.ca](https://news.google.com/rss/articles/CBMi_gNBVV95cUxORE1Da0kzckpNbXp6VmpPckdRdVNyOTJ0MC1NTXpqRGdvVFAycmZWM2Y1aFRCOHQwNDlqSlNMa0tfdzZrdE96OVhSOUx6Nzg0ZGFDM0xsa1lqRkJNSFRuT2hzYmM4SmhtWHRTUUpCcTNCb2ZSQWpaNUcwQk9aWnRhYk9hRWhHSG1RdVBlZHE0NVU3RjVMbWE2c3c3VDVibnNkSzFPLTR3T3lXU0IyM25DQzRLSlR5UERPVGdmWlJpTjQxZW8yOHQ2Q3c3WFB6V0kzOGdndVFZYWkzYzNFVnVlUEFJNXBESENGaFBEcXRJT0xVam9xOV9Kb05WeFNNN0FKZlloZmJ5cmJkY05TdlBSelFqdmI1Q3lqZjNmaVdaU0JTM00xT0ZtaUJ2aE04VTRZd05LUEMwYmVYSUdIOVNhLWNFMmhLU0dacXY5Q2Y4VjFveVVWN0FONm5TNUtFMjQ5UGdnOUx1Q1VsMWw3RnpKVVhYTkVDQlFHSnlBMXltZHU1N1FfMjJYVUJ5dDdPNnUwV1BFVDM5aTlWQ1hTWmhqUi0zWTN1LTZRbDJxS0ZCaThxT29JQTBTeUdpZVhBSGJ4QU9yVGNMMGswSktTcVNTN3lyd2E2Rm9fNFVKMS1HSlJ3NXhsckZ1RWlWNkswUER0UEY3b1AtckFxb2JSRlHSAY8BQVVfeXFMTmpiUlVDZGhoSF9ucnNTVkJUd0c2T1BCdGdFZ1R0Z2JyTFBuMTRzQ2pYZnF6MzNxNWY0SnRTX0dUR2I5dldJVmx3aURTMjhMU1Q4eGthWjIwR053VmdWMG1nb1JmNC10T0tMZDhnQkdFYU9jTE1RUFlYSmt5Mjl0dXpLY3BoN1lUNHNDVHpJd0k?oc=5)
+
+---
+
 ### [健保116年元旦起再擴大癌症及腦中風等多項重症給付](https://www.mohw.gov.tw/cp-16-88973-1.html)
 
 2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">缺血性腦中風</span>
@@ -532,16 +542,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlFPUnF0ZngtNGtWNWpqUnYyOXRhYkZsaGM5LW00SDNBOWlQUHdiUXpRREF1c1JGSEZVTWltWU1ZLWk0aExYUGlzMkZJeUdoMFdYeTdwSkFZUl9zVk5TNzlwQUN3SUVFaXFMWDlOa0lCR0xPVEJBRGJkVk80V0ZpVVIzVi1BYVg0akQ5b0RZLW1XNGZaNWFaNVZqRTMzU0dPX0Exc0lVNXhfM2s?oc=5)
-
----
-
-### [三總「癲癇跨領域治療暨研究中心」揭牌 精準醫療守護軍民健康](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVjYmJObE9kdF9GR0t6WjgxUkV0dUN3OUVSMkNpYjlSZHVOOHBxZGZiaWl1MEVwYmNYNldHa3ZWNWNUYU5pa3NyaEZDRWpLX3NzcjBoYUtiS1pvNVdEYkRaUUhDQjdRckFUOW04VWZyYjhUeVNZVy1tTk9rZGM5VWtCLTBXY2M?oc=5)
-
-2026-12-16 <span class="news-indication-tag">癲癇</span>
-
-<span class="news-basis">對應：「癲癇」→ 原適應症</span>
-
-來源: [軍事新聞通訊社](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVjYmJObE9kdF9GR0t6WjgxUkV0dUN3OUVSMkNpYjlSZHVOOHBxZGZiaWl1MEVwYmNYNldHa3ZWNWNUYU5pa3NyaEZDRWpLX3NzcjBoYUtiS1pvNVdEYkRaUUhDQjdRckFUOW04VWZyYjhUeVNZVy1tTk9rZGM5VWtCLTBXY2M?oc=5)
 
 ---
 

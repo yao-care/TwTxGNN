@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dorzolamide 的相關健康新聞報導。原適應症：碳酸酐脢抑制劑，用於高眼壓和開角型青光眼患者，以降低眼內壓; 高眼壓症，廣角性青光眼。; 高眼壓症、...。預測適應症 7 個。"
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Dorzolamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Dorzolamide 有什麼相關新聞？">
-<strong>Dorzolamide</strong> 目前有 <strong>41 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Dorzolamide</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（41 則）
+## 相關新聞（39 則）
 
 ### [一點下去，眼睛馬上變紅？青光眼眼藥水系列⑤ ROCK 抑制劑](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
 
@@ -429,26 +429,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
-
----
-
-### [脫髮不只因遺傳！專家揭3食物恐加速掉髮 要少吃烏冬麵+薑助改善](https://news.google.com/rss/articles/CBMipwNBVV95cUxPR0NoMnhhVXNZMUduaE5naDZydW1zQUQzUmtkejdHeDdwMlk5aXIyU05YU2kzRnFmMXVSaXFpWWNHcjBxWU54NnNnR1FuSGdEemJzeUVkZDNvckVtVmhZU0RUVVNCWkc0MUQzV3AzR2pQc3ZoazY0N29tdk9CZ3p4RDR5TkNkQmpiMmRnaTNFUjJ5MkJCZnI4ZFdYbThnYk5XMEFsdTlkanFsUmZ0TTU1Z21sNTN5OHhiNjltdkoyUzB0R3JOWU5HN0QySWVsNENSN0xPdk92dUNJSlhZOUlnY0w0SkJCbVJScmw2VnhnWmdfMzNFcTZCcHprWjNJZVZ5aXUzWllYb0Y2dlN4VFVQajZCZE9UNzZZdUxhTGFRbEtUbFVXWW5yNHM0LUFDMFc2SzJKX0diWXc4X29fN3pmbXRLTGFUTDI4aXVOZGRodlZ3dkY3V19CN2ZGWG12QVRBclFOT1QtQkRQQnlndTNjV2lKYnpNLVpGallpcmw3SHVKM3AteldxcTE3Mk43Snk0blRQWXJWZHBBMHY4OWpwLUlaSVlPLTg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMipwNBVV95cUxPR0NoMnhhVXNZMUduaE5naDZydW1zQUQzUmtkejdHeDdwMlk5aXIyU05YU2kzRnFmMXVSaXFpWWNHcjBxWU54NnNnR1FuSGdEemJzeUVkZDNvckVtVmhZU0RUVVNCWkc0MUQzV3AzR2pQc3ZoazY0N29tdk9CZ3p4RDR5TkNkQmpiMmRnaTNFUjJ5MkJCZnI4ZFdYbThnYk5XMEFsdTlkanFsUmZ0TTU1Z21sNTN5OHhiNjltdkoyUzB0R3JOWU5HN0QySWVsNENSN0xPdk92dUNJSlhZOUlnY0w0SkJCbVJScmw2VnhnWmdfMzNFcTZCcHprWjNJZVZ5aXUzWllYb0Y2dlN4VFVQajZCZE9UNzZZdUxhTGFRbEtUbFVXWW5yNHM0LUFDMFc2SzJKX0diWXc4X29fN3pmbXRLTGFUTDI4aXVOZGRodlZ3dkY3V19CN2ZGWG12QVRBclFOT1QtQkRQQnlndTNjV2lKYnpNLVpGallpcmw3SHVKM3AteldxcTE3Mk43Snk0blRQWXJWZHBBMHY4OWpwLUlaSVlPLTg?oc=5)
-
----
-
-### [脫髮不只因遺傳！專家揭3食物恐加速掉髮 要少吃烏冬麵+薑助改善](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Da1FtTF84ZERvLThYSE9jelkxdzJ3QlFWemdib016OVhyWGlXUXRKNjhybENTVVUyRHQ0LW1oNVY5djRXbVUtZmNlaTlFQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
-
-來源: [香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Da1FtTF84ZERvLThYSE9jelkxdzJ3QlFWemdib016OVhyWGlXUXRKNjhybENTVVUyRHQ0LW1oNVY5djRXbVUtZmNlaTlFQQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Avelumab 有什麼相關新聞？">
-<strong>Avelumab</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 9 個。
+<strong>Avelumab</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 9 個。
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/avelumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（19 則）
+## 相關新聞（18 則）
 
 ### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
 
@@ -221,16 +221,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「腎癌」→ 原適應症</span>
 
 來源: [信報網站](https://news.google.com/rss/articles/CBMiygRBVV95cUxNZ2FXMEdwOUtUdUFKNS1BZ09BWHdidFdoei1kdGdPSUNfU0pjY1VWZUVDNHZrS00tSjlNaHIzQVoxZ3F5MFc5YWVGTHZ3XzkwTVgwSzlaWC1MZEtuU1ZHMnhGRDBiZFZyYktiU3ZSRThJaWtFbkcwRmxUSHE4MV9rSlZPcU12QUd4d3lvaGpfWGZXSnRsN0pibDFTWlF1MWw2TkpMSHYtLUxWR0ZUaFZlRW1Da01id1hrWXNpZjBsSzVOWGFqQzQ5c1pwbURfSVhBZ0FZVFlBUXNaY05vQkhQRVUzZnA5cHBDMEtRenlQdVZXQW5kZGUtTGl1QUNFOG50V3hfUzgzVmpJY1JmYl94TU9vLXducmJsVEY4UlhxTlViZXFQaDhoSjJtMkdzWk55dkhGbzZwOFdkQVZnRHA4Q1FjNU5qSXQ5RVN1NmdOMlJaN1VLbEhlbVBHU3AxWWJJWGZtQXNCZ1gyMDh5djF0TnFuVkxNQnIxd05sanlHc3RlRGhqd1E1aUZxUW1sMllEMWR4WkJQSmZkZnNUSUhGTGJRUWVaenJud0lpbFBCMkpuSXhRVDJabTlUVDdRcnBqUGZraXhzWjVIWmVGTkJGMGpOMVZUbl92ZTVlbzNjYlhsUEY4UHdrYjVrM1VGLTdXRjliWjlrZWxCbTFtNlNrRXlEOGVwQS0yTEpFMENCQWx2OE50dUgtcGFadDdYdlIwb2VNOVd0d3JCWHV3LXJGdjVVdEl5eU1IbUV0d0xNUC1oR0I4Wll1VkV3?oc=5)
-
----
-
-### [陳水扁醫療召集人陳順勝病逝！腎臟癌早期難察覺2警訊別輕忽](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EYllReXgwbldQUXRidEEwQm1GU2M3aU5jeHNFTUtoYjZ6cGJjNDc0MVZLVTFFT1hUS2xTQVVQVF9CQU9Ddnc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">腎臟癌</span>
-
-<span class="news-basis">對應：「腎臟癌」→ 原適應症</span>
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EYllReXgwbldQUXRidEEwQm1GU2M3aU5jeHNFTUtoYjZ6cGJjNDc0MVZLVTFFT1hUS2xTQVVQVF9CQU9Ddnc?oc=5)
 
 ---
 

@@ -45,6 +45,56 @@ last_modified_at: 2027-01-01
 
 ## 相關新聞（50 則）
 
+### [健保元旦起調升醫療給付 癌症化療、腦中風治療等受惠](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmcGxmNG9qZEtXNDltbE9lRHhfNng2d19FMTV4OVo1Wi1OZUQwLXZBRW9MNlBxUUJoWXltU0N3M3RRdkgzTjVhaDVKdmxmQjF6NEE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmcGxmNG9qZEtXNDltbE9lRHhfNng2d19FMTV4OVo1Wi1OZUQwLXZBRW9MNlBxUUJoWXltU0N3M3RRdkgzTjVhaDVKdmxmQjF6NEE?oc=5)
+
+---
+
+### [健保新增、調升癌症化療、腦中風治療等挹注4億元今上路](https://news.google.com/rss/articles/CBMickFVX3lxTFB3dVlPaFpOeUFfaUF4VDJ0ZVVBVFdPX2N2aS1YRnpZdmtBQmRBb1oyaFVOUXRWQV9RQWN1cnNicWpaaVppVDRfZjdjZGZOQXJBOXZWbWZqLTdBSmV0VVhDZnBvbFVHS0w2RV9sTkc5ZDlfQdIBVkFVX3lxTE5wbFhjSUtkMVpaQUs2UGJ3b2p3MExMTXQ5VWdpbGFhWG1wTDJVQWRHZzRvYVhRTDdOekhXNURtUEFseHpRRjZ1Z0ZEUmI0T3oyTmF2Nmpn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTFB3dVlPaFpOeUFfaUF4VDJ0ZVVBVFdPX2N2aS1YRnpZdmtBQmRBb1oyaFVOUXRWQV9RQWN1cnNicWpaaVppVDRfZjdjZGZOQXJBOXZWbWZqLTdBSmV0VVhDZnBvbFVHS0w2RV9sTkc5ZDlfQdIBVkFVX3lxTE5wbFhjSUtkMVpaQUs2UGJ3b2p3MExMTXQ5VWdpbGFhWG1wTDJVQWRHZzRvYVhRTDdOekhXNURtUEFseHpRRjZ1Z0ZEUmI0T3oyTmF2Nmpn?oc=5)
+
+---
+
+### [抗癌四年又現腎腫瘤！大林慈濟採微創冷凍消融助婦減輕負擔](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBObFVHSWF0RlpoUUNYcG0zT1JfdUJtUjlHOE9vU29OYkxSS1ZnV291aFk2cmRaZlFoejVqcUE4TU9DNjl6bEx2T1JJTEEyTWJ0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [信吉衛視+](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBObFVHSWF0RlpoUUNYcG0zT1JfdUJtUjlHOE9vU29OYkxSS1ZnV291aFk2cmRaZlFoejVqcUE4TU9DNjl6bEx2T1JJTEEyTWJ0?oc=5)
+
+---
+
+### [健保挹注4億元擴大給付　癌症化療、中風取栓都增加](https://news.google.com/rss/articles/CBMiUEFVX3lxTE15TngzdHhSVVd1RzRsS1cxUEFvcmV5TkVLdHNlNnRuNnFieU55b1o2aENTdXBUNkVQR1RtZEpTVTJ2OGlna0Vkc3Z3a2xacWRR0gFPQVVfeXFMUFk2TUFyVDZxOXc5Q2duRS1UazhTM2VnUmI4b0RYY2tWSmROb0djbFcweWZmYlFtc3p1VlY4d2VXMnpOZU5DaENkSlVubVlodw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE15TngzdHhSVVd1RzRsS1cxUEFvcmV5TkVLdHNlNnRuNnFieU55b1o2aENTdXBUNkVQR1RtZEpTVTJ2OGlna0Vkc3Z3a2xacWRR0gFPQVVfeXFMUFk2TUFyVDZxOXc5Q2duRS1UazhTM2VnUmI4b0RYY2tWSmROb0djbFcweWZmYlFtc3p1VlY4d2VXMnpOZU5DaENkSlVubVlodw?oc=5)
+
+---
+
+### [健保新增及調升多項給付！涵蓋癌症化療與腦中風治療](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kQWFObENqREdfSF9lbHY2SFBVbzN5RDc2V3JTRXRSYmNzcGNCWTdnZ2x5ekZOWnlqNVhRSmRubm5hMDE2VnBCd19IQjV1dUdfYzJr?oc=5)
+
+2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kQWFObENqREdfSF9lbHY2SFBVbzN5RDc2V3JTRXRSYmNzcGNCWTdnZ2x5ekZOWnlqNVhRSmRubm5hMDE2VnBCd19IQjV1dUdfYzJr?oc=5)
+
+---
+
 ### [健保116年元旦起再擴大癌症及腦中風等多項重症給付](https://www.mohw.gov.tw/cp-16-88973-1.html)
 
 2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">缺血性腦中風</span>
@@ -65,6 +115,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [患末期罕見肝癌原已準備身後事 美國女參與癌症疫苗試驗110 日後腫瘤全消](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPQzBFaEJ6ZUtIOWFtdXdwWk9WLXEwOVQ3cjJhSTN3eU1obThqcG1NWDZPLVhLSk9pSS11SWttWGFPSlhZUEFRTGgydnpIVUlldXNaNjcxQjQwa0dzQk5WelRPa2I1Yk1yWU5UOTVHRXZ0TS10QTFySldKeHZaQVl5OGF3NDZLWkVLbFgydVVpUEI3WWFrLUkzcFdNV0FUUC15NWZZZGhvR0pXU3NSdWp4MlRqbFVrVUkzN0Y5VTRmMUlLakJSck9ra2hkejFGMFRDZUs0MTVRTlNOOXFRVHZMcDVFUWxPT3pNSE8ySHRwa3F1VEVXMGk4U3dObVFNbEdLOFZ5YVJXN0FhNnhTUDVOY0RGQUQtY0g3ZlNUM1lVVkV4X1pGb3ZfT25UdnItTmlHQ3E2Y3pQOEsxU05yYTNzQkE1ZkdiRi1FTzBwREZkMTlUN0pUWXBCb1YzNUxwRnoyNThESm1HcFZNTHh0dWVJ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）；「腫瘤」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPQzBFaEJ6ZUtIOWFtdXdwWk9WLXEwOVQ3cjJhSTN3eU1obThqcG1NWDZPLVhLSk9pSS11SWttWGFPSlhZUEFRTGgydnpIVUlldXNaNjcxQjQwa0dzQk5WelRPa2I1Yk1yWU5UOTVHRXZ0TS10QTFySldKeHZaQVl5OGF3NDZLWkVLbFgydVVpUEI3WWFrLUkzcFdNV0FUUC15NWZZZGhvR0pXU3NSdWp4MlRqbFVrVUkzN0Y5VTRmMUlLakJSck9ra2hkejFGMFRDZUs0MTVRTlNOOXFRVHZMcDVFUWxPT3pNSE8ySHRwa3F1VEVXMGk4U3dObVFNbEdLOFZ5YVJXN0FhNnhTUDVOY0RGQUQtY0g3ZlNUM1lVVkV4X1pGb3ZfT25UdnItTmlHQ3E2Y3pQOEsxU05yYTNzQkE1ZkdiRi1FTzBwREZkMTlUN0pUWXBCb1YzNUxwRnoyNThESm1HcFZNTHh0dWVJ?oc=5)
+
+---
+
 ### [癌症防治](https://news.google.com/rss/articles/CBMifkFVX3lxTE91WXUxU3JjekhHVE5hSHU2TXRQcVpDc0o1QUdvd0NvbEVCMklaVDFmUGJHbGtTWGRhYUVlSWNhcEZlbVpNdFpkS0h4SktGWXY1N3VoTlVtMks0QUk5c2FsS21EOTJaQTRzbktqMDNWTDhaN1d0NzJ0QWhETElSQQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">癌症</span>
@@ -72,6 +132,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [衛生福利部國民健康署](https://news.google.com/rss/articles/CBMifkFVX3lxTE91WXUxU3JjekhHVE5hSHU2TXRQcVpDc0o1QUdvd0NvbEVCMklaVDFmUGJHbGtTWGRhYUVlSWNhcEZlbVpNdFpkS0h4SktGWXY1N3VoTlVtMks0QUk5c2FsS21EOTJaQTRzbktqMDNWTDhaN1d0NzJ0QWhETElSQQ?oc=5)
+
+---
+
+### [討論牆 | 最新癌症報告出爐 近14萬人罹癌、「肺癌」連4年居冠 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EV3lnRDJlRUlhdFAxaVpWWEV6QmVGaWFxNFlLVlpKa3pGZ3pDWW5wclNSaS1WOVVTNkpQeXNTRmhLV19ibjR0Vi1yS0ZGLTJaWkkzQi15QmZTWUtjTy1EcmpfMnQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EV3lnRDJlRUlhdFAxaVpWWEV6QmVGaWFxNFlLVlpKa3pGZ3pDWW5wclNSaS1WOVVTNkpQeXNTRmhLV19ibjR0Vi1yS0ZGLTJaWkkzQi15QmZTWUtjTy1EcmpfMnQ?oc=5)
 
 ---
 
@@ -122,6 +192,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCdzI2MFBPMGNCZXJLOHlmZVZqSmxOeGhabE5ON29fOWNzMGFJNUczSzhudUs0M3BHY0V2enF5Z2JoVnlGeFpxUTUxM3hyd1Z5S0E?oc=5) · [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KdEpMMVlSS09vbE5LeFpaenM0Y3o5QkhNQzRQOEYzX2hfYVpwejdGeC1KN3dVUmFCOUI0Ykp5aUtOMzdybjN4UkVKUE1pdktQX2hOVTVhN00tbVVOVlE?oc=5)
+
+---
+
+### [癌症時鐘快1秒！臺灣平均每3分47秒1人罹癌 肺癌居首、攝護腺癌升第4](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMHhHS1I2SlpYWDRNQlVmSkdZN3BNMzM5WVVYMG1ZYTB4Ul81YUJZY01EejFxT011RkwyVXY0Nl93ZS1fY2tlSUhJZ3FVS3dSLUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMHhHS1I2SlpYWDRNQlVmSkdZN3BNMzM5WVVYMG1ZYTB4Ul81YUJZY01EejFxT011RkwyVXY0Nl93ZS1fY2tlSUhJZ3FVS3dSLUE?oc=5)
 
 ---
 
@@ -265,16 +345,6 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
-
-2026-12-30 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
-
----
-
 ### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMmtnYXI3VHFRbTZOOVpkUFpvWUNrVEdIUXZDNWdFRW5PNEJwaXZIYWJ3TXN1OEhVaTM2bHJQUXl5WDFwVDczVjlSWmRjaldsUzNKUjhwTU56WkxoaFJPWUYxLWFpOFBFQUM1aTdzYmtnRUw4TS1GcE01eVBQeFk1eEVkZlJzeVhxOGduTGxrUlJfMDU2SF9KODY3WFpMRS1TNkVtNWpBX3FCMUdSTG5mc3lZcDFPRmlYelJHU1kzU3pUSENLYkRwTzVEZ01nMERTOHFEWU1YZVNMTnNvc1lubG14bHdMa3dMVlB0amR5aHczbE9IcTRyLWFkYXBWandYTFdhWV9HbkhObDlycmxsUUdiMmJMWVpXN2xTX0dVZ1BPWWFrb0JUWG1RNnNhVmk4ZzdCT3ZGckRpMkZoQjdzWDJHVmN1VHFpLUcydGNGa0lyQQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span>
@@ -282,6 +352,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMmtnYXI3VHFRbTZOOVpkUFpvWUNrVEdIUXZDNWdFRW5PNEJwaXZIYWJ3TXN1OEhVaTM2bHJQUXl5WDFwVDczVjlSWmRjaldsUzNKUjhwTU56WkxoaFJPWUYxLWFpOFBFQUM1aTdzYmtnRUw4TS1GcE01eVBQeFk1eEVkZlJzeVhxOGduTGxrUlJfMDU2SF9KODY3WFpMRS1TNkVtNWpBX3FCMUdSTG5mc3lZcDFPRmlYelJHU1kzU3pUSENLYkRwTzVEZ01nMERTOHFEWU1YZVNMTnNvc1lubG14bHdMa3dMVlB0amR5aHczbE9IcTRyLWFkYXBWandYTFdhWV9HbkhObDlycmxsUUdiMmJMWVpXN2xTX0dVZ1BPWWFrb0JUWG1RNnNhVmk4ZzdCT3ZGckRpMkZoQjdzWDJHVmN1VHFpLUcydGNGa0lyQQ?oc=5)
+
+---
+
+### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
 
 ---
 
@@ -462,86 +542,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNVV9YTlZPQUpMTU9ZS1BBd2lRN014am1oU25qSnBvQnFPczNQOTNpLXFOUEpfekpSQnpuWWtFelJoYkY1TEVmNlJpY3BBeXphUTlNNHpIek52b0xLU1BiMTBRMFg1eHMzLVpTRi0yWFFrX3hjN0dWMVBsRHlNbHo2MWM4NXZtOU1VRURzSEw5NDEwQ2Z5S2V1RDdoMXBqX1RHQTZGR3VuZHpzanNURnhSYVV6MmgteTJnX1hzX0ZTSWd5Vl9hRjN5R2FUWkJESVFOdlVUT05iYzFpVzh1N2hOUEM0VU1SLVRFaXQyZGlUZ0VpcERhWlpLUXhrT3NJY0lQRkZibC1kWUNxekszdUw5cmU0ZWZhSmZVNU1lXzhiZVAwWWptUmxHbGVuWGlSMVNzWmQ1RWJNNnNaUFVTVnM1RFNISE1wM0V2Z1Rfd2o3cmxYSEFSV3ZGR2lsei1fS3ZRbjZIbUlHOHVlMmNXY3c?oc=5)
-
----
-
-### [攝護腺癌升至十大癌症第4名！國健署明年試辦篩檢 擬鎖定50至69歲男性](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xdnJFNkQwY2NTa0Qyb3N4a0hjZ3RvUzBtX2VoamRyWVN4OUZTZmNRRFVyNGZiaUlmT3BKejlPM1RNWElPX0IwTnlaNFVpRkZXbW1iMUU5aEtLMkhtMy0xUTJDeUV0UXZhbTZ3WTJBQQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xdnJFNkQwY2NTa0Qyb3N4a0hjZ3RvUzBtX2VoamRyWVN4OUZTZmNRRFVyNGZiaUlmT3BKejlPM1RNWElPX0IwTnlaNFVpRkZXbW1iMUU5aEtLMkhtMy0xUTJDeUV0UXZhbTZ3WTJBQQ?oc=5)
-
----
-
-### [台灣平均每3分47秒1人罹癌！113年癌症新增13.9萬人 發生率近3年首降](https://news.google.com/rss/articles/CBMie0FVX3lxTE9lbXQwNVJ1Sm9TVWFHSTJqS2d6Q3hZRnlZa3RhVmlTUHpjc21Pc1BTaGNBSWhndWFDRHVsX2RjdDlINUxHb3htYU9KVDVmTWlGaFR3Z2w4a3FfYjdVZXdsYlFDa3d6cURxTHA2V1Zwa2RhY1YyZDVyMFFHaw?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [財訊](https://news.google.com/rss/articles/CBMie0FVX3lxTE9lbXQwNVJ1Sm9TVWFHSTJqS2d6Q3hZRnlZa3RhVmlTUHpjc21Pc1BTaGNBSWhndWFDRHVsX2RjdDlINUxHb3htYU9KVDVmTWlGaFR3Z2w4a3FfYjdVZXdsYlFDa3d6cURxTHA2V1Zwa2RhY1YyZDVyMFFHaw?oc=5)
-
----
-
-### [癌症時鐘每3分47秒1人罹癌！全台新增近14萬人 「這癌症」仍居首](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPTGVXVUREeGllQ3FsX0VKZkkwNGNVamJMVjU1eGNucEVDbmZNcm5fVklkYWtHbnhqREwzLTg2X1JNNHF2VzRTQlZKQ2I0bmVEbm9DQ3pEa3VhR3pRLWpDRi1PUmVtejdSOXlIRnRCa2JldjZrSkg1TWU0VU52dEQyOUdOZFI3eHUybVFlVjN0MDZrbU5Mb1dYMFllS0w3UDk1eDNvWFNWdEk5bEFfVzJ6ZUJ6eWtXekpvb0VYUE05U2U4YkZMdjh3YUdKd25rRlBpT2d4LUdoemN1YWZENHE3RWZWWndOVUJxRnNsdnQxM1NBanA2bDl6di12YXFjekloaXpucHFjQ2J5ankzanVnaFFQc2xkZ29TaWJBMXVTNVY5eVJDZDRVVUJsYjZ1U3p5YlNKcWlOTDhhVW5KNE9BLTdybWd6TWFhX1pNeXlQTVRBTFFNUzBBNG1sT3lPeElqbWFXVmhMTUZia3owc1EwS213QQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPTGVXVUREeGllQ3FsX0VKZkkwNGNVamJMVjU1eGNucEVDbmZNcm5fVklkYWtHbnhqREwzLTg2X1JNNHF2VzRTQlZKQ2I0bmVEbm9DQ3pEa3VhR3pRLWpDRi1PUmVtejdSOXlIRnRCa2JldjZrSkg1TWU0VU52dEQyOUdOZFI3eHUybVFlVjN0MDZrbU5Mb1dYMFllS0w3UDk1eDNvWFNWdEk5bEFfVzJ6ZUJ6eWtXekpvb0VYUE05U2U4YkZMdjh3YUdKd25rRlBpT2d4LUdoemN1YWZENHE3RWZWWndOVUJxRnNsdnQxM1NBanA2bDl6di12YXFjekloaXpucHFjQ2J5ankzanVnaFFQc2xkZ29TaWJBMXVTNVY5eVJDZDRVVUJsYjZ1U3p5YlNKcWlOTDhhVW5KNE9BLTdybWd6TWFhX1pNeXlQTVRBTFFNUzBBNG1sT3lPeElqbWFXVmhMTUZia3owc1EwS213QQ?oc=5)
-
----
-
-### [癌症時鐘快轉1秒「每3分47秒1人罹癌」 肺癌發生率連4年居首](https://news.google.com/rss/articles/CBMiT0FVX3lxTE83SnplUnpzZ1BqWGhNeUllUjJneXpEREt1eVQxTEllb3JQSkFTZHBKMFczbUxtUzFhMXlTWk9CdG9vTnNid1NWcFBnSzR0OGc?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE83SnplUnpzZ1BqWGhNeUllUjJneXpEREt1eVQxTEllb3JQSkFTZHBKMFczbUxtUzFhMXlTWk9CdG9vTnNid1NWcFBnSzR0OGc?oc=5)
-
----
-
-### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌](https://heho.com.tw/archives/390933)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390933)
-
----
-
-### [藥捷安康-B早盤漲逾9% TT-01488套細胞淋巴瘤二期臨床完成首例給藥 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9oeHVMOWVZLTF5bTlEX0lZamxXZmRMRTJYcnpyb2JTMFFPVTgwcnE0Z3B2Qm02NUg1eTlrb25HVHVvLUpIb0tPcHM4SDh3ZFkyNm5DMkI2bXBfWU5TWjRoaTFRNUFtcnpZVkY1SlZjRDAtN3dlQ25CZHFn?oc=5)
-
-2026-12-29 <span class="news-indication-tag">淋巴瘤</span>
-
-<span class="news-basis">對應：「淋巴瘤」→ 原適應症</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9oeHVMOWVZLTF5bTlEX0lZamxXZmRMRTJYcnpyb2JTMFFPVTgwcnE0Z3B2Qm02NUg1eTlrb25HVHVvLUpIb0tPcHM4SDh3ZFkyNm5DMkI2bXBfWU5TWjRoaTFRNUFtcnpZVkY1SlZjRDAtN3dlQ25CZHFn?oc=5)
-
----
-
-### [癌症時鐘3分47秒 發生數排行攝護腺超肝癌 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0V3em40NDkxUDRuVmozcW1uLTJYSWVPQ2FNSnliQUdCV0c0cGhqZjA1YUdrb3pjM19mMVAxOUlQZWJGN0NzLTB6U0lLYmw0WGxYekZ1eVRCSXpzTUMwMFRNTDNuMTFMRzBwVVl5UmVnZXNweWRhNjlvaGdkeDl5dHBCYlBTb3JvZUE?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0V3em40NDkxUDRuVmozcW1uLTJYSWVPQ2FNSnliQUdCV0c0cGhqZjA1YUdrb3pjM19mMVAxOUlQZWJGN0NzLTB6U0lLYmw0WGxYekZ1eVRCSXpzTUMwMFRNTDNuMTFMRzBwVVl5UmVnZXNweWRhNjlvaGdkeDl5dHBCYlBTb3JvZUE?oc=5)
-
----
-
-### [年度10大癌症排名出爐！「這癌症」連4年居首 | 民視新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzJ2eGYwTGtHM1BsMk9QMTRBRnAxalBNamxVTGVHdjFsa2ZobXY1VF9oT3o0TVV0TTZWOGhna20zb2ZvWG0tektVVkI3WUxQN2o1bHBR?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「pleural epithelioid mesothelioma」（L4）、預測適應症「pleural mesothelioma」（L4）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13UzJ2eGYwTGtHM1BsMk9QMTRBRnAxalBNamxVTGVHdjFsa2ZobXY1VF9oT3o0TVV0TTZWOGhna20zb2ZvWG0tektVVkI3WUxQN2o1bHBR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Treprostinil 的相關健康新聞報導。原適應症：特發性或遺傳性肺動脈高壓(WHO functional class III 及IV); 治療特發性或...。預測適應症 5 個。"
 permalink: /news/treprostinil/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Treprostinil 相關新聞
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-30
 
 ## 相關新聞（2 則）
 
+### [纖維化縱隔炎合併肺高壓之免疫特徵與病理機制研究](https://news.google.com/rss/articles/CBMixgJBVV95cUxQV2hNb0U4MnZ5clpHclhEX3FvcW9WRmxMTmRwMTFhMjRNT1ppSXVEbVo3eHdkb2J1REJyR2FsRzdlQ21DM0FBNHRmdFJMdk1DbW5Qek1PaGdQakhTVFJvSHliQkJ4X3hMZnMyaTA2Y2tLdU9yVGFHcFZBWVhxZm9IejlIUlNuN28xVXVPeEw1aFYtYzFTUk5MVkYtdk5FM0pDdVdtNmo4c2QyWnV0OG1FYjhRUm02T2psOUtXNTBwcTVELXVKNmpSY2dHT3FYWFpaTjFzRHREcE56a2NSVTJlSjk5SUU3aXNoTWpYLWhYQ2tTQkU0dl9WOUJkNG9kNl95WjZ0c2pVajBmR29uYWlYVmYyTjk1TUpOdUhrOWpJWF9SY1EwYld1azhxUGdPWmlLamkyTlZPUkZya3ByU0llMGhJeWJrdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">肺高壓</span>
+
+<span class="news-basis">對應：「肺高壓」→ 原適應症</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxQV2hNb0U4MnZ5clpHclhEX3FvcW9WRmxMTmRwMTFhMjRNT1ppSXVEbVo3eHdkb2J1REJyR2FsRzdlQ21DM0FBNHRmdFJMdk1DbW5Qek1PaGdQakhTVFJvSHliQkJ4X3hMZnMyaTA2Y2tLdU9yVGFHcFZBWVhxZm9IejlIUlNuN28xVXVPeEw1aFYtYzFTUk5MVkYtdk5FM0pDdVdtNmo4c2QyWnV0OG1FYjhRUm02T2psOUtXNTBwcTVELXVKNmpSY2dHT3FYWFpaTjFzRHREcE56a2NSVTJlSjk5SUU3aXNoTWpYLWhYQ2tTQkU0dl9WOUJkNG9kNl95WjZ0c2pVajBmR29uYWlYVmYyTjk1TUpOdUhrOWpJWF9SY1EwYld1azhxUGdPWmlLamkyTlZPUkZya3ByU0llMGhJeWJrdw?oc=5)
+
+---
+
 ### [肺動脈高壓新藥ALG-801獲歐盟孤兒藥資格認定](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdGxOdFFvc29DUUhnTFh4T2QyaDNFZ0tvU0RWYW1Yclc5djduZjRsdlllekFfdGVGVUlNUkZuZ1IwMjdJZVd2NHBTejN3NzF1alJTWjdmOHZsRWpsLUdoRg?oc=5)
 
 2026-12-10 <span class="news-indication-tag">肺動脈高壓</span>
@@ -47,16 +57,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">對應：「肺動脈高壓」→ 原適應症</span>
 
 來源: [民視新聞網](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdGxOdFFvc29DUUhnTFh4T2QyaDNFZ0tvU0RWYW1Yclc5djduZjRsdlllekFfdGVGVUlNUkZuZ1IwMjdJZVd2NHBTejN3NzF1alJTWjdmOHZsRWpsLUdoRg?oc=5)
-
----
-
-### [Stifel看好Alaunos Therapeutics Inc肺動脈高壓管線潛力，給予買入評級 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTFBER1c5ZDZaMWdiT0VDa3dvOWFBd2Y1cTE4V0VwOFU4ZF9JWDBLWnBJVklTdUJaSjVaWDZDTHAtY3czRlB1SVF0Nl94d2pQTWpNZkY4bkpVV1RtblV4UnVCemt0Mk1FOXdPQlI1ZlVRc3Y1Mk1N?oc=5)
-
-2026-12-02 <span class="news-indication-tag">肺動脈高壓</span>
-
-<span class="news-basis">對應：「肺動脈高壓」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMidEFVX3lxTFBER1c5ZDZaMWdiT0VDa3dvOWFBd2Y1cTE4V0VwOFU4ZF9JWDBLWnBJVklTdUJaSjVaWDZDTHAtY3czRlB1SVF0Nl94d2pQTWpNZkY4bkpVV1RtblV4UnVCemt0Mk1FOXdPQlI1ZlVRc3Y1Mk1N?oc=5)
 
 ---
 

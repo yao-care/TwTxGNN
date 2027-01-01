@@ -3,9 +3,9 @@ layout: default
 title: "消化不良 (dyspepsia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "消化不良 (dyspepsia) 的相關健康新聞報導。11 則新聞、2 個相關藥物。"
+description: "消化不良 (dyspepsia) 的相關健康新聞報導。10 則新聞、2 個相關藥物。"
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # 消化不良 (dyspepsia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="消化不良 (dyspepsia) 有什麼相關新聞？">
-<strong>消化不良 (dyspepsia)</strong> 目前有 <strong>11 則</strong>相關新聞報導，2 個相關藥物。
+<strong>消化不良 (dyspepsia)</strong> 目前有 <strong>10 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（11 則）
+## 相關新聞（10 則）
 
 ### [過節食滯｜聖誕節大魚大肉食滯咗？肚脹脹消化不良10款消滯茶湯去油解膩按摩2個穴位促排便消水腫- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMiowVBVV95cUxQRk1uNmNKX3hFOUpCdFRNQkNKZUxrbXhVcjFmcXJSY1RkM1lCLWY0VDdHREMzU1hZY3oxSTRjQmpkdVRCQm9CWngteWR0TU5IV3o2SFRtNUtMUngxRm1XOGlpZU13QUIyVEdSQkJHQnBjeW52aktQRnEzb05GbWMtSEtDbjZ2TV9Lb01PUnl5Z1JXN0cwTEplRDJJbHRfUHJXdDVvYVpzcWRxbXI4REczNFN2X0hoNHl3ZkQxQkxqS3hLZVloUkFhZUFzX3E4UllabjVEY1dmSTZ0LWZCNlBDNXg2NmxWdlJxNFlBN2VWNjBSZHNVeDdBUV9OY2lLdHpWbzZSZkV3SERSdHBPQzAyQk9rcUdUdEFNd3JJTFhvVXVvX01CeTdjd05iMnhWNFgxMk83TGZFTmpQblZqNzc0WnNpNlpSYnlvQWYzM0hMdWtsVHlfSkZleTlVQWIyamNjUjR0LTFyczdfNHRieklCSnJTQy0xbmh4TF9UOV9CSTViQmduWDE1bGFPU0pBWm9HcG5QTnh4LWdkWUp4YnlwTnFGc182RE4yTTBSUDJVNF9heDhrbDRiZk9EeXpQRlhPYlcxRElLVWh1cDJtLVpPNWFxY2RXS29yNlhuUmdjbmJNYW85NjhEUWZBenpjN01UczFKb1lQQXhFcy1NcTZ5X211dEkzLURPLThhOGtScERBSGhwVWc2VVp1SVdaUHNLUm1zLVlxeWhyNC01TFdXTWlBck96cWtxVm1hejVzTU5tb0Jzcm1qdExleGlZMnFqNFp0b01HcDNhMm9ZUWEwZGp2dGZYUkRCaUlqcWszLVNkS2Z5VFRsWlM4UUdsSERKN1QzamN0SFVkU01ZY2dRUGZ6RHUwZHNqbXlUOTFaQ2pSUnM?oc=5)
 
@@ -117,14 +117,6 @@ last_modified_at: 2026-12-31
 2026-12-15
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsOHJFOXZ5STQteW1NcTdXNnNkWHVxdFBmRDRMalFSSFJZcW9qWVUwWWh2WVQ5YTBvUi03RWtPOXl1YXJ2QWV6UHd6MUxaZ0N5OXl3Ng?oc=5)
-
----
-
-### [討論牆 | 他消化不良 驗出胃癌第3期！醫師示警「2壞習慣」很多人中 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14djBabFlweF8zY2xPelZ1cjJqTGpaSjVJdjBXb04tWmpJUVU1M29KSTJXTGc2S2NBeV9uT2llNTJ5b05VWlpHRnhNVDRTd3NkcHQtX3pnRzRUUjJKbkI4WWsyekY?oc=5)
-
-2026-12-02
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14djBabFlweF8zY2xPelZ1cjJqTGpaSjVJdjBXb04tWmpJUVU1M29KSTJXTGc2S2NBeV9uT2llNTJ5b05VWlpHRnhNVDRTd3NkcHQtX3pnRzRUUjJKbkI4WWsyekY?oc=5)
 
 ---
 

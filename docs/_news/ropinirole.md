@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ropinirole 的相關健康新聞報導。原適應症：治療帕金森氏症。預測適應症 10 個。"
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ropinirole 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Ropinirole 有什麼相關新聞？">
-<strong>Ropinirole</strong> 目前有 <strong>21 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ropinirole</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（21 則）
+## 相關新聞（19 則）
 
 ### [兒曾患過動症+妥瑞氏症 台大副院長陳晉興曝照顧壓力：常接學校電話](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JcFFnY3YyYUttS3RzTDg0LVdrZmZVdzZqMFpsT0F1dTllLWZodGRjU2VtbnotbUFRamg0dkhIdVhua1dZQ29GTHhnWE9FLUVw0gFWQVVfeXFMTWlPXzZZSEpJOV80eGRSYnhDNThkVXhheG40UXpqMzhENzRBOUluaGV0VnExUmZ5X3ljei1OMEZPU2FqY3plZVl1MUppbzNVNlBCcFc5OFE?oc=5)
 
@@ -232,26 +232,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPaklMdUwtRlJjc01wNzZKYlZvZ2hDd3Y0WmhwSEtHbGtwNS1mZDMxWDh5bjl3akZjUk10cFlUMVJTSDN4RWxHN092NnNoTUhwNjgtTnB5RHR5QTVnc1g2eVVR0gFnQVVfeXFMUEpBZllhWUpxNkdrVGxKTVY1bjVZeWdSdTVicDk1aV9NZXlNWjh1MjgzZnpSRVl6bFlOcG9zb3NaVlVCd1VYZEFPb2ZaNFY1SENfOGphLWFBVmVlUFA0ZDRRNVAxNEh4RQ?oc=5)
-
----
-
-### [從害怕人群到獨立賺錢養自己！20多歲思覺失調症康復者走出人生新道路](https://news.google.com/rss/articles/CBMivwNBVV95cUxPQlc0MllzaDVSclVreG9KLXBUTGZsdURjSW14RWtQZ0tZbXY5MnVDVlFVdWhaa010WVVmNUN1Z0xEZHM0emoyTlFkcWtPMTRYS1dKXzg1a3l0VEN3dllieDRDeTNnNE01b1I2ZnM5NVluMmFPWGRFWDFjUlkwRW94RU1uZ0lLZng1WUhzSHo4dlN5bXJDR3owSlVnVldjZ09SWmRUT2k0dFZDTkZUU2RkaDc3YmctenBfVzRqTlI4LUs2WEMwc2RYeS1IbTJxUWlGTlBoVG13S3ZvY01yOEJSZlVIU19jLWdSdWR0djZpWFlRNU9pTkZxSGlzTTF0MGJvVVhScHVFdWt0djJsbVNRZC1vR0JDd0ZFcnc4MW93cmhlV0RtRTlyWFEtdkp6ck9GNmc5WUFzRkpsNm5VZTgwd28zelpnSHI4SG5kVmR5T215VDgwODJYcHY1YUpUcmtuZDJDbmVwVHd5LWVPZW5nakVVaUNMUWV5UkZ2UHBMamhGalVvd0h2ck9qMjRxSENDcndLRjNBT1pxSEIxZGRITlNYQ1p3TjRSSGJzQk51ekE0ZHhRQTVFWkZBRWlEUU0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">思覺失調症</span>
-
-<span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMivwNBVV95cUxPQlc0MllzaDVSclVreG9KLXBUTGZsdURjSW14RWtQZ0tZbXY5MnVDVlFVdWhaa010WVVmNUN1Z0xEZHM0emoyTlFkcWtPMTRYS1dKXzg1a3l0VEN3dllieDRDeTNnNE01b1I2ZnM5NVluMmFPWGRFWDFjUlkwRW94RU1uZ0lLZng1WUhzSHo4dlN5bXJDR3owSlVnVldjZ09SWmRUT2k0dFZDTkZUU2RkaDc3YmctenBfVzRqTlI4LUs2WEMwc2RYeS1IbTJxUWlGTlBoVG13S3ZvY01yOEJSZlVIU19jLWdSdWR0djZpWFlRNU9pTkZxSGlzTTF0MGJvVVhScHVFdWt0djJsbVNRZC1vR0JDd0ZFcnc4MW93cmhlV0RtRTlyWFEtdkp6ck9GNmc5WUFzRkpsNm5VZTgwd28zelpnSHI4SG5kVmR5T215VDgwODJYcHY1YUpUcmtuZDJDbmVwVHd5LWVPZW5nakVVaUNMUWV5UkZ2UHBMamhGalVvd0h2ck9qMjRxSENDcndLRjNBT1pxSEIxZGRITlNYQ1p3TjRSSGJzQk51ekE0ZHhRQTVFWkZBRWlEUU0?oc=5)
-
----
-
-### [從害怕人群到獨立賺錢養自己！20多歲思覺失調症康復者走出人生新道路](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X2Z2V25NaTR4TDlZTF9pU1pKVEgxYXVQWDZwTlVEYlg2Z0cwZ0ZSSlY5OGFwTE1fTVE4cHYtQWc0Vk5VMkt3WTJIRnpwSkc0Rk50cG13?oc=5)
-
-2026-12-02 <span class="news-indication-tag">思覺失調症</span>
-
-<span class="news-basis">對應：「思覺失調症」→ 預測適應症「schizophrenia」（L4）</span>
-
-來源: [健康醫療網](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15X2Z2V25NaTR4TDlZTF9pU1pKVEgxYXVQWDZwTlVEYlg2Z0cwZ0ZSSlY5OGFwTE1fTVE4cHYtQWc0Vk5VMkt3WTJIRnpwSkc0Rk50cG13?oc=5)
 
 ---
 

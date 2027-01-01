@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ramucirumab 的相關健康新聞報導。原適應症：胃癌：與 paclitaxel 併用，或單一藥物用於接受過 fluoropyrimidine 和 p...。預測適應症 10 個。"
 permalink: /news/ramucirumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ramucirumab 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Ramucirumab 有什麼相關新聞？">
-<strong>Ramucirumab</strong> 目前有 <strong>12 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ramucirumab</strong> 目前有 <strong>11 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/ramucirumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（12 則）
+## 相關新聞（11 則）
 
 ### [反覆胃痛、解黑便別拖延！兩名男子確診第二期胃癌 未感染幽門螺旋桿菌仍有風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWxvSHpTUzUxTWJRcGlHTnZRcUdvMDM5TjBESU9kdHhXa3JPSHBvRlFPUHpudl9pOEYwSHBJTHBsVEVJRFlvMnJiUWNtdkstdVlGYno3WlhmTHRYbElfak5tbTh4LUU5QWwtYUhlNVVlSmJfczVPdFJhbEl4eTJ1MVBJQlNkVHdI?oc=5)
 
@@ -152,16 +152,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「胃癌」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMihwRBVV95cUxOT05Oem9NdjUwSnp5OHByamRuMXliQVdYTVJKWXp0VU9rUTdjNjlDXzNHSnc1QUxvTEFqRzQxM2xDWFJBWTdZSER0UnBnSDFWcVVjTmJWR3FkNkdyM3cyQVNBdDhnSTc0WjV3T3luVUstODdHSEVXQ01YVE16RmYybW55Y2FNdnN6YjlRakJJNEQzY1NxQ1pkQ2hMNk1qWEFzVFRMbnZMWFV4TFJjUEdUb1BoX3plUzVhV0V2OXpvU0JfYVJoWnZoUmhGc3JVcUJWdnJHUENTQ1NweEl3My0xZkFyRzVTWnpzdGpuSUZRbjI5WVN3VzU4YWt1bEZ5N0NDRnRDQnpsTG1adnM4WUFUREEyYmJVbmpWM242cFRRc19yODViUEdYNEZFY1FvT0ZjZDYydG5reUt2SzdoQWJlall2aDEzc0dodnlrQU10OV9wa1VXYXYyYVQ4X0stN2ZQS1BfVXlleUlITnZJZ2dtTG5YRVFfRW9FNF9qM044T1MwWHRFcEZRQnFpU3FueXRBRlRxOFRxY2hGSVdmT1p1T3R5Q0JETmRoNDh2bGRpcWoydHZCVDNPU3ZJSzJ3OU5nZThRelpiLTZjc2RiVUIxc3JEYW9PaXJrcVNzNUpwejd4MkdxZU1BTTJOUHp6UGlLbEJlRmRfVjFHay1jdFN4NlpEd3NLdlE?oc=5)
-
----
-
-### [討論牆 | 他消化不良 驗出胃癌第3期！醫師示警「2壞習慣」很多人中 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14djBabFlweF8zY2xPelZ1cjJqTGpaSjVJdjBXb04tWmpJUVU1M29KSTJXTGc2S2NBeV9uT2llNTJ5b05VWlpHRnhNVDRTd3NkcHQtX3pnRzRUUjJKbkI4WWsyekY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">胃癌</span> <span class="news-indication-tag">消化不良</span>
-
-<span class="news-basis">對應：「胃癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14djBabFlweF8zY2xPelZ1cjJqTGpaSjVJdjBXb04tWmpJUVU1M29KSTJXTGc2S2NBeV9uT2llNTJ5b05VWlpHRnhNVDRTd3NkcHQtX3pnRzRUUjJKbkI4WWsyekY?oc=5)
 
 ---
 

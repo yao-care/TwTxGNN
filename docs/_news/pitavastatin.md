@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Pitavastatin 有什麼相關新聞？">
-<strong>Pitavastatin</strong> 目前有 <strong>4 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Pitavastatin</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/pitavastatin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（2 則）
 
 ### [討論牆 | 我國捐血具多重安全把關機制 網傳人類免疫缺乏病毒感染者捐血貼文 疾管署將依法送辦 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bENGWW50T1NrTmJsZE5YQm1VdjJmVGozQUZmLWJXcktUS3czWmx6WktieDdLREtVa0pENjNBSncycmlrZk92VzFGVTdYVnoxYW1sbVI4Uy1UMlZGRDlLSS1VU2Y?oc=5)
 
@@ -56,26 +56,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「人類免疫缺乏病毒感染」→ 預測適應症「HIV 感染 (HIV infectious disease)」（L5）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88718-1.html)
-
----
-
-### [「旺來」染貓愛滋等不到家！ 新北市動保處曝「不會傳染給人類」：別被病名嚇退 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSl82ejdDU2JKd2RGMWVtS0VmbmlDZ2V1MmJVMGI1eUZxTFRzc1pVanFWWl9jbkJTbGpCTENremItM3pSLXhFRklhNTZGYXFZZTItTW5KYmdLTmVhNmktT1hsVlY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSl82ejdDU2JKd2RGMWVtS0VmbmlDZ2V1MmJVMGI1eUZxTFRzc1pVanFWWl9jbkJTbGpCTENremItM3pSLXhFRklhNTZGYXFZZTItTW5KYmdLTmVhNmktT1hsVlY?oc=5)
-
----
-
-### [別被病名嚇退！曾遭橡皮筋緊勒陷皮膚 旺來染「貓愛滋」苦等新家](https://news.google.com/rss/articles/CBMiTkFVX3lxTE81TGxqTW9zLTNKZlk5TkNPdTRTRlJZdVJ4LVRoSldUNmU3VS1SaFRRVkZDTUZFSmVvS1pNY2VRSnpTcy14eGxVcDZZYmFaQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「貓後天免疫缺乏症候群 (feline acquired immunodeficiency syndrome)」（L5）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE81TGxqTW9zLTNKZlk5TkNPdTRTRlJZdVJ4LVRoSldUNmU3VS1SaFRRVkZDTUZFSmVvS1pNY2VRSnpTcy14eGxVcDZZYmFaQQ?oc=5)
 
 ---
 

@@ -37,6 +37,56 @@ last_modified_at: 2027-01-01
 
 ## 相關新聞（50 則）
 
+### [健保元旦起調升醫療給付 癌症化療、腦中風治療等受惠](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmcGxmNG9qZEtXNDltbE9lRHhfNng2d19FMTV4OVo1Wi1OZUQwLXZBRW9MNlBxUUJoWXltU0N3M3RRdkgzTjVhaDVKdmxmQjF6NEE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmcGxmNG9qZEtXNDltbE9lRHhfNng2d19FMTV4OVo1Wi1OZUQwLXZBRW9MNlBxUUJoWXltU0N3M3RRdkgzTjVhaDVKdmxmQjF6NEE?oc=5)
+
+---
+
+### [健保新增、調升癌症化療、腦中風治療等挹注4億元今上路](https://news.google.com/rss/articles/CBMickFVX3lxTFB3dVlPaFpOeUFfaUF4VDJ0ZVVBVFdPX2N2aS1YRnpZdmtBQmRBb1oyaFVOUXRWQV9RQWN1cnNicWpaaVppVDRfZjdjZGZOQXJBOXZWbWZqLTdBSmV0VVhDZnBvbFVHS0w2RV9sTkc5ZDlfQdIBVkFVX3lxTE5wbFhjSUtkMVpaQUs2UGJ3b2p3MExMTXQ5VWdpbGFhWG1wTDJVQWRHZzRvYVhRTDdOekhXNURtUEFseHpRRjZ1Z0ZEUmI0T3oyTmF2Nmpn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [UDN](https://news.google.com/rss/articles/CBMickFVX3lxTFB3dVlPaFpOeUFfaUF4VDJ0ZVVBVFdPX2N2aS1YRnpZdmtBQmRBb1oyaFVOUXRWQV9RQWN1cnNicWpaaVppVDRfZjdjZGZOQXJBOXZWbWZqLTdBSmV0VVhDZnBvbFVHS0w2RV9sTkc5ZDlfQdIBVkFVX3lxTE5wbFhjSUtkMVpaQUs2UGJ3b2p3MExMTXQ5VWdpbGFhWG1wTDJVQWRHZzRvYVhRTDdOekhXNURtUEFseHpRRjZ1Z0ZEUmI0T3oyTmF2Nmpn?oc=5)
+
+---
+
+### [抗癌四年又現腎腫瘤！大林慈濟採微創冷凍消融助婦減輕負擔](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBObFVHSWF0RlpoUUNYcG0zT1JfdUJtUjlHOE9vU29OYkxSS1ZnV291aFk2cmRaZlFoejVqcUE4TU9DNjl6bEx2T1JJTEEyTWJ0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">腫瘤</span>
+
+<span class="news-basis">對應：「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [信吉衛視+](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBObFVHSWF0RlpoUUNYcG0zT1JfdUJtUjlHOE9vU29OYkxSS1ZnV291aFk2cmRaZlFoejVqcUE4TU9DNjl6bEx2T1JJTEEyTWJ0?oc=5)
+
+---
+
+### [健保挹注4億元擴大給付　癌症化療、中風取栓都增加](https://news.google.com/rss/articles/CBMiUEFVX3lxTE15TngzdHhSVVd1RzRsS1cxUEFvcmV5TkVLdHNlNnRuNnFieU55b1o2aENTdXBUNkVQR1RtZEpTVTJ2OGlna0Vkc3Z3a2xacWRR0gFPQVVfeXFMUFk2TUFyVDZxOXc5Q2duRS1UazhTM2VnUmI4b0RYY2tWSmROb0djbFcweWZmYlFtc3p1VlY4d2VXMnpOZU5DaENkSlVubVlodw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE15TngzdHhSVVd1RzRsS1cxUEFvcmV5TkVLdHNlNnRuNnFieU55b1o2aENTdXBUNkVQR1RtZEpTVTJ2OGlna0Vkc3Z3a2xacWRR0gFPQVVfeXFMUFk2TUFyVDZxOXc5Q2duRS1UazhTM2VnUmI4b0RYY2tWSmROb0djbFcweWZmYlFtc3p1VlY4d2VXMnpOZU5DaENkSlVubVlodw?oc=5)
+
+---
+
+### [健保新增及調升多項給付！涵蓋癌症化療與腦中風治療](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kQWFObENqREdfSF9lbHY2SFBVbzN5RDc2V3JTRXRSYmNzcGNCWTdnZ2x5ekZOWnlqNVhRSmRubm5hMDE2VnBCd19IQjV1dUdfYzJr?oc=5)
+
+2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腦中風</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kQWFObENqREdfSF9lbHY2SFBVbzN5RDc2V3JTRXRSYmNzcGNCWTdnZ2x5ekZOWnlqNVhRSmRubm5hMDE2VnBCd19IQjV1dUdfYzJr?oc=5)
+
+---
+
 ### [健保116年元旦起再擴大癌症及腦中風等多項重症給付](https://www.mohw.gov.tw/cp-16-88973-1.html)
 
 2027-01-01 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">缺血性腦中風</span>
@@ -57,6 +107,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [患末期罕見肝癌原已準備身後事 美國女參與癌症疫苗試驗110 日後腫瘤全消](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPQzBFaEJ6ZUtIOWFtdXdwWk9WLXEwOVQ3cjJhSTN3eU1obThqcG1NWDZPLVhLSk9pSS11SWttWGFPSlhZUEFRTGgydnpIVUlldXNaNjcxQjQwa0dzQk5WelRPa2I1Yk1yWU5UOTVHRXZ0TS10QTFySldKeHZaQVl5OGF3NDZLWkVLbFgydVVpUEI3WWFrLUkzcFdNV0FUUC15NWZZZGhvR0pXU3NSdWp4MlRqbFVrVUkzN0Y5VTRmMUlLakJSck9ra2hkejFGMFRDZUs0MTVRTlNOOXFRVHZMcDVFUWxPT3pNSE8ySHRwa3F1VEVXMGk4U3dObVFNbEdLOFZ5YVJXN0FhNnhTUDVOY0RGQUQtY0g3ZlNUM1lVVkV4X1pGb3ZfT25UdnItTmlHQ3E2Y3pQOEsxU05yYTNzQkE1ZkdiRi1FTzBwREZkMTlUN0pUWXBCb1YzNUxwRnoyNThESm1HcFZNTHh0dWVJ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">肝癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）；「腫瘤」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxPQzBFaEJ6ZUtIOWFtdXdwWk9WLXEwOVQ3cjJhSTN3eU1obThqcG1NWDZPLVhLSk9pSS11SWttWGFPSlhZUEFRTGgydnpIVUlldXNaNjcxQjQwa0dzQk5WelRPa2I1Yk1yWU5UOTVHRXZ0TS10QTFySldKeHZaQVl5OGF3NDZLWkVLbFgydVVpUEI3WWFrLUkzcFdNV0FUUC15NWZZZGhvR0pXU3NSdWp4MlRqbFVrVUkzN0Y5VTRmMUlLakJSck9ra2hkejFGMFRDZUs0MTVRTlNOOXFRVHZMcDVFUWxPT3pNSE8ySHRwa3F1VEVXMGk4U3dObVFNbEdLOFZ5YVJXN0FhNnhTUDVOY0RGQUQtY0g3ZlNUM1lVVkV4X1pGb3ZfT25UdnItTmlHQ3E2Y3pQOEsxU05yYTNzQkE1ZkdiRi1FTzBwREZkMTlUN0pUWXBCb1YzNUxwRnoyNThESm1HcFZNTHh0dWVJ?oc=5)
+
+---
+
 ### [癌症防治](https://news.google.com/rss/articles/CBMifkFVX3lxTE91WXUxU3JjekhHVE5hSHU2TXRQcVpDc0o1QUdvd0NvbEVCMklaVDFmUGJHbGtTWGRhYUVlSWNhcEZlbVpNdFpkS0h4SktGWXY1N3VoTlVtMks0QUk5c2FsS21EOTJaQTRzbktqMDNWTDhaN1d0NzJ0QWhETElSQQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">癌症</span>
@@ -64,6 +124,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [衛生福利部國民健康署](https://news.google.com/rss/articles/CBMifkFVX3lxTE91WXUxU3JjekhHVE5hSHU2TXRQcVpDc0o1QUdvd0NvbEVCMklaVDFmUGJHbGtTWGRhYUVlSWNhcEZlbVpNdFpkS0h4SktGWXY1N3VoTlVtMks0QUk5c2FsS21EOTJaQTRzbktqMDNWTDhaN1d0NzJ0QWhETElSQQ?oc=5)
+
+---
+
+### [討論牆 | 最新癌症報告出爐 近14萬人罹癌、「肺癌」連4年居冠 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EV3lnRDJlRUlhdFAxaVpWWEV6QmVGaWFxNFlLVlpKa3pGZ3pDWW5wclNSaS1WOVVTNkpQeXNTRmhLV19ibjR0Vi1yS0ZGLTJaWkkzQi15QmZTWUtjTy1EcmpfMnQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EV3lnRDJlRUlhdFAxaVpWWEV6QmVGaWFxNFlLVlpKa3pGZ3pDWW5wclNSaS1WOVVTNkpQeXNTRmhLV19ibjR0Vi1yS0ZGLTJaWkkzQi15QmZTWUtjTy1EcmpfMnQ?oc=5)
 
 ---
 
@@ -124,6 +194,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCdzI2MFBPMGNCZXJLOHlmZVZqSmxOeGhabE5ON29fOWNzMGFJNUczSzhudUs0M3BHY0V2enF5Z2JoVnlGeFpxUTUxM3hyd1Z5S0E?oc=5) · [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KdEpMMVlSS09vbE5LeFpaenM0Y3o5QkhNQzRQOEYzX2hfYVpwejdGeC1KN3dVUmFCOUI0Ykp5aUtOMzdybjN4UkVKUE1pdktQX2hOVTVhN00tbVVOVlE?oc=5)
+
+---
+
+### [癌症時鐘快1秒！臺灣平均每3分47秒1人罹癌 肺癌居首、攝護腺癌升第4](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMHhHS1I2SlpYWDRNQlVmSkdZN3BNMzM5WVVYMG1ZYTB4Ul81YUJZY01EejFxT011RkwyVXY0Nl93ZS1fY2tlSUhJZ3FVS3dSLUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMHhHS1I2SlpYWDRNQlVmSkdZN3BNMzM5WVVYMG1ZYTB4Ul81YUJZY01EejFxT011RkwyVXY0Nl93ZS1fY2tlSUhJZ3FVS3dSLUE?oc=5)
 
 ---
 
@@ -287,16 +367,6 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
-
-2026-12-30 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
-
----
-
 ### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMmtnYXI3VHFRbTZOOVpkUFpvWUNrVEdIUXZDNWdFRW5PNEJwaXZIYWJ3TXN1OEhVaTM2bHJQUXl5WDFwVDczVjlSWmRjaldsUzNKUjhwTU56WkxoaFJPWUYxLWFpOFBFQUM1aTdzYmtnRUw4TS1GcE01eVBQeFk1eEVkZlJzeVhxOGduTGxrUlJfMDU2SF9KODY3WFpMRS1TNkVtNWpBX3FCMUdSTG5mc3lZcDFPRmlYelJHU1kzU3pUSENLYkRwTzVEZ01nMERTOHFEWU1YZVNMTnNvc1lubG14bHdMa3dMVlB0amR5aHczbE9IcTRyLWFkYXBWandYTFdhWV9HbkhObDlycmxsUUdiMmJMWVpXN2xTX0dVZ1BPWWFrb0JUWG1RNnNhVmk4ZzdCT3ZGckRpMkZoQjdzWDJHVmN1VHFpLUcydGNGa0lyQQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">癌症</span>
@@ -304,6 +374,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMmtnYXI3VHFRbTZOOVpkUFpvWUNrVEdIUXZDNWdFRW5PNEJwaXZIYWJ3TXN1OEhVaTM2bHJQUXl5WDFwVDczVjlSWmRjaldsUzNKUjhwTU56WkxoaFJPWUYxLWFpOFBFQUM1aTdzYmtnRUw4TS1GcE01eVBQeFk1eEVkZlJzeVhxOGduTGxrUlJfMDU2SF9KODY3WFpMRS1TNkVtNWpBX3FCMUdSTG5mc3lZcDFPRmlYelJHU1kzU3pUSENLYkRwTzVEZ01nMERTOHFEWU1YZVNMTnNvc1lubG14bHdMa3dMVlB0amR5aHczbE9IcTRyLWFkYXBWandYTFdhWV9HbkhObDlycmxsUUdiMmJMWVpXN2xTX0dVZ1BPWWFrb0JUWG1RNnNhVmk4ZzdCT3ZGckRpMkZoQjdzWDJHVmN1VHFpLUcydGNGa0lyQQ?oc=5)
+
+---
+
+### [翻轉發現即治療思維 醫學界推「癌症攔截」在病變前精準清除異常細胞 - LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
+
+2026-12-30 <span class="news-indication-tag">癌症</span>
+
+<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMijwNBVV95cUxNN0s3elkwOUQ4UFJVQnVJNXBTUGZXTnVCcDVwVzAzSHZRUklIaEM2QWVZNmZiR2tpRFpxd3Y1bmV0OENZakFrUEY3YnhLUklSbVZHSV9BTVY1M2Jpang4MEc4SVVOQXdrU0dRYk9NaFd2cDdwaUM5dkJqekJJRjN4UDA3aG5wU2xBelpKUncxMDVPalNDTmhncnkwZEtKV2IydEEzTGVFMEZJNDVfSFlJWFQxMjl1ZU5ab0ZIc2pqVTBXM3FRaGRQVkZxUEtMOFdqRndNZmdBUTVUSGxiODVKWWlnR2ZMMDFKbEJfaVhWN0pNSFRxYl8wYVIyNThTRzJhRFR1VjFlcl9aWHpnN19xUk54UllldmY2VDljVVNXMGZSLXVxemVZVTduaFlaOWkwMExsQWZNdlE4Y2VDMGhfZmdTWGJGNXh6UG54WGNjZ1V4cWFqaGRlN1p1VVRsbDVSejFLU0YxbnRSVWROZVNBQVgzdVREYjFVaVdfclpZM2t6WGJ2MlBaX1hQUG1RR3M?oc=5)
 
 ---
 
@@ -454,86 +534,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「血癌」→ 預測適應症「hairy cell leukemia」（L4）</span>
 
 來源: [星島頭條](https://news.google.com/rss/articles/CBMijgRBVV95cUxQUi1FdzJyTFNxaTRjUHJEUU1fOXBTUTlBRzRsRjN0VUt5amlSaVNjNXpuQVdVU1pQQW1HU2NSSzlxLW9selFYSEplOFhLV200VjBfaVBWQ3RGc19ySzk3VU12Z2dHNlowTjdUVzFYanMtcEpRc2VRZWhfWDExUjMxMUtiNHhfNlF4YWQtQ0NsNlU0amtGT2xEOWZKMjdKWkZuSm04djJ5bHN1Y0xtZmJhZkpjc0lyanFmSVJfQXdNYjA5WGJ2bks4ZUZUaGxzZmlCMkhjZ1ozVE1OMDlyQ2p0RGRid0lYM0wydHI4UlgycTRZRHFsSFdsaGhBaGFENnc5TTFlSzdNbGw2cGZBYm10RnpMMHpPcl9vRzVHanM5S2JFSGZTdkJ2MGNrSHdIeEUzV3piWnlVX2t1TFl5TmgwMTRyNGtQWVkxTXo0NFRYcG5VMDlsc3M2cC1ERTBBMEJQXzRmeUhWRmtHT0gtWkhTU2hLSWJNRERjODdwYk5qQTd4VVRUbEROZWxFXzRhMEpJUU4zdXFrbE9TLXMtNDVvTDJoLXV1WW1wcFlsSFpVeDh6MkFsRE5lX0hpQjJkLWVjSFlUZVdtVklJczNlV28wX3Q5RUxydF9ETjNPWlNjXzlhZkxsbWd5b09qZDV2ZHRtRms1YU9pMkVKeS1WZDFNMHM3bERDc1RNdUZKa193?oc=5)
-
----
-
-### [年度十大癌症排名洗牌！「這癌症」首超車肝癌，男女前10名一次看](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwb2FwelVfT1BwRUxNSEFaSndET21YN3IxNTFvbFV3Q29CeU82Zmw5Vy1zYmJFTnlLZzF3WTU0dGhwbXJLZ0E?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwb2FwelVfT1BwRUxNSEFaSndET21YN3IxNTFvbFV3Q29CeU82Zmw5Vy1zYmJFTnlLZzF3WTU0dGhwbXJLZ0E?oc=5)
-
----
-
-### [113年癌症登記報告：新發13萬9,113人 標準化發生率近3年首降](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmSVJ5U2V4S2VPd1dWUVg0aXNXanVBN0EtcFBVRjd4aXVuTDlIS0tfdXlYY010ZWduYzVuSl9uNkh6cUlXSEstcHlkRk00akNJQ0E?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmSVJ5U2V4S2VPd1dWUVg0aXNXanVBN0EtcFBVRjd4aXVuTDlIS0tfdXlYY010ZWduYzVuSl9uNkh6cUlXSEstcHlkRk00akNJQ0E?oc=5)
-
----
-
-### [邵音音患血癌坦言「死期隨時到」：我點解要受呢啲苦 寫定平安紙交代子女免拜祭](https://news.google.com/rss/articles/CBMijwRBVV95cUxNNW1Rck80cjl4UzFuNDhXbDNMdS1DclJwd3ZrSGMtNW55elpBbml1V0kzcF9IUXBWLXZsMGx6NDhhc0R6NXVHVU94cy1RbjEtYjFlMEhfUDM4TmVBVnhUR1ptNkpNSnRvVzNyd3VLTEtZYU9RZ244YW50Y2UzcURqaFdaTWtRQUFmNjByU3hxY1BCZVpWZzh3Y0RPWS1vWGZGY0U1Wi1PX1R5b0dSOHMxNWw1RlJhVmFIdFBmRW1CVnBlcEhZOXY2OVA3Sl9RZXI0cDVpRS1pZXNCMUk4bldsb0xZdHQtdkxuOHltOVZXMVhFOXVudmtHU2Z6cVU0emE1WVB5NlFMal9QWklUQ2FzaHRBRTFQNkJxbzZBQ2hpWXJvMlBYN2F6eVVVNU4tUG9oTk1KRVVlTlBQNHBjcUZhZlo5MFhPeWNQYnpZRGpuQ3BUa2hvV092WWloM1FKMGI0R2lqZU9mcG9HSG9qdlVDLVJVY1RPY3VMLTdEbWdMM1V3dlRYUkNDcmFBNl96bTZXaG4wZmpIVnIzWFhoa256YlRXRzRTa3QzM0dqSjFITGRhUHdPUjRiZERxNF9KRjZxZzBwSUhjb2VValBJajhuOWMzTHVPTlZfaloxaWdVR0dUdVhGT0UydmVVdDVTcEZ2UU40dmZ6TFJkY2IwbUtXNXctNDBZb3FoQ1dnMUFFZ9IBigFBVV95cUxNSERMM3l1LXh0NjlaRVMzREx0Z0ZEcFVJd3IxVW1IekJ6Mno1bTlOSGdQVGluOHJsVE96cVIwc3pQRGJHY0YyQ1dWNElxNWxYWVJkWlVoZEtsbGNKUXZKUTdqb1hjTTE0bndYMXFyWXpOdmJGTlFEYVMzSTN4Q3d1TUdGR0FTTF82SHc?oc=5)
-
-2026-12-29 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [singtao.ca](https://news.google.com/rss/articles/CBMijwRBVV95cUxNNW1Rck80cjl4UzFuNDhXbDNMdS1DclJwd3ZrSGMtNW55elpBbml1V0kzcF9IUXBWLXZsMGx6NDhhc0R6NXVHVU94cy1RbjEtYjFlMEhfUDM4TmVBVnhUR1ptNkpNSnRvVzNyd3VLTEtZYU9RZ244YW50Y2UzcURqaFdaTWtRQUFmNjByU3hxY1BCZVpWZzh3Y0RPWS1vWGZGY0U1Wi1PX1R5b0dSOHMxNWw1RlJhVmFIdFBmRW1CVnBlcEhZOXY2OVA3Sl9RZXI0cDVpRS1pZXNCMUk4bldsb0xZdHQtdkxuOHltOVZXMVhFOXVudmtHU2Z6cVU0emE1WVB5NlFMal9QWklUQ2FzaHRBRTFQNkJxbzZBQ2hpWXJvMlBYN2F6eVVVNU4tUG9oTk1KRVVlTlBQNHBjcUZhZlo5MFhPeWNQYnpZRGpuQ3BUa2hvV092WWloM1FKMGI0R2lqZU9mcG9HSG9qdlVDLVJVY1RPY3VMLTdEbWdMM1V3dlRYUkNDcmFBNl96bTZXaG4wZmpIVnIzWFhoa256YlRXRzRTa3QzM0dqSjFITGRhUHdPUjRiZERxNF9KRjZxZzBwSUhjb2VValBJajhuOWMzTHVPTlZfaloxaWdVR0dUdVhGT0UydmVVdDVTcEZ2UU40dmZ6TFJkY2IwbUtXNXctNDBZb3FoQ1dnMUFFZ9IBigFBVV95cUxNSERMM3l1LXh0NjlaRVMzREx0Z0ZEcFVJd3IxVW1IekJ6Mno1bTlOSGdQVGluOHJsVE96cVIwc3pQRGJHY0YyQ1dWNElxNWxYWVJkWlVoZEtsbGNKUXZKUTdqb1hjTTE0bndYMXFyWXpOdmJGTlFEYVMzSTN4Q3d1TUdGR0FTTF82SHc?oc=5)
-
----
-
-### [邵音音自爆罹血癌看透生死 立平安紙拒後事：死咗唔使拜我](https://news.google.com/rss/articles/CBMi5wNBVV95cUxOcWJWaXVGMzNlX0NKWWU4Zjl6NmRrSVpGZ1JJekV3Y0lrWVhZMTVQUGJuOXhNTktONXB0U3NvVUp0TklHLXp0OVpwX1UzcmhVeDJtSXJ2ME1veVlWRGpFcTROeHlVSzd3SENCeXRoN2pyMkJKX3lKOWhYSFBtOW84SnBIdnhWUHFaS0tCa2FtcHUyNjk3NURGNFNQRW5pR1p2LW9mSmlYNkxwdlRXVVVJWnBWR3duRVgxM2VYcGFqVm5wV0JGU1FuTEUwWnQyWnVOaUtMNXBmblVRT3N3UG0zeWVNamZ5T3Z1b0RwdGdMdmJyRVQxNjBjZEFZdnBiczc2aFlpVTlFZkNPYTVXanlJdmtKNHJvOU9zUk96RGVIS0l1RU9mcFZHdEJ6emstMTZYWHM1R24tSkpSSVRnSTZtTlo4V25pYUZWSnp1Z3NHazU0T0VUZkpuWGR0Q0Z4a3pjU1VJTG9qN21IVlBYTklwU3BnNm1sWXRtcFFQVUE0dmZ3V2F1NVp5VnlVdmRHRXRFSk9YckJLOUZDZ0hienRKQVNzXzBfY29LeUNULXNBRlhQSVI2WlQ0MC14OTZkOVJPU0lvMElIX3pQMlRfTTlSTWthME5GMTNVRUFjVXRwSTBSaW5YaXB3?oc=5)
-
-2026-12-29 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [星島頭條](https://news.google.com/rss/articles/CBMi5wNBVV95cUxOcWJWaXVGMzNlX0NKWWU4Zjl6NmRrSVpGZ1JJekV3Y0lrWVhZMTVQUGJuOXhNTktONXB0U3NvVUp0TklHLXp0OVpwX1UzcmhVeDJtSXJ2ME1veVlWRGpFcTROeHlVSzd3SENCeXRoN2pyMkJKX3lKOWhYSFBtOW84SnBIdnhWUHFaS0tCa2FtcHUyNjk3NURGNFNQRW5pR1p2LW9mSmlYNkxwdlRXVVVJWnBWR3duRVgxM2VYcGFqVm5wV0JGU1FuTEUwWnQyWnVOaUtMNXBmblVRT3N3UG0zeWVNamZ5T3Z1b0RwdGdMdmJyRVQxNjBjZEFZdnBiczc2aFlpVTlFZkNPYTVXanlJdmtKNHJvOU9zUk96RGVIS0l1RU9mcFZHdEJ6emstMTZYWHM1R24tSkpSSVRnSTZtTlo4V25pYUZWSnp1Z3NHazU0T0VUZkpuWGR0Q0Z4a3pjU1VJTG9qN21IVlBYTklwU3BnNm1sWXRtcFFQVUE0dmZ3V2F1NVp5VnlVdmRHRXRFSk9YckJLOUZDZ0hienRKQVNzXzBfY29LeUNULXNBRlhQSVI2WlQ0MC14OTZkOVJPU0lvMElIX3pQMlRfTTlSTWthME5GMTNVRUFjVXRwSTBSaW5YaXB3?oc=5)
-
----
-
-### [血癌用藥、瘦瘦針 健保放寬給付 - 中國時報](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVN2OG4tejUxSUtTNXBsZXNlbkI4eVc4aDJPNHJHSVBSQ1dVTzI4a2VET0xtbFRZcWFoUWJ1TkdKb2lDNXRMRC1IVkx4QXRLQ0FLN3J5RGFjdTgzbW9iZUdrQnhoTE01T0tTVTZRdFhjeU1lV1VHOXZwbzR4Nmk5LXNiRUZRZw?oc=5)
-
-2026-12-29 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [中國時報- 翻爆](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVN2OG4tejUxSUtTNXBsZXNlbkI4eVc4aDJPNHJHSVBSQ1dVTzI4a2VET0xtbFRZcWFoUWJ1TkdKb2lDNXRMRC1IVkx4QXRLQ0FLN3J5RGFjdTgzbW9iZUdrQnhoTE01T0tTVTZRdFhjeU1lV1VHOXZwbzR4Nmk5LXNiRUZRZw?oc=5)
-
----
-
-### [癌症時鐘再快轉！113 年癌登出爐：肺癌連 4 年居首、攝護腺癌升至第 4](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtTG1YaTBIQmxpamY1OUV2NUxQSDcwSkRCeG9NbDBDdVplV0JqeDF4d193T3V3R0JTWmJCa1FsUmZEdzNZZFM4MGZDQzM?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtTG1YaTBIQmxpamY1OUV2NUxQSDcwSkRCeG9NbDBDdVplV0JqeDF4d193T3V3R0JTWmJCa1FsUmZEdzNZZFM4MGZDQzM?oc=5)
-
----
-
-### [國人癌症時鐘再快轉！每3分47秒1人罹癌| 生活](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kY0p3eFZqZ2FLZ0FLUm1sNFlZTDlMUDZnNFNpN2tWcDZKSlVBUG5Ednk5dnhVRFVNODRhYjc4OW1aWWtEWmRkdjdB?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [聯合影音](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kY0p3eFZqZ2FLZ0FLUm1sNFlZTDlMUDZnNFNpN2tWcDZKSlVBUG5Ednk5dnhVRFVNODRhYjc4OW1aWWtEWmRkdjdB?oc=5)
-
----
-
-### [十大癌症排名洗牌！「這1癌」超越肝癌 國健署公布最新數據](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「hairy cell leukemia」（L4）</span>
-
-來源: [台視新聞網](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VU3BaR0xyTmdmaG84UUV0eDRHd0RHQXM0RUFlMkdYUGtBTDFYZzJ6OUZiRmJjYjczRU5yQldkWERYZDFPYmtaMFA5S1l3WWdBanV3Mzhtaw?oc=5)
 
 ---
 

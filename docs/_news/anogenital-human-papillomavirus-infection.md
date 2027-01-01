@@ -3,7 +3,7 @@ layout: default
 title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。29 則新聞、1 個相關藥物。"
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。27 則新聞、1 個相關藥物。"
 permalink: /news/anogenital-human-papillomavirus-infection/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
-<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>29 則</strong>相關新聞報導，1 個相關藥物。
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>27 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 相關新聞（29 則）
+## 相關新聞（27 則）
 
 ### [健康網》男疑女友劈腿 抽血才知「自己得過性病」同時染菜花](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RSV9Vckd2MmVEQTM4b2Y2ZDBxa09wQTNiUndHQld0c0FhaGRkTWZPc19CeHpOWGNlODRkTWZlMy1RbGxiUERWY2pNY1R1clZ2b3loZDhZT01pQ082RDZ3OXZicXc?oc=5)
 
@@ -249,22 +249,6 @@ last_modified_at: 2027-01-01
 2026-12-02
 
 來源: [Facebook](https://news.google.com/rss/articles/CBMipgRBVV95cUxNOVQ0MzNudGwxNXZqSlMzLTRCSVJPUzU3b0Ntc1A3MnlKRVZ2YkJsOE9nYnFrWU44TVRaTkx0Y3NDT1ZUMjBrUHJaeFpTNkdablpoRG1LMmZxa3kxekFVUWlQY2lHTlhxRUJkejJZcXU3NXNZaWlORzFxZEQ5VFVZbkx2T2ZFZ3dtaDhkeF9sdXNYV2FfdFB2NHo5U0w4SHZOSHpsbkFkQlRWTXo0b1pRZzFIQWRKSW5jdnlGVlh4ODU1d3JpTWR4TEtqeFdPZ1JycXlyQTNlUDM1Yzd3UlFJcDdoOGNvSjhqMzlLVlhGNmY0Rk1qY0I4SzNHYU5hNm1FaWdyQUpRcndSVmJfZWNDRDdYMmppTlBwZ1dQc0ExNGppbm04X0tVQlpyczJVQjg0SlprRGEyWTlRY2NMVGVjeFZRY29KamlUdXZjTExUNDdUMlNvUnVaQkQtN05ObXJNVGM2VllTbGRDUjIzelNTdkdaRHVrd1AtRmxLTUFzTGhLY0FiTjJJQUlLakI4bmU5VTVKSVdCT1I2VEpUMFQ1UDlLN0pYa3FDNUN0TldkZU85QUl4ZXJJUHVESHNiMURnMmkwWWVtX0NuWFE2YU92MmZOYTlGV1RkVXhFazJLc3lJN3RxNHZ5MGpvaHkxSnUzVHZPVTZZR2d5REJfdmpvdmtLbEtKTG5mcWx6S1dVRGJvT2NPcVNzY3FDRGNFNm1LdnNOR0t3?oc=5)
-
----
-
-### [男大生喉嚨冒肉芽！摳掉又長竟是「菜花親戚」驚：手都沒牽過](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiWEtzYTFEYTFHQmdjaUlHdkhxang4ZU0zeFd5T2IxWVdhb1hxbTRaTThMUnMtNlh0WXV3bDI3cHlQSnN6ZnB3OTJfM3Bad1Mz0gFPQVVfeXFMUFBVR3J5VWlycEJhOXFBdDVIMFFERkZGTms1X2tXUlNORGpVZGxQX21TT3Zkb09Wc05BNm1hZkRrTkQ5SVU0ZGJocHVVRnRMNA?oc=5)
-
-2026-12-02
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiWEtzYTFEYTFHQmdjaUlHdkhxang4ZU0zeFd5T2IxWVdhb1hxbTRaTThMUnMtNlh0WXV3bDI3cHlQSnN6ZnB3OTJfM3Bad1Mz0gFPQVVfeXFMUFBVR3J5VWlycEJhOXFBdDVIMFFERkZGTms1X2tXUlNORGpVZGxQX21TT3Zkb09Wc05BNm1hZkRrTkQ5SVU0ZGJocHVVRnRMNA?oc=5)
-
----
-
-### [菜花拖10年男下體慘變狼牙棒堵死尿道醫驚：多到不敢數- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BbXBUak5LWG11ZVlReGR1N2d3NGUwampUY2JHWGd3OFhzR04wTk5VeTM5X2tEY3RkVkZSdXctbzFwVENia1JqMGRVQkRDNXk3R3FnSTZSWEM1MmRXRGU4ZnVoZk94cHBGYVlBOEpR?oc=5)
-
-2026-12-02
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BbXBUak5LWG11ZVlReGR1N2d3NGUwampUY2JHWGd3OFhzR04wTk5VeTM5X2tEY3RkVkZSdXctbzFwVENia1JqMGRVQkRDNXk3R3FnSTZSWEM1MmRXRGU4ZnVoZk94cHBGYVlBOEpR?oc=5)
 
 ---
 

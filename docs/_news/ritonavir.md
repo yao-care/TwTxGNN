@@ -1,105 +1,16 @@
 ---
-layout: default
-title: "Ritonavir 相關新聞"
-parent: 📰 健康新聞
-nav_exclude: true
-description: "Ritonavir 的相關健康新聞報導。原適應症：與其他抗反轉錄病毒藥物併用，治療曾接受抗病毒治療、對蛋白酶抑制劑產生抗藥性之 HIV-1 感染成人及...。預測適應症 3 個。"
+layout: id_redirect
 permalink: /news/ritonavir/
-last_modified_at: 2027-01-01
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Ritonavir 相關新聞
-
-[← 返回新聞總覽]({{ '/news/' | relative_url }})
-
----
-
-<p class="key-answer" data-question="Ritonavir 有什麼相關新聞？">
-<strong>Ritonavir</strong> 目前有 <strong>2 則</strong>相關新聞報導，預測適應症 3 個。
-</p>
-
-<div class="key-takeaway">
-本頁整合 Ritonavir 的 AI 預測適應症與最新健康新聞，橘色標示的適應症表示近期有相關新聞報導。
-</div>
-
-<div class="drug-info-card">
-<strong>藥物資訊</strong>
-<ul>
-<li><strong>原適應症</strong>: 與其他抗反轉錄病毒藥物併用，治療曾接受抗病毒治療、對蛋白酶抑制劑產生抗藥性之 HIV-1 感染成人及兒童（取自單方有效許可證）</li>
-<li><strong>證據等級</strong>: L4</li>
-<li><strong>預測適應症（3 個）</strong>:<ul>
-<li>simian immunodeficiency virus infection</li>
-<li class="indication-matched">feline acquired immunodeficiency syndrome<span class="indication-tag">📰 貓愛滋</span></li>
-<li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
-</ul></li>
-</ul>
-<p><a href="{{ '/drugs/ritonavir/' | relative_url }}">查看完整藥物報告 →</a></p>
-</div>
-
-## 相關新聞（2 則）
-
-### [「旺來」染貓愛滋等不到家！ 新北市動保處曝「不會傳染給人類」：別被病名嚇退 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSl82ejdDU2JKd2RGMWVtS0VmbmlDZ2V1MmJVMGI1eUZxTFRzc1pVanFWWl9jbkJTbGpCTENremItM3pSLXhFRklhNTZGYXFZZTItTW5KYmdLTmVhNmktT1hsVlY?oc=5)
-
-2026-12-02 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「feline acquired immunodeficiency syndrome」（L2）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSl82ejdDU2JKd2RGMWVtS0VmbmlDZ2V1MmJVMGI1eUZxTFRzc1pVanFWWl9jbkJTbGpCTENremItM3pSLXhFRklhNTZGYXFZZTItTW5KYmdLTmVhNmktT1hsVlY?oc=5)
-
----
-
-### [別被病名嚇退！曾遭橡皮筋緊勒陷皮膚 旺來染「貓愛滋」苦等新家](https://news.google.com/rss/articles/CBMiTkFVX3lxTE81TGxqTW9zLTNKZlk5TkNPdTRTRlJZdVJ4LVRoSldUNmU3VS1SaFRRVkZDTUZFSmVvS1pNY2VRSnpTcy14eGxVcDZZYmFaQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">貓愛滋</span>
-
-<span class="news-basis">對應：「貓愛滋」→ 預測適應症「feline acquired immunodeficiency syndrome」（L2）</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE81TGxqTW9zLTNKZlk5TkNPdTRTRlJZdVJ4LVRoSldUNmU3VS1SaFRRVkZDTUZFSmVvS1pNY2VRSnpTcy14eGxVcDZZYmFaQQ?oc=5)
-
----
-
-
-<div class="disclaimer">
-<strong>免責聲明</strong>: 本頁新聞由系統自動收集，僅供研究參考，不構成醫療建議。
-</div>
-
-<style>
-.indication-matched {
-  background: #fff3e0;
-  padding: 4px 8px;
-  border-radius: 4px;
-  border-left: 3px solid #ff9800;
-}
-.indication-tag {
-  display: inline-block;
-  background: #ff9800;
-  color: white;
-  padding: 2px 8px;
-  border-radius: 12px;
-  font-size: 0.8em;
-  margin-left: 8px;
-}
-.news-indication-tag {
-  display: inline-block;
-  background: #ff9800;
-  color: white;
-  padding: 2px 10px;
-  border-radius: 12px;
-  font-size: 0.85em;
-  margin-left: 4px;
-}
-.news-basis {
-  display: block;
-  font-size: 0.9em;
-  color: #555;
-}
-.news-drug-tag {
-  display: inline-block;
-  background: #1565c0;
-  color: white;
-  padding: 2px 10px;
-  border-radius: 12px;
-  font-size: 0.85em;
-  margin-left: 4px;
-}
-</style>
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/ritonavir/">
+<meta http-equiv="refresh" content="0; url=/drugs/ritonavir/">
+<script>location="/drugs/ritonavir/"</script>
+<a href="/drugs/ritonavir/">/drugs/ritonavir/</a>
+</html>

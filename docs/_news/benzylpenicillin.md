@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Benzylpenicillin 有什麼相關新聞？">
-<strong>Benzylpenicillin</strong> 目前有 <strong>17 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Benzylpenicillin</strong> 目前有 <strong>15 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（15 則）
 
 ### [嘴破擦口內膏「黏得到處都是」！牙醫揭關鍵：最後要弄濕](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SOWg0bERZZFZXQ0ZHb0FsbTJjeWV3dE9EejQwMGxDMG5ZQUtsd1ZQZnAzQmU2eE14Z1N6U1p4MFp0NjBHN2NFZ3BQVDhNLTJh0gFPQVVfeXFMT09aMll0dnJBZlJVbWtvSzU3TXAyR1F5c2d1d0JhQUZNckpDTDZyMGoxS1pCMS1ucmhLdC1VNXdmTVY3S1ItbHh1bnhJT0IwQQ?oc=5)
 
@@ -190,26 +190,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EbnJiWTlQbHR1VklOSk56VjFURHctTzJsMmdNU1A3b1E1Q1BacG1ZeV84QlFwMFN5MDVtZEN2d1hfN3d6aUV3RWxRVXg1REN2STNtZzhpaVAtRlZiQ2lsOWhCN00?oc=5)
-
----
-
-### [討論牆 | 冬天進補過頭，當心嘴破上火！中醫提倡「冬天涼補」吃豆花速降火 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHX3p5TVp3US1YY2lHQ3FVaTFyenc5X2lDdU10T2tjTm44OTNOaWg4SW5hNkMyR0hwZUxBYVg2TThpZU51OWRnWXhReUNELWZfcTEwN2c2M2xzb3dPQjZXX0tmTm0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">嘴破</span>
-
-<span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHX3p5TVp3US1YY2lHQ3FVaTFyenc5X2lDdU10T2tjTm44OTNOaWg4SW5hNkMyR0hwZUxBYVg2TThpZU51OWRnWXhReUNELWZfcTEwN2c2M2xzb3dPQjZXX0tmTm0?oc=5)
-
----
-
-### [台中阿北「嘴破忍痛1個月」無法進食！醫一看驚：骨頭被吃掉⋯竟末期了](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Ba0N2Y01BZ2lxc1ZEbmRmaWNiTTZremFUeFdYTVJqZk5OZ1ZJRGVJQ1p2bzd1WVg0QzhOZ0k5cDFlSXBFNTBBVtIBTEFVX3lxTE1rSmxvd1llcmdpc01zMnJvUXVlUFZZTEVlN2RLNDBmMmJPam5KRHNlWllUNmxqZEZzSmlmeDVyYmcxX1BCTkZSLTRMc2I?oc=5)
-
-2026-12-02 <span class="news-indication-tag">嘴破</span>
-
-<span class="news-basis">對應：「嘴破」→ 預測適應症「canker sore」（L5）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Ba0N2Y01BZ2lxc1ZEbmRmaWNiTTZremFUeFdYTVJqZk5OZ1ZJRGVJQ1p2bzd1WVg0QzhOZ0k5cDFlSXBFNTBBVtIBTEFVX3lxTE1rSmxvd1llcmdpc01zMnJvUXVlUFZZTEVlN2RLNDBmMmJPam5KRHNlWllUNmxqZEZzSmlmeDVyYmcxX1BCTkZSLTRMc2I?oc=5)
 
 ---
 

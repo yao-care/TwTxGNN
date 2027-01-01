@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -28,10 +28,10 @@ last_modified_at: 2026-12-31
 <li><strong>原適應症</strong>: 預防狹心症之發作</li>
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（10 個）</strong>:<ul>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 掉髮</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 禿髮</span></li>
 <li>congenital hypotrichosis milia</li>
 <li>hypotrichosis simplex of the scalp</li>
-<li>pulmonary hypertension</li>
+<li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 肺高壓</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">vascular disease<span class="indication-tag">📰 血管疾病</span></li>
 <li>hypertrichosis (disease)</li>
@@ -65,6 +65,26 @@ last_modified_at: 2026-12-31
 
 ---
 
+### [冬天房間保暖，醫分3類人給建議！心血管病患18°C、肺病患者21°C！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sancwWTVjLWdCYk80bXEySHpDVGxxQ3paSV9YQTFLLVAwblpjTVMyd0o0c08tVzZnRlVIeHZTalVod3ZLeHJUYWE0a2o?oc=5)
+
+2026-12-31 <span class="news-indication-tag">心血管</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sancwWTVjLWdCYk80bXEySHpDVGxxQ3paSV9YQTFLLVAwblpjTVMyd0o0c08tVzZnRlVIeHZTalVod3ZLeHJUYWE0a2o?oc=5)
+
+---
+
+### [纖維化縱隔炎合併肺高壓之免疫特徵與病理機制研究](https://news.google.com/rss/articles/CBMixgJBVV95cUxQV2hNb0U4MnZ5clpHclhEX3FvcW9WRmxMTmRwMTFhMjRNT1ppSXVEbVo3eHdkb2J1REJyR2FsRzdlQ21DM0FBNHRmdFJMdk1DbW5Qek1PaGdQakhTVFJvSHliQkJ4X3hMZnMyaTA2Y2tLdU9yVGFHcFZBWVhxZm9IejlIUlNuN28xVXVPeEw1aFYtYzFTUk5MVkYtdk5FM0pDdVdtNmo4c2QyWnV0OG1FYjhRUm02T2psOUtXNTBwcTVELXVKNmpSY2dHT3FYWFpaTjFzRHREcE56a2NSVTJlSjk5SUU3aXNoTWpYLWhYQ2tTQkU0dl9WOUJkNG9kNl95WjZ0c2pVajBmR29uYWlYVmYyTjk1TUpOdUhrOWpJWF9SY1EwYld1azhxUGdPWmlLamkyTlZPUkZya3ByU0llMGhJeWJrdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">肺高壓</span>
+
+<span class="news-basis">對應：「肺高壓」→ 預測適應症「pulmonary hypertension」（L4）</span>
+
+來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxQV2hNb0U4MnZ5clpHclhEX3FvcW9WRmxMTmRwMTFhMjRNT1ppSXVEbVo3eHdkb2J1REJyR2FsRzdlQ21DM0FBNHRmdFJMdk1DbW5Qek1PaGdQakhTVFJvSHliQkJ4X3hMZnMyaTA2Y2tLdU9yVGFHcFZBWVhxZm9IejlIUlNuN28xVXVPeEw1aFYtYzFTUk5MVkYtdk5FM0pDdVdtNmo4c2QyWnV0OG1FYjhRUm02T2psOUtXNTBwcTVELXVKNmpSY2dHT3FYWFpaTjFzRHREcE56a2NSVTJlSjk5SUU3aXNoTWpYLWhYQ2tTQkU0dl9WOUJkNG9kNl95WjZ0c2pVajBmR29uYWlYVmYyTjk1TUpOdUhrOWpJWF9SY1EwYld1azhxUGdPWmlLamkyTlZPUkZya3ByU0llMGhJeWJrdw?oc=5)
+
+---
+
 ### [糖尿病不只看血糖！研究：握力強心血管風險降最多32% - VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZMU9DTkt1d0FRNlRENnNoYThfWGR4U1Z1bmRpSmIwV2ZSWDB1bnVzRXBSRXBLSjRXdzJoaXVQeHg2VllkdHZwakg4UEV4U2oyLTRLX3lFYUNjQVBpa3ZSdkpsVVR2OWxPSGRUWUk2Vk9vM3Q4LUlz?oc=5)
 
 2026-12-30 <span class="news-indication-tag">心血管</span>
@@ -72,6 +92,16 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [VOCO News](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZMU9DTkt1d0FRNlRENnNoYThfWGR4U1Z1bmRpSmIwV2ZSWDB1bnVzRXBSRXBLSjRXdzJoaXVQeHg2VllkdHZwakg4UEV4U2oyLTRLX3lFYUNjQVBpa3ZSdkpsVVR2OWxPSGRUWUk2Vk9vM3Q4LUlz?oc=5)
+
+---
+
+### [健康網》心血管健康看握力！ 研究：1族群握力強 中風風險低31％](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zemtEUXBjemdUUEZzaXdrOXVlVGluck5iNGtLWTE4SHRiSHJGdXFXVkRpZEhiWTJkeVhxRDVhVnh2NzBCZFhrREVmUG9ZZDV2VGh4YUNnZWJpajU4dTU2UDRPeW4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zemtEUXBjemdUUEZzaXdrOXVlVGluck5iNGtLWTE4SHRiSHJGdXFXVkRpZEhiWTJkeVhxRDVhVnh2NzBCZFhrREVmUG9ZZDV2VGh4YUNnZWJpajU4dTU2UDRPeW4?oc=5)
 
 ---
 
@@ -512,36 +542,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「禿髮」→ 預測適應症「alopecia」（L5）</span>
 
 來源: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTjNBeWNndW9JR09KQTJSNVl1RGU5TWdJa2h0c1JKdk1uMWJ6V2J3M2RkT29NRFNHMFp6ZVNSc19jRHVNbEtNb3lNUHJMQ3VNa2gtVG1DY0tRQmx2Ym52eGFad19yZnNucWVLZzdpa1RkMTRRSnVvdVF3cUktNGhPM2RySW5FVHpybFZMY1YxZFpUTkRpVWl3bE9DZk9sSXFtUGVqR0hjMnVvS2NlNi1RQ0d5NXhUZUQtREt6bmw0QndLRzhyenVFU1NWSnFZSGladVczaV94RmU2cmlkZWxfRmRQR0V6WGlhUG9BUjE4dnFJWE9UNVRMenZhZGpHWkhuNWhuQ3hXbUg1SlVBWlpGOXA3NA?oc=5)
-
----
-
-### [討論牆| 防掉髮方法排行榜公開！不只吃黑芝麻，正確洗髮方法居然也是關鍵、這點超多人忽略！ - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GcEJscGFlZWpkaHdHem9EcGlxVDFocTBOY216Y1I5Wnp1VWxrSUhFNk5GOEwtQ2QwYWVESkowcVdUZTY3cmg3Y0VGcENISlFtWUFmMGJ6SE1xekZTblQyV3o5aFQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GcEJscGFlZWpkaHdHem9EcGlxVDFocTBOY216Y1I5Wnp1VWxrSUhFNk5GOEwtQ2QwYWVESkowcVdUZTY3cmg3Y0VGcENISlFtWUFmMGJ6SE1xekZTblQyV3o5aFQ?oc=5)
-
----
-
-### [喝茶護心 太燙反傷心血管- 醫藥新知- 新聞](https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Q2NZX1o3MDRmZUdKeTNqekhsallibnpBdE5pTGN0RFZPUFZubzY1RjEtUkxrcGdMczlfUUZrd0lJOTJqZ01HV3RaQlUyRU1IbzVzTkF6VGFrZUgyQW04dVN3Z0RDZw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [華人今日網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Q2NZX1o3MDRmZUdKeTNqekhsallibnpBdE5pTGN0RFZPUFZubzY1RjEtUkxrcGdMczlfUUZrd0lJOTJqZ01HV3RaQlUyRU1IbzVzTkF6VGFrZUgyQW04dVN3Z0RDZw?oc=5)
-
----
-
-### [聖誕節起冷空氣南下 三高族群與長者慎防心血管疾病](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRGxpRzdrbVhteGlWc081YkcwWVEwRmdZNXdqY3Z6QUlqREJla09mM2pYMzZ5SllGaUlCeW9pQnRYcE45dmVWUWxabmx5cEJCY1lhX2llNXVpM1BmNTA5VVJOQXJ4SVJZVklpNlRzQ1YtdUJmNk1RWFk2c3pjZWRSNWJXdl9pUEtuaEJFemZ6TkxyRkxLeV9Ic3VLRW1WTmVWTFR1eW1kSnVaLWx2UEFBbHVYbkdRekZTbTNaWUdWbHZpalVPMGMwdXF4SWRiM042T1lDTUtqaEJZUXRjeExkUDIwQ0NJM19jaXlsUVhvR2s0Q1g3TW42ZHVrSGhoWkxLM2lqWEtCd2xJUWpZbkpmV2dydGE4VFM5QWx5RXVnSVJvYlZoaHR6ZExVQnBGZzlZTVNzbGJadFNaLWs3RkZtR21KcW1Ia1FnOEIya1RuNHdIWWw2cm5ZQ2VnaTBkcHBFZW8xRTJBdGI?oc=5)
-
-2026-12-24 <span class="news-indication-tag">心血管疾病</span>
-
-<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRGxpRzdrbVhteGlWc081YkcwWVEwRmdZNXdqY3Z6QUlqREJla09mM2pYMzZ5SllGaUlCeW9pQnRYcE45dmVWUWxabmx5cEJCY1lhX2llNXVpM1BmNTA5VVJOQXJ4SVJZVklpNlRzQ1YtdUJmNk1RWFk2c3pjZWRSNWJXdl9pUEtuaEJFemZ6TkxyRkxLeV9Ic3VLRW1WTmVWTFR1eW1kSnVaLWx2UEFBbHVYbkdRekZTbTNaWUdWbHZpalVPMGMwdXF4SWRiM042T1lDTUtqaEJZUXRjeExkUDIwQ0NJM19jaXlsUVhvR2s0Q1g3TW42ZHVrSGhoWkxLM2lqWEtCd2xJUWpZbkpmV2dydGE4VFM5QWx5RXVnSVJvYlZoaHR6ZExVQnBGZzlZTVNzbGJadFNaLWs3RkZtR21KcW1Ia1FnOEIya1RuNHdIWWw2cm5ZQ2VnaTBkcHBFZW8xRTJBdGI?oc=5)
 
 ---
 
