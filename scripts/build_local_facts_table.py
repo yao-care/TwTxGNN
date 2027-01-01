@@ -33,7 +33,7 @@ for _p in (ROOT / "tools" / "txgnn" / ".claude", Path("/home/user/txgnn/.claude"
 import local_facts_table_lib as L  # noqa: E402
 
 HEADING = "## 台灣許可證事實摘要"
-BEFORE = [r"^## 安全性考量\b", r"^## 結論與下一步\b", r"^## 查核紀錄\b", r"^## 免責聲明\b"]
+BEFORE = [r"^## 安全性考量\b", r"^## 結論與下一步\b", r"^## 免責聲明\b"]
 FIELDS = [("form", "劑型", 8), ("applicant", "許可證持有藥商", 5), ("kind", "單複方", 2)]
 
 TEXT = {
