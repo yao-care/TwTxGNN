@@ -3,9 +3,9 @@ layout: default
 title: "癌前病變 (pre-malignant neoplasm) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "癌前病變 (pre-malignant neoplasm) 的相關健康新聞報導。9 則新聞、2 個相關藥物。"
+description: "癌前病變 (pre-malignant neoplasm) 的相關健康新聞報導。8 則新聞、2 個相關藥物。"
 permalink: /news/pre-malignant-neoplasm/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # 癌前病變 (pre-malignant neoplasm) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="癌前病變 (pre-malignant neoplasm) 有什麼相關新聞？">
-<strong>癌前病變 (pre-malignant neoplasm)</strong> 目前有 <strong>9 則</strong>相關新聞報導，2 個相關藥物。
+<strong>癌前病變 (pre-malignant neoplasm)</strong> 目前有 <strong>8 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（8 則）
 
 ### [癌症早期無症狀 大腸癌篩檢陽性每2人就有1人罹癌或有癌前病變](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hMDNYbE9PaW1PaHJLdWstQmNjczVXbmY5S0xZQmpFMDFBSUJoYkM3NXJiVG52SEk1dHdYRGYtVm9QV21zME5ONmFSNnpzWE5i0gFWQVVfeXFMT28zZGZxUUQ2QllPcmxBeTh4bHRnalgyenZkVUtqUnRUMlAtR1Y0XzBGeE41eWgyODd3TjQwdVRKekZtWGtpTGFzYnpBUUpoMm4zcFRlakE?oc=5)
 
@@ -94,14 +94,6 @@ last_modified_at: 2026-12-29
 2026-12-11
 
 來源: [Heho健康](https://heho.com.tw/archives/390396)
-
----
-
-### [癌前病變與胃癌（叶华青医师，MD/Ph.D）（美中报导）](https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3A3MHdvSGZlaVJlLVBva3c3RnlzSHRpU3RHblBRZzdpNGJRT2p3T3lvSkhBSnBsS1Y5Y2tKNzRtUm9tZVU0OTJYVE9mZ09SZDNVRGZoUG1CN3hfM2FGRld2ZWdzeHl3QU56SHhkcTJFT1FVNE1uY0YxbWZRUTFrUjBpQkpCNWc3UWlnaC1B?oc=5)
-
-2026-12-03
-
-來源: [美中報導](https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3A3MHdvSGZlaVJlLVBva3c3RnlzSHRpU3RHblBRZzdpNGJRT2p3T3lvSkhBSnBsS1Y5Y2tKNzRtUm9tZVU0OTJYVE9mZ09SZDNVRGZoUG1CN3hfM2FGRld2ZWdzeHl3QU56SHhkcTJFT1FVNE1uY0YxbWZRUTFrUjBpQkpCNWc3UWlnaC1B?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "乾眼 (dry eye syndrome) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "乾眼 (dry eye syndrome) 的相關健康新聞報導。20 則新聞、3 個相關藥物。"
+description: "乾眼 (dry eye syndrome) 的相關健康新聞報導。19 則新聞、3 個相關藥物。"
 permalink: /news/dry-eye-syndrome/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="乾眼 (dry eye syndrome) 有什麼相關新聞？">
-<strong>乾眼 (dry eye syndrome)</strong> 目前有 <strong>20 則</strong>相關新聞報導，3 個相關藥物。
+<strong>乾眼 (dry eye syndrome)</strong> 目前有 <strong>19 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2027-01-02
 </ul>
 </div>
 
-## 相關新聞（20 則）
+## 相關新聞（19 則）
 
 ### [討論牆 | 英國逾200隻狗突發嚴重乾眼！ 飼主憂鮮食引發專家追原因 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ya3AxT1VxVkxCc213bEYwbGFKQ2tFUGhhNnU5c05HbmU0Zi1xMXJjSVlWRUJxNXVUbU1zWk9FNGppN0FGQ2ctS1lyZVJuTzllcFUzSnpycG5OUHd3TGFGc0tQWFA?oc=5)
 
@@ -184,14 +184,6 @@ last_modified_at: 2027-01-02
 2026-12-06
 
 來源: [新唐人電視台](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5Zk1LVjFmOFFVQ3VuQUJlMUxkeGhDczFBMHNJVy11ZG9acnFDQ2ZRWFoxdXdIM2xtenVDVy1ORDRoVVJSQUd2WjFVSFMxSmgwODJRS0p6UVJJNkpQVUNya9IBZkFVX3lxTE9xYnN2NHNjcGZrTDduSmNMOWN2SW1KYzBkQU9YWFQzOVBKT2Z3QW9GN1BxYVFQVEs1UjlaMmp3ODhXRFdDV3FrSXVuQ0JZVUVpQmtkSDVIZERFNVVYdXFiLTJlMmVBZw?oc=5)
-
----
-
-### [乾眼症該如何緩解？ 研究：一天「練習微笑4次」竟有望改善 - udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
-
-2026-12-03
-
-來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
 
 ---
 

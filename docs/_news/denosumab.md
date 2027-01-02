@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Denosumab 有什麼相關新聞？">
-<strong>Denosumab</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 2 個。
+<strong>Denosumab</strong> 目前有 <strong>34 則</strong>相關新聞報導，預測適應症 2 個。
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（35 則）
+## 相關新聞（34 則）
 
 ### [翻轉骨髓瘤治療思維 早期介入臨床試驗完全緩解率破七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPSktsb040Z2MweFpTQkRxOFFYaEVmeTFrbFdtSm1lbEJ3Ullpc0JVYnhMZUFLVlN5QUJXRlk4LTZnd0kyZ2xIeXVBSVRBb2FRVFNkQVhSZEFDU3NjenlXZWlaMVpjMXR3aHQwLTBKUTRuOUpJbGp0UkhMTW5BcGJOUnUyUllPYmJrNnlkMmpaWTBUY3Z0ZDMyWUpueFRtUkpDX0lQcDJCbkQ2SE1ZQWk3RHZ2V2JVM0MyMldKMy1XRE9WRkJSNmZ3aURxMm16N2loMFlFdXdtV2dxVWtuY09JQ0RhYnJGcnNmcWRGcXBFYkpmcS1oWmZTVWdQd3VZd1JyaFlaTE9WWG5FcWJIZ0RMYjM3QTA0am9DZkJEZzFBdEwyaGNSQXpoZDNSN2MtV0hlbkJSazdTbmdwRjItWDF1WHFOV3pQN1ozS3UxbEJpT3RxZVRoVVFxOEZjM20wbTZidk1rcXB2VVU1a0JaRDZ1NTFMcGs?oc=5)
 
@@ -374,16 +374,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wa2Myc1VyUHkzQkRPYjM1QmJnbnJLQXZaa1U1ZUpOZVNSMWJFSklpdllsdGVUaWJCVjJnX0NPY2JTY294VXpSODVaNERBd0dpNTJqRnF4TFIyWktDVEN1QkJISlE?oc=5)
-
----
-
-### [討論牆 | 多發性骨髓瘤患者20年增逾一倍！台英專家籲重視高齡患者治療需求 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE01T2M1WW9JLWRfTkFpcnJFYWJYM1dTOUw2LVV1VkZLdEtkV2Q1WnVYbDdLYktCb3lfY19xRTdLMFdxdW9sMzlZSXJsU1VhdFdUU2NSaG9kV2E4ZmNNV2N1UzVndWw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">多發性骨髓瘤</span>
-
-<span class="news-basis">對應：「多發性骨髓瘤」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE01T2M1WW9JLWRfTkFpcnJFYWJYM1dTOUw2LVV1VkZLdEtkV2Q1WnVYbDdLYktCb3lfY19xRTdLMFdxdW9sMzlZSXJsU1VhdFdUU2NSaG9kV2E4ZmNNV2N1UzVndWw?oc=5)
 
 ---
 

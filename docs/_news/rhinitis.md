@@ -3,9 +3,9 @@ layout: default
 title: "鼻炎 (rhinitis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "鼻炎 (rhinitis) 的相關健康新聞報導。6 則新聞、4 個相關藥物。"
+description: "鼻炎 (rhinitis) 的相關健康新聞報導。5 則新聞、4 個相關藥物。"
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # 鼻炎 (rhinitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="鼻炎 (rhinitis) 有什麼相關新聞？">
-<strong>鼻炎 (rhinitis)</strong> 目前有 <strong>6 則</strong>相關新聞報導，4 個相關藥物。
+<strong>鼻炎 (rhinitis)</strong> 目前有 <strong>5 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## 相關新聞（6 則）
+## 相關新聞（5 則）
 
 ### [上、下呼吸道相互影響！ 鼻炎控制不佳恐加重氣喘症狀](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPUmY0cU1GYVh3SVZBRDk5d0xDSHRjazliUWlTR2FlenBsYXc1RkxMRC1OMkI2VlFkcDhORFE0ZkUtQWc3R0d1SElNVnJzT3hZUzFBdnVFM3ViVDZadzRKM2ItcWI2Ukd6OU5lbDJzY0pSTGFVRVpWcEdOOGVlcTNGRC1sZW5FbkR2X25WWXNmdy13WDJkTGR4LXFpakZnZ1lES0t2UjBfY3Z1VUc4NHkyalR1QlJ2cHBVYWVJWnhVWERWWnRDTGRQZ3k1Zlh3blh4SFdoZkNSbkdyeFg5RWtDVFBnMW04NjRlUnUzTVJrSURxRHpNbXRoUU1xRU9RaFpzR0NHWXF2WTFVaF9sTVBRdTBQVjhFYUhscDJJM0JvUGNWdW9ZMFB1ZE1mS1lzMDJVUzRIR0NlbEdNSlhJdTlJVURWYjNCRVhOdk02eDlBckFqd0RselV2d0hUSU4xZw?oc=5)
 
@@ -79,14 +79,6 @@ last_modified_at: 2026-12-28
 2026-12-08
 
 來源: [ENN台灣電報](https://news.google.com/rss/articles/CBMiOkFVX3lxTE9mSm1fWnBFMnpiVGZCYXNvcklUX3VoR1A2MDdTR1VnRTlNcUZEMFBiSzZIeTI4cHM3NHc?oc=5)
-
----
-
-### [西九人造草皮疑脫色有市民報稱鼻腔染綠色 醫生指含有機化合物或引發鼻炎](https://news.google.com/rss/articles/CBMiowNBVV95cUxQSGlKUnhqQWcwTkl4V2EzX21oc2FJUjhaRnNRS1NSNWxZOUZVY0xJbHdJamtFTkFCS2pCNGtZaTJIbEhabm1aNl9ibTg4V1UtX2I2T2xhSkRUd2RjMkRNaHBKUlE0TDRVTi12a1d3cW9zMXMxc2FjNlNQYllpM0N1NWZUN2dod0E4aXpxX20wTGdVQmJfYTc0cnRMdHltd3EwRnljd0xFYmxZWG16LUZmeXA2LU9oaVloOGlEQVdNX2hlbkppWDlwUWxZaFhDZ2tnZUFTNW5ldHJZMVNjQkxKcTdibU5ael9jaWRhNm0wMlBacGdXNkNZN1kyTXRjenRhVW5rV1ZUZ0ZJb05ER3VVemRMTUFqbUxmb1RoVWNvMDcxMHQ3czlmM2NoX0p4R0tZOFE2ekdvakVCRHVYZmVkTWdEN1ljY2w5Yjd6WW5DVFhzSWlrT2FVenktX2tCZ1FlWnNtRlo1U051RGh1eXpNM2JuY2tDb0JTU2tzOGpqcjlTN2hVV2lMeU9BUWZNVE1TNEJLVFZZN2ZLY3h3S3Q5c01SSQ?oc=5)
-
-2026-12-03
-
-來源: [TVB](https://news.google.com/rss/articles/CBMiowNBVV95cUxQSGlKUnhqQWcwTkl4V2EzX21oc2FJUjhaRnNRS1NSNWxZOUZVY0xJbHdJamtFTkFCS2pCNGtZaTJIbEhabm1aNl9ibTg4V1UtX2I2T2xhSkRUd2RjMkRNaHBKUlE0TDRVTi12a1d3cW9zMXMxc2FjNlNQYllpM0N1NWZUN2dod0E4aXpxX20wTGdVQmJfYTc0cnRMdHltd3EwRnljd0xFYmxZWG16LUZmeXA2LU9oaVloOGlEQVdNX2hlbkppWDlwUWxZaFhDZ2tnZUFTNW5ldHJZMVNjQkxKcTdibU5ael9jaWRhNm0wMlBacGdXNkNZN1kyTXRjenRhVW5rV1ZUZ0ZJb05ER3VVemRMTUFqbUxmb1RoVWNvMDcxMHQ3czlmM2NoX0p4R0tZOFE2ekdvakVCRHVYZmVkTWdEN1ljY2w5Yjd6WW5DVFhzSWlrT2FVenktX2tCZ1FlWnNtRlo1U051RGh1eXpNM2JuY2tDb0JTU2tzOGpqcjlTN2hVV2lMeU9BUWZNVE1TNEJLVFZZN2ZLY3h3S3Q5c01SSQ?oc=5)
 
 ---
 

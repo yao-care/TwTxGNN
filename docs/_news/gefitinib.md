@@ -44,6 +44,76 @@ last_modified_at: 2027-01-02
 
 ## 相關新聞（50 則）
 
+### [肺癌用藥「泰格莎」赴陸購買差價大？健保署：已擴大給付、逾7500人受惠](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PWVQtNjZLTGdYdkYxcjM5cU54NVpJUGtlbWxINW9LVUJfbEU5RkhKZHhVNnRTVF9acmRTS21PS3owS1U3Ym93UndBWnlhYm84a1E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PWVQtNjZLTGdYdkYxcjM5cU54NVpJUGtlbWxINW9LVUJfbEU5RkhKZHhVNnRTVF9acmRTS21PS3owS1U3Ym93UndBWnlhYm84a1E?oc=5)
+
+---
+
+### [福建推低價買肺癌藥！醫師提醒逾9成泰格莎病患獲健保給付，赴陸恐買到假藥 | 中央社 | 新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lc2dzWlVsTVRZM1NCNlRXMUFEZHIzWjFSQlAxVi02OTJoQ19Qek9rdHZCZzB6WUF3U3pUaUtwcGVCYTJuTldfd3NRS3Z2UQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lc2dzWlVsTVRZM1NCNlRXMUFEZHIzWjFSQlAxVi02OTJoQ19Qek9rdHZCZzB6WUF3U3pUaUtwcGVCYTJuTldfd3NRS3Z2UQ?oc=5)
+
+---
+
+### [中國福建推「惠台低價藥」傳肺癌標靶藥差很大？ 健保署回應了| 政治焦點 - 太報 TaiSounds](https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Z3FqYzZiQTB2VmJjODY0c2JzX1dUZTdIVHlzcGVkczZGRVRTNUF6MnUwMm9oT09nMGJtZ3RPZzJUX0hJVE9IUUlnYnMyNVJkWG1SdWxqUE41RVNI?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [太報 TaiSounds](https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Z3FqYzZiQTB2VmJjODY0c2JzX1dUZTdIVHlzcGVkczZGRVRTNUF6MnUwMm9oT09nMGJtZ3RPZzJUX0hJVE9IUUlnYnMyNVJkWG1SdWxqUE41RVNI?oc=5)
+
+---
+
+### [赴陸買肺癌藥省荷包？醫警告：無藥害救濟 遇假藥恐求償無門](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9waWRfX3BMb19xS3k4VVFrT2JoODVHR196ZHhqSndvWmdkSl9lVmJTMnRobkhWSDZJOTNMQ2ttRjN3bXY1N2tsZzR0M3cwZVpq?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9waWRfX3BMb19xS3k4VVFrT2JoODVHR196ZHhqSndvWmdkSl9lVmJTMnRobkhWSDZJOTNMQ2ttRjN3bXY1N2tsZzR0M3cwZVpq?oc=5)
+
+---
+
+### [赴中買肺癌標靶藥省75% 醫澄清：台灣逾9成患者健保給付](https://news.google.com/rss/articles/CBMib0FVX3lxTFBxaHJYNzFJZDBHSTkzTGJISHdON2JPdktZTFBpR3FRTHIxaHMzMHJYWnRHd3o0UWs3Q1RiN3R6dmRQZ1N0ZU1qaXNzYnREX1dpV3VUUTJtZk5leG11cENvdHJqOWR1TUxCeXpudHVIWQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBxaHJYNzFJZDBHSTkzTGJISHdON2JPdktZTFBpR3FRTHIxaHMzMHJYWnRHd3o0UWs3Q1RiN3R6dmRQZ1N0ZU1qaXNzYnREX1dpV3VUUTJtZk5leG11cENvdHJqOWR1TUxCeXpudHVIWQ?oc=5)
+
+---
+
+### [肺癌藥「泰格莎」台9萬、陸僅2萬！醫嘆：別逼病患跨海買藥](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KeDh4bU9hYklQOTNBRHI0MXJpSjRROXNyY1p2X0lfMkl6anNfLU9kMWZxMGVuZWtHMk03Sjdmb21ZTXJMVzZwbTZWcHJWQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KeDh4bU9hYklQOTNBRHI0MXJpSjRROXNyY1p2X0lfMkl6anNfLU9kMWZxMGVuZWtHMk03Sjdmb21ZTXJMVzZwbTZWcHJWQQ?oc=5)
+
+---
+
+### [討論牆 | 陳建仁專訪2／肺癌篩檢有其必要性 自費醫療成死角 政府應揪出壞醫師 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtOHV6Z21kX1dfSldvMlhkUWI3Y2pKcnJPMVVSUlhiVXV4b2U4ZE1qUGVpLTFDWlVWbG5JQUVIVkpiUTY1YXZtRkFiZ1BqVHdLdC10bjVhMGFxLWw0YllRYVBiSzE?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtOHV6Z21kX1dfSldvMlhkUWI3Y2pKcnJPMVVSUlhiVXV4b2U4ZE1qUGVpLTFDWlVWbG5JQUVIVkpiUTY1YXZtRkFiZ1BqVHdLdC10bjVhMGFxLWw0YllRYVBiSzE?oc=5)
+
+---
+
 ### [陳建仁專訪2／肺癌篩檢有其必要性自費醫療成死角政府應揪出壞醫師| 政治 | 要聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VUHlVQWJPMVpPbFRWeHA2VDF6M0kxWkM5N3dIclktYk9lRW5palBYN2FzNGJKZmNadFNTTktla1FqbnU2UWpPTlNlNzVkcUJr?oc=5)
 
 2027-01-01 <span class="news-indication-tag">肺癌</span>
@@ -471,76 +541,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPZzd4T3R1dVlOQVRNcmkzQlllTmJ4dzd1bGpFNG5QZDlJYkpLSFVxNFhUNnRJUVNaSDJqZ29pS3VKQk4zYWpqcHlaaHJxcUN4dENtb2xvODhCNXU4Yl85WUk2QjFtXzRSSzRDN2RnaldmdHEwazV1WElSd2MteVoybC1OWXNISXJLT3FqUEU4Wm5jRGZ5X0xLcWtLN3paclJnWW1HX0JtMG5ncFFKTzAyOHFKMktIY0czUU1HekEwWkgxZGVrMDl4S2d3QnZyT2d3ajlDcnNZWkd1RXRIU241M21TcC1OQ2FvM0V0b3E5ZVJnaHNJR3FaMEx4aDJ3YTJQaEkySmpOTng1RThUZGd5TlFhSFRLVXBvUnpfSkRrTW1XdEVpSm11ZUZLbFB2X29DeU8zOEFIX2ZRdm1LR1FUQXpDd2NOU0NsdnFtNjZHcGtHZzBDSXhfYWJsNjhZWjFFQ2VZYmZveEw?oc=5)
-
----
-
-### [肩痛就醫查出肺癌 新技術精準確認病灶](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YaG1OTkRCSTRrY21sQVhZWVNZTWVYSm1odk5kMVRqV1M2MFpUeU14dlhsR2JFTFN3cXZVSXBwSkpIZXYtS3lVWFY3aGZ6dUFpZTY1eXpUcEYwLTQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YaG1OTkRCSTRrY21sQVhZWVNZTWVYSm1odk5kMVRqV1M2MFpUeU14dlhsR2JFTFN3cXZVSXBwSkpIZXYtS3lVWFY3aGZ6dUFpZTY1eXpUcEYwLTQ?oc=5)
-
----
-
-### [胸痛併左肩痛赴急診　52歲男性老菸槍3D定位揪肺癌](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tRHc0SFdReGdQWjlQeEEtMnppUEpuLXpaeGtWdGVoQnV4RU03MXFTMnFXUVpkdHgyM1JJNU1VT0NYMVhFUmNEd05ObW9UYjRXOUtmY0xNRkE1ZFY5TVpWZ21RN0bSAWpBVV95cUxNRXk1TW1NWVprRm9mTERESWFrdEVZS2ZxaUZoa0JoSVNwS0FJdWlVYlVaeDMwU29FU1B4NFU5RTdoUUt4ZTRsM3RjMnRhNF9jeGtsdjVlQV9KQmg2Y1VpanM3MDV3WlBDT29R?oc=5)
-
-2026-12-23 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [自由時報](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tRHc0SFdReGdQWjlQeEEtMnppUEpuLXpaeGtWdGVoQnV4RU03MXFTMnFXUVpkdHgyM1JJNU1VT0NYMVhFUmNEd05ObW9UYjRXOUtmY0xNRkE1ZFY5TVpWZ21RN0bSAWpBVV95cUxNRXk1TW1NWVprRm9mTERESWFrdEVZS2ZxaUZoa0JoSVNwS0FJdWlVYlVaeDMwU29FU1B4NFU5RTdoUUt4ZTRsM3RjMnRhNF9jeGtsdjVlQV9KQmg2Y1VpanM3MDV3WlBDT29R?oc=5)
-
----
-
-### [早期肺癌手術比放療多活？最新研究校正健康落差曝生存差異 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxPd2tqNmtScUdaTVlFemljSlVUSkp6UnNwYXZRM1NSay1IVkFSaXA3dkJBcl95Tzk3OUUwRDE5bDlZZmtmeXBUN3kwUTJ1ZXVMd0N0ZndnZk5TRmlsSm5BdEpibXgyT011N2V0Mk5BYmpBeDVzZ1Y4clhGV2ZOTnU2TlJtZThualNFUFhkbldnRjNscEdtaDBqNG8wQ0ktbDJtN2U4MktwVUpWbU02LXQ0emlTTXY0ajJMbE4xZW5ISTZBQ0NNS1VOMHRtWUJrSXdRMlFFaWFydDVwRF9hNDhhMHk1SGlBMFRHOGY5Y0x0YnYyWk5mWHc5TGItcGdGek1adjdoMG1XX1JhZFRxYmQtSE5KNW1TVEV3cGh3bDFWenJNbEVKSGYtVFFXZi00WTVEcjYyZ2QwOHIxRVN3bTdaS1NNYm94T2hoV0dWdHpaek1LbHJqWnUwTGtKR2JCS0dSbWF1Ykh2SEJlYndIVURBWjBQQmQ3QUp1QmgwaTB6VFM?oc=5)
-
-2026-12-23 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxPd2tqNmtScUdaTVlFemljSlVUSkp6UnNwYXZRM1NSay1IVkFSaXA3dkJBcl95Tzk3OUUwRDE5bDlZZmtmeXBUN3kwUTJ1ZXVMd0N0ZndnZk5TRmlsSm5BdEpibXgyT011N2V0Mk5BYmpBeDVzZ1Y4clhGV2ZOTnU2TlJtZThualNFUFhkbldnRjNscEdtaDBqNG8wQ0ktbDJtN2U4MktwVUpWbU02LXQ0emlTTXY0ajJMbE4xZW5ISTZBQ0NNS1VOMHRtWUJrSXdRMlFFaWFydDVwRF9hNDhhMHk1SGlBMFRHOGY5Y0x0YnYyWk5mWHc5TGItcGdGek1adjdoMG1XX1JhZFRxYmQtSE5KNW1TVEV3cGh3bDFWenJNbEVKSGYtVFFXZi00WTVEcjYyZ2QwOHIxRVN3bTdaS1NNYm94T2hoV0dWdHpaek1LbHJqWnUwTGtKR2JCS0dSbWF1Ykh2SEJlYndIVURBWjBQQmQ3QUp1QmgwaTB6VFM?oc=5)
-
----
-
-### [5旬男左肩合併胸痛竟罹肺癌 醫師靠新技術精準揪病灶](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kU2kwbzZlbmNBaUNDU0JBOG5BcDhUMlN1emM0SURPa3RkZ0xkRW9SX0lQdjd2QnUwV2phOTJBZHFiV09SeFdJeVdrcEpDNURRd0FxekJZdmY4Tm9tYTBid215ZXJucnBtbkMzWjJR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kU2kwbzZlbmNBaUNDU0JBOG5BcDhUMlN1emM0SURPa3RkZ0xkRW9SX0lQdjd2QnUwV2phOTJBZHFiV09SeFdJeVdrcEpDNURRd0FxekJZdmY4Tm9tYTBid215ZXJucnBtbkMzWjJR?oc=5)
-
----
-
-### [52歲男左肩痛掛急診　竟是肺癌已轉移淋巴結](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDZ0VwUHdsSFNyMmh2ekloVjB1ay1NODhDYWg5T0FaRVhBVUstVFRiUE9sRExqMDdpNWdXR2lIbnROVXgwdXlzVHhTU1pPUXNP0gFPQVVfeXFMT2NSb19ia2dMSnlOMzlHUTQyNHN6ZlFOZU40Qy1EUnhYNkg0T1RkUjljRVVmVy1WU1ZuWlRHYUtneVpVMjhlbTRMYThhUzg5WQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDZ0VwUHdsSFNyMmh2ekloVjB1ay1NODhDYWg5T0FaRVhBVUstVFRiUE9sRExqMDdpNWdXR2lIbnROVXgwdXlzVHhTU1pPUXNP0gFPQVVfeXFMT2NSb19ia2dMSnlOMzlHUTQyNHN6ZlFOZU40Qy1EUnhYNkg0T1RkUjljRVVmVy1WU1ZuWlRHYUtneVpVMjhlbTRMYThhUzg5WQ?oc=5)
-
----
-
-### [5旬男肩痛竟是小細胞肺癌 新技術助精準切片確診](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Vc1ZCVTU0MkY1Q2ZrTUxlN0haTC1pRl9NbkhNMjBzSzlLUzZxSVZXdEJSdGw0REQtZFdvZGRwSlRFNFcweEF1WFlUU1FXYkg2bDFicXBPYWRkbzNucS1vMWk2X3o?oc=5)
-
-2026-12-23 <span class="news-indication-tag">小細胞肺癌</span>
-
-<span class="news-basis">對應：「小細胞肺癌」→ 原適應症</span>
-
-來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Vc1ZCVTU0MkY1Q2ZrTUxlN0haTC1pRl9NbkhNMjBzSzlLUzZxSVZXdEJSdGw0REQtZFdvZGRwSlRFNFcweEF1WFlUU1FXYkg2bDFicXBPYWRkbzNucS1vMWk2X3o?oc=5)
-
----
-
-### [美國偏鄉肺癌基因檢測率僅36% 恐錯失標靶治療黃金期 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQQlluZm9jdEM1VGVOTGplMmZDSVI3UXdoOFJvVEtYU3AtQUFXaVd0d3BDX0JQc1IwVWFXWk1ZTVFrNEdvY292bzBPRzN0b056QmRzMGYtMHV5eWZZMldkaGc0bk1qczJkZ09kTEJEbnVYU2NGQmJuMTdha21oblZWWFYyb2hhR3M5YVlYWGdiOW5qWV9CaUw4alhXWDNOeVNJblFYdzZlYU9XRmZ2b1lKM1JrZDlVLXJ1U2xjZTVaR243bDlia2I3M25iMElRTEk4T1ZBal9ZX3pJcnRTa05UYXlWTUR4bm9UZjBmckNpTFduMTNzT1BqZ3p6ZG1rUjB6WnU1WVJfbTE4Y0V3WWNaWU1xOXd4aGhKcDJPYzRyOVZHTXZGYkg0bEkxTUlKSEQwSGNLS2gzUUtYVHlGY2p3VkRkVEp4ZVB2Nl9PV3ROMHhFZk0?oc=5)
-
-2026-12-23 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQQlluZm9jdEM1VGVOTGplMmZDSVI3UXdoOFJvVEtYU3AtQUFXaVd0d3BDX0JQc1IwVWFXWk1ZTVFrNEdvY292bzBPRzN0b056QmRzMGYtMHV5eWZZMldkaGc0bk1qczJkZ09kTEJEbnVYU2NGQmJuMTdha21oblZWWFYyb2hhR3M5YVlYWGdiOW5qWV9CaUw4alhXWDNOeVNJblFYdzZlYU9XRmZ2b1lKM1JrZDlVLXJ1U2xjZTVaR243bDlia2I3M25iMElRTEk4T1ZBal9ZX3pJcnRTa05UYXlWTUR4bm9UZjBmckNpTFduMTNzT1BqZ3p6ZG1rUjB6WnU1WVJfbTE4Y0V3WWNaWU1xOXd4aGhKcDJPYzRyOVZHTXZGYkg0bEkxTUlKSEQwSGNLS2gzUUtYVHlGY2p3VkRkVEp4ZVB2Nl9PV3ROMHhFZk0?oc=5)
 
 ---
 

@@ -37,6 +37,46 @@ last_modified_at: 2027-01-02
 
 ## 相關新聞（50 則）
 
+### [肺癌用藥「泰格莎」赴陸購買差價大？健保署：已擴大給付、逾7500人受惠](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PWVQtNjZLTGdYdkYxcjM5cU54NVpJUGtlbWxINW9LVUJfbEU5RkhKZHhVNnRTVF9acmRTS21PS3owS1U3Ym93UndBWnlhYm84a1E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PWVQtNjZLTGdYdkYxcjM5cU54NVpJUGtlbWxINW9LVUJfbEU5RkhKZHhVNnRTVF9acmRTS21PS3owS1U3Ym93UndBWnlhYm84a1E?oc=5)
+
+---
+
+### [福建推低價買肺癌藥！醫師提醒逾9成泰格莎病患獲健保給付，赴陸恐買到假藥 | 中央社 | 新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lc2dzWlVsTVRZM1NCNlRXMUFEZHIzWjFSQlAxVi02OTJoQ19Qek9rdHZCZzB6WUF3U3pUaUtwcGVCYTJuTldfd3NRS3Z2UQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lc2dzWlVsTVRZM1NCNlRXMUFEZHIzWjFSQlAxVi02OTJoQ19Qek9rdHZCZzB6WUF3U3pUaUtwcGVCYTJuTldfd3NRS3Z2UQ?oc=5)
+
+---
+
+### [中國福建推「惠台低價藥」傳肺癌標靶藥差很大？ 健保署回應了| 政治焦點 - 太報 TaiSounds](https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Z3FqYzZiQTB2VmJjODY0c2JzX1dUZTdIVHlzcGVkczZGRVRTNUF6MnUwMm9oT09nMGJtZ3RPZzJUX0hJVE9IUUlnYnMyNVJkWG1SdWxqUE41RVNI?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [太報 TaiSounds](https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Z3FqYzZiQTB2VmJjODY0c2JzX1dUZTdIVHlzcGVkczZGRVRTNUF6MnUwMm9oT09nMGJtZ3RPZzJUX0hJVE9IUUlnYnMyNVJkWG1SdWxqUE41RVNI?oc=5)
+
+---
+
+### [赴陸買肺癌藥省荷包？醫警告：無藥害救濟 遇假藥恐求償無門](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9waWRfX3BMb19xS3k4VVFrT2JoODVHR196ZHhqSndvWmdkSl9lVmJTMnRobkhWSDZJOTNMQ2ttRjN3bXY1N2tsZzR0M3cwZVpq?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9waWRfX3BMb19xS3k4VVFrT2JoODVHR196ZHhqSndvWmdkSl9lVmJTMnRobkhWSDZJOTNMQ2ttRjN3bXY1N2tsZzR0M3cwZVpq?oc=5)
+
+---
+
 ### [GLP-1 減肥藥助降乳癌死亡率逾四成？專家提醒化療期間不宜併用 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNaFdUa19WeVc4cnhpY1pPeVVsakdoVlJWYUdRSHdPbTBlZl9XMnlHd1ZGMjViMURHVXFRY0lWaHNBMm9sbkJqeGRZalFfWTRxamRYSHVPQXF0MnMzcGhlLXR3bXBjcFdZTnUxc1pUSl9yS1d3Y2lheTM2VDQwSDZWYlRSa0NjVWNYMll5VXVJb0NleVNtVU52TENkdnUtQmlzdmlMbmVGTnFqRlVHSVZvS1ltcFM5c2c2VjRMdGNycE0ydGhOdFIzQ0tsYmJJVS1aRDdCYlFXTC1wTEFlQVJsa0RFSXZvekRKc2d6OXl6bGxnNzFQcWJqcUFHVVdzN2N4NWVNWXUwQmh1LTdyYTJlZFZlMkFlbkpERllrenlFNnF4TDVtdUp6cVNqMlRKZEh2SnEtb1RQakhPMThobU45TWpqSQ?oc=5)
 
 2027-01-02 <span class="news-indication-tag">乳癌</span>
@@ -44,6 +84,36 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNaFdUa19WeVc4cnhpY1pPeVVsakdoVlJWYUdRSHdPbTBlZl9XMnlHd1ZGMjViMURHVXFRY0lWaHNBMm9sbkJqeGRZalFfWTRxamRYSHVPQXF0MnMzcGhlLXR3bXBjcFdZTnUxc1pUSl9yS1d3Y2lheTM2VDQwSDZWYlRSa0NjVWNYMll5VXVJb0NleVNtVU52TENkdnUtQmlzdmlMbmVGTnFqRlVHSVZvS1ltcFM5c2c2VjRMdGNycE0ydGhOdFIzQ0tsYmJJVS1aRDdCYlFXTC1wTEFlQVJsa0RFSXZvekRKc2d6OXl6bGxnNzFQcWJqcUFHVVdzN2N4NWVNWXUwQmh1LTdyYTJlZFZlMkFlbkpERllrenlFNnF4TDVtdUp6cVNqMlRKZEh2SnEtb1RQakhPMThobU45TWpqSQ?oc=5)
+
+---
+
+### [赴中買肺癌標靶藥省75% 醫澄清：台灣逾9成患者健保給付](https://news.google.com/rss/articles/CBMib0FVX3lxTFBxaHJYNzFJZDBHSTkzTGJISHdON2JPdktZTFBpR3FRTHIxaHMzMHJYWnRHd3o0UWs3Q1RiN3R6dmRQZ1N0ZU1qaXNzYnREX1dpV3VUUTJtZk5leG11cENvdHJqOWR1TUxCeXpudHVIWQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBxaHJYNzFJZDBHSTkzTGJISHdON2JPdktZTFBpR3FRTHIxaHMzMHJYWnRHd3o0UWs3Q1RiN3R6dmRQZ1N0ZU1qaXNzYnREX1dpV3VUUTJtZk5leG11cENvdHJqOWR1TUxCeXpudHVIWQ?oc=5)
+
+---
+
+### [肺癌藥「泰格莎」台9萬、陸僅2萬！醫嘆：別逼病患跨海買藥](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KeDh4bU9hYklQOTNBRHI0MXJpSjRROXNyY1p2X0lfMkl6anNfLU9kMWZxMGVuZWtHMk03Sjdmb21ZTXJMVzZwbTZWcHJWQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KeDh4bU9hYklQOTNBRHI0MXJpSjRROXNyY1p2X0lfMkl6anNfLU9kMWZxMGVuZWtHMk03Sjdmb21ZTXJMVzZwbTZWcHJWQQ?oc=5)
+
+---
+
+### [討論牆 | 陳建仁專訪2／肺癌篩檢有其必要性 自費醫療成死角 政府應揪出壞醫師 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtOHV6Z21kX1dfSldvMlhkUWI3Y2pKcnJPMVVSUlhiVXV4b2U4ZE1qUGVpLTFDWlVWbG5JQUVIVkpiUTY1YXZtRkFiZ1BqVHdLdC10bjVhMGFxLWw0YllRYVBiSzE?oc=5)
+
+2027-01-02 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtOHV6Z21kX1dfSldvMlhkUWI3Y2pKcnJPMVVSUlhiVXV4b2U4ZE1qUGVpLTFDWlVWbG5JQUVIVkpiUTY1YXZtRkFiZ1BqVHdLdC10bjVhMGFxLWw0YllRYVBiSzE?oc=5)
 
 ---
 
@@ -464,76 +534,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「女性乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/390933)
-
----
-
-### [113年國人癌症登記報告出爐 善用6項公費癌篩為健康把關](https://www.mohw.gov.tw/cp-16-88905-1.html)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「女性乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
-
----
-
-### [癌症時鐘變快！每3分47秒就多1人確診 肺癌居冠、攝護腺癌排名升](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GM1BqRU9hS2lzc29jb0N2ZDZ0YmdldE1KVDFxenVNbE44dU9neTI0cERRZ1ZTVlR4YlFIRVR4bFc1dDZCMlF3R3hXbzZUdw?oc=5)
-
----
-
-### [癌症時鐘快轉中！十大癌症「肺癌」又霸榜 一年逾2萬人慘中 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaW96dmg3SC1iMVhMc01nSmU4OE54cHhVVHFTMC1IY2d1R01iU05iRlNmYm9xbHk0S1VvSnBIdVpaczktT1p4cDRrV290SE9yRnhldkVUUHM2YWozNkNvMEktNS0zWFpvQjhKZFRFZ3NkbEdLa0tIN3pvUVA5RnpsdzZrNDNZeGJ3QklMTA?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaW96dmg3SC1iMVhMc01nSmU4OE54cHhVVHFTMC1IY2d1R01iU05iRlNmYm9xbHk0S1VvSnBIdVpaczktT1p4cDRrV290SE9yRnhldkVUUHM2YWozNkNvMEktNS0zWFpvQjhKZFRFZ3NkbEdLa0tIN3pvUVA5RnpsdzZrNDNZeGJ3QklMTA?oc=5)
-
----
-
-### [億騰嘉和(06998.HK)GB268乳腺癌圍手術期臨床試驗獲批財經新聞Financial News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNc1A3NmFfb2t3Qm9Yb3hVUkEzR3NqZkpLU0ZoN0tVcHoyb3VyQXNfRVNnbDJKdlJJM21od0d4eGlJTWhWZlo4Q1pBRTQ3a1VjaGxkZm5BQ0pFZWR3eDQwYjVuS2czLV85aFoyRVpJQWRJWDhJVWdUY01zTTZEYXhrZWQwd2RvQQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxNc1A3NmFfb2t3Qm9Yb3hVUkEzR3NqZkpLU0ZoN0tVcHoyb3VyQXNfRVNnbDJKdlJJM21od0d4eGlJTWhWZlo4Q1pBRTQ3a1VjaGxkZm5BQ0pFZWR3eDQwYjVuS2czLV85aFoyRVpJQWRJWDhJVWdUY01zTTZEYXhrZWQwd2RvQQ?oc=5)
-
----
-
-### [乳癌風險預測模型新突破 英國研究評估效能顯著超越前代 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOalF3MFBBSF9tcmxoeEZ1ajYzb3FKd25mNzNWY1RzdzNrV1oyYkxzMlRWQjVRNVlGaFE5YTJzQlBWNUxIN0YyeGttTmd3bENLb3hxdG9oZW9wLVp2RVh2YURUcGxCYUtiREFRWjBHbWlyUmF2YVZoakRfOXRsdG5odWdudzZtamtROVZROF9rXzhGRy1HU3NfTlVCb2psMTRacWM1d29tSjk3dzc2dzd5b1N5cE4xRG5SWVJRMmFXc1BSRWYxZ3FhSVlPbEMxUHlxR1BvXzNqSHcxZzdycV9pTXhfRFJORDgtbzFiSGhFbTNSVm9OVWxya1V0d0UyYUR4ZWxwUWNmSWpMcWJHbDY3amhMVGxac2RFaTRUQVVER0RzQlU3LU45ZXdYaXI1bGlLVVRSeUduVWQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOalF3MFBBSF9tcmxoeEZ1ajYzb3FKd25mNzNWY1RzdzNrV1oyYkxzMlRWQjVRNVlGaFE5YTJzQlBWNUxIN0YyeGttTmd3bENLb3hxdG9oZW9wLVp2RVh2YURUcGxCYUtiREFRWjBHbWlyUmF2YVZoakRfOXRsdG5odWdudzZtamtROVZROF9rXzhGRy1HU3NfTlVCb2psMTRacWM1d29tSjk3dzc2dzd5b1N5cE4xRG5SWVJRMmFXc1BSRWYxZ3FhSVlPbEMxUHlxR1BvXzNqSHcxZzdycV9pTXhfRFJORDgtbzFiSGhFbTNSVm9OVWxya1V0d0UyYUR4ZWxwUWNmSWpMcWJHbDY3amhMVGxac2RFaTRUQVVER0RzQlU3LU45ZXdYaXI1bGlLVVRSeUduVWQ?oc=5)
-
----
-
-### [逾8成在職癌友確診後仍工作，近1成因請假延後或減少看診 乳癌病友協會籲友善職場](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15MDh3SUI2dnBnZjVEWHY1U2tiWHRHVWl5RjNaZ01sOXVnRUlWeld4Qk5wNXgyYnlybU9JelVXYzluTTYtQUFtemNZSmRXdktHS2c?oc=5)
-
-2026-12-28 <span class="news-indication-tag">乳癌</span>
-
-<span class="news-basis">對應：「乳癌」→ 原適應症</span>
-
-來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15MDh3SUI2dnBnZjVEWHY1U2tiWHRHVWl5RjNaZ01sOXVnRUlWeld4Qk5wNXgyYnlybU9JelVXYzluTTYtQUFtemNZSmRXdktHS2c?oc=5)
-
----
-
-### [億騰嘉和(06998)：GB268乳腺癌圍手術期Ib/II期臨牀試驗IND獲國家藥監局批准 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wc2Y1eHVmdkFJcVh1ZW0zYWxMZy1ZRTVUY1JELW9OLUVRYU9uN1U1NTZqU0J5cE4zcWY5Vk5BLWFvVEZOTVFlams4SFBCazV3MTBKVkthSFh4MlFZcjRLanFXWldseXM2ZHpQUmJnY2g?oc=5)
-
-2026-12-28 <span class="news-indication-tag">乳腺癌</span>
-
-<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
-
-來源: [Investing.com 香港 - 股市報價& 財經新聞](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wc2Y1eHVmdkFJcVh1ZW0zYWxMZy1ZRTVUY1JELW9OLUVRYU9uN1U1NTZqU0J5cE4zcWY5Vk5BLWFvVEZOTVFlams4SFBCazV3MTBKVkthSFh4MlFZcjRLanFXWldseXM2ZHpQUmJnY2g?oc=5)
 
 ---
 

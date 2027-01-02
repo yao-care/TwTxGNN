@@ -43,6 +43,16 @@ last_modified_at: 2027-01-02
 
 ## 相關新聞（50 則）
 
+### [美國伊利諾州導入AI鎖定大腸癌高風險群 首年揪出4起早期病例](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DOG1VYU8xcEZjUUFSaGEzUmhNRkc5alU2ODhzUUdyN2lCSUJSTldEbGpETy1UelU0c1hmbGNnMWZtcjlLZmZkc3JfRXpnUFg1enNhOE9YdXQ5ckd4cS1rRlFzUEFubG1ueUNIMWtWdw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 原適應症</span>
+
+來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DOG1VYU8xcEZjUUFSaGEzUmhNRkc5alU2ODhzUUdyN2lCSUJSTldEbGpETy1UelU0c1hmbGNnMWZtcjlLZmZkc3JfRXpnUFg1enNhOE9YdXQ5ckd4cS1rRlFzUEFubG1ueUNIMWtWdw?oc=5)
+
+---
+
 ### [公費癌症篩檢有哪些？6項資格、年齡與多久做一次整理- 健康新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZUJ4MkFMYjFZcmt6b0dyVUdTaFBTZ2lDMEd5T0tXaWE0eTl2Skw3VXhmMTQ0V2RDd2J0T0FjRXcwSk5lbG9JcHBTTE1ObTVsd2xQeWlDbDFjcFE0UjZiVmN6c3RsRkVpNk9VLUNUejRfSEdzaXB2dUJQdXVkOEJJUUpJZmVCSW9JWmdYSlREc1Z1ZFU?oc=5)
 
 2027-01-02 <span class="news-indication-tag">癌症</span>
@@ -73,16 +83,6 @@ last_modified_at: 2027-01-02
 
 ---
 
-### [紅肉加工品成隱形殺手 印度官方研究揭大腸直腸癌年增最高4% - LIFE 生活網](https://news.google.com/rss/articles/CBMiggNBVV95cUxOa2VCMGdlLV9pSFdnUi00TGhHbnNDTnNCc2MyelJIQUZpZmUzSFhLVXhrUWQyTFFJVFZKT2F1MEZncTlSWDAtUDAxamVNZHBWOExJQ3ZDZE9QZ011WlhkZ3pWUjZ3YUpaOUlUYnIzVTVWV1NhZTRzNU92ZHptaHJoMWxqQnh4RnpTVEM4WHI5V0dZMmFKcFlxVlhBYlJMMmNWUnQ1LTRBWmhnUHlLekVuVXpNX1FIcUhkM3FnZmFPNHNnRHRiUnE2S1hKbkJfMHdtN25Na09nTFp0SElUWEdPM0hSSzdZR0VHNWlvaU5hZm5JZ0N5bnBJMGFEQlRpdmsyY3dDMFFyTlI0OTNwQ1JfX0E1OHNTMGZuZXVxdno1eS1Od3plU29KRWtMWTd0d1R6ZExtMk05OGFmeWdmd0swSHNlTTFzTGYteGJXX0VxMV94N3YtRVlBOXh1a1k4Qm9LWURFYjRkZ190Qy1GRFJJa0Q1dEhvUG14Z1dxNTBxN2Vrdw?oc=5)
-
-2027-01-02 <span class="news-indication-tag">直腸癌</span>
-
-<span class="news-basis">對應：「直腸癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiggNBVV95cUxOa2VCMGdlLV9pSFdnUi00TGhHbnNDTnNCc2MyelJIQUZpZmUzSFhLVXhrUWQyTFFJVFZKT2F1MEZncTlSWDAtUDAxamVNZHBWOExJQ3ZDZE9QZ011WlhkZ3pWUjZ3YUpaOUlUYnIzVTVWV1NhZTRzNU92ZHptaHJoMWxqQnh4RnpTVEM4WHI5V0dZMmFKcFlxVlhBYlJMMmNWUnQ1LTRBWmhnUHlLekVuVXpNX1FIcUhkM3FnZmFPNHNnRHRiUnE2S1hKbkJfMHdtN25Na09nTFp0SElUWEdPM0hSSzdZR0VHNWlvaU5hZm5JZ0N5bnBJMGFEQlRpdmsyY3dDMFFyTlI0OTNwQ1JfX0E1OHNTMGZuZXVxdno1eS1Od3plU29KRWtMWTd0d1R6ZExtMk05OGFmeWdmd0swSHNlTTFzTGYteGJXX0VxMV94N3YtRVlBOXh1a1k4Qm9LWURFYjRkZ190Qy1GRFJJa0Q1dEhvUG14Z1dxNTBxN2Vrdw?oc=5)
-
----
-
 ### [紅肉加工品成隱形殺手 印度官方研究揭大腸直腸癌年增最高4% - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivwJBVV95cUxPR1FwZmc2djNvZFZSR0dndjVWbWkydGxnWXlSRDFYVUdHcGdwc0M4blo4THZWR0JTX1MzcF9lTVA4azA3dUhuNWt1c1Z6RGE1OVAzTmYtaUdsTlZCblh3b1BoZk5DU1JmZmtWd2d3Si05VmJTZkdmVTl5RHN3NDZhQWhEYTJEalNIUVN3SVFMWllkY1IwS0xIaFF5V0FXemZIVnhLSWhndVQxMUtZMF9pWG54UEVRYVVUa0NpckVzVkh6Y1NNZnpPY1BNRzd3VXQwSFVib191MG4zRzBMQUdjck5IWWZacXNFRkRzZVgwREhnYTdxcVZiVDVHb3BWaWxRTTQ1NVAzWXhDc0tKTU82N05hSWt4T293Qnh2WXdjdXZpUW4xZ2dkOXZTdGpyazg4Y0xtVGVWNXhHUng4bGdR?oc=5)
 
 2027-01-02 <span class="news-indication-tag">直腸癌</span>
@@ -90,6 +90,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「直腸癌」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivwJBVV95cUxPR1FwZmc2djNvZFZSR0dndjVWbWkydGxnWXlSRDFYVUdHcGdwc0M4blo4THZWR0JTX1MzcF9lTVA4azA3dUhuNWt1c1Z6RGE1OVAzTmYtaUdsTlZCblh3b1BoZk5DU1JmZmtWd2d3Si05VmJTZkdmVTl5RHN3NDZhQWhEYTJEalNIUVN3SVFMWllkY1IwS0xIaFF5V0FXemZIVnhLSWhndVQxMUtZMF9pWG54UEVRYVVUa0NpckVzVkh6Y1NNZnpPY1BNRzd3VXQwSFVib191MG4zRzBMQUdjck5IWWZacXNFRkRzZVgwREhnYTdxcVZiVDVHb3BWaWxRTTQ1NVAzWXhDc0tKTU82N05hSWt4T293Qnh2WXdjdXZpUW4xZ2dkOXZTdGpyazg4Y0xtVGVWNXhHUng4bGdR?oc=5)
+
+---
+
+### [紅肉加工品成隱形殺手 印度官方研究揭大腸直腸癌年增最高4% - LIFE 生活網](https://news.google.com/rss/articles/CBMiggNBVV95cUxOa2VCMGdlLV9pSFdnUi00TGhHbnNDTnNCc2MyelJIQUZpZmUzSFhLVXhrUWQyTFFJVFZKT2F1MEZncTlSWDAtUDAxamVNZHBWOExJQ3ZDZE9QZ011WlhkZ3pWUjZ3YUpaOUlUYnIzVTVWV1NhZTRzNU92ZHptaHJoMWxqQnh4RnpTVEM4WHI5V0dZMmFKcFlxVlhBYlJMMmNWUnQ1LTRBWmhnUHlLekVuVXpNX1FIcUhkM3FnZmFPNHNnRHRiUnE2S1hKbkJfMHdtN25Na09nTFp0SElUWEdPM0hSSzdZR0VHNWlvaU5hZm5JZ0N5bnBJMGFEQlRpdmsyY3dDMFFyTlI0OTNwQ1JfX0E1OHNTMGZuZXVxdno1eS1Od3plU29KRWtMWTd0d1R6ZExtMk05OGFmeWdmd0swSHNlTTFzTGYteGJXX0VxMV94N3YtRVlBOXh1a1k4Qm9LWURFYjRkZ190Qy1GRFJJa0Q1dEhvUG14Z1dxNTBxN2Vrdw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">直腸癌</span>
+
+<span class="news-basis">對應：「直腸癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiggNBVV95cUxOa2VCMGdlLV9pSFdnUi00TGhHbnNDTnNCc2MyelJIQUZpZmUzSFhLVXhrUWQyTFFJVFZKT2F1MEZncTlSWDAtUDAxamVNZHBWOExJQ3ZDZE9QZ011WlhkZ3pWUjZ3YUpaOUlUYnIzVTVWV1NhZTRzNU92ZHptaHJoMWxqQnh4RnpTVEM4WHI5V0dZMmFKcFlxVlhBYlJMMmNWUnQ1LTRBWmhnUHlLekVuVXpNX1FIcUhkM3FnZmFPNHNnRHRiUnE2S1hKbkJfMHdtN25Na09nTFp0SElUWEdPM0hSSzdZR0VHNWlvaU5hZm5JZ0N5bnBJMGFEQlRpdmsyY3dDMFFyTlI0OTNwQ1JfX0E1OHNTMGZuZXVxdno1eS1Od3plU29KRWtMWTd0d1R6ZExtMk05OGFmeWdmd0swSHNlTTFzTGYteGJXX0VxMV94N3YtRVlBOXh1a1k4Qm9LWURFYjRkZ190Qy1GRFJJa0Q1dEhvUG14Z1dxNTBxN2Vrdw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XU3hnLUVtbDlSVVdoRE03TVVrNEtnWV9kd0tlX3gxNDdXdnZmOGZsMi1yczZVNU1xMEpaZk0wRDUwYllXQUJ1VFJfX2R4T0JYR2NHLURXNHVkTWh2UHBJY3BB?oc=5)
-
----
-
-### [免費做完還能賺健康幣！113年癌症報告出爐，女性必抓緊「6項公費癌篩」與3大早發癌警訊 - Women's Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzBFU1dlV3NOWGRQYVBIRXVrRjN4Z2lmVkgzQ3dET0k5ZlNMTkgxWHRUcTVUWFRFRzNmZlg4RERxT0l5ZTEwMlhTVUx6aXliLXNuNVVqX08wUm10dGNNc0dUQXRWVFpvYUhTRjZHR2ViZHcxNS1DNkwyOVotN3dIajhGc0t3VHZhaXh5UTIzMUNXTE1mcm1EWTJtT2hIUTFLcFMycnZ6WVZlc2ZmUlFiRng4MUM?oc=5)
-
-2026-12-30 <span class="news-indication-tag">癌症</span>
-
-<span class="news-basis">對應：「癌症」→ 預測適應症「liposarcoma」（L2）、預測適應症「clear cell renal carcinoma」（L3）</span>
-
-來源: [Women's Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzBFU1dlV3NOWGRQYVBIRXVrRjN4Z2lmVkgzQ3dET0k5ZlNMTkgxWHRUcTVUWFRFRzNmZlg4RERxT0l5ZTEwMlhTVUx6aXliLXNuNVVqX08wUm10dGNNc0dUQXRWVFpvYUhTRjZHR2ViZHcxNS1DNkwyOVotN3dIajhGc0t3VHZhaXh5UTIzMUNXTE1mcm1EWTJtT2hIUTFLcFMycnZ6WVZlc2ZmUlFiRng4MUM?oc=5)
 
 ---
 

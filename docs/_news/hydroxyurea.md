@@ -41,6 +41,16 @@ last_modified_at: 2027-01-02
 
 ## 相關新聞（50 則）
 
+### [美國伊利諾州導入AI鎖定大腸癌高風險群 首年揪出4起早期病例](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DOG1VYU8xcEZjUUFSaGEzUmhNRkc5alU2ODhzUUdyN2lCSUJSTldEbGpETy1UelU0c1hmbGNnMWZtcjlLZmZkc3JfRXpnUFg1enNhOE9YdXQ5ckd4cS1rRlFzUEFubG1ueUNIMWtWdw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">大腸癌</span>
+
+<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
+
+來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DOG1VYU8xcEZjUUFSaGEzUmhNRkc5alU2ODhzUUdyN2lCSUJSTldEbGpETy1UelU0c1hmbGNnMWZtcjlLZmZkc3JfRXpnUFg1enNhOE9YdXQ5ckd4cS1rRlFzUEFubG1ueUNIMWtWdw?oc=5)
+
+---
+
 ### [長者健康｜92歲婦大腸癌腫瘤破裂險喪命 醫：別讓長輩忍痛成大病](https://news.google.com/rss/articles/CBMiogNBVV95cUxOTm1VUGgzX1dYQW9WWk1UbnNjSmJPSm5WQzMxdkIwYzR4OWZIR3EwWU9wXzlDWUJvektzZkhmelV5RElJMXRiUmxfa2pYR0RRR0p1cFRoaDJrVV9qM3VvWXhsX3FmeWpRNXhZOWRsV0Raa0lSTkNMYXF2Tk10MXdZRTdSbTUxd2N2bVYyWTB6TE5jQnFSSElvWi1NNXYyUk9ORHlsbWdmSFRkY2dmNkZVTVpITHJlb0llc0NXc1lUR2pTVHRSQlBVWUZvVXZIWk9fU19uYVJJR0t1UnBxVUhncFNwY3RBdGZkci1RTE1QWk1zb0NGWVcyRWZLYmZqQlVDVEt6ckdwYUlnZWo3SUVSS3ZNNm10R1NQSEpBU1J3eEVsWWVhTFFEajNFdnV4Y3ppOVVrZGw5bm5iaWN3MDF0NEduY3BTZ0IxZ0xBNlNCZzh3bnFlZ3M3QllibE91QTBSX3U4dzJtdXJFR2FqaklmaEJjclFmbXpsN1prZGs2N0JuZDlTWHY5WDh6djJaMkNQQzZUckNkTnIzQ01WdS1BV0VR?oc=5)
 
 2027-01-02 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">大腸癌</span>
@@ -48,6 +58,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
 
 來源: [香港01](https://news.google.com/rss/articles/CBMiogNBVV95cUxOTm1VUGgzX1dYQW9WWk1UbnNjSmJPSm5WQzMxdkIwYzR4OWZIR3EwWU9wXzlDWUJvektzZkhmelV5RElJMXRiUmxfa2pYR0RRR0p1cFRoaDJrVV9qM3VvWXhsX3FmeWpRNXhZOWRsV0Raa0lSTkNMYXF2Tk10MXdZRTdSbTUxd2N2bVYyWTB6TE5jQnFSSElvWi1NNXYyUk9ORHlsbWdmSFRkY2dmNkZVTVpITHJlb0llc0NXc1lUR2pTVHRSQlBVWUZvVXZIWk9fU19uYVJJR0t1UnBxVUhncFNwY3RBdGZkci1RTE1QWk1zb0NGWVcyRWZLYmZqQlVDVEt6ckdwYUlnZWo3SUVSS3ZNNm10R1NQSEpBU1J3eEVsWWVhTFFEajNFdnV4Y3ppOVVrZGw5bm5iaWN3MDF0NEduY3BTZ0IxZ0xBNlNCZzh3bnFlZ3M3QllibE91QTBSX3U4dzJtdXJFR2FqaklmaEJjclFmbXpsN1prZGs2N0JuZDlTWHY5WDh6djJaMkNQQzZUckNkTnIzQ01WdS1BV0VR?oc=5)
+
+---
+
+### [父母日常壓力攀升 兒童白血病居家化療漏藥風險增三成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQZnJyN3RPY1NPSGlyOUFVeVg1bl9uQWtOLTViX2pMZnRjc1ZFYnYwV1ZYdURKYTRHS2R3TllaaFlzYnVsdjVORWcwenRXSUJtVXJqYUpaVXBHOEVsYnJsSGVnU3BFU1N4TmhBZGNlTkhNajZudXg2dXlJeFQ2dHg1QmtXaWVnYmtKeEQtVHh2cHF5Mk9DdHVma21fZzBjM0RxRDE1aUZWYzNfbTlZanUzanpGWVFZV3hsbVRRa0NGTElVVURsN3EtT1Fmajcxa3Z1dDVTc0pZX0RMcFg4Ti1kYm9IcGxTRGZpYmd0QnhYM2ZQSnNvWldUd1JKbUNzOGNaSHYtR2NJRVM5aWtYbnc0ZjlmR0R0WU5uRk5oRHRKSEVoSHRwRFRlRmtKU3pRMFE3RjRuVG1JbzNSVERKVFFNWWhlQzUydEVxRm5yMXQ2cEFZTWV6VmNHZWo5b3ZCOWhmUnRNZzBrZW0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQZnJyN3RPY1NPSGlyOUFVeVg1bl9uQWtOLTViX2pMZnRjc1ZFYnYwV1ZYdURKYTRHS2R3TllaaFlzYnVsdjVORWcwenRXSUJtVXJqYUpaVXBHOEVsYnJsSGVnU3BFU1N4TmhBZGNlTkhNajZudXg2dXlJeFQ2dHg1QmtXaWVnYmtKeEQtVHh2cHF5Mk9DdHVma21fZzBjM0RxRDE1aUZWYzNfbTlZanUzanpGWVFZV3hsbVRRa0NGTElVVURsN3EtT1Fmajcxa3Z1dDVTc0pZX0RMcFg4Ti1kYm9IcGxTRGZpYmd0QnhYM2ZQSnNvWldUd1JKbUNzOGNaSHYtR2NJRVM5aWtYbnc0ZjlmR0R0WU5uRk5oRHRKSEVoSHRwRFRlRmtKU3pRMFE3RjRuVG1JbzNSVERKVFFNWWhlQzUydEVxRm5yMXQ2cEFZTWV6VmNHZWo5b3ZCOWhmUnRNZzBrZW0?oc=5)
 
 ---
 
@@ -61,16 +81,6 @@ last_modified_at: 2027-01-02
 
 ---
 
-### [紅肉加工品成隱形殺手 印度官方研究揭大腸直腸癌年增最高4% - LIFE 生活網](https://news.google.com/rss/articles/CBMiggNBVV95cUxOa2VCMGdlLV9pSFdnUi00TGhHbnNDTnNCc2MyelJIQUZpZmUzSFhLVXhrUWQyTFFJVFZKT2F1MEZncTlSWDAtUDAxamVNZHBWOExJQ3ZDZE9QZ011WlhkZ3pWUjZ3YUpaOUlUYnIzVTVWV1NhZTRzNU92ZHptaHJoMWxqQnh4RnpTVEM4WHI5V0dZMmFKcFlxVlhBYlJMMmNWUnQ1LTRBWmhnUHlLekVuVXpNX1FIcUhkM3FnZmFPNHNnRHRiUnE2S1hKbkJfMHdtN25Na09nTFp0SElUWEdPM0hSSzdZR0VHNWlvaU5hZm5JZ0N5bnBJMGFEQlRpdmsyY3dDMFFyTlI0OTNwQ1JfX0E1OHNTMGZuZXVxdno1eS1Od3plU29KRWtMWTd0d1R6ZExtMk05OGFmeWdmd0swSHNlTTFzTGYteGJXX0VxMV94N3YtRVlBOXh1a1k4Qm9LWURFYjRkZ190Qy1GRFJJa0Q1dEhvUG14Z1dxNTBxN2Vrdw?oc=5)
-
-2027-01-02 <span class="news-indication-tag">直腸癌</span>
-
-<span class="news-basis">對應：「直腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiggNBVV95cUxOa2VCMGdlLV9pSFdnUi00TGhHbnNDTnNCc2MyelJIQUZpZmUzSFhLVXhrUWQyTFFJVFZKT2F1MEZncTlSWDAtUDAxamVNZHBWOExJQ3ZDZE9QZ011WlhkZ3pWUjZ3YUpaOUlUYnIzVTVWV1NhZTRzNU92ZHptaHJoMWxqQnh4RnpTVEM4WHI5V0dZMmFKcFlxVlhBYlJMMmNWUnQ1LTRBWmhnUHlLekVuVXpNX1FIcUhkM3FnZmFPNHNnRHRiUnE2S1hKbkJfMHdtN25Na09nTFp0SElUWEdPM0hSSzdZR0VHNWlvaU5hZm5JZ0N5bnBJMGFEQlRpdmsyY3dDMFFyTlI0OTNwQ1JfX0E1OHNTMGZuZXVxdno1eS1Od3plU29KRWtMWTd0d1R6ZExtMk05OGFmeWdmd0swSHNlTTFzTGYteGJXX0VxMV94N3YtRVlBOXh1a1k4Qm9LWURFYjRkZ190Qy1GRFJJa0Q1dEhvUG14Z1dxNTBxN2Vrdw?oc=5)
-
----
-
 ### [紅肉加工品成隱形殺手 印度官方研究揭大腸直腸癌年增最高4% - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivwJBVV95cUxPR1FwZmc2djNvZFZSR0dndjVWbWkydGxnWXlSRDFYVUdHcGdwc0M4blo4THZWR0JTX1MzcF9lTVA4azA3dUhuNWt1c1Z6RGE1OVAzTmYtaUdsTlZCblh3b1BoZk5DU1JmZmtWd2d3Si05VmJTZkdmVTl5RHN3NDZhQWhEYTJEalNIUVN3SVFMWllkY1IwS0xIaFF5V0FXemZIVnhLSWhndVQxMUtZMF9pWG54UEVRYVVUa0NpckVzVkh6Y1NNZnpPY1BNRzd3VXQwSFVib191MG4zRzBMQUdjck5IWWZacXNFRkRzZVgwREhnYTdxcVZiVDVHb3BWaWxRTTQ1NVAzWXhDc0tKTU82N05hSWt4T293Qnh2WXdjdXZpUW4xZ2dkOXZTdGpyazg4Y0xtVGVWNXhHUng4bGdR?oc=5)
 
 2027-01-02 <span class="news-indication-tag">直腸癌</span>
@@ -78,6 +88,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「直腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivwJBVV95cUxPR1FwZmc2djNvZFZSR0dndjVWbWkydGxnWXlSRDFYVUdHcGdwc0M4blo4THZWR0JTX1MzcF9lTVA4azA3dUhuNWt1c1Z6RGE1OVAzTmYtaUdsTlZCblh3b1BoZk5DU1JmZmtWd2d3Si05VmJTZkdmVTl5RHN3NDZhQWhEYTJEalNIUVN3SVFMWllkY1IwS0xIaFF5V0FXemZIVnhLSWhndVQxMUtZMF9pWG54UEVRYVVUa0NpckVzVkh6Y1NNZnpPY1BNRzd3VXQwSFVib191MG4zRzBMQUdjck5IWWZacXNFRkRzZVgwREhnYTdxcVZiVDVHb3BWaWxRTTQ1NVAzWXhDc0tKTU82N05hSWt4T293Qnh2WXdjdXZpUW4xZ2dkOXZTdGpyazg4Y0xtVGVWNXhHUng4bGdR?oc=5)
+
+---
+
+### [紅肉加工品成隱形殺手 印度官方研究揭大腸直腸癌年增最高4% - LIFE 生活網](https://news.google.com/rss/articles/CBMiggNBVV95cUxOa2VCMGdlLV9pSFdnUi00TGhHbnNDTnNCc2MyelJIQUZpZmUzSFhLVXhrUWQyTFFJVFZKT2F1MEZncTlSWDAtUDAxamVNZHBWOExJQ3ZDZE9QZ011WlhkZ3pWUjZ3YUpaOUlUYnIzVTVWV1NhZTRzNU92ZHptaHJoMWxqQnh4RnpTVEM4WHI5V0dZMmFKcFlxVlhBYlJMMmNWUnQ1LTRBWmhnUHlLekVuVXpNX1FIcUhkM3FnZmFPNHNnRHRiUnE2S1hKbkJfMHdtN25Na09nTFp0SElUWEdPM0hSSzdZR0VHNWlvaU5hZm5JZ0N5bnBJMGFEQlRpdmsyY3dDMFFyTlI0OTNwQ1JfX0E1OHNTMGZuZXVxdno1eS1Od3plU29KRWtMWTd0d1R6ZExtMk05OGFmeWdmd0swSHNlTTFzTGYteGJXX0VxMV94N3YtRVlBOXh1a1k4Qm9LWURFYjRkZ190Qy1GRFJJa0Q1dEhvUG14Z1dxNTBxN2Vrdw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">直腸癌</span>
+
+<span class="news-basis">對應：「直腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiggNBVV95cUxOa2VCMGdlLV9pSFdnUi00TGhHbnNDTnNCc2MyelJIQUZpZmUzSFhLVXhrUWQyTFFJVFZKT2F1MEZncTlSWDAtUDAxamVNZHBWOExJQ3ZDZE9QZ011WlhkZ3pWUjZ3YUpaOUlUYnIzVTVWV1NhZTRzNU92ZHptaHJoMWxqQnh4RnpTVEM4WHI5V0dZMmFKcFlxVlhBYlJMMmNWUnQ1LTRBWmhnUHlLekVuVXpNX1FIcUhkM3FnZmFPNHNnRHRiUnE2S1hKbkJfMHdtN25Na09nTFp0SElUWEdPM0hSSzdZR0VHNWlvaU5hZm5JZ0N5bnBJMGFEQlRpdmsyY3dDMFFyTlI0OTNwQ1JfX0E1OHNTMGZuZXVxdno1eS1Od3plU29KRWtMWTd0d1R6ZExtMk05OGFmeWdmd0swSHNlTTFzTGYteGJXX0VxMV94N3YtRVlBOXh1a1k4Qm9LWURFYjRkZ190Qy1GRFJJa0Q1dEhvUG14Z1dxNTBxN2Vrdw?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「血癌」→ 原適應症</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMikARBVV95cUxQTFloYVNndkNHS3NVbTlvNUtzZF85WXUtZHVTUWtaeXpGUDl1TXJId2Y0dHZScUlGZVZjZ2c2TnhLQmhmeDlUOUs2LVR5dVNOemRqM3lBUXRqNXA2STBvMEhibzl0YlZtSkdDcTd6Y3QzMjhoNUZiOVpKSThDOFZLSzU4a2tCb3FURHZhM0dqLU9iOVFNOXhzSlA1UnFEazdQLU1yQnhvMmVXLThJa1ZtcW0wSTBHbW9JXzdoTWNDUnYyYjd2RHFhQl9JSFhVT3V2OHBuT3czT1VCM0VFaGNTR09CVndBaDU1NFUtc1F3aUxtYVBucWZMRUVhdjI1WWVEano3UGszaUt4OWxmb1ZCUEZ6M0YzTVBtQlg4TGZqcTkxdVVaR1dzUl9FOWwxYkRCdUItWTlTcGkwUkVmTUdnTzIyX29UVXFwdnE5cVBVWlZ4aXdFQVE4U2tVTi1ZYTZJVEpJcEg1d2pKTUlGNHJxcVhZMTZIWlZPLVVsR2FETGZCOEdhVnV6ZEdiOVlya3NjQlNHTWFHeTFfV2VTVTFTVDF2bTBkSlg4V2pmNU9kRzJ5TlVraHhHeEp5MTliNEdTWlB6NzBhdlhpbkgxRnZYdHhUSmJwNlJYbTZoUTRrdGFkZWtvZ2ZtV21RMmJvSDJsdXdWTm9GMUJhZ0FybDl3LXpkTDBpM2FZNGhXSnlZSFM?oc=5)
-
----
-
-### [韓國研究團隊破解大腸癌惡化關鍵機制，RNA凝聚體為難攻標靶開新路 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1rclBjbWxZQU51QWZzM0N6QlNHSG9jWEFIbmVlU3A5Ny1BR0JQMjVDM2tsUGRsYUZUS0dhTU8xUUMzekYzdmpPbXA0U3FENkRxUjduZVlubEVSQTc0Yi05SmFQZ284ZmtsTFhxcm1qb3d0eTNLMy1UZmpB?oc=5)
-
-2026-12-29 <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
-
-來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE1rclBjbWxZQU51QWZzM0N6QlNHSG9jWEFIbmVlU3A5Ny1BR0JQMjVDM2tsUGRsYUZUS0dhTU8xUUMzekYzdmpPbXA0U3FENkRxUjduZVlubEVSQTc0Yi05SmFQZ284ZmtsTFhxcm1qb3d0eTNLMy1UZmpB?oc=5)
-
----
-
-### [癌症早期無症狀 大腸癌篩檢陽性每2人就有1人罹癌或有癌前病變](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hMDNYbE9PaW1PaHJLdWstQmNjczVXbmY5S0xZQmpFMDFBSUJoYkM3NXJiVG52SEk1dHdYRGYtVm9QV21zME5ONmFSNnpzWE5i0gFWQVVfeXFMT28zZGZxUUQ2QllPcmxBeTh4bHRnalgyenZkVUtqUnRUMlAtR1Y0XzBGeE41eWgyODd3TjQwdVRKekZtWGtpTGFzYnpBUUpoMm4zcFRlakE?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">大腸癌</span> <span class="news-indication-tag">癌前病變</span>
-
-<span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hMDNYbE9PaW1PaHJLdWstQmNjczVXbmY5S0xZQmpFMDFBSUJoYkM3NXJiVG52SEk1dHdYRGYtVm9QV21zME5ONmFSNnpzWE5i0gFWQVVfeXFMT28zZGZxUUQ2QllPcmxBeTh4bHRnalgyenZkVUtqUnRUMlAtR1Y0XzBGeE41eWgyODd3TjQwdVRKekZtWGtpTGFzYnpBUUpoMm4zcFRlakE?oc=5)
 
 ---
 

@@ -75,6 +75,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [父母日常壓力攀升 兒童白血病居家化療漏藥風險增三成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQZnJyN3RPY1NPSGlyOUFVeVg1bl9uQWtOLTViX2pMZnRjc1ZFYnYwV1ZYdURKYTRHS2R3TllaaFlzYnVsdjVORWcwenRXSUJtVXJqYUpaVXBHOEVsYnJsSGVnU3BFU1N4TmhBZGNlTkhNajZudXg2dXlJeFQ2dHg1QmtXaWVnYmtKeEQtVHh2cHF5Mk9DdHVma21fZzBjM0RxRDE1aUZWYzNfbTlZanUzanpGWVFZV3hsbVRRa0NGTElVVURsN3EtT1Fmajcxa3Z1dDVTc0pZX0RMcFg4Ti1kYm9IcGxTRGZpYmd0QnhYM2ZQSnNvWldUd1JKbUNzOGNaSHYtR2NJRVM5aWtYbnc0ZjlmR0R0WU5uRk5oRHRKSEVoSHRwRFRlRmtKU3pRMFE3RjRuVG1JbzNSVERKVFFNWWhlQzUydEVxRm5yMXQ2cEFZTWV6VmNHZWo5b3ZCOWhmUnRNZzBrZW0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 預測適應症「monocytic leukemia」（L4）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQZnJyN3RPY1NPSGlyOUFVeVg1bl9uQWtOLTViX2pMZnRjc1ZFYnYwV1ZYdURKYTRHS2R3TllaaFlzYnVsdjVORWcwenRXSUJtVXJqYUpaVXBHOEVsYnJsSGVnU3BFU1N4TmhBZGNlTkhNajZudXg2dXlJeFQ2dHg1QmtXaWVnYmtKeEQtVHh2cHF5Mk9DdHVma21fZzBjM0RxRDE1aUZWYzNfbTlZanUzanpGWVFZV3hsbVRRa0NGTElVVURsN3EtT1Fmajcxa3Z1dDVTc0pZX0RMcFg4Ti1kYm9IcGxTRGZpYmd0QnhYM2ZQSnNvWldUd1JKbUNzOGNaSHYtR2NJRVM5aWtYbnc0ZjlmR0R0WU5uRk5oRHRKSEVoSHRwRFRlRmtKU3pRMFE3RjRuVG1JbzNSVERKVFFNWWhlQzUydEVxRm5yMXQ2cEFZTWV6VmNHZWo5b3ZCOWhmUnRNZzBrZW0?oc=5)
+
+---
+
 ### [父母日常壓力攀升 兒童白血病居家化療漏藥風險增三成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxPa1Y5LXFhY3czZ056bVZsSGZza0VvY0JHc1EyX3FXVDFqajBJVTItYkh5VDJNRjdqNkd3ZUN6RXhIRUV1cXdQLWVTWlVMM0NUeWctbURBdDdrSEtKV2pKd0lMXzFsWFpmWjFHLTBUdWE1RGhwM1YtQ2JLV2t5NFRZVzVlT21nbXRjci02cm5fVU1sRkFHZDFoQ3F4QVNRNHdnSTNLakJLZHZxeHVPYkNFcTV1WlA5MVJkM2F2YmtfWGZUZ29VbTRhNnRRTUZ3Z0V6Yy1CT01BMWRFMThXS1JVUFlCMEtGZENET0swMi1SYmtRRXhXTXNxYy1INi1abnFrTjVPV2pGQnFhdGFPZldJNFBTUHVvMzg2VGNScERkLTBCdVhONUIxbXl3VjVFdGFuSXlB?oc=5)
 
 2027-01-02 <span class="news-indication-tag">白血病</span>
@@ -532,16 +542,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L4）</span>
 
 來源: [娛樂星聞](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UV1R0Y2pRRjEzdlRRbTJ6TUxtbmY2WHBjMW5NNFctOUtfbnFWaUNLaFctdEllU29MaDcwNE5xR0pDNlVldTZFOEZ30gFfQVVfeXFMTlhnYVBRcTNoQm9FVk1pSTJVYjdVY0NfeXc2a1ZKSWdrcGRUb3UzckJKUFJfaVJlSXh4cVJnc21PR2MzaXRzOTdNRUp3NkNfUFVBY1d1MDk1VjVuV2xMYlU?oc=5)
-
----
-
-### [76歲港星邵音音爆罹血癌 寫好遺囑交代子女不用拜祭](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tckp1OTRpRktVRnU4Q2hnVUJsNXpFVm03SFg0YzV2S3RUb1YtRkFUQWVudUlFX1NDakpnSHl2QjlDR28xNUFRd0tBQU1lY3g2REdvVnpMR1JtU3dE0gFiQVVfeXFMUDVpMmJZRzV3U3o5czc5N29CUDBZY0JYOXR1SHJNSXNwa1pnYXRFdkRxNmRCQ2R2bk5jYmtITVV0R2h2MXZDcDIzdHRGSy14Ni1weDVMWWZCRkRzLS1nRjczRFE?oc=5)
-
-2026-12-30 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L4）</span>
-
-來源: [自由娛樂](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tckp1OTRpRktVRnU4Q2hnVUJsNXpFVm03SFg0YzV2S3RUb1YtRkFUQWVudUlFX1NDakpnSHl2QjlDR28xNUFRd0tBQU1lY3g2REdvVnpMR1JtU3dE0gFiQVVfeXFMUDVpMmJZRzV3U3o5czc5N29CUDBZY0JYOXR1SHJNSXNwa1pnYXRFdkRxNmRCQ2R2bk5jYmtITVV0R2h2MXZDcDIzdHRGSy14Ni1weDVMWWZCRkRzLS1nRjczRFE?oc=5)
 
 ---
 

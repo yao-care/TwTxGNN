@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腦中風 (stroke) 相關新聞"
+title: "中風 (stroke) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腦中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "中風 (stroke) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/stroke/
 last_modified_at: 2027-01-02
 ---
 
-# 腦中風 (stroke) 相關新聞
+# 中風 (stroke) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腦中風 (stroke) 有什麼相關新聞？">
-<strong>腦中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="中風 (stroke) 有什麼相關新聞？">
+<strong>中風 (stroke)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腦中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「中風」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2027-01-02
 </div>
 
 ## 相關新聞（50 則）
+
+### [冷氣團來襲 中市籲落實禦寒8要點防中風](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sZWl5THR0MVQ3YThHajdVVFJBbjF2eXpIcEZpZGdYS3hxUWVhWFRHYms1elI2a1NETFF6R2xEbHMzbnBUV0J6WEV2bW5IdUE0ZXc?oc=5)
+
+2027-01-02
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sZWl5THR0MVQ3YThHajdVVFJBbjF2eXpIcEZpZGdYS3hxUWVhWFRHYms1elI2a1NETFF6R2xEbHMzbnBUV0J6WEV2bW5IdUE0ZXc?oc=5)
+
+---
 
 ### [健保元旦起挹注4億元 擴大癌症與腦中風等重症給付 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQM0tTWmlnckhNMDhjVWJyUUtoQ3FBMzQ0ZDZLdExGeHN6N3JFeHphb3Q4OWIwS0dOc3NlY1AwcGs4U3JLOHpjdEkzaDlUdjR2cHBSUHMzZDF2VUZ5dFRxSmFDSHNGeFB5NVBrZFJyV0JwS0g2U2VsX3poSlFTaVJ0bnY5WFhCMzhhS0gzV0U4UVdweE1wdC1TUVFCTnNlbU1hSDZxZ2doT3hiZ0g3d19LSmhEbDI2dHN0QThxZ1Btbzk1MDZEY1FWWjNiRjQ2am9aUFdOeXkxZGVzZkhhREhOckNSOUUyczhRWG14MkEtdXY3dUZ4ZDN0SG5zTlk4d2I5RjZTaWF2UUdvazRGRmxvN211SUc1cWdhWEN2SVNpYXJJRXoxalk3RjE1Rml3cVFmMnl1aVI1YmI4RTc5WEp0YmVJeXVjTkljN0NCaFJoUUZLZw?oc=5)
 
@@ -45,6 +53,14 @@ last_modified_at: 2027-01-02
 2027-01-01
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QdHBBcUJFdzNaYWdod1ViNlVfdFlaVDdWRWY5c2lPcU9zcURDWFhfRXR2RUZRTDhYUnV4Y3dwRjFiYTduTVhtSVZPTUtVeTdFcTJSUEJ3?oc=5)
+
+---
+
+### [健保擴大5類重症給付 逾6千中風患者受惠](https://news.google.com/rss/articles/CBMiW0FVX3lxTE41T0Q1aXhFMkpWMTVkVUtpbjZCZUN0YU1uel9sczNXOTZGZW1ITi1IaVZjcGVFaFNFX01jRFM4UTdwM3Y2NXZ2SDlKelc4NnU1V09nNVdxYjBOSHfSAWBBVV95cUxQQ3RPNk1yWEhSM2ZSd3lhMW9wd21IR09td0cwT19JdG5qbGNJSW9qcTFYb2lpMVktR1dlV3h3V2JuZmtiOFdGS2tWVzlMT2lKSW9FSkczc3FLUGl1R2xFQkQ?oc=5)
+
+2027-01-01
+
+來源: [自由時報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE41T0Q1aXhFMkpWMTVkVUtpbjZCZUN0YU1uel9sczNXOTZGZW1ITi1IaVZjcGVFaFNFX01jRFM4UTdwM3Y2NXZ2SDlKelc4NnU1V09nNVdxYjBOSHfSAWBBVV95cUxQQ3RPNk1yWEhSM2ZSd3lhMW9wd21IR09td0cwT19JdG5qbGNJSW9qcTFYb2lpMVktR1dlV3h3V2JuZmtiOFdGS2tWVzlMT2lKSW9FSkczc3FLUGl1R2xFQkQ?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2027-01-02
 2026-12-26
 
 來源: [報新聞 Mega News](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPcE5qVGlxMlVvVzBpdGhKU2xldXhsYWJEeEFlVWs3eVFUNkJKR2dhWUNMYzN3WHdmWnNDakRjMUJaWXJ0SWZQVUhidllOY0NPS2tHaGVMT01Vcm02SlZ4YXFHVE1DOEYtRl9aSHhvQmQteVp1LVBXanZFNUVOWEw1Si1FS0VzZ2xxc3Z1ZC1hMUNEVE05SExuX0l2NHRQRUFSLXZKRWhRMXdZSTBycmVRVVJOeFJwNk1WYV92bzl2OHZ3VjA5eGFxZm16Tkw0bHZDd3hoMWpLSXBUelAxUncxQk5iSER1amJFbUswUlpJQmxXa0tmNTd4Z0J5NDZOYW01ODhjX2lmWWM5amJkM2ZnQzNpUjNrMDRfWm9xOENvSkF6dWFWWFhCWnB4QTJZU3dmaFhkQkhHbVVJclZrSDU3aWxyZFdrZzlhdnB4NTVzWU4?oc=5)
-
----
-
-### [冬天洗澡、起床別急！低溫血管急縮增心臟病與腦中風風險](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KUHlCWF9sQU1vRHExM1NzbU9Jb2FtV1YyQUxBNUtVLXRJcDhIQXkxRFVZdHJiLU5xbWtCdTRXa25RM01fRkVGUG9nSHo5YzZwM0xJ?oc=5)
-
-2026-12-26
-
-來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KUHlCWF9sQU1vRHExM1NzbU9Jb2FtV1YyQUxBNUtVLXRJcDhIQXkxRFVZdHJiLU5xbWtCdTRXa25RM01fRkVGUG9nSHo5YzZwM0xJ?oc=5)
-
----
-
-### [心臟病或中風不是突發？科學家發現可提前30年預測的危險訊號](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZdHFZNndONHlEcmZld3B4VmxKYmdJQUhmdFpXbWg1ZUhqTnpFQkJ3YjI1YnAzM2xLTUZfQndsN2o0ckZ0LXU3TThMVl9GQ2tmY3BmZWFYZmE2NTFz0gFiQVVfeXFMTXJYTDlIX0dkQW9vSmlKYkh0OFdBOEJ4d0NwOEQ5ay1uYkMtcFhmdHc5RE1tVXkwZVRJMHBlSENUdDNBdVhON0lqNmhGU2x5anp0X2l4R0dTTlBtVUpDRm5RUEE?oc=5)
-
-2026-12-26
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZdHFZNndONHlEcmZld3B4VmxKYmdJQUhmdFpXbWg1ZUhqTnpFQkJ3YjI1YnAzM2xLTUZfQndsN2o0ckZ0LXU3TThMVl9GQ2tmY3BmZWFYZmE2NTFz0gFiQVVfeXFMTXJYTDlIX0dkQW9vSmlKYkh0OFdBOEJ4d0NwOEQ5ay1uYkMtcFhmdHc5RE1tVXkwZVRJMHBlSENUdDNBdVhON0lqNmhGU2x5anp0X2l4R0dTTlBtVUpDRm5RUEE?oc=5) · [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yWEw5SF9HZEFvb0ppSmJIdDhXQThCeHdDcDhEOWstbmJDLXBYZnR3OURNbVV5MGVUSTBwZUhDVHQzQXVYTjdJajZoRlNseWp6dF9peEdHU05QbVVKQ0ZuUVBB0gFiQVVfeXFMTXJYTDlIX0dkQW9vSmlKYkh0OFdBOEJ4d0NwOEQ5ay1uYkMtcFhmdHc5RE1tVXkwZVRJMHBlSENUdDNBdVhON0lqNmhGU2x5anp0X2l4R0dTTlBtVUpDRm5RUEE?oc=5)
 
 ---
 
