@@ -116,6 +116,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [胃癌治療有新希望！醣聯自主研發ADC新藥 完成首位受試者給藥](https://news.google.com/rss/articles/CBMiS0FVX3lxTE85MTJtbDdVYVh4OVd2RHVhdmdZQl9HRUFYemVfZG51Ml9rQ2IyVWpRQjhEeHlXWHdMbHdOdHRZeXFlUEdTS0htOTd5Yw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">胃癌</span>
+
+<span class="news-basis">對應：「胃癌」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE85MTJtbDdVYVh4OVd2RHVhdmdZQl9HRUFYemVfZG51Ml9rQ2IyVWpRQjhEeHlXWHdMbHdOdHRZeXFlUEdTS0htOTd5Yw?oc=5)
+
+---
+
 ### [陳建仁專訪2／肺癌篩檢有其必要性自費醫療成死角政府應揪出壞醫師| 政治 | 要聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VUHlVQWJPMVpPbFRWeHA2VDF6M0kxWkM5N3dIclktYk9lRW5palBYN2FzNGJKZmNadFNTTktla1FqbnU2UWpPTlNlNzVkcUJr?oc=5)
 
 2027-01-01 <span class="news-indication-tag">肺癌</span>
@@ -523,16 +533,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE83SnplUnpzZ1BqWGhNeUllUjJneXpEREt1eVQxTEllb3JQSkFTZHBKMFczbUxtUzFhMXlTWk9CdG9vTnNid1NWcFBnSzR0OGc?oc=5)
-
----
-
-### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌](https://heho.com.tw/archives/390933)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「女性乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390933)
 
 ---
 

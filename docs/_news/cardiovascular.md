@@ -48,6 +48,14 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0w1RDd6NzNHNWszdjA4WnVzNjdidUpSUVRGQUd3STY3aHpKOVg4Y3kwWGxlV0t0UlFDU2NNOUJZNkk3bGZVOTlhdnVTNTFuVnZuNHBOUzM5eFBoMmJRN2xCcVVnRngyd0VlWDh4bWR1VTRLTnl6V1JLUVNhWTdUNWJ5T3VMcnJkY2Rj?oc=5)
+
+2026-12-31
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0w1RDd6NzNHNWszdjA4WnVzNjdidUpSUVRGQUd3STY3aHpKOVg4Y3kwWGxlV0t0UlFDU2NNOUJZNkk3bGZVOTlhdnVTNTFuVnZuNHBOUzM5eFBoMmJRN2xCcVVnRngyd0VlWDh4bWR1VTRLTnl6V1JLUVNhWTdUNWJ5T3VMcnJkY2Rj?oc=5)
+
+---
+
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
 2026-12-31
@@ -421,14 +429,6 @@ last_modified_at: 2027-01-02
 2026-12-25
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQV0hBVHUzTUN6Q0JrUERzQ0J6TVIxUjZzMUZ6Z0lLM2R5STRWcVBWYkZRcUM5WFVDUTZIVlZQNFBGYjBnMEVIckZrdnNUUjhHcG5aWG91bzZfRWNRdWZ6NjBOV3g3VEszaUdubnJXenNldXdRMGhXRmFtUld5R1pFTll3ZWl1VGxIbDhCNkxzSkhPTDA1dmJpUVBQWE9wVnVtVXRnUmowdnZnZnU1ejZwODhSMC1vT043VkJ5REEyWVNCSWF6cktkWmh3YVd1ZVlXX2dzdi1wVmFJWU12cEZlTXJsTlpybjNINUh6X1d1aUZiRnBDRktucks5UW5rb0sxMUlSa3E1Wm1qWUFmVTdiTVVMUlhjYnBBTGxtb0FjbXUwR3JvWVNHcE1FbUp6OWVTNjlDR3JFbzM1TXlRTGRJR1R0Q0pJSU1JS2JEX2xtLTVHQW5SaHRDc3R5aXJmU1ZaRXVPeTFfd1VfMHJQclY2eWE3VndoU2dUSlNLQTVxQVU?oc=5)
-
----
-
-### [喝茶護心 太燙反傷心血管- 醫藥新知- 新聞](https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Q2NZX1o3MDRmZUdKeTNqekhsallibnpBdE5pTGN0RFZPUFZubzY1RjEtUkxrcGdMczlfUUZrd0lJOTJqZ01HV3RaQlUyRU1IbzVzTkF6VGFrZUgyQW04dVN3Z0RDZw?oc=5)
-
-2026-12-24
-
-來源: [華人今日網](https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Q2NZX1o3MDRmZUdKeTNqekhsallibnpBdE5pTGN0RFZPUFZubzY1RjEtUkxrcGdMczlfUUZrd0lJOTJqZ01HV3RaQlUyRU1IbzVzTkF6VGFrZUgyQW04dVN3Z0RDZw?oc=5)
 
 ---
 

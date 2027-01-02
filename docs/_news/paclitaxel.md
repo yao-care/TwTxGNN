@@ -117,6 +117,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [推動婦科腫瘤試驗架構革新 Tate Thigpen 奠定卵巢癌化療標準 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgJBVV95cUxONzJrTV90YXo1WEM3RmZUeC1zUk1GdVNPcE1GbWRWeG5IbkEwWk4zdW1pazJ5MEVIenlSQ2F6ZXZKLUctaDhPalVYeFJRdld6S3owWkRubnp4dVhmOEtaSWV0Z09JTXQ1cmpvdDhsSUw2QU04TGlPeXVNa0xaSUh3RjdkR2MwclAxdHpHWjQwSUpfNmtYRkJhNWhaMmNnbEV5c1p4TmhJVGJ1a3hJckdrNW9tSzcwVi14YTZfV1JIWlpYcjJCb0ZUR3pmWUVXcy0yZDE4Y0JWd3h5S1ZWZWNZUG1lQzh1Q2xHcVA3U2tFWW1XTjlSUWFsTFl2anlEVnByWHZlMzFVM2pTUkxEMVkzcXU2dXYyYk1XOHc?oc=5)
+
+2027-01-02 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMimgJBVV95cUxONzJrTV90YXo1WEM3RmZUeC1zUk1GdVNPcE1GbWRWeG5IbkEwWk4zdW1pazJ5MEVIenlSQ2F6ZXZKLUctaDhPalVYeFJRdld6S3owWkRubnp4dVhmOEtaSWV0Z09JTXQ1cmpvdDhsSUw2QU04TGlPeXVNa0xaSUh3RjdkR2MwclAxdHpHWjQwSUpfNmtYRkJhNWhaMmNnbEV5c1p4TmhJVGJ1a3hJckdrNW9tSzcwVi14YTZfV1JIWlpYcjJCb0ZUR3pmWUVXcy0yZDE4Y0JWd3h5S1ZWZWNZUG1lQzh1Q2xHcVA3U2tFWW1XTjlSUWFsTFl2anlEVnByWHZlMzFVM2pTUkxEMVkzcXU2dXYyYk1XOHc?oc=5)
+
+---
+
 ### [陳建仁專訪2／肺癌篩檢有其必要性自費醫療成死角政府應揪出壞醫師| 政治 | 要聞](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VUHlVQWJPMVpPbFRWeHA2VDF6M0kxWkM5N3dIclktYk9lRW5palBYN2FzNGJKZmNadFNTTktla1FqbnU2UWpPTlNlNzVkcUJr?oc=5)
 
 2027-01-01 <span class="news-indication-tag">肺癌</span>
@@ -497,6 +507,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [巧克力囊腫不是切完就安心她復發變卵巢癌醫曝癌變警訊- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Cay01b2MyU3U5RnBTMjZ0NERVczd6cDZFT1ZaVldCa2tUSGU1SVo5akJNdThzbVhvSlYxcmNudzhXZkhHT2thWnhvT05WdlU3RzRFdjJadkl0c1FBeVdGVHpvOUFseUp0Qm5XaHpn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">卵巢癌</span>
+
+<span class="news-basis">對應：「卵巢癌」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Cay01b2MyU3U5RnBTMjZ0NERVczd6cDZFT1ZaVldCa2tUSGU1SVo5akJNdThzbVhvSlYxcmNudzhXZkhHT2thWnhvT05WdlU3RzRFdjJadkl0c1FBeVdGVHpvOUFseUp0Qm5XaHpn?oc=5)
+
+---
+
 ### [愛熬夜吃速食！19歲女摸到硬塊確診乳癌 連2年居女性癌王](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oODBZV3JJRXBmS1pUQjZsUU9TemViaXVBcmVnQkVxV1ZXR1l3OE1vVjdxU0drUzRJZm92YVkyMzF2MEtaQmdHRmlJSm41RFp6?oc=5)
 
 2026-12-29 <span class="news-indication-tag">乳癌</span>
@@ -514,26 +534,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [民報](https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtY29HN3M3akFHa09WV2lLbUxRbGN4cXBhZ1hhaTFTVmthdk16T2xPSlBKLTNmWHBGU0JWWTNuUmlIb1Zac0QtLXlpSHVMeS10d1RkUTdubmVEUHdjcGtJbA?oc=5)
-
----
-
-### [癌症時鐘快轉1秒「每3分47秒1人罹癌」 肺癌發生率連4年居首](https://news.google.com/rss/articles/CBMiT0FVX3lxTE83SnplUnpzZ1BqWGhNeUllUjJneXpEREt1eVQxTEllb3JQSkFTZHBKMFczbUxtUzFhMXlTWk9CdG9vTnNid1NWcFBnSzR0OGc?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE83SnplUnpzZ1BqWGhNeUllUjJneXpEREt1eVQxTEllb3JQSkFTZHBKMFczbUxtUzFhMXlTWk9CdG9vTnNid1NWcFBnSzR0OGc?oc=5)
-
----
-
-### [113 年十大癌症出爐，癌症時鐘快 1 秒！肺癌仍居冠、攝護腺癌超車肝癌](https://heho.com.tw/archives/390933)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">女性乳癌</span> <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span> <span class="news-indication-tag">大腸癌</span>
-
-<span class="news-basis">對應：「女性乳癌」→ 原適應症；「肺癌」→ 原適應症</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/390933)
 
 ---
 

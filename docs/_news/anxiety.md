@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "焦慮 (anxiety) 的相關健康新聞報導。50 則新聞、3 個相關藥物。"
 permalink: /news/anxiety/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 焦慮 (anxiety) 相關新聞
@@ -40,6 +40,14 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 相關新聞（50 則）
+
+### [元旦收假焦慮睡不著？研究揭這習慣恐偷走半年人生，2招穩住自律神經好入睡](https://heho.com.tw/archives/391057)
+
+2027-01-02
+
+來源: [Heho健康](https://heho.com.tw/archives/391057)
+
+---
 
 ### [世上無難事，只要肯放空！每天發呆10分鐘，大腦反而更清醒、不怕提早老化](https://heho.com.tw/archives/390900)
 
@@ -430,14 +438,6 @@ last_modified_at: 2027-01-01
 2026-12-23
 
 來源: [www.hkcna.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTE84c2IxY0J1TDhUbk9mRUZFWk5sYXJvWXl6S01PV3hWWXBZSlFfb3FMc29VUVlpcHBjVjItTS1ZM19hQWRuWjlFQkp2WjlSNTNDLTUxOVpBZ3oyb0NGTkpXckZxbjR1ZzNVc2VPR1ExeDlsOHc?oc=5)
-
----
-
-### [醫揭「囤積症」5大心理機制　恐和完美主義、焦慮有關](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqaENvMjh5UTRlRmZyM1RBakJ2TGRVVjhMVFNrN0pPYVpUNmZnQUN3NHp2aEFtNXFLbzR6cFhKY1ZzLVdOQmhjeFhxLU1sMERM0gFPQVVfeXFMUFZYY1RFTFo0UFhRWE1Qb0JYS09iVlkxLXBLYXFibWs3TkNqS0dlcWJXd1NzektFSkhTWlNxWS1kb2VfTVJvUzlVbGhuV25kcw?oc=5)
-
-2026-12-23
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqaENvMjh5UTRlRmZyM1RBakJ2TGRVVjhMVFNrN0pPYVpUNmZnQUN3NHp2aEFtNXFLbzR6cFhKY1ZzLVdOQmhjeFhxLU1sMERM0gFPQVVfeXFMUFZYY1RFTFo0UFhRWE1Qb0JYS09iVlkxLXBLYXFibWs3TkNqS0dlcWJXd1NzektFSkhTWlNxWS1kb2VfTVJvUzlVbGhuV25kcw?oc=5)
 
 ---
 

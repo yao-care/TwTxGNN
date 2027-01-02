@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Ramucirumab 有什麼相關新聞？">
-<strong>Ramucirumab</strong> 目前有 <strong>9 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Ramucirumab</strong> 目前有 <strong>10 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,17 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/ramucirumab/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（9 則）
+## 相關新聞（10 則）
+
+### [胃癌治療有新希望！醣聯自主研發ADC新藥 完成首位受試者給藥](https://news.google.com/rss/articles/CBMiS0FVX3lxTE85MTJtbDdVYVh4OVd2RHVhdmdZQl9HRUFYemVfZG51Ml9rQ2IyVWpRQjhEeHlXWHdMbHdOdHRZeXFlUEdTS0htOTd5Yw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">胃癌</span>
+
+<span class="news-basis">對應：「胃癌」→ 原適應症</span>
+
+來源: [三立新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE85MTJtbDdVYVh4OVd2RHVhdmdZQl9HRUFYemVfZG51Ml9rQ2IyVWpRQjhEeHlXWHdMbHdOdHRZeXFlUEdTS0htOTd5Yw?oc=5)
+
+---
 
 ### [反覆胃痛、解黑便別拖延！兩名男子確診第二期胃癌 未感染幽門螺旋桿菌仍有風險 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWxvSHpTUzUxTWJRcGlHTnZRcUdvMDM5TjBESU9kdHhXa3JPSHBvRlFPUHpudl9pOEYwSHBJTHBsVEVJRFlvMnJiUWNtdkstdVlGYno3WlhmTHRYbElfak5tbTh4LUU5QWwtYUhlNVVlSmJfczVPdFJhbEl4eTJ1MVBJQlNkVHdI?oc=5)
 

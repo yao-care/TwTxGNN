@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心肌梗塞 (myocardial infarction) 相關新聞"
+title: "心梗 (myocardial infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心肌梗塞 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
+description: "心梗 (myocardial infarction) 的相關健康新聞報導。50 則新聞、7 個相關藥物。"
 permalink: /news/myocardial-infarction/
 last_modified_at: 2027-01-02
 ---
 
-# 心肌梗塞 (myocardial infarction) 相關新聞
+# 心梗 (myocardial infarction) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心肌梗塞 (myocardial infarction) 有什麼相關新聞？">
-<strong>心肌梗塞 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
+<p class="key-answer" data-question="心梗 (myocardial infarction) 有什麼相關新聞？">
+<strong>心梗 (myocardial infarction)</strong> 目前有 <strong>50 則</strong>相關新聞報導，7 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心肌梗塞」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心梗」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,14 @@ last_modified_at: 2027-01-02
 </div>
 
 ## 相關新聞（50 則）
+
+### [天冷中風心梗風險增！醫曝「保命1動作」 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ya2F0dGRxYk5rbkc5VklqT1VnM2wyaHFKU3ppLWpJSVJVdmQ5azZKOE9ST1ZJRkdubXRLbnBoNjNpcWpIaWp2WHkyRTcyQzhtZzNKcVp4dC1vLV9L?oc=5)
+
+2027-01-02
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ya2F0dGRxYk5rbkc5VklqT1VnM2wyaHFKU3ppLWpJSVJVdmQ5azZKOE9ST1ZJRkdubXRLbnBoNjNpcWpIaWp2WHkyRTcyQzhtZzNKcVp4dC1vLV9L?oc=5)
+
+---
 
 ### [膽固醇正常仍心肌梗塞 世衛研究示警每週工時逾55小時增心臟病風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUzZtR044MDJOX21Xa3l6czVGMDhtQmtPekxhQVQ5ZEx1dEpzRmNpNWpNQVFpakVPNlBnTTBtbWdKdDl0eXc1LU5kUkpMaEhCWnBZLXpwNW5jamt2SkxfbkJjT1pUOEFJdFdNU0hEcnVGMElzWGlzMTl6M3FHb2ZPMy1CVE14NUJ5NmVsTVJwZS1MWFN1eldoT2hsbUpibDRmUDJEUE1peWU4LW9ueEtUWU50LWNBOVNyMm1YOEROdTk1M1J6QVU3TXBneFNBQ0tYVGItVXdlbzlvTmVfM05OTUJlbHdrS1RGbTRNem9OU2VMcDI5M1VEYnBsWXk1OFBJbjFrUVVwQklOcG5Md0xNMkhpQWFZUVhjdzFuQ0Nsa1RDQkJkN0NMdm1GbE9XTi1kZ3lEdHEtQVZxdDBJNGNtSWNCZVJiN2lzNkpwRHBUU09WQQ?oc=5)
 
@@ -149,19 +157,19 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [寒流低溫真要命！心肌梗塞、腦中風奪3.5萬命 護心4招快學](https://news.google.com/rss/articles/CBMifkFVX3lxTE82dXdmT2Rvb3lWTHh1VkVZWEd3VTFlZVNMa1otSnJmRV9BTEFtRFBJcURpd3EyaGQyOFNMN0ZWNllvc3Bwb04tQmpNRzRiVlhMSlNBbGNPYTN3RlQ1cVA5dl9JRE5vOFVKbDB5TFFtYXlxenpYVUUtaG1DaTdWZw?oc=5)
+
+2026-12-27
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE82dXdmT2Rvb3lWTHh1VkVZWEd3VTFlZVNMa1otSnJmRV9BTEFtRFBJcURpd3EyaGQyOFNMN0ZWNllvc3Bwb04tQmpNRzRiVlhMSlNBbGNPYTN3RlQ1cVA5dl9JRE5vOFVKbDB5TFFtYXlxenpYVUUtaG1DaTdWZw?oc=5)
+
+---
+
 ### [台南氣溫明顯驟降 慎防心梗、腦中風 衛生局：長者起床謹記5字原則](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnMDR4dTlKMlpWVUpJX0RZWnZZSzVsNGxkcGpfb2htSTVzQWUwb28ydndhV0doYXZPZzVkbk5jbUNIaHJSQ3RibVdwNFN6bVRw0gFWQVVfeXFMTUZ2dEIxbWdONjhrQkJ4Z3AwUlFydUhKb1c3TGlQZzk3bGlfcTRxUW5zVkZNNUlWNW9WdlJJcWZ5V2ZvNGhXeTF4VEpNWkFleU9zbUp1eUE?oc=5)
 
 2026-12-27
 
 來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnMDR4dTlKMlpWVUpJX0RZWnZZSzVsNGxkcGpfb2htSTVzQWUwb28ydndhV0doYXZPZzVkbk5jbUNIaHJSQ3RibVdwNFN6bVRw0gFWQVVfeXFMTUZ2dEIxbWdONjhrQkJ4Z3AwUlFydUhKb1c3TGlQZzk3bGlfcTRxUW5zVkZNNUlWNW9WdlJJcWZ5V2ZvNGhXeTF4VEpNWkFleU9zbUp1eUE?oc=5)
-
----
-
-### [低溫恐引爆心肌梗塞、腦中風！每年奪走3.5萬人命 護心4招趕快看](https://news.google.com/rss/articles/CBMifkFVX3lxTE82dXdmT2Rvb3lWTHh1VkVZWEd3VTFlZVNMa1otSnJmRV9BTEFtRFBJcURpd3EyaGQyOFNMN0ZWNllvc3Bwb04tQmpNRzRiVlhMSlNBbGNPYTN3RlQ1cVA5dl9JRE5vOFVKbDB5TFFtYXlxenpYVUUtaG1DaTdWZw?oc=5)
-
-2026-12-27
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE82dXdmT2Rvb3lWTHh1VkVZWEd3VTFlZVNMa1otSnJmRV9BTEFtRFBJcURpd3EyaGQyOFNMN0ZWNllvc3Bwb04tQmpNRzRiVlhMSlNBbGNPYTN3RlQ1cVA5dl9JRE5vOFVKbDB5TFFtYXlxenpYVUUtaG1DaTdWZw?oc=5)
 
 ---
 
@@ -434,14 +442,6 @@ last_modified_at: 2027-01-02
 2026-12-23
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxORDctMG05d0pDR1ExRm9hNjFKWHdqT3ZYbkFnMld5V1RHUDVrU1Eya2ZnSXdYYjVpa0pfS1BnVEV0UXYxdmRJUjB3THRwOUtWTTRVVXE1YjVWT0RKaWZTOFdRTjhTTGVUa3RWWHR0aHJrZ013bHVvZ1pZd3kweVA2NnBtcw?oc=5)
-
----
-
-### [「極道千金」製片尪心肌梗塞逝享年50歲 醫：天冷增發生率、4族群要小心 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
-
-2026-12-23
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
 
 ---
 

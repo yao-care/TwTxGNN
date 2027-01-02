@@ -3,9 +3,9 @@ layout: default
 title: "菜花 (anogenital human papillomavirus infection) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。26 則新聞、1 個相關藥物。"
+description: "菜花 (anogenital human papillomavirus infection) 的相關健康新聞報導。28 則新聞、1 個相關藥物。"
 permalink: /news/anogenital-human-papillomavirus-infection/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 菜花 (anogenital human papillomavirus infection) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="菜花 (anogenital human papillomavirus infection) 有什麼相關新聞？">
-<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>26 則</strong>相關新聞報導，1 個相關藥物。
+<strong>菜花 (anogenital human papillomavirus infection)</strong> 目前有 <strong>28 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 相關新聞（26 則）
+## 相關新聞（28 則）
+
+### [臺東冬季限定美景登場！從海上迎曙光到田野賞金黃油菜花海 邀民眾感受冬日限定風光！](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84aUVOOTVqN3NnaENvd1FMeGJIVnp2R0VYSFBEcXZiajVjR3E2Y0IwUlkydV9oYUsxLTg5U0hDaGZFS0lIOGF2SFB3MkhuaGRFeVE?oc=5)
+
+2026-12-31
+
+來源: [蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84aUVOOTVqN3NnaENvd1FMeGJIVnp2R0VYSFBEcXZiajVjR3E2Y0IwUlkydV9oYUsxLTg5U0hDaGZFS0lIOGF2SFB3MkhuaGRFeVE?oc=5)
+
+---
+
+### [討論牆 | 醫起看／下體長成「狼牙棒」尿道口都塞住 醫：菜花拖10年 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzTUVZekpHWkV4eERrU3hSRzRBRktZa3lJMjYwR012T2lLU2hneE42WWJfVVZ2WkxEYm41RHJ1VndPVTM3S0hFS09YRHVrNlBBajNkdGNhSVZXS19ISk1NN29leGk?oc=5)
+
+2026-12-30
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzTUVZekpHWkV4eERrU3hSRzRBRktZa3lJMjYwR012T2lLU2hneE42WWJfVVZ2WkxEYm41RHJ1VndPVTM3S0hFS09YRHVrNlBBajNkdGNhSVZXS19ISk1NN29leGk?oc=5)
+
+---
 
 ### [健康網》男疑女友劈腿 抽血才知「自己得過性病」同時染菜花](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RSV9Vckd2MmVEQTM4b2Y2ZDBxa09wQTNiUndHQld0c0FhaGRkTWZPc19CeHpOWGNlODRkTWZlMy1RbGxiUERWY2pNY1R1clZ2b3loZDhZT01pQ082RDZ3OXZicXc?oc=5)
 

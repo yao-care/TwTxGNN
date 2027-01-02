@@ -126,6 +126,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [38歲廚師晚餐常吃燒烤罹腸癌！醫示警「雙倍風險」要注意](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBrYzFNT29PUllET1pvTi0xaVlUTnZrNGpkSHVvRkNUdVFXVEJuaVQxRFd2Tl95NVBwc0F1R0pPVVhYM1pza0E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">腸癌</span>
+
+<span class="news-basis">對應：「腸癌」→ 原適應症</span>
+
+來源: [早安健康](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBrYzFNT29PUllET1pvTi0xaVlUTnZrNGpkSHVvRkNUdVFXVEJuaVQxRFd2Tl95NVBwc0F1R0pPVVhYM1pza0E?oc=5)
+
+---
+
 ### [紅肉加工品成隱形殺手 印度官方研究揭大腸直腸癌年增最高4% - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivwJBVV95cUxPR1FwZmc2djNvZFZSR0dndjVWbWkydGxnWXlSRDFYVUdHcGdwc0M4blo4THZWR0JTX1MzcF9lTVA4azA3dUhuNWt1c1Z6RGE1OVAzTmYtaUdsTlZCblh3b1BoZk5DU1JmZmtWd2d3Si05VmJTZkdmVTl5RHN3NDZhQWhEYTJEalNIUVN3SVFMWllkY1IwS0xIaFF5V0FXemZIVnhLSWhndVQxMUtZMF9pWG54UEVRYVVUa0NpckVzVkh6Y1NNZnpPY1BNRzd3VXQwSFVib191MG4zRzBMQUdjck5IWWZacXNFRkRzZVgwREhnYTdxcVZiVDVHb3BWaWxRTTQ1NVAzWXhDc0tKTU82N05hSWt4T293Qnh2WXdjdXZpUW4xZ2dkOXZTdGpyazg4Y0xtVGVWNXhHUng4bGdR?oc=5)
 
 2027-01-02 <span class="news-indication-tag">直腸癌</span>
@@ -163,6 +173,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「大腸癌」→ 原適應症</span>
 
 來源: [Yahoo新聞](https://news.google.com/rss/articles/CBMitwNBVV95cUxQa2p0SjNDblpYendmZW9PdTBrc0N5OFJ0UGlIajJEeUNQWkw2TENDMzNsdmJsUS0xVXpsY0E2bDcwX1g3ZnltNG5obWNOZTBKRkNlOElrd1FpRlV2T2NOVlZhUXV5VE0zckxZNnc2dTJXcW5JUzNsYVR3NnpnMW9XeU1EdHkwYWxTLVZ3Sk1sMjc5MWVIeVRJb25GWEN3bnBpOXZzcmlON05hSUJUR1lBTnNGdEVVMXVpLXZFLXUtS0ZNOWNCM0hEdzVLTFVLTWhjWDVOUHp0ek5PVVZhNGtCY0E5elpjMXRXbXB6RUpvWFNtV2I1TmNqZ3JTTHhOMjJZdEhPTG5YeWh2R3doWkFfTUxNeTZJbW1GR0phQjgzdlJ0dlliUE9xTFBhWWhEdHlBZGVsUjVSSXUtbzFuM21qMUlGOG9xa2p5VnB3SnpEVjRNcWotZEJYZEZhWkdmWi1PSmxaT0FPbmE1T2xvMEp2WmJnQ28yMXJiMEZMWmhxWWktUTNYVjFtZzlkdDFHM1pOaW84dUEtMERNRXB3X3RnQVFwbnFHbThMS0VVUk12MERQTU4zX3dN?oc=5)
+
+---
+
+### [結腸癌化療後迅速衰弱 中醫調理恢復體力](https://news.google.com/rss/articles/CBMiYkFVX3lxTE13WlY2R2QwWVNfMDRoY0dlTUdxQzJ6VGpRdm5RNDByWG5BQVduZWN3Q0pVclpIV0p3a3l6MTZ4SGQxVllaNTk1NXVHXzV3Qm1sS0ROMEs0dUZnQVhmVnJIMDFB0gFnQVVfeXFMTTNuWGxMWWZoRzZHOHN3SXpYanNsNkVKblc1RHNuOTBIeFR3SFlFVGZEMzlzR3JHWW5GNFB0UVhSam9ocDZzWnc2UExrRms2dTZ5QV9Ub050RlUwZkFUVzZKODM2aTZWUQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">結腸癌</span>
+
+<span class="news-basis">對應：「結腸癌」→ 原適應症</span>
+
+來源: [大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE13WlY2R2QwWVNfMDRoY0dlTUdxQzJ6VGpRdm5RNDByWG5BQVduZWN3Q0pVclpIV0p3a3l6MTZ4SGQxVllaNTk1NXVHXzV3Qm1sS0ROMEs0dUZnQVhmVnJIMDFB0gFnQVVfeXFMTTNuWGxMWWZoRzZHOHN3SXpYanNsNkVKblc1RHNuOTBIeFR3SFlFVGZEMzlzR3JHWW5GNFB0UVhSam9ocDZzWnc2UExrRms2dTZ5QV9Ub050RlUwZkFUVzZKODM2aTZWUQ?oc=5)
 
 ---
 
@@ -253,6 +273,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「大腸癌」→ 原適應症</span>
 
 來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMihANBVV95cUxPRms1MEJvQWdVYXVRZ1o4OFZOTjl0TGlEMGl3OENGRzQzaU1fR252R1BveDVQOTVLRTdjWVVtUzdxbWlmT3NpQ2diYURRR1FOWGt5OUxxOU9rOXJBeEpKbTJvNlc3RnlQZnU2RUJRQl9LLUFQbDhRUE94cEZGS0tnVmFQY1FCem4wSHpSX2tQM2FRajJ6S0hHUktEcUVkcF94UW1fQUZZX0dXbkUwSV9UejBjWkZpVXZ4Q1REU2duWjFLdmVuUFBIVGlWaTZ2bGJ6MTRtSVhtZW93eWpIM3hqQXRuNjRUc29KVjZfeGg5SVl6NG4tbDJ3NjE5cTVFbkxucjhyWGxKYjVfY296NzVxUnpqUTBYcTdkRTZFNFRRWjQ2QXZFRUpHMlRLWk1PMFhKMkVaZUczeE1SeG1rRC1mV1lweWVFMDFrOUZhNGtRUncwTk5qZEZHMUhRWmJLZWYyNFBHWXhjSWtJUEJPRnd6Q1k1SEtJUmE4Sm9hOFdlNURTM2pl?oc=5)
+
+---
+
+### [一個被忽視的護腸「高手」！研究：吃夠這類蛋白質，腸癌風險更低](https://news.google.com/rss/articles/CBMidEFVX3lxTE9JSkwwZ3Rvb05LbjFwRFhEQy1yU2VSbUZRLUtMUDBNempPVS1zckZlWnI5akhXYTlJVkVtR29pQXJFcFI5eld4TG1teEY3V1p1Z2N6dzk3N25TaWRZOXdKd2FjUFRNTWlNdWVrWnozcEJQM2Vt?oc=5)
+
+2026-12-31 <span class="news-indication-tag">腸癌</span>
+
+<span class="news-basis">對應：「腸癌」→ 原適應症</span>
+
+來源: [風火輪傳媒有限公司](https://news.google.com/rss/articles/CBMidEFVX3lxTE9JSkwwZ3Rvb05LbjFwRFhEQy1yU2VSbUZRLUtMUDBNempPVS1zckZlWnI5akhXYTlJVkVtR29pQXJFcFI5eld4TG1teEY3V1p1Z2N6dzk3N25TaWRZOXdKd2FjUFRNTWlNdWVrWnozcEJQM2Vt?oc=5)
 
 ---
 
@@ -376,6 +406,26 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [腸癌｜22歲女腹脹當經痛驚患末期腸癌！化療切卵巢後3個月復發50歲以下發病率飆升5大警號要留神- 東張+ - myTV SUPER](https://news.google.com/rss/articles/CBMijwVBVV95cUxPZXNuNnpyZlk0STJqMnd1Z3lBVE43NndtaTFKclFsTG1BeVpSX1BCZ1d0Z2F5XzhTc3E2azBNZGMwQlBuMzBKS3BfTGRjZzFZWGEySHJ5ZVZ4WmhpMzBqUWxJLXdoT1UyYTVzVW9pb0l4cXo3Nk90RndyS2llOFhzbHVRSUJUZHFPV2s2QjB4N19kaFowRHBrVmdMcUJZb1J0VVozQXJDUVZ5NnJ4VGF4LXhqYTZpMTdiUEZ6Z0d1ZWNHampRcU9YN1RpNXNIUE5maE52djFiMHBkYU5FM29EX0Z3SWJpR0dfMms0aEdQTl9JWjEtRkJvQldDRC1YUkc2Rzg1dmFnVlVXTHBwbGZRbk4wVUNxeC1aYzQxRGlNWUx4QWViVDBTLW84OFdNQkJDZjZtb2Uyb0h2elNqZHNQRExVWUdscnZlbURJZ1ZMa2dsVGJaRTdOa2VLZ3hUX3Ezem50cDFnYWwwWDNNdWhBMmZsQ2hndUVoV1RBaTBqN0NGX0l2NDhoejZCWUxWM1dDNWpENmF6TjZiV2t3NklDYTcyS2dsdnlrUHRaUmJsNU0tY1l1Zkl2TGloNXlMdmFxMnJkeWs1aXhhQkp1MTV3ZUEyUGdkeTQtVVQ2OU9BbkV1dURMN1NlNkQwajNhYW5yc0d2SGQtemhlY2h1NDZlRzhUSnROMll2b3M0dFJhaDk0ak4tMFVWRU51S3BRamwzLXNTZ0hoVGhrZ1pDM0hCV0FSeWozRkt1UW1ub2JFUzZLT1U4d2RIb1E1bkhEOUh0bzhSTldOd2RQcmVJUnpPNzFzN1pHYTVuWGdQeUtfS1JvQjZSejZxMkFPaE5DTG1COFhUZGJMMTRqUEZYVjFZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">腸癌</span>
+
+<span class="news-basis">對應：「腸癌」→ 原適應症</span>
+
+來源: [myTV SUPER](https://news.google.com/rss/articles/CBMijwVBVV95cUxPZXNuNnpyZlk0STJqMnd1Z3lBVE43NndtaTFKclFsTG1BeVpSX1BCZ1d0Z2F5XzhTc3E2azBNZGMwQlBuMzBKS3BfTGRjZzFZWGEySHJ5ZVZ4WmhpMzBqUWxJLXdoT1UyYTVzVW9pb0l4cXo3Nk90RndyS2llOFhzbHVRSUJUZHFPV2s2QjB4N19kaFowRHBrVmdMcUJZb1J0VVozQXJDUVZ5NnJ4VGF4LXhqYTZpMTdiUEZ6Z0d1ZWNHampRcU9YN1RpNXNIUE5maE52djFiMHBkYU5FM29EX0Z3SWJpR0dfMms0aEdQTl9JWjEtRkJvQldDRC1YUkc2Rzg1dmFnVlVXTHBwbGZRbk4wVUNxeC1aYzQxRGlNWUx4QWViVDBTLW84OFdNQkJDZjZtb2Uyb0h2elNqZHNQRExVWUdscnZlbURJZ1ZMa2dsVGJaRTdOa2VLZ3hUX3Ezem50cDFnYWwwWDNNdWhBMmZsQ2hndUVoV1RBaTBqN0NGX0l2NDhoejZCWUxWM1dDNWpENmF6TjZiV2t3NklDYTcyS2dsdnlrUHRaUmJsNU0tY1l1Zkl2TGloNXlMdmFxMnJkeWs1aXhhQkp1MTV3ZUEyUGdkeTQtVVQ2OU9BbkV1dURMN1NlNkQwajNhYW5yc0d2SGQtemhlY2h1NDZlRzhUSnROMll2b3M0dFJhaDk0ak4tMFVWRU51S3BRamwzLXNTZ0hoVGhrZ1pDM0hCV0FSeWozRkt1UW1ub2JFUzZLT1U4d2RIb1E1bkhEOUh0bzhSTldOd2RQcmVJUnpPNzFzN1pHYTVuWGdQeUtfS1JvQjZSejZxMkFPaE5DTG1COFhUZGJMMTRqUEZYVjFZ?oc=5)
+
+---
+
+### [腸胃醫外食躲「假蔬菜」 見加工肉就跑降腸癌風險- 健康](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ldHZxbHFUSHQyUThHX2xSMF9DcjVRQ1k1bFczcWNJSEZaSVprVkVSRlRKeGYxOVVmYjgyUFAycV9QUm9nUTZHczVLTUNDNW4xRWpEVkg4RnVTRl9VdWpnbE9VZjByMHRGRzQtcFR3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">腸癌</span>
+
+<span class="news-basis">對應：「腸癌」→ 原適應症</span>
+
+來源: [中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ldHZxbHFUSHQyUThHX2xSMF9DcjVRQ1k1bFczcWNJSEZaSVprVkVSRlRKeGYxOVVmYjgyUFAycV9QUm9nUTZHczVLTUNDNW4xRWpEVkg4RnVTRl9VdWpnbE9VZjByMHRGRzQtcFR3?oc=5)
+
+---
+
 ### [排便見血別輕忽 美醫師示警恐為大腸癌徵兆 - LIFE 生活網](https://news.google.com/rss/articles/CBMirAJBVV95cUxQSjRRampxRklrWDNqTERsWUpIZ0V5NDN5U1kwVHprTTRIZURVM2lCWnY4dlJFWWFtT2czT2tqRlp4SFctcjBWbVJBTmpTM05jS2l3aGtQR2JyTTAtaVlVeDNBaktjby0tenU2VnBxM1B4WWlzbWZDODg0Wm10emF0cUVCRlg5cWEwVzRKcEJoalppLVEwQ2ZLbGcwSThjVm0yc0RHbW5JTUJieG9XekJVejRQVE8wU2NlbjJwelpWTTVMZUE2V1EwcVpqM2tFejFvUVpGVkg2enhyTVdnRDdaRTRVeHpGM3pCU2x2RXdNeHFnTHluU1Zqck5nUG05NVFBQXNoQUl6bG9Hd1VaU0dwZ0xIamszUDEycUkxalhkQ1ZiazFZWnVnZERoU3c?oc=5)
 
 2026-12-31 <span class="news-indication-tag">大腸癌</span>
@@ -483,56 +533,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「大腸癌」→ 原適應症</span>
 
 來源: [世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PY0xvb0pYVDcxSkFzWU0tUmpPcENZb3RMTUhmSXRPSUg3bEJYaW9PbjFsYjdHTWRhS2xIYjlXNzcyamk5Z1c4QmFvRTd5MkJTUEN5bEF1NVFxU20wdEpqU1lnSVpyeXfSAWdBVV95cUxOT2NMb29KWFQ3MUpBc1lNLVJqT3BDWW90TE1IZkl0T0lIN2xCWGlvT24xbGI3R01kYUtsSGI5Vzc3MmppOWdXOEJhb0U3eTJCU1BDeWxBdTVRcVNtMHRKalNZZ0lacnl3?oc=5)
-
----
-
-### [2024年台灣新增13萬9113人罹癌 肺癌仍居首、攝護腺癌超越肝癌升第4](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">肺癌</span> <span class="news-indication-tag">肝癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [主流傳媒](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9RVTRpd2N1QTJXam1UUDVqSFRfQzZVSjNuUTBoQUp1aVRsRVcwRUw4dmFaYXNHUk5YZjhjOQ?oc=5)
-
----
-
-### [數據會說話…肺癌5年存活率 早期、晚期差6倍 | 聯合新聞網 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSS1dkekhncVdPem04d0VvZi1VQldpeS1pSFdQQ05fRGlKNlZ0Rk01eldDUGZiQU9QX1h1YzdSemJITlNXaUhhRE5UVEh3VWdmUGxTMDBn?oc=5)
-
-2026-12-29 <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSS1dkekhncVdPem04d0VvZi1VQldpeS1pSFdQQ05fRGlKNlZ0Rk01eldDUGZiQU9QX1h1YzdSemJITlNXaUhhRE5UVEh3VWdmUGxTMDBn?oc=5)
-
----
-
-### [癌症時鐘快轉！每3分47秒就有1人罹癌 肺癌連4年居首](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGeXBxZ3BwbWZaVy0wcjBMRFBneHU2bTc4cjU2d2dWT0lnM2M5QkxVRkJkdTVsUWR3bXNJRXhIWmJLZTRTYjBHSWhlUzNPNDhTbElZ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [《現代保險》雜誌](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGeXBxZ3BwbWZaVy0wcjBMRFBneHU2bTc4cjU2d2dWT0lnM2M5QkxVRkJkdTVsUWR3bXNJRXhIWmJLZTRTYjBHSWhlUzNPNDhTbElZ?oc=5)
-
----
-
-### [癌症時鐘…肺癌連4年居首 攝護腺癌躍居第4](https://news.google.com/rss/articles/CBMiUEFVX3lxTE03bWNHa2VhdG9jQkpWdU9iV3dNOW9TZHdhRjdFcTI1SXo5ODl0S3lYNWNtbFFnUzk0SmFzR1VGUThjMFF5X2FqWGVTMXlfN1pN0gFWQVVfeXFMUFBXMDdFZVFsRmFWbGgtLW1jN0ZRWFVYUHFNM25MNzZtQU5iM0JoMkI3ZHgzZnN4ME52U2c2dUpzcG1rUmZCZVY3YW52dElaNUt1ajZURmc?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE03bWNHa2VhdG9jQkpWdU9iV3dNOW9TZHdhRjdFcTI1SXo5ODl0S3lYNWNtbFFnUzk0SmFzR1VGUThjMFF5X2FqWGVTMXlfN1pN0gFWQVVfeXFMUFBXMDdFZVFsRmFWbGgtLW1jN0ZRWFVYUHFNM25MNzZtQU5iM0JoMkI3ZHgzZnN4ME52U2c2dUpzcG1rUmZCZVY3YW52dElaNUt1ajZURmc?oc=5)
-
----
-
-### [每3分47秒就有1人罹癌！113年十大癌症排行出爐，肺癌連4年居首 - Hello 醫師](https://news.google.com/rss/articles/CBMib0FVX3lxTE1WVEY0M3V6dEwzbVp5YzJTWFhhZkoxbTd5QWliRTg5dEd5aThTZVJQdE9raFg1T013WlVYWVJGX3lWTVVvNEQ4M2FodHFGQUJNalR6UWcxMWJyWDFlVVYwcE4xZmxlZXdxa0tOVWhwQQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">肺癌</span>
-
-<span class="news-basis">對應：「肺癌」→ 原適應症</span>
-
-來源: [Hello 醫師](https://news.google.com/rss/articles/CBMib0FVX3lxTE1WVEY0M3V6dEwzbVp5YzJTWFhhZkoxbTd5QWliRTg5dEd5aThTZVJQdE9raFg1T013WlVYWVJGX3lWTVVvNEQ4M2FodHFGQUJNalR6UWcxMWJyWDFlVVYwcE4xZmxlZXdxa0tOVWhwQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Carisoprodol 的相關健康新聞報導。原適應症：焦慮緊張症、經常緊張、肌炎、椎間神經痛、坐骨神經痛、頸痛、風濕性關節炎、骨關節炎、肌肉僵硬、肌肉痛。預測適應症 1 個。"
 permalink: /news/carisoprodol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Carisoprodol 相關新聞
@@ -35,6 +35,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 相關新聞（50 則）
+
+### [元旦收假焦慮睡不著？研究揭這習慣恐偷走半年人生，2招穩住自律神經好入睡](https://heho.com.tw/archives/391057)
+
+2027-01-02 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 原適應症</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/391057)
+
+---
 
 ### [世上無難事，只要肯放空！每天發呆10分鐘，大腦反而更清醒、不怕提早老化](https://heho.com.tw/archives/390900)
 
@@ -523,16 +533,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「焦慮」→ 原適應症</span>
 
 來源: [Heho健康](https://heho.com.tw/archives/390620)
-
----
-
-### [學測倒數！考生失眠、讀不下書恐是焦慮警訊 家長四大陪伴原則 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQml0WXhreDVpcWlRTDRhX1JUT2FtUHdzenhLcGd1Sno2MURUcnZwMzRwamdDcVlfRjRSNUpDREVRQklYQkg3YXIxQXNzYzVJVndxZnNBNjZiXzlDSjhoNUhIeWFEZkFvMEd4TExHZkhPWnRmSkJvd09zbF95aHk4c1ZQNl9mano0TGNZ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">失眠</span> <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQml0WXhreDVpcWlRTDRhX1JUT2FtUHdzenhLcGd1Sno2MURUcnZwMzRwamdDcVlfRjRSNUpDREVRQklYQkg3YXIxQXNzYzVJVndxZnNBNjZiXzlDSjhoNUhIeWFEZkFvMEd4TExHZkhPWnRmSkJvd09zbF95aHk4c1ZQNl9mano0TGNZ?oc=5)
 
 ---
 

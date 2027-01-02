@@ -3,9 +3,9 @@ layout: default
 title: "腸阻塞 (intestinal obstruction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腸阻塞 (intestinal obstruction) 的相關健康新聞報導。4 則新聞、1 個相關藥物。"
+description: "腸阻塞 (intestinal obstruction) 的相關健康新聞報導。6 則新聞、1 個相關藥物。"
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # 腸阻塞 (intestinal obstruction) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="腸阻塞 (intestinal obstruction) 有什麼相關新聞？">
-<strong>腸阻塞 (intestinal obstruction)</strong> 目前有 <strong>4 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腸阻塞 (intestinal obstruction)</strong> 目前有 <strong>6 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## 相關新聞（4 則）
+## 相關新聞（6 則）
+
+### [美國拉布拉多幼犬生吞野兔腸阻塞 動刀取出毛球脫險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi-AJBVV95cUxNVFczZmxOVWR3UHhhMmM1MFVBQXFMVDAzRVFuRVVveXR6MnYtTkFxVVZaQTNRTXFRZ3JKeE83MHNlTW5iZTNNN3Y1WHJpN1E5djcyeTl1ZTlwNFBwT1lhQklqZFU3VkVLX05DNGtfZlduZUNnY21weVBEODFSQWRMTm9hRmpuMExUWHhHOW9LbG9JZVdqOUo1Z1l6dERNbEtIajVZQXRwQVdGaDlfbGphMW5tUXp6LWR4MkZWbEJJR20taDQxMFR6UXgzN2JFalB1RmwzTVY5S3M3eE5lbW5DMENpa0tERmFXSWJWX29wOWQyUzhGOW9GSGMtTmR3Tk4yd3pQNHEycXg4cFlYWEJKY1NTMzZEWWZRMV8zbERvMHdycVZadXcxaGNpcEdyYk0zVndCam5VaXBzU1BfbWhKWFlNX1JXejlzeGVVTzFfakpaX2dpQzJ0WXdaS0tYOU9SMDZ3aDc2a1p5RU5XNmI3MWR1NTA2a0FV?oc=5)
+
+2026-12-26
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi-AJBVV95cUxNVFczZmxOVWR3UHhhMmM1MFVBQXFMVDAzRVFuRVVveXR6MnYtTkFxVVZaQTNRTXFRZ3JKeE83MHNlTW5iZTNNN3Y1WHJpN1E5djcyeTl1ZTlwNFBwT1lhQklqZFU3VkVLX05DNGtfZlduZUNnY21weVBEODFSQWRMTm9hRmpuMExUWHhHOW9LbG9JZVdqOUo1Z1l6dERNbEtIajVZQXRwQVdGaDlfbGphMW5tUXp6LWR4MkZWbEJJR20taDQxMFR6UXgzN2JFalB1RmwzTVY5S3M3eE5lbW5DMENpa0tERmFXSWJWX29wOWQyUzhGOW9GSGMtTmR3Tk4yd3pQNHEycXg4cFlYWEJKY1NTMzZEWWZRMV8zbERvMHdycVZadXcxaGNpcEdyYk0zVndCam5VaXBzU1BfbWhKWFlNX1JXejlzeGVVTzFfakpaX2dpQzJ0WXdaS0tYOU9SMDZ3aDc2a1p5RU5XNmI3MWR1NTA2a0FV?oc=5)
+
+---
+
+### [美國拉布拉多幼犬生吞野兔腸阻塞 動刀取出毛球脫險](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SWVZcVVZODY4dk95VjVXRm1RX2M2c0sxVW5uMHhoVWJvaUk5dFlvazQwWnR3QU1QVUh4ZlVmeDVqUW9tcTZkOGNNR2RqbzQ?oc=5)
+
+2026-12-26
+
+來源: [品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SWVZcVVZODY4dk95VjVXRm1RX2M2c0sxVW5uMHhoVWJvaUk5dFlvazQwWnR3QU1QVUh4ZlVmeDVqUW9tcTZkOGNNR2RqbzQ?oc=5)
+
+---
 
 ### [健康網》有排便也可能腸阻塞！ 嚴重恐釀腸壞死 醫揭3大症狀](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZdTJINXhORlQyalc4eHVnOWVTUzZqaXBBdW90a1phcGxZWFViU3BVOGpNQ2poRnpHcXNNY21WSkF2X2NqMDZjOHEzVUpPSVQ3ZXlXTzVPLS04Zng3OGFuYW1BR3Y?oc=5)
 

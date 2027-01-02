@@ -43,6 +43,16 @@ last_modified_at: 2027-01-02
 
 ## 相關新聞（50 則）
 
+### [元旦收假焦慮睡不著？研究揭這習慣恐偷走半年人生，2招穩住自律神經好入睡](https://heho.com.tw/archives/391057)
+
+2027-01-02 <span class="news-indication-tag">焦慮</span>
+
+<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
+
+來源: [Heho健康](https://heho.com.tw/archives/391057)
+
+---
+
 ### [健康網》6旬長者也會失眠 網紅醫提可能4原因與解方](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XaEhpbUJLamN3djYta2p2S1JxTG8zYWJkekdWUUxJRW1aekhNNzlrV0VsMzZScXJxN212aVBDNm83VDhqY2JWTXFQNHlsVE1vdE9BeVJnd1g3UEQ5WlNFSzBmdDU?oc=5)
 
 2027-01-02 <span class="news-indication-tag">失眠</span>
@@ -530,16 +540,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [Sin Chew Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxNSEtCRF84aGxnZUVvbHE1Xy1oclJ0UnV6dkk1NnUzc2ZXRHEySU5WeXplTWdJRGpOaEs5RWZaLVhpeGdXX1R2bUxUWUVUejA0dXJJMldVYzA5LUMwNjRTWHBOLWI4SlBxQXpMU0VKcThobWFQd2xXQ252T2cxSVFCdDZqVlk?oc=5)
-
----
-
-### [AI「大睡理論」爆紅海外社媒：與其焦慮熬夜學Prompt不如直接睡覺](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aV1ZRSzZsc0N0YmRwSy1CcHhQRVRXSmh0enJIVjZEWXpNMDl2SkxYbnFVVFZXZFE0UkxBQTJyUDZkNUw2eTJ5dmNxYVNfQQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [HK01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aV1ZRSzZsc0N0YmRwSy1CcHhQRVRXSmh0enJIVjZEWXpNMDl2SkxYbnFVVFZXZFE0UkxBQTJyUDZkNUw2eTJ5dmNxYVNfQQ?oc=5)
 
 ---
 

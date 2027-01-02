@@ -35,7 +35,7 @@ last_modified_at: 2027-01-02
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
 <li>cardiomyopathy</li>
-<li>intestinal obstruction</li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 腸阻塞</span></li>
 <li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
 <li>unclassified intestinal pseudoobstruction</li>
 </ul></li>
@@ -141,7 +141,7 @@ last_modified_at: 2027-01-02
 
 <span class="news-basis">對應：「青光眼」→ 原適應症</span>
 
-來源: [vocus.cc](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
+來源: [vocus](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
 
 ---
 
@@ -182,6 +182,26 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「青光眼」→ 原適應症</span>
 
 來源: [中天新聞網](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TZ3BndE92NWtsSFo2U1VrU0p5bFZHZWhWWVd0ZDhnbmp1TXBqSmt3Um9ld1IxbExPay1tLWpnQzcxX3pwdnBQSy11OGo4STY0NEcw?oc=5)
+
+---
+
+### [美國拉布拉多幼犬生吞野兔腸阻塞 動刀取出毛球脫險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi-AJBVV95cUxNVFczZmxOVWR3UHhhMmM1MFVBQXFMVDAzRVFuRVVveXR6MnYtTkFxVVZaQTNRTXFRZ3JKeE83MHNlTW5iZTNNN3Y1WHJpN1E5djcyeTl1ZTlwNFBwT1lhQklqZFU3VkVLX05DNGtfZlduZUNnY21weVBEODFSQWRMTm9hRmpuMExUWHhHOW9LbG9JZVdqOUo1Z1l6dERNbEtIajVZQXRwQVdGaDlfbGphMW5tUXp6LWR4MkZWbEJJR20taDQxMFR6UXgzN2JFalB1RmwzTVY5S3M3eE5lbW5DMENpa0tERmFXSWJWX29wOWQyUzhGOW9GSGMtTmR3Tk4yd3pQNHEycXg4cFlYWEJKY1NTMzZEWWZRMV8zbERvMHdycVZadXcxaGNpcEdyYk0zVndCam5VaXBzU1BfbWhKWFlNX1JXejlzeGVVTzFfakpaX2dpQzJ0WXdaS0tYOU9SMDZ3aDc2a1p5RU5XNmI3MWR1NTA2a0FV?oc=5)
+
+2026-12-26 <span class="news-indication-tag">腸阻塞</span>
+
+<span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi-AJBVV95cUxNVFczZmxOVWR3UHhhMmM1MFVBQXFMVDAzRVFuRVVveXR6MnYtTkFxVVZaQTNRTXFRZ3JKeE83MHNlTW5iZTNNN3Y1WHJpN1E5djcyeTl1ZTlwNFBwT1lhQklqZFU3VkVLX05DNGtfZlduZUNnY21weVBEODFSQWRMTm9hRmpuMExUWHhHOW9LbG9JZVdqOUo1Z1l6dERNbEtIajVZQXRwQVdGaDlfbGphMW5tUXp6LWR4MkZWbEJJR20taDQxMFR6UXgzN2JFalB1RmwzTVY5S3M3eE5lbW5DMENpa0tERmFXSWJWX29wOWQyUzhGOW9GSGMtTmR3Tk4yd3pQNHEycXg4cFlYWEJKY1NTMzZEWWZRMV8zbERvMHdycVZadXcxaGNpcEdyYk0zVndCam5VaXBzU1BfbWhKWFlNX1JXejlzeGVVTzFfakpaX2dpQzJ0WXdaS0tYOU9SMDZ3aDc2a1p5RU5XNmI3MWR1NTA2a0FV?oc=5)
+
+---
+
+### [美國拉布拉多幼犬生吞野兔腸阻塞 動刀取出毛球脫險](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SWVZcVVZODY4dk95VjVXRm1RX2M2c0sxVW5uMHhoVWJvaUk5dFlvazQwWnR3QU1QVUh4ZlVmeDVqUW9tcTZkOGNNR2RqbzQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">腸阻塞</span>
+
+<span class="news-basis">對應：「腸阻塞」→ 預測適應症「intestinal obstruction」（L3）</span>
+
+來源: [品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SWVZcVVZODY4dk95VjVXRm1RX2M2c0sxVW5uMHhoVWJvaUk5dFlvazQwWnR3QU1QVUh4ZlVmeDVqUW9tcTZkOGNNR2RqbzQ?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxNTkg0QkVib0pBdHZCTlYyUGRIZWxSZmt5RDhoRkgxX0xNZmRBbXk1czlXR1YyM196eGxrR3FZYXVreTVzSTUyMlFPWjBSV1E5bUZHVUZ5a0pCT0dqTEM2ZERpTjdNT0ptWkV6NXcxN0pYQ3N1N05ZMzlQOW9IaG1seDRreUc4T29KS214VkpJMzg0YXBUZHBFcUZYaE15Y2Z3OHRmSVdxYk1VZHN4Y1M0N245N3dzS3p1REpJY1NyMDhMMjdycDRhOU9ZU2RtY0ZQNUZwdk1UbWpjS0JzcTV0MmhkclVNQ0ZreUlmQW1OUTRSOG9tVFkwZUNWNjhMWHpmdVZfd3hkVjl2Mi1KWXRnRWFReVVaNGZROWZzRVlia1VSQURRYU5VaXY3NWF0MGlSc2JMN0ZzV1c0Tnd6RlU3OURaeWg5U3NPeEFMNU5sV2NCUGl0TzRtWEM5YVhBSzFSVE12T0w2UFhuUkFoSDZ6UV8ya2gzQXIzM2tvTExYWldLQi1wMzNuT05iSU84SnNCTXpjaGRjUnR5c0JQNW9LVlhwQ20?oc=5)
-
----
-
-### [失眠、淺眠怎麼辦？睡前 6 招溫和伸展幫身體關機，避開 2 類地雷動作更好睡](https://heho.com.tw/archives/66567)
-
-2026-12-17 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">中風</span> <span class="news-indication-tag">失眠</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [Heho健康](https://heho.com.tw/archives/66567)
-
----
-
-### [勃起障礙恐是心臟病警訊 研究指心血管急症恐在2至5年內發生 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">勃起障礙</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
 
 ---
 

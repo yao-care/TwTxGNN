@@ -65,6 +65,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0w1RDd6NzNHNWszdjA4WnVzNjdidUpSUVRGQUd3STY3aHpKOVg4Y3kwWGxlV0t0UlFDU2NNOUJZNkk3bGZVOTlhdnVTNTFuVnZuNHBOUzM5eFBoMmJRN2xCcVVnRngyd0VlWDh4bWR1VTRLTnl6V1JLUVNhWTdUNWJ5T3VMcnJkY2Rj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0w1RDd6NzNHNWszdjA4WnVzNjdidUpSUVRGQUd3STY3aHpKOVg4Y3kwWGxlV0t0UlFDU2NNOUJZNkk3bGZVOTlhdnVTNTFuVnZuNHBOUzM5eFBoMmJRN2xCcVVnRngyd0VlWDh4bWR1VTRLTnl6V1JLUVNhWTdUNWJ5T3VMcnJkY2Rj?oc=5)
+
+---
+
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
 2026-12-31 <span class="news-indication-tag">心血管</span> <span class="news-indication-tag">心血管疾病</span> <span class="news-indication-tag">心臟疾病</span> <span class="news-indication-tag">高血壓</span> <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">腦中風</span> <span class="news-indication-tag">腦血管疾病</span>
@@ -532,16 +542,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ndmhzSUNvV0Izc3lzOHkySDVUZDFJWHZHT1dBcUtsREVDb1pKVEZ5bEw1TlpMMUFpYUJsUUc4Q0N2cDRqczJqdUItSVdaeldZUE9WSlhoVWNONXRK?oc=5)
-
----
-
-### [史瓦帝尼注入「心」力量！北醫16醫師接力 打造心血管照護網](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqemFnQUdmMFJTUU1mbG5PSUlFY3JkYkZnYUJTZ3Y1OXg3blZOMjJITDV5NHpEeHZ5cDYxaWwxR2lxd19iTnlQa283N1FPQm5JbHc1dzExSkVyR1VXT2o2RU4zMGVrOGQzSXVJMEhlMA?oc=5)
-
-2026-12-25 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqemFnQUdmMFJTUU1mbG5PSUlFY3JkYkZnYUJTZ3Y1OXg3blZOMjJITDV5NHpEeHZ5cDYxaWwxR2lxd19iTnlQa283N1FPQm5JbHc1dzExSkVyR1VXT2o2RU4zMGVrOGQzSXVJMEhlMA?oc=5)
 
 ---
 
