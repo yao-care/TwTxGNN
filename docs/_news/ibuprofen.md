@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Ibuprofen 的相關健康新聞報導。原適應症：(僅用於成人)解熱、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰...。預測適應症 7 個。"
 permalink: /news/ibuprofen/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ibuprofen 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Ibuprofen 有什麼相關新聞？">
-<strong>Ibuprofen</strong> 目前有 <strong>44 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Ibuprofen</strong> 目前有 <strong>43 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（44 則）
+## 相關新聞（43 則）
 
 ### [港女深圳接受醫美療程後出現三叉神經痛 與醫生交涉後達成和解](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWJtS3d6QzlENV9YWGw2dlNkN0dBb0RxQkk3c0pOOTFaY1BfektlY0JOdkJUc2tHZHFWMGs4SzZ3WnA2aDNscUJwd1FfS09fV09uZXljZ1NsZW55QzRqWV9EVzhuVnJ3N1hxblRrWTU1SzJSa0g5NWxzZlRrLTVoazRMWmhPNE01ekkyU21Tc19lYUV5UnRRNndB?oc=5)
 
@@ -469,16 +469,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「類風濕性關節炎」→ 原適應症</span>
 
 來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc053VXVqa1UtY19vZ2szbk9TRHBFQzdDOEdST0NWX1lDOE1tZzZOd1M4TmpycUpvakVzakxRenZGNzhhUmNaV2M3TTNrMFI0VV81Q3loOExnNnhJMnBZMUh2S1Y3VDhOZFdueTFJeTJyMERrVGhKSHcwOWR4dDhvd1RXVTZBUlVnYzUtSFk3Z3A5eWdXRTJSRQ?oc=5)
-
----
-
-### [分級醫療暨轉銜照護管理中心- 風濕免疫相關檢驗判讀及轉介](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">風濕</span>
-
-<span class="news-basis">對應：「風濕」→ 原適應症</span>
-
-來源: [台灣大學醫學院附設醫院](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SSllNYVdvYVJJYlVUb0tYUVBxYTA4dTBsN1V4cFcxams0ZVNLcHFoSzVQemxxN1p1S0FfaVpFazBVV0lUUEM5azg5VHJCYW04UVA1X2o3VG5tMTg1enc?oc=5)
 
 ---
 

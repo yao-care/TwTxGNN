@@ -48,6 +48,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [腹部脂肪較多與肺癌風險較高有關聯，BMI 卻看不出差異 | 科技新報 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE56SDlBdjNuLTc5WU5va1ZxYmEzQmUzS21Ta1lISHZxeEd0LXZvenFiczVuam42ZGx0TjQ4VDhtZk90SGhONEJnX3NxNnBIakR1RkVsYzhn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">肺癌</span>
+
+<span class="news-basis">對應：「肺癌」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE56SDlBdjNuLTc5WU5va1ZxYmEzQmUzS21Ta1lISHZxeEd0LXZvenFiczVuam42ZGx0TjQ4VDhtZk90SGhONEJnX3NxNnBIakR1RkVsYzhn?oc=5)
+
+---
+
 ### [腹部脂肪較多與肺癌風險較高有關聯，BMI 卻看不出差異 - TechNews 科技新報](https://news.google.com/rss/articles/CBMiowFBVV95cUxONHFQeUl4bmxzYmFyYnUwUnhUMjZXLVdEM1BPaE5HdW1JcGpTOEpfaDBzY2w5NVVrN0h3OWJ4dE5mRDZuM2FxSUlaRlZhNjhuNWx5Z1BwckJFeXpIcjI1M3d6UmpoV3hyU1M0eUtIdG12ekpCOVNkU18wazdTQ3ZGU2RwOGlBdm5nWkREMXVHR2diSTlHa2hsNDQ3T0RJcjNWV3NB?oc=5)
 
 2027-01-01 <span class="news-indication-tag">肺癌</span>
@@ -525,16 +535,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「肺癌」→ 原適應症</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQQlluZm9jdEM1VGVOTGplMmZDSVI3UXdoOFJvVEtYU3AtQUFXaVd0d3BDX0JQc1IwVWFXWk1ZTVFrNEdvY292bzBPRzN0b056QmRzMGYtMHV5eWZZMldkaGc0bk1qczJkZ09kTEJEbnVYU2NGQmJuMTdha21oblZWWFYyb2hhR3M5YVlYWGdiOW5qWV9CaUw4alhXWDNOeVNJblFYdzZlYU9XRmZ2b1lKM1JrZDlVLXJ1U2xjZTVaR243bDlia2I3M25iMElRTEk4T1ZBal9ZX3pJcnRTa05UYXlWTUR4bm9UZjBmckNpTFduMTNzT1BqZ3p6ZG1rUjB6WnU1WVJfbTE4Y0V3WWNaWU1xOXd4aGhKcDJPYzRyOVZHTXZGYkg0bEkxTUlKSEQwSGNLS2gzUUtYVHlGY2p3VkRkVEp4ZVB2Nl9PV3ROMHhFZk0?oc=5)
-
----
-
-### [立體定位消融放療結合AI分析 非小細胞肺癌治療邁向精準醫療 - LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxNWGNYakFqTDQ3WWRGaDVlbEZoZHlhdXpiN0d0S0J6c0RkdEdiSGgwdHZNMzlndXBuR0M2ZHYtczFZZVhTX0hwZHRXVU16cFVZQVBYajV6YzNKZTFveGFUNGIxanNWalhETUhWZ3NJNlhPV1phb1lmX3JjWEJweGNaR0pBWmU2b1E5bTlXY3lhNkZndE9pSm5KYUNLcmJQZ1N2UzZ5SjJwUzBKNVN3OUF6dDlKa1pUc3gyTnN6Y2lRWTRGNlJ6eHZmV2p1RWFBTEx0c2ZvY2pTM0RkU25qbWZIQm45bmY4S2NicWFtbUw1NU03c2JiVDJnRjhpd1NabEN4S3dtUUR2d1Y5MUJ6WkVOd09qcjdqRGJDaWU3SE5najExWkQwX21hWng3QjhKZEdEZVdJRFN6TmVQNURMTkVCakdZUjRvbTV0TVdiRS1UdVFWWUJobVRoNXJjZ1g2NzNfOWZ0TmVBNnRSSjc3QnFrLU5ReURBaDUxZWJUbXZfZ2xfQVU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">非小細胞肺癌</span>
-
-<span class="news-basis">對應：「非小細胞肺癌」→ 原適應症</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxNWGNYakFqTDQ3WWRGaDVlbEZoZHlhdXpiN0d0S0J6c0RkdEdiSGgwdHZNMzlndXBuR0M2ZHYtczFZZVhTX0hwZHRXVU16cFVZQVBYajV6YzNKZTFveGFUNGIxanNWalhETUhWZ3NJNlhPV1phb1lmX3JjWEJweGNaR0pBWmU2b1E5bTlXY3lhNkZndE9pSm5KYUNLcmJQZ1N2UzZ5SjJwUzBKNVN3OUF6dDlKa1pUc3gyTnN6Y2lRWTRGNlJ6eHZmV2p1RWFBTEx0c2ZvY2pTM0RkU25qbWZIQm45bmY4S2NicWFtbUw1NU03c2JiVDJnRjhpd1NabEN4S3dtUUR2d1Y5MUJ6WkVOd09qcjdqRGJDaWU3SE5najExWkQwX21hWng3QjhKZEdEZVdJRFN6TmVQNURMTkVCakdZUjRvbTV0TVdiRS1UdVFWWUJobVRoNXJjZ1g2NzNfOWZ0TmVBNnRSSjc3QnFrLU5ReURBaDUxZWJUbXZfZ2xfQVU?oc=5)
 
 ---
 

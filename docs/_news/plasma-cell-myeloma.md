@@ -3,9 +3,9 @@ layout: default
 title: "骨髓瘤 (plasma cell myeloma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。36 則新聞、4 個相關藥物。"
+description: "骨髓瘤 (plasma cell myeloma) 的相關健康新聞報導。35 則新聞、4 個相關藥物。"
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 骨髓瘤 (plasma cell myeloma) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="骨髓瘤 (plasma cell myeloma) 有什麼相關新聞？">
-<strong>骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>36 則</strong>相關新聞報導，4 個相關藥物。
+<strong>骨髓瘤 (plasma cell myeloma)</strong> 目前有 <strong>35 則</strong>相關新聞報導，4 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 相關新聞（36 則）
+## 相關新聞（35 則）
 
 ### [翻轉骨髓瘤治療思維 早期介入臨床試驗完全緩解率破七成 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9AJBVV95cUxPSktsb040Z2MweFpTQkRxOFFYaEVmeTFrbFdtSm1lbEJ3Ullpc0JVYnhMZUFLVlN5QUJXRlk4LTZnd0kyZ2xIeXVBSVRBb2FRVFNkQVhSZEFDU3NjenlXZWlaMVpjMXR3aHQwLTBKUTRuOUpJbGp0UkhMTW5BcGJOUnUyUllPYmJrNnlkMmpaWTBUY3Z0ZDMyWUpueFRtUkpDX0lQcDJCbkQ2SE1ZQWk3RHZ2V2JVM0MyMldKMy1XRE9WRkJSNmZ3aURxMm16N2loMFlFdXdtV2dxVWtuY09JQ0RhYnJGcnNmcWRGcXBFYkpmcS1oWmZTVWdQd3VZd1JyaFlaTE9WWG5FcWJIZ0RMYjM3QTA0am9DZkJEZzFBdEwyaGNSQXpoZDNSN2MtV0hlbkJSazdTbmdwRjItWDF1WHFOV3pQN1ozS3UxbEJpT3RxZVRoVVFxOEZjM20wbTZidk1rcXB2VVU1a0JaRDZ1NTFMcGs?oc=5)
 
@@ -319,14 +319,6 @@ last_modified_at: 2027-01-01
 2026-12-03
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE01T2M1WW9JLWRfTkFpcnJFYWJYM1dTOUw2LVV1VkZLdEtkV2Q1WnVYbDdLYktCb3lfY19xRTdLMFdxdW9sMzlZSXJsU1VhdFdUU2NSaG9kV2E4ZmNNV2N1UzVndWw?oc=5)
-
----
-
-### [健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣](https://www.mohw.gov.tw/cp-16-88683-1.html)
-
-2026-12-03
-
-來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88683-1.html)
 
 ---
 

@@ -45,6 +45,16 @@ last_modified_at: 2027-01-02
 
 ## 相關新聞（50 則）
 
+### [每天多吃100克超加工食品 心血管疾病風險估增14% - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMioAJBVV95cUxQWHpoZUxHbC1ESVVVWEMwSTFhNm9EVm5RSzh5d1l0ZTRnRE1GazY1LW0tUC1Fa2lBR0hZRVpuNG12WFdFS1l5RnJGMW5nMFpETlBCTllJT1IxRDRQa3BrVlYwNmpsN05jT0p4QW8wUmFaNWdBeE9WakNpaDJNcXJVNjNJZklIekQ2d3FjTkk1TmptRTluWTNpRWhZcFFYbENURy1YaDdMMkZCN2lOb2tKOHkyNU1wVkE4cGdoREhRLXhod2ppNWpTOXpoZF9OTldXT25CM0Nud0NESG1DdlNVN2g0bklrRndzeTVOVFhzU0hWTXFrUjhrZXAtUE5Rb2JBMXg5T0ZNR2VBTGk1dGRnelF2NXJTSlhQS0xhYk9KZXc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMioAJBVV95cUxQWHpoZUxHbC1ESVVVWEMwSTFhNm9EVm5RSzh5d1l0ZTRnRE1GazY1LW0tUC1Fa2lBR0hZRVpuNG12WFdFS1l5RnJGMW5nMFpETlBCTllJT1IxRDRQa3BrVlYwNmpsN05jT0p4QW8wUmFaNWdBeE9WakNpaDJNcXJVNjNJZklIekQ2d3FjTkk1TmptRTluWTNpRWhZcFFYbENURy1YaDdMMkZCN2lOb2tKOHkyNU1wVkE4cGdoREhRLXhod2ppNWpTOXpoZF9OTldXT25CM0Nud0NESG1DdlNVN2g0bklrRndzeTVOVFhzU0hWTXFrUjhrZXAtUE5Rb2JBMXg5T0ZNR2VBTGk1dGRnelF2NXJTSlhQS0xhYk9KZXc?oc=5)
+
+---
+
 ### [每天多吃100克超加工食品 心血管疾病風險估增14% - LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxNYXBybFplZHpEMWY3UWNzbk5qM2c0anVHOG9BZl9sWFY3R0ZCMHM5RHBkZzhXNm40XzAtVHVDVG5faFJ3X0JLeFpWOVJ6Z0ctLUFBX2pEY0JNaEo2UjNCd2t0SmpNSlRBcVNDbzZTdlN5VGdIdXhLaFJoQjFQTEhZdks2dEk1a21yLXhSV21kdXpVM2psUVd4ZXBOR1d6THFBaC1lS2RMMDJBV1A3eFUyaldFbGRubFdfR0xoVzJ6TEpvYkR4VjEteXdRUTloS0JDQ3lsSG04RzBsUkFBTU82REpyMmRfVEQ5ZURyUGh0SXRmMnk2b1hUTWdndEM3aEhFOUtEczZnbFd3cUprRmllVi05OVJwUEViYUNqeEhwUlVYeDkzM3Fwa2dIZFR0NVBJcnc4?oc=5)
 
 2027-01-01 <span class="news-indication-tag">心血管疾病</span>
@@ -92,6 +102,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「肺高壓」→ 預測適應症「pulmonary hypertension」（L4）</span>
 
 來源: [GeneOnline](https://news.google.com/rss/articles/CBMixgJBVV95cUxQV2hNb0U4MnZ5clpHclhEX3FvcW9WRmxMTmRwMTFhMjRNT1ppSXVEbVo3eHdkb2J1REJyR2FsRzdlQ21DM0FBNHRmdFJMdk1DbW5Qek1PaGdQakhTVFJvSHliQkJ4X3hMZnMyaTA2Y2tLdU9yVGFHcFZBWVhxZm9IejlIUlNuN28xVXVPeEw1aFYtYzFTUk5MVkYtdk5FM0pDdVdtNmo4c2QyWnV0OG1FYjhRUm02T2psOUtXNTBwcTVELXVKNmpSY2dHT3FYWFpaTjFzRHREcE56a2NSVTJlSjk5SUU3aXNoTWpYLWhYQ2tTQkU0dl9WOUJkNG9kNl95WjZ0c2pVajBmR29uYWlYVmYyTjk1TUpOdUhrOWpJWF9SY1EwYld1azhxUGdPWmlLamkyTlZPUkZya3ByU0llMGhJeWJrdw?oc=5)
+
+---
+
+### [血管狹窄超過50%還有救！國際權威實證：做對一件事，冠狀動脈硬化可逆轉](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNcTFoV0RyWHl5UDNIVGY5Wl9vc1RBS2hpVTBWX2V2Nk5QTEVxUGJ3UEpFZmVmekZSeUtrYnBiZWdwYjR2TnFpUGhaX3B2UkdpdWhUQkhkUTNWS3lUTzd6X0dkN05haUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">動脈硬化</span>
+
+<span class="news-basis">對應：「動脈硬化」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [Mobile01](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNcTFoV0RyWHl5UDNIVGY5Wl9vc1RBS2hpVTBWX2V2Nk5QTEVxUGJ3UEpFZmVmekZSeUtrYnBiZWdwYjR2TnFpUGhaX3B2UkdpdWhUQkhkUTNWS3lUTzd6X0dkN05haUE?oc=5)
 
 ---
 
@@ -522,26 +542,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFBqemFnQUdmMFJTUU1mbG5PSUlFY3JkYkZnYUJTZ3Y1OXg3blZOMjJITDV5NHpEeHZ5cDYxaWwxR2lxd19iTnlQa283N1FPQm5JbHc1dzExSkVyR1VXT2o2RU4zMGVrOGQzSXVJMEhlMA?oc=5)
-
----
-
-### [首波寒流到　5大心血管警訊「手臂痛、頭暈」別輕忽](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wTE1WS1JkNkNwTncyMGVabHVJWmJrMW51c3JuVUdOMktlYXNCS0kwbF94U1N0MXVBVFlZQ0k3ZWdrTmp1MDNxSy1fUGcwSVp00gFPQVVfeXFMTWN6d0NZUkdCaFBObWx3X2FnSE5oNERjX1M3OF9sSnlzVmtnUHAtODlpUm1aM0pmMnFPVmlmV016cVFSMWNPSmhZTW9zb2VIYw?oc=5)
-
-2026-12-25 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [ETtoday健康雲](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wTE1WS1JkNkNwTncyMGVabHVJWmJrMW51c3JuVUdOMktlYXNCS0kwbF94U1N0MXVBVFlZQ0k3ZWdrTmp1MDNxSy1fUGcwSVp00gFPQVVfeXFMTWN6d0NZUkdCaFBObWx3X2FnSE5oNERjX1M3OF9sSnlzVmtnUHAtODlpUm1aM0pmMnFPVmlmV016cVFSMWNPSmhZTW9zb2VIYw?oc=5)
-
----
-
-### [美國發布心血管預防新指南 首度呼籲戒除電子煙並提早篩檢 - LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQV0hBVHUzTUN6Q0JrUERzQ0J6TVIxUjZzMUZ6Z0lLM2R5STRWcVBWYkZRcUM5WFVDUTZIVlZQNFBGYjBnMEVIckZrdnNUUjhHcG5aWG91bzZfRWNRdWZ6NjBOV3g3VEszaUdubnJXenNldXdRMGhXRmFtUld5R1pFTll3ZWl1VGxIbDhCNkxzSkhPTDA1dmJpUVBQWE9wVnVtVXRnUmowdnZnZnU1ejZwODhSMC1vT043VkJ5REEyWVNCSWF6cktkWmh3YVd1ZVlXX2dzdi1wVmFJWU12cEZlTXJsTlpybjNINUh6X1d1aUZiRnBDRktucks5UW5rb0sxMUlSa3E1Wm1qWUFmVTdiTVVMUlhjYnBBTGxtb0FjbXUwR3JvWVNHcE1FbUp6OWVTNjlDR3JFbzM1TXlRTGRJR1R0Q0pJSU1JS2JEX2xtLTVHQW5SaHRDc3R5aXJmU1ZaRXVPeTFfd1VfMHJQclY2eWE3VndoU2dUSlNLQTVxQVU?oc=5)
-
-2026-12-25 <span class="news-indication-tag">心血管</span>
-
-<span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
-
-來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQV0hBVHUzTUN6Q0JrUERzQ0J6TVIxUjZzMUZ6Z0lLM2R5STRWcVBWYkZRcUM5WFVDUTZIVlZQNFBGYjBnMEVIckZrdnNUUjhHcG5aWG91bzZfRWNRdWZ6NjBOV3g3VEszaUdubnJXenNldXdRMGhXRmFtUld5R1pFTll3ZWl1VGxIbDhCNkxzSkhPTDA1dmJpUVBQWE9wVnVtVXRnUmowdnZnZnU1ejZwODhSMC1vT043VkJ5REEyWVNCSWF6cktkWmh3YVd1ZVlXX2dzdi1wVmFJWU12cEZlTXJsTlpybjNINUh6X1d1aUZiRnBDRktucks5UW5rb0sxMUlSa3E1Wm1qWUFmVTdiTVVMUlhjYnBBTGxtb0FjbXUwR3JvWVNHcE1FbUp6OWVTNjlDR3JFbzM1TXlRTGRJR1R0Q0pJSU1JS2JEX2xtLTVHQW5SaHRDc3R5aXJmU1ZaRXVPeTFfd1VfMHJQclY2eWE3VndoU2dUSlNLQTVxQVU?oc=5)
 
 ---
 

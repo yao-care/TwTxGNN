@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Benazepril 的相關健康新聞報導。原適應症：治療高血壓，此複方藥品不適合用於起始治療; 治療高血壓，此複方藥品不適合用於起始治療。; 高血壓。;...。預測適應症 4 個。"
 permalink: /news/benazepril/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Benazepril 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Benazepril 有什麼相關新聞？">
-<strong>Benazepril</strong> 目前有 <strong>36 則</strong>相關新聞報導，預測適應症 4 個。
+<strong>Benazepril</strong> 目前有 <strong>35 則</strong>相關新聞報導，預測適應症 4 個。
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/benazepril/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（36 則）
+## 相關新聞（35 則）
 
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
@@ -386,16 +386,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「高血壓」→ 原適應症</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMigAZBVV95cUxNX3k2OW44Rm1NQkdWNGlzYXNuZzdmSThSVkVHZUZvSGFNSHBNUkZtZEhwNjk1WXJFb29WaHpCSVdyTnk3M19NLUgzN0NubG9LVWZCZ2hsY1dUQTkwTkhOTnhSVmpWdWpRV2E0WjZoQ3RZdTk4cVlmVlNvMkJRVEVfMWxSaEwzRUdLbWhiaXc0SDFPTjB5eThtSTMzU096ZkhnTDUxUjdOR3RIbWJYNGdVS1B0cS0xbXhrNmlDSzBnT2o5OGVya3FLTnQ3aXV4SWpIVlF5dmhoSlkzSWdiWEZzRlh4TXZMWWhQVEZFU3NVbGhTXy00Zjlia25LSE44VTZ5OVp1MGRxbDBJTjV3dVhPNFBtYzFiZGY4YmZ2ZVIwVHdnT3BRcTQ0U2p5NG9GNE1lQlJueVVHcjlmSU5Wdy1RQnBtOEUzQzVyNWpUVk1ET1BPYWNGTXpJUzNqRnJWNnZNZUtKNTREZXBHb2FzZFBkQ0VlUzRnc0FNdW1zZnMycE1sdFhmbnlhZ0w2bF9tampldkJ5X0hxZVB3OXJoQ0JMbGkzTDNva2NndUNHM0VjS0Z4RW9kUDYwMHdlc3BUTUQ5UU9fYjV2REg2MUFBdkNzLUkyRGNEcldCZENER1R1a095MHlVbU1Rd3FxdXZsdEVRcV9ETmtvd3N4SXhGNUFtQ3dUTmtFek0zRGFmZHpxRk1WNGIzeEc1NS13TjJ1cHVqQmxsMjBQVUZVeFhvNkNWbGVvXzAybFVJakdaZlp1YktkN1g3WkQxX2FweGdFRHJFdnRZWG5KLWNyamFVbERkcmVUbUprY3lXZzJlUW9FUE0wV3dJZ3FnOFBBbm9McEJMQnFCNl91NnRKTjRlRnBzNDVhaVduRkh4YmJmYVJuWDZVUTBhOXhXSjA4T1BjN2hlSW8yVUthSnlHYVJSSGJHbXdEbHg5emt0YXNKaXFBU205dHIzQkJsV0ZMUVFwY1VVWWUxeHZpbzh1enUzMC15U2VmYnoyZll2ZHdjRGZFWVg?oc=5)
-
----
-
-### [劍橋大學追蹤370萬名產婦：孕期高血壓大幅推升未來心臟病風險](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNckx0RHl5UWFqbHpMR0JHem5uTHI2Mjg0OWpHbWhxMjBra3lTLV9vUnRQenRGVGJZYTN3czZTMTJNR09BVkJ1RkJ0cVMwWU5TYmVrbnZWdkRhMXI3Z2FoLTl4Z1FpQk9JNkZtRkdwdFoyNXcwcEd5ZWRlZTQyU2h1X3FYOUt1MzZPNnVVMmgxMXR3VXdiN0NpTWVma0xURWpqRHJoMjd6NlNzNGF0eWZ5ODhKRXNRa1VLelVZSTQzRmlLblpOSEJRRXFmQ0VhRjBNU2Z1Q2d1SGNhTGxOLXlMX3RGVk5KU2J3dzhHLS0xeEYwVFAwZGdvV1Q2MEF6RHhkVlRrXzFYX1ZsNnFROWhQelNiamRjeFZZSWp5cldUU3dYYlFjWHgxWnBaTElmWGw1czdnbnh2Sm96WDJBZEktcG5PZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">高血壓</span>
-
-<span class="news-basis">對應：「高血壓」→ 原適應症</span>
-
-來源: [商傳媒](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNckx0RHl5UWFqbHpMR0JHem5uTHI2Mjg0OWpHbWhxMjBra3lTLV9vUnRQenRGVGJZYTN3czZTMTJNR09BVkJ1RkJ0cVMwWU5TYmVrbnZWdkRhMXI3Z2FoLTl4Z1FpQk9JNkZtRkdwdFoyNXcwcEd5ZWRlZTQyU2h1X3FYOUt1MzZPNnVVMmgxMXR3VXdiN0NpTWVma0xURWpqRHJoMjd6NlNzNGF0eWZ5ODhKRXNRa1VLelVZSTQzRmlLblpOSEJRRXFmQ0VhRjBNU2Z1Q2d1SGNhTGxOLXlMX3RGVk5KU2J3dzhHLS0xeEYwVFAwZGdvV1Q2MEF6RHhkVlRrXzFYX1ZsNnFROWhQelNiamRjeFZZSWp5cldUU3dYYlFjWHgxWnBaTElmWGw1czdnbnh2Sm96WDJBZEktcG5PZw?oc=5)
 
 ---
 

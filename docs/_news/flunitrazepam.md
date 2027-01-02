@@ -43,13 +43,23 @@ last_modified_at: 2027-01-02
 
 ## 相關新聞（50 則）
 
-### [失眠不是月光太亮，最新研究：月球引力悄悄左右入睡時間 - TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
+### [健康網》6旬長者也會失眠 網紅醫提可能4原因與解方](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XaEhpbUJLamN3djYta2p2S1JxTG8zYWJkekdWUUxJRW1aekhNNzlrV0VsMzZScXJxN212aVBDNm83VDhqY2JWTXFQNHlsVE1vdE9BeVJnd1g3UEQ5WlNFSzBmdDU?oc=5)
 
 2027-01-02 <span class="news-indication-tag">失眠</span>
 
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XaEhpbUJLamN3djYta2p2S1JxTG8zYWJkekdWUUxJRW1aekhNNzlrV0VsMzZScXJxN212aVBDNm83VDhqY2JWTXFQNHlsVE1vdE9BeVJnd1g3UEQ5WlNFSzBmdDU?oc=5)
+
+---
+
+### [討論牆| 失眠時最想要的不是安眠藥，而是「有人陪」！這3星座男超會哄睡第一名拍拍妳就安心入睡 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zeHJ5MDVVRkVnODBXSWVHa0xnNUUwMHUwR0E3djJCZmVDUHVLUVhuRHZRVy1SV3dZTlI0TDR6Q1dKajdRQzhHaW1iMXhybVBRMU1EUXVmUGF3RnJLRDY4THhuNEg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zeHJ5MDVVRkVnODBXSWVHa0xnNUUwMHUwR0E3djJCZmVDUHVLUVhuRHZRVy1SV3dZTlI0TDR6Q1dKajdRQzhHaW1iMXhybVBRMU1EUXVmUGF3RnJLRDY4THhuNEg?oc=5)
 
 ---
 
@@ -70,6 +80,26 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「失眠」→ 原適應症</span>
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CaS04czRWN3A0UjRxdlRaTXNObms5TDF0NUYyUEVnTFN6djJyeHdkd3dIdGxReC1GT1FWM2NhblNWRHBWWWRsVlh0S3p3Q3VvSG9PV2xxOEo?oc=5)
+
+---
+
+### [失眠門診擬明年5間衛生中心試點推行](https://news.google.com/rss/articles/CBMikwFBVV95cUxNXy1lNWY4Q21XY1ozYnNKRU1hd2xfdk1WbEIyNVdzdHQ0VWVhVTA5N25vdWNUQkpYVnFPNGVzSVFVSmFLYWhXMWc5NlhPb2pMMGNrTWN1Y1JJTk14WEdjS0FNVjg4U1N2NVhYS3RtdXRocGQyWmwwbUMzM2ZtTEZrMUF0OVhmaUV1Z3paUmRwUWRGSms?oc=5)
+
+2027-01-01 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [澳門廣播電視股份有限公司](https://news.google.com/rss/articles/CBMikwFBVV95cUxNXy1lNWY4Q21XY1ozYnNKRU1hd2xfdk1WbEIyNVdzdHQ0VWVhVTA5N25vdWNUQkpYVnFPNGVzSVFVSmFLYWhXMWc5NlhPb2pMMGNrTWN1Y1JJTk14WEdjS0FNVjg4U1N2NVhYS3RtdXRocGQyWmwwbUMzM2ZtTEZrMUF0OVhmaUV1Z3paUmRwUWRGSms?oc=5) · [澳門廣播電視股份有限公司](https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1I2YjNId3F6Q2N1SkpmWHAzQXFKaC16dy1lTWRjanZGeGpGWS1KNDF2My1vdkx1dTRzRklYMzU1X3F0QnhLenA0cTJEbEtnNnJyN2xMdmk4bU9POHJSOFF0TlNqNGtwMkxSUHZSM0xaWFpaTlZrYUZIOWFIRTVaOFB5a2V6X3BUVzFpTkxBU0tIcVhHVVNn?oc=5)
+
+---
+
+### [失眠不是月光太亮，最新研究：月球引力悄悄左右入睡時間 - TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">失眠</span>
+
+<span class="news-basis">對應：「失眠」→ 原適應症</span>
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
 
 來源: [HK01](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aV1ZRSzZsc0N0YmRwSy1CcHhQRVRXSmh0enJIVjZEWXpNMDl2SkxYbnFVVFZXZFE0UkxBQTJyUDZkNUw2eTJ5dmNxYVNfQQ?oc=5)
-
----
-
-### [魔羯座對未來規劃的焦慮，源於什麼？](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV29iTUVaZ0xaTklxMTJDRGlzcS1XVTlhQlF2aWZHbTBDc2ljTjlNQnh2UUozNlVlVFpyRl84REpnZmFzVXlUeDFpcUFrX2VhMGZzUVJKRUJmNHB1S0hRR2M1dWZNTlN6QjcxUGZIb0txNVl2Rl9xeUVha21Mb2ZoeUpVZEVVNzZrNjJvT2tjS3lyQzFOSWNsN0l1d25rbmN5c0p1VGgzemU?oc=5)
-
-2026-12-26 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV29iTUVaZ0xaTklxMTJDRGlzcS1XVTlhQlF2aWZHbTBDc2ljTjlNQnh2UUozNlVlVFpyRl84REpnZmFzVXlUeDFpcUFrX2VhMGZzUVJKRUJmNHB1S0hRR2M1dWZNTlN6QjcxUGZIb0txNVl2Rl9xeUVha21Mb2ZoeUpVZEVVNzZrNjJvT2tjS3lyQzFOSWNsN0l1d25rbmN5c0p1VGgzemU?oc=5)
-
----
-
-### [【星座運勢】12/28：獅子消除工作焦慮，「這星座」感情需重視情感交流](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEMtVE4xRUVIM1NYMU90Z0dpR1BxZ3QtMkJYc19fdWN2Z3R4VEtpaGRHSk0taVM1S2p4XzRpU2Y2QmY3STN1am9jVnd4VkFuSWZaTl81SEhPODFoeXRtOHdDTTBTdTlZclJNRndJZ19RSl83WGxMaXczclN4TUd1WnNFb2w?oc=5)
-
-2026-12-26 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEMtVE4xRUVIM1NYMU90Z0dpR1BxZ3QtMkJYc19fdWN2Z3R4VEtpaGRHSk0taVM1S2p4XzRpU2Y2QmY3STN1am9jVnd4VkFuSWZaTl81SEhPODFoeXRtOHdDTTBTdTlZclJNRndJZ19RSl83WGxMaXczclN4TUd1WnNFb2w?oc=5)
-
----
-
-### [習慣把生活安排得井井有條，計畫一被打亂就焦慮的星座TOP4：處女追求完美，「這星座」越怕失控越焦慮](https://news.google.com/rss/articles/CBMingFBVV95cUxQVHc1dHRfV3VHdW92RUE0Y2lvdnpnTmtrTkNOSmdlRk1BNU9fMnpUOC1NLTIzTVhkSHhJbDk0anpMN1RMTmQwOTV1dXVCQ292Z1RQLVdqWmFmLVNGbEk0UG5MZC1xZ2dTRGVod0ZFUXVQS1BJMGJucFd2Wkk4dUpfX3FCbmcxS0RoSGtUZnRmWnB2THFqNzBDRHgxc2VDZw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">焦慮</span>
-
-<span class="news-basis">對應：「焦慮」→ 預測適應症「anxiety」（L5）</span>
-
-來源: [Bella.tw儂儂](https://news.google.com/rss/articles/CBMingFBVV95cUxQVHc1dHRfV3VHdW92RUE0Y2lvdnpnTmtrTkNOSmdlRk1BNU9fMnpUOC1NLTIzTVhkSHhJbDk0anpMN1RMTmQwOTV1dXVCQ292Z1RQLVdqWmFmLVNGbEk0UG5MZC1xZ2dTRGVod0ZFUXVQS1BJMGJucFd2Wkk4dUpfX3FCbmcxS0RoSGtUZnRmWnB2THFqNzBDRHgxc2VDZw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Tazarotene 有什麼相關新聞？">
-<strong>Tazarotene</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 3 個。
+<strong>Tazarotene</strong> 目前有 <strong>37 則</strong>相關新聞報導，預測適應症 3 個。
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ last_modified_at: 2027-01-02
 <li><strong>原適應症</strong>: 乾癬及尋常性痤瘡</li>
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（3 個）</strong>:<ul>
-<li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 脂漏性皮膚炎</span></li>
+<li>seborrheic dermatitis</li>
 <li>seborrheic keratosis</li>
 <li>vulvar inverted follicular keratosis</li>
 </ul></li>
@@ -36,7 +36,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/tazarotene/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（39 則）
+## 相關新聞（37 則）
 
 ### [美國DailyMed更新Sunday Riley痤瘡治療精華液產品資訊與使用規範](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOaHF1bjRXSU5KTkxaQWtMT3pIMF95YTNaSzBOUFZtMk1WcF8ya1FDVjJMR1pJY2NFVTRHeXJDa2V3M1I5bFc0dnp5Mld4ZWUteXVTa2pSblZyLXhmc28yY2FxVWlad09wc0ZxSXU1UVZaV292Zks3YUdPRlZrSWNKZERlcWJsVzJQNFJDWVkyUDlCcnRmQzV3XzZYTXEydU9RTGN4c2ZkR1dGdVB6bXhYUWdXVjZMQklDV3ExS0kwVnAyNTI1Y1RGbUJEMGY4TGF4WjRaazlnTzNOdDFBODJjVklRYVd0X0JSWVNiTXp6Z0pUdWI2d1Q5dzhPWXk2cEZJU2Z5VlJNbngyUUpEa19wOFRWR2NZRXFXdGhQZkF2UThSNjMxWE9SV3NvMm5YQlREeEwwNUwxbVFKY3NLdWJXOHBxa0JQZkRi?oc=5)
 
@@ -405,26 +405,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「乾癬」→ 原適應症</span>
 
 來源: [匯流新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yeXZlcnNoZWxfZW02UjdUXzFNWlhUYUItanBjNWhuOENVSlQ5c0syUzdWaXl1MDZvUmZRLURqVm5MdUpSNVVMVTB3?oc=5)
-
----
-
-### [脂漏兩年不再發作！我只是做對「這件事」，月月發作的脂漏性皮膚炎終於放過我啦#酒糟 #敏感 #脂漏性皮膚炎#痊癒 #皮膚科#綺麗健康生技#肌膚自癒力](https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzVk9tcUpoUHM5LS1SN1liQ0lpc2xLSVZBNWZCSzNtY0lnVjl0c3htRENzbk03Y21uWFBOQ1VHR05Edw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">脂漏性皮膚炎</span>
-
-<span class="news-basis">對應：「脂漏性皮膚炎」→ 預測適應症「seborrheic dermatitis」（L3）</span>
-
-來源: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzVk9tcUpoUHM5LS1SN1liQ0lpc2xLSVZBNWZCSzNtY0lnVjl0c3htRENzbk03Y21uWFBOQ1VHR05Edw?oc=5)
-
----
-
-### [討論牆 | 45歲男嚴重乾癬需靠輪椅代步 生物製劑助成功穩控病情 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bUk1aTFmanJvRVVxaVE0czBqaTc2d291SHdQaVFZemVJLXlkdWdsbFVGbzhMN28waWxnb3loTlIzSnJsaVFzSzNIb3g1ckw0SFBHN0E5alJTY05rZlgtaEFrdnE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乾癬</span>
-
-<span class="news-basis">對應：「乾癬」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE14bUk1aTFmanJvRVVxaVE0czBqaTc2d291SHdQaVFZemVJLXlkdWdsbFVGbzhMN28waWxnb3loTlIzSnJsaVFzSzNIb3g1ckw0SFBHN0E5alJTY05rZlgtaEFrdnE?oc=5)
 
 ---
 

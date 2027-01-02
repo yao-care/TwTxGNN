@@ -40,6 +40,16 @@ last_modified_at: 2027-01-02
 
 ## 相關新聞（50 則）
 
+### [GLP-1 減肥藥助降乳癌死亡率逾四成？專家提醒化療期間不宜併用 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNaFdUa19WeVc4cnhpY1pPeVVsakdoVlJWYUdRSHdPbTBlZl9XMnlHd1ZGMjViMURHVXFRY0lWaHNBMm9sbkJqeGRZalFfWTRxamRYSHVPQXF0MnMzcGhlLXR3bXBjcFdZTnUxc1pUSl9yS1d3Y2lheTM2VDQwSDZWYlRSa0NjVWNYMll5VXVJb0NleVNtVU52TENkdnUtQmlzdmlMbmVGTnFqRlVHSVZvS1ltcFM5c2c2VjRMdGNycE0ydGhOdFIzQ0tsYmJJVS1aRDdCYlFXTC1wTEFlQVJsa0RFSXZvekRKc2d6OXl6bGxnNzFQcWJqcUFHVVdzN2N4NWVNWXUwQmh1LTdyYTJlZFZlMkFlbkpERllrenlFNnF4TDVtdUp6cVNqMlRKZEh2SnEtb1RQakhPMThobU45TWpqSQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNaFdUa19WeVc4cnhpY1pPeVVsakdoVlJWYUdRSHdPbTBlZl9XMnlHd1ZGMjViMURHVXFRY0lWaHNBMm9sbkJqeGRZalFfWTRxamRYSHVPQXF0MnMzcGhlLXR3bXBjcFdZTnUxc1pUSl9yS1d3Y2lheTM2VDQwSDZWYlRSa0NjVWNYMll5VXVJb0NleVNtVU52TENkdnUtQmlzdmlMbmVGTnFqRlVHSVZvS1ltcFM5c2c2VjRMdGNycE0ydGhOdFIzQ0tsYmJJVS1aRDdCYlFXTC1wTEFlQVJsa0RFSXZvekRKc2d6OXl6bGxnNzFQcWJqcUFHVVdzN2N4NWVNWXUwQmh1LTdyYTJlZFZlMkFlbkpERllrenlFNnF4TDVtdUp6cVNqMlRKZEh2SnEtb1RQakhPMThobU45TWpqSQ?oc=5)
+
+---
+
 ### [豐原醫院癌評取得最長6年效期！癌症新診斷個案年增9％ 三陰性乳癌術後無殘存腫瘤 攝護腺癌海扶刀治療突破50例](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1bGdQNEJhN1REN1BoOWF1NWxEb1FEYzhQT2FfNVVCWU1GME54UVZpY1ZqQ0FaNDlwcF9fakpfM0ItWUNBN0xIdVNiNzNCT2wteXZNUXhScDd6QkQ2MUxaOUpLVEZ0NnBB?oc=5)
 
 2026-12-31 <span class="news-indication-tag">癌症</span> <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">三陰性乳癌</span>
@@ -336,7 +346,7 @@ last_modified_at: 2027-01-02
 
 <span class="news-basis">對應：「乳癌」→ 原適應症</span>
 
-來源: [udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPaXFUMHVId1NMOEZQUnpkZlpFaUFnUHBUaHVwUzBlVUpOQWxJMW90bEZLR2FlTUU0Q3l3LXE0YnVGb3BKeGEwcVUxTjNvUWVN0gFWQVVfeXFMTlBZNGxua2ppYUtxMjhuOE1WckZodEFPVDl3TTJBTTdRQzVoVlNYYjRjdXlqZmRDV2czVHpQeGNSREE3cHdkX2F5a2JUUldLcmkzU2JGWGc?oc=5)
+來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPaXFUMHVId1NMOEZQUnpkZlpFaUFnUHBUaHVwUzBlVUpOQWxJMW90bEZLR2FlTUU0Q3l3LXE0YnVGb3BKeGEwcVUxTjNvUWVN0gFWQVVfeXFMTlBZNGxua2ppYUtxMjhuOE1WckZodEFPVDl3TTJBTTdRQzVoVlNYYjRjdXlqZmRDV2czVHpQeGNSREE3cHdkX2F5a2JUUldLcmkzU2JGWGc?oc=5)
 
 ---
 
@@ -407,6 +417,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「女性乳癌」→ 原適應症</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+---
+
+### [億騰嘉和(06998.HK)GB268乳腺癌圍手術期臨床試驗獲批財經新聞Financial News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNc1A3NmFfb2t3Qm9Yb3hVUkEzR3NqZkpLU0ZoN0tVcHoyb3VyQXNfRVNnbDJKdlJJM21od0d4eGlJTWhWZlo4Q1pBRTQ3a1VjaGxkZm5BQ0pFZWR3eDQwYjVuS2czLV85aFoyRVpJQWRJWDhJVWdUY01zTTZEYXhrZWQwd2RvQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">乳腺癌</span>
+
+<span class="news-basis">對應：「乳腺癌」→ 原適應症</span>
+
+來源: [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxNc1A3NmFfb2t3Qm9Yb3hVUkEzR3NqZkpLU0ZoN0tVcHoyb3VyQXNfRVNnbDJKdlJJM21od0d4eGlJTWhWZlo4Q1pBRTQ3a1VjaGxkZm5BQ0pFZWR3eDQwYjVuS2czLV85aFoyRVpJQWRJWDhJVWdUY01zTTZEYXhrZWQwd2RvQQ?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
 
 來源: [三立新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ObERGZ3VPckplMHMtdkZmTFNGcnk4WnZOMk1qdHBnMlFpQkN2aWZJcU1DUU9TWGlFLW1SZmpTdHpDQV9Ib21xSFpFRy0?oc=5)
-
----
-
-### [元旦新制　放寬血癌、糖尿病「瘦瘦針」等用藥給付](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xdUdNZVE4MWRNTXk1T0tUelc3b21aRzBoRG5Iel9HekJaR1JfZnhmWVBPajdjLTNVaEVMUEtkRU15QlZXWVZ0Vi02cFMxRlE1Sm5tYzBDMnhLc3o5OWo4SDhHUDbSAWpBVV95cUxNYmFGQjlHcHIxeUVKclFxWmE4Vkg0QVVsS3NOLXhSVDZvWS1KWlltMUd0QmtkZzFGODFvWDlWcDNaUDF0QXNwRm5lVG9oa2RmZWFNZzZrNHlhclZpTUxEWHJ1ZmtJUjQ1SFhn?oc=5)
-
-2026-12-28 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [自由時報](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xdUdNZVE4MWRNTXk1T0tUelc3b21aRzBoRG5Iel9HekJaR1JfZnhmWVBPajdjLTNVaEVMUEtkRU15QlZXWVZ0Vi02cFMxRlE1Sm5tYzBDMnhLc3o5OWo4SDhHUDbSAWpBVV95cUxNYmFGQjlHcHIxeUVKclFxWmE4Vkg0QVVsS3NOLXhSVDZvWS1KWlltMUd0QmtkZzFGODFvWDlWcDNaUDF0QXNwRm5lVG9oa2RmZWFNZzZrNHlhclZpTUxEWHJ1ZmtJUjQ1SFhn?oc=5)
-
----
-
-### [健保元旦新制來了！ 「瘦瘦針」放寬給付門檻、血癌給藥擴增 - PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVc3eXdaN0xYTV93T05telE2ckZXZklVc3Q0M013YzF2UXpRY1l3dlVZNUo3Q2VuTkhraW9mcDlHS2RHNUNQUHBIazJGc0t5UExSOFZ3cjZtTFQ0N296YkZOSUl1NzF3eDVsZjBXd29IdGl0aXpOUG1Ya3hJQm5zYlZReWlUaDF0MUdudQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVc3eXdaN0xYTV93T05telE2ckZXZklVc3Q0M013YzF2UXpRY1l3dlVZNUo3Q2VuTkhraW9mcDlHS2RHNUNQUHBIazJGc0t5UExSOFZ3cjZtTFQ0N296YkZOSUl1NzF3eDVsZjBXd29IdGl0aXpOUG1Ya3hJQm5zYlZReWlUaDF0MUdudQ?oc=5)
 
 ---
 

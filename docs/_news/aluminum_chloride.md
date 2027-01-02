@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Aluminum chloride 的相關健康新聞報導。原適應症：抗多汗。預測適應症 10 個。"
 permalink: /news/aluminum_chloride/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Aluminum chloride 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Aluminum chloride 有什麼相關新聞？">
-<strong>Aluminum chloride</strong> 目前有 <strong>22 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Aluminum chloride</strong> 目前有 <strong>20 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -30,11 +30,11 @@ last_modified_at: 2026-12-29
 <li><strong>預測適應症（10 個）</strong>:<ul>
 <li>seborrheic keratosis</li>
 <li>congenital prothrombin deficiency</li>
-<li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 脂漏性皮膚炎</span></li>
+<li>seborrheic dermatitis</li>
 <li>acne (disease)</li>
 <li>vulvar inverted follicular keratosis</li>
 <li>skin disease</li>
-<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 乾眼</span></li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 乾眼症</span></li>
 <li>eye disease</li>
 <li>von Hippel anomaly</li>
 <li>chronic relapsing inflammatory optic neuropathy</li>
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/aluminum-chloride/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（22 則）
+## 相關新聞（20 則）
 
 ### [討論牆 | 英國逾200隻狗突發嚴重乾眼！ 飼主憂鮮食引發專家追原因 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ya3AxT1VxVkxCc213bEYwbGFKQ2tFUGhhNnU5c05HbmU0Zi1xMXJjSVlWRUJxNXVUbU1zWk9FNGppN0FGQ2ctS1lyZVJuTzllcFUzSnpycG5OUHd3TGFGc0tQWFA?oc=5)
 
@@ -243,26 +243,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">對應：「乾眼症」→ 預測適應症「dry eye syndrome」（L5）</span>
 
 來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lalZJZ0RKMGFYMHVSOUlldDI0NGM2b1VYek1EV2c2NTBYb04xT2hTMDlWcnBKSm9uUUozVFIwcEVPRl9lRkdSTy1YdWVHSXMxNFVfQzdaYk1VMTNSRjhuVE9n0gFiQVVfeXFMTmVqVklnREowYVgwdVI5SWV0MjQ0YzZvVVh6TURXZzY1MFhvTjFPaFMwOVZycEpKb25RSjNUUjBwRU9GX2VGR1JPLVh1ZUdJczE0VV9DN1piTVUxM1JGOG5UT2c?oc=5)
-
----
-
-### [脂漏兩年不再發作！我只是做對「這件事」，月月發作的脂漏性皮膚炎終於放過我啦#酒糟 #敏感 #脂漏性皮膚炎#痊癒 #皮膚科#綺麗健康生技#肌膚自癒力](https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzVk9tcUpoUHM5LS1SN1liQ0lpc2xLSVZBNWZCSzNtY0lnVjl0c3htRENzbk03Y21uWFBOQ1VHR05Edw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">脂漏性皮膚炎</span>
-
-<span class="news-basis">對應：「脂漏性皮膚炎」→ 預測適應症「seborrheic dermatitis」（L5）</span>
-
-來源: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzVk9tcUpoUHM5LS1SN1liQ0lpc2xLSVZBNWZCSzNtY0lnVjl0c3htRENzbk03Y21uWFBOQ1VHR05Edw?oc=5)
-
----
-
-### [《壹起下午茶》新設備最好？審慎評估非人人能雷射 高度近視與乾眼族群 二修須嚴格評估](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWFwVTJWSlRBWXF3MUdKTVlYWGJhY2czSzFQaVdtdjh0TWFLZ0xWNUpVX2lKdjh0ZWF3NUNvNWM5WVB4WThnaEIyN293US1SUU5MM1hLaHA0aDBtUDE2WVM1cWJCQkIyV245V1JnMVJJZjJIZGdyNW9lZ1dyeXJqNkZ3QXNMRDVL?oc=5)
-
-2026-12-03 <span class="news-indication-tag">乾眼</span>
-
-<span class="news-basis">對應：「乾眼」→ 預測適應症「dry eye syndrome」（L5）</span>
-
-來源: [壹電視](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOWFwVTJWSlRBWXF3MUdKTVlYWGJhY2czSzFQaVdtdjh0TWFLZ0xWNUpVX2lKdjh0ZWF3NUNvNWM5WVB4WThnaEIyN293US1SUU5MM1hLaHA0aDBtUDE2WVM1cWJCQkIyV245V1JnMVJJZjJIZGdyNW9lZ1dyeXJqNkZ3QXNMRDVL?oc=5)
 
 ---
 

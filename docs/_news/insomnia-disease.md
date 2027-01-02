@@ -40,11 +40,19 @@ last_modified_at: 2027-01-02
 
 ## 相關新聞（50 則）
 
-### [失眠不是月光太亮，最新研究：月球引力悄悄左右入睡時間 - TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
+### [健康網》6旬長者也會失眠 網紅醫提可能4原因與解方](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XaEhpbUJLamN3djYta2p2S1JxTG8zYWJkekdWUUxJRW1aekhNNzlrV0VsMzZScXJxN212aVBDNm83VDhqY2JWTXFQNHlsVE1vdE9BeVJnd1g3UEQ5WlNFSzBmdDU?oc=5)
 
 2027-01-02
 
-來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
+來源: [自由健康網](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XaEhpbUJLamN3djYta2p2S1JxTG8zYWJkekdWUUxJRW1aekhNNzlrV0VsMzZScXJxN212aVBDNm83VDhqY2JWTXFQNHlsVE1vdE9BeVJnd1g3UEQ5WlNFSzBmdDU?oc=5)
+
+---
+
+### [討論牆| 失眠時最想要的不是安眠藥，而是「有人陪」！這3星座男超會哄睡第一名拍拍妳就安心入睡 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zeHJ5MDVVRkVnODBXSWVHa0xnNUUwMHUwR0E3djJCZmVDUHVLUVhuRHZRVy1SV3dZTlI0TDR6Q1dKajdRQzhHaW1iMXhybVBRMU1EUXVmUGF3RnJLRDY4THhuNEg?oc=5)
+
+2027-01-01
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zeHJ5MDVVRkVnODBXSWVHa0xnNUUwMHUwR0E3djJCZmVDUHVLUVhuRHZRVy1SV3dZTlI0TDR6Q1dKajdRQzhHaW1iMXhybVBRMU1EUXVmUGF3RnJLRDY4THhuNEg?oc=5)
 
 ---
 
@@ -53,6 +61,22 @@ last_modified_at: 2027-01-02
 2027-01-01
 
 來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CaS04czRWN3A0UjRxdlRaTXNObms5TDF0NUYyUEVnTFN6djJyeHdkd3dIdGxReC1GT1FWM2NhblNWRHBWWWRsVlh0S3p3Q3VvSG9PV2xxOEo?oc=5)
+
+---
+
+### [失眠門診擬明年5間衛生中心試點推行](https://news.google.com/rss/articles/CBMikwFBVV95cUxNXy1lNWY4Q21XY1ozYnNKRU1hd2xfdk1WbEIyNVdzdHQ0VWVhVTA5N25vdWNUQkpYVnFPNGVzSVFVSmFLYWhXMWc5NlhPb2pMMGNrTWN1Y1JJTk14WEdjS0FNVjg4U1N2NVhYS3RtdXRocGQyWmwwbUMzM2ZtTEZrMUF0OVhmaUV1Z3paUmRwUWRGSms?oc=5)
+
+2027-01-01
+
+來源: [澳門廣播電視股份有限公司](https://news.google.com/rss/articles/CBMikwFBVV95cUxNXy1lNWY4Q21XY1ozYnNKRU1hd2xfdk1WbEIyNVdzdHQ0VWVhVTA5N25vdWNUQkpYVnFPNGVzSVFVSmFLYWhXMWc5NlhPb2pMMGNrTWN1Y1JJTk14WEdjS0FNVjg4U1N2NVhYS3RtdXRocGQyWmwwbUMzM2ZtTEZrMUF0OVhmaUV1Z3paUmRwUWRGSms?oc=5) · [澳門廣播電視股份有限公司](https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1I2YjNId3F6Q2N1SkpmWHAzQXFKaC16dy1lTWRjanZGeGpGWS1KNDF2My1vdkx1dTRzRklYMzU1X3F0QnhLenA0cTJEbEtnNnJyN2xMdmk4bU9POHJSOFF0TlNqNGtwMkxSUHZSM0xaWFpaTlZrYUZIOWFIRTVaOFB5a2V6X3BUVzFpTkxBU0tIcVhHVVNn?oc=5)
+
+---
+
+### [失眠不是月光太亮，最新研究：月球引力悄悄左右入睡時間 - TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
+
+2027-01-01
+
+來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
 
 ---
 
@@ -413,30 +437,6 @@ last_modified_at: 2027-01-02
 2026-12-15
 
 來源: [良醫健康網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1zLVNHbDlSSDlWVTFjazhoeWhSU3NDclJGSmVrUEdzazZXT2hLSlMzVDBZb2lpX1FLNndWTWxLSl9vdDAwUkxubkRieTZybDlWYzJRY1pWSWNZWEJhakFiMENMOWJUOUJFc2c?oc=5)
-
----
-
-### [別只靠吞藥！醫揭失眠背後真兇](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wXzJWellPakxIOE5KX3B2LS1RZVNnZEJsa1R3UHJ3OFRBNlBCMGhrMlUyZk8tNk5ScExwQWV2TXBhSUFyTXNFcnlGYlBnYkRFbUhZQQ?oc=5)
-
-2026-12-13
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wXzJWellPakxIOE5KX3B2LS1RZVNnZEJsa1R3UHJ3OFRBNlBCMGhrMlUyZk8tNk5ScExwQWV2TXBhSUFyTXNFcnlGYlBnYkRFbUhZQQ?oc=5)
-
----
-
-### [冬天失眠不一定是壓力大　醫揭「3大地雷」飲食也有差](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oRXQ1Q1ZrU3NMVjl0ajJ3STV4MGNTMG5sZ0Z5QTViTWF2NHNJdk80WkhiTGtmWGVybksweTU0VDhPRnRqNE1VTHdLd1NQSW9rUF82ajJtT0lMV2JraWfSAU9BVV95cUxNY0VTbzZNNTlheTRRdVNYTGwzNkUya3VDNDMwMDFOSm9keXVKdHZmX3hrUnhteV9FVDlSLWg0cU83YWJIbmxkOXI4bHUtTGxF?oc=5)
-
-2026-12-13
-
-來源: [ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oRXQ1Q1ZrU3NMVjl0ajJ3STV4MGNTMG5sZ0Z5QTViTWF2NHNJdk80WkhiTGtmWGVybksweTU0VDhPRnRqNE1VTHdLd1NQSW9rUF82ajJtT0lMV2JraWfSAU9BVV95cUxNY0VTbzZNNTlheTRRdVNYTGwzNkUya3VDNDMwMDFOSm9keXVKdHZmX3hrUnhteV9FVDlSLWg0cU83YWJIbmxkOXI4bHUtTGxF?oc=5)
-
----
-
-### [憂鬱症初期不是想哭而是睡不好 逾75%失眠者藏共病](https://news.google.com/rss/articles/CBMib0FVX3lxTE41Z3dhbnp6dnpiMVZQc0oyeWdTczc4dDBjQzN2YlVhTlZ1TUVMTUcxaEVFeDE5MXA4c29BR25EWG44QXJnMExEdHo1UC1NRUk1bmpnd2JVOVJwcHB6YTJaQlZudEdjMGZCXzZtT1IwZw?oc=5)
-
-2026-12-12
-
-來源: [知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE41Z3dhbnp6dnpiMVZQc0oyeWdTczc4dDBjQzN2YlVhTlZ1TUVMTUcxaEVFeDE5MXA4c29BR25EWG44QXJnMExEdHo1UC1NRUk1bmpnd2JVOVJwcHB6YTJaQlZudEdjMGZCXzZtT1IwZw?oc=5)
 
 ---
 
