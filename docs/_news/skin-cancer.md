@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "皮膚癌 (skin cancer) 相關新聞"
+title: "黑色素瘤 (skin cancer) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "皮膚癌 (skin cancer) 的相關健康新聞報導。7 則新聞、3 個相關藥物。"
+description: "黑色素瘤 (skin cancer) 的相關健康新聞報導。8 則新聞、3 個相關藥物。"
 permalink: /news/skin-cancer/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# 皮膚癌 (skin cancer) 相關新聞
+# 黑色素瘤 (skin cancer) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="皮膚癌 (skin cancer) 有什麼相關新聞？">
-<strong>皮膚癌 (skin cancer)</strong> 目前有 <strong>7 則</strong>相關新聞報導，3 個相關藥物。
+<p class="key-answer" data-question="黑色素瘤 (skin cancer) 有什麼相關新聞？">
+<strong>黑色素瘤 (skin cancer)</strong> 目前有 <strong>8 則</strong>相關新聞報導，3 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「皮膚癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「黑色素瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 相關新聞（7 則）
+## 相關新聞（8 則）
+
+### [Moderna今年飆751%稱霸標普500，黑色素瘤mRNA療法獲FDA優先審評 - BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9IYUF0TmptZjh4OU5rMTNRNUd0WEhTVWJoYm45LV9JWFJSVXBGSUw4X19iNy1aczhlUG5KcGp1Qk1pNl80RHg1Z25RZ1hxcHJHQVBCdEVlY0pKLXp0blU5T2xZSG9BOGM4X2FlbmhYSjEtZ2ZlaTdPU0J3?oc=5)
+
+2026-12-30
+
+來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE9IYUF0TmptZjh4OU5rMTNRNUd0WEhTVWJoYm45LV9JWFJSVXBGSUw4X19iNy1aczhlUG5KcGp1Qk1pNl80RHg1Z25RZ1hxcHJHQVBCdEVlY0pKLXp0blU5T2xZSG9BOGM4X2FlbmhYSjEtZ2ZlaTdPU0J3?oc=5)
+
+---
 
 ### [邵音音患血癌丨與死神搏鬥50年少女期患皮膚癌 近年腦栓塞心血管破洞全靠血塊續命](https://news.google.com/rss/articles/CBMiqgRBVV95cUxQS2ROMjlwTG1wbUNjRUV3b3h1OHRpRl9IOF8tOEdDV2o0NGQ5dFFER3J2dHZTTl85T2M1STlWUU96WUxaLVhzNk1pSVNCbHFMaFlaeGxfczAtaVVhZ2xKNmc1UGlRbnlEenZZWG9BanZiTGV3bEI1Mko3c1RGa2MzaEtlMlpEaERYQjVQWG5ITEFNTW9oTXBvcGFtNEJqb09wRDVJZUJNQnhYWUxvNXNIdVllY3NzZ0V0UVFYV3JYSVh3ZHBfZlJlMHJPREVmVi1DWXg4RWpMRlFfaGx0WDU0M1BhMHY1MWRfd0xtTEt6eFd1YzhiUnlQOTNkd2NTa25lSWxCZ09WNjQ5NFNHcl9nMEZGSkpkZG81aFZDRUp6TXRleF93MVVlcDFVSmRuUGVJb1BMNkJ1MV9pdm1XaHFEMWlPWnZfbUhHaTdQMkpXS1VMa0VDNDFfOXZvenVXQXp2eUxXb0s4anNaaHdOVmVjeTR1QXIxbVBhLVF4c2NBVFR2eUNHb0hyWXRPWmVwbk5HSkVaZl8tc1VMbXd6VkcwaEtiR3B6YUNrUjhyV1MxTlNibkNkdzlILVBOWW9GYTQxQldwQlVnOTV5M0xST2tscGNUNTI4dUpmSzlFVUwtcmNvbTNnc09VRDZkWGR5Nm80RkF3djU1RnhhdG12VjJqY29XSWlyeU9ZY2RoODhiczNpLWtDeHFyMmhCYlY4LXhuYk9uN3JGWWhXZ9IBigFBVV95cUxON041QzVMWmE4SFZjU0t6MUUxdUpDNzFNQl81TUVXR25FZ3AwYjloRWZaN0E5Q2xhNEFkdmRsSlQwTS1rQnNFUTJzQlZka3hkLW1xeGRxM0ZZeE1xalk1T3JKM1Q5OGkyTzBSSGNReEJPTE5XRmxoLWsyS1dqVTVJUWx2SG5SZHJRRmc?oc=5)
 

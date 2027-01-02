@@ -3,9 +3,9 @@ layout: default
 title: "缺血性腦中風 (cerebral infarction) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "缺血性腦中風 (cerebral infarction) 的相關健康新聞報導。13 則新聞、1 個相關藥物。"
+description: "缺血性腦中風 (cerebral infarction) 的相關健康新聞報導。16 則新聞、1 個相關藥物。"
 permalink: /news/cerebral-infarction/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 缺血性腦中風 (cerebral infarction) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="缺血性腦中風 (cerebral infarction) 有什麼相關新聞？">
-<strong>缺血性腦中風 (cerebral infarction)</strong> 目前有 <strong>13 則</strong>相關新聞報導，1 個相關藥物。
+<strong>缺血性腦中風 (cerebral infarction)</strong> 目前有 <strong>16 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,38 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 相關新聞（13 則）
+## 相關新聞（16 則）
 
 ### [健保116年元旦起再擴大癌症及腦中風等多項重症給付](https://www.mohw.gov.tw/cp-16-88973-1.html)
 
 2027-01-01
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88973-1.html)
+
+---
+
+### [討論牆 | 女星親弟旅日腦梗塞「暴瘦假牙脫落」近況曝光 醫藥費狂燒200萬 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDNkl0Z0RRMTFuSDE4aG5Cd1JuUFZQRk5mYmRHQ241bTFsTkZlYWFFM2hlVmJfWmtqUTlwdVkyWVBOMkpfSVpnR2tmMUlZZ3JiWEFhX195UDhfV0JyMUhqcENSVlk?oc=5)
+
+2026-12-27
+
+來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDNkl0Z0RRMTFuSDE4aG5Cd1JuUFZQRk5mYmRHQ241bTFsTkZlYWFFM2hlVmJfWmtqUTlwdVkyWVBOMkpfSVpnR2tmMUlZZ3JiWEFhX195UDhfV0JyMUhqcENSVlk?oc=5)
+
+---
+
+### [【女星親弟旅日腦梗塞「暴瘦假牙脫落」近況曝光 醫藥費狂燒200萬】
+（#嘴邊肉）](https://news.google.com/rss/articles/CBMivwNBVV95cUxQM3ZwWUNoZGVKNkhoc3BxQXMzaWNDN1BfNnU1MDhTenJGX1hkNEYxRktOYzNlcENnVlVuQ25INUg5SFBCTmtJY3BYT2VaUnc2UjZCdkVIUGFyOHBwZm16Mkc5UUFubmdYLWJ3bWJqbnI5SERaWUpidlRkS0tBRUtiT3FsM3FmYXNpemRSemlKUzN6T21FUmFFd3lpaDFyZjlGeTluZ2VJQTVvc2dvUTEzcktlWFlOaXdhRGdhWEtxVG1DOWJpbUNaNmRBQzJ2bW53blp1QmU4cWkyNlNvZEFzUUh3VE5Xa1V4eXMtZzlLeUZ1R3FjZnNuWGh0X2pXb1RzR0NsWVZQYThjMENPTkhRLXNMTmcwcVBfMnZjcHNjWjBBWmhOaHpIbTN5a0xyUHRlSDhuaWhtZ05yWVhneVByWThGbjJBWDhWMTJNMlo0MGRjRVJDZ2JBVDl2N183MjY1Sy1OV3ItT1IxRGplX0tpYXFLNmM1UWh6SnpvMWNfN3RlS18zbndRRWtOd2JfV2FxTXRwQjUtT3psNWJTeDIxM29GMjFWSTJTMG5scUVHazJwQnk1VExEV29GOW9pTEU?oc=5)
+
+2026-12-27
+
+來源: [Facebook](https://news.google.com/rss/articles/CBMivwNBVV95cUxQM3ZwWUNoZGVKNkhoc3BxQXMzaWNDN1BfNnU1MDhTenJGX1hkNEYxRktOYzNlcENnVlVuQ25INUg5SFBCTmtJY3BYT2VaUnc2UjZCdkVIUGFyOHBwZm16Mkc5UUFubmdYLWJ3bWJqbnI5SERaWUpidlRkS0tBRUtiT3FsM3FmYXNpemRSemlKUzN6T21FUmFFd3lpaDFyZjlGeTluZ2VJQTVvc2dvUTEzcktlWFlOaXdhRGdhWEtxVG1DOWJpbUNaNmRBQzJ2bW53blp1QmU4cWkyNlNvZEFzUUh3VE5Xa1V4eXMtZzlLeUZ1R3FjZnNuWGh0X2pXb1RzR0NsWVZQYThjMENPTkhRLXNMTmcwcVBfMnZjcHNjWjBBWmhOaHpIbTN5a0xyUHRlSDhuaWhtZ05yWVhneVByWThGbjJBWDhWMTJNMlo0MGRjRVJDZ2JBVDl2N183MjY1Sy1OV3ItT1IxRGplX0tpYXFLNmM1UWh6SnpvMWNfN3RlS18zbndRRWtOd2JfV2FxTXRwQjUtT3psNWJTeDIxM29GMjFWSTJTMG5scUVHazJwQnk1VExEV29GOW9pTEU?oc=5)
+
+---
+
+### [女星親弟旅日腦梗塞「暴瘦假牙脫落」近況曝光　醫藥費狂燒200萬 - ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zcmpOU295MjJfS29sdExXckplX19sWTIwN2pudVVCQ0dPc2lLbnhjLTc2MVB2b0VReWYwc3hjOGZ5Ml9YRnQtRWtjY1Z0UdIBTEFVX3lxTE5qNW13ZGVjVnYwN3FKTjZ1NG9ZWjhUdE41UXZwWmVpeGpRQUc2ZFhKX2xndmdLNWRxd3dScVBUSHRDbklnd2dIcC1jMVM?oc=5)
+
+2026-12-27
+
+來源: [ETtoday星光雲| ETtoday新聞雲](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zcmpOU295MjJfS29sdExXckplX19sWTIwN2pudVVCQ0dPc2lLbnhjLTc2MVB2b0VReWYwc3hjOGZ5Ml9YRnQtRWtjY1Z0UdIBTEFVX3lxTE5qNW13ZGVjVnYwN3FKTjZ1NG9ZWjhUdE41UXZwWmVpeGpRQUc2ZFhKX2xndmdLNWRxd3dScVBUSHRDbklnd2dIcC1jMVM?oc=5)
 
 ---
 

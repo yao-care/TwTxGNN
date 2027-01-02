@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "腎癌 (clear cell renal carcinoma) 相關新聞"
+title: "腎臟癌 (clear cell renal carcinoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎癌 (clear cell renal carcinoma) 的相關健康新聞報導。17 則新聞、6 個相關藥物。"
+description: "腎臟癌 (clear cell renal carcinoma) 的相關健康新聞報導。21 則新聞、6 個相關藥物。"
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# 腎癌 (clear cell renal carcinoma) 相關新聞
+# 腎臟癌 (clear cell renal carcinoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="腎癌 (clear cell renal carcinoma) 有什麼相關新聞？">
-<strong>腎癌 (clear cell renal carcinoma)</strong> 目前有 <strong>17 則</strong>相關新聞報導，6 個相關藥物。
+<p class="key-answer" data-question="腎臟癌 (clear cell renal carcinoma) 有什麼相關新聞？">
+<strong>腎臟癌 (clear cell renal carcinoma)</strong> 目前有 <strong>21 則</strong>相關新聞報導，6 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「腎癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「腎臟癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,39 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（21 則）
+
+### [大咖金鐘製作人罹腎臟癌一期！病房跨年曝最新病況 Janet急打電話關心](https://news.google.com/rss/articles/CBMiigFBVV95cUxQLUx4cktMSkthYlI0V1Q5c3J0dDNDeTVTZ1F4SVp3aFp3ekxfU1Rabk9KVzVSVDdGMktaSFB6TUxSaXBlRDdaSHVxSGtpSWQ1YXFXT1YyaUR1QTdGeVFLeDI2cDlfMUIwM1k5a1BQWXhZaTBlVzYydmxfd0JWUVU5V01Oa0g5ckwzZlE?oc=5)
+
+2026-12-31
+
+來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMiigFBVV95cUxQLUx4cktMSkthYlI0V1Q5c3J0dDNDeTVTZ1F4SVp3aFp3ekxfU1Rabk9KVzVSVDdGMktaSFB6TUxSaXBlRDdaSHVxSGtpSWQ1YXFXT1YyaUR1QTdGeVFLeDI2cDlfMUIwM1k5a1BQWXhZaTBlVzYydmxfd0JWUVU5V01Oa0g5ckwzZlE?oc=5)
+
+---
+
+### [2026年五大腎癌治療突破 術後免疫療法降三成死亡風險 - LIFE 生活網](https://news.google.com/rss/articles/CBMi1gJBVV95cUxOZnNiWlpncTJvTVZBZlNYbWhhVnRORGh2dGlQS0x4b3pHcHR4ZjBlcWpRVXNRaTJJWkNGMXdpaUp3R3dLbi0tVXFQdkFpVHl3bF85SzN0UURsMmhmWnBsczBFaVlmanBWR3EzRkR4R0NCdzFhb19nS21ueTVaZ1ZfRVFrLS1tbmRHLWxkNnk0T1hzaFF0QWNVeEFySFp6TXdnX0hlS0VLRXVNSEZ3SXJjZDRlaUt4bXlXcFZFLWZPSXJ6QXJUZy0wZFN2NGhZb3pyRWhoUzlTdU1Wcjl3UDBIbEN1N1ZSMHZzVW9pNDMxM1JXeW1tT0RTUlVuRVhCV1BybURzdmNRRVgwMWJQUUFTcFdzX1RUVEJJRlFJcGNkcEN1SGd4M1V4TFJBdHlWdjFMUDM0V2hEbE9pMXROSy1WY1JINEMwLWRGcmpSV25sOTlJdUdSMlE?oc=5)
+
+2026-12-30
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi1gJBVV95cUxOZnNiWlpncTJvTVZBZlNYbWhhVnRORGh2dGlQS0x4b3pHcHR4ZjBlcWpRVXNRaTJJWkNGMXdpaUp3R3dLbi0tVXFQdkFpVHl3bF85SzN0UURsMmhmWnBsczBFaVlmanBWR3EzRkR4R0NCdzFhb19nS21ueTVaZ1ZfRVFrLS1tbmRHLWxkNnk0T1hzaFF0QWNVeEFySFp6TXdnX0hlS0VLRXVNSEZ3SXJjZDRlaUt4bXlXcFZFLWZPSXJ6QXJUZy0wZFN2NGhZb3pyRWhoUzlTdU1Wcjl3UDBIbEN1N1ZSMHZzVW9pNDMxM1JXeW1tT0RTUlVuRVhCV1BybURzdmNRRVgwMWJQUUFTcFdzX1RUVEJJRlFJcGNkcEN1SGd4M1V4TFJBdHlWdjFMUDM0V2hEbE9pMXROSy1WY1JINEMwLWRGcmpSV25sOTlJdUdSMlE?oc=5)
+
+---
+
+### [腎細胞癌專題／復發後死亡風險飆6倍！醫：別等轉移才用藥 免疫輔助治療爭取先機 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbVBWSWdWWTRsM0lPNHo3YzAxSFY3MXY3UnZXVFFSY0lsREIxc3hhem51YWJpWjAtbmphZFRDQ193M0swYVBlZGJKWG5VVmF6ZThLU3FiYkpBMnM?oc=5)
+
+2026-12-28
+
+來源: [鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbVBWSWdWWTRsM0lPNHo3YzAxSFY3MXY3UnZXVFFSY0lsREIxc3hhem51YWJpWjAtbmphZFRDQ193M0swYVBlZGJKWG5VVmF6ZThLU3FiYkpBMnM?oc=5)
+
+---
+
+### [英國試驗AI無顯影劑CT影像判讀 精準揪出13例腎臟癌 - LIFE 生活網](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOTGNtOWs0cmI3QUN3SnUzSE5hV2VZRU5QdFB5c3Zwdm11Rll1YU4xbEZyS1czN0I1SHhIcGVXcThzRUdCeGw3MFFNUnNVR19RMC1NWVRlakxqR2Z3VmliTGUxdTFIMl9lY1Bjc0ExRGpkenZxNHg3Tlp1X3I0UXk0Rlkzc0FBSnZTSGZ1TXlOVzZWVDRaZm5LOVZ4a0gzNV95WlFXN1daa2JULWQzRGZhYUwwQ0preVFlOE1yZUJrMTA5VEJjYkN1aWtpQk1sNmg4eFV0aHptOV9mYl9ROGlzcnVidGRlRndpSE5zTzEtUW1fRzZReThLOXkxcG93VktrVThwVHZQaURsWkJCenI1T2N1Z2RmUXViNm1KeS00TnpJZm1ibFRlWnd0MU44OFdkZ1RMVnF0WnIzQTl5a1Mzdg?oc=5)
+
+2026-12-28
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOTGNtOWs0cmI3QUN3SnUzSE5hV2VZRU5QdFB5c3Zwdm11Rll1YU4xbEZyS1czN0I1SHhIcGVXcThzRUdCeGw3MFFNUnNVR19RMC1NWVRlakxqR2Z3VmliTGUxdTFIMl9lY1Bjc0ExRGpkenZxNHg3Tlp1X3I0UXk0Rlkzc0FBSnZTSGZ1TXlOVzZWVDRaZm5LOVZ4a0gzNV95WlFXN1daa2JULWQzRGZhYUwwQ0preVFlOE1yZUJrMTA5VEJjYkN1aWtpQk1sNmg4eFV0aHptOV9mYl9ROGlzcnVidGRlRndpSE5zTzEtUW1fRzZReThLOXkxcG93VktrVThwVHZQaURsWkJCenI1T2N1Z2RmUXViNm1KeS00TnpJZm1ibFRlWnd0MU44OFdkZ1RMVnF0WnIzQTl5a1Mzdg?oc=5)
+
+---
 
 ### [劍橋AI揪出13例腎癌！但良性腫瘤和癌還分不清！ - JUKSY 街星](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1UczNNYUJLNzNSOG1MdnRkLXZETTZ2bXM4WlJOTTdubnViZ095YUhSd3hTa3R6WHFpM0d3YndhVl91UGRhMlZJVW5OaEU?oc=5)
 

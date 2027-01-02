@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Dorzolamide 的相關健康新聞報導。原適應症：碳酸酐脢抑制劑，用於高眼壓和開角型青光眼患者，以降低眼內壓; 高眼壓症，廣角性青光眼。; 高眼壓症、...。預測適應症 7 個。"
 permalink: /news/dorzolamide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Dorzolamide 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Dorzolamide 有什麼相關新聞？">
-<strong>Dorzolamide</strong> 目前有 <strong>39 則</strong>相關新聞報導，預測適應症 7 個。
+<strong>Dorzolamide</strong> 目前有 <strong>37 則</strong>相關新聞報導，預測適應症 7 個。
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（39 則）
+## 相關新聞（37 則）
 
 ### [一點下去，眼睛馬上變紅？青光眼眼藥水系列⑤ ROCK 抑制劑](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dUdpWUY4TU1semRfNXY5dXowNmpGT2VQV0stRFF2QUkySGNJWHVLaW9URUU2LUxDUGh4M3ZQYkt1S2VqWlJMSEZrSWJDYkNyVjR5MWk1N1BtRENBTXfSAWNBVV95cUxPN1dPWkFrNzRCc1JuSXVlQUtHTjdPcC1QSkdYdmR4LTluSUxTSTl4dHBTN1BobTlhN2ZFZGR4TDlSek9wdEphWXNSeFRyaWdzS0NMbzQySnVBZ19uaU1hYUQ2RTA?oc=5)
 
@@ -409,26 +409,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「呼吸衰竭」→ 預測適應症「respiratory failure」（L5）</span>
 
 來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNcW12UGEtSGx1TzhaZ0h3UFBoeE1OOGFDUjBsZUVscWo5M2VnYkVqaVhCOGszZ0FaMnBYMGRseXNaRmZYTmJBdUZaNTF4NjJUZk9WdXYzZXplV3YxU21qM1Q5bmJOdU8xS0VIZjBKWVNaVHZCMEdlR1NfOWwyT0ZBbUlTVkFZSDhaTjBZa1MwY2NmbWJMaVJqZEpoLUpjWWhkaVZ5RUNVMkR6MUdFOXBibzdwS0x5a0hnQ05UNl9mWmJkd2hZazRMeWxrcEdMQ212RjFKQWlod1hkTDI5ZVFPdWliSmFGMzE0NTNrN2RGY0VraThoMWwyR2pFaUxyanFkc2FpUHJFSkxfUnlaN25TTTBuMnh3TldYOV8xaFVUWDFKcFUtNy1URjZjaw?oc=5)
-
----
-
-### [眼壓高患青光眼風險大 有氧運動充分睡眠預防](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lVDRJME9DbmFSX3A4Z09xMzVaRXpNckIxMnFGZnBBZlIwSnE5aGhmMzJNeVJoV0hxMzdmcjVMbGlEV1pHLWRoMnJ4Y3F2aVFwZTJBZk9pSEJyRmRWcWlCcG1uemZpN0E?oc=5)
-
-2026-12-03 <span class="news-indication-tag">青光眼</span>
-
-<span class="news-basis">對應：「青光眼」→ 原適應症</span>
-
-來源: [人間福報電子報](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lVDRJME9DbmFSX3A4Z09xMzVaRXpNckIxMnFGZnBBZlIwSnE5aGhmMzJNeVJoV0hxMzdmcjVMbGlEV1pHLWRoMnJ4Y3F2aVFwZTJBZk9pSEJyRmRWcWlCcG1uemZpN0E?oc=5)
-
----
-
-### [梳頭狂掉髮？醫揭雄性禿搶救關鍵](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">掉髮</span>
-
-<span class="news-basis">對應：「掉髮」→ 預測適應症「禿髮 (alopecia)」（L5）</span>
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
 
 ---
 

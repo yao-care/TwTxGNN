@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞"
+title: "淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "淋巴癌 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。50 則新聞、8 個相關藥物。"
+description: "淋巴瘤 (primary cutaneous B-cell lymphoma) 的相關健康新聞報導。50 則新聞、8 個相關藥物。"
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# 淋巴癌 (primary cutaneous B-cell lymphoma) 相關新聞
+# 淋巴瘤 (primary cutaneous B-cell lymphoma) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="淋巴癌 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
-<strong>淋巴癌 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，8 個相關藥物。
+<p class="key-answer" data-question="淋巴瘤 (primary cutaneous B-cell lymphoma) 有什麼相關新聞？">
+<strong>淋巴瘤 (primary cutaneous B-cell lymphoma)</strong> 目前有 <strong>50 則</strong>相關新聞報導，8 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「淋巴癌」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「淋巴瘤」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -45,6 +45,14 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 相關新聞（50 則）
+
+### [MCL淋巴瘤一線無化療新突破 標靶組合四年無惡化存活率達62% - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQYnR0dFN0WW94MFozMkU3U0VCVFpFT1dIWXhZckVJUmJwREZsemtPN3FPbVJuQjEtTjNkdkFNdkU2SnY4OTlycW44aFhGWks3TDRLdjRNd0ExbWpFTXFoM3FlZUM0RmdWQUE0eUJ5UVFfeDZjOFVvTWxHSG1TdXhNc1ZfWHdDTU83azZ0N1FSOTZqbWdib1hUTzF2VUsxT0p5Ti1DMHd6cF9oenpRZThsbFRUMEszZWRJS3I1TTRtX2RVRzRseUhYeXQ1UTE0d2sxSjVwZkVrU0ZMbE40cmNKSVJOd0R4SUdNTFgwdEFzLVhMRjlTaTVnM1RLVzMyc2JEU2ZiR0xkTXd1cGN5NjhkTnBWSlQwX1EwLVBpT3lzUFp1RjRURFBuNGExN2NKazJMeWlVSzBPcHNZclE?oc=5)
+
+2027-01-01
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQYnR0dFN0WW94MFozMkU3U0VCVFpFT1dIWXhZckVJUmJwREZsemtPN3FPbVJuQjEtTjNkdkFNdkU2SnY4OTlycW44aFhGWks3TDRLdjRNd0ExbWpFTXFoM3FlZUM0RmdWQUE0eUJ5UVFfeDZjOFVvTWxHSG1TdXhNc1ZfWHdDTU83azZ0N1FSOTZqbWdib1hUTzF2VUsxT0p5Ti1DMHd6cF9oenpRZThsbFRUMEszZWRJS3I1TTRtX2RVRzRseUhYeXQ1UTE0d2sxSjVwZkVrU0ZMbE40cmNKSVJOd0R4SUdNTFgwdEFzLVhMRjlTaTVnM1RLVzMyc2JEU2ZiR0xkTXd1cGN5NjhkTnBWSlQwX1EwLVBpT3lzUFp1RjRURFBuNGExN2NKazJMeWlVSzBPcHNZclE?oc=5)
+
+---
 
 ### [宇越生醫申請創新板上市 持續CAR-T淋巴癌二期臨試布局](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yYllGODJVZ1lMcHRoRWZMRWtscTVmWjlEWVdzNkpDMnpQc2l5NXMyYS1qdFZKVDVYWWNYUW9mR0QtLWRISGtUNkpaZzRvTXFwcWc?oc=5)
 
@@ -435,14 +443,6 @@ last_modified_at: 2027-01-01
 2026-12-04
 
 來源: [巴士的報](https://news.google.com/rss/articles/CBMi7wJBVV95cUxQMHNjd1pYRFZEYnNjV2dneVQ4SEo1TnhJTW9ZQlIwNXkxWWJBajNNZDUwRXozY3MxVVhONFhPaUREcU5RQThrMWFTT3dvOTZmZVdQQ1locUVZTzV6TE5mX2sxTXdmdkR3S3BNcmJrRUVKS1lZVHduOTNLMWNFeF9QSk55SUd3dFU2R0FBMG04V01sNTloZmYxSmtsM3Jyd18zQ2JRbE9GSlpnWjQ1eUZOU09GYzlCU3FnNVB1N1pjck5FYW9zNmF3VWh3VVBFR1p5N1hMTjlwZklsY09obnM0dC12Z1ZKd3pma3RVT0YxUUxYQmFIbU1SdGhxLVdvcTBlQU00SVFmNlkxOWY5Mzh1clZ3ZGsyeDcycHZKSENnREk2V01ScnlMTkhZNHZCTEZKYUFDWWc3LThYblZnMGhqMDhkazRVNjhzV05sakVkNnBrYlE2SndpVjNmdHFtNDlfOGl3N2FjakdwVFRGQnJB?oc=5)
-
----
-
-### [曾奪環義賽單站冠軍 法國車手Paret-Peintre驚傳罹淋巴癌](https://news.google.com/rss/articles/CBMiY0FVX3lxTE01MkgzN2cyRmRoczZOYjV3eThKLXZSZVA2Y0ptSENidjlkbV9MTTRfNEhxUFFPSWR3SkZud19UZVRwNEhOQzR0eWh4a1p6RTVmVnpIbzFZNUpyeHZ3M1U2WDJqUQ?oc=5)
-
-2026-12-04
-
-來源: [民視運動網](https://news.google.com/rss/articles/CBMiY0FVX3lxTE01MkgzN2cyRmRoczZOYjV3eThKLXZSZVA2Y0ptSENidjlkbV9MTTRfNEhxUFFPSWR3SkZud19UZVRwNEhOQzR0eWh4a1p6RTVmVnpIbzFZNUpyeHZ3M1U2WDJqUQ?oc=5)
 
 ---
 

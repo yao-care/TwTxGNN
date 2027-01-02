@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "乳癌 (female breast carcinoma) 的相關健康新聞報導。50 則新聞、17 個相關藥物。"
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 乳癌 (female breast carcinoma) 相關新聞
@@ -164,6 +164,14 @@ last_modified_at: 2027-01-01
 2026-12-29
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
+
+---
+
+### [乳癌風險預測模型新突破 英國研究評估效能顯著超越前代 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOalF3MFBBSF9tcmxoeEZ1ajYzb3FKd25mNzNWY1RzdzNrV1oyYkxzMlRWQjVRNVlGaFE5YTJzQlBWNUxIN0YyeGttTmd3bENLb3hxdG9oZW9wLVp2RVh2YURUcGxCYUtiREFRWjBHbWlyUmF2YVZoakRfOXRsdG5odWdudzZtamtROVZROF9rXzhGRy1HU3NfTlVCb2psMTRacWM1d29tSjk3dzc2dzd5b1N5cE4xRG5SWVJRMmFXc1BSRWYxZ3FhSVlPbEMxUHlxR1BvXzNqSHcxZzdycV9pTXhfRFJORDgtbzFiSGhFbTNSVm9OVWxya1V0d0UyYUR4ZWxwUWNmSWpMcWJHbDY3amhMVGxac2RFaTRUQVVER0RzQlU3LU45ZXdYaXI1bGlLVVRSeUduVWQ?oc=5)
+
+2026-12-28
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOalF3MFBBSF9tcmxoeEZ1ajYzb3FKd25mNzNWY1RzdzNrV1oyYkxzMlRWQjVRNVlGaFE5YTJzQlBWNUxIN0YyeGttTmd3bENLb3hxdG9oZW9wLVp2RVh2YURUcGxCYUtiREFRWjBHbWlyUmF2YVZoakRfOXRsdG5odWdudzZtamtROVZROF9rXzhGRy1HU3NfTlVCb2psMTRacWM1d29tSjk3dzc2dzd5b1N5cE4xRG5SWVJRMmFXc1BSRWYxZ3FhSVlPbEMxUHlxR1BvXzNqSHcxZzdycV9pTXhfRFJORDgtbzFiSGhFbTNSVm9OVWxya1V0d0UyYUR4ZWxwUWNmSWpMcWJHbDY3amhMVGxac2RFaTRUQVVER0RzQlU3LU45ZXdYaXI1bGlLVVRSeUduVWQ?oc=5)
 
 ---
 
@@ -444,14 +452,6 @@ last_modified_at: 2027-01-01
 2026-12-22
 
 來源: [BigGo 財經](https://news.google.com/rss/articles/CBMiekFVX3lxTE53MnJZSXBTYWhxRG8ybkRDYUxISEtyUjdDazF6WTl1SW53d2NNQl8tTmVraE5VSTlEZVBHOEJyV2ppMEl3TXpZalpzR3p6RlZTeXNMOGhXRjZsaFp6aDY4UzQwWkxyNk03M3podUVHdWRFd3hjNFRnTkJB?oc=5)
-
----
-
-### [癌友最愛問／晚期肺癌驗出HER2基因突變，跟乳癌HER2一樣嗎？](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DYTYtaFNjbVdQcVRNYXJxU1ZBWHVNdnZhRmJyZlAwby1RZ0hFUnlsZ2dvWnBNdEtiTnMzRzVONEcxVUx6SktId1dmcEQyaFRRTlpVSDdyR3p2VG16TE9RWkx30gFiQVVfeXFMT0NhNi1oU2NtV1BxVE1hcnFTVkFYdU12dmFGYnJmUDBvLVFnSEVSeWxnZ29acE10S2JOczNHNU40RzFVTHpKS0h3V2ZwRDJoVFFOWlVIN3JHenZUbXpMT1FaTHc?oc=5)
-
-2026-12-22
-
-來源: [元氣網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DYTYtaFNjbVdQcVRNYXJxU1ZBWHVNdnZhRmJyZlAwby1RZ0hFUnlsZ2dvWnBNdEtiTnMzRzVONEcxVUx6SktId1dmcEQyaFRRTlpVSDdyR3p2VG16TE9RWkx30gFiQVVfeXFMT0NhNi1oU2NtV1BxVE1hcnFTVkFYdU12dmFGYnJmUDBvLVFnSEVSeWxnZ29acE10S2JOczNHNU40RzFVTHpKS0h3V2ZwRDJoVFFOWlVIN3JHenZUbXpMT1FaTHc?oc=5)
 
 ---
 

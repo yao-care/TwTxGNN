@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Anastrozole 的相關健康新聞報導。原適應症：治療停經後婦女晚期乳癌。其療效對於雌激素接受器陰性之病患尚未被證實，除非這些病患曾經對TAMOXIF...。預測適應症 5 個。"
 permalink: /news/anastrozole/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Anastrozole 相關新聞
@@ -420,6 +420,16 @@ last_modified_at: 2027-01-01
 
 ---
 
+### [乳癌風險預測模型新突破 英國研究評估效能顯著超越前代 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOalF3MFBBSF9tcmxoeEZ1ajYzb3FKd25mNzNWY1RzdzNrV1oyYkxzMlRWQjVRNVlGaFE5YTJzQlBWNUxIN0YyeGttTmd3bENLb3hxdG9oZW9wLVp2RVh2YURUcGxCYUtiREFRWjBHbWlyUmF2YVZoakRfOXRsdG5odWdudzZtamtROVZROF9rXzhGRy1HU3NfTlVCb2psMTRacWM1d29tSjk3dzc2dzd5b1N5cE4xRG5SWVJRMmFXc1BSRWYxZ3FhSVlPbEMxUHlxR1BvXzNqSHcxZzdycV9pTXhfRFJORDgtbzFiSGhFbTNSVm9OVWxya1V0d0UyYUR4ZWxwUWNmSWpMcWJHbDY3amhMVGxac2RFaTRUQVVER0RzQlU3LU45ZXdYaXI1bGlLVVRSeUduVWQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">乳癌</span>
+
+<span class="news-basis">對應：「乳癌」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOalF3MFBBSF9tcmxoeEZ1ajYzb3FKd25mNzNWY1RzdzNrV1oyYkxzMlRWQjVRNVlGaFE5YTJzQlBWNUxIN0YyeGttTmd3bENLb3hxdG9oZW9wLVp2RVh2YURUcGxCYUtiREFRWjBHbWlyUmF2YVZoakRfOXRsdG5odWdudzZtamtROVZROF9rXzhGRy1HU3NfTlVCb2psMTRacWM1d29tSjk3dzc2dzd5b1N5cE4xRG5SWVJRMmFXc1BSRWYxZ3FhSVlPbEMxUHlxR1BvXzNqSHcxZzdycV9pTXhfRFJORDgtbzFiSGhFbTNSVm9OVWxya1V0d0UyYUR4ZWxwUWNmSWpMcWJHbDY3amhMVGxac2RFaTRUQVVER0RzQlU3LU45ZXdYaXI1bGlLVVRSeUduVWQ?oc=5)
+
+---
+
 ### [逾8成在職癌友確診後仍工作，近1成因請假延後或減少看診 乳癌病友協會籲友善職場](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15MDh3SUI2dnBnZjVEWHY1U2tiWHRHVWl5RjNaZ01sOXVnRUlWeld4Qk5wNXgyYnlybU9JelVXYzluTTYtQUFtemNZSmRXdktHS2c?oc=5)
 
 2026-12-28 <span class="news-indication-tag">乳癌</span>
@@ -527,16 +537,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
 
 來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVc3eXdaN0xYTV93T05telE2ckZXZklVc3Q0M013YzF2UXpRY1l3dlVZNUo3Q2VuTkhraW9mcDlHS2RHNUNQUHBIazJGc0t5UExSOFZ3cjZtTFQ0N296YkZOSUl1NzF3eDVsZjBXd29IdGl0aXpOUG1Ya3hJQm5zYlZReWlUaDF0MUdudQ?oc=5)
-
----
-
-### [健保元旦新制來了！ 「瘦瘦針」放寬給付門檻、 血癌給藥擴增](https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtV1ZpQ0djdWhtTW1jSkdUZlZORS1FZ3lKelkxZ2sySW1kZUtSNkg0c2lFdGdpZ2dQVHBfam04YzFaWlc1ZThiV193?oc=5)
-
-2026-12-28 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 預測適應症「monocytic leukemia」（L5）</span>
-
-來源: [匯流新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtV1ZpQ0djdWhtTW1jSkdUZlZORS1FZ3lKelkxZ2sySW1kZUtSNkg0c2lFdGdpZ2dQVHBfam04YzFaWlc1ZThiV193?oc=5)
 
 ---
 

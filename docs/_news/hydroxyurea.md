@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Hydroxyurea 的相關健康新聞報導。原適應症：慢性骨髓性白血病（治療前期與安寧療護）、復發／轉移／不可開刀之卵巢癌、與放射線併用於除唇外之原發性頭...。預測適應症 6 個。"
 permalink: /news/hydroxyurea/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Hydroxyurea 相關新聞
@@ -40,6 +40,26 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 相關新聞（50 則）
+
+### [父母日常壓力攀升 兒童白血病居家化療漏藥風險增三成 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxPa1Y5LXFhY3czZ056bVZsSGZza0VvY0JHc1EyX3FXVDFqajBJVTItYkh5VDJNRjdqNkd3ZUN6RXhIRUV1cXdQLWVTWlVMM0NUeWctbURBdDdrSEtKV2pKd0lMXzFsWFpmWjFHLTBUdWE1RGhwM1YtQ2JLV2t5NFRZVzVlT21nbXRjci02cm5fVU1sRkFHZDFoQ3F4QVNRNHdnSTNLakJLZHZxeHVPYkNFcTV1WlA5MVJkM2F2YmtfWGZUZ29VbTRhNnRRTUZ3Z0V6Yy1CT01BMWRFMThXS1JVUFlCMEtGZENET0swMi1SYmtRRXhXTXNxYy1INi1abnFrTjVPV2pGQnFhdGFPZldJNFBTUHVvMzg2VGNScERkLTBCdVhONUIxbXl3VjVFdGFuSXlB?oc=5)
+
+2027-01-02 <span class="news-indication-tag">白血病</span>
+
+<span class="news-basis">對應：「白血病」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMiswJBVV95cUxPa1Y5LXFhY3czZ056bVZsSGZza0VvY0JHc1EyX3FXVDFqajBJVTItYkh5VDJNRjdqNkd3ZUN6RXhIRUV1cXdQLWVTWlVMM0NUeWctbURBdDdrSEtKV2pKd0lMXzFsWFpmWjFHLTBUdWE1RGhwM1YtQ2JLV2t5NFRZVzVlT21nbXRjci02cm5fVU1sRkFHZDFoQ3F4QVNRNHdnSTNLakJLZHZxeHVPYkNFcTV1WlA5MVJkM2F2YmtfWGZUZ29VbTRhNnRRTUZ3Z0V6Yy1CT01BMWRFMThXS1JVUFlCMEtGZENET0swMi1SYmtRRXhXTXNxYy1INi1abnFrTjVPV2pGQnFhdGFPZldJNFBTUHVvMzg2VGNScERkLTBCdVhONUIxbXl3VjVFdGFuSXlB?oc=5)
+
+---
+
+### [紅肉加工品成隱形殺手 印度官方研究揭大腸直腸癌年增最高4% - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivwJBVV95cUxPR1FwZmc2djNvZFZSR0dndjVWbWkydGxnWXlSRDFYVUdHcGdwc0M4blo4THZWR0JTX1MzcF9lTVA4azA3dUhuNWt1c1Z6RGE1OVAzTmYtaUdsTlZCblh3b1BoZk5DU1JmZmtWd2d3Si05VmJTZkdmVTl5RHN3NDZhQWhEYTJEalNIUVN3SVFMWllkY1IwS0xIaFF5V0FXemZIVnhLSWhndVQxMUtZMF9pWG54UEVRYVVUa0NpckVzVkh6Y1NNZnpPY1BNRzd3VXQwSFVib191MG4zRzBMQUdjck5IWWZacXNFRkRzZVgwREhnYTdxcVZiVDVHb3BWaWxRTTQ1NVAzWXhDc0tKTU82N05hSWt4T293Qnh2WXdjdXZpUW4xZ2dkOXZTdGpyazg4Y0xtVGVWNXhHUng4bGdR?oc=5)
+
+2027-01-02 <span class="news-indication-tag">直腸癌</span>
+
+<span class="news-basis">對應：「直腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMivwJBVV95cUxPR1FwZmc2djNvZFZSR0dndjVWbWkydGxnWXlSRDFYVUdHcGdwc0M4blo4THZWR0JTX1MzcF9lTVA4azA3dUhuNWt1c1Z6RGE1OVAzTmYtaUdsTlZCblh3b1BoZk5DU1JmZmtWd2d3Si05VmJTZkdmVTl5RHN3NDZhQWhEYTJEalNIUVN3SVFMWllkY1IwS0xIaFF5V0FXemZIVnhLSWhndVQxMUtZMF9pWG54UEVRYVVUa0NpckVzVkh6Y1NNZnpPY1BNRzd3VXQwSFVib191MG4zRzBMQUdjck5IWWZacXNFRkRzZVgwREhnYTdxcVZiVDVHb3BWaWxRTTQ1NVAzWXhDc0tKTU82N05hSWt4T293Qnh2WXdjdXZpUW4xZ2dkOXZTdGpyazg4Y0xtVGVWNXhHUng4bGdR?oc=5)
+
+---
 
 ### [大腸癌年輕化 定期篩檢降低風險](https://news.google.com/rss/articles/CBMiYkFVX3lxTE91Wm82eGZxaV9WV291VzdfaE1vOVozZFpBdzBWMG1xOU9QMFItcWxBQWUyY2NQQkF0SmkwaVRrcVY4UXVwNWs4ZkdQaU5hS0d5b3RrQWJXTmk3ejNEU2FMeXdn0gFnQVVfeXFMT1ZkeTJrT2lQeUxMVW93cW1uYl9fejdWWTZMUzA4VWxsT3JBVlhHdG5xVkdUYmV6SzBjRGc0Z1RKS3FxbktsUXB5ZTRrQ3UwSjNkTzhiM1l5UDBLTU40cnYzRk1GUnJTNA?oc=5)
 
@@ -81,13 +101,13 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [伊利諾州公衛計畫導入AI模型 精準揪出大腸癌高風險街區](https://news.google.com/rss/articles/CBMiREFVX3lxTE5URElsMlNGVmZLTGpGd2FDeTQ0QkFVakFqUGtpUzR2VWZHTExPa2plM2xsRFNjYll3T2wteU5aWTlKcnpH?oc=5)
+### [伊利諾州公衛計畫導入AI模型 精準揪出大腸癌高風險街區](https://news.google.com/rss/articles/CBMib0FVX3lxTE1icEd3VHJhWEx6aHlIVmtzTFRXVnJGZ2VqWDd0bEZnUExLN2NyYl82VFB1ZjZ6M2g0YVJuYmNSdmdLZVNVWTlUQ1k0Z0xhNDZzeG1XSEp1YXFBaGxodkdlMC0temtlc1FtOFVfX0YyTQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">大腸癌</span>
 
 <span class="news-basis">對應：「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
 
-來源: [民生電子報](https://news.google.com/rss/articles/CBMiREFVX3lxTE5URElsMlNGVmZLTGpGd2FDeTQ0QkFVakFqUGtpUzR2VWZHTExPa2plM2xsRFNjYll3T2wteU5aWTlKcnpH?oc=5) · [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE1icEd3VHJhWEx6aHlIVmtzTFRXVnJGZ2VqWDd0bEZnUExLN2NyYl82VFB1ZjZ6M2g0YVJuYmNSdmdLZVNVWTlUQ1k0Z0xhNDZzeG1XSEp1YXFBaGxodkdlMC0temtlc1FtOFVfX0YyTQ?oc=5)
+來源: [理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE1icEd3VHJhWEx6aHlIVmtzTFRXVnJGZ2VqWDd0bEZnUExLN2NyYl82VFB1ZjZ6M2g0YVJuYmNSdmdLZVNVWTlUQ1k0Z0xhNDZzeG1XSEp1YXFBaGxodkdlMC0temtlc1FtOFVfX0YyTQ?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「女性乳癌」→ 預測適應症「女性乳癌 (female breast carcinoma)」（L5）；「大腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
 
 來源: [衛生福利部](https://www.mohw.gov.tw/cp-16-88905-1.html)
-
----
-
-### [健保116年起擴增多項藥品給付！血癌、糖尿病、腎臟病患者治療再添新選擇 - PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">血癌</span>
-
-<span class="news-basis">對應：「血癌」→ 原適應症</span>
-
-來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFZ0V0h0LTFNOXB3b281bUFfYzJTQmMxTm9wR29telZRczNxSzAwSDJyOTkxb2MtRFRjSm83TzJVMDIyTGlycmx1azhmNVBwQWNDLW1ibXhKU2ZPSlI0bXJsVHJfWEN3WnFaRzB6bnBjQVZyT201WVpQcktVbXliTHFYNXIzMFJMMWNHZEl0TWVrdw?oc=5)
-
----
-
-### [年輕人患大腸直腸癌為何更難治？ 研究揭腫瘤細胞組成有異或阻礙化療](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRjZWXy1zWGhOTUlQNnBId2Q1T3dWVzF5OHdVTU5LWi1PVmdKVG1kSnJFZ2FraHJpeXlpVk1xUVN6emFHUzFBYkZwZFoxMjk1WElTa3p0ZTNqeDBienQyQXcxN3VfWnlkVFFvSm4xWk9LWi1XWjVPVUJpU2xpU2hlRDlndzZMWElQQUxsQXJKVkZkaTdGWHpyVGM4Z0lEZ3hsU1FzZDdkeG1URUxEZFF2WC1BOWtaY05BUzRPYmNSYy1FUGFCa18tbWxXTkxxRk9HczRNYi1pa2xaR3hjZDdEUVRGeGtMenpBUEZuM05sZ1hQYlZ6RUw3MzU2Y1AzX0ZOZFEycnd1eldqSFhIeThlMnBBWGJvRmhLR0RjUVdaeXZOeDBOVnlDeDZPU1VDMThmS2hzb05KVVFlUmdUbFQtWWFiM05tVlBZSGxSUTFvUEhFYVQ0RVJEWFVmVmxra1hzTm01YWF0UXZDQUdnVnc?oc=5)
-
-2026-12-28 <span class="news-indication-tag">腫瘤</span> <span class="news-indication-tag">直腸癌</span>
-
-<span class="news-basis">對應：「直腸癌」→ 預測適應症「colon mucinous adenocarcinoma」（L5）、預測適應症「直腸黏液腺癌 (rectum mucinous adenocarcinoma)」（L5）</span>
-
-來源: [巴士的報](https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRjZWXy1zWGhOTUlQNnBId2Q1T3dWVzF5OHdVTU5LWi1PVmdKVG1kSnJFZ2FraHJpeXlpVk1xUVN6emFHUzFBYkZwZFoxMjk1WElTa3p0ZTNqeDBienQyQXcxN3VfWnlkVFFvSm4xWk9LWi1XWjVPVUJpU2xpU2hlRDlndzZMWElQQUxsQXJKVkZkaTdGWHpyVGM4Z0lEZ3hsU1FzZDdkeG1URUxEZFF2WC1BOWtaY05BUzRPYmNSYy1FUGFCa18tbWxXTkxxRk9HczRNYi1pa2xaR3hjZDdEUVRGeGtMenpBUEZuM05sZ1hQYlZ6RUw3MzU2Y1AzX0ZOZFEycnd1eldqSFhIeThlMnBBWGJvRmhLR0RjUVdaeXZOeDBOVnlDeDZPU1VDMThmS2hzb05KVVFlUmdUbFQtWWFiM05tVlBZSGxSUTFvUEhFYVQ0RVJEWFVmVmxra1hzTm01YWF0UXZDQUdnVnc?oc=5)
 
 ---
 

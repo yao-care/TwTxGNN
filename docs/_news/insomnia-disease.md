@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "失眠 (insomnia (disease)) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/insomnia-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 失眠 (insomnia (disease)) 相關新聞
@@ -42,7 +42,7 @@ last_modified_at: 2027-01-01
 
 ### [失眠不是月光太亮，最新研究：月球引力悄悄左右入睡時間 - TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
 
-2027-01-01
+2027-01-02
 
 來源: [TechNews 科技新報](https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYU1hSUFOQTdkdExqR0VwUTNmVkdPY0xfeUZTbkhnV3dwRi05THh4dWxmMGRBZTdGa3hPd2dhVzdBaVFKaEdQdTZoMVVvYTY0TE9xOC1memlzMko0eDVDdlpvVkRhV3M1ZzJlV0xnaw?oc=5)
 

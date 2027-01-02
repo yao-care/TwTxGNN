@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Pravastatin 的相關健康新聞報導。原適應症：高脂血症、家族性高膽固醇血症。; 1.高血脂症：對於原發性高膽固醇血症及合併高膽固醇血症與高三酸甘油...。預測適應症 6 個。"
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Pravastatin 相關新聞
@@ -40,6 +40,46 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [膽固醇正常仍心肌梗塞 世衛研究示警每週工時逾55小時增心臟病風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUzZtR044MDJOX21Xa3l6czVGMDhtQmtPekxhQVQ5ZEx1dEpzRmNpNWpNQVFpakVPNlBnTTBtbWdKdDl0eXc1LU5kUkpMaEhCWnBZLXpwNW5jamt2SkxfbkJjT1pUOEFJdFdNU0hEcnVGMElzWGlzMTl6M3FHb2ZPMy1CVE14NUJ5NmVsTVJwZS1MWFN1eldoT2hsbUpibDRmUDJEUE1peWU4LW9ueEtUWU50LWNBOVNyMm1YOEROdTk1M1J6QVU3TXBneFNBQ0tYVGItVXdlbzlvTmVfM05OTUJlbHdrS1RGbTRNem9OU2VMcDI5M1VEYnBsWXk1OFBJbjFrUVVwQklOcG5Md0xNMkhpQWFZUVhjdzFuQ0Nsa1RDQkJkN0NMdm1GbE9XTi1kZ3lEdHEtQVZxdDBJNGNtSWNCZVJiN2lzNkpwRHBUU09WQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUzZtR044MDJOX21Xa3l6czVGMDhtQmtPekxhQVQ5ZEx1dEpzRmNpNWpNQVFpakVPNlBnTTBtbWdKdDl0eXc1LU5kUkpMaEhCWnBZLXpwNW5jamt2SkxfbkJjT1pUOEFJdFdNU0hEcnVGMElzWGlzMTl6M3FHb2ZPMy1CVE14NUJ5NmVsTVJwZS1MWFN1eldoT2hsbUpibDRmUDJEUE1peWU4LW9ueEtUWU50LWNBOVNyMm1YOEROdTk1M1J6QVU3TXBneFNBQ0tYVGItVXdlbzlvTmVfM05OTUJlbHdrS1RGbTRNem9OU2VMcDI5M1VEYnBsWXk1OFBJbjFrUVVwQklOcG5Md0xNMkhpQWFZUVhjdzFuQ0Nsa1RDQkJkN0NMdm1GbE9XTi1kZ3lEdHEtQVZxdDBJNGNtSWNCZVJiN2lzNkpwRHBUU09WQQ?oc=5)
+
+---
+
+### [冷氣團來襲慎防心肌梗塞及中風](https://news.google.com/rss/articles/CBMiUkFVX3lxTE50TWNWOVhxT0NDUkFqVU9QM3BYRkRSR2xUaWxIXzNsbkdlUkU0a1NtYm56dUlVa1ByOGxRMmZPcklGR295N0RBRXJjWHBhV3pMVHc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE50TWNWOVhxT0NDUkFqVU9QM3BYRkRSR2xUaWxIXzNsbkdlUkU0a1NtYm56dUlVa1ByOGxRMmZPcklGR295N0RBRXJjWHBhV3pMVHc?oc=5)
+
+---
+
+### [冷氣團來襲防心梗中風 中市衛生局籲落實禦寒8要點 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGdkVUxjLS1BUS16bFRSWUdOaFduOTZPVUkwSm1pUktuZGMybGhrVDZfN1ljMUI3d255WmFoQmtNd1V4UVZkUmJYaDgxNWNUcnkySFNMNjhieFpHU3N1ejRzdTY1QVg5SE5uT1pHc2xqeEIwSEEzems2eElORVNnUmUxeS0yYmt1?oc=5)
+
+2027-01-01 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGdkVUxjLS1BUS16bFRSWUdOaFduOTZPVUkwSm1pUktuZGMybGhrVDZfN1ljMUI3d255WmFoQmtNd1V4UVZkUmJYaDgxNWNUcnkySFNMNjhieFpHU3N1ejRzdTY1QVg5SE5uT1pHc2xqeEIwSEEzems2eElORVNnUmUxeS0yYmt1?oc=5)
+
+---
+
+### [臺北跨年低溫 消防局提醒留意中風與心肌梗塞警訊 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQU05nVldxbXBBal92Q1VRWC1BTVFyczNUOWRNT0pnMDQyTHd1bGwxUUxoRkgwVUwzU2V6Qk1xMFlfWi1hcTdBempxLVdLOXdCZXR4Zkc3SVRSNVJ4TXZocG15dTBNTEd3Zkp6cENSY0J3NFVmOTN1dVR2UzhmRFY0dV81WGlDdGo0WFlpdWRfRzZBek1HWm8zRUNVQTFQOEQtRy1jVnF1d1RLc1RWQUFxeHp3b0FZNEFRQ2p6TVFBcl9tUkNxZmg5Q0U4VldvNUYtZzBQRTBxY1d4S3FERXJIeVkzWWM5dlY3anNQMUpMSzdhejUxWEplZzhpcXh3SU1JWEFIZEFmYmN5S3FtLWdpVTBkUzhaUklJZnd5RUdpSVJJOTdZd3N4MDVaSndGT19faHYxX0d3M2dKMm9OMXdkTHhSOU1yOFoxUjdvY1VUU28?oc=5)
+
+2027-01-01 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQU05nVldxbXBBal92Q1VRWC1BTVFyczNUOWRNT0pnMDQyTHd1bGwxUUxoRkgwVUwzU2V6Qk1xMFlfWi1hcTdBempxLVdLOXdCZXR4Zkc3SVRSNVJ4TXZocG15dTBNTEd3Zkp6cENSY0J3NFVmOTN1dVR2UzhmRFY0dV81WGlDdGo0WFlpdWRfRzZBek1HWm8zRUNVQTFQOEQtRy1jVnF1d1RLc1RWQUFxeHp3b0FZNEFRQ2p6TVFBcl9tUkNxZmg5Q0U4VldvNUYtZzBQRTBxY1d4S3FERXJIeVkzWWM5dlY3anNQMUpMSzdhejUxWEplZzhpcXh3SU1JWEFIZEFmYmN5S3FtLWdpVTBkUzhaUklJZnd5RUdpSVJJOTdZd3N4MDVaSndGT19faHYxX0d3M2dKMm9OMXdkTHhSOU1yOFoxUjdvY1VUU28?oc=5)
+
+---
 
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
-
----
-
-### [新聞挖挖哇-心肌梗塞 跟死神搶人 1223](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kUEwwcEFZQTkzZkVkVEhER3VkZHc2VHctOW1lQjhaMFVwZTI4V09VUE1pWDVBSXlrUjJ0MlNYeTItVGtscmtobF9USVRnNHNlYXhiaWNwV2ttZTZKWnB2OHZhY25qNERvNEg3clVwRFc0b1ZMZzRz?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [美洲台灣日報](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kUEwwcEFZQTkzZkVkVEhER3VkZHc2VHctOW1lQjhaMFVwZTI4V09VUE1pWDVBSXlrUjJ0MlNYeTItVGtscmtobF9USVRnNHNlYXhiaWNwV2ttZTZKWnB2OHZhY25qNERvNEg3clVwRFc0b1ZMZzRz?oc=5)
-
----
-
-### [章家瑄50歲尪睡夢中猝逝！生前無慢性病 醫揭心肌梗塞10大警訊 | CTWANT - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JRTM0eEIxMUloMEVNektWcS1FODUwNk5ka3RFTVJkU1RTWDAwLVl5U044V0JzdHppZmRYeE9OajJWcHJtQk92bFJUdndSdGpMTFhfb0JR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JRTM0eEIxMUloMEVNektWcS1FODUwNk5ka3RFTVJkU1RTWDAwLVl5U044V0JzdHppZmRYeE9OajJWcHJtQk92bFJUdndSdGpMTFhfb0JR?oc=5)
-
----
-
-### [章家瑄50歲尪猝逝！醫示警心肌梗塞10大警訊 胸悶、冒冷汗別當小事](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LdWJMS0I2eVdmRm5PMUtOb2V1ZllrbUphb2ZKcDczdzkxamtGNzhmb280Q3hUX1JLajZCM0VYbFBPaVN4NVlhMk9KNDNBX0EyWEpYcnFYa0FfZmFwdTZQTU5HQkZUNEF3VTlZXzluUE04VzdxSXJSeEE2eFFxZw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [壹蘋新聞網](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LdWJMS0I2eVdmRm5PMUtOb2V1ZllrbUphb2ZKcDczdzkxamtGNzhmb280Q3hUX1JLajZCM0VYbFBPaVN4NVlhMk9KNDNBX0EyWEpYcnFYa0FfZmFwdTZQTU5HQkZUNEF3VTlZXzluUE04VzdxSXJSeEE2eFFxZw?oc=5)
-
----
-
-### [夠鐘放假︱打工仔長期不放假心臟病發率高8倍專家建議每年請假頻率](https://news.google.com/rss/articles/CBMi0wNBVV95cUxNaGpVamgxeDlFNlJpbl9MTVZNUFhlcUdIcG4tYlZQRWI0eklESlhMX0MyMFp6WHNLZGh4c1UtbFdVYldXTGNfOEwyXzNHNV9xcUJNR19GZF95Y2FXZ05QZll4NWFXM3oyeFdmR1Frdm1zYUhZQVBDcHRjY1M4X1ZEQzQwdk92cWpZSFppRkhkNWZPRjgyN2JpRUpQcW9HMDF2TnlHU2hLZ28ySUFpUFdUU2pvUVNMSGFCcUZGMUxqN3JKMERWMjlxNHc3Q1lCMTl0SnZzZDB5TDloVmk2cTU1WTVsYzJaRHNmQWswNVNuNnpxVjlNbWI2eEg4VUdybXFRNXd5cHlfQ0c3QjNIM1JSZG02YnFoeWV6VDE4QnRhTW53eFp5VHBCX2lYOUVWUm5jZTM2VmVCZ242b3lsUXpsS1ZsZDR1WWQxVVEwd2FuUUxOY3FUUnFYNV9rNDVuSGNDc0hPdjVUNmxBeFRISm9PSWtRN212SGtvNWRLZ0hMX2V1aE54RVBxYndIUHBQaVlXdDduMlhnclRmNFczQTYxT0ltSi1TS200T2FuYm5ReU1hV1ZXbWFYYVdsRXphUkNZRzZaQ0p5NWtlY0s2NlprenVlcw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">心臟病發</span>
-
-<span class="news-basis">對應：「心臟病發」→ 原適應症</span>
-
-來源: [香港經濟日報HKET](https://news.google.com/rss/articles/CBMi0wNBVV95cUxNaGpVamgxeDlFNlJpbl9MTVZNUFhlcUdIcG4tYlZQRWI0eklESlhMX0MyMFp6WHNLZGh4c1UtbFdVYldXTGNfOEwyXzNHNV9xcUJNR19GZF95Y2FXZ05QZll4NWFXM3oyeFdmR1Frdm1zYUhZQVBDcHRjY1M4X1ZEQzQwdk92cWpZSFppRkhkNWZPRjgyN2JpRUpQcW9HMDF2TnlHU2hLZ28ySUFpUFdUU2pvUVNMSGFCcUZGMUxqN3JKMERWMjlxNHc3Q1lCMTl0SnZzZDB5TDloVmk2cTU1WTVsYzJaRHNmQWswNVNuNnpxVjlNbWI2eEg4VUdybXFRNXd5cHlfQ0c3QjNIM1JSZG02YnFoeWV6VDE4QnRhTW53eFp5VHBCX2lYOUVWUm5jZTM2VmVCZ242b3lsUXpsS1ZsZDR1WWQxVVEwd2FuUUxOY3FUUnFYNV9rNDVuSGNDc0hPdjVUNmxBeFRISm9PSWtRN212SGtvNWRLZ0hMX2V1aE54RVBxYndIUHBQaVlXdDduMlhnclRmNFczQTYxT0ltSi1TS200T2FuYm5ReU1hV1ZXbWFYYVdsRXphUkNZRzZaQ0p5NWtlY0s2NlprenVlcw?oc=5)
 
 ---
 

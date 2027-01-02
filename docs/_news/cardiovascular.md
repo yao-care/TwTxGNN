@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "心血管 (cardiovascular) 相關新聞"
+title: "心血管疾病 (cardiovascular) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "心血管 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
+description: "心血管疾病 (cardiovascular) 的相關健康新聞報導。50 則新聞、1 個相關藥物。"
 permalink: /news/cardiovascular/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# 心血管 (cardiovascular) 相關新聞
+# 心血管疾病 (cardiovascular) 相關新聞
 
 [← 返回新聞總覽]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="心血管 (cardiovascular) 有什麼相關新聞？">
-<strong>心血管 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
+<p class="key-answer" data-question="心血管疾病 (cardiovascular) 有什麼相關新聞？">
+<strong>心血管疾病 (cardiovascular)</strong> 目前有 <strong>50 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
-本頁整合「心血管」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
+本頁整合「心血管疾病」相關的最新健康新聞，並分開列出 TwTxGNN 資料庫中預測適應症包含此疾病、以及原適應症提及此疾病的藥物。
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 相關新聞（50 則）
+
+### [每天多吃100克超加工食品 心血管疾病風險估增14% - LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxNYXBybFplZHpEMWY3UWNzbk5qM2c0anVHOG9BZl9sWFY3R0ZCMHM5RHBkZzhXNm40XzAtVHVDVG5faFJ3X0JLeFpWOVJ6Z0ctLUFBX2pEY0JNaEo2UjNCd2t0SmpNSlRBcVNDbzZTdlN5VGdIdXhLaFJoQjFQTEhZdks2dEk1a21yLXhSV21kdXpVM2psUVd4ZXBOR1d6THFBaC1lS2RMMDJBV1A3eFUyaldFbGRubFdfR0xoVzJ6TEpvYkR4VjEteXdRUTloS0JDQ3lsSG04RzBsUkFBTU82REpyMmRfVEQ5ZURyUGh0SXRmMnk2b1hUTWdndEM3aEhFOUtEczZnbFd3cUprRmllVi05OVJwUEViYUNqeEhwUlVYeDkzM3Fwa2dIZFR0NVBJcnc4?oc=5)
+
+2027-01-01
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxNYXBybFplZHpEMWY3UWNzbk5qM2c0anVHOG9BZl9sWFY3R0ZCMHM5RHBkZzhXNm40XzAtVHVDVG5faFJ3X0JLeFpWOVJ6Z0ctLUFBX2pEY0JNaEo2UjNCd2t0SmpNSlRBcVNDbzZTdlN5VGdIdXhLaFJoQjFQTEhZdks2dEk1a21yLXhSV21kdXpVM2psUVd4ZXBOR1d6THFBaC1lS2RMMDJBV1A3eFUyaldFbGRubFdfR0xoVzJ6TEpvYkR4VjEteXdRUTloS0JDQ3lsSG04RzBsUkFBTU82REpyMmRfVEQ5ZURyUGh0SXRmMnk2b1hUTWdndEM3aEhFOUtEczZnbFd3cUprRmllVi05OVJwUEViYUNqeEhwUlVYeDkzM3Fwa2dIZFR0NVBJcnc4?oc=5)
+
+---
 
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
@@ -421,14 +429,6 @@ last_modified_at: 2027-01-01
 2026-12-24
 
 來源: [Heho健康](https://heho.com.tw/archives/390842)
-
----
-
-### [走路也能狂掉體脂！「日本式走路法」燃脂＋抗肌少、還能讓心血管變強 - Women's Health](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zd09wT04ydkJUSjhLYXptM1BMNFRuc0ZybWtqR0F0TWdDSkxWbWVMb282cW10X1pDUU1uM0F3UHZ1OUY1RER6V2tiNkF4ZG5HQUJLYmNvQWNvY1FaRmRUUWNmUV9hc0hHM0JGWXQ4NGNjTXJXREVsNzRTOFh1cUU?oc=5)
-
-2026-12-24
-
-來源: [Women's Health](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zd09wT04ydkJUSjhLYXptM1BMNFRuc0ZybWtqR0F0TWdDSkxWbWVMb282cW10X1pDUU1uM0F3UHZ1OUY1RER6V2tiNkF4ZG5HQUJLYmNvQWNvY1FaRmRUUWNmUV9hc0hHM0JGWXQ4NGNjTXJXREVsNzRTOFh1cUU?oc=5)
 
 ---
 

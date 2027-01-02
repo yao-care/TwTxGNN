@@ -3,9 +3,9 @@ layout: default
 title: "掉髮 (alopecia) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "掉髮 (alopecia) 的相關健康新聞報導。17 則新聞、9 個相關藥物。"
+description: "掉髮 (alopecia) 的相關健康新聞報導。16 則新聞、9 個相關藥物。"
 permalink: /news/alopecia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 掉髮 (alopecia) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="掉髮 (alopecia) 有什麼相關新聞？">
-<strong>掉髮 (alopecia)</strong> 目前有 <strong>17 則</strong>相關新聞報導，9 個相關藥物。
+<strong>掉髮 (alopecia)</strong> 目前有 <strong>16 則</strong>相關新聞報導，9 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## 相關新聞（17 則）
+## 相關新聞（16 則）
 
 ### [健康醫療網／董至成搶救掉髮找上機器人植髮幫忙| 專欄](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEaVJGN0hjVnJMM19jdU91Z0VPZERvbVdSYkVCR2daVkp0UEJBRGd0VFRid2kyU1Z1dHpNdjAxSzRPRjhJX1N3?oc=5)
 
@@ -172,14 +172,6 @@ last_modified_at: 2027-01-01
 2026-12-08
 
 來源: [女人我最大](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fM0xjS0NpZFpMcFJKOFZEdFF0TFFvNlhJREVRLWpROC0xS0hvaG15b2tMTXJRMkd5YXpRWXk4eXpydUlFbHRGTzF2R3FrS3M?oc=5)
-
----
-
-### [梳頭狂掉髮？醫揭雄性禿搶救關鍵](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
-
-2026-12-03
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVEQxZy0tOWUyWVpDRGZrNzRWMmxFbXJKMktLWXMweVJfcVdvUV80THdueW1UNWxlbUVCejdkQjNJTk1Mc1Vyd1BQRUI4UTY4ZnpKdg?oc=5)
 
 ---
 

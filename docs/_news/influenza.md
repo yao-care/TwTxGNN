@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "流感 (influenza) 的相關健康新聞報導。50 則新聞、2 個相關藥物。"
 permalink: /news/influenza/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # 流感 (influenza) 相關新聞
@@ -45,6 +45,14 @@ last_modified_at: 2027-01-01
 2026-12-31
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNc2VxQWdmSFVhU0wwcTVBYnRHQjJpX29tYThIajB6LUNhaGNGbjBCTVU0eXBVZWtLS0dDeUtCdjlzUGJvcUtxVlFZNE5EZ09DeHZybDFPUmFuem5JOVBLal9BdG1XVXRUZWRMcm1icGVNNE1mQXZEVENNZkZhZmlEdS1lTU1QYlEybEFKVzVfNmJ2WHNWYVBNN3d6eEN1RFJacUpJU1pfbDUtQ2FzV25xc0xKLURCY1pYX3R3dHNackRPYXpOdVBsMFhyTVdKRzFULTRwUFRaVjUwMkk3RFY5bzczREk4WGNTY01WQWVBdXhnNEttZVRkMzRjeVNLbTg3RzlTb0pxQlM2MGhORFdkYy1TQm1OS2hnZU5WeGlPYjgxY1RxSFZxMXB3?oc=5)
+
+---
+
+### [加拿大亞伯達省三種呼吸道病毒齊發 流感住院逼近2500例衝擊醫療體系](https://news.google.com/rss/articles/CBMiOkFVX3lxTE9XalFtcjJWeElteHlhWHBaOVdKUmxnSHc1VkdtcXNES3VEYWdMUlM4ZHlIc1VrczFRYVE?oc=5)
+
+2026-12-31
+
+來源: [ENN台灣電報](https://news.google.com/rss/articles/CBMiOkFVX3lxTE9XalFtcjJWeElteHlhWHBaOVdKUmxnSHc1VkdtcXNES3VEYWdMUlM4ZHlIc1VrczFRYVE?oc=5)
 
 ---
 
@@ -429,14 +437,6 @@ last_modified_at: 2027-01-01
 2026-12-25
 
 來源: [大公文匯網](https://news.google.com/rss/articles/CBMidEFVX3lxTE9GT0hTOVpobFAtVnp3QjVCRmN6NDljVEZaeVR5ZlpHNGtDb0VFZjd3SWFlWHZPSnc0WVRSeG12djN1MzBVY2d2VmxfMmZ0aVQ5ZGlra1FmYnAzZXZaUFA2Tl9ESHk5VnR6VTRKTG5VZnk4TTFM?oc=5)
-
----
-
-### [陸央媒批外媒「經濟寒冬論」是人造流感病毒](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nMkt0TkR6SXROa1RRWWhWWjFMVFhJdUpfVmZpdHJzNHFxLXhWRTVyVGw5ZTVROHNVSmVyeXEzbzVucHlnX0oyUENOaGQtcGw00gFWQVVfeXFMTjVaakJZOTMwUVdnVXZGRnpEMTNDUHJhTnlDaU5ZdmZEdTM2LXB3R1RNbk9WOG1GdWdrNi1MdXZDQXVhTEtEd0Q0a1hxMnJhbm0tUkhBOGc?oc=5)
-
-2026-12-25
-
-來源: [UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nMkt0TkR6SXROa1RRWWhWWjFMVFhJdUpfVmZpdHJzNHFxLXhWRTVyVGw5ZTVROHNVSmVyeXEzbzVucHlnX0oyUENOaGQtcGw00gFWQVVfeXFMTjVaakJZOTMwUVdnVXZGRnpEMTNDUHJhTnlDaU5ZdmZEdTM2LXB3R1RNbk9WOG1GdWdrNi1MdXZDQXVhTEtEd0Q0a1hxMnJhbm0tUkhBOGc?oc=5)
 
 ---
 

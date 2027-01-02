@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Acetazolamide 的相關健康新聞報導。原適應症：青光眼及下列疾患之輔助治療：水腫、癲癇。預測適應症 10 個。"
 permalink: /news/acetazolamide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Acetazolamide 相關新聞
@@ -44,6 +44,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 相關新聞（50 則）
+
+### [膽固醇正常仍心肌梗塞 世衛研究示警每週工時逾55小時增心臟病風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUzZtR044MDJOX21Xa3l6czVGMDhtQmtPekxhQVQ5ZEx1dEpzRmNpNWpNQVFpakVPNlBnTTBtbWdKdDl0eXc1LU5kUkpMaEhCWnBZLXpwNW5jamt2SkxfbkJjT1pUOEFJdFdNU0hEcnVGMElzWGlzMTl6M3FHb2ZPMy1CVE14NUJ5NmVsTVJwZS1MWFN1eldoT2hsbUpibDRmUDJEUE1peWU4LW9ueEtUWU50LWNBOVNyMm1YOEROdTk1M1J6QVU3TXBneFNBQ0tYVGItVXdlbzlvTmVfM05OTUJlbHdrS1RGbTRNem9OU2VMcDI5M1VEYnBsWXk1OFBJbjFrUVVwQklOcG5Md0xNMkhpQWFZUVhjdzFuQ0Nsa1RDQkJkN0NMdm1GbE9XTi1kZ3lEdHEtQVZxdDBJNGNtSWNCZVJiN2lzNkpwRHBUU09WQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUzZtR044MDJOX21Xa3l6czVGMDhtQmtPekxhQVQ5ZEx1dEpzRmNpNWpNQVFpakVPNlBnTTBtbWdKdDl0eXc1LU5kUkpMaEhCWnBZLXpwNW5jamt2SkxfbkJjT1pUOEFJdFdNU0hEcnVGMElzWGlzMTl6M3FHb2ZPMy1CVE14NUJ5NmVsTVJwZS1MWFN1eldoT2hsbUpibDRmUDJEUE1peWU4LW9ueEtUWU50LWNBOVNyMm1YOEROdTk1M1J6QVU3TXBneFNBQ0tYVGItVXdlbzlvTmVfM05OTUJlbHdrS1RGbTRNem9OU2VMcDI5M1VEYnBsWXk1OFBJbjFrUVVwQklOcG5Md0xNMkhpQWFZUVhjdzFuQ0Nsa1RDQkJkN0NMdm1GbE9XTi1kZ3lEdHEtQVZxdDBJNGNtSWNCZVJiN2lzNkpwRHBUU09WQQ?oc=5)
+
+---
 
 ### [元旦假期睡太長？研究：作息不定增心臟風險 心臟病患睡9小時以上死亡風險高51%](https://news.google.com/rss/articles/CBMi_gNBVV95cUxORE1Da0kzckpNbXp6VmpPckdRdVNyOTJ0MC1NTXpqRGdvVFAycmZWM2Y1aFRCOHQwNDlqSlNMa0tfdzZrdE96OVhSOUx6Nzg0ZGFDM0xsa1lqRkJNSFRuT2hzYmM4SmhtWHRTUUpCcTNCb2ZSQWpaNUcwQk9aWnRhYk9hRWhHSG1RdVBlZHE0NVU3RjVMbWE2c3c3VDVibnNkSzFPLTR3T3lXU0IyM25DQzRLSlR5UERPVGdmWlJpTjQxZW8yOHQ2Q3c3WFB6V0kzOGdndVFZYWkzYzNFVnVlUEFJNXBESENGaFBEcXRJT0xVam9xOV9Kb05WeFNNN0FKZlloZmJ5cmJkY05TdlBSelFqdmI1Q3lqZjNmaVdaU0JTM00xT0ZtaUJ2aE04VTRZd05LUEMwYmVYSUdIOVNhLWNFMmhLU0dacXY5Q2Y4VjFveVVWN0FONm5TNUtFMjQ5UGdnOUx1Q1VsMWw3RnpKVVhYTkVDQlFHSnlBMXltZHU1N1FfMjJYVUJ5dDdPNnUwV1BFVDM5aTlWQ1hTWmhqUi0zWTN1LTZRbDJxS0ZCaThxT29JQTBTeUdpZVhBSGJ4QU9yVGNMMGswSktTcVNTN3lyd2E2Rm9fNFVKMS1HSlJ3NXhsckZ1RWlWNkswUER0UEY3b1AtckFxb2JSRlHSAY8BQVVfeXFMTmpiUlVDZGhoSF9ucnNTVkJUd0c2T1BCdGdFZ1R0Z2JyTFBuMTRzQ2pYZnF6MzNxNWY0SnRTX0dUR2I5dldJVmx3aURTMjhMU1Q4eGthWjIwR053VmdWMG1nb1JmNC10T0tMZDhnQkdFYU9jTE1RUFlYSmt5Mjl0dXpLY3BoN1lUNHNDVHpJd0k?oc=5)
 
@@ -532,16 +542,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigwNBVV95cUxPZjRQRi1sVHVaRm9CSTZ1RGlPTVY1cXZObmV6bHBwRFNYcTZuZkRQSHlaTXNZdm5oekVZYlMwTW5sb2tEdTlueWYyaWV0WVJNbzAyWE1UVTRWVFJ5MENPallsQWQ0WVVVTUhpcWVNUDFfMFlFY2tSRk1MSjZMa1ZxRWFkbmMzRkowQmNiNkJQMjVMc09Ub1lqdnlfV3JQNXlNZjZYb256cWpXcTV4VW1CcW1CclVaZ0FNXzRJVTV3dTd3MkQ4S3VvNXFkZWMtN0FmRm5ZeVZVR0RQc0FBNU1Db3l5Zk11aDRrWlBBZGdxMzBTWklBZEtjUjhoOGtyTzd1bDN6SXo3dll5TUJwRnVlckxWYThITHNybXFpRS1yLW8tS0pOYkV6cDFjTmFXUTdtenF4YkZJMW9ZRWc2UzlHLVR3NWF6SjdZVndhakdsdXZEUngtMm1QcVZ3S2VCZXpfVl9ISkxrcXJPTzh2NEJSeDR1emRtM2YyOXZ0V2RVbTduWDQ?oc=5)
-
----
-
-### [逾55歲熟女為「心臟病」高危險群 95%不知](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlFPUnF0ZngtNGtWNWpqUnYyOXRhYkZsaGM5LW00SDNBOWlQUHdiUXpRREF1c1JGSEZVTWltWU1ZLWk0aExYUGlzMkZJeUdoMFdYeTdwSkFZUl9zVk5TNzlwQUN3SUVFaXFMWDlOa0lCR0xPVEJBRGJkVk80V0ZpVVIzVi1BYVg0akQ5b0RZLW1XNGZaNWFaNVZqRTMzU0dPX0Exc0lVNXhfM2s?oc=5)
-
-2026-12-16 <span class="news-indication-tag">心臟病</span>
-
-<span class="news-basis">對應：「心臟病」→ 預測適應症「hypertrophic cardiomyopathy」（L4）、預測適應症「cardiomyopathy」（L1）</span>
-
-來源: [三立新聞](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlFPUnF0ZngtNGtWNWpqUnYyOXRhYkZsaGM5LW00SDNBOWlQUHdiUXpRREF1c1JGSEZVTWltWU1ZLWk0aExYUGlzMkZJeUdoMFdYeTdwSkFZUl9zVk5TNzlwQUN3SUVFaXFMWDlOa0lCR0xPVEJBRGJkVk80V0ZpVVIzVi1BYVg0akQ5b0RZLW1XNGZaNWFaNVZqRTMzU0dPX0Exc0lVNXhfM2s?oc=5)
 
 ---
 

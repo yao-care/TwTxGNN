@@ -3,9 +3,9 @@ layout: default
 title: "急性會厭炎 (epiglottitis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "急性會厭炎 (epiglottitis) 的相關健康新聞報導。2 則新聞、2 個相關藥物。"
+description: "急性會厭炎 (epiglottitis) 的相關健康新聞報導。1 則新聞、2 個相關藥物。"
 permalink: /news/epiglottitis/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-02
 ---
 
 # 急性會厭炎 (epiglottitis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="急性會厭炎 (epiglottitis) 有什麼相關新聞？">
-<strong>急性會厭炎 (epiglottitis)</strong> 目前有 <strong>2 則</strong>相關新聞報導，2 個相關藥物。
+<strong>急性會厭炎 (epiglottitis)</strong> 目前有 <strong>1 則</strong>相關新聞報導，2 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -31,21 +31,13 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## 相關新聞（2 則）
+## 相關新聞（1 則）
 
 ### [喉嚨痛到流口水？小心急性會厭炎鎖喉](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VMzhpRzcweElnM1U1bXVYaThWeXo3TlBTblZ3Z2xPWnVjLXRNU1BqTUQwVHRiRi1QcXdHWkl6NXN3UUJSTHpkeEQwejAzQWF5T3dtUw?oc=5)
 
 2026-12-18
 
 來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VMzhpRzcweElnM1U1bXVYaThWeXo3TlBTblZ3Z2xPWnVjLXRNU1BqTUQwVHRiRi1QcXdHWkl6NXN3UUJSTHpkeEQwejAzQWF5T3dtUw?oc=5)
-
----
-
-### [喉嚨痛狂流口水？小心會厭炎奪命](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wZjU3QUlZV29KVFBlNXRDQW9hUWdaeDVkNXhCYjdOMnNEZFduM1NlVzdVWkNRSko3ZkphMjliVDlsSThHWnpob3JiWXlFZzVWU2dHYw?oc=5)
-
-2026-12-03
-
-來源: [東森新聞](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wZjU3QUlZV29KVFBlNXRDQW9hUWdaeDVkNXhCYjdOMnNEZFduM1NlVzdVWkNRSko3ZkphMjliVDlsSThHWnpob3JiWXlFZzVWU2dHYw?oc=5)
 
 ---
 

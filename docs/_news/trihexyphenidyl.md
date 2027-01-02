@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Trihexyphenidyl 的相關健康新聞報導。原適應症：帕金森氏症候群。預測適應症 10 個。"
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Trihexyphenidyl 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Trihexyphenidyl 有什麼相關新聞？">
-<strong>Trihexyphenidyl</strong> 目前有 <strong>18 則</strong>相關新聞報導，預測適應症 10 個。
+<strong>Trihexyphenidyl</strong> 目前有 <strong>19 則</strong>相關新聞報導，預測適應症 10 個。
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">查看完整藥物報告 →</a></p>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
 
 ### [討論牆 | 兒曾患過動症+妥瑞氏症 台大副院長陳晉興曝照顧壓力：常接學校電話 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4Zm16d1hvUm1fODd4NmV5X0ZzT3ZBNlFKN2lnaEdaX3VHb0ZOeW4tLS0wVnlEVFJMMW5mMUVjNGNpUkxjNW1EVnQ5UXVjdERFb0RtWXhuTVZJd1FnS2RNMjF1S3I?oc=5)
 
@@ -85,13 +85,23 @@ last_modified_at: 2027-01-01
 
 ---
 
-### [照護線上》一次復發恐重創成長軌跡 兒科醫籲泛視神經脊髓炎及早給付 守護未來數十年人生](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ub3hNZ3ZQMUlJdzZEZzdSZnNOVjRoeVJJYWdsdFZybHBvWVNmeHotU1hXMlhjWVZ3OU5LaUh4a3YxNHRncHM5Qmt5YjJlUkRwZ3pfY1dfT2RwWkNnVHIzR25R0gFnQVVfeXFMTkcwOGJsUEN1UzhkUFpQWUhRS0RzU2V6Mll2SVJ5TmFhaEtSbl95Q09sdjU3aVZNY1huUXhfSWdSTUN6blZqV2pMNUItMzFaM3VjdVlHRTRub3lYeno1Yk9kRG5oNDFGYw?oc=5)
+### [罕病「泛視神經脊髓炎」一次復發恐牽動一生！兒科醫籲放寬健保給付，及早守護病童視力與行動功能 - PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IRU8welY0LUo4SGdnNkR2Vnlaa1lfSjFSV2U3SGphRHUwcmdDMDhRUklsQVYyWGlSdEo3cHZwNWN5NVVqd05kWnFlZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">脊髓炎</span>
+
+<span class="news-basis">對應：「脊髓炎」→ 預測適應症「myelitis」（L5）</span>
+
+來源: [PanSci 泛科學](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IRU8welY0LUo4SGdnNkR2Vnlaa1lfSjFSV2U3SGphRHUwcmdDMDhRUklsQVYyWGlSdEo3cHZwNWN5NVVqd05kWnFlZw?oc=5)
+
+---
+
+### [照護線上》一次復發恐重創成長軌跡兒科醫籲泛視神經脊髓炎及早給付守護未來數十年人生- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BUzU2UVU5dHZFUmJJY3FoTWstMktMVFhxdF9MZFZfMFMweVAyOHVNZ193U1JUY1BDS1NEeVROWG16MDJvTHQ0ZTFycFlleFJuS2xCa29SQTM?oc=5)
 
 2026-12-27 <span class="news-indication-tag">脊髓炎</span>
 
 <span class="news-basis">對應：「脊髓炎」→ 預測適應症「myelitis」（L5）</span>
 
-來源: [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ub3hNZ3ZQMUlJdzZEZzdSZnNOVjRoeVJJYWdsdFZybHBvWVNmeHotU1hXMlhjWVZ3OU5LaUh4a3YxNHRncHM5Qmt5YjJlUkRwZ3pfY1dfT2RwWkNnVHIzR25R0gFnQVVfeXFMTkcwOGJsUEN1UzhkUFpQWUhRS0RzU2V6Mll2SVJ5TmFhaEtSbl95Q09sdjU3aVZNY1huUXhfSWdSTUN6blZqV2pMNUItMzFaM3VjdVlHRTRub3lYeno1Yk9kRG5oNDFGYw?oc=5)
+來源: [CMoney](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BUzU2UVU5dHZFUmJJY3FoTWstMktMVFhxdF9MZFZfMFMweVAyOHVNZ193U1JUY1BDS1NEeVROWG16MDJvTHQ0ZTFycFlleFJuS2xCa29SQTM?oc=5) · [自由評論網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ub3hNZ3ZQMUlJdzZEZzdSZnNOVjRoeVJJYWdsdFZybHBvWVNmeHotU1hXMlhjWVZ3OU5LaUh4a3YxNHRncHM5Qmt5YjJlUkRwZ3pfY1dfT2RwWkNnVHIzR25R0gFnQVVfeXFMTkcwOGJsUEN1UzhkUFpQWUhRS0RzU2V6Mll2SVJ5TmFhaEtSbl95Q09sdjU3aVZNY1huUXhfSWdSTUN6blZqV2pMNUItMzFaM3VjdVlHRTRub3lYeno1Yk9kRG5oNDFGYw?oc=5)
 
 ---
 

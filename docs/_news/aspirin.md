@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "aspirin 的相關健康新聞報導。原適應症：退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）; 退燒、止痛(緩解頭痛、牙痛...。預測適應症 7 個。"
 permalink: /news/aspirin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # aspirin 相關新聞
@@ -41,6 +41,46 @@ last_modified_at: 2026-12-31
 </div>
 
 ## 相關新聞（50 則）
+
+### [膽固醇正常仍心肌梗塞 世衛研究示警每週工時逾55小時增心臟病風險 - 商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUzZtR044MDJOX21Xa3l6czVGMDhtQmtPekxhQVQ5ZEx1dEpzRmNpNWpNQVFpakVPNlBnTTBtbWdKdDl0eXc1LU5kUkpMaEhCWnBZLXpwNW5jamt2SkxfbkJjT1pUOEFJdFdNU0hEcnVGMElzWGlzMTl6M3FHb2ZPMy1CVE14NUJ5NmVsTVJwZS1MWFN1eldoT2hsbUpibDRmUDJEUE1peWU4LW9ueEtUWU50LWNBOVNyMm1YOEROdTk1M1J6QVU3TXBneFNBQ0tYVGItVXdlbzlvTmVfM05OTUJlbHdrS1RGbTRNem9OU2VMcDI5M1VEYnBsWXk1OFBJbjFrUVVwQklOcG5Md0xNMkhpQWFZUVhjdzFuQ0Nsa1RDQkJkN0NMdm1GbE9XTi1kZ3lEdHEtQVZxdDBJNGNtSWNCZVJiN2lzNkpwRHBUU09WQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">心臟病</span> <span class="news-indication-tag">心肌梗塞</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [商傳媒 - SUN MEDIA](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUzZtR044MDJOX21Xa3l6czVGMDhtQmtPekxhQVQ5ZEx1dEpzRmNpNWpNQVFpakVPNlBnTTBtbWdKdDl0eXc1LU5kUkpMaEhCWnBZLXpwNW5jamt2SkxfbkJjT1pUOEFJdFdNU0hEcnVGMElzWGlzMTl6M3FHb2ZPMy1CVE14NUJ5NmVsTVJwZS1MWFN1eldoT2hsbUpibDRmUDJEUE1peWU4LW9ueEtUWU50LWNBOVNyMm1YOEROdTk1M1J6QVU3TXBneFNBQ0tYVGItVXdlbzlvTmVfM05OTUJlbHdrS1RGbTRNem9OU2VMcDI5M1VEYnBsWXk1OFBJbjFrUVVwQklOcG5Md0xNMkhpQWFZUVhjdzFuQ0Nsa1RDQkJkN0NMdm1GbE9XTi1kZ3lEdHEtQVZxdDBJNGNtSWNCZVJiN2lzNkpwRHBUU09WQQ?oc=5)
+
+---
+
+### [冷氣團來襲慎防心肌梗塞及中風](https://news.google.com/rss/articles/CBMiUkFVX3lxTE50TWNWOVhxT0NDUkFqVU9QM3BYRkRSR2xUaWxIXzNsbkdlUkU0a1NtYm56dUlVa1ByOGxRMmZPcklGR295N0RBRXJjWHBhV3pMVHc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE50TWNWOVhxT0NDUkFqVU9QM3BYRkRSR2xUaWxIXzNsbkdlUkU0a1NtYm56dUlVa1ByOGxRMmZPcklGR295N0RBRXJjWHBhV3pMVHc?oc=5)
+
+---
+
+### [冷氣團來襲防心梗中風 中市衛生局籲落實禦寒8要點 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGdkVUxjLS1BUS16bFRSWUdOaFduOTZPVUkwSm1pUktuZGMybGhrVDZfN1ljMUI3d255WmFoQmtNd1V4UVZkUmJYaDgxNWNUcnkySFNMNjhieFpHU3N1ejRzdTY1QVg5SE5uT1pHc2xqeEIwSEEzems2eElORVNnUmUxeS0yYmt1?oc=5)
+
+2027-01-01 <span class="news-indication-tag">心梗</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心梗」→ 原適應症</span>
+
+來源: [PChome Online 新聞](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGdkVUxjLS1BUS16bFRSWUdOaFduOTZPVUkwSm1pUktuZGMybGhrVDZfN1ljMUI3d255WmFoQmtNd1V4UVZkUmJYaDgxNWNUcnkySFNMNjhieFpHU3N1ejRzdTY1QVg5SE5uT1pHc2xqeEIwSEEzems2eElORVNnUmUxeS0yYmt1?oc=5)
+
+---
+
+### [臺北跨年低溫 消防局提醒留意中風與心肌梗塞警訊 - LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQU05nVldxbXBBal92Q1VRWC1BTVFyczNUOWRNT0pnMDQyTHd1bGwxUUxoRkgwVUwzU2V6Qk1xMFlfWi1hcTdBempxLVdLOXdCZXR4Zkc3SVRSNVJ4TXZocG15dTBNTEd3Zkp6cENSY0J3NFVmOTN1dVR2UzhmRFY0dV81WGlDdGo0WFlpdWRfRzZBek1HWm8zRUNVQTFQOEQtRy1jVnF1d1RLc1RWQUFxeHp3b0FZNEFRQ2p6TVFBcl9tUkNxZmg5Q0U4VldvNUYtZzBQRTBxY1d4S3FERXJIeVkzWWM5dlY3anNQMUpMSzdhejUxWEplZzhpcXh3SU1JWEFIZEFmYmN5S3FtLWdpVTBkUzhaUklJZnd5RUdpSVJJOTdZd3N4MDVaSndGT19faHYxX0d3M2dKMm9OMXdkTHhSOU1yOFoxUjdvY1VUU28?oc=5)
+
+2027-01-01 <span class="news-indication-tag">心肌梗塞</span> <span class="news-indication-tag">中風</span>
+
+<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQU05nVldxbXBBal92Q1VRWC1BTVFyczNUOWRNT0pnMDQyTHd1bGwxUUxoRkgwVUwzU2V6Qk1xMFlfWi1hcTdBempxLVdLOXdCZXR4Zkc3SVRSNVJ4TXZocG15dTBNTEd3Zkp6cENSY0J3NFVmOTN1dVR2UzhmRFY0dV81WGlDdGo0WFlpdWRfRzZBek1HWm8zRUNVQTFQOEQtRy1jVnF1d1RLc1RWQUFxeHp3b0FZNEFRQ2p6TVFBcl9tUkNxZmg5Q0U4VldvNUYtZzBQRTBxY1d4S3FERXJIeVkzWWM5dlY3anNQMUpMSzdhejUxWEplZzhpcXh3SU1JWEFIZEFmYmN5S3FtLWdpVTBkUzhaUklJZnd5RUdpSVJJOTdZd3N4MDVaSndGT19faHYxX0d3M2dKMm9OMXdkTHhSOU1yOFoxUjdvY1VUU28?oc=5)
+
+---
 
 ### [港女深圳接受醫美療程後出現三叉神經痛 與醫生交涉後達成和解](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWJtS3d6QzlENV9YWGw2dlNkN0dBb0RxQkk3c0pOOTFaY1BfektlY0JOdkJUc2tHZHFWMGs4SzZ3WnA2aDNscUJwd1FfS09fV09uZXljZ1NsZW55QzRqWV9EVzhuVnJ3N1hxblRrWTU1SzJSa0g5NWxzZlRrLTVoazRMWmhPNE01ekkyU21Tc19lYUV5UnRRNndB?oc=5)
 
@@ -499,46 +539,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
 
 來源: [NOWnews今日新聞](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tcGRHSGZiQVM4OGtLazIzNWNhazZ5RnJoZ3FOOTNpY3ZQeDRFQ3pURUEwbWNFUjV4SEJEQ3FUWk9RWXVHTEZSNUJRRDQ?oc=5)
-
----
-
-### [北市救護車串接AI系統 15秒揪心梗](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFcFdDUzVTYnBkdjFlUnJ1a3ExWWZXZjRxakNjMFNCUTFEZjkxdEh1MVJUVGNoSmlFcDB0b1c0OXR2U2JjY0dSdllpRTJHTzJFUUE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFcFdDUzVTYnBkdjFlUnJ1a3ExWWZXZjRxakNjMFNCUTFEZjkxdEh1MVJUVGNoSmlFcDB0b1c0OXR2U2JjY0dSdllpRTJHTzJFUUE?oc=5)
-
----
-
-### [《推動3年》高屏澎救護車心電圖判讀 搶救501人次心梗](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NVXU2UjZUWXRxeWtHOTNFTzNyNG9EaEpjMTdwUVZuVjJuOU1zYnFmN1JrU1EwSE1Oa2o0N1k3eWxtNDk1emRNZUd4QjFTcm9mZGJYVVJSMVRmaTTSAWBBVV95cUxNNjRIb0Z1RWw1a25qZjdyTjNKSGVEZUxVVy1JOE9aTDRWaW8yTzhFdU5NZmJ1RS1maTJCZFNvX01CcVMxXzNtUTVTMmI4VHFPY3lvMHhxSGF2TzdxMHNZODc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心梗</span>
-
-<span class="news-basis">對應：「心梗」→ 原適應症</span>
-
-來源: [自由時報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NVXU2UjZUWXRxeWtHOTNFTzNyNG9EaEpjMTdwUVZuVjJuOU1zYnFmN1JrU1EwSE1Oa2o0N1k3eWxtNDk1emRNZUd4QjFTcm9mZGJYVVJSMVRmaTTSAWBBVV95cUxNNjRIb0Z1RWw1a25qZjdyTjNKSGVEZUxVVy1JOE9aTDRWaW8yTzhFdU5NZmJ1RS1maTJCZFNvX01CcVMxXzNtUTVTMmI4VHFPY3lvMHhxSGF2TzdxMHNZODc?oc=5)
-
----
-
-### [章家瑄50歲尪睡夢中猝逝！生前無慢性病醫揭心肌梗塞10大警訊| CTWANT - LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxORDctMG05d0pDR1ExRm9hNjFKWHdqT3ZYbkFnMld5V1RHUDVrU1Eya2ZnSXdYYjVpa0pfS1BnVEV0UXYxdmRJUjB3THRwOUtWTTRVVXE1YjVWT0RKaWZTOFdRTjhTTGVUa3RWWHR0aHJrZ013bHVvZ1pZd3kweVA2NnBtcw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMigwFBVV95cUxORDctMG05d0pDR1ExRm9hNjFKWHdqT3ZYbkFnMld5V1RHUDVrU1Eya2ZnSXdYYjVpa0pfS1BnVEV0UXYxdmRJUjB3THRwOUtWTTRVVXE1YjVWT0RKaWZTOFdRTjhTTGVUa3RWWHR0aHJrZ013bHVvZ1pZd3kweVA2NnBtcw?oc=5)
-
----
-
-### [「極道千金」製片尪心肌梗塞逝享年50歲 醫：天冷增發生率、4族群要小心 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
-
-2026-12-23 <span class="news-indication-tag">心肌梗塞</span>
-
-<span class="news-basis">對應：「心肌梗塞」→ 原適應症</span>
-
-來源: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcndaM1U5bHpBUDJ6TmF3bjlFdDRvR1FGX1R3a3JkVk9seFZ0c0hHVkttcF9xSzJNN0xySS1DTFhCS0NaYmM2X0RTaHpQM1lENFlGVDkxNzdNM1A5YjBNQ1hMR0U?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: 📰 健康新聞
 nav_exclude: true
 description: "Isosorbide dinitrate 的相關健康新聞報導。原適應症：預防狹心症之發作。預測適應症 10 個。"
 permalink: /news/isosorbide_dinitrate/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Isosorbide dinitrate 相關新聞
@@ -28,7 +28,7 @@ last_modified_at: 2027-01-01
 <li><strong>原適應症</strong>: 預防狹心症之發作</li>
 <li><strong>證據等級</strong>: L5</li>
 <li><strong>預測適應症（10 個）</strong>:<ul>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 禿髮</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 掉髮</span></li>
 <li>congenital hypotrichosis milia</li>
 <li>hypotrichosis simplex of the scalp</li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 肺高壓</span></li>
@@ -44,6 +44,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## 相關新聞（50 則）
+
+### [每天多吃100克超加工食品 心血管疾病風險估增14% - LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxNYXBybFplZHpEMWY3UWNzbk5qM2c0anVHOG9BZl9sWFY3R0ZCMHM5RHBkZzhXNm40XzAtVHVDVG5faFJ3X0JLeFpWOVJ6Z0ctLUFBX2pEY0JNaEo2UjNCd2t0SmpNSlRBcVNDbzZTdlN5VGdIdXhLaFJoQjFQTEhZdks2dEk1a21yLXhSV21kdXpVM2psUVd4ZXBOR1d6THFBaC1lS2RMMDJBV1A3eFUyaldFbGRubFdfR0xoVzJ6TEpvYkR4VjEteXdRUTloS0JDQ3lsSG04RzBsUkFBTU82REpyMmRfVEQ5ZURyUGh0SXRmMnk2b1hUTWdndEM3aEhFOUtEczZnbFd3cUprRmllVi05OVJwUEViYUNqeEhwUlVYeDkzM3Fwa2dIZFR0NVBJcnc4?oc=5)
+
+2027-01-01 <span class="news-indication-tag">心血管疾病</span>
+
+<span class="news-basis">對應：「心血管疾病」→ 預測適應症「vascular disease」（L1）</span>
+
+來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMiswJBVV95cUxNYXBybFplZHpEMWY3UWNzbk5qM2c0anVHOG9BZl9sWFY3R0ZCMHM5RHBkZzhXNm40XzAtVHVDVG5faFJ3X0JLeFpWOVJ6Z0ctLUFBX2pEY0JNaEo2UjNCd2t0SmpNSlRBcVNDbzZTdlN5VGdIdXhLaFJoQjFQTEhZdks2dEk1a21yLXhSV21kdXpVM2psUVd4ZXBOR1d6THFBaC1lS2RMMDJBV1A3eFUyaldFbGRubFdfR0xoVzJ6TEpvYkR4VjEteXdRUTloS0JDQ3lsSG04RzBsUkFBTU82REpyMmRfVEQ5ZURyUGh0SXRmMnk2b1hUTWdndEM3aEhFOUtEczZnbFd3cUprRmllVi05OVJwUEViYUNqeEhwUlVYeDkzM3Fwa2dIZFR0NVBJcnc4?oc=5)
+
+---
 
 ### [元旦冷氣團急凍 10 度，慎防心血管疾病！護心 4 招抗寒保健康](https://heho.com.tw/archives/391052)
 
@@ -532,16 +542,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">對應：「心血管」→ 預測適應症「vascular disease」（L1）</span>
 
 來源: [LIFE 生活網](https://news.google.com/rss/articles/CBMigANBVV95cUxQV0hBVHUzTUN6Q0JrUERzQ0J6TVIxUjZzMUZ6Z0lLM2R5STRWcVBWYkZRcUM5WFVDUTZIVlZQNFBGYjBnMEVIckZrdnNUUjhHcG5aWG91bzZfRWNRdWZ6NjBOV3g3VEszaUdubnJXenNldXdRMGhXRmFtUld5R1pFTll3ZWl1VGxIbDhCNkxzSkhPTDA1dmJpUVBQWE9wVnVtVXRnUmowdnZnZnU1ejZwODhSMC1vT043VkJ5REEyWVNCSWF6cktkWmh3YVd1ZVlXX2dzdi1wVmFJWU12cEZlTXJsTlpybjNINUh6X1d1aUZiRnBDRktucks5UW5rb0sxMUlSa3E1Wm1qWUFmVTdiTVVMUlhjYnBBTGxtb0FjbXUwR3JvWVNHcE1FbUp6OWVTNjlDR3JFbzM1TXlRTGRJR1R0Q0pJSU1JS2JEX2xtLTVHQW5SaHRDc3R5aXJmU1ZaRXVPeTFfd1VfMHJQclY2eWE3VndoU2dUSlNLQTVxQVU?oc=5)
-
----
-
-### [歌手Lizzo公開植髮手術，直指出道初期造型釀成牽引性禿髮 - Martin Cid Magazine](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTjNBeWNndW9JR09KQTJSNVl1RGU5TWdJa2h0c1JKdk1uMWJ6V2J3M2RkT29NRFNHMFp6ZVNSc19jRHVNbEtNb3lNUHJMQ3VNa2gtVG1DY0tRQmx2Ym52eGFad19yZnNucWVLZzdpa1RkMTRRSnVvdVF3cUktNGhPM2RySW5FVHpybFZMY1YxZFpUTkRpVWl3bE9DZk9sSXFtUGVqR0hjMnVvS2NlNi1RQ0d5NXhUZUQtREt6bmw0QndLRzhyenVFU1NWSnFZSGladVczaV94RmU2cmlkZWxfRmRQR0V6WGlhUG9BUjE4dnFJWE9UNVRMenZhZGpHWkhuNWhuQ3hXbUg1SlVBWlpGOXA3NA?oc=5)
-
-2026-12-24 <span class="news-indication-tag">禿髮</span>
-
-<span class="news-basis">對應：「禿髮」→ 預測適應症「alopecia」（L5）</span>
-
-來源: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTjNBeWNndW9JR09KQTJSNVl1RGU5TWdJa2h0c1JKdk1uMWJ6V2J3M2RkT29NRFNHMFp6ZVNSc19jRHVNbEtNb3lNUHJMQ3VNa2gtVG1DY0tRQmx2Ym52eGFad19yZnNucWVLZzdpa1RkMTRRSnVvdVF3cUktNGhPM2RySW5FVHpybFZMY1YxZFpUTkRpVWl3bE9DZk9sSXFtUGVqR0hjMnVvS2NlNi1RQ0d5NXhUZUQtREt6bmw0QndLRzhyenVFU1NWSnFZSGladVczaV94RmU2cmlkZWxfRmRQR0V6WGlhUG9BUjE4dnFJWE9UNVRMenZhZGpHWkhuNWhuQ3hXbUg1SlVBWlpGOXA3NA?oc=5)
 
 ---
 

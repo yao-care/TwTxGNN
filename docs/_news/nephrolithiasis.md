@@ -3,9 +3,9 @@ layout: default
 title: "腎結石 (nephrolithiasis) 相關新聞"
 parent: 📰 健康新聞
 nav_exclude: true
-description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。18 則新聞、1 個相關藥物。"
+description: "腎結石 (nephrolithiasis) 的相關健康新聞報導。19 則新聞、1 個相關藥物。"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # 腎結石 (nephrolithiasis) 相關新聞
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="腎結石 (nephrolithiasis) 有什麼相關新聞？">
-<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>18 則</strong>相關新聞報導，1 個相關藥物。
+<strong>腎結石 (nephrolithiasis)</strong> 目前有 <strong>19 則</strong>相關新聞報導，1 個相關藥物。
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## 相關新聞（18 則）
+## 相關新聞（19 則）
+
+### [温嵐因腎結石感染住進ICU！ 31萬人研究：延遲引流僅2天，死亡風險增近3成 - udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LRmJ2UUZsQW9OTDVoMF9nWXRxamktOUVzX1h5Z2JnNjV2eDFZUXJvcVdGNkJkUWZQY19mY0dmbTN2ZHlvcjhkbEtEMGxXS1VwbFF6dG9XNmItdl9J0gFiQVVfeXFMT0s2SXVra250QkNZdVljM3RhUUtlSnNidmQ4b1I4UG43clAxUElIMDdMei0xYzZXclBGQVNESkMwb2JLb3JZQXpKTXlERzZ6RkFZZ2l6RkFOTnVic2NCQjZnbVE?oc=5)
+
+2026-12-28
+
+來源: [udn 女子漾](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LRmJ2UUZsQW9OTDVoMF9nWXRxamktOUVzX1h5Z2JnNjV2eDFZUXJvcVdGNkJkUWZQY19mY0dmbTN2ZHlvcjhkbEtEMGxXS1VwbFF6dG9XNmItdl9J0gFiQVVfeXFMT0s2SXVra250QkNZdVljM3RhUUtlSnNidmQ4b1I4UG43clAxUElIMDdMei0xYzZXclBGQVNESkMwb2JLb3JZQXpKTXlERzZ6RkFZZ2l6RkFOTnVic2NCQjZnbVE?oc=5)
+
+---
 
 ### [温嵐因腎結石感染住進ICU！ 31萬人研究：延遲引流僅2天，死亡風險增近3成](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BQUVENHlaSmpxeFNXQVVZWDQ1U2k3bXRwSzhEeVVIdW5sQUNIc2MtYWhreU9ydHBhVWtmazhHN0xlSS1WdFZtc2hoSXZfUjM3UHc?oc=5)
 
